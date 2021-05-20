@@ -3,12 +3,12 @@ title: Ley Federal de Derechos
 abbreviation: LFD
 slug: lfd
 published_dof: 1981-12-31
-last_reform_dof: 2020-12-29
+last_reform_dof: 2021-05-20
 articles: 764
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/107_291220.doc
-archived: https://web.archive.org/web/20210422200617/http://www.diputados.gob.mx/LeyesBiblio/doc/107_291220.doc
-source_sha256: 1236bd202a2d757327d9c1eb6802f3cf7b7b6d2def0640eca8e912368fb990b3
-retrieved: 2021-04-22
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/107_200521.doc
+archived: https://web.archive.org/web/20210819152514/http://www.diputados.gob.mx/LeyesBiblio/doc/107_200521.doc
+source_sha256: 10e2ef6e1f149ce2231e5dfab3ac20e923a113c2c177e510d9cea9ed4dfde2b4
+retrieved: 2021-08-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfd.htm
 history_since: 2006-02-03
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 08-12-2020
-
-Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 29-12-2020
+Última reforma publicada DOF 20-05-2021
 
 > Notas de vigencia:
 > La derogación de la fracción XI del artículo 232, publicada por Decreto DOF 09-12-2019, “surtirá efectos a partir de la entrada en vigor de las disposiciones a que se refieren los artículos 12, fracción XXXIV y 72 de la Ley de la Industria Eléctrica, que emita la Comisión Reguladora de Energía”, de conformidad con la fracción II del artículo Primero Transitorio de dicho Decreto.
@@ -54,17 +52,29 @@ Cuando se concesione o autorice que la prestación de un servicio que grava esta
 
 Las cuotas de los derechos que se establecen en esta Ley se actualizarán anualmente el primero de enero de cada año, considerando el periodo comprendido desde el decimotercer mes inmediato anterior y hasta el último mes anterior a aquél en que se efectúa la actualización.
 
+*Párrafo reformado DOF 31-12-1998, 31-12-2000, 31-12-2003, 27-11-2009, 11-12-2013*
+
 Los derechos que se adicionen a la presente Ley o que hayan sufrido modificaciones en su cuota, durante el transcurso del ejercicio fiscal que corresponda, se actualizarán en el mes de enero del ejercicio fiscal en que se actualicen las demás cuotas de derechos conforme al párrafo anterior, considerando solamente la parte proporcional del incremento porcentual de que se trate, para lo cual se considerará el periodo comprendido desde el mes en que entró en vigor la adición o modificación y hasta el último mes del ejercicio en el que se efectúa la actualización. Para las actualizaciones subsecuentes del mismo derecho, las cuotas de los derechos a que se refiere este párrafo, se actualizarán conforme a lo dispuesto en el párrafo anterior.
+
+*Párrafo adicionado DOF 31-12-2003. Reformado DOF 11-12-2013*
 
 Para los efectos de los párrafos anteriores, se aplicará el factor de actualización que resulte de dividir el Índice Nacional de Precios al Consumidor del mes inmediato anterior al más reciente del periodo, entre el Índice Nacional de Precios al Consumidor correspondiente al mes anterior al más antiguo del periodo, o bien, el del mes anterior a aquél en que entró en vigor la adición o modificación a que se refiere el párrafo anterior.
 
+*Párrafo adicionado DOF 31-12-2003. Reformado DOF 27-11-2009, 11-12-2013*
+
 El Servicio de Administración Tributaria publicará en el Diario Oficial de la Federación el factor de actualización a que se refieren los párrafos anteriores.
+
+*Párrafo adicionado DOF 31-12-2003*
 
 Las cantidades que se señalan como límites mínimos o máximos para la determinación de los derechos a que se refiere esta Ley, se actualizarán con el factor de actualización que corresponda de los derechos a que hace referencia el presente artículo.
 
+*Párrafo reformado DOF 31-12-2003*
+
 Cuando de conformidad con la Ley Orgánica de la Administración Pública Federal u otras disposiciones, los servicios que presta una dependencia de la administración pública centralizada o un organismo descentralizado, pasan a ser proporcionados por otra dependencia u organismo, se entenderá que las disposiciones señaladas en esta Ley para aquéllos se aplicarán a éstos, así como cuando cambien de nombre los registros o padrones que conforman el servicio o la Ley que lo establece, se seguirán pagando los derechos correspondientes conforme a los preceptos que los establecen.
 
-La actualización de las cuotas de los derechos se calculará sobre el importe de las cuotas vigentes. Las cuotas de los derechos que contengan tasas sobre valor no se incrementarán mediante la aplicación de los factores a que se refiere el párrafo cuarto de este artículo.
+La actualización de las cuotas de los derechos se calculará sobre el importe de las cuotas vigentes. Las cuotas de los derechos que contengan tasas sobre valor no se incrementarán mediante la aplicación de los factores a que se refiere este artículo.
+
+*Párrafo reformado DOF 31-12-2003*
 
 La Secretaría de Hacienda y Crédito Público elaborará y distribuirá, mediante folletos, los textos de la Ley.
 
@@ -86,29 +96,55 @@ Las personas físicas y las morales pagarán los derechos que se establecen en e
 
 El pago de los derechos que establece esta Ley deberá hacerse por el contribuyente previamente a la prestación de los servicios o previo al uso, goce, explotación o aprovechamiento de bienes de dominio público de la Federación, salvo los casos en que expresamente se señale que sea posterior.
 
+*Párrafo reformado DOF 30-12-2002, 27-11-2009*
+
 Cuando no se compruebe que el pago de derechos se ha efectuado previamente a la prestación del servicio o del uso, goce o aprovechamiento de bienes de dominio público de la Federación y se trate de derechos que deban pagarse por anticipado, el servicio, uso, goce o aprovechamiento de bienes de dominio público de la Federación no se proporcionará.
 
+*Párrafo reformado DOF 30-12-2002*
+
 Cuando el pago de derechos deba efectuarse de forma periódica o en una fecha posterior al inicio de la prestación del servicio público o del otorgamiento del uso, goce, explotación o aprovechamiento de bienes de dominio público de la nación, por tratarse de servicios continuos o porque así se establezca, el contribuyente deberá presentar copia de la declaración del pago de derechos de que se trate ante el encargado de la prestación de los servicios públicos o de la administración de los bienes de dominio público de la nación, respecto del uso, goce, explotación o aprovechamiento de los mismos, según corresponda, dentro de los plazos que se señalan en esta Ley. Cuando no se presente la copia de la declaración o una vez recibida la misma se observe que el pago del derecho de que se trate no se efectuó por la totalidad de la cuota que corresponda, el encargado de la prestación de los servicios públicos o del otorgamiento del uso, goce, explotación o aprovechamiento de los bienes de dominio público de la nación, procederá como sigue:
+
+*Párrafo reformado DOF 11-12-2013*
 
 I. Requerirá al contribuyente para que en un plazo no mayor a 10 días presente copia de la declaración o, en su caso, efectúe la aclaración correspondiente.
 
 II. Una vez transcurrido el plazo a que se refiere la fracción anterior, si el contribuyente no hubiere presentado la declaración o aclaración correspondiente o de haberla presentado subsistan las diferencias, sin perjuicio de otros procedimientos de aclaración que se señalen en esta Ley, el encargado de la prestación de los servicios públicos o del otorgamiento del uso, goce, explotación o aprovechamiento de los bienes de dominio público de la nación, procederá a determinar los adeudos en el pago de los derechos y remitirá dicha determinación al Servicio de Administración Tributaria en los formatos y con los documentos que para tal efecto dicho órgano desconcentrado señale mediante reglas de carácter general, a fin de que éste último realice la notificación del adeudo y, en su caso, el requerimiento de pago correspondiente.
 
+*Fracción reformada DOF 11-12-2013*
+
 III. Deberá suspender el servicio o interrumpir el uso, goce, explotación o aprovechamiento del bien de que se trate.
+
+*Párrafo reformado DOF 18-11-2010. Reformado con fracciones DOF 12-12-2011*
 
 Al servidor público encargado de la prestación de los servicios o del otorgamiento del uso, goce, explotación o aprovechamiento de los bienes de dominio público de la Nación que incumpla con lo dispuesto en el párrafo anterior se le impondrán las sanciones que correspondan de acuerdo con la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos.
 
+*Párrafo adicionado DOF 12-12-2011*
+
 El Servicio de Administración Tributaria proporcionará la asistencia legal a los encargados de la prestación de los servicios públicos o del otorgamiento del uso, goce, explotación o aprovechamiento de los bienes de dominio público de la nación, con el fin de que en el procedimiento a que se refiere el párrafo cuarto de este artículo se cumplan las formalidades previstas en las disposiciones fiscales. Respecto de los derechos mineros a que se refiere el Capítulo XIII del Título II de esta Ley, la Secretaría de Economía no ejercerá el procedimiento a que se refiere el cuarto párrafo de este artículo, salvo lo dispuesto en su fracción III, por lo que el Servicio de Administración Tributaria ejercerá sus facultades de comprobación de conformidad con el Código Fiscal de la Federación y demás disposiciones jurídicas aplicables.
+
+*Párrafo adicionado DOF 12-12-2011. Reformado DOF 11-12-2013*
 
 Lo dispuesto en el párrafo cuarto de este artículo no será aplicable a los derechos por el uso, explotación o aprovechamiento de bienes de dominio público de la Nación a cargo de la Comisión Nacional del Agua, con excepción de lo establecido en la fracción XI del artículo 192-E de la Ley.
 
+*Párrafo adicionado DOF 12-12-2011*
+
 Los servidores públicos encargados de la prestación de los servicios, así como de la administración de los bienes del dominio público de la Nación que regula esta Ley, serán responsables de la vigilancia del pago y, en su caso, del cobro y entero de los derechos previstos en la misma. La omisión total o parcial en el cobro y entero de los derechos, afectará el presupuesto del ente encargado de la prestación de los servicios públicos o de la administración del uso, goce, explotación o aprovechamiento de los bienes de dominio público de la nación, en un equivalente a dos veces el valor de la omisión efectuada, sin perjuicio de las demás sanciones establecidas en otras Leyes para los citados servidores públicos.
+
+*Párrafo reformado DOF 30-12-2002, 11-12-2013*
 
 Cuando los derechos a que se refiere esta Ley se incrementen en cantidades equivalentes a gastos y viáticos, en ningún caso el personal oficial que preste el servicio podrá cobrarlos directamente de los particulares.
 
 Cuando el contribuyente realice el pago de los derechos y por causas imputables al mismo, la autoridad no pueda realizar la prestación del servicio u otorgar el uso o aprovechamiento de bienes del dominio público de la Nación durante el mes inmediato posterior a dicho pago, el contribuyente pagará la diferencia que resulte a su cargo derivado de los incrementos de los derechos que haya en dicho período, salvo en aquellos casos en que la Ley establezca otro período.
 
 Los beneficiarios de los destinos específicos a que se refiere esta Ley, estarán sujetos a lo previsto en el artículo 54, tercer párrafo de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
+
+*Párrafo adicionado DOF 18-11-2010*
+
+*Reforma DOF 01-12-2004: Derogó del artículo el entonces párrafo séptimo (antes reformado DOF 30-12-1996)*
+
+*Reforma DOF 12-12-2011: Derogó del artículo el entonces párrafo sexto*
+
+*Reforma DOF 12-12-2011: Derogó del artículo el entonces párrafo noveno (antes adicionado DOF 30-12-2002)*
 
 ##### Artículo 4o.
 
@@ -132,17 +168,29 @@ En los casos de prestación de servicios en los que el derecho deba determinarse
 
 Cuando no se llenen los requisitos legales para la prestación de los servicios o para el otorgamiento del uso, goce o aprovechamiento de los bienes de dominio público de la Federación, o se haya establecido alguna prohibición, el pago de los derechos correspondientes no implica necesariamente la prestación u otorgamiento de los mismos, en cuyo caso los derechos que se hayan pagado serán sin perjuicio de las multas que procedan.
 
+*Párrafo reformado DOF 18-11-2010*
+
 Tratándose de los derechos que se causen por ejercicios, cuando el uso o aprovechamiento de los bienes del dominio público de la federación sea por periodo menor, el pago del derecho se hará proporcionalmente al periodo al que se use o aproveche el bien.
+
+*Reforma DOF 30-12-2002: Derogó del artículo el entonces párrafo séptimo*
+
+*Reforma DOF 24-12-2007: Derogó del artículo el entonces párrafo décimo primero (antes reformado DOF 01-01-2002, 30-12-2002)*
+
+*Reforma DOF 24-12-2007: Derogó del artículo los entonces párrafos décimo segundo a décimo cuarto*
 
 ##### Artículo 5o.
 
-Tratándose de los servicios que a continuación se enumeran que sean prestados por cualquiera de las Secretarías de Estado y Procuraduría General de la República, se pagarán derechos conforme a las cuotas que para cada caso a continuación se señalan, salvo en aquellos casos que en esta Ley se establecen expresamente.
+Tratándose de los servicios que a continuación se enumeran que sean prestados por cualquiera de las Secretarías de Estado, se pagarán derechos conforme a las cuotas que para cada caso a continuación se señalan, salvo en aquellos casos que en esta Ley se establecen expresamente.
+
+*Párrafo reformado DOF 20-05-2021*
 
 I.- Expedición de copias certificadas de documentos, por cada hoja tamaño carta u
 
 oficio \$21.63
 
 Asimismo se pagará el derecho que se estipula en esta fracción, por la expedición de copias certificadas que sean solicitadas al Tribunal Federal de Justicia Fiscal y Administrativa.
+
+*Párrafo adicionado DOF 01-01-2002*
 
 II.- Reposición de constancias o duplicados de las misma, así como de
 
@@ -160,7 +208,11 @@ VII.- Por la prestación de servicios fuera de la población donde radique la au
 
 Los ingresos a que se refiere esta fracción, se destinarán a la unidad generadora de los mismos, excepto cuando dichos ingresos se encuentren presupuestados en el ejercicio que corresponda.
 
+*Fracción reformada DOF 30-12-2002*
+
 Lo dispuesto en el presente artículo, también será aplicable a cualquier órgano del Estado que preste servicios públicos, en el ejercicio de sus funciones.
+
+*Párrafo adicionado DOF 18-11-2015*
 
 Por la expedición de documentos o copias certificadas de los mismos que sean solicitados por la Federación, el Distrito Federal, Estados y Municipios de asuntos oficiales y de su competencia, siempre que esta solicitud no derive de la petición de un particular, así como por la expedición de copias certificadas para la substanciación del juicio de amparo, no se pagarán derechos.
 
@@ -174,6 +226,8 @@ Cuando se soliciten constancias u otros documentos a alguna de las dependencias 
 
 Para determinar las cuotas de los derechos establecidos en esta Ley se considerarán, inclusive, las fracciones del peso; no obstante lo anterior, para efectuar su pago, el monto se ajustará para que las que contengan cantidades que incluyan de 1 hasta 50 centavos se ajusten a la unidad del peso inmediata anterior y las que contengan cantidades mayores de 50 y hasta 99 centavos, se ajusten a la unidad del peso inmediata superior.
 
+*Párrafo reformado DOF 30-12-1996, 27-11-2009*
+
 Cuando en un mismo acto el contribuyente deba efectuar el pago de dos o más derechos, deberá considerar, en todo caso, la cuota sin ajuste que corresponda a cada derecho, y sólo a la suma de los mismos se aplicará el ajuste a que se refiere el párrafo anterior.
 
 Para Facilitar el cumplimiento de las obligaciones de los contribuyentes, los derechos establecidos en esta Ley que se paguen en oficinas autorizadas en el extranjero o por residentes en el extranjero, se efectuarán en moneda extranjera.
@@ -186,6 +240,8 @@ II.- Los señalados en los Capítulos XIII y II de los Títulos I y II de esta L
 
 III.- Derechos por el aprovechamiento de vida silvestre.
 
+*Fracción reformada DOF 30-12-2002*
+
 IV.- (Se deroga).
 
 En todo caso, las autoridades fiscales podrán autorizar el pago en cualquier otra moneda.
@@ -194,9 +250,17 @@ En todo caso, las autoridades fiscales podrán autorizar el pago en cualquier ot
 
 Las dependencias y entidades de la Administración Pública Federal deberán informar a la Secretaría de Hacienda y Crédito Público a más tardar en el mes de marzo del ejercicio correspondiente, los montos de los ingresos por concepto de derechos que hayan enterado a la Tesorería de la Federación, durante el ejercicio fiscal inmediato anterior.
 
+*Párrafo reformado DOF 27-11-2009*
+
 Asimismo, las dependencias y entidades a que se refiere el párrafo anterior, deberán presentar a la Secretaría de Hacienda y Crédito Público, un informe a más tardar el último día hábil del mes de julio respecto de los ingresos que hayan percibido por derechos durante el primer semestre del ejercicio fiscal en curso, así como los que tengan programados percibir durante el segundo semestre. El informe de ingresos a que se refiere el presente párrafo deberá ser presentado a través del sistema electrónico que disponga la Secretaría de Hacienda y Crédito Público.
 
+*Párrafo reformado DOF 21-12-2005, 11-12-2013*
+
 Lo dispuesto en el presente artículo, también será aplicable a cualquier órgano del Estado que preste servicios públicos u otorgue el uso, goce, aprovechamiento o explotación de bienes de dominio público que den lugar al pago de derechos.
+
+*Párrafo adicionado DOF 11-12-2013*
+
+*Artículo derogado DOF 30-12-1996. Adicionado DOF 31-12-1998*
 
 ## TITULO PRIMERO · De los Derechos por la Prestación de Servicios
 
@@ -208,11 +272,17 @@ Lo dispuesto en el presente artículo, también será aplicable a cualquier órg
 
 Por la recepción, estudio de la solicitud y, en su caso, la expedición del documento migratorio que acredita la condición de estancia se pagarán derechos conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 18-11-2015*
+
 I. Visitante sin permiso para realizar actividades remuneradas \$593.98
+
+*Fracción reformada DOF 18-11-2015, 07-12-2016*
 
 II. Visitante con permiso para realizar actividades remuneradas \$3,313.60
 
 III. (Se deroga).
+
+*Fracción derogada DOF 11-12-2013*
 
 IV. Visitante Trabajador Fronterizo \$415.97
 
@@ -232,7 +302,11 @@ VII. Residente Permanente \$5,379.29
 
 Por la reposición de los documentos contenidos en las fracciones I y IV de este artículo se pagará la misma cuota del derecho según corresponda. Respecto a las fracciones II, V, VI y VII la cuota aplicable será de \$1,358.73
 
+*Párrafo reformado DOF 11-12-2013*
+
 Por la renovación de los documentos a que se refieren las fracciones II a VII de este artículo, se pagará la misma cuota del derecho según corresponda.
+
+*Párrafo adicionado DOF 11-12-2013*
 
 Para efectos de la fracción I de este artículo, la Secretaría de Gobernación fijará el procedimiento para identificar a los Visitantes sin permiso para realizar actividades remuneradas con fines turísticos.
 
@@ -240,13 +314,21 @@ No pagarán los derechos por servicios migratorios a que se refieren las fraccio
 
 Tratándose de extranjeros que arriben al país vía aérea, el derecho previsto en la fracción I de este artículo, deberá ser recaudado y enterado por las empresas de transporte aéreo internacional de pasajeros.
 
+*Párrafo reformado DOF 11-12-2013*
+
 Los prestadores del servicio de transporte aéreo internacional de pasajeros a que se refiere el párrafo anterior, deberán enterar el pago mediante declaración que se presentará ante las oficinas autorizadas por el Servicio de Administración Tributaria.
+
+*Párrafo adicionado DOF 11-12-2013*
+
+*Artículo reformado DOF 30-12-1996, 29-12-1997, 31-12-1998, 31-12-1999, 30-12-2002, 24-12-2007, 13-11-2008, 27-11-2009, 18-11-2010, 12-12-2011*
 
 ##### Artículo 9o.
 
 Por la recepción y estudio de la solicitud y, en su caso, la autorización del cambio de condición de estancia se pagará el derecho conforme a la cuota de \$1,410.03
 
 El pago a que se refiere este artículo será sin perjuicio del derecho que corresponda por el otorgamiento de la nueva condición de estancia a adquirir en términos del artículo 8o. de esta Ley.
+
+*Artículo reformado DOF 30-12-1996, 12-12-2011*
 
 ##### Artículo 10.
 
@@ -258,11 +340,15 @@ No pagarán los derechos a que se refiere este artículo los extranjeros que sol
 
 El pago del derecho a que se refiere este artículo será sin perjuicio del derecho que corresponda al otorgamiento de la condición de estancia a adquirir en términos del artículo 8o. de esta Ley.
 
+*Artículo reformado DOF 30-12-1996, 29-12-1997, 31-12-1999, 12-12-2011*
+
 ##### Artículo 11.
 
 No se pagarán los derechos señalados en el artículo 8o. de esta Ley cuando los extranjeros permanezcan en territorio nacional en las condiciones de estancia siguientes:
 
 I. Residente Temporal Estudiante, y Residente Temporal cuando sea autorizado bajo los convenios de cooperación o intercambio educativo, cultural y científico.
+
+*Fracción reformada DOF 11-12-2013*
 
 II. Visitantes sin permiso para realizar actividades remuneradas que se ubiquen en alguno de los siguientes supuestos:
 
@@ -278,13 +364,23 @@ d). Miembros de la tripulación en activo que ingresen al país a bordo de aeron
 
 e). Cuando sean autorizados bajo los convenios de cooperación o intercambio educativo, cultural y científico.
 
+*Artículo reformado DOF 30-12-1996, 29-12-1997, 31-12-1998, 12-12-2011*
+
 ##### Artículo 12.
 
 Por la prestación de los servicios migratorios en aeropuertos a pasajeros de vuelos internacionales que abandonen el territorio nacional, se cobrará la cuota de \$153.98
 
+*Párrafo reformado DOF 09-12-2019*
+
 Tratándose de pasajeros que abandonen el país vía aérea, el derecho previsto en este artículo, deberá ser recaudado y enterado por las empresas de transporte aéreo internacional de pasajeros.
 
+*Párrafo reformado DOF 11-12-2013*
+
 Los prestadores del servicio de transporte aéreo internacional de pasajeros a que se refiere el párrafo anterior, deberán enterar el pago mediante declaración que se presentará ante las oficinas autorizadas por el Servicio de Administración Tributaria.
+
+*Párrafo adicionado DOF 11-12-2013*
+
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 01-01-2002, 24-12-2007*
 
 ##### Artículo 13.
 
@@ -296,13 +392,23 @@ II. Permiso de salida y regreso al país \$451.20
 
 III. Autorización para realizar actividades remuneradas al Residente Temporal y al Residente Temporal estudiante \$3,313.60
 
+*Fracción reformada DOF 11-12-2013*
+
 IV. Autorización o reposición de la condición de estancia de Residente Temporal, cuando el extranjero acredite ser ministro de culto o pertenecer a una asociación religiosa, por cada año \$1,045.19
 
+*Fracción adicionada DOF 11-12-2013. Reformada DOF 18-11-2015*
+
 No pagarán la cuota señalada en la fracción III del presente artículo, los extranjeros cuando sean autorizados al amparo de un instrumento jurídico de movilidad de personas o convenios de cooperación internacional en consideración a aspectos de reciprocidad internacional.
+
+*Párrafo adicionado DOF 18-11-2015*
+
+*Artículo reformado DOF 30-12-1996, 29-12-1997, 12-12-2011*
 
 ##### Artículo 14.
 
 (Se deroga).
+
+*Artículo reformado DOF 30-12-1996, 27-11-2009. Derogado DOF 12-12-2011. Adicionado DOF 11-12-2013. Derogado DOF 07-12-2016*
 
 ##### Artículo 14-A.
 
@@ -311,6 +417,8 @@ Por los servicios migratorios que se presten en días inhábiles o fuera del hor
 I.- En puertos marítimos:
 
 a).- Por cada revisión de la documentación de la tripulación en embarcaciones cargueras, al desembarque y despacho, respectivamente \$7,058.14
+
+*Inciso reformado DOF 30-12-1996*
 
 b). Por cada revisión de la documentación de la tripulación de las embarcaciones turísticas comerciales, al desembarque y despacho, respectivamente, de acuerdo al número de personas a bordo:
 
@@ -322,6 +430,8 @@ b). Por cada revisión de la documentación de la tripulación de las embarcacio
 
 4\. De 1501 personas, en adelante \$7,758.98
 
+*Inciso reformado DOF 30-12-1996, 29-12-1997. Derogado DOF 13-11-2008. Adicionado con numerales DOF 27-11-2009*
+
 Cuando el servicio migratorio extraordinario en puertos marítimos se preste a embarcaciones fondeadas, se incrementará el derecho correspondiente con un 25% adicional.
 
 No se cobrará el derecho por servicios migratorios extraordinarios, cuando se trate de embarcaciones con fines de investigación científica o educativa.
@@ -330,9 +440,15 @@ II.- En aeropuertos internacionales, por cada revisión de la documentación de 
 
 Tratándose de las aeronaves particulares que sin fines de lucro se utilicen para la transportación privada de pasajeros no se pagará el derecho de servicios migratorios extraordinarios a que se refiere esta fracción.
 
+*Párrafo adicionado DOF 30-12-1996*
+
+*Reforma DOF 18-11-2010: Derogó del artículo el entonces párrafo segundo*
+
 ##### Artículo 14-B.
 
 (Se deroga).
+
+*Artículo derogado DOF 01-01-2002. Adicionado DOF 13-11-2008. Derogado DOF 27-11-2009*
 
 ##### Artículo 15.
 
@@ -340,29 +456,49 @@ Por el estudio, trámite y, en su caso, la expedición de la tarjeta de viaje AP
 
 Por la reposición de la tarjeta, se pagará la misma cuota.
 
+*Artículo adicionado DOF 31-12-1998. Reformado DOF 31-12-1999. Derogado DOF 31-12-2000. Adicionado DOF 11-12-2013*
+
 ##### Artículo 16.
 
 No pagarán los derechos por los servicios contenidos en esta Sección los extranjeros, cuando el tipo de trabajo o servicio a realizar tenga por remuneración el equivalente al valor de la Unidad de Medida y Actualización, o si se trata de Visitantes por razones humanitarias.
 
+*Párrafo reformado DOF 07-12-2016*
+
 Los extranjeros a los que se les autorice la condición de estancia bajo los supuestos previstos en la fracción I del artículo 54 de la Ley de Migración, no pagarán los derechos por internación al país ni por el otorgamiento o la reposición de documentos, establecidos en esta Sección.
+
+*Artículo reformado DOF 29-12-1997, 31-12-1998, 31-12-1999, 01-01-2002, 12-12-2011*
 
 ##### Artículo 17.
 
 (Se deroga).
 
+*Artículo reformado DOF 18-11-2010. Derogado DOF 12-12-2011*
+
 ##### Artículo 18.
 
 No se pagarán derechos por servicios migratorios por el cotejo de documentos para la realización de trámites migratorios.
+
+*Artículo derogado DOF 31-12-1999. Adicionado DOF 01-01-2002*
 
 ##### Artículo 18-A.
 
 Los ingresos que se obtengan por la recaudación del derecho establecido en la fracción I del artículo 8o. de la presente Ley, por lo que se refiere a los Visitantes sin permiso para realizar actividades remuneradas que ingresen al país con fines turísticos, se destinarán en un 20% al Instituto Nacional de Migración para mejorar los servicios que en materia migratoria proporciona, y el 80% restante se destinará para estudios, proyectos e inversión en infraestructura que determine el Gobierno Federal con objeto de conectar, fortalecer, generar accesibilidad, iniciar o mejorar los destinos turísticos del país, entre otros.
 
+*Párrafo reformado DOF 13-11-2008, 12-12-2011, 09-12-2019*
+
 Los demás ingresos que se obtengan por la recaudación de los derechos establecidos en esta Sección, serán destinados a programas de modernización, equipamiento e infraestructura para mejorar el control fronterizo en la línea divisoria internacional del sur del país y a mejorar las instalaciones, equipos, mobiliario, sistemas y la calidad integral de los servicios en materia migratoria que presta el Instituto Nacional de Migración.
+
+*Párrafo reformado DOF 12-12-2011*
+
+*Reforma DOF 09-12-2019: Derogó del artículo el entonces párrafo tercero (antes adicionado DOF 18-11-2010)*
+
+*Artículo reformado DOF 01-01-2002, 27-12-2006, 24-12-2007*
 
 ##### Artículo 18-B.
 
 No pagarán los derechos a los que se refiere esta Sección los extranjeros que obtengan de la Secretaría de Gobernación el reconocimiento de la condición de refugiado o el otorgamiento de protección complementaria, con base en la legislación nacional y en los tratados internacionales en los que México es parte.
+
+*Artículo adicionado DOF 30-12-2002. Reformado DOF 13-11-2008, 18-11-2015*
 
 #### Sección Segunda · Certificados de Licitud
 
@@ -382,9 +518,13 @@ V.- Registro de cambio de editor responsable \$3,065.89
 
 VI. (Se deroga).
 
+*Fracción derogada DOF 18-11-2010*
+
 ##### Artículo 19-1.
 
 (Se deroga).
+
+*Artículo adicionado DOF 31-12-1999. Reformado DOF 30-12-2002. Derogado DOF 18-11-2010*
 
 #### Sección Tercera · Publicaciones
 
@@ -394,17 +534,27 @@ Por los servicios de publicaciones que se presten en el Diario Oficial de la Fed
 
 de \$2,170.34
 
+*Párrafo reformado DOF 31-12-1999*
+
 Los ingresos que se obtengan por el derecho de publicaciones a que se refiere este artículo, se destinarán al Diario Oficial de la Federación.
 
 ##### Artículo 19-B.
 
 No se pagará el derecho a que se refiere el artículo anterior, siempre que la publicación del acto en el Diario Oficial de la Federación se establezca como obligatoria y sea ordenada o se regule expresamente en la Constitución, en las leyes y reglamentos de carácter federal, en los tratados internacionales o en el Presupuesto de Egresos de la Federación, por los poderes Legislativo, Ejecutivo y Judicial, así como los Organismos Públicos Autónomos, o se trate de la publicación de los acuerdos que expidan los titulares de las dependencias del Ejecutivo Federal y las convocatorias públicas abiertas de plazas, que establece la Ley del Servicio Profesional de Carrera en la Administración Pública Federal.
 
+*Párrafo reformado DOF 01-12-2004, 09-12-2019, 08-12-2020*
+
 La obligación de publicación en el Diario Oficial de la Federación a que se refiere el párrafo anterior, deberá ser adicional a la que todo acto administrativo de carácter general deba cumplir para que produzca efectos jurídicos.
+
+*Párrafo adicionado DOF 08-12-2020*
 
 Los Poderes Legislativo y Judicial, así como las dependencias y entidades de la Administración Pública Federal, los Organismos Públicos Autónomos y, en su caso, los gobiernos de las entidades federativas, pagarán los derechos correspondientes cuando se trate de publicaciones de convocatorias para licitaciones públicas, edictos y cédulas de notificación, así como de los documentos cuya inserción ordenen en la sección de avisos del Diario Oficial de la Federación o de aquellos que no cumplan las características señaladas en el párrafo anterior.
 
+*Artículo reformado DOF 31-12-1999, 30-12-2002*
+
 #### Sección Cuarta · Servicios de Cinematografía Televisión y Radio
+
+*Denominación de la Sección reformada DOF 30-12-1996*
 
 ##### Artículo 19-C.
 
@@ -412,23 +562,41 @@ Por los servicios en materia de cinematografía se pagará el derecho de cinemat
 
 I. Por la supervisión, clasificación y autorización de cada material cinematográfico en cualquier formato o modalidad:
 
+*Párrafo reformado DOF 31-12-1998, 30-12-2002, 12-12-2011*
+
 a). Avance publicitario \$838.97
+
+*Inciso reformado DOF 12-12-2011*
 
 b). Película destinada a exhibición pública \$6,718.83
 
 Los contribuyentes podrán optar por pagar el derecho a que se refiere este inciso por cada minuto de duración de la película conforme a la cuota de \$74.74
 
+*Inciso reformado DOF 12-12-2011*
+
 c).- Videograma o material grabado, en cualquier formato o modalidad, por cada media hora o fracción \$1,239.70
 
 No pagarán los derechos a que se refiere esta fracción, las instituciones públicas que exhiban películas con fines culturales.
 
+*Párrafo adicionado DOF 31-12-1998*
+
 El pago de los derechos previstos en esta fracción se destinará al fomento y promoción de la industria cinematográfica nacional;
+
+*Párrafo adicionado DOF 30-12-2002. Reformado DOF 06-11-2020*
 
 II. (Se deroga).
 
+*Fracción derogada DOF 12-12-2011*
+
 III. (Se deroga).
 
+*Fracción adicionada DOF 31-12-1998. Derogada DOF 12-12-2011*
+
 IV. (Se deroga).
+
+*Fracción adicionada DOF 31-12-1998. Derogada DOF 31-12-2000. Adicionada DOF 30-12-2002. Derogada DOF 01-12-2004*
+
+*Artículo reformado DOF 30-12-1996*
 
 ##### Artículo 19-D.
 
@@ -438,7 +606,11 @@ IV. (Se deroga).
 
 Por los servicios en materia de televisión, cada concesionario o permisionario pagará el derecho de televisión, conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 31-12-1998*
+
 I. Por el trámite y estudio y, en su caso, la autorización anual al concesionario o permisionario de un sistema de televisión abierta, por cable, de señal restringida terrestre o satelital, para transmisión o distribución en México, de programación originada, desarrollada o proveniente del extranjero:
+
+*Párrafo reformado DOF 29-12-1997, 31-12-1998*
 
 a).- Por cada canal cuya programación, en más del 50% de su tiempo, esté en el supuesto de esta fracción \$11,884.40
 
@@ -458,23 +630,41 @@ b). Por la supervisión de programa de concurso por cada hora o fracción, se pa
 
 Para los efectos de este inciso, se entiende como horario ordinario de servicio el comprendido de las 9:00 a las 18:00 horas, de lunes a viernes.
 
+*Fracción reformada DOF 31-12-1998, 13-11-2008*
+
 III. Por el trámite y estudio y, en su caso, la autorización anual por transmisiones en idioma
 
 extranjero \$1,476.11
 
+*Fracción reformada DOF 31-12-1998*
+
 IV. (Se deroga).
+
+*Fracción reformada DOF 31-12-1998. Derogada DOF 21-12-2005*
 
 V. (Se deroga).
 
-VI. Por el trámite, estudio, clasificación · y, en su caso, autorización de materiales grabados, se pagarán derechos por cada 15 minutos o fracción de duración por material, la cuota
+*Fracción reformada DOF 31-12-1998. Derogada DOF 21-12-2005*
+
+VI. Por el trámite, estudio, clasificación y, en su caso, autorización de materiales grabados, se pagarán derechos por cada 15 minutos o fracción de duración por material, la cuota
 
 de \$321.48
 
+*Fracción reformada DOF 31-12-1998, 01-01-2002, 21-12-2005, 07-12-2016*
+
 VII. (Se deroga).
+
+*Fracción derogada DOF 18-11-2010*
 
 VIII. (Se deroga).
 
+*Fracción derogada DOF 21-12-2005*
+
 IX. (Se deroga).
+
+*Fracción adicionada DOF 31-12-1999. Derogada DOF 09-12-2019*
+
+*Artículo reformado DOF 30-12-1996*
 
 ##### Artículo 19-F.
 
@@ -496,6 +686,8 @@ b). Por la supervisión de programa de concurso por cada hora o fracción, se pa
 
 Para los efectos de este inciso, se entiende como horario ordinario de servicio el comprendido de las 9:00 a las 18:00 horas, de lunes a viernes.
 
+*Fracción con incisos reformada DOF 13-11-2008*
+
 III. Por el trámite y estudio y, en su caso, la autorización anual por transmisiones en idioma
 
 extranjero \$1,476.11
@@ -503,6 +695,10 @@ extranjero \$1,476.11
 IV. Por el trámite, estudio, clasificación y, en su caso, autorización de materiales grabados, se pagarán derechos por cada 15 minutos o fracción de duración por material, la cuota
 
 de \$321.33
+
+*Fracción derogada DOF 21-12-2005. Adicionada DOF 07-12-2016*
+
+*Artículo reformado DOF 30-12-1996, 29-12-1997, 31-12-1998*
 
 #### Sección Quinta · Apostillamiento
 
@@ -514,37 +710,59 @@ documento \$871.32
 
 No se pagará el derecho por el apostillamiento de documentos públicos que sean solicitados por la Federación, de asuntos oficiales y de su competencia, siempre que no derive de la petición de un particular. Tampoco se pagará este derecho cuando se trate del apostillamiento de documentos para la substanciación del juicio de amparo.
 
+*Párrafo adicionado DOF 31-12-1998*
+
+*Artículo reformado DOF 30-12-1996, 29-12-1997*
+
 #### Sección Sexta · Servicios Insulares
 
 ##### Artículo 19-H.
 
 Por el estudio, trámite y, en su caso, el otorgamiento de concesiones en territorio insular de jurisdicción federal, se pagarán derechos conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 01-01-2002, 18-11-2010*
+
 I. (Se deroga).
+
+*Fracción reformada DOF 01-01-2002. Derogada DOF 18-11-2010*
 
 II. Por el estudio y trámite de la solicitud de concesión en territorio insular \$2,012.03
 
 III. (Se deroga).
 
+*Fracción reformada DOF 01-01-2002. Derogada DOF 18-11-2010*
+
 IV. Por la expedición de la concesión en territorio insular \$4,024.38
 
 V. (Se deroga).
+
+*Fracción adicionada DOF 01-01-2002. Derogada DOF 18-11-2010*
+
+*Reforma DOF 18-11-2010: Derogó del artículo el entonces párrafo segundo (antes adicionado DOF 30-12-2002)*
 
 #### Sección Séptima · Servicios Privados de Seguridad y Armas de Fuego
 
 (Se deroga).
 
+*Sección adicionada DOF 30-12-1996. Denominación reformada DOF 31-12-1999. Derogada DOF 01-01-2002*
+
 ##### Artículo 19-I.
 
 (Se deroga).
+
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 31-12-1998, 31-12-1999, 31-12-2000. Derogado DOF 01-01-2002*
 
 ##### Artículo 19-J.
 
 (Se deroga).
 
+*Artículo adicionado DOF 31-12-1998. Reformado DOF 31-12-1999. Derogado DOF 01-01-2002*
+
 ##### Artículo 19-K.
 
 (Se deroga).
+
+*Artículo adicionado DOF 31-12-1999. Reformado DOF 31-12-2000. Derogado DOF 01-01-2002*
 
 ### CAPITULO II · De la Secretaría de Relaciones Exteriores
 
@@ -558,27 +776,51 @@ I. Pasaportes ordinarios y documentos de identidad y viaje con validez hasta por
 
 un año \$646.53
 
+*Fracción derogada DOF 01-12-2004. Adicionada DOF 24-12-2007*
+
 II. Pasaportes ordinarios y documentos de identidad y viaje con validez mayor a un año y hasta por tres años \$1,343.43
+
+*Fracción reformada DOF 30-12-1996, 24-12-2007*
 
 III. Pasaportes ordinarios y documentos de identidad y viaje con validez mayor a tres años y hasta por seis años \$1,847.20
 
+*Fracción reformada DOF 30-12-1996, 24-12-2007*
+
 IV.- Pasaportes ordinarios con validez hasta por diez años \$2,840.62
+
+*Fracción reformada DOF 30-12-1996*
 
 V. Pasaportes oficiales \$535.12
 
+*Fracción reformada DOF 18-11-2015*
+
 VI. (Se deroga).
+
+*Fracción derogada DOF 18-11-2015*
 
 VII. (Se deroga).
 
+*Fracción derogada DOF 18-11-2015*
+
 Tratándose de la expedición de pasaportes ordinarios que requieran ser expedidos de emergencia, se pagará un monto del 30% adicional al costo del pasaporte ordinario en términos de las fracciones anteriores, según la vigencia solicitada.
+
+*Párrafo adicionado DOF 08-12-2020*
 
 Los derechos que se obtengan por concepto de las fracciones anteriores únicamente se destinarán al gasto de los consulados en los términos del fondo a que se refiere la fracción XI del artículo 2do. de la Ley del Servicio Exterior Mexicano, con excepción de los servicios que sean prestados en el territorio nacional.
 
+*Párrafo adicionado DOF 04-06-2002. Reformado DOF 30-12-2002, 24-12-2007*
+
 Para los efectos de este artículo, las personas mayores de sesenta años, así como los que padezcan cualquier tipo de discapacidad comprobada, pagarán el 50% de las cuotas establecidas en las fracciones I a IV a que se refiere el mismo.
+
+*Párrafo adicionado DOF 01-12-2004*
 
 Tratándose de la expedición de pasaportes ordinarios con validez hasta por seis años para trabajadores agrícolas que, con base en memorandums de entendimiento firmados por el Gobierno Mexicano con otros países, presten servicios en el exterior, se pagará el 50% de las cuotas establecidas en las fracciones I a III de este artículo, según corresponda.
 
+*Párrafo adicionado DOF 27-12-2006. Reformado DOF 24-12-2007*
+
 Los derechos que se obtengan por concepto de las fracciones anteriores en los servicios que sean prestados en el territorio nacional, se destinarán en un 15% a la Secretaría de Relaciones Exteriores para mejorar los servicios y operación de las delegaciones de dicha dependencia.
+
+*Párrafo adicionado DOF 24-12-2007*
 
 ##### Artículo 21.
 
@@ -592,7 +834,11 @@ Los derechos por la prestación de servicios consulares se pagarán como sigue:
 
 I.- Actuaciones matrimoniales \$890.81
 
+*Fracción reformada DOF 30-12-1996*
+
 II.- Legalización de firmas o sellos \$756.34
+
+*Fracción reformada DOF 30-12-1996*
 
 III.- Visas de:
 
@@ -602,37 +848,69 @@ uno \$907.60
 
 b).- (Se deroga).
 
+*Inciso derogado DOF 29-12-1997*
+
 c).- (Se deroga).
+
+*Inciso derogado DOF 29-12-1997*
 
 d). Por la recepción, estudio de la solicitud y, en su caso, la autorización de las visas ordinarias en pasaportes extranjeros \$756.34
 
+*Inciso reformado DOF 01-12-2004, 07-12-2016*
+
 e). (Se deroga).
 
+*Inciso derogado DOF 01-12-2004*
+
 Los derechos por la expedición de las visas ordinarias en pasaportes extranjeros a que se refiere el inciso d) de esta fracción, podrán exentarse cuando por acuerdo de la Secretaría de Relaciones Exteriores, en consideración a aspectos de reciprocidad internacional o en forma unilateral con el fin de estimular el turismo y los intercambios comerciales o culturales, lo estime conveniente.
+
+*Párrafo reformado DOF 01-12-2004*
+
+*Fracción con incisos reformada DOF 30-12-1996*
 
 IV.- Expedición de certificados de:
 
 a). Constitución de sociedades extranjeras y de pasavantes o patentes provisionales de navegación, por cada uno \$3,798.76
 
+*Inciso reformado DOF 11-12-2013*
+
 b). Matrícula consular a mexicanos, por cada una \$571.54
 
+*Inciso reformado DOF 31-12-2003*
+
 c).- Importación de psicotrópicos y estupefacientes \$1,294.93
+
+*Inciso reformado DOF 31-12-1998*
 
 d).- Copia certificada de actas del registro civil, por cada una \$268.84
 
 e). De los que se expiden a petición de parte, por cada uno \$1,294.17
 
+*Inciso reformado DOF 01-12-2004*
+
 f) Lista de menaje de casa a mexicanos \$1,980.33
+
+*Inciso adicionado DOF 29-12-1997*
 
 g) Lista de menaje de casa a extranjeros \$2,652.93
 
+*Inciso adicionado DOF 29-12-1997*
+
 Los derechos por la expedición de menajes de casa a extranjeros, podrán exentarse o reducirse por acuerdo de la Secretaría de Relaciones Exteriores, en consideración a aspectos de reciprocidad internacional.
 
+*Párrafo adicionado DOF 29-12-1997*
+
+*Fracción con incisos reformada DOF 30-12-1996*
+
 V.- (Se deroga).
+
+*Fracción derogada DOF 30-12-1996*
 
 Cuando los servicios a que se refiere este artículo, sean prestados en territorio nacional, se pagará el 50% de los derechos correspondientes.
 
 Los derechos que se obtengan por concepto de las fracciones anteriores se destinarán a la integración del fondo a que se refiere la fracción XI del artículo 2do. de la Ley del Servicio Exterior Mexicano, con excepción de los que sean prestados en territorio nacional.
+
+*Párrafo adicionado DOF 04-06-2002*
 
 ##### Artículo 23.
 
@@ -640,31 +918,53 @@ Los derechos por la prestación de servicios notariales en las oficinas consular
 
 I.- Por la renuncia de derechos hereditarios \$2,403.63
 
+*Fracción reformada DOF 30-12-1996*
+
 II.- Por los mandatos o poderes, así como la revocación de los mismos:
 
 a).- Generales o especiales otorgados por personas físicas \$2,403.63
 
+*Inciso reformado DOF 30-12-1996*
+
 b).- Generales o especiales otorgados por personas morales \$3,613.86
+
+*Inciso reformado DOF 30-12-1996*
 
 III.- Por cada testamento público abierto \$6,152.06
 
+*Fracción reformada DOF 30-12-1996*
+
 IV.- Por la expedición de subsecuentes Testimonios, por hoja \$151.19
+
+*Fracción reformada DOF 30-12-1996*
 
 V. (Se deroga).
 
+*Fracción reformada DOF 30-12-1996. Derogada DOF 18-11-2015*
+
 VI. (Se deroga).
 
+*Fracción reformada DOF 30-12-1996. Derogada DOF 18-11-2015*
+
 VII.- Por las autorizaciones que otorguen las personas que ejerzan la patria potestad o la tutela sobre menores o incapaces. \$924.42
+
+*Fracción adicionada DOF 30-12-1996*
 
 VIII. Por otras certificaciones distintas a las señaladas en el artículo 22 de esta
 
 Ley \$238.07
 
+*Fracción adicionada DOF 30-12-1996. Reformada DOF 01-01-2002, 27-12-2006*
+
 Siempre que una escritura notarial contenga diversos contratos o actos, los derechos se fijarán por cada uno de los contratos o actos principales y en un 50% por los accesorios y complementarios.
 
 En los casos en que de conformidad con la Ley del Notariado para el Distrito Federal, el Cónsul tenga que poner en las escrituras la anotación de "No pasó", se pagará íntegramente el valor de los derechos; pero si esa escritura se repite ante el mismo Cónsul, por la nueva escritura se pagará únicamente el 50% de los mismos.
 
+*Párrafo reformado DOF 01-12-2004*
+
 Los derechos que se obtengan por concepto de las fracciones anteriores se destinarán a la integración del fondo a que se refiere la fracción XI del artículo 2do. de la Ley del Servicio Exterior Mexicano.
+
+*Párrafo adicionado DOF 04-06-2002*
 
 ##### Artículo 23-A.
 
@@ -686,17 +986,27 @@ II. Los que soliciten indigentes de nacionalidad mexicana, para su repatriación
 
 III. Los que soliciten los pensionados para justificar su situación legal en el país en que residan o para comprobar su existencia física ante las autoridades mexicanas que así lo requieran.
 
+*Fracción reformada DOF 29-12-1997, 24-12-2007*
+
 IV. El registro de nacimientos y la expedición de la primera copia certificada del acta, así como el registro de defunciones y las copias certificadas de este último, en casos de protección consular.
+
+*Fracción reformada DOF 01-12-2004, 18-11-2015*
 
 V.- El visado a los permisos de tránsito y certificado de embalsamamiento de cadáveres.
 
 VI. Por la expedición del certificado de lista de menaje de casa para miembros del servicio exterior mexicano.
 
+*Fracción adicionada DOF 30-12-1996. Derogada DOF 01-12-2004. Adicionada DOF 11-12-2013*
+
 VII. Por la expedición del certificado de lista de menaje de casa, a los nacionales repatriados por no haber reunido los requisitos solicitados por las autoridades para su legal estancia en los Estados Unidos de América.
 
 Para efectos de la presente exención, será necesario que el repatriado presente el documento con el que se acrediten las circunstancias antes citadas, emitido por la autoridad estadounidense correspondiente y avalado por la representación consular mexicana.
 
+*Fracción adicionada DOF 31-12-1998*
+
 VIII. La compulsa de documentos, para la tramitación de:
+
+*Párrafo reformado DOF 27-12-2006*
 
 a) Pasaportes
 
@@ -708,9 +1018,17 @@ d) Trámites de Nacionalidad
 
 e). Actuaciones del Registro Civil.
 
+*Inciso adicionado DOF 27-12-2006*
+
 f). Credenciales para Votar en el Extranjero.
 
+*Inciso adicionado DOF 07-12-2016*
+
+*Fracción adicionada DOF 31-12-1999*
+
 IX. Por la expedición de los certificados de presunción de nacionalidad mexicana.
+
+*Fracción adicionada DOF 31-12-2000*
 
 ##### Artículo 24-A.
 
@@ -724,17 +1042,27 @@ Por la realización de trámites relacionados con las fracciones I y IV del art�
 
 I.- (Se deroga)
 
+*Fracción reformada DOF 27-11-2009. Derogada DOF 15-12-2011*
+
 II.- (Se deroga)
+
+*Fracción reformada DOF 29-12-1997, 27-11-2009. Derogada DOF 15-12-2011*
 
 III.- Por el examen de cada solicitud de permiso a que se refieren las fracciones IV, V,
 
 y VII \$455.19
 
+*Fracción reformada DOF 29-12-1997*
+
 IV.- Para la celebración de contratos u obtención de concesiones:
 
 a).- (Se deroga).
 
+*Inciso derogado DOF 29-12-1997*
+
 b).- Obtención de concesiones del Gobierno Federal o de los gobiernos de las Entidades Federativas o de los Municipios \$8,021.82
+
+*Inciso reformado DOF 31-12-1998*
 
 V. Por la expedición de permisos para la constitución de fideicomisos:
 
@@ -746,33 +1074,59 @@ c). Por la solicitud extemporánea del permiso para la ampliación de la vigenci
 
 d). Para los demás casos no señalados en los incisos anteriores \$546.01
 
+*Fracción reformada DOF 29-12-1997, 31-12-2000, 01-12-2004. Reformada con incisos DOF 27-11-2009*
+
 VI.- Por la recepción y estudio del escrito de convenio de renuncia, para la obtención de concesiones para la exploración y explotación de minas o aguas en el territorio
 
 nacional \$8,021.82
 
+*Fracción derogada DOF 30-12-1996. Adicionada DOF 31-12-1998. Reformada DOF 15-12-2011*
+
 VII.- (Se deroga)
+
+*Fracción derogada DOF 15-12-2011*
 
 VIII.- (Se deroga).
 
+*Fracción derogada DOF 29-12-1997*
+
 IX. (Se deroga).
 
+*Fracción reformada DOF 31-12-1998. Derogada DOF 27-11-2009*
+
 X.- Por la presentación de cada aviso de adquisición de bienes inmuebles por sociedades mexicanas con cláusula de admisión de extranjeros en zona restringida, destinados a fines no residenciales \$1,124.93
+
+*Fracción derogada DOF 31-12-1998. Adicionada DOF 01-01-2002*
 
 XI.- Por la presentación extemporánea de los siguientes avisos:
 
 a) (Se deroga)
 
+*Inciso derogado DOF 13-06-2014*
+
 b) (Se deroga)
 
+*Inciso derogado DOF 13-06-2014*
+
 c) (Se deroga)
+
+*Inciso derogado DOF 13-06-2014*
 
 d).- De aviso de adquisición de bienes inmuebles por sociedades mexicanas con cláusula de admisión de extranjeros en zona restringida, destinados a fines no
 
 residenciales \$8,648.20
 
+*Inciso adicionado DOF 01-01-2002*
+
+*Fracción reformada DOF 31-12-1998*
+
 XII.- (Se deroga).
 
+*Fracción derogada DOF 30-12-1996*
+
 XIII.- (Se deroga).
+
+*Fracción derogada DOF 29-12-1997*
 
 XIV.- Los no especificados en las fracciones anteriores \$546.01
 
@@ -786,31 +1140,51 @@ a) Por expedición \$317.17
 
 b). (Se deroga).
 
+*Inciso derogado DOF 18-11-2010*
+
+*Fracción reformada DOF 29-12-1997*
+
 II.- En las cartas de naturalización a las que se refiere la fracción I del Apartado B del citado precepto constitucional:
 
 a). Por la recepción, estudio y, en su caso, expedición de la carta de
 
 naturalización \$5,593.33
 
+*Inciso reformado DOF 27-12-2006*
+
 b). (Se deroga).
+
+*Inciso derogado DOF 27-12-2006*
 
 c). (Se deroga).
 
+*Inciso derogado DOF 18-11-2010*
+
 III. En las cartas de naturalización a que se refiere la fracción II del Apartado B del artículo 30 de la Constitución Política de los Estados Unidos Mexicanos y el artículo 20, fracciones II y III de la Ley de Nacionalidad:
+
+*Párrafo reformado DOF 29-12-1997, 27-12-2006*
 
 a). Por la recepción, estudio y, en su caso, expedición de cada carta de
 
 naturalización \$1,972.06
 
+*Inciso reformado DOF 27-12-2006*
+
 b). (Se deroga).
+
+*Inciso derogado DOF 18-11-2010*
 
 IV.- (Se deroga).
 
 V. (Se deroga).
 
+*Fracción derogada DOF 01-01-2002*
+
 ##### Artículo 26-A.
 
 Las cuotas de los derechos señaladas en el presente Capítulo, se ajustarán para su pago a múltiplos de \$5.00. Para efectuar este ajuste, las cuotas aumentarán o disminuirán, según sea el caso, a la unidad de ajuste más próxima. Cuando la cuota se encuentre a la misma distancia de dos unidades de ajuste, se disminuirá a la unidad inmediata anterior.
+
+*Artículo adicionado DOF 01-12-2004*
 
 ### CAPITULO III · De la Secretaría de Hacienda y Crédito Público
 
@@ -820,9 +1194,13 @@ Las cuotas de los derechos señaladas en el presente Capítulo, se ajustarán pa
 
 (Se deroga).
 
+*Artículo derogado DOF 07-12-2016*
+
 ##### Artículo 28.
 
 (Se deroga).
+
+*Artículo derogado DOF 07-12-2016*
 
 ##### Artículo 29.
 
@@ -838,83 +1216,145 @@ III. Por la autorización para la constitución y funcionamiento de sociedades o
 
 IV. Por el estudio y trámite de la solicitud para la inversión en sociedades inmobiliarias y empresas de servicios auxiliares o complementarios: \$33,977.43
 
+*Fracción reformada DOF 21-12-2005*
+
 V. Por el estudio y trámite de la solicitud de autorización para la constitución y operación de una institución calificadora de valores: \$30,087.14
+
+*Fracción reformada DOF 27-12-2006*
 
 VI. Por la autorización de una institución calificadora de valores: \$349,438.28
 
+*Fracción reformada DOF 21-12-2005*
+
 VII. Por el estudio y trámite de la solicitud de autorización para la constitución y funcionamiento de sociedades de inversión de renta variable, en instrumentos de deuda, de capitales y de objeto limitado: \$28,041.51
 
+*Fracción reformada DOF 24-12-2007*
+
 VIII. Por el estudio y trámite de la solicitud de autorización para la constitución y operación de uniones de crédito: \$30,087.12
+
+*Fracción derogada DOF 01-12-2004. Adicionada DOF 21-12-2005. Reformada DOF 27-12-2006*
 
 IX. Por la autorización para la constitución y operación de uniones de
 
 crédito: \$309,427.80
 
+*Fracción adicionada DOF 27-12-2006*
+
 X. Por cualquier certificación que se expida relativa al Registro Nacional de
 
 Valores: \$585.24
+
+*Fracción recorrida DOF 27-12-2006*
 
 XI. Por el estudio y trámite de la solicitud y, en su caso, autorización para la
 
 constitución y operación de las Federaciones a que se refiere la Ley de Ahorro y Crédito Popular. \$46,736.25
 
+*Fracción adicionada DOF 01-12-2004. Recorrida DOF 27-12-2006. Reformada DOF 18-11-2010*
+
 XII. Por el estudio y trámite de la solicitud y, en su caso, autorización para la constitución y operación de sociedades financieras populares, sociedades financieras comunitarias con niveles de operación I a IV y Organismos de Integración Financiera Rural a que se refiere la Ley de Ahorro y Crédito Popular \$28,041.74
 
 El derecho a que se refiere esta fracción se pagará también por el estudio y trámite de la solicitud y, en su caso, autorización para realizar operaciones de ahorro y préstamo, de sociedades cooperativas de ahorro y préstamo a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo.
 
+*Fracción adicionada DOF 01-12-2004. Recorrida DOF 27-12-2006. Reformada DOF 18-11-2010*
+
 XIII. Por el estudio y trámite de la solicitud de autorización para la constitución y operación de casas de bolsa: \$30,087.12
+
+*Fracción adicionada DOF 27-12-2006*
 
 XIV. Por la autorización para la constitución y operación de casas de
 
 bolsa: \$436,298.04
 
+*Fracción adicionada DOF 27-12-2006*
+
 XV. Por el estudio y trámite de la solicitud de autorización para la constitución y operación de sociedades que administran sistemas para facilitar operaciones con
 
 valores: \$30,087.12
 
+*Fracción adicionada DOF 27-12-2006*
+
 XVI. Por la autorización para la constitución y operación de sociedades que administran sistemas para facilitar operaciones con valores: \$309,427.80
 
+*Fracción adicionada DOF 27-12-2006*
+
 XVII. Por el estudio y trámite de la solicitud de autorización para la constitución y operación de proveedores de precios: \$30,087.12
+
+*Fracción adicionada DOF 27-12-2006*
 
 XVIII. Por la autorización para la constitución y operación de proveedores de
 
 precios: \$309,427.80
 
+*Fracción adicionada DOF 27-12-2006*
+
 XIX. Por el estudio y trámite de la solicitud para obtener el reconocimiento como organismo autorregulatorio: \$43,629.80
 
+*Fracción adicionada DOF 27-12-2006*
+
 XX. Por el estudio y trámite de la solicitud de autorización para el establecimiento de oficinas de representación de entidades financieras del exterior: \$26,177.88
+
+*Fracción adicionada DOF 27-12-2006. Reformada DOF 13-11-2008*
 
 XXI. Por la autorización para la constitución y funcionamiento de sociedades de inversión de renta variable, en instrumentos de deuda, de capitales y de objeto
 
 limitado: \$53,965.12
 
+*Fracción adicionada DOF 24-12-2007*
+
 XXII. Por la autorización para el inicio de operaciones de casas de bolsa: \$1,343,418.59
 
+*Fracción adicionada DOF 24-12-2007*
+
 XXIII. Por el estudio y trámite de la solicitud de autorización para la constitución y operación de instituciones de banca múltiple: \$53,746.85
+
+*Fracción adicionada DOF 13-11-2008*
 
 XXIV. Por la autorización para la constitución y operación de instituciones de banca
 
 múltiple: \$790,395.02
 
+*Fracción adicionada DOF 13-11-2008*
+
 XXV. Por la autorización para el inicio de operaciones de instituciones de banca
 
 múltiple: \$2,529,264.04
 
+*Fracción adicionada DOF 13-11-2008*
+
 XXVI. Por el estudio, trámite y, en su caso, emisión o renovación del dictamen técnico en materia de prevención, detección y reporte de actos, omisiones u operaciones que pudiesen ubicarse en los supuestos de los artículos 139, 148 Bis o 400 Bis del Código Penal Federal, que soliciten los centros cambiarios, transmisores de dinero y sociedades financieras de objeto múltiple no reguladas para obtener su registro: \$26,129.40
+
+*Fracción adicionada DOF 11-12-2013*
 
 XXVII. Por la solicitud, análisis y, en su caso, aprobación para que una sociedad financiera de objeto múltiple sea considerada como entidad regulada, en términos de la Ley General de Organizaciones y Actividades Auxiliares del Crédito: \$30,319.23
 
+*Fracción adicionada DOF 18-11-2015*
+
 XXVIII. Por la solicitud, análisis y, en su caso, inscripción en el registro para actuar como asesor en inversiones en términos de la Ley del Mercado de Valores: \$34,240.12
+
+*Fracción adicionada DOF 18-11-2015*
 
 XXIX. Por la solicitud, análisis y, en su caso, inscripción o renovación en el registro para actuar como centro cambiario o transmisor de dinero, en términos de la Ley General de Organizaciones y Actividades Auxiliares del Crédito: \$2,527.98
 
+*Fracción adicionada DOF 18-11-2015*
+
 XXX. Por la solicitud, análisis y, en su caso, la certificación o renovación de los auditores externos independientes y demás profesionales, así como a los oficiales de cumplimiento, que presten sus servicios a las entidades y personas sujetas a la supervisión de la Comisión Nacional Bancaria y de Valores para la verificación del cumplimiento de las leyes financieras y de las disposiciones que emanen de ellas en materia de prevención, detección y reporte de actos, omisiones u operaciones que pudiesen ubicarse en los supuestos de los artículos 139 Quáter o 400 Bis del Código Penal Federal: \$13,714.26
 
+*Fracción adicionada DOF 18-11-2015*
+
 XXXI. Por la solicitud, análisis y, en su caso, la certificación o renovación de los auditores y demás profesionales, que coadyuven con la Comisión Nacional Bancaria y de Valores, cuando ésta los contrate, para la verificación del cumplimiento de las leyes financieras y de las disposiciones que emanen de ellas en materia de prevención, detección y reporte de actos, omisiones u operaciones que pudiesen ubicarse en los supuestos de los artículos 139 Quáter o 400 Bis del Código Penal Federal: \$13,714.26
+
+*Fracción adicionada DOF 18-11-2015*
+
+*Reforma DOF 27-12-2006: Derogó del artículo el entonces párrafo segundo (antes reformado DOF 01-12-2004)*
+
+*Artículo reformado DOF 30-12-1996, 31-12-2003*
 
 ##### Artículo 29-A.
 
 Por el estudio y la tramitación de cualquier solicitud de inscripción de valores en el Registro Nacional de Valores que lleva la Comisión Nacional Bancaria y de Valores y la autorización de oferta pública, se pagarán los derechos correspondientes conforme a las siguientes cuotas:
+
+*Párrafo reformado DOF 27-12-2006*
 
 I. Solicitud de inscripción o actualización de la misma y/o autorización de oferta
 
@@ -922,9 +1362,15 @@ pública: \$24,830.88
 
 No se pagarán los derechos a que se refiere esta fracción, cuando en términos del primer párrafo del artículo 93 de la Ley del Mercado de Valores, se solicite la inscripción genérica de instrumentos de deuda en el Registro Nacional de Valores.
 
+*Fracción reformada DOF 27-12-2006*
+
 II. Solicitud de autorización de difusión de información con fines de promoción, comercialización o publicidad sobre valores, dirigida al público en general: \$24,830.88
 
+*Párrafo reformado DOF 27-12-2006*
+
 No se pagarán los derechos a que se refiere esta fracción, cuando la solicitud se presente conjuntamente con la autorización señalada en la fracción I de este artículo.
+
+*Artículo reformado DOF 30-12-1996, 29-12-1997, 31-12-1998, 31-12-2000, 31-12-2003, 01-12-2004*
 
 ##### Artículo 29-B.
 
@@ -932,55 +1378,97 @@ Por la inscripción de valores en el Registro Nacional de Valores, se pagará el
 
 I. Inscripción inicial o ampliación de la misma:
 
+*Párrafo reformado DOF 27-12-2006*
+
 a). Tratándose de acciones:
 
 1\. Emitidas por Sociedades Anónimas Bursátiles:
 
 0.7 al millar del capital contable de la emisora sin que los derechos a pagar por este concepto excedan de: \$3,951,975.06
 
+*Párrafo reformado DOF 01-12-2004, 24-12-2007, 13-11-2008*
+
 2\. Emitidas por Sociedades Anónimas Promotoras de Inversión Bursátil:
 
 0.35 al millar del capital contable de la emisora sin que los derechos a pagar por este concepto excedan de: \$1,975,987.52
+
+*Párrafo reformado DOF 13-11-2008*
 
 3\. Emitidas por sociedades controladoras de grupos financieros, instituciones de crédito, casas de bolsa, casas de cambio, almacenes generales de depósito, arrendadoras financieras, empresas de factoraje financiero, sociedades financieras de objeto limitado, sociedades financieras de objeto múltiple y demás entidades financieras autorizadas:
 
 0.7 al millar del capital contable de la emisora sin que los derechos a pagar por este concepto excedan de: \$3,951,975.06
 
+*Párrafo reformado DOF 13-11-2008*
+
+*Numeral adicionado DOF 24-12-2007*
+
+*Inciso reformado DOF 21-12-2005. Reformado con numerales DOF 27-12-2006*
+
 b). Tratándose de títulos de crédito o valores inscritos que otorguen a sus titulares derechos de crédito, de propiedad o de participación sobre bienes o derechos muebles o inmuebles y otros valores:
+
+*Párrafo reformado DOF 27-12-2006*
 
 1\. Con vigencia mayor a un año:
 
 0.7 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$3,951,975.06
 
+*Párrafo reformado DOF 21-12-2005, 24-12-2007, 13-11-2008*
+
 2\. Con vigencia igual o menor a un año, distintos a los señalados en el numeral 3 de este inciso:
 
 0.5 al millar del monto emitido sin que los derechos a pagar en el primer año contado a partir de la obtención de la autorización por programa excedan de: \$1,106,553.01
 
+*Párrafo reformado DOF 21-12-2005, 24-12-2007, 13-11-2008*
+
+*Numeral reformado DOF 01-12-2004*
+
 3\. En el caso de títulos suscritos o emitidos por instituciones de crédito representativos de un pasivo a su cargo, por tipo de valor, con vigencia igual o menor a un año:
 
+*Párrafo reformado DOF 01-12-2004*
+
 0.27 al millar del monto emitido por tipo de valor y en proporción a su plazo sin que los derechos a pagar por este concepto en un ejercicio excedan de: \$1,106,553.01
+
+*Párrafo reformado DOF 24-12-2007, 13-11-2008*
 
 c). Tratándose de acciones de sociedades de inversión:
 
 1.6 al millar respecto del monto total del capital social mínimo fijo.
 
+*Párrafo reformado DOF 24-12-2007, 13-11-2008*
+
 d). Tratándose de títulos opcionales emitidos por sociedades anónimas incluyendo casas de bolsa, instituciones de crédito y filiales de entidades financieras del exterior del mismo tipo:
 
+*Párrafo reformado DOF 27-12-2006*
+
 0.5 al millar respecto al monto total de las primas de emisión sin que los derechos a pagar excedan de: .... \$3,951,975.06
+
+*Párrafo reformado DOF 24-12-2007, 13-11-2008*
 
 e). Tratándose de valores con plazo mayor a un año emitidos por entidades paraestatales de la Administración Pública Federal y/o valores fiduciarios en los que dichas entidades actúen exclusivamente en su carácter de fideicomitentes o fideicomisarios:
 
 0.7 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: .... \$3,951,975.06
 
+*Párrafo reformado DOF 21-12-2005, 27-12-2006, 24-12-2007, 13-11-2008*
+
+*Inciso reformado DOF 01-12-2004*
+
 f). Tratándose de valores emitidos por las entidades federativas y municipios, así como por los organismos descentralizados de las entidades federativas o municipios o valores fiduciarios en los que dichas personas morales actúen exclusivamente en su carácter de fideicomitentes o fideicomisarios:
 
 0.7 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: .... \$3,951,975.06
 
+*Párrafo reformado DOF 24-12-2007, 13-11-2008*
+
+*Inciso reformado DOF 01-12-2004, 21-12-2005*
+
 g). Tratándose de certificados, pagarés y otros valores emitidos o garantizados por el Gobierno Federal, en términos del artículo 93 de la Ley del Mercado de Valores, por tipo de valor:
+
+*Párrafo reformado DOF 27-12-2006*
 
 0.27 al millar del monto emitido por tipo de valor y en proporción a su plazo sin que los derechos a pagar por este concepto en un ejercicio excedan
 
 de: \$1,106,553.01
+
+*Párrafo reformado DOF 24-12-2007, 13-11-2008*
 
 h). Tratándose de bonos de regulación monetaria emitidos por el Banco de México:
 
@@ -988,21 +1476,37 @@ h). Tratándose de bonos de regulación monetaria emitidos por el Banco de Méxi
 
 de: \$1,106,553.01
 
+*Párrafo reformado DOF 24-12-2007, 13-11-2008*
+
 i). Tratándose de emisores de valores que mantengan inscritos valores de los señalados en los incisos a), b) numeral 1, e) y f), de esta fracción, en sustitución de la cuota de inscripción inicial o ampliación señalada en los incisos b), numerales 1 y 2, e) y f), anteriores:
+
+*Párrafo reformado DOF 01-12-2004, 13-11-2008*
 
 1\. Con vigencia mayor a un año:
 
 0.35 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de \$3,951,975.06
 
+*Párrafo reformado DOF 01-12-2004, 24-12-2007, 13-11-2008*
+
 2\. En el caso de programas de emisión o emisiones con vigencia igual o menor a un año, efectuadas o no al amparo de cada programa:
+
+*Párrafo reformado DOF 01-12-2004*
 
 0.27 al millar del monto emitido sin que los derechos a pagar por año excedan de: . \$1,106,553.01
 
+*Párrafo reformado DOF 21-12-2005, 24-12-2007, 13-11-2008*
+
 j). Tratándose de emisoras de valores que al momento de obtener la autorización del programa de emisiones de corto plazo mantengan inscritos exclusivamente valores de los señalados en el inciso b), numeral 2, de esta fracción en sustitución de la cuota de inscripción o ampliación señalada en dicho inciso, por las emisiones con vigencia igual o menor a un año efectuadas o no al amparo de cada programa, 0.27 al millar del monto emitido sin que los derechos a pagar por este concepto excedan de: \$1,106,553.01
+
+*Inciso reformado DOF 01-12-2004, 27-12-2006, 24-12-2007, 13-11-2008*
 
 k). Tratándose de la inscripción o ampliación de títulos de crédito que representen acciones inscritas en el Registro Nacional de Valores, se pagará una cuota de 0.3 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$3,951,975.06
 
+*Inciso adicionado DOF 01-12-2004. Reformado DOF 21-12-2005, 27-12-2006, 24-12-2007, 13-11-2008*
+
 l). Tratándose de la inscripción o ampliación de valores fiduciarios sobre bienes distintos de acciones, cuyo activo principal se encuentre respaldado por valores inscritos en el Registro Nacional de Valores, se pagará una cuota de 0.27 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$1,106,553.01
+
+*Inciso adicionado DOF 24-12-2007. Reformado DOF 13-11-2008*
 
 m). Tratándose de títulos fiduciarios y demás valores emitidos al amparo de fideicomisos sobre bienes distintos de acciones:
 
@@ -1014,6 +1518,8 @@ m). Tratándose de títulos fiduciarios y demás valores emitidos al amparo de f
 
 0.65 al millar sobre el monto emitido sin que los derechos a pagar por año excedan de: \$1,106,553.01
 
+*Inciso con numerales adicionado DOF 13-11-2008*
+
 n). Tratándose de títulos fiduciarios y demás valores emitidos al amparo de fideicomisos, sobre bienes distintos de acciones en los que el fideicomitente o fideicomisario mantenga inscritos otros valores de los señalados en los incisos a), b), numeral 1, e) o f), de esta fracción, en sustitución de la cuota de inscripción inicial o ampliación señalada en el inciso m), numerales 1 y 2, anterior:
 
 1\. Con vigencia mayor a un año:
@@ -1024,25 +1530,45 @@ n). Tratándose de títulos fiduciarios y demás valores emitidos al amparo de f
 
 0.35 al millar del monto emitido, sin que los derechos a pagar por año excedan de: \$1,106,553.01
 
+*Inciso con numerales adicionado DOF 13-11-2008*
+
 ñ). Tratándose de títulos fiduciarios y demás valores emitidos al amparo de fideicomisos sobre bienes distintos de acciones, de corto plazo, en los que el fideicomitente o fideicomisario al momento de obtener la autorización del programa de emisión de corto plazo mantenga inscritos exclusivamente valores de los señalados en el inciso b), numeral 2, de esta fracción, por las emisiones con vigencia igual o menor a un año efectuadas o no al amparo de cada programa, 0.35 al millar del monto emitido sin que los derechos a pagar por año excedan de: \$1,106,553.01
 
+*Inciso adicionado DOF 13-11-2008*
+
+*Reforma DOF 13-11-2008: Derogó de la fracción el entonces párrafo segundo (antes adicionado DOF 01-12-2004)*
+
 II. (Se deroga).
+
+*Fracción derogada DOF 27-12-2006*
 
 III. Cualquier canje de acciones que no implique un aumento en el monto de capital social inscrito, o de títulos de deuda con objeto de actualizar o modificar los datos de inscripción por concepto de capitalización de intereses, el otorgamiento o liberación de garantías, así como la sustitución de fiduciario en el caso de certificados de participación, no causarán derecho alguno por concepto de registro.
 
 IV. Inscripción preventiva de acciones en el Registro Nacional de Valores: \$15,807.91
 
+*Párrafo reformado DOF 24-12-2007, 13-11-2008*
+
 La cuota señalada en esta fracción, se bonificará al 100% contra la cuota que corresponde a la inscripción inicial en el Registro Nacional de Valores, una vez que se sustituya la inscripción preventiva por la inicial.
 
+*Fracción reformada DOF 27-12-2006*
+
 Tratándose de ampliación de la inscripción de acciones, la base del cobro será la diferencia resultante entre el aumento del capital contable a inscribir y el monto previamente inscrito, tratándose de títulos de deuda, la base de cálculo corresponderá al monto que implica el aumento.
+
+*Párrafo reformado DOF 13-11-2008*
+
+*Artículo reformado DOF 30-12-1996, 31-12-2000, 31-12-2003*
 
 ##### Artículo 29-C.
 
 (Se deroga).
 
+*Artículo reformado DOF 30-12-1996, 31-12-2000, 31-12-2003, 01-12-2004, 21-12-2005. Derogado DOF 13-11-2008*
+
 ##### Artículo 29-D.
 
 Las entidades o sujetos a que se refiere este artículo incluyendo las filiales de entidades financieras del exterior de cualquier tipo, pagarán por los servicios de inspección y vigilancia que presta la Comisión Nacional Bancaria y de Valores, las siguientes cuotas:
+
+*Párrafo reformado DOF 01-12-2004*
 
 I. Almacenes Generales de Depósito:
 
@@ -1050,11 +1576,19 @@ Cada entidad que pertenezca al sector de Almacenes Generales de Depósito, enten
 
 a). El resultado de multiplicar 0.135636 al millar por el valor de los certificados de depósito de bienes, emitidos por la entidad de que se trate.
 
+*Inciso reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
+
 b). El resultado de multiplicar 1.350500 al millar por el valor de sus otras cuentas por cobrar menos las estimaciones por irrecuperabilidad o difícil cobro de esas otras cuentas por cobrar.
+
+*Inciso reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
 
 La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$436,298.04
 
+*Párrafo reformado DOF 01-12-2004, 27-12-2006*
+
 II. (Se deroga).
+
+*Fracción reformada DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007. Derogada DOF 11-12-2013*
 
 III. Banca de Desarrollo:
 
@@ -1062,9 +1596,15 @@ Cada entidad que pertenezca al sector de Banca de Desarrollo, entendiéndose por
 
 a). El resultado de multiplicar 0.275887 al millar, por el valor del total de los pasivos de la entidad de que se trate.
 
+*Inciso reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
+
 b). El resultado de multiplicar 0.021500 al millar, por el valor de sus activos sujetos a riesgo totales.
 
+*Inciso reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
+
 La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$8,396,366.19
+
+*Párrafo reformado DOF 27-12-2006, 24-12-2007*
 
 IV. Banca Múltiple:
 
@@ -1072,9 +1612,15 @@ Cada entidad que pertenezca al sector de Banca Múltiple, entendiéndose para ta
 
 a). El resultado de multiplicar 0.128561 al millar, por el valor del total de pasivos de la entidad de que se trate.
 
+*Inciso reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
+
 b). El resultado de multiplicar 0.007110 al millar, por el valor de sus activos sujetos a riesgo totales.
 
+*Inciso reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
+
 La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$5,037,819.70
+
+*Párrafo reformado DOF 27-12-2006, 24-12-2007*
 
 V. Casas de Bolsa:
 
@@ -1082,11 +1628,19 @@ Cada entidad que pertenezca al sector de Casas de Bolsa, entendiéndose para tal
 
 a). El resultado de multiplicar 5.687900 al millar, por el valor de su capital global.
 
+*Inciso reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
+
 b). El resultado de multiplicar 4.945800 al millar, por el producto de su índice de capitalización (equivalente al requerimiento de capital entre el capital global) multiplicado por el requerimiento de capital.
+
+*Inciso reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
 
 c). El resultado de multiplicar 0.587300 al millar, por el producto del recíproco del indicador de liquidez (equivalente a dividir 1 entre la cantidad que resulte de dividir activo circulante entre pasivo circulante) multiplicado por el pasivo total.
 
+*Inciso reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
+
 La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a la cantidad que resulte de multiplicar 0.083 por el capital mínimo requerido para funcionar como casa de bolsa, conforme a las disposiciones aplicables.
+
+*Párrafo reformado DOF 27-12-2006, 24-12-2007*
 
 VI. Casas de Cambio:
 
@@ -1094,19 +1648,35 @@ Cada entidad que pertenezca al sector de Casas de Cambio, entendiéndose para ta
 
 a). El resultado de multiplicar 4.000000 al millar, por el valor de su capital contable.
 
+*Inciso reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
+
 b). El resultado de multiplicar 18.750000 al millar, por el importe que resulte de capital contable menos las disponibilidades netas, las cuales serán equivalentes a la suma de caja, billetes y monedas, saldos deudores de bancos, documentos de cobro inmediato, remesas en camino e inversiones en valores, menos los saldos acreedores de bancos. En este caso, cuando las disponibilidades netas sean negativas, la aplicación de la fórmula a que se refiere este inciso será equivalente a sumar el valor absoluto de dichas disponibilidades netas al capital contable.
+
+*Inciso reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
 
 La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$671,709.29
 
+*Párrafo reformado DOF 01-12-2004, 27-12-2006, 24-12-2007*
+
 VII. (Se deroga).
+
+*Fracción reformada DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007. Derogada DOF 11-12-2013*
 
 VIII. Inmobiliarias:
 
+*Párrafo reformado DOF 27-12-2006*
+
 Cada entidad que pertenezca al sector de Inmobiliarias, entendiéndose por ello aquellas sociedades inmobiliarias que sean propietarias o administradoras de bienes destinados a las oficinas de instituciones de crédito, casas de bolsa o uniones de crédito, en términos de la Ley de Instituciones de Crédito, de la Ley del Mercado de Valores o de la Ley de Uniones de Crédito, según corresponda, pagará una cuota equivalente al resultado de multiplicar 0.432864 al millar, por el valor de su capital contable.
+
+*Párrafo reformado DOF 27-12-2006, 24-12-2007, 13-11-2008*
 
 a). (Se deroga).
 
+*Inciso reformado DOF 01-12-2004. Derogado DOF 27-12-2006*
+
 La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a \$100,707.26
+
+*Párrafo reformado DOF 01-12-2004*
 
 IX. Cada Federación constituida en los términos de la Ley de Ahorro y Crédito Popular pagará una cuota de \$3,647,760.05, o bien, podrá optar por pagar una cuota equivalente al resultado de la suma de las siguientes cantidades relativas a cada una de las sociedades financieras populares, sociedades financieras comunitarias u organismos de integración financiera rural, que supervise:
 
@@ -1120,6 +1690,8 @@ c). El resultado de multiplicar 0.00800 al millar, por el valor de su cartera de
 
 En caso de optar por pagar la cuota equivalente al resultado de la suma de las cantidades obtenidas de las operaciones contenidas en los incisos a), b) y c) anteriores, tal cuota en ningún caso podrá ser inferior a \$29,182.09 por cada una de las sociedades financieras populares, sociedades financieras comunitarias u organismos de integración financiera rural que supervise la Federación de que se trate.
 
+*Fracción reformada DOF 27-12-2006. Reformada con incisos DOF 18-11-2010*
+
 X. El Fondo de Supervisión Auxiliar de Sociedades Cooperativas de Ahorro y Préstamo y de Protección a sus Ahorradores pagará una cuota de \$21,886,560.24, o bien, podrá optar por pagar una cuota equivalente al resultado de la suma de las siguientes cantidades relativas a cada una de las Sociedades Cooperativas de Ahorro y Préstamo que supervise:
 
 a). El resultado de multiplicar 0.10000 al millar, por el valor de sus pasivos;
@@ -1132,13 +1704,19 @@ c). El resultado de multiplicar 0.00800 al millar, por el valor de su cartera de
 
 En caso de optar por pagar la cuota equivalente al resultado de la suma de las cantidades obtenidas de las operaciones contenidas en los incisos a), b) y c) anteriores, en ningún caso dicha cuota podrá ser inferior a \$29,182.09 por cada sociedad que supervise el Fondo de Supervisión Auxiliar de Sociedades Cooperativas de Ahorro y Préstamo y de Protección a sus Ahorradores.
 
+*Fracción reformada DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007. Reformada con incisos DOF 18-11-2010*
+
 XI. Cada entidad que pertenezca al sector de Sociedades de Inversión, entendiéndose para estos efectos a las entidades que cuenten con autorización para constituirse y operar como tales en términos de la legislación aplicable, excluyendo a las Sociedades de Inversión Especializadas en Fondos de Ahorro para el Retiro, pagará una cuota de \$1,575,832.34, o bien, podrá optar por pagar el equivalente al valor que resulte menor entre el total de las operaciones de venta de activos objeto de inversión que realice la Sociedad de Inversión y el total de las operaciones de compra de dichos activos, multiplicado por 0.0065 al millar.
 
 La cuota que resulte de la aplicación de la opción prevista en esta fracción en ningún caso podrá ser inferior a \$31,615.78.
 
 Cuando las sociedades de inversión paguen derechos por inscripción de sus acciones en el Registro Nacional de Valores, no se pagarán cuotas adicionales por inspección y vigilancia en el ejercicio fiscal correspondiente.
 
+*Fracción reformada DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007, 13-11-2008, 18-11-2010*
+
 XII. (Se deroga).
+
+*Fracción reformada DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007. Derogada DOF 11-12-2013*
 
 XIII. Uniones de Crédito:
 
@@ -1146,11 +1724,19 @@ Cada entidad que pertenezca al sector de Uniones de Crédito, entendiéndose par
 
 a). El resultado de multiplicar 0.393000 al millar, por el valor del total de sus pasivos.
 
+*Inciso reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
+
 b). El resultado de multiplicar 0.243000 al millar, por el valor de su cartera de crédito vencida.
+
+*Inciso reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
 
 c). El resultado de multiplicar 0.011650 al millar, por el valor del total de su cartera de crédito menos las estimaciones preventivas para riesgos crediticios.
 
+*Inciso reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
+
 La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$268,683.73
+
+*Párrafo reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
 
 XIV. Financiera Rural:
 
@@ -1160,13 +1746,27 @@ a). Una cuota de \$2,804,174.80
 
 b). El resultado de multiplicar 0.240474 al millar, por el total de sus activos.
 
+*Inciso reformado DOF 21-12-2005, 27-12-2006, 24-12-2007*
+
+*Fracción adicionada DOF 01-12-2004*
+
 XV. Fideicomisos Públicos:
 
+*Párrafo reformado DOF 13-11-2008*
+
 Los fideicomisos públicos, que conforme a la Ley de Instituciones de Crédito formen parte del Sistema Bancario Mexicano, pagarán una cuota equivalente al resultado de la suma de las siguientes cantidades:
+
+*Párrafo reformado DOF 13-11-2008*
 
 a). Una cuota de \$2,725,897.20
 
 b). El resultado de multiplicar 0.020883 al millar, por el total de sus activos.
+
+*Inciso reformado DOF 21-12-2005, 27-12-2006, 24-12-2007*
+
+*Reforma DOF 13-11-2008: Derogó de la fracción el entonces párrafo tercero (antes reformado DOF 27-12-2006, 24-12-2007)*
+
+*Fracción adicionada DOF 01-12-2004*
 
 XVI. Instituto del Fondo Nacional para el Consumo de los Trabajadores:
 
@@ -1176,6 +1776,10 @@ a). Una cuota de: \$2,544,713.59
 
 b). El resultado de multiplicar 0.695726 al millar, por el total de sus activos.
 
+*Inciso reformado DOF 24-12-2007*
+
+*Fracción adicionada DOF 27-12-2006*
+
 XVII. Instituto del Fondo Nacional de la Vivienda para los Trabajadores:
 
 El Instituto del Fondo Nacional de la Vivienda para los Trabajadores, pagará una cuota equivalente al resultado de la suma de las siguientes cantidades:
@@ -1184,23 +1788,43 @@ a). Una cuota de: \$2,544,713.59
 
 b). El resultado de multiplicar 0.022057 al millar, por el total de sus activos.
 
+*Inciso reformado DOF 24-12-2007*
+
+*Fracción adicionada DOF 27-12-2006*
+
 XVIII. Sociedades Financieras de Objeto Múltiple Reguladas:
 
 Cada sociedad que pertenezca al sector de Sociedades Financieras de Objeto Múltiple, entendiéndose para tales efectos, a las sociedades que en términos de la Ley General de Organizaciones y Actividades Auxiliares del Crédito, mantengan vínculos patrimoniales con instituciones de crédito o sociedades controladoras de grupos financieros de los que formen parte instituciones de crédito, pagará una cuota equivalente al resultado de la suma de las siguientes cantidades:
 
 a). El resultado de multiplicar 0.589202 al millar, por el valor del total de sus pasivos.
 
+*Inciso reformado DOF 24-12-2007*
+
 b). El resultado de multiplicar 0.257000 al millar, por el valor de su cartera vencida.
+
+*Inciso reformado DOF 24-12-2007*
 
 c). El resultado de multiplicar 0.014910 al millar, por el valor de su cartera menos las estimaciones preventivas para riesgos crediticios.
 
+*Inciso reformado DOF 24-12-2007*
+
 La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$839,636.63
+
+*Párrafo reformado DOF 24-12-2007*
+
+*Reforma DOF 13-11-2008: Derogó de la fracción el entonces párrafo cuarto*
+
+*Fracción adicionada DOF 27-12-2006*
 
 XIX. Sociedades Controladoras de Grupos Financieros:
 
 Cada entidad que pertenezca al sector de sociedades controladoras de grupos financieros, entendiéndose por ello a las sociedades controladoras previstas en la Ley para Regular las Agrupaciones Financieras, pagará la cantidad que resulte de multiplicar 0.008129 al millar por el total del activo del balance general consolidado con subsidiarias.
 
+*Párrafo reformado DOF 24-12-2007*
+
 La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$1,221,634.53
+
+*Fracción adicionada DOF 27-12-2006*
 
 XX. Fondo de la Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado:
 
@@ -1210,43 +1834,73 @@ a). Una cuota de \$2,469,110.21
 
 b). El resultado de multiplicar 0.020883 al millar, por el total de sus activos.
 
+*Fracción adicionada DOF 13-11-2008*
+
 XXI. (Se deroga).
 
+*Fracción adicionada DOF 13-11-2008. Derogada DOF 18-11-2010*
+
 En la elaboración de los cálculos aritméticos a que se refieren las fracciones I a X y XII a XX del presente artículo, no se considerarán los resultados negativos que, en su caso, se obtengan durante el proceso de cómputo de la cuota, salvo lo dispuesto en el inciso b) de la fracción VI de este artículo.
+
+*Párrafo reformado DOF 01-12-2004, 27-12-2006, 13-11-2008, 18-11-2010*
+
+*Artículo reformado DOF 30-12-1996, 31-12-2003*
 
 ##### Artículo 29-E.
 
 Las entidades, ya sean personas físicas o morales, fondos de protección o sociedades, que se indican a continuación, incluyendo a las filiales de entidades financieras del exterior de cualquier tipo, pagarán por los servicios de inspección y vigilancia que presta la Comisión Nacional Bancaria y de Valores, las siguientes cuotas:
 
+*Párrafo reformado DOF 01-12-2004, 18-11-2010, 12-12-2011*
+
 I. (Se deroga).
+
+*Fracción reformada DOF 01-12-2004, 21-12-2005. Derogada DOF 27-12-2006*
 
 II. Bolsas de Futuros y Opciones:
 
 Cada entidad que pertenezca al sector de Bolsas de Futuros y Opciones, entendiéndose para tales efectos a las entidades que cuenten con autorización para constituirse y operar como tales en términos de las disposiciones aplicables, pagará la cuota \$4,565,974.71
 
+*Fracción reformada DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007, 27-11-2009*
+
 III. Bolsas de Valores:
 
 Cada entidad que pertenezca al sector de Bolsas de Valores, entendiéndose para tales efectos a las entidades que cuenten con la concesión para constituirse y operar como tales en términos de la legislación aplicable, pagará la cuota de \$11,414,936.75
+
+*Fracción reformada DOF 21-12-2005, 27-12-2006, 24-12-2007, 27-11-2009*
 
 IV. Cámaras de Compensación:
 
 Cada entidad que pertenezca al sector de Cámaras de Compensación, entendiéndose para tales efectos a las sociedades que cuenten con la autorización correspondiente en términos de la legislación aplicable, pagará la cuota de \$3,804,978.93
 
+*Fracción reformada DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007, 27-11-2009*
+
 V. Contrapartes Centrales:
 
 Cada entidad que pertenezca al sector de Contrapartes Centrales, entendiéndose para tales efectos a las sociedades que cuenten con la concesión correspondiente en términos de la legislación aplicable, pagará la cuota de \$3,804,978.93
+
+*Fracción reformada DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007, 27-11-2009*
 
 VI. Empresas de Servicios Complementarios:
 
 Cada entidad que pertenezca al sector de Empresas de Servicios Complementarios, entendiéndose por ello a las sociedades que presten servicios complementarios o auxiliares en la administración a entidades financieras en términos de las disposiciones aplicables, o en la realización de su objeto, pagará la cantidad de: \$150,827.29
 
+*Párrafo reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
+
 VII. Cada sociedad que pertenezca al sector de centros cambiarios, transmisores de dinero o sociedades financieras de objeto múltiple no reguladas a que se refiere la Ley General de Organizaciones y Actividades Auxiliares del Crédito, pagarán por concepto de supervisión del cumplimiento de las disposiciones establecidas en el artículo 95 Bis de la citada ley, la cuota de \$42,301.04
+
+*Fracción derogada DOF 27-12-2006. Adicionada DOF 12-12-2011*
 
 VIII. (Se deroga).
 
+*Fracción derogada DOF 01-12-2004*
+
 IX. (Se deroga).
 
+*Fracción derogada DOF 01-12-2004*
+
 X. (Se deroga).
+
+*Fracción derogada DOF 01-12-2004*
 
 XI. Instituciones Calificadoras de Valores:
 
@@ -1254,15 +1908,21 @@ Cada entidad que pertenezca al sector de Instituciones Calificadoras de Valores,
 
 pagar: \$698,146.10
 
+*Párrafo reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
+
 XII. Instituciones para el Depósito de Valores:
 
 Cada entidad que pertenezca al sector de Instituciones para el Depósito de Valores, entendiéndose para tales efectos a las sociedades que cuenten con la concesión correspondiente en términos de la legislación aplicable, pagará la
 
 cuota de \$6,848,962.06
 
+*Fracción reformada DOF 21-12-2005, 24-12-2007, 27-11-2009*
+
 XIII. Sociedades que administran sistemas para facilitar las operaciones con valores:
 
 Cada entidad que pertenezca al sector de sociedades que administren sistemas para facilitar las operaciones con valores, autorizadas en términos de la Ley del Mercado de Valores pagará la cantidad de: \$568,283.45
+
+*Fracción reformada DOF 01-12-2004, 21-12-2005, 27-12-2006*
 
 XIV. Oficinas de Representación de Entidades Financieras del Exterior:
 
@@ -1270,9 +1930,13 @@ Cada entidad que pertenezca al sector de Oficinas de Representación de Entidade
 
 cantidad de: \$92,919.23
 
+*Párrafo reformado DOF 01-12-2004, 27-12-2006, 24-12-2007, 13-11-2008*
+
 XV. Operadores del Mercado de Futuros y Opciones:
 
 Cada entidad que pertenezca al sector de Operadores del Mercado de Futuros y Opciones, pagará la cantidad de: \$129,732.35
+
+*Párrafo reformado DOF 21-12-2005, 27-12-2006*
 
 Para efectos de lo previsto en esta fracción, se entenderá que pertenecen al sector de Operadores del Mercado de Futuros y Opciones, las instituciones de crédito, casas de bolsa y demás personas físicas y morales que pueden o no ser socios de la Bolsa de Futuros y Opciones en términos de lo previsto en las disposiciones que regulan a las sociedades y fideicomisos que intervengan en el establecimiento y operación de un mercado de futuros y opciones cotizados en bolsa, y cuya función sea actuar como comisionista de uno o más Socios Liquidadores, en la celebración de contratos de futuros y contratos de opciones, y que pueden tener acceso al sistema electrónico de negociación de la bolsa para la celebración de dichos contratos.
 
@@ -1280,33 +1944,57 @@ Asimismo, estarán sujetos a esta cuota los Formadores de Mercado de Futuros y O
 
 Tratándose de instituciones de crédito o casas de bolsa que actúen simultáneamente como Operadores y como Formadores del Mercado de Futuros y Opciones, únicamente estarán obligados a cubrir por una sola vez la cuota anual a que se refiere esta fracción.
 
+*Fracción reformada DOF 01-12-2004*
+
 XVI. Organismos Autorregulatorios:
 
 a). Cada asociación gremial de instituciones de crédito o de intermediarios del mercado de valores y de prestadores de servicios vinculados al mercado de valores que haya obtenido el reconocimiento para actuar como organismo autorregulatorio bancario o del mercado de valores, pagará la cantidad de: \$601,179.82
 
 b). Los organismos autorregulatorios que hayan obtenido el reconocimiento a que se refiere el inciso a) anterior, que al mismo tiempo cuenten con la autorización para certificar la capacidad técnica de las personas físicas que pretendan actuar como operadores de bolsa o apoderados de intermediarios del mercado de valores para la celebración de operaciones con el público, o para certificar la capacidad técnica de empleados, funcionarios y directivos de las instituciones de crédito, así como de sus apoderados, pagarán la cantidad de: \$1,679,273.24
 
+*Fracción reformada DOF 21-12-2005, 27-12-2006, 24-12-2007. Reformada con incisos DOF 13-11-2008*
+
 XVII. El Fondo de Protección de Sociedades Financieras Populares y de Protección a sus Ahorradores a que se refiere la Ley de Ahorro y Crédito Popular pagará
 
 la cuota de: \$29,182.09
+
+*Fracción reformada DOF 18-11-2010*
 
 XVIII. Proveedores de Precios:
 
 Cada entidad que pertenezca al sector de proveedores de precios, autorizados en términos de la Ley del Mercado de Valores pagará: \$858,934.82
 
+*Párrafo reformado DOF 21-12-2005, 27-12-2006, 24-12-2007*
+
+*Reforma DOF 27-12-2006: Derogó de la fracción el entonces párrafo tercero (antes reformado DOF 21-12-2005)*
+
 XIX. (Se deroga).
+
+*Fracción reformada DOF 01-12-2004, 21-12-2005. Derogada DOF 27-12-2006*
 
 XX. Sociedades de Información Crediticia:
 
 Cada entidad que pertenezca al sector de Sociedades de Información Crediticia, entendiéndose por ello a las sociedades autorizadas conforme a la Ley para Regular a las Sociedades de Información Crediticia, pagará la cantidad de: \$1,595,309.56
 
+*Párrafo reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
+
 XXI. Sociedades Distribuidoras de Acciones de Fondos de Inversión:
+
+*Párrafo reformado DOF 07-12-2016*
 
 Cada entidad que pertenezca al sector de Sociedades Distribuidoras de Acciones de Fondos de Inversión, entendiéndose por ello a las sociedades a que con tal carácter se refiere la Ley de Fondos de Inversión, pagará conforme a lo siguiente:
 
+*Párrafo reformado DOF 07-12-2016*
+
 a). Que actúen como referenciadoras: \$58,774.55
 
+*Inciso reformado DOF 01-12-2004, 27-12-2006, 24-12-2007*
+
 b). Que actúen como integrales: \$117,549.15
+
+*Inciso reformado DOF 01-12-2004, 27-12-2006, 24-12-2007*
+
+*Reforma DOF 07-12-2016: Derogó de la fracción el entonces párrafo tercero (antes adicionado DOF 24-12-2007)*
 
 XXII. Sociedades Operadoras de Sociedades de Inversión:
 
@@ -1314,13 +2002,21 @@ Cada entidad que pertenezca al sector de Sociedades Operadoras de Sociedades de 
 
 a). De renta variable y de inversión en instrumentos de deuda: \$118,120.07
 
+*Inciso reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
+
 b). De capitales o de objeto limitado: \$100,403.77
+
+*Inciso reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
 
 XXIII. Sociedades Valuadoras de Acciones de Sociedades de Inversión:
 
 Cada entidad que pertenezca al sector de Sociedades Valuadoras de Acciones de Sociedades de Inversión, entendiéndose por ello a las sociedades a que con tal carácter se refiere la Ley de Sociedades de Inversión, pagará la cantidad de \$1,148.62 por cada Fondo valuado.
 
+*Párrafo reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
+
 La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$48,208.12
+
+*Párrafo reformado DOF 01-12-2004, 21-12-2005*
 
 XXIV. Socios Liquidadores:
 
@@ -1328,7 +2024,11 @@ Cada entidad que pertenezca al sector de Socios Liquidadores pagará la
 
 cantidad de: \$814,633.79
 
+*Párrafo reformado DOF 01-12-2004, 21-12-2005*
+
 Para efectos de lo previsto en esta fracción se entenderá que este sector lo conforman los fideicomisos que sean socios de una bolsa y que participen en el patrimonio de una cámara de compensación en términos de lo dispuesto por las Reglas a las que habrán de sujetarse las sociedades y fideicomisos que intervengan en el establecimiento y operación de un mercado de futuros y opciones cotizados en bolsa, teniendo como finalidad liquidar y, en su caso, celebrar por cuenta de clientes, contratos de futuros y contratos de opciones operados en bolsa.
+
+*Artículo reformado DOF 30-12-1996, 01-01-2002, 31-12-2003*
 
 ##### Artículo 29-F.
 
@@ -1336,11 +2036,15 @@ Las personas morales que en su carácter de emisoras tengan inscritos valores en
 
 I. Por valores inscritos en el Registro Nacional de Valores:
 
+*Párrafo reformado DOF 27-12-2006*
+
 a). Con sólo acciones inscritas:
 
 1\. Emitidas por sociedades Anónimas Bursátiles:
 
 0.3 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$632,316.02
+
+*Párrafo reformado DOF 24-12-2007, 13-11-2008*
 
 2\. Emitidas por sociedades Anónimas Promotoras de Inversión Bursátil:
 
@@ -1348,17 +2052,31 @@ i). Que se encuentren en cumplimiento del programa de adopción progresiva del r
 
 0.1 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$189,694.82
 
+*Párrafo reformado DOF 13-11-2008*
+
 ii). Que no hayan dado cumplimiento a su programa de adopción progresiva del régimen aplicable a las Sociedades Anónimas Bursátiles:
 
 0.2 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$379,389.60
+
+*Párrafo reformado DOF 13-11-2008*
 
 3\. Emitidas por sociedades controladoras de grupos financieros, instituciones de crédito, casas de bolsa, casas de cambio, almacenes generales de depósito, arrendadoras financieras, empresas de factoraje financiero, sociedades financieras de objeto limitado, sociedades financieras de objeto múltiple y demás entidades financieras autorizadas:
 
 0.3 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$632,316.02
 
+*Párrafo reformado DOF 13-11-2008*
+
+*Numeral adicionado DOF 24-12-2007*
+
+*Inciso reformado DOF 27-12-2006*
+
 b). Con sólo títulos de crédito o valores inscritos que otorguen a sus titulares derechos de crédito, de propiedad o de participación, sobre bienes o derechos muebles o inmuebles:
 
+*Párrafo reformado DOF 27-12-2006*
+
 0.9595 al millar respecto al monto en circulación de cada emisión, sin que los derechos a pagar por este concepto excedan de: \$474,236.99
+
+*Párrafo reformado DOF 13-11-2008*
 
 c). Co n acciones y títulos de crédito o valores inscritos que otorguen a sus titulares derechos de crédito, de propiedad o de participación, sobre bienes o derechos muebles o inmuebles:
 
@@ -1366,31 +2084,57 @@ Por acciones, la cuota señalada en la fracción I, inciso a), numerales 1 a 3, 
 
 de: \$189,694.82
 
+*Párrafo reformado DOF 24-12-2007, 13-11-2008*
+
+*Inciso reformado DOF 27-12-2006*
+
 d). Valores emitidos por organismos descentralizados del Gobierno Federal, Gobiernos de los Estados y Municipios, así como de los organismos y empresas en que estos últimos participen:
 
 0.9595 al millar, respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de: \$474,236.99
 
+*Párrafo reformado DOF 13-11-2008*
+
 e). Títulos de crédito que representen acciones:
 
+*Párrafo reformado DOF 27-12-2006*
+
 0.5116 al millar, respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de: \$126,463.21
+
+*Párrafo reformado DOF 24-12-2007, 13-11-2008*
 
 f). Otros títulos o valores inscritos distintos a los señalados en los incisos
 
 anteriores: \$126,463.21, por cada emisión.
 
+*Inciso reformado DOF 13-11-2008*
+
 g). Títulos fiduciarios cuyo activo principal se encuentre respaldado por valores inscritos en el Registro Nacional de Valores:
 
 0.5116 al millar respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de: \$126,463.21
 
+*Párrafo reformado DOF 13-11-2008*
+
+*Inciso adicionado DOF 24-12-2007*
+
 II. (Se deroga).
 
+*Fracción derogada DOF 27-12-2006*
+
 III. Las personas morales que mantengan sus acciones inscritas con carácter preventivo bajo la modalidad de listado previo pagarán \$15,807.91 por inscripción preventiva.
+
+*Fracción reformada DOF 27-12-2006, 24-12-2007, 13-11-2008*
 
 No computarán para los efectos de la cuota de inspección y vigilancia a que se refiere este artículo, los valores que hayan sido inscritos en el mismo ejercicio fiscal en el cual se paguen dichos derechos, excepto cuando se otorgue la inscripción para la ampliación de plazos, montos de emisión o de capital social.
 
 Las personas morales que en su carácter de emisoras tengan inscritos en el Registro Nacional de Valores títulos o valores representativos de un pasivo a su cargo, no pagarán los derechos por concepto de inspección y vigilancia relativos a dichos títulos o valores en el evento que los amorticen en su totalidad dentro del primer trimestre del ejercicio fiscal al que corresponda la amortización.
 
+*Párrafo reformado DOF 01-12-2004*
+
 Las personas morales que pertenezcan al sector de sociedades de inversión no pagarán la cuota establecida en el presente artículo, cuando éstas mantengan inscritas sus acciones en el Registro Nacional de Valores sin que al efecto haya mediado oferta pública.
+
+*Párrafo adicionado DOF 21-12-2005*
+
+*Artículo reformado DOF 30-12-1996, 29-12-1997, 31-12-2000, 01-01-2002, 31-12-2003*
 
 ##### Artículo 29-G.
 
@@ -1398,39 +2142,75 @@ En el caso de las entidades financieras de nueva creación, incluyendo las filia
 
 Las entidades financieras o sociedades señaladas en los artículos 29-D y 29-E de esta Ley, no estarán obligadas al pago de derechos por concepto de inspección y vigilancia cuando por cualquier acto de la autoridad competente para ello, o por cualquier otra causa prevista en las leyes, pierdan el carácter de entidad supervisada a que se refieren los propios artículos 29-D y 29-E. Lo anterior, aplicará desde el momento en que surta efectos la notificación respectiva de la autoridad de que se trate y ésta haya quedado firme, o bien, se actualicen los supuestos previstos en las leyes correspondientes. En caso de que el acto de autoridad a que se refiere este párrafo haya quedado sin efectos por resolución de autoridad competente para ello, las entidades señaladas en los artículos 29-D y 29-E de esta Ley deberán cubrir las cuotas que hubieren dejado de pagar en términos de las disposiciones aplicables.
 
+*Párrafo adicionado DOF 21-12-2005. Reformado DOF 12-12-2011*
+
 Las Federaciones, así como el Fondo de Supervisión Auxiliar de Sociedades Cooperativas de Ahorro y Préstamo y de Protección a sus Ahorradores que conforme a lo previsto en el artículo 29-D, fracciones IX y X de esta Ley, respectivamente, hayan ejercido la opción establecida en las fracciones antes mencionadas, ajustarán la cuota respectiva en virtud de la incorporación de sociedades u organismos de integración que supervisen y cubrirán la diferencia que corresponda el día hábil siguiente a aquél en que dichas sociedades u organismos inscriban en el Registro Público de Comercio la autorización otorgada por la Comisión Nacional Bancaria y de Valores o queden sujetas a la supervisión de la Federación, según sea el caso. El referido ajuste se realizará proporcionalmente sobre la cuota mínima a que se refiere el artículo 29-D, fracciones IX o X de este ordenamiento, según corresponda, a partir de esa fecha y hasta la conclusión del ejercicio fiscal.
 
+*Párrafo adicionado DOF 18-11-2010*
+
 Tratándose de centros cambiarios, transmisores de dinero o sociedades financieras de objeto múltiple no reguladas, los derechos por inspección y vigilancia se comenzarán a cubrir al día hábil siguiente a aquél en el que obtengan el registro ante la Comisión Nacional Bancaria y de Valores o informen a la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros de su constitución, en términos del artículo 87-K de la Ley General de Organizaciones y Actividades Auxiliares del Crédito, según corresponda, y se causarán proporcionalmente a partir de esta fecha y hasta la conclusión del ejercicio fiscal. Para los efectos de la determinación de dichos derechos, se estará a lo dispuesto en la fracción VII del artículo 29-E de esta Ley.
+
+*Párrafo adicionado DOF 12-12-2011*
+
+*Artículo reformado DOF 30-12-1996, 29-12-1997, 31-12-2000, 01-01-2002, 31-12-2003*
 
 ##### Artículo 29-H.
 
 En el caso de fusión de entidades financieras o de filiales de entidades financieras del exterior, el importe de los derechos por inspección y vigilancia a pagar por la entidad fusionante o la de nueva creación durante el resto del ejercicio en que se produzca este evento, será la suma de las cuotas que correspondan a las entidades participantes en la fusión, sin que en ningún caso el resultado de dicha suma exceda de la cuota máxima o fija que corresponda conforme a los artículos 29-D o 29-E de esta Ley, según sea el caso. Dichos derechos deberán ser pagados al momento de recibir la autorización correspondiente o, en su caso, a partir de que surta efectos la fusión cuando no se requiera autorización en términos de las disposiciones aplicables.
 
+*Párrafo reformado DOF 27-11-2009*
+
 Cuando una entidad financiera o una filial de entidad financiera del exterior de las referidas en el artículo 29-D de esta Ley se transforme durante el ejercicio fiscal que corresponda, el importe de los derechos por inspección y vigilancia a pagar durante el resto del ejercicio será el que venía pagando en el ejercicio conforme a la fracción que le correspondía antes de su transformación, o bien, la cuota mínima correspondiente a la entidad en la cual se transformó, lo que resulte mayor.
+
+*Párrafo adicionado DOF 13-11-2008*
+
+*Artículo reformado DOF 30-12-1996, 29-12-1997, 01-01-2002, 31-12-2003, 01-12-2004, 21-12-2005*
 
 ##### Artículo 29-I.
 
 Para la determinación de los montos de los derechos a pagar correspondientes a los artículos 29-D fracciones I a VIII, XII a XVIII y XX, y 29-H de esta Ley o en caso de haberse ejercido la opción contenida en las fracciones IX y X del citado artículo 29-D, incluyendo en todos estos casos a las filiales de entidades financieras del exterior de cualquier tipo, deberá utilizarse el promedio mensual de los datos o cifras de las variables que según se trate apliquen, correspondientes al periodo comprendido entre los meses de agosto del ejercicio fiscal inmediato anterior del año en que se haga el cálculo y los once meses previos a éste. En su caso, se utilizará la información más reciente con la que cuente la Comisión Nacional Bancaria y de Valores.
 
+*Párrafo reformado DOF 01-12-2004, 27-12-2006, 13-11-2008, 18-11-2010*
+
 Para la determinación de los montos de los derechos a pagar correspondientes a la fracción XI del artículo 29-D de esta Ley, incluyendo a las filiales de entidades financieras del exterior de cualquier tipo, y en caso de que las Sociedades de Inversión hayan ejercido la opción establecida en dicha fracción, se deberá utilizar el total de las operaciones registradas como ventas de activos objeto de inversión que realice la Sociedad de Inversión, o el total de las operaciones reportadas como compras de dichos activos, según sea el caso, valuadas al precio al cual hayan sido negociadas, correspondientes al periodo comprendido entre los meses de agosto del ejercicio fiscal inmediato anterior del año en que se haga el cálculo y los once meses previos a éste, utilizando la información financiera que periódicamente envían a la Comisión Nacional Bancaria y de Valores, conforme a las disposiciones aplicables o, en su caso, la información más reciente con la que cuente dicha Comisión.
+
+*Párrafo adicionado DOF 18-11-2010. Reformado DOF 12-12-2011*
 
 Por lo que se refiere a las sociedades comprendidas en la fracción VIII del artículo 29-D de esta Ley, la cuota se determinará utilizando la información más reciente con que cuente la Comisión Nacional Bancaria y de Valores al 31 de agosto del ejercicio fiscal inmediato anterior a aquél en que se realice el cálculo.
 
+*Párrafo reformado DOF 13-11-2008*
+
 Tratándose de fusiones de entidades financieras o filiales de entidades financieras del exterior de cualquier tipo que se hubieren verificado durante el ejercicio fiscal inmediato anterior, la entidad financiera que subsista de la fusión deberá sumar las cifras resultantes de la aplicación de los factores que le correspondan, más las cifras resultantes de la aplicación de los factores relativos a la entidad fusionada, utilizando el promedio mensual, en términos de lo dispuesto en el primer párrafo de este artículo.
 
+*Párrafo adicionado DOF 21-12-2005*
+
 En caso de que la fusión de que se trate se hubiere verificado dentro del periodo a que se refiere el primer párrafo de este artículo, la entidad fusionante o de nueva creación, utilizará el promedio mensual de los datos o cifras de las variables que, según el caso, resulten de sumar a las cifras que se obtengan de la aplicación de los factores que le correspondan, las cifras resultantes de la aplicación de los factores que correspondan a la entidad fusionada, durante el periodo comprendido entre el mes inmediato anterior a aquél en que se hubiere autorizado la fusión y los meses previos a éste conforme al periodo a que se refiere el primer párrafo de este artículo, adicionado con los datos o cifras resultantes de la aplicación de los factores que correspondan a la entidad fusionante o de nueva creación durante el periodo comprendido entre el mes en que se autorice la fusión y el mes de agosto.
+
+*Párrafo adicionado DOF 21-12-2005. Reformado DOF 13-11-2008*
 
 En el caso de Emisoras, las cuotas a su cargo deberá determinarse conforme a lo previsto en el artículo 29-F de este Capítulo. Para efectos de lo anterior, deberá emplearse el monto en circulación de las emisiones utilizadas como base del cálculo, al 31 de octubre del ejercicio fiscal inmediato anterior a aquel en que se realice el cálculo. Tratándose de títulos o valores inscritos en el Registro Nacional de Valores durante el último bimestre del ejercicio fiscal inmediato anterior a aquel en que se calcule la cuota, deberá utilizarse como base la información al 31 de diciembre de dicho ejercicio. En el caso de acciones representativas de capital social, se tomarán como base los estados financieros dictaminados de la sociedad emisora, correspondientes al ejercicio fiscal inmediato anterior a aquel en que se efectúe el cálculo, o en su defecto, los estados financieros dictaminados del ejercicio más reciente con que se cuente, que hayan sido proporcionados a la Comisión Nacional Bancaria y de Valores.
 
 La Secretaría de Hacienda y Crédito Público dará a conocer a las entidades de los sectores correspondientes, como facilidad administrativa, el resultado de las operaciones aritméticas previstas en el artículo 29-D de esta Ley según la información que le sea proporcionada por la Comisión Nacional Bancaria y de Valores.
 
+*Párrafo reformado DOF 01-12-2004, 18-11-2010*
+
 Para la determinación de los derechos a pagar por las sociedades comprendidas en la fracción XIX del artículo 29-D de esta Ley, la cuota se determinará utilizando el promedio de la información del segundo trimestre del ejercicio fiscal inmediato anterior al año en que se haga el cálculo y los tres trimestres previos a éste.
 
+*Párrafo adicionado DOF 27-12-2006. Reformado DOF 13-11-2008*
+
 Tratándose de acciones representativas del capital social de Sociedades Anónimas Bursátiles o de Sociedades Anónimas Promotoras de Inversión Bursátil, deberá considerarse el tipo de sociedad de que se trate y, en su caso, el cumplimiento del programa de adopción progresiva del régimen aplicable a las Sociedades Anónimas Bursátiles al 31 de diciembre del ejercicio inmediato anterior a aquél en que se deba realizar el pago.
+
+*Párrafo adicionado DOF 27-12-2006*
+
+*Reforma DOF 13-11-2008: Derogó del artículo el entonces párrafo sexto*
+
+*Artículo reformado DOF 30-12-1996, 29-12-1997, 31-12-1998, 31-12-2003*
 
 ##### Artículo 29-J.
 
 Los ingresos que se obtengan por el pago de derechos por los servicios a los que se refieren los artículos 29, 29-A, 29-B, 29-C, 29-D, 29-E, 29-F, 29-G y 29-H de este Capítulo, se destinarán a la Comisión Nacional Bancaria y de Valores.
+
+*Artículo reformado DOF 30-12-1996, 29-12-1997, 31-12-2000, 31-12-2003*
 
 ##### Artículo 29-K.
 
@@ -1438,9 +2218,15 @@ Las cuotas anuales a cargo de las entidades o sujetos a que se refieren los art�
 
 I. Las entidades financieras y personas morales que pertenezcan a los sectores señalados en los artículos 29-D, 29-E y 29-F de esta Ley, incluyendo a las filiales de entidades financieras del exterior, deberán pagar las cuotas anuales determinadas a su cargo, en doce parcialidades, que enterarán a más tardar el primer día hábil de cada mes. Sin perjuicio de lo anterior, dichas entidades o sujetos podrán pagar las cuotas referidas durante el primer trimestre del ejercicio fiscal correspondiente, en cuyo caso se disminuirán en un 5 por ciento. En el caso de las entidades financieras de nueva creación, los derechos se cubrirán al día hábil siguiente de que inicien operaciones y se causarán proporcionalmente a partir de esta fecha y hasta la conclusión del ejercicio fiscal.
 
+*Fracción reformada DOF 01-12-2004, 27-12-2006*
+
 II. Cuando se haga referencia al concepto de capital contable deberá considerarse la información contenida en los estados financieros dictaminados del contribuyente de que se trate, correspondientes al ejercicio fiscal inmediato anterior a aquel en que se efectúe el cálculo o, en su defecto, los estados financieros dictaminados del ejercicio más reciente con que se cuente, que hayan sido proporcionados a la Comisión Nacional Bancaria y de Valores.
 
+*Fracción reformada DOF 01-12-2004*
+
 III. (Se deroga).
+
+*Fracción derogada DOF 01-12-2004*
 
 IV. Los derechos por concepto de certificación, autorización, y aprobación referidos en el artículo 29 de esta Ley, deberán pagarse previamente a la presentación de la solicitud o documentación correspondiente.
 
@@ -1448,69 +2234,107 @@ V. Tratándose de los derechos por el otorgamiento de autorizaciones, así como 
 
 En el caso de emisiones cuya suscripción se realice en diferentes fechas, el importe de los derechos por concepto de inscripción deberá ser cubierto a más tardar el día de la suscripción o colocación de los valores, con base en el monto colocado.
 
+*Párrafo adicionado DOF 24-12-2007*
+
 La falta de pago de dichos derechos en los plazos establecidos, dará lugar a que la inscripción definitiva de los títulos correspondientes, no se lleve a cabo.
 
+*Fracción reformada DOF 01-12-2004*
+
 VI. Los Organismos Financieros Multilaterales de los que México sea parte, no estarán obligados al pago de los derechos establecidos en los artículos 29-A, 29-B y 29-F de esta Ley, siempre que en el instrumento de constitución del organismo de que se trate, en adhesión posterior o mediante tratado o convenio que tenga suscrito con México, se le exente del pago de gravámenes tributarios.
+
+*Fracción adicionada DOF 01-12-2004*
+
+*Artículo reformado DOF 30-12-1996, 31-12-2000, 01-01-2002, 31-12-2003*
 
 ##### Artículo 29-L.
 
 Las bolsas de valores se abstendrán de inscribir valor alguno, mientras el emisor de que se trate no exhiba la documentación que acredite el cumplimiento de la obligación de pago a que alude este Capítulo.
 
+*Artículo reformado DOF 30-12-1996, 01-01-2002, 31-12-2003*
+
 ##### Artículo 29-M.
 
 (Se deroga).
+
+*Artículo adicionado DOF 30-12-1996. Derogado DOF 31-12-2003. Adicionado DOF 21-12-2005. Reformado DOF 27-12-2006. Derogado DOF 24-12-2007*
 
 ##### Artículo 29-N.
 
 (Se deroga).
 
+*Artículo adicionado DOF 30-12-1996. Derogado DOF 31-12-2003*
+
 ##### Artículo 29-Ñ.
 
 (Se deroga).
+
+*Artículo adicionado DOF 30-12-1996. Derogado DOF 31-12-2003*
 
 ##### Artículo 29-O.
 
 (Se deroga).
 
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-2000, 01-01-2002. Derogado DOF 31-12-2003*
+
 ##### Artículo 29-P.
 
 (Se deroga).
+
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1998, 01-01-2002. Derogado DOF 31-12-2003*
 
 ##### Artículo 29-Q.
 
 (Se deroga).
 
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1998, 01-01-2002. Derogado DOF 31-12-2003*
+
 ##### Artículo 29-R.
 
 (Se deroga).
+
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 01-01-2002. Derogado DOF 31-12-2003*
 
 ##### Artículo 29-S.
 
 (Se deroga).
 
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 01-01-2002. Derogado DOF 31-12-2003*
+
 ##### Artículo 29-T.
 
 (Se deroga).
+
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1998, 31-12-2000, 01-01-2002. Derogado DOF 31-12-2003*
 
 ##### Artículo 29-U.
 
 (Se deroga).
 
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-2000. Derogado DOF 31-12-2003*
+
 ##### Artículo 29-V.
 
 (Se deroga).
+
+*Artículo adicionado DOF 30-12-1996. Derogado DOF 31-12-2003*
 
 ##### Artículo 29-W.
 
 (Se deroga).
 
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-2000, 01-01-2002. Derogado DOF 31-12-2003*
+
 ##### Artículo 29-X.
 
 (Se deroga).
 
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 31-12-2000. Derogado DOF 31-12-2003*
+
 ##### Artículo 29-Y.
 
 (Se deroga).
+
+*Artículo adicionado DOF 30-12-1996. Derogado DOF 31-12-2003*
 
 ##### Artículo 30.
 
@@ -1530,13 +2354,21 @@ Los derechos a que se refieren las fracciones anteriores, se pagarán por mensua
 
 III. Las sociedades controladoras de grupos financieros \$775,519.15 anuales.
 
+*Fracción reformada DOF 12-12-2011*
+
 IV. Cada empresa de servicios complementarios que forme parte de grupos financieros cuyas sociedades controladoras se encuentren bajo supervisión de la Comisión Nacional de Seguros y Fianzas \$42,301.04 anuales.
+
+*Fracción reformada DOF 12-12-2011*
 
 V. Por los servicios de inspección y vigilancia que se prestan a los intermediarios de
 
 reaseguro \$9,717.54 mensuales.
 
+*Fracción adicionada DOF 01-01-2002*
+
 VI. Por los servicios de inspección y vigilancia que se prestan a las oficinas de representación de reaseguradoras extranjeras \$5,830.51 mensuales.
+
+*Fracción adicionada DOF 01-01-2002*
 
 ##### Artículo 30-A.
 
@@ -1548,25 +2380,39 @@ físicas \$2,359.31
 
 II.- Por la autorización definitiva a agentes de seguros personas físicas para actuar por cuenta propia con vigencia de tres años \$3,710.59
 
+*Fracción reformada DOF 31-12-1998*
+
 III. Por el refrendo trianual de las autorizaciones definitivas a agentes personas
 
 físicas \$1,941.36
+
+*Fracción reformada DOF 31-12-1998*
 
 IV.- Por la autorización a agentes de seguros personas morales \$11,798.38
 
 V.- Por la autorización para ejercer la actividad de apoderado de un agente de seguros persona moral para intervenir en el asesoramiento y contratación de seguros \$3,710.59
 
+*Fracción reformada DOF 31-12-1998*
+
 VI.- Por el refrendo trianual de la autorización a que se refiere la fracción
 
 anterior \$1,941.36
+
+*Fracción reformada DOF 31-12-1998*
 
 VII. Por la autorización para ejercer la actividad de agente mandatario de instituciones de
 
 seguros \$182.01
 
+*Fracción adicionada DOF 31-12-2000*
+
 VIII. Por la presentación del examen de acreditación de la capacidad técnica, para ejercer la actividad de agente de seguros persona física o apoderado de agente de seguros persona moral \$847.47
 
+*Fracción adicionada DOF 31-12-2000. Reformada DOF 31-12-2003*
+
 IX. Por la presentación de una sola prueba del examen de acreditación de la capacidad técnica, para ejercer la actividad de agente de seguros persona física o apoderado de agente de seguros persona moral \$437.74
+
+*Fracción adicionada DOF 18-11-2010*
 
 ##### Artículo 30-B.
 
@@ -1574,17 +2420,31 @@ Por el servicio de autorización o registro de intermediario de reaseguro que pr
 
 I.- Por la autorización definitiva como intermediario de reaseguro \$11,798.50
 
+*Fracción reformada DOF 31-12-1998*
+
 II. Por la autorización para ejercer la actividad de apoderado de intermediario de reaseguro, para intervenir en el asesoramiento y contratación de reaseguro \$3,710.59
+
+*Fracción reformada DOF 31-12-1998*
 
 III. Por el refrendo quinquenal de la autorización a que se refiere la fracción
 
 anterior \$1,941.36
 
+*Fracción reformada DOF 31-12-1998*
+
 IV. (Se deroga).
+
+*Fracción derogada DOF 31-12-1998*
 
 V. (Se deroga).
 
+*Fracción derogada DOF 31-12-1998*
+
 VI. (Se deroga).
+
+*Fracción derogada DOF 31-12-1998*
+
+*Artículo adicionado DOF 30-12-1996*
 
 ##### Artículo 30-C.
 
@@ -1598,9 +2458,13 @@ III. Elaboración de los dictámenes actuariales sobre la situación y suficienc
 
 IV. Elaboración y firma de la prueba de solvencia dinámica.
 
+*Artículo adicionado DOF 31-12-2003. Reformado DOF 18-11-2015*
+
 ##### Artículo 30-D.
 
 Por la presentación del examen de evaluación y certificación de la capacidad de los empleados o apoderados de la persona moral que celebren con el público operaciones de promoción o venta de productos de seguros, se pagarán derechos conforme a la cuota de: \$750.43
+
+*Artículo adicionado DOF 27-12-2006*
 
 ##### Artículo 30-E.
 
@@ -1618,21 +2482,35 @@ IV. Por la autorización para la constitución y operación de instituciones de 
 
 V. Por la emisión del dictamen para el inicio de operaciones de instituciones de seguros, sociedades mutualistas de seguros o instituciones de fianzas \$142,892.40
 
+*Artículo adicionado DOF 18-11-2015*
+
 ##### Artículo 31.
 
 Las instituciones que emitan fianzas conforme a la Ley de Instituciones de Seguros y de Fianzas sometidas a la inspección y vigilancia de la Comisión Nacional de Seguros y Fianzas, deberán pagar por tal concepto un derecho, de acuerdo con lo siguiente:
 
+*Párrafo reformado DOF 18-11-2015*
+
 I. Las instituciones que emitan fianzas pagarán el equivalente al 3.5% de las primas que perciban.
+
+*Párrafo reformado DOF 24-12-2007, 18-11-2015*
 
 Tratándose de primas por concepto de reafianzamiento recibido de empresas extranjeras, el derecho se causará sobre la prima, deducido el importe de la comisión pagada a la empresa extranjera; y
 
 II. (Se deroga).
 
+*Fracción derogada DOF 18-11-2015*
+
 III. Las sociedades controladoras de grupos financieros \$775,519.15 anuales.
+
+*Fracción adicionada DOF 12-12-2011*
 
 IV. Cada empresa de servicios complementarios que forme parte de grupos financieros cuyas sociedades controladoras se encuentren bajo supervisión de la Comisión Nacional de Seguros y Fianzas \$42,301.04 anuales.
 
+*Fracción adicionada DOF 12-12-2011*
+
 Las cuotas determinadas conforme al presente artículo deberán manifestarse a la Secretaría de Hacienda y Crédito Público dentro de los primeros 15 días de cada bimestre. Al presentarse dichas manifestaciones, exhibirán el comprobante de haber pagado el importe de los derechos causados, a reserva de que se hagan los ajustes que procedan al verificarse las mencionadas manifestaciones mediante las inspecciones respectivas.
+
+*Reforma DOF 24-12-2007: Derogó del artículo el entonces párrafo tercero*
 
 ##### Artículo 31-A.
 
@@ -1640,29 +2518,47 @@ Por el servicio de autorización que proporciona la Comisión Nacional de Seguro
 
 I.- Por la autorización definitiva a agentes de fianzas personas físicas para actuar por cuenta propia con vigencia de tres años \$3,710.59
 
+*Fracción reformada DOF 31-12-1998*
+
 II. Por el refrendo trianual de las autorizaciones definitivas a agentes personas
 
 físicas \$1,941.36
 
+*Fracción reformada DOF 31-12-1998*
+
 III.- Por la autorización a agentes de fianzas personas morales \$11,797.23
 
+*Fracción reformada DOF 30-12-1996*
+
 IV.- Por la autorización para ejercer la actividad de apoderado de un agente de fianzas persona moral para intervenir en el asesoramiento y contratación de fianzas \$3,710.59
+
+*Fracción reformada DOF 31-12-1998*
 
 V. Por el refrendo trianual de la autorización a que se refiere la fracción
 
 anterior \$1,941.36
 
+*Fracción reformada DOF 31-12-1998*
+
 VI.- Por la autorización provisional proporcionada a agentes de fianzas personas
 
 físicas. \$2,360.89
+
+*Fracción adicionada DOF 30-12-1996*
 
 VII. Por la autorización para ejercer la actividad de agente mandatario de instituciones de
 
 fianzas \$182.01
 
+*Fracción adicionada DOF 31-12-2000*
+
 VIII. Por la presentación del examen de acreditación de la capacidad técnica, para ejercer la actividad de agente de fianzas persona física o apoderado de agente de fianzas persona moral \$847.47
 
+*Fracción adicionada DOF 31-12-2000. Reformada DOF 31-12-2003*
+
 IX. Por la presentación de una sola prueba del examen de acreditación de la capacidad técnica, para ejercer la actividad de agente de fianzas persona física o apoderado de agente de fianzas persona moral \$437.74
+
+*Fracción adicionada DOF 18-11-2010*
 
 ##### Artículo 31-A-1.
 
@@ -1676,11 +2572,17 @@ III. Elaboración de los dictámenes actuariales sobre la situación y suficienc
 
 IV. Elaboración y firma de la prueba de solvencia dinámica.
 
+*Artículo reformado DOF 30-12-1996, 31-12-2003, 18-11-2015*
+
 ##### Artículo 31-A-2.
 
 Los ingresos que se obtengan por los derechos a que se refieren los artículos 30, 30-A, 30-B, 30-C, 30-D, 30-E, 31, 31-A y 31-A-1 de esta Ley, se destinarán a la Comisión Nacional de Seguros y Fianzas.
 
+*Artículo adicionado DOF 31-12-2003. Reformado DOF 18-11-2015*
+
 #### Sección Segunda · De la Comisión Nacional del Sistema de Ahorro para el Retiro
+
+*Sección derogada y reubicada DOF 30-12-1996. Adicionada con denominación reformada DOF 31-12-1999*
 
 ##### Artículo 31-B.
 
@@ -1704,21 +2606,31 @@ III. Las Empresas Operadoras de la Base de Datos Nacional SAR \$2,804,174.80 por
 
 El pago de derechos a que se refiere la presente fracción deberá enterarse a más tardar el día 20 del mes de enero del ejercicio fiscal que transcurra. En caso que se incorpore una nueva Administradora de Fondos para el Retiro o institución pública que realice funciones similares durante el año calendario, el pago por la nueva entidad deberá cubrirse a más tardar el último día hábil del mes inmediato posterior al mes en que se autorice ésta y será proporcional al número de meses que resten al año calendario de que se trate.
 
+*Artículo derogado DOF 30-12-1996. Adicionado DOF 31-12-1998. Reformado DOF 31-12-1999, 31-12-2000, 01-12-2004, 24-12-2007*
+
 ##### Artículo 32.
 
 Cada entidad que pertenezca al sector de sociedades controladoras de grupos financieros, entendiéndose como tales a las sociedades controladoras previstas en la Ley para Regular las Agrupaciones Financieras, pagará anualmente el derecho de inspección y vigilancia conforme a la cuota de \$423,010.45
+
+*Artículo derogado DOF 30-12-1996. Adicionado DOF 01-01-2002. Reformado DOF 01-12-2004, 24-12-2007. Derogado DOF 18-11-2010. Adicionado DOF 12-12-2011*
 
 ##### Artículo 33.
 
 (Se deroga).
 
+*Artículo derogado DOF 30-12-1996. Adicionado DOF 01-12-2004. Reformado DOF 24-12-2007. Derogado DOF 18-11-2010*
+
 ##### Artículo 33-A.
 
 (Se deroga).
 
+*Artículo derogado DOF 30-12-1996*
+
 ##### Artículo 34.
 
 Por el estudio de la solicitud y, en su caso, autorización para organizarse y operar como Administradora de Fondos para el Retiro o Sociedad de Inversión Especializada de Fondos para el Retiro, cada Administradora de Fondos para el Retiro o Sociedad de Inversión Especializada de Fondos para el Retiro, pagará derechos conforme a la cuota de: \$140,208.74
+
+*Artículo derogado DOF 30-12-1996. Adicionado DOF 01-12-2004*
 
 ##### Artículo 34-A.
 
@@ -1728,9 +2640,13 @@ Por el estudio de la solicitud y, en su caso, autorización para organizarse y o
 
 Los ingresos que se obtengan por la recaudación de los derechos por los servicios a que se refiere esta Sección, se destinarán a la Comisión Nacional del Sistema de Ahorro para el Retiro.
 
+*Artículo derogado DOF 30-12-1996. Adicionado DOF 01-12-2004*
+
 ##### Artículo 36.
 
 (Se deroga).
+
+*Artículo derogado DOF 30-12-1996*
 
 ##### Artículo 37.
 
@@ -1742,17 +2658,25 @@ Los ingresos que se obtengan por la recaudación de los derechos por los servici
 
 (Se deroga).
 
+*Artículo derogado DOF 01-12-2004*
+
 ##### Artículo 39.
 
 (Se deroga).
+
+*Artículo derogado DOF 01-12-2004*
 
 ##### Artículo 40.
 
 Por el trámite y, en su caso, por el otorgamiento de las inscripciones, concesiones o autorizaciones que a continuación se señalan, se pagará el derecho aduanero de inscripciones, concesiones y autorizaciones, conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 01-12-2004*
+
 a). Por la inscripción en el registro del despacho de mercancías \$6,694.31
 
 b). Por la autorización de depósito fiscal para someterse al proceso de ensamble y fabricación de vehículos a empresas de la industria automotriz terminal o manufacturera de vehículos de autotransporte \$13,604.60
+
+*Inciso reformado DOF 01-12-2004*
 
 c). Por la autorización para la entrada o salida de mercancías del territorio nacional por lugar distinto al autorizado \$13,172.67
 
@@ -1762,11 +2686,15 @@ e). Por la autorización para prestar los servicios de carga, descarga, estiba, 
 
 f). Por la autorización de representante legal \$10,797.28
 
+*Inciso reformado DOF 09-12-2019*
+
 g). Por la autorización de dictaminador aduanero \$10,797.28
 
 h). Por la autorización para la entrada y salida de mercancías por tuberías, ductos, cables u otros medios de conducción \$11,877.04
 
 i). Por la autorización de depósito fiscal temporal para locales destinados a exposiciones internacionales de mercancías \$6,478.38
+
+*Inciso reformado DOF 01-12-2004*
 
 j). Por la inscripción en el Registro de empresas transportistas \$7,126.21
 
@@ -1776,55 +2704,93 @@ I). Por la habilitación de un inmueble en forma exclusiva para la introducción
 
 administración: \$81,969.37
 
+*Inciso adicionado DOF 30-12-2002. Reformado DOF 24-12-2007*
+
 m) Por la inscripción en el registro de empresas certificadas \$30,738.51
+
+*Inciso adicionado DOF 30-12-2002*
 
 n). Por la autorización de mandatario de agente aduanal o de mandatario de agencia
 
 aduanal \$11,775.99
 
+*Inciso adicionado DOF 31-12-2003. Reformado DOF 08-12-2020*
+
 ñ). Por la autorización para destinar mercancías al régimen de recinto fiscalizado
 
 estratégico \$28,264.53
 
+*Inciso adicionado DOF 13-11-2008*
+
 o). Por la autorización para prevalidar electrónicamente los datos contenidos en los pedimentos \$9,547.97
 
+*Inciso adicionado DOF 13-11-2008*
+
 p). Por la autorización para el procesamiento electrónico de datos necesarios para llevar a cabo el control de la importación temporal de remolques, semirremolques y portacontenedores \$9,547.97
+
+*Inciso adicionado DOF 13-11-2008*
 
 q). Por la autorización para que dentro de los recintos fiscalizados, las mercancías en ellos almacenadas puedan ser objeto de elaboración, transformación o
 
 reparación \$9,547.97
 
+*Inciso adicionado DOF 13-11-2008*
+
 r). Por la autorización para prestar el servicio de almacenamiento de mercancías en depósito fiscal y/o en su caso colocar marbetes o precintos \$9,468.94
+
+*Inciso adicionado DOF 09-12-2019*
 
 s). Por la adición de cada bodega, sucursal o instalación a la autorización para prestar el servicio de almacenamiento de mercancías en depósito fiscal y/o en su caso colocar marbetes o precintos \$3,912.05
 
+*Inciso adicionado DOF 09-12-2019*
+
 t). Por la autorización para la fabricación o importación de candados a que se refiere la Ley Aduanera \$1,788.46
+
+*Inciso adicionado DOF 09-12-2019*
 
 Los derechos a que se refieren los incisos b), c), d), e), h), k), l), m), n), ñ), o), p), q), s) y t) de este artículo se pagarán anualmente. Los derechos a que se refieren los incisos a), f), g), i), j) y r) de este artículo se pagarán por única vez.
 
+*Párrafo reformado DOF 30-12-2002, 31-12-2003, 24-12-2007, 13-11-2008, 09-12-2019*
+
 Por la prórroga de las autorizaciones a que se refieren los incisos b), c), g), h), i), k), n), ñ), o), p) y t) de este artículo, así como por la renovación de las autorizaciones a que se refieren los incisos a) y m) de este artículo, se pagarán las mismas cuotas que se establecen para cada inciso.
 
+*Párrafo adicionado DOF 24-12-2007. Reformado DOF, 13-11-2008, 09-12-2019*
+
 Los ingresos que se obtengan por la recaudación de los derechos establecidos en este artículo se destinarán al Servicio de Administración Tributaria, para el mejoramiento de la Administración Aduanera.
+
+*Artículo reformado DOF 31-12-1998, 31-12-2000, 01-01-2002*
 
 ##### Artículo 41.
 
 Se pagarán derechos por el manejo, almacenaje y custodia de mercancías de comercio exterior en depósito ante la aduana en recintos fiscales, después de vencidos los plazos que a continuación se indican:
 
+*Párrafo reformado DOF 01-12-2004, 08-12-2020*
+
 I. En mercancías de importación, dos días naturales, excepto en recintos fiscales que se encuentren en aduanas de tráfico marítimo, en cuyo caso el plazo será de siete días naturales.
 
+*Fracción reformada DOF 30-12-1996, 01-12-2004, 08-12-2020*
+
 II. En mercancías de exportación o retorno al extranjero, quince días naturales, excepto minerales en cuyo caso el plazo será de treinta días naturales.
+
+*Párrafo reformado DOF 30-12-1996, 01-12-2004*
 
 Las mercancías por las que hubiere desistimiento del régimen de exportación, o en las que ésta no se concrete por cualquier otra causa, pagarán el derecho de almacenaje correspondiente, desde el primer día en que hayan quedado en depósito en cada aduana.
 
 III. A partir del día siguiente a aquel en que se notifique que están a disposición de los interesados las mercancías que hubieran sido embargadas o secuestradas.
 
+*Fracción reformada DOF 01-12-2004*
+
 IV. Diez días naturales de aquél en que queden en depósito ante la aduana, en los demás casos.
 
 Los plazos a que se refieren las fracciones I y II de este artículo se computarán a partir del día siguiente a aquél en que el almacén reciba las mercancías.
 
+*Párrafo adicionado DOF 30-12-1996. Reformado DOF 18-11-2010*
+
 ##### Artículo 42.
 
 Las cuotas diarias de los derechos por el manejo, almacenaje y custodia, en recintos fiscales, de mercancías de comercio exterior en depósito ante la aduana, son las siguientes:
+
+*Párrafo reformado DOF 01-12-2004, 08-12-2020*
 
 I.- Por cada quinientos kilogramos o fracción y durante:
 
@@ -1892,6 +2858,8 @@ La exención que establece este precepto se aplicará únicamente durante el pla
 
 Ninguna mercancía en depósito ante la aduana en un recinto fiscal será entregada, a menos que se hayan pagado los derechos de almacenaje.
 
+*Artículo reformado DOF 01-12-2004*
+
 ##### Artículo 47.
 
 En los casos de reexpedición de mercancías para despacho en una aduana interior, corresponde a ésta ajustar y cobrar todos los derechos de almacenaje.
@@ -1906,21 +2874,37 @@ Los almacenistas serán responsables de cualquier omisión en el cobro de los de
 
 Se pagará el derecho de trámite aduanero, por las operaciones aduaneras que se efectúen utilizando un pedimento o el documento aduanero correspondiente en los términos de la Ley Aduanera, conforme a las siguientes tasas o cuotas:
 
+*Párrafo reformado DOF 30-12-1996*
+
 I. Del 8 al millar, sobre el valor que tengan los bienes para los efectos del impuesto general de importación, en los casos distintos a los señalados en las siguientes fracciones o cuando se trate de mercancías exentas conforme a la Ley de los Impuestos Generales de Importación y de Exportación o a los Tratados Internacionales.
+
+*Fracción reformada DOF 01-12-2004*
 
 II. Del 1.76 al millar sobre el valor que tengan los bienes, tratándose de la importación temporal de bienes de activo fijo que efectúen las maquiladoras o las empresas que tengan programas de exportación autorizados por la Secretaría de Economía o, en su caso, la maquinaria y equipo que se introduzca al territorio nacional para destinarlos al régimen de elaboración, transformación o reparación en recintos fiscalizados.
 
+*Fracción reformada DOF 30-12-1996, 29-12-1997, 01-12-2004*
+
 III. Tratándose de importaciones temporales de bienes distintos de los señalados en la fracción anterior siempre que sea para elaboración, transformación o reparación en las empresas con programas autorizados por la Secretaría de Economía (Industria Manufacturera, Maquiladora y de Servicios de Exportación IMMEX): \$352.38
+
+*Párrafo reformado DOF 24-12-2007*
 
 Asimismo, se pagará la cuota señalada en el párrafo anterior, por la introducción al territorio nacional de bienes distintos a los señalados en la fracción II de este artículo, bajo el régimen de elaboración, transformación o reparación en recintos fiscalizados, así como en los retornos respectivos.
 
+*Fracción reformada DOF 30-12-1996, 29-12-1997, 01-12-2004*
+
 IV. En el caso de operaciones de importación y exportación de mercancías exentas de los impuestos al comercio exterior conforme a la Ley Aduanera; de retorno de mercancías importadas o exportadas definitivamente; de importaciones o exportaciones temporales para retornar en el mismo estado, así como en el de las operaciones aduaneras que amparen mercancías que de conformidad con las disposiciones aplicables no tengan valor en aduana, por cada operación \$352.38
+
+*Fracción reformada DOF 30-12-1996, 01-12-2004*
 
 V.- En las operaciones de exportación \$353.33
 
 Cuando la exportación de mercancías se efectúe mediante pedimento consolidado a que se refiere la Ley Aduanera, el derecho de trámite aduanero se pagará por cada operación al presentarse el pedimento respectivo, debiendo considerarse a cada vehículo de transporte como una operación distinta ante la aduana correspondiente.
 
+*Párrafo adicionado DOF 29-12-1997. Reformado DOF 01-12-2004*
+
 También se pagará este derecho por cada operación en que se utilice el pedimento complementario del pedimento de exportación o retorno de mercancías.
+
+*Párrafo adicionado DOF 31-12-2000*
 
 VI.- Tratándose de las efectuadas por los Estados extranjeros \$345.54
 
@@ -1930,17 +2914,29 @@ a) De tránsito interno \$352.38
 
 b). De tránsito internacional \$334.63
 
+*Inciso adicionado DOF 01-12-2004*
+
 c) De extracción del régimen de depósito fiscal para retorno \$352.38
+
+*Inciso recorrido DOF 01-12-2004*
 
 d) La parte II de los pedimentos de importación; exportación o tránsito \$352.38
 
+*Inciso recorrido DOF 01-12-2004*
+
 e). Por cada rectificación de pedimento \$339.25
+
+*Inciso adicionado DOF 27-11-2009*
+
+*Fracción reformada DOF 30-12-1996. Reformada con incisos DOF 29-12-1997*
 
 VIII.- Del 8 al millar, sobre el valor que tenga el oro para los efectos del impuesto general de importación, sin exceder de la cuota de \$3,733.89
 
 Cuando la cantidad que resulte de aplicar lo dispuesto en las fracciones I y II de este artículo sea inferior a la señalada en la fracción III, se aplicará esta última.
 
 Cuando la importación de las mercancías a que se refieren las fracciones II y III, primer párrafo, de este artículo, se efectúe mediante pedimento o pedimento consolidado, el derecho de trámite aduanero se pagará por cada operación al presentarse el pedimento respectivo, debiendo considerarse a cada vehículo de transporte como una operación distinta ante la aduana correspondiente y no se pagará por el retorno de dichas mercancías.
+
+*Párrafo adicionado DOF 01-12-2004*
 
 En las operaciones de depósito fiscal y en el tránsito de mercancías, el derecho se pagará al presentarse el pedimento definitivo y en su caso, al momento de pagarse el impuesto general de importación.
 
@@ -1956,6 +2952,8 @@ Tratándose de los derechos de trámite aduanero que se recauden en Colombia, Nu
 
 (Se deroga).
 
+*Artículo derogado DOF 01-12-2004*
+
 ##### Artículo 50-A.
 
 (Se deroga).
@@ -1964,17 +2962,25 @@ Tratándose de los derechos de trámite aduanero que se recauden en Colombia, Nu
 
 (Se deroga).
 
+*Artículo reformado DOF 01-12-2004. Derogado DOF 07-12-2016*
+
 ##### Artículo 50-C.
 
 (Se deroga).
+
+*Artículo derogado DOF 01-12-2004*
 
 ##### Artículo 51.
 
 Por los servicios que a continuación se señalan que se presten a los aspirantes para obtener patente de agente aduanal, autorización de representante legal, de dictaminador aduanero, de mandatario de agente aduanal o de agencia aduanal y a los agentes aduanales o agencias aduanales, se pagarán derechos conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 30-12-1996, 31-12-2003, 09-12-2019, 08-12-2020*
+
 I. Por el examen para aspirante a agente aduanal, representante legal o dictaminador
 
 aduanero \$10,985.12
+
+*Fracción reformada DOF 30-12-1996, 09-12-2019*
 
 II.- Por la expedición de la patente de agente aduanal \$21,967.00
 
@@ -1984,17 +2990,29 @@ a). Correspondiente a la etapa de conocimientos \$5,887.03
 
 b). Correspondiente a la etapa psicotécnica \$5,402.43
 
+*Fracción reformada DOF 30-12-1996. Derogada DOF 01-01-2002. Adicionada DOF 31-12-2003. Reformada con incisos DOF 08-12-2020*
+
 IV.- Por el estudio y aprobación de las escrituras constitutivas de las sociedades o asociaciones que exploten la patente de agente aduanal \$17,442.51
+
+*Fracción reformada DOF 30-12-1996*
 
 V. Por la expedición de autorización de aduana adicional \$1,958.80
 
+*Fracción adicionada DOF 09-12-2019*
+
 VI. Por la expedición de autorización de cambio de aduana de adscripción \$2,083.69
 
+*Fracción adicionada DOF 09-12-2019*
+
 VII. Por la expedición de la autorización de agencia aduanal \$59,090.69
+
+*Fracción adicionada DOF 08-12-2020*
 
 ##### Artículo 52.
 
 Por los servicios de análisis de laboratorios derivados del cumplimiento de las obligaciones aduaneras, relativas a mercancías estériles, radioactivas o peligrosas, o bien, a consultas sobre clasificación arancelaria, establecidas en la Ley Aduanera, se pagarán por cada muestra analizada, la cuota de: \$4,845.24
+
+*Artículo reformado DOF 01-01-2002, 01-12-2004*
 
 #### Sección Cuarta · Registro Federal de Vehículos
 
@@ -2018,21 +3036,33 @@ Por los servicios de análisis de laboratorios derivados del cumplimiento de las
 
 (Se deroga).
 
+*Artículo derogado DOF 01-01-2002*
+
 #### Sección Séptima · Registro de Bancos y Entidades de Financiamiento, Fondos de Pensiones y Jubilaciones y Fondos de Inversión del Extranjero
+
+*Denominación de la Sección reformada DOF 30-12-1996*
 
 ##### Artículo 53-D.
 
 (Se deroga).
 
+*Artículo reformado DOF 30-12-1996, 31-12-1999. Derogado DOF 18-11-2010*
+
 ##### Artículo 53-E.
 
 (Se deroga).
+
+*Artículo reformado DOF 30-12-1996, 31-12-1999. Derogado DOF 18-11-2010*
 
 ##### Artículo 53-F.
 
 (Se deroga).
 
+*Artículo reformado DOF 30-12-1996, 31-12-1999. Derogado DOF 18-11-2010*
+
 #### Sección Octava · Resoluciones Relativas a Precios o Montos de Contraprestaciones entre Partes Relacionadas
+
+*Sección adicionada DOF 30-12-1996*
 
 ##### Artículo 53-G.
 
@@ -2040,27 +3070,41 @@ Por el estudio y trámite de cada solicitud de resolución relativa a los precio
 
 de \$256,967.56
 
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 07-12-2016*
+
 ##### Artículo 53-H.
 
 Por cada revisión del informe anual sobre la aplicación de las resoluciones a que se refiere el artículo anterior, se pagarán derechos conforme a la cuota de \$51,393.51
 
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 07-12-2016*
+
 #### Sección Novena · Otros Servicios
+
+*Sección adicionada DOF 30-12-1996*
 
 ##### Artículo 53-I.
 
 (Se deroga).
 
+*Artículo adicionado DOF 30-12-1996. Derogado DOF 18-11-2010*
+
 ##### Artículo 53-J.
 
 (Se deroga).
+
+*Artículo adicionado DOF 30-12-1996. Derogado DOF 18-11-2010*
 
 ##### Artículo 53-K.
 
 Por la obtención de marbetes que se adhieran a los envases que contengan bebidas alcohólicas a que se refiere la Ley del Impuesto Especial sobre Producción y Servicios, se pagará el derecho de marbetes conforme a la cuota de \$0.4868 por cada uno.
 
+*Artículo adicionado DOF 30-12-1996*
+
 ##### Artículo 53-L.
 
 Por la obtención de precintos que se adhieran a los envases que contengan bebidas alcohólicas a granel a que se refiere la Ley del Impuesto Especial sobre Producción y Servicios, se pagará el derecho de precintos conforme a la cuota de \$1.80 por cada uno.
+
+*Artículo adicionado DOF 30-12-1996*
 
 ### CAPITULO IV · De la Secretaría de Programación y Presupuesto
 
@@ -2076,7 +3120,11 @@ Por la obtención de precintos que se adhieran a los envases que contengan bebid
 
 ### CAPITULO V · Secretaría de Energía
 
+*Capítulo derogado DOF 30-12-1996. Reestablecido por referencia en Artículo Primero del Decreto DOF 31-12-1998*
+
 #### SECCIÓN ÚNICA · Actividades Reguladas en Materia Energética
+
+*Sección reenumerada (antes Sección Primera) con denominación reformada DOF 31-12-1998. Denominación reformada DOF 27-11-2009*
 
 ##### Artículo 56.
 
@@ -2104,11 +3152,15 @@ d). Mayor a 50 y hasta 200 MW \$476,036.34
 
 e). Mayor a 200 MW \$1,447,817.31
 
+*Fracción con incisos reformada DOF 27-11-2009*
+
 III. Por la modificación de los títulos de permiso de energía eléctrica, se pagarán derechos conforme a las siguientes cuotas:
 
 a). El 50 por ciento de la cuota establecida en la fracción I del presente artículo, cuando la modificación implique un análisis técnico, jurídico, financiero o la opinión del suministrador en términos del Reglamento de la Ley del Servicio Público de Energía Eléctrica.
 
 b). (Se deroga).
+
+*Inciso derogado DOF 24-12-2007*
 
 IV. Por el análisis, evaluación y, en su caso, aprobación, modificación y publicación del catálogo de precios en materia de aportaciones aplicables a los organismos a cargo de la prestación del servicio público de energía eléctrica anualmente: \$872,809.01
 
@@ -2116,9 +3168,13 @@ V. Aprobación o modificación de los Modelos de Convenios y Contratos para la r
 
 Energía: \$17,455.43
 
+*Artículo derogado DOF 30-12-1996. Adicionado DOF 31-12-1998. Reformado DOF 31-12-1999, 30-12-2002, 31-12-2003, 01-12-2004, 27-12-2006*
+
 ##### Artículo 56 Bis.
 
 En ningún caso se pagará el derecho de permiso de generación de energía eléctrica por el análisis, evaluación de la solicitud y, en su caso, la expedición o modificación del título de permiso, exclusivamente, cuando sea bajo las modalidades de fuentes de energía renovables.
+
+*Artículo adicionado DOF 31-12-2003. Reformado DOF 01-12-2004*
 
 ##### Artículo 57.
 
@@ -2128,33 +3184,57 @@ I. Por el análisis, evaluación de la solicitud y, en su caso, la expedición d
 
 a). Permisos de distribución de gas natural \$779,789.33
 
+*Inciso reformado DOF 27-11-2009*
+
 b). (Se deroga).
+
+*Inciso reformado DOF 27-11-2009. Derogado DOF 09-12-2019*
 
 c). Permisos de transporte de gas natural de acceso abierto \$779,789.33
 
+*Inciso reformado DOF 27-11-2009*
+
 d). (Se deroga).
+
+*Inciso reformado DOF 27-11-2009. Derogado DOF 09-12-2019*
 
 e). Tratándose de permisos para el almacenamiento de gas natural: \$5,236,737.10
 
 f). (Se deroga).
 
+*Inciso derogado DOF 09-12-2019*
+
 II. Por la supervisión de los permisos de gas natural, se pagará anualmente el derecho, conforme a las siguientes cuotas:
 
 a). Permisos de distribución de gas natural \$616,828.17
 
+*Inciso reformado DOF 27-11-2009*
+
 b). Permisos de transporte de gas natural de acceso abierto \$559,648.49
+
+*Inciso reformado DOF 27-11-2009*
 
 c). Permisos de almacenamiento de gas natural \$750,620.36
 
+*Inciso reformado DOF 27-11-2009*
+
 d). Permisos de transporte de gas natural para usos propios \$219,883.66
+
+*Inciso reformado DOF 27-11-2009*
 
 e). (Se deroga).
 
+*Inciso reformado DOF 27-11-2009. Derogado DOF 09-12-2019*
+
 f). Permisos de transporte de gas natural para usos propios en su modalidad de sociedades de autoabastecimiento \$284,661.12
+
+*Inciso adicionado DOF 27-11-2009*
 
 III. Por la modificación del permiso de distribución, transporte o almacenamiento de gas
 
 natural que por concepto de la revisión periódica al término de cada periodo de cinco años realice la Comisión Reguladora de Energía, de conformidad a las disposiciones legales aplicables \$522,668.65
+
+*Fracción reformada DOF 27-11-2009*
 
 IV. Por la modificación de los títulos de permiso de gas natural, se pagarán derechos conforme a las siguientes cuotas:
 
@@ -2162,7 +3242,11 @@ a). El 50 por ciento de la cuota establecida en la fracción I del presente art�
 
 b). (Se deroga).
 
+*Inciso derogado DOF 24-12-2007*
+
 V. Por el análisis, evaluación y, en su caso, renovación de los permisos de distribución, transporte y almacenamiento de gas natural, se pagará el 50 por ciento de los derechos establecidos en la fracción I de este artículo.
+
+*Artículo derogado DOF 30-12-1996. Adicionado DOF 31-12-1998. Reformado DOF 31-12-1999, 30-12-2002, 27-12-2006*
 
 ##### Artículo 58.
 
@@ -2180,7 +3264,13 @@ de ductos \$766,846.32
 
 c). (Se deroga).
 
+*Inciso derogado DOF 09-12-2019*
+
 d). Permisos para el almacenamiento de gas licuado de petróleo \$766,846.32
+
+*Inciso reformado DOF 09-12-2019*
+
+*Fracción con incisos reformada DOF 27-11-2009*
 
 II. Por la supervisión de los permisos en materia de gas licuado de petróleo, se pagará anualmente el derecho de supervisión conforme a las siguientes cuotas:
 
@@ -2194,7 +3284,13 @@ ductos \$559,648.49
 
 c). (Se deroga).
 
+*Inciso derogado DOF 09-12-2019*
+
 d). Permisos para el almacenamiento de gas licuado de petróleo \$750,594.49
+
+*Inciso reformado DOF 09-12-2019*
+
+*Fracción con incisos reformada DOF 27-11-2009*
 
 III. Por la modificación de los títulos de permiso de gas licuado de petróleo, se pagarán derechos conforme a las siguientes cuotas:
 
@@ -2202,17 +3298,27 @@ a). El 50 por ciento de la cuota establecida en la fracción I del presente art�
 
 b). (Se deroga).
 
+*Inciso derogado DOF 24-12-2007*
+
+*Artículo derogado DOF 30-12-1996. Adicionado DOF 31-12-2000. Reformado DOF 27-12-2006*
+
 ##### Artículo 58-A.
 
 (Se deroga).
+
+*Artículo adicionado DOF 27-11-2009. Derogado DOF 07-12-2016*
 
 ##### Artículo 58-B.
 
 (Se deroga).
 
+*Artículo adicionado DOF 27-11-2009. Derogado DOF 07-12-2016*
+
 ##### Artículo 59.
 
 (Se deroga).
+
+*Artículo derogado DOF 30-12-1996. Adicionado DOF 30-12-2002. Reformado DOF 13-11-2008. Derogado DOF 09-12-2019*
 
 ##### Artículo 60.
 
@@ -2220,11 +3326,15 @@ Por el análisis de la solicitud y, en su caso, por el otorgamiento de aprobacio
 
 cuota: \$4,990.55
 
+*Artículo derogado DOF 30-12-1996. Adicionado DOF 30-12-2002. Reformado DOF 13-11-2008, 18-11-2010*
+
 ##### Artículo 61.
 
 Por el análisis de la solicitud y, en su caso, la autorización que emita la Secretaría de Energía, para utilizar o aplicar materiales, equipos, procesos, métodos de prueba, mecanismos, procedimientos o tecnologías alternativos en las normas oficiales mexicanas a que se refiere el artículo 49 de la Ley Federal sobre Metrología y Normalización se pagarán derechos con la siguiente
 
 cuota: \$3,082.55
+
+*Artículo adicionado DOF 01-12-2004. Reformado DOF 13-11-2008, 18-11-2010*
 
 ##### Artículo 61-A.
 
@@ -2234,17 +3344,25 @@ Por la recepción y análisis de la solicitud y, en su caso, la expedición de l
 
 Por la recepción y análisis de la solicitud y, en su caso, la cesión de cada permiso o modificación de los títulos de permiso antes mencionados, se pagará el derecho equivalente al 50 por ciento de la cuota a que se refiere el primer párrafo del presente artículo.
 
+*Artículo adicionado DOF 24-12-2007. Derogado DOF 18-11-2010. Adicionado DOF 18-11-2015*
+
 ##### Artículo 61-B.
 
 (Se deroga).
+
+*Artículo adicionado DOF 24-12-2007. Derogado DOF 18-11-2010*
 
 ##### Artículo 61-C.
 
 (Se deroga).
 
+*Artículo adicionado DOF 24-12-2007. Derogado DOF 18-11-2010*
+
 ##### Artículo 61-D.
 
 (Se deroga)
+
+*Artículo adicionado DOF 05-06-2009. Derogado DOF 11-08-2014*
 
 ##### Artículo 61-E.
 
@@ -2252,23 +3370,35 @@ Por la recepción y análisis de la solicitud y, en su caso, por la expedición 
 
 Tratándose de solicitudes para la autorización de prórroga, transferencia y modificación de los términos y condiciones originales de los permisos señalados en el párrafo anterior se pagarán derechos, por cada una, conforme a la cuota a que se refiere el citado párrafo.
 
+*Artículo adicionado DOF 27-11-2009*
+
 ##### Artículo 61-F.
 
 Los ingresos que se obtengan por el pago de derechos por los servicios que sean prestados por la Comisión Reguladora de Energía a los que se refiere este Capítulo, se destinarán a dicha Comisión.
+
+*Artículo adicionado DOF 11-08-2014. Reformado DOF 18-11-2015*
 
 ### CAPITULO VI · De la Secretaría de Comercio y Fomento Industrial
 
 #### Sección Primera · Correduría Pública
 
+*Denominación de la Sección reformada DOF 30-12-1996*
+
 ##### Artículo 62.
 
 (Se deroga).
 
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 31-12-1998, 31-12-2000. Derogado DOF 18-11-2010*
+
 #### Sección Segunda · Minería
+
+*Denominación de la Sección reformada DOF 30-12-1996*
 
 ##### Artículo 63.
 
 Por el estudio, trámite y resolución de cada solicitud de concesión o asignación minera, se pagarán los derechos que resulten de aplicar la siguiente tabla al número de hectáreas que pretende amparar la solicitud:
+
+*Párrafo reformado DOF 21-12-2005*
 
 |   |   |   |   |
 |---|---|---|---|
@@ -2285,6 +3415,10 @@ Por el estudio, trámite y resolución de cada solicitud de concesión o asignac
 
 Por el estudio, trámite y resolución de cada solicitud de prórroga de concesión minera, se pagará por concepto de derechos el 50% de la cantidad que resulte de aplicar la tabla anterior.
 
+*Párrafo reformado DOF 21-12-2005*
+
+*Artículo adicionado DOF 30-12-1996*
+
 ##### Artículo 63-A.
 
 (Se deroga).
@@ -2295,13 +3429,25 @@ Por el estudio y trámite de las solicitudes relativas al ejercicio de los derec
 
 I.- (Se deroga)
 
+*Fracción derogada DOF 31-12-2000*
+
 II. Reducción, división, identificación o unificación de superficie \$2,820.07
+
+*Fracción reformada DOF 12-12-2011*
 
 III. Agrupamiento de concesiones mineras, la incorporación o separación de éstas a uno o más de ellos \$1,410.03
 
+*Fracción reformada DOF 12-12-2011*
+
 IV. Expedición de duplicado del título de concesión o asignación minera \$705.02
 
+*Fracción reformada DOF 12-12-2011*
+
 V. Inscripción en el registro de peritos mineros \$705.02
+
+*Fracción derogada DOF 18-11-2010. Adicionada DOF 12-12-2011*
+
+*Artículo adicionado DOF 30-12-1996*
 
 ##### Artículo 65.
 
@@ -2321,21 +3467,33 @@ VI. Anotaciones preventivas para interrumpir la cancelación de las inscripcione
 
 VII. Revisión de la documentación que consigne las correcciones o aclaraciones requeridas para la inscripción o cancelación de los actos, contratos o convenios mencionados en las fracciones anteriores \$705.02
 
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 31-12-2000. Derogado DOF 18-11-2010. Adicionado DOF 12-12-2011*
+
 ##### Artículo 66.
 
 Por la expedición de planos de la cartografía minera, se pagarán derechos conforme a las siguientes cuotas:
 
 I. Por cada plano a escala 1:50,000 que corresponda a las hojas topográficas del Instituto Nacional de Estadística y Geografía \$4,230.10
 
+*Fracción reformada DOF 12-12-2011*
+
 II. Por cada porción de las hojas anteriores de 5 minutos de latitud y de
 
 longitud \$705.02
 
+*Fracción reformada DOF 12-12-2011*
+
 III. Por cada porción a que se refiere la fracción anterior a escala 1:25,000 \$2,679.06
+
+*Fracción reformada DOF 12-12-2011*
+
+*Artículo adicionado DOF 30-12-1996*
 
 ##### Artículo 67.
 
 Por la prestación de servicios relativos a las visitas para dictaminar sobre la procedencia de solicitudes a petición del interesado, de identificación de superficie amparada por concesiones mineras o cuando se modifique el punto de partida o punto de origen del lote o lotes que se sustituyan, así como de solicitudes de expropiación, ocupación temporal o constitución de servidumbre o para resolver sobre la nulidad, suspensión o insubsistencia de derechos, se cubrirán los derechos conforme a lo dispuesto por el artículo 5o. fracción VII, de esta Ley.
+
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 31-12-1998*
 
 ##### Artículo 68.
 
@@ -2371,9 +3529,13 @@ Por la prestación de servicios relativos a las visitas para dictaminar sobre la
 
 (Se deroga).
 
+*Artículo derogado DOF 18-11-2010*
+
 ##### Artículo 72.
 
 Por recepción y estudio de solicitudes y expedición de resoluciones específicas de la Comisión Nacional de Inversiones Extranjeras y de autorizaciones que emita la Secretaría de Economía, se pagará el derecho de inversiones extranjeras, conforme a las siguientes cuotas:
+
+*Párrafo reformado DOF 01-01-2002*
 
 I.- Suscripción o adquisición de acciones o partes sociales de sociedades por constituir o ya constituidas y establecimiento de sucursales para realizar actividades o adquisiciones con regulación específica y en las que la inversión extranjera participe en más del
 
@@ -2388,6 +3550,8 @@ IV.- Entrada a nuevos campos de actividad económica, en donde se requiera resol
 V.- Autorización para la inscripción de personas morales extranjeras en el Registro Público de la Propiedad y el Comercio, o para su establecimiento en la República
 
 Mexicana \$2,240.17
+
+*Fracción reformada DOF 01-01-2002*
 
 VI.- Replanteamiento a resoluciones específicas o autorizaciones y exención de cumplimiento de programas y compromisos \$7,662.27
 
@@ -2404,6 +3568,8 @@ a).- Por la primera prórroga \$768.96
 b).- Por la segunda y ulteriores prórrogas \$1,538.15
 
 X. Por la recepción, estudio de la solicitud y, en su caso, el otorgamiento de la opinión de la Comisión Nacional de Inversiones Extranjeras a que se refiere el artículo 77 de la Ley Federal de Telecomunicaciones y Radiodifusión \$22,653.24
+
+*Fracción adicionada DOF 18-11-2015*
 
 XI.- (Se deroga).
 
@@ -2425,6 +3591,8 @@ XIII.- (Se deroga).
 
 Por el trámite y, en su caso, registro y autorización para el uso de las marcas y contraseñas oficiales, se pagarán derechos conforme a la cuota de: \$708.50
 
+*Artículo reformado DOF 29-12-1997, 01-12-2004*
+
 ##### Artículo 73-B.
 
 Cuando para la prestación de los servicios a que se refiere esta Sección, se requiera el traslado de personal o equipo fuera de la oficina en que se encuentre el mismo, el derecho de normas se incrementará en la cantidad equivalente a los gastos que implique el traslado de personal y equipo. Los gastos extraordinarios y de pasaje se comprobarán con los documentos en que conste la erogación, de los cuales se le entregará una copia al contribuyente; asimismo se incrementarán con los viáticos que conforme a reglas de carácter general expida la autoridad competente.
@@ -2441,6 +3609,8 @@ Cuando para la prestación de los servicios a que se refiere esta Sección, se r
 
 (Se deroga).
 
+*Artículo derogado DOF 12-12-2011*
+
 ##### Artículo 73-F.
 
 Por la autorización para el uso de hologramas con que marcarán las obras o instalaciones que dictaminen las unidades de verificación acreditadas en materia de gas durante el desarrollo de sus actividades deverificación, se pagará el derecho de normas conforme a la cuota
@@ -2451,59 +3621,89 @@ de \$746.48
 
 Por el análisis de la solicitud y, en su caso, la autorización que emita la Secretaría de Economía para utilizar o aplicar materiales, equipos, procesos, métodos de prueba, mecanismos, procedimientos o tecnologías alternativos en las normas oficiales mexicanas expedidas por esta dependencia, a que se refiere el artículo 49 de la Ley Federal sobre Metrología y Normalización, se pagarán derechos conforme a la cuota de \$11,987.33
 
+*Artículo adicionado DOF 18-11-2015*
+
 ##### Artículo 73-H.
 
 Por la recepción y estudio de la solicitud, dictaminación y, en su caso, la autorización de prórroga de etiquetado por Inexactitud de Datos, se pagarán los derechos conforme a la cuota
 
 de: \$9,567.65
 
+*Artículo adicionado DOF 08-12-2020*
+
 ##### Artículo 73-I.
 
 Por la recepción y estudio de la solicitud y, en su caso, la emisión de dictamen de cumplimiento de los dispositivos de seguridad esenciales en vehículos nuevos, se pagarán los derechos conforme a la cuota de: \$9,303.33
+
+*Artículo adicionado DOF 08-12-2020*
 
 ##### Artículo 73-J.
 
 Por la recepción y estudio de la solicitud, dictaminación y, en su caso, la aprobación de organismos de certificación, unidades de inspección, laboratorios de prueba o laboratorios de calibración, para evaluar la conformidad de Normas Oficiales Mexicanas emitidas por la Secretaría de Economía, así como Estándares y Normas Internacionales referidos en dichas Normas, se pagarán los derechos conforme a la cuota de: \$9,799.47
 
+*Artículo adicionado DOF 08-12-2020*
+
 #### SECCIÓN QUINTA · Permisos de Importación
 
 (Se deroga)
+
+*Sección derogada DOF 21-12-2005*
 
 ##### Artículo 74.
 
 (Se deroga).
 
+*Artículo derogado DOF 21-12-2005*
+
 ##### Artículo 74-A.
 
 (Se deroga).
+
+*Artículo reformado DOF 29-12-1997. Derogado DOF 21-12-2005*
 
 ##### Artículo 74-B.
 
 (Se deroga).
 
+*Artículo adicionado DOF 31-12-1998. Derogado DOF 21-12-2005*
+
 ##### Artículo 74-C.
 
 (Se deroga).
+
+*Artículo adicionado DOF 31-12-1998. Derogado DOF 01-12-2004*
 
 ##### Artículo 75.
 
 (Se deroga).
 
+*Artículo derogado DOF 21-12-2005*
+
 ##### Artículo 76.
 
 (Se deroga).
 
+*Artículo reformado DOF 31-12-1998. Derogado DOF 21-12-2005*
+
 #### Sección Sexta · Competencia Económica
+
+*Denominación de la Sección reformada DOF 30-12-1996*
 
 ##### Artículo 77.
 
 Por la recepción, estudio y trámite de cada notificación de concentración a que se refiere la Ley Federal de Competencia Económica, cualquiera que sea la resolución que emita la Comisión Federal de Competencia Económica, se pagarán derechos conforme a la cuota de \$196,347.33
 
+*Artículo adicionado DOF 30-12-1996. Derogado DOF 18-11-2010. Adicionado DOF 18-11-2015*
+
 ##### Artículo 77-A.
 
 Los ingresos que se obtengan por la recaudación del derecho a que se refiere el artículo anterior, se destinarán a la Comisión Federal de Competencia Económica.
 
+*Artículo adicionado DOF 18-11-2015*
+
 #### Sección Séptima · Servicios de Certificación de Firma Electrónica en Actos de Comercio
+
+*Denominación de la Sección reformada DOF 31-12-2003*
 
 ##### Artículo 78.
 
@@ -2517,9 +3717,17 @@ III. Por el cese voluntario como prestador del servicio de certificación para l
 
 IV. (Se deroga).
 
+*Fracción derogada DOF 12-12-2011*
+
 V. Por el trámite y estudio de la solicitud para la acreditación como prestador de servicios de certificación para la prestación de servicios de conservación de mensajes de datos, sellado digital de tiempo, digitalización de documentos impresos de certificados digitales u otros servicios adicionales relacionados con la firma electrónica \$28,799.52
 
+*Fracción reformada DOF 08-12-2020*
+
 VI. Por la acreditación como prestador de servicios de certificación para la prestación de servicios de conservación de mensajes de datos, sellado digital de tiempo, digitalización de documentos impresos de certificados digitales u otros servicios adicionales relacionados con la firma electrónica \$176,827.47
+
+*Fracción reformada DOF 08-12-2020*
+
+*Artículo adicionado DOF 31-12-2003. Reformado DOF 24-12-2007*
 
 #### Sección Octava · Verificación de Instrumentos de Medir
 
@@ -2555,25 +3763,37 @@ VI. Por la acreditación como prestador de servicios de certificación para la p
 
 (Se deroga).
 
+*Artículo reformado DOF 30-12-1996. Derogado DOF 29-12-1997*
+
 ##### Artículo 82-A.
 
 (Se deroga).
+
+*Artículo derogado DOF 29-12-1997*
 
 ##### Artículo 82-B.
 
 (Se deroga).
 
+*Artículo derogado DOF 29-12-1997*
+
 ##### Artículo 82-C.
 
 (Se deroga).
+
+*Artículo derogado DOF 29-12-1997*
 
 ##### Artículo 83.
 
 (Se deroga).
 
+*Artículo derogado DOF 29-12-1997*
+
 ##### Artículo 83-A.
 
 (Se deroga).
+
+*Artículo reformado DOF 30-12-1996. Derogado DOF 29-12-1997*
 
 ##### Artículo 83-B.
 
@@ -2587,7 +3807,11 @@ VI. Por la acreditación como prestador de servicios de certificación para la p
 
 (Se deroga).
 
+*Artículo reformado DOF 30-12-1996. Derogado DOF 29-12-1997*
+
 #### SECCIÓN SEGUNDA · Sanidad Fitozoosanitaria
+
+*Denominación de la Sección reformada DOF 18-11-2010*
 
 ##### Artículo 84.
 
@@ -2605,17 +3829,25 @@ Los servicios a que se refiere esta sección se prestarán previa solicitud por 
 
 En el caso de solicitud de cancelación de los servicios, cuando ésta se solicite en horas hábiles, no se pagarán los derechos correspondientes. Si la solicitud se efectúa en horas inhábiles se pagaré el 50% de los derechos que correspondan a los servicios solicitados.
 
-Cuando por causas no imputables a la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación no sea posible prestar los servicios, se pagará la totalidad de los derechos que correspondan a los servicios solicitados
+Cuando por causas no imputables a la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación no sea posible prestar los servicios, se pagará la totalidad de los derechos que correspondan a los servicios solicitados.
+
+*Párrafo reformado DOF 29-12-1997, 30-12-2002*
 
 Para los efectos del artículo anterior, la prestación de los servicios estará sujeta a las condiciones de operación y disponibilidad con las que cuente la dependencia prestadora del servicio.
+
+*Párrafo adicionado DOF 11-12-2013*
 
 ##### Artículo 85-A.
 
 (Se deroga).
 
+*Artículo adicionado DOF 01-12-2004. Derogado DOF 24-12-2007*
+
 ##### Artículo 86.
 
 No se pagarán los derechos por los servicios a que se refieren los artículos 84 y 85 de esta Ley:
+
+*Párrafo reformado DOF 29-12-1997*
 
 I.- Casos de emergencia nacional.
 
@@ -2629,6 +3861,8 @@ IV.- Por el cumplimiento de disposiciones especiales, tendientes a proteger la s
 
 Por la expedición de certificados zoosanitarios, fitosanitarios o de sanidad acuícola, se pagará el derecho de certificación en materia de sanidad agropecuaria y acuícola, conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 07-12-2016*
+
 I.- Por cada certificado fitosanitario para la movilización nacional de productos y subproductos vegetales sujetos a regulación fitosanitaria \$118.58
 
 II.- Por cada certificado zoosanitario para la movilización nacional de animales vivos, productos y subproductos animales, sujetos a regulación zoosanitaria \$118.58
@@ -2639,37 +3873,65 @@ IV.- Por cada certificado zoosanitario para la exportación de animales vivos, s
 
 V. Por cada certificado fitosanitario internacional para la importación de vegetales, sus productos y subproductos \$2,561.52
 
+*Fracción reformada DOF 30-12-2002*
+
 VI. Por cada certificado zoosanitario internacional para la importación de animales vivos, sus productos y subproductos, así como productos químicos, farmacéuticos, biológicos y alimenticios para uso en animales y consumo por éstos \$2,561.52
+
+*Fracción reformada DOF 30-12-2002*
 
 VII. Por cada autorización de la certificación como establecimiento Tipo Inspección Federal
 
 (TIF) o ampliación de la misma \$23,379.78
 
+*Fracción reformada DOF 31-12-2000, 07-12-2016*
+
 VIII.- Por la certificación fitosanitaria de viveros, invernaderos, industrializadoras y empacadoras de productos regulados, despepitadoras de algodón, beneficiadoras de café, unidades de tratamiento hidrotérmico, empresas de tratamiento cuarentenario, centros de acopio de granos y semillas regulados \$1,148.70
+
+*Fracción reformada DOF 31-12-1998*
 
 IX. Por cada certificado de sanidad acuícola de importación de especies acuícolas, sus productos y subproductos, así como de productos biológicos, químicos, farmacéuticos o alimenticios para uso o consumo de dichas especies \$2,584.87
 
+*Fracción adicionada DOF 07-12-2016*
+
 Por renovación o modificación de cada certificado a que se refiere este artículo se pagará el 50% de la cuota correspondiente.
+
+*Párrafo reformado DOF 12-12-2011, 11-12-2013*
 
 No se pagará el derecho a que se refiere este artículo por los animales y vegetales, sus productos y subproductos que se importen o exporten en forma temporal; mascotas y perros guías para invidentes; muestras médicas y comerciales; así como por las mercancías originarias de México que hubieren sido retornadas por causas no imputables al exportador.
 
+*Párrafo reformado DOF 12-12-2011*
+
 Tampoco se pagarán los derechos a que se refiere este artículo, cuando las importaciones se realicen por la Federación o cuando se trate de instituciones de enseñanza e investigación, por donaciones de productos en abandono propiedad del fisco federal, situaciones de emergencia o ayuda humanitaria, así como las derivadas de programas en materia de sanidad e inocuidad autorizados por la autoridad competente que se efectúen a través de organismos auxiliares en la materia.
 
+*Párrafo adicionado DOF 11-12-2013*
+
 En caso de que la expedición de los certificados señalados en las fracciones V y VI de este artículo esté precedida por una cancelación de la solicitud de importación originada por el rechazo parcial de la mercancía a importarse, únicamente se pagará el 50% de los derechos para certificar la mercancía no rechazada.
+
+*Párrafo adicionado DOF 11-12-2013*
+
+*Artículo reformado DOF 30-12-1996*
 
 ##### Artículo 86-B.
 
 (Se deroga).
 
+*Artículo reformado DOF 30-12-1996, 31-12-1998. Derogado DOF 01-12-2004*
+
 ##### Artículo 86-C.
 
 Por la solicitud, análisis y, en su caso, expedición del dictamen técnico de efectividad biológica que presenten las empresas que realicen actividades en materia de plaguicidas agrícolas o pecuarios, o de insumos de nutrición vegetal, se pagará el derecho de sanidad agropecuaria, conforme a la cuota de \$2,871.85
+
+*Artículo reformado DOF 30-12-1996, 01-12-2004, 18-11-2010, 18-11-2015*
 
 ##### Artículo 86-D.
 
 Por el estudio, trámite y, en su caso, la aprobación o autorización para el funcionamiento de órganos de coadyuvancia se pagará el derecho de aprobación o autorización en materia de sanidad agropecuaria conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 12-12-2011*
+
 I. Personas Físicas: Médico Veterinario Responsable, Tercero Especialista o Profesional Autorizado \$883.20
+
+*Fracción reformada DOF 12-12-2011, 18-11-2015*
 
 II.- Organismos de certificación \$104,980.80
 
@@ -2683,15 +3945,25 @@ IV.- Laboratorios de pruebas \$3,169.03
 
 V. (Se deroga).
 
+*Fracción derogada DOF 12-12-2011*
+
+*Reforma DOF 12-12-2011: Derogó del artículo el entonces párrafo segundo*
+
+*Artículo adicionado DOF 30-12-1996*
+
 ##### Artículo 86-D-1.
 
 Por el estudio y análisis de la solicitud y, en su caso, la autorización para funcionar como laboratorio zoosanitario para diagnóstico o laboratorio zoosanitario de constatación, se pagarán derechos conforme a la cuota de \$7,594.76
+
+*Artículo adicionado DOF 01-01-2002. Derogado DOF 01-12-2004. Adicionado DOF 27-11-2009*
 
 ##### Artículo 86-D-2.
 
 Por el estudio, análisis de la solicitud, visita de evaluación y, en su caso, la autorización para operar como Punto de Verificación e Inspección Zoosanitaria para Importación o como Punto de Inspección Internacional en Materia de Sanidad Vegetal, por cada tipo de establecimiento, se pagarán derechos conforme a la cuota de \$69,353.56
 
 En caso de que los autorizados para operar alguno de los establecimientos antes señalados, solicite un cambio o ampliación de mercancías, cambio de domicilio del punto o ampliación de las instalaciones, se pagará el 50% de los derechos previstos en el párrafo anterior.
+
+*Artículo adicionado DOF 18-11-2015*
 
 ##### Artículo 86-E.
 
@@ -2703,17 +3975,27 @@ importación \$395.97
 
 II. (Se deroga).
 
+*Fracción reformada DOF 01-01-2002. Derogada DOF 01-12-2004*
+
+*Artículo adicionado DOF 30-12-1996*
+
 ##### Artículo 86-F.
 
 (Se deroga).
+
+*Artículo adicionado DOF 31-12-2000. Derogado DOF 01-12-2004*
 
 ##### Artículo 86-G.
 
 Por cada visita de inspección veterinaria oficial realizada a establecimientos Tipo Inspección Federal para obtener la autorización de exportación de carne y productos cárnicos, se pagará el derecho por inspección veterinaria oficial, conforme a la cuota de \$1,554.77
 
+*Artículo adicionado DOF 01-01-2002. Reformado DOF 27-11-2009*
+
 ##### Artículo 86-H.
 
 Los ingresos que se obtengan por la recaudación de derechos a que se refiere esta sección, se destinarán al Servicio Nacional de Sanidad, Inocuidad y Calidad Agroalimentaria, para el mejoramiento, conservación y mantenimiento de dichos servicios, así como para el combate y erradicación de contingencias fitozoosanitarias no contempladas en los programas autorizados.
+
+*Artículo adicionado DOF 30-12-2002*
 
 #### Sección Tercera · Certificación y Protección del Obtentor de Variedades Vegetales
 
@@ -2725,13 +4007,23 @@ I.- Por el estudio y trámite de la solicitud de protección de derechos del
 
 obtentor \$18,619.14
 
+*Fracción reformada DOF 30-12-1996*
+
 II.- Por la expedición de la constancia de presentación \$990.17
+
+*Fracción reformada DOF 30-12-1996*
 
 III.- Por la expedición del título del obtentor. \$9,111.30
 
+*Fracción reformada DOF 30-12-1996*
+
 IV.- Por el reconocimiento del derecho de prioridad \$990.17
 
+*Fracción reformada DOF 30-12-1996*
+
 V.- Por cambio de denominación \$2,515.41
+
+*Fracción reformada DOF 30-12-1996*
 
 ##### Artículo 88.
 
@@ -2743,11 +4035,17 @@ II. Por cada copia certificada del título \$502.80
 
 III. Por el registro de la transmisión total o parcial del derecho \$890.36
 
+*Fracción reformada DOF 27-11-2009*
+
 IV. Copia de la caracterización de la variedad protegida \$502.86
+
+*Fracción reformada DOF 30-12-1996*
 
 V. Por la presentación de correcciones e información adicional por causa imputable al
 
 usuario \$326.75
+
+*Fracción reformada DOF 01-12-2004*
 
 ##### Artículo 89.
 
@@ -2755,9 +4053,13 @@ Por el refrendo anual del título de protección de los derechos del obtentor de
 
 de: \$3,885.64
 
+*Artículo reformado DOF 21-12-2005*
+
 ##### Artículo 89-A.
 
 (Se deroga).
+
+*Artículo reformado DOF 30-12-1996. Derogado DOF 21-12-2005*
 
 ##### Artículo 89-B.
 
@@ -2771,31 +4073,51 @@ I. Por la expedición de certificado de origen para exportación, por cada uno \
 
 II. Por la expedición de certificados de calidad, por etiqueta \$2.46
 
+*Fracción reformada DOF 18-11-2015*
+
 III. Por la autorización a personas físicas o morales como organismos de certificación de semillas o como mantenedores de la identidad varietal:
+
+*Párrafo reformado DOF 13-11-2008*
 
 a) Autorización \$11,884.40
 
+*Inciso reformado DOF 30-12-1996*
+
 b).- Por refrendo anual \$5,942.09
+
+*Inciso adicionado DOF 30-12-1996*
 
 c).- (Se deroga).
 
+*Inciso derogado DOF 30-12-1996*
+
 IV. Por el estudio de la solicitud y, en su caso, la inscripción en el catálogo de variedades factibles de certificación \$365.14
+
+*Fracción adicionada DOF 21-12-2005*
 
 V. Por la expedición del certificado internacional de calidad de semilla, por
 
 etiqueta \$4.58
 
+*Fracción adicionada DOF 27-11-2009*
+
 VI. Por la expedición de certificado internacional de calidad, para semilla finalmente
 
 no certificada \$456.60
 
+*Fracción adicionada DOF 27-11-2009*
+
 #### SECCIÓN CUARTA · Sanidad Acuícola
+
+*Sección derogada DOF 31-12-1999. Adicionada con denominación reformada DOF 27-11-2009*
 
 ##### Artículo 90-A.
 
 Por la expedición de cada certificado de sanidad acuícola, se pagará el derecho de certificación de sanidad acuícola, conforme a las siguientes cuotas:
 
 I. (Se deroga).
+
+*Fracción derogada DOF 07-12-2016*
 
 II. Para exportación de especies acuáticas, sus productos y subproductos, así como de productos biológicos, químicos, farmacéuticos o alimenticios para uso o consumo de dichas
 
@@ -2829,25 +4151,37 @@ a la acuacultura \$608.80
 
 X. Para unidades de cuarentena \$3,348.39
 
+*Artículo derogado DOF 31-12-1999. Adicionado DOF 27-11-2009*
+
 ##### Artículo 90-B.
 
 Por el estudio de la solicitud y, en su caso, la expedición del certificado de libre venta o de origen o de regulación vigente para empresas y productos regulados, para especies acuáticas, sus productos y subproductos, productos biológicos, químicos, farmacéuticos o alimenticios para uso o consumo de dichas especies, se pagarán derechos, por cada uno, conforme a la
 
 cuota de \$608.80
 
+*Artículo derogado DOF 31-12-1999. Adicionado DOF 27-11-2009*
+
 ##### Artículo 90-C.
 
 (Se deroga).
+
+*Artículo derogado DOF 31-12-1999*
 
 ##### Artículo 90-D.
 
 (Se deroga).
 
+*Artículo derogado DOF 31-12-1999*
+
 ##### Artículo 90-E.
 
 (Se deroga).
 
+*Artículo derogado DOF 31-12-1999*
+
 #### SECCIÓN QUINTA · De los Organismos Genéticamente Modificados
+
+*Denominación de la Sección reformada DOF 27-11-2009*
 
 ##### Artículo 90-F.
 
@@ -2861,15 +4195,23 @@ III. Por el permiso de liberación comercial al ambiente de organismos genética
 
 Tratándose de la solicitud de reconsideración de resolución negativa de cada permiso a que se refiere este artículo, se pagará la cuota de \$19,770.68
 
+*Artículo adicionado DOF 27-11-2009*
+
 ##### Artículo 90-G.
 
 (Se deroga).
 
 #### Sección Sexta · Otros Servicios
 
+(Se deroga)
+
+*Sección derogada DOF 30-12-1996*
+
 ##### Artículo 90-H.
 
 (Se deroga).
+
+*Artículo derogado DOF 30-12-1996*
 
 ### CAPITULO VIII · De la Secretaría de Comunicaciones y Transportes
 
@@ -2877,53 +4219,79 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
+*Sección derogada DOF 18-11-2015*
+
 ##### Artículo 91.
 
 (Se deroga).
+
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1998, 31-12-1999, 01-01-2002, 31-12-2003. Derogado DOF 18-11-2015*
 
 ##### Artículo 92.
 
 (Se deroga).
 
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997. Derogado DOF 31-12-1998*
+
 ##### Artículo 92-A.
 
 (Se deroga).
+
+*Artículo adicionado DOF 29-12-1997. Derogado DOF 31-12-1998*
 
 ##### Artículo 93.
 
 (Se deroga).
 
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999, 31-12-2003. Derogado DOF 18-11-2015*
+
 ##### Artículo 94.
 
 (Se deroga).
+
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
 
 ##### Artículo 94-A.
 
 (Se deroga).
 
+*Artículo adicionado DOF 31-12-2003. Derogado DOF 18-11-2015*
+
 ##### Artículo 95.
 
 (Se deroga).
+
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
 
 ##### Artículo 96.
 
 (Se deroga).
 
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
+
 ##### Artículo 97.
 
 (Se deroga).
+
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999, 01-01-2002, 31-12-2003. Derogado DOF 18-11-2015*
 
 ##### Artículo 98.
 
 (Se deroga).
 
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
+
 ##### Artículo 99.
 
 (Se deroga).
 
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
+
 ##### Artículo 100.
 
 (Se deroga).
+
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999, 21-12-2005. Derogado DOF 18-11-2015*
 
 ##### Artículo 100-A.
 
@@ -2933,21 +4301,31 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
+
 ##### Artículo 102.
 
 (Se deroga).
+
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999, 27-12-2006. Derogado DOF 18-11-2015*
 
 ##### Artículo 103.
 
 (Se deroga).
 
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999, 01-01-2002, 30-12-2002, 01-12-2004, 21-12-2005, 27-12-2006. Derogado DOF 18-11-2010*
+
 ##### Artículo 104.
 
 (Se deroga).
 
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 31-12-1998. Derogado DOF 01-01-2002*
+
 ##### Artículo 105.
 
 (Se deroga).
+
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999, 01-01-2002, 24-12-2007. Derogado DOF 18-11-2015*
 
 ##### Artículo 106.
 
@@ -3075,9 +4453,13 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
+*Sección derogada DOF 18-11-2015*
+
 ##### Artículo 120.
 
 (Se deroga).
+
+*Artículo reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
 
 ##### Artículo 120-A.
 
@@ -3087,9 +4469,13 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
+*Artículo derogado DOF 30-12-1996*
+
 ##### Artículo 122.
 
 (Se deroga).
+
+*Artículo derogado DOF 30-12-1996*
 
 ##### Artículo 122-A.
 
@@ -3099,61 +4485,91 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
+*Artículo reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
+
 ##### Artículo 123-A.
 
 (Se deroga).
+
+*Artículo derogado DOF 30-12-1996*
 
 ##### Artículo 123-B.
 
 (Se deroga).
 
+*Artículo derogado DOF 30-12-1996*
+
 ##### Artículo 123-C.
 
 (Se deroga).
+
+*Artículo derogado DOF 30-12-1996*
 
 ##### Artículo 123-D.
 
 (Se deroga).
 
+*Artículo derogado DOF 30-12-1996*
+
 ##### Artículo 123-E.
 
 (Se deroga).
+
+*Artículo derogado DOF 30-12-1996*
 
 ##### Artículo 123-F.
 
 (Se deroga).
 
+*Artículo derogado DOF 30-12-1996*
+
 ##### Artículo 123-G.
 
 (Se deroga).
+
+*Artículo derogado DOF 30-12-1996*
 
 ##### Artículo 124.
 
 (Se deroga).
 
+*Artículo reformado DOF 30-12-1996, 30-12-2002, 01-12-2004, 21-12-2005. Derogado DOF 18-11-2015*
+
 ##### Artículo 124-A.
 
 (Se deroga).
+
+*Artículo reformado DOF 30-12-1996. Derogado DOF 18-11-2015*
 
 ##### Artículo 125.
 
 (Se deroga).
 
+*Artículo reformado DOF 30-12-1996, 31-12-1999, 01-12-2004. Derogado DOF 18-11-2015*
+
 ##### Artículo 125-A.
 
 (Se deroga).
+
+*Artículo reformado DOF 30-12-1996. Derogado DOF 18-11-2015*
 
 ##### Artículo 126.
 
 (Se deroga).
 
+*Artículo adicionado DOF 31-12-1999. Derogado DOF 18-11-2015*
+
 ##### Artículo 127.
 
 (Se deroga).
 
+*Artículo derogado DOF 29-12-1997*
+
 ##### Artículo 128.
 
 (Se deroga).
+
+*Artículo derogado DOF 30-12-1996*
 
 ##### Artículo 128-A.
 
@@ -3171,13 +4587,19 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
+*Artículo derogado DOF 30-12-1996*
+
 ##### Artículo 128-E.
 
 (Se deroga).
 
+*Artículo derogado DOF 29-12-1997*
+
 ##### Artículo 128-F.
 
 (Se deroga).
+
+*Artículo derogado DOF 30-12-1996*
 
 ##### Artículo 129.
 
@@ -3191,9 +4613,13 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
+*Artículo reformado DOF 30-12-1996, 29-12-1997, 18-11-2010. Derogado DOF 18-11-2015*
+
 ##### Artículo 131.
 
 (Se deroga).
+
+*Artículo derogado DOF 30-12-1996. Adicionado DOF 18-11-2010. Derogado DOF 18-11-2015*
 
 ##### Artículo 132.
 
@@ -3231,6 +4657,8 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga)
 
+*Artículo reformado DOF 30-12-1996, 31-12-1998, 30-12-2002. Derogado DOF 18-11-2010*
+
 ##### Artículo 136.
 
 (Se deroga).
@@ -3242,6 +4670,8 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 ##### Artículo 138.
 
 (Se deroga).
+
+*Artículo reformado DOF 30-12-1996, 29-12-1997, 31-12-1999, 31-12-2003, 01-12-2004, 21-12-2005. Derogado DOF 18-11-2015*
 
 ##### Artículo 139.
 
@@ -3259,9 +4689,13 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
+*Artículo reformado DOF 30-12-1996, 29-12-1997, 31-12-1999, 30-12-2002, 18-11-2010. Derogado DOF 18-11-2015*
+
 ##### Artículo 141-B.
 
 (Se deroga).
+
+*Artículo reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
 
 #### Sección Cuarta · Servicio de Correos
 
@@ -3305,7 +4739,9 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
-#### Sección Quinta · Autotransporte Federal y Servicios Auxiliares.
+#### Sección Quinta · Autotransporte Federal y Servicios Auxiliares
+
+*Denominación de la Sección reformada DOF 29-12-1997*
 
 ##### Artículo 148.
 
@@ -3323,13 +4759,21 @@ Cuando los servicios a que se refiere el presente numeral sean solicitados a tra
 
 2\. (Se deroga).
 
+*Numeral derogado DOF 08-12-2020*
+
 3\. Especial para grúas industriales del servicio de autotransporte federal; especial por un viaje para el autotransporte de objetos voluminosos o de gran peso; para complementar la ruta autorizada por concesiones o permisos estatales; depósitos de vehículos; para el autotransporte internacional de pasajeros, turismo y carga; para operar servicios transfronterizos de turismo \$751.54
 
 Cuando los servicios a que se refiere el presente numeral sean solicitados a través de medios electrónicos \$243.94
 
 4\. Especiales en rutas específicas para vehículos que transportan pasajeros y cargas de hasta 4.50 metros de altura, por permiso especial \$735.31
 
+*Numeral adicionado DOF 18-11-2015*
+
 Si el permiso que se otorga conforme al numeral 1 de este inciso ampara más de un vehículo motriz, se pagará por cada uno de los subsecuentes únicamente el derecho por el alta, a que se refiere la fracción I del apartado D de este artículo.
+
+*Párrafo reformado DOF 08-12-2020*
+
+*Inciso reformado DOF 12-12-2011, 11-12-2013*
 
 b). Para la construcción, operación y explotación de terminales de pasajeros del autotransporte federal, por permiso \$2,387.27
 
@@ -3351,13 +4795,21 @@ c). Para el inicio de operación de terminal de autotransporte de pasajeros, por
 
 d) Especiales de conectividad a usuarios o transportistas de carga consolidada, permisionarios de pasaje o turismo, para utilizar un camino de menor clasificación, por autorización \$735.31
 
+*Inciso adicionado DOF 18-11-2015*
+
 III. Placas metálicas, calcomanía de identificación vehicular y tarjeta de circulación:
 
 a). Reposición de placas para automotor, remolque y semirremolque, para los servicios de autotransporte federal en sus diversas modalidades, servicios auxiliares y de arrendamiento, por placa \$1,028.20
 
+*Inciso reformado DOF 11-12-2013*
+
 b). Reposición de calcomanía de identificación vehicular, por calcomanía \$166.38
 
+*Inciso reformado DOF 11-12-2013*
+
 c). Revalidación de la tarjeta de circulación para automotor, remolque y semirremolque, para los servicios de autotransporte federal en sus diversas modalidades, servicios auxiliares y de arrendamiento, por tarjeta \$596.36
+
+*Párrafo reformado DOF 11-12-2013*
 
 1\. Por la modificación o reposición de la tarjeta de circulación, por
 
@@ -3377,6 +4829,8 @@ a). Expedición \$529.07
 
 b). (Se deroga).
 
+*Inciso derogado DOF 12-12-2011*
+
 c). Expedición de categoría adicional de licencia \$168.25
 
 d). Renovación \$319.67
@@ -3392,6 +4846,8 @@ b). Expedición de categoría adicional de licencia \$143.69
 c). Renovación \$138.62
 
 d). Duplicado \$133.67
+
+*Párrafo con incisos adicionado DOF 18-11-2015*
 
 Las cuotas a que se refiere este apartado, se aplicarán por servicio prestado, no debiendo pagarse los refrendos o renovación vencidos.
 
@@ -3415,9 +4871,13 @@ Cuando los servicios a que se refiere el presente inciso sean solicitados a trav
 
 semirremolque \$453.35
 
+*Fracción reformada DOF 12-12-2011. Reformada con incisos DOF 11-12-2013*
+
 II. Por la emisión del dictamen sobre condiciones de seguridad para utilizar un camino de menor clasificación para autotransporte federal de pasajeros o de turismo, por
 
 dictamen \$735.31
+
+*Fracción derogada DOF 21-12-2005. Adicionada DOF 18-11-2015*
 
 III. Suscripción de convenio anual celebrado por la Secretaría de Comunicaciones y Transportes con las empresas fabricantes y distribuidoras de vehículos nuevos y empresas trasladistas, por convenio \$168.25
 
@@ -3435,11 +4895,19 @@ de los vehículos de pasaje y carga \$18.68
 
 VI. Por el estudio y, en su caso, aprobación para la autorregulación y verificación en materia de peso y dimensiones máximos, a usuarios y transportistas que cuenten dentro de su proceso de embarque con básculas de plataforma y equipo de medición de dimensiones de su propiedad donde se garantice el cumplimiento del peso y dimensiones máximos que establece la Norma Oficial Mexicana correspondiente, en cada embarque transportado, por aprobación \$1,399.20
 
+*Fracción derogada DOF 12-12-2011. Adicionada DOF 18-11-2015*
+
 VII. Por el estudio y, en su caso, aprobación para la autorregulación y verificación en materia de peso y dimensiones máximos, a usuarios y transportistas que cuenten con un mismo proceso de embarque donde se garantice el cumplimiento de peso y dimensiones máximos que establece la Norma Oficial Mexicana correspondiente, en cada embarque transportado, por aprobación \$1,399.20
+
+*Fracción derogada DOF 12-12-2011. Adicionada DOF 18-11-2015*
 
 VIII. Por el estudio y, en su caso, aprobación de la instalación de unidades de verificación o laboratorios de prueba, por unidad \$1,430.12
 
 IX. Por el estudio y, en su caso, aprobación de terceros para que lleven a cabo verificaciones de la Norma Oficial Mexicana correspondiente, de acuerdo con lo que establece la Ley Federal sobre Metrología y Normalización, por aprobación \$1,399.20
+
+*Fracción adicionada DOF 18-11-2015*
+
+*Artículo reformado DOF 30-12-1996, 29-12-1997, 31-12-1999, 31-12-2000, 31-12-2003, 01-12-2004*
 
 ##### Artículo 149.
 
@@ -3461,6 +4929,8 @@ V. Alta de vehículo automotor, remolque o semirremolque en el permiso de transp
 
 Cuando los permisos a que se refiere la presente fracción sean solicitados a través de medios electrónicos, por vehículo \$249.58
 
+*Párrafo adicionado DOF 12-12-2011*
+
 VI. Permiso para el transporte de materiales peligrosos y sus residuos, por
 
 permiso \$2,334.94
@@ -3471,35 +4941,57 @@ por vehículo, por permiso \$751.51
 
 VIII. Permiso por un solo viaje para vehículos privados de autotransporte de objetos voluminosos o de gran peso, con exceso de peso o dimensión, por permiso \$716.00
 
+*Artículo reformado DOF 30-12-1996, 29-12-1997, 31-12-1999, 31-12-2000, 01-12-2004*
+
 #### Sección Sexta · Servicios a la Navegación en el Espacio Aéreo Mexicano y Técnico Aeronáuticos
 
 ##### Artículo 150.
 
 (Se deroga).
 
+*Artículo adicionado DOF 01-01-2002. Reformado DOF 30-12-2002, 31-12-2003. Derogado DOF 01-12-2004*
+
 ##### Artículo 150-A.
 
 (Se deroga).
+
+*Artículo adicionado DOF 01-01-2002. Reformado DOF 30-12-2002, 31-12-2003. Derogado DOF 01-12-2004*
 
 ##### Artículo 150-B.
 
 (Se deroga).
 
+*Artículo adicionado DOF 01-01-2002. Reformado DOF 30-12-2002, 31-12-2003. Derogado DOF 01-12-2004*
+
 ##### Artículo 150-C.
 
 Por los servicios que presta el órgano desconcentrado denominado Servicios a la Navegación en el Espacio Aéreo Mexicano (SENEAM) fuera del horario oficial de operaciones de los aeropuertos, se pagarán derechos conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 01-12-2004*
+
 I. Por extensión de horario de los servicios de control de tránsito aéreo, por cada minuto o fracción, conforme a la cuota de \$15.76
+
+*Fracción reformada DOF 31-12-2003*
 
 II. (Se deroga).
 
+*Fracción reformada DOF 30-12-2002, 31-12-2003. Derogada DOF 11-12-2013*
+
 El derecho a que se refiere este artículo, se deberá calcular y enterar por cada aeronave, inmediatamente posterior a su arribo o de manera previa al despegue de la misma, según corresponda. Asimismo, los contribuyentes con operaciones regulares podrán pagar el derecho mensualmente por cada aeronave dentro de los diez días del mes siguiente a aquél en que se reciban los servicios. Dentro de ese mismo plazo, los contribuyentes deberán presentar ante el SENEAM la copia del comprobante de pago con sello legible de la oficina autorizada, así como el archivo electrónico que contenga el desglose de las operaciones que dieron lugar al pago del derecho.
 
+*Párrafo reformado DOF 30-12-2002, 01-12-2004, 11-12-2013, 09-12-2019*
+
 Para los efectos del párrafo anterior, así como de la fracción I del artículo 291 de esta Ley, mediante reglas de carácter general que al respecto emita el Servicio de Administración Tributaria, se establecerán los requisitos para la presentación de la información ante el SENEAM.
+
+*Párrafo adicionado DOF 09-12-2019*
+
+*Artículo adicionado DOF 01-01-2002*
 
 ##### Artículo 151.
 
 (Se deroga).
+
+*Artículo adicionado DOF 01-01-2002. Reformado DOF 30-12-2002, 31-12-2003, 27-11-2009. Derogado DOF 12-12-2011*
 
 ##### Artículo 151-A.
 
@@ -3509,6 +5001,8 @@ Para los efectos del párrafo anterior, así como de la fracción I del artícul
 
 No se pagarán los derechos a que se refiere el artículo 150-C de esta Ley, por los vuelos que realicen las aeronaves nacionales o extranjeras con alguna de las finalidades siguientes:
 
+*Párrafo reformado DOF 01-12-2004*
+
 I. Que presten servicios de búsqueda o salvamento, auxilio en zonas de desastre, combate de epidemias o plagas, así como los vuelos de grupos de ayuda médica con fines no lucrativos, los de asistencia social, los de fumigación y los que atienden situaciones de emergencia, tanto nacionales como internacionales.
 
 II. Destinadas a la salvaguarda de las instituciones, seguridad nacional y combate al narcotráfico.
@@ -3517,9 +5011,13 @@ III. Aeronaves en misiones diplomáticas acreditadas por la Secretaría de Relac
 
 IV. (Se deroga).
 
+*Fracción derogada DOF 01-12-2004*
+
 V. Destinadas a la verificación y certificación de radares y radioayudas a la navegación aérea propiedad de la Secretaría de Comunicaciones y Transportes.
 
 VI. Que participen en festivales aéreos organizados por la autoridad aeronáutica.
+
+*Artículo adicionado DOF 01-01-2002*
 
 ##### Artículo 152-A.
 
@@ -3529,9 +5027,13 @@ VI. Que participen en festivales aéreos organizados por la autoridad aeronáuti
 
 (Se deroga).
 
+*Artículo reformado DOF 30-12-1996, 01-01-2002, 18-11-2010. Derogado DOF 12-12-2011*
+
 ##### Artículo 153-A.
 
 (Se deroga).
+
+*Artículo adicionado DOF 01-01-2002. Derogado DOF 21-12-2005*
 
 ##### Artículo 154.
 
@@ -3587,6 +5089,10 @@ d). La verificación y certificación de radares y radioayudas a la navegación 
 
 e). Participar en festivales aéreos organizados por la autoridad aeronáutica.
 
+*Párrafo con incisos adicionado DOF 18-11-2010*
+
+*Artículo reformado DOF 30-12-1996*
+
 ##### Artículo 155.
 
 Por los servicios de verificación establecidos en la Ley de Aviación Civil y en la Ley de Aeropuertos los concesionarios, permisionarios, autorizados u operadores pagarán derechos por hora de verificación, conforme a las siguientes cuotas:
@@ -3595,13 +5101,23 @@ I.- Por verificación mayor o verificación a las condiciones de concesiones y
 
 permisos \$7,942.35
 
+*Fracción reformada DOF 31-12-1999*
+
 II.- Por verificación menor \$1,584.42
 
 III. (Se deroga).
 
+*Fracción derogada DOF 11-12-2013*
+
 IV.- Por verificación menor a los Centros de Formación, Capacitación y Adiestramiento, a los servicios aéreos especializados bajo la modalidad de fumigador aéreo, a los operadores aéreos y sobre aspectos específicos a concesionarios y permisionarios en especial a las aeronaves, sus partes y refacciones \$502.91
 
 No se pagará el derecho a que se refiere esta fracción cuando se verifique a los Centros de Formación, Capacitación y Adiestramiento operados por la Secretaría de Comunicaciones y Transportes.
+
+*Párrafo adicionado DOF 18-11-2010*
+
+*Fracción adicionada DOF 31-12-1999*
+
+*Artículo reformado DOF 30-12-1996*
 
 ##### Artículo 156.
 
@@ -3609,17 +5125,25 @@ Por los servicios de certificación mediante vuelos de inspección de ayudas a l
 
 No se pagará el derecho a que se refiere este artículo por los servicios de certificación mediante vuelos de inspección a las instalaciones de ayudas a la navegación aérea propiedad de la Secretaría de Comunicaciones y Transportes operadas por la misma.
 
+*Párrafo adicionado DOF 29-12-1997*
+
 ##### Artículo 157.
 
 Por los servicios relacionados con la expedición de cada certificado de capacidad, licencia al personal técnico aeronáutico o, en su caso, permiso se pagarán derechos conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 11-12-2013*
+
 I. Por la expedición de cada certificado de capacidad, licencia o permiso para:
+
+*Párrafo reformado DOF 11-12-2013*
 
 a).- Personal de vuelo \$1,584.42
 
 b).- Personal de tierra \$1,188.25
 
 Por la recuperación de licencia se pagará la misma cuota establecida en los incisos de esta fracción, según corresponda.
+
+*Párrafo adicionado DOF 11-12-2013*
 
 II.- Por la revalidación de licencia al:
 
@@ -3631,6 +5155,8 @@ III.- Por reposición de la licencia \$594.02
 
 No se pagarán los derechos a que se refieren las fracciones I y II de este artículo cuando los servicios correspondientes sean solicitados por el personal técnico aeronáutico de la Secretaría de Comunicaciones y Transportes.
 
+*Párrafo adicionado DOF 18-11-2010. Reformado DOF 12-12-2011, 07-12-2016*
+
 ##### Artículo 158.
 
 Por los servicios de expedición de los siguientes certificados, se pagarán derechos conforme a las siguientes cuotas:
@@ -3639,9 +5165,13 @@ I.- Por la expedición de los siguientes certificados:
 
 a) De aeronavegabilidad \$3,727.34
 
+*Inciso reformado DOF 11-12-2013*
+
 b).- De matrícula \$1,980.59
 
 c). (Se deroga).
+
+*Inciso derogado DOF 12-12-2011*
 
 d).- De aeronavegabilidad o matrículas de aeronaves agrícolas \$1,188.25
 
@@ -3657,15 +5187,25 @@ matrícula \$1,980.59
 
 IV. Por la expedición del certificado de aeródromo \$12,024.25
 
+*Fracción adicionada DOF 01-01-2002. Derogada DOF 12-12-2011. Adicionada DOF 11-12-2013*
+
 V. Por la asignación de marcas de nacionalidad y matrícula con siglas
 
 especiales \$25,922.81
 
+*Fracción adicionada DOF 30-12-2002*
+
 VI. Por la expedición del certificado de especificaciones del sistema de gestión de seguridad operacional \$42,950.50
+
+*Fracción adicionada DOF 11-12-2013*
 
 VII. Por la expedición del certificado de producción de aeronaves y sus
 
 componentes \$22,420.94
+
+*Fracción adicionada DOF 11-12-2013*
+
+*Reforma DOF 12-12-2011: Derogó del artículo el entonces párrafo segundo*
 
 ##### Artículo 158 Bis.
 
@@ -3677,6 +5217,8 @@ II. Por la renovación \$5,223.42
 
 III. Por la convalidación \$1,906.85
 
+*Artículo adicionado DOF 11-12-2013*
+
 ##### Artículo 159.
 
 Por los servicios relacionados con el otorgamiento de las concesiones, permisos o autorizaciones señalados en la Ley de Aviación Civil, se pagarán derechos conforme a las siguientes cuotas:
@@ -3687,7 +5229,11 @@ II.- Permiso \$19,807.53
 
 No se pagará el derecho establecido en esta fracción cuando los permisos se otorguen para talleres aeronáuticos o centros de capacitación o adiestramiento que los concesionarios, permisionarios, autorizados u operadores de servicios establezcan con motivo de su propia operación o de la Ley Federal del Trabajo, así como aquellos que son parte de la Secretaría de Comunicaciones y Transportes.
 
+*Párrafo reformado DOF 18-11-2010*
+
 III. Autorización \$1,807.30
+
+*Fracción reformada DOF 11-12-2013*
 
 IV.- Permiso de aeronaves para uso agrícola \$9,903.66
 
@@ -3707,77 +5253,139 @@ Por el examen para el permiso de formación o capacitación, así como por los e
 
 No se pagarán los derechos a que se refiere este artículo cuando los servicios correspondientes sean solicitados por el personal de la Secretaría de Comunicaciones y Transportes.
 
+*Artículo adicionado DOF 13-11-2008. Reformado DOF 18-11-2010, 12-12-2011, 11-12-2013*
+
 #### Sección Séptima · Registro Público Marítimo Nacional y Servicios a la Marina Mercante
+
+*Denominación de la Sección reformada DOF 09-12-2019*
 
 ##### Artículo 162.
 
 Por la expedición de certificados de inscripción y no inscripción en el Registro Público Marítimo Nacional se pagará la cuota de . \$553.18
 
+*Artículo reformado DOF 29-12-1997, 31-12-1999, 24-12-2007, 13-11-2008, 12-12-2011*
+
 ##### Artículo 163.
 
 (Se deroga).
+
+*Artículo reformado DOF 31-12-2000, 13-11-2008. Derogado DOF 12-12-2011*
 
 ##### Artículo 164.
 
 (Se deroga).
 
+*Artículo derogado DOF 12-12-2011*
+
 ##### Artículo 165.
 
 Por la solicitud, análisis y, en su caso, resolución de trámites a cargo de la Secretaría de Comunicaciones y Transportes en sus funciones de autoridad en materia de marina mercante, se pagarán derechos conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 18-11-2015, 09-12-2019*
+
 I. (Se deroga).
+
+*Fracción reformada DOF 18-11-2015. Derogada DOF 09-12-2019*
 
 II. (Se deroga).
 
+*Fracción reformada DOF 31-12-1998, 31-12-1999, 01-01-2002, 12-12-2011, 18-11-2015. Derogada DOF 09-12-2019*
+
 III. Por la expedición de autorización para la permanencia de artefactos navales y permiso para servicio de dragado en zonas marinas mexicanas, por unidad de arqueo bruto o fracción de registro internacional:
+
+*Párrafo reformado DOF 09-12-2019*
 
 a). Hasta 500 unidades de arqueo bruto \$10.9092
 
+*Inciso reformado DOF 09-12-2019*
+
 b). De 500.01 hasta 1,000 unidades de arqueo bruto \$9.0195
+
+*Inciso reformado DOF 09-12-2019*
 
 c). De 1,000.01 hasta 5,000 unidades de arqueo bruto \$7.4940
 
+*Inciso reformado DOF 09-12-2019*
+
 d). De 5,000.01 hasta 15,000 unidades de arqueo bruto \$5.6183
+
+*Inciso reformado DOF 09-12-2019*
 
 e) De 15,000.01 en adelante \$3.7423
 
+*Fracción con incisos reformada DOF 31-12-1998*
+
 IV. (Se deroga).
+
+*Fracción derogada DOF 09-12-2019*
 
 V. (Se deroga).
 
+*Fracción reformada DOF 31-12-1999. Derogada DOF 09-12-2019*
+
 VI. Por la expedición del permiso de navegación para embarcaciones mercantes extranjeras de carga en general, o mixto incluyendo el de pasajeros, por unidad de arqueo bruto o fracción de registro internacional:
+
+*Párrafo reformado DOF 09-12-2019*
 
 a). Hasta 500 unidades de arqueo bruto \$40.82
 
+*Inciso reformado DOF 09-12-2019*
+
 b). De 500.01 hasta 1,000 unidades de arqueo bruto \$33.83
+
+*Inciso reformado DOF 09-12-2019*
 
 c). De 1,000.01 hasta 5,000 unidades de arqueo bruto \$28.36
 
+*Inciso reformado DOF 09-12-2019*
+
 d). De 5,000.01 hasta 15,000 unidades de arqueo bruto \$21.30
+
+*Inciso reformado DOF 09-12-2019*
 
 e). De 15,000.01 en adelante \$14.17
 
+*Fracción reformada DOF 01-01-2002*
+
 VII. Por la expedición del permiso especial para servicio de pasajeros a partir de 2 unidades de arqueo bruto, por unidad de arqueo bruto o fracción \$9.62
+
+*Fracción reformada DOF 18-11-2015, 09-12-2019*
 
 VIII. (Se deroga).
 
+*Fracción derogada DOF 12-12-2011*
+
 IX. (Se deroga).
+
+*Fracción derogada DOF 12-12-2011*
 
 X. (Se deroga).
 
+*Fracción reformada DOF 29-12-1997. Derogada DOF 09-12-2019*
+
 XI. (Se deroga).
+
+*Fracción adicionada DOF 01-01-2002. Derogada DOF 12-12-2011*
 
 XII. (Se deroga).
 
+*Fracción adicionada DOF 01-01-2002. Derogada DOF 09-12-2019*
+
 XIII. (Se deroga).
+
+*Fracción adicionada DOF 01-01-2002. Derogada DOF 09-12-2019*
 
 ##### Artículo 165-A.
 
 (Se deroga).
 
+*Artículo reformado DOF 31-12-1999, 01-01-2002. Derogado DOF 12-12-2011*
+
 ##### Artículo 166.
 
 No pagarán los derechos a que se refiere el artículo 165 de esta Ley, las embarcaciones o artefactos navales siguientes:
+
+*Párrafo reformado DOF 01-01-2002, 18-11-2015*
 
 I.- Las dedicadas exclusivamente a fines humanitarios o científicos.
 
@@ -3787,11 +5395,15 @@ II.- Las pertenecientes al Gobierno Federal, que estén dedicadas a servicios of
 
 Por el estudio y trámite de la solicitud y, en su caso, expedición, prórroga, renovación, modificación, ampliación o cesión de concesiones, permisos o autorizaciones para el uso o aprovechamiento de obras marítimo portuarias; así como para la prestación de servicios portuarios en las vías generales de comunicación por agua, se pagará el derecho de solicitud correspondiente, conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 24-12-2007*
+
 I. Concesión de bienes sujetos al régimen de dominio público de la Federación, destinados a la administración portuaria integral o a la construcción, operación y explotación de terminales marinas e instalaciones portuarias \$67,939.75
 
 II. Permiso para la prestación de servicios portuarios o para la construcción y uso de embarcaderos, atracaderos, botaderos y demás similares en las vías generales de comunicación por agua \$17,257.42
 
 III. Autorización para la construcción de obras marítimas y de dragado \$54,133.79
+
+*Artículo reformado DOF 30-12-2002, 21-12-2005*
 
 ##### Artículo 168.
 
@@ -3809,15 +5421,21 @@ IV.- Las instalaciones de señales marítimas y maniobras de rescate.
 
 (Se deroga).
 
+*Artículo adicionado DOF 01-01-2002. Derogado DOF 12-12-2011*
+
 ##### Artículo 168-B.
 
 Por otorgar permisos, o la renovación de éstos, para la explotación de embarcaciones en servicio de navegación de cabotaje, se pagará anualmente el derecho de servicio de navegación de cabotaje, por cada embarcación conforme a las cuotas siguientes:
+
+*Párrafo reformado DOF 09-12-2019*
 
 I. Cruceros turísticos:
 
 a). Embarcaciones de pasajeros, de hasta 499.99 unidades de arqueo bruto, equipadas para brindar servicios de pernocta, descanso y recreativos a bordo y en
 
 puerto \$19,227.96
+
+*Inciso reformado DOF 09-12-2019*
 
 b). Embarcaciones de 500 hasta 1,000 unidades de arqueo bruto \$40,203.89
 
@@ -3828,6 +5446,8 @@ bruto \$53,314.91
 d). Embarcaciones de más de 5,000.01 unidades de arqueo bruto \$62,054.91
 
 II. Transporte de pasajeros en navegación de cabotaje:
+
+*Párrafo reformado DOF 09-12-2019*
 
 a). Embarcaciones cuya capacidad sea hasta 3.5 unidades de arqueo
 
@@ -3841,75 +5461,127 @@ c). Embarcaciones de 500 o más unidades de arqueo bruto \$3,418.09
 
 III. (Se deroga).
 
+*Fracción derogada DOF 09-12-2019*
+
 IV. (Se deroga).
+
+*Fracción derogada DOF 12-12-2011*
+
+*Artículo adicionado DOF 30-12-2002*
 
 ##### Artículo 168-C.
 
 (Se deroga).
 
+*Artículo adicionado DOF 30-12-2002. Derogado DOF 09-12-2019*
+
 ##### Artículo 169.
 
 (Se deroga).
+
+*Artículo reformado DOF 29-12-1997, 27-12-2006, 12-12-2011, 18-11-2015. Derogado DOF 09-12-2019*
 
 ##### Artículo 169-A.
 
 (Se deroga).
 
+*Artículo derogado DOF 09-12-2019*
+
 ##### Artículo 170.
 
 Por los servicios que presta la autoridad competente a embarcaciones nacionales o extranjeras en horario ordinario de operación, que efectúen cualquier clase de navegación de altura o cabotaje, se pagará el derecho por cada autorización de arribo, despacho, maniobra de fondeo o enmienda, cuando sea a solicitud del particular, conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 31-12-2000, 01-01-2002, 11-12-2013, 09-12-2019*
+
 I.- De más de 3 hasta 20 unidades de arqueo bruto \$320.67
+
+*Fracción reformada DOF 01-01-2002*
 
 II. De más de 20 hasta 100 unidades de arqueo bruto \$483.08
 
+*Fracción reformada DOF 09-12-2019*
+
 III. De más de 100 hasta 500 unidades de arqueo bruto \$792.05
+
+*Fracción reformada DOF 09-12-2019*
 
 IV. De más de 500 hasta 1,000 unidades de arqueo bruto \$1,612.07
 
+*Fracción reformada DOF 09-12-2019*
+
 V. De más de 1,000 hasta 15,000 unidades de arqueo bruto \$3,233.51
+
+*Fracción reformada DOF 11-12-2013, 09-12-2019*
 
 VI. De más de 15,000 hasta 25,000 unidades de arqueo bruto \$4,119.63
 
+*Fracción adicionada DOF 11-12-2013. Reformada DOF 09-12-2019*
+
 VII. De más de 25,000 hasta 50,000 unidades de arqueo bruto \$4,751.68
+
+*Fracción adicionada DOF 11-12-2013. Reformada DOF 09-12-2019*
 
 VIII. De más de 50,000 unidades de arqueo bruto \$5,729.37
 
+*Fracción adicionada DOF 11-12-2013. Reformada DOF 09-12-2019*
+
 En los casos señalados en la fracción I y cuando la embarcación se utilice para el servicio de carga y pasaje en navegación interior, se pagará el 50% de la cuota establecida.
+
+*Párrafo reformado DOF 31-12-1999*
 
 Cuando los servicios se presten en días inhábiles o fuera del horario ordinario de operación se pagará el doble de las cuotas señaladas, aplicable a cada caso, salvo lo previsto en la fracción I.
 
+*Párrafo reformado DOF 31-12-1999, 30-12-2002, 27-12-2006*
+
 Para los efectos de este artículo, se entenderá que el horario ordinario de operación comprende de lunes a viernes de 9:00 a las 14:30 horas.
+
+*Párrafo reformado DOF 31-12-1999*
 
 No se pagará el derecho a que se refiere este artículo por las embarcaciones que hagan navegación fluvial, lacustre, interior de puertos que estén dedicadas a la pesca comercial.
 
 No pagarán el derecho a que se refiere este artículo, las embarcaciones nacionales, de hasta 30 unidades de arqueo bruto que se dediquen a las actividades pesqueras.
 
+*Párrafo adicionado DOF 01-01-2002*
+
 El pago que deba realizarse a la autoridad competente por los servicios anteriormente descritos, podrá ser efectuado en su totalidad previo a la autorización del despacho de la embarcación del puerto de que se trate.
+
+*Párrafo adicionado DOF 11-12-2013. Reformado DOF 09-12-2019*
 
 ##### Artículo 170-A.
 
 (Se deroga).
 
+*Artículo reformado DOF 31-12-1999, 30-12-2002. Derogado DOF 09-12-2019*
+
 ##### Artículo 170-B.
 
 (Se deroga).
+
+*Artículo reformado DOF 31-12-1999, 01-12-2004. Derogado DOF 09-12-2019*
 
 ##### Artículo 170-C.
 
 (Se deroga).
 
+*Artículo reformado DOF 27-12-2006. Derogado DOF 09-12-2019*
+
 ##### Artículo 170-D.
 
 (Se deroga).
+
+*Artículo reformado DOF 30-12-2002, 01-12-2004. Derogado DOF 09-12-2019*
 
 ##### Artículo 170-E.
 
 (Se deroga).
 
+*Artículo reformado DOF 31-12-1999, 27-12-2006. Derogado DOF 09-12-2019*
+
 ##### Artículo 170-F.
 
 (Se deroga).
+
+*Artículo reformado DOF 27-12-2006. Derogado DOF 12-12-2011*
 
 ##### Artículo 170-G.
 
@@ -3917,23 +5589,35 @@ Por el estudio, trámite y, en su caso, la expedición del certificado de cumpli
 
 portuaria \$4,058.44
 
+*Artículo adicionado DOF 01-12-2004. Reformado DOF 11-12-2013, 09-12-2019*
+
 ##### Artículo 170-H.
 
 (Se deroga).
+
+*Artículo adicionado DOF 01-12-2004. Derogado DOF 09-12-2019*
 
 ##### Artículo 170-I.
 
 (Se deroga).
 
+*Artículo adicionado DOF 01-12-2004. Derogado DOF 09-12-2019*
+
 ##### Artículo 170-J.
 
 (Se deroga).
+
+*Artículo adicionado DOF 01-12-2004. Derogado DOF 09-12-2019*
 
 ##### Artículo 171.
 
 Por la expedición y en su caso reposición de los siguientes documentos, se pagará el derecho correspondiente, conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 09-12-2019*
+
 I. (Se deroga).
+
+*Fracción derogada DOF 09-12-2019*
 
 II.- Títulos profesionales al personal de la marina mercante nacional, tanto de cubierta como de máquinas \$1,149.29
 
@@ -3945,9 +5629,13 @@ especializados \$1,532.63
 
 V. Documento oficial para poder ejercer como tripulante en la categoría inmediata superior a bordo de las embarcaciones mercantes mexicanas:
 
+*Párrafo reformado DOF 31-12-1999, 09-12-2019*
+
 a). Personal subalterno, para ejercer un cargo que requiera certificado de
 
 competencia \$766.02
+
+*Inciso reformado DOF 09-12-2019*
 
 b).- Personal titulado \$1,149.29
 
@@ -3955,21 +5643,35 @@ VI.- Expedición de refrendos de títulos a oficialidad de la marina mercante \$
 
 VII. Por la expedición de la autorización para prestar el servicio de pilotaje \$861.29
 
+*Fracción reformada DOF 18-11-2015*
+
 ##### Artículo 171-A.
 
 Por la autorización para ejercer como Agente Naviero Consignatario de Buques, Agente Naviero General o Agente Naviero Protector, se pagará el derecho de agente naviero, conforme a las siguientes cuotas:
+
+*Párrafo reformado DOF 24-12-2007*
 
 I. Por la expedición de la autorización de Agente Naviero Consignatario de Buques en:
 
 a). Navegación de Altura \$10,201.61
 
+*Inciso reformado DOF 31-12-2000*
+
 b). Navegación de Cabotaje \$7,286.50
+
+*Inciso reformado DOF 31-12-2000*
 
 c). (Se deroga).
 
+*Inciso derogado DOF 18-11-2010*
+
 d). (Se deroga).
 
+*Inciso derogado DOF 18-11-2010*
+
 II. Por la expedición de la autorización para actuar como Agente Naviero General o Agente Naviero Protector \$20,745.25
+
+*Fracción reformada DOF 24-12-2007*
 
 ##### Artículo 171-B.
 
@@ -3981,17 +5683,25 @@ II. Para ejercer como instructor en instituciones educativas particulares, o su
 
 renovación \$1,269.62
 
+*Artículo adicionado DOF 31-12-1999. Derogado DOF 18-11-2010. Adicionado DOF 18-11-2015*
+
 ##### Artículo 171-C.
 
 (Se deroga).
+
+*Artículo adicionado DOF 31-12-1999. Derogado DOF 18-11-2010*
 
 ##### Artículo 171-D.
 
 (Se deroga).
 
+*Artículo adicionado DOF 31-12-1999. Derogado DOF 18-11-2010*
+
 ##### Artículo 171-E.
 
 (Se deroga).
+
+*Artículo adicionado DOF 31-12-1999. Derogado DOF 18-11-2010*
 
 #### Sección Octava · Otorgamiento de Permisos
 
@@ -4001,13 +5711,19 @@ Por los servicios relacionados con el otorgamiento de permisos para la construcc
 
 I.- Estudios técnicos de planos, proyectos y memorias de obra, para obras e instalaciones marginales dentro del derecho de vía en carreteras y puentes de jurisdicción federal, por cada 100 metros o fracción que exceda de dicha longitud \$2,791.51
 
+*Fracción reformada DOF 29-12-1997, 31-12-1998*
+
 II.- Estudios técnicos de planos, proyectos y memorias de obra para construcción de obras por cruzamientos superficiales, subterráneos o aéreos que atraviesen carreteras y puentes de jurisdicción federal \$2,791.51
+
+*Fracción reformada DOF 29-12-1997, 31-12-1998*
 
 III.- Por la autorización para la construcción de accesos que afecten el derecho de vía de una carretera, incluyendo la supervisión de la obra, 14% sobre el costo de la misma.
 
 IV.- Por el estudio técnico del proyecto, supervisión y autorización de obras para paradores 1% Sobre el costo total de la obra
 
 V.- Por el estudio técnico de planos, proyectos y memorias de obra y expedición de la autorización para la construcción de obras e instalaciones marginales subterráneas para cables de redes de telecomunicación que se realicen dentro de los derechos de vía de carreteras, puentes o vías férreas, por kilómetro o fracción \$1,668.50
+
+*Fracción reformada DOF 31-12-1998*
 
 VI.- Por el permiso para la construcción de accesos que afecten el derecho de vía de un camino o puente de cuota, incluyendo la supervisión de la obra:
 
@@ -4159,13 +5875,19 @@ III.- Para instalar anuncios y señales publicitarias en el derecho de vía, por
 
 publicitaria \$10,081.02
 
+*Fracción reformada DOF 31-12-2000*
+
 IV.- Para construir y operar puentes sobre vías férreas \$23,769.03
 
 V.- Por el otorgamiento de permisos de maniobras de carga, descarga, estiba, desestiba, alijo, acarreo, almacenaje y transbordo que se ejecuten en el derecho de vía de las vías
 
 férreas \$14,624.77
 
+*Fracción adicionada DOF 31-12-1999*
+
 VI.- Por asignación de inicial y número, o matrícula al equipo ferroviario \$744.34
+
+*Fracción adicionada DOF 31-12-1999*
 
 ##### Artículo 172-F.
 
@@ -4179,6 +5901,8 @@ II.- Por la revalidación \$792.05
 
 Por los servicios de verificación establecidos en la Ley Reglamentaria del Servicio Ferroviario y su Reglamento, los concesionarios, permisionarios o autorizados, pagarán derechos conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 29-12-1997*
+
 I.- Por verificación especial a los concesionarios de vías férreas \$2,772.89
 
 II.- Por la verificación técnica de las condiciones físicas y mecánicas del equipo ferroviario de los concesionarios del servicio público de transporte ferroviario, por cada unidad tractiva o de arrastre \$1,188.25
@@ -4187,11 +5911,17 @@ a).- Por la expedición de la constancia de aprobación \$237.46
 
 III.- Por verificación para la construcción o reconstrucción de obras ferroviarias. \$2,772.89
 
+*Fracción adicionada DOF 29-12-1997*
+
 IV. Por la verificación de las instalaciones de los servicios auxiliares \$2,555.99
+
+*Fracción reformada DOF 21-12-2005*
 
 ##### Artículo 172-H.
 
 (Se deroga).
+
+*Artículo reformado DOF 29-12-1997, 01-01-2002, 30-12-2002. Derogado DOF 18-11-2010*
 
 ##### Artículo 172-I.
 
@@ -4223,23 +5953,37 @@ Por las autorizaciones de los servicios ferroviarios, se pagarán derechos confo
 
 I.- Manuales de sistemas de control de tránsito \$10,090.77
 
+*Artículo adicionado DOF 29-12-1997*
+
 ##### Artículo 172-K.
 
 Por el otorgamiento del permiso para construir, instalar y operar terminales interiores de carga, se pagará la cuota de \$18,614.52
+
+*Artículo adicionado DOF 01-01-2002*
 
 ##### Artículo 172-L.
 
 Por la verificación para el inicio de la operación de terminales interiores de carga, se pagará la cuota de \$15,569.69
 
+*Artículo adicionado DOF 01-01-2002*
+
 ##### Artículo 172-M.
 
 Por el trámite de la solicitud y, en su caso, registro o aprobación de tarifas o reglas de aplicación de los servicios de transporte ferroviario, servicios auxiliares ferroviarios, maniobras en zonas federales terrestres, autotransporte, transporte aéreo, servicios aeroportuarios y complementarios, autopistas y puentes, arrastre, salvamento y depósito de vehículos, cada concesionario, asignatario o permisionario, pagará derechos por cada solicitud, independientemente del número de tarifas o reglas de aplicación contenidas en la misma, conforme a la cuota de: \$1,185.54
+
+*Artículo adicionado DOF 01-01-2002. Reformado DOF 30-12-2002, 01-12-2004, 27-12-2006*
 
 ##### Artículo 172-N.
 
 Por la autorización para constituir gravámenes sobre los derechos derivados de la concesión del sistema ferroviario, se pagará la cuota de \$19,975.02
 
+*Artículo adicionado DOF 01-01-2002*
+
 ### CAPÍTULO IX · Del Instituto Federal de Telecomunicaciones
+
+*Capítulo con denominación reformado DOF 18-11-2015*
+
+> Nota: Por Decreto DOF 18-11-2015 se reformó y adicionó íntegro el actual Capítulo IX. En consecuencia, se suprimieron del anterior Capítulo IX las Secciones Primera “De los Parques Nacionales”, Segunda “De la Zona Marítimo Terrestre”, Tercera “Servicios de Flora y Fauna”, Cuarta “Impacto Ambiental”, Quinta “Prevención y Control de la Contaminación” y Sexta “Del Registro Público de la Propiedad Federal”.
 
 ##### Artículo 173.
 
@@ -4277,7 +6021,11 @@ II. Por la prórroga \$15,365.18
 
 Cuando la explotación de los servicios objeto de la concesión de bandas de frecuencias o recursos orbitales a los que se refieren los apartados A, B, fracciones I y II y C, requiera el otorgamiento de un título de concesión única, en términos del artículo 75 de la Ley Federal de Telecomunicaciones y Radiodifusión, el pago de derechos correspondiente al de bandas de frecuencias o recursos orbitales, comprenderá la expedición de la concesión única respectiva.
 
+*Párrafo reformado DOF 07-12-2016*
+
 Los estudios de solicitudes y, en su caso, la expedición de título o prórroga de concesiones o de autorizaciones de bandas de frecuencias que vayan a ser utilizadas por embajadas o durante las visitas al país de jefes de estado y misiones diplomáticas extranjeras, cuyas autorizaciones sean gestionadas por conducto de las embajadas en el país o por la Secretaría de Relaciones Exteriores, estarán exentas del pago del derecho previsto en este artículo.
+
+*Artículo adicionado DOF 18-11-2015*
 
 ##### Artículo 173-A.
 
@@ -4285,9 +6033,13 @@ Por el estudio de la solicitud y, en su caso, la autorización de arrendamiento 
 
 de \$14,632.07
 
+*Artículo adicionado DOF 18-11-2015. Reformado DOF 07-12-2016*
+
 ##### Artículo 173-B.
 
 Por el estudio de la solicitud y, en su caso, la autorización para la compartición de bandas de frecuencias entre dependencias y entidades del Ejecutivo Federal para uso público, se pagarán derechos conforme a la cuota de \$8,016.68
+
+*Artículo adicionado DOF 18-11-2015*
 
 ##### Artículo 173-C.
 
@@ -4297,13 +6049,19 @@ I. Por el otorgamiento \$14,582.96
 
 II. Por aquellas modificaciones técnicas que no impliquen la ampliación de cobertura o cambio de ubicación geográfica \$7,572.37
 
+*Artículo adicionado DOF 09-12-2019*
+
 ##### Artículo 174.
 
 Por el estudio de la solicitud y, en su caso, la autorización o modificación de cada frecuencia para la utilización de servicios auxiliares a la radiodifusión de enlace estudio-planta y control remoto, se pagarán derechos conforme a la cuota de \$12,185.86
 
+*Artículo adicionado DOF 18-11-2015*
+
 ##### Artículo 174-A.
 
 Por el estudio de la solicitud y, en su caso, la autorización para el acceso a la multiprogramación, se pagarán derechos conforme a la cuota de \$15,184.95
+
+*Artículo adicionado DOF 18-11-2015*
 
 ##### Artículo 174-B.
 
@@ -4323,35 +6081,61 @@ b). Por la prórroga \$9,181.56
 
 III. Para uso público, por la prórroga \$8,916.74
 
+*Fracción adicionada DOF 09-12-2019*
+
+*Artículo adicionado DOF 18-11-2015*
+
 ##### Artículo 174-C.
 
 Por el estudio y, en su caso, la autorización de las solicitudes de modificaciones técnicas, administrativas, operativas y legales de los títulos de concesión en materia de telecomunicaciones y radiodifusión, o cualquier otra autorización relacionada con las características citadas, se pagarán derechos conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 07-12-2016*
+
 I. (Se deroga).
+
+*Fracción derogada DOF 09-12-2019*
 
 II. Por el cambio de la titularidad por cesión de derechos \$18,181.88
 
 III. (Se deroga).
 
+*Fracción derogada DOF 09-12-2019*
+
 IV. Por la prestación de servicios adicionales para concesiones que hagan uso del espectro radioeléctrico \$22,931.29
+
+*Fracción reformada DOF 09-12-2019*
 
 V. Por la prestación de servicios adicionales para concesiones que no hagan uso del espectro radioeléctrico \$8,384.33
 
+*Fracción reformada DOF 09-12-2019*
+
 VI. Por la ampliación de plazos para el cumplimiento de obligaciones establecidas en cada título de concesión o en cada autorización \$1,276.79
+
+*Fracción reformada DOF 07-12-2016, 09-12-2019*
 
 VII. Por cualquier supuesto de suscripción o enajenación de acciones o partes sociales que requiera autorización en términos de la Ley Federal de Telecomunicaciones y Radiodifusión \$13,094.92
 
 VIII. Por las modificaciones a cada estación de radiodifusión que requiera de estudio técnico, tales como potencia, ubicación de planta transmisora, instalación y operación de equipo complementario de zona de sombra, cambio de altura del centro eléctrico y horario de operación tratándose de estaciones de amplitud modulada \$12,185.86
 
+*Fracción reformada DOF 07-12-2016, 09-12-2019*
+
 IX. Por las modificaciones a cada estación de radiodifusión que no requiera de estudio técnico, tal como distintivo de llamada \$6,665.06
+
+*Fracción reformada DOF 07-12-2016, 09-12-2019*
 
 X. Por el cambio o el intercambio, por título de concesión involucrado en la operación de que se trate, de canal, frecuencias, bandas de frecuencias o recursos
 
 orbitales \$14,667.55
 
+*Fracción reformada DOF 09-12-2019*
+
 XI. (Se deroga).
 
+*Fracción derogada DOF 07-12-2016*
+
 XII. Por la transición a concesión única o la consolidación de una o más concesiones para instalar, operar y explotar una red pública de telecomunicaciones \$13,810.08
+
+*Artículo adicionado DOF 18-11-2015*
 
 ##### Artículo 174-D.
 
@@ -4361,17 +6145,23 @@ I. Por la autorización \$7,179.28
 
 II. Por la prórroga \$3,945.74
 
+*Artículo adicionado DOF 18-11-2015*
+
 ##### Artículo 174-E.
 
 Por el estudio y, en su caso, aprobación de las solicitudes de modificaciones técnicas, administrativas, legales y otras, de permisos o autorizaciones para establecer y operar o explotar una comercializadora de servicios de telecomunicaciones, se pagarán derechos conforme a las siguientes cuotas:
 
 I. (Se deroga).
 
+*Fracción derogada DOF 09-12-2019*
+
 II. Por cambio en la titularidad por cesión o transferencia de derechos, según
 
 corresponda \$3,488.78
 
 III. (Se deroga).
+
+*Fracción derogada DOF 09-12-2019*
 
 IV. Por la ampliación de plazos para el cumplimiento de obligaciones \$1,276.79
 
@@ -4381,6 +6171,8 @@ servicios \$1,432.23
 
 VI. Por modificaciones en las características técnicas \$1,675.22
 
+*Artículo adicionado DOF 18-11-2015*
+
 ##### Artículo 174-F.
 
 Por el estudio de la solicitud y, en su caso, expedición de autorización o prórroga para instalar, operar o explotar estaciones terrenas para transmitir señales satelitales, se pagarán derechos conforme a las siguientes cuotas:
@@ -4389,11 +6181,15 @@ I. Por la expedición de la autorización \$4,289.49
 
 II. Por la prórroga \$3,287.27
 
+*Artículo adicionado DOF 18-11-2015*
+
 ##### Artículo 174-G.
 
 Por el estudio y, en su caso, aprobación de las solicitudes de modificaciones técnicas, administrativas, operativas y legales de las autorizaciones para instalar, operar o explotar estaciones terrenas para transmitir señales satelitales, o de permisos para instalar y operar estaciones terrenas transmisoras, se pagarán derechos conforme a las siguientes cuotas:
 
 I. (Se deroga).
+
+*Fracción derogada DOF 09-12-2019*
 
 II. Por cambio en la titularidad por cesión o transferencia de derechos, según
 
@@ -4401,9 +6197,13 @@ corresponda \$3,488.78
 
 III. (Se deroga).
 
+*Fracción derogada DOF 09-12-2019*
+
 IV. Por la ampliación de plazos para el cumplimiento de obligaciones \$1,276.79
 
 V. Por modificación en las características técnicas y de operación \$2,814.94
+
+*Artículo adicionado DOF 18-11-2015*
 
 ##### Artículo 174-H.
 
@@ -4413,19 +6213,29 @@ I. Por la expedición de autorización \$11,137.38
 
 II. Por la prórroga \$6,313.22
 
+*Artículo adicionado DOF 18-11-2015*
+
 ##### Artículo 174-I.
 
 Por el estudio y, en su caso, aprobación de las solicitudes de modificaciones técnicas, administrativas y legales de las concesiones y autorizaciones para explotar los derechos de emisión y recepción de señales y bandas de frecuencias asociadas a sistemas satelitales extranjeros que cubran y puedan prestar servicios en el territorio nacional, se pagarán derechos conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 09-12-2019*
+
 I. (Se deroga).
+
+*Fracción derogada DOF 09-12-2019*
 
 II. Por el cambio en la titularidad por transferencia de derechos \$3,488.78
 
 III. (Se deroga).
 
+*Fracción derogada DOF 09-12-2019*
+
 IV. Por la ampliación de plazos para el cumplimiento de obligaciones establecidas en la autorización \$1,276.79
 
 V. Por modificación en las características técnicas \$3,895.59
+
+*Artículo adicionado DOF 18-11-2015*
 
 ##### Artículo 174-J.
 
@@ -4437,6 +6247,8 @@ II. Por el certificado de homologación definitivo \$2,727.57
 
 III. Por la renovación o ampliación de los certificados previstos en las fracciones anteriores, según corresponda \$2,123.12
 
+*Artículo adicionado DOF 18-11-2015*
+
 ##### Artículo 174-K.
 
 Por el estudio de la solicitud y, en su caso, la expedición de certificados de aptitud para instalar y operar estaciones radioeléctricas civiles, se pagarán derechos conforme a las siguientes cuotas:
@@ -4447,27 +6259,43 @@ II. Por Exámenes \$744.02
 
 III. Por Revalidación \$1,077.66
 
+*Artículo adicionado DOF 18-11-2015*
+
 ##### Artículo 174-L.
 
 Para los efectos de los artículos 5, fracciones I y III, 173, 174-A, 174-B y 174-C, se estará a lo siguiente:
+
+*Párrafo reformado DOF 07-12-2016, 09-12-2019*
 
 I. Tratándose de las concesiones para uso público y social, previstas en el artículo 173, se pagará el 20% de las cuotas establecidas en el apartado C del mismo.
 
 II. Tratándose de las concesiones para uso social y público, previstas en el artículo 174-B, se pagará el 20% de las cuotas establecidas en las fracciones II y III del mismo, respectivamente.
 
+*Fracción reformada DOF 09-12-2019*
+
 III. No se pagarán los derechos a que se refieren los artículos 5, fracciones I y III, 173, 174-A, 174-B y 174-C, cuando el servicio se vincule a concesiones para uso social comunitario o indígena.
+
+*Fracción reformada DOF 07-12-2016, 09-12-2019*
 
 IV. Tratándose de las modificaciones de concesiones para uso público y social previstas en el artículo 174-C, se pagará el 50% de las cuotas establecidas en el mismo, según corresponda.
 
 V. (Se deroga).
 
+*Fracción derogada DOF 09-12-2019*
+
+*Artículo adicionado DOF 18-11-2015*
+
 ##### Artículo 174-L-1.
 
 Por el estudio y, en su caso, la expedición de licencia de estación de radio a bordo de barcos y/o aeronaves \$1,622.01
 
+*Artículo adicionado DOF 09-12-2019*
+
 ##### Artículo 174-L-2.
 
 Por el estudio y, en su caso, la asignación de códigos de identidad del servicio móvil marítimo MMSI \$1,622.01
+
+*Artículo adicionado DOF 09-12-2019*
 
 ##### Artículo 174-L-3.
 
@@ -4479,9 +6307,13 @@ II. Por la revalidación de la acreditación \$2,933.26
 
 III. Por la acreditación de perito en una segunda especialidad \$2,656.36
 
+*Artículo adicionado DOF 09-12-2019*
+
 ##### Artículo 174-M.
 
 El pago de los derechos a que se refiere este capítulo se realizará sin perjuicio del pago de las contraprestaciones que resulten aplicables de conformidad con la Ley Federal de Telecomunicaciones y Radiodifusión y de los derechos por el uso, goce o explotación del espectro radioeléctrico que correspondan.
+
+*Artículo adicionado DOF 18-11-2015*
 
 ##### Artículo 174-N.
 
@@ -4517,13 +6349,19 @@ Por el trámite de la solicitud y, en su caso, el otorgamiento del permiso de ex
 
 No se pagará este derecho por los permisos que soliciten la Federación, las Entidades Federativas o los Municipios.
 
+*Artículo reformado DOF 01-12-2004*
+
 ##### Artículo 177.
 
 Por los servicios de expedición de cédula individual de registro de objeto, permisos y dictámenes que presta la Secretaría de Educación Pública en materia de monumentos y zonas arqueológicas, se pagarán derechos conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 29-12-1997*
+
 I.- Expedición de cédula individual de registro de objeto \$16.62
 
 Se exceptúa del pago de derechos previsto en esta fracción a las asociaciones civiles, juntas vecinales y uniones de campesinos, autorizados por el Instituto Nacional de Antropología e Historia como órganos auxiliares para preservar el patrimonio cultural de la Nación; así como a dependencias y entidades de los gobiernos Federal, Estatal y Municipal.
+
+*Fracción reformada DOF 29-12-1997*
 
 II.- Permisos:
 
@@ -4541,19 +6379,27 @@ b) Para establecer delimitación de inmuebles privados con monumentos y zonas ar
 
 (Se deroga).
 
+*Artículo reformado DOF 29-12-1997, 31-12-1998. Derogado DOF 01-12-2004*
+
 ##### Artículo 178-A.
 
 (Se deroga).
 
+*Artículo reformado DOF 29-12-1997. Derogado DOF 01-12-2004*
+
 ##### Artículo 178-B.
 
 (Se deroga).
+
+*Artículo reformado DOF 29-12-1997. Derogado DOF 01-12-2004*
 
 ##### Artículo 179.
 
 Por los servicios de registros, permisos y dictámenes que prestan los Institutos Nacionales de Antropología e Historia o de Bellas Artes y Literatura en materia de monumentos y zonas históricas y artísticas, se pagarán derechos conforme a las siguientes cuotas:
 
 I. (Se deroga).
+
+*Fracción derogada DOF 18-11-2010*
 
 II.- Permisos.
 
@@ -4575,9 +6421,13 @@ inmueble. \$147.35
 
 (Se deroga).
 
+*Artículo derogado DOF 12-12-2011*
+
 ##### Artículo 181.
 
 (Se deroga).
+
+*Artículo derogado DOF 31-12-1998*
 
 ##### Artículo 182.
 
@@ -4595,35 +6445,57 @@ Por los servicios que se presten en materia de derechos de autor, se pagarán de
 
 I. Recepción, examen, estudio y, en su caso, registro de cada obra literaria o artística, o de una obra derivada o versión \$279.79
 
+*Fracción reformada DOF 31-12-1999, 13-11-2008*
+
 II. Recepción, examen, estudio y, en su caso, registro de las características gráficas y distintivas de cada obra \$279.79
+
+*Fracción reformada DOF 31-12-1999, 13-11-2008*
 
 III. Recepción, examen, estudio y, en su caso, registro de cada fonograma, videograma o
 
 libro \$279.79
 
+*Fracción reformada DOF 31-12-1999, 13-11-2008*
+
 IV. Búsqueda y expedición de cada constancia de antecedentes o datos de registro o de inscripción \$199.19
+
+*Fracción reformada DOF 31-12-1999, 13-11-2008*
 
 V. Recepción, examen, estudio y, en su caso, inscripción de cada convenio o
 
 contrato \$1,471.20
 
+*Fracción reformada DOF 31-12-1999*
+
 VI. Inscripción de cada poder otorgado para gestionar ante el Instituto Nacional del Derecho de Autor, cuando la representación conferida abarque todos los asuntos del
 
 mandante \$1,471.20
 
+*Fracción reformada DOF 31-12-1999*
+
 VII. Recepción, examen y estudio de cada acto, documento, convenio o contrato, que en cualquier forma confiera, modifique, transmita, grave o extinga derechos patrimoniales de autor y, en su caso, inscripción de la anotación marginal correspondiente \$2,205.59
+
+*Fracción reformada DOF 31-12-1999*
 
 VIII. Recepción, examen, estudio y, en su caso, inscripción de cada acta, documento, escritura y estatutos de las sociedades de gestión colectiva \$2,205.59
 
+*Fracción reformada DOF 31-12-1999*
+
 IX. Recepción, examen, estudio y, en su caso, inscripción de cada convenio o contrato celebrado por las sociedades de gestión colectiva \$1,951.53
+
+*Fracción reformada DOF 31-12-1999*
 
 X. Inscripción de cada poder especial que se otorgue a las sociedades de gestión colectiva para el cobro de percepciones derivadas de los derechos de autor o derechos
 
 conexos \$927.93
 
+*Fracción reformada DOF 31-12-1999*
+
 XI. Inscripción de cada poder que autorice la gestión individual de derechos
 
 patrimoniales \$1,848.45
+
+*Fracción reformada DOF 31-12-1999*
 
 XII. Por la recepción y estudio del escrito de queja dentro del procedimiento de avenencia y, en su caso, por la realización de la primera audiencia en el procedimiento de
 
@@ -4631,21 +6503,39 @@ avenencia \$512.17
 
 Tratándose de las subsecuentes audiencias, por la celebración de cada una se pagará el 50% de la cuota establecida en esta fracción.
 
+*Fracción reformada DOF 31-12-1999, 13-11-2008, 27-11-2009*
+
 XIII. (Se deroga).
+
+*Fracción reformada DOF 31-12-1999. Derogada DOF 12-12-2011*
 
 XIV. Solicitud y dictamen de reservas de derechos al uso exclusivo de títulos de publicaciones o difusiones periódicas \$2,218.13
 
+*Fracción reformada DOF 31-12-1999*
+
 XV. Solicitud y dictamen de la renovación de reservas de derechos al uso exclusivo de títulos de publicaciones o difusiones periódicas \$1,164.34
+
+*Fracción reformada DOF 31-12-1999*
 
 XVI. Solicitud y dictamen de reservas de derechos al uso exclusivo de personajes ficticios o simbólicos, personajes humanos de caracterización, nombres artísticos, denominaciones de grupos artísticos o promociones publicitarias \$4,381.03
 
+*Fracción reformada DOF 31-12-1999*
+
 XVII. Solicitud y dictamen de la renovación de reservas de derechos al uso exclusivo de personajes ficticios o simbólicos, personajes humanos de caracterización, nombres artísticos y denominaciones de grupos artísticos \$2,291.07
+
+*Fracción reformada DOF 31-12-1999*
 
 XVIII. Solicitud de análisis y búsqueda de antecedentes de títulos, nombres o denominaciones de publicaciones o difusiones periódicas, nombres artísticos o denominaciones de grupos artísticos \$233.95
 
+*Fracción reformada DOF 31-12-1999, 13-11-2008*
+
 XIX. Solicitud de análisis y búsqueda de antecedentes de nombres y características de personajes humanos de caracterización, personajes ficticios o simbólicos, o promociones publicitarias \$377.21
 
+*Fracción reformada DOF 31-12-1999*
+
 XX. Solicitud y dictamen de anotaciones marginales en los expedientes de reservas de derechos al uso exclusivo \$1,164.34
+
+*Fracción reformada DOF 31-12-1999*
 
 XXI. Respecto del Número Internacional Normalizado del Libro (ISBN):
 
@@ -4655,21 +6545,37 @@ b). Por la expedición de cada certificado o constancia \$173.43
 
 No se pagarán los derechos a que se refiere esta fracción cuando se trate de reproducciones en formato Braille, siempre que se realicen sin fines de lucro y con el objeto exclusivo de hacerlas accesibles a las personas con discapacidad visual.
 
+*Fracción reformada DOF 31-12-1999, 13-11-2008. Reformada con incisos DOF 12-12-2011*
+
 XXII. (Se deroga).
+
+*Fracción reformada DOF 31-12-1999. Derogada DOF 12-12-2011*
 
 XXIII. (Se deroga).
 
+*Fracción reformada DOF 31-12-1999. Derogada DOF 12-12-2011*
+
 XXIV. Recepción, examen, estudio y, en su caso, inscripción de la anotación marginal correspondiente, de cualquier acto o instrumento que tenga por efecto la revocación del poder otorgado, previamente inscrito \$2,059.69
+
+*Fracción adicionada DOF 31-12-1998. Reformada DOF 31-12-1999*
 
 XXV. Solicitud, dictamen y, en su caso, expedición de la autorización de apoderado para la gestión individual de derechos patrimoniales \$2,170.34
 
+*Fracción adicionada DOF 31-12-1998. Reformada DOF 31-12-1999*
+
 XXVI. Solicitud de práctica de visita de inspección a establecimientos comerciales a petición de parte \$871.01
 
+*Fracción adicionada DOF 13-11-2008*
+
 XXVII. Por la expedición de cada certificado o constancia relacionados con el Número Internacional Normalizado para Publicaciones Periódicas (ISSN) \$173.43
+
+*Fracción adicionada DOF 12-12-2011*
 
 No se pagará el derecho por registro de obras a que se refiere este artículo, cuando se trate de libros de texto editados por la Federación, las entidades federativas, los municipios o por sus organismos descentralizados.
 
 Para los efectos de la aplicación de lo señalado en la fracción V de este artículo, cuando se presenten para examen, estudio y, en su caso, inscripción, contratos impresos en los cuales no exista variación en sus cláusulas y se trate de un mismo contratante, se pagará íntegro el derecho correspondiente al primer contrato y se reducirá en un 50% la cuota del derecho correspondiente sobre los sucesivos.
+
+*Artículo reformado DOF 29-12-1997*
 
 #### Sección Tercera · Registro y Ejercicio Profesional
 
@@ -4707,7 +6613,11 @@ original \$39.47
 
 e). En relación con Federaciones de Colegios de Profesionistas. \$1,210.56
 
+*Inciso adicionado DOF 31-12-2000*
+
 f). Inscripción de asociado a una Federación de Colegios de Profesionistas que no figure en el registro original \$1,210.56
+
+*Inciso adicionado DOF 31-12-2000*
 
 VIII. Expedición de duplicado de cédula o de autorización para el ejercicio de una
 
@@ -4725,9 +6635,13 @@ XII. Constancias de antecedentes profesionales. \$398.62
 
 XIII. Registro de Federación de Colegios de Profesionistas \$13,455.74
 
+*Fracción adicionada DOF 31-12-2000*
+
 ##### Artículo 185-A.
 
 (Se deroga).
+
+*Artículo adicionado DOF 01-01-2002. Derogado DOF 18-11-2010*
 
 #### Sección Cuarta · Servicios de Educación
 
@@ -4735,23 +6649,37 @@ XIII. Registro de Federación de Colegios de Profesionistas \$13,455.74
 
 Se pagarán derechos por los servicios que presta la Secretaría de Educación Pública, conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 30-12-2002*
+
 I.- Por solicitud, estudio y resolución del trámite de:
 
 a) Reconocimiento de validez oficial de estudios de tipo superior \$11,317.55
 
 b) Cambios a cada plan y programa de estudio de tipo superior con reconocimiento de validez oficial \$4,891.62
 
+*Inciso reformado DOF 01-01-2002*
+
 c). Cambio o ampliación de domicilio, o establecimiento de un plantel adicional, respecto de cada plan de estudios con reconocimiento de validez
 
 oficial \$4,275.69
 
+*Inciso adicionado DOF 01-01-2002*
+
+*Fracción reformada DOF 29-12-1997, 31-12-1999*
+
 II.- Por solicitud, estudio y resolución del trámite de autorización para impartir educación preescolar, primaria, secundaria, normal y demás para la formación de maestros, sea cual fuere la modalidad \$1,235.23
 
+*Fracción reformada DOF 29-12-1997, 21-12-2005*
+
 III.- Por solicitud, estudio y resolución del trámite de reconocimiento de validez oficial de estudios de los niveles medio superior o equivalente y de formación para el trabajo, sea cual fuere la modalidad \$1,235.23
+
+*Fracción adicionada DOF 29-12-1997. Reformada DOF 21-12-2005*
 
 IV.- Acreditación y certificación a estudiantes de preparatoria abierta, por
 
 examen \$77.30
+
+*Fracción derogada DOF 31-12-1999. Adicionada DOF 31-12-2000*
 
 V.- Exámenes profesionales o de grado:
 
@@ -4759,7 +6687,11 @@ a) De tipo superior \$245.33
 
 b) De tipo medio superior \$123.13
 
+*Inciso reformado DOF 31-12-1999*
+
 VI.- Exámenes a título de suficiencia:
+
+*Párrafo reformado DOF 31-12-1999*
 
 a) De educación primaria \$48.49
 
@@ -4767,15 +6699,25 @@ b) De educación secundaria y de educación media superior, por
 
 materia \$27.59
 
+*Inciso reformado DOF 31-12-1999*
+
 c) De tipo superior, por materia \$90.42
+
+*Inciso reformado DOF 31-12-1999*
 
 d) Del Instituto Nacional de Bellas Artes y Literatura, por materia \$118.14
 
+*Inciso reformado DOF 31-12-1999*
+
 e) (Se deroga).
+
+*Inciso adicionado DOF 29-12-1997. Derogado DOF 31-12-2003*
 
 VII. Exámenes extraordinarios, por materia:
 
 a) De educación secundaria y de educación media superior \$22.53
+
+*Inciso reformado DOF 31-12-1999*
 
 b) De tipo superior \$90.44
 
@@ -4787,15 +6729,25 @@ a) De tipo superior \$238.71
 
 b) De educación secundaria y de educación media superior \$57.73
 
+*Inciso reformado DOF 31-12-1999*
+
 c).- De capacitación para el trabajo industrial \$39.43
 
 IX. (Se deroga).
 
+*Fracción derogada DOF 31-12-1999. Adicionada DOF 01-01-2002. Derogada DOF 24-12-2007*
+
 X.- Por la solicitud de acreditación y certificación de conocimientos, por cada certificado de competencia ocupacional en capacitación para el trabajo industrial \$643.95
+
+*Fracción derogada DOF 31-12-1999. Adicionada DOF 31-12-2000*
 
 XI.- Expedición de duplicado de certificados de terminación de estudios:
 
+*Párrafo reformado DOF 31-12-1999*
+
 a) De educación básica y de educación media superior \$57.73
+
+*Inciso reformado DOF 31-12-1999*
 
 b) De tipo superior \$181.35
 
@@ -4810,6 +6762,8 @@ c).- De educación superior \$1,188.25
 XIII. Revisión de certificados de estudio, por grado escolar:
 
 a) De educación básica y educación media superior \$14.94
+
+*Inciso reformado DOF 31-12-1999*
 
 b) De tipo superior \$47.50
 
@@ -4827,23 +6781,43 @@ XV.- Inspección y vigilancia de establecimientos educativos particulares, por a
 
 a) De educación superior \$95.43
 
+*Inciso reformado DOF 31-12-1999*
+
 b) De educación media superior \$42.64
+
+*Inciso reformado DOF 31-12-1999*
 
 c). De educación secundaria \$40.89
 
+*Inciso reformado DOF 31-12-1999, 31-12-2000*
+
 d). De educación primaria \$9.02
+
+*Inciso adicionado DOF 31-12-2000*
 
 Las escuelas de Instituciones de Asistencia Privada y las que impartan exclusivamente enseñanza especial a personas con o sin discapacidad no causarán el derecho a que se refiere esta fracción.
 
+*Párrafo reformado DOF 31-12-1999*
+
 XVI. (Se deroga).
+
+*Fracción reformada DOF 30-12-2002. Derogada DOF 12-12-2011*
 
 XVII.- (Se deroga).
 
+*Fracción derogada DOF 29-12-1997*
+
 XVIII.- (Se deroga).
+
+*Fracción derogada DOF 29-12-1997*
 
 XIX. (Se deroga).
 
+*Fracción reformada DOF 30-12-2002. Derogada DOF 12-12-2011*
+
 XX. (Se deroga).
+
+*Fracción reformada DOF 30-12-2002. Derogada DOF 12-12-2011*
 
 XXI.- Consultas o constancias de archivo \$183.52
 
@@ -4859,11 +6833,17 @@ b).- En curso de regularización \$196.17
 
 c). (Se deroga).
 
+*Inciso derogado DOF 07-12-2016*
+
 XXV.- Materias libres para alumnos inscritos \$90.66
 
 XXVI.- Expedición de duplicado de credencial de la preparatoria abierta \$45.44
 
+*Fracción adicionada DOF 31-12-2000*
+
 XXVII. Por hora de capacitación para el trabajo industrial \$8.73
+
+*Fracción adicionada DOF 30-12-2002. Reformada DOF 31-12-2003. Derogada DOF 12-12-2011. Adicionada DOF 07-12-2016*
 
 ### CAPITULO XI · De la Secretaría de la Reforma Agraria
 
@@ -4873,17 +6853,27 @@ XXVII. Por hora de capacitación para el trabajo industrial \$8.73
 
 Por los servicios que presta el Registro Agrario Nacional, relativos a la expedición de los documentos en que consten las operaciones originales y las modificaciones que sufra la propiedad ejidal y comunal, así como los derechos constituidos respecto de la misma, los relacionados con terrenos de colonias agrícolas y ganaderas, los que se refieran a la constitución de sociedades rurales y sobre propiedades agrícolas, ganaderas o forestales de las sociedades mercantiles y civiles, se pagarán derechos conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 12-12-2011*
+
 A. (Se deroga).
+
+*Apartado reformado DOF 31-12-1998, 31-12-1999, 30-12-2002, 24-12-2007, 13-11-2008. Derogado DOF 12-12-2011*
 
 B.- Por la expedición de los siguientes certificados y títulos de propiedad:
 
 I. Certificados y títulos de propiedad por actos jurídicos que no provengan del Fondo de Apoyo para los Núcleos Agrarios sin Regularizar \$149.20
 
+*Fracción reformada DOF 31-12-1998, 24-12-2007*
+
 II.- Títulos de dominio pleno de colonias, siempre y cuando no provengan del Programa de Regularización de Colonias \$149.08
 
 III.- Títulos de propiedad de origen parcelario \$284.09
 
+*Fracción adicionada DOF 31-12-1999*
+
 C. Por la reposición de certificados parcelarios o de derechos sobre tierras de uso común; así como de certificados de derechos agrarios, por cada uno \$149.08
+
+*Apartado reformado DOF 13-11-2008, 12-12-2011*
 
 D.- Por la expedición de otros documentos:
 
@@ -4893,29 +6883,53 @@ No se pagará el derecho establecido en esta fracción por la expedición de con
 
 II.- Oficios informativos sobre ubicación de predios \$195.19
 
-(Se deroga segundo párrafo).
+*Reforma DOF 12-12-2011: Derogó de la fracción el entonces párrafo segundo (antes adicionado DOF 13-11-2008)*
+
+*Fracción reformada DOF 31-12-1998*
 
 III.- Listado de ejidatarios o comuneros con derechos vigentes \$287.06
+
+*Fracción adicionada DOF 31-12-1998*
 
 IV. Listados prediales referenciados a carta catastral, por cada hoja tamaño carta
 
 u oficio \$74.36
 
+*Fracción adicionada DOF 12-12-2011*
+
 E. (Se deroga).
+
+*Apartado reformado DOF 31-12-1998, 24-12-2007. Derogado DOF 12-12-2011*
 
 F.- Por otros servicios:
 
 I. (Se deroga).
 
+*Fracción derogada DOF 12-12-2011*
+
 II. (Se deroga).
+
+*Fracción derogada DOF 12-12-2011*
 
 III. Por las anotaciones preventivas, su rectificación o cancelación, así como por la cancelación
 
 o rectificación de las inscripciones \$74.36
 
+*Fracción reformada DOF 12-12-2011*
+
 IV. Por la expedición de copias certificadas de cada plano tamaño carta u oficio \$20.81
 
+*Párrafo reformado DOF 24-12-2007*
+
+*Reforma DOF 12-12-2011: Derogó de la fracción el entonces párrafo segundo*
+
+*Fracción adicionada DOF 31-12-1998*
+
 No se pagarán los derechos establecidos en este artículo cuando se trate del cumplimiento de resoluciones judiciales firmes emitidas por los tribunales competentes, así como por las anotaciones preventivas ordenadas por autoridad competente.
+
+*Párrafo adicionado DOF 12-12-2011*
+
+*Artículo reformado DOF 29-12-1997*
 
 #### Sección Segunda · Certificados de Inafectabilidad Agrícola, Ganadera y Agropecuaria
 
@@ -4939,7 +6953,11 @@ No se pagarán los derechos establecidos en este artículo cuando se trate del c
 
 (Se deroga).
 
+*Artículo derogado DOF 29-12-1997*
+
 ### CAPÍTULO XII · Secretaría de la Función Pública
+
+*Denominación del Capítulo reformada DOF 01-12-2004*
 
 #### Sección Primera · Del Registro Público de la Propiedad Federal
 
@@ -4947,21 +6965,39 @@ No se pagarán los derechos establecidos en este artículo cuando se trate del c
 
 Por los servicios que se prestan en relación con bienes inmuebles de la Federación, de las entidades y de las instituciones públicas de carácter federal con personalidad jurídica y patrimonio propios a las que la Constitución Política de los Estados Unidos Mexicanos les otorga autonomía, se pagará el derecho de Registro Público de la Propiedad Federal conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 27-12-2006*
+
 I. (Se deroga).
+
+*Fracción reformada DOF 27-12-2006. Derogada DOF 18-11-2010*
 
 II. (Se deroga).
 
+*Fracción derogada DOF 18-11-2010*
+
 III. (Se deroga).
+
+*Fracción derogada DOF 18-11-2010*
 
 IV. (Se deroga).
 
+*Fracción reformada DOF 27-12-2006. Derogada DOF 18-11-2010*
+
 V. (Se deroga).
+
+*Fracción derogada DOF 18-11-2010*
 
 VI. (Se deroga).
 
+*Fracción derogada DOF 18-11-2010*
+
 VII. (Se deroga).
 
+*Fracción derogada DOF 18-11-2010*
+
 VIII. (Se deroga).
+
+*Fracción derogada DOF 18-11-2010*
 
 IX. Expedición de certificados de libertad o existencia de gravámenes \$353.33
 
@@ -4970,6 +7006,8 @@ X. Expedición de certificados de inscripción de propiedad federal \$589.48
 XI. Expedición de certificados de no inscripción federal \$589.48
 
 XII. (Se deroga).
+
+*Fracción derogada DOF 18-11-2010*
 
 XIII. Expedición de listados computarizados de los inmuebles incorporados al Sistema Nacional de Información Inmobiliaria, por hoja \$28.83
 
@@ -4993,9 +7031,13 @@ No pagarán los derechos a que se refieren las fracciones I, II, III, X, XIII, X
 
 Por los servicios que presta la Secretaría de la Función Pública, derivado de la administración del patrimonio inmobiliario de la federación, se pagará por cada inmueble el derecho del patrimonio inmobiliario, conforme a las siguientes cuotas.
 
+*Párrafo reformado DOF 09-04-2012*
+
 I. Por recepción y estudio de solicitudes de concesión o permiso sobre inmuebles del dominio
 
 público \$4,204.38
+
+*Fracción reformada DOF 29-12-1997*
 
 II. Por recepción y estudio de solicitudes de enajenación de inmuebles de la
 
@@ -5003,13 +7045,21 @@ Federación \$1,149.03
 
 III. Por otorgamiento o prórroga de concesión o permiso sobre bienes de dominio público de la Federación \$2,102.08
 
+*Fracción reformada DOF 29-12-1997*
+
 IV.- Por recepción y estudio de solicitudes de autorización de un proyecto de construcción o ampliación de columbarios con nichos para el depósito de restos humanos áridos o cremados en templos de propiedad federal o sus anexidades, \$14,295.40
+
+*Fracción adicionada DOF 29-12-1997*
 
 V.- Por aprobación del proyecto de construcción o ampliación de columbarios con nichos para el depósito de restos humanos áridos o cremados en templos de propiedad federal o sus
 
 anexidades \$7,147.62
 
+*Fracción adicionada DOF 29-12-1997*
+
 VI. Por la recepción, estudio y, en su caso, la autorización de proyectos de obra de construcción, demolición, modificación, ampliación, adaptación o reparación dentro de inmuebles de propiedad federal \$8,927.92
+
+*Fracción adicionada DOF 31-12-2003*
 
 #### Sección Segunda · Inspección y Vigilancia
 
@@ -5017,11 +7067,17 @@ VI. Por la recepción, estudio y, en su caso, la autorización de proyectos de o
 
 Por el servicio de vigilancia, inspección y control que las leyes de la materia encomiendan a la Secretaría de la Función Pública, los contratistas con quienes se celebren contratos de obra pública y de servicios relacionados con la misma, pagarán un derecho equivalente al cinco al millar sobre el importe de cada una de las estimaciones de trabajo.
 
+*Párrafo reformado DOF 01-12-2004*
+
 Las oficinas pagadoras de las dependencias de la administración pública federal centralizada y paraestatal, al hacer el pago de las estimaciones de obra, retendrán el importe del derecho a que se refiere el párrafo anterior.
 
 En aquellos casos en que las Entidades Federativas hayan celebrado Convenio de Colaboración Administrativa en esta materia con la Federación, los ingresos que se obtengan por el cobro del derecho antes señalado, se destinarán a la Entidad Federativa que los recaude, para la operación, conservación, mantenimiento e inversión necesarios para la prestación de los servicios a que se refiere este artículo, en los términos que señale dicho convenio y conforme a los lineamientos específicos que emita para tal efecto la Secretaría de la Función Pública.
 
+*Párrafo reformado DOF 01-12-2004*
+
 Los ingresos que se obtengan por la recaudación de este derecho, que no estén destinados a las Entidades Federativas en términos del párrafo anterior, se destinarán a la Secretaría de la Función Pública, para el fortalecimiento del servicio de inspección, vigilancia y control a que se refiere este artículo.
+
+*Párrafo adicionado DOF 30-12-2002. Reformado DOF 01-12-2004*
 
 ### CAPITULO XIII · Secretaría de Medio Ambiente, Recursos Naturales y Pesca
 
@@ -5031,9 +7087,13 @@ Los ingresos que se obtengan por la recaudación de este derecho, que no estén 
 
 Por el otorgamiento de concesiones, permisos y autorizaciones, para pesca o actividades acuícolas, se pagará el derecho de pesca y acuacultura, conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 31-12-2000*
+
 I. Por el otorgamiento o autorización de sustitución de concesiones para la
 
 pesca comercial \$12,938.32
+
+*Fracción reformada DOF 18-11-2010*
 
 II.- Por la expedición de permisos para:
 
@@ -5045,9 +7105,13 @@ c).- La pesca de fomento a personas físicas o morales cuya actividad u objeto s
 
 III. Por el otorgamiento de permiso para:
 
+*Párrafo reformado DOF 18-11-2010*
+
 a).- Instalar artes de pesca fija, en aguas de jurisdicción federal \$711.15
 
 b). La recolección del medio natural de reproductores \$1,127.66
+
+*Inciso reformado DOF 18-11-2010*
 
 c).- La transferencia de permisos de pesca comercial \$1,145.06
 
@@ -5055,17 +7119,31 @@ d).- Desembarcar productos pesqueros frescos, enhielados o congelados en puertos
 
 IV. Por el otorgamiento de una concesión para acuacultura comercial \$17,295.53
 
+*Fracción adicionada DOF 31-12-2000. Reformada DOF 30-12-2002*
+
 V. Por la expedición de permiso para acuacultura de fomento \$8,903.88
+
+*Fracción adicionada DOF 31-12-2000. Reformada DOF 30-12-2002*
 
 VI. Por el otorgamiento de permiso para acuacultura didáctica . \$3,012.37
 
+*Fracción adicionada DOF 31-12-2000. Reformada DOF 30-12-2002, 18-11-2010*
+
 VII. Por el otorgamiento de autorización para la sustitución de titular de los derechos de la concesión acuícola \$2,223.25
+
+*Fracción adicionada DOF 31-12-2000*
 
 VIII. Por el otorgamiento de un permiso para acuacultura comercial \$4,067.87
 
+*Fracción adicionada DOF 31-12-2000. Derogada DOF 27-11-2009. Adicionada DOF 09-12-2019*
+
 IX. (Se deroga).
 
+*Fracción adicionada DOF 31-12-2000. Reformada DOF 30-12-2002. Derogada DOF 27-11-2009*
+
 X. (Se deroga).
+
+*Fracción adicionada DOF 31-12-2000. Derogada DOF 27-11-2009*
 
 ##### Artículo 191-B.
 
@@ -5077,6 +7155,8 @@ II.- Por la pesca de fomento para los centros oficiales de enseñanza, investiga
 
 III. Por la introducción de especies vivas en cuerpos de agua, para los ejemplares y poblaciones nativas.
 
+*Fracción reformada DOF 30-12-2002*
+
 IV.- La pesca didáctica que realizan las instituciones educativas del país, reconocidas por la Secretaría de Educación Pública, dentro de sus programas de enseñanza, investigación y adiestramiento.
 
 V.- (Se deroga).
@@ -5085,45 +7165,79 @@ V.- (Se deroga).
 
 Por los permisos de excepción para pesca, por cada embarcación extranjera y por cada viaje hasta de 60 días, se pagará el derecho de pesca, conforme a la cuota de \$3,944.76
 
+*Artículo adicionado DOF 29-12-1997. Reformado (en su cuota) DOF 30-12-2002*
+
 ##### Articulo 191-D.
 
 (Se deroga).
+
+*Artículo adicionado DOF 29-12-1997. Derogado DOF 24-12-2007*
 
 ##### Artículo 191-E.
 
 (Se deroga).
 
+*Artículo adicionado DOF 29-12-1997. Derogado DOF 18-11-2010*
+
 ##### Artículo 191-F.
 
 Las Entidades Federativas que hayan celebrado convenio de colaboración administrativa en materia fiscal federal con la Secretaría de Hacienda y Crédito Público, para que directamente, cuando así lo acuerden expresamente, ejerzan funciones operativas de administración, sobre los ingresos que se obtengan por el cobro de los derechos a que se refieren los artículos 191-D y 191-E de esta Sección, percibirán la totalidad de los ingresos que se generen por la prestación de estos servicios.
 
+*Artículo adicionado DOF 31-12-2003*
+
 #### Sección Segunda · Servicios Relacionados con el Agua y sus Bienes Públicos Inherentes
+
+*Denominación de la Sección reformada DOF 29-12-1997*
 
 ##### Artículo 192.
 
 Por el estudio, trámite y, en su caso, autorización de la expedición o prórroga de títulos de asignación o concesión, o de permisos o autorizaciones de transmisión que se indican, incluyendo su posterior inscripción por parte de la Comisión Nacional del Agua en el Registro Público de Derechos de Agua, se pagará el derecho de servicios relacionados con el agua, conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 31-12-2000, 30-12-2002, 31-12-2003, 21-12-2005*
+
 I. Por cada título de asignación o concesión para explotar, usar o aprovechar aguas nacionales incluyendo su registro \$4,338.62
+
+*Fracción reformada DOF 30-12-2002*
 
 II. Por cada permiso de descarga de aguas residuales a un cuerpo receptor, incluyendo su registro \$5,942.09
 
+*Fracción reformada DOF 30-12-2002, 09-12-2019*
+
 III. (Se deroga).
+
+*Fracción reformada DOF 30-12-2002. Derogada DOF 09-12-2019*
 
 IV. Por la prórroga o modificación, a petición de parte interesada, de los títulos o permisos a que se refieren las fracciones I y II de este artículo \$2,218.69
 
+*Fracción reformada DOF 31-12-2000, 21-12-2005, 09-12-2019*
+
 V. Por cada transmisión de títulos de concesión y permisos de descarga \$3,998.99
+
+*Fracción adicionada DOF 21-12-2005. Reformada DOF 09-12-2019*
+
+*Reforma DOF 09-12-2019: Derogó del artículo el entonces párrafo segundo (antes adicionado DOF 27-11-2009)*
+
+*Artículo reformado DOF 29-12-1997*
 
 ##### Artículo 192-A.
 
 Por el estudio y trámite y, en su caso, autorización de títulos de concesión y permisos que se indican, incluyendo su posterior inscripción por parte de la Comisión Nacional del Agua en el Registro Público de Derechos de Agua, se pagará el derecho de servicios relacionados con el agua, conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 31-12-2000, 21-12-2005*
+
 I. Por cada título de concesión para la extracción de materiales de cauces, vasos y depósitos de propiedad nacional. \$1,838.04
 
+*Fracción reformada DOF 31-12-1998*
+
 II. Por cada título de concesión para el uso o aprovechamiento de terrenos de cauces, vasos, lagos o lagunas, así como esteros, zonas federales y demás bienes nacionales regulados por la Ley de Aguas Nacionales . \$1,839.01
+
+*Fracción reformada DOF 21-12-2005*
 
 III. Por cada permiso para la construcción de obras hidráulicas destinadas a la explotación, uso o aprovechamiento de aguas nacionales o en zonas de veda y reglamentadas, para perforación de pozos para uso de aguas del subsuelo o para la construcción de obras en
 
 zona federal \$5,614.83
+
+*Fracción reformada DOF 31-12-1998, 21-12-2005*
 
 IV. Por cada permiso que corresponda autorizar a la Comisión Nacional del Agua para la construcción de las siguientes obras hidráulicas u obras que afecten bienes nacionales a cargo de la Comisión Nacional del Agua: \$315,682.43
 
@@ -5149,13 +7263,25 @@ j). Pozo, pozo de alivio, pozo de avanzada, pozo de disposición y pozo explorat
 
 k). Para la exploración o explotación de yacimientos geotérmicos hidrotermales a que se refiere la Ley de Aguas Nacionales.
 
+*Fracción con incisos reformada DOF 09-12-2019*
+
 V. Por cada título de concesión para el uso o aprovechamiento de infraestructura hidráulica federal, incluyendo la prestación de los servicios respectivos \$5,909.18
+
+*Fracción reformada DOF 31-12-2000, 21-12-2005, 09-12-2019*
 
 VI. Por la prórroga o modificación, a petición de parte interesada, de los títulos o permisos a que se refieren las fracciones I a V de este artículo \$2,218.69
 
+*Fracción adicionada DOF 09-12-2019*
+
 VII. Por cada transmisión de títulos de concesión a que se refieren las fracciones I, II y V de este artículo \$4,023.46
 
+*Fracción adicionada DOF 09-12-2019*
+
 Los derechos a que se refiere este artículo, se pagarán independientemente de los que corresponden por el uso o goce de inmuebles, conforme al Título II de esta Ley.
+
+*Reforma DOF 09-12-2019: Derogó del artículo el entonces párrafo tercero (antes adicionado DOF 27-11-2009)*
+
+*Artículo adicionado DOF 29-12-1997*
 
 ##### Artículo 192-B.
 
@@ -5163,13 +7289,19 @@ Por el estudio y trámite y, en su caso, la expedición del certificado de calid
 
 cuota de \$5,779.46
 
+*Artículo adicionado DOF 29-12-1997. Reformado DOF 11-12-2013, 09-12-2019*
+
 ##### Artículo 192-C.
 
 Por los servicios que preste el Registro Público de Derechos de Agua, a petición de parte interesada, se pagará el derecho conforme a las siguientes cuotas:
 
 I. (Se deroga).
 
+*Fracción reformada DOF 30-12-2002. Derogada DOF 18-11-2010*
+
 II. (Se deroga).
+
+*Fracción derogada DOF 18-11-2010*
 
 III.- Por la constancia de búsqueda o acceso a la información sobre antecedentes registrales, a cargo de la Comisión Nacional del Agua, por cada una \$425.50
 
@@ -5177,13 +7309,21 @@ Los usuarios que utilicen la página electrónica de la Comisión Nacional del A
 
 Por los servicios a que se refiere esta fracción, no se pagará el derecho establecido en la fracción IV de este artículo.
 
+*Fracción reformada DOF 31-12-2000, 01-01-2002*
+
 IV.- Por la expedición de certificados o constancias de las inscripciones o documentos que obren en el Registro Público, por cada uno \$216.59
 
 V. Por la emisión de mapas con información registral, a cargo de la Comisión Nacional del Agua, por cada uno \$342.57
 
+*Fracción adicionada DOF 24-12-2007*
+
+*Artículo adicionado DOF 29-12-1997*
+
 ##### Artículo 192-D.
 
 No pagarán los derechos a que se refieren los artículos 192 y 192-A, fracciones II, III y V del presente Capítulo, los usuarios de aguas nacionales, zona federal y descarga de aguas residuales, que se dediquen a actividades agrícolas o pecuarias y el uso doméstico que se relacione con estos usos y las localidades rurales iguales o inferiores a 2,500 habitantes.
+
+*Artículo adicionado DOF 29-12-1997. Reformado DOF 31-12-1998, 01-01-2002*
 
 ##### Artículo 192-E.
 
@@ -5211,23 +7351,37 @@ X.- Notificar los créditos fiscales determinados.
 
 XI. Con excepción del uso doméstico amparado en los títulos de concesión y del uso público urbano amparado en los títulos de asignación, la Comisión Nacional del Agua, podrá interrumpir el uso, explotación o aprovechamiento de bienes del dominio público de la Nación cuando no se haya cubierto la totalidad del pago del derecho que corresponda en uno o más trimestres. Para estos efectos, se requerirá al contribuyente la presentación de los comprobantes de pago o, en su caso, los documentos que contengan las aclaraciones correspondientes en un plazo de 10 días hábiles y en el supuesto de que éstos no sean proporcionados o no acrediten el pago total del derecho se procederá a efectuar la interrupción del uso, explotación o aprovechamiento de los bienes del dominio público de la Nación, hasta en tanto se efectúen los pagos correspondientes.
 
+*Fracción derogada DOF 31-12-2000. Adicionada DOF 12-12-2011*
+
 El ejercicio de las facultades a que se refiere este artículo, es independiente y sin menoscabo de las atribuciones que competen a la Secretaría de Hacienda y Crédito Público.
+
+*Reforma DOF 01-01-2002: Derogó del artículo el entonces párrafo tercero*
+
+*Artículo adicionado DOF 29-12-1997*
 
 ##### Artículo 192-F.
 
 Por el estudio, trámite, y en su caso, la expedición de la validación a que se refiere la fracción VI del artículo 224 de esta Ley, se pagará el derecho conforme a la cuota de \$8,041.32
 
+*Artículo adicionado DOF 11-12-2013*
+
 #### Sección Tercera · Permisos para Pesca Deportiva
 
 (Se deroga)
+
+*Sección derogada DOF 29-12-1997*
 
 ##### Artículo 193.
 
 (Se deroga).
 
+*Artículo derogado DOF 29-12-1997*
+
 ##### Artículo 194.
 
 (Se deroga).
+
+*Artículo derogado DOF 29-12-1997*
 
 #### Sección Cuarta · De las Areas Naturales Protegidas
 
@@ -5235,17 +7389,25 @@ Por el estudio, trámite, y en su caso, la expedición de la validación a que s
 
 (Se deroga).
 
+*Artículo reformado DOF 29-12-1997, 31-12-1998. Derogado DOF 31-12-1999*
+
 ##### Artículo 194-B.
 
 (Se deroga).
+
+*Artículo derogado DOF 01-01-2002*
 
 ##### Artículo 194-C.
 
 Por el otorgamiento de autorizaciones, prórrogas, sustituciones, transferencias o concesiones para el uso o aprovechamiento de elementos y recursos naturales dentro de las áreas naturales protegidas, se pagarán derechos conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 31-12-1999, 27-12-2006, 11-12-2013*
+
 I. Por el otorgamiento de la concesión, anualmente \$4,597.09
 
 II. Por el otorgamiento de cada autorización \$447.86
+
+*Fracción reformada DOF 11-12-2013*
 
 III. Por el deslinde y levantamiento topográfico de la zona sujeta a concesión, por metro cuadrado:
 
@@ -5257,7 +7419,11 @@ c) De 1001 en adelante \$804.24
 
 Con base en lo referido en esta fracción, tratándose de actividades turísticas o urbanísticas que se realicen en las citadas áreas, se pagará el 50% de los montos de los derechos señalados en los incisos a), b) y c) de dicha fracción.
 
+*Párrafo reformado DOF 29-12-1997*
+
 IV. Por el otorgamiento de autorizaciones para prestadores de servicios turísticos:
+
+*Párrafo reformado DOF 29-12-1997, 11-12-2013*
 
 a) Por unidad de transporte terrestre:
 
@@ -5275,23 +7441,39 @@ b) Por unidad de transporte acuática, subacuática o anfibia:
 
 inciso \$672.56
 
+*Inciso con numerales reformado DOF 29-12-1997*
+
 c) Otros vehículos distintos a los señalados en los incisos anteriores \$238.71
+
+*Inciso reformado DOF 29-12-1997*
 
 d) (Se deroga).
 
+*Inciso derogado DOF 29-12-1997*
+
 V. (Se deroga).
 
+*Fracción derogada DOF 30-12-2002*
+
 Estos derechos se pagarán independientemente de los que correspondan conforme al Título II de esta Ley.
+
+*Reforma DOF 30-12-2002: Derogó del artículo los entonces párrafos segundo y tercero*
 
 ##### Artículo 194-C-1.
 
 Por la expedición de cada constancia o certificado que emita el Registro Nacional de Áreas Naturales Protegidas, se pagará el derecho conforme a la siguiente cuota \$143.28
 
+*Artículo adicionado DOF 31-12-1999*
+
 #### Sección Quinta · De las Playas, la Zona Federal Marítimo Terrestre o los Terrenos Ganados al Mar o a Cualquier otro Depósito de Aguas Marítimas
+
+*Denominación de la Sección reformada DOF 29-12-1997*
 
 ##### Artículo 194-D.
 
 Por los servicios que a continuación se señalan, se pagará el derecho correspondiente, conforme a las siguientes cuotas:
+
+*Párrafo reformado DOF 29-12-1997*
 
 I.- Por la recepción, estudio de la solicitud y, en su caso, otorgamiento de permisos, autorizaciones, concesiones, acuerdos de destino, desincorporaciones, prórrogas de concesiones o permisos, cesión de derechos o autorización de modificaciones a las condiciones y bases del título de concesión o permisos para el uso, goce o aprovechamiento de las playas, la zona federal marítimo terrestre y los terrenos ganados al mar o a cualquier otro depósito de aguas marítimas, se pagará el derecho conforme a la siguiente
 
@@ -5299,13 +7481,17 @@ cuota \$2,781.50
 
 La anterior disposición es aplicable a los establecimientos permanentes. En el caso específico de los permisos para los puestos fijos o semifijos, así como los de los comerciantes que no cuenten con establecimiento permanente, se pagará el 50% de la cuota del derecho a que se refiere el primer párrafo de esta fracción.
 
+*Párrafo adicionado DOF 31-12-2000. Reformado DOF 01-01-2002*
+
+*Fracción reformada DOF 29-12-1997, 31-12-1998, 31-12-1999*
+
 II.- Por la verificación en campo de levantamiento topográfico presentado por el solicitante de uso o aprovechamiento de las playas, la zona federal marítimo terrestre, los terrenos ganados al mar, o a cualquier otro depósito que se forme por aguas marítimas:
 
 |   |   |   |   |
 |---|---|---|---|
 | Rango de superficie<br>(metros cuadrados) |  |  |  |
 | límites |  |  |  |
-| inferior | Superior | Cuota fija | Cuota adicional por m2 excedente del límite inferior |
+| inferior | Superior | Cuota fija | Cuota Adicional por m2 excedente del límite inferior |
 | 0.01 | 500.00 | \$1,913.39 | \$0.0000 |
 | 500.01 | 1,000.00 | \$1,913.39 | \$5.3582 |
 | 1,000.01 | 2,500.00 | \$4,593.17 | \$4.0009 |
@@ -5319,45 +7505,79 @@ II.- Por la verificación en campo de levantamiento topográfico presentado por 
 | 100,000.01 | 150,000.00 | \$71,978.68 | \$0.2781 |
 | 150,000.01 | En adelante | \$85,937.14 | \$0.1859 |
 
+*Tabla reformada DOF 31-12-1998*
+
 A partir del límite inferior, a los m2 adicionales se les aplicará el factor correspondiente hasta llegar al límite inferior del siguiente rango.
+
+*Fracción reformada DOF 29-12-1997*
 
 III. Por la cesión de la concesión entre particulares \$6,247.78
 
 IV. (Se deroga).
 
+*Fracción derogada DOF 31-12-2003*
+
 Cuando las playas, la zona federal marítimo terrestre, los terrenos ganados al mar o a cualquier otro depósito que se forme por aguas marítimas se utilicen para la agricultura, ganadería, acuacultura o pesca, las cuotas señaladas en este artículo se reducirán en un 80%.
 
+*Párrafo reformado DOF 29-12-1997*
+
 Este derecho se pagará independientemente del que corresponda por el uso o aprovechamiento de las playas, la zona federal marítimo terrestre, los terrenos ganados al mar o a cualquier otro depósito que se forme por aguas marítimas conforme al título II de esta Ley.
+
+*Párrafo reformado DOF 29-12-1997*
 
 ##### Artículo 194-E.
 
 (Se deroga).
 
+*Artículo reformado DOF 29-12-1997, 31-12-1998. Derogado DOF 31-12-1999*
+
 #### Sección Sexta · Servicios de Vida Silvestre
+
+*Denominación de la Sección reformada DOF 31-12-1998, 31-12-2000*
 
 ##### Artículo 194-F.
 
 Por los servicios que a continuación se señalan, se pagará el derecho de servicios de vida silvestre, conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 31-12-2000*
+
 A. (Se deroga)
+
+*Apartado reformado DOF 31-12-1998. Derogado DOF 31-12-2000*
 
 B. Por la expedición de permisos, autorizaciones y certificados:
 
+*Párrafo reformado DOF 01-01-2002*
+
 I. Por el trámite y, en su caso, autorización de colecta científica, temporal o definitiva, de material biológico de flora y fauna silvestres, terrestres y acuáticas realizada en el país por extranjeros \$19,066.67
+
+*Párrafo reformado DOF 21-12-2005*
 
 Las personas que realicen colecta científica en el país, bajo algún convenio con el Gobierno Federal o con alguna institución mexicana, así como con investigadores mexicanos registrados en el sistema nacional de investigadores, no pagarán los derechos a que se refieren las fracciones I y III de este apartado.
 
+*Párrafo reformado DOF 29-12-1997, 31-12-1998, 31-12-2000*
+
 II. Por la recepción y trámite de cada solicitud de certificados o autorizaciones relacionados con la exportación, importación o reexportación de ejemplares, productos y subproductos de especies silvestres, incluyendo las contenidas en los listados de los apéndices II y III de la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres de la que México forma parte, cualquiera que sea su resolución \$671.92
 
+*Fracción reformada DOF 31-12-1998, 30-12-2002*
+
 III. Para colecta de material parental de especies amenazadas o en peligro de extinción y las contenidas en los listados de los apéndices I, II y III de la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres, de la que México forma parte, para su reproducción o propagación \$799.64
+
+*Fracción reformada DOF 31-12-1999*
 
 IV. Por la autorización de colecta de recursos biológicos con fines de utilización en
 
 biotecnología. \$19,320.66
 
+*Fracción derogada DOF 31-12-1999. Adicionada DOF 31-12-2000. Reformada DOF 01-01-2002*
+
 V. (Se deroga)
 
+*Fracción adicionada DOF 31-12-1998. Derogada DOF 31-12-2000*
+
 VI. (Se deroga)
+
+*Fracción adicionada DOF 31-12-1998. Derogada DOF 31-12-2000*
 
 ##### Artículo 194-F-1.
 
@@ -5365,9 +7585,17 @@ Por los servicios que presta la Secretaría de Medio Ambiente y Recursos Natural
 
 I. Por cada solicitud de registro en materia de vida silvestre \$523.54
 
+*Párrafo reformado DOF 27-12-2006*
+
 No se pagará el derecho que se establece en esta fracción cuando se trate del registro de unidades de manejo para la conservación de vida silvestre, de mascotas y aves de presa, de prestadores de servicios en materia de vida silvestre, así como de colecciones científicas o museográficas públicas o privadas.
 
+*Párrafo reformado DOF 12-12-2011*
+
 II. Por el trámite y, en su caso, expedición de cada licencia de prestadores de servicios de aprovechamiento en caza deportiva \$1,453.27
+
+*Reforma DOF 12-12-2011: Derogó de la fracción el entonces párrafo segundo*
+
+*Fracción reformada DOF 21-12-2005*
 
 III. Por la expedición de cintillo de aprovechamiento cinegético \$336.90
 
@@ -5377,7 +7605,13 @@ a). De modalidad anual \$654.30
 
 b). De modalidad indefinida \$2,034.49
 
+*Fracción con incisos reformada DOF 13-11-2008*
+
 V. (Se deroga).
+
+*Fracción derogada DOF 27-12-2006*
+
+*Artículo adicionado DOF 31-12-1999. Reformado DOF 31-12-2000, 01-01-2002, 30-12-2002, 31-12-2003, 01-12-2004*
 
 ##### Artículo 194-G.
 
@@ -5409,6 +7643,8 @@ b). \$73,802.43
 
 c). \$110,704.53
 
+*Fracción con incisos reformada DOF 27-12-2006*
+
 III. Por la recepción, evaluación y el otorgamiento de la resolución de la manifestación del impacto ambiental, en su modalidad regional, de acuerdo con los criterios ambientales de la TABLA A y la clasificación de la TABLA B:
 
 a). \$48,289.47
@@ -5417,7 +7653,11 @@ b). \$96,577.19
 
 c). \$144,864.90
 
+*Fracción con incisos reformada DOF 27-12-2006*
+
 IV. (Se deroga el primer párrafo).
+
+*Párrafo derogado DOF 27-12-2006*
 
 |   |   |   |   |
 |---|---|---|---|
@@ -5430,6 +7670,8 @@ IV. (Se deroga el primer párrafo).
 | 3 | ¿El proyecto implica el uso o manejo de al menos una sustancia considerada dentro de las actividades consideradas altamente riesgosas? | No | 1 |
 |  |  | Sí | 3 |
 
+*Tabla A reformada DOF 21-12-2005, 18-11-2015*
+
 Para determinar la cuota que le corresponde pagar, se debe calificar cada uno de los criterios anteriores y su clasificación será de acuerdo a la suma de los valores obtenidos.
 
 |   |   |   |
@@ -5441,15 +7683,25 @@ Para determinar la cuota que le corresponde pagar, se debe calificar cada uno de
 | Medio | b) | De 5 a 7 |
 | Alto | c) | 9 |
 
+*Tabla B reformada DOF 27-12-2006, 18-11-2015*
+
 El pago de los derechos de las fracciones II y III de este artículo se hará conforme a los criterios ambientales señalados en la TABLA A y los rangos de clasificación de la TABLA B, para lo cual se deberán sumar los valores que correspondan de cada criterio establecido en la TABLA A, y conforme al resultado de dicha suma se deberá clasificar el proyecto conforme a los rangos señalados en la TABLA B.
 
+*Párrafo reformado DOF 27-12-2006*
+
 V. (Se deroga)
+
+*Fracción derogada DOF 21-12-2005*
 
 VI. Por la evaluación y resolución de la solicitud de modificación de proyectos autorizados en materia de impacto ambiental \$9,887.53
 
 VII. (Se deroga).
 
+*Fracción derogada DOF 18-11-2010*
+
 VIII. Por la evaluación de la solicitud de exención de presentación de la manifestación de impacto ambiental de las obras y actividades señaladas en el artículo 6o. del Reglamento de la Ley General del Equilibrio Ecológico y la Protección al Ambiente en Materia de Evaluación del Impacto Ambiental, se pagará la cuota de: \$4,535.29
+
+*Artículo reformado DOF 31-12-1998, 31-12-2000, 01-12-2004*
 
 ##### Artículo 194-I.
 
@@ -5463,25 +7715,41 @@ III. Por el permiso de liberación comercial al ambiente de organismos genética
 
 Tratándose de la solicitud de reconsideración de resolución negativa de cada permiso a que se refiere este artículo, se pagará la cuota \$27,053.41
 
+*Artículo derogado DOF 29-12-1997. Adicionado DOF 27-11-2009*
+
 ##### Artículo 194-J.
 
 (Se deroga).
 
+*Artículo reformado DOF 31-12-1998, 31-12-2000, 31-12-2003. Derogado DOF 01-12-2004*
+
 #### Sección Octava · Servicios Forestales
+
+*Sección reubicada con denominación reformada DOF 31-12-1999*
 
 ##### Artículo 194-K.
 
 Por la recepción, evaluación y dictamen del programa de manejo forestal y, en su caso, la autorización o refrendo de la autorización de aprovechamiento de recursos forestales de especies maderables de clima templado y frío, se pagará el derecho conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 31-12-2003, 21-12-2005*
+
 I. Hasta 500 metros cúbicos Exento
 
 II. De más de 500 metros cúbicos hasta 1,000 metros cúbicos \$5,912.53
 
+*Fracción reformada DOF 31-12-2003*
+
 III. De más de 1,000 metros cúbicos hasta 5,000 metros cúbicos \$8,080.46
+
+*Fracción reformada DOF 31-12-2003*
 
 IV. De más de 5,000 metros cúbicos en adelante \$10,346.94
 
+*Fracción reformada DOF 31-12-2003*
+
 Por la solicitud y, en su caso, autorización de la modificación de los programas de manejo a que se refiere este artículo se pagará el 35% de la cuota según corresponda, tomando como base el total de los volúmenes autorizados pendientes de aprovechar.
+
+*Párrafo adicionado DOF 01-12-2004. Reformado DOF 21-12-2005, 24-12-2007*
 
 No se pagarán los derechos establecidos en el presente artículo, cuando se cumpla alguno de los siguientes supuestos:
 
@@ -5491,25 +7759,47 @@ b). Hayan pagado los derechos a que se refiere el artículo 194-H de la presente
 
 c). Se trate de una solicitud de autorización automática y venga acompañada del certificado de adecuado cumplimiento del programa de manejo o del certificado del buen manejo forestal.
 
+*Inciso reformado DOF 27-12-2006*
+
 d). La solicitud de modificación sea exclusivamente para el aprovechamiento de saldos de arbolado derribado de anualidades vencidas.
+
+*Inciso adicionado DOF 27-12-2006*
 
 e). La solicitud de modificación sea para cambiar la cronología de las anualidades, la distribución de productos o cualquier otra modificación que no implique cambios en el volumen a remover.
 
+*Inciso adicionado DOF 27-12-2006. Reformado DOF 08-12-2020*
+
 f). La solicitud de modificación sea exclusivamente para el aprovechamiento de saldos de arbolado no ejercido de la última anualidad cuando sea por motivos de una declaratoria de emergencia o desastre natural, que emita la autoridad competente.
+
+*Inciso adicionado DOF 08-12-2020*
+
+*Párrafo con incisos adicionado DOF 21-12-2005*
+
+*Artículo reformado DOF 31-12-1999*
 
 ##### Artículo 194-L.
 
 Por la recepción, evaluación y dictamen del programa de manejo forestal y, en su caso, la autorización o refrendo de la autorización de aprovechamiento de recursos forestales, de especies maderables de clima árido y semiárido, se pagará el derecho conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 31-12-2003, 21-12-2005*
+
 I. Hasta 500 metros cúbicos Exento
 
 II. De más de 500 metros cúbicos hasta 1,500 metros cúbicos \$3,738.91
 
+*Fracción reformada DOF 31-12-2003, 01-12-2004*
+
 III. De más de 1,500 metros cúbicos hasta 3,000 metros cúbicos \$5,047.52
+
+*Fracción reformada DOF 31-12-2003, 01-12-2004*
 
 IV. De más de 3,000 metros cúbicos \$6,543.09
 
+*Fracción reformada DOF 31-12-2003, 01-12-2004*
+
 Por la solicitud y, en su caso, autorización de la modificación de los programas de manejo a que se refiere este artículo se pagará el 35% de la cuota según corresponda, tomando como base el total de los volúmenes autorizados pendientes de aprovechar.
+
+*Párrafo adicionado DOF 01-12-2004. Reformado DOF 21-12-2005, 24-12-2007*
 
 No se pagarán los derechos establecidos en el presente artículo, cuando se cumpla alguno de los siguientes supuestos:
 
@@ -5519,11 +7809,21 @@ b). Hayan pagado los derechos a que se refiere el artículo 194-H de la presente
 
 c). Se trate de una solicitud de autorización automática y venga acompañada del certificado de adecuado cumplimiento del programa de manejo o del certificado del buen manejo forestal.
 
+*Inciso reformado DOF 27-12-2006*
+
 d). La solicitud de modificación sea exclusivamente para el aprovechamiento de saldos de arbolado derribado de anualidades vencidas.
+
+*Inciso adicionado DOF 27-12-2006*
 
 e). La solicitud de modificación sea para cambiar la cronología de las anualidades, la distribución de productos o cualquier otra modificación que no implique cambios en el volumen a remover.
 
+*Inciso adicionado DOF 27-12-2006. Reformado DOF 08-12-2020*
+
 f). La solicitud de modificación sea exclusivamente para el aprovechamiento de saldos de arbolado no ejercido de la última anualidad cuando sea por motivos de una declaratoria de emergencia o desastre natural, que emita la autoridad competente.
+
+*Inciso adicionado DOF 08-12-2020*
+
+*Párrafo con incisos adicionado DOF 21-12-2005*
 
 ##### Artículo 194-M.
 
@@ -5535,19 +7835,29 @@ II. De más de 1 hectárea hasta 10 hectáreas \$1,773.75
 
 III. De más de 10 hectáreas hasta 50 hectáreas \$3,744.61
 
+*Fracción reformada DOF 19-11-2004*
+
 IV. De más de 50 hectáreas hasta 200 hectáreas \$7,489.21
 
 V. De más de 200 hectáreas \$11,430.90
 
 Cuando la solicitud se refiera a terrenos incendiados que requieran de un dictamen especial, se pagará adicionalmente el 20% de las cuotas establecidas en las fracciones anteriores.
 
+*Párrafo reformado DOF 21-12-2005*
+
+*Artículo reformado DOF 31-12-1999, 31-12-2003*
+
 ##### Artículo 194-N.
 
 Por la recepción, evaluación y dictamen del programa de manejo de plantación forestal comercial y, en su caso, autorización de plantación forestal comercial en terrenos preferentemente forestales, en superficies mayores a 800 hectáreas, se pagará la cuota de \$8,080.46
 
+*Artículo reformado DOF 31-12-1999, 31-12-2003, 21-12-2005, 08-12-2020*
+
 ##### Artículo 194-N-1.
 
 Por la expedición de los certificados de inscripción o de constancias del Registro Forestal Nacional, se pagarán derechos, por cada uno, conforme a la cuota de \$492.71
+
+*Artículo reformado DOF 31-12-2003, 08-12-2020*
 
 ##### Artículo 194-N-2.
 
@@ -5555,13 +7865,23 @@ Por los servicios que presta la Secretaría de Medio Ambiente y Recursos Natural
 
 I. Por la recepción, evaluación de la solicitud y, en su caso, la expedición de cada certificado fitosanitario para la importación de productos y subproductos forestales \$1,478.14
 
+*Fracción reformada DOF 08-12-2020*
+
 II. Por la recepción, evaluación de la solicitud, verificación de la calidad fitosanitaria de los embarques y, en su caso, la expedición de cada certificado fitosanitario internacional para la exportación o la reexportación de materias primas o productos forestales \$1,182.52
 
+*Fracción reformada DOF 12-12-2011, 08-12-2020*
+
 III. Por la recepción, evaluación de la solicitud y, en su caso, la emisión del dictamen técnico de determinación taxonómica de muestras entomológicas o patológicas detectadas en productos y/o subproductos forestales de importación . \$1,675.22
+
+*Fracción reformada DOF 21-12-2005, 08-12-2020*
+
+*Artículo adicionado DOF 31-12-1999. Reformado DOF 30-12-2002, 31-12-2003*
 
 ##### Artículo 194-N-3.
 
 Por la recepción y evaluación de la solicitud y, en su caso, la autorización para el funcionamiento de centros de almacenamiento y transformación de materias primas forestales, se pagará el derecho conforme a la cuota de \$2,167.94
+
+*Artículo adicionado DOF 31-12-2003*
 
 ##### Artículo 194-N-4.
 
@@ -5571,23 +7891,41 @@ I. Por colecta de recursos biológicos forestales con fines biotecnológicos
 
 comerciales \$17,400.93
 
+*Fracción reformada DOF 21-12-2005*
+
 II. Por colecta de recursos biológicos forestales con fines científicos \$1,998.24
 
+*Fracción reformada DOF 21-12-2005*
+
 III. (Se deroga).
+
+*Fracción derogada DOF 21-12-2005*
+
+*Artículo adicionado DOF 31-12-2003*
 
 ##### Artículo 194-N-5.
 
 (Se deroga).
 
+*Artículo adicionado DOF 31-12-2003. Reformado DOF 21-12-2005, 27-12-2006. Derogado DOF 12-12-2011*
+
 #### Sección Novena · Prevención y Control de la Contaminación
+
+*Sección reubicada con denominación reformada DOF 31-12-1999*
 
 ##### Artículo 194-O.
 
 Por el otorgamiento de la licencia ambiental única para la prevención y control de la contaminación de la atmósfera, a las fuentes fijas de jurisdicción federal que emitan olores, gases o partículas sólidas o líquidas a la atmósfera, se pagará el derecho de prevención y control de la contaminación, conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 31-12-1999*
+
 I. Por la recepción y evaluación de solicitud de licencia \$2,956.27
 
+*Fracción reformada DOF 31-12-2003*
+
 II. Actualización de la licencia de funcionamiento o de la licencia ambiental \$1,478.14
+
+*Fracción reformada DOF 31-12-1999, 31-12-2003*
 
 III. (Se deroga).
 
@@ -5595,17 +7933,25 @@ III. (Se deroga).
 
 (Se deroga).
 
+*Artículo derogado DOF 12-12-2011*
+
 ##### Artículo 194-Q.
 
 (Se deroga).
+
+*Artículo derogado DOF 12-12-2011*
 
 ##### Artículo 194-R.
 
 (Se deroga).
 
+*Artículo derogado DOF 12-12-2011*
+
 ##### Artículo 194-S.
 
 (Se deroga).
+
+*Artículo reformado DOF 31-12-1999. Derogado DOF 30-12-2002*
 
 ##### Artículo 194-T.
 
@@ -5619,11 +7965,17 @@ II. Instalación y operación de centros de acopio y almacenamiento de residuos
 
 peligrosos \$4,682.88
 
+*Fracción reformada DOF 01-12-2004, 24-12-2007*
+
 III. Instalación y operación de sistemas de reciclaje o coprocesamiento de residuos
 
 peligrosos \$2,956.27
 
+*Fracción reformada DOF 31-12-2003, 24-12-2007*
+
 IV. Instalación y operación de sistemas de reutilización de residuos peligrosos \$2,956.27
+
+*Fracción reformada DOF 31-12-2003, 01-12-2004, 24-12-2007*
 
 V. Instalación y operación de sistemas de tratamiento de residuos peligrosos \$7,718.48
 
@@ -5631,27 +7983,47 @@ VI. Instalación y operación de sistemas de incineración de residuos peligroso
 
 VII. Instalación y operación de sistemas para el confinamiento o disposición final de residuos peligrosos \$102,442.01
 
+*Fracción reformada DOF 24-12-2007*
+
 VIII. Prestación de servicios de manejo de residuos peligrosos \$7,320.75
+
+*Fracción adicionada DOF 01-12-2004. Reformada DOF 24-12-2007, 18-11-2010*
 
 Por las solicitudes de transferencia, modificación o prórroga de la autorización otorgada, se pagará el 50% de la cuota establecida en el presente artículo.
 
+*Párrafo adicionado DOF 01-12-2004*
+
 Los microgeneradores organizados que presenten las solicitudes a que se refiere la fracción I del presente artículo pagarán el 50% de la cuota establecida en este artículo.
+
+*Párrafo adicionado DOF 24-12-2007. Reformado DOF 13-11-2008*
+
+*Artículo reformado DOF 31-12-1999*
 
 ##### Artículo 194-T-1.
 
 Por la recepción, estudio de la solicitud y, en su caso, autorización por primera vez para importar y exportar residuos peligrosos y otros residuos que se encuentren previstos en tratados internacionales de los que México sea parte, que no tengan características de peligrosidad, se pagarán derechos, conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 01-12-2004, 24-12-2007*
+
 I. Para importar residuos peligrosos o residuos que no tienen características de
 
 peligrosidad \$2,376.59
+
+*Fracción reformada DOF 24-12-2007*
 
 II. Para exportar residuos peligrosos \$1,116.55
 
 Por los trámites subsecuentes y solicitudes de prórroga y modificación a la autorización se pagará el 50% de la cuota establecida en este artículo.
 
+*Párrafo adicionado DOF 01-12-2004. Reformado DOF 24-12-2007*
+
+*Artículo adicionado DOF 31-12-1999*
+
 ##### Artículo 194-T-2.
 
 Por la evaluación y, en su caso, aprobación de los programas para la prevención de accidentes, para quienes realicen actividades altamente riesgosas, pagarán el derecho, conforme a la cuota de \$2,919.82
+
+*Artículo adicionado DOF 31-12-1999*
 
 ##### Artículo 194-T-3.
 
@@ -5663,13 +8035,21 @@ II. Estudio de riesgo Nivel 1 \$2,063.93
 
 III. Estudio de riesgo Nivel 2 \$3,056.53
 
+*Fracción reformada DOF 01-12-2004*
+
 IV. Estudio de riesgo Nivel 3 \$4,193.94
 
 Por la solicitud de modificación o ampliación de las resoluciones del estudio de riesgo ambiental se pagará el 50% de la cuota establecida en las fracciones del presente artículo.
 
+*Párrafo adicionado DOF 01-12-2004*
+
+*Artículo adicionado DOF 31-12-2000*
+
 ##### Artículo 194-T-4.
 
 Por la recepción, análisis y, en su caso, autorización de la solicitud para importar plaguicidas, nutrientes vegetales y sustancias o materiales tóxicos o peligrosos, así como para exportar materiales peligrosos, se pagará la cuota de: \$1,459.11
+
+*Artículo adicionado DOF 21-12-2005. Reformado DOF 13-11-2008, 18-11-2010*
 
 ##### Artículo 194-T-5.
 
@@ -5679,9 +8059,13 @@ cuota de \$790.40
 
 No se pagará el derecho establecido en el presente artículo por las solicitudes de modificación o integración al registro de planes de manejo.
 
+*Artículo adicionado DOF 24-12-2007. Reformado DOF 13-11-2008*
+
 ##### Artículo 194-T-6.
 
 Por la recepción, análisis y, en su caso, aprobación de la propuesta de remediación, se pagará la cuota de:
+
+*Párrafo reformado DOF 13-11-2008*
 
 I. Pasivo ambiental:
 
@@ -5691,25 +8075,39 @@ b). Por metro cúbico adicional \$2.37
 
 El monto del derecho a que se refiere esta fracción no podrá exceder de \$55,327.66
 
+*Fracción con incisos reformada DOF 13-11-2008*
+
 II. Emergencia ambiental \$1,679.26
 
 Tratándose de la solicitud de autorización para la transferencia de sitios contaminados se pagará
 
 la cuota de \$5,037.80
 
+*Artículo adicionado DOF 24-12-2007*
+
 #### Sección Décima · De la Inspección y Vigilancia
+
+*Sección adicionada DOF 29-12-1997. Reubicada con denominación reformada DOF 31-12-1999*
 
 ##### Artículo 194-U.
 
 Por el otorgamiento de actas, constancias, certificaciones o registros de verificación, que efectúe la Procuraduría Federal de Protección al Ambiente, se pagarán derechos conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 13-11-2008*
+
 I. Por la verificación del cumplimiento de regulaciones y restricciones no arancelarias de cada contenedor sujeto a revisión y, en su caso, la emisión del registro de verificación a la importación o exportación de ejemplares, productos y subproductos de flora y fauna silvestre; recursos acuáticos y marinos; ejemplares, productos y subproductos forestales; cuyo objetivo final sea el comercio o la industrialización de los mismos; así como por la importación, exportación y retorno de materiales y residuos peligrosos cuyo objetivo final sea el comercio, la industrialización, la reutilización, el reciclaje, el co-procesamiento o el tratamiento de los mismos \$759.43
 
+*Fracción reformada DOF 01-12-2004, 13-11-2008, 18-11-2015*
+
 II. Por la verificación del cumplimiento de regulaciones y restricciones no arancelarias de cada contenedor sujeto a revisión y, en su caso, la emisión del registro de verificación a la importación o exportación de ejemplares, productos y subproductos de flora y fauna silvestre; recursos acuáticos y marinos; ejemplares, productos y subproductos forestales; cuyo objetivo final sea distinto al comercio o la industrialización; así como la exportación y retorno de materiales y residuos peligrosos cuyo objetivo final sea la disposición final o incineración de los mismos en el país importador, o bien, sea distinto al comercio o la industrialización \$203.61
+
+*Fracción reformada DOF 01-12-2004, 13-11-2008, 18-11-2015*
 
 III. Por la constancia de cumplimiento de la inspección ocular de las envolturas, tarimas y embalajes de madera que se importan como soporte de mercancías \$211.10
 
 IV. Por la expedición del acta para la certificación de dispositivos excluidores de tortugas marinas a embarcaciones mayores dedicadas al aprovechamiento de todas las especies de camarón en aguas marinas de jurisdicción federal, que acrediten la debida instalación de los excluidores, por cada acta \$2,405.23
+
+*Fracción reformada DOF 09-12-2019*
 
 V. Por la expedición de la constancia de no daño ambiental en la zona federal marítimo
 
@@ -5717,27 +8115,47 @@ terrestre \$5,026.77
 
 VI. Por la revisión, evaluación y, en su caso, certificación de vehículos nuevos en planta, por cada línea de vehículos \$1,851.58
 
+*Fracción reformada DOF 08-12-2020*
+
 VII. (Se deroga).
 
+*Fracción derogada DOF 08-12-2020*
+
 VIII. Por el análisis de la solicitud y, en su caso, la expedición de la aprobación como Organismo de Certificación de Producto, Laboratorio de Ensayo o Prueba y Unidad de Verificación, para evaluar la conformidad de las normas oficiales mexicanas expedidas por la Secretaría de Medio Ambiente y Recursos Naturales, se pagarán derechos por cada solicitud, independientemente del número de aprobaciones emitidas \$18,920.11
+
+*Reforma DOF 08-12-2020: Derogó de la fracción el entonces párrafo segundo*
+
+*Fracción adicionada DOF 31-12-2003. Reformada DOF 13-11-2008, 27-11-2009*
 
 IX. Por el estudio, trámite y, en su caso, aprobación o modificación como Auditor
 
 Ambiental \$1,075.80
 
+*Fracción adicionada DOF 08-12-2020*
+
 El 60% de los ingresos que se obtengan por la recaudación del derecho a que se refieren las fracciones I, II, III, VI, VIII y IX se destinarán a la Procuraduría Federal de Protección al Ambiente para el fortalecimiento de los servicios de inspección y vigilancia.
+
+*Párrafo reformado DOF 31-12-2003, 08-12-2020*
+
+*Artículo reformado DOF 31-12-1999, 01-01-2002, 30-12-2002*
 
 ##### Artículo 194-V.
 
 (Se deroga).
 
+*Artículo reformado DOF 29-12-1997, 31-12-1998. Derogado DOF 31-12-1999. Adicionado DOF 30-12-2002. Derogado DOF 11-12-2013*
+
 ##### Artículo 194-W.
 
 Los ingresos que se obtengan por la recaudación de los derechos contenidos de la Sección Quinta a la Novena del presente Capítulo, se destinarán a la Secretaría de Medio Ambiente y Recursos Naturales, para el mantenimiento, conservación y operación de los servicios señalados en dichas Secciones. Cuando dichos servicios o trámites se encuentren descentralizados a los Estados o al Distrito Federal, por medio de convenios específicos para la asunción de funciones celebrados con la Secretaría de Medio Ambiente y Recursos Naturales, se destinarán al estado o, en su caso, al Distrito Federal, que haya prestado el servicio o realizado el trámite, siempre que dicha función permanezca descentralizada.
 
+*Artículo adicionado DOF 31-12-1998. Derogado DOF 31-12-1999. Adicionado DOF 31-12-2003*
+
 ##### Artículo 194-X.
 
 Cuando los solicitantes, con base en el artículo 109-Bis 1 de la Ley General del Equilibrio Ecológico y la Protección al Ambiente y conforme a los lineamientos de carácter general que emita la Secretaría de Medio Ambiente y Recursos Naturales, presenten una solicitud única para dos o más trámites o servicios establecidos de la Sección Quinta a la Sección Novena del presente Capítulo para la autorización de un proyecto, sólo pagarán el derecho más alto que corresponda a los trámites y servicios solicitados.
+
+*Artículo adicionado DOF 24-12-2007*
 
 ##### Artículo 194-Y.
 
@@ -5745,9 +8163,13 @@ Por la recepción, evaluación y dictamen del Documento Técnico Unificado y, en
 
 Por la solicitud y, en su caso, autorización de la modificación del Documento Técnico Unificado a que se refiere este artículo se pagará el 35% de la cuota prevista en el párrafo que antecede.
 
+*Artículo adicionado DOF 12-12-2011*
+
 ### CAPITULO XIV · De la Secretaría de Salud
 
 #### Sección Primera · Autorizaciones en Materia Sanitaria
+
+*Denominación de la Sección reformada DOF 31-12-2003*
 
 ##### Artículo 195.
 
@@ -5757,15 +8179,21 @@ I. Por el trámite y, en su caso, expedición del permiso sanitario en materia d
 
 a). Televisión e Internet \$26,905.89
 
+*Inciso reformado DOF 13-11-2008*
+
 b). Cine, video en lugares públicos cerrados y en medios de transporte
 
 público \$3,744.61
+
+*Inciso reformado DOF 13-11-2008*
 
 c). Radio \$2,660.64
 
 d). Prensa \$886.89
 
 e). Folletos, catálogos, carteles y otros medios similares \$610.95
+
+*Inciso reformado DOF 13-11-2008*
 
 f). Anuncios en exteriores \$4,730.02
 
@@ -5779,13 +8207,23 @@ No pagarán los derechos a que se refiere esta fracción, la Federación, el Dis
 
 II. (Se deroga).
 
+*Fracción derogada DOF 13-11-2008*
+
 III. Por cada solicitud y, en su caso, expedición de licencia sanitaria de establecimientos de insumos para la salud, o por cada solicitud de visita de verificación sanitaria en el extranjero para certificación de buenas prácticas de fabricación de fármacos, medicamentos y otros insumos para la salud, se pagará el derecho conforme a las siguientes cuotas:
+
+*Párrafo reformado DOF 13-11-2008*
 
 a). Por fábrica o laboratorio \$99,885.38
 
 Tratándose de centros de mezcla para la preparación de mezclas parenterales nutricionales y medicamentosas, se pagará el 50% del derecho que corresponda a este inciso.
 
+*Párrafo adicionado DOF 11-12-2013*
+
+*Inciso reformado DOF 13-11-2008*
+
 b). Por almacén de depósito y distribución \$32,358.79
+
+*Inciso reformado DOF 13-11-2008*
 
 c). Por farmacia o botica \$1,576.69
 
@@ -5793,11 +8231,17 @@ d). Droguerías \$3,941.69
 
 Tratándose de la licencia sanitaria de establecimientos que realicen actividades de producción, fabricación o importación de productos del tabaco, se pagarán los derechos al doble de las cuotas señaladas en los incisos a) o b) de esta fracción, según corresponda.
 
+*Párrafo adicionado DOF 27-11-2009*
+
 Quedan exceptuados del pago de este derecho, las farmacias y boticas en poblaciones menores de 2500 habitantes. El número de habitantes de las poblaciones se determinará de conformidad con la población indicada en los resultados definitivos del ejercicio inmediato anterior, referidos exclusivamente a población, provenientes del último Censo General de Población y Vivienda publicado por el Instituto Nacional de Estadística, Geografía e Informática, actualizado con las proyecciones de población publicadas por el Consejo Nacional de Población.
 
 Por la modificación o actualización de la licencia sanitaria señalada en esta fracción, se pagará el 75% del derecho que corresponda.
 
+*Párrafo reformado DOF 01-12-2004*
+
 No pagarán el derecho a que se refiere esta fracción, la Federación, el Distrito Federal, los Estados y los Municipios, así como sus organismos descentralizados.
+
+*Párrafo adicionado DOF 01-12-2004*
 
 IV. Por cada solicitud y, en su caso, expedición de licencia sanitaria de establecimientos de atención médica donde se practiquen actos quirúrgicos u obstétricos, por cada
 
@@ -5806,6 +8250,10 @@ uno: \$23,036.56
 Por la modificación o actualización de la licencia sanitaria señalada en esta fracción, se pagará el 75% de la cuota del derecho.
 
 No pagarán el derecho a que se refiere esta fracción, la Federación, el Distrito Federal, los Estados y los Municipios, así como sus organismos descentralizados.
+
+*Fracción adicionada DOF 27-12-2006*
+
+*Artículo adicionado DOF 29-12-1997. Derogado DOF 31-12-1999. Adicionado y reubicado DOF 31-12-2003*
 
 ##### Artículo 195-A.
 
@@ -5817,15 +8265,25 @@ a). Medicamento genérico \$84,742.99
 
 b). Medicamento molécula nueva \$151,525.05
 
+*Fracción reformada DOF 24-12-2007. Reformada con incisos DOF 13-11-2008*
+
 II. Por la solicitud y, en su caso, el registro de medicamentos homeopáticos, herbolarios y vitamínicos, se pagará por cada uno el derecho conforme a la cuota de \$20,151.28
+
+*Fracción reformada DOF 24-12-2007*
 
 III. Por la solicitud y, en su caso, el registro de equipos médicos, prótesis, órtesis, ayudas funcionales, agentes de diagnóstico, materiales quirúrgicos, de curación, productos higiénicos e insumos de uso odontológico que no sean medicamentos, se pagará por cada uno, el derecho conforme a las siguientes cuotas:
 
 a). Clase I \$12,594.55
 
+*Inciso reformado DOF 24-12-2007*
+
 b). Clase II \$18,471.99
 
+*Inciso reformado DOF 24-12-2007*
+
 c). Clase III \$23,509.83
+
+*Inciso reformado DOF 24-12-2007*
 
 IV. Por la solicitud y, en su caso, el registro de plaguicidas, según la categoría toxicológica que le corresponda, y nutrientes vegetales, se pagará el derecho de registro por cada producto, conforme a las siguientes cuotas:
 
@@ -5841,13 +8299,19 @@ e). Categoría toxicológica 5 \$22,926.90
 
 f). Nutrientes vegetales \$7,282.22
 
+*Fracción reformada DOF 01-12-2004, 21-12-2005. Reformada con incisos DOF 18-11-2010*
+
 V. Por la solicitud y, en su caso, el registro de cada producto que contenga sustancias tóxicas de alto y mediano riesgo para la salud \$9,256.97
 
 VI. Por la solicitud y, en su caso, el registro de cada producto que contenga sustancias tóxicas de bajo riesgo para la salud \$1,850.92
 
 Por las modificaciones de la razón o denominación social del titular del registro o por cualquier otro cambio respecto al titular de los registros señalados en las fracciones anteriores de este artículo, se pagará el 50% del derecho de registro que corresponda.
 
+*Párrafo reformado DOF 18-11-2015*
+
 Por otras modificaciones, renovación o prórroga que se soliciten a los registros señalados en las fracciones anteriores de este artículo, se pagará el 75% del derecho que corresponda al registro.
+
+*Párrafo reformado DOF 21-12-2005*
 
 VII. Por la solicitud y, en su caso, el otorgamiento de cada permiso para la importación de plaguicidas, según la categoría toxicológica que le corresponda, y de nutrientes vegetales y de sustancias tóxicas, se pagarán derechos conforme a las siguientes cuotas:
 
@@ -5865,37 +8329,61 @@ f). Nutrientes vegetales \$4,359.85
 
 g). Sustancias tóxicas \$4,331.51
 
+*Fracción reformada DOF 01-12-2004, 13-11-2008. Reformada con incisos DOF 18-11-2010*
+
 VIII. Por la solicitud y, en su caso, expedición de la licencia sanitaria para establecimientos de servicios de sangre, con excepción de lo establecido en la fracción I del artículo 195-K-2 de esta Ley \$13,086.12
+
+*Párrafo reformado DOF 18-11-2015*
 
 Por la modificación a la licencia sanitaria de servicios de sangre se pagará el 75% del derecho que corresponda.
 
+*Párrafo reformado DOF 18-11-2015*
+
 No pagarán el derecho a que se refiere esta fracción, la Federación, el Distrito Federal, los Estados y los Municipios, así como sus organismos descentralizados.
 
+*Fracción reformada DOF 01-12-2004*
+
 IX. Por cada solicitud y, en su caso, autorización del permiso de importación para suplementos alimenticios, se pagará el derecho conforme a la cuota de: \$5,374.68
+
+*Párrafo reformado DOF 13-11-2008*
 
 Por las modificaciones o prórrogas que se soliciten a los permisos señalados en esta fracción, se pagará el 75% del derecho que corresponda.
 
 X. Por la solicitud y, en su caso, expedición de la licencia sanitaria para establecimientos con disposición de órganos, tejidos y células; centros de colecta de células troncales; bancos de órganos, tejidos y células; bancos de células troncales o establecimientos de medicina regenerativa \$12,565.39
 
+*Párrafo reformado DOF 18-11-2010, 18-11-2015*
+
 Por la modificación a la licencia sanitaria a que se refiere esta fracción, se pagará el 75% de la cuota del derecho que corresponda conforme a los incisos anteriores.
 
 No pagarán el derecho a que se refiere esta fracción, la Federación, el Distrito Federal, los Estados y los Municipios, así como sus organismos descentralizados.
+
+*Fracción adicionada DOF 27-12-2006*
 
 XI. Por cada solicitud y, en su caso, autorización de la tarjeta de control sanitario para las personas que practiquen procedimientos de modificación a la apariencia física mediante tatuajes, perforación o micropigmentación \$5,759.14
 
 Por la modificación o prórrogas de la tarjeta de control sanitario señalados en esta fracción, se pagará el 75% de la cuota del derecho que corresponda.
 
+*Fracción adicionada DOF 27-12-2006*
+
 XII. Por cada solicitud y, en su caso, autorización para su comercialización e importación para su comercialización de los organismos genéticamente modificados que se destinen al uso o consumo humano o al procesamiento de alimentos para consumo humano o que se destinen a una finalidad de salud pública o a la biorremediación . \$261,778.84
+
+*Fracción adicionada DOF 27-12-2006*
 
 XIII. Por la expedición de cada certificado de plaguicidas o nutrientes vegetales, se pagará el derecho de certificados, para libre venta o para exportación conforme a la
 
 cuota de \$3,249.92
+
+*Fracción adicionada DOF 18-11-2010*
+
+*Artículo reformado DOF 29-12-1997, 31-12-1998, 31-12-1999, 30-12-2002, 31-12-2003*
 
 #### Sección Segunda · Servicios de Laboratorio
 
 ##### Artículo 195-B.
 
 (Se deroga).
+
+*Artículo derogado DOF 18-11-2010*
 
 #### Sección Tercera · Fomento y Análisis Sanitario
 
@@ -5905,19 +8393,31 @@ Por los servicios de verificación o fomento sanitario, para evaluar o supervisa
 
 I. Por cada solicitud de visita de verificación sanitaria para la certificación de buenas prácticas sanitarias con fines de exportación en establecimientos donde se procesen alimentos, bebidas no alcohólicas y alcohólicas, tabaco, productos de aseo, limpieza, perfumería y belleza, y de las materias primas y aditivos que intervengan en su elaboración, por tipo de producto, se pagará la cuota de \$2,759.19
 
+*Fracción reformada DOF 31-12-2003*
+
 II. Por el análisis de la solicitud y, en su caso, por la autorización a personas físicas y morales como Unidades de Verificación, Laboratorios de Pruebas, Organismos de Certificación o terceros autorizados, se pagarán derechos por cada solicitud, y por cada autorización emitida, conforme a la cuota de \$9,449.96
 
-Por las modificaciones solicitadas a las autorizaciones señaladas en esta fracción se pagará
+*Párrafo reformado DOF 11-12-2013*
 
-el 75% de la cuota prevista en el párrafo que antecede.
+Por las modificaciones solicitadas a las autorizaciones señaladas en esta fracción se pagará el 75% de la cuota prevista en el párrafo que antecede.
+
+*Párrafo adicionado DOF 12-12-2011*
 
 Quedan exceptuados del pago del derecho establecido en esta fracción, las instituciones de educación superior públicas.
+
+*Fracción reformada DOF 29-12-1997, 13-11-2008*
 
 III. Por cada solicitud de visita de verificación para estupefacientes o psicotrópicos por:
 
 a). Constatación de destrucción \$2,791.09
 
+*Inciso reformado DOF 30-12-2002, 18-11-2010*
+
 b). Enfajillamiento, sello y lacre con fines de exportación \$2,791.09
+
+*Inciso reformado DOF 30-12-2002*
+
+*Fracción adicionada DOF 31-12-1998*
 
 ##### Artículo 195-D.
 
@@ -5949,9 +8449,15 @@ c).- De riesgo bajo sanitario \$1,249.13
 
 Por la expedición de los certificados y dictámenes de los productos, servicios, uso y consumo de agua potable e industrial, se pagará por cada solicitud de certificado el derecho de certificados sanitarios, conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 31-12-1998*
+
 I.- Libre venta para exportación de insumos para la salud \$2,263.44
 
+*Fracción reformada DOF 29-12-1997, 31-12-1999*
+
 II.- (Se deroga).
+
+*Fracción derogada DOF 29-12-1997*
 
 III.- De transportes, de riesgo alto o medio, directo o indirecto, para la salud
 
@@ -5960,6 +8466,8 @@ humana \$2,498.84
 IV.- De transportes de riesgo bajo, directo o indirecto, para la salud humana \$1,249.13
 
 V. Sobre sistemas de abastecimiento de agua privados, para determinar la condición sanitaria de las instalaciones hidráulicas \$6,639.48
+
+*Fracción reformada DOF 30-12-2002, 07-12-2016*
 
 VI.- Sobre la calidad sanitaria fisicoquímica y bacteriológica del agua de uso y consumo
 
@@ -5973,43 +8481,69 @@ industrial \$6,247.78
 
 IX.- (Se deroga).
 
+*Fracción derogada DOF 31-12-1999*
+
 X. Por cada certificado de buenas prácticas de fabricación o de manufactura de insumos para la salud \$2,125.06
+
+*Fracción reformada DOF 29-12-1997, 30-12-2002*
 
 ##### Artículo 195-F.
 
 (Se deroga)
 
+*Artículo reformado DOF 29-12-1997, 31-12-1999, 31-12-2000, 01-01-2002, 30-12-2002. Derogado DOF 31-12-2003*
+
 ##### Artículo 195-G.
 
 Por los servicios prestados, con motivo de trámites de solicitudes, expedición de permisos sanitarios previos de importación o exportación, corrección, modificación y prórroga se pagará el derecho de permiso sanitario, conforme a las siguientes cuotas:
+
+*Párrafo reformado DOF 29-12-1997*
 
 I. De alimentos, bebidas, tabaco, productos de aseo, limpieza, perfumería y belleza, así como por las materias primas y aditivos que intervengan en su elaboración:
 
 a). Por cada solicitud de permiso de importación \$5,374.68
 
+*Inciso reformado DOF 30-12-2002, 13-11-2008*
+
 b) Por cada solicitud de prórroga, corrección o de cualquier otra modificación relacionada con el permiso sanitario previo de importación \$1,005.91
+
+*Inciso reformado DOF 31-12-1999*
 
 c). Por el muestreo de los productos señalados en el permiso sanitario previo de
 
 importación \$2,387.35
 
+*Inciso reformado DOF 31-12-1998, 31-12-1999, 30-12-2002*
+
 d). Por cualquier otra modalidad relacionada con la autorización sanitaria previa de importación no especificada \$358.61
 
+*Inciso reformado DOF 30-12-2002*
+
 II. De materias primas y productos terminados de medicamentos que no sean o contengan estupefacientes o psicotrópicos:
+
+*Párrafo reformado DOF 13-11-2008*
 
 a). Por cada solicitud del permiso sanitario de importación de materia
 
 prima \$5,572.30
 
+*Inciso reformado DOF 31-12-1999, 30-12-2002, 13-11-2008*
+
 b). Por cada solicitud del permiso sanitario de importación de producto
 
 terminado \$5,572.30
 
+*Inciso reformado DOF 31-12-1999, 30-12-2002, 13-11-2008*
+
 c). (Se deroga).
+
+*Inciso reformado DOF 01-01-2002. Derogado DOF 13-11-2008*
 
 d) Por la modificación, corrección o prórroga en el permiso sanitario de
 
 importación \$336.23
+
+*Fracción con incisos reformada DOF 29-12-1997*
 
 III.- De materias primas y productos terminados de equipos médicos, prótesis, órtesis, ayudas funcionales, agentes de diagnóstico, materiales quirúrgicos, de curación, y productos higiénicos:
 
@@ -6017,25 +8551,39 @@ a). Por cada solicitud del permiso sanitario de importación en materia
 
 prima \$2,379.15
 
+*Inciso reformado DOF 31-12-1999, 30-12-2002*
+
 b). Por cada solicitud del permiso sanitario de importación de producto
 
 terminado \$2,379.15
 
+*Inciso reformado DOF 31-12-1999, 30-12-2002*
+
 c). Por cada solicitud del permiso sanitario de importación para donación \$336.23
+
+*Inciso reformado DOF 01-01-2002, 18-11-2010*
 
 d) Por la modificación, corrección o prórroga en el permiso sanitario de
 
 importación \$336.23
 
+*Fracción con incisos adicionada DOF 29-12-1997*
+
 IV.- Por cada solicitud del permiso sanitario previo de exportación de insumos para la salud:
 
 a). De materia prima y producto terminado de medicamentos que sean o contengan estupefacientes o sustancias psicotrópicas \$2,379.15
 
+*Inciso reformado DOF 31-12-1999, 30-12-2002*
+
 b). (Se deroga).
+
+*Inciso reformado DOF 31-12-1999, 30-12-2002. Derogado DOF 13-11-2008*
 
 c) Por la modificación, corrección o prórroga en el permiso sanitario previo de
 
 exportación \$336.23
+
+*Fracción con incisos adicionada DOF 29-12-1997*
 
 V. De materias primas y productos terminados de medicamentos que sean o contengan estupefacientes o psicotrópicos:
 
@@ -6053,6 +8601,10 @@ personal \$305.10
 
 d). Por la modificación o prórroga en el permiso sanitario de importación \$305.10
 
+*Fracción con incisos adicionada DOF 13-11-2008*
+
+*Reforma DOF 13-11-2008: Derogó del artículo el entonces párrafo segundo*
+
 ##### Artículo 195-H.
 
 Por los servicios prestados con motivo de trámite de solicitudes y certificados para exportación de alimentos, bebidas, tabaco, productos de aseo, limpieza, perfumería y belleza, así como por las materias primas y aditivos que intervengan en su elaboración, se pagará el derecho de certificación sanitaria, conforme a las siguientes cuotas:
@@ -6060,6 +8612,8 @@ Por los servicios prestados con motivo de trámite de solicitudes y certificados
 I. Por cada uno de los trámites de solicitud de certificado con o sin análisis de laboratorio, así como por cualquier otra modalidad relacionada y no especificada \$1,149.03
 
 II. En caso de certificados que requieran de muestreo para análisis de laboratorio se pagará adicionalmente \$1,865.70
+
+*Fracción reformada DOF 29-12-1997*
 
 III. Por la corrección o modificación de un certificado expedido y que se encuentre
 
@@ -6071,33 +8625,59 @@ No se pagará el derecho por los servicios previstos en la fracción II, cuando 
 
 Por otros servicios en materia sanitaria se pagarán los siguientes derechos:
 
+*Párrafo reformado DOF 31-12-1998, 31-12-2003, 11-12-2013*
+
 I. Por los servicios de trámite de solicitudes de los permisos sanitarios de adquisición en plaza, muestreo y liberación de materia prima, fármacos o medicamentos que contengan estupefacientes o psicotrópicos \$2,118.88
+
+*Fracción reformada DOF 30-12-2002*
 
 II. Por la solicitud de liberación para la venta o distribución de materia prima y producto terminado por cada lote o partida de productos biológicos, biotecnológicos, hemoderivados o antibióticos, se pagará por cada solicitud de liberación \$2,149.64
 
-III.- (Se deroga)
+*Fracción reformada DOF 30-12-2002, 13-11-2008*
+
+III.- (Se deroga).
+
+*Fracción reformada DOF 31-12-1998, 31-12-1999, 30-12-2002. Derogada DOF 31-12-2003*
 
 IV. Por los servicios de reposición de licencias sanitarias y registros sanitarios, con motivo de pérdida, robo o extravío, se pagará conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 11-12-2013*
+
 a). Por la reposición de cada licencia sanitaria \$819.69
+
+*Inciso reformado DOF 30-12-2002*
 
 b). Por la reposición de cada registro sanitario \$1,639.35
 
+*Inciso reformado DOF 30-12-2002*
+
 V. (Se deroga).
 
+*Fracción reformada DOF 30-12-2002. Derogada DOF 31-12-2003*
+
 VI. Por el servicio de trámite de solicitudes de autorización de protocolos de investigación de cada medicamento o dispositivo médico con fines de registro sanitario, se pagará por cada solicitud de protocolo de investigación \$6,256.24
+
+*Fracción reformada DOF 13-11-2008*
 
 VII. Por cada solicitud de autorización de la clave alfanumérica de remedios herbolarios, se
 
 pagará \$4,780.84
 
+*Fracción adicionada DOF 31-12-1998. Reformada DOF 30-12-2002*
+
 Por las modificaciones solicitadas a las autorizaciones señaladas en las fracciones VI y VII de este artículo se pagará el 75% del derecho que corresponda.
+
+*Párrafo adicionado DOF 13-11-2008*
+
+*Artículo adicionado DOF 29-12-1997*
 
 ##### Artículo 195-J.
 
 Por expedición, corrección o modificación del certificado de exportación de establecimientos que produzcan insumos para la salud destinados a la exportación, se pagarán derechos conforme a las siguientes cuotas:
 
 I. Por la expedición \$9,084.26
+
+*Fracción reformada DOF 30-12-2002*
 
 II.- Por la corrección del certificado sanitario \$373.06
 
@@ -6123,6 +8703,8 @@ II. Por dictamen definitivo, incluida la visita de inspección y vigilancia \$21
 
 III. Por dictamen anual, incluida la visita de inspección y vigilancia \$14,534.42
 
+*Artículo reformado DOF 31-12-2000*
+
 ##### Artículo 195-K-2.
 
 Por los servicios de trámites relacionados con el Centro Nacional de la Transfusión Sanguínea, se pagarán derechos conforme a las siguientes cuotas:
@@ -6131,11 +8713,17 @@ I. Por cada solicitud y, en su caso, la expedición de licencia sanitaria de Ser
 
 Transfusión \$1,131.33
 
+*Fracción reformada DOF 31-12-2003*
+
 II. Por la solicitud de permiso de internación o salida de unidades de sangre, componentes y células progenitoras hematopoyéticas \$686.49
 
 III. Por la solicitud de autorización de ingresos de sangre y hemocomponentes \$870.94
 
 Por la modificación a la licencia o permiso indicado en las fracciones de este artículo, se pagarán el 75% del derecho que corresponda.
+
+*Párrafo adicionado DOF 01-12-2004*
+
+*Artículo adicionado DOF 30-12-2002*
 
 ##### Artículo 195-K-3.
 
@@ -6143,11 +8731,15 @@ Por el dictamen sanitario de efectividad bacteriológica de equipos o sustancias
 
 de \$5,123.11
 
+*Artículo adicionado DOF 30-12-2002*
+
 ##### Artículo 195-K-4.
 
 Por cada certificado que se emita al amparo del Programa Mexicano de Sanidad de Moluscos Bivalvos, distintos a los señalados en este Capítulo, se pagarán derechos conforme a la
 
 cuota de \$2,090.35
+
+*Artículo adicionado DOF 30-12-2002. Reformado DOF 11-12-2013*
 
 ##### Artículo 195-K-5.
 
@@ -6155,13 +8747,19 @@ Por la acreditación de laboratorio de bacteriología y biotoxinas marinas en ap
 
 de \$14,774.98
 
+*Artículo adicionado DOF 30-12-2002*
+
 ##### Artículo 195-K-6.
 
 (Se deroga).
 
+*Artículo adicionado DOF 30-12-2002. Derogado DOF 11-12-2013*
+
 ##### Artículo 195-K-7.
 
 Por el certificado de cumplimiento a la Norma Oficial Mexicana, se pagarán derechos conforme a la cuota de \$3,313.60
+
+*Artículo adicionado DOF 30-12-2002*
 
 ##### Artículo 195-K-8.
 
@@ -6175,6 +8773,8 @@ II. Por la licencia sanitaria para establecimientos que fabrican sustancias tóx
 
 III. Por la licencia sanitaria para establecimientos que fabrican, formulan, mezclan o envasan plaguicidas y nutrientes vegetales \$25,205.59
 
+*Artículo adicionado DOF 30-12-2002*
+
 ##### Artículo 195-K-9.
 
 Por la solicitud y, en su caso, expedición de licencia sanitaria para establecimientos que utilicen fuentes de radiación para fines médicos o de diagnóstico, se pagarán derechos conforme
@@ -6183,13 +8783,19 @@ a la cuota de \$7,233.78
 
 Por la solicitud de modificación a las condiciones de la licencia sanitaria señalada en este artículo se pagará el 75% del derecho que corresponda.
 
+*Artículo adicionado DOF 30-12-2002. Reformado DOF 18-11-2010*
+
 ##### Artículo 195-K-10.
 
 Por la expedición y modificación de permiso de responsable de la operación y funcionamiento de establecimientos que utilicen fuentes de radiación para fines médicos o de diagnóstico se pagarán derechos conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 18-11-2010*
+
 I. Por la expedición \$3,084.09
 
 II. Por la modificación \$1,690.59
+
+*Artículo adicionado DOF 30-12-2002*
 
 ##### Artículo 195-K-11.
 
@@ -6199,9 +8805,13 @@ I. Por la expedición \$13,402.00
 
 II. Por la modificación \$10,912.16
 
+*Artículo adicionado DOF 30-12-2002*
+
 ##### Artículo 195-K-12.
 
 Por la expedición del permiso para realizar modificaciones a las instalaciones y establecimientos que manejan sustancias tóxicas o peligrosas determinadas como de alto riesgo, se pagarán derechos conforme a la cuota de \$4,907.90
+
+*Artículo adicionado DOF 30-12-2002*
 
 ##### Artículo 195-L.
 
@@ -6209,25 +8819,37 @@ No se pagarán los derechos a que se refiere este capítulo, en los siguientes c
 
 I.- Cuando se trate de establecimientos, locales, instalaciones o transportes del sector público dedicados exclusivamente a la asistencia o seguridad pública.
 
+*Fracción reformada DOF 29-12-1997*
+
 II.- Cuando se trate de establecimientos, locales, instalaciones, transportes, productos o bienes para el servicio de gobiernos extranjeros, en caso de reciprocidad.
 
 #### Sección Quinta · Servicios que presta la Comisión Intersecretarial para el Control del Proceso y Uso de Plaguicidas, Fertilizantes y Sustancias Tóxicas
+
+*Sección adicionada DOF 31-12-1999*
 
 ##### Artículo 195-L-1.
 
 (Se deroga).
 
+*Artículo adicionado DOF 31-12-1999. Reformado DOF 30-12-2002, 31-12-2003. Derogado DOF 18-11-2010*
+
 ##### Artículo 195-L-2.
 
 (Se deroga).
+
+*Artículo adicionado DOF 31-12-1999. Reformado DOF 30-12-2002, 31-12-2003. Derogado DOF 18-11-2010*
 
 ##### Artículo 195-L-3.
 
 (Se deroga).
 
+*Artículo adicionado DOF 31-12-1999. Derogado DOF 18-11-2010*
+
 ##### Artículo 195-L-4.
 
 Los ingresos que se obtengan por la recaudación de los derechos a que se refiere el presente Capítulo, se destinarán a la Secretaría de Salud, para el mantenimiento, conservación y operación de los servicios en materia de riesgo sanitario.
+
+*Artículo adicionado DOF 01-01-2002. Reformado DOF 30-12-2002, 31-12-2003*
 
 ### CAPITULO XV · De los Derechos a cargo de Organismos Descentralizados por Prestar Servicios Exclusivos del Estado
 
@@ -6235,17 +8857,25 @@ Los ingresos que se obtengan por la recaudación de los derechos a que se refier
 
 (Se deroga).
 
+*Artículo derogado DOF 01-01-2002*
+
 ##### Artículo 195-N.
 
 (Se deroga).
+
+*Artículo derogado DOF 01-01-2002*
 
 ##### Artículo 195-Ñ.
 
 (Se deroga).
 
+*Artículo derogado DOF 01-01-2002*
+
 ##### Artículo 195-O.
 
 (Se deroga).
+
+*Artículo derogado DOF 01-01-2002*
 
 ### CAPITULO XVI · De la Secretaría de Turismo
 
@@ -6255,13 +8885,19 @@ Los ingresos que se obtengan por la recaudación de los derechos a que se refier
 
 (Se deroga).
 
+*Artículo reformado DOF 29-12-1997. Derogado DOF 18-11-2015*
+
 ##### Artículo 195-Q.
 
 (Se deroga).
 
+*Artículo reformado DOF 29-12-1997. Derogado DOF 18-11-2015*
+
 ##### Artículo 195-R.
 
 (Se deroga).
+
+*Artículo derogado DOF 18-11-2015*
 
 ### CAPITULO XVII · Secretaría de la Defensa Nacional
 
@@ -6270,6 +8906,8 @@ Los ingresos que se obtengan por la recaudación de los derechos a que se refier
 ##### Artículo 195-S.
 
 (Se deroga).
+
+*Artículo derogado DOF 18-11-2010*
 
 #### Sección Segunda · Servicios relacionados con el Registro Federal de Armas de Fuego y Control de Explosivos
 
@@ -6297,11 +8935,17 @@ II.- Para la compra de cartuchos deportivos a los expendios autorizados \$922.84
 
 III. Por la ampliación de vigencia de un permiso ordinario de importación o exportación de armas y municiones \$2,686.12
 
+*Fracción adicionada DOF 30-12-2002*
+
 IV. Por la modificación de un permiso ordinario de importación o exportación de armas y
 
 municiones \$2,822.66
 
+*Fracción adicionada DOF 30-12-2002*
+
 Para el caso de la modificación del permiso por cambio de destino, se pagará el derecho establecido en la fracción I de este Apartado.
+
+*Párrafo adicionado DOF 30-12-2002*
 
 C.- Por la expedición de cada uno de los siguientes permisos extraordinarios:
 
@@ -6311,17 +8955,31 @@ II.- Para la compra-venta, donación o permuta de armas o cartuchos \$134.43
 
 III. Para la importación o exportación temporal de armas de fuego y cartuchos, con fines cinegéticos o de tiro \$1,079.71
 
+*Fracción reformada DOF 01-01-2002*
+
 IV.- Para la transportación de armas:
 
 a). Hasta por tres armas \$497.48
 
+*Inciso reformado DOF 01-12-2004*
+
 b). Por cada arma adicional \$165.43
+
+*Inciso reformado DOF 01-12-2004*
+
+*Fracción con incisos reformada DOF 29-12-1997*
 
 V. Por la ampliación de vigencia de un permiso extraordinario de importación o exportación de armas y municiones \$2,686.12
 
+*Fracción adicionada DOF 30-12-2002*
+
 VI. Por la modificación de un permiso extraordinario de importación o exportación de armas y municiones \$2,822.66
 
+*Fracción adicionada DOF 30-12-2002*
+
 Para el caso de la modificación del permiso por cambio de destino, se pagará el derecho establecido en la fracción I de este Apartado.
+
+*Párrafo adicionado DOF 30-12-2002*
 
 D.- Por los servicios prestados a coleccionistas o museos de armas de fuego:
 
@@ -6365,11 +9023,17 @@ III.- Por la modificación de licencia particular colectiva u oficial colectiva 
 
 IV. Por baja de armamento de las licencias oficiales colectivas y particulares colectivas, por robo, extravío o destrucción \$6,148.81
 
+*Fracción adicionada DOF 30-12-2002*
+
 V. Por baja de personal de las licencias oficiales colectivas y particulares
 
 colectivas \$5,628.42
 
+*Fracción adicionada DOF 30-12-2002*
+
 Cuando se paguen los derechos a que se refieren las fracciones IV o V de este Apartado, no se estará obligado al pago del derecho establecido en la fracción III del mismo.
+
+*Párrafo adicionado DOF 30-12-2002*
 
 ##### Artículo 195-U.
 
@@ -6390,6 +9054,8 @@ III.- Para la compra-venta, compra-consumo o almacenamiento de explosivos o sust
 IV.- Para la compra, almacenamiento y consumo de sustancias químicas en la fabricación y venta de artificios pirotécnicos \$2,309.39
 
 V.- Por intervenciones para importación o exportación de armas, municiones, explosivos y sustancias químicas, a partir de la segunda intervención \$369.81
+
+*Fracción adicionada DOF 29-12-1997*
 
 Por la inspección para el reinicio de actividades de un permiso general suspendido a solicitud del interesado, se pagará el derecho conforme a la cuota de \$4,793.26
 
@@ -6443,9 +9109,13 @@ I.- Por el permiso para salir del país \$229.59
 
 II.- (Se deroga).
 
+*Fracción derogada DOF 01-01-2002*
+
 III.- Por corrección de los datos base de la cartilla \$229.59
 
 IV.- (Se deroga).
+
+*Fracción derogada DOF 01-01-2002*
 
 V.- Por expedición de duplicado de cartilla. \$229.59
 
@@ -6453,7 +9123,11 @@ VI.- Por la elaboración de oficios, cuando siendo mayor de 40 años no obtuvo l
 
 ### CAPITULO XVIII · De la Secretaría de Seguridad Pública
 
+*Capítulo adicionado DOF 01-01-2002*
+
 #### Sección Unica · Servicios Privados de Seguridad y Armas de Fuego
+
+*Sección adicionada DOF 01-01-2002*
 
 ##### Artículo 195-X.
 
@@ -6463,27 +9137,43 @@ I.- Por el estudio y trámite de la solicitud para la autorización o para su re
 
 a). Para prestar servicios de seguridad privada en los bienes \$19,807.53
 
+*Inciso reformado DOF 27-11-2009*
+
 b). Para prestar los servicios de seguridad privada en el traslado de bienes
 
 o valores \$19,483.92
 
+*Inciso reformado DOF 27-11-2009*
+
 c). Para prestar los servicios de seguridad privada a personas \$19,807.53
+
+*Inciso reformado DOF 27-11-2009*
 
 d). Para prestar los servicios de sistemas de prevención y
 
 responsabilidades \$18,453.03
 
+*Inciso reformado DOF 27-11-2009*
+
 e). Para prestar los servicios de seguridad de la información y por cualquier actividad vinculada con los servicios de seguridad privada \$18,453.03
+
+*Inciso reformado DOF 27-11-2009*
 
 f). Para prestar servicios de alarmas y de monitoreo electrónico \$18,352.69
 
+*Inciso derogado DOF 27-11-2009. Adicionado DOF 11-12-2013*
+
 g). Para fungir como centro de capacitación privado \$18,352.69
+
+*Inciso adicionado DOF 11-12-2013*
 
 II.- Por la expedición de la autorización o de su revalidación \$5,942.93
 
 III.- Por la inscripción de cada persona que preste los servicios a que se refiere este artículo, en el Registro Nacional del Personal de Seguridad Público \$198.56
 
 IV. Por la inscripción de cada arma de fuego o equipo utilizado por las personas físicas o morales a que se refiere este artículo, en el Registro Nacional de Empresas de Seguridad Privada \$60.24
+
+*Fracción reformada DOF 21-12-2005*
 
 V.- Por la consulta de antecedentes policiales en el Registro Nacional del Personal de Seguridad Pública, respecto del personal con que cuentan las instituciones que presten los servicios de seguridad privada, por cada integrante \$59.12
 
@@ -6493,11 +9183,19 @@ VII.- Por la expedición de cada cédula de identificación del personal, con el
 
 VIII. Por cambio de representante legal \$8,832.18
 
+*Fracción adicionada DOF 30-12-2002*
+
 IX. Por cambio en la titularidad de las acciones o partes sociales \$8,832.18
+
+*Fracción adicionada DOF 30-12-2002*
+
+*Artículo adicionado DOF 01-01-2002*
 
 ##### Artículo 195-X-1.
 
 Por el estudio de la solicitud y, en su caso, la expedición o revalidación de cada licencia oficial individual de portación de armas de fuego a empleados federales, se pagarán derechos conforme a la siguiente cuota \$517.99
+
+*Artículo adicionado DOF 01-01-2002*
 
 ##### Artículo 195-X-2.
 
@@ -6505,17 +9203,29 @@ Por el estudio de la solicitud y la expedición de la opinión respectiva, sobre
 
 Por la modificación de la opinión respectiva \$5,345.35
 
+*Artículo adicionado DOF 01-01-2002*
+
 ### CAPÍTULO XIX · Del Poder Judicial de la Federación
 
+*Capítulo adicionado DOF 01-01-2002*
+
 #### Sección Única · Del Instituto Federal de Especialistas de Concursos Mercantiles
+
+*Sección adicionada DOF 01-01-2002*
 
 ##### Artículo 195-Y.
 
 (Se deroga).
 
+*Artículo adicionado DOF 01-01-2002. Derogado DOF 13-11-2008*
+
 ### CAPÍTULO XX · De la Secretaría de Marina
 
+*Capítulo adicionado DOF 01-01-2002*
+
 #### Sección Única · Servicios Marítimos
+
+*Sección adicionada DOF 01-01-2002. Denominación reformada DOF 09-12-2019*
 
 ##### Artículo 195-Z.
 
@@ -6538,6 +9248,8 @@ f). De 25,000.01 hasta 50,000 unidades de arqueo bruto \$13,206.37
 g). De más de 50,000.01 unidades de arqueo bruto \$14,889.25
 
 II. Por la expedición del certificado de matrícula para embarcaciones o artefactos navales:
+
+*Párrafo reformado DOF 08-12-2020*
 
 a). Tratándose de embarcaciones para el servicio de recreo o deportivas:
 
@@ -6592,6 +9304,8 @@ f). Para el caso de las embarcaciones sin cubierta corrida, destinadas a la pesc
 1\. De hasta 5 metros de eslora \$113.00
 
 2\. De 5.01 hasta 10 metros de eslora \$287.66
+
+*Inciso con numerales reformado DOF 08-12-2020*
 
 III. Por la reposición o modificación del certificado de matrícula por cambio de características, cambio de nombre de la embarcación o artefacto naval, cambio de propietario, cambio del tipo de navegación o cambio de puerto:
 
@@ -6648,6 +9362,8 @@ f). Para el caso de las embarcaciones sin cubierta corrida, destinadas a la pesc
 1\. De hasta 5 metros de eslora \$113.00
 
 2\. De 5.01 hasta 10 metros de eslora \$287.66
+
+*Inciso con numerales reformado DOF 08-12-2020*
 
 IV. Por expedición de pasavantes, se cobrarán las siguientes cuotas por unidades de arqueo bruto:
 
@@ -6709,6 +9425,8 @@ I. Las dedicadas exclusivamente a fines humanitarios o científicos, y
 
 II. Las pertenecientes al Gobierno Federal, que estén dedicadas a servicios oficiales.
 
+*Artículo adicionado DOF 01-01-2002. Derogado DOF 18-11-2010. Adicionado DOF 09-12-2019*
+
 ##### Artículo 195-Z-1.
 
 Por la solicitud, análisis y, en su caso, por el abanderamiento, dimisión de bandera, expedición de certificado de matrícula, reposición o modificación del certificado de matrícula de una unidad fija mar adentro, se tomará en cuenta su peso en toneladas:
@@ -6726,6 +9444,8 @@ V. De más de 30,000 hasta 40,000 toneladas \$6,587.07
 VI. De más de 40,000 hasta 50,000 toneladas \$9,141.41
 
 VII. De más de 50,000 toneladas \$10,623.25
+
+*Artículo adicionado DOF 09-12-2019*
 
 ##### Artículo 195-Z-2.
 
@@ -6753,15 +9473,23 @@ bruto \$4,798.47
 
 c). Embarcaciones de 500 o más unidades de arqueo bruto \$6,413.22
 
+*Artículo adicionado DOF 09-12-2019*
+
 ##### Artículo 195-Z-3.
 
 Por la solicitud, análisis y, en su caso, expedición del permiso para la prestación de servicios en navegación interior, en el que se incluyan hasta cinco embarcaciones, se pagará la cuota anual de \$4,732.22
+
+*Párrafo reformado DOF 08-12-2020*
 
 Tratándose de:
 
 I. Servicio de transporte marítimo de pasajeros con embarcaciones de hasta de 3.5 unidades de arqueo bruto.
 
+*Fracción reformada DOF 08-12-2020*
+
 II. Servicio de turismo náutico, con embarcaciones de recreo o deportivas, tales como motos acuáticas, kayaks, botes de remos y otras de hasta 3 metros de eslora.
+
+*Artículo adicionado DOF 09-12-2019*
 
 ##### Artículo 195-Z-4.
 
@@ -6770,6 +9498,8 @@ Por el reconocimiento y, en su caso, expedición de certificados o revalidación
 I. Por el reconocimiento de embarcaciones o artefactos navales:
 
 a). Hasta 10 unidades de arqueo bruto \$106.05
+
+*Inciso reformado DOF 08-12-2020*
 
 b). De más de 10 y hasta 20 unidades de arqueo bruto \$484.83
 
@@ -6877,6 +9607,8 @@ e). De más de 2,000 toneladas, por las primeras 2,000 la cuota señalada en el 
 
 Si se efectúa un segundo o subsecuente reconocimiento, se pagará lo que resulte de aplicar el factor de 0.15 a la cuota correspondiente.
 
+*Artículo adicionado DOF 09-12-2019*
+
 ##### Artículo 195-Z-5.
 
 Por la autorización y determinación de señalamiento marítimo con que deben cumplir las instalaciones privadas o concesionadas, se pagará el derecho de señalamiento marítimo, conforme a las siguientes cuotas:
@@ -6903,6 +9635,8 @@ X. Señales radioeléctricas \$26,725.29
 
 XI. Otras señales \$7,534.07
 
+*Artículo adicionado DOF 09-12-2019*
+
 ##### Artículo 195-Z-6.
 
 Por los servicios de verificación de las pruebas de estabilidad, banco, botadura, sistemas y equipamiento, pruebas de mar y tirón a punto fijo, se pagará por cada embarcación, conforme a las siguientes cuotas:
@@ -6923,6 +9657,8 @@ VII. Por la revisión del protocolo de la prueba de estabilidad, banco, botadura
 
 embarcación \$1,916.76
 
+*Artículo adicionado DOF 09-12-2019*
+
 ##### Artículo 195-Z-7.
 
 Por la revisión de los documentos técnicos, de embarcaciones y artefactos navales, establecidos en el Reglamento de la Ley de Navegación y Comercio Marítimos y, en su caso, expedición del documento de cumplimiento, se pagará por cada documento presentado, las siguientes cuotas:
@@ -6939,6 +9675,8 @@ V. De más de 5,000 hasta 10,000 unidades de arqueo bruto \$16,754.79
 
 VI. De más de 10,000 unidades de arqueo bruto \$21,592.51
 
+*Artículo adicionado DOF 09-12-2019*
+
 ##### Artículo 195-Z-8.
 
 Por la revisión del manual de operación de dique flotante y, en su caso, expedición del documento de aprobación, se pagará el derecho de revisión anual, conforme a las siguientes cuotas:
@@ -6947,11 +9685,17 @@ I. Dique menor de 150 metros de eslora \$21,412.19
 
 II. Dique de 150 metros o más de eslora \$32,644.24
 
+*Artículo adicionado DOF 09-12-2019*
+
 ##### Artículo 195-Z-9.
 
 Por la inspección, verificación y, en su caso, expedición del documento de aprobación para estaciones de servicio a balsas salvavidas, botes totalmente cerrados, equipos contra incendio de las embarcaciones o artefactos navales, astilleros, varaderos y diques flotantes, se pagarán derechos, conforme a la cuota de \$34,451.93
 
+*Párrafo reformado DOF 08-12-2020*
+
 Por el análisis de la solicitud y, en su caso, autorización del personal técnico distinto o del que sustituya al considerado en el certificado otorgado, se pagará el derecho por cada persona, conforme a la cuota de \$2,092.83
+
+*Artículo adicionado DOF 09-12-2019*
 
 ##### Artículo 195-Z-10.
 
@@ -6960,6 +9704,8 @@ Por la revisión de los documentos y, en su caso, autorización como inspector n
 I. Por persona moral \$27,079.10
 
 II. Por persona física \$3,590.06
+
+*Artículo adicionado DOF 09-12-2019*
 
 ##### Artículo 195-Z-11.
 
@@ -7011,6 +9757,8 @@ f). De más de 10,000 unidades de arqueo bruto \$23,288.59
 
 IV. Por la expedición, reposición o renovación del Certificado Internacional de Protección del Buque y del Certificado Internacional de Protección del Buque Provisional:
 
+*Párrafo reformado DOF 08-12-2020*
+
 a). De más de 10 hasta 200 unidades de arqueo bruto \$5,703.68
 
 b). De más de 200 y hasta 500 unidades de arqueo bruto \$6,760.50
@@ -7022,6 +9770,8 @@ d). De más de 1,000 y hasta 5,000 unidades de arqueo bruto \$10,298.21
 e). De más de 5,000 y hasta 10,000 unidades de arqueo bruto \$14,447.63
 
 f). De más de 10,000 unidades de arqueo bruto \$23,288.59
+
+*Artículo adicionado DOF 09-12-2019*
 
 ##### Artículo 195-Z-12.
 
@@ -7065,9 +9815,13 @@ b) Por buque:
 
 6\. De más de 10,000 unidades de arqueo bruto \$23,288.59
 
+*Artículo adicionado DOF 09-12-2019*
+
 ##### Artículo 195-Z-13.
 
 Por la revisión y, en su caso, aprobación u homologación de chalecos salvavidas, aros salvavidas, dispositivos y medios de salvamento, por cada tipo, se pagará anualmente el derecho conforme a la cuota de \$5,703.68
+
+*Artículo adicionado DOF 09-12-2019*
 
 ##### Artículo 195-Z-14.
 
@@ -7076,6 +9830,8 @@ No pagarán los derechos a que se refieren los artículos 195-Z-4, 195-Z-11 y 19
 I. Las dedicadas exclusivamente a fines educativos, humanitarios o científicos.
 
 II. Las pertenecientes al Gobierno Federal, Estados o Municipios, que estén dedicadas a servicios oficiales.
+
+*Artículo adicionado DOF 09-12-2019*
 
 ##### Artículo 195-Z-15.
 
@@ -7086,6 +9842,8 @@ I. Expedición y reposición de libreta de mar y documento de identidad marítim
 II. Por la expedición o reposición de refrendo y dispensa a personal
 
 subalterno \$743.41
+
+*Artículo adicionado DOF 09-12-2019*
 
 ##### Artículo 195-Z-16.
 
@@ -7101,11 +9859,19 @@ c). De más de 20 y hasta 50 unidades de arqueo bruto \$83.90
 
 d). De más de 50 y hasta 75 unidades de arqueo bruto \$226.41
 
+*Inciso reformado DOF 08-12-2020*
+
 e). De más de 75 y hasta 100 unidades de arqueo bruto \$279.39
+
+*Inciso reformado DOF 08-12-2020*
 
 f). De más de 100 y hasta 200 unidades de arqueo bruto \$293.23
 
+*Inciso reformado DOF 08-12-2020*
+
 g). De más de 200 y hasta 300 unidades de arqueo bruto \$337.69
+
+*Inciso reformado DOF 08-12-2020*
 
 h). De más de 300 y hasta 500 unidades de arqueo bruto \$412.12
 
@@ -7117,17 +9883,25 @@ k). Por las primeras 2,000 unidades de aqueo bruto la cuota señalada en el inci
 
 II. Cada reporte de cada servicio de evaluación y verificación de protección marítima a embarcaciones, que realizan las Organizaciones de Protección Reconocidas (OPR), se pagará la cuota de \$1,705.12
 
+*Artículo adicionado DOF 09-12-2019*
+
 ##### Artículo 195-Z-17.
 
 Por el trámite y, en su caso, expedición del certificado técnico de operación y navegabilidad \$1,582.11
+
+*Artículo adicionado DOF 09-12-2019*
 
 ##### Artículo 195-Z-18.
 
 Para obtener la aprobación inicial y, en su caso, renovación de la aprobación de los talleres de reparaciones navales \$2,441.87
 
+*Artículo adicionado DOF 09-12-2019*
+
 ##### Artículo 195-Z-19.
 
 Por el trámite y, en su caso, la expedición de la autorización a terceros para la elaboración de documentos técnicos \$1,582.11
+
+*Artículo adicionado DOF 09-12-2019*
 
 ##### Artículo 195-Z-20.
 
@@ -7145,6 +9919,8 @@ V. De más de 5,000 hasta 10,000 unidades de arqueo bruto \$14,447.63
 
 VI. De más de 10,000 unidades de arqueo bruto \$23,288.59
 
+*Artículo adicionado DOF 09-12-2019*
+
 ##### Artículo 195-Z-21.
 
 Por el trámite y, en su caso, expedición del certificado de exención SOLAS se pagará por cada embarcación, conforme a las siguientes cuotas:
@@ -7161,9 +9937,13 @@ V. De más de 5,000 hasta 10,000 unidades de arqueo bruto \$14,447.63
 
 VI. De más de 10,000 unidades de arqueo bruto \$23,288.59
 
+*Artículo adicionado DOF 09-12-2019*
+
 ##### Artículo 195-Z-22.
 
 Por el trámite y, en su caso, expedición, reposición o modificación del Registro Sinóptico Continuo, se pagará por cada embarcación \$699.15
+
+*Artículo adicionado DOF 09-12-2019. Reformado DOF 08-12-2020*
 
 ##### Artículo 195-Z-23.
 
@@ -7171,9 +9951,13 @@ Por el trámite y, en su caso, expedición o reposición de la constancia de Pru
 
 Buques \$676.62
 
+*Artículo adicionado DOF 08-12-2020*
+
 ##### Artículo 195-Z-24.
 
 Por el trámite y, en su caso, expedición, reposición o renovación de la autorización como Organización de Protección Reconocida \$26,206.43
+
+*Artículo adicionado DOF 08-12-2020*
 
 ##### Artículo 195-Z-25.
 
@@ -7183,17 +9967,25 @@ I. Receptora de basuras \$1,340.79
 
 II. Receptora de sustancias nocivas líquidas e hidrocarburos \$1,426.67
 
+*Artículo adicionado DOF 08-12-2020*
+
 ##### Artículo 195-Z-26.
 
 Por la autorización a terceros para efectuar el servicio de inspección submarina a embarcaciones y artefactos navales nacionales \$1,340.79
+
+*Artículo adicionado DOF 08-12-2020*
 
 ##### Artículo 195-Z-27.
 
 Por la verificación y, en su caso, asignación de número de registro permanente y certificado de aprobación marítima a estaciones de servicio para el mantenimiento a equipos de radiocomunicación marítima e instalaciones eléctricas \$2,265.56
 
+*Artículo adicionado DOF 08-12-2020*
+
 ## TITULO SEGUNDO · De los Derechos por el Uso o Aprovechamiento de Bienes del Dominio Público
 
 ### CAPITULO I · Bosques y Areas Naturales Protegidas
+
+*Denominación del Capítulo reformada DOF 31-12-1999, 01-01-2002*
 
 ##### Artículo 196.
 
@@ -7219,6 +10011,8 @@ b) De ganado menor \$9.66
 
 Los ingresos que se obtengan por la recaudación de los derechos a que se refiere este artículo, se destinarán a la Comisión Nacional Forestal para los programas de restauración forestal con especies nativas.
 
+*Párrafo adicionado DOF 30-12-2002*
+
 ##### Artículo 197.
 
 El derecho sobre bosques se pagará previamente al aprovechamiento de bosques, en las oficinas que al efecto autorice la Secretaría de Hacienda y Crédito Público.
@@ -7230,6 +10024,8 @@ Por la explotación de la vegetación arbórea en los cauces y zona federal de l
 El pago del derecho a que este artículo se refiere, se haré previamente al aprovechamiento forestal ante las oficinas que al efecto autorice la Secretaría de Hacienda y Crédito Público.
 
 Los ingresos que se obtengan por la recaudación de los derechos a que se refiere este artículo, se destinarán a la Comisión Nacional Forestal para los programas de restauración forestal con especies nativas.
+
+*Párrafo adicionado DOF 30-12-2002*
 
 ##### Artículo 198.
 
@@ -7419,19 +10215,27 @@ El pago del derecho a que se refiere este artículo, no exime a los obligados de
 
 En el caso de que para acceder a una determinada Área Natural Protegida que por sus características geográficas sea contigua con otra y solamente se pueda acceder a la misma transitando por la otra, únicamente se pagarán los derechos a los que hacen referencia las fracciones I, I Bis, I Ter y II, según sea el caso, por aquélla en la que usen o aprovechen los elementos naturales marinos, insulares y terrestres de la misma, siempre y cuando sea en el mismo día y no se usen o aprovechen los elementos del Área Natural Protegida contigua.
 
+*Artículo adicionado DOF 31-12-1999. Reformado DOF 01-01-2002, 30-12-2002, 31-12-2003, 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007, 13-11-2008, 11-12-2013, 08-12-2020*
+
 ##### Artículo 198-A.
 
 (Se deroga).
 
+*Artículo adicionado DOF 01-01-2002. Reformado DOF 30-12-2002, 31-12-2003, 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007, 11-12-2013. Derogado DOF 08-12-2020*
+
 ##### Artículo 198-B.
 
 (Se deroga).
+
+*Artículo adicionado DOF 31-12-2003. Reformado DOF 01-12-2004, 21-12-2005. Derogado DOF 18-11-2010*
 
 ### CAPITULO II · Pesca
 
 ##### Artículo 199.
 
 Las personas físicas y morales que al amparo de permisos excepcionales, realicen la pesca con embarcaciones de matrícula extranjera dentro de la zona económica exclusiva situada fuera del mar territorial, pagarán el derecho de pesca por tonelada neta de registro o fracción del barco, por cada viaje hasta de 60 días, conforme a la cuota de \$3,349.11
+
+*Párrafo reformado DOF 29-12-1997*
 
 En los casos en que para practicar la pesca se requiera la captura de especies que sirvan de carnada, las personas físicas y morales a que se refiere el primer párrafo de este artículo pagarán un 25% adicional del derecho de pesca a su cargo.
 
@@ -7452,7 +10256,7 @@ Las personas físicas y morales mexicanas que en su caso y conforme a la Ley de 
 | III.- ALGAS MARINAS | \$5,823.22 | \$3,426.53 |
 | IV.- ALMEJAS. | \$796.05 | \$3,426.53 |
 | V.- ANCHOVETA | \$86.92 |  |
-| VI. CALAMAR | \$128.98 |  |
+| VI. CALAMAR<br>Fracción reformada DOF 21-12-2005 | \$128.98 |  |
 | VII.- CAMARÓN DE ALTAMAR | \$59.18 |  |
 | VIII.- CAMARÓN DE AGUAS PROTEGIDAS | \$122.58 |  |
 | IX.- CANGREJO | \$102.74 |  |
@@ -7467,7 +10271,7 @@ Las personas físicas y morales mexicanas que en su caso y conforme a la Ley de 
 | XVIII.- PICUDOS | \$75.02 |  |
 | XIX.- PULPO | \$245.40 | \$332.56 |
 | XX.- SARDINA | \$86.92 |  |
-| XXI. TIBURÓN | \$21.80 |  |
+| XXI. TIBURÓN<br>Fracción reformada DOF 21-12-2005 | \$21.80 |  |
 | XXII.- TÚNIDOS | \$59.18 |  |
 | XXIII.- OTRAS PESQUERÍAS MARINAS | \$79.02 | \$332.56 |
 | XXIV.- OTRAS PESQUERÍAS DE AGUA DULCE | \$43.32 | \$332.56 |
@@ -7500,6 +10304,10 @@ En este último caso, si son menores a tres días, se pagará la cuota señalada
 
 Las Entidades Federativas que hayan celebrado convenio de colaboración administrativa en materia fiscal federal con la Secretaría de Hacienda y Crédito Público, para que directamente, cuando así lo acuerden expresamente, ejerzan funciones operativas de administración, sobre los ingresos que se obtengan por el cobro del derecho a que se refiere este artículo, percibirán la totalidad de los ingresos que se generen por su cobro.
 
+*Párrafo adicionado DOF 31-12-2003*
+
+*Artículo reformado DOF 29-12-1997*
+
 ### CAPITULO III · Puerto y Atraque
 
 ##### Artículo 200.
@@ -7508,17 +10316,23 @@ Las personas físicas y morales que usen los puertos nacionales o las terminales
 
 Tratándose de embarcaciones que realicen tráfico mixto, se pagará el 90% de la cuota correspondiente al derecho de puerto de altura, por cada puerto o terminal de uso público fuera de puerto habilitado en que entren.
 
+*Artículo reformado DOF 27-11-2009*
+
 ##### Artículo 200-A.
 
 Las personas físicas y morales cuyas embarcaciones entren a los puertos nacionales o a las terminales de uso público fuera de puerto habilitado pagarán, por cada embarcación de altura dedicada exclusivamente a actividades turísticas, el derecho de puerto de altura, conforme a la cuota de \$3.48, por unidad de arqueo bruto o fracción.
 
 Tratándose de las embarcaciones que realicen exclusivamente actividades turísticas y que en un viaje entren a diversos puertos nacionales, se pagará el 90% de la cuota a que se refiere el párrafo anterior, por cada uno de los puertos o terminales de uso público fuera de puerto habilitado, siguientes al primero.
 
+*Artículo reformado DOF 27-11-2009*
+
 ##### Artículo 201.
 
 Las personas físicas y morales cuyas embarcaciones usen los puertos nacionales o las terminales de uso público fuera de puerto habilitado, pagarán por cada embarcación en tráfico de cabotaje que entre a los mismos, el derecho de puerto de cabotaje conforme a la cuota de \$2.50, por unidad de arqueo bruto o fracción.
 
 Las embarcaciones dedicadas exclusivamente a actividades turísticas pagarán el 75% de la cuota del derecho de puerto de cabotaje, por cada puerto o terminal de uso público fuera de puerto habilitado en que entren.
+
+*Artículo reformado DOF 27-11-2009*
 
 ##### Artículo 201-A.
 
@@ -7575,6 +10389,8 @@ IX. Las de dependencias oficiales dedicadas a trabajos de construcción, conserv
 ##### Artículo 204-A.
 
 La totalidad de los ingresos que se obtengan por la recaudación de los derechos señalados en el presente capítulo, se destinarán al Fondo de Desarrollo de la Marina Mercante Mexicana.
+
+*Artículo adicionado DOF 21-12-2005*
 
 ##### Artículo 204-B.
 
@@ -7678,11 +10494,15 @@ Las autoridades portuarias, antes de expedir el despacho de salida de una embarc
 
 ### CAPÍTULO V · SALINAS
 
+*Denominación del Capítulo reformada DOF 21-12-2005*
+
 ##### Artículo 211-A.
 
 Están obligados a pagar el derecho de explotación de sal, las personas físicas o morales, titulares de permisos, autorizaciones o concesiones mineras que al amparo de las mismas exploten las sales o subproductos que se obtengan de salinas formadas de aguas provenientes de mares actuales, en forma natural o artificial. El derecho se calculará aplicando la cantidad de \$2.4647 por cada tonelada enajenada de sal o sus subproductos.
 
 El derecho se pagará semestralmente mediante declaración que se presentará ante las oficinas autorizadas por el Servicio de Administración Tributaria, dentro de los 5 días posteriores al último día del semestre al que corresponda el pago.
+
+*Artículo adicionado DOF 21-12-2005*
 
 ##### Artículo 211-B.
 
@@ -7700,6 +10520,8 @@ Al monto total del derecho que resulte por el ejercicio de que se trate en los t
 
 Los ingresos generados por la recaudación de este derecho, estarán a lo dispuesto en los párrafos quinto y sexto del artículo 232-C de esta Ley, cuando así proceda.
 
+*Artículo adicionado DOF 21-12-2005*
+
 ### CAPITULO VI · Carreteras y Puentes
 
 ##### Artículo 212.
@@ -7710,11 +10532,17 @@ Caminos y Puentes Federales de Ingresos y Servicios Conexos está obligado al pa
 
 Caminos y Puentes Federales de Ingresos y Servicios Conexos determinará el derecho por cada ejercicio fiscal, aplicando la tasa del 1.0% sobre los ingresos por la venta de bienes y servicios que obtenga por el uso de las carreteras y puentes federales, conforme a sus estados financieros dictaminados y que presente ante la Secretaría de la Función Pública.
 
+*Párrafo reformado DOF 09-04-2012, 11-12-2013*
+
 Para la determinación de la base del derecho a que se refiere el párrafo anterior, no se considerarán los ingresos provenientes de los bienes que se encuentren fideicomitidos, así como los que el organismo entere a la Federación por concepto de coordinación fiscal, de acuerdo con el artículo 9-A de la Ley de Coordinación Fiscal.
+
+*Párrafo reformado DOF 11-12-2013*
 
 El derecho a que se refiere este artículo, se causará en el momento en que se cobren o sean exigibles los pagos a favor de Caminos y Puentes Federales de Ingresos y Servicios Conexos o se expida el comprobante que ampare la venta de bienes o servicios a que se refiere el primer párrafo del presente artículo, lo que suceda primero.
 
 El derecho del ejercicio se pagará mediante declaración que se presentará ante las oficinas autorizadas por el Servicio de Administración Tributaria, dentro de los tres meses siguientes a la fecha en que termine el ejercicio fiscal.
+
+*Artículo reformado DOF 30-12-2002*
 
 ##### Artículo 214.
 
@@ -7722,13 +10550,21 @@ Caminos y Puentes Federales de Ingresos y Servicios Conexos efectuará pagos pro
 
 El pago provisional se calculará aplicando la tasa del 1% a los ingresos por la venta de bienes y servicios obtenidos desde el inicio del ejercicio y hasta el último día del mes al que corresponda el pago. Al pago provisional así determinado, se le restarán los pagos provisionales de este derecho efectivamente realizados en los meses anteriores de dicho ejercicio y la diferencia será el pago provisional a enterar.
 
+*Párrafo reformado DOF 30-12-2002, 11-12-2013*
+
+*Reforma DOF 30-12-2002: Derogó del artículo el entonces párrafo tercero*
+
 ##### Artículo 215.
 
 Al monto total del derecho que resulte por el ejercicio de que se trate en los términos del artículo 213, se le restará el monto total de los pagos provisionales enterados durante el ejercicio. La diferencia que resulte a su cargo se enterará conjuntamente con la declaración anual del derecho del mismo ejercicio. Cuando resulte saldo a favor, dicho saldo podrá compensarse contra los pagos provisionales del derecho que resulte a su cargo en el ejercicio siguiente, posteriores a la presentación de la declaración anual del ejercicio inmediato anterior.
 
+*Artículo reformado DOF 30-12-2002*
+
 ##### Artículo 216.
 
 (Se deroga)
+
+*Artículo derogado DOF 30-12-2002*
 
 ##### Artículo 217.
 
@@ -7744,11 +10580,15 @@ Al monto total del derecho que resulte por el ejercicio de que se trate en los t
 
 Aeropuertos y Servicios Auxiliares está obligado al pago de derechos por el uso, goce o explotación de los aeropuertos federales.
 
+*Artículo reformado DOF 31-12-2000*
+
 ##### Artículo 220.
 
 Aeropuertos y Servicios Auxiliares determinará el derecho, por cada ejercicio fiscal, aplicando la tasa del 5% a la suma de los ingresos brutos por servicios aeroportuarios, complementarios y comerciales, señalados en la Ley de Aeropuertos y su Reglamento, conforme a sus estados financieros dictaminados.
 
 Tratándose de servicios complementarios, por lo que se refiere al suministro de combustible, la base para el cálculo del derecho será el ingreso bruto obtenido por el servicio de abastecimiento y/o succión de combustible.
+
+*Artículo reformado DOF 31-12-2000*
 
 ##### Artículo 221.
 
@@ -7756,21 +10596,29 @@ Aeropuertos y Servicios Auxiliares efectuará pagos provisionales bimestrales a 
 
 El derecho del ejercicio, deducidos los pagos provisionales bimestrales, se pagará mediante declaración que se presentará ante las oficinas autorizadas por la Secretaría de Hacienda y Crédito Público, dentro de los tres meses siguientes al cierre del ejercicio fiscal.
 
-Cuando resulte saldo a favor para Aeropuertos y Servicios Auxiliares, dicho saldo podrá acreditarlo contra los pagos provisionales del derecho que resulte a su cargo, por los ejercicios subsecuentes al que se declara, hasta agotarse
+Cuando resulte saldo a favor para Aeropuertos y Servicios Auxiliares, dicho saldo podrá acreditarlo contra los pagos provisionales del derecho que resulte a su cargo, por los ejercicios subsecuentes al que se declara, hasta agotarse.
+
+*Artículo reformado DOF 29-12-1997, 31-12-2000*
 
 ##### Artículo 221-A.
 
 (Se deroga).
 
+*Artículo derogado DOF 31-12-2000*
+
 ##### Artículo 221-B.
 
 (Se deroga).
+
+*Artículo derogado DOF 31-12-2000*
 
 ### CAPITULO VIII · Agua
 
 ##### Artículo 222.
 
 Están obligadas al pago del derecho sobre agua, las personas físicas y morales que usen, exploten o aprovechen aguas nacionales, bien sea de hecho o al amparo de títulos de asignación, concesión, autorización o permiso, otorgados por el Gobierno Federal, de acuerdo con la zona de disponibilidad de agua en que se efectúe su extracción.
+
+*Artículo reformado DOF 29-12-1997, 31-12-1998, 11-12-2013*
 
 ##### Artículo 223.
 
@@ -7826,6 +10674,8 @@ En aquellos casos en que el consumo sea superior a los volúmenes que se mencion
 
 II. Generación Hidroeléctrica y generación geotérmica \$6.2018
 
+*Fracción reformada DOF 11-08-2014*
+
 III. Acuacultura:
 
 |   |   |   |
@@ -7853,6 +10703,8 @@ C. Por las aguas provenientes de fuentes superficiales o extraídas del subsuelo
 Zona de disponibilidad 1 a 4 \$0.2047
 
 Los ingresos que se obtengan por la recaudación del derecho a que se refiere este Apartado, se destinarán a la Comisión Nacional del Agua para la instalación de dispositivos de medición y tecnificación del propio sector agropecuario.
+
+*Artículo reformado DOF 29-12-1997, 31-12-1998, 31-12-2000, 01-01-2002, 30-12-2002, 31-12-2003, 27-11-2009, 11-12-2013*
 
 ##### Artículo 223-Bis.
 
@@ -7962,6 +10814,8 @@ a). Directo: El que realizan los asignatarios y concesionarios con autorización
 
 b). Indirecto: El que efectúa el Estado en beneficio de los asignatarios o concesionarios, con inversión federal o con participación de inversión estatal, municipal, social o privada. Dicho beneficio tiene lugar cuando concesionarios y asignatarios usan, aprovechan o explotan aguas nacionales trasvasadas previamente por el Estado.
 
+*Artículo adicionado DOF 11-12-2013*
+
 ##### Artículo 224.
 
 No se pagará el derecho a que se refiere este Capítulo, en los siguientes casos:
@@ -7973,6 +10827,8 @@ II.- Por el uso o aprovechamiento de aguas residuales, cuando se deje de usar o 
 III.- Por las aguas que broten o aparezcan en el laboreo de las minas o que provengan del desagüe de éstas, salvo las que se utilicen en la explotación, beneficio o aprovechamiento de las mismas, para uso industrial o de servicios.
 
 IV. Por los usos agrícola y pecuario definidos como tales en la Ley de Aguas Nacionales y siempre que sus procesos se efectúen de forma indivisa, incluyendo a los distritos y unidades de riego, así como a las juntas de agua, con excepción de las usadas en la agroindustria, hasta por la dotación autorizada a los distritos de riego por la Comisión Nacional del Agua o, en su caso, hasta por el volumen concesionado. Tampoco se pagará el derecho establecido en este Capítulo, por el uso o aprovechamiento que en sus instalaciones realicen las instituciones educativas con reconocimiento de validez oficial de estudios en los términos de las leyes de la materia, diferentes a la conservación y mantenimiento de zonas de ornato o deportivas.
+
+*Fracción reformada DOF 30-12-2002, 12-12-2011*
 
 V.- Por las aguas que regresen a su fuente original o que sean vertidas en cualquier otro sitio previamente autorizado por la Comisión Nacional del Agua en los términos de la Ley de Aguas Nacionales, siempre que tengan el certificado de calidad del agua expedido por esta última en los términos del Reglamento de la citada Ley, de que cumple los lineamientos de calidad del agua señalados en la tabla contenida en esta fracción, de acuerdo con el grado de calidad correspondiente al destino inmediato posterior y se acompañe una copia de dicho certificado a la declaración del ejercicio. Estos contribuyentes deberán tener instalado medidor tanto a la entrada como a la salida de las aguas.
 
@@ -8009,12 +10865,12 @@ Lineamientos de Calidad del Agua
 | Mercurio | 0.001 | \- | 0.0005 | 0.0001 |
 | Níquel | 0.01 | 0.2 | 0.6 | 0.002 |
 | Nitratos (NO3-como N) | 5.0 | \- | \- | 0.04 |
-| Nitritos (NO2 como N) | 0.05 | \- | \- | 0.01 |
+| Nitritos (NO2 como N)<br>Fe de erratas al parámetro DOF 12-05-1999 | 0.05 | \- | \- | 0.01 |
 | Nitrógeno Amoniacal (como N) | \- | \- | 0.06 | 0.01 |
 | Oxígeno Disuelto | 4.0 | \- | 5.0 | 5.0 |
 | Plata | 0.001 | \- | 0.06 | 0.002 |
 | Plomo | 0.05 | 0.5 | 0.03 | 0.01 |
-| Selenio (como Selenato) | 0.01 | 0.02 | 0.008 | 0.005 |
+| Selenio (como Selenato)<br>Fe de erratas al uso 3 DOF 12-05-1999 | 0.01 | 0.02 | 0.008 | 0.005 |
 | Sulfatos (como SO42-) | 250 | 250 | \- | \- |
 | Sulfuros (como H2S) | 0.2 | \- | 0.002 | 0.002 |
 | Talio | 0.01 | \- | 0.01 | 0.02 |
@@ -8158,6 +11014,8 @@ NMP= Número más probable. BHC=HCH=1,2,3,4,5,6 Hexaclorociclohexano. Niveles m�
 
 Los contribuyentes para comprobar el cumplimiento de la calidad establecida en la tabla de lineamientos de calidad del agua, en su caso, una vez obtenido el certificado de calidad del agua, se deberá entregar a la Comisión Nacional del Agua, un reporte trimestral de la calidad del agua sobre una muestra simple, tomada en día normal de operación, representativa del proceso que genera la descarga de aguas residuales. El reporte deberá entregarse en un máximo de veinte días hábiles posteriores al trimestre que se informa y en caso de omisión de la presentación del reporte o si se da el incumplimiento de los parámetros, la exención dejará de surtir sus efectos en el trimestre que se debió haber presentado el reporte o se incumplió en los parámetros.
 
+*Párrafo adicionado DOF 31-12-2003*
+
 Lo dispuesto en esta fracción no será aplicable al agua que se use o aproveche para la generación de energía hidroeléctrica.
 
 VI. Por la explotación, extracción, uso o aprovechamiento de las aguas interiores salobres, cuando el contribuyente acredite que éstas contienen más de 2,500 miligramos por litro, de sólidos disueltos totales, independientemente de si se desaliniza o se trata.
@@ -8186,27 +11044,45 @@ El contribuyente podrá optar para la determinación del volumen usado, explotad
 
 Los contribuyentes a que se refiere esta fracción están obligados a permitir el acceso al personal de la Comisión Nacional del Agua para verificar los medidores, de lo contrario no podrán gozar del beneficio previsto en esta fracción.
 
+*Fracción reformada DOF 31-12-1999, 31-12-2000, 11-12-2013*
+
 VII.- Por el uso o aprovechamiento de aguas efectuado por las poblaciones rurales de hasta 2,500 habitantes de conformidad con el último Censo General de Población y Vivienda y por los organismos operadores de agua potable y alcantarillado, públicos o privados, que abastezcan de agua para consumo doméstico a estas poblaciones, por los volúmenes suministrados para este fin.
 
 VIII.- Por el uso o aprovechamiento de aguas nacionales efectuada por entidades públicas o privadas, que sin fines de lucro presten servicios de asistencia médica, servicio social o de impartición de educación escolar gratuita en beneficio de poblaciones rurales de hasta 2,500 habitantes de conformidad con el último Censo General de Población y Vivienda.
 
 IX. Por el uso, explotación o aprovechamiento de aguas tomadas del mar.
 
+*Fracción adicionada DOF 11-12-2013*
+
 Las personas físicas o morales que estén exentas en los términos del presente artículo y que realicen usos o aprovechamientos diferentes a éstos, deberán medir los volúmenes y pagar los derechos respectivos en los términos del presente Capítulo. Cuando no se midan los volúmenes exentos respecto de los que sí causan derechos, estarán obligados al pago de los mismos por la totalidad de los volúmenes de agua que usen o aprovechen, quedando sin efecto las citadas exenciones.
 
 El cumplimiento de calidad del agua a que se refieren las fracciones V y VI del presente artículo, se realizará con base en determinaciones analíticas efectuadas por un laboratorio acreditado ante el Sistema Nacional de Acreditamiento de Laboratorios de Prueba (SINALP) de la Secretaría de Economía y aprobado por la Comisión Nacional del Agua.
+
+*Párrafo reformado DOF 09-04-2012*
+
+*Artículo reformado DOF 29-12-1997, 31-12-1998*
 
 ##### Artículo 224-A.
 
 Los contribuyentes de los derechos a que se refiere el presente Capítulo, al momento de presentar sus declaraciones, podrán disminuir del pago del derecho respectivo las cantidades siguientes:
 
+*Párrafo reformado DOF 12-12-2011*
+
 I.- El costo comprobado de los aparatos de medición y los gastos de su instalación que se efectúen a partir de 1998, sin incluir las cantidades que además se carguen o cobren al adquirente por otras contribuciones, para calcular el volumen de agua explotada, usada o aprovechada, en los términos de la presente Ley.
 
 A fin de hacer efectiva dicha disminución, los contribuyentes deberán presentar ante las oficinas de la Comisión Nacional del Agua, para su verificación y sellado, el original de la factura de compra del aparato de medición y de su instalación, que deberán cumplir con los requisitos fiscales a que se refiere el artículo 29-A del Código Fiscal de la Federación.
 
+*Párrafo reformado DOF 31-12-1999, 31-12-2000*
+
 II. (Se deroga).
 
+*Fracción reformada DOF 31-12-1998, 31-12-2000, 12-12-2011. Derogada DOF 11-12-2013*
+
 El monto a disminuir deberá señalarse en la declaración trimestral definitiva. Cuando el monto a disminuir sea mayor al derecho a cargo el excedente se descontará en las siguientes declaraciones trimestrales definitivas.
+
+*Párrafo adicionado DOF 12-12-2011*
+
+*Artículo reformado DOF 29-12-1997*
 
 ##### Artículo 225.
 
@@ -8228,6 +11104,8 @@ Para los efectos del primer párrafo de este artículo, sin perjuicio de la cons
 
 Las personas físicas y morales que usen, exploten o aprovechen aguas nacionales, estarán obligadas a llevar un registro de las lecturas de su medidor en el formato que para tal efecto autorice el Servicio de Administración Tributaria. Dicho registro deberá conservarse en términos de lo dispuesto en el artículo 30 del Código Fiscal de la Federación.
 
+*Artículo reformado DOF 01-01-2002, 12-12-2011*
+
 ##### Artículo 226.
 
 El contribuyente calculará el derecho sobre agua trimestralmente y efectuará su pago a más tardar el último día hábil de los meses de enero, abril, julio y octubre, mediante declaración trimestral definitiva que presentará en las oficinas autorizadas por el Servicio de Administración Tributaria. El pago se hará por el derecho que corresponda al agua que se haya usado, explotado o aprovechado durante los tres meses inmediatos anteriores, para lo cual efectuará la lectura del aparato de medición durante el último día hábil del trimestre de que se trate y de la lectura realizada disminuirá la lectura efectuada el último día del trimestre anterior y el volumen resultante será sobre el cual calculará el derecho.
@@ -8237,6 +11115,8 @@ Los contribuyentes señalados en el tercer párrafo del artículo 225 de esta Le
 Para los efectos de este artículo el contribuyente deberá presentar una declaración por todos los aprovechamientos con que cuente en sus instalaciones, sean de aguas superficiales o provenientes del subsuelo, en anexo libre declarará y reportará a la Comisión Nacional del Agua sus aprovechamientos, debiendo incluir: nombre o razón social, registro federal de contribuyentes, número de títulos de concesión o asignaciones, incluyendo por cada aprovechamiento la zona de disponibilidad, el volumen declarado, la tarifa aplicada y el monto pagado.
 
 Los contribuyentes deberán contar con la documentación original comprobatoria del pago de los derechos en su domicilio fiscal y con copia de dicho pago en el lugar donde se usen, exploten o aprovechen las aguas nacionales, cuando se trate de un lugar distinto a su domicilio fiscal.
+
+*Artículo reformado DOF 31-12-2000, 01-01-2002, 30-12-2002, 18-11-2010, 12-12-2011*
 
 ##### Artículo 227.
 
@@ -8248,25 +11128,41 @@ I. Para aquellos usuarios que cuenten con título de asignación, concesión, pe
 
 II. Para aquellos usuarios que usen, exploten o aprovechen aguas nacionales de hecho, se estará al procedimiento previsto en la fracción III del artículo 229 de esta Ley.
 
+*Artículo reformado DOF 31-12-2000, 13-11-2008, 18-11-2010*
+
 ##### Artículo 228.
 
 La autoridad fiscal podrá proceder a determinar presuntivamente el volumen del agua, en los siguientes casos:
+
+*Párrafo reformado DOF 01-01-2002*
 
 I.- No se tenga instalado aparato de medición.
 
 II. No funcione el aparato de medición y tal circunstancia no se haya informado dentro del plazo que se establece en el artículo 225 de esta Ley o habiéndolo informado dicho aparato no se hubiera reparado dentro del trimestre siguiente.
 
+*Fracción reformada DOF 18-11-2010*
+
 III. Estén rotos los sellos o se haya alterado o desajustado el funcionamiento, del aparato de medición.
+
+*Fracción reformada DOF 18-11-2010*
 
 IV.- El contribuyente no efectúe el pago del derecho en los términos del artículo 226 de esta Ley.
 
 V.- Se opongan u obstaculicen la iniciación o desarrollo de las facultades de comprobación, verificación y medición o no presenten la información o documentación que le solicite la Comisión Nacional del Agua.
 
+*Fracción reformada DOF 01-01-2002*
+
 VI. Cuando no se lleven los registros de las lecturas del aparato de medición, se lleven incorrectamente o en contravención de lo dispuesto por el artículo 225 de la presente Ley, o bien, no se conserven en los términos de lo establecido en el artículo 30 del Código Fiscal de la Federación.
+
+*Fracción adicionada DOF 01-01-2002. Reformada DOF 18-11-2010*
 
 VII. Se lleven a cabo instalaciones hidráulicas o derivaciones de agua sin la autorización respectiva o cuando se realicen modificaciones o manipulaciones a las tuberías o ramales de distribución.
 
+*Fracción adicionada DOF 18-11-2010*
+
 VIII. Cuando se detecte que se lleva a cabo el uso, explotación o aprovechamiento de las aguas nacionales de hecho.
+
+*Fracción adicionada DOF 18-11-2010*
 
 La determinación presuntiva a que se refiere este artículo procederá independientemente de las sanciones a que haya lugar.
 
@@ -8274,9 +11170,13 @@ La determinación presuntiva a que se refiere este artículo procederá independ
 
 Para los efectos de la determinación presuntiva a que se refiere el artículo anterior, se calculará el derecho a que se refiere este Capítulo, considerando lo dispuesto en cualquiera de las siguientes fracciones:
 
+*Párrafo reformado DOF 18-11-2010*
+
 I.- El volumen que señale el título de asignación, concesión, autorización o permiso.
 
 II.- Los volúmenes que señalen los registros de las lecturas de sus medidores, su aparato de medición o que se desprendan de alguna de las declaraciones trimestrales o anuales presentadas del mismo ejercicio o de cualquier otro, con las modificaciones que en su caso, hubieran tenido con motivo del ejercicio de las facultades de comprobación.
+
+*Fracción reformada DOF 01-01-2002*
 
 III. Calculando la cantidad de agua que el contribuyente pudo obtener durante el trimestre para el cual se efectúe la determinación, para lo cual se aplicará la siguiente fórmula:
 
@@ -8300,15 +11200,23 @@ El consumo de Energía Facturada correspondiente al trimestre a determinar presu
 
 Cuando no se cuente con la información del total de la Energía Facturada correspondiente al trimestre a determinar presuntivamente, se considerará cualquier promedio diario de consumo en kilowatts hora con el que se cuente, de preferencia el más reciente al trimestre a determinar; dicho promedio diario se multiplicará por el número de días que comprendan el trimestre a determinar, y el resultado obtenido será el dato que se utilice en la fórmula a que se refiere esta fracción, a fin de obtener el Volumen de Agua Estimado Extraído al trimestre.
 
+*Fracción reformada DOF 29-12-1997, 18-11-2010*
+
 IV.- Otra información obtenida por las autoridades fiscales en el ejercicio de sus facultades de comprobación.
 
 V.- Los medios indirectos de la investigación económica o de cualquier otra clase.
 
 VI. Cualquier otra información que obtenga la autoridad fiscal distinta a las anteriores.
 
+*Fracción reformada DOF 31-12-2000*
+
 En el caso de contribuyentes que cuenten con títulos de asignación, concesión, autorización o permisos, si el volumen señalado en los mismos resulta menor al volumen que se obtenga de la información y documentación con que cuenten la Comisión Nacional del Agua o el Servicio de Administración Tributaria, se deberá considerar este último.
 
+*Párrafo adicionado DOF 18-11-2010*
+
 Tratándose de contribuyentes que efectúen el uso, explotación o aprovechamiento de aguas nacionales de hecho, se deberá considerar el volumen que resulte mayor de aquellos con los que cuenten la Comisión Nacional del Agua o el Servicio de Administración Tributaria, en caso de contar con varios de ellos.
+
+*Párrafo adicionado DOF 18-11-2010*
 
 ##### Artículo 230.
 
@@ -8317,6 +11225,8 @@ Tratándose de contribuyentes que efectúen el uso, explotación o aprovechamien
 ##### Artículo 230-A.
 
 Tratándose del derecho a que se refiere el presente Capítulo, la Comisión Nacional del Agua está facultada para ejercer las atribuciones a que se refiere el artículo 192-E de esta Ley.
+
+*Artículo reformado DOF 29-12-1997, 01-01-2002*
 
 ##### Artículo 231.
 
@@ -8410,6 +11320,8 @@ Lo previsto en esta fracción es sin menoscabo de lo dispuesto en las fracciones
 
 Con independencia que los contribuyentes puedan determinar la zona de disponibilidad que corresponda a la cuenca hidrológica o acuífero donde se realiza la extracción, la Comisión Nacional del Agua, como facilidad administrativa, publicará a más tardar el tercer mes del ejercicio fiscal de que se trate, la zona de disponibilidad que corresponda a cada cuenca hidrológica y acuífero del país.
 
+*Artículo reformado DOF 29-12-1997, 31-12-1998, 31-12-1999, 31-12-2000, 01-01-2002, 30-12-2002, 31-12-2003, 11-12-2013*
+
 ##### Artículo 231-A.
 
 Los ingresos que se obtengan de las entidades y organismos públicos o privados a que se refiere el apartado B, fracción I del artículo 223 de esta Ley, se destinarán a la Comisión Nacional del Agua para la realización de programas que contemplen acciones de mejoramiento de eficiencia y de infraestructura de agua potable, alcantarillado y tratamiento de aguas residuales en una cantidad equivalente de hasta por el monto de los derechos cubiertos por las personas antes mencionadas, en el ejercicio de que se trate.
@@ -8424,15 +11336,23 @@ Los organismos y entidades quedarán obligadas a acreditar trimestralmente ante 
 
 La Comisión Nacional del Agua informará, trimestralmente, al H. Congreso de la Unión acerca de la devolución de los recursos destinados a las acciones de mejoramiento de eficiencia y de infraestructura de agua potable, alcantarillado y tratamiento de aguas residuales.
 
+*Artículo reformado DOF 29-12-1997, 31-12-1998, 31-12-2000, 01-01-2002, 30-12-2002, 18-11-2015*
+
 ### CAPITULO IX · Uso o Goce de Inmuebles
 
 ##### Artículo 232.
 
 Están obligadas a pagar el derecho por el uso, goce o aprovechamiento de inmuebles, las personas físicas y las morales que usen, gocen o aprovechen bienes del dominio público de la Federación en los puertos, terminales, e instalaciones portuarias, la zona federal marítima, los diques, cauces, vasos, zonas de corrientes, depósitos de propiedad nacional y otros inmuebles del dominio público distintos de los señalados en otros Capítulos de este Título, conforme a lo que a continuación se señala:
 
+*Párrafo reformado DOF 31-12-1998*
+
 I.- El 7.5% anual del valor del inmueble concesionado o permisionado incluyendo terreno, áreas de agua ocupadas, obras e instalaciones, en su caso.
 
 Cuando se trate de bienes nacionales comprendidos en los artículos 113 y 114 de la Ley de Aguas Nacionales, distintos de los señalados en las fracciones IV y V de este artículo, pagarán anualmente por metro cuadrado de superficie, la siguiente cuota \$3.5805
+
+*Párrafo reformado DOF 31-12-2000*
+
+*Fracción reformada DOF 31-12-1998*
 
 II.- El 3.5% anual del valor del inmueble concesionado o permisionado, cuando se destine para protección y ornato, no se realicen construcciones y el concesionario o permisionario sea propietario, poseedor o arrendatario del predio colindante a éste.
 
@@ -8440,17 +11360,29 @@ III.- El 2% anual del valor del inmueble concesionado o permisionado, cuando en 
 
 Para los efectos de las fracciones I, II y III que anteceden, el valor del inmueble se determinará conforme a un avalúo que emita el Instituto de Administración y Avalúos de Bienes Nacionales, mismo que será actualizado anualmente en términos de lo dispuesto en el artículo 17-A del Código Fiscal de la Federación.
 
+*Párrafo reformado DOF 07-12-2016*
+
 Cada cinco años como máximo deberá realizarse un nuevo avalúo, si el término de la concesión o permiso excede del periodo mencionado. Dicho avalúo únicamente deberá considerar el inmueble como originalmente se concesionó o permisionó, sin incluir las mejoras y adiciones que se hubieren efectuado durante la concesión o el permiso.
 
 IV.- De \$0.0563 anual por metro cuadrado, cuando el uso o goce consista en la realización de actividades agrícolas o pecuarias, en el caso de los bienes nacionales comprendidos en los artículos 113 y 114 de la Ley de Aguas Nacionales.
 
+*Fracción reformada DOF 31-12-1998*
+
 V.- De \$3.6314 anual por metro cuadrado, cuando el uso o goce consista en la realización de actividades de protección y ornato, no se realicen construcciones y el concesionario o permisionario sea propietario, poseedor o arrendatario del predio colindante a éste, respecto de aquellos bienes nacionales comprendidos en los artículos 113 y 114 de la Ley de Aguas Nacionales.
+
+*Fracción reformada DOF 31-12-1998*
 
 VI.- De \$3.6402 anual por metro cuadrado cuando el uso o goce consista en la realización de actividades pesqueras.
 
+*Fracción reformada DOF 31-12-1998*
+
 VII.- De \$0.1435 anual por metro cuadrado, cuando el uso o goce consista en la realización de actividades de acuacultura.
 
+*Fracción reformada DOF 31-12-1998*
+
 VIII. (Se deroga).
+
+*Fracción reformada DOF 01-01-2002. Derogada DOF 07-12-2016*
 
 IX.- Por los espacios dentro de inmuebles de propiedad federal que no rebasen 30 m2, en donde se instalen módulos o máquinas expendedoras de bienes o servicios, se pagará por metro cuadrado o fracción, por cada mes \$336.23
 
@@ -8461,6 +11393,8 @@ El derecho del ejercicio, deducidos los pagos provisionales semestrales, se paga
 X.- Por el depósito de restos humanos áridos o cremados en un nicho construido en templos de propiedad federal o sus anexidades, por cada depósito \$975.24
 
 XI. (Se deroga).
+
+*Fracción adicionada DOF 27-12-2006. Derogada (con disposición de vigencia) DOF 28-12-2018, 09-12-2019*
 
 Las cuotas señaladas en las fracciones III y IV que anteceden, sólo se aplicarán cuando la actividad señalada en cada caso constituya la principal del concesionario o permisionario. En todo caso los contribuyentes podrán optar por pagar conforme a lo establecido en la fracción I de este artículo.
 
@@ -8474,13 +11408,23 @@ c). Las empresas contratistas y arrendadoras financieras que ejecuten obras dent
 
 d). Las instituciones de crédito que proporcionen a las dependencias del Gobierno Federal, los servicios bancarios de consulta, depósito y retiro de los montos de las cuentas del personal que labore en dichos inmuebles, mediante el servicio de cajeros automáticos, por el espacio que ocupen dichos cajeros en los inmuebles del Gobierno Federal o de sus organismos descentralizados.
 
+*Inciso adicionado DOF 31-12-2003*
+
 e). Las instituciones de crédito y entidades financieras que sean autorizadas para funcionar como auxiliares conforme a lo dispuesto por la Ley de Tesorería de la Federación y que realicen la función de recaudación de contribuciones federales, por el espacio que ocupen dichos auxiliares dentro de los inmuebles de la Federación o de los organismos descentralizados de la Administración Pública Federal Paraestatal, así como por el equipo que instalen dentro de los inmuebles señalados.
+
+*Inciso adicionado DOF 31-12-2003. Reformado DOF 07-12-2016*
+
+*Párrafo con incisos reformado DOF 30-12-2002*
+
+*Artículo reformado DOF 29-12-1997*
 
 ##### Artículo 232-A.
 
 Las personas físicas y las morales, titulares de concesiones o permiso para el uso, goce o explotación de bienes del dominio público que queden afectos a servicios públicos distintos a los señalados en el artículo anterior, así como los permisionarios de servicios portuarios a que se refiere el artículo 37 de la Ley de Puertos, pagarán el derecho de uso, goce o explotación que ascenderá al 5% de los ingresos brutos que obtengan por esos conceptos.
 
 No pagarán los derechos a que se refiere este artículo, los permisionarios de servicios portuarios de pilotaje en puerto.
+
+*Párrafo adicionado DOF 30-12-2002*
 
 ##### Artículo 232-B.
 
@@ -8515,17 +11459,35 @@ Están obligadas a pagar el derecho por el uso, goce o aprovechamiento de inmueb
 | ZONA XI | Subzona A | \$21.14 | Subzona A | \$0.150 | Subzona A | \$75.98 |
 |  | Subzona B | \$42.44 | Subzona B | \$0.150 | Subzona B | \$152.10 |
 
+*Tabla reformada DOF 31-12-1998, 01-01-2002, 01-12-2004, 21-12-2005. Zona XI adicionada a la Tabla DOF 13-11-2008*
+
 Se considerará como uso de protección, el que se dé a aquellas superficies ocupadas que mantengan el estado natural de la superficie concesionada, no realizando construcción alguna y donde no se realicen actividades de lucro.
+
+*Párrafo adicionado DOF 31-12-1998. Reformado DOF 11-12-2013*
 
 Se considerará como uso de ornato, el que se dé a aquellas superficies ocupadas en las cuales se hayan realizado obras cuya construcción no requiera de trabajos de cimentación, y que estén destinadas exclusivamente para el embellecimiento del lugar o para el esparcimiento del solicitante, siempre y cuando dichas áreas no estén vinculadas con actividades lucrativas.
 
+*Párrafo adicionado DOF 31-12-1998. Reformado DOF 11-12-2013*
+
 Se considera como uso general el que se dé a aquellas superficies ocupadas en las cuales se hayan realizado construcciones u obras con cimentación o estén vinculadas con actividades de lucro.
 
+*Párrafo adicionado DOF 31-12-1998. Reformado DOF 11-12-2013*
+
 En aquellos casos en que las entidades federativas y municipios hayan celebrado convenios de colaboración administrativa en materia fiscal con la Secretaría de Hacienda y Crédito Público, los ingresos que se obtengan por el cobro de los derechos por el uso, goce o aprovechamiento de los inmuebles ubicados en la zona federal marítimo terrestre, y los terrenos ganados al mar podrán destinarlos cuando así lo convengan expresamente con ésta, a la vigilancia, administración, mantenimiento, preservación y limpieza de la zona federal marítimo terrestre, así como a la prestación de los servicios que requiera la misma.
+
+*Párrafo reformado DOF 31-12-1998*
 
 La Federación, las entidades federativas y los municipios que hayan convenido en dar el destino a los ingresos obtenidos conforme a lo señalado en el párrafo anterior, también podrán convenir en crear fondos para cumplir con los fines señalados en el mismo párrafo. La aportación a dichos fondos, se hará por la entidad federativa, por el municipio o cuando así lo acuerden por ambos, en un equivalente a dos veces el monto aportado por la Federación. En ningún caso la aportación de la Federación excederá del porcentaje que le corresponda como participación derivada del convenio de colaboración administrativa en materia fiscal federal y sólo se efectuará respecto de los ingresos que provengan de derechos efectivamente pagados y que hayan quedado firmes.
 
 Tratándose de la zona XI de la tabla contenida en este artículo, previo a la conformación de los fondos mencionados en el párrafo anterior, sin perjuicio de los porcentajes que en términos de los convenios celebrados para la creación de tales fondos deban destinarse a la vigilancia, administración, mantenimiento, preservación y limpieza de la zona federal marítimo terrestre a que se refiere el párrafo que antecede, cuando menos el 30% de los ingresos recaudados por el derecho que corresponda cubrir en términos de este precepto deberá destinarse única y exclusivamente a la recuperación, conservación y mantenimiento de las playas ubicadas en dicha zona, así como a la atención integral de los efectos negativos provocados por fenómenos naturales que alteren la citada zona, incluso para el pago de adeudos generados con motivo de los financiamientos contratados para la realización de dichas actividades.
+
+*Párrafo adicionado DOF 13-11-2008. Reformado DOF 09-12-2019*
+
+*Reforma DOF 31-12-1998: Derogó del artículo el entonces párrafo segundo*
+
+*Reforma DOF 31-12-2003: Derogó del artículo el entonces párrafo séptimo (antes adicionado DOF 01-01-2002 y reformado DOF 30-12-2002)*
+
+*Artículo adicionado DOF 29-12-1997*
 
 ##### Artículo 232-D.
 
@@ -8535,9 +11497,15 @@ ZONA I. Estado de Campeche: Calkiní, Escárcega, Hecelchakán, Palizada y Tenab
 
 ZONA II. Estado de Guerrero: Azoyu, Copala, Benito Juárez y Tecpan de Galeana; Estado de Jalisco: Cabo Corrientes y Tomatlán; Estado de Michoacán: Aquila; Estado de Nayarit: Santiago Ixcuintla; Estado de Oaxaca: Juchitán de Zaragoza, y Santa María Colotepec; Estado de Quintana Roo: Felipe Carrillo Puerto; Estado de Sinaloa: Culiacán; Estado de Tamaulipas: Aldama, Matamoros, San Fernando y Soto la Marina; Estado de Veracruz: Tamalín, Tantima y Pánuco.
 
+*Párrafo de zona reformado DOF 31-12-1999*
+
 ZONA III. Estado de Campeche: Champotón; Estado de Colima: Armería y Tecomán; Estado de Chiapas: Tapachula y Tonalá; Estado de Guerrero: Petatlán y La Unión; Estado de Jalisco: La Huerta; Estado de Michoacán: Coahuayana y Lázaro Cárdenas; Estado de Oaxaca: Salina Cruz y San Pedro Pochutla; Estado de Sinaloa: Ahome; Estado de Sonora: Caborca, Hermosillo y Huatabampo; Estado de Tamaulipas: Altamira, Cd. Madero; Estado de Veracruz: San Rafael, Medellín de Bravo y Pueblo Viejo; Estado de Yucatán: Hunucma, Sinanche, Yobain, Dzidzantún, Dzilam de Bravo y Tizimín.
 
+*Párrafo de zona reformado DOF 08-12-2020*
+
 ZONA IV. Estado de Campeche: El Carmen; Estado de Nayarit: Tecuala; Estado de Quintana Roo: Lázaro Cárdenas y Othón P. Blanco; Estado de Veracruz: Ángel R. Cabada, La Antigua, Lerdo de Tejada, Mecayapan, Ozuluama, Pajapan, Papantla, Tatahuicapan, Tampico Alto; Estado de Yucatán: Telchac Puerto, Río Lagartos y San Felipe.
+
+*Párrafo de zona reformado DOF 09-12-2019, 08-12-2020*
 
 ZONA V. Estado de Baja California: Mexicali; Estado de Campeche: Campeche; Estado de Nayarit: San Blas; Estado de Sinaloa: Navolato; Estado de Veracruz: Vega de Alatorre, Tamiahua, Nautla, Alto Lucero, Cazones de Herrera, San Andrés Tuxtla, Catemaco, Actopan, Úrsulo Galván, Agua Dulce y Tuxpan; Estado de Yucatán: Celestum e Ixil.
 
@@ -8545,17 +11513,31 @@ ZONA VI. Estado de Baja California: Ensenada; Estado de Baja California Sur: Com
 
 ZONA VII. Estado de Baja California; Tijuana; Estado de Baja California Sur; Mulegé; Estado de Jalisco: Cihuatlan; Estado de Nayarit: Compostela; Estado de Sonora: Guaymas; Estado de Veracruz: Coatzacoalcos.
 
+*Párrafo de zona reformado DOF 21-12-2005*
+
 ZONA VIII. Estado de Baja California: Playas de Rosarito; Estado de Baja California Sur: Loreto; Estado de Colima: Manzanillo; Estado de Oaxaca: San Pedro Mixtepec; Estado de Quintana Roo: Isla Mujeres y Bacalar; Estado de Nayarit: Bahía de Banderas; Estado de Sinaloa: Mazatlán; Estado de Sonora: Puerto Peñasco; Estado de Veracruz: Boca del Río y Veracruz.
+
+*Párrafo de zona reformado DOF 21-12-2005, 08-12-2020*
 
 ZONA IX. Estado de Baja California Sur: La Paz; Estado de Guerrero: José Azueta; Estado de Oaxaca: Santa María Huatulco.
 
+*Párrafo de zona reformado DOF 21-12-2005, 13-11-2008*
+
 ZONA X. Estado de Baja California Sur: Los Cabos; Estado de Guerrero: Acapulco de Juárez; Estado de Jalisco: Puerto Vallarta.
 
+*Párrafo de zona reformado DOF 21-12-2005, 13-11-2008*
+
 ZONA XI. Subzona A. Estado de Quintana Roo: Cozumel. Subzona B. Estado de Quintana Roo: Benito Juárez, Puerto Morelos, Solidaridad y Tulum.
+
+Párrafode zona adicionado DOF 13-11-2008. Reformado DOF 07-12-2016, 09-12-2019, 08-12-2020
+
+*Artículo adicionado DOF 29-12-1997. Reformado DOF 31-12-1998*
 
 ##### Artículo 232-D-1.
 
 Están obligadas a pagar el derecho por extracción de materiales pétreos, las personas físicas y morales que los extraigan de las playas, la zona federal marítimo terrestre y los terrenos ganados al mar o de cualquier otro depósito de aguas marítimas, así como del lecho marino, conforme a la cuota que resulte por metro cúbico:
+
+*Párrafo reformado DOF 31-12-2003*
 
 |   |   |
 |---|---|
@@ -8585,19 +11567,31 @@ Los ingresos recaudados por este derecho se destinarán a la Secretaría de Medi
 
 No se pagará el derecho a que se refiere este artículo por obras de dragado y mantenimiento de puertos.
 
+*Artículo adicionado DOF 30-12-2002*
+
 ##### Artículo 232-D-2.
 
 (Se deroga).
+
+*Artículo adicionado DOF 30-12-2002. Reformado DOF 01-12-2004. Derogado DOF 12-12-2011*
 
 ##### Artículo 232-E.
 
 Las entidades federativas que estén adheridas al Sistema Nacional de Coordinación Fiscal, podrán celebrar convenios de colaboración administrativa en materia fiscal federal con la Secretaría de Hacienda y Crédito Público, para que directamente o por conducto de sus municipios, cuando así lo acuerden expresamente, ejerzan funciones operativas de administración, sobre los ingresos que se obtengan por el cobro de derechos a que se refiere el artículo 232, fracción I, segundo párrafo de esta Ley, así como las fracciones IV y V del mismo artículo, por el uso, goce o aprovechamiento de inmuebles ubicados en los cauces, vasos, así como en las riberas o zonas federales contiguas a los cauces de las corrientes y en los vasos o depósitos de propiedad nacional.
 
+*Párrafo reformado DOF 31-12-2000*
+
 En los términos de los convenios que se hubieren celebrado de conformidad con lo dispuesto en el párrafo anterior, las entidades federativas, o en su caso, los municipios, así como el Distrito Federal, percibirán el 90% de la recaudación que se obtenga por los derechos y sus correspondientes accesorios, así como el 100% de las multas impuestas por ellos en el ejercicio de sus atribuciones.
+
+*Párrafo reformado DOF 31-12-2000*
 
 De dichos ingresos las entidades federativas, los municipios y el Distrito Federal destinarán, cuando menos, el 50% a la custodia, conservación, mantenimiento y regularización de la zona federal a que este artículo se refiere, así como a la prestación de los servicios que la misma requiera.
 
+*Párrafo reformado DOF 01-01-2002*
+
 El 10% restante, se enterará a la Federación de conformidad con los propios convenios que se hayan suscrito.
+
+*Artículo adicionado DOF 31-12-1998*
 
 ##### Artículo 233.
 
@@ -8605,41 +11599,73 @@ Para los efectos de los artículos 232 y 232-C, se estará a lo siguiente:
 
 I.- (Se deroga).
 
+*Fracción derogada DOF 31-12-1998*
+
 II.- Tratándose del uso o goce de bienes de dominio público, se estará obligado al pago del derecho correspondiente, se tenga o no permiso, concesión, acuerdo de destino o autorización cuando se obtenga un aprovechamiento especial, debiéndose revisar y ajustar el pago anualmente de conformidad a lo establecido por la presente Ley.
 
 Se entenderá por aprovechamiento especial el que se obtenga por usar, gozar o aprovechar un bien nacional de uso común, comprendido en los artículos 232 y 232-C de esta Ley, de modo que se limite el derecho de terceros para su libre uso.
+
+*Fracción reformada DOF 31-12-1999*
 
 III. No se pagará el derecho a que se refiere este artículo cuando el inmueble sea otorgado en destino para labores de investigación científica.
 
 Para efectos del artículo 232-C de esta Ley, también estarán exentos los concesionarios de los sectores social y privado, que realicen en el inmueble concesionado labores de investigación científica, siempre y cuando estén inscritos en el Registro Nacional de Instituciones y Empresas Científicas y Tecnológicas a que se refiere el artículo 17, fracción II de la Ley de Ciencia y Tecnología.
 
+*Fracción reformada DOF 18-11-2015*
+
 IV. No pagarán las asociaciones y sociedades civiles sin fines de lucro que tengan concesión o permiso para el uso de las playas, la zona federal marítima terrestre o a cualquier otro depósito de aguas marítimas, así como la zona federal administrada por la Comisión Nacional del Agua y que realicen acciones destinadas a la conservación o restauración del medio ambiente en la superficie concesionada, entendiendo por conservación lo establecido en la fracción IX del artículo 3o. de la Ley General de Vida Silvestre y por restauración lo establecido en la fracción XXXIV del artículo 3o. de la Ley General del Equilibrio Ecológico y la Protección al Ambiente.
+
+*Fracción reformada DOF 12-12-2011*
 
 V.- No se pagará el derecho a que se refiere el artículo 232-C de esta Ley, cuando la zona federal marítimo terrestre y los terrenos ganados al mar o a cualquier otro depósito de aguas marítimas estén ocupados por monumentos arqueológicos, históricos o museos, bajo la administración del Instituto Nacional de Antropología e Historia.
 
+*Fracción adicionada DOF 31-12-1998*
+
 VI.- No se pagará el derecho a que se refiere el artículo 232-C de esta Ley, cuando la zona federal marítimo terrestre y los terrenos ganados al mar o a cualquier otro depósito de aguas marítimas estén destinados a labores de seguridad nacional, que realicen las Secretarías de la Defensa Nacional y de Marina.
+
+*Fracción adicionada DOF 31-12-1998*
 
 VII. No se pagarán los derechos a que se refiere este artículo cuando los inmuebles de dominio público de la Federación estén destinados a labores propias de las capitanías de puerto de la Secretaría de Comunicaciones y Transportes.
 
+*Fracción adicionada DOF 31-12-1998. Reformada DOF 27-11-2009*
+
 VIII. No se pagará el derecho a que se refiere el artículo 232-C de esta Ley, cuando la zona federal marítimo terrestre, los terrenos ganados al mar o cualquier otro depósito de aguas marinas, se usen o aprovechen para la explotación de salinas formadas de aguas provenientes de mares actuales, superficiales o subterráneos, naturales o artificiales, para lo cual se estará a lo dispuesto en el Capítulo V denominado "Salinas", de este Título.
+
+*Fracción adicionada DOF 01-01-2002. Reformada DOF 21-12-2005*
 
 IX. No se pagarán los derechos a que se refiere este artículo cuando la zona federal marítimo terrestre, los terrenos ganados al mar o cualquier otro depósito de aguas marítimas, la zona federal marítima o las aguas interiores, estén destinados al servicio de las Secretarías de Estado y órganos desconcentrados de la Administración Pública Federal, Estatal y Municipal que cumplan con los fines públicos para los que fueron creados.
 
+*Fracción adicionada DOF 01-01-2002. Reformada DOF 27-11-2009*
+
 X. No se pagará el derecho a que se refiere el artículo 232-C, cuando la zona federal marítimo terrestre y los terrenos ganados al mar o a cualquier otro depósito de aguas marítimas, estén destinadas al servicio de instituciones de beneficencia pública cuando realicen acciones de salvamento.
 
+*Fracción adicionada DOF 01-01-2002*
+
 XI. No se pagará el derecho a que se refiere el artículo 232 de esta Ley, tratándose de obras de protección contra fenómenos naturales en los puertos.
+
+*Fracción adicionada DOF 27-11-2009*
+
+*Artículo reformado DOF 29-12-1997*
 
 ##### Artículo 234.
 
 Los derechos a que se refieren los artículos 232, 232-A y 232-C de esta Ley, se calcularán por ejercicios fiscales. Los contribuyentes efectuarán pagos provisionales bimestrales a más tardar los días 17 de los meses de marzo, mayo, julio, septiembre y noviembre del mismo ejercicio fiscal y enero del siguiente, mediante declaración que presentarán en las oficinas autorizadas por la Secretaría de Hacienda y Crédito Público. El pago provisional por el uso, goce o aprovechamiento de inmuebles será una sexta parte del monto del derecho calculado al año.
 
+*Párrafo reformado DOF 31-12-1998*
+
 El derecho del ejercicio, deducidos los pagos provisionales bimestrales, se pagará mediante declaración que e presentará ante las oficinas autorizadas dentro de los tres meses siguientes al cierre del ejercicio.
 
 Los contribuyentes que estén obligados al pago de los derechos establecidos en los artículos 232, fracciones IV y V y 232-C de esta Ley, podrán optar por realizar el pago del derecho de todo el ejercicio en la primera declaración bimestral y posteriormente presentar la declaración anual del ejercicio correspondiente o, en su caso, efectuar el pago conforme a lo señalado en los párrafos anteriores.
 
+*Párrafo adicionado DOF 31-12-1998. Reformado DOF 31-12-1999*
+
+*Artículo reformado DOF 29-12-1997*
+
 ##### Artículo 234-A.
 
 (Se deroga).
+
+*Artículo adicionado DOF 29-12-1997. Reformado DOF 31-12-1998. Derogado DOF 01-12-2004*
 
 ##### Artículo 235.
 
@@ -8673,6 +11699,8 @@ Piedra \$23.66
 
 Otros \$9.88
 
+*Fracción reformada DOF 01-12-2004*
+
 II. Zona 2
 
 Los Estados no comprendidos en la fracción anterior y el Distrito Federal:
@@ -8697,6 +11725,8 @@ Las personas físicas y morales que extraigan materiales pétreos, estarán obli
 
 No se pagará el derecho a que se refiere este artículo cuando el material se extraiga por actividades de desazolve, siempre que estas actividades hayan sido aprobadas previamente por la Comisión Nacional del Agua y se cuente con el título de concesión o asignación respectivo.
 
+*Artículo reformado DOF 29-12-1997, 31-12-1998, 01-01-2002, 31-12-2003*
+
 ##### Artículo 236-A.
 
 La autoridad fiscal podrá proceder a determinar presuntivamente el derecho por extracción de materiales, en los siguientes casos:
@@ -8708,6 +11738,8 @@ II.- El contribuyente no efectúe el pago del derecho en los términos del artí
 III.- Se oponga u obstaculice la iniciación o desarrollo de las facultades de comprobación, verificación y medición o no se presente la información o documentación que le solicite la Comisión Nacional del Agua.
 
 IV.- No se cuente con título de concesión.
+
+*Artículo adicionado DOF 01-01-2002*
 
 ##### Artículo 236-A-1.
 
@@ -8729,9 +11761,13 @@ V.- La información obtenida por las autoridades fiscales en el ejercicio de sus
 
 VI.- El volumen o cualquier información proporcionada por el contribuyente a la autoridad respectiva.
 
+*Artículo adicionado DOF 01-01-2002*
+
 ##### Artículo 236-B.
 
 Tratándose del derecho a que se refieren los artículos 232, fracciones I, segundo párrafo, IV y V y 236 de esta Ley, la Comisión Nacional del Agua está facultada para ejercer las atribuciones establecidas en el artículo 192-E de esta Ley.
+
+*Artículo reformado DOF 29-12-1997, 31-12-1998, 30-12-2002, 12-12-2011*
 
 ##### Artículo 237.
 
@@ -8751,6 +11787,8 @@ El derecho a que se refiere este artículo se pagará por anualidades adelantada
 
 (Se deroga).
 
+*Artículo derogado DOF 12-12-2011*
+
 ##### Artículo 237-B.
 
 (Se deroga.)
@@ -8761,17 +11799,27 @@ Los distritos de riego y unidades de riego y de drenaje a los que se les hubiere
 
 No pagarán el derecho que se establece en el artículo 232-A, las entidades federativas o los municipios que presten el servicio público de agua potable y alcantarillado, que usen, o aprovechen infraestructura hidráulica destinada a la conducción de agua potable, así como la infraestructura de drenaje y saneamiento, cuando su construcción haya estado a cargo del Gobierno Federal.
 
+*Párrafo adicionado DOF 31-12-1998*
+
 ### CAPITULO X · Aprovechamiento de la Vida Silvestre
 
+*Denominación del Capítulo reformada DOF 01-01-2002*
+
 #### Sección Primera · Aprovechamiento Extractivo
+
+*Sección adicionada DOF 01-01-2002*
 
 ##### Artículo 238.
 
 Por el aprovechamiento extractivo de ejemplares de fauna silvestre, en predios federales y zonas federales, se pagará el derecho de aprovechamiento extractivo por ejemplar o, en su caso, por lote determinado en las tasas de aprovechamiento autorizadas por la Secretaría de Medio Ambiente y Recursos Naturales, conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 30-12-2002, 31-12-2003, 01-12-2004*
+
 I.- Borrego Cimarrón \$583,055.07
 
 II. Venado Bura en Sonora o Cola Blanca texano \$56,083.47
+
+*Fracción reformada DOF 01-12-2004*
 
 III.- Puma \$21,594.61
 
@@ -8780,6 +11828,8 @@ IV.- Venado Bura Cola Blanca en el resto del país y Temazate \$17,275.68
 V.- Faisán de Collar \$10,797.28
 
 VI. Patos, palomas, codornices, cercetas, gansos, perdiz, tinamú, branta negra del pacífico y otras aves, por lote \$31,780.64
+
+*Fracción reformada DOF 30-12-2002, 01-12-2004*
 
 VII.- Guajolote Silvestre y Pavo Ocelado \$6,478.38
 
@@ -8793,25 +11843,45 @@ XI.- Borrego Audat o Berberisco \$1,079.71
 
 XII. (Se deroga).
 
+*Fracción reformada DOF 30-12-2002. Derogada DOF 01-12-2004*
+
 XIII. (Se deroga).
+
+*Fracción derogada DOF 30-12-2002*
 
 El pago de este derecho se hará previamente a la obtención de la autorización correspondiente, mediante declaración que se presentará ante las oficinas autorizadas por el Servicio de Administración Tributaria e incluirá el costo de los cintillos que se utilizan para el marcaje de los animales aprovechados. En el caso de que se aprovechen animales en exceso de los que señale la autorización respectiva o sin ésta, se cobrará el derecho que corresponda independientemente de que se impongan las sanciones a que haya lugar.
 
+*Párrafo reformado DOF 31-12-2003, 01-12-2004*
+
 Los ingresos que se obtengan por la recaudación de este derecho, se destinarán a la Secretaría de Medio Ambiente y Recursos Naturales, para la gestión de Proyectos de Manejo Regional y de Proyectos de Recuperación de Especies Prioritarias.
+
+*Párrafo reformado DOF 30-12-2002, 31-12-2003, 01-12-2004*
 
 Sólo se pagará el 10% del derecho a que se refiere este artículo, en los casos en que el manejo para la conservación de los predios o zonas federales esté a cargo de terceros, distintos al gobierno federal.
 
+*Párrafo reformado DOF 01-12-2004*
+
 No se estará obligado al pago del derecho a que se refiere este artículo, cuando las actividades extractivas se realicen con la autorización de la autoridad competente, para la investigación científica, para proyectos de repoblación o reintroducción, o como medidas de manejo o control.
+
+*Párrafo adicionado DOF 30-12-2002. Reformado DOF 01-12-2004*
+
+*Artículo reformado DOF 29-12-1997, 01-01-2002*
 
 ##### Artículo 238-A.
 
 (Se deroga).
 
+*Artículo reformado DOF 30-12-2002, 31-12-2003. Derogado DOF 12-12-2011*
+
 #### Sección Segunda · Aprovechamiento no Extractivo
+
+*Sección adicionada DOF 01-01-2002*
 
 ##### Artículo 238-B.
 
 (Se deroga).
+
+*Artículo adicionado DOF 01-01-2002. Reformado DOF 30-12-2002, 31-12-2003. Derogado DOF 01-12-2004*
 
 ##### Artículo 238-C.
 
@@ -8821,19 +11891,31 @@ I. Por persona, por día: \$38.05
 
 II. Se podrá optar por pagar el derecho a que se refiere este artículo, por persona, por año, para todos los centros para la protección y conservación de las tortugas propiedad de la Nación y en los centros para la conservación e investigación de la vida silvestre: \$395.71
 
+*Párrafo reformado DOF 31-12-2003, 21-12-2005. Reformado con fracciones DOF 27-12-2006*
+
 Estarán exentos del pago del derecho a que se refiere la fracción I de este artículo, los menores de 12 años, los discapacitados, los adultos mayores con credencial del Instituto Nacional de las Personas Adultas Mayores, los pensionados y los jubilados. Los estudiantes y profesores con credencial vigente tendrán un 50% de descuento.
 
+*Párrafo reformado DOF 21-12-2005, 27-12-2006, 08-12-2020*
+
 No pagarán el derecho a que se refiere la fracción I de este artículo, las personas que accedan a los centros para la protección y conservación de las tortugas con fines de investigación, previa acreditación por la dirección de dichos centros, así como los residentes permanentes de las localidades contiguas a los centros para la protección y conservación de las tortugas y de los centros para la conservación e investigación de la vida silvestre, siempre y cuando cuenten con la certificación de esta calidad otorgada por la autoridad responsable, previa presentación de la documentación correspondiente y realicen actividades recreativas sin fines de lucro.
+
+*Párrafo reformado DOF 31-12-2003, 21-12-2005, 27-12-2006*
 
 En el supuesto de que el aprovechamiento no extractivo a que se refiere este artículo, se lleve a cabo en un Área Natural Protegida, no se pagará este derecho, debiéndose enterar únicamente el derecho establecido en el artículo 198 de esta Ley.
 
 Los ingresos que se obtengan por la recaudación del derecho a que se refiere este artículo, se destinarán a la Comisión Nacional de Áreas Naturales Protegidas para programas de conservación, mantenimiento y operación de los centros tortugueros.
 
+*Párrafo reformado DOF 31-12-2003, 21-12-2005*
+
 Los residentes de la zona de influencia de las Áreas Naturales Protegidas que realicen algunas de las actividades a que se hace referencia en este precepto, que demuestren dicha calidad ante la autoridad competente, pagarán el 50% de la cuota establecida en el presente artículo.
+
+*Párrafo adicionado DOF 18-11-2010*
+
+*Artículo adicionado DOF 30-12-2002*
 
 ### CAPITULO XI · Espacio Aéreo
 
-(Se deroga denominación Sección Primera Espectro Radioeléctrico)
+> Nota: Por Decreto DOF 01-12-2004 se suprimió del Capítulo XI la referencia a la Sección Primera “Espectro Radioeléctrico” (antes Sección Única reenumerada DOF 31-12-2003).
 
 ##### Artículo 239.
 
@@ -8841,23 +11923,43 @@ Las personas físicas y las morales que usen o aprovechen el espacio aéreo y, e
 
 Este derecho se pagará anualmente dentro de los meses de enero a marzo del año de que se trate.
 
+*Párrafo reformado DOF 11-12-2013*
+
 No pagarán el derecho que se establece en este Capítulo las empresas de radio y televisión que estén obligadas a retener el impuesto por servicios expresamente declarados de interés público por Ley, en los que intervengan empresas concesionarias de bienes del dominio directo de la nación.
 
 Aquellos concesionarios o permisionarios u otros usuarios de servicios de telecomunicaciones, que hayan contratado la operación de frecuencias o bandas de frecuencias con concesionarios que hayan obtenido frecuencias o bandas de frecuencias mediante licitación pública y que estén autorizados para la prestación del servicio de provisión de capacidad para el establecimiento de enlaces microondas de punto a punto, punto a multipunto o para la prestación del servicio de acceso inalámbrico, fijo o móvil, así como para la prestación del servicio de televisión o radio restringido u otros servicios, estarán exentos del pago de la cuota de derechos correspondiente a las frecuencias contratadas.
 
 Las instituciones de asistencia médica o de beneficencia o de prevención y atención de accidentes y desastres, no contribuyentes del impuesto sobre la renta y los usuarios de las frecuencias que se autoricen durante las visitas al país de jefes de estado y misiones diplomáticas extranjeras, cuyas autorizaciones sean gestionadas por conducto de las embajadas en el país o por la Secretaría de Relaciones Exteriores, siempre que acrediten dichas circunstancias, estarán exentas del pago del derecho por el uso del espectro radioeléctrico previsto en esta sección. Asimismo, quedan exentas del pago de derechos previsto en esta sección, las bandas de uso oficial otorgadas a las Entidades Federativas y Municipios, dedicadas a actividades de prevención y atención de accidentes, desastres, seguridad pública, seguridad nacional, salud, seguridad social, protección del ambiente y educación.
 
+*Párrafo adicionado DOF 01-01-2002. Reformado DOF 11-12-2013*
+
 Los concesionarios de espectro radioeléctrico para servicios de telecomunicaciones para uso social indígena que no tengan relación ni vínculos de tipo comercial, organizativo, económico o jurídico con concesionarios del espectro radioeléctrico para uso comercial que generen influencia directa o indirecta en la administración u operación de la concesión, estarán exentos del pago de los derechos por el uso del espectro radioeléctrico previstos en el presente Capítulo.
+
+*Párrafo adicionado DOF 09-12-2019*
 
 Para efectos de acceder al beneficio previsto en el párrafo anterior, los titulares de las concesiones, durante el ejercicio fiscal anterior al que corresponda el pago, no deberán incurrir en la causal de revocación establecida en la fracción XIV del artículo 303 de la Ley Federal de Telecomunicaciones y Radiodifusión, de lo contrario se deberá cubrir el monto del derecho correspondiente. Para el caso de nuevos concesionarios del espectro radioeléctrico para servicios de telecomunicaciones para uso social indígena, no será aplicable el requisito previsto en el presente párrafo durante el primer ejercicio fiscal de vigencia de la concesión correspondiente.
 
+*Párrafo adicionado DOF 09-12-2019*
+
 Los Poderes de la Unión, las entidades paraestatales federales y los organismos constitucionalmente autónomos estarán sujetos a los derechos por el uso, goce, aprovechamiento o explotación del espectro radioeléctrico establecidos en este Capítulo, independientemente de la concesión, permiso o asignación que les otorguen para su uso, goce, aprovechamiento o explotación.
 
+*Párrafo adicionado DOF 11-12-2013*
+
 Lo dispuesto en este Capítulo, será aplicable para cualquier concesión, permiso, asignación o como se denomine de acuerdo con las disposiciones jurídicas aplicables, por lo que las referencias efectuadas en este Capítulo a los términos antes señalados, serán aplicados igualmente a las figuras que se determinen en las disposiciones jurídicas aplicables en la materia.
+
+*Párrafo adicionado DOF 11-12-2013*
+
+*Reforma DOF 31-12-1998: Derogó del artículo el entonces párrafo tercero*
+
+*Reforma DOF 30-12-2002: Derogó del artículo el entonces párrafo cuarto (antes reformado DOF 31-12-1998)*
+
+*Artículo reformado DOF 29-12-1997*
 
 ##### Artículo 240.
 
 El derecho por el uso del espectro radioeléctrico, por los sistemas de radiocomunicación privada, se pagará anualmente por cada frecuencia asignada, conforme a las siguientes cuotas:
+
+*Párrafo reformado DOF 29-12-1997, 31-12-1998*
 
 I. Para redes que cuenten con estaciones base o repetidoras:
 
@@ -8865,23 +11967,33 @@ a) Por cada estación base \$10,913.87
 
 b) Por cada estación repetidora \$16,370.88
 
+*Fracción con incisos reformada DOF 31-12-1998*
+
 II. Para quienes únicamente cuenten con equipos móviles o portátiles en la red, se pagará por todos los equipos móviles, portátiles o terminales de radiocomunicación privada de
 
 usuario \$7,180.17
 
+*Fracción reformada DOF 31-12-1998*
+
 III. (Se deroga).
+
+*Fracción derogada DOF 31-12-1998*
 
 IV. Por cada frecuencia asignada a nivel nacional, no importando la cantidad de estaciones bases, móviles o fijas \$1,463,081.16
 
 a). Por frecuencia asignada a nivel regional, se pagará por Entidad Federativa, sin importar la cantidad de estaciones bases, móviles o fijas \$70,793.72
 
+*Fracción con inciso reformada DOF 30-12-2002*
+
 V.- Por los sistemas de alta frecuencia H.F., la cuota del derecho se pagará por hora frecuencia, tomando como mínimo dos horas diarias, por equipo terminal base o móvil. \$1,535.80
 
-(Se deroga último párrafo).
+*Fracción reformada DOF 29-12-1997*
 
 VI.- Por la autorización provisional que no exceda de seis meses, se pagará diariamente por cada frecuencia \$117.34
 
 VII. (Se deroga).
+
+*Fracción derogada DOF 30-12-2002*
 
 VIII. Para sistemas que utilicen el espectro radioeléctrico con fines de pruebas, con autorizaciones temporales con vigencia máxima de 2 años, se pagarán los derechos por el uso del espectro radioeléctrico en los términos siguientes:
 
@@ -8889,11 +12001,17 @@ a). En sistemas que operen en periodos de hasta seis meses \$3,507.96
 
 b). En sistemas que operen en periodos superiores a seis meses \$7,016.02
 
+*Fracción reformada DOF 31-12-1999. Reformada con incisos DOF 01-01-2002*
+
 IX.- Para el servicio privado móvil de radiocomunicación especializada de flotillas (trunking) se pagará por cada frecuencia sin importar el número de bases, móviles y
 
 repetidores \$14,366.48
 
 X. (Se deroga).
+
+*Fracción adicionada DOF 29-12-1997. Derogada DOF 18-11-2010*
+
+*Reforma DOF 01-01-2002: Derogó del artículo el entonces párrafo segundo (antes reformado DOF 29-12-1997, 31-12-1999)*
 
 ##### Artículo 241.
 
@@ -8913,13 +12031,25 @@ Para el cálculo del pago del derecho a que se refiere este artículo, se restar
 
 El importe anual del derecho a pagar, no podrá ser mayor al resultado que se obtenga de restar del importe obtenido conforme a las fracciones I y II anteriores, el monto anual neto que se haya pagado ante las autoridades del país de origen del sistema satelital extranjero, por concepto de la concesión de cada posición orbital utilizadas para prestar servicios en Territorio Nacional.
 
+*Párrafo reformado DOF 11-12-2013*
+
 Para que los concesionarios estén en posibilidad de efectuar la operación señalada en el párrafo anterior, deberán demostrar fehacientemente ante el Instituto Federal de Telecomunicaciones, los pagos realizados ante la autoridad correspondiente del país de origen del sistema satelital extranjero, por concepto de la concesión de cada posición orbital.
+
+*Párrafo reformado DOF 11-12-2013*
 
 En el caso de que el pago realizado en el país de origen del sistema satelital extranjero abarque más de un periodo anual, el Instituto Federal de Telecomunicaciones, dará a conocer a los concesionarios, como facilidad administrativa, el pago anual equivalente en moneda nacional, correspondiente al valor presente del monto total pagado utilizando una tasa real anual de descuento de 2.50 por ciento, considerando el período que cubre dicho pago y el número de megahertz asociados a cada posición orbital de los satélites extranjeros concesionados para prestar servicios en Territorio Nacional.
 
+*Párrafo reformado DOF 11-12-2013*
+
 Asimismo, el monto anual que se haya pagado ante las autoridades del país de origen del sistema satelital extranjero, por concepto de la concesión de cada posición orbital, se deberá de multiplicar por el tipo de cambio que el Banco de México haya publicado en el Diario Oficial de la Federación el día en que dicho monto se haya pagado y adicionalmente se actualizará en los términos del artículo 17-A del Código Fiscal de la Federación.
 
+*Párrafo reformado DOF 11-12-2013*
+
 Para los efectos del presente artículo, en ningún caso se podrán acreditar los pagos por el uso de bandas de frecuencias que en su caso, el concesionario haya efectuado o efectúe ante las autoridades del país de origen del sistema satelital extranjero. El acreditamiento a que se refiere este artículo no dará lugar a devolución o compensación alguna.
+
+*Párrafo adicionado DOF 11-12-2013*
+
+*Artículo adicionado DOF 01-01-2002*
 
 ##### Artículo 242.
 
@@ -8939,13 +12069,25 @@ Para el cálculo del pago del derecho a que se refiere este artículo, se restar
 
 El importe anual del derecho a pagar, no podrá ser mayor al resultado que se obtenga de restar del importe obtenido conforme a las fracciones I y II anteriores, el monto anual neto que se haya pagado en licitación pública por concepto de la concesión de cada posición orbital utilizadas para proporcionar servicios en territorio nacional.
 
+*Párrafo reformado DOF 11-12-2013*
+
 Para que los concesionarios estén en posibilidad de efectuar la operación señalada en el párrafo anterior, deberán demostrar fehacientemente ante el Instituto Federal de Telecomunicaciones, los pagos realizados por concepto de la concesión de cada posición orbital.
+
+*Párrafo reformado DOF 11-12-2013*
 
 En caso de que el pago realizado abarque más de un período anual, el Instituto Federal de Telecomunicaciones, dará a conocer a los concesionarios, como facilidad administrativa, el pago anual equivalente en moneda nacional, correspondiente al valor presente del monto total pagado utilizando una tasa real anual de descuento de 2.50 por ciento, considerando el período que cubre dicho pago y el número de megahertz asociados a cada posición orbital.
 
+*Párrafo reformado DOF 11-12-2013*
+
 Asimismo, el monto anual que se haya pagado ante las autoridades, por concepto de la concesión de cada posición orbital, se deberá de actualizar en los términos del artículo 17-A del Código Fiscal de la Federación.
 
+*Párrafo reformado DOF 11-12-2013*
+
 Para los efectos del presente artículo, en ningún caso se podrán acreditar los pagos por el uso de bandas de frecuencias que en su caso, el concesionario haya efectuado o efectúe. El acreditamiento a que se refiere este artículo no dará lugar a devolución o compensación alguna.
+
+*Párrafo adicionado DOF 11-12-2013*
+
+*Artículo adicionado DOF 01-01-2002*
 
 ##### Artículo 242-A.
 
@@ -8954,6 +12096,8 @@ Para los efectos del presente artículo, en ningún caso se podrán acreditar lo
 ##### Artículo 242-B.
 
 El derecho por el uso del espectro radioeléctrico, por los enlaces redioeléctricos entre estudio-planta y de estaciones móviles remotas, correspondiente a los equipos transmisores, receptores y repetidores, se pagará anualmente conforme a las siguientes cuotas:
+
+*Párrafo reformado DOF 29-12-1997*
 
 I.- Por cada frecuencia que utilice una estación transmisora, receptora y repetidora de enlace estudio-planta y de estaciones móviles remotas de estaciones de radiodifusión en A.M. y F.M. \$8,370.78
 
@@ -8974,6 +12118,8 @@ Cuando se reutilicen las frecuencias a que se refieren las fracciones anteriores
 ##### Artículo 243.
 
 (Se deroga).
+
+*Artículo adicionado DOF 13-11-2008. Derogado DOF 18-11-2015*
 
 ##### Artículo 243-A.
 
@@ -9023,6 +12169,8 @@ Para los casos en que el área de cobertura de una concesión o permiso cubra m�
 
 El pago de los derechos previstos en este artículo, se deberá realizar sin perjuicio del cumplimiento de las obligaciones fiscales contenidas en los respectivos títulos de concesión, así como contraprestaciones a que se refiere la Ley Federal de Telecomunicaciones y Radiodifusión aplicables con motivo del otorgamiento, renovación o prórroga de títulos de concesión o autorización de servicios adicionales.
 
+*Artículo adicionado DOF 31-12-1998. Reformado DOF 31-12-1999, 30-12-2002. Derogado DOF 13-11-2008. Adicionado DOF 18-11-2015*
+
 ##### Artículo 244-A.
 
 Los concesionarios de bandas de frecuencias del espectro radioeléctrico comprendidas en el rango de frecuencias en megahertz señalados en la tabla A, pagarán anualmente el derecho por el uso, goce, aprovechamiento o explotación de bandas de frecuencia del espectro radioeléctrico, por cada región en la que operen y por cada kilohertz concesionado, de conformidad con la tabla B, como sigue:
@@ -9055,6 +12203,8 @@ Para los casos en que el área de cobertura de una concesión cubra más de una 
 
 El pago de los derechos previstos en el presente artículo se deberá realizar sin perjuicio del cumplimiento de las obligaciones fiscales contenidas en los respectivos títulos de concesión, así como contraprestaciones a que se refiere la Ley Federal de Telecomunicaciones y Radiodifusión aplicables con motivo del otorgamiento, renovación o prórroga de títulos de concesión o autorización de servicios adicionales.
 
+*Artículo reformado DOF 29-12-1997, 30-12-2002, 31-12-2003. Derogado DOF 11-12-2013. Adicionado DOF 18-11-2015*
+
 ##### Artículo 244-B.
 
 Los concesionarios y permisionarios de bandas de frecuencias del espectro radioeléctrico comprendidas en los rangos de frecuencias en megahertz señalados en la tabla A, pagarán anualmente el derecho por el uso, goce, aprovechamiento o explotación de bandas de frecuencia del espectro radioeléctrico, por cada región en la que operen y por cada kilohertz concesionado o permisionado, de conformidad con la tabla B, como sigue:
@@ -9066,6 +12216,8 @@ Tabla A
 | I. Rango de frecuencias en Megahertz |  |
 | De 1850 MHz | a 1910 MHz |
 | De 1930 MHz | a 1990 MHz |
+
+*Tabla A reformada DOF 31-12-2003, 08-12-2020*
 
 Tabla B
 
@@ -9088,6 +12240,8 @@ Para los casos en que el área de cobertura de una concesión o permiso cubra m�
 
 El pago del derecho a que se refiere este artículo, se realizará sin perjuicio de lo dispuesto por el artículo 14 de la Ley Federal de Telecomunicaciones.
 
+*Artículo adicionado DOF 30-12-2002*
+
 ##### Artículo 244-C.
 
 Los concesionarios y permisionarios de bandas de frecuencias del espectro radioeléctrico comprendidas en los rangos de frecuencias en megahertz señalados en la tabla A, pagarán anualmente el derecho por el uso, goce, aprovechamiento o explotación de bandas de frecuencia del espectro radioeléctrico, por cada región en la que operen y por cada kilohertz concesionado o permisionado, de conformidad con la tabla B, como sigue:
@@ -9107,7 +12261,7 @@ Tabla B
 
 |   |   |
 |---|---|
-| Cobertura | Cuota por cada kilohertz concesionado permisionado<br>1MHz=1000 KHz |
+| Cobertura | Cuota por cada kilohertz concesionado o permisionado<br>(1MHz=1000 KHz) |
 | Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$22,582.84 |
 | Todos los municipios de Sinaloa y todos los de Sonora excepto el municipio de San Luis Río Colorado. | \$19,117.36 |
 | Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$5,107.77 |
@@ -9123,6 +12277,8 @@ Para las concesiones y permisos cuya área de cobertura sea menor que el área d
 Para los casos en que el área de cobertura de una concesión o permiso cubra más de una región de las que se señalan en la tabla B, se deberá realizar para cada región, en su caso, las operaciones descritas en el párrafo anterior y el monto del derecho a pagar será la suma de las cuotas que correspondan.
 
 El pago del derecho a que se refiere este artículo, se realizará sin perjuicio de lo dispuesto por el artículo 14 de la Ley Federal de Telecomunicaciones.
+
+*Artículo adicionado DOF 30-12-2002*
 
 ##### Artículo 244-D.
 
@@ -9142,6 +12298,8 @@ Tabla A
 | De 896 MHz | a 901 MHz |
 | De 935 MHz | a 940 MHz |
 
+*Tabla A reformada DOF 08-12-2020*
+
 Tabla B
 
 |   |   |
@@ -9157,11 +12315,15 @@ Tabla B
 | Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$260.01 |
 | Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las delegaciones del Distrito Federal. | \$20,212.48 |
 
+*Tabla B reformada DOF 11-12-2013*
+
 Para las concesiones y permisos cuya área de cobertura sea menor que el área de la región en la que se ubique de acuerdo con la Tabla B, la cuota del derecho que se deberá pagar será la que se obtenga de multiplicar la cuota que de conformidad con la tabla señalada corresponda a la región en la que se ubique la concesión o permiso, por la proporción que represente la población total del área concesionada o permisionada entre la población total del área en la que se ubique según la tabla mencionada. Para estos cálculos se deberá utilizar la población indicada en los resultados definitivos del ejercicio inmediato anterior, referidos exclusivamente a población provenientes de los conteos de Población y Vivienda publicados por el Instituto Nacional de Estadística, Geografía e Informática, o en su defecto provenientes del último Censo General de Población y Vivienda publicado por dicho Instituto.
 
 Para los casos en que el área de cobertura de una concesión o permiso cubra más de una región de las que se señalan en la Tabla B, se deberá realizar para cada región, en su caso, las operaciones descritas en el párrafo anterior y el monto del derecho a pagar será la suma de las cuotas que correspondan.
 
 El pago del derecho a que se refiere este artículo, se realizará sin perjuicio de lo dispuesto por el artículo 14 de la Ley Federal de Telecomunicaciones.
+
+*Artículo adicionado DOF 31-12-2003*
 
 ##### Artículo 244-E.
 
@@ -9196,6 +12358,8 @@ Para los casos en que el área de cobertura de una concesión o permiso cubra m�
 
 El pago del derecho a que se refiere este artículo, se realizará sin perjuicio de lo dispuesto por el artículo 14 de la Ley Federal de Telecomunicaciones.
 
+*Artículo adicionado DOF 27-11-2009*
+
 ##### Artículo 244-E-1.
 
 Los concesionarios y permisionarios de bandas de frecuencias del espectro radioeléctrico comprendidas en los rangos de frecuencias en megahertz señalados en la tabla de Rango de frecuencias en megahertz que a continuación se indica, pagarán anualmente el derecho por el uso, goce, aprovechamiento o explotación de bandas de frecuencia del espectro radioeléctrico, por cada región en la que operen y por cada kilohertz concesionado o permisionado, conforme a las cuotas y coberturas señaladas en la tabla B del artículo 244-E de esta Ley, según corresponda.
@@ -9211,6 +12375,8 @@ Para las concesiones y permisos cuya área de cobertura sea menor que el área d
 Para los casos en que el área de cobertura de una concesión o permiso cubra más de una región de las que se señalan en la tabla B del artículo 244-E de esta Ley, se deberá realizar para cada región, en su caso, las operaciones descritas en el párrafo anterior y el monto del derecho a pagar será la suma de las cuotas que correspondan.
 
 El pago de los derechos previstos en el presente artículo se deberá realizar sin perjuicio del cumplimiento de las obligaciones fiscales contenidas en los respectivos títulos de concesión, así como contraprestaciones a que se refiere la Ley Federal de Telecomunicaciones y Radiodifusión aplicables con motivo del otorgamiento, renovación o prórroga de títulos de concesión o autorización de servicios adicionales.
+
+*Artículo adicionado DOF 18-11-2015*
 
 ##### Artículo 244-F.
 
@@ -9243,6 +12409,8 @@ Para las concesiones y permisos cuya área de cobertura sea menor que el área d
 Para los casos en que el área de cobertura de una concesión o permiso cubra más de una región de las que se señalan en la tabla B, se deberá realizar para cada región, en su caso, las operaciones descritas en el párrafo anterior y el monto del derecho a pagar será la suma de las cuotas que correspondan.
 
 El pago del derecho a que se refiere este artículo, se realizará sin perjuicio de lo dispuesto por el artículo 14 de la Ley Federal de Telecomunicaciones o el que lo sustituya.
+
+*Artículo adicionado DOF 11-12-2013*
 
 ##### Artículo 244-G.
 
@@ -9279,6 +12447,8 @@ Para los casos en que el área de cobertura de una concesión cubra más de una 
 
 El pago de los derechos previstos en este artículo, se deberá realizar sin perjuicio del cumplimiento de las obligaciones fiscales contenidas en los respectivos títulos de concesión, así como contraprestaciones a que se refiere la Ley Federal de Telecomunicaciones y Radiodifusión aplicables con motivo del otorgamiento, renovación o prórroga de títulos de concesión o autorización de servicios adicionales.
 
+*Artículo adicionado DOF 08-12-2020*
+
 ##### Artículo 244-H.
 
 Los concesionarios de bandas de frecuencias del espectro radioeléctrico comprendidas en el rango de frecuencias en megahertz señalados en la tabla A, pagarán anualmente el derecho por el uso, goce, aprovechamiento o explotación de bandas de frecuencia del espectro radioeléctrico, por cada región en la que operen y por cada kilohertz concesionado, de conformidad con la tabla B, como sigue:
@@ -9311,6 +12481,8 @@ Para los casos en que el área de cobertura de una concesión cubra más de una 
 
 El pago de los derechos previstos en este artículo, se deberá realizar sin perjuicio del cumplimiento de las obligaciones fiscales contenidas en los respectivos títulos de concesión, así como contraprestaciones a que se refiere la Ley Federal de Telecomunicaciones y Radiodifusión aplicables con motivo del otorgamiento, renovación o prórroga de títulos de concesión o autorización de servicios adicionales.
 
+*Artículo adicionado DOF 08-12-2020*
+
 ##### Artículo 244-I.
 
 Los concesionarios de bandas de frecuencias del espectro radioeléctrico comprendidas en el rango de frecuencias en megahertz señalados en la tabla A, pagarán anualmente el derecho por el uso, goce, aprovechamiento o explotación de bandas de frecuencia del espectro radioeléctrico, por cada región en la que operen y por cada kilohertz concesionado, de conformidad con la tabla B, como sigue:
@@ -9342,6 +12514,8 @@ Para las concesiones cuya área de cobertura sea menor que el área de la regió
 Para los casos en que el área de cobertura de una concesión cubra más de una región de las que se señalan en la tabla B, se deberá realizar para cada región, en su caso, las operaciones descritas en el párrafo anterior y el monto del derecho a pagar será la suma de las cuotas que correspondan.
 
 El pago de los derechos previstos en este artículo, se deberá realizar sin perjuicio del cumplimiento de las obligaciones fiscales contenidas en los respectivos títulos de concesión, así como contraprestaciones a que se refiere la Ley Federal de Telecomunicaciones y Radiodifusión aplicables con motivo del otorgamiento, renovación o prórroga de títulos de concesión o autorización de servicios adicionales.
+
+*Artículo adicionado DOF 08-12-2020*
 
 ##### Artículo 244-J.
 
@@ -9376,17 +12550,27 @@ Para los casos en que el área de cobertura de una concesión cubra más de una 
 
 El pago de los derechos previstos en este artículo, se deberá realizar sin perjuicio del cumplimiento de las obligaciones fiscales contenidas en los respectivos títulos de concesión, así como contraprestaciones a que se refiere la Ley Federal de Telecomunicaciones y Radiodifusión aplicables con motivo del otorgamiento, renovación o prórroga de títulos de concesión o autorización de servicios adicionales.
 
+*Artículo adicionado DOF 08-12-2020*
+
 ##### Artículo 245.
 
 El derecho por el uso del espectro radioeléctrico, por los enlaces multicanales de microondas entre dos estaciones terminales para servicios públicos o privados de señales de telecomunicaciones, se pagará anualmente por cada enlace, conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 29-12-1997, 01-01-2002*
+
 I. Por cada estación terminal de cada enlace multicanal o por cada punto extremo del mismo o antena y por cada repetidor \$7,316.92
 
+*Fracción reformada DOF 21-12-2005*
+
 II.- En cada canal de radiofrecuencia por cada grupo de 120 canales telefónicos o fracción y hasta 960 canales telefónicos o de capacidad equivalente para cualquier otro tipo de señales de telecomunicaciones \$7,316.92
+
+*Fracción reformada DOF 01-01-2002*
 
 III.- En cada canal de radiofrecuencia para capacidades adicionales a 960 canales telefónicos o de capacidad equivalente para cualquier otro tipo de señales de
 
 telecomunicaciones \$7,316.92
+
+*Fracción reformada DOF 01-01-2002*
 
 La cuota total por cada enlace será el resultado de aplicar en forma acumulada las cuotas correspondientes a las fracciones I, II y III.
 
@@ -9397,6 +12581,8 @@ La cuota total por cada enlace será el resultado de aplicar en forma acumulada 
 ##### Artículo 245-B.
 
 El derecho por el uso del espectro radioeléctrico, para sistemas de punto a punto o punto a multipunto entre estaciones, con o sin repetidor, se pagará anualmente conforme a las siguientes cuotas:
+
+*Párrafo reformado DOF 29-12-1997, 21-12-2005*
 
 I.- Por telefonía rural comunal:
 
@@ -9416,9 +12602,13 @@ c). Por frecuencia asignada a nivel regional se pagará por entidad federativa, 
 
 d). Por cada estación fija remota …… \$3,830.57
 
+*Fracción reformada DOF 29-12-1997. Reformada con incisos DOF 21-12-2005*
+
 ##### Artículo 245-C.
 
 El derecho por el uso del espectro radioeléctrico, por los sistemas de enlaces transfronterizos fijos multicanales entre dos estaciones terminales, con o sin repetidor, se pagará anualmente conforme a las siguientes cuotas:
+
+*Párrafo reformado DOF 29-12-1997*
 
 I.- Por cada estación terminal \$7,665.41
 
@@ -9458,11 +12648,17 @@ En el uso del espectro radioeléctrico, se observarán las siguientes reglas:
 
 I.- Cuando la Secretaría de Comunicaciones y Transportes o los usuarios consideren necesario o conveniente compartir las frecuencias o canales radioeléctricos de radiocomunicación en la misma área de cobertura y en el mismo horario de operación, a cada permisionario se le aplicará el total del monto del derecho que le correspondería si usara la frecuencia en forma exclusiva.
 
+*Fracción reformada DOF 29-12-1997*
+
 II.- (Se deroga).
+
+*Fracción derogada DOF 29-12-1997*
 
 ##### Artículo 253-A.
 
 El 3.5 por ciento de los ingresos que se obtengan por la recaudación de los derechos a que se refiere el presente Capítulo, se destinarán al Instituto Federal de Telecomunicaciones.
+
+*Artículo adicionado DOF 30-12-2002. Reformado DOF 11-12-2013*
 
 ##### Artículo 253-B.
 
@@ -9472,107 +12668,161 @@ El 3.5 por ciento de los ingresos que se obtengan por la recaudación de los der
 
 (Se deroga)
 
+*Capítulo reformado DOF 21-12-2005. Derogado DOF 11-08-2014*
+
+> Nota: Por Decreto DOF 21-12-2005, se reformó íntegro el Capítulo XII “Hidrocarburos”. En consecuencia, se suprimeron las referencias a las Secciones Primera “Del Derecho sobre Hidrocarburos” y Segunda “Del Derecho Adicional sobre Hidrocarburos” del anterior Capítulo XII.
+
 ##### Artículo 254.
 
 (Se deroga)
+
+*Artículo adicionado DOF 21-12-2005. Reformado DOF 01-10-2007. Derogado DOF 11-08-2014*
 
 ##### Artículo 254 Bis.
 
 (Se deroga)
 
+*Artículo adicionado DOF 21-12-2005. Reformado DOF 01-10-2007. Derogado DOF 11-08-2014*
+
 ##### Artículo 254 Ter.
 
 (Se deroga)
+
+*Artículo adicionado DOF 21-12-2005. Derogado DOF 11-08-2014*
 
 ##### Artículo 254 Quáter.
 
 (Se deroga)
 
+*Artículo adicionado DOF 18-11-2010. Derogado DOF 11-08-2014*
+
 ##### Artículo 255.
 
 (Se deroga)
+
+*Artículo adicionado DOF 21-12-2005. Reformado DOF 01-10-2007. Derogado DOF 11-08-2014*
 
 ##### Artículo 256.
 
 (Se deroga)
 
+*Artículo adicionado DOF 21-12-2005. Derogado DOF 11-08-2014*
+
 ##### Artículo 257.
 
 (Se deroga)
+
+*Artículo adicionado DOF 21-12-2005. Derogado DOF 11-08-2014*
 
 ##### Artículo 257 Bis.
 
 (Se deroga)
 
+*Artículo adicionado DOF 13-11-2008. Reformado DOF 27-11-2009, 18-11-2010. Derogado DOF 11-08-2014*
+
 ##### Artículo 257 Ter.
 
 (Se deroga)
+
+*Artículo adicionado DOF 13-11-2008. Reformado DOF 27-11-2009. Derogado DOF 11-08-2014*
 
 ##### Artículo 257 Quáter.
 
 (Se deroga)
 
+*Artículo adicionado DOF 13-11-2008. Reformado DOF 27-11-2009. Derogado DOF 11-08-2014*
+
 ##### Artículo 257 Quintus.
 
 (Se deroga)
+
+*Artículo adicionado DOF 13-11-2008. Reformado DOF 27-11-2009. Derogado DOF 11-08-2014*
 
 ##### Artículo 257 Sextus.
 
 (Se deroga)
 
+*Artículo adicionado DOF 13-11-2008. Reformado DOF 27-11-2009. Derogado DOF 11-08-2014*
+
 ##### Artículo 257 Séptimus.
 
 (Se deroga)
+
+*Artículo adicionado DOF 27-11-2009. Derogado DOF 11-08-2014*
 
 ##### Artículo 257 Octavus.
 
 (Se deroga)
 
+*Artículo adicionado DOF 27-11-2009. Derogado DOF 11-08-2014*
+
 ##### Artículo 258.
 
 (Se deroga)
+
+*Artículo adicionado DOF 21-12-2005. Reformado DOF 27-11-2009. Derogado DOF 11-08-2014*
 
 ##### Artículo 258 Bis.
 
 (Se deroga)
 
+*Artículo adicionado DOF 13-11-2008. Reformado DOF 27-11-2009, 18-11-2010. Derogado DOF 11-08-2014*
+
 ##### Artículo 258 Ter.
 
 (Se deroga)
+
+*Artículo adicionado DOF 27-11-2009. Reformado DOF 18-11-2010. Derogado DOF 11-08-2014*
 
 ##### Artículo 258 Quáter.
 
 (Se deroga)
 
+*Artículo adicionado DOF 18-11-2010. Derogado DOF 11-08-2014*
+
 ##### Artículo 258 Quintus.
 
 (Se deroga)
+
+*Artículo adicionado DOF 18-11-2010. Derogado DOF 11-08-2014*
 
 ##### Artículo 259.
 
 (Se deroga)
 
+*Artículo adicionado DOF 21-12-2005. Derogado DOF 11-08-2014*
+
 ##### Artículo 259 Bis.
 
 (Se deroga)
+
+*Artículo adicionado DOF 13-11-2008. Derogado DOF 11-08-2014*
 
 ##### Artículo 259 Ter.
 
 (Se deroga)
 
+*Artículo adicionado DOF 13-11-2008. Derogado DOF 11-08-2014*
+
 ##### Artículo 260.
 
 (Se deroga)
 
+*Artículo adicionado DOF 21-12-2005. Reformado DOF 12-12-2011. Derogado DOF 11-08-2014*
+
 ##### Artículo 261.
 
 (Se deroga)
+
+*Artículo adicionado DOF 21-12-2005. Reformado DOF 01-10-2007, 13-11-2008, 27-11-2009, 12-12-2011. Derogado DOF 11-08-2014*
 
 ### CAPITULO XIII · Minería
 
 ##### Artículo 262.
 
 Están obligadas a pagar los derechos sobre minería que establece este Capítulo todas las personas físicas o morales titulares de una concesión o que desarrollen trabajos relacionados con la exploración o explotación de sustancias o minerales sujetos a la aplicación de la Ley Minera.
+
+*Artículo reformado DOF 12-12-2011*
 
 ##### Artículo 263.
 
@@ -9595,17 +12845,27 @@ Para los efectos del cálculo del derecho a que se refiere este artículo, se en
 
 En el caso de sustitución de concesiones o asignaciones por las causas previstas en la Ley Minera, la vigencia para efectos del pago del derecho sobre minería se computará para las concesiones a partir de la fecha de inscripción en el Registro Público de Minería de la concesión original que se sustituye y para las asignaciones, a partir de la fecha de su publicación en el Diario Oficial de la Federación.
 
+*Párrafo reformado DOF 24-12-2007*
+
 Los titulares de concesiones mineras que al amparo de dichas concesiones exploten sales y los subproductos que se obtengan de salinas formadas por aguas provenientes de mares actuales, superficiales o subterráneos, de modo natural o artificial, estarán a lo dispuesto en el Capítulo V denominado "Salinas", de este Título.
+
+*Artículo reformado DOF 29-12-1997, 21-12-2005*
 
 ##### Artículo 264.
 
 El derecho sobre minería a que se refiere el artículo 263 de esta Ley, deberá pagarse semestralmente en los meses de enero y julio de cada año.
 
+*Párrafo reformado DOF 05-06-2009*
+
 Las concesiones y asignaciones mineras que se otorguen en el transcurso de un semestre pagarán la parte proporcional del derecho por el periodo que corresponda, tratándose de concesiones mineras desde la fecha de su inscripción en el Registro Público de Minería y, en el caso de asignaciones mineras desde la fecha de su publicación en el Diario Oficial de la Federación. Para tales efectos, los derechos se deberán pagar dentro de los treinta días naturales siguientes a esas fechas.
+
+*Artículo reformado DOF 31-12-1998, 21-12-2005*
 
 ##### Artículo 265.
 
 Las asignaciones mineras otorgadas en favor del Consejo de Recursos Minerales causarán los derechos sobre minería a que se refiere el artículo 263 de esta Ley, a partir del segundo año de su vigencia.
+
+*Artículo reformado DOF 05-06-2009*
 
 ##### Artículo 266.
 
@@ -9615,17 +12875,27 @@ La cancelación de una concesión o asignación minera por el incumplimiento en 
 
 (Se deroga)
 
+*Artículo adicionado DOF 05-06-2009. Reformado DOF 27-11-2009, 11-12-2013. Derogado DOF 11-08-2014*
+
 ##### Artículo 268.
 
 Los titulares de concesiones y asignaciones mineras, así como los adquirentes de derechos relativos a esas concesiones que obtengan ingresos derivados de la enajenación o venta de la actividad extractiva, pagarán anualmente el derecho especial sobre minería, aplicando la tasa del 7.5% a la diferencia positiva que resulte de disminuir a dichos ingresos, las deducciones permitidas en este artículo, mediante declaración que se presentará ante las oficinas autorizadas por el Servicio de Administración Tributaria a más tardar el último día hábil del mes de marzo del año siguiente a aquel al que corresponda el pago.
 
+*Párrafo reformado DOF 08-12-2020*
+
 Los ingresos a que se refiere el párrafo anterior, corresponderán a los ingresos acumulables que obtenga el concesionario o asignatario minero, así como el adquirente de derechos relativos a una concesión minera, determinados conforme a lo dispuesto por la Ley del Impuesto sobre la Renta, con excepción de los establecidos en las fracciones IX, X y XI del artículo 18 de dicha ley, o las que las sustituyan.
 
+*Párrafo reformado DOF 08-12-2020*
+
 Para la determinación de la base del derecho a que se refiere este artículo, los titulares de concesiones o asignaciones mineras, así como los adquirentes de derechos relativos a esas concesiones, podrán disminuir las deducciones autorizadas conforme a la Ley del Impuesto sobre la Renta, con excepción de las siguientes:
+
+*Párrafo reformado DOF 08-12-2020*
 
 a). Las establecidas en las fracciones IV, VII y VIII del artículo 25 de dicha ley, salvo las inversiones realizadas para la prospección y exploración minera o las que las sustituyan.
 
 Para efectos del párrafo anterior, no serán deducibles los activos intangibles que permitan la explotación de bienes del dominio público o la prestación de un servicio público concesionado a que se refiere la Ley del Impuesto sobre la Renta, entre otros, los títulos de concesiones o asignaciones mineras, así como los derechos adquiridos para la exploración y explotación de minerales o sustancias conforme a la Ley Minera.
+
+*Inciso reformado DOF 08-12-2020*
 
 b). Las contribuciones y aprovechamientos, pagados por dicha actividad.
 
@@ -9634,6 +12904,14 @@ El derecho a que se refiere el presente artículo, se calculará considerando la
 El pago del derecho señalado en este artículo se efectuará con independencia de los pagos de otros derechos sobre minería que, en su caso, procedan de acuerdo a esta Ley.
 
 El Servicio de Administración Tributaria podrá expedir las disposiciones de carácter general necesarias para la correcta y debida aplicación de este artículo.
+
+*Párrafo adicionado DOF 08-12-2020*
+
+*Reforma DOF 11-08-2014: Derogó del artículo el entonces párrafo sexto*
+
+*Reforma DOF 08-12-2020: Derogó del artículo el entonces párrafo cuarto*
+
+*Artículo adicionado DOF 11-12-2013*
 
 ##### Artículo 269.
 
@@ -9649,11 +12927,17 @@ El pago del derecho a que se refiere este artículo deberá efectuarse semestral
 
 Para el caso de que la determinación del cumplimiento del plazo de dos años a que se refieren los párrafos primero y segundo de este artículo, se efectúe en el transcurso de un semestre, los concesionarios deberán pagar la parte proporcional del derecho por el periodo que corresponda, a partir del mes en que se cumplió el plazo de los dos años y hasta el último mes del semestre de que se trate, para tales efectos, el derecho se deberá pagar dentro de los treinta días naturales siguientes a esa fecha.
 
+*Artículo adicionado DOF 11-12-2013*
+
 ##### Artículo 270.
 
 Los titulares de concesiones y asignaciones mineras, así como los adquirentes de derechos relativos a esas concesiones, pagarán anualmente el derecho extraordinario sobre minería, aplicando la tasa del 0.5% a los ingresos derivados de la enajenación del oro, plata y platino, mediante declaración que se presentará ante las oficinas autorizadas por el Servicio de Administración Tributaria a más tardar el último día hábil del mes de marzo del año siguiente a aquel al que corresponda el pago.
 
+*Párrafo reformado DOF 08-12-2020*
+
 El derecho a que se refiere el presente artículo, se calculará considerando los ingresos acumulables totales de los sujetos a que se refiere el párrafo anterior determinados conforme a lo dispuesto por la Ley del Impuesto sobre la Renta, por la enajenación o venta del oro, plata y platino, independientemente del número de concesiones, asignaciones o derechos derivados de esas concesiones de las que sean titulares.
+
+*Párrafo reformado DOF 08-12-2020*
 
 Los contribuyentes deberán llevar contabilidad por separado en donde se identifiquen los ingresos derivados de la enajenación del oro, plata y platino.
 
@@ -9661,11 +12945,17 @@ El pago del derecho señalado en este artículo, se efectuará con independencia
 
 El Servicio de Administración Tributaria podrá expedir las disposiciones de carácter general necesarias para la correcta y debida aplicación de este artículo.
 
+*Artículo adicionado DOF 11-12-2013*
+
 ##### Artículo 271.
 
 Los ingresos que se obtengan por la recaudación de los derechos a que se refieren los artículos 268, 269 y 270 de esta Ley podrán ser empleados en acciones para mejorar las condiciones de los centros educativos y de los servicios de salud, así como en inversión física con un impacto social, ambiental y de desarrollo urbano positivo, incluyendo:
 
+*Párrafo reformado DOF 09-12-2019*
+
 I. La construcción, remodelación y equipamiento de espacios públicos urbanos;
+
+*Fracción reformada DOF 09-12-2019*
 
 II. Obras de pavimentación y mantenimiento de calles y caminos locales, de instalación y mantenimiento de alumbrado público, respetuosas con el ambiente, así como de servicios públicos basados en la eficiencia energética y las energías renovables;
 
@@ -9674,6 +12964,8 @@ III. Obras de infraestructura para la protección ambiental, como rellenos sanit
 IV. Obras que preserven áreas naturales, como por ejemplo protección, restauración, rescate o rehabilitación de ecosistemas acuáticos y terrestres, y para la conservación y aprovechamiento sustentable de la vida silvestre, y
 
 V. Obras que afecten de manera positiva la movilidad urbana, incluyendo sistemas de trenes suburbanos, metrocable de transporte o equivalentes, o cualquier otro sistema de transporte público respetuoso con el ambiente y de bajas emisiones de carbono.
+
+*Artículo adicionado DOF 11-12-2013. Reformado DOF 07-12-2016*
 
 ##### Artículo 272.
 
@@ -9691,7 +12983,15 @@ V. Obras que afecten de manera positiva la movilidad urbana, incluyendo sistemas
 
 Los Estados y la Ciudad de México participarán en los ingresos de los derechos sobre minería a que se refiere el artículo 263 de esta Ley, en los términos de la Ley de Coordinación Fiscal.
 
+*Párrafo reformado DOF 07-12-2016*
+
 Para los efectos del artículo 2o. de la Ley de Coordinación Fiscal, no se incluirá en la recaudación federal participable, la recaudación total que se obtenga de los derechos a que se refieren los artículos 268, 269 y 270 de esta Ley, y se destinará en un 85% a la Secretaría de Educación Pública, la cual en un 80% de la recaudación total de los derechos citados se deberá aplicar en términos de lo dispuesto por el artículo 271 de esta Ley y el 5% restante para desempeñar las funciones encomendadas en el presente artículo; en un 5% a la Secretaría de Economía, para la realización de acciones de fortalecimiento del sector minero, así como de mejora a los sistemas de registro y control de la actividad minera; y en un 10% al Gobierno Federal, mismos que se destinarán a programas de infraestructura aprobados en el Presupuesto de Egresos de la Federación del ejercicio que corresponda.
+
+*Párrafo reformado DOF 07-12-2016, 09-12-2019*
+
+*Reforma DOF 09-12-2019: Derogó del artículo los entonces párrafos tercero a sexto*
+
+*Artículo reformado DOF 05-06-2009, 11-12-2013*
 
 ### CAPITULO XIV · Derecho por Uso o Aprovechamiento de Bienes del Dominio Público de la Nación como Cuerpos Receptores de las Descargas de Aguas Residuales
 
@@ -9700,6 +13000,10 @@ Para los efectos del artículo 2o. de la Ley de Coordinación Fiscal, no se incl
 Están obligados a pagar el derecho por uso o aprovechamiento de bienes del dominio público de la Nación como cuerpos receptores de las descargas de aguas residuales, las personas físicas o morales que descarguen en forma permanente, intermitente o fortuita aguas residuales en ríos, cuencas, cauces, vasos, aguas marinas y demás depósitos o corrientes de agua, así como los que descarguen aguas residuales en los suelos o las infiltren en terrenos que sean bienes nacionales o que puedan contaminar el subsuelo o los acuíferos, en términos de lo dispuesto en esta Ley.
 
 El pago del derecho a que se refiere este artículo no exime a los responsables de las descargas de aguas residuales de cumplir con los límites máximos permisibles establecidos en las Normas Oficiales Mexicanas y con las condiciones particulares de sus descargas, de conformidad con la Ley de Aguas Nacionales.
+
+*Párrafo adicionado DOF 11-12-2013*
+
+*Artículo reformado DOF 24-12-2007*
 
 ##### Artículo 277.
 
@@ -9741,6 +13045,8 @@ XVII. Uso Consuntivo: El volumen de agua de una calidad determinada que se consu
 
 XVIII. Uso Doméstico: La aplicación de agua nacional para el uso particular de las personas y del hogar, riego de sus jardines y de árboles de ornato, incluyendo el abrevadero de animales domésticos que no constituya una actividad lucrativa, cuyo servicio se preste en términos del inciso a), de la fracción III, del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos.
 
+*Artículo reformado DOF 29-12-1997, 31-12-1998, 24-12-2007*
+
 ##### Artículo 277-A.
 
 El derecho a que se refiere este capítulo se calculará conforme al volumen descargado durante el trimestre; los contribuyentes efectuarán la lectura del aparato de medición durante el último día hábil del trimestre de que se trate y de la lectura realizada se disminuirá la lectura efectuada el último día del trimestre anterior, sobre el volumen resultante se aplicará la cuota que corresponda, de conformidad con lo señalado en el artículo 277-B.
@@ -9758,6 +13064,8 @@ b). Informar a la Comisión Nacional del Agua las descomposturas de su medidor d
 En caso de que no se pueda medir el volumen de agua descargada durante el trimestre, a falta de medidor o como consecuencia de la descompostura de éste por causas no imputables al contribuyente, el volumen a declarar será el promedio del volumen descargado durante los últimos cuatro trimestres; cuando sea por causas imputables al contribuyente el volumen a declarar no podrá ser inferior a la cuarta parte que resulte de aplicar el procedimiento previsto en el artículo 285, fracción I, incisos a) y d) de esta Ley.
 
 Los contribuyentes a que se refiere la fracción I del artículo 277-B de esta Ley, cuya infraestructura de drenaje y alcantarillado esté conectada con otro contribuyente del mismo tipo y no se pueda identificar el volumen de descarga de cada uno de ellos, podrán determinarlo multiplicando el volumen descargado por los contribuyentes interconectados por la proporción de habitantes que corresponda al contribuyente, la cual se obtendrá de dividir el número de habitantes del contribuyente entre la totalidad de habitantes en las localidades o municipios interconectados en su red de alcantarillado, en términos del último Censo General de Población y Vivienda publicado por el Instituto Nacional de Estadística y Geografía.
+
+*Artículo adicionado DOF 11-12-2013*
 
 ##### Artículo 277-B.
 
@@ -9792,6 +13100,8 @@ III. Los contribuyentes a que se refiere la fracción II de este artículo, podr
 Los contribuyentes cuya actividad que origina la descarga no esté comprendida en la tabla anterior, aplicarán la cuota establecida en este artículo para las descargas preponderantemente no biodegradables.
 
 El monto del derecho a pagar será enterado por el contribuyente en los términos del artículo 283 de esta Ley.
+
+*Artículo adicionado DOF 11-12-2013*
 
 ##### Artículo 278.
 
@@ -9834,33 +13144,53 @@ El contribuyente que opte por aplicar el acreditamiento previsto en este artícu
 
 El monto del derecho a pagar será enterado por el contribuyente en los términos del artículo 283 de esta Ley.
 
+*Artículo reformado DOF 29-12-1997, 31-12-1998, 24-12-2007, 11-12-2013*
+
 ##### Artículo 278-A.
 
 Los cuerpos de propiedad nacional, receptores de las descargas de aguas residuales, se clasifican como sigue:
 
 CUERPOS RECEPTORES TIPO "A":
 
+*Rubro adicionado DOF 24-12-2007*
+
 Todos los que no se señalan como tipos B o C; así como los suelos y terrenos referidos en el artículo 276 de esta Ley.
 
+*Párrafo reformado DOF 24-12-2007*
+
 Tratándose de las descargas efectuadas desde plataformas marinas o fuentes móviles se aplicarán las cuotas establecidas para los cuerpos receptores tipo A.
+
+*Párrafo reformado DOF 24-12-2007*
 
 CUERPOS RECEPTORES TIPO "B":
 
 Aguascalientes: Río San Pedro en los municipios de Rincón de Romos, Jesús María, San Francisco de los Romo, Pabellón de Arteaga, Tepezala y Cosío; Ríos Malpaso, Manzano, La Labor y Calvillo, Arroyos Rincón Verde, Ojocaliente y Cebolletas en el municipio de Calvillo; Río Blanco y Río Prieto en el municipio de San José de Gracia; Río Pabellón en los municipios de Pabellón de Arteaga y Rincón de Romos; Arroyos, El Saucillo, El Túnel y Las Burras en el municipio de Rincón de Romos; Río Santiago y Arroyo Ojo Zarco en el municipio de Pabellón de Arteaga; Río Morcinique en los municipios de Jesús María y Aguascalientes; Arroyos Las Víboras, San Nicolás, La Escondida, Salto de Montoro (Las Venas), La Pileta (Peñuelas), La Chavena, Cedazo, Molino y Los Arellano, en el municipio de Aguascalientes; Arroyos La Concepción, San José de Guadalupe y La Yerbabuena en los municipios de Aguascalientes y Jesús María; Arroyo Piedras Negras en el municipio de Asientos; Río Chicalote en los municipios de Asientos, San Francisco de los Romo y Jesús María; Arroyo San Francisco en los municipios de Aguascalientes y El Llano; Río Gil en los municipios de Jesús María y Calvillo.
 
+*Párrafo de entidad reformado DOF 08-12-2020*
+
 Baja California: Arroyos Doña Petra, Aguajito, Ensenada, San Carlos, Las Ánimas, El Gallo, Cuatro Milpas, El Sauzal, El Carmen, San Vicente, Salado, San Rafael, San Telmo, Santo Domingo, Las Escopetas, Aguachiquita, Nueva York, San Simón, El Socorro, El Rosario, La Misión y Las Amarillas en el municipio de Ensenada; Arroyos Las Palmas, San Pablo, San José y Cañada Joe Bill y Río Tecate en el municipio de Tecate; Arroyos Las Palmas, Sainz, La Meza, México Lindo, Sánchez Taboada, Lázaro Cárdenas, Camino Verde, Agua Caliente, Matanuco, El Florido, Cerro Colorado, Presidentes, Gato Bronco, Sistema Álamo, Alamar, La Pechuga, Aviación o Pesteje, Aguaje de la Tuna, Cañón del Sol, Matadero, E. Zapata, Sistema Centro, Los Laureles, San Antonio de los Buenos, Río Tijuana en el municipio de Tijuana; Ríos Nuevo, Colorado y Hardy y Arroyo Las Amarillas en el municipio de Mexicali; Arroyos Guaguatay y El Descanso en el municipio de Playas de Rosarito; Bahías San Francisquito o Luis Gonzaga, De Los Ángeles, Camalú, Todos Santos, San Quintín y San Felipe Punta Estrella en el municipio de Ensenada; Costa de Tijuana en el municipio de Tijuana; Bahía de San Felipe-Punta Estrella y Golfo de Santa Clara en el municipio de Mexicali; Costa de Rosarito en el municipio de Playas de Rosarito.
 
 Baja California Sur: Arroyos San José de Gracia, La Purísima, San Isidro, Paso Hondo, Comondú, Santo Domingo y Las Bramonas en El municipio Comondú; Arroyos La Paz, San Bartolo, Los Gatos y San Antonio en el municipio de la Paz; Arroyos Boca de la Sierra, San Bartolo, Agua Caliente, Miraflores, Caduaño y San Jorge en el municipio de Los Cabos; Arroyos San José de Magdalena, Santa Águeda, Las Parras y Ligui en el municipio de Loreto; Bahías Santa María, San Juanico, Las Barrancas, La Poza Grande y Magdalena, Punta Santo Domingo y Puerto San Andresito en el municipio Comondú; Bahías Tortugas, San Cristóbal, Asunción, San Hipólito, Ballenas, Santa Inés, Santa Rosalía, San Bruno, Concepción y Santa Ana, Puerto Escondido, Ensenada La Escondida, Punta Malarrimo y Punta Abreojos en el municipio de Mulegé; Bahías Santa Marina, Las Almejas, La Paz, La Ventana, Los Muertos, Las Palmas y Plutarco Elías Calles, Ensenadas San Juan de La Costa y Las Cruces, Punta Pescadero, Boca El Carrizal y Punta Lobos, en el municipio de la Paz; Bahías Migriño, San Lucas y San José del Cabo, Boce de La Vinorama, Cabos Pulmo, La Ribera y Los Frailes en el municipio de los Cabos; Bahías Loreto, Juncalipto y Ligui, Ensenadas Blanca, Agua Verde y Tembabichi, Puerto Escondido, en el municipio de Loreto.
 
+*Párrafo de entidad reformado DOF 31-12-1999*
+
 Campeche: Río Champotón en el municipio de Champotón; Laguna de Silvituc en el municipio de Calakmul; Río Palizada en el municipio de Palizada; Ríos Mamantel y Candelaria en los municipios de El Carmen y Escárcega; Río Chumpán en el municipio de El Carmen; Zona Costera del Estado de Campeche en los municipios de El Carmen, Tenabo, Hecelchakán, Calkiní, Champotón y Campeche.
+
+*Párrafo de entidad reformado DOF 08-12-2020*
 
 Ciudad de México: Río Magdalena, Río de los Remedios, Río Churubusco, Río San Buenaventura, Río San Joaquín, Río de la Compañía, Interceptor Poniente, Interceptor Oriente, Interceptor Oriente-Oriente, Interceptor Central, Interceptor Centro Poniente, Interceptor Oriente Sur, Canal General, Canal Nacional, Semiprofundo Canal Nacional, Gran Canal del Desagüe, Canal de Chalco, Ciénega Chica de Xochimilco, Túnel Emisor Central, Túnel Emisor del Poniente y Túnel Emisor Oriente, todos en la Ciudad de México.
 
+*Párrafo de entidad adicionado DOF 09-12-2019*
+
 Coahuila: Río Bravo en los municipios de Ocampo, Acuña, Jiménez, Piedras Negras, Nava, Guerrero e Hidalgo; Arroyo Las Vacas en el municipio de Acuña; Río San Diego en los municipios de Zaragoza y Jiménez; Río San Rodrigo en los municipios Zaragoza, Jiménez y Piedras Negras; Arroyo el Tornillo en el municipio de Piedras Negras; Río Escondido en los municipios de Zaragoza, Nava y Piedras Negras; Río San Juan de Sabinas en los municipios de Múzquiz y San Juan de Sabinas; Río Álamos en los municipios de Múzquiz y San Juan de Sabinas; Río Sabinas en los municipios de San Juan de Sabinas, Sabinas, Progreso y Juárez; Río Salado de los Nadadores en los municipios de Lamadrid, Sacramento, Nadadores, San Buenaventura, Escobedo, Progreso y Juárez; Río Salado en el municipio de Juárez; Río Monclova en el municipio de Monclova; Río Nazas en los municipios de Torreón, Francisco I. Madero y San Pedro de las Colonias; Río Aguanaval en los municipios de Torreón, Matamoros y Viesca; Tanques Genty y Aguilereño en el municipio de Viesca.
+
+*Párrafo de entidad reformado DOF 31-12-1999*
 
 Colima: Arroyos San José y Punta de Agua en el municipio de Manzanillo, Arroyo Zacualpan en el municipio de Comala; Río Colima en los municipios de Cuauhtémoc y Villa de Álvarez.
 
 Chiapas: Río Grijalva y sus afluentes en los municipios de Berriozábal, La Concordia, Tzimol, Venustiano Carranza, Socoltenango, Acala, Totolapa, Chiapilla, Tuxtla Gutiérrez, San Fernando, Chicoasén, Osumacinta, Copainalá, Ocozocoautla de Espinoza y Tecpatán; Ríos Santo Domingo y Grijalva en el municipio de Chiapa de Corzo; Río Sabinal y sus afluentes en el municipio de Tuxtla Gutiérrez; Río Frío en los municipios de San Cristobal de Las Casas, San Lucas y Chiapilla; Río La Venta-Soyatenco en los municipios de Cintalapa, Jiquipilas y Ocozocoautla de Espinoza; Río Santo Domigo en los municipios de Villacorzo, Villaflores, Chiapa de Corzo y Suchiapa; Río Coatán en los municipios de Tapachula y Mazatán; Acuífero Cintalapa en los municipios de Cintalapa y Jiquipilas; Acuífero Tuxtla en los municipios de Tuxtla Gutiérrez, Chiapa de Corzo, Suchiapa, Berriozábal y Acalá; Acuífero Comitán en los municipios de Comitán de Domínguez, Las Margaritas, La Independencia, Altamirano y Teopisca; Acuífero San Cristóbal en los municipios de San Cristóbal de Las Casas e Ixtapa; Acuífero Arriaga-Pijijiapan en los municipios de Arriaga, Tonalá y Pijijiapan; Acuífero Acapetahua en los municipios de Mapastepec, Acapetahua, Villa Comaltitlán, Acacoyagua y Escuintla; Acuífero Soconusco en los municipios de Tapachula, Suchiate, Metapa, Tuxtla Chico, Mazatán, Huixtla y Frontera Hidalgo; Mar Muerto en los municipios de Arriaga y Tonalá.
+
+*Párrafo de entidad reformado DOF 31-12-1999*
 
 Chihuahua: Río Conchos en los municipios de Carichi, Nonoava y Bocoyna; Río Casas Grandes en el municipio de Ignacio Zaragoza; Río Santa María en el municipio de Bachíniva; Río Papigochi en el municipio de Temosachi; Río San Pedro en el municipio de Cusihuiriachi; Río Mayo en los municipios de Chinipas y Moris; Río Chinipas en los municipios de Chinipas, Guazapares y Uruachi; Río Urique en los municipios de Batopilas, Guachochi y Urique; Río San Miguel en los municipios de Balleza, Batopilas, Guachochi y Morelos, Ríos Sinaloa, Mohinora y Chinatu en los municipios de Guadalupe y Calvo; Río Septentrión en los municipios de Temoris y Urique; Río Moris en los municipios de Ocampo y Moris; Río Candameño en el municipio de Ocampo; Ríos Balleza, Porvenir y Agujas en el municipio de Balleza; Río Nonoava en el municipio de Nonoava; Río Los Loera en los municipios de Guadalupe y Calvo; Río Oteros en el municipio de Bocoyna; Río Batopilas en los municipios de Batopilas y Guachochi; Río Verde en los municipios de Guerrero y Temosachi; Ríos Aros y Tutuaca en los municipios de Temosachi y Madera.
 
@@ -9868,13 +13198,19 @@ Durango: Río Sauceda en los municipios de Durango y Canatlán; Río Nazas en lo
 
 Estado de México: Río Amanalco, Río Ameca, Río Avenidas de Pachuca, Río Churubusco, Río Coatepec, Río Cuautitlán, Río de la Compañía, Río de los Remedios, Río Hondo de Naucalpan, Río Hondo de Tepotzotlán, Río Salado, Río San Juan, Río San Rafael, Río San Juan Teotihuacán, Río Apatlaco, Río Tlalnepantla, Río Moritas, Río Apozonalco, Río el Oro, Río el Silencio, Río la Presa, Río la Salitrera, Río los Arcos, Río los Sabios, Río Aculco, Río Ajolotes, Río Chico de los Remedios, Río Chiquito, Río de la Mano, Río Hondo, Río Huepaya, Río Jalapango, Río Manzano, Río Miraflores, Río Ojo de Agua, Río Panoya, Río Papalotla, Río San Francisco, Río San Javier, Río San Luis, Río San Pedro, Río Totolica, Canal Colector, Canal Río Grande, Canal Nexquipayac, Canal Emisor Poniente, Gran Canal de Desagüe, Canal Papalotla, Canal las Sales, Canal Amecameca, Canal Cartagena, Canal Coxcacoac, Canal Grande, Canal la Palma, Canal Miraflores, Canal Río Chiquito, Canal Texcoco, Canal Tonanitla, Canal Xaltocan, Canal Río Cuautitlán, Canal Río de los Remedios, Dren Xochiaca, Dren Cartagena, Dren Chimalhuacán II, Dren General del Valle, Túnel Emisor Poniente, Túnel Emisor Poniente 1, Túnel Emisor Poniente 2, Túnel Emisor Oriente, Nuevo Túnel de Tequixquiac, Antiguo Túnel de Tequisquiac, Presa Guadalupe, Presa La Concepción, Tajo de Nochistongo, Vaso de Cristo, Lago de Guadalupe, Lago de Zumpango, Sistema Ramos Millán (Escurridero Deshielo del Volcán Popocatépetl), Sistema Morelos (escurridero deshielo del Volcán Popocatépetl), Barranca Francisco Villa, Arroyo San José, Arroyo Chopanac, Arroyo Tetzahua, Arroyo Ocosintla, Arroyo Panoaya, Arroyo los Reyes, Arroyo las Majadas, Arroyo Palmilla, Arroyo San Javier, Arroyo la Cañada, Arroyo Xinte, Arroyo Estete, Arroyo Conejos, Arroyo la Gloria, Arroyo San Pablo, Arroyo Agua Caliente, Arroyo Ahuayoto, Arroyo Alcaparrosa, Arroyo Atla, Arroyo Borracho, Arroyo Cajones, Arroyo Cerro Gordo, Arroyo Chiquito, Arroyo Coatlinchán, Arroyo Córdoba, Arroyo Cuautitlán, Arroyo Hueyatla, Arroyo Lanzarote, Arroyo Macho Rucio, Arroyo Majada Grande, Arroyo Mambrú, Arroyo Maxatla, Arroyo Miguaca, Arroyo Navarrete, Arroyo Palo Hueco, Arroyo Piedras Negras, Arroyo Puente el Muerto, Arroyo Puentecillas, Arroyo Río Hondo, Arroyo Salado de Hueypoxtla, Arroyo Santa Ana, Arroyo Santo Domingo, Arroyo Sila, Arroyo Sotula, Arroyo Tecuatítla, Arroyo Telolo, Arroyo Tlapacoya, Arroyo Totolingo, Arroyo Treviño, Arroyo Tulpias, Arroyo Xido, Arroyo Zarco, Arroyo el Cedral, Arroyo el Arcón, Arroyo el Capulín, Arroyo el Esclavo, Arroyo el Hongo, Arroyo el Manzano, Arroyo el Muerto, Arroyo el Órgano, Arroyo el Potrero, Arroyo el Puerto, Arroyo el Pulpito, Arroyo el Soldado, Arroyo el Sordo, Arroyo el Trigo, Arroyo las Ánimas, Arroyo la Cruz, Arroyo la Pila, Arroyo la Rosa, Arroyo la Zanja, Arroyo las Bateas, Arroyo las Jícaras, Arroyo las Palomas y Arroyo los Gavilanes, todos en el Estado de México.
 
+*Párrafo de entidad reformado DOF 09-12-2019*
+
 Guanajuato: Río Lerma en los municipios de Acámbaro, Salvatierra, Jaral del Progreso, Salamanca, Valle de Santiago, Pueblo Nuevo, Abasolo, Huanímaro y Pénjamo; Arroyos La Patiña, El Calvillo y Los Castillos en el municipio de León; Arroyos Santa Ana y Llano Largo en el municipio de Guanajuato.
 
 Guerrero: Río La Cofradía en el municipio de La Unión de Isidoro Montes de Oca; Río La Unión y sus afluentes directos: Ríos San Cristóbal y Las Juntas en los municipios de la Unión de lsidoro Montes de Oca y Coahuayutla de José María Izazaga; Río Pantla en el municipio de Teniente José Azueta; Río Ixtapa en los municipios de José Ma. lzazaga y La Unión; Río San Jeronimito en los municipios de Teniente José Azueta y Petatlán; Ríos Petatlán y Coyuquilla en el municipio de Petatlán; Ríos San Luis y Tecpan en el municipio de Tecpan de Galeana; Río Tecpan y su afluente directo el Río Chiquito en los municipios de Tecpan de Galeana y Atoyac de Álvarez; Río Atoyac en los municipios de Atoyac de Álvarez y Benito Juárez; Río Piloncillo afluente del Río Atoyac en el municipio de Atoyac de Álvarez; Río Coyuca y su afluente directo el Río La Hamaca o Aguas Blancas en el municipio de Coyuca de Benítez; Río la Sabana, Arroyos El Camarón, Aguas Blancas, Garita, Costa Azul, Deportivo e Icacos en el municipio de Acapulco de Juárez; Río Papagayo en los municipios de Acapulco de Juárez, San Marcos, Juan R. Escudero y Chilpancingo de los Bravo y sus afluentes: Río Omitlán en los municipios de Juan R. Escudero y Tecoanapa; Río San Miguel en el municipio de Chilpancingo de Los Bravo; Río La Unión en los municipios de Quechultenango, Tlacoapa, Tecoanapa y Acatepec; Río Azul en el municipio de Quechultenango; Río Huacapa en los municipios de Chilpancingo de Los Bravo, Quechultenango y Mochitlán; Ríos Cortés y La Estancia en el municipio de San Marcos; Río Nexpa los municipios de Cruz Grande y Ayutla de Los Libres y sus afluentes directos: Ríos Sauces, Tecoanapa y Tlatenango en los municipios de Tecoanapa y Ayutla de los Libres, Río Ayutla en los municipios de Tecoanapa, Acatepec y Ayutla de los Libres; Río Copala en los municipios de Copala y Cuautepec y sus afluentes directos: Río Cuautepec en el municipio de Cuautepec, Río Concordia en los municipios de Cuautepec, San Luis Acatlán y Ayutla de Los Libres, Río Yautepec en los municipios de Cuautepec y San Luis Acatlán; Río Marquelia en los municipios de Cuajinicuilapa, Azoyú y San Luis Acatlán y sus afluentes: Río Juchitán en el municipio de Azoyú y Río Chiquito en el municipio de San Luis Acatlán; Río Quetzala en los municipios de Cuajinicuilapa, Ometepec, lgualapa y Metlatonoc y sus afluentes directos: Río Cortijos en el municipio de Cuajinicuilapa, Río Santa Catarina en los municipios de Cuajinicuilapa, Ometepec, Xochistlahuaca y Tlacoachistlahuaca; Río Balsas en los municipios de Copalillo, Mártir de Cuilapa, Eduardo Neri, Cuetzalapa del Progreso, Tepecuacuilco, Apaxtla, San Miguel Totolapan, Arcelia, Tlapehuala, Pungarabato, Coyuca de Catalán, Zirándaro, Coahuayutla y La Unión de lsidoro Montes de Oca y sus afluentes directos: Río Tlapaneco en los municipios de Tlapa de Comonfort, Xalpatláhuac, Alpoyeca, Huamuxtitlán, Xochihuehuetlán, Olinalá y Copalillo, Río Mitlancingo en los municipios de Atlistac, Olinalá, Ahuacuotzingo y Copalillo, Río Amacuzac en los municipios de Atenango del Río y Copalillo, Río Tlapehualapa o Atzacualoya en los municipios de Zitlala y Copalillo, Río Apango en los municipios de Mártir de Cuilapa y Tixtla de Guerrero; Río Tepecuacuilco en los municipios de Tepecuacuilco de Trujano y Eduardo Neri; Río Cañón del Zopilote en el municipio de Eduardo Neri y su afluente directo el Río Huacapa en los municipios de Eduardo Neri y Leonardo Bravo, Río Cocula o Iguala en los municipios de Cocula, Eduardo Neri e Iguala de La Independencia, y sus afluentes directos Río Ahuehuepán en los municipios de Iguala de La Independencia y Teloloapan, Río los Sabinos en los municipios de Cocula, Teloloapan, Iguala de La Independencia e Ixcateopan de Cuauhtémoc; Río Cuetzala en el municipio de Cuetzala del Progreso; Río Coatepec en el municipio de Gral. Heliodoro Castillo; Río Oxtotitlán en los municipios de Teloloapan y Apaxtla; Río Ototlán o Truchas o Tetela en los municipios de Gral. Heliodoro Castillo y San Miguel Totolapan, y su afluente directo el Río Yextla en el municipio de Gral. Heliodoro Castillo; Río Pesoapa en los municipios de Teloloapan, Apaxtla y Arcelia; Río Poliutla o San Pedro o Palos Altos en los municipios de Tlapehuala, Tlalchapa, Arcelia y Gral. Canuto A. Neri, y sus afluentes el Río Santo Niño y Río Arcelia en el municipio de Arcelia; Río Tlalchapa en el municipio de Tlalchapa; Río Ajuchitlán en el municipio de Ajuchitlán del Progreso y sus afluentes: Río Minero en el municipio de San Miguel Totolapan y Río La Esperanza en el municipio de Ajuchitlán del Progreso; Río Amuco o Tamacua o El Coyol en los municipios de Ajuchitlán del Progreso y Coyuca de Catalán y sus afluentes directos: Río Cuirio o Hacienda de Dolores y Río Tarétaro o Las Trojas en el municipio de Coyuca de Catalán; Río Cutzamala en los municipios de Cutzamala de Pinzón y Pungarabato, y sus afluentes: Río Ixtapan y Palmar Grande en el municipio de Cutzamala de Pinzón; Río del Oro o Frío en los municipios de Coyuca de Catalán y Zirándaro, y sus afluentes directos: Río San José y Arroyo El Chivo en el municipio de Zirándaro; Ríos Santa Rita y San Antonio en el municipio de Cohuayutla; Bahías de Zihuatanejo e Ixtapa en el municipio de Teniente José Azueta; Bahía de Puerto Marqués y Bahía de Acapulco en el municipio de Acapulco de Juárez.
 
 Hidalgo: Río Calabozo en el municipio de Huautla; Río Atlapexco en el municipio de Atlapexco; Río Candelaria en el municipio de Tlanchinol; Ríos Candelaria, Chinguiñoso, Malila, Tahuizán y Tecoluco en el municipio de Huejutla de Reyes; Río Claro en los municipios de Juárez, Hidalgo, Molango y Chapulhuacán; Canal Salto Tlamaco y Río El Salto en el municipio de Atotonilco de Tula.
 
+*Párrafo de entidad reformado DOF 09-12-2019*
+
 Jalisco: Río Ayuquila o Armería en los municipios de Tolimán, Tuxcacuesco y Zapotitlán; Río Manantlán o San José en el municipio de Autlán; Río Chico o Mezquitic o Bolaños en los municipios de Mezquitic, Villa Guerrero y Bolaños; Canal de Atequiza en los municipios de Chapala, Iztlahuacán de los Membrillos, Poncitlán, Tlajomulco de Zúñiga y Tlaquepaque; Río San Pedro o Verde en los municipios de Villa Hidalgo, Villa Obregón; Arroyo Cuixtla en el municipio de San Martín de Bolaños y San Cristóbal de la Barranca; Río Lerma en los municipios de Degollado, Ayotlán, Jamay y La Barca; Ríos Tomatlán y María García en el municipio de Tomatlán; Arroyos Las Amapas y El Nogalito y Ríos Cuale y Mismaloya en el municipio de Puerto Vallarta; Arroyo Chamela y Ríos Cuitzmala y Purificación en el municipio de La Huerta; Río Tecolote o Carmesí en el municipio de Casimiro Castillo; Arroyo San Marcos en el municipio de Chapala; Río La Pasión en el municipio de Tizapán El Alto; Río Calderón en los municipios de Tepatitlán y Acatic; Río El Valle en el municipio del Valle de Guadalupe; Río El Jihuite en el municipio de Tepatitlán de Morelos; Río Bramador en los municipios de Tomatlán y Talpa de Allende; Río San Juan de los Lagos en el municipio de San Juan de los Lagos.
+
+*Párrafo de entidad reformado DOF 08-12-2020*
 
 Michoacán: Ríos Chilchota y Duero en el municipio de Chilchota; Río Cupatitzio en los municipios de Uruapan y Gabriel Zamora; Río Zitácuaro aguas arriba de La Presa del Bosque en el municipio de Zitácuaro; Río Balsas en los municipios de Arteaga y Lázaro Cárdenas; Río Lerma en los municipios de José Sixto Verduzco, Angamacutiro, Penjamillo, Numarán, La Piedad, Yurécuaro, Tanhuato, Vista Hermosa y Briseñas; Ríos Tirio y Tiripetío en el municipio de Morelia.
 
@@ -9888,11 +13224,15 @@ Oaxaca: Río Manialtepec en los municipios de San Pedro Tututepec y Santo Reyes 
 
 Puebla: Río Pantepec en los municipios de Pantepec y Metlaltoyuca; Río Acalmán en los municipios de Naupan, Tlacuilotepec, Tlaxco, Honey, Pahuatlan y Jalpan; Río San Marcos en los municipios de Naupan, Tlacuilotepec, Xicotepec y Jalpan; Río Necaxa en los municipios de Nuevo Necaxa, Tlaola, Zihuateutla y Jopala; Río Amixtlán en los municipios de Zihuateutla, Xicotepec, Jalpan y Venustiano Carranza; Río Cozapa en los municipios de Tlaola, Tlapacoya y Jopala; Río Agrio en los municipios de Zacatlán y Chignahuapan; Río Ajajalpan en los municipios de Chignahuapan, Zacatlán, Tepetzintla, Ahuacatlán, Chiconcuautla, Tlapacoya, San Felipe Tepatlán, Hermenegildo Galeana y Jopala; Río Zempoala en los municipios de Tetela de Ocampo, San Esteban Cuautempan, Huitzilán, Zapotitlán de Méndez, Zoquiapan, Atlequizayan, Caxhuacan, Huehuetla, Tuzamapan de Galeana y Tenampulco; Río Apulco en los municipios de Ixtacamaxtitlán, Santiago Zautla, Xochiapulco, Zacapoaxtla, Nauzontla, Xochitlán de Vicente Suárez, Cuetzalán del Progreso, Yaonahuac, Ayotoxco de Guerrero y Tenampulco; Río María de la Torre en los municipios de Teziutlán, Xiutetelco, Hueytamalco y Acateno; Río Tilapa en los municipios de Chichiquila y Quimixtlán; Río Huizilapan en los municipios de Tlachíchuca, Chichotla y Quimixtlán; Barranca San Jerónimo y Barranca Xaltonac en el municipio de Puebla; Río Axamilpa en los municipios de Ixcaquixtla y Tepexi de Rodríguez; Río Atoyac (cuenca baja) en los municipios de Tzicatlacoyan, Atoyatempan, Huatlatlahuaca, Coatzingo, Ahuatlán, Cuayuca de Andrade, Tehuitzingo, Chiautla de Tapia y Santa María Cohetzala.
 
+*Párrafo de entidad reformado DOF 08-12-2020*
+
 Querétaro: Río Jalpan en los municipios de Jalpan de Serra, Pinal de Amoles y Arroyo Seco; Río Extoraz, en los municipios de Tolimán, Peñamiller, Pinal de Amoles y Jalpan de Serra; Río Tolimán en los municipios de Colón y Tolimán; Arroyo Arenal en el municipio de Querétaro; Río Huimilpan en los municipios de Huimilpan, Querétaro y Corregidora; Río Santa María en los municipios de Arroyo Seco y Jalpan de Serra; Río Querétaro en los municipios de Querétaro y El Marqués.
 
 Quintana Roo: Arroyos Huay Pix y Milagros, Lagunas Milagros, Guerrero y Bacalar, Bahía de Chetumal y Río Hondo o Azul o Santa María en el municipio Othón P. Blanco; Arroyos "Canal Nizuc" y "Canal Playa Linda" en el municipio de Benito Juárez.
 
 San Luis Potosí: Río Verde en los municipios de Armadillo de Los Infante, San Nicolás Tolentino, Villa Juárez, Cerritos, Guadalcázar, Rioverde, Rayón, Cárdenas, Santa Catarina, Ciudad Fernández, San Ciro de Acosta, Lagunillas, Tamasopo, Villa de Zaragoza, Santa María del Río, Alaquines y Ciudad del Maíz; Ríos Gallinas y Tamasopo en los municipios de Cárdenas, Rayón, Tamasopo, Ciudad Valles y Aquismón; Río Valles en los municipios de El Naranjo, Ciudad Valles, Ciudad del Maíz y Tamuín; Río Tampaón en los municipios de Tamasopo, Aquismón, Ciudad Valles y Tamuín; Río Coy en los municipios de Aquismón, Tancanhuitz de Santos, Tanlajás y Ciudad Valles; Río Amajac en el municipio de Tamazunchale; Río Moctezuma en los municipios de Tamazunchale, Axtla de Terrazas, Coxcatlán, Tampamolón de Corona, San Vicente Tancuayalab, Tamuín, Tanquián de Escobedo, Huehuetlán, Tancanhuitz de Santos, San Martín Chalchicuautla, Xilitla y Tanlajás; Río Choy en el municipio de Tamuín; Río Santa María en los municipios de Tierra Nueva, Santa María del Río, Villa de Reyes, Lagunillas, Aquismón, Santa Catarina, Zaragoza, Río Verde y San Ciro de Acosta.
+
+*Párrafo de entidad reformado DOF 31-12-1999*
 
 Sinaloa: Río Fuerte en los municipios El Fuerte y Ahome; Ríos Culiacán, San Lorenzo y Tamazula en el municipio de Culiacán; Río Humaya en los municipios Badiraguato y Culiacán; Río Cañas en el municipio de Escuinapa; Río Sinaloa en los municipios de Sinaloa y Guasave; Río Baluarte en el municipio de Rosario; Río Piaxtla en el municipio San Ignacio; Río Elota en el municipio de Elota; Bahía de Mazatlán y Río Presidio en el municipio de Mazatlán.
 
@@ -9902,23 +13242,35 @@ Tabasco: Ríos Carrizal y Grijalva en el municipio del Centro; Río Puxcatán en
 
 Tamaulipas: Río Barberena en los municipios de Aldama y Altamira; Dren San Mamerto en los municipios de Jiménes y Abasolo, Río Bravo en los municipios de Nuevo Laredo, Guerrero, Camargo, Mier, Miguel Alemán, Gustavo Díaz Ordaz, Reynosa, Río Bravo y Matamoros; Canal Soliseño en el municipio de Matamoros; Río Conchos en los municipios de Burgos, San Fernando y Méndez; Arroyo Burgos en el municipio de Burgos; Río Pilón en los municipios de Mainero, Villagrán, Hidalgo, San Carlos y Padilla; Río Purificación en los municipios de Güémez e Hidalgo; Río San Marcos en los municipios de Victoria y Güémez; Río Soto La Marina en el municipio de Soto La Marina; Río Tigre en los municipios de Aldama y Altamira; Río Guayalejo en los municipios de Jaumave, Llera, El Mante, Xicoténcatl y González; Río Sabinas en los municipios de Jaumave, Llera y Xicoténcatl; Río Frío en los municipios de Gómez Farías y El Mante; Río Mante, Arroyo Las Cazuelas, Dren Oriente y Canal Principal K-O en el municipio de El Mante; Río Tamesí en los municipios de González, Altamira y Tampico; Arroyo El Coyote en el municipio de Nuevo Laredo; Río San Juan y Dren Puertecitos en el municipio de Camargo; Dren Rancherías en los municipios Miguel Alemán y Camargo; Dren Huizache en los municipios de Camargo y Díaz Ordaz; Drenes El Anhelo y La Rosita, Ramal II del Dren Río Bravo, Desalinador Ramal 5.67 Izquierdo en el municipio de Reynosa; Dren El Morillo en los municipios de Río Bravo y Reynosa; Drenes Río Bravo, E-123, E-119 y Emisor Marginal en el municipio de Río Bravo; Drenes SR-14+400, 1+343, Valle Hermoso, Guadalupe, Agrícola 522, Anáhuac, Principal y Colector en el municipio de Valle Hermoso; Drenes Emisor Marginal, Principal, E-30, E-32 Izquierdo, Agrícola 2-26920, Agrícola E-25, Las Vacas y 20 de Noviembre en el municipio de Matamoros; Dren Las Blancas en los municipios de Matamoros y Valle Hermoso; Canales Lateral 25+600 y Principal Margen Derecha, Drenes Ebanito, Ramal IV y Contadero en el municipio de Abasolo; Ríos Blanco y Carrizal en el municipio de Aldama; Río Barberena en los municipios de Aldama y Altamira; Dren San Mamerto en los municipios de Jiménez y Abasolo; Arroyo El Olmo y Bordo El Saladito en el municipio de Victoria; Canal Sublateral 6+425, Canal Lateral 12+790 y Dren I en el municipio de Xicoténcatl; Arroyo Santa Bárbara en el municipio de Ocampo; Arroyo El Cojo en el municipio de González; Canal Guillermo Rodhe en los municipios de Camargo, Díaz Ordaz, Reynosa y Río Bravo; Canal Anzaldúas en los municipios de Reynosa, Río Bravo y Valle Hermoso; Canal Principal en el municipio de Abasolo; Acuífero Zona Norte en los municipio de Camargo, Reynosa, Río Bravo y Valle Hermoso; Acuífero Méndez en los municipios de Méndez, San Fernando y Burgos; Acuífero Hidalgo-Villagrán en los municipios de Hidalgo, Villagrán y Mainero; Acuífero de San Carlos-Jiménez en los municipios de San Carlos y Jiménez; Acuífero Victoria-Güémez en los municipios de Victoria y Güémez; Acuífero Palmillas-Jaumave en los municipios de Palmillas y Jaumave; Acuífero Tula-Bustamante en los municipios de Tula y Bustamante; Acuífero Llera-Xicoténcatl en los municipios de Llera y Xicoténcatl; Acuífero Ocampo-Antiguo Morelos en los municipios de Ocampo, Antiguo Morelos y Nuevo Morelos; Zona costera en los municipios de Matamoros, Altamira, Ciudad Madero, Tampico, San Fernando, Soto La Marina y Aldama; Marismas en el municipio de Altamira; Marismas de Tierra Negra en el municipio de Ciudad Madero; Río Álamo en el municipio de Mier; Arroyo El Coronel en el municipio de Guerrero; Arroyo El Buey en el municipio de Miguel Alemán y Arroyo San Juan en el municipio de Hidalgo.
 
-Veracruz: Río Pánuco y afluentes directos en los municipios de Pánuco y Pueblo Viejo; Río Tempoal y afluentes directos en los municipios de Platón Sánchez, Tempoal, El Higo y Tantoyuca; Río Chicayán y afluentes directos en el municipio de Pánuco; Río Calabozo y afluentes directos en los municipios de Tantoyuca y Chicontepec; Río Túxpam y afluentes directos en los municipios de Tuxpan y Temapache; Río Vinazco y afluentes directos en los municipios de Huayacocotla, Texcatepec, Tlachichilco, lxhuatlán y Chicontepec; Río Cazones y afluentes directos en los municipios de Cazones de Herrera, Poza Rica de Hidalgo y Coatzintla; Río Tecolutla y afluentes directos en los municipios de Tecolutla, Gutiérrez Zamora y Papantla; Río Nautla (Río Bobos) y afluentes directos en los municipios de Nautla y Martínez de la Torre; Río Misantla y afluentes directos en el municipio de Misantla; Río San Juan y afluentes directos en los municipios de Villa Azueta, Tlacotalpan, San Juan Evangelista, Hueyapan de Ocampo, Juan Rodríguez Clara, Isla, San Andrés Tuxtla y Santiago Tuxtla; Río Jamapa y afluentes directos en los municipios de Calcahualco, Alpatláhuac, Huatusco, Ixhuatlán del Café, Tepatlaxco, Zentla, Adalberto Tejeda, Soledad de Doblado, Manlio Fabio Altamirano, Jamapa, Medellín y Boca del Río; Río Coatzacoalcos y afluentes directos excepto el Arroyo Teapa en los municipios de Olutla, Ixhuatlán del Sureste, Coatzacoalcos, Jesús Carranza, Hidalgotitlán, Texistepec, Nanchital de Lázaro Cárdenas del Río y Minatitlán; Río Huazuntlán y afluentes directos en los municipios de Soteapan, Mecayapan, Pajapan y Chinameca; Río Tonalá y afluentes directos en los municipios de Las Choapas y Agua Dulce; Río Uspanapa y afluentes directos en los municipios de Las Choapas, Minatitlán, Moluacán e lxhuatlán del Sureste; Río Colipa y afluentes directos en los municipios de Vega de Alatorre, Colipa y Yecuatla; Río Pantepec y afluentes directos en el municipio de Temapache; Ríos Tomata e ltzapa en el municipio de Tlapacoyan; Río Atoyac y afluentes directos en el municipio de Paso del Macho; Río Moctezuma y afluentes directos en el municipio de El Higo; Río Huazuntlán y afluentes directos en los municipios de Coatzacoalcos y Minatitlán; Río Huitzilapan y afluentes directos en el municipio de lxhuacán de Los Reyes; Ríos Ahuacatlán, Huehueyapan y Cinco Palos en el municipio de Coatepec; Río Suchiapa en el municipio de Coatepec; Ríos Ocotal, Tezizapa y Yurivia en el municipio de Mecayapán; Ríos Socoyolapa y Pixquiac y afluentes directos en el municipio de Tlanelhuayocan; Río La Antigua y afluentes directos en los municipios de Xalapa, Coatepec, Jalcomulco, Tlaltetela, Totutla, Emiliano Zapata, Apazapan, Paso de Ovejas y La Antigua; Río Actopan en los municipios de Actopan y Úrsulo Galván; Ríos Sedeño y Sordo y afluentes directos en los municipios de Banderilla y Xalapa; Río Paso de La Milpa y afluentes directos en los municipios de Emiliano Zapata y Actopan; Río Los Pescados y afluentes directos en los municipios de Ixhuacán de Los Reyes, Teocelo, Cosautlán, Coatepec, Tuzamapán, Jalcomulco, Apazapán, Emiliano Zapata, Puente Nacional y La Antigua; Río Juchique en el municipio de Juchique de Ferrer; Playa Norte y Barra de Túxpam y Tecolutla en el municipio de Tecolutla; Playa las Gaviotas en el municipio de Coatzacoalcos; Playa Mocambo en el municipio de Boca del Río; Playas Villa del Mar y Norte en el municipio de Veracruz.
+*Párrafo de entidad reformado DOF 31-12-1999*
 
-(Yucatán. Se deroga. DOF 08-12-2020)
+Veracruz: Río Pánuco y afluentes directos en los municipios de Pánuco y Pueblo Viejo; Río Tempoal y afluentes directos en los municipios de Platón Sánchez, Tempoal, El Higo y Tantoyuca; Río Chicayán y afluentes directos en el municipio de Pánuco; Río Calabozo y afluentes directos en los municipios de Tantoyuca y Chicontepec; Río Túxpam y afluentes directos en los municipios de Tuxpan y Temapache; Río Vinazco y afluentes directos en los municipios de Huayacocotla, Texcatepec, Tlachichilco, lxhuatlán y Chicontepec; Río Cazones y afluentes directos en los municipios de Cazones de Herrera, Poza Rica de Hidalgo y Coatzintla; Río Tecolutla y afluentes directos en los municipios de Tecolutla, Gutiérrez Zamora y Papantla; Río Nautla (Río Bobos) y afluentes directos en los municipios de Nautla y Martínez de la Torre; Río Misantla y afluentes directos en el municipio de Misantla; Río San Juan y afluentes directos en los municipios de Villa Azueta, Tlacotalpan, San Juan Evangelista, Hueyapan de Ocampo, Juan Rodríguez Clara, Isla, San Andrés Tuxtla y Santiago Tuxtla; Río Jamapa y afluentes directos en los municipios de Calcahualco, Alpatláhuac, Huatusco, Ixhuatlán del Café, Tepatlaxco, Zentla, Adalberto Tejeda, Soledad de Doblado, Manlio Fabio Altamirano, Jamapa, Medellín y Boca del Río; Río Coatzacoalcos y afluentes directos excepto el Arroyo Teapa en los municipios de Olutla, Ixhuatlán del Sureste, Coatzacoalcos, Jesús Carranza, Hidalgotitlán, Texistepec, Nanchital de Lázaro Cárdenas del Río y Minatitlán; Río Huazuntlán y afluentes directos en los municipios de Soteapan, Mecayapan, Pajapan y Chinameca; Río Tonalá y afluentes directos en los municipios de Las Choapas y Agua Dulce; Río Uspanapa y afluentes directos en los municipios de Las Choapas, Minatitlán, Moluacán e lxhuatlán del Sureste; Río Colipa y afluentes directos en los municipios de Vega de Alatorre, Colipa y Yecuatla; Río Pantepec y afluentes directos en el municipio de Temapache; Ríos Tomata e ltzapa en el municipio de Tlapacoyan; Río Atoyac y afluentes directos en el municipio de Paso del Macho; Río Moctezuma y afluentes directos en el municipio de El Higo; Río Huazuntlán y afluentes directos en los municipios de Coatzacoalcos y Minatitlán; Río Huitzilapan y afluentes directos en el municipio de lxhuacán de Los Reyes; Ríos Ahuacatlán, Huehueyapan y Cinco Palos en el municipio de Coatepec; Río Suchiapa en el municipio de Coatepec; Ríos Ocotal, Tezizapa y Yurivia en el municipio de Mecayapán; Ríos Socoyolapa y Pixquiac y afluentes directos en el municipio de Tlanelhuayocan; Río La Antigua y afluentes directos en los municipios de Xalapa, Coatepec, Jalcomulco, Tlaltetela, Totutla, Emiliano Zapata, Apazapan, Paso de Ovejas y La Antigua; Río Actopan en los municipios de Actopan y Úrsulo Galván; Ríos Sedeño y Sordo y afluentes directos en los municipios de Banderilla y Xalapa; Río Paso de La Milpa y afluentes directos en los municipios de Emiliano Zapata y Actopan; Río Los Pescados y afluentes directos en los municipios de Ixhuacán de Los Reyes, Teocelo, Cosautlán, Coatepec, Tuzamapán, Jalcomulco, Apazapán, Emiliano Zapata, Puente Nacional y La Antigua; Río Juchique en el municipio de Juchique de Ferrer; Playa Norte y Barra de Túxpam y Tecolutla en el municipio de Tecolutla; Playa las Gaviotas en el municipio de Coatzacoalcos; Playa Mocambo en el municipio de Boca del Río; Playas Villa del Mar y Norte en el municipio de Veracruz.
 
 Zacatecas: Río Tenayuca en los municipios de Nochistlán y Apulco tramo aguas abajo Presa López Portillo hasta los límites del Estado de Jalisco; Río San Antonio en el municipio de Chalchihuites, en el tramo población de Gualterio hasta su confluencia con el Río San José; Arroyo de Enmedio en el municipio General Enrique Estrada; Río San Pedro en los municipios de Genaro Codina y Ciudad Cuauhtémoc dentro del tramo cabecera municipal de Genaro Codina hasta antes de la Presa San Pedro Piedra Gorda; Acuíferos Sabinas e Hidalgo en los municipios de Chalchihuites y Sombrerete; Acuífero Corrales en los municipios de Chalchihuites, Jiménez del Teúl, Sombrerete y Valparaíso; Acuífero Valparaíso en los municipios de Monte Escobedo, Susticacán y Valparaíso; Acuífero Jerez en los municipios de Jerez, Tepetongo, Susticacán y Fresnillo; Acuífero Tlaltenango-Tepechitlán en los municipios de Momax, Atolinga, Tlaltenango de Sánchez Román, Tepechitlán, General Joaquín Amaro, Teúl de González Ortega y Benito Juárez; Acuífero García de la Cadena en los municipios de Trinidad García de la Cadena, Teúl de González Ortega y Benito Juárez; Acuífero Nochistlán en los municipios de Nochistlán de Mejía y Apulco; Acuífero Jalpa-Juchipila en los municipios de Villanueva, Tabasco, Huanusco, Jalpa, Apozol, Juchipila, Moyahua de Estrada, General Joaquín Amaro, Tlaltenango de Sánchez Román, Tepechitlán, Teúl de González Ortega, Mezquital del Oro y Nochistlán de Mejía; Acuífero Benito Juárez en los municipios de Zacatecas, Genaro Codina y Villanueva; Acuífero Villanueva en los municipios de Genaro Codina, Villanueva, Jerez y Tepetongo; Acuífero Ojocaliente en los municipios de Cuauhtémoc, Genaro Codina, Luis Moya, Ojocaliente y Guadalupe; Acuífero Villa García en los municipios de Villa García y Loreto; Acuífero de Aguanaval en los municipios de Fresnillo, Sain Alto y Cañitas de Felipe Pescador; Acuífero Ábrego en los municipios de Sombrerete, Sain Alto y Fresnillo; Acuífero Sain Alto en los municipios de Sain Alto y Sombrerete; Acuífero de El Palmar en los municipios de General Francisco R. Murguía, Miguel Auza, Juan Aldama, Río Grande, Sombrerete y Sain Alto; Acuífero Cedros en los municipios de Melchor Ocampo y Mazapil; Acuífero El Salvador en los municipios de El Salvador y Concepción del Oro; Acuífero Guadalupe en el municipio de Mazapil; Acuífero Garzón en el municipio de Concepción del Oro; Acuífero Camacho Chaires en los municipios de Mazapil y General Francisco R. Murguía; Acuífero El Cardito en los municipios de Mazapil y Villa de Cos; Acuífero Guadalupe de las Corrientes en los municipios de Mazapil, Villa de Cos, General Francisco R. Murguía, Cañitas de Felipe Pescador y Fresnillo; Acuífero Puerto Madero en el municipio de Villa de Cos; Acuífero Calera en los municipios de Fresnillo, Calera, General Enrique Estrada, Morelos, Pánuco y Zacatecas; Acuífero Chupaderos en los municipios de Villa de Cos, Pánuco, Fresnillo, Vetagrande y Guadalupe; Acuífero Guadalupe-Bañuelos en el municipio de Guadalupe; Acuífero La Blanca en los municipios de General Pánfilo Natera, Ojocaliente y Villa González Ortega; Acuífero Loreto en los municipios de Loreto, Ojocaliente, Noria de Ángeles y Villa González Ortega; Acuífero Villa Hidalgo en los municipios de Noria de Ángeles, Loreto, Pinos, Villa González Ortega y Villa Hidalgo; Acuífero Pinos en el municipio de Pinos; Acuífero Espíritu Santo, en los municipios de Villa Hidalgo y Pinos; Acuíferos Saldaña y Pino Suárez en el municipio de Pinos.
 
+*Párrafo de entidad reformado DOF 31-12-1999, 31-12-2000*
+
 Todos los Estuarios y Humedales Naturales, y todos los Embalses Naturales o Artificiales, a excepción de los que se clasifican como tipo C.
+
+*Párrafo adicionado DOF 24-12-2007*
+
+*Reforma DOF 09-12-2019: Derogó del rubro Cuerpos Receptores Tipo “B"el párrafo entonces correspondiente al Distrito Federal*
+
+*Reforma DOF 08-12-2020: Derogó del rubro Cuerpos Receptores Tipo “B"el párrafo entonces correspondiente al estado de Yucatán*
 
 CUERPOS RECEPTORES TIPO "C":
 
 Aguascalientes: Río San Pedro en el municipio de Aguascalientes, Presa Plutarco Elías Calles en el municipio de San José de Gracia; Presa Abelardo L. Rodríguez en el municipio de Jesús María; Presa Pabellón en el municipio de Rincón de Romos; Presas Los Pargas, El Cedazo, Los Gringos y El Niágara en el municipio de Aguascalientes; Codorniz y Malpaso en el municipio de Calvillo; y Chica (Natillas de Abajo) en el municipio de Cosío.
+
+*Párrafo de entidad reformado DOF 08-12-2020*
 
 Baja California: Presa Emilio López Zamora en el municipio de Ensenada; Presa El Carrizo en el municipio de Tecate; Presa Abelardo L. Rodríguez en el municipio de Tijuana; Acuíferos Río Guadalupe, La Misión, Ensenada, San Quintín y Maneadero; Acuífero Tijuana; Acuíferos Río Colorado y San Felipe en el municipio de Mexicali.
 
 Baja California Sur: Acuíferos Punta Eugenia, Vizcaíno, San Ignacio, Mulegé-B Concepción, San Marcos-Palo Verde, San Bruno, San Lucas y L. Virg-S., Rosas-S-Águeda en el municipio de Mulegé; Acuíferos La Purísima, Mezquital Seco y Santo Domingo en el Municipio de Comondú; Acuífero Santa Rita, Las Pocitas-San Hilario, el Conejo-Los Viejos, Melitón Albañez, Cañada Honda, El Carrizal, Los Planes, Valle La Paz, El Coyote, Todos Santos, Pescadero y Plutarco Elías Calles en el municipio de La Paz; Acuíferos Migriño, Cabo San Lucas, Cabo Pulmo, San José del Cabo, Santiago y San Bartolo, en el municipio de Los Cabos; Acuífero A.V., Bonfil-Tepentú en los municipios de La Paz y Loreto; Acuíferos Loreto-Puerto Escondido, San Juan Bautista Londo Rosarito en el municipio de Loreto.
 
 Campeche: Laguna de Términos y Sistema Lagunar Adyacente en los municipios de El Carmen y Palizada; Acuíferos Península de Yucatán y Xpujil, en todos los municipios del Estado.
+
+*Párrafo de entidad reformado DOF 08-12-2020*
 
 Coahuila: Presa la Amistad en el municipio de Acuña y Presa Venustiano Carranza en los municipios de Progreso y Juárez.
 
@@ -9936,6 +13288,8 @@ Hidalgo: Presa Jaramillo y Bordo la Estanzuela en el municipio de Pachuca de Sot
 
 Jalisco: Lago Chapala en los municipios de Jamay, Ocotlán, Poncitlán, Chapala, Jocotepec, Tuxcueca y Tizapán El Alto; Presa La Joya en el municipio de Zapotlanejo; Presa El Salto en el municipio de Valle de Guadalupe; Presa Calderón en el municipio de Acatic; Presa La Red en el municipio de Tepatitlán; Presa El Jihuite en el municipio de Tepatitlán de Morelos; Presa Alcalá en el municipio de San Juan de los Lagos; Presa Cajón de Peña en el municipio de Tomatlán; Río San Pedro o Verde y sus afluentes directos e indirectos hasta el sitio de Arcediano, en los municipios de Teocaltiche, Jalostotitlán, Mexticacán, Cañadas de Obregón, San Juan de los Lagos, San Miguel El Alto, Valle de Guadalupe, Yahualica de González Gallo, Cuquío, Tepatitlán de Morelos, Acatic, Zapotlanejo e Ixtlahuacán del Río; Río Santiago y sus afluentes directos e indirectos hasta el sitio de Arcediano, en los municipios de Ocotlán, Poncitlán, Zapotlán del Rey, Chapala, Guadalajara, Ixtlahuacán de los Membrillos, Ixtlahuacán del Río, Juanacatlán, El Salto, Tlajomulco de Zúñiga, Tlaquepaque, Tonalá, Zapopan y Zapotlanejo; Río Zula o los Sabinos y sus afluentes directos e indirectos en los municipios de Arandas, Atotonilco El Alto, Tototlán y Ocotlán, y Laguna de Cajititlán en el municipio de Tlajomulco de Zuñiga.
 
+*Párrafo de entidad reformado DOF 08-12-2020*
+
 Michoacán: Lago de Chapala en los municipios de Venustiano Carranza y Cojumatlán de Régules; Presa José María Morelos (La Villita) en el municipio de Lázaro Cárdenas; Presas Cointzio y La Mintzita en el municipio de Morelia; Presa del Bosque en el municipio de Zitácuaro; Presa Barraje de Ibarra en el municipio de Briseñas; Presa El Rosario en el municipio de Angamacutiro; Presas Pucuato, Sabaneta y Agostitlán (Mata de Pinos) en el municipio de Hidalgo; Presa Tuxpan en el municipio de Tuxpan; Lago de Camécuaro, en el municipio de Tangancícuaro; Lago de Cuitzeo en los municipios de Cuitzeo, Huandacareo, Chucándiro, Copándaro, Tarímbaro, Álvaro Obregón, Queréndaro, Zinapécuaro y Santa Ana Maya; Lago de Pátzcuaro en los municipios de Pátzcuaro, Quiroga, Erongarícuaro y Tzintzúntzan; Laguna de Zacapu en el Municipio de Zacapu; Lago Zirahuén en el municipio de Salvador Escalante; Río Balsas en los municipios de Huetamo y San Lucas; Ríos El Marquez y Tepalcatepec en el municipio de Mujica; Río Zicuirán aguas abajo de la Presa Zicuirán en el municipio de La Huacana.
 
 Morelos: Laguna de Tequesquitengo en los municipios de Puente de Ixtla y Jojutla; Laguna de Zempoala en el municipio de Huitzilac.
@@ -9946,13 +13300,21 @@ Querétaro: Presa Jalpan en el municipio de Jalpan de Serra; Presa La Ceja en el
 
 Oaxaca: Río Papaloapan tramo Tuxtepec-Veracruz en los municipios de San Juan Bautista Tuxtepec y San Miguel Soyaltepec; Río Tonto en los municipios de San Juan Bautista Tuxtepec y San Miguel Soyaltepec.
 
+*Párrafo de entidad reformado DOF 08-12-2020*
+
 Puebla: Río Actiopa en el municipio de Calpan; Río Actopa en el municipio de Juan C. Bonilla; Río Metlapanapa y Río Prieto en los municipios de Juan C. Bonilla y San Pedro Cholula; Río Rabanillo en el municipio de San Pedro Cholula; Río Tenizatl, Arroyo Tlapalac y Río Xopanac en el municipio de Huejotzingo; Río Atoyac y sus afluentes directos en los municipios de Tlahuapan, San Miguel Xoxtla, Cuautlancingo y Puebla; Arroyo Tlapalac en el municipio de San Miguel Xoxtla; Barranca Guadalupe, Barranca del Conde, Río Alseseca y sus afluentes directos, Barranca San Sebastián, Barranca Manzanilla, Barranca San Antonio, Barranca Xaxalpa, Barranca Mixatlatl, Barranca Xonacatepec, Arroyo Maravillas, Río San Francisco y Barranca Santo Domingo en el municipio de Puebla; Barranca San Diego en los municipios de Amozoc y Puebla; Río Nexapa y sus afluentes en los municipios de San Nicolás de los Ranchos, Nealtican, Izúcar de Matamoros, Jolalpan y Cohetzala; Barranca la Leona y Río Cantarranas en el municipio de Atlixco; Río Epatlán en el municipio de Epatlán; Río Ahuehuello en los municipios de Atzala, Huaquechula, Tlapanalá y Tilapa; Río Ahuizac y Río Matadero en el municipio de Tochimilco; Río Atila en los municipios de Huaquechula, Tlapanalá, Tilapa y Tochimilco; Río Ayotla, Río Virgen, Arroyo Paso de la Atarjea, Barrancas Agua Azul y Barranca Texal en el municipio de Tlahuapan; Río Cotzala en los municipios de San Felipe Teotlalcingo y San Martín Texmelucan; Río San Ignacio en los municipios de Huejotzingo y San Martín Texmelucan; Río La Presa, Río Atotonilco, Río Chiquito, Arroyo San Bartolo, Arroyo La Presa, Arroyo Ayotla, Arroyo Capuente, Arroyo Zanja Real y la Barranca Cruztitla en el municipio de San Martín Texmelucan; Río Santa Elena y Río Aculco en el municipio de San Salvador El Verde; Río Xochiac en los municipios de Chiautzingo y San Martín Texmelucan; Arroyo Rabanillo en los municipios de San Pedro Cholula y Puebla; Arroyo Zapatero en los municipios de San Andrés Cholula y Puebla; Arroyo Tepozantla en el municipio de San Felipe Teotlalcingo; Barranca Apatzalco y Barranca Atzopic en el municipio de Chiautzingo; Barranca Agua Santa en el municipio de Coronango; Barranca del Conde y Arroyo Puente Tablas en el municipio de Cuautlancingo; Barranca Acuexcontitla en el municipio de Domingo Arenas; Barranca Ajoluapa, Barranca Atexca y Barranca Tepanco en el municipio de San Matías Tlalancaleca; Barranca Atenco en los municipios de Ocoyucan, San Andrés Cholula, San Jerónimo Tecuanipan y San Gregorio Atzompa; Barranca Tetelco y Barranca Xemelco en el municipio de Ocoyucan.
 
+*Párrafo de entidad adicionado DOF 08-12-2020*
+
 Quintana Roo: Sistema Lagunar Nichupté o Bojórquez o Río Inglés o del Amor o Nizuc en el municipio de Benito Juárez; Acuíferos Península de Yucatán, Cerros y Valles y Xpujil en todos los municipios del Estado.
+
+*Párrafo de entidad reformado DOF 08-12-2020*
 
 San Luis Potosí: Presas Gonzalo N. Santos, El Potosino y San José en el municipio de San Luis Potosí.
 
 Sinaloa: Presa Eustaquio Buelna en los municipios de Mocorito y Salvador Alvarado; Presa Lic. Adolfo López Mateos en el municipio de Badiraguato; Presa Sanalona en el municipio de Culiacán; Presa Lic. José López Portillo en el municipio de Cosalá; Presa Agustina Ramírez en el municipio de Escuinapa; Acuífero Río Fuerte en los municipios de Ahome y El Fuerte; Acuífero Río Sinaloa en los municipios de Sinaloa y Guasave; Acuífero Mocorito en los municipios de Mocorito, Salvador Alvarado y Angostura; Acuífero Río Culiacán en los municipios de Culiacán y Navolato; Acuífero Río San Lorenzo en el municipio de Culiacán; Acuífero Río Elota en el municipio de Elota; Acuífero Río Piaxtla en el municipio de San Ignacio; Acuífero Río Quelite en el municipio de Mazatlán; Acuífero Río Presidio en los municipios de Mazatlán y Concordia; Acuífero Río Baluarte en el municipio de Rosario; Acuíferos del Valle de Escuinapa, Barra de Teacapan y Río Cañas en el municipio de Escuinapa, Laguna de Santa María, Laguna de Topolobampo y Laguna de Ohuira en el municipio de Ahome.
+
+*Párrafo de entidad reformado DOF 31-12-1999, 08-12-2020*
 
 Sonora: Presa Álvaro Obregón en el municipio de Cajeme; Presa Abelardo L. Rodríguez en el municipio de Hermosillo; Presa Lázaro Cárdenas en el municipio de Villa Hidalgo.
 
@@ -9960,21 +13322,41 @@ Tamaulipas: Presa Falcón en el municipio de Guerrero; Laguna La Nacha en el mun
 
 Veracruz: Laguna de la Costa en el municipio de Pánuco; Manantial Ojo de Agua en los municipios de Orizaba e Ixtaczoquitlán; Manantiales La Cañada y Rancho Nuevo en el municipio de Alto Lucero; Manantiales El Pocito, Rincón de las Águilas y Arroyo Escondido en el municipio de Banderilla; Manantiales Los Amelitos, Cerro de Nacimiento y La Poza en el municipio de Altotonga; Manantial Matacatzintla en el municipio de Catemaco; Manantial El Rincón de Chapultepec en el municipio de Coacoatzintla; Manantiales Ojo de Agua, Las Lajas y Los Bonilla en el municipio de Coatepec; Manantial Dos Cruces en el municipio de Comapa; Manantial Las Tortugas en el municipio de Cuitláhuac; Manantial El Chorro en el municipio de Chicontepec; Manantiales El Resumidero, El Chico, de Vaquerías, El Castillo y La Represa en el municipio de Emiliano Zapata; Manantiales Axol, Coxolo y Tepetzingo en el municipio de Huatusco; Manantiales Pozo de Piedra y El Lindero en el municipio de Huayacocotla; Manantiales El Naranjo, Arroyo El Rincón, Arroyo El Pozo y Tezacobalt en el municipio de Ixhuacán de los Reyes; Manantiales Dos Arroyos y Los Berros en el municipio de Ixtaczoquitlán; Manantiales Tlacuilalostoc, Nixcamalonía y Arroyo Tlacuilalostoc en el municipio de Jalacingo; Manantial Corazón Poniente en el municipio de Jilotepec; Manantial Chicahuaxtla en el municipio de Maltrata; Manantial El Coralillo en el municipio de Miahuatlán; Manantiales Las Lajas y La Lima en el municipio de Misantla; Manantial Las Matillas en el municipio de Naolinco; Manantial Piedra Gacha en el municipio de Nogales; Manantial Cofre de Perote en el municipio de Perote; Manantial el Infiernillo en el municipio de Puente Nacional; Manantiales Talixco, El Salto y Piletas en el municipio de Rafael Lucio; Manantiales 1o. de Mayo, Nacimiento de Otapan, Avescoma, Tular I, Tular II, Tres Chorritos y El Caracol en el municipio de San Andrés Tuxtla; Manantiales El Chorro de Tío Jaime y El Balcón en el municipio de Teocelo; Manantiales Río de Culebras y Dos Pocitos en el municipio de Tonayan; Manantial La Represa en el municipio de Villa Aldama; Manantial El Castillo en el municipio de Xalapa; Manantiales Pozo Santo y Mata de Agua en el municipio de Xico; Río Tonto en los municipios de Tres Valles y Cosamaloapan de Carpio; Río Tecolapan en los municipios de Ángel R. Cabada, Saltabarranca y Lerdo de Tejada; Río Papaloapan en los municipios de Tres Valles, Otatitlán, Tlacotalpan, Tuxtilla, Chacaltianguis, Cosamaloapan, Carlos A. Carrillo, Amatitlán y Tlacojalpan; Río Blanco y sus afluentes directos en los municipios de Camerino Z. Mendoza, Córdoba, Fortín, Ixtaczoquitlán, Nogales, Orizaba, Rafael Delgado y Río Blanco.
 
+*Párrafo de entidad reformado DOF 31-12-2000, 08-12-2020*
+
 Yucatán: Acuífero Península de Yucatán en todos los municipios del Estado.
 
+*Párrafo de entidad reformado DOF 08-12-2020*
+
 Zacatecas: Presa José López Portillo (Tenayuca) en los municipios de Nochistlán de Mejía y Apulco.
+
+*Reforma DOF 24-12-2007: Derogó del artículo el entonces último párrafo*
+
+*Artículo reformado DOF 29-12-1997, 31-12-1998*
 
 ##### Artículo 278-B.
 
 Para efectos del acreditamiento a que se refiere el artículo 278 de esta Ley, las concentraciones de contaminantes descargados al cuerpo receptor se determinarán trimestralmente, conforme a lo siguiente:
 
+*Párrafo reformado DOF 11-12-2013*
+
 I. (Se deroga).
+
+*Fracción reformada DOF 24-12-2007. Derogada DOF 11-12-2013*
 
 II. El responsable de la descarga realizará el muestreo y análisis de la calidad del agua descargada, en muestras de cada una de sus descargas para verificar las concentraciones de los contaminantes a que se refiere esta Ley.
 
+*Párrafo reformado y recorrido (antes párrafo segundo) DOF 11-12-2013*
+
 Los reportes que presente el responsable de la descarga estarán basados en determinaciones analíticas realizadas por un laboratorio acreditado ante la entidad autorizada por la Secretaría de Economía y aprobado por la Comisión Nacional del Agua.
 
+*Reforma DOF 11-12-2013: Derogó de la fracción el entonces párrafo primero*
+
+*Fracción reformada DOF 29-12-1997, 31-12-1998. Fe de erratas DOF 12-05-1999. Reformada DOF 31-12-2000, 01-01-2002, 24-12-2007*
+
 III. En el Procedimiento del Muestreo de las Descargas, se entenderá por:
+
+*Párrafo reformado DOF 24-12-2007, 11-12-2013*
 
 a) Muestra Compuesta: La que resulta de mezclar el número de muestras simples, según lo indicado en la tabla de frecuencia de muestreo. Para conformar la muestra compuesta, el volumen de cada una de las muestras simples deberá ser proporcional al caudal de la descarga en el momento de su toma.
 
@@ -9992,6 +13374,8 @@ Tabla A.- Frecuencia de Muestreo
 
 b). Muestra Simple: La que se tome en el punto de descarga, de manera continua, en día normal de operación durante el tiempo necesario para completar, cuando menos, un volumen suficiente para que se lleven a cabo los análisis necesarios para conocer su composición, aforando el caudal descargado en el sitio y en el momento del muestreo.
 
+*Párrafo reformado DOF 24-12-2007*
+
 El volumen de cada muestra simple necesario para formar la muestra compuesta se determina mediante la siguiente ecuación:
 
 VMSi = VMC x (Qi/Qt), donde:
@@ -10008,11 +13392,21 @@ c) Parámetro: Variable que se utiliza como referencia para determinar la calida
 
 d). Promedio Diario: El valor que resulta del análisis de una muestra compuesta.
 
+*Inciso reformado DOF 24-12-2007*
+
 e). Promedio Mensual: El valor que resulta de calcular el promedio ponderado en función del caudal, de los valores que resulten del análisis de al menos dos muestras compuestas promedio diario.
+
+*Inciso reformado DOF 24-12-2007, 11-12-2013*
+
+*Fracción adicionada DOF 31-12-1998*
 
 IV.- El muestreo, análisis y reporte de la calidad de las descargas, se efectuará como a continuación se indica:
 
 a). Método de Muestreo: El método que se deberá llevar a cabo al efectuar la toma de muestras, así como los términos y forma de hacerlas, son los indicados en la Norma Mexicana NMX-AA-003-1980 Aguas Residuales-Muestreo, publicada en el Diario Oficial de la Federación el 25 de Marzo de 1980.
+
+*Párrafo reformado DOF 31-12-2000*
+
+*Reforma DOF 11-12-2013: Derogó del inciso el entonces párrafo segundo*
 
 b) Frecuencias del Muestreo y Análisis, y del Reporte de Datos: La frecuencia de muestreo y análisis y de reporte será de acuerdo al tamaño de población en el caso de efluentes municipales, y en el caso de descargas no municipales, de acuerdo a la carga de contaminantes, según se indica en las tablas de efluentes municipales y de efluentes no municipales, respectivamente.
 
@@ -10024,6 +13418,8 @@ Tabla B. Efluentes Municipales
 | Mayor que 50,000 habitantes | Mensual | Trimestral |
 | Igual o menor a 50,000 habitantes | Trimestral | Trimestral |
 
+*Tabla B reformada DOF 01-01-2002, 11-12-2013*
+
 Tabla C. Efluentes no Municipales
 
 |   |   |   |   |
@@ -10032,7 +13428,13 @@ Tabla C. Efluentes no Municipales
 | Mayor de 3.0 | Mayor de 3.0 | Mensual | Trimestral |
 | Igual o menor de 3.0 | Igual o menor de 3.0 | Trimestral | Trimestral |
 
+*Tabla C reformada DOF 01-01-2002, 24-12-2007, 11-12-2013*
+
 Los parámetros a ser considerados en el muestreo y análisis, así como en el reporte de datos son los que se indican en el presente Capítulo.
+
+*Párrafo reformado DOF 24-12-2007, 11-12-2013*
+
+*Reforma DOF 24-12-2007: Derogó del inciso el entonces párrafo tercero*
 
 c) Cálculo de los Valores: En el muestreo y análisis y reporte de datos del parámetro o parámetros requeridos, se debe considerar el valor del promedio mensual de acuerdo a la definición dada en este procedimiento, y debe considerar días hábiles de actividad o producción normal.
 
@@ -10044,23 +13446,43 @@ El muestreo y análisis del parámetro o parámetros requeridos en la frecuencia
 
 3\. (Se deroga).
 
+*Numeral derogado DOF 11-12-2013*
+
 El reporte de los resultados del muestreo y análisis del parámetro o parámetros requeridos, deberá ser hecho en una frecuencia trimestral, conforme a lo señalado en el artículo 283 de esta Ley.
 
 El reporte del trimestre, para la frecuencia mensual de muestreo y análisis, será el promedio aritmético de los valores que resulten del análisis de cada mes.
 
+*Párrafo reformado DOF 24-12-2007*
+
 El cumplimiento de lo anterior, es sin menoscabo de la observancia a las disposiciones legales y normativas aplicables en materia de descargas de aguas residuales a cuerpos de aguas nacionales y bienes públicos inherentes.
+
+*Párrafo reformado DOF 24-12-2007*
+
+*Reforma DOF 11-12-2013: Derogó del iniciso el entonces párrafo quinto*
 
 d). Método de Prueba: Para la toma de muestras y la determinación de los valores y concentraciones de los parámetros establecidos en este procedimiento, se deberá aplicar el método de prueba indicado en esta fracción y en las normas oficiales mexicanas y normas mexicanas, correspondientes.
 
+*Inciso adicionado DOF 24-12-2007*
+
+*Fracción adicionada DOF 31-12-1998*
+
 V. Para cada descarga el contribuyente determinará, conforme al promedio de las muestras tomadas, la concentración promedio de contaminantes en miligramos por litro, conforme al procedimiento de muestreo de descargas establecido en este artículo.
 
+*Fracción adicionada DOF 31-12-1998. Reformada DOF 31-12-2000, 01-01-2002, 24-12-2007, 11-12-2013*
+
 VI. En caso de que el agua de abastecimiento registre alguna concentración promedio mensual, se podrá restar de la concentración de la descarga, siempre y cuando lo acredite ante la Comisión Nacional del Agua, a través de un análisis de calidad del agua efectuado por un laboratorio acreditado ante la entidad autorizada por la Secretaría de Economía y aprobado por la Comisión Nacional del Agua.
+
+*Párrafo reformado DOF 11-12-2013*
 
 El informe referido en el párrafo anterior podrá ser presentado dentro del primer trimestre del ejercicio de que se trate y será válido durante dicho ejercicio. En caso de ser solicitado con posterioridad al plazo antes señalado el informe será válido a partir del momento en que se presente.
 
 La Comisión Nacional del Agua estará facultada para revisar la veracidad de los datos del informe presentado.
 
+*Fracción adicionada DOF 24-12-2007*
+
 VII. (Se deroga).
+
+*Fracción adicionada DOF 24-12-2007. Derogada DOF 11-12-2013*
 
 VIII. Los laboratorios acreditados ante la entidad autorizada por la Secretaría de Economía y aprobados por la Comisión Nacional del Agua, deberán de informar trimestralmente a dicha Comisión de los resultados de los análisis efectuados en ese periodo a los contribuyentes a que se refiere el presente Capítulo.
 
@@ -10070,15 +13492,23 @@ Los laboratorios a que se refiere este artículo serán responsables de la verac
 
 Para determinar la responsabilidad solidaria a los laboratorios a que se refiere este artículo, la autoridad fiscal llevará a cabo el procedimiento a que se refiere el artículo 42, fracción II, del Código Fiscal de la Federación.
 
+*Fracción adicionada DOF 24-12-2007. Reformada DOF 11-12-2013*
+
 ##### Artículo 278-C.
 
 (Se deroga).
+
+*Artículo reformado DOF 29-12-1997, 31-12-1998, 01-01-2002, 24-12-2007. Derogado DOF 11-12-2013*
 
 ##### Artículo 279.
 
 Los ingresos que se obtengan por concepto del derecho por el uso o aprovechamiento de bienes del dominio público de la Nación como cuerpos receptores de las descargas de aguas residuales, correspondientes a este Capítulo, se destinarán a la Comisión Nacional del Agua para la realización de los programas que al efecto establezca dicha Comisión, para la realización de acciones de infraestructura, operación y mejoramiento de eficiencia de saneamiento.
 
+*Párrafo reformado DOF 11-12-2013*
+
 Los contribuyentes del derecho por el uso o aprovechamiento de bienes del dominio público de la Nación como cuerpos receptores de las descargas de aguas residuales a que se refiere la fracción I del artículo 277-B de esta Ley, podrán solicitar a la Comisión Nacional del Agua autorización para realizar un programa de acciones de infraestructura, operación y mejoramiento de eficiencia de saneamiento y, en su caso, dicha Comisión les asignará recursos para su realización hasta por el monto cubierto por el contribuyente de conformidad con los artículos 277-B y, en su caso, 278 de esta Ley, siempre y cuando el contribuyente invierta una cantidad en la proporción al monto asignado señalada en la tabla siguiente atendiendo al número de habitantes de la localidad, municipio o municipios donde el contribuyente preste el servicio de alcantarillado y saneamiento de acuerdo al último Censo General de Población y Vivienda que emita el Instituto Nacional de Estadística y Geografía:
+
+*Párrafo reformado DOF 11-12-2013*
 
 |   |   |
 |---|---|
@@ -10088,17 +13518,25 @@ Los contribuyentes del derecho por el uso o aprovechamiento de bienes del domini
 | De 15,000 a 99,999 habitantes | 30% |
 | De 10,001 a 14,999 habitantes | 0% |
 
+*Tabla adicionada DOF 11-12-2013*
+
 El programa de acciones referido en el párrafo anterior, tendrá como fin mejorar la calidad de las aguas residuales, ya sea mediante cambios en los procesos productivos o para el control o tratamiento de las descargas, a fin de no rebasar los límites máximos permisibles establecidos en esta Ley, y mantener o mejorar la calidad de sus descargas de aguas residuales.
 
 Para los efectos del párrafo anterior, los contribuyentes están obligados a presentar ante la Comisión Nacional del Agua, un informe, bajo protesta de decir verdad, de los avances del programa de acciones presentado ante dicho órgano desconcentrado, en los primeros diez días de los meses de julio del mismo año y enero del siguiente, en las formas establecidas para ello.
 
 En el caso de que los contribuyentes no presenten alguno de los informes señalados en el párrafo anterior, en los plazos establecidos para ello, no gozarán del beneficio contenido en este artículo, por lo que hace al periodo omitido.
 
+*Párrafo reformado DOF 11-12-2013*
+
 La Comisión Nacional del Agua en términos del instructivo para la presentación y seguimiento del programa de acciones que para tal efecto publique en el Diario Oficial de la Federación, vigilará el cumplimiento en el avance de las acciones comprometidas por los contribuyentes.
+
+*Párrafo reformado DOF 11-12-2013*
 
 La Comisión Nacional del Agua vigilará que los recursos entregados se ejerzan para los fines establecidos en el presente artículo y en caso de que los contribuyentes no acrediten tal situación, deberán reintegrar a la Comisión los recursos asignados, dentro de los 30 días siguientes a la fecha en que dicha autoridad se lo comunique a los contribuyentes, para lo cual se señalará en la resolución correspondiente el importe respectivo, con la actualización y recargos causados a partir de la fecha en que recibieron los recursos, en términos de los artículos 17-A, 21 y demás aplicables del Código Fiscal de la Federación.
 
 Cuando los recursos asignados no sean devueltos por el contribuyente en el plazo establecido para tal efecto, el importe señalado en la resolución dictada, tendrá el carácter de crédito fiscal y será exigible a través del procedimiento administrativo de ejecución, de conformidad con las disposiciones fiscales aplicables.
+
+*Artículo adicionado DOF 24-12-2007*
 
 ##### Artículo 280.
 
@@ -10114,7 +13552,13 @@ Los contribuyentes del derecho a que se refiere el presente Capítulo, al moment
 
 A fin de hacer efectiva dicha disminución, los contribuyentes deberán presentar ante las oficinas de la Comisión Nacional del Agua, para su verificación y sellado, el original de la factura de compra de los aparatos de medición y de su instalación, que deberán cumplir con los requisitos fiscales a que se refiere el artículo 29-A del Código Fiscal de la Federación.
 
+*Párrafo reformado DOF 31-12-1999, 31-12-2000, 24-12-2007*
+
 El monto a acreditar deberá asentarse en la declaración trimestral definitiva, debiendo precisar en la declaración respectiva la fecha de adquisición y el costo total de los aparatos de medición y de su instalación debidamente comprobado. Cuando el monto a acreditar sea mayor al derecho a cargo, el excedente se descontará en las siguientes declaraciones trimestrales definitivas.
+
+*Párrafo reformado DOF 31-12-1998, 24-12-2007, 12-12-2011*
+
+*Artículo reformado DOF 29-12-1997*
 
 ##### Artículo 282.
 
@@ -10160,27 +13604,43 @@ Para tales efectos, el contribuyente deberá medir el volumen en cada punto de d
 
 Los contribuyentes que realicen descargas que estén exentas en los términos de esta fracción y efectúen otras por las que sí se debe cubrir el derecho previsto en este Capítulo, deberán medir los volúmenes y pagar los derechos respectivos en los términos del presente Capítulo. Cuando no se midan los volúmenes exentos respecto de los que sí se debe pagar derechos, estarán obligados al pago de los mismos por la totalidad de los volúmenes descargados, quedando sin efectos la citada exención.
 
+*Fracción reformada DOF 29-12-1997, 31-12-1998. Reformada con tablas DOF 11-12-2013*
+
 II.- (Se deroga).
 
 III.- Quienes descarguen aguas residuales a redes de drenaje o alcantarillado que no sean bienes del dominio público de la Nación.
 
 IV. (Se deroga).
 
+*Fracción derogada DOF 18-11-2010*
+
 V. Las poblaciones de hasta 10,000 habitantes, de conformidad con el último Censo General de Población y Vivienda y los organismos operadores de agua potable y alcantarillado, públicos o privados, por las descargas provenientes de aquéllas.
+
+*Fracción reformada DOF 24-12-2007, 11-12-2013*
 
 VI.- Por las descargas provenientes del riego agrícola.
 
+*Fracción reformada DOF 29-12-1997*
+
 VII. Las entidades públicas o privadas, que sin fines de lucro presten servicios de asistencia médica, servicio social o de impartición de educación escolar gratuita en beneficio de poblaciones rurales de hasta 2,500 habitantes, de acuerdo con el último Censo General de Población y Vivienda
 
+*Fracción adicionada DOF 31-12-1998. Reformada DOF 24-12-2007*
+
 VIII.- Los usuarios domésticos que se ubiquen en localidades que carezcan de sistemas de alcantarillado, por las aguas residuales que se generen en su casa habitación.
+
+*Fracción adicionada DOF 31-12-1998*
 
 ##### Artículo 282-A.
 
 (Se deroga).
 
+*Artículo reformado DOF 29-12-1997, 31-12-1998, 31-12-1999, 31-12-2000, 01-01-2002. Derogado DOF 24-12-2007*
+
 ##### Artículo 282-B.
 
 Cuando las personas físicas o morales para el cumplimiento de la obligación legal de tratar sus aguas residuales, contraten o utilicen los servicios de empresas que traten aguas residuales, estas últimas tendrán que cumplir con lo dispuesto en este Capítulo, siempre y cuando utilicen o contaminen bienes nacionales como cuerpos receptores de las descargas de aguas residuales que traten.
+
+*Párrafo reformado DOF 31-12-1998*
 
 Las personas físicas o morales que contraten o utilicen los servicios mencionados, serán solidariamente responsables con las empresas que traten aguas residuales, por el pago del derecho.
 
@@ -10190,31 +13650,55 @@ Los contribuyentes que cuenten con planta de tratamiento de aguas residuales y a
 
 El porcentaje de descuento se aplicará al monto del derecho a que se refiere el Capítulo VIII del Título II de esta Ley sin incluir el que corresponda al uso consuntivo del agua. En este caso, a la declaración del pago del derecho por uso o aprovechamiento de aguas nacionales, se deberán acompañar los resultados de la calidad del agua, emitidos por un laboratorio acreditado ante la entidad de acreditamiento autorizada por la Secretaría de Economía y aprobado por la Comisión Nacional del Agua.
 
+*Artículo reformado DOF 29-12-1997, 31-12-1998, 31-12-1999, 24-12-2007, 11-12-2013*
+
 ##### Artículo 282-D.
 
 (Se deroga).
+
+*Artículo reformado DOF 29-12-1997, 31-12-1998. Derogado DOF 24-12-2007*
 
 ##### Artículo 283.
 
 El usuario calculará el derecho federal a que se refiere el presente Capítulo trimestralmente y efectuará su pago el último día hábil de los meses de enero, abril, julio y octubre, mediante declaración trimestral definitiva que presentará en las oficinas autorizadas por el Servicio de Administración Tributaria.
 
+*Párrafo reformado DOF 31-12-2000, 12-12-2011*
+
 Los contribuyentes que efectúen descargas permanentes o intermitentes estarán obligados a presentar la declaración a que se refiere el párrafo anterior.
+
+*Párrafo reformado DOF 31-12-1998, 24-12-2007*
 
 Las personas que efectúen descargas fortuitas de aguas residuales, deberán presentar la declaración aun cuando no resulte pago a su cargo, dentro del mes siguiente a aquél en que se realizó la descarga, misma que se considerará definitiva.
 
+*Párrafo reformado DOF 29-12-1997, 31-12-1998*
+
 El contribuyente estará obligado a presentar en términos de lo dispuesto en este artículo, una declaración por todos los sitios donde lleve a cabo la descarga al cuerpo receptor, señalando sus sitios de descarga, nombre, denominación o razón social, registro federal de contribuyentes, número de permisos de descarga, incluyendo por cada sitio de descarga el nombre y tipo de cuerpo receptor, el volumen descargado, la cuota aplicada y el monto pagado, en caso de que opte por aplicar el acreditamiento, exención o descuento a que se refiere este Capítulo, indicar las concentraciones de contaminantes de cada descarga.
 
+*Párrafo reformado DOF 11-12-2013*
+
 Los contribuyentes deberán contar con la documentación original comprobatoria del pago de los derechos en su domicilio fiscal y con copia de dicho pago en el lugar donde se realice la descarga de las aguas residuales, cuando se trate de un lugar distinto a su domicilio fiscal.
+
+*Párrafo adicionado DOF 12-12-2011*
+
+*Reforma DOF 12-12-2011: Derogó del artículo el entonces párrafo segundo*
 
 ##### Artículo 284.
 
 La Comisión Nacional del Agua o el Servicio de Administración Tributaria procederán a la determinación presuntiva del derecho federal a que se refiere el presente Capítulo, en los siguientes casos:
 
+*Párrafo reformado DOF 24-12-2007*
+
 I. No se tenga instalado aparato de medición o el mismo no funcione y tal circunstancia no se haya informado dentro del plazo que se establece en el artículo 277-A de esta Ley, o habiéndolo informado dicho aparato no se hubiera reparado dentro de los diez días siguientes.
+
+*Fracción reformada DOF 24-12-2007, 11-12-2013*
 
 II. Cuando el cálculo que efectúe el usuario bajo su responsabilidad sea menor al que resulte de aplicar el mismo procedimiento que se señala en la Ley, en la visita de inspección o verificación de contaminación en la descarga de agua residual o en ejercicio de las facultades de comprobación que al efecto se lleven a cabo.
 
+*Fracción reformada DOF 24-12-2007*
+
 III. Se oponga u obstaculice al inicio o desarrollo de las facultades de comprobación, verificación y medición que efectúe la Comisión Nacional del Agua, o no presente la documentación que ésta le solicite.
+
+*Fracción reformada DOF 01-01-2002, 11-12-2013*
 
 IV.- El usuario no efectúe el pago del derecho en los términos del artículo anterior.
 
@@ -10222,7 +13706,11 @@ V.- Cuando se efectúe en forma fortuita una descarga de aguas residuales o cont
 
 VI. (Se deroga).
 
+*Fracción adicionada DOF 31-12-2000. Reformada DOF 24-12-2007. Derogada DOF 11-12-2013*
+
 La determinación presuntiva a que se refiere este artículo procederá independientemente de las sanciones a que haya lugar, previstas en las disposiciones aplicables.
+
+*Párrafo reformado DOF 24-12-2007*
 
 ##### Artículo 285.
 
@@ -10230,9 +13718,13 @@ Para los efectos de la determinación presuntiva a que se refiere el artículo a
 
 I. Para la determinación del volumen de agua residual vertida, se aplicarán indistintamente los siguientes procedimientos:
 
+*Párrafo reformado DOF 11-12-2013*
+
 a). El señalado en el permiso de descarga respectivo.
 
 b). El que señalen los registros de las lecturas de los dispositivos de medición o que se desprendan de alguna de las declaraciones presentadas del mismo ejercicio o de cualquier otro, con las modificaciones que, en su caso, hubieran tenido con motivo del ejercicio de las facultades de comprobación.
+
+*Inciso reformado DOF 11-12-2013*
 
 c). El que proporcionen las autoridades administrativas, fiscales o las competentes en materia de equilibrio ecológico y protección al ambiente, en el ejercicio de sus respectivas atribuciones.
 
@@ -10244,7 +13736,11 @@ f). El que resulte de los medios indirectos de la investigación económica o de
 
 g). Tratándose de los contribuyentes a que se refiere la fracción I del artículo 277-B de esta Ley, cuya infraestructura de drenaje y alcantarillado esté conectada con otro contribuyente del mismo tipo y no se pueda identificar el volumen de descarga de cada uno de ellos, se determinará multiplicando el volumen descargado por los contribuyentes interconectados por la porción de habitantes que corresponda al contribuyente, la cual se obtendrá de dividir el número de habitantes del contribuyente entre la totalidad de habitantes en las localidades o municipios interconectados en su red de alcantarillado, en términos del último Censo General de Población y Vivienda publicado por el Instituto Nacional de Estadística y Geografía.
 
+*Inciso reformado DOF 11-12-2013*
+
 h). El que resulte de cualquier otra información que obtenga la autoridad fiscal distinta a las anteriores.
+
+*Inciso adicionado DOF 11-12-2013*
 
 Cuando el volumen señalado en el permiso de descargas, resulte menor al que se obtenga de la información y documentación con que cuenten la Comisión Nacional del Agua o el Servicio de Administración Tributaria, se deberán considerar estas últimas.
 
@@ -10252,7 +13748,13 @@ En caso de que no se cuente con permiso de descarga y la autoridad fiscal cuente
 
 II. (Se deroga).
 
+*Fracción derogada DOF 11-12-2013*
+
 III. Una vez determinado el volumen presuntivo de la descarga de aguas residuales en los términos antes señalados, para calcular el monto del derecho a pagar por el uso o aprovechamiento de bienes del dominio público de la Nación como cuerpos receptores de las descargas de aguas residuales, la autoridad fiscal aplicará el procedimiento establecido en el artículo 277-B de esta Ley.
+
+*Fracción reformada DOF 11-12-2013*
+
+*Artículo reformado DOF 31-12-1998, 31-12-2000, 01-01-2002, 27-12-2006, 24-12-2007*
 
 ##### Artículo 286.
 
@@ -10262,29 +13764,49 @@ III. Una vez determinado el volumen presuntivo de la descarga de aguas residuale
 
 Para efectos del presente Capítulo, la Comisión Nacional del Agua está facultada para ejercer las atribuciones a que se refiere el artículo 192-E de esta Ley.
 
+*Artículo reformado DOF 31-12-1998, 01-01-2002*
+
 ### CAPITULO XV · Derecho para Racionalizar el Uso o Aprovechamiento del Espacio Aéreo
 
 ##### Artículo 287.
 
 (Se deroga).
 
+*Artículo derogado DOF 31-12-2003*
+
 ### CAPÍTULO XVI · De los Bienes Culturales Propiedad de la Nación
+
+*Capítulo adicionado DOF 01-01-2002*
 
 ##### Artículo 288.
 
 Están obligados al pago del derecho por el acceso a los museos, monumentos y zonas arqueológicas propiedad de la Federación, las personas que tengan acceso a las mismas, conforme a las siguientes cuotas:
 
+*Párrafo reformado DOF 21-12-2005, 27-12-2006*
+
 Áreas tipo AAA: \$80.60
+
+*Párrafo adicionado DOF 21-12-2005. Reformado DOF 27-12-2006, 18-11-2015*
 
 Áreas tipo AA: \$77.27
 
+*Párrafo reformado DOF 18-11-2015*
+
 Áreas tipo A: \$65.50
+
+*Párrafo reformado DOF 18-11-2015*
 
 Áreas tipo B: \$58.76
 
+*Párrafo reformado DOF 18-11-2015*
+
 Áreas tipo C: \$48.71
 
+*Párrafo reformado DOF 18-11-2015*
+
 Tratándose del pago del derecho previsto en el párrafo anterior, después del horario normal de operación se pagará la cuota de \$268.69
+
+*Párrafo adicionado DOF 18-11-2015*
 
 Para efectos de este artículo se consideran:
 
@@ -10292,33 +13814,55 @@ Para efectos de este artículo se consideran:
 
 Zona Arqueológica de Palenque (con museo); Museo y Zona Arqueológica de Templo Mayor; Museo Nacional de Antropología; Museo Nacional de Historia; Zona Arqueológica de Teotihuacán (con museos); Zona Arqueológica de Monte Albán (con museo); Museo de las Culturas de Oaxaca; Zona Arqueológica de Tulum; Zona Arqueológica de Cobá; Zona Arqueológica de Tajín (con museo); Zona Arqueológica de Chichén Itzá (con museo); Zona Arqueológica Uxmal (con museo); Zona Arqueológica de Xochicalco (con museo); Museo Maya de Cancún y Sitio Arqueológico de San Miguelito; Zona Arqueológica Paquime; Sitio Arqueológico Calakmul; Monumento Inmueble Histórico Templo San Francisco Javier (Museo Nacional del Virreinato); Monumento Inmueble Histórico Ex Convento San Diego (Museo Nacional de las Intervenciones); Zona Arqueológica Cholula (con museo); Sitio Arqueológico San Gervasio; y Galería de Historia.
 
+*Rubro de áreas adicionado DOF 21-12-2005. Reformado DOF 27-12-2006, 11-12-2013, 18-11-2015*
+
 Áreas tipo AA:
 
 Zona Arqueológica Kohunlich; Zona Arqueológica Cacaxtla y Xochitécatl (con museo); Zona Arqueológica de Dzibilchaltún y Museo del Pueblo Maya; Sitio Arqueológico de Tamtoc; Sitio Arqueológico Ek-Balam; Sitio Arqueológico Xcambó; Sitio Arqueológico Bonampak; Zona Arqueológica Tula (con museo); Zona Arqueológica Mitla; Zona Arqueológica Xelhá; Sitio Arqueológico Xcaret; Zona Arqueológica Yagul; y Sitio Arqueológico Sierra de San Francisco.
+
+*Rubro de áreas reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 11-12-2013, 18-11-2015*
 
 Áreas tipo A:
 
 Zona Arqueológica Becán; Zona Arqueológica de Edzná; Zona Arqueológica de Tonina (con museo); Museo Regional de Chiapas; Museo Regional de los Altos de Chiapas; Museo del Carmen; Museo Histórico de Acapulco Fuerte de San Diego; Museo Regional de Guadalajara; Zona Arqueológica de Malinalco; Museo Regional Cuauhnáhuac; Museo Regional de Nuevo León Ex Obispado; Museo Regional de Puebla; Zona Arqueológica de Cantoná; Museo Regional de Querétaro; Zona Arqueológica Dzibanché; Zona Arqueológica de Kinichna; Zona Arqueológica Chacchobén; Zona Arqueológica Comalcalco (con museo); Museo Regional de Tlaxcala; Museo Fuerte San Juan de Ulúa; Museo Local Baluarte de Santiago; Zona Arqueológica Vega de la Peña; Zona Arqueológica de Cuajilote; Museo Regional de Yucatán “Palacio Cantón”; Museo de Guadalupe; Zona Arqueológica de la Quemada (con museo); Museo Regional de la Laguna; Museo Regional de Colima; Zona Arqueológica Tzin tzun tzan (con museo); Museo de la Cultura Huasteca; y Zona Arqueológica de las Labradas.
 
+*Rubro de áreas reformado DOF 01-12-2004, 11-12-2013, 18-11-2015*
+
 Áreas tipo B:
 
 Museo Regional Histórico de Aguascalientes; Museo de las Misiones Jesuitas; Zona Arqueológica Chicanná; Zona Arqueológica Xpuhil; Museo Casa Carranza; Ex convento de Actopan; Zona Arqueológica Calixtlahuaca; Museo Virreinal de Acolman; Zona Arqueológica Santa Cecilia Acatitlán (con museo); Zona Arqueológica de San Bartolo Tenayuca (con museo); Zona Arqueológica Tingambato; Zona Arqueológica Teopanzolco; Zona Arqueológica El Tepoxteco (Tepoztlán); Museo Casa de Juárez; Museo Histórico de la No Intervención; Museo del Valle de Tehuacán; Museo de la Evangelización; Fuerte de Guadalupe; Zona Arqueológica El Rey; Zona Arqueológica Oxtankah; Museo Regional de Sonora; Zona Arqueológica de Cempoala (con museo); Museo de Artes e Industrias Populares; Museo Tuxteco; Zona Arqueológica de Kabah; Zona Arqueológica de Labná; Zona Arqueológica de Sayil; Zona Arqueológica Gruta de Balankanché; Zona Arqueológica de Chacmultún; Zona Arqueológica Gruta de Loltún; Zona Arqueológica de Oxkintok; Museo Regional de Nayarit; Museo Arqueológico de Campeche; Museo Regional Potosino; Museo Casa de Allende; Museo Regional Michoacano; Zona Arqueológica la Venta (con museo); Zona Arqueológica la Campana; Zona Arqueológica San Felipe Los Alzati; Zona Arqueológica Chalcatzingo; Zona Arqueológica Ixtlán del Río-Los Toriles; y Zona Arqueológica el Meco.
+
+*Rubro de áreas reformado DOF 01-12-2004, 21-12-2005, 18-11-2015*
 
 Áreas tipo C:
 
 Zona Arqueológica el Vallecito; Museo Regional Baja California Sur; Museo Arqueológico Camino Real Hecelchacán; Museo de las Estelas Mayas Baluarte de la Soledad; Museo Histórico Reducto San José El Alto "Armas y Marinería"; Zona Arqueológica de Balamkú; Zona Arqueológica de Hochob; Zona Arqueológica de Santa Rosa Xtampak; Zona Arqueológica El Tigre; Zona Arqueológica el Chanal; Museo Arqueológico del Soconusco; Museo Ex convento Agustino de San Pablo; Museo de Guillermo Spratling; Ex Convento de San Andrés Epazoyucan; Museo Arqueológico de Cd. Guzmán; Zona Arqueológica Los Melones; Zona Arqueológica de Tlapacoya; Monumento Histórico Capilla de Tlalmanalco; Ex Convento de Oxtotipac; Museo de Sitio Casa de Morelos; Zona Arqueológica de Ihuatzio; Zona Arqueológica Huandacareo La Nopalera; Zona Arqueológica Tres Cerritos; Museo Histórico del Oriente de Morelos; Zona Arqueológica Las Pilas; Zona Arqueológica Coatetelco (con museo); Ex convento y Templo de Santiago; Cuilapan; Zona Arqueológica de Dainzu; Zona Arqueológica Lambityeco; Capilla de Teposcolula; Ex convento de Yanhuitlán; Zona Arqueológica de Zaachila; Ex convento de Tecali; Museo del Arte Religioso de Santa Mónica; Zona Arqueológica de Yohualichan; Casa del Dean; Ex convento San Francisco, Tecamachalco; Ex convento de San Francisco Huaquechula; Zona Arqueológica de Toluquilla; Zona Arqueológica de Malpasito; Zona Arqueológica de Tizatlán (con museo); Zona Arqueológica de Tres Zapotes (con museo); Zona Arqueológica Las Higueras (con museo); Zona Arqueológica de Quiahiztlan; Zona Arqueológica Mayapán; Zona Arqueológica de Acanceh; Zona Arqueológica Ruinas de Ake; Zona Arqueológica Chalchihuites; Museo Arqueológico de Mazatlán; Museo de la Estampa Ex Convento de Santa María Magdalena Cuitzeo; Casa de Hidalgo, Dolores Hidalgo, Gto.; Pinacoteca del Estado Juan Gamboa Guzmán; Zona Arqueológica de Tenam Puente; Zona Arqueológica Las Ranas; y Zona Arqueológica de Muyil.
 
+*Rubro de áreas reformado DOF 01-12-2004, 21-12-2005, 11-12-2013, 18-11-2015*
+
 El pago de este derecho deberá hacerse previamente al ingreso a los museos, monumentos y zonas arqueológicas a que se refiere este artículo.
 
 Las cuotas de los derechos señalados en el presente artículo, se ajustarán para su pago a múltiplos de \$5.00. Para efectuar este ajuste, las cuotas aumentarán o disminuirán, según sea el caso, a la unidad de ajuste más próxima. Cuando la cuota se encuentre a la misma distancia de dos unidades de ajuste, se disminuirá a la unidad inmediata anterior.
 
+*Párrafo adicionado DOF 18-11-2015*
+
 No pagarán el derecho a que se refiere este artículo, las personas mayores de 60 años, menores de 13 años, jubilados, pensionados, discapacitados, profesores y estudiantes en activo, así como los pasantes o investigadores que cuenten con permiso del Instituto Nacional de Antropología e Historia, para realizar estudios afines a los museos, monumentos y zonas arqueológicas a que se refiere este artículo. Asimismo, estarán exentos del pago de este derecho, los visitantes nacionales y extranjeros residentes en México que accedan a los museos, monumentos y zonas arqueológicas los domingos.
 
+*Párrafo reformado DOF 21-12-2005, 27-12-2006*
+
 Lo dispuesto en el párrafo anterior no será aplicable para las áreas tipo AAA, en las visitas después del horario normal de operación.
+
+*Párrafo adicionado DOF 27-12-2006*
+
+*Reforma DOF 01-12-2004: Derogó del artículo el entonces párrafo cuarto*
+
+*Artículo adicionado DOF 01-01-2002. Reformado DOF 30-12-2002*
 
 ##### Artículo 288-A.
 
 Están obligadas a pagar el derecho por el uso o aprovechamiento de inmuebles, las personas físicas y morales que usen o aprovechen bienes sujetos al régimen del dominio público de la Federación en los museos, monumentos históricos y zonas arqueológicas administrados por el Instituto Nacional de Antropología e Historia, conforme a lo que a continuación se señala:
+
+*Párrafo reformado DOF 21-12-2005*
 
 I. \$56.10 mensuales por cada metro cuadrado o fracción, cuando el uso o goce consista en la realización de actividades comerciales y el espacio no exceda de 30 metros cuadrados.
 
@@ -10339,6 +13883,8 @@ Para los efectos de este artículo, no estarán obligados al pago de los derecho
 a). Las instituciones públicas que realicen conjuntamente con el Instituto Nacional de Antropología e Historia eventos culturales, previa celebración de un convenio.
 
 b). Las instituciones públicas que realicen conjuntamente con el Instituto Nacional de Antropología e Historia actividades de promoción, difusión y comercialización culturales, previa celebración de un convenio.
+
+*Artículo adicionado DOF 01-12-2004*
 
 ##### Artículo 288-A-1.
 
@@ -10370,6 +13916,8 @@ Las cuotas de los derechos señalados en el presente artículo, se ajustarán pa
 
 No pagarán el derecho a que se refiere este artículo, las personas mayores de 60 años, menores de 13 años, jubilados, pensionados, discapacitados, profesores y estudiantes en activo, así como los pasantes o investigadores que cuenten con permiso del Instituto Nacional de Bellas Artes y Literatura, para realizar estudios afines a los museos, a que se refiere este artículo. Asimismo, estarán exentos del pago de este derecho, los visitantes nacionales y extranjeros residentes en México que accedan a los museos los domingos. Los miembros del Consejo Internacional de Museos pagarán el 50% de la cuota a que se refiere el presente artículo.
 
+*Artículo adicionado DOF 27-12-2006. Reformado DOF 18-11-2015*
+
 ##### Artículo 288-A-2.
 
 Están obligadas al pago del derecho por el acceso a los museos propiedad de la Federación y administrados por el Consejo Nacional para la Cultura y las Artes, las personas que tengan acceso a los mismos, conforme a las siguientes cuotas:
@@ -10381,6 +13929,8 @@ II. Museo Nacional de los Ferrocarriles Mexicanos \$16.80
 El pago del derecho a que se refiere este precepto deberá hacerse previo al ingreso a los recintos correspondientes.
 
 De las 9:00 horas a las 17:00 horas, no pagarán el derecho a que se refiere este artículo las personas mayores de 60 años, menores de 13 años, jubilados, pensionados, discapacitados, profesores y estudiantes en activo, así como los pasantes o investigadores que cuenten con permiso del Consejo Nacional para la Cultura y las Artes para realizar estudios afines a los museos a que se refiere este artículo. Asimismo, estarán exentos del pago de este derecho quienes accedan a los museos los domingos.
+
+*Artículo adicionado DOF 24-12-2007*
 
 ##### Artículo 288-A-3.
 
@@ -10400,6 +13950,8 @@ IV. \$8,994.17 por evento de hasta cuatro horas de duración, incluido el tiempo
 
 Tratándose de eventos de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de equipos y accesorios, realizado en auditorios, vestíbulos, teatros experimentales y foros al aire libre, por cada uno \$23,711.86
 
+*Fracción reformada DOF 13-11-2008*
+
 V. \$41,981.83 por evento de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de equipos y accesorios, realizado en espacios cerrados en bibliotecas y teatros.
 
 El pago de los derechos a que se refieren las fracciones III, IV y V de este artículo se efectuará previamente a la realización del evento.
@@ -10407,6 +13959,8 @@ El pago de los derechos a que se refieren las fracciones III, IV y V de este art
 Las cuotas a que se refieren las fracciones III, IV y V de este artículo se incrementarán proporcionalmente a partir de la terminación de la cuarta hora de acuerdo con la duración total del evento.
 
 Para los efectos de este artículo, no estarán obligados al pago de los derechos al que el mismo se refiere las instituciones públicas que realicen conjuntamente con el Consejo Nacional para la Cultura y las Artes, eventos culturales, educativos, cívicos o de asistencia social, así como las que realicen actividades de promoción, difusión y comercialización culturales, educativas, cívicas o de asistencia social, previa celebración de un convenio.
+
+*Artículo adicionado DOF 24-12-2007*
 
 ##### Artículo 288-B.
 
@@ -10417,6 +13971,8 @@ I. Por la reproducción fotográfica, dibujo o ilustración, a cualquier escala,
 pieza \$2,122.40
 
 II. Por toma de molde, por pieza \$5,660.26
+
+*Artículo adicionado DOF 01-12-2004*
 
 ##### Artículo 288-C.
 
@@ -10431,6 +13987,8 @@ II. Reproducción basada en una versión libre del monumento \$4,670.44
 Se exceptúa del pago de los derechos establecidos en este artículo a la producción artesanal, cuando el artesano cuente con el reconocimiento y registro otorgados por la autoridad competente.
 
 No pagarán los derechos establecidos en este artículo las autoridades e instituciones públicas competentes en la investigación, conservación, restauración y recuperación de los monumentos arqueológicos, artísticos e históricos y de las zonas de monumentos, en términos de la Ley Federal de Monumentos y Zonas Arqueológicos, Artísticos e Históricos.
+
+*Artículo adicionado DOF 01-12-2004*
 
 ##### Artículo 288-D.
 
@@ -10454,6 +14012,8 @@ II. Las instituciones públicas dedicadas a la promoción, enseñanza o investig
 
 No pagarán los derechos establecidos en este artículo, las autoridades e instituciones públicas competentes en la investigación, conservación, restauración y recuperación de los monumentos arqueológicos, artísticos e históricos y de las zonas de monumentos, en términos de la Ley Federal de Monumentos y Zonas Arqueológicos, Artísticos e Históricos.
 
+*Artículo adicionado DOF 01-12-2004*
+
 ##### Artículo 288-D-1.
 
 Por el uso, goce o aprovechamiento, con fines comerciales para filmación, videograbación y tomas fotográficas de museos, bibliotecas, recintos culturales y artísticos y demás inmuebles administrados por el Consejo Nacional para la Cultura y las Artes se pagará el derecho de filmación y tomas fotográficas conforme a las siguientes cuotas:
@@ -10470,9 +14030,13 @@ B. Tratándose de tomas fotográficas \$5,845.18 por día.
 
 No pagarán los derechos establecidos en este artículo las instituciones públicas que realicen conjuntamente con el Consejo Nacional para la Cultura y las Artes, eventos culturales, educativos, cívicos o de asistencia social, así como las que realicen actividades de promoción, difusión y comercialización culturales, educativas, cívicas o de asistencia social, previa celebración de un convenio.
 
+*Artículo adicionado DOF 24-12-2007*
+
 ##### Artículo 288-E.
 
 Por el uso, goce o aprovechamiento, para uso o reproducción por fotografía impresa o en soporte digital, de fotografías a cargo del Instituto Nacional de Antropología e Historia y del Consejo Nacional para la Cultura y las Artes, para fines sancionados por las autoridades competentes del mismo Instituto así como del citado Consejo, se pagarán derechos conforme a las siguientes cuotas:
+
+*Párrafo reformado DOF 24-12-2007*
 
 I. Instituciones públicas dedicadas a la promoción, enseñanza o investigación de la cultura, la ciencia o el arte, por fotografía \$373.28
 
@@ -10481,6 +14045,8 @@ II. Para instituciones o personas distintas de las señaladas en la fracción an
 fotografía \$560.09
 
 No pagarán los derechos establecidos en este artículo, las autoridades e instituciones públicas competentes en la investigación, conservación, restauración y recuperación de los monumentos arqueológicos, artísticos e históricos y de las zonas de monumentos, en términos de la Ley Federal de Monumentos y Zonas Arqueológicos, Artísticos e Históricos.
+
+*Artículo adicionado DOF 01-12-2004*
 
 ##### Artículo 288-F.
 
@@ -10492,11 +14058,17 @@ II. Impreso de 1001 ejemplares en adelante o publicado en soporte filmado, video
 
 No pagarán los derechos establecidos en este artículo las autoridades competentes en la investigación, conservación, restauración y recuperación de los monumentos arqueológicos, artísticos e históricos y de las zonas de monumentos en términos de la Ley Federal de Monumentos y Zonas Arqueológicos, Artísticos e Históricos.
 
+*Artículo adicionado DOF 01-12-2004*
+
 ##### Artículo 288-G.
 
 Los ingresos que se obtengan por la recaudación de los derechos a que se refiere el presente Capítulo, se destinarán al Instituto Nacional de Antropología e Historia, al Instituto Nacional de Bellas Artes y Literatura y al Consejo Nacional para la Cultura y las Artes, según corresponda, para la investigación, restauración, conservación, mantenimiento, administración y vigilancia de las unidades generadoras de los mismos y, en un 5%, respecto de los ingresos generados por los derechos a que se refiere el artículo 288 de esta Ley, a los municipios en donde se genere el derecho, a fin de ser aplicados en obras de infraestructura y seguridad de las zonas, con base en los convenios que al efecto se celebren con las entidades federativas y los municipios respectivos.
 
+*Artículo adicionado DOF 01-12-2004. Reformado DOF 24-12-2007*
+
 ### CAPÍTULO XVII · Derecho por el Uso, Goce o Aprovechamiento del Espacio Aéreo Mexicano
+
+*Capítulo adicionado DOF 01-12-2004*
 
 ##### Artículo 289.
 
@@ -10531,6 +14103,8 @@ Los representantes legales de los usuarios de los servicios de navegación aére
 
 Para el caso de que el contribuyente inicie operaciones o adquiera una nueva aeronave, después de iniciado el año calendario que corresponda, deberá dar el aviso a que se refiere el quinto párrafo de esta fracción, en un término de veinte días siguientes al inicio de operaciones de la aeronave de que se trate o a la inscripción de la misma en el Registro Aeronáutico Mexicano, según sea el caso, a efecto de ejercer la opción de pago del derecho a que se refiere esta fracción, tratándose del inicio de operaciones.
 
+*Reforma DOF 21-12-2005: Derogó de la fracción el entonces párrafo cuarto*
+
 II. Los contribuyentes podrán optar por pagar el derecho previsto en la fracción I de este artículo, para las aeronaves señaladas en la tabla contenida en la presente fracción, mediante una cuota única por cada vez que le sea suministrado el combustible a la aeronave de que se trate, conforme a la siguiente tabla:
 
 |   |   |
@@ -10539,6 +14113,8 @@ II. Los contribuyentes podrán optar por pagar el derecho previsto en la fracci�
 | Con envergadura de hasta 10.0 metros y helicópteros | \$130.85 |
 | Con envergadura de más de 10.0 metros y hasta 11.1 metros | \$186.94 |
 | Con envergadura de más de 11.1 metros y hasta 16.7 metros | \$280.41 |
+
+*Fracción con Tabla reformada DOF 13-05-2005*
 
 III. Tratándose de las siguientes aeronaves se podrá optar por pagar el derecho a que se refiere este artículo mediante una cuota única por cada vez que les sea suministrado combustible a la aeronave de que se trate, exceptuándose los sobrevuelos, conforme a la siguiente tabla:
 
@@ -10551,6 +14127,8 @@ III. Tratándose de las siguientes aeronaves se podrá optar por pagar el derech
 
 Lo dispuesto en este artículo, es independiente del pago por los servicios de extensión de horario a que se refiere el artículo 150-C de esta Ley.
 
+*Artículo adicionado DOF 01-12-2004*
+
 ##### Artículo 290.
 
 Para la clasificación de las aeronaves en pequeñas tipo A y B, medianas y grandes, a que se refiere el artículo anterior, se tomará en cuenta la envergadura de la aeronave de que se trate, conforme a la siguiente tabla:
@@ -10562,9 +14140,13 @@ Para la clasificación de las aeronaves en pequeñas tipo A y B, medianas y gran
 | Tipo A | Tipo B |  |  |
 | Hasta 16.7 metros y los helicópteros | De más de 16.7 metros hasta 25.0 metros | De más de 25.0 metros hasta 38.0 metros | De más de 38.0 metros |
 
+*Párrafo con Tabla reformado DOF 13-05-2005*
+
 La Secretaría de Comunicaciones y Transportes a través de la Dirección General de Aeronáutica Civil, publicará en el Diario Oficial de la Federación la relación en la que se dé a conocer la envergadura de las aeronaves, de acuerdo con el modelo de que se trate.
 
 En el caso de que un modelo de aeronave no se encuentre en la relación que se publique en los términos del párrafo anterior, se deberá informar dicha circunstancia a la Secretaría de Comunicaciones y Transportes a través de la Dirección General de Aeronáutica Civil, para que proceda a su publicación en el Diario Oficial de la Federación. En tanto se hace la publicación del grupo al que corresponda cada aeronave, el contribuyente hará la determinación de la aeronave conforme a su envergadura.
+
+*Artículo adicionado DOF 01-12-2004*
 
 ##### Artículo 291.
 
@@ -10576,7 +14158,13 @@ El usuario deberá calcular y enterar mensualmente el derecho, a través de cual
 
 En el caso de que el contribuyente incumpla con la presentación del comprobante de pago que contenga el cálculo de las operaciones aeronáuticas realizadas, SENEAM comunicará de este hecho al Servicio de Administración Tributaria, quien realizará el requerimiento del pago del derecho que corresponda en términos del artículo 3o. de esta Ley. La Secretaría de Comunicaciones y Transportes, a través de la Unidad de Asuntos Jurídicos, comunicará al usuario la suspensión del uso, goce o aprovechamiento del espacio aéreo mexicano, atendiendo a lo dispuesto en el referido artículo 3o. de esta Ley.
 
+*Párrafo reformado DOF 11-12-2013*
+
 Los contribuyentes que no cuenten con cédula de Registro Federal de Contribuyentes, domicilio fiscal en los Estados Unidos Mexicanos o representante legal dentro del territorio nacional, no podrán optar por pagar el derecho conforme a la fracción I del artículo 289, por lo que deberán efectuar el pago en efectivo a Aeropuertos y Servicios Auxiliares o al concesionario autorizado para el suministro de combustible, cada vez que le sea suministrado el mismo a la aeronave de que se trate, de conformidad con lo dispuesto en las fracciones II y III del artículo 289 de esta Ley, según corresponda.
+
+*Párrafo adicionado DOF 11-12-2013*
+
+*Reforma DOF 11-12-2013: Derogó de la fracción el entonces párrafo tercero*
 
 II. Para los efectos de las fracciones II y III, según sea el caso, el derecho se pagará como sigue:
 
@@ -10591,6 +14179,8 @@ Los contribuyentes que opten por pagar el derecho conforme a las fracciones II y
 Para los efectos de este Capítulo, los contribuyentes que realicen operaciones aeronáuticas regulares, que no presenten el aviso a que se refieren las fracciones I del artículo 289 y II del 291, en el término previsto en dichas fracciones, se entenderá que pagarán el derecho conforme a la fracción I del artículo 289 de esta Ley.
 
 Tratándose de los contribuyentes que realicen operaciones aeronáuticas no regulares, que no presenten el aviso a que se refieren las fracciones I del artículo 289 y II del 291, en el término previsto en dichas fracciones, se entenderá que pagarán el derecho conforme a las fracciones II y III del artículo 289 de esta Ley, según corresponda. Dichos contribuyentes durante el periodo comprendido entre el inicio de cada año, o bien, el inicio de operaciones, y el vencimiento del término de la presentación del aviso a que se refiere este párrafo, pagarán el derecho conforme a las citadas fracciones II y III del artículo 289, mismo que podrán acreditar en caso de que opten por pagar en los términos de la fracción I del propio artículo.
+
+*Artículo adicionado DOF 01-12-2004*
 
 ##### Artículo 292.
 
@@ -10607,6 +14197,8 @@ IV. Destinadas a la verificación y certificación de radares y radioayudas a la
 V. Que participen en festivales aéreos organizados por la autoridad aeronáutica.
 
 Asimismo, no pagarán el derecho las aeronaves, que pertenezcan a las fuerzas armadas, las destinadas a la seguridad pública y nacional, así como las que no utilicen motores o turborreactores para sustentar el vuelo.
+
+*Artículo adicionado DOF 01-12-2004*
 
 ## TRANSITORIOS
 
@@ -13108,6 +16700,8 @@ IV. Los usuarios que tengan fijadas condiciones particulares de descarga que sea
 
 **Artículo Quinto.** Para los efectos de lo dispuesto en el artículo 223 de la Ley Federal de Derechos, durante los ejercicios de 2002 a 2004, los municipios que se señalan en el presente artículo, en lugar de aplicar lo dispuesto por el artículo 231 de dicha Ley, efectuarán el pago del derecho por el uso o aprovechamiento de aguas nacionales, conforme a las zonas de disponibilidad de agua y de acuerdo al año que corresponda, de conformidad con lo siguiente:
 
+*Párrafo reformado DOF 31-12-2000, 01-01-2002*
+
 AÑO 2000
 
 ZONA 1
@@ -13416,9 +17010,11 @@ ZONA 7
 
 Estado de Quintana Roo: Benito Juárez.
 
-(Se deroga penúltimo párrafo)
-
 Los municipios que no se encuentren señalados en el presente artículo, deberán aplicar lo dispuesto por el artículo 231 de la Ley Federal de Derechos.
+
+*Párrafo adicionado DOF 31-12-2000*
+
+*Reforma DOF 01-01-2002: Derogó del artículo el entonces párrafo segundo (antes adicionado DOF 31-12-2000)*
 
 **Artículo Sexto.-** Para los efectos de lo dispuesto en el artículo 223, Apartado B, fracciones I y III de la Ley Federal de Derechos, se establece lo siguiente:
 
@@ -13474,9 +17070,13 @@ VI. Los egresados de educación de tipo Medio Superior, es decir el Técnico Sup
 
 VII. Para los efectos de lo dispuesto en el artículo 223, apartado A, de la Ley Federal de Derechos, tratándose de los derechos por la explotación, uso o aprovechamiento de aguas nacionales que se utilicen en los procesos de exploración, extracción, molienda, separación, lixiviación y concentración de minerales, hasta antes del beneficio secundario, por lo que se exceptúan los procesos de fundición y refinación de minerales, se pagará el 25% de las cuotas por metro cúbico, que corresponda a las zonas de disponibilidad a que se refiere el artículo 231 de la Ley Federal de Derechos.
 
+Fracción prorrogada DOF 01-01-2002
+
 VIII. Para los efectos de lo dispuesto en el artículo 223, apartado A, de la Ley Federal de Derechos, en el pago de los derechos por la explotación, uso o aprovechamiento de aguas nacionales que se utilicen en los ingenios azucareros, se efectuará conforme al 50% de las cuotas por metro cúbico, que corresponda a las zonas de disponibilidad a que se refiere el artículo 231 de la citada Ley.
 
 IX. Para los efectos de lo dispuesto en el artículo 223, apartado A, de la Ley Federal de Derechos, cuando la explotación, uso o aprovechamiento de aguas nacionales que se utilicen en la industria de la celulosa y el papel, se pagará el 80% de las cuotas por metro cúbico, que corresponda a las zonas de disponibilidad a que se refiere el artículo 231 de la citada Ley.
+
+Fracción prorrogada DOF 01-01-2002
 
 X. Los municipios que para el presente ejercicio fiscal hayan cambiado de la zona de disponibilidad 8 a la zona 7, pagarán el 60% de la cuota correspondiente a esta última, de conformidad con el artículo 223 de esta Ley.
 
@@ -13740,11 +17340,15 @@ XV. Para los efectos de lo dispuesto en el artículo 231, siempre que existan lo
 
 **Cuarto.** (Se deroga).
 
+*Artículo que queda sin efecto DOF 31-12-2003. Derogado DOF 13-11-2008*
+
 **Quinto.** Se condonan los derechos generados durante el ejercicio fiscal de 2002, relativos al aprovechamiento no extractivo de ballenas en zonas federales, originado por el desarrollo de actividades de observación y acercamiento de ballenas a que se refiere el artículo 238-B del Decreto por el que se Reforman, Adicionan y Derogan diversas disposiciones de la Ley Federal de Derechos, publicado en el Diario Oficial de la Federación el 1o. de enero de 2002.
 
 Lo dispuesto en este artículo, no dará lugar a devolución alguna.
 
 Los derechos que se causen a partir del 1o. de enero de 2003 por la aplicación del artículo 238-B de la Ley Federal de Derechos se pagarán conforme a lo dispuesto en el último párrafo del artículo antes mencionado.
+
+……….
 
 Transitorio del Decreto
 
@@ -13879,6 +17483,8 @@ Estado de Veracruz: Alvarado, Ángel R. Cabada, Catemaco, Ignacio De La Llave, I
 XVI. Queda sin efectos el artículo Cuarto Transitorio del "Decreto por medio del cual se Reforman, Adicionan y Derogan Diversas Disposiciones de la Ley Federal de Derechos y la Ley Federal de Cinematografía", publicado en el Diario Oficial de la Federación el 30 de diciembre de 2002.
 
 XVII. (Se deroga).
+
+*Fracción derogada DOF 13-11-2008*
 
 XVIII. Se condonan los derechos generados durante el ejercicio fiscal de 2003, relativos al aprovechamiento no extractivo de ballenas en zonas federales, originado por el desarrollo de actividades de observación y acercamiento de ballenas a que se refería el artículo 238-B del Decreto por el que se Reforman, Adicionan y Derogan diversas disposiciones de la Ley Federal de Derechos, publicado en el Diario Oficial de la Federación el 30 de diciembre de 2002.
 
@@ -14104,7 +17710,11 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 **Artículo Tercero.** (Se deroga)
 
+*Artículo derogado DOF 01-10-2007*
+
 **Artículo Cuarto.** (Se deroga)
+
+*Artículo derogado DOF 01-10-2007*
 
 **Artículo Quinto.** Para los efectos de este Decreto, se aplicarán las siguientes disposiciones:
 
@@ -14116,7 +17726,11 @@ III. Los costos y gastos a que se refieren los artículos 254 y 255 de esta Ley,
 
 IV. Se podrá deducir el valor de la depreciación de las inversiones pendiente de aplicar hasta antes de 2006, en un periodo no mayor a 10 años contados a partir de la entrada en vigor del presente Decreto. El valor de la depreciación pendiente de aplicar se determinará conforme a las Normas de Información Financieras mexicanas. Esta deducción queda comprendida dentro de los límites de las deducciones a que se refiere el artículo 254 de esta Ley y se deducirá conforme a lo establecido en el mismo artículo.
 
+*Fracción reformada DOF 01-10-2007*
+
 **Artículo Sexto.** (Se deroga)
+
+*Artículo derogado DOF 01-10-2007*
 
 **Artículo Séptimo.** No se causarán los derechos a los que se refiere el Capítulo XII, Hidrocarburos, del Título Segundo de esta Ley, por la quema de gas natural que se realice en el año 2006, hasta por el 2% del total de la extracción de dicho gas en el mismo año.
 
@@ -14260,6 +17874,8 @@ Los pagos provisionales a cuenta de este derecho, establecidos en el artículo 2
 
 **Artículo Quinto.** La disminución en el pago por concepto del derecho ordinario sobre hidrocarburos que obtenga PEMEX Exploración y Producción, derivada de la aplicación del régimen fiscal contenido en el Capítulo XII del Título Segundo de la Ley Federal de Derechos, aplicando la tasa que corresponda a la diferencia que resulte entre el valor anual del petróleo crudo y gas natural extraídos en el año y las deducciones permitidas en el artículo 254 del citado ordenamiento, en comparación con los montos que hubiera cubierto con el régimen fiscal contenido en el citado Capítulo vigente hasta el 2007, se destinará a inversión en infraestructura y a mantenimiento de Petróleos Mexicanos en la industria petrolera, de conformidad con lo que establezca el Presupuesto de Egresos de la Federación.
 
+*Artículo reformado DOF 24-12-2007, 13-11-2008*
+
 **Artículo Sexto.** A partir de la entrada en vigor de este Decreto y hasta el año 2011 el derecho para la investigación científica y tecnológica en materia de energía a que se refiere el artículo 254 Bis de la Ley Federal de Derechos se determinará conforme a las siguientes disposiciones:
 
 I. En el año 2008 se aplicará una tasa anual de 0.15 por ciento, cuya recaudación se distribuirá de la siguiente forma:
@@ -14305,6 +17921,8 @@ d. El 20 por ciento al Fondo CONACYT-Secretaría de Energía-Sustentabilidad Ene
 Los pagos provisionales a cuenta de este derecho, establecidos en el artículo 254 Bis de esta Ley, se calcularán aplicando la tasa anterior, según el año que corresponda.
 
 **Artículo Séptimo.** (Se deroga)
+
+*Artículo reformado DOF 13-11-2008. Derogado DOF 18-11-2010*
 
 **Artículo Octavo.** El monto de la recaudación federal participable a que se refiere el párrafo primero del artículo 261 de la Ley Federal de Derechos, en el año 2008 se calculará aplicando la tasa de 81.72%. En el año 2009 se calculará con base en una tasa de 82.52%; durante 2010 se calculará aplicando una tasa de 83.28%; y en 2011 se calculará aplicando una tasa de 83.96%.
 
@@ -14456,7 +18074,9 @@ En caso de que en ejercicio de las facultades de comprobación en esta materia, 
 
 Tratándose de créditos fiscales que hubiesen sido impugnados por algún medio de defensa, al momento de señalar los créditos fiscales en términos del segundo párrafo de esta fracción, el contribuyente deberá acompañar copia sellada del desistimiento correspondiente y copia certificada del acuerdo o resolución que ponga fin a dicho medio de defensa, dictados por la autoridad u órgano jurisdiccional que conozca del asunto.
 
-La conclusión del programa de acciones no podrá exceder del 31 de diciembre de 2012, en caso de que no se concluya dicho programa en esta fecha, únicamente se condonarán los créditos fiscales en la proporción de los avances realizados y el contribuyente deberá cubrir los adeudos no condonados con sus accesorios correspondientes.
+La conclusión del programa de acciones no podrá exceder del 31 de diciembre de 2014, en caso de que no se concluya dicho programa en esta fecha, únicamente se condonarán los créditos fiscales en la proporción de los avances realizados y el contribuyente deberá cubrir los adeudos no condonados con sus accesorios correspondientes.
+
+Plazo del párrafo reformado DOF 11-12-2013
 
 En el caso de que las autoridades fiscales hayan iniciado procedimiento administrativo de ejecución, con motivo de los créditos fiscales generados por concepto del derecho por uso o aprovechamiento de bienes del dominio público de la Nación como cuerpos receptores de descargas de aguas residuales, aquél será suspendido una vez que la Comisión Nacional del Agua autorice el programa de acciones presentado. Durante todo el periodo que dure la suspensión a que se refiere este párrafo, se interrumpirá el término para que se consuma la prescripción a que se refiere el artículo 146 del Código Fiscal de la Federación, relacionado con los créditos fiscales correspondientes.
 
@@ -15336,6 +18956,8 @@ La Comisión Nacional del Agua podrá expedir las disposiciones de carácter gen
 
 **Décimo.** (Se deroga)
 
+*Artículo derogado DOF 18-11-2015*
+
 **Décimo Primero.** Cuando en la Ley Federal de Derechos se haga referencia a los artículos 92, 215 y 216 de la Ley del Impuesto sobre la Renta que se abroga, se entenderá que se refiere a los artículos 11, 179 y 180 de la Ley del Impuesto sobre la Renta, respectivamente.
 
 **Décimo Segundo.** Para los efectos de los derechos establecidos en el Capítulo XI, denominado “Espacio Aéreo”, Sección Única, “Espectro Radioeléctrico” de esta Ley, en relación con los artículos Décimo Sexto y Décimo Séptimo Transitorios del “Decreto por el que se reforman y adicionan diversas disposiciones de los artículos 6o., 7o., 27, 28, 73, 78, 94 y 105 de la Constitución Política de los Estados Unidos Mexicanos, en materia de telecomunicaciones”, publicado en el Diario Oficial de la Federación el 11 de junio de 2013, el Estado, a través del Ejecutivo Federal en coordinación con el Instituto Federal de Telecomunicaciones, una vez que se defina el modelo y uso asociado a las bandas de frecuencias del espectro radioeléctrico de 698 MHz a 806 MHz y de 2500 MHz a 2690 MHz, propondrá al Congreso de la Unión, en un plazo máximo de sesenta días naturales, los derechos por el uso, goce, aprovechamiento o explotación del espectro radioeléctrico, para que éste los apruebe en un plazo máximo de ciento veinte días.
@@ -15860,3 +19482,81 @@ Cantidades actualizadas establecidas en la Ley Federal de Derechos del año 2021
 Atentamente,
 
 Ciudad de México, a 22 de diciembre de 2020.- La Jefa del Servicio de Administración Tributaria, Raquel Buenrostro Sánchez.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de la Fiscalía General de la República, se abroga la Ley Orgánica de la Fiscalía General de la República y se reforman, adicionan y derogan diversas disposiciones de distintos ordenamientos legales.
+
+*Publicado en el Diario Oficial de la Federación el 20 de mayo de 2021*
+
+**Artículo Vigésimo Segundo.-** Se reforma el primer párrafo del artículo 5o. de la Ley Federal de Derechos, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación y se expide en cumplimento al artículo Décimo Tercero transitorio del Decreto por el que se expidió la Ley Orgánica de la Fiscalía General de la República.
+
+**Segundo.** Se abroga la Ley Orgánica de la Fiscalía General de la República.
+
+Todas las referencias normativas a la Procuraduría General de la República o del Procurador General de la República, se entenderán referidas a la Fiscalía General de la República o a su persona titular, respectivamente, en los términos de sus funciones constitucionales vigentes.
+
+**Tercero.** Las designaciones, nombramientos y procesos en curso para designación, realizados de conformidad con las disposiciones constitucionales y legales, relativos a la persona titular de la Fiscalía General de la República, las Fiscalías Especializadas, el Órgano Interno de Control y las demás personas titulares de las unidades administrativas, órganos desconcentrados y órganos que se encuentren en el ámbito de la Fiscalía General de la República, así como de las personas integrantes del Consejo Ciudadano de la Fiscalía General de la República, continuarán vigentes por el periodo para el cual fueron designados o hasta la conclusión en el ejercicio de la función o, en su caso, hasta la terminación del proceso pendiente.
+
+**Cuarto.** La persona titular de la Fiscalía General de la República contará con un término de noventa días naturales siguientes a la entrada en vigor del presente Decreto, para expedir el Estatuto orgánico de la Fiscalía General de la República y de ciento ochenta días naturales, contados a partir de la expedición de éste, para expedir el Estatuto del Servicio Profesional de Carrera.
+
+En tanto se expiden los Estatutos y normatividad, continuarán aplicándose las normas y actos jurídicos que se han venido aplicando, en lo que no se opongan al presente Decreto.
+
+Los instrumentos jurídicos, convenios, acuerdos interinstitucionales, contratos o actos equivalentes, celebrados o emitidos por la Procuraduría General de la República o la Fiscalía General de la República se entenderán como vigentes y obligarán en sus términos a la Institución, en lo que no se opongan al presente Decreto, sin perjuicio del derecho de las partes a ratificarlos, modificarlos o rescindirlos posteriormente o, en su caso, de ser derogados o abrogados.
+
+**Quinto.** A partir de la entrada en vigor de este Decreto quedará desincorporado de la Administración Pública Federal el organismo descentralizado denominado Instituto Nacional de Ciencias Penales que pasará a ser un órgano con personalidad jurídica y patrimonio propio, que gozará de autonomía técnica y de gestión, dentro del ámbito de la Fiscalía General de la República.
+
+Las personas servidoras públicas que en ese momento se encuentren prestando sus servicios para el Instituto Nacional de Ciencias Penales tendrán derecho a participar en el proceso de evaluación para transitar al servicio profesional de carrera.
+
+Para acceder al servicio profesional de carrera, el personal que deseé continuar prestando sus servicios al Instituto Nacional de Ciencias Penales deberá sujetarse al proceso de evaluación según disponga el Estatuto del Servicio Profesional de Carrera, dándose por terminada aquella relación con aquellos servidores públicos que no se sometan o no acrediten el proceso de evaluación.
+
+El Instituto Nacional de Ciencias Penales deberá terminar sus relaciones laborales con sus personas trabajadoras una vez que se instale el servicio profesional de carrera, conforme al programa de liquidación del personal que autorice la Junta de Gobierno, hasta que esto no suceda, las relaciones laborales subsistirán.
+
+A la entrada en vigor de este Decreto, las personas integrantes de la Junta de Gobierno del Instituto Nacional de Ciencias Penales pertenecientes a la Administración Pública Federal dejarán el cargo, y sus lugares serán ocupados por las personas que determine la persona titular de la Fiscalía General de la República.
+
+Dentro de los sesenta días naturales siguientes a la entrada en vigor de este Decreto, la Junta de Gobierno emitirá un nuevo Estatuto orgánico y establecerá un servicio profesional de carrera, así como un programa de liquidación del personal que, por cualquier causa, no transite al servicio profesional de carrera que se instale.
+
+Los recursos materiales, financieros y presupuestales, incluyendo los bienes muebles, con los que cuente el Instituto a la entrada en vigor del presente Decreto, pasarán al Instituto Nacional de Ciencias Penales de la Fiscalía General de la República conforme al Décimo Primero Transitorio del presente Decreto.
+
+**Sexto.** El conocimiento y resolución de los asuntos que se encuentren en trámite a la entrada en vigor del presente Decreto o que se inicien con posterioridad a éste, corresponderá a las unidades competentes, en términos de la normatividad aplicable o a aquellas que de conformidad con las atribuciones que les otorga el presente Decreto, asuman su conocimiento, hasta en tanto se expiden los Estatutos y demás normatividad derivada del presente Decreto.
+
+**Séptimo.** El personal que a la fecha de entrada en vigor del presente Decreto tenga nombramiento o Formato Único de Personal expedido por la entonces Procuraduría General de la República, conservará los derechos que haya adquirido en virtud de su calidad de persona servidora pública, con independencia de la denominación que corresponda a sus actividades o naturaleza de la plaza que ocupe. Para acceder al servicio profesional de carrera el personal que deseé continuar prestando sus servicios con la Fiscalía General de la República deberá sujetarse al proceso de evaluación según disponga el Estatuto del servicio profesional de carrera. Se dará por terminada aquella relación con aquellas personas servidoras públicas que no se sometan o no acrediten el proceso de evaluación.
+
+El personal contratado por la Fiscalía General de la República se sujetará a la vigencia de su nombramiento, de conformidad con los Lineamientos L/001/19 y L/003/19, por los que se regula la contratación del personal de transición, así como al personal adscrito a la entonces Procuraduría General de la República que continúa en la Fiscalía General de la República, así como para el personal de transición.
+
+**Octavo.** Las personas servidoras públicas que cuenten con nombramiento o Formato Único de Personal expedido por la entonces Procuraduría General de la República a la fecha de entrada en vigor de este Decreto y que, por cualquier causa, no transiten al servicio profesional de carrera deberán adherirse a los programas de liquidación que para tales efectos se expidan.
+
+**Noveno.** La persona titular de la Oficialía Mayor contará con el plazo de noventa días naturales para constituir el Fideicomiso denominado “Fondo para el Mejoramiento de la Procuración de Justicia” o modificar el objeto de cualquier instrumento jurídico ya existente de naturaleza igual, similar o análoga.
+
+**Décimo.** La persona titular de la Oficialía Mayor emitirá los lineamientos para la transferencia de recursos humanos, materiales, financieros o presupuestales, incluyendo los muebles, con los que cuente la Fiscalía General de la República en el momento de la entrada en vigor de este Decreto, así como para la liquidación de pasivos y demás obligaciones que se encuentren pendientes respecto de la extinción de la Procuraduría General de la República.
+
+Queda sin efectos el Plan Estratégico de Transición establecido en el artículo Noveno transitorio de la Ley Orgánica de la Fiscalía General de la República que se abroga a través del presente Decreto.
+
+**Décimo Primero.** Los bienes inmuebles que sean propiedad de la Fiscalía General de la República, o de los órganos que se encuentren dentro su ámbito o de la Federación que, a la fecha de entrada en vigor del presente Decreto se encuentren dados en asignación o destino a la Fiscalía General de la República, pasarán a formar parte de su patrimonio.
+
+Los bienes muebles y demás recursos materiales, financieros o presupuestales, que hayan sido asignados o destinados, a la Fiscalía General de la República pasarán a formar parte de su patrimonio a la entrada en vigor del presente Decreto.
+
+**Décimo Segundo.** La persona titular de la Fiscalía General de la República contará con un plazo de un año a partir de la publicación del presente Decreto para emitir el Plan Estratégico de Procuración de Justicia de la Fiscalía General de la República, con el que se conducirá la labor sustantiva de la Institución conforme a la obligación a que refiere el artículo 88 del presente Decreto. Mismo que deberá ser presentado por la persona titular de la Fiscalía General de la República en términos del párrafo tercero del artículo 88 del presente Decreto.
+
+El Plan Estratégico de Procuración de Justicia se presentará ante el Senado de la República, durante el segundo periodo ordinario de sesiones, en su caso, seis meses después de la entrada en vigor del presente Decreto.
+
+Para la emisión del Plan Estratégico de Procuración de Justicia, la Fiscalía General de la República contará con la opinión del Consejo Ciudadano. La falta de instalación de dicho Consejo Ciudadano no impedirá la presentación del Plan Estratégico de Procuración de Justicia.
+
+**Décimo Tercero.** Las unidades administrativas de la Fiscalía General de la República que a la fecha de entrada en vigor del presente Decreto se encargan de los procedimientos relativos a las responsabilidades administrativas de las personas servidoras públicas de la Fiscalía General de la República, tendrán el plazo de noventa días naturales para remitirlos al Órgano Interno de Control, para que se encargue de su conocimiento y resolución, atendiendo a la competencia que se prevé en el presente Decreto.
+
+**Décimo Cuarto.** Por lo que hace a la fiscalización del Instituto Nacional de Ciencias Penales, corresponderá al Órgano Interno de Control de la Fiscalía General de la República, a la entrada en vigor del presente Decreto, sin perjuicio de las atribuciones que correspondan a la Auditoría Superior de la Federación.
+
+Los expedientes iniciados y pendientes de trámite a la entrada en vigor del presente Decreto, serán resueltos por la Secretaría de la Función Pública.
+
+Por cuanto hace a la estructura orgánica, así como a los recursos materiales, financieros o presupuestales del Órgano Interno de Control en el Instituto Nacional de Ciencias Penales, pasarán al Órgano Interno de Control de la Fiscalía General de la República.
+
+**Décimo Quinto.** Los bienes que hayan sido asegurados por la Procuraduría General de la República o Fiscalía General de la República, con anterioridad a la entrada en vigor de este Decreto, que sean susceptibles de administración o se determine su destino legal, se pondrán a disposición del Instituto para Devolver al Pueblo lo Robado, conforme a la legislación aplicable.
+
+**Décimo Sexto.** Quedan derogadas todas las disposiciones que se opongan a este Decreto.
+
+Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
