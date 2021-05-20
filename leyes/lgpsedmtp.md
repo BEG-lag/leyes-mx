@@ -3,12 +3,12 @@ title: Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia d
 abbreviation: LGPSEDMTP
 slug: lgpsedmtp
 published_dof: 2012-06-14
-last_reform_dof: 2018-01-19
+last_reform_dof: 2021-05-20
 articles: 126
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP_190118.doc
-archived: https://web.archive.org/web/20181105070054/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPSEDMTP_190118.doc
-source_sha256: bc4bedfb1ba11591a0481bc1353bbf66dc928252d8338340afba9188db5cb137
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP_200521.doc
+archived: https://web.archive.org/web/20220404202117/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP_200521.doc
+source_sha256: a064bde067c83e4d16ad33eca2afe6276da379c45b02ec69eef9eb047bcd6571
+retrieved: 2022-04-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpsedmtp.htm
 history_since: 2012-06-14
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 14 de junio de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-01-2018
+Última reforma publicada DOF 20-05-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -115,7 +115,9 @@ V. Códigos Procesales Locales: Los Códigos de Procedimientos Penales de las en
 
 VI. La Secretaría: La Secretaría de Gobernación.
 
-VII. La Procuraduría: La Procuraduría General de la República.
+VII. La Fiscalía: La Fiscalía General de la República.
+
+*Fracción reformada DOF 20-05-2021*
 
 VIII. La Comisión: La Comisión Intersecretarial para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos.
 
@@ -691,7 +693,9 @@ VI. Autorizar la utilización de cualquier medio, instrumentos o herramienta par
 
 VII. Toda aquella que determinen las leyes aplicables.
 
-En los casos en que las autoridades locales carezcan de normatividad para el ejercicio de cualquiera de las atribuciones anteriores, la Procuraduría coadyuvará en la investigación.
+En los casos en que las autoridades locales carezcan de normatividad para el ejercicio de cualquiera de las atribuciones anteriores, la Fiscalía coadyuvará en la investigación.
+
+*Párrafo reformado DOF 20-05-2021*
 
 ##### Artículo 58.
 
@@ -1011,7 +1015,9 @@ IV. Evaluación, rendición de cuentas y transparencia sin perjuicio de las atri
 
 ##### Artículo 85.
 
-La Comisión estará integrada por los titulares de las siguientes dependencias:
+La Comisión estará integrada por los titulares de las siguientes instituciones:
+
+*Párrafo reformado DOF 20-05-2021*
 
 I. Secretaría de Gobernación;
 
@@ -1031,7 +1037,9 @@ VIII. Secretaría de Educación Pública;
 
 IX. Secretaría de Turismo;
 
-X. Procuraduría General de la República;
+X. Se deroga.
+
+*Fracción derogada DOF 20-05-2021*
 
 XI. Sistema Nacional para el Desarrollo Integral de la Familia;
 
@@ -1041,7 +1049,13 @@ XIII. Instituto Nacional de las Mujeres;
 
 XIV. Instituto Nacional de Migración, y
 
-XV. Instituto Nacional de Ciencias Penales.
+XV. Se deroga.
+
+*Fracción derogada DOF 20-05-2021*
+
+Además, participará como integrante de la Comisión un representante de la Fiscalía General de la República, quien actuará con pleno respeto a la autonomía constitucional que le confiere a la institución el artículo 102, Apartado A, de la Constitución Política de los Estados Unidos Mexicanos.
+
+*Párrafo adicionado DOF 20-05-2021*
 
 Por cada miembro propietario habrá un suplente designado por el titular, quien en su caso deberá tener nivel inmediato inferior o equivalente.
 
@@ -1151,7 +1165,9 @@ XV. En coordinación con la Secretaría, monitorear y vigilar de manera permanen
 
 ##### Artículo 89.
 
-Las dependencias integrantes de la Comisión tendrán las siguientes obligaciones:
+Las instituciones integrantes de la Comisión tendrán las siguientes obligaciones:
+
+*Párrafo reformado DOF 20-05-2021*
 
 I. La Secretaría de Gobernación coordinará los trabajos de la Comisión y servirá de enlace con los titulares de los poderes ejecutivo, legislativo y judicial de los tres órdenes de gobierno, en materia de las políticas públicas de necesaria implementación, con el objeto de fortalecer la prevención y sanción de los delitos previstos en esta Ley, así como de la protección y asistencia de las víctimas de este delito, incluyendo apoyar las medidas necesarias para dar cumplimiento a la Ley Federal contra la Delincuencia Organizada en materia de protección de testigos y sus familias y demás agentes vinculados a la comisión del delito;
 
@@ -1171,7 +1187,9 @@ VIII. La Secretaría del Trabajo y Previsión Social brindará capacitación par
 
 IX. La Secretaría de Turismo diseñará programas y políticas públicas para desalentar el turismo sexual, capacitando al personal de las áreas de servicio de dicho sector, así como diseñará e implementará campañas dentro y fuera del país para prevenir y desalentar la proliferación del delito previsto en esta Ley, en cualquier actividad relacionada a su ámbito de competencia;
 
-X. La Procuraduría elaborará y ejecutará programas de prevención del delito de trata de personas, con la finalidad de fortalecer la denuncia ciudadana y la solidaridad social; promoverá en la Conferencia Nacional de Procuradores las políticas públicas necesarias para la prevención del delito a escala nacional y propondrá la armonización legislativa de los tipos penales vinculados a esta materia en todo el país; se coordinará con la Secretaría de Seguridad Pública con el objeto de actualizar los datos relativos a la incidencia delictiva en todo el país con la finalidad de dar seguimiento al estado en el que se encuentren los procesos penales de aquellos sujetos detenidos y consignados por la comisión de delitos en materia de trata de personas; será responsable de establecer una Fiscalía Especializada para la persecución de estos delitos, cuyos sujetos activos se sospeche pertenecen a la delincuencia organizada nacional o internacional, e implementará mecanismos de investigación de inteligencia, una Unidad de Protección a Víctimas y Testigos de la trata de personas y promoverá las medidas de protección procesal a su favor;
+X. Se deroga.
+
+*Fracción derogada DOF 20-05-2021*
 
 XI. El Sistema Nacional para el Desarrollo Integral de la Familia se encargará de la protección y atención antes, durante y después del proceso, de todas aquellas víctimas del delito menores de 18 años cuidando que sus necesidades especiales sean satisfechas en los albergues para víctimas del ilícito de trata de personas;
 
@@ -1213,7 +1231,9 @@ c) Los testigos y personas que aporten información relativa al delito o que col
 
 d) A los miembros de la sociedad civil o de organizaciones no gubernamentales que se encuentran brindando apoyo a la víctima, sus familiares o testigos.
 
-VIII. Medidas para garantizar la protección y asistencia, incluyendo, por lo menos, protección física, adjudicación a cargo de la Procuraduría de un nuevo lugar de residencia, cambio de identidad, ayuda en la obtención de empleo, así como aquellas medidas humanitarias que propicien la unificación familiar, también a cargo de la Procuraduría.
+VIII. Medidas para garantizar la protección y asistencia, incluyendo, por lo menos, protección física, adjudicación a cargo de la Fiscalía de un nuevo lugar de residencia, cambio de identidad, ayuda en la obtención de empleo, así como aquellas medidas humanitarias que propicien la unificación familiar, también a cargo de la Fiscalía.
+
+*Fracción reformada DOF 20-05-2021*
 
 A fin de llevar a cabo las medidas de protección antes citadas, podrá hacerse uso de los recursos del Fondo, sujetándose a las disposiciones aplicables.
 
@@ -1267,11 +1287,15 @@ Este informe será remitido al C. Presidente Constitucional de los Estados Unido
 
 ##### Artículo 94.
 
-Corresponderá a la Comisión Intersecretarial, a la Secretaría y a la Procuraduría, en el ámbito de sus competencias, la evaluación de avances y resultados de los programas para la prevención, combate y sanción de los delitos previstos en esta Ley, y de la protección y asistencia a las víctimas, sin perjuicio de la que las autoridades locales realicen en sus respectivas evaluaciones.
+Corresponderá a la Comisión Intersecretarial y a la Secretaría la evaluación de avances y resultados de los programas para la prevención de los delitos previstos en esta Ley, y de la protección y asistencia a las víctimas, sin perjuicio de la que las autoridades locales realicen en sus respectivas evaluaciones.
+
+*Párrafo reformado DOF 20-05-2021*
 
 Dicha evaluación y la de las autoridades locales, serán sistemáticas y permanentes.
 
-Sus resultados serán tomados como base para que las autoridades ministeriales y judiciales, en el ámbito de su competencia, adopten las medidas procedentes.
+Sus resultados serán compartidos a las autoridades ministeriales y judiciales, para que, en el ámbito de su competencia, adopten las medidas procedentes.
+
+*Párrafo reformado DOF 20-05-2021*
 
 ##### Artículo 95.
 
@@ -1553,7 +1577,9 @@ VII. El gobierno de cada entidad federativa, los ayuntamientos y las alcaldías 
 
 ##### Artículo 117.
 
-La Procuraduría será competente para la elaboración de un programa confidencial, en los términos de la Ley de la materia, sujeto a criterios estrictos de admisión, que puede ofrecer cambio de identidad y reubicación nacional e internacional, después de la evaluación de la amenaza sobre su vida y el grado de riesgo que le represente el crimen organizado.
+La Fiscalía será competente para la elaboración de un programa confidencial, en los términos de la ley de la materia, sujeto a criterios estrictos de admisión, que puede ofrecer cambio de identidad y reubicación nacional e internacional, después de la evaluación de la amenaza sobre su vida y el grado de riesgo que le represente el crimen organizado.
+
+*Artículo reformado DOF 20-05-2021*
 
 ##### Artículo 118.
 
@@ -1651,7 +1677,11 @@ Para dar cumplimiento a lo dispuesto en los artículos anteriores, el Gobierno F
 
 ##### Artículo 126.
 
-La Procuraduría General de la República, a través de la Subprocuraduría de Investigación Especializada en Delincuencia Organizada, contará con una Coordinación General para la investigación y persecución de los delitos objeto de esta Ley, cuando sean cometidos por la delincuencia organizada, que contará como mínimo con un coordinador general, Fiscales, Ministerios Públicos y policías ministeriales especializados, los recursos humanos, financieros y materiales necesarios para su efectiva operación. Esta Coordinación General se integrará con servicios periciales y técnicos especializados para el ejercicio de su función, de conformidad con lo establecido en la normatividad respectiva.
+La Fiscalía General de la República, a través de la Fiscalía correspondiente o Unidad de Investigación Especializada en Delincuencia Organizada, contará con una Unidad para la investigación y persecución de los delitos objeto de esta Ley, cuando sean cometidos por la delincuencia organizada, que contará con los recursos humanos, financieros y materiales necesarios para su efectiva operación. Esta Unidad se integrará con servicios periciales y técnicos especializados para el ejercicio de su función, de conformidad con lo establecido en la normatividad respectiva.
+
+La Fiscalía General de la República elaborará y ejecutará programas de persecución del delito de trata de personas, con la finalidad de fortalecer la denuncia ciudadana y la solidaridad social; promoverá en la Conferencia Nacional de Procuradores las políticas públicas necesarias para la persecución del delito a escala nacional y propondrá la armonización legislativa de los tipos penales vinculados a esta materia en todo el país; se coordinará con la Secretaría de Seguridad y Protección Ciudadana con el objeto de actualizar los datos relativos a la incidencia delictiva en todo el país con la finalidad de dar seguimiento al estado en el que se encuentren los procesos penales de aquellos sujetos detenidos y consignados por la comisión de delitos en materia de trata de personas, e implementará mecanismos de investigación de inteligencia, una Unidad de Protección a Víctimas y Testigos de la trata de personas y promoverá las medidas de protección procesal a su favor.
+
+*Artículo reformado DOF 20-05-2021*
 
 ## TRANSITORIOS
 
@@ -1742,3 +1772,81 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de la Fiscalía General de la República, se abroga la Ley Orgánica de la Fiscalía General de la República y se reforman, adicionan y derogan diversas disposiciones de distintos ordenamientos legales.
+
+*Publicado en el Diario Oficial de la Federación el 20 de mayo de 2021*
+
+**Artículo Cuarto.-** Se reforman la fracción VII, del artículo 4o; el párrafo segundo del artículo 57; el párrafo primero del artículo 85; el párrafo primero del artículo 89; la fracción VIII del artículo 90, los párrafos primero y tercero del artículo 94; el artículo 117 y el artículo 126; se adiciona un segundo párrafo al artículo 85, recorriéndose los subsecuentes, y un párrafo segundo al artículo 126; y se derogan las fracciones X y XV, del artículo 85; y la fracción X, del artículo 89, de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación y se expide en cumplimento al artículo Décimo Tercero transitorio del Decreto por el que se expidió la Ley Orgánica de la Fiscalía General de la República.
+
+**Segundo.** Se abroga la Ley Orgánica de la Fiscalía General de la República.
+
+Todas las referencias normativas a la Procuraduría General de la República o del Procurador General de la República, se entenderán referidas a la Fiscalía General de la República o a su persona titular, respectivamente, en los términos de sus funciones constitucionales vigentes.
+
+**Tercero.** Las designaciones, nombramientos y procesos en curso para designación, realizados de conformidad con las disposiciones constitucionales y legales, relativos a la persona titular de la Fiscalía General de la República, las Fiscalías Especializadas, el Órgano Interno de Control y las demás personas titulares de las unidades administrativas, órganos desconcentrados y órganos que se encuentren en el ámbito de la Fiscalía General de la República, así como de las personas integrantes del Consejo Ciudadano de la Fiscalía General de la República, continuarán vigentes por el periodo para el cual fueron designados o hasta la conclusión en el ejercicio de la función o, en su caso, hasta la terminación del proceso pendiente.
+
+**Cuarto.** La persona titular de la Fiscalía General de la República contará con un término de noventa días naturales siguientes a la entrada en vigor del presente Decreto, para expedir el Estatuto orgánico de la Fiscalía General de la República y de ciento ochenta días naturales, contados a partir de la expedición de éste, para expedir el Estatuto del Servicio Profesional de Carrera.
+
+En tanto se expiden los Estatutos y normatividad, continuarán aplicándose las normas y actos jurídicos que se han venido aplicando, en lo que no se opongan al presente Decreto.
+
+Los instrumentos jurídicos, convenios, acuerdos interinstitucionales, contratos o actos equivalentes, celebrados o emitidos por la Procuraduría General de la República o la Fiscalía General de la República se entenderán como vigentes y obligarán en sus términos a la Institución, en lo que no se opongan al presente Decreto, sin perjuicio del derecho de las partes a ratificarlos, modificarlos o rescindirlos posteriormente o, en su caso, de ser derogados o abrogados.
+
+**Quinto.** A partir de la entrada en vigor de este Decreto quedará desincorporado de la Administración Pública Federal el organismo descentralizado denominado Instituto Nacional de Ciencias Penales que pasará a ser un órgano con personalidad jurídica y patrimonio propio, que gozará de autonomía técnica y de gestión, dentro del ámbito de la Fiscalía General de la República.
+
+Las personas servidoras públicas que en ese momento se encuentren prestando sus servicios para el Instituto Nacional de Ciencias Penales tendrán derecho a participar en el proceso de evaluación para transitar al servicio profesional de carrera.
+
+Para acceder al servicio profesional de carrera, el personal que deseé continuar prestando sus servicios al Instituto Nacional de Ciencias Penales deberá sujetarse al proceso de evaluación según disponga el Estatuto del Servicio Profesional de Carrera, dándose por terminada aquella relación con aquellos servidores públicos que no se sometan o no acrediten el proceso de evaluación.
+
+El Instituto Nacional de Ciencias Penales deberá terminar sus relaciones laborales con sus personas trabajadoras una vez que se instale el servicio profesional de carrera, conforme al programa de liquidación del personal que autorice la Junta de Gobierno, hasta que esto no suceda, las relaciones laborales subsistirán.
+
+A la entrada en vigor de este Decreto, las personas integrantes de la Junta de Gobierno del Instituto Nacional de Ciencias Penales pertenecientes a la Administración Pública Federal dejarán el cargo, y sus lugares serán ocupados por las personas que determine la persona titular de la Fiscalía General de la República.
+
+Dentro de los sesenta días naturales siguientes a la entrada en vigor de este Decreto, la Junta de Gobierno emitirá un nuevo Estatuto orgánico y establecerá un servicio profesional de carrera, así como un programa de liquidación del personal que, por cualquier causa, no transite al servicio profesional de carrera que se instale.
+
+Los recursos materiales, financieros y presupuestales, incluyendo los bienes muebles, con los que cuente el Instituto a la entrada en vigor del presente Decreto, pasarán al Instituto Nacional de Ciencias Penales de la Fiscalía General de la República conforme al Décimo Primero Transitorio del presente Decreto.
+
+**Sexto.** El conocimiento y resolución de los asuntos que se encuentren en trámite a la entrada en vigor del presente Decreto o que se inicien con posterioridad a éste, corresponderá a las unidades competentes, en términos de la normatividad aplicable o a aquellas que de conformidad con las atribuciones que les otorga el presente Decreto, asuman su conocimiento, hasta en tanto se expiden los Estatutos y demás normatividad derivada del presente Decreto.
+
+**Séptimo.** El personal que a la fecha de entrada en vigor del presente Decreto tenga nombramiento o Formato Único de Personal expedido por la entonces Procuraduría General de la República, conservará los derechos que haya adquirido en virtud de su calidad de persona servidora pública, con independencia de la denominación que corresponda a sus actividades o naturaleza de la plaza que ocupe. Para acceder al servicio profesional de carrera el personal que deseé continuar prestando sus servicios con la Fiscalía General de la República deberá sujetarse al proceso de evaluación según disponga el Estatuto del servicio profesional de carrera. Se dará por terminada aquella relación con aquellas personas servidoras públicas que no se sometan o no acrediten el proceso de evaluación.
+
+El personal contratado por la Fiscalía General de la República se sujetará a la vigencia de su nombramiento, de conformidad con los Lineamientos L/001/19 y L/003/19, por los que se regula la contratación del personal de transición, así como al personal adscrito a la entonces Procuraduría General de la República que continúa en la Fiscalía General de la República, así como para el personal de transición.
+
+**Octavo.** Las personas servidoras públicas que cuenten con nombramiento o Formato Único de Personal expedido por la entonces Procuraduría General de la República a la fecha de entrada en vigor de este Decreto y que, por cualquier causa, no transiten al servicio profesional de carrera deberán adherirse a los programas de liquidación que para tales efectos se expidan.
+
+**Noveno.** La persona titular de la Oficialía Mayor contará con el plazo de noventa días naturales para constituir el Fideicomiso denominado “Fondo para el Mejoramiento de la Procuración de Justicia” o modificar el objeto de cualquier instrumento jurídico ya existente de naturaleza igual, similar o análoga.
+
+**Décimo.** La persona titular de la Oficialía Mayor emitirá los lineamientos para la transferencia de recursos humanos, materiales, financieros o presupuestales, incluyendo los muebles, con los que cuente la Fiscalía General de la República en el momento de la entrada en vigor de este Decreto, así como para la liquidación de pasivos y demás obligaciones que se encuentren pendientes respecto de la extinción de la Procuraduría General de la República.
+
+Queda sin efectos el Plan Estratégico de Transición establecido en el artículo Noveno transitorio de la Ley Orgánica de la Fiscalía General de la República que se abroga a través del presente Decreto.
+
+**Décimo Primero.** Los bienes inmuebles que sean propiedad de la Fiscalía General de la República, o de los órganos que se encuentren dentro su ámbito o de la Federación que, a la fecha de entrada en vigor del presente Decreto se encuentren dados en asignación o destino a la Fiscalía General de la República, pasarán a formar parte de su patrimonio.
+
+Los bienes muebles y demás recursos materiales, financieros o presupuestales, que hayan sido asignados o destinados, a la Fiscalía General de la República pasarán a formar parte de su patrimonio a la entrada en vigor del presente Decreto.
+
+**Décimo Segundo.** La persona titular de la Fiscalía General de la República contará con un plazo de un año a partir de la publicación del presente Decreto para emitir el Plan Estratégico de Procuración de Justicia de la Fiscalía General de la República, con el que se conducirá la labor sustantiva de la Institución conforme a la obligación a que refiere el artículo 88 del presente Decreto. Mismo que deberá ser presentado por la persona titular de la Fiscalía General de la República en términos del párrafo tercero del artículo 88 del presente Decreto.
+
+El Plan Estratégico de Procuración de Justicia se presentará ante el Senado de la República, durante el segundo periodo ordinario de sesiones, en su caso, seis meses después de la entrada en vigor del presente Decreto.
+
+Para la emisión del Plan Estratégico de Procuración de Justicia, la Fiscalía General de la República contará con la opinión del Consejo Ciudadano. La falta de instalación de dicho Consejo Ciudadano no impedirá la presentación del Plan Estratégico de Procuración de Justicia.
+
+**Décimo Tercero.** Las unidades administrativas de la Fiscalía General de la República que a la fecha de entrada en vigor del presente Decreto se encargan de los procedimientos relativos a las responsabilidades administrativas de las personas servidoras públicas de la Fiscalía General de la República, tendrán el plazo de noventa días naturales para remitirlos al Órgano Interno de Control, para que se encargue de su conocimiento y resolución, atendiendo a la competencia que se prevé en el presente Decreto.
+
+**Décimo Cuarto.** Por lo que hace a la fiscalización del Instituto Nacional de Ciencias Penales, corresponderá al Órgano Interno de Control de la Fiscalía General de la República, a la entrada en vigor del presente Decreto, sin perjuicio de las atribuciones que correspondan a la Auditoría Superior de la Federación.
+
+Los expedientes iniciados y pendientes de trámite a la entrada en vigor del presente Decreto, serán resueltos por la Secretaría de la Función Pública.
+
+Por cuanto hace a la estructura orgánica, así como a los recursos materiales, financieros o presupuestales del Órgano Interno de Control en el Instituto Nacional de Ciencias Penales, pasarán al Órgano Interno de Control de la Fiscalía General de la República.
+
+**Décimo Quinto.** Los bienes que hayan sido asegurados por la Procuraduría General de la República o Fiscalía General de la República, con anterioridad a la entrada en vigor de este Decreto, que sean susceptibles de administración o se determine su destino legal, se pondrán a disposición del Instituto para Devolver al Pueblo lo Robado, conforme a la legislación aplicable.
+
+**Décimo Sexto.** Quedan derogadas todas las disposiciones que se opongan a este Decreto.
+
+Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
