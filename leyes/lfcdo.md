@@ -3,12 +3,12 @@ title: Ley Federal contra la Delincuencia Organizada
 abbreviation: LFCDO
 slug: lfcdo
 published_dof: 1996-11-07
-last_reform_dof: 2021-02-19
+last_reform_dof: 2021-05-20
 articles: 57
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/101_190221.doc
-archived: https://web.archive.org/web/20210422194455/http://www.diputados.gob.mx/LeyesBiblio/doc/101_190221.doc
-source_sha256: b253eba2b1afec7816862fa8175efd2863a13d1bb8f84d5c629c249f773ff968
-retrieved: 2021-04-22
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/101_200521.doc
+archived: https://web.archive.org/web/20220404202124/http://www.diputados.gob.mx/LeyesBiblio/doc/101_200521.doc
+source_sha256: 80b6013b6d37e5469a1884d7dde981b731c194b88de0d3c2ca61f226662379e2
+retrieved: 2022-04-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfcdo.htm
 history_since: 2004-12-21
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de noviembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-02-2021
+Última reforma publicada DOF 20-05-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -173,9 +173,9 @@ Son aplicables supletoriamente a esta Ley, las disposiciones del Código Penal F
 
 #### Artículo 8o.
 
-La Procuraduría General de la República deberá contar con una unidad especializada en la investigación y procesamiento de delitos cometidos por personas que formen parte de la delincuencia organizada, integrada por agentes del Ministerio Público de la Federación, quienes tendrán bajo su mando y conducción a policías y peritos.
+La Fiscalía General de la República deberá contar con una unidad especializada en la investigación y procesamiento de delitos cometidos por personas que formen parte de la delincuencia organizada, integrada por agentes del Ministerio Público de la Federación, quienes tendrán bajo su mando y conducción a policías y peritos.
 
-*Párrafo reformado DOF 16-06-2016*
+*Párrafo reformado DOF 16-06-2016, 20-05-2021*
 
 La unidad especializada contará con un cuerpo técnico de control que ejecutará los mandatos de la autoridad judicial que autoricen las intervenciones de comunicaciones privadas y verificará la autenticidad de sus resultados; establecerá lineamientos sobre las características de los aparatos, equipos y sistemas a autorizar; así como sobre la guarda, conservación, mantenimiento y uso de los mismos.
 
@@ -185,7 +185,9 @@ Asimismo, podrá procesar y explotar la información que resultare para los fine
 
 *Párrafo adicionado DOF 16-06-2016*
 
-El Reglamento de la Ley Orgánica de la Procuraduría General de la República, establecerá los perfiles y requisitos que deberán satisfacer los servidores públicos que conformen a la unidad especializada, para asegurar un alto nivel profesional de acuerdo a las atribuciones que les confiere esta Ley.
+El Estatuto orgánico de la Fiscalía General de la República, establecerá los perfiles y requisitos que deberán satisfacer los servidores públicos que conformen a la unidad especializada, para asegurar un alto nivel profesional de acuerdo a las atribuciones que les confiere esta Ley.
+
+*Párrafo reformado DOF 20-05-2021*
 
 Siempre que en esta Ley se mencione al Ministerio Público de la Federación, se entenderá que se refiere a aquéllos que pertenecen a la unidad especializada que este artículo establece.
 
@@ -243,7 +245,9 @@ Al servidor público que indebidamente incumpla con dicha disposición, se le su
 
 El Titular de la Unidad Especializada prevista en el artículo 8o. podrá autorizar la reserva de la identidad de los agentes de las fuerzas del orden público que participen en las operaciones encubiertas, así como de los que participen en la ejecución de órdenes de aprehensión, detenciones en flagrancia y caso urgente, cateos relacionados con los delitos a que se refiere esta Ley, mediante resolución fundada y teniendo en cuenta el tipo de investigación, imposibilitando que conste en la investigación respectiva su nombre, domicilio, así como cualquier otro dato o circunstancia que pudiera servir para la identificación de los mismos.
 
-En tales casos, se asignará una clave numérica, que sólo será del conocimiento del Procurador General de la República, del Titular de la Unidad Especializada antes citada, del Secretario de Gobernación y del servidor público a quien se asigne la clave.
+En tales casos, se asignará una clave numérica, que sólo será del conocimiento del Fiscal General de la República, del Titular de la Unidad Especializada antes citada, del Secretario de Gobernación y del servidor público a quien se asigne la clave.
+
+*Párrafo reformado DOF 20-05-2021*
 
 En las etapas del procedimiento penal, el agente del Ministerio Público de la Federación y la autoridad judicial citarán la clave numérica en lugar de los datos de identidad del agente. En todo caso, el agente del Ministerio Público de la Federación acreditará ante la autoridad judicial el acuerdo por el que se haya autorizado el otorgamiento de la clave numérica y que ésta corresponde al servidor público respectivo, preservando la confidencialidad de los datos de identidad del agente. En caso de que el servidor público, cuya identidad se encuentre reservada, tenga que intervenir personalmente en diligencias de desahogo de pruebas, se podrá emplear cualquier procedimiento que garantice la reserva de su identidad de manera integral.
 
@@ -275,7 +279,9 @@ VI. Usuarios simulados.
 
 Para el empleo de las técnicas previstas en las fracciones I y III de este artículo siempre que con su aplicación resulten afectadas comunicaciones privadas, se requerirá de una autorización judicial previa de intervención de comunicaciones privadas.
 
-El Procurador General de la República emitirá los protocolos para el uso de las técnicas de investigación previstas en este artículo.
+El Fiscal General de la República emitirá los protocolos para el uso de las técnicas de investigación previstas en este artículo.
+
+*Párrafo reformado DOF 20-05-2021*
 
 *Artículo adicionado DOF 16-06-2016*
 
@@ -391,7 +397,9 @@ Se deroga.
 
 #### Artículo 16.
 
-Cuando en la investigación el Ministerio Público de la Federación considere necesaria la intervención de comunicaciones privadas el Titular de la Procuraduría General de la República o los servidores públicos en quienes se delegue la facultad podrán solicitar al Juez federal de control competente, por cualquier medio, la autorización para practicar la intervención, expresando el objeto y necesidad de la misma.
+Cuando en la investigación el Ministerio Público de la Federación considere necesaria la intervención de comunicaciones privadas el Fiscal General de la República o los servidores públicos en quienes se delegue la facultad podrán solicitar al Juez federal de control competente, por cualquier medio, la autorización para practicar la intervención, expresando el objeto y necesidad de la misma.
+
+*Párrafo reformado DOF 20-05-2021*
 
 La intervención de comunicaciones privadas, abarca todo un sistema de comunicación, o programas que sean fruto de la evolución tecnológica, que permitan el intercambio de datos, informaciones, audio, video, mensajes, así como archivos electrónicos, que graben, conserven el contenido de las conversaciones o registren datos que identifiquen la comunicación, las cuales se pueden presentar en tiempo real o con posterioridad al momento en que se produce el proceso comunicativo.
 
@@ -537,7 +545,9 @@ Se deroga.
 
 #### Artículo 34.
 
-La Procuraduría General de la República prestará apoyo y protección suficientes a jueces, peritos, testigos, víctimas y demás personas, cuando por su intervención en un procedimiento penal sobre delitos a que se refiere esta Ley, así se requiera.
+La Fiscalía General de la República prestará apoyo y protección suficientes a jueces, peritos, testigos, víctimas y demás personas, cuando por su intervención en un procedimiento penal sobre delitos a que se refiere esta Ley, así se requiera.
+
+*Artículo reformado DOF 20-05-2021*
 
 ### CAPÍTULO NOVENO · DE LA COLABORACIÓN EN LA PERSECUCIÓN DE LA DELINCUENCIA ORGANIZADA
 
@@ -597,9 +607,9 @@ En caso de que existan medios de prueba aportados por persona distinta de quien 
 
 #### Artículo 37.
 
-Cuando se gire orden de aprehensión en contra de un integrante de la delincuencia organizada, la autoridad podrá ofrecer recompensa a quienes auxilien eficientemente para su localización y aprehensión, en los términos y condiciones que, por acuerdo específico, el Procurador General de la República determine.
+Cuando se gire orden de aprehensión en contra de un integrante de la delincuencia organizada, la autoridad podrá ofrecer recompensa a quienes auxilien eficientemente para su localización y aprehensión, en los términos y condiciones que, por acuerdo específico, el Fiscal General de la República determine.
 
-*Párrafo reformado DOF 16-06-2016*
+*Párrafo reformado DOF 16-06-2016, 20-05-2021*
 
 En el caso de secuestro, la autoridad podrá ofrecer recompensa a quienes sin haber participado en el delito, auxilien con cualquier información que resulte cierta y eficaz para la liberación de las víctimas o la aprehensión de los presuntos responsables. La autoridad garantizará la confidencialidad del informante.
 
@@ -1028,3 +1038,81 @@ A las personas que hayan cometido un delito de los contemplados en el presente D
 Ciudad de México, a 18 de febrero de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Julieta Macías Rábago, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 19 de febrero de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de la Fiscalía General de la República, se abroga la Ley Orgánica de la Fiscalía General de la República y se reforman, adicionan y derogan diversas disposiciones de distintos ordenamientos legales.
+
+*Publicado en el Diario Oficial de la Federación el 20 de mayo de 2021*
+
+**Artículo Cuadragésimo.-** Se reforman los párrafos primero y cuarto del artículo 8o; el párrafo segundo del artículo 11 Bis; el párrafo tercero del artículo 11 Bis 1; el párrafo primero del artículo 16; el artículo 34; y el párrafo primero del artículo 37, de la Ley Federal contra la Delincuencia Organizada, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación y se expide en cumplimento al artículo Décimo Tercero transitorio del Decreto por el que se expidió la Ley Orgánica de la Fiscalía General de la República.
+
+**Segundo.** Se abroga la Ley Orgánica de la Fiscalía General de la República.
+
+Todas las referencias normativas a la Procuraduría General de la República o del Procurador General de la República, se entenderán referidas a la Fiscalía General de la República o a su persona titular, respectivamente, en los términos de sus funciones constitucionales vigentes.
+
+**Tercero.** Las designaciones, nombramientos y procesos en curso para designación, realizados de conformidad con las disposiciones constitucionales y legales, relativos a la persona titular de la Fiscalía General de la República, las Fiscalías Especializadas, el Órgano Interno de Control y las demás personas titulares de las unidades administrativas, órganos desconcentrados y órganos que se encuentren en el ámbito de la Fiscalía General de la República, así como de las personas integrantes del Consejo Ciudadano de la Fiscalía General de la República, continuarán vigentes por el periodo para el cual fueron designados o hasta la conclusión en el ejercicio de la función o, en su caso, hasta la terminación del proceso pendiente.
+
+**Cuarto.** La persona titular de la Fiscalía General de la República contará con un término de noventa días naturales siguientes a la entrada en vigor del presente Decreto, para expedir el Estatuto orgánico de la Fiscalía General de la República y de ciento ochenta días naturales, contados a partir de la expedición de éste, para expedir el Estatuto del Servicio Profesional de Carrera.
+
+En tanto se expiden los Estatutos y normatividad, continuarán aplicándose las normas y actos jurídicos que se han venido aplicando, en lo que no se opongan al presente Decreto.
+
+Los instrumentos jurídicos, convenios, acuerdos interinstitucionales, contratos o actos equivalentes, celebrados o emitidos por la Procuraduría General de la República o la Fiscalía General de la República se entenderán como vigentes y obligarán en sus términos a la Institución, en lo que no se opongan al presente Decreto, sin perjuicio del derecho de las partes a ratificarlos, modificarlos o rescindirlos posteriormente o, en su caso, de ser derogados o abrogados.
+
+**Quinto.** A partir de la entrada en vigor de este Decreto quedará desincorporado de la Administración Pública Federal el organismo descentralizado denominado Instituto Nacional de Ciencias Penales que pasará a ser un órgano con personalidad jurídica y patrimonio propio, que gozará de autonomía técnica y de gestión, dentro del ámbito de la Fiscalía General de la República.
+
+Las personas servidoras públicas que en ese momento se encuentren prestando sus servicios para el Instituto Nacional de Ciencias Penales tendrán derecho a participar en el proceso de evaluación para transitar al servicio profesional de carrera.
+
+Para acceder al servicio profesional de carrera, el personal que deseé continuar prestando sus servicios al Instituto Nacional de Ciencias Penales deberá sujetarse al proceso de evaluación según disponga el Estatuto del Servicio Profesional de Carrera, dándose por terminada aquella relación con aquellos servidores públicos que no se sometan o no acrediten el proceso de evaluación.
+
+El Instituto Nacional de Ciencias Penales deberá terminar sus relaciones laborales con sus personas trabajadoras una vez que se instale el servicio profesional de carrera, conforme al programa de liquidación del personal que autorice la Junta de Gobierno, hasta que esto no suceda, las relaciones laborales subsistirán.
+
+A la entrada en vigor de este Decreto, las personas integrantes de la Junta de Gobierno del Instituto Nacional de Ciencias Penales pertenecientes a la Administración Pública Federal dejarán el cargo, y sus lugares serán ocupados por las personas que determine la persona titular de la Fiscalía General de la República.
+
+Dentro de los sesenta días naturales siguientes a la entrada en vigor de este Decreto, la Junta de Gobierno emitirá un nuevo Estatuto orgánico y establecerá un servicio profesional de carrera, así como un programa de liquidación del personal que, por cualquier causa, no transite al servicio profesional de carrera que se instale.
+
+Los recursos materiales, financieros y presupuestales, incluyendo los bienes muebles, con los que cuente el Instituto a la entrada en vigor del presente Decreto, pasarán al Instituto Nacional de Ciencias Penales de la Fiscalía General de la República conforme al Décimo Primero Transitorio del presente Decreto.
+
+**Sexto.** El conocimiento y resolución de los asuntos que se encuentren en trámite a la entrada en vigor del presente Decreto o que se inicien con posterioridad a éste, corresponderá a las unidades competentes, en términos de la normatividad aplicable o a aquellas que de conformidad con las atribuciones que les otorga el presente Decreto, asuman su conocimiento, hasta en tanto se expiden los Estatutos y demás normatividad derivada del presente Decreto.
+
+**Séptimo.** El personal que a la fecha de entrada en vigor del presente Decreto tenga nombramiento o Formato Único de Personal expedido por la entonces Procuraduría General de la República, conservará los derechos que haya adquirido en virtud de su calidad de persona servidora pública, con independencia de la denominación que corresponda a sus actividades o naturaleza de la plaza que ocupe. Para acceder al servicio profesional de carrera el personal que deseé continuar prestando sus servicios con la Fiscalía General de la República deberá sujetarse al proceso de evaluación según disponga el Estatuto del servicio profesional de carrera. Se dará por terminada aquella relación con aquellas personas servidoras públicas que no se sometan o no acrediten el proceso de evaluación.
+
+El personal contratado por la Fiscalía General de la República se sujetará a la vigencia de su nombramiento, de conformidad con los Lineamientos L/001/19 y L/003/19, por los que se regula la contratación del personal de transición, así como al personal adscrito a la entonces Procuraduría General de la República que continúa en la Fiscalía General de la República, así como para el personal de transición.
+
+**Octavo.** Las personas servidoras públicas que cuenten con nombramiento o Formato Único de Personal expedido por la entonces Procuraduría General de la República a la fecha de entrada en vigor de este Decreto y que, por cualquier causa, no transiten al servicio profesional de carrera deberán adherirse a los programas de liquidación que para tales efectos se expidan.
+
+**Noveno.** La persona titular de la Oficialía Mayor contará con el plazo de noventa días naturales para constituir el Fideicomiso denominado “Fondo para el Mejoramiento de la Procuración de Justicia” o modificar el objeto de cualquier instrumento jurídico ya existente de naturaleza igual, similar o análoga.
+
+**Décimo.** La persona titular de la Oficialía Mayor emitirá los lineamientos para la transferencia de recursos humanos, materiales, financieros o presupuestales, incluyendo los muebles, con los que cuente la Fiscalía General de la República en el momento de la entrada en vigor de este Decreto, así como para la liquidación de pasivos y demás obligaciones que se encuentren pendientes respecto de la extinción de la Procuraduría General de la República.
+
+Queda sin efectos el Plan Estratégico de Transición establecido en el artículo Noveno transitorio de la Ley Orgánica de la Fiscalía General de la República que se abroga a través del presente Decreto.
+
+**Décimo Primero.** Los bienes inmuebles que sean propiedad de la Fiscalía General de la República, o de los órganos que se encuentren dentro su ámbito o de la Federación que, a la fecha de entrada en vigor del presente Decreto se encuentren dados en asignación o destino a la Fiscalía General de la República, pasarán a formar parte de su patrimonio.
+
+Los bienes muebles y demás recursos materiales, financieros o presupuestales, que hayan sido asignados o destinados, a la Fiscalía General de la República pasarán a formar parte de su patrimonio a la entrada en vigor del presente Decreto.
+
+**Décimo Segundo.** La persona titular de la Fiscalía General de la República contará con un plazo de un año a partir de la publicación del presente Decreto para emitir el Plan Estratégico de Procuración de Justicia de la Fiscalía General de la República, con el que se conducirá la labor sustantiva de la Institución conforme a la obligación a que refiere el artículo 88 del presente Decreto. Mismo que deberá ser presentado por la persona titular de la Fiscalía General de la República en términos del párrafo tercero del artículo 88 del presente Decreto.
+
+El Plan Estratégico de Procuración de Justicia se presentará ante el Senado de la República, durante el segundo periodo ordinario de sesiones, en su caso, seis meses después de la entrada en vigor del presente Decreto.
+
+Para la emisión del Plan Estratégico de Procuración de Justicia, la Fiscalía General de la República contará con la opinión del Consejo Ciudadano. La falta de instalación de dicho Consejo Ciudadano no impedirá la presentación del Plan Estratégico de Procuración de Justicia.
+
+**Décimo Tercero.** Las unidades administrativas de la Fiscalía General de la República que a la fecha de entrada en vigor del presente Decreto se encargan de los procedimientos relativos a las responsabilidades administrativas de las personas servidoras públicas de la Fiscalía General de la República, tendrán el plazo de noventa días naturales para remitirlos al Órgano Interno de Control, para que se encargue de su conocimiento y resolución, atendiendo a la competencia que se prevé en el presente Decreto.
+
+**Décimo Cuarto.** Por lo que hace a la fiscalización del Instituto Nacional de Ciencias Penales, corresponderá al Órgano Interno de Control de la Fiscalía General de la República, a la entrada en vigor del presente Decreto, sin perjuicio de las atribuciones que correspondan a la Auditoría Superior de la Federación.
+
+Los expedientes iniciados y pendientes de trámite a la entrada en vigor del presente Decreto, serán resueltos por la Secretaría de la Función Pública.
+
+Por cuanto hace a la estructura orgánica, así como a los recursos materiales, financieros o presupuestales del Órgano Interno de Control en el Instituto Nacional de Ciencias Penales, pasarán al Órgano Interno de Control de la Fiscalía General de la República.
+
+**Décimo Quinto.** Los bienes que hayan sido asegurados por la Procuraduría General de la República o Fiscalía General de la República, con anterioridad a la entrada en vigor de este Decreto, que sean susceptibles de administración o se determine su destino legal, se pondrán a disposición del Instituto para Devolver al Pueblo lo Robado, conforme a la legislación aplicable.
+
+**Décimo Sexto.** Quedan derogadas todas las disposiciones que se opongan a este Decreto.
+
+Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
