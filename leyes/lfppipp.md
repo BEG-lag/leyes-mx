@@ -3,12 +3,11 @@ title: Ley Federal para la Protección a Personas que Intervienen en el Procedim
 abbreviation: LFPPIPP
 slug: lfppipp
 published_dof: 2012-06-08
-last_reform_dof: 2016-06-17
-articles: 51
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPIPP_170616.doc
-archived: https://web.archive.org/web/20190711024149/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPPIPP_170616.doc
-source_sha256: cf7a46974ba35a797b188f2aa6cde90fe55f672705d05c9865545a7a46e29ad8
-retrieved: 2019-07-11
+last_reform_dof: 2021-05-20
+articles: 52
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPIPP_200521.doc
+source_sha256: 0c9c5fdaeb188b9ac6bea2fa28eb1ab2f5d40a929beb2243c556af6fab195f0a
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfppipp.htm
 history_since: 2012-06-08
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de junio de 2012
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 17-06-2016
+Última reforma publicada DOF 20-05-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -55,9 +54,13 @@ III. Centro: El Centro Federal de Protección a Personas.
 
 IV. Director: El Director del Centro.
 
-V. Procuraduría: La Procuraduría General de la República.
+V. Fiscalía General: La Fiscalía General de la República.
 
-VI. Procurador: Titular de la Procuraduría General de la República.
+*Fracción reformada DOF 20-05-2021*
+
+VI. Fiscal: Titular de la Fiscalía General de la República.
+
+*Fracción reformada DOF 20-05-2021*
 
 VII. Medidas de Protección: Las acciones realizadas por el Centro tendientes a eliminar o reducir los riesgos que pueda sufrir una persona derivado de la acción de represalia eventual con motivo de su colaboración, o participación en un Procedimiento Penal, así como de personas o familiares cercanas a éste.
 
@@ -83,7 +86,9 @@ XIV. Estudio Técnico: Es el análisis elaborado por un grupo multidisciplinario
 
 #### ARTÍCULO 3.
 
-Las Dependencias y Entidades de la Administración Pública Federal, en el ámbito de su competencia, están obligadas a prestar la colaboración que les requiera la Procuraduría General de la República, por conducto del Centro para la aplicación de las Medidas de Protección previstas en esta Ley.
+Las Dependencias y Entidades de la Administración Pública Federal, en el ámbito de su competencia, están obligadas a prestar la colaboración que les requiera la Fiscalía General de la República, por conducto del Centro para la aplicación de las Medidas de Protección previstas en esta Ley.
+
+*Párrafo reformado DOF 20-05-2021*
 
 La administración y ejecución de las medidas de protección contempladas en el Programa, son independientes del desarrollo del Procedimiento Penal, el cual sólo servirá para determinar y eliminar los factores de riesgo de la persona sujeta a protección.
 
@@ -95,11 +100,15 @@ La anterior obligación, también comprende a los servidores públicos que parti
 
 #### ARTÍCULO 4.
 
-A fin de lograr los objetivos de esta Ley, el Procurador y/o el Director, en términos de sus atribuciones, podrán celebrar acuerdos, convenios o demás instrumentos jurídicos con personas físicas o morales, así como con autoridades federales, gobiernos del Distrito Federal, de los Estados de la Federación y Municipios, organismos públicos autónomos, incluso constitucionales, así como con organismos de los sectores social y privado e incluso internacionales, que resulten conducentes para otorgar la protección de las personas.
+A fin de lograr los objetivos de esta Ley, el Fiscal y/o Director, en términos de sus atribuciones, podrán celebrar acuerdos, convenios o demás instrumentos jurídicos con personas físicas o morales, así como con autoridades federales, gobiernos de la Ciudad de México, de los Estados de la Federación y Municipios, organismos públicos autónomos, incluso constitucionales, así como con organismos de los sectores social y privado e incluso internacionales, que resulten conducentes para otorgar la protección de las personas.
+
+*Párrafo reformado DOF 20-05-2021*
 
 Cuando se tenga que realizar la contratación o adquisición de servicios con particulares, se deben aplicar criterios de reserva y confidencialidad respecto de los antecedentes personales, médicos o laborales de la persona incorporada al Programa. Esto es, los proveedores de dichos servicios bajo ningún caso podrán tener acceso a la información que posibiliten por cualquier medio la identificación de la Persona Protegida.
 
-La Procuraduría podrá celebrar convenios de colaboración con las procuradurías de justicia, Fiscalía o su equivalente, de los Estados y del Distrito Federal, para establecer los mecanismos necesarios para incorporar al Programa a personas que deban ser sujetas de protección.
+La Fiscalía General podrá celebrar convenios de colaboración con las procuradurías de justicia, Fiscalía o su equivalente, de los Estados y de la Ciudad de México, para establecer los mecanismos necesarios para incorporar al Programa a personas que deban ser sujetas de protección.
+
+*Párrafo reformado DOF 20-05-2021*
 
 ## CAPÍTULO II · PRINCIPIOS BÁSICOS
 
@@ -127,33 +136,47 @@ VII. Gratuidad: El acceso a las Medidas de Protección otorgados por el Programa
 
 #### ARTÍCULO 6.
 
-El Centro es un Órgano Desconcentrado y Especializado de la Procuraduría General de la República; con autonomía técnica y operativa en la aplicación de las Medidas de Protección, el cual estará a cargo de un Director, nombrado y removido libremente por el Presidente de la República, a propuesta del Procurador.
+El Centro es una unidad de la Fiscalía General de la República; con autonomía técnica y operativa en la aplicación de las Medidas de Protección, el cual estará a cargo de un Director, nombrado y removido por el Fiscal.
+
+*Artículo reformado DOF 20-05-2021*
 
 #### ARTÍCULO 7.
 
 El Director, para el cumplimiento de la presente Ley contará con las siguientes facultades:
 
-I. Suscribir y emitir los instrumentos jurídicos que faciliten el funcionamiento y operación del Programa, previa consideración del Procurador.
+I. Suscribir y emitir los instrumentos jurídicos que faciliten el funcionamiento y operación del Programa, previa consideración del Fiscal.
+
+*Fracción reformada DOF 20-05-2021*
 
 II. Recibir y analizar las solicitudes de incorporación de una persona al Programa, en virtud de encontrarse en situación de riesgo o peligro por su intervención en un Procedimiento Penal.
 
-Estas solicitudes deberán ser presentadas por el Titular de la Subprocuraduría o de la unidad administrativa equivalente a las que se encuentre asignado el Ministerio Público responsable del Procedimiento Penal, en donde interviene o ha intervenido la persona a proteger.
+Estas solicitudes deberán ser presentadas por el Titular de la Fiscalía General o de la unidad administrativa equivalente a las que se encuentre asignado el Ministerio Público responsable del Procedimiento Penal, en donde interviene o ha intervenido la persona a proteger.
+
+*Párrafo reformado DOF 20-05-2021*
 
 III. Ordenar la práctica de estudios psicológicos, clínicos y, en general, de todos aquellos que sean necesarios para garantizar la idoneidad de la incorporación de la persona al Programa, así como para su permanencia.
 
 IV. En caso de ser procedente, autorizar la incorporación al Programa a la persona propuesta.
 
-V. Integrar y proponer al Procurador el presupuesto para la operatividad del Programa, en coordinación con las áreas competentes de la Procuraduría.
+V. Integrar y proponer al Fiscal el presupuesto para la operatividad del Programa, en coordinación con las áreas competentes de la Fiscalía General.
+
+*Fracción reformada DOF 20-05-2021*
 
 VI. Llevar el registro y expediente de las personas incorporadas al Programa.
 
-VII. Mantener las Medidas de Protección que dicte provisionalmente el Ministerio Público o establecer las que estime necesarias para su debida protección, previa solicitud del Titular de la Subprocuraduría o de la unidad administrativa equivalente a la que pertenezca, hasta en tanto se determina su incorporación al Programa.
+VII. Mantener las Medidas de Protección que dicte provisionalmente el Ministerio Público o establecer las que estime necesarias para su debida protección, previa solicitud del Titular de la Fiscalía o de la unidad administrativa equivalente a la que pertenezca, hasta en tanto se determina su incorporación al Programa.
+
+*Fracción reformada DOF 20-05-2021*
 
 VIII. Dictar las Medidas de Protección que resulten procedentes.
 
-IX. Acordar con el Procurador el cese de las Medidas de Protección cuando se entiendan superadas las circunstancias que las motivaron o, en caso de incumplimiento, de las obligaciones asumidas por la persona a través del Convenio de Entendimiento o por actualizarse alguna de las hipótesis planteadas en los artículos 27, 29, 33, 34, 36, 37 y demás relativos de la presente Ley.
+IX. Acordar con el Fiscal el cese de las Medidas de Protección cuando se entiendan superadas las circunstancias que las motivaron o, en caso de incumplimiento, de las obligaciones asumidas por la persona a través del Convenio de Entendimiento o por actualizarse alguna de las hipótesis planteadas en los artículos 27, 29, 33, 34, 36, 37 y demás relativos de la presente Ley.
 
-X. Gestionar ante la Oficialía Mayor de la Procuraduría lo relativo a la obtención de los recursos humanos, materiales, tecnológicos y financieros para la correcta aplicación de sus obligaciones, una vez que se haya autorizado el presupuesto para tal efecto.
+*Fracción reformada DOF 20-05-2021*
+
+X. Gestionar ante la Oficialía Mayor de la Fiscalía lo relativo a la obtención de los recursos humanos, materiales, tecnológicos y financieros para la correcta aplicación de sus obligaciones, una vez que se haya autorizado el presupuesto para tal efecto.
+
+*Fracción reformada DOF 20-05-2021*
 
 XI. Ejercer el mando directo e inmediato sobre el personal que le esté adscrito;
 
@@ -163,9 +186,9 @@ XII. Gestionar ante las autoridades competentes la documentación soporte para e
 
 *Fracción adicionada DOF 17-06-2016*
 
-XIII. Las demás que determinen otras disposiciones y el Procurador, cuando sean inherentes a sus funciones.
+XIII. Las demás que determinen otras disposiciones y el Fiscal, cuando sean inherentes a sus funciones.
 
-*Fracción recorrida DOF 17-06-2016*
+*Fracción recorrida DOF 17-06-2016. Reformada DOF 20-05-2021*
 
 ### SECCIÓN I · DEL PERSONAL DEL CENTRO
 
@@ -177,7 +200,9 @@ Además, se implementarán procedimientos de selección que garanticen la idonei
 
 El personal del Centro, contará con un sistema complementario de seguridad social para sus familias y dependientes.
 
-La Procuraduría deberá garantizar las condiciones presupuestales, tecnológicas y de diversa índole que sean necesarias para el adecuado cumplimiento de las disposiciones de la presente Ley.
+La Fiscalía General deberá garantizar las condiciones presupuestales, tecnológicas y de diversa índole que sean necesarias para el adecuado cumplimiento de las disposiciones de la presente Ley.
+
+*Párrafo reformado DOF 20-05-2021*
 
 #### ARTÍCULO 9.
 
@@ -215,7 +240,9 @@ La Unidad contará con un área de análisis de riesgo que apoyará en la elabor
 
 #### ARTÍCULO 13.
 
-El presente programa tendrá aplicación exclusivamente para aquellos casos en los que se encuentren relacionadas personas que estén en una situación de riesgo por su participación de forma directa o indirecta en un procedimiento penal que verse sobre delitos que ameriten prisión preventiva oficiosa en términos de lo previsto por la Constitución y la legislación aplicable. También podrá ser aplicable en asuntos relacionados con otros delitos cuando se considere necesario atendiendo a las características propias del hecho, a las circunstancias de ejecución, la relevancia social del mismo, por razones de seguridad o por otras que impidan garantizar el adecuado desarrollo del procedimiento para lo cual el Procurador emitirá el Acuerdo respectivo. Asimismo, cuando las disposiciones de los Tratados Internacionales de los que el Estado Mexicano sea parte establezcan expresamente la obligación de proporcionar dicha protección.
+El presente programa tendrá aplicación exclusivamente para aquellos casos en los que se encuentren relacionadas personas que estén en una situación de riesgo por su participación de forma directa o indirecta en un procedimiento penal que verse sobre delitos que ameriten prisión preventiva oficiosa en términos de lo previsto por la Constitución y la legislación aplicable. También podrá ser aplicable en asuntos relacionados con otros delitos cuando se considere necesario atendiendo a las características propias del hecho, a las circunstancias de ejecución, la relevancia social del mismo, por razones de seguridad o por otras que impidan garantizar el adecuado desarrollo del procedimiento para lo cual el Fiscal emitirá el Acuerdo respectivo. Asimismo, cuando las disposiciones de los Tratados Internacionales de los que el Estado Mexicano sea parte establezcan expresamente la obligación de proporcionar dicha protección.
+
+*Párrafo reformado DOF 20-05-2021*
 
 En los demás casos corresponderá al Ministerio Público y a sus auxiliares dictar y ejecutar las medidas de protección distintas a las de aplicación exclusiva por el Director del Centro, tendientes a garantizar la seguridad de las personas que se encuentren en una situación de riesgo, por su participación dentro de alguna de las etapas del procedimiento penal, entre las cuales se podrán tomar en cuenta las previstas en los artículos 17 fracciones I, II y V, y 18, fracciones I, incisos a) y b), II, IV, VIII, incisos a), b) y c) y X del presente ordenamiento; así como las demás que estime pertinentes o las que se encuentren previstas en los ordenamientos legales aplicables.
 
@@ -293,15 +320,17 @@ II. Vigilancia.
 
 III. Modo y mecanismos para el traslado de las personas protegidas a distintos lugares, asegurando en todo momento el resguardo de las mismas.
 
-IV. Custodia policial, personal móvil y/o domiciliaria a las personas protegidas, que estará a cargo de los elementos de la Unidad; salvo en los supuestos de urgencia establecidos en el artículo 21 de la presente Ley, en los cuales el Ministerio Público podrá solicitar el apoyo de sus auxiliares en términos del artículo 22 de la Ley Orgánica de la Procuraduría General de la República.
+IV. Custodia policial, personal móvil y/o domiciliaria a las personas protegidas, que estará a cargo de los elementos de la Unidad; salvo en los supuestos de urgencia establecidos en el artículo 21 de la presente Ley, en los cuales el Ministerio Público podrá solicitar el apoyo de sus auxiliares en términos de la Ley de la Fiscalía General de la República y demás disposiciones aplicables.
+
+*Fracción reformada DOF 20-05-2021*
 
 V. Suministrar a la persona alojamiento temporal o los medios económicos para transporte, alimentos, comunicación, atención sanitaria, mudanza, reinserción laboral, trámites personales y aquellos que requiera para cumplir con sus obligaciones, sistemas de seguridad, acondicionamiento de vivienda y demás gastos indispensables, dentro o fuera del país, mientras la Persona Protegida se halle imposibilitada de obtenerlos por sus propios medios.
 
 VI. Facilitar la reubicación, entendida como el cambio de domicilio y/o residencia, lugar de trabajo y centro de estudios de la persona.
 
-VII. Previa determinación del Procurador se podrá otorgar y ordenar, con base en las circunstancias del caso, la autorización para que ante las autoridades competentes se gestione una nueva identidad de la Persona Protegida, dotándolo de la documentación soporte.
+VII. Previa determinación del Fiscal se podrá otorgar y ordenar, con base en las circunstancias del caso, la autorización para que ante las autoridades competentes se gestione una nueva identidad de la Persona Protegida, dotándolo de la documentación soporte.
 
-*Fracción reformada DOF 17-06-2016*
+*Fracción reformada DOF 17-06-2016, 20-05-2021*
 
 VIII. Durante el procedimiento el Ministerio Público, podrá solicitar las siguientes medidas:
 
@@ -337,7 +366,9 @@ X. Implementar cualquier otra medida de seguridad que de conformidad con la valo
 
 Con el objeto de garantizar la seguridad de la persona protegida, todos los requerimientos para la práctica de una diligencia ministerial y/o judicial en los que esta intervenga, se solicitarán directamente al Director del Centro, quien adoptará las medidas necesarias para presentarlo ante la autoridad correspondiente. En caso de existir algún impedimento o que no existan las condiciones de seguridad adecuadas para cumplimentar la diligencia, lo hará del conocimiento de la autoridad y, en su caso, solicitará una prórroga para su cumplimiento, que le deberá ser otorgada.
 
-Tratándose de diligencias ministeriales, las solicitudes deberán ser presentadas por el Titular de la Subprocuraduría o de la unidad administrativa equivalente a la que se encuentre asignado el Ministerio Público responsable de la investigación.
+Tratándose de diligencias ministeriales, las solicitudes deberán ser presentadas por el Titular de la Fiscalía correspondiente o de la unidad administrativa equivalente a la que se encuentre asignado el Ministerio Público responsable de la investigación.
+
+*Párrafo reformado DOF 20-05-2021*
 
 #### ARTÍCULO 19.
 
@@ -361,7 +392,9 @@ VII. Otras circunstancias que justifiquen la medida.
 
 #### ARTÍCULO 20.
 
-La solicitud de incorporación al Programa, la deberá realizar el Titular de la Subprocuraduría o unidad administrativa equivalente a la que pertenezca el Ministerio Público o el juez a que se refiere este artículo que conozca del Procedimiento Penal en los que intervenga la persona a proteger, las cuales serán resueltas por el Director del Centro.
+La solicitud de incorporación al Programa, la deberá realizar el Titular de la Fiscalía correspondiente o unidad administrativa equivalente a la que pertenezca el Ministerio Público o el juez a que se refiere este artículo que conozca del Procedimiento Penal en los que intervenga la persona a proteger, las cuales serán resueltas por el Director del Centro.
+
+*Párrafo reformado DOF 20-05-2021*
 
 Cuando se niegue el ingreso de una persona al Programa, se podrá reevaluar la solicitud de incorporación siempre que se aleguen hechos nuevos o supervenientes.
 
@@ -369,7 +402,9 @@ En los casos que la solicitud provenga de la autoridad judicial en términos de 
 
 #### ARTÍCULO 21.
 
-Si el Ministerio Público responsable del Procedimiento Penal advierte que una persona se encuentra en situación de riesgo o peligro por su intervención en éste, podrá dictar provisionalmente las Medidas de Protección necesarias y, el Titular de la Subprocuraduría o unidad administrativa equivalente a la que pertenezca, remitirá inmediatamente, por cualquier medio idóneo, la solicitud de incorporación al Programa al Director del Centro, para que se inicie el Estudio Técnico correspondiente.
+Si el Ministerio Público responsable del Procedimiento Penal advierte que una persona se encuentra en situación de riesgo o peligro por su intervención en éste, podrá dictar provisionalmente las Medidas de Protección necesarias y, el Titular de la Fiscalía correspondiente o unidad administrativa equivalente a la que pertenezca, remitirá inmediatamente, por cualquier medio idóneo, la solicitud de incorporación al Programa al Director del Centro, para que se inicie el Estudio Técnico correspondiente.
+
+*Párrafo reformado DOF 20-05-2021*
 
 El juez que conozca del Procedimiento Penal, tomando en consideración cuando menos lo señalado en el párrafo anterior, podrá ordenar como parte de las Medidas de Protección, que ésta sea incorporada al Programa.
 
@@ -419,15 +454,21 @@ V. Las obligaciones legales que tenga la persona con terceros.
 
 VI. Los antecedentes penales que tuviere.
 
-VII. Que la admisión de la persona, no sea un factor que afecte la seguridad del Programa, del Centro o de la Procuraduría.
+VII. Que la admisión de la persona, no sea un factor que afecte la seguridad del Programa, del Centro o de la Fiscalía General.
+
+*Fracción reformada DOF 20-05-2021*
 
 #### ARTÍCULO 25.
 
-En la solicitud de incorporación de la persona al Programa, el Ministerio Público del conocimiento previa autorización del Titular de la Subprocuraduría o de la unidad administrativa equivalente a la que pertenezca, de ser el caso, informará al Centro la importancia de la intervención de la persona en el Procedimiento Penal.
+En la solicitud de incorporación de la persona al Programa, el Ministerio Público del conocimiento previa autorización del Titular de la Fiscalía correspondiente o de la unidad administrativa equivalente a la que pertenezca, de ser el caso, informará al Centro la importancia de la intervención de la persona en el Procedimiento Penal.
+
+*Artículo reformado DOF 20-05-2021*
 
 #### ARTÍCULO 26.
 
-Una vez concluido el Estudio Técnico, el Director adoptará la decisión que corresponda, la cual podría ser reconsiderada a solicitud del Procurador, con independencia de lo previsto en el artículo 20, párrafo segundo de la presente Ley, la que será en el siguiente sentido:
+Una vez concluido el Estudio Técnico, el Director adoptará la decisión que corresponda, la cual podría ser reconsiderada a solicitud del Fiscal, con independencia de lo previsto en el artículo 20, párrafo segundo de la presente Ley, la que será en el siguiente sentido:
+
+*Párrafo reformado DOF 20-05-2021*
 
 a) Incorporar a la persona al Programa y establecer las Medidas de Protección que se le aplicarán.
 
@@ -525,6 +566,12 @@ VII. Velar para que los recursos asignados sean correctamente empleados y que la
 
 El Centro no responderá por las obligaciones adquiridas por la Persona Protegida antes de su incorporación al Programa, así como de aquellas que no se hubieran hecho de su conocimiento para el efecto de pronunciarse sobre su incorporación al Programa. De igual forma, el Centro tampoco asumirá como suyas las promesas que le hubieran hecho personal no autorizado para ello a la Persona Protegida.
 
+#### ARTÍCULO 32 Bis.
+
+La Fiscalía General de la República prestará apoyo y protección suficientes a jueces, peritos, testigos, víctimas y demás personas, cuando se requiera por su intervención en un procedimiento penal de su competencia sobre delitos en materia de delincuencia organizada a que refiere el Código Penal Federal.
+
+*Artículo adicionado DOF 20-05-2021*
+
 ## CAPÍTULO XII · TERMINACIÓN DE LAS MEDIDAS DE PROTECCIÓN Y DESINCORPORACIÓN DEL PROGRAMA
 
 #### ARTÍCULO 33.
@@ -537,7 +584,9 @@ El otorgamiento y mantenimiento de las Medidas de Protección está condicionado
 
 La persona podrá renunciar de manera voluntaria a las Medidas de Protección o al Programa, para lo cual el Centro deberá realizar las gestiones necesarias para dejar constancia de esa circunstancia.
 
-El Centro también podrá dar por concluida la permanencia de la Persona Protegida en el Programa, cuando dejen de actualizarse las circunstancias de riesgo que originaron su incorporación; o que su estancia sea un factor que afecte la seguridad del Programa, del Centro o de la Procuraduría.
+El Centro también podrá dar por concluida la permanencia de la Persona Protegida en el Programa, cuando dejen de actualizarse las circunstancias de riesgo que originaron su incorporación; o que su estancia sea un factor que afecte la seguridad del Programa, del Centro o de la Fiscalía General.
+
+*Párrafo reformado DOF 20-05-2021*
 
 La anterior resolución en todo caso será notificada por escrito a la Persona Protegida y en caso de que se desconozca su ubicación y después de haber realizado una búsqueda no se haya logrado dar con su paradero, se levantará constancia de dicha circunstancia y se acordará su baja correspondiente. Contra dicha determinación no se admitirá recurso alguno.
 
@@ -549,7 +598,9 @@ El Centro, una vez concluido el Procedimiento Penal e impuestas las sanciones de
 
 #### ARTÍCULO 36.
 
-La terminación del otorgamiento de las Medidas de Protección o la revocación de la incorporación al Programa, será decidido por el Director previo acuerdo con el Procurador, de oficio, a petición del Titular de la Subprocuraduría o unidad administrativa equivalente que solicitó su ingreso de la persona protegida, o cuando se entiendan superadas las circunstancias que motivaron la protección, o por incumplir con las obligaciones asumidas por la Persona Protegida.
+La terminación del otorgamiento de las Medidas de Protección o la revocación de la incorporación al Programa, será decidido por el Director previo acuerdo con el Fiscal, de oficio, a petición del Titular de la Fiscalía correspondiente o unidad administrativa equivalente que solicitó su ingreso de la persona protegida, o cuando se entiendan superadas las circunstancias que motivaron la protección, o por incumplir con las obligaciones asumidas por la Persona Protegida.
+
+*Párrafo reformado DOF 20-05-2021*
 
 Cuando la incorporación al Programa se hubiese realizado por mandato de la autoridad jurisdiccional, en términos de lo previsto por la Ley General para Prevenir y Sancionar los Delitos en materia de Secuestro, Reglamentaria de la fracción XXI, del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, el Director deberá solicitar la revocación de la incorporación al Programa al juez que conozca del procedimiento penal, cuando se actualice lo dispuesto del artículo 29 de la citada Ley y las causas de revocación o terminación señaladas en el artículo siguiente.
 
@@ -579,7 +630,9 @@ El Estado o cualquiera de sus servidores públicos que apliquen la presente Ley 
 
 #### ARTÍCULO 39.
 
-Tratándose de la incorporación al Programa, de Testigos Colaboradores, el Director deberá considerar la opinión del Titular de la Unidad Especializada a que se refiere el artículo 8 de la Ley Federal contra la Delincuencia Organizada.
+Tratándose de la incorporación al Programa, de Testigos Colaboradores, el Director deberá considerar la opinión del Titular de la Fiscalía correspondiente o Unidad Especializada en materia de Delincuencia Organizada.
+
+*Artículo reformado DOF 20-05-2021*
 
 #### ARTÍCULO 40.
 
@@ -625,7 +678,9 @@ Cuando se requiera la práctica de diligencias tendientes a obtener la declaraci
 
 #### ARTÍCULO 45.
 
-Si es autorizado por la autoridad judicial y/o en su caso por el Titular de la Subprocuraduría o unidad administrativa equivalente a la que pertenece el Ministerio Público encargado de la investigación, y las condiciones técnicas lo permiten, la declaración testimonial en otro país de una persona que se encuentre en México y viceversa, podrá realizarse mediante videoconferencia.
+Si es autorizado por la autoridad judicial y/o en su caso por el Titular de la Fiscalía correspondiente o unidad administrativa equivalente a la que pertenece el Ministerio Público encargado de la investigación, y las condiciones técnicas lo permiten, la declaración testimonial en otro país de una persona que se encuentre en México y viceversa, podrá realizarse mediante videoconferencia.
+
+*Artículo reformado DOF 20-05-2021*
 
 #### ARTÍCULO 46.
 
@@ -657,11 +712,15 @@ Además de los requisitos antes señalados, la persona que sea admitida para int
 
 #### ARTÍCULO 47.
 
-El Director por conducto del Procurador presentará un informe anual al H. Congreso de la Unión sobre los resultados y las operaciones del Programa. Dichos informes se elaborarán de modo que se ofrezca la relación estadística más detallada posible. Sin embargo, bajo ninguna circunstancia se podrán asentar datos que pongan en riesgo la integridad de las personas incorporadas al Programa.
+El Director por conducto del Fiscal presentará un informe anual al H. Congreso de la Unión sobre los resultados y las operaciones del Programa. Dichos informes se elaborarán de modo que se ofrezca la relación estadística más detallada posible. Sin embargo, bajo ninguna circunstancia se podrán asentar datos que pongan en riesgo la integridad de las personas incorporadas al Programa.
+
+*Artículo reformado DOF 20-05-2021*
 
 #### ARTÍCULO 48.
 
-El Órgano Interno de Control en la Procuraduría y la Auditoría Superior de la Federación podrán realizar todas las actividades de auditoría al Programa; su personal debe estar habilitado y suscribirá una carta compromiso en donde se establezca su obligación de confidencialidad, respecto a la operación del Programa, incluso una vez que se hubiese separado de su empleo, cargo o comisión.
+El Órgano Interno de Control en la Fiscalía General y la Auditoría Superior de la Federación podrán realizar todas las actividades de auditoría al Programa; su personal debe estar habilitado y suscribirá una carta compromiso en donde se establezca su obligación de confidencialidad, respecto a la operación del Programa, incluso una vez que se hubiese separado de su empleo, cargo o comisión.
+
+*Artículo reformado DOF 20-05-2021*
 
 ## CAPÍTULO XV · DE LOS DELITOS
 
@@ -748,3 +807,81 @@ Asimismo, dentro de los 30 días siguientes a la fecha de creación de las autor
 Ciudad de México, a 15 de junio de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Dip. Verónica Delgadillo García, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciséis de junio de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de la Fiscalía General de la República, se abroga la Ley Orgánica de la Fiscalía General de la República y se reforman, adicionan y derogan diversas disposiciones de distintos ordenamientos legales.
+
+*Publicado en el Diario Oficial de la Federación el 20 de mayo de 2021*
+
+**Artículo Trigésimo Octavo.-** Se reforman las fracciones V y VI del artículo 2; el párrafo primero del artículo 3; el párrafo primero y tercero del artículo 4; el artículo 6; la fracción I, el párrafo segundo de la fracción II, las fracciones V, VII, IX, X y XIII del artículo 7; el párrafo cuarto del artículo 8; el párrafo primero del artículo 13; las fracciones IV, VII y el párrafo tercero de la fracción X, del artículo 18; el párrafo primero del artículo 20; el párrafo primero del artículo 21; la fracción VII del artículo 24; el artículo 25; el párrafo primero del artículo 26; el párrafo tercero del artículo 34; el párrafo primero del artículo 36; el artículo 39; el artículo 45; el artículo 47 y el artículo 48; y se adiciona el artículo 32 Bis a la Ley Federal para la Protección a Personas que intervienen en el Procedimiento Penal, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación y se expide en cumplimento al artículo Décimo Tercero transitorio del Decreto por el que se expidió la Ley Orgánica de la Fiscalía General de la República.
+
+**Segundo.** Se abroga la Ley Orgánica de la Fiscalía General de la República.
+
+Todas las referencias normativas a la Procuraduría General de la República o del Procurador General de la República, se entenderán referidas a la Fiscalía General de la República o a su persona titular, respectivamente, en los términos de sus funciones constitucionales vigentes.
+
+**Tercero.** Las designaciones, nombramientos y procesos en curso para designación, realizados de conformidad con las disposiciones constitucionales y legales, relativos a la persona titular de la Fiscalía General de la República, las Fiscalías Especializadas, el Órgano Interno de Control y las demás personas titulares de las unidades administrativas, órganos desconcentrados y órganos que se encuentren en el ámbito de la Fiscalía General de la República, así como de las personas integrantes del Consejo Ciudadano de la Fiscalía General de la República, continuarán vigentes por el periodo para el cual fueron designados o hasta la conclusión en el ejercicio de la función o, en su caso, hasta la terminación del proceso pendiente.
+
+**Cuarto.** La persona titular de la Fiscalía General de la República contará con un término de noventa días naturales siguientes a la entrada en vigor del presente Decreto, para expedir el Estatuto orgánico de la Fiscalía General de la República y de ciento ochenta días naturales, contados a partir de la expedición de éste, para expedir el Estatuto del Servicio Profesional de Carrera.
+
+En tanto se expiden los Estatutos y normatividad, continuarán aplicándose las normas y actos jurídicos que se han venido aplicando, en lo que no se opongan al presente Decreto.
+
+Los instrumentos jurídicos, convenios, acuerdos interinstitucionales, contratos o actos equivalentes, celebrados o emitidos por la Procuraduría General de la República o la Fiscalía General de la República se entenderán como vigentes y obligarán en sus términos a la Institución, en lo que no se opongan al presente Decreto, sin perjuicio del derecho de las partes a ratificarlos, modificarlos o rescindirlos posteriormente o, en su caso, de ser derogados o abrogados.
+
+**Quinto.** A partir de la entrada en vigor de este Decreto quedará desincorporado de la Administración Pública Federal el organismo descentralizado denominado Instituto Nacional de Ciencias Penales que pasará a ser un órgano con personalidad jurídica y patrimonio propio, que gozará de autonomía técnica y de gestión, dentro del ámbito de la Fiscalía General de la República.
+
+Las personas servidoras públicas que en ese momento se encuentren prestando sus servicios para el Instituto Nacional de Ciencias Penales tendrán derecho a participar en el proceso de evaluación para transitar al servicio profesional de carrera.
+
+Para acceder al servicio profesional de carrera, el personal que deseé continuar prestando sus servicios al Instituto Nacional de Ciencias Penales deberá sujetarse al proceso de evaluación según disponga el Estatuto del Servicio Profesional de Carrera, dándose por terminada aquella relación con aquellos servidores públicos que no se sometan o no acrediten el proceso de evaluación.
+
+El Instituto Nacional de Ciencias Penales deberá terminar sus relaciones laborales con sus personas trabajadoras una vez que se instale el servicio profesional de carrera, conforme al programa de liquidación del personal que autorice la Junta de Gobierno, hasta que esto no suceda, las relaciones laborales subsistirán.
+
+A la entrada en vigor de este Decreto, las personas integrantes de la Junta de Gobierno del Instituto Nacional de Ciencias Penales pertenecientes a la Administración Pública Federal dejarán el cargo, y sus lugares serán ocupados por las personas que determine la persona titular de la Fiscalía General de la República.
+
+Dentro de los sesenta días naturales siguientes a la entrada en vigor de este Decreto, la Junta de Gobierno emitirá un nuevo Estatuto orgánico y establecerá un servicio profesional de carrera, así como un programa de liquidación del personal que, por cualquier causa, no transite al servicio profesional de carrera que se instale.
+
+Los recursos materiales, financieros y presupuestales, incluyendo los bienes muebles, con los que cuente el Instituto a la entrada en vigor del presente Decreto, pasarán al Instituto Nacional de Ciencias Penales de la Fiscalía General de la República conforme al Décimo Primero Transitorio del presente Decreto.
+
+**Sexto.** El conocimiento y resolución de los asuntos que se encuentren en trámite a la entrada en vigor del presente Decreto o que se inicien con posterioridad a éste, corresponderá a las unidades competentes, en términos de la normatividad aplicable o a aquellas que de conformidad con las atribuciones que les otorga el presente Decreto, asuman su conocimiento, hasta en tanto se expiden los Estatutos y demás normatividad derivada del presente Decreto.
+
+**Séptimo.** El personal que a la fecha de entrada en vigor del presente Decreto tenga nombramiento o Formato Único de Personal expedido por la entonces Procuraduría General de la República, conservará los derechos que haya adquirido en virtud de su calidad de persona servidora pública, con independencia de la denominación que corresponda a sus actividades o naturaleza de la plaza que ocupe. Para acceder al servicio profesional de carrera el personal que deseé continuar prestando sus servicios con la Fiscalía General de la República deberá sujetarse al proceso de evaluación según disponga el Estatuto del servicio profesional de carrera. Se dará por terminada aquella relación con aquellas personas servidoras públicas que no se sometan o no acrediten el proceso de evaluación.
+
+El personal contratado por la Fiscalía General de la República se sujetará a la vigencia de su nombramiento, de conformidad con los Lineamientos L/001/19 y L/003/19, por los que se regula la contratación del personal de transición, así como al personal adscrito a la entonces Procuraduría General de la República que continúa en la Fiscalía General de la República, así como para el personal de transición.
+
+**Octavo.** Las personas servidoras públicas que cuenten con nombramiento o Formato Único de Personal expedido por la entonces Procuraduría General de la República a la fecha de entrada en vigor de este Decreto y que, por cualquier causa, no transiten al servicio profesional de carrera deberán adherirse a los programas de liquidación que para tales efectos se expidan.
+
+**Noveno.** La persona titular de la Oficialía Mayor contará con el plazo de noventa días naturales para constituir el Fideicomiso denominado “Fondo para el Mejoramiento de la Procuración de Justicia” o modificar el objeto de cualquier instrumento jurídico ya existente de naturaleza igual, similar o análoga.
+
+**Décimo.** La persona titular de la Oficialía Mayor emitirá los lineamientos para la transferencia de recursos humanos, materiales, financieros o presupuestales, incluyendo los muebles, con los que cuente la Fiscalía General de la República en el momento de la entrada en vigor de este Decreto, así como para la liquidación de pasivos y demás obligaciones que se encuentren pendientes respecto de la extinción de la Procuraduría General de la República.
+
+Queda sin efectos el Plan Estratégico de Transición establecido en el artículo Noveno transitorio de la Ley Orgánica de la Fiscalía General de la República que se abroga a través del presente Decreto.
+
+**Décimo Primero.** Los bienes inmuebles que sean propiedad de la Fiscalía General de la República, o de los órganos que se encuentren dentro su ámbito o de la Federación que, a la fecha de entrada en vigor del presente Decreto se encuentren dados en asignación o destino a la Fiscalía General de la República, pasarán a formar parte de su patrimonio.
+
+Los bienes muebles y demás recursos materiales, financieros o presupuestales, que hayan sido asignados o destinados, a la Fiscalía General de la República pasarán a formar parte de su patrimonio a la entrada en vigor del presente Decreto.
+
+**Décimo Segundo.** La persona titular de la Fiscalía General de la República contará con un plazo de un año a partir de la publicación del presente Decreto para emitir el Plan Estratégico de Procuración de Justicia de la Fiscalía General de la República, con el que se conducirá la labor sustantiva de la Institución conforme a la obligación a que refiere el artículo 88 del presente Decreto. Mismo que deberá ser presentado por la persona titular de la Fiscalía General de la República en términos del párrafo tercero del artículo 88 del presente Decreto.
+
+El Plan Estratégico de Procuración de Justicia se presentará ante el Senado de la República, durante el segundo periodo ordinario de sesiones, en su caso, seis meses después de la entrada en vigor del presente Decreto.
+
+Para la emisión del Plan Estratégico de Procuración de Justicia, la Fiscalía General de la República contará con la opinión del Consejo Ciudadano. La falta de instalación de dicho Consejo Ciudadano no impedirá la presentación del Plan Estratégico de Procuración de Justicia.
+
+**Décimo Tercero.** Las unidades administrativas de la Fiscalía General de la República que a la fecha de entrada en vigor del presente Decreto se encargan de los procedimientos relativos a las responsabilidades administrativas de las personas servidoras públicas de la Fiscalía General de la República, tendrán el plazo de noventa días naturales para remitirlos al Órgano Interno de Control, para que se encargue de su conocimiento y resolución, atendiendo a la competencia que se prevé en el presente Decreto.
+
+**Décimo Cuarto.** Por lo que hace a la fiscalización del Instituto Nacional de Ciencias Penales, corresponderá al Órgano Interno de Control de la Fiscalía General de la República, a la entrada en vigor del presente Decreto, sin perjuicio de las atribuciones que correspondan a la Auditoría Superior de la Federación.
+
+Los expedientes iniciados y pendientes de trámite a la entrada en vigor del presente Decreto, serán resueltos por la Secretaría de la Función Pública.
+
+Por cuanto hace a la estructura orgánica, así como a los recursos materiales, financieros o presupuestales del Órgano Interno de Control en el Instituto Nacional de Ciencias Penales, pasarán al Órgano Interno de Control de la Fiscalía General de la República.
+
+**Décimo Quinto.** Los bienes que hayan sido asegurados por la Procuraduría General de la República o Fiscalía General de la República, con anterioridad a la entrada en vigor de este Decreto, que sean susceptibles de administración o se determine su destino legal, se pondrán a disposición del Instituto para Devolver al Pueblo lo Robado, conforme a la legislación aplicable.
+
+**Décimo Sexto.** Quedan derogadas todas las disposiciones que se opongan a este Decreto.
+
+Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
