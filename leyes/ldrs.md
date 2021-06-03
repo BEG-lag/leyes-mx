@@ -3,12 +3,12 @@ title: Ley de Desarrollo Rural Sustentable
 abbreviation: LDRS
 slug: ldrs
 published_dof: 2001-12-07
-last_reform_dof: 2021-01-07
+last_reform_dof: 2021-06-03
 articles: 193
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/235_070121.doc
-archived: https://web.archive.org/web/20210422215355/http://www.diputados.gob.mx/LeyesBiblio/doc/235_070121.doc
-source_sha256: 11986b0f4372d7264eddd5e0dcf2ab149ae9b1552259c4319c2af5510dde922a
-retrieved: 2021-04-22
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/235_030621.doc
+archived: https://web.archive.org/web/20210825041034/http://www.diputados.gob.mx/LeyesBiblio/doc/235_030621.doc
+source_sha256: 5e51e2908c3e6427bcf8c5495a54213cad71a4a1fb94ab6b77243903dafcc7ad
+retrieved: 2021-08-25
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldrs.htm
 history_since: 2001-12-07
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de diciembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-01-2021
+Última reforma publicada DOF 03-06-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1867,7 +1867,9 @@ La Comisión lntersecretarial, con la participación activa de los consejos mexi
 
 #### Artículo 182.
 
-Las acciones para la soberanía y la seguridad alimentaria deberán abarcar a todos los productores y agentes intervinientes, impulsando la integración de las cadenas productivas de alimentos.
+Las acciones para la soberanía y la seguridad alimentaria deberán abarcar a todos los productores y agentes intervinientes, de manera prioritaria a los pequeños productores en condiciones de pobreza, impulsando la integración de las cadenas productivas de alimentos.
+
+*Artículo reformado DOF 03-06-2021*
 
 #### Artículo 183.
 
@@ -2234,3 +2236,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 19 de noviembre de 2020.- Sen. Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Dip. Martha Hortencia Garay Cadena, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 4 de enero de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 182 de la Ley de Desarrollo Rural Sustentable.
+
+*Publicado en el Diario Oficial de la Federación el 3 de junio de 2021*
+
+**Artículo Único.** Se reforma el artículo 182 de la Ley de Desarrollo Rural Sustentable, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 28 de abril de 2021.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Dip. Martha Hortencia Garay Cadena, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 28 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
