@@ -3,12 +3,12 @@ title: Ley Federal para la Administración y Enajenación de Bienes del Sector P
 abbreviation: LFAEBSP
 slug: lfaebsp
 published_dof: 2002-12-19
-last_reform_dof: 2020-01-22
+last_reform_dof: 2021-09-14
 articles: 100
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/251_220120.doc
-archived: https://web.archive.org/web/20200327143828/http://www.diputados.gob.mx:80/LeyesBiblio/doc/251_220120.doc
-source_sha256: da6b2f6f655d66fe635fd12a5c8f176e711d624d4c118f9f090bb51495c8cc23
-retrieved: 2020-03-27
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFAEBSP.doc
+archived: https://web.archive.org/web/20220404202124/http://www.diputados.gob.mx/LeyesBiblio/doc/LFAEBSP.doc
+source_sha256: 2a30ee681a90b28da5d6b6bdb15d66192b234bc0ea9d178d5e5171fbb6f0cb4c
+retrieved: 2022-04-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfaebsp.htm
 history_since: 2005-02-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 19 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 22-01-2020
+Última reforma publicada DOF 14-09-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -515,7 +515,9 @@ I.- Donación,
 
 *Fracción reformada DOF 09-08-2019*
 
-II.- Compraventa, que incluye la permuta y cualesquiera otras formas jurídicas de transmisión de la propiedad, a través de licitación pública, subasta, remate o adjudicación directa.
+II. Compraventa, que incluye la permuta y cualesquiera otras formas jurídicas de transmisión de la propiedad, a través de licitación pública, subasta, remate, sorteo o adjudicación directa.
+
+*Fracción reformada DOF 14-09-2021*
 
 Para la realización de las enajenaciones a que se refieren las fracciones anteriores, el Instituto tendrá todas las facultades y obligaciones de un mandatario para pleitos y cobranzas, actos de administración, actos de dominio y para otorgar y suscribir títulos de crédito.
 
@@ -617,9 +619,17 @@ I.- Licitación Pública;
 
 II.- Subasta;
 
-III.- Remate, o
+III.- Remate;
 
-IV.- Adjudicación directa.
+*Fracción reformada DOF 14-09-2021*
+
+IV.- Adjudicación directa, o
+
+*Fracción reformada DOF 14-09-2021*
+
+V.- Sorteo.
+
+*Fracción adicionada DOF 14-09-2021*
 
 El Instituto podrá encomendar la enajenación de los Bienes a que se refiere este Capítulo, a las dependencias o entidades de la Administración Pública Federal, a las autoridades estatales o municipales o a personas, empresas o instituciones especializadas u organismos internacionales, en la promoción y venta de los mismos, cuando estime que su intervención, por la infraestructura tecnológica de que disponen, canales de venta y operación logística, entre otros, permitirá eficientar el procedimiento de venta, así como aumentar las alternativas de compradores potenciales y maximizar los precios.
 
@@ -1656,3 +1666,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 10 de diciembre de 2019.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Jesús Carlos Vidal Peniche, Secretario.- Sen. Primo Dothé Mata, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de enero de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 132 de la Ley General de Bienes Nacionales, y los artículos 31 y 38 de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público.
+
+*Publicado en el Diario Oficial de la Federación el 14 de septiembre de 2021*
+
+**Artículo Segundo.-** Se reforma la fracción II del artículo 31 y se adiciona una fracción V al artículo 38, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de septiembre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Brenda Espinoza López, Secretaria.- Sen. María Celeste Sánchez Sugía, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 14 de septiembre de 2021.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
