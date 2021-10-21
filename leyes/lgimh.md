@@ -3,12 +3,12 @@ title: Ley General para la Igualdad Sustantiva entre Mujeres y Hombres
 abbreviation: LGIMH
 slug: lgimh
 published_dof: 2006-08-02
-last_reform_dof: 2018-06-14
+last_reform_dof: 2021-10-21
 articles: 49
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH_140618.doc
-archived: https://web.archive.org/web/20181105065949/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGIMH_140618.doc
-source_sha256: e7380879807717205a2a92f7e490c98bdb30c09d01fe466d62939de699872d88
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
+archived: https://web.archive.org/web/20220121115531/http://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
+source_sha256: af288a231592e2933d901ad6447fa53e0961f1f28c1953a6a848c9b8a1ca7378
+retrieved: 2022-01-21
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgimh.htm
 history_since: 2006-08-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 2 de agosto de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 14-06-2018
+Última reforma publicada DOF 21-10-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -57,7 +57,9 @@ La trasgresión a los principios y programas que la misma prevé será sancionad
 
 #### Artículo 4.
 
-En lo no previsto en esta Ley, se aplicará en forma supletoria y en lo conducente, las disposiciones de la Ley Federal para Prevenir y Eliminar la Discriminación, la Ley de la Comisión Nacional de los Derechos Humanos, la Ley del Instituto Nacional de las Mujeres, los instrumentos internacionales ratificados por el Estado mexicano y los demás ordenamientos aplicables en la materia.
+En lo no previsto en esta Ley, se aplicará en forma supletoria y en lo conducente, las disposiciones de la Ley Federal para Prevenir y Eliminar la Discriminación, la Ley de la Comisión Nacional de los Derechos Humanos, la Ley del Instituto Nacional de las Mujeres, la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, la Ley General de los Derechos de Niñas, Niños y Adolescentes, los instrumentos internacionales ratificados por el Estado mexicano y los demás ordenamientos aplicables en la materia.
+
+*Artículo reformado DOF 21-10-2021*
 
 #### Artículo 5.
 
@@ -782,3 +784,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 4 de la Ley General para la Igualdad entre Mujeres y Hombres.
+
+*Publicado en el Diario Oficial de la Federación el 21 de octubre de 2021*
+
+**Artículo Único.** Se reforma el artículo 4 de la Ley General para la Igualdad entre Mujeres y Hombres, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 23 de septiembre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Jessica María Guadalupe Ortega de la Cruz, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de octubre de 2021.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
