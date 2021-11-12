@@ -3,12 +3,11 @@ title: Ley del Impuesto al Valor Agregado
 abbreviation: LIVA
 slug: liva
 published_dof: 1978-12-29
-last_reform_dof: 2021-04-23
+last_reform_dof: 2021-11-12
 articles: 80
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/77_230421.doc
-archived: https://web.archive.org/web/20210821192409/http://www.diputados.gob.mx/LeyesBiblio/doc/77_230421.doc
-source_sha256: 81959cfd179be52b5af61909fd05d0e799b6e5a19729c9a975099ae1d054f608
-retrieved: 2021-08-21
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIVA.doc
+source_sha256: 8c517be03c6a65d856f95e41f5b0094fe3537a00f65003b9f16d49bea3d12a18
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/liva.htm
 history_since: 2006-07-18
 ---
@@ -19,9 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 29 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 23-04-2021
-
-> Nota de vigencia: Las adiciones a los artículos 4o., con un tercer párrafo, y 5o., fracción II, con un segundo párrafo, y la derogación de la fracción IV del artículo 1o.-A, publicadas en el DOF 23-04-2021, entrarán en vigor el 1 de agosto de 2021.
+Última reforma publicada DOF 12-11-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República,
 
@@ -189,7 +186,9 @@ Para estos efectos, se considera que la madera en trozo o descortezada no está 
 
 *Inciso reformado DOF 21-11-1991*
 
-b) Medicinas de patente y productos destinados a la alimentación a excepción de:
+b) Medicinas de patente y productos destinados a la alimentación humana y animal, a excepción de:
+
+*Párrafo reformado DOF 12-11-2021*
 
 1\. Bebidas distintas de la leche, inclusive cuando las mismas tengan la naturaleza de alimentos. Quedan comprendidos en este numeral los jugos, los néctares y los concentrados de frutas o de verduras, cualquiera que sea su presentación, densidad o el peso del contenido de estas materias.
 
@@ -238,6 +237,10 @@ i).- Libros, periódicos y revistas, que editen los propios contribuyentes. Para
 Igualmente se considera que forman parte de los libros, los materiales complementarios que se acompañen a ellos, cuando no sean susceptibles de comercializarse separadamente. Se entiende que no tienen la característica de complementarios cuando los materiales pueden comercializarse independientemente del libro.
 
 *Inciso adicionado DOF 30-12-2002. Reformado DOF 31-12-2003*
+
+j) Toallas sanitarias, tampones y copas, para la gestión menstrual.
+
+*Inciso adicionado DOF 12-11-2021*
 
 Se aplicará la tasa del 16% a la enajenación de los alimentos a que se refiere el presente artículo preparados para su consumo en el lugar o establecimiento en que se enajenen, inclusive cuando no cuenten con instalaciones para ser consumidos en los mismos, cuando sean para llevar o para entrega a domicilio.
 
@@ -335,9 +338,11 @@ El derecho al acreditamiento es personal para los contribuyentes del impuesto al
 
 #### Artículo 4o.-A.
 
-(Se deroga).
+Para los efectos de esta Ley, se entiende por actos o actividades no objeto del impuesto, aquéllos que el contribuyente no realiza en territorio nacional conforme a lo establecido en los artículos 10, 16 y 21 de este ordenamiento, así como aquéllos diferentes a los establecidos en el artículo 1o. de esta Ley realizados en territorio nacional, cuando en los casos mencionados el contribuyente obtenga ingresos o contraprestaciones, para cuya obtención realiza gastos e inversiones en los que le fue trasladado el impuesto al valor agregado o el que hubiera pagado con motivo de la importación.
 
-*Artículo adicionado DOF 26-12-1990. Reformado DOF 28-12-1994, 31-12-1999. Derogado DOF 30-12-2002. Adicionado DOF 01-12-2004. Derogado DOF 07-06-2005*
+Cuando en esta Ley se aluda al valor de los actos o actividades a que se refiere este artículo, dicho valor corresponderá al monto de los ingresos o contraprestaciones que obtenga el contribuyente por su realización en el mes de que se trate.
+
+*Artículo adicionado DOF 26-12-1990. Reformado DOF 28-12-1994, 31-12-1999. Derogado DOF 30-12-2002. Adicionado DOF 01-12-2004. Derogado DOF 07-06-2005. Adicionado DOF 12-11-2021*
 
 #### Artículo 4o.-B.
 
@@ -361,7 +366,9 @@ I. Que el impuesto al valor agregado corresponda a bienes, servicios o al uso o 
 
 *Reforma DOF 30-11-2016: Derogó de la fracción el entonces párrafo segundo*
 
-II. Que el impuesto al valor agregado haya sido trasladado expresamente al contribuyente y que conste por separado en los comprobantes fiscales a que se refiere la fracción III del artículo 32 de esta Ley;
+II. Que el impuesto al valor agregado haya sido trasladado expresamente al contribuyente y que conste por separado en los comprobantes fiscales a que se refiere la fracción III del artículo 32 de esta Ley. Tratándose de importación de mercancías, el pedimento deberá estar a nombre del contribuyente y constar en éste el pago del impuesto al valor agregado correspondiente;
+
+*Párrafo reformado DOF 12-11-2021*
 
 Adicionalmente a lo señalado en el párrafo anterior, cuando se trate de servicios especializados o de la ejecución de obras especializadas a que se refiere el artículo 15-D, tercer párrafo del Código Fiscal de la Federación, cuando se efectúe el pago de la contraprestación por el servicio recibido, el contratante deberá verificar que el contratista cuente con el registro a que se refiere el artículo 15 de la Ley Federal del Trabajo, asimismo, deberá obtener del contratista copia de la declaración del impuesto al valor agregado y del acuse de recibo del pago correspondiente al periodo en que el contratante efectuó el pago de la contraprestación y del impuesto al valor agregado que le fue trasladado. A su vez, el contratista estará obligado a proporcionar al contratante copia de la documentación mencionada, la cual deberá entregarse a más tardar el último día del mes siguiente a aquél en el que el contratante haya efectuado el pago de la contraprestación por el servicio recibido y el impuesto al valor agregado que se le haya trasladado. El contratante, en caso de que no recabe la documentación a que se refiere esta fracción en el plazo señalado, deberá presentar declaración complementaria en la cual disminuya los montos que hubiera acreditado por dicho concepto.
 
@@ -379,17 +386,27 @@ V. Cuando se esté obligado al pago del impuesto al valor agregado o cuando sea 
 
 a) Cuando el impuesto al valor agregado trasladado o pagado en la importación, corresponda a erogaciones por la adquisición de bienes distintos a las inversiones a que se refiere el inciso d) de esta fracción, por la adquisición de servicios o por el uso o goce temporal de bienes, que se utilicen exclusivamente para realizar las actividades por las que se deba pagar el impuesto al valor agregado o les sea aplicable la tasa de 0%, dicho impuesto será acreditable en su totalidad;
 
-b) Cuando el impuesto al valor agregado trasladado o pagado en la importación, corresponda a erogaciones por la adquisición de bienes distintos a las inversiones a que se refiere el inciso d) de esta fracción, por la adquisición de servicios o por el uso o goce temporal de bienes, que se utilicen exclusivamente para realizar las actividades por las que no se deba pagar el impuesto al valor agregado, dicho impuesto no será acreditable;
+b) Cuando el impuesto al valor agregado trasladado o pagado en la importación corresponda a erogaciones por la adquisición de bienes distintos a las inversiones a que se refiere el inciso d) de esta fracción, por la adquisición de servicios o por el uso o goce temporal de bienes, que se utilicen exclusivamente para realizar las actividades por las que no se deba pagar el impuesto al valor agregado, incluyendo aquéllas a que se refiere el artículo 4o.-A de esta Ley, dicho impuesto no será acreditable;
 
-c) Cuando el contribuyente utilice indistintamente bienes diferentes a las inversiones a que se refiere el inciso d) de esta fracción, servicios o el uso o goce temporal de bienes, para realizar las actividades por las que se deba pagar el impuesto al valor agregado, para realizar actividades a las que conforme esta Ley les sea aplicable la tasa de 0% o para realizar las actividades por las que no se deba pagar el impuesto que establece esta Ley, el acreditamiento procederá únicamente en la proporción en la que el valor de las actividades por las que deba pagarse el impuesto al valor agregado o a las que se aplique la tasa de 0%, represente en el valor total de las actividades mencionadas que el contribuyente realice en el mes de que se trate, y
+*Inciso reformado DOF 12-11-2021*
 
-d) Tratándose de las inversiones a que se refiere la Ley del Impuesto sobre la Renta, el impuesto al valor agregado que le haya sido trasladado al contribuyente en su adquisición o el pagado en su importación será acreditable considerando el destino habitual que dichas inversiones tengan para realizar las actividades por las que se deba o no pagar el impuesto establecido en esta Ley o a las que se les aplique la tasa de 0%, debiendo efectuar el ajuste que proceda cuando se altere el destino mencionado. Para tales efectos se procederá en la forma siguiente:
+c) Cuando el contribuyente utilice indistintamente bienes diferentes a las inversiones a que se refiere el inciso d) de esta fracción, servicios o el uso o goce temporal de bienes, para realizar las actividades por las que se deba pagar el impuesto al valor agregado, para realizar actividades a las que conforme esta Ley les sea aplicable la tasa de 0%, para realizar las actividades por las que no se deba pagar el impuesto que establece esta Ley, incluyendo aquéllas a que se refiere el artículo 4o.-A de la misma, el acreditamiento procederá únicamente en la proporción en la que el valor de las actividades por las que deba pagarse el impuesto al valor agregado o a las que se aplique la tasa de 0%, represente en el valor total de las actividades mencionadas que el contribuyente realice en el mes de que se trate, incluyendo los actos o actividades a que se refiere el artículo 4o.-A de esta Ley, y
+
+*Inciso reformado DOF 12-11-2021*
+
+d) Tratándose de las inversiones a que se refiere la Ley del Impuesto sobre la Renta, el impuesto al valor agregado que le haya sido trasladado al contribuyente en su adquisición o el pagado en su importación será acreditable considerando el destino habitual que dichas inversiones tengan para realizar las actividades por las que se deba o no pagar el impuesto establecido en esta Ley, incluyendo aquéllas a que se refiere el artículo 4o.-A de la misma, o a las que se les aplique la tasa de 0%, debiendo efectuar el ajuste que proceda cuando se altere el destino mencionado. Para tales efectos se procederá en la forma siguiente:
+
+*Párrafo reformado DOF 12-11-2021*
 
 1\. Cuando se trate de inversiones que se destinen en forma exclusiva para realizar actividades por las que el contribuyente esté obligado al pago del impuesto al valor agregado o a las que les sea aplicable la tasa de 0%, el impuesto al valor agregado que haya sido trasladado al contribuyente o el pagado en su importación, será acreditable en su totalidad en el mes de que se trate.
 
-2\. Cuando se trate de inversiones que se destinen en forma exclusiva para realizar actividades por las que el contribuyente no esté obligado al pago del impuesto que establece esta Ley, el impuesto al valor agregado que haya sido efectivamente trasladado al contribuyente o pagado en la importación no será acreditable.
+2\. Cuando se trate de inversiones que se destinen en forma exclusiva para realizar actividades por las que el contribuyente no esté obligado al pago del impuesto que establece esta Ley, incluyendo aquéllas a que se refiere el artículo 4o.-A de la misma, el impuesto al valor agregado que haya sido efectivamente trasladado al contribuyente o pagado en la importación no será acreditable.
 
-3\. Cuando el contribuyente utilice las inversiones indistintamente para realizar tanto actividades por las que se deba pagar el impuesto al valor agregado o les sea aplicable la tasa de 0%, así como a actividades por las que no esté obligado al pago del impuesto que establece esta Ley, el impuesto al valor agregado trasladado al contribuyente o el pagado en la importación, será acreditable en la proporción en la que el valor de las actividades por las que deba pagarse el impuesto al valor agregado o se aplique la tasa de 0%, represente en el valor total de las actividades mencionadas que el contribuyente realice en el mes de que se trate debiendo, en su caso, aplicar el ajuste a que se refiere el artículo 5o.-A de esta Ley.
+*Numeral reformado DOF 12-11-2021*
+
+3\. Cuando el contribuyente utilice las inversiones indistintamente para realizar tanto actividades por las que se deba pagar el impuesto al valor agregado o les sea aplicable la tasa de 0%, así como para actividades por las que no esté obligado al pago del impuesto que establece esta Ley, incluyendo aquéllas a que se refiere el artículo 4o.-A de la misma, el impuesto al valor agregado trasladado al contribuyente o el pagado en la importación, será acreditable en la proporción en la que el valor de las actividades por las que deba pagarse el impuesto al valor agregado o se aplique la tasa de 0%, represente en el valor total de las actividades mencionadas, incluyendo los actos o actividades a que se refiere el artículo 4o.-A de esta Ley, que el contribuyente realice en el mes de que se trate debiendo, en su caso, aplicar el ajuste a que se refiere el artículo 5o.-A de esta Ley.
+
+*Párrafo reformado DOF 12-11-2021*
 
 Los contribuyentes que efectúen el acreditamiento en los términos previstos en el párrafo anterior, deberán aplicarlo a todas las inversiones que adquieran o importen en un período de cuando menos sesenta meses contados a partir del mes en el que se haya realizado el acreditamiento de que se trate.
 
@@ -413,7 +430,9 @@ b) Solicitar la devolución del impuesto que corresponda en el mes siguiente a a
 
 La información a que se refiere este inciso deberá presentarse de conformidad con las reglas de carácter general que al efecto emita el Servicio de Administración Tributaria.
 
-Cuando se ejerza cualquiera de las opciones a que se refieren los incisos a) o b) de esta fracción, el contribuyente deberá calcular en el doceavo mes, contado a partir del mes inmediato posterior a aquél en el que el contribuyente inició actividades, la proporción en la que el valor de las actividades por las que se pagó el impuesto al valor agregado o a las que se aplicó la tasa de 0%, represente en el valor total de las actividades mencionadas que el contribuyente haya realizado en los doce meses anteriores a dicho mes y compararla contra la proporción aplicada para acreditar el impuesto que le fue trasladado o el pagado en la importación en los gastos e inversiones realizados en el periodo preoperativo, conforme a los incisos a) o b) de esta fracción, según se trate.
+Cuando se ejerza cualquiera de las opciones a que se refieren los incisos a) o b) de esta fracción, el contribuyente deberá calcular en el decimosegundo mes, contado a partir del mes inmediato posterior a aquél en el que el contribuyente inició actividades, la proporción en la que el valor de las actividades por las que se pagó el impuesto al valor agregado o a las que se aplicó la tasa de 0%, represente en el valor total de las actividades mencionadas que el contribuyente haya realizado en los doce meses anteriores a dicho mes y compararla contra la proporción aplicada para acreditar el impuesto que le fue trasladado o el pagado en la importación en los gastos e inversiones realizados en el periodo preoperativo, conforme a los incisos a) o b) de esta fracción, según se trate. Para identificar el mes en el que se deberá efectuar el ajuste a que se refiere el presente párrafo, los contribuyentes deberán informar a la autoridad el mes en el que inicien sus actividades, de conformidad con las reglas de carácter general que para tal efecto emita el Servicio de Administración Tributaria.
+
+*Párrafo reformado DOF 12-11-2021*
 
 Cuando de la comparación a que se refiere el párrafo anterior, la proporción aplicada para acreditar el impuesto correspondiente a los gastos o inversiones realizados en el periodo preoperativo se modifique en más del 3%, se deberá ajustar dicho acreditamiento en la forma siguiente:
 
@@ -535,9 +554,9 @@ Las instituciones de crédito, de seguros y de fianzas, almacenes generales de d
 
 #### Artículo 5o.-D.
 
-El impuesto se calculará por cada mes de calendario, salvo los casos señalados en los artículos 5o.-E, 5o.-F y 33 de esta Ley.
+El impuesto se calculará por cada mes de calendario, salvo los casos señalados en los artículos 5o.-F y 33 de esta Ley.
 
-*Párrafo reformado DOF 11-12-2013*
+*Párrafo reformado DOF 11-12-2013, 12-11-2021*
 
 Los contribuyentes efectuarán el pago del impuesto mediante declaración que presentarán ante las oficinas autorizadas a más tardar el día 17 del mes siguiente al que corresponda el pago.
 
@@ -549,19 +568,9 @@ Tratándose de importación de bienes tangibles el pago se hará como lo estable
 
 #### Artículo 5o.-E.
 
-Los contribuyentes que ejerzan la opción a que se refiere el artículo 111 de la Ley del Impuesto sobre la Renta, durante el periodo que permanezcan en el régimen previsto en dicho artículo, en lugar de presentar mensualmente la declaración a que se refiere el artículo 5o.-D de esta Ley, deberán calcular el impuesto al valor agregado de forma bimestral por los periodos comprendidos de enero y febrero; marzo y abril; mayo y junio; julio y agosto; septiembre y octubre, y noviembre y diciembre de cada año y efectuar el pago del impuesto a más tardar el día 17 del mes siguiente al bimestre que corresponda, mediante declaración que presentarán a través de los sistemas que disponga el Servicio de Administración Tributaria en su página de Internet, excepto en el caso de importaciones de bienes en el que se estará a lo dispuesto en los artículos 28 y 33 de esta Ley, según se trate. Los pagos bimestrales tendrán el carácter de definitivos.
+(Se deroga).
 
-El pago bimestral será la diferencia entre el impuesto que corresponda al total de las actividades realizadas en el bimestre por el que se efectúa el pago, a excepción de las importaciones de bienes tangibles, y las cantidades correspondientes al mismo periodo por las que proceda el acreditamiento determinadas en los términos de esta Ley. En su caso, el contribuyente disminuirá del impuesto que corresponda al total de sus actividades, el impuesto que se le hubiere retenido en el bimestre de que se trate.
-
-Los contribuyentes a que se refiere el presente artículo que, en su caso, efectúen la retención a que se refiere el artículo 1o.-A de esta Ley, en lugar de enterar el impuesto retenido mensualmente mediante la declaración a que se refiere el penúltimo párrafo de dicho artículo, lo enterarán por los bimestres a que se refiere el primer párrafo de este artículo, conjuntamente con la declaración de pago prevista en el mismo o, en su defecto, a más tardar el día 17 del mes siguiente al bimestre que corresponda.
-
-Tratándose de contribuyentes que inicien actividades, en la declaración correspondiente al primer bimestre que presenten, deberán considerar únicamente los meses que hayan realizado actividades.
-
-Los contribuyentes a que se refiere este artículo, deberán cumplir la obligación prevista en la fracción III del artículo 112 de la Ley del Impuesto sobre la Renta, en lugar de llevar la contabilidad a que se refiere la fracción I del artículo 32 de esta Ley. Asimismo, podrán conservar y expedir comprobantes fiscales de conformidad con lo establecido en las fracciones II y IV del citado artículo 112.
-
-Asimismo, los contribuyentes a que se refiere el presente artículo, no estarán obligados a presentar las declaraciones informativas previstas en esta Ley, siempre que presenten la información de las operaciones con sus proveedores en el bimestre inmediato anterior, de conformidad con la fracción VIII del artículo 112 de la Ley del Impuesto sobre la Renta.
-
-*Artículo adicionado DOF 11-12-2013*
+*Artículo adicionado DOF 11-12-2013. Derogado DOF 12-11-2021*
 
 #### Artículo 5o.-F.
 
@@ -985,7 +994,9 @@ I. Inscribirse en el Registro Federal de Contribuyentes ante el Servicio de Admi
 
 II. Ofertar y cobrar, conjuntamente con el precio de sus servicios digitales, el impuesto al valor agregado correspondiente en forma expresa y por separado.
 
-III. Proporcionar al Servicio de Administración Tributaria la información sobre el número de servicios u operaciones realizadas en cada mes de calendario con los receptores ubicados en territorio nacional que reciban sus servicios, clasificadas por tipo de servicios u operaciones y su precio, así como el número de los receptores mencionados, y mantener los registros base de la información presentada. Dicha información se deberá presentar en forma trimestral por los periodos comprendidos de enero, febrero y marzo; abril, mayo y junio; julio, agosto y septiembre, y octubre, noviembre y diciembre, de cada año, mediante declaración electrónica a más tardar el día 17 del mes siguiente al que corresponda el trimestre.
+III. Proporcionar al Servicio de Administración Tributaria la información sobre el número de servicios u operaciones realizadas en cada mes de calendario con los receptores ubicados en territorio nacional que reciban sus servicios, clasificadas por tipo de servicios u operaciones y su precio, así como el número de los receptores mencionados, y mantener los registros base de la información presentada. Dicha información se deberá presentar de manera mensual, mediante declaración electrónica, a más tardar el día 17 del mes inmediato siguiente al mes que corresponda la información.
+
+*Fracción reformada DOF 12-11-2021*
 
 IV. Calcular en cada mes de calendario el impuesto al valor agregado correspondiente, aplicando la tasa del 16% a las contraprestaciones efectivamente cobradas en dicho mes y efectuar su pago mediante declaración electrónica que presentarán a más tardar el día 17 del mes siguiente de que se trate.
 
@@ -1031,7 +1042,9 @@ Cuando los servicios digitales a que se refiere el artículo 18-B de esta Ley se
 
 El incumplimiento de las obligaciones a que se refieren las fracciones I, VI y VII del artículo 18-D de esta Ley por los residentes en el extranjero sin establecimiento en México que proporcionen los servicios digitales previstos en el artículo 18-B del presente ordenamiento a receptores ubicados en territorio nacional, dará lugar a que se bloquee temporalmente el acceso al servicio digital del prestador de los servicios digitales que incumplió con las obligaciones mencionadas, bloqueo que se realizará por conducto de los concesionarios de una red pública de telecomunicaciones en México, hasta el momento en que dicho residente cumpla con las obligaciones omitidas.
 
-La sanción a que se refiere el párrafo anterior, también se aplicará cuando el residente en el extranjero omita realizar el pago del impuesto o el entero de las retenciones que, en su caso, deba realizar, así como la presentación de las declaraciones de pago e informativas a que se refieren los artículos 18-D, fracción IV, y 18-J, fracciones II, inciso b) y III de esta Ley durante tres meses consecutivos o durante dos periodos trimestrales consecutivos, tratándose de la declaración informativa a que se refiere la fracción III del artículo 18-D citado.
+La sanción a que se refiere el párrafo anterior también se aplicará cuando el residente en el extranjero omita realizar el pago del impuesto o el entero de las retenciones que, en su caso, deba realizar, así como la presentación de las declaraciones de pago e informativas a que se refieren los artículos 18-D, fracciones III y IV y 18-J, fracciones II, inciso b) y III de esta Ley durante tres meses consecutivos.
+
+*Párrafo reformado DOF 12-11-2021*
 
 Adicionalmente, cuando se presenten los supuestos a que se refiere el párrafo anterior, se cancelará la inscripción en el Registro Federal de Contribuyentes a que se refiere el artículo 18-D, fracción I, de esta Ley y se dará de baja de la lista referida en dicha disposición, tanto en la página de Internet del Servicio de Administración Tributaria como en el Diario Oficial de la Federación.
 
@@ -1209,7 +1222,9 @@ V.- Libros, periódicos y revistas.
 
 #### Artículo 21.
 
-Para los efectos de esta Ley, se entiende que se concede el uso o goce temporal de un bien tangible en territorio nacional, cuando en éste se encuentre el bien en el momento de su entrega material a quien va a realizar su uso o goce.
+Para los efectos de esta Ley, se entiende que se concede el uso o goce temporal de un bien tangible en territorio nacional, cuando en éste se realiza su uso o goce, con independencia del lugar de su entrega material o de la celebración del acto jurídico que le dé origen.
+
+*Artículo reformado DOF 12-11-2021*
 
 #### Artículo 22.
 
@@ -3283,21 +3298,33 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 **Transitorios**
 
-**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, con excepción de lo previsto en los artículos Cuarto, Quinto y Sexto del presente Decreto, que entrarán en vigor el 1 de agosto de 2021 y lo previsto en los artículos Séptimo y Octavo del presente Decreto entrarán en vigor en el ejercicio fiscal 2022.
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, con excepción de lo previsto en los artículos Cuarto, Quinto y Sexto del presente Decreto, que entrarán en vigor el 1 de septiembre de 2021 y lo previsto en los artículos Séptimo y Octavo del presente Decreto entrarán en vigor en el ejercicio fiscal 2022.
+
+*Artículo reformado DOF 31-07-2021*
 
 **Segundo.** Dentro de los 30 días naturales siguientes a la entrada en vigor del presente Decreto, la Secretaría del Trabajo y Previsión Social deberá expedir las disposiciones de carácter general a que se refiere el artículo 15, párrafo sexto, de la Ley Federal del Trabajo.
 
-**Tercero.** A la fecha de entrada en vigor del presente Decreto, las personas físicas o morales que presten servicios de subcontratación, deberán obtener el registro ante la Secretaría del Trabajo y Previsión Social que prevé el artículo 15 de la Ley Federal del Trabajo, en un plazo de 90 días naturales, contados a partir de la publicación de las disposiciones de carácter general a que se refiere el artículo 15, párrafo sexto, de dicha Ley.
+**Tercero.** A la fecha de entrada en vigor del presente Decreto, las personas físicas o morales que presten servicios de subcontratación, deberán obtener el registro ante la Secretaría del Trabajo y Previsión Social que prevé el artículo 15 de la Ley Federal del Trabajo, a más tardar el 1 de septiembre de 2021.
 
-**Cuarto.** Para fines de lo dispuesto en el párrafo tercero del artículo 41 de la Ley Federal del Trabajo, tratándose de empresas que operan bajo un régimen de subcontratación, no será requisito la transmisión de los bienes objeto de la empresa o establecimiento durante el plazo de 90 días naturales contados a partir de la entrada en vigor del presente Decreto, siempre que la persona contratista transfiera a la persona beneficiaria a los trabajadores en dicho plazo. En todo caso se deberán reconocer los derechos laborales, incluida su antigüedad, que se hubieran generado por el efecto de la relación de trabajo.
+*Artículo reformado DOF 31-07-2021*
 
-**Quinto.** Aquellos patrones que, en términos del segundo párrafo del artículo 75 de la Ley del Seguro Social, previo a la entrada en vigor del presente Decreto, hubiesen solicitado al Instituto Mexicano del Seguro Social la asignación de uno o más registros patronales por clase, de las señaladas en el artículo 73 de la Ley del Seguro Social, para realizar la inscripción de sus trabajadores a nivel nacional, contarán con un plazo de 90 días naturales contados a partir de la entrada en vigor de las presentes reformas legales para dar de baja dichos registros patronales y de ser procedente, solicitar al mencionado Instituto se le otorgue un registro patronal en términos de lo dispuesto por el Reglamento de la Ley del Seguro Social en materia de Afiliación, Clasificación de Empresas, Recaudación y Fiscalización.
+**Cuarto.** Para fines de lo dispuesto en el párrafo tercero del artículo 41 de la Ley Federal del Trabajo, tratándose de empresas que operan bajo un régimen de subcontratación, no será requisito la transmisión de los bienes objeto de la empresa o establecimiento hasta el 1 de septiembre de 2021, siempre que la persona contratista transfiera a la persona beneficiaria a los trabajadores en dicho plazo. En todo caso se deberán reconocer los derechos laborales, incluida su antigüedad, que se hubieran generado por el efecto de la relación de trabajo.
+
+*Artículo reformado DOF 31-07-2021*
+
+**Quinto.** Aquellos patrones que, en términos del segundo párrafo del artículo 75 de la Ley del Seguro Social, previo a la entrada en vigor del presente Decreto, hubiesen solicitado al Instituto Mexicano del Seguro Social la asignación de uno o más registros patronales por clase, de las señaladas en el artículo 73 de la Ley del Seguro Social, para realizar la inscripción de sus trabajadores a nivel nacional, tendrán hasta el 1 de septiembre de 2021 para dar de baja dichos registros patronales y de ser procedente, solicitar al mencionado Instituto se le otorgue un registro patronal en términos de lo dispuesto por el Reglamento de la Ley del Seguro Social en materia de Afiliación, Clasificación de Empresas, Recaudación y Fiscalización.
+
+*Párrafo reformado DOF 31-07-2021*
 
 Una vez concluido dicho plazo, aquellos registros patronales por clase que no hayan sido dados de baja, serán dados de baja por el Instituto Mexicano del Seguro Social.
 
-**Sexto.** Las personas físicas o morales que presten servicios especializados o ejecuten obras especializadas, deberán empezar a proporcionar la información a que se refieren las fracciones I y II del artículo 15 A de la Ley del Seguro Social, dentro del plazo de 90 días naturales contados a partir de la entrada en vigor del presente Decreto. La información a que se refiere la fracción III del citado artículo deberá ser presentada, una vez que la Secretaría del Trabajo y Previsión Social ponga a disposición de dichas personas, el mecanismo para la obtención del documento de referencia.
+**Sexto.** Las personas físicas o morales que presten servicios especializados o ejecuten obras especializadas, deberán empezar a proporcionar la información a que se refieren las fracciones I y II del artículo 15 A de la Ley del Seguro Social, y tendrán hasta el 1 de septiembre de 2021 para proporcionarla. La información a que se refiere la fracción III del citado artículo deberá ser presentada, una vez que la Secretaría del Trabajo y Previsión Social ponga a disposición de dichas personas, el mecanismo para la obtención del documento de referencia.
 
-**Séptimo.** Para efectos de la Ley del Seguro Social, durante los 90 días naturales siguientes a la entrada en vigor de la presente reforma, se considerará como sustitución patronal la migración de trabajadores de las empresas que operaban bajo el régimen de subcontratación laboral, siempre y cuando la empresa destino de los trabajadores reconozca sus derechos laborales, incluyendo la antigüedad de los mismos y los riesgos de trabajo terminados, ante las instancias legales correspondientes.
+*Artículo reformado DOF 31-07-2021*
+
+**Séptimo.** Para efectos de la Ley del Seguro Social, desde la entrada en vigor de la presente reforma y hasta el 1 de septiembre de 2021, se considerará como sustitución patronal la migración de trabajadores de las empresas que operaban bajo el régimen de subcontratación laboral, siempre y cuando la empresa destino de los trabajadores reconozca sus derechos laborales, incluyendo la antigüedad de los mismos y los riesgos de trabajo terminados, ante las instancias legales correspondientes.
+
+*Párrafo reformado DOF 31-07-2021*
 
 En estos supuestos aplicarán las siguientes reglas, para efectos de la determinación de la clase, fracción y prima del Seguro de Riesgos de Trabajo:
 
@@ -3328,3 +3355,39 @@ Las personas físicas o morales que presten servicios especializados o ejecuten 
 Ciudad de México, a 20 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Julieta Macías Rábago, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 23 de abril de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman los Artículos Transitorios Primero, Tercero, Cuarto, Quinto, Sexto y Séptimo del "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Trabajo; de la Ley del Seguro Social; de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores; del Código Fiscal de la Federación; de la Ley del Impuesto sobre la Renta; de la Ley del Impuesto al Valor Agregado; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley Reglamentaria de la Fracción XIII Bis del Apartado B, del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Subcontratación Laboral", publicado el 23 de abril de 2021.
+
+*Publicado en el Diario Oficial de la Federación el 31 de julio de 2021*
+
+**Artículo Único.-** Se reforman los Artículos Transitorios Primero, Tercero, Cuarto, Quinto, Sexto y Séptimo del “Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Trabajo; de la Ley del Seguro Social; de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores; del Código Fiscal de la Federación; de la Ley del Impuesto sobre la Renta; de la Ley del Impuesto al Valor Agregado; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley Reglamentaria de la Fracción XIII Bis del Apartado B, del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Subcontratación Laboral”, publicado en el Diario Oficial de la Federación el 23 de abril de 2021, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 30 de julio de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. María Guadalupe Díaz Avilez, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en Culiacán, Sinaloa, a 30 de julio de 2021.- Andrés Manuel López Obrador.- Rúbrica.
+
+La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto al Valor Agregado, de la Ley del Impuesto Especial sobre Producción y Servicios, de la Ley Federal del Impuesto sobre Automóviles Nuevos, del Código Fiscal de la Federación y otros ordenamientos.
+
+*Publicado en el Diario Oficial de la Federación el 12 de noviembre de 2021*
+
+LEY DEL IMPUESTO AL VALOR AGREGADO
+
+**Artículo Tercero.** Se reforman los artículos 2o.-A, fracción I, inciso b), primer párrafo; 5o., fracciones II, primer párrafo, V, incisos b), c) y d), en su primer párrafo y sus numerales 2 y 3, primer párrafo, y VI, segundo párrafo; 5o.-D, primer párrafo; 18-D, fracción III; 18-H BIS, segundo párrafo, y 21; se adicionan los artículos 2o.-A, fracción I, con un inciso j), y 4o.-A, y se deroga el artículo 5o.-E, de la Ley del Impuesto al Valor Agregado, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el 1 de enero de 2022. Los procedimientos iniciados con anterioridad a la entrada en vigor del presente Decreto, deberán substanciarse y resolverse en términos de las disposiciones vigentes hasta el 31 de diciembre de 2021.
+
+Ciudad de México, a 26 de octubre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de noviembre de 2021.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
