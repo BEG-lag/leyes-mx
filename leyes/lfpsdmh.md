@@ -3,12 +3,11 @@ title: Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de
 abbreviation: LFPSDMH
 slug: lfpsdmh
 published_dof: 2016-01-12
-last_reform_dof: 2021-02-19
+last_reform_dof: 2021-11-12
 articles: 24
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPSDMH_190221.doc
-archived: https://web.archive.org/web/20210422201317/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPSDMH_190221.doc
-source_sha256: 330abd7f95ed1cbd8a5695f08232f36b4bbc58a12530e506ec23b73be85b8ef5
-retrieved: 2021-04-22
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPSDMH.doc
+source_sha256: 599eaec4a4b170d1288c196b5bb725d1ad1b5c2ce83ad00a3dcd28e7ab5fc291
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfpsdmh.htm
 history_since: 2016-01-12
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 12 de enero de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-02-2021
+Última reforma publicada DOF 12-11-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -307,11 +306,15 @@ La información o datos sobre el funcionamiento de las operaciones, instalacione
 
 **Tercero.-** A partir de la entrada en vigor de este Decreto, para el caso en que la Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos contemple una descripción legal de una conducta delictiva que en el anterior Código Penal Federal o Código Fiscal de la Federación se contemplaba como delito y por virtud de las presentes reformas, se denomina, penaliza o agrava de forma diversa, siempre y cuando las conductas y los hechos respondan a la descripción que ahora se establecen, se estará a lo siguiente:
 
-I. En los procesos incoados, en los que aún no se formulen conclusiones acusatorias el Ministerio Público de la Federación las formulará de conformidad con la traslación del tipo que resulte;
+I. [En los procesos incoados, en los que aún no se formulen conclusiones acusatorias el Ministerio Público de la Federación las formulará de conformidad con la traslación del tipo que resulte;]
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 18-05-2021*
 
 II. En los procesos pendientes de dictarse sentencia en primera y segunda instancia, el juez o el Tribunal, respectivamente podrán efectuar la traslación del tipo de conformidad con la conducta que se haya probado y sus modalidades; y
 
-III. La autoridad ejecutora al aplicar alguna modalidad de beneficio para el sentenciado, considerará las penas que se hayan impuesto, en función de la traslación del tipo, según las modalidades correspondientes.
+III. [La autoridad ejecutora al aplicar alguna modalidad de beneficio para el sentenciado, considerará las penas que se hayan impuesto, en función de la traslación del tipo, según las modalidades correspondientes.]
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 18-05-2021*
 
 **Cuarto.-** Las sanciones pecuniarias previstas en la Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos deberán adecuarse, en su caso, a la unidad de medida y actualización equivalente que por ley se prevea en el sistema penal mexicano.
 
@@ -353,9 +356,9 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 **Segundo.** Las reformas a los artículos 28, fracción I; 81, fracción XXV; 82, fracción XXV; la derogación del artículo 111, fracción VII, y la adición del artículo 111 Bis, del Código Fiscal de la Federación, entrarán en vigor a los 30 días de la publicación del presente Decreto en el Diario Oficial de la Federación.
 
-**Tercero.** Las obligaciones derivadas de la reforma al artículo 28, fracción I, apartado B del Código Fiscal de la Federación, deberán cumplirse una vez que surtan efectos las autorizaciones que emita el Servicio de Administración Tributaria en términos de dicho precepto. Para tales efectos, el Servicio de Administración Tributaria dará a conocer en su página de Internet el momento en que surtan efectos las autorizaciones referidas. Las reglas de carácter general a que se refiere la citada disposición, deberán emitirse a más tardar 90 días de la publicación del presente Decreto en el Diario Oficial de la Federación.
+**Tercero.** (Se deroga).
 
-Para efectos de la emisión de las reglas relativas a los controles volumétricos y los dictámenes emitidos por los laboratorios de prueba o ensayo a que se refiere el artículo 28, fracción I, apartado B, segundo párrafo del Código Fiscal de la Federación, el Servicio de Administración Tributaria deberá coordinarse con la Comisión Reguladora de Energía.
+*Artículo derogado DOF 12-11-2021*
 
 **Cuarto.** A partir de la entrada en vigor del presente Decreto, quedan sin efecto las disposiciones que contravengan las modificaciones al artículo 108 de la Ley Aduanera.
 
@@ -390,3 +393,65 @@ A las personas que hayan cometido un delito de los contemplados en el presente D
 Ciudad de México, a 18 de febrero de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Julieta Macías Rábago, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 19 de febrero de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 13/2016 y su acumulada 14/2016.
+
+*Publicada en el Diario Oficial de la Federación el 18 de mayo de 2021*
+
+ACCIÓN DE INCONSTITUCIONALIDAD 13/2016 y su acumulada 14/2016
+
+PROMOVENTE: EL instituto nacional de transparencia, acceso a la información y protección de datos personales y LA comisión nacional de los derechos humanos
+
+PONENTE: ministra NORMA LUCIA PIÑA HERNÁNDEZ
+
+SECRETARIOS: ricardo garcía de la rosa, RICARDO MONTERROSAS CASTORENA Y ALEJANDRO GONZÁLEZ PIÑA.
+
+Ciudad de México. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente a la sesión del veinticinco de febrero de dos mil veinte.
+
+VISTOS, para resolver los expedientes relativos a las acciones de inconstitucionalidad identificadas al rubro; y,
+
+RESULTANDO:
+
+……..
+
+CONSIDERANDO:
+
+……..
+
+Por lo expuesto y fundado, se resuelve:
+
+**PRIMERO.** Es procedente y parcialmente fundada la presente acción de inconstitucionalidad 13/2016 y su acumulada 14/2016.
+
+**SEGUNDO.** Se desestima la acción de inconstitucionalidad 14/2016, promovida por la Comisión Nacional de los Derechos Humanos, respecto del artículo 4, párrafo segundo, de la Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos, expedida mediante Decreto publicado en el Diario Oficial de la Federación el doce de enero de dos mil dieciséis.
+
+**TERCERO.** Se reconoce la validez de los artículos 10, 23 y transitorio tercero, fracción II, de la Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos, expedida mediante Decreto publicado en el Diario Oficial de la Federación el doce de enero de dos mil dieciséis, de conformidad con lo establecido en el considerando quinto de esta decisión.
+
+**CUARTO.** Se declara la invalidez del artículo transitorio tercero, fracciones I y III, de la Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos, expedida mediante Decreto publicado en el Diario Oficial de la Federación el doce de enero de dos mil dieciséis, en atención a lo dispuesto en el considerando quinto de esta determinación, la cual surtirá sus efectos retroactivos al trece de enero de dos mil dieciséis, a partir de la notificación de los puntos resolutivos de esta sentencia al Congreso de la Unión, en los términos precisados en el considerando sexto de esta ejecutoria.
+
+**QUINTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese. Haciéndolo por medio de oficio a las partes y, en su oportunidad, archívese el expediente como asunto concluido.
+
+………
+
+Firman el señor Ministro Presidente y la señora Ministra Ponente con el Secretario General de Acuerdos que autoriza y da fe.
+
+El Presidente, Ministro Arturo Zaldívar Lelo de Larrea.- Firmado electrónicamente.- La Ponente, Ministra Norma Lucía Piña Hernández.- Firmado electrónicamente.- El Secretario General de Acuerdos, Licenciado Rafael Coello Cetina.- Firmado electrónicamente.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de cincuenta y cuatro fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 13/2016 y su acumulada 14/2016, promovidas, respectivamente, por el Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales y la Comisión Nacional de los Derechos Humanos, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veinticinco de febrero de dos mil veinte y se expide para que obre en el expediente impreso respectivo.- Ciudad de México, a veintiséis de agosto de dos mil veinte.- Rúbrica.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, CERTIFICA: Que esta fotocopia constante de cincuenta y cinco fojas útiles en las que se cuenta esta certificación, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción inconstitucionalidad 13/2016 y su acumulada 14/2016, promovidas por el Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales y por la Comisión Nacional de los Derechos Humanos, dictada por el Pleno de este Alto Tribunal en su sesión del veinticinco de febrero de dos mil veinte. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a veintidós de abril de dos mil veintiuno.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto al Valor Agregado, de la Ley del Impuesto Especial sobre Producción y Servicios, de la Ley Federal del Impuesto sobre Automóviles Nuevos, del Código Fiscal de la Federación y otros ordenamientos.
+
+*Publicado en el Diario Oficial de la Federación el 12 de noviembre de 2021*
+
+Artículo Decimosegundo. Se deroga el artículo transitorio Tercero del Decreto por el que se reforman, adicionan y derogan diversas disposiciones del Código Fiscal de la Federación, de la Ley Aduanera, del Código Penal Federal y de la Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos, publicado en el Diario Oficial de la Federación el 1 de junio de 2018.
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el 1 de enero de 2022. Los procedimientos iniciados con anterioridad a la entrada en vigor del presente Decreto, deberán substanciarse y resolverse en términos de las disposiciones vigentes hasta el 31 de diciembre de 2021.
+
+Ciudad de México, a 26 de octubre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de noviembre de 2021.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
