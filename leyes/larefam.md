@@ -3,12 +3,12 @@ title: Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Naci
 abbreviation: LAREFAM
 slug: larefam
 published_dof: 2003-10-30
-last_reform_dof: 2020-04-15
+last_reform_dof: 2021-11-22
 articles: 78
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/22_150420.doc
-archived: https://web.archive.org/web/20200720020356/http://www.diputados.gob.mx:80/LeyesBiblio/doc/22_150420.doc
-source_sha256: ccbc3105c4599f1d9285993826425e040c21d6037ffd39f12a7985a672ab995d
-retrieved: 2020-07-20
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LAREFAM.doc
+archived: https://web.archive.org/web/20220404202128/http://www.diputados.gob.mx/LeyesBiblio/doc/LAREFAM.doc
+source_sha256: 34675d65d9c5960a157d7b637e5d717ba161bb9c5495fed49e1888669e2cee80
+retrieved: 2022-04-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/larefam.htm
 history_since: 2003-10-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de octubre de 2
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 15-04-2020
+Última reforma publicada DOF 22-11-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -221,29 +221,33 @@ Para participar en los concursos de selección, los Oficiales deberán satisface
 
 I. Tener como mínimo el tiempo de servicios que se expresa a continuación:
 
-a. Subtenientes: 6 años;
+a. Subtenientes: 5 años;
 
-b. Tenientes: 9 años;
+b. Tenientes: 8 años;
 
-c. Capitanes Segundos: 12 años, y
+c. Capitanes Segundos: 10 años, y
 
-d. Capitanes Primeros: 15 años.
+d. Capitanes Primeros: 13 años.
+
+*Fracción reformada DOF 22-11-2021*
 
 II. Tener en el grado que ostente una antigüedad mínima de:
 
-a. Subtenientes: 3 años;
+a. Subtenientes: 2 años;
 
-b. Subtenientes que hayan obtenido su grado conforme a la fracción III del artículo 9 de esta Ley o que hayan egresado de otras Instituciones Educativas Militares con estudios de tipo Superior de Nivel Licenciatura: 2 años;
+*Inciso reformado DOF 22-11-2021*
 
-*Inciso adicionado DOF 01-06-2011*
+b. Subtenientes que hayan obtenido su grado conforme a la fracción III del artículo 9 de esta Ley o que hayan egresado de otras Instituciones Educativas Militares con estudios de tipo Superior de Nivel Licenciatura: 1 año;
+
+*Inciso adicionado DOF 01-06-2011. Reformado DOF 22-11-2021*
 
 c. Tenientes: 3 años;
 
 *Inciso recorrido DOF 01-06-2011*
 
-d. Capitanes Segundos: 3 años, y
+d. Capitanes Segundos: 2 años, y
 
-*Inciso recorrido DOF 01-06-2011*
+*Inciso recorrido DOF 01-06-2011. Reformado DOF 22-11-2021*
 
 e. Capitanes Primeros: 3 años.
 
@@ -345,11 +349,15 @@ VII. No encontrarse en alguno de los supuestos previstos en el artículo 35 de e
 
 Los Subtenientes egresados de las Instituciones Educativas Militares o Cursos de Formación de Oficiales o que hayan obtenido su grado en términos de la fracción III del artículo 9 de esta Ley, podrán participar por una sola ocasión en la Promoción Especial para ascender al grado de Teniente, en los casos siguientes:
 
-A. Una vez cumplidos dos años de su egreso, para el personal cuyos estudios tengan una duración de cuatro años, o tres si la duración de éstos fue de tres años.
+A. Una vez cumplido un año de su egreso, para el personal cuyos estudios tengan una duración de cuatro años, o dos si la duración de éstos fue de tres años.
+
+*Párrafo reformado DOF 22-11-2021*
 
 Lo anterior, siempre que hayan servido durante ese tiempo en las unidades del Ejército ejerciendo el mando o en unidades de vuelo de la Fuerza Aérea, si se trata de Pilotos Aviadores; tratándose de Oficiales de servicio, en los Servicios Orgánicos de las Unidades del Ejército, de unidades de vuelo de la Fuerza Aérea o en unidades de sus Servicios no encuadradas; y, en aquellos Servicios en que no existan unidades organizadas, desempeñando actividades militares propias de su especialidad.
 
-B. Una vez cumplidos dos años de antigüedad en el grado, del ascenso obtenido conforme a la fracción III del artículo 9 de esta Ley.
+B. Una vez cumplido un año de antigüedad en el grado, del ascenso obtenido conforme a la fracción III del artículo 9 de esta Ley.
+
+*Párrafo reformado DOF 22-11-2021*
 
 En todo caso, el personal al que se refiere este artículo también deberá reunir los requisitos siguientes:
 
@@ -367,9 +375,13 @@ IV. No encontrarse en alguno de los supuestos previstos en el artículo 35 de es
 
 Para participar en los concursos de selección para el ascenso de Mayor a Teniente Coronel, se deberán satisfacer los requisitos siguientes:
 
-I. Tener como mínimo 19 años de tiempo de servicio;
+I. Tener como mínimo 16 años de tiempo de servicio;
 
-II. Tener como mínimo cuatro años de antigüedad en el grado;
+*Fracción reformada DOF 22-11-2021*
+
+II. Tener como mínimo tres años de antigüedad en el grado;
+
+*Fracción reformada DOF 22-11-2021*
 
 III. Haber prestado sus servicios en ese grado en la forma siguiente:
 
@@ -519,19 +531,37 @@ VII. Secretario Adjunto: Jefe de la Sección de Recursos Humanos del Estado Mayo
 
 Para poder participar en la Promoción Superior se deberá contar como mínimo a la fecha de ascenso con:
 
-I. Cuatro años de antigüedad en el grado, y
+I. Cuatro años de antigüedad en el grado;
 
 II. Los tiempos de servicios siguientes:
 
-a. Tenientes Coroneles: 23 años;
+a. Tenientes Coroneles: 20 años;
 
-b. Coroneles: 27 años;
+b. Coroneles: 24 años;
 
-c. Generales Brigadieres o de Grupo: 31 años, y
+c. Generales Brigadieres o de Grupo: 28 años, y
 
-d. Generales de Brigada o de Ala: 35 años.
+d. Generales de Brigada o de Ala: 32 años.
 
-Además de los requisitos señalados en el artículo 8 de la presente Ley.
+III. Buena conducta militar y civil;
+
+IV. Buena salud.
+
+La Secretaría podrá considerar en la convocatoria respectiva la participación de personal que se ubique en alguna de las hipótesis previstas en el artículo 226 Bis de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas. En este supuesto, el personal que participe deberá cumplir con las condiciones siguientes:
+
+a. Su condición de salud no haya requerido cambio de arma a servicio en términos del citado numeral;
+
+b. Lo solicite por escrito, y
+
+c. No se trate del padecimiento previsto en el numeral 13 del artículo 226 Bis de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas;
+
+V. Un índice de masa corporal inferior a 28.00;
+
+VI. Aprobación en los cursos de formación, capacitación, de perfeccionamiento o superiores y demás que estatuya la normativa vigente en materia de educación militar para el grado inmediato superior, y
+
+VII. Aptitud profesional y capacidad física.
+
+*Artículo reformado DOF 22-11-2021*
 
 #### ARTÍCULO 35.
 
@@ -998,3 +1028,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 12 de marzo de 2020.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Primo Dothé Mata, Secretario.- Dip. Julieta Macías Rábago, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 7 de abril de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 18, 19, 20 y 34 de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 22 de noviembre de 2021*
+
+**Artículo Único.-** Se reforman los artículos 18, fracciones I y II, incisos a, b, y d; 19, Apartados A, primer párrafo, y B; 20, fracciones I y II y 34, de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se derogan todas las disposiciones que se opongan a lo establecido en el presente Decreto.
+
+Ciudad de México, a 14 de octubre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Jessica María Guadalupe Ortega de la Cruz, Secretaria.- Sen. María Celeste Sánchez Sugía, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de noviembre de 2021.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
