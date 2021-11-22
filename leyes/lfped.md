@@ -3,12 +3,12 @@ title: Ley Federal para Prevenir y Eliminar la Discriminación
 abbreviation: LFPED
 slug: lfped
 published_dof: 2003-06-11
-last_reform_dof: 2021-05-20
+last_reform_dof: 2021-11-22
 articles: 112
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/262_200521.doc
-archived: https://web.archive.org/web/20210819193432/http://www.diputados.gob.mx/LeyesBiblio/doc/262_200521.doc
-source_sha256: 145fc8cd3df342a7200ca3284acad2c902d8900f44fbab74d73b6409ee467a1a
-retrieved: 2021-08-19
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPED.doc
+archived: https://web.archive.org/web/20220404202140/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPED.doc
+source_sha256: 8e0159375d5862fbb915a0098f5ebb648e2fa30b4fd8f058df6389e0024a07b0
+retrieved: 2022-04-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfped.htm
 history_since: 2003-06-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 22-11-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -113,13 +113,9 @@ En la aplicación de la presente Ley intervendrán los poderes públicos federal
 
 #### Artículo 9.
 
-(Se deroga el anterior párrafo primero y se recorren los demás en su orden)
-
-*Párrafo derogado DOF 20-03-2014*
-
 Con base en lo establecido en el artículo primero constitucional y el artículo 1, párrafo segundo, fracción III de esta Ley se consideran como discriminación, entre otras:
 
-*Párrafo reformado DOF 20-03-2014*
+*Párrafo reformado y recorrido DOF 20-03-2014*
 
 I. Impedir el acceso o la permanencia a la educación pública o privada, así como a becas e incentivos en los centros educativos;
 
@@ -221,13 +217,19 @@ XXXII. Estigmatizar y negar derechos a personas con VIH/SIDA;
 
 *Fracción adicionada DOF 20-03-2014*
 
-XXXIII. Implementar o ejecutar políticas públicas, programas u otras acciones de gobierno que tengan un impacto desventajoso en los derechos de las personas, y
+XXXIII. Implementar o ejecutar políticas públicas, programas u otras acciones de gobierno que tengan un impacto desventajoso en los derechos de las personas;
 
-*Fracción adicionada DOF 20-03-2014*
+*Fracción adicionada DOF 20-03-2014. Reformada DOF 22-11-2021*
 
-XXXIV. En general cualquier otro acto u omisión discriminatorio en términos del artículo 1, párrafo segundo, fracción III de esta Ley.
+XXXIV. Prohibir, limitar o restringir el acto de amamantar en espacios públicos, y
 
-*Fracción reformada y recorrida DOF 20-03-2014*
+*Fracción adicionada DOF 22-11-2021*
+
+XXXV. En general cualquier otro acto u omisión discriminatorio en términos del artículo 1, párrafo segundo, fracción III de esta Ley.
+
+*Fracción reformada y recorrida DOF 20-03-2014. Recorrida DOF 22-11-2021*
+
+*Reforma DOF 20-03-2014: Derogó del artículo el entonces párrafo primero*
 
 ## CAPÍTULO III · MEDIDAS POSITIVAS Y COMPENSATORIAS A FAVOR DE LA IGUALDAD DE OPORTUNIDADES
 
@@ -1736,3 +1738,19 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción XXXIV al artículo 9 de la Ley Federal para Prevenir y Eliminar la Discriminación.
+
+*Publicado en el Diario Oficial de la Federación el 22 de noviembre de 2021*
+
+**Artículo Único.-** Se adiciona una fracción XXXIV, recorriéndose la actual en su orden, al artículo 9 de la Ley Federal para Prevenir y Eliminar la Discriminación, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 12 de octubre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de noviembre de 2021.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
