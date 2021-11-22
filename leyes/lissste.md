@@ -3,12 +3,12 @@ title: Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores d
 abbreviation: LISSSTE
 slug: lissste
 published_dof: 2007-03-31
-last_reform_dof: 2021-05-20
+last_reform_dof: 2021-11-22
 articles: 258
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_200521.doc
-archived: https://web.archive.org/web/20210820083719/http://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_200521.doc
-source_sha256: dfcc5ef06a6a73dadd730a68d6904582207ffc343bc0acdeddffa1b92272aa5c
-retrieved: 2021-08-20
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc
+archived: https://web.archive.org/web/20221006212843/https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc
+source_sha256: 0ddc15559235b09a3a0d1fa51cbbad9b9ff0252a7788cbf32ff1816c99927a5a
+retrieved: 2022-10-06
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissste.htm
 history_since: 2007-03-31
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 22-11-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -344,6 +344,10 @@ El Instituto se reserva la facultad de verificar la información recibida. En ca
 Cuando las Dependencias y Entidades sujetas a los regímenes de esta Ley no enteren las Cuotas, Aportaciones y Descuentos dentro del plazo establecido, deberán cubrir a partir de la fecha en que éstas se hicieren exigibles en favor del Instituto o, tratándose del seguro de retiro, cesantía en edad avanzada y vejez, en favor del Trabajador, intereses moratorios a razón de uno punto veinticinco veces la tasa de los Certificados de la Tesorería de la Federación con vencimiento a veintiocho días. Asimismo, deberán cubrir la actualización de dichas Cuotas, Aportaciones y Descuentos, en los términos establecidos en el Código Fiscal de la Federación.
 
 Los titulares de las Dependencias y Entidades, sus oficiales mayores o equivalentes, y los servidores públicos encargados de realizar las retenciones y Descuentos serán responsables en los términos de Ley, de los actos y omisiones que resulten en perjuicio de la Dependencia o Entidad para la que laboren, del Instituto, de los Trabajadores o Pensionados, independientemente de la responsabilidad civil, penal o administrativa en que incurran.
+
+La omisión de enterar ante el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado las cuotas, aportaciones, cuotas sociales o descuentos que se realicen al salario de los trabajadores constituye una falta administrativa grave, la cual será sancionada en términos de la Ley General de Responsabilidades Administrativas.
+
+*Párrafo adicionado DOF 22-11-2021*
 
 Las omisiones y diferencias que resultaren con motivo de los pagos efectuados, el Instituto las notificará a las Dependencias y Entidades, debiendo éstas efectuar la aclaración o el pago, dentro de los diez días hábiles siguientes a la fecha de la notificación, en caso contrario, deberán pagar la actualización y recargos a que se refiere este artículo.
 
@@ -3452,3 +3456,21 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se adicionan diversas disposiciones de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional y de la Ley General de Responsabilidades Administrativas.
+
+*Publicado en el Diario Oficial de la Federación el 22 de noviembre de 2021*
+
+**Artículo Primero.** Se adiciona un párrafo tercero al artículo 22 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Ejecutivo Federal, en un plazo de ciento ochenta días, a partir de la entrada en vigor del presente Decreto, realizará las modificaciones reglamentarias necesarias para la observancia de lo dispuesto en el presente Decreto.
+
+Ciudad de México, a 14 de octubre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. María Celeste Sánchez Sugía, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de noviembre de 2021.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
