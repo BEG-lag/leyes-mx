@@ -3,12 +3,12 @@ title: Ley del Impuesto Especial sobre Producción y Servicios
 abbreviation: LIEPS
 slug: lieps
 published_dof: 1980-12-30
-last_reform_dof: 2020-12-24
+last_reform_dof: 2021-12-23
 articles: 67
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/78_241220.doc
-archived: https://web.archive.org/web/20210422192124/http://www.diputados.gob.mx/LeyesBiblio/doc/78_241220.doc
-source_sha256: 3031de1cf8073d8d91b21940ff64b47810f9382723cc5ae036b9b18f131888e8
-retrieved: 2021-04-22
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIEPS.doc
+archived: https://web.archive.org/web/20220404202120/http://www.diputados.gob.mx/LeyesBiblio/doc/LIEPS.doc
+source_sha256: 9d81084db74ae7772c694f99c5ea911e725765508d9c01f03be52fa43ef83933
+retrieved: 2022-04-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lieps.htm
 history_since: 2005-12-23
 ---
@@ -19,11 +19,11 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-12-2019
+Última reforma publicada DOF 12-11-2021
 
-Cuotas actualizadas por Acuerdo DOF 24-12-2020
+Cuotas actualizadas por Acuerdo DOF 23-12-2021
 
-Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
 JOSE LOPEZ PORTILLO, Presidente Constitucional de los Estados Mexicanos, a sus habitantes, sabed:
 
@@ -103,9 +103,11 @@ C) Tabacos labrados:
 
 *Numeral adicionado DOF 27-12-2006*
 
-Adicionalmente a las tasas establecidas en este numeral, se pagará una cuota de \$0.5108 por cigarro enajenado o importado. Para los efectos de esta Ley se considera que el peso de un cigarro equivale a 0.75 gramos de tabaco, incluyendo el peso de otras sustancias con que esté mezclado el tabaco.
+Adicionalmente a las tasas establecidas en este numeral, se pagará una cuota de \$0.5484 por cigarro enajenado o importado. Para los efectos de esta Ley se considera que el peso de un cigarro equivale a 0.75 gramos de tabaco, incluyendo el peso de otras sustancias con que esté mezclado el tabaco.
 
-*Párrafo adicionado DOF 27-11-2009. Reformado DOF 19-11-2010. Cuota actualizada por acuerdo DOF 24-12-2019, 24-12-2020*
+*Párrafo adicionado DOF 27-11-2009. Reformado DOF 19-11-2010*
+
+Cuota del párrafo actualizada por acuerdo DOF 24-12-2019, 24-12-2020, 23-12-2021
 
 Tratándose de los tabacos labrados no considerados en el párrafo anterior, con excepción de puros y otros tabacos labrados hechos enteramente a mano, se aplicará la cuota mencionada en dicho párrafo al resultado de dividir el peso total de los tabacos labrados enajenados o importados, entre 0.75. Para tal efecto se deberá incluir el peso de otras sustancias con que esté mezclado el tabaco. No se deberá considerar el filtro ni el papel o cualquier otra sustancia que no contenga tabaco, con el que estén envueltos los referidos tabacos labrados.
 
@@ -119,25 +121,25 @@ D) Combustibles automotrices:
 
 1\. Combustibles fósiles Cuota Unidad de medida
 
-a. Gasolina menor a 91 octanos 5.1148 pesos por litro.
+a. Gasolina menor a 91 octanos 5.4917 pesos por litro.
 
-Cuota del inciso actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018. Reformado DOF 09-12-2019.
+*Inciso reformado DOF 09-12-2019*
 
-Cuota actualizada por acuerdo DOF 24-12-2019, 24-12-2020
+Cuota del inciso actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021
 
-b. Gasolina mayor o igual a 91 octanos 4.3192 pesos por litro.
+b. Gasolina mayor o igual a 91 octanos 4.6375 pesos por litro.
 
-Cuota del inciso actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018. Reformado DOF 09-12-2019.
+*Inciso reformado DOF 09-12-2019*
 
-Cuota actualizada por acuerdo DOF 24-12-2019, 24-12-2020
+Cuota del inciso actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021
 
-c. Diésel 5.6212 pesos por litro.
+c. Diésel 6.0354 pesos por litro.
 
-Cuota del inciso actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020
+Cuota del inciso actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021
 
-2\. Combustibles no fósiles 4.3192 pesos por litro.
+2\. Combustibles no fósiles 4.6375 pesos por litro.
 
-Cuota del numeral actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2020
+Cuota del numeral actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2020, 23-12-2021
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción en que corresponda a dichas fracciones respecto de la unidad de medida.
 
@@ -148,6 +150,10 @@ Las cantidades señaladas en el presente inciso, se actualizarán anualmente y e
 Cuando los bienes a que se refiere este inciso estén mezclados, la cuota se calculará conforme a la cantidad que en la mezcla tenga cada combustible. Tratándose de la importación o enajenación de dichas mezclas, los contribuyentes deberán consignar la cantidad de cada uno de los combustibles que se contengan en la mezcla en el pedimento de importación o en el comprobante fiscal, según corresponda.
 
 *Párrafo adicionado DOF 09-12-2019*
+
+Cuando la autoridad aduanera o fiscal, en ejercicio de sus facultades de comprobación, detecte que por las características de la mercancía que se introduce o pretende introducir a territorio nacional, se trata de los bienes a que se refiere este inciso, respecto de los cuales se ha omitido el pago total o parcial del impuesto a que se refiere el presente inciso, se aplicará la cuota que corresponda según el tipo de combustible de que se trate, sin perjuicio de las sanciones administrativas y penales que sean procedentes.
+
+*Párrafo adicionado DOF 12-11-2021*
 
 *Inciso reformado DOF 18-11-2015*
 
@@ -161,9 +167,9 @@ F) Bebidas energetizantes, así como concentrados, polvos y jarabes para prepara
 
 G) Bebidas saborizadas; concentrados, polvos, jarabes, esencias o extractos de sabores, que al diluirse permitan obtener bebidas saborizadas; y jarabes o concentrados para preparar bebidas saborizadas que se expendan en envases abiertos utilizando aparatos automáticos, eléctricos o mecánicos, siempre que los bienes a que se refiere este inciso contengan cualquier tipo de azúcares añadidos.
 
-La cuota aplicable será de \$1.3036 por litro. Tratándose de concentrados, polvos, jarabes, esencias o extractos de sabores, el impuesto se calculará tomando en cuenta el número de litros de bebidas saborizadas que, de conformidad con las especificaciones del fabricante, se puedan obtener.
+La cuota aplicable será de \$1.3996 por litro. Tratándose de concentrados, polvos, jarabes, esencias o extractos de sabores, el impuesto se calculará tomando en cuenta el número de litros de bebidas saborizadas que, de conformidad con las especificaciones del fabricante, se puedan obtener.
 
-Cuota del párrafo actualizada por Resolución Miscelánea Fiscal DOF 29-12-2017. Cuota actualizada por acuerdo DOF 24-12-2019, 24-12-2020
+Cuota del párrafo actualizada por Resolución Miscelánea Fiscal DOF 29-12-2017. Cuota actualizada por acuerdo DOF 24-12-2019, 24-12-2020, 23-12-2021
 
 Lo dispuesto en este inciso también será aplicable a los bienes mencionados en el inciso F) de esta fracción, cuando contengan azúcares añadidos, en adición al impuesto establecido en dicho inciso F).
 
@@ -177,18 +183,18 @@ H) Combustibles Fósiles Cuota Unidad de medida
 
 |   |   |   |
 |---|---|---|
-| 1\. Propano | 7.7291 | centavos por litro. |
-| 2\. Butano | 10.0023 | centavos por litro. |
-| 3\. Gasolinas y gasavión | 13.5569 | centavos por litro. |
-| 4\. Turbosina y otros kerosenos | 16.1918 | centavos por litro. |
-| 5\. Diesel | 16.4501 | centavos por litro. |
-| 6\. Combustóleo | 17.5558 | centavos por litro. |
-| 7\. Coque de petróleo | 20.3767 | pesos por tonelada. |
-| 8\. Coque de carbón | 47.7695 | pesos por tonelada. |
-| 9\. Carbón mineral | 35.9692 | pesos por tonelada. |
-| 10\. Otros combustibles fósiles | 51.9957 | pesos por tonelada de carbono que contenga el combustible. |
+| 1\. Propano | 8.2987 | centavos por litro. |
+| 2\. Butano | 10.7394 | centavos por litro. |
+| 3\. Gasolinas y gasavión | 14.5560 | centavos por litro. |
+| 4\. Turbosina y otros kerosenos | 17.3851 | centavos por litro. |
+| 5\. Diesel | 17.6624 | centavos por litro. |
+| 6\. Combustóleo | 18.8496 | centavos por litro. |
+| 7\. Coque de petróleo | 21.8784 | pesos por tonelada. |
+| 8\. Coque de carbón | 51.2901 | pesos por tonelada. |
+| 9\. Carbón mineral | 38.6201 | pesos por tonelada. |
+| 10\. Otros combustibles fósiles | 55.8277 | pesos por tonelada de carbono que contenga el combustible. |
 
-Cuotas del inciso H) actualizadas por acuerdo DOF 22-12-2014, 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020
+Cuotas del inciso H) actualizadas por acuerdo DOF 22-12-2014, 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción que corresponda a dichas fracciones respecto de la unidad de medida de que se trate.
 
@@ -281,21 +287,21 @@ Las exportaciones a las que se les aplica la tasa del 0%, producirán los mismos
 
 Sin perjuicio de lo dispuesto en el artículo 2o., fracción I, incisos D), y H), en la enajenación de gasolinas y diésel en el territorio nacional, se aplicarán las cuotas siguientes:
 
-I. Gasolina menor a 91 octanos 45.1449 centavos por litro.
+I. Gasolina menor a 91 octanos 48.4720 centavos por litro.
 
-Cuota de la fracción actualizada por acuerdo DOF 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018. Reformada DOF 09-12-2019.
+*Fracción reformada DOF 09-12-2019*
 
-Cuota actualizada por acuerdo DOF 24-12-2019, 24-12-2020
+Cuota de la fracción actualizada por acuerdo DOF 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021
 
-II. Gasolina mayor o igual a 91 octanos 55.0852 centavos por litro.
+II. Gasolina mayor o igual a 91 octanos 59.1449 centavos por litro.
 
-Cuota de la fracción actualizada por acuerdo DOF 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018. Reformada DOF 09-12-2019.
+*Fracción reformada DOF 09-12-2019*
 
-Cuota actualizada por acuerdo DOF 24-12-2019, 24-12-2020
+Cuota de la fracción actualizada por acuerdo DOF 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021
 
-III. Diésel 37.4675 centavos por litro.
+III. Diésel 40.2288 centavos por litro.
 
-Cuota de la fracción actualizada por acuerdo DOF 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020
+Cuota de la fracción actualizada por acuerdo DOF 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción en que corresponda a dichas fracciones respecto de la unidad de medida.
 
@@ -313,7 +319,9 @@ Para los efectos de lo dispuesto en este artículo, en sustitución de las decla
 
 La Secretaría de Hacienda y Crédito Público hará la distribución que corresponda a las entidades federativas durante los primeros diez días hábiles del mes inmediato posterior al mes en que los contribuyentes hayan realizado el pago.
 
-*Artículo adicionado DOF 03-12-1993. Reformado DOF 28-12-1994, 15-12-1995, 10-05-1996, 30-12-1996, 29-12-1997, 31-12-1999, 21-12-2007. Artículo parcialmente declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 11-07-2008. Reformado DOF 11-12-2013. Cuotas actualizadas por acuerdo DOF 01-01-2015. Reformado DOF 18-11-2015*
+*Artículo adicionado DOF 03-12-1993. Reformado DOF 28-12-1994, 15-12-1995, 10-05-1996, 30-12-1996, 29-12-1997, 31-12-1999, 21-12-2007. Artículo parcialmente declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 11-07-2008. Reformado DOF 11-12-2013, 18-11-2015*
+
+Cuotas del artículo actualizadas por acuerdo DOF 01-01-2015
 
 #### Artículo 2o.-B.
 
@@ -448,9 +456,9 @@ II. Cerveza, la bebida fermentada, elaborada con malta de cebada, lúpulo, levad
 
 III. Bebidas alcohólicas a granel, las que se encuentren envasadas en recipientes cuya capacidad exceda a 5,000 mililitros.
 
-IV. Marbete, el signo distintivo de control fiscal y sanitario, que se adhiere a los envases que contengan bebidas alcohólicas con capacidad que no exceda de 5,000 mililitros.
+IV. Marbete, el signo distintivo de control fiscal y sanitario que puede ser físico y se adhiere a los envases que contengan bebidas alcohólicas, o bien, electrónico que se imprime del folio autorizado y entregado por el Servicio de Administración Tributaria en las etiquetas o contraetiquetas de los referidos envases, en ambos casos con capacidad que no exceda de 5,000 mililitros.
 
-*Fracción reformada DOF 01-12-2004, 23-12-2005*
+*Fracción reformada DOF 01-12-2004, 23-12-2005, 12-11-2021*
 
 V. Precinto, el signo distintivo de control fiscal y sanitario, que se adhiere a los recipientes que contengan bebidas alcohólicas con capacidad que exceda a 5,000 mililitros.
 
@@ -634,6 +642,10 @@ XXXVI. Helados, al alimento elaborado mediante la congelación, con agitación d
 
 *Fracción adicionada DOF 11-12-2013*
 
+XXXVII. Establecimientos de consumo final, a las cantinas, bares, cervecerías, centros nocturnos, cabarets, restaurantes, hoteles, centros sociales, discotecas, loncherías, fondas, kermeses, ferias, espectáculos, bailes públicos, salones, banquetes, casinos, y todos aquellos en los que se realice la apertura de bebidas alcohólicas para su venta y consumo final.
+
+*Fracción adicionada DOF 12-11-2021*
+
 *Fe de erratas al artículo DOF 17-04-1981. Reformado DOF 31-12-1981, 31-12-1982, 31-12-1985, 28-12-1989, 26-12-1990, 20-12-1991,*
 
 20-07-1992, 03-12-1993, 28-12-1994, 29-12-1997, 29-05-1998, 31-12-1998, 31-12-1999, 01-01-2002
@@ -724,6 +736,10 @@ Tratándose del impuesto a que se refiere el inciso H) de la fracción I del art
 
 *Párrafo adicionado DOF 11-12-2013*
 
+Cuando la autoridad fiscal, en el ejercicio de sus facultades de comprobación, advierta la omisión en el pago del impuesto a que se refiere el artículo 2o., fracción I, inciso D) de esta Ley, para efectos de la determinación del impuesto omitido, se aplicarán las cuotas que correspondan conforme a dicho inciso, sin disminución alguna.
+
+*Párrafo adicionado DOF 12-11-2021*
+
 *Reforma DOF 09-12-2019: Derogó del artículo el entonces párrafo tercero (antes adicionado DOF 23-12-2005)*
 
 *Artículo reformado DOF 31-12-1981, 31-12-1982, 31-12-1985, 30-04-1986, 26-12-1990, 20-12-1991, 20-07-1992, 28-12-1994, 31-12-1998, 31-12-1999, 01-01-2002*
@@ -754,33 +770,9 @@ Para los efectos de esta Ley, se considera que se cobran efectivamente las contr
 
 #### Artículo 5o.-D.
 
-Los contribuyentes que ejerzan la opción a que se refiere el artículo 111 de la Ley del Impuesto sobre la Renta, durante el periodo que permanezcan en el régimen previsto en dicho artículo, en lugar de calcular y pagar mensualmente el impuesto especial sobre producción y servicios, conforme lo establece el artículo 5o. de esta Ley, deberán calcularlo en forma bimestral por los periodos comprendidos de enero y febrero; marzo y abril; mayo y junio; julio y agosto; septiembre y octubre; y, noviembre y diciembre de cada año y pagarlo a más tardar el día 17 del mes siguiente al bimestre que corresponda el pago, mediante declaración que presentarán a través de los sistemas que disponga el Servicio de Administración Tributaria en su página de Internet, excepto en el caso de importaciones de bienes en el que se estará a lo dispuesto en los artículos 15 y 16 de esta Ley, según se trate. Los pagos bimestrales tendrán el carácter de definitivos.
+(Se deroga).
 
-El pago bimestral será la diferencia entre el impuesto que corresponda al total de las actividades causadas en el bimestre por el que se efectúa el pago, a excepción de las importaciones de bienes tangibles, y las cantidades correspondientes al mismo periodo por las que proceda el acreditamiento determinadas en los términos de esta Ley.
-
-Los contribuyentes a que se refiere el presente artículo que, en su caso, efectúen la retención a que se refiere el artículo 5o.-A de esta Ley, en lugar de enterar el impuesto retenido mensualmente mediante la declaración a que se refiere el primer párrafo de dicho artículo, lo enterarán por los bimestres a que se refiere el primer párrafo de este artículo, conjuntamente con la declaración de pago prevista en el mismo o, en su defecto, a más tardar el día 17 del mes siguiente al bimestre que corresponda.
-
-Tratándose de contribuyentes que inicien actividades, en la declaración correspondiente al primer bimestre que presenten, deberán considerar únicamente los meses que hayan realizado actividades.
-
-Cuando en la declaración de pago bimestral resulte saldo a favor, el contribuyente únicamente podrá compensarlo contra el mismo impuesto a su cargo que le corresponda en los pagos bimestrales siguientes hasta agotarlo. Para estos efectos, se consideran impuestos distintos cada uno de los gravámenes aplicables a las categorías de bienes y servicios a que se refieren los incisos de las fracciones I y II, del artículo 2o., así como el impuesto establecido en el artículo 2o.-A de esta Ley.
-
-*Párrafo reformado DOF 09-12-2019*
-
-Tratándose de los contribuyentes que realicen exportaciones de conformidad con el artículo 2o., fracción III de esta Ley y dichas exportaciones representen, al menos, el 90% en el valor total de las actividades que el contribuyente realice en el bimestre de que se trate, podrán optar por compensar el saldo a favor en los términos del párrafo anterior o solicitar su devolución en los términos del artículo 22 del Código Fiscal de la Federación.
-
-*Párrafo adicionado DOF 18-11-2015. Reformado DOF 09-12-2019*
-
-Cuando el contribuyente no compense el saldo a favor contra el impuesto que le corresponda pagar en el bimestre de que se trate, o en los dos siguientes, pudiendo haberlo hecho, perderá el derecho a hacerlo en los bimestres siguientes hasta por la cantidad en que pudo haberlo compensado.
-
-*Párrafo reformado DOF 18-11-2015, 09-12-2019*
-
-Los contribuyentes a que se refiere este artículo, deberán cumplir la obligación prevista en la fracción III del artículo 112 de la Ley del Impuesto sobre la Renta, en lugar de llevar la contabilidad a que se refiere la fracción I del artículo 19 de esta Ley. Asimismo, podrán conservar y expedir comprobantes fiscales de conformidad con lo establecido en las fracciones II y IV del citado artículo 112.
-
-Asimismo, los contribuyentes a que se refiere el presente artículo, no estarán obligados a presentar las declaraciones informativas previstas en este ordenamiento, siempre que presenten la información de las operaciones con sus proveedores en el bimestre inmediato anterior, de conformidad con la fracción VIII del artículo 112 de la Ley del Impuesto sobre la Renta. Lo dispuesto en este párrafo, no será aplicable a las obligaciones establecidas en las fracciones IX, XII y XV del artículo 19 de la presente Ley. La información a que se refieren las fracciones IX y XV citadas se presentarán en forma bimestral conjuntamente con la declaración de pago.
-
-*Párrafo reformado DOF 18-11-2015*
-
-*Artículo adicionado DOF 11-12-2013*
+*Artículo adicionado DOF 11-12-2013. Reformado DOF 18-11-2015, 09-12-2019. Derogado DOF 12-11-2021*
 
 #### Artículo 6o.
 
@@ -1196,9 +1188,9 @@ Los contribuyentes que enajenen vinos de mesa, deberán cumplir con la obligaci�
 
 *Fracción reformada DOF 30-12-2002*
 
-XIV. Los fabricantes, productores, envasadores e importadores, de alcohol, alcohol desnaturalizado, mieles incristalizables y de bebidas alcohólicas, deberán estar inscritos en el Padrón de Contribuyentes de Bebidas Alcohólicas, a cargo de la Secretaría de Hacienda y Crédito Público. Asimismo, los fabricantes, productores, envasadores e importadores, de bebidas alcohólicas, deberán cumplir con esta obligación para poder solicitar marbetes y precintos, según se trate, debiendo cumplir con las disposiciones del Reglamento de esta Ley y disposiciones de carácter general que para tal efecto se emitan.
+XIV. Los fabricantes, productores, envasadores e importadores, de alcohol y de bebidas alcohólicas, deberán estar inscritos en el Padrón de Contribuyentes de Bebidas Alcohólicas, a cargo de la Secretaría de Hacienda y Crédito Público y deberán cumplir con esta obligación para poder solicitar marbetes y precintos, según se trate, debiendo cumplir con las disposiciones del Reglamento de esta Ley y disposiciones de carácter general que para tal efecto se emitan.
 
-*Fracción reformada DOF 31-12-2003, 28-06-2006*
+*Fracción reformada DOF 31-12-2003, 28-06-2006, 12-11-2021*
 
 XV. Los productores, envasadores e importadores de bebidas alcohólicas estarán obligados a presentar a la Secretaría de Hacienda y Crédito Público, trimestralmente, en los meses de abril, julio, octubre y enero, del año que corresponda, un informe de los números de folio de marbetes y precintos, según corresponda, obtenidos, utilizados, destruidos, e inutilizados durante el trimestre inmediato anterior.
 
@@ -1212,7 +1204,9 @@ XVI. Los productores o envasadores de los bienes a que se refiere el numeral 3 d
 
 XVII. Proporcionar la información que del impuesto especial sobre producción y servicios se les solicite en las declaraciones del impuesto sobre la renta.
 
-XVIII. Los contribuyentes a que hace referencia esta Ley, que enajenen al público en general bebidas alcohólicas para su consumo en el mismo lugar o establecimiento en el que se enajenen, deberán destruir los envases que las contenían, inmediatamente después de que se haya agotado su contenido.
+XVIII. Los contribuyentes que enajenen al público en general bebidas alcohólicas para su consumo en el mismo lugar o establecimiento en el que se enajenen, deberán destruir los envases que las contenían, inmediatamente después de que se haya agotado su contenido. El Servicio de Administración Tributaria, a través de reglas de carácter general, podrá establecer los casos en los que no será aplicable la obligación de destruir envases a que se refiere la presente fracción.
+
+*Fracción reformada DOF 12-11-2021*
 
 XIX. Los importadores de los bienes a que se refiere el inciso B) de la fracción I del artículo 2o. de esta Ley, que no elaboren bebidas alcohólicas, deberán estar inscritos en el Padrón de Importadores a que se refiere el artículo 59, fracción IV de la Ley Aduanera.
 
@@ -1226,35 +1220,35 @@ XXI. (Se deroga).
 
 *Fracción adicionada DOF 23-12-2005. Derogada DOF 09-12-2019*
 
-XXII. Los productores, fabricantes e importadores de cigarros y otros tabacos labrados, con excepción de puros y otros tabacos labrados hechos enteramente a mano, deberán imprimir un código de seguridad en cada una de las cajetillas de cigarros para su venta en México, así como registrar, almacenar y proporcionar al Servicio de Administración Tributaria la información que se genere derivada de los mecanismos o sistemas de impresión del referido código.
+XXII. Los productores, fabricantes e importadores de cigarros y otros tabacos labrados, con excepción de puros y otros tabacos labrados hechos enteramente a mano, deberán imprimir un código de seguridad en cada una de las cajetillas, estuches, empaques, envolturas o cualquier otro objeto que contenga cigarros u otros tabacos labrados para su venta en México, el cual será generado y proporcionado por el Servicio de Administración Tributaria. Asimismo, deberán registrar, almacenar y proporcionar a dicho órgano desconcentrado la información que se genere derivada de los mecanismos o sistemas de impresión del referido código.
 
-Para lo anterior, los productores, fabricantes e importadores de cigarros y otros tabacos labrados, con excepción de puros y otros tabacos labrados hechos enteramente a mano, deberán cumplir con lo siguiente:
+Para los efectos del párrafo anterior, los productores, fabricantes e importadores de cigarros y otros tabacos labrados, con excepción de puros y otros tabacos labrados hechos enteramente a mano, deberán cumplir con lo siguiente:
 
-a) Imprimir el código de seguridad con las características técnicas y de seguridad que determine el Servicio de Administración Tributaria mediante reglas de carácter general.
+a) Imprimir el código de seguridad a que se refiere esta fracción con las características técnicas y de seguridad que determine el Servicio de Administración Tributaria, mediante reglas de carácter general.
 
-b) Imprimir el código de seguridad en la línea de producción de las cajetillas de cigarros o antes de la importación a territorio nacional de las mismas, utilizando los mecanismos o sistemas que cumplan las características técnicas y de seguridad que determine el Servicio de Administración Tributaria mediante reglas de carácter general.
+b) Imprimir el código de seguridad a que se refiere esta fracción en la línea de producción de las cajetillas, estuches, empaques, envolturas o cualquier otro objeto que contenga cigarros u otros tabacos labrados o antes de la importación a territorio nacional de las mismas, utilizando los mecanismos o sistemas que cumplan las características técnicas y de seguridad que determine el Servicio de Administración Tributaria, mediante reglas de carácter general.
 
-c) Registrar y almacenar la información contenida en el código de seguridad, así como la información de la impresión del mismo en las cajetillas de cigarros, generada por los mecanismos o sistemas de impresión del referido código, en los términos que determine el Servicio de Administración Tributaria, mediante reglas de carácter general.
+c) Registrar y almacenar la información contenida en el código de seguridad a que se refiere esta fracción, así como la información de la impresión del mismo en las cajetillas, estuches, empaques, envolturas o cualquier otro objeto que contenga cigarros u otros tabacos labrados, generada por los mecanismos o sistemas de impresión del referido código, en los términos que determine el Servicio de Administración Tributaria, mediante reglas de carácter general.
 
 d) Proporcionar al Servicio de Administración Tributaria, en forma permanente, la información en línea y en tiempo real de los registros que se realicen conforme al inciso anterior, en los términos que determine dicho órgano desconcentrado, mediante reglas de carácter general.
 
 e) Instrumentar las demás características técnicas y de seguridad que establezca el Servicio de Administración Tributaria, mediante reglas de carácter general.
 
-La impresión del código de seguridad, así como el registro, almacenamiento y el proporcionar la información que se genere derivada de los mecanismos o sistemas de impresión del referido código, se deberá realizar a través de los proveedores de servicios de impresión de códigos de seguridad previamente autorizados por el Servicio de Administración Tributaria.
+El Servicio de Administración Tributaria podrá requerir a los productores, fabricantes e importadores de cigarros y otros tabacos labrados, con excepción de puros y otros tabacos labrados hechos enteramente a mano, la información o la documentación a que se refieren los párrafos primero y segundo de esta fracción, así como la relativa a sus sistemas, clientes, operaciones y mecanismos, que estime necesaria, relacionada con el cumplimiento de las obligaciones a que se refiere esta fracción. Asimismo, dicho órgano desconcentrado podrá realizar en todo momento verificaciones en los locales, establecimientos o domicilios de los mismos, a efecto de constatar el cumplimiento de las obligaciones a que se encuentran afectos.
 
-Cuando los proveedores autorizados de servicios de impresión de códigos de seguridad incumplan con alguna de las obligaciones que deriven de la autorización, o bien cuando no atiendan a lo señalado en las reglas de carácter general que al efecto establezca el Servicio de Administración Tributaria, dicho órgano desconcentrado podrá revocar las autorizaciones correspondientes.
-
-El Servicio de Administración Tributaria podrá requerir a los productores, fabricantes e importadores de cigarros y otros tabacos labrados, con excepción de puros y otros tabacos labrados hechos enteramente a mano, la información o la documentación a que se refieren los párrafos primero y segundo de esta fracción, así como la relativa a sus sistemas, proveedores, clientes, operaciones y mecanismos que estime necesaria, relacionada con el cumplimiento de las obligaciones a que se refiere esta fracción. Asimismo, podrá realizar en todo momento verificaciones en los locales, establecimientos o domicilios de los mismos, a efecto de constatar el cumplimiento de las obligaciones a que se encuentran afectos.
-
-Los contribuyentes a que se refiere esta fracción deberán poner a disposición de las autoridades fiscales la información, documentación o dispositivos necesarios, que permitan constatar el cumplimiento de las obligaciones previstas en los párrafos primero, segundo y cuarto de esta fracción y en las reglas de carácter general que al efecto establezca el Servicio de Administración Tributaria. Asimismo, deberán permitir a las autoridades fiscales la realización de las verificaciones a que se refiere el párrafo anterior.
+Los contribuyentes a que se refiere esta fracción deberán poner a disposición de las autoridades fiscales la información, documentación o dispositivos necesarios, que permitan constatar el cumplimiento de las obligaciones previstas en los párrafos primero y segundo de esta fracción y en las reglas de carácter general que al efecto emita el Servicio de Administración Tributaria. Asimismo, deberán permitir a las autoridades fiscales la realización de las verificaciones a que se refiere el párrafo anterior.
 
 Cuando los productores, fabricantes e importadores de cigarros y otros tabacos labrados, con excepción de puros y otros tabacos labrados hechos enteramente a mano, incumplan con alguna de las obligaciones establecidas en esta Ley, o bien, cuando no atiendan lo señalado en las reglas de carácter general que al efecto establezca el Servicio de Administración Tributaria, dicho órgano desconcentrado impondrá las sanciones que procedan, conforme al Código Fiscal de la Federación.
 
-*Fracción adicionada DOF 27-11-2009. Reformada DOF 11-12-2013*
+*Fracción adicionada DOF 27-11-2009. Reformada DOF 11-12-2013, 12-11-2021*
 
 XXIII. Los importadores de concentrados, polvos, jarabes, esencias o extractos de sabores, para los efectos de pagar el impuesto en la importación, deberán manifestar bajo protesta de decir verdad, el número de litros de bebidas saborizadas con azucares añadidos que, de conformidad con las especificaciones del fabricante, se puedan obtener. Las especificaciones no podrán ser menores a las que el importador manifieste en la enajenación que de dichos bienes haga en el mercado nacional.
 
 *Fracción adicionada DOF 11-12-2013*
+
+XXIV. Los establecimientos de consumo final tendrán la obligación de realizar, en presencia del consumidor, la lectura a través de un dispositivo móvil del código QR del marbete que se encuentra adherido a los envases o impreso en la etiqueta o contraetiqueta de los mismos.
+
+*Fracción adicionada DOF 12-11-2021*
 
 *Fe de erratas al artículo DOF 17-04-1981. Reformado DOF 31-12-1981, 31-12-1982, 30-12-1983, 31-12-1987, 28-12-1989, 26-12-1990,*
 
@@ -1262,11 +1256,11 @@ XXIII. Los importadores de concentrados, polvos, jarabes, esencias o extractos d
 
 #### Artículo 19-A.
 
-Cuando el Servicio de Administración Tributaria detecte cajetillas de cigarros que no cumplan con la impresión del código de seguridad a que se refiere el artículo 19, fracción XXII, las mismas serán aseguradas y pasarán a propiedad del fisco federal, a efecto de que se proceda a su destrucción.
+Cuando el Servicio de Administración Tributaria detecte cajetillas, estuches, empaques, envolturas o cualquier otro objeto que contenga cigarros u otros tabacos labrados que no cumplan con la impresión del código de seguridad a que se refiere el artículo 19, fracción XXII de esta Ley, las mismas serán aseguradas y pasarán a propiedad del fisco federal, a efecto de que se proceda a su destrucción.
 
-Para los efectos de este artículo, el Servicio de Administración Tributaria podrá realizar en todo momento verificaciones en el domicilio fiscal, establecimientos, sucursales, locales, puestos fijos o semifijos en la vía pública, lugares en donde se almacenen mercancías y, en general, cualquier local o establecimiento que utilicen para el desempeño de sus actividades quienes vendan, enajenen o distribuyan en México las cajetillas de cigarros y otros tabacos labrados, con excepción de puros y otros tabacos labrados hechos enteramente a mano, que deban contener impreso el código de seguridad a que se refiere el artículo 19, fracción XXII de esta Ley, observando para ello el procedimiento que se establece en el artículo 49 del Código Fiscal de la Federación.
+Para los efectos de este artículo, el Servicio de Administración Tributaria podrá realizar en todo momento verificaciones en el domicilio fiscal, establecimientos, sucursales, locales, puestos fijos o semifijos en la vía pública, lugares en donde se almacenen mercancías y, en general, cualquier local o establecimiento que utilicen para el desempeño de sus actividades quienes vendan, enajenen o distribuyan en México las cajetillas, estuches, empaques, envolturas o cualquier otro objeto que contenga cigarros y otros tabacos labrados, con excepción de puros y otros tabacos labrados hechos enteramente a mano, que deban contener impreso el código de seguridad a que se refiere el artículo 19, fracción XXII de esta Ley, observando para ello el procedimiento que se establece en el artículo 49 del Código Fiscal de la Federación.
 
-*Artículo adicionado DOF 11-12-2013*
+*Artículo adicionado DOF 11-12-2013. Reformado DOF 12-11-2021*
 
 #### Artículo 20.
 
@@ -4002,3 +3996,78 @@ Diésel 37.4675 centavos por litro.
 Atentamente.
 
 Ciudad de México, a 18 de diciembre de 2020.- En ausencia del Secretario de Hacienda y Crédito Público y con fundamento en el artículo 105 del Reglamento Interior de esta Secretaría, el Subsecretario de Hacienda y Crédito Público, Gabriel Yorio González.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto al Valor Agregado, de la Ley del Impuesto Especial sobre Producción y Servicios, de la Ley Federal del Impuesto sobre Automóviles Nuevos, del Código Fiscal de la Federación y otros ordenamientos.
+
+*Publicado en el Diario Oficial de la Federación el 12 de noviembre de 2021*
+
+LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCIÓN Y SERVICIOS
+
+**Artículo Cuarto.** Se reforman los artículos 3o., fracción IV; 19, fracciones XIV, XVIII y XXII, y 19-A; se adicionan los artículos 2o., fracción I, inciso D), con un quinto párrafo; 3o., con una fracción XXXVII; 5o., con un octavo párrafo, y 19, con una fracción XXIV, y se deroga el artículo 5o.-D, de la Ley del Impuesto Especial sobre Producción y Servicios, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el 1 de enero de 2022. Los procedimientos iniciados con anterioridad a la entrada en vigor del presente Decreto, deberán substanciarse y resolverse en términos de las disposiciones vigentes hasta el 31 de diciembre de 2021.
+
+Ciudad de México, a 26 de octubre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de noviembre de 2021.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### ACUERDO por el que se actualizan las cuotas que se especifican en materia del impuesto especial sobre producción y servicios para 2022.
+
+*Publicado en el Diario Oficial de la Federación el 23 de diciembre de 2021*
+
+**ARTÍCULO PRIMERO.-** El factor de actualización aplicable para el año de 2022 a las cuotas a las que se refieren los artículos 2o., fracción I, incisos C), segundo párrafo; D), G), segundo párrafo y H), y 2o.-A, fracciones I, II y III de la Ley del Impuesto Especial sobre Producción y Servicios, es de 1.0737, resultado de dividir el Índice Nacional de Precios al Consumidor del mes de noviembre de 2021, publicado en el Diario Oficial de la Federación el 10 de diciembre de 2021 que fue de 116.884 puntos, y el Índice Nacional de Precios al Consumidor correspondiente al mes de noviembre de 2020, publicado en el Diario Oficial de la Federación el 10 de diciembre de 2020 que fue de 108.856 puntos, procedimiento establecido conforme a lo dispuesto por el artículo 17-A del Código Fiscal de la Federación.
+
+**ARTÍCULO SEGUNDO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, la cuota por cigarro aplicable a tabacos labrados a que se refiere el artículo 2o., fracción I, inciso C), segundo párrafo de la Ley del Impuesto Especial sobre Producción y Servicios, que estará vigente a partir del 1 de enero de 2022, es de \$0.5484 por cigarro.
+
+**ARTÍCULO TERCERO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a los combustibles automotrices a que se refiere el artículo 2o., fracción I, inciso D) de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2022, son las siguientes:
+
+1\. Combustibles fósiles Cuota Unidad de medida
+
+a. Gasolina menor a 91 octanos 5.4917 pesos por litro.
+
+b. Gasolina mayor o igual a 91 octanos 4.6375 pesos por litro.
+
+c. Diésel ………………………………………… 6.0354 pesos por litro.
+
+2\. Combustibles no fósiles 4.6375 pesos por litro.
+
+**ARTÍCULO CUARTO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, la cuota por litro aplicable a bebidas saborizadas a que se refiere el artículo 2o., fracción I, inciso G), segundo párrafo de la Ley del Impuesto Especial sobre Producción y Servicios, que estará vigente a partir del 1 de enero de 2022, es de \$1.3996 por litro.
+
+**ARTÍCULO QUINTO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a los combustibles fósiles a que se refiere el artículo 2o., fracción I, inciso H) de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2022, son las siguientes:
+
+Combustibles Fósiles Cuota Unidad de medida
+
+|   |   |   |
+|---|---|---|
+| 1\. Propano | 8.2987 | centavos por litro. |
+| 2\. Butano | 10.7394 | centavos por litro. |
+| 3\. Gasolinas y gasavión | 14.5560 | centavos por litro. |
+| 4.Turbosina y otros kerosenos . | 17.3851 | centavos por litro. |
+| 5\. Diésel | 17.6624 | centavos por litro. |
+| 6\. Combustóleo | 18.8496 | centavos por litro. |
+| 7\. Coque de petróleo | 21.8784 | pesos por tonelada. |
+| 8\. Coque de carbón | 51.2901 | pesos por tonelada. |
+| 9\. Carbón mineral | 38.6201 | pesos por tonelada. |
+| 10\. Otros combustibles fósiles | 55.8277 | pesos por tonelada de carbono que contenga el combustible. |
+
+**ARTÍCULO SEXTO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a las gasolinas y el diésel previstas en el artículo 2o.-A, fracciones I, II y III de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2022, son las siguientes:
+
+Combustibles Cuota Unidad de medida
+
+Gasolina menor a 91 octanos 48.4720 centavos por litro.
+
+Gasolina mayor o igual a 91 octanos 59.1449 centavos por litro.
+
+Diésel 40.2288 centavos por litro.
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Acuerdo entrará en vigor el 1 de enero de 2022.
+
+Atentamente.
+
+Ciudad de México, a 16 de diciembre de 2021.- En ausencia del Secretario de Hacienda y Crédito Público y con fundamento en el artículo 105 del Reglamento Interior de esta Secretaría, el Subsecretario de Hacienda y Crédito Público, Gabriel Yorio González.- Rúbrica.
