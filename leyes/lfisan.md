@@ -3,12 +3,12 @@ title: Ley Federal del Impuesto sobre Automóviles Nuevos
 abbreviation: LFISAN
 slug: lfisan
 published_dof: 1996-12-30
-last_reform_dof: 2021-01-19
+last_reform_dof: 2021-12-28
 articles: 14
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/123_190121.doc
-archived: https://web.archive.org/web/20210422140854/http://www.diputados.gob.mx/LeyesBiblio/doc/123_190121.doc
-source_sha256: 8822ff4807682533da67b666964fa74eddde222987e07ac2bc58116f1967f4f0
-retrieved: 2021-04-22
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFISAN.doc
+archived: https://web.archive.org/web/20220404202209/http://www.diputados.gob.mx/LeyesBiblio/doc/LFISAN.doc
+source_sha256: c576927b6b1d033fb175b5c494a9e9a4d13fa4345d52c83ef9382cfb8c7360cd
+retrieved: 2022-04-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan.htm
 history_since: 2006-12-27
 ---
@@ -19,9 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-11-2016
+Última reforma publicada DOF 12-11-2021
 
-Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 19-01-2021
+Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 28-12-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -59,13 +59,9 @@ Para los efectos de lo dispuesto en las fracciones anteriores, los automóviles 
 
 ## Artículo 2o.
 
-El impuesto para automóviles nuevos se calculará aplicando la tarifa o tasa establecida en el artículo 3o. de esta Ley, según corresponda, al precio de enajenación del automóvil al consumidor por el fabricante, ensamblador, distribuidores autorizados o comerciantes en el ramo de vehículos, incluyendo el equipo opcional, común o de lujo, sin disminuir el monto de descuentos, rebajas o bonificaciones.
+El impuesto para automóviles nuevos se calculará aplicando la tarifa o tasa establecida en el artículo 3o. de esta Ley, según corresponda, al precio de enajenación del automóvil al consumidor por el fabricante, ensamblador, distribuidores autorizados o comerciantes en el ramo de vehículos, incluyendo materiales o equipo opcional, especial, común o de lujo, sin disminuir el monto de descuentos, rebajas o bonificaciones.
 
-*Párrafo reformado DOF 29-12-1997, 31-12-2003*
-
-Tratándose de automóviles blindados, excepto camiones, la tarifa antes mencionada, se aplicará al precio de enajenación a que se refiere el párrafo anterior, sin incluir el valor del material utilizado para el blindaje. En ningún caso el impuesto que se tenga que pagar por estos vehículos, será menor al que tendría que pagarse por la versión de mayor precio de enajenación de un automóvil sin blindaje del mismo modelo y año. Cuando no exista vehículo sin blindar que corresponda al mismo modelo, año y versión del automóvil blindado, el impuesto para este último, será la cantidad que resulte de aplicar al valor total del vehículo, en los términos antes mencionados, la tarifa establecida en el precepto citado en el párrafo anterior, multiplicando el resultado por el factor de 0.80.
-
-*Párrafo adicionado DOF 29-12-1997*
+*Párrafo reformado DOF 29-12-1997, 31-12-2003, 12-11-2021*
 
 No formará parte del precio a que se refiere este artículo, el impuesto al valor agregado que se cause por tal enajenación.
 
@@ -81,6 +77,8 @@ En el caso de vehículos a que se refiere la fracción II del artículo 3o. de e
 
 *Reforma DOF 26-12-2005: Derogó del artículo el entonces penúltimo párrafo (antes reformado por DOF 31-12-2003)*
 
+*Reforma DOF 12-11-2021: Derogó del artículo el entonces párrafo segundo (antes adicionado DOF 29-12-1997)*
+
 ## Artículo 3o.
 
 Para los efectos del artículo 2o. de esta Ley, se estará a lo siguiente:
@@ -95,21 +93,21 @@ TARIFA
 |---|---|---|---|
 | Límite Inferior | Límite Superior | Cuota fija | Por ciento para aplicarse sobre el excedente del Límite inferior |
 | \$ | \$ | \$ | % |
-| 0.01 | 294,797.44 | 0.00 | 2 |
-| 294,797.45 | 353,756.87 | 5,895.85 | 5 |
-| 353,756.88 | 412,716.52 | 8,843.96 | 10 |
-| 412,716.53 | 530,635.16 | 14,739.89 | 15 |
-| 530,635.17 | En adelante | 32,427.66 | 17 |
+| 0.01 | 313,163.32 | 0.00 | 2 |
+| 313,163.33 | 375,795.92 | 6,263.16 | 5 |
+| 375,795.93 | 438,428.76 | 9,394.94 | 10 |
+| 438,428.77 | 563,693.73 | 15,658.19 | 15 |
+| 563,693.74 | En adelante | 34,447.90 | 17 |
 
 Cantidades de la Tabla actualizadas por resolución miscelánea fiscal DOF 13-01-2016, 12-01-2017, 19-01-2018, 26-12-2018, 06-05-2019,
 
-14-01-2020, 19-01-2021
+14-01-2020, 19-01-2021, 28-12-2021
 
-Si el precio del automóvil es superior a \$814,036.01, se reducirá del monto del impuesto determinado, la cantidad que resulte de aplicar el 7% sobre la diferencia entre el precio de la unidad y \$814,036.01.
+Si el precio del automóvil es superior a \$864,750.45, se reducirá del monto del impuesto determinado, la cantidad que resulte de aplicar el 7% sobre la diferencia entre el precio de la unidad y \$864,750.45.
 
 Cantidades del párrafo actualizadas por resolución miscelánea fiscal DOF 13-01-2016, 12-01-2017, 19-01-2018, 26-12-2018, 06-05-2019,
 
-14-01-2020, 19-01-2021
+14-01-2020, 19-01-2021, 28-12-2021
 
 Las cantidades que correspondan a cada uno de los tramos de la tarifa de este artículo, así como las contenidas en el párrafo que antecede, se actualizarán en el mes de enero de cada año, con el factor de actualización correspondiente al periodo comprendido desde el mes de noviembre del penúltimo año hasta el mes de noviembre inmediato anterior a aquél por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación durante el mes de diciembre de cada año.
 
@@ -165,13 +163,21 @@ No se pagará el impuesto establecido en esta Ley, en los siguientes casos:
 
 I.- En la exportación de automóviles con carácter definitivo, en los términos de la legislación aduanera.
 
-II. En la enajenación al consumidor por el fabricante, ensamblador, distribuidor autorizado o comerciante en el ramo de vehículos, cuyo precio de enajenación, incluyendo el equipo opcional, común o de lujo, sin disminuir el monto de descuentos, rebajas o bonificaciones no exceda de la cantidad de \$272,471.43. En el precio mencionado no se considerará el impuesto al valor agregado.
+II. En la enajenación al consumidor por el fabricante, ensamblador, distribuidor autorizado o comerciante en el ramo de vehículos, cuyo precio de enajenación, incluyendo materiales o equipo opcional, especial, común o de lujo, sin disminuir el monto de descuentos, rebajas o bonificaciones no exceda de la cantidad de \$292,552.57. En el precio mencionado no se considerará el impuesto al valor agregado.
 
-*Párrafo reformado DOF 26-12-2005. Cantidad actualizada por resolución miscelánea fiscal DOF 27-12-2006, 07-11-2007, 09-01-2008, 02-07-2008, 26-12-2008, 17-08-2009, 28-12-2009, 09-12-2010, 31-12-2010, 15-07-2011, 05-01-2012, 03-01-2013, 09-01-2014, 13-01-2015, 13-01-2016, 12-01-2017, 19-01-2018, 26-12-2018, 06-05-2019, 14-01-2020, 19-01-2021*
+*Párrafo reformado DOF 26-12-2005, 12-11-2021*
 
-Tratándose de automóviles cuyo precio de enajenación se encuentre comprendido entre: \$272,471.44 y hasta \$345,130.49, la exención será del cincuenta por ciento del pago del impuesto que establece esta Ley. Lo dispuesto en este párrafo y en el anterior, también se aplicará a la importación de automóviles.
+Cantidad del párrafo actualizada por resolución miscelánea fiscal DOF 27-12-2006, 07-11-2007, 09-01-2008, 02-07-2008, 26-12-2008, 17-08-2009, 28-12-2009, 09-12-2010, 31-12-2010, 15-07-2011, 05-01-2012, 03-01-2013, 09-01-2014, 13-01-2015, 13-01-2016,
 
-*Párrafo reformado DOF 26-12-2005. Cantidad actualizada por resolución miscelánea fiscal DOF 27-12-2006, 07-11-2007, 09-01-2008, 02-07-2008, 26-12-2008, 17-08-2009, 28-12-2009, 09-12-2010, 31-12-2010, 15-07-2011, 05-01-2012, 03-01-2013, 09-01-2014, 13-01-2015, 13-01-2016, 12-01-2017, 19-01-2018, 26-12-2018, 06-05-2019, 14-01-2020, 19-01-2021*
+12-01-2017, 19-01-2018, 26-12-2018, 06-05-2019, 14-01-2020, 19-01-2021, 28-12-2021
+
+Tratándose de automóviles cuyo precio de enajenación se encuentre comprendido entre \$292,552.58 y hasta \$370,566.61, la exención será del cincuenta por ciento del pago del impuesto que establece esta Ley. Lo dispuesto en este párrafo y en el anterior, también se aplicará a la importación de automóviles.
+
+*Párrafo reformado DOF 26-12-2005, 12-11-2021*
+
+Cantidad del párrafo actualizada por resolución miscelánea fiscal DOF 27-12-2006, 07-11-2007, 09-01-2008, 02-07-2008, 26-12-2008, 17-08-2009, 28-12-2009, 09-12-2010, 31-12-2010, 15-07-2011, 05-01-2012, 03-01-2013, 09-01-2014, 13-01-2015, 13-01-2016,
+
+12-01-2017, 19-01-2018, 26-12-2018, 06-05-2019, 14-01-2020, 19-01-2021, 28-12-2021
 
 El precio a que se refiere el párrafo anterior, se actualizará en el mes de enero de cada año, aplicando el factor correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquel por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el articulo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación dentro de los tres primeros días de enero de cada año.
 
@@ -957,3 +963,60 @@ B. Cantidades correspondientes a la fracción II del artículo 8o. de la Ley Fed
 Atentamente,
 
 Ciudad de México, a 22 de diciembre de 2020.- La Jefa del Servicio de Administración Tributaria, Raquel Buenrostro Sánchez.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto al Valor Agregado, de la Ley del Impuesto Especial sobre Producción y Servicios, de la Ley Federal del Impuesto sobre Automóviles Nuevos, del Código Fiscal de la Federación y otros ordenamientos.
+
+*Publicado en el Diario Oficial de la Federación el 12 de noviembre de 2021*
+
+LEY FEDERAL DEL IMPUESTO SOBRE AUTOMÓVILES NUEVOS
+
+**Artículo Quinto.** Se reforman los artículos 2o., primer párrafo, y 8o., fracción II, primer y segundo párrafos, y se deroga el artículo 2o., segundo párrafo, de la Ley Federal del Impuesto sobre Automóviles Nuevos, para quedar como sigue:
+
+………
+
+DISPOSICIONES TRANSITORIAS DE LA LEY FEDERAL DEL IMPUESTO SOBRE AUTOMÓVILES NUEVOS
+
+**Artículo Sexto.** Para los efectos del artículo 8o., fracción II, primer y segundo párrafos de la Ley Federal del Impuesto sobre Automóviles Nuevos, las cantidades vigentes para el ejercicio fiscal 2022, se actualizarán en el mes de enero de dicho ejercicio, con el factor de actualización correspondiente al periodo comprendido desde el mes de diciembre de 2020, hasta el mes de diciembre de 2021, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación dentro de los tres primeros días de enero de 2022.
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el 1 de enero de 2022. Los procedimientos iniciados con anterioridad a la entrada en vigor del presente Decreto, deberán substanciarse y resolverse en términos de las disposiciones vigentes hasta el 31 de diciembre de 2021.
+
+Ciudad de México, a 26 de octubre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de noviembre de 2021.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### ANEXO 15 de la Resolución Miscelánea Fiscal para 2022, publicada el 27 de diciembre de 2021.
+
+*Publicado en el Diario Oficial de la Federación el 28 de diciembre de 2021*
+
+Anexo 15 de la Resolución Miscelánea Fiscal para 2022
+
+A. Tarifa para determinar el impuesto sobre automóviles nuevos para el año 2022.
+
+TARIFA
+
+|   |   |   |   |
+|---|---|---|---|
+| Límite inferior<br>\$ | Límite superior<br>\$ | Cuota fija<br>\$ | Tasa para aplicarse sobre el excedente del límite inferior<br>% |
+| 0.01 | 313,163.32 | 0.00 | 2.0 |
+| 313,163.33 | 375,795.92 | 6,263.16 | 5.0 |
+| 375,795.93 | 438,428.76 | 9,394.94 | 10.0 |
+| 438,428.77 | 563,693.73 | 15,658.19 | 15.0 |
+| 563,693.74 | En adelante | 34,447.90 | 17.0 |
+
+Si el precio del automóvil es superior a \$864,750.45 se reducirá del monto del impuesto determinado la cantidad que resulte de aplicar el 7% sobre la diferencia entre el precio de la unidad y los \$864,750.45
+
+B. Cantidades correspondientes a la fracción II del artículo 8o. de la Ley Federal del ISAN para el año 2022.
+
+**Artículo 8o.** fracción II primer párrafo: \$292,552.57
+
+**Artículo 8o.** fracción II segundo párrafo: \$292,552.58 y hasta \$370,566.61
+
+……..
+
+Atentamente.
+
+Ciudad de México, a 17 de diciembre de 2021.- Jefa del Servicio de Administración Tributaria, Mtra. Raquel Buenrostro Sánchez.- Rúbrica.
