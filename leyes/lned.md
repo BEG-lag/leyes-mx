@@ -3,12 +3,12 @@ title: Ley Nacional de Extinción de Dominio
 abbreviation: LNED
 slug: lned
 published_dof: 2019-08-09
-last_reform_dof: 2020-01-22
+last_reform_dof: 2022-01-06
 articles: 251
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNED_220120.doc
-archived: https://web.archive.org/web/20200327151558/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LNED_220120.doc
-source_sha256: faa144b326cfcb3d89de081f6e86a67c4c036b431e4012ca64f8369535c87a99
-retrieved: 2020-03-27
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNED.doc
+archived: https://web.archive.org/web/20220404202124/http://www.diputados.gob.mx/LeyesBiblio/doc/LNED.doc
+source_sha256: 5e2406b3655e7895ebb975b991b80898d6ef9be8a2dad470f3ab600c3671faa2
+retrieved: 2022-04-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lned.htm
 history_since: 2019-08-09
 ---
@@ -20,6 +20,8 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de agosto de 201
 TEXTO VIGENTE
 
 Última reforma publicada DOF 22-01-2020
+
+Declaratoria de invalidez de artículos por Sentencia de la SCJN DOF 06-01-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -83,23 +85,33 @@ Los contemplados en el Código Penal Federal, en su artículo 205 Bis.
 
 f) Delitos por hechos de corrupción.
 
-Los contemplados en el Título Décimo, Delitos por hechos de corrupción, Capítulo I del Código Penal Federal.
+[Los contemplados en el Título Décimo, Delitos por hechos de corrupción, Capítulo I del Código Penal Federal.]
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-06-2021 y publicada DOF 06-01-2022*
 
 g) Encubrimiento.
 
-Los contemplados en el artículo 400, del Código Penal Federal.
+[Los contemplados en el artículo 400, del Código Penal Federal.]
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-06-2021 y publicada DOF 06-01-2022*
 
 h) Delitos cometidos por servidores públicos.
 
-Los contemplados en el Título Décimo, Delitos por hechos de corrupción, Capítulo II, Ejercicio ilícito de servicio público y el Título Decimoprimero, Delitos cometidos contra la administración de justicia, del Código Penal Federal.
+[Los contemplados en el Título Décimo, Delitos por hechos de corrupción, Capítulo II, Ejercicio ilícito de servicio público y el Título Decimoprimero, Delitos cometidos contra la administración de justicia, del Código Penal Federal.]
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-06-2021 y publicada DOF 06-01-2022*
 
 i) Robo de vehículos.
 
-Los contemplados en el Código Penal Federal, en su artículo 376 bis.
+[Los contemplados en el Código Penal Federal, en su artículo 376 bis.]
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-06-2021 y publicada DOF 06-01-2022*
 
 j) Recursos de procedencia ilícita.
 
-Los contemplados en los artículos 400 Bis y 400 Bis 1, del Código Penal Federal.
+[Los contemplados en los artículos 400 Bis y 400 Bis 1, del Código Penal Federal.]
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-06-2021 y publicada DOF 06-01-2022*
 
 k) Extorsión.
 
@@ -135,7 +147,9 @@ XII. Hecho Ilícito: Aquellos a que se refiere el párrafo cuarto del artículo 
 
 XIII. Juez: La persona titular del órgano judicial competente de la Federación o de las Entidades Federativas, o bien, del órgano judicial que sea dotado de esa competencia para conocer de los procesos de extinción de dominio, en los términos de esta Ley;
 
-XIV. Legítima Procedencia: El origen o la obtención lícita de los Bienes, o bien, el uso o destino lícito de los Bienes vinculados al Hecho Ilícito;
+XIV. Legítima Procedencia: El origen o la obtención lícita de los Bienes, [o bien, el uso o destino lícito de los Bienes vinculados al Hecho Ilícito];
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-06-2021 y publicada DOF 06-01-2022 (En la porción normativa “o bien, el uso o destino lícito de los Bienes vinculados al Hecho Ilícito”)*
 
 XV. Ley: La Ley Nacional de Extinción de Dominio;
 
@@ -177,7 +191,9 @@ En el caso de averiguaciones previas o procesos penales del sistema procesal mix
 
 Toda la información que se genere u obtenga con relación a esta Ley, se regirá en los términos de la Ley General de Transparencia y Acceso a la Información Pública, la Ley Federal de Transparencia y Acceso a la Información Pública y las correlativas de las Entidades Federativas, así como las demás disposiciones aplicables.
 
-La información obtenida por el Ministerio Público para la preparación de la acción de extinción de dominio, será estrictamente reservada hasta que la misma sea presentada ante la autoridad judicial. Las personas que sean citadas en términos del último párrafo del artículo 190 de esta Ley, tendrán derecho a conocer la información relacionada con su persona y sus Bienes.
+[La información obtenida por el Ministerio Público para la preparación de la acción de extinción de dominio, será estrictamente reservada hasta que la misma sea presentada ante la autoridad judicial.] Las personas que sean citadas en términos del último párrafo del artículo 190 de esta Ley, tendrán derecho a conocer la información relacionada con su persona y sus Bienes.
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-06-2021 y publicada DOF 06-01-2022 (En la porción normativa “La información obtenida por el Ministerio Público para la preparación de la acción de extinción de dominio, será estrictamente reservada hasta que la misma sea presentada ante la autoridad judicial”)*
 
 ##### Artículo 6.
 
@@ -207,13 +223,19 @@ La acción de extinción de dominio procederá sobre aquellos Bienes de carácte
 
 I. Bienes que provengan de la transformación o conversión, parcial o total, física o jurídica del producto, instrumentos u objeto material de hechos ilícitos a que se refiere el párrafo cuarto del artículo 22 de la Constitución;
 
-II. Bienes de procedencia lícita utilizados para ocultar otros Bienes de origen ilícito, o mezclados material o jurídicamente con Bienes de ilícita procedencia;
+II. Bienes [de procedencia lícita] utilizados para ocultar otros Bienes de origen ilícito, o mezclados material o jurídicamente con Bienes de ilícita procedencia;
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-06-2021 y publicada DOF 06-01-2022 (En la porción normativa “de procedencia lícita”)*
 
 III. Bienes respecto de los cuales el titular del bien no acredite la procedencia lícita de éstos;
 
-IV. Bienes de origen lícito cuyo valor sea equivalente a cualquiera de los Bienes descritos en las fracciones anteriores, cuando no sea posible su localización, identificación, incautación, aseguramiento o aprehensión material;
+IV. [Bienes de origen lícito cuyo valor sea equivalente a cualquiera de los Bienes descritos en las fracciones anteriores, cuando no sea posible su localización, identificación, incautación, aseguramiento o aprehensión material;]
 
-V. Bienes utilizados para la comisión de hechos ilícitos por un tercero, si su dueño tuvo conocimiento de ello y no lo notificó a la autoridad por cualquier medio o tampoco hizo algo para impedirlo, y
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-06-2021 y publicada DOF 06-01-2022*
+
+V. Bienes utilizados para la comisión de hechos ilícitos por un tercero, [si su dueño tuvo conocimiento de ello y no lo notificó a la autoridad por cualquier medio o tampoco hizo algo para impedirlo,] y
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-06-2021 y publicada DOF 06-01-2022 (En la porción normativa “si su dueño tuvo conocimiento de ello y no lo notificó a la autoridad por cualquier medio o tampoco hizo algo para impedirlo”)*
 
 VI. Bienes que constituyan ingresos, rentas, productos, rendimientos, frutos, accesorios, ganancias y otros beneficios derivados de los Bienes a que se refieren las fracciones anteriores.
 
@@ -229,7 +251,7 @@ El proceso de extinción de dominio será autónomo, distinto e independiente de
 
 ##### Artículo 9.
 
-Los elementos de la acción de extinción de dominio son:
+[Los elementos de la acción de extinción de dominio son:
 
 1\. La existencia de un Hecho Ilícito;
 
@@ -237,7 +259,9 @@ Los elementos de la acción de extinción de dominio son:
 
 3\. El nexo causal de los dos elementos anteriores, y
 
-4\. El conocimiento que tenga o deba haber tenido el titular, del destino del bien al Hecho Ilícito, o de que sea producto del ilícito. Este elemento no se tendrá por cumplido cuando se acredite que el titular estaba impedido para conocerlo.
+4\. El conocimiento que tenga o deba haber tenido el titular, del destino del bien al Hecho Ilícito, o de que sea producto del ilícito. Este elemento no se tendrá por cumplido cuando se acredite que el titular estaba impedido para conocerlo.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-06-2021 y publicada DOF 06-01-2022*
 
 ##### Artículo 10.
 
@@ -245,7 +269,9 @@ El Ministerio Público podrá desistirse de la acción de extinción de dominio 
 
 ##### Artículo 11.
 
-La acción de extinción de dominio es imprescriptible en el caso de Bienes que sean de origen ilícito. Para el caso de Bienes de destinación ilícita, la acción prescribirá en veinte años, contados a partir de que el bien se haya destinado a realizar hechos ilícitos.
+[La acción de extinción de dominio es imprescriptible en el caso de Bienes que sean de origen ilícito.] Para el caso de Bienes de destinación ilícita, la acción prescribirá en veinte años, contados a partir de que el bien se haya destinado a realizar hechos ilícitos.
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-06-2021 y publicada DOF 06-01-2022 (En la porción normativa “La acción de extinción de dominio es imprescriptible en el caso de Bienes que sean de origen ilícito”)*
 
 Las facultades del Ministerio Público para demandar la extinción de dominio, caducan en el plazo de diez años contados a partir del día siguiente a aquel en que el Ministerio Público a cargo de un procedimiento penal, informe a la unidad administrativa de la Fiscalía responsable de ejercer la acción de extinción de dominio, de la existencia de Bienes susceptibles de la aplicación de las disposiciones de esta Ley.
 
@@ -267,7 +293,9 @@ El Juez tendrá plenitud de jurisdicción para resolver sobre los elementos de l
 
 ##### Artículo 15.
 
-Se presumirá la Buena Fe en la adquisición y destino de los Bienes. Para gozar de esta presunción, la Parte Demandada y la o las personas afectadas, dependiendo de las circunstancias del caso, deberán acreditar suficientemente, entre otras:
+Se presumirá la Buena Fe en la adquisición [y destino] de los Bienes. Para gozar de esta presunción, la Parte Demandada y la o las personas afectadas, dependiendo de las circunstancias del caso, deberán acreditar suficientemente, entre otras:
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-06-2021 y publicada DOF 06-01-2022 (En la porción normativa “y destino”)*
 
 I. Que consta en documento, de fecha cierta y anterior a la realización del Hecho Ilícito, de conformidad con la normatividad aplicable;
 
@@ -277,11 +305,15 @@ III. Que el bien susceptible de la acción de extinción de dominio fue adquirid
 
 IV. La autenticidad del contrato con el que pretenda demostrar su justo título, con los medios de prueba idóneos, pertinentes y suficientes para arribar a una convicción plena del acto jurídico y su licitud;
 
-V. El impedimento real que tuvo para conocer que el bien afecto a la acción de extinción de dominio fue utilizado como instrumento, objeto o producto del Hecho Ilícito o bien, para ocultar o mezclar Bienes producto del Hecho Ilícito;
+V. [El impedimento real que tuvo para conocer que el bien afecto a la acción de extinción de dominio fue utilizado como instrumento, objeto o producto del Hecho Ilícito o bien, para ocultar o mezclar Bienes producto del Hecho Ilícito;]
 
-VI. En caso de haberse enterado de la utilización ilícita del bien de su propiedad, haber impedido o haber dado aviso oportuno a la autoridad competente.
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-06-2021 y publicada DOF 06-01-2022*
 
-Se entenderá por aviso oportuno, el momento en el cual la Parte Demandada o la Persona Afectada, hace del conocimiento a la autoridad competente por cualquier medio que deje constancia, de la comisión de conductas posiblemente constitutivas de los ilícitos materia de la extinción de dominio, en el bien del que sea titular, poseedor o tengan algún derecho sobre él, siempre y cuando se realice antes de su conocimiento de la investigación, la detención, el aseguramiento u otras diligencias necesarias para el resguardo de los detenidos o Bienes, o
+VI. [En caso de haberse enterado de la utilización ilícita del bien de su propiedad, haber impedido o haber dado aviso oportuno a la autoridad competente.
+
+Se entenderá por aviso oportuno, el momento en el cual la Parte Demandada o la Persona Afectada, hace del conocimiento a la autoridad competente por cualquier medio que deje constancia, de la comisión de conductas posiblemente constitutivas de los ilícitos materia de la extinción de dominio, en el bien del que sea titular, poseedor o tengan algún derecho sobre él, siempre y cuando se realice antes de su conocimiento de la investigación, la detención, el aseguramiento u otras diligencias necesarias para el resguardo de los detenidos o Bienes, o]
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-06-2021 y publicada DOF 06-01-2022*
 
 VII. Cualquier otra circunstancia análoga, de conformidad con la normatividad aplicable.
 
@@ -1055,7 +1087,9 @@ Los medios de prueba admitidos serán preparados en los términos de la presente
 
 En el caso de aquellos datos de prueba provenientes de la carpeta de investigación o medios de prueba provenientes del procedimiento penal mixto, estos serán prueba legalmente pre constituida, que no debe repetirse en juicio, salvo el derecho de las partes de objetar su valor y alcance probatorio, de redargüirlos de falsos y de ofrecer prueba en contrario, y será valorada por el órgano jurisdiccional de manera libre y lógica, y para su desahogo bastará su incorporación con explicación sintética en la audiencia. El Ministerio Público podrá ofrecer medios de prueba para su perfeccionamiento, en particular podrá hacerlo cuando haya objeción, impugnación u ofrecimiento de prueba en contrario, lo que realizará en la audiencia inicial.
 
-El Ministerio Público, sin perjuicio de las actuaciones en el procedimiento penal, podrá ofrecer otros medios de prueba conducentes para acreditar los elementos de la acción. De igual manera, podrá ofrecer pruebas que permitan establecer la actuación de mala fe de la Parte Demandada y, en su caso, que tuvo conocimiento de la utilización ilícita de los Bienes y que, no obstante, no lo notificó a la autoridad o hizo algo para impedirlo.
+El Ministerio Público, sin perjuicio de las actuaciones en el procedimiento penal, podrá ofrecer otros medios de prueba conducentes para acreditar los elementos de la acción. [De igual manera, podrá ofrecer pruebas que permitan establecer la actuación de mala fe de la Parte Demandada y, en su caso, que tuvo conocimiento de la utilización ilícita de los Bienes y que, no obstante, no lo notificó a la autoridad o hizo algo para impedirlo.]
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-06-2021 y publicada DOF 06-01-2022 (En la porción normativa “De igual manera, podrá ofrecer pruebas que permitan establecer la actuación de mala fe de la Parte Demandada y, en su caso, que tuvo conocimiento de la utilización ilícita de los Bienes y que, no obstante, no lo notificó a la autoridad o hizo algo para impedirlo”)*
 
 A petición de cualquiera de las partes, el Juez podrá ordenar a la parte que esté en posibilidad de aportar la prueba ofrecida por algún otro de los colitigantes, que la presente o exhiba, otorgándole el término necesario para ello. El Juez apercibirá al requerido con aplicar medidas de apremio para el caso de incumplimiento y tener por probado el hecho o afirmación relacionada con el medio de prueba requerido. Si a pesar del apremio, el requerido injustificadamente incumple, se hará efectivo el apercibimiento de tener por acreditado el hecho o lo afirmado por el oferente.
 
@@ -1409,7 +1443,9 @@ II. Una Judicial, que comprende las fases de admisión, notificación, contestac
 
 El Juez, a solicitud del Ministerio Público, podrá dictar la medida cautelar consistente en el aseguramiento de Bienes, con el objeto de evitar que los Bienes en que deba ejercitarse la acción de extinción de dominio, se oculten, alteren o dilapiden, sufran menoscabo o deterioro económico, sean mezclados o que se realice cualquier acto traslativo de dominio, incluso previo a la presentación de la demanda, garantizando en todo momento su conservación.
 
-Las actuaciones que limiten derechos fundamentales serán adoptadas previa orden judicial. En caso de urgencia u otra necesidad debidamente fundamentada, el Ministerio Público podrá adoptar tales medidas, debiendo someterlas a control judicial posterior tan pronto sea posible.
+Las actuaciones que limiten derechos fundamentales serán adoptadas previa orden judicial. [En caso de urgencia u otra necesidad debidamente fundamentada, el Ministerio Público podrá adoptar tales medidas, debiendo someterlas a control judicial posterior tan pronto sea posible.]
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-06-2021 y publicada DOF 06-01-2022 (En la porción normativa “En caso de urgencia u otra necesidad debidamente fundamentada, el Ministerio Público podrá adoptar tales medidas, debiendo someterlas a control judicial posterior tan pronto sea posible”)*
 
 ##### Artículo 174.
 
@@ -1533,7 +1569,9 @@ En los supuestos del párrafo anterior, la autoridad que haya realizado la denun
 
 Tan pronto como un Ministerio Público a cargo de un procedimiento penal tenga conocimiento de la existencia de Bienes susceptibles de la aplicación de las disposiciones de la presente Ley, informará a la unidad administrativa de la Fiscalía responsable de ejercer la acción de extinción de dominio.
 
-Dentro de la preparación de la extinción de dominio se podrá solicitar, a la autoridad judicial, acceso a las bases de datos en búsqueda de la información necesaria para la procedencia de la acción y, en general, en todas aquellas involucradas con la operación, registro y control de derechos patrimoniales. En los casos en los cuales no se pueda recabar la autorización respectiva, por razón de la hora, del día, de la distancia o del peligro en la demora, se deberá informar y justificar dentro de los cinco días siguientes, ante el órgano jurisdiccional.
+Dentro de la preparación de la extinción de dominio se podrá solicitar, a la autoridad judicial, acceso a las bases de datos en búsqueda de la información necesaria para la procedencia de la acción y, en general, en todas aquellas involucradas con la operación, registro y control de derechos patrimoniales. [En los casos en los cuales no se pueda recabar la autorización respectiva, por razón de la hora, del día, de la distancia o del peligro en la demora, se deberá informar y justificar dentro de los cinco días siguientes, ante el órgano jurisdiccional.]
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-06-2021 y publicada DOF 06-01-2022 (En la porción normativa “En los casos en los cuales no se pueda recabar la autorización respectiva, por razón de la hora, del día, de la distancia o del peligro en la demora, se deberá informar y justificar dentro de los cinco días siguientes, ante el órgano jurisdiccional”)*
 
 Para solicitar la información de los clientes de las instituciones de crédito y demás entidades integrantes del sistema financiero, de los fideicomisos, en protección del derecho a la privacidad de sus clientes y usuarios, así como la tributaria protegida por el secreto fiscal, se realizará previa autorización judicial, quien hará el requerimiento y una vez recabada la información la hará del conocimiento del Ministerio Público para el solo efecto de la acción de extinción de dominio.
 
@@ -1769,7 +1807,9 @@ La sentencia de extinción de dominio será conforme a la letra o a la interpret
 
 ##### Artículo 214.
 
-En caso de que se dicte sentencia que declare la extinción de dominio de los Bienes, el Juez también podrá declarar la extinción de otros derechos reales, principales o accesorios, u otros derechos sobre éstos si se prueba que su titular conocía la causa que dio origen a la acción de extinción de dominio.
+En caso de que se dicte sentencia que declare la extinción de dominio de los Bienes, el Juez también podrá declarar la extinción de otros derechos reales, principales o accesorios, u otros derechos sobre éstos [si se prueba que su titular conocía la causa que dio origen a la acción de extinción de dominio].
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-06-2021 y publicada DOF 06-01-2022 (En la porción normativa “si se prueba que su titular conocía la causa que dio origen a la acción de extinción de dominio”)*
 
 Cuando, con anterioridad, se haya hecho constar el aseguramiento de los Bienes en los registros públicos, el Juez ordenará la cancelación de la medida cautelar y solicitará la inscripción de la sentencia de extinción de dominio.
 
@@ -1867,7 +1907,9 @@ La Autoridad Administradora podrá proceder a la venta o Disposición Anticipada
 
 La Venta Anticipada de los Bienes sujetos al proceso de extinción de dominio procederá en los siguientes casos:
 
-a) Que dicha enajenación sea necesaria dada la naturaleza de dichos Bienes;
+a) [Que dicha enajenación sea necesaria dada la naturaleza de dichos Bienes;]
+
+*Inciso declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-06-2021 y publicada DOF 06-01-2022*
 
 b) Que representen un peligro para el medio ambiente o para la salud;
 
@@ -2162,3 +2204,93 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 10 de diciembre de 2019.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Jesús Carlos Vidal Peniche, Secretario.- Sen. Primo Dothé Mata, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de enero de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 100/2019, promovida por la Comisión Nacional de los Derechos Humanos.
+
+Notificados al Congreso de la Unión para efectos legales el 22 de junio de 2021
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/MOKM/228/2021
+
+MAESTRA CARMINA CORTÉS RODRÍGUEZ
+
+SECRETARIA DE LA SECCIÓN DE TRÁMITE
+
+DE CONTROVERSIAS CONSTITUCIONALES Y
+
+DE ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el veintiuno de junio de dos mil veintiuno, resolvió la acción de inconstitucionalidad 100/2019, promovida por la Comisión Nacional de los Derechos Humanos, en los términos siguientes:
+
+“PRIMERO. Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se reconoce la validez de los artículos 7, párrafo primero, fracciones I, II, en sus porciones normativas ‘Bienes’ y ‘utilizados para ocultar otros Bienes de origen ilícito, o mezclados material o jurídicamente con Bienes de ilícita procedencia’ y V, en su porción normativa ‘Bienes utilizados para la comisión de hechos ilícitos por un tercero’, 11, párrafo primero, en su porción normativa ‘Para el caso de Bienes de destinación ilícita, la acción prescribirá en veinte años, contados a partir de que el bien se haya destinado a realizar hechos ilícitos’, 15 —con la salvedad precisada en el punto resolutivo tercero—, 16, párrafo primero, fracción II, y 177, párrafo último, de la Ley Nacional de Extinción de Dominio, expedida mediante el Decreto publicado en el Diario Oficial de la Federación el nueve de agosto de dos mil diecinueve, así como del artículo transitorio sexto de dicho decreto, por las razones expuestas en el considerando sexto de esta decisión.
+
+**TERCERO.** Se declara la invalidez de los artículos 1, fracción V, incisos f), párrafo segundo, g), párrafo segundo, h), párrafo segundo, i), párrafo segundo, y j), párrafo segundo, 2, fracción XIV, en su porción normativa ‘o bien, el uso o destino lícito de los Bienes vinculados al Hecho Ilícito’, 5, párrafo segundo, en su porción normativa ‘La información obtenida por el Ministerio Público para la preparación de la acción de extinción de dominio, será estrictamente reservada hasta que la misma sea presentada ante la autoridad judicial’, 7, párrafo primero, fracciones II, en su porción normativa ‘de procedencia lícita’, IV y V, en su porción normativa ‘si su dueño tuvo conocimiento de ello y no lo notificó a la autoridad por cualquier medio o tampoco hizo algo para impedirlo’, 9, 11, párrafo primero, en su porción normativa ‘La acción de extinción de dominio es imprescriptible en el caso de Bienes que sean de origen ilícito’, 15, párrafo primero, en su porción normativa ‘y destino’, y fracciones V y VI, 173, párrafo segundo, en su porción normativa ‘En caso de urgencia u otra necesidad debidamente fundamentada, el Ministerio Público podrá adoptar tales medidas, debiendo someterlas a control judicial posterior tan pronto sea posible’, 190, párrafo quinto, en su porción normativa ‘En los casos en los cuales no se pueda recabar la autorización respectiva, por razón de la hora, del día, de la distancia o del peligro en la demora, se deberá informar y justificar dentro de los cinco días siguientes, ante el órgano jurisdiccional’, y 228, párrafo primero, inciso a), de la Ley Nacional de Extinción de Dominio, expedida mediante el Decreto publicado en el Diario Oficial de la Federación el nueve de agosto de dos mil diecinueve y, por extensión, la de sus artículos 126, párrafo cuarto, en su porción normativa ‘De igual manera, podrá ofrecer pruebas que permitan establecer la actuación de mala fe de la Parte Demandada y, en su caso, que tuvo conocimiento de la utilización ilícita de los Bienes y que, no obstante, no lo notificó a la autoridad o hizo algo para impedirlo’, y 214, párrafo primero, en su porción normativa ‘si se prueba que su titular conocía la causa que dio origen a la acción de extinción de dominio’, las cuales surtirán sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, en los términos precisados en los considerandos sexto y séptimo de esta determinación.
+
+**CUARTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta”.
+
+Cabe señalar que el Tribunal Pleno determinó que la declaratoria de invalidez decretada en este fallo surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación, inclusive, al titular del Poder Ejecutivo Federal.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso de la Unión.
+
+Atentamente
+
+Ciudad de México; 21 de junio de 2021
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el martes 22 de junio de 2021 a las 11:22 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 100/2019, así como los Votos Concurrentes de la señora Ministra Yasmín Esquivel Mossa y de los señores Ministros Juan Luis González Alcántara Carrancá y Presidente Arturo Zaldívar Lelo de Larrea, y Particulares de los señores Ministros Luis María Aguilar Morales y Presidente Arturo Zaldívar Lelo de Larrea.
+
+*Publicada en el Diario Oficial de la Federación el 6 de enero de 2022*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 100/2019.
+
+PROMOVENTE: COMISIÓN NACIONAL DE LOS DERECHOS HUMANOS.
+
+PONENTE: MINISTRA NORMA LUCÍA PIÑA HERNÁNDEZ.
+
+SECRETARIO DE ESTUDIO Y CUENTA ADJUNTO: MELESIO RAMOS MARTÍNEZ.
+
+Vo. Bo.
+
+Ministra
+
+Ciudad de México. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente a la sesión del día veintiuno de junio de dos mil veintiuno.
+
+………
+
+Por lo expuesto y fundado, se resuelve:
+
+**PRIMERO.** Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se reconoce la validez de los artículos 7, párrafo primero, fracciones I, II, en sus porciones normativas ‘Bienes’ y ‘utilizados para ocultar otros Bienes de origen ilícito, o mezclados material o jurídicamente con Bienes de ilícita procedencia’ y V, en su porción normativa ‘Bienes utilizados para la comisión de hechos ilícitos por un tercero’, 11, párrafo primero, en su porción normativa ‘Para el caso de Bienes de destinación ilícita, la acción prescribirá en veinte años, contados a partir de que el bien se haya destinado a realizar hechos ilícitos’, 15 —con la salvedad precisada en el punto resolutivo tercero—, 16, párrafo primero, fracción II, y 177, párrafo último, de la Ley Nacional de Extinción de Dominio, expedida mediante el Decreto publicado en el Diario Oficial de la Federación el nueve de agosto de dos mil diecinueve, así como del artículo transitorio sexto de dicho decreto, por las razones expuestas en el considerando sexto de esta decisión.
+
+**TERCERO.** Se declara la invalidez de los artículos 1, fracción V, incisos f), párrafo segundo, g), párrafo segundo, h), párrafo segundo, i), párrafo segundo, y j), párrafo segundo, 2, fracción XIV, en su porción normativa ‘o bien, el uso o destino lícito de los Bienes vinculados al Hecho Ilícito’, 5, párrafo segundo, en su porción normativa ‘La información obtenida por el Ministerio Público para la preparación de la acción de extinción de dominio, será estrictamente reservada hasta que la misma sea presentada ante la autoridad judicial.’, 7, párrafo primero, fracciones II, en su porción normativa ‘de procedencia lícita’, IV y V, en su porción normativa ‘si su dueño tuvo conocimiento de ello y no lo notificó a la autoridad por cualquier medio o tampoco hizo algo para impedirlo’, 9, 11, párrafo primero, en su porción normativa ‘La acción de extinción de dominio es imprescriptible en el caso de Bienes que sean de origen ilícito’, 15, párrafo primero, en su porción normativa ‘y destino’, y fracciones V y VI, 173, párrafo segundo, en su porción normativa ‘En caso de urgencia u otra necesidad debidamente fundamentada, el Ministerio Público podrá adoptar tales medidas, debiendo someterlas a control judicial posterior tan pronto sea posible’, 190, párrafo quinto, en su porción normativa ‘En los casos en los cuales no se pueda recabar la autorización respectiva, por razón de la hora, del día, de la distancia o del peligro en la demora, se deberá informar y justificar dentro de los cinco días siguientes, ante el órgano jurisdiccional’, y 228, párrafo primero, inciso a), de la Ley Nacional de Extinción de Dominio, expedida mediante el Decreto publicado en el Diario Oficial de la Federación el nueve de agosto de dos mil diecinueve y, por extensión, la de sus artículos 126, párrafo cuarto, en su porción normativa ‘De igual manera, podrá ofrecer pruebas que permitan establecer la actuación de mala fe de la Parte Demandada y, en su caso, que tuvo conocimiento de la utilización ilícita de los Bienes y que, no obstante, no lo notificó a la autoridad o hizo algo para impedirlo’, y 214, párrafo primero, en su porción normativa ‘si se prueba que su titular conocía la causa que dio origen a la acción de extinción de dominio’, las cuales surtirán sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, en los términos precisados en los considerandos sexto y séptimo de esta determinación.
+
+**CUARTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese; con testimonio de la presente resolución, y en su oportunidad, archívese el expediente como asunto concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+……..
+
+El señor Ministro Presidente Zaldívar Lelo de Larrea declaró que el asunto se resolvió en los términos precisados, dejando a salvo el derecho de las señoras Ministras y de los señores Ministros de formular los votos que consideren pertinentes.
+
+Firman el señor Ministro Presidente y la señora Ministra Ponente, con el Secretario General de Acuerdos, que autoriza y da fe.
+
+Presidente, Ministro Arturo Zaldívar Lelo de Larrea.- Firmado electrónicamente.- Ponente, Ministra Norma Lucía Piña Hernández.- Firmado electrónicamente.- Secretario General de Acuerdos, Licenciado Rafael Coello Cetina.- Firmado electrónicamente.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de ciento veinticinco fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 100/2019, promovida por la Comisión Nacional de los Derechos Humanos, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veintiuno de junio de dos mil veintiuno. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a nueve de diciembre de dos mil veintiuno.- Rúbrica.
