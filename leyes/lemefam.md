@@ -3,12 +3,12 @@ title: Ley de Educación Militar del Ejército, Fuerza Aérea y Guardia Nacional
 abbreviation: LEMEFAM
 slug: lemefam
 published_dof: 2005-12-23
-last_reform_dof: 2018-05-22
+last_reform_dof: 2022-01-17
 articles: 51
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LEMEFAM_220518.doc
-archived: https://web.archive.org/web/20181105065409/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LEMEFAM_220518.doc
-source_sha256: 44b4f95a62d641dbaa0815a2fae64c44d0a094801f55d1cda25f35d895326c92
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LEMEFAM.doc
+archived: https://web.archive.org/web/20220404202119/http://www.diputados.gob.mx/LeyesBiblio/doc/LEMEFAM.doc
+source_sha256: ec0c82549a101e60b18da047b37bcea0fd24a920a9f4d6750bf8ef4aad697a1e
+retrieved: 2022-04-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lemefam.htm
 history_since: 2005-12-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 23 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 22-05-2018
+Última reforma publicada DOF 17-01-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -61,7 +61,9 @@ La Secretaría establecerá las directivas relacionadas con la filosofía, polí
 
 #### Artículo 4.
 
-La Educación Militar tiene como finalidad formar militares para la práctica y el ejercicio del mando y la realización de actividades de docencia, difusión de la cultura e investigación para el Ejército y Fuerza Aérea Mexicanos, inculcándoles el amor a la patria, la lealtad institucional, la honestidad, la conciencia de servicio y superación y la responsabilidad de difundir a las nuevas generaciones los valores y conocimientos recibidos.
+La Educación Militar tiene como finalidad formar militares para la práctica y el ejercicio del mando y la realización de actividades de docencia, difusión de la cultura e investigación para el Ejército y Fuerza Aérea Mexicanos, inculcándoles el amor a la patria, la lealtad institucional, la honestidad, la conciencia de servicio y superación y la responsabilidad de difundir a las nuevas generaciones los valores y conocimientos recibidos, así como el respeto de los derechos humanos y el criterio intercultural en la educación.
+
+*Artículo reformado DOF 17-01-2022*
 
 #### Artículo 5.
 
@@ -83,7 +85,9 @@ VI. Fortalecer el conocimiento enfocado a la preservación de la salud y la prot
 
 La Universidad del Ejército y Fuerza Aérea tiene las finalidades siguientes:
 
-I. Impartir al personal militar los conocimientos científicos, técnicos y humanísticos a nivel de educación medio superior y superior para el cumplimiento de las misiones de las armas y servicios propios del Ejército y Fuerza Aérea Mexicanos;
+I. Impartir al personal militar los conocimientos científicos, técnicos, humanísticos, interculturales y de derechos humanos, a nivel de educación medio superior y superior para el cumplimiento de las misiones de las armas y servicios propios del Ejército y Fuerza Aérea Mexicanos;
+
+*Fracción reformada DOF 17-01-2022*
 
 II. Realizar investigaciones científicas en lo general, relacionadas con el avance de la ciencia y el arte militar;
 
@@ -125,7 +129,9 @@ V. Desarrollar y fortalecer el conocimiento mediante la práctica de los valores
 
 VI. Impulsar, organizar y normar las actividades de investigación sobre el arte y ciencia de la guerra, así como aspectos técnicos y científicos de los servicios del Ejército y Fuerza Aérea Mexicanos;
 
-VII. Elevar el nivel cultural y académico de los recursos humanos del Ejército y Fuerza Aérea Mexicanos, y
+VII. Elevar el nivel de cultura y académico de los recursos humanos del Ejército y Fuerza Aérea Mexicanos con base en el respeto de los derechos humanos y el criterio intercultural, y
+
+*Fracción reformada DOF 17-01-2022*
 
 VIII. Proporcionar en forma oportuna y secuencial la formación orientada a la función específica que habrá de cumplir el personal militar.
 
@@ -155,9 +161,17 @@ I. Colegios;
 
 II. Escuelas;
 
-III. Centros de Estudios, y
+III. Centros de Estudios;
 
-IV. Unidades-Escuela.
+*Fracción reformada DOF 22-11-2021*
+
+IV. Unidades-Escuela, y
+
+*Fracción reformada DOF 22-11-2021*
+
+V. Institutos.
+
+*Fracción adicionada DOF 22-11-2021*
 
 #### Artículo 15.
 
@@ -185,7 +199,9 @@ VI. De Especialización.
 
 #### Artículo 17.
 
-El proceso educativo será realizado en los términos de esta Ley, por los Colegios, Escuelas Militares, Centros de Estudios, Unidades-Escuela y Dependencias de la Secretaría que tengan asignada la responsabilidad de impartir cursos considerados en el Plan General de Educación Militar.
+El proceso educativo será realizado en los términos de esta Ley, por los Institutos, Colegios, Escuelas Militares, Centros de Estudios, Unidades-Escuela y Dependencias de la Secretaría que tengan asignada la responsabilidad de impartir cursos considerados en el Plan General de Educación Militar.
+
+*Artículo reformado DOF 22-11-2021*
 
 #### Artículo 18.
 
@@ -384,3 +400,37 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 5 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Sofía del Sagrario De León Maza, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a once de mayo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley de Educación Militar del Ejército y Fuerza Aérea Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 22 de noviembre de 2021*
+
+**Artículo Único.-** Se reforma el artículo 17, y se adiciona una fracción V al artículo 14 de la Ley de Educación Militar del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto autorizado para la Secretaría de la Defensa Nacional, por lo que no incrementará su presupuesto regularizable y no se autorizarán recursos adicionales para el ejercicio fiscal de que se trate.
+
+Ciudad de México, a 14 de octubre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Jessica María Guadalupe Ortega de la Cruz, Secretaria.- Sen. María Celeste Sánchez Sugía, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de noviembre de 2021.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley de Educación Militar del Ejército y Fuerza Aérea Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 17 de enero de 2022*
+
+**Artículo Único.-** Se reforman los artículos 4; 6, fracción I, y 11, fracción VII de la Ley de Educación Militar del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 9 de diciembre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Jessica María Guadalupe Ortega de la Cruz, Secretaria.- Sen. María Celeste Sánchez Sugía, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
