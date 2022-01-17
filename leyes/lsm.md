@@ -3,12 +3,12 @@ title: Ley del Servicio Militar
 abbreviation: LSM
 slug: lsm
 published_dof: 1940-09-11
-last_reform_dof: 2021-04-30
+last_reform_dof: 2022-01-17
 articles: 65
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/97_300421.doc
-archived: https://web.archive.org/web/20210819234130/http://www.diputados.gob.mx/LeyesBiblio/doc/97_300421.doc
-source_sha256: 2c497896cda213eebef9f27833a69d20deceb0f571d264f9c57c83cb8ed137da
-retrieved: 2021-08-19
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSM.doc
+archived: https://web.archive.org/web/20220404202118/http://www.diputados.gob.mx/LeyesBiblio/doc/LSM.doc
+source_sha256: 6233c61a85e4d0c8255873bec270d1a643c241986973b482191c48df7df7ccf2
+retrieved: 2022-04-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsm.htm
 history_since: 1998-01-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de septiembre d
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-04-2021
+Última reforma publicada DOF 17-01-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -169,13 +169,9 @@ IV.- Satisfacer los requisitos que determine el Reglamento de esta Ley.
 
 ## ARTICULO 25.
 
-Podrán obtener el anticipo de la incorporación en el activo, únicamente:
+Se deroga.
 
-I.- Quienes deseen salir del país en la época en que reglamentariamente les corresponde prestar servicios, si son mayores de 16 años al solicitar la incorporación.
-
-II.- Quienes por razón de sus estudios les sea menester hacerlo así.
-
-El número máximo de los individuos que puedan obtener el anticipo de su incorporación, será fijado cada año por la Secretaría de la Defensa Nacional.
+*Artículo derogado DOF 17-01-2022*
 
 ## ARTICULO 26.
 
@@ -506,3 +502,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 8 de abril de 2021.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Dip. Mónica Bautista Rodríguez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 27 de abril de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se deroga el artículo 25 de la Ley del Servicio Militar.
+
+*Publicado en el Diario Oficial de la Federación el 17 de enero de 2022*
+
+**Artículo Único.-** Se deroga el artículo 25 de la Ley del Servicio Militar, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El reclutamiento voluntario solo podrá llevarse a cabo a partir de los dieciocho años, sin excepciones.
+
+Ciudad de México, a 9 de diciembre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Karen Michel González Márquez, Secretaria.- Sen. María Celeste Sánchez Sugía, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
