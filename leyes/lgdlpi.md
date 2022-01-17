@@ -3,12 +3,12 @@ title: Ley General de Derechos Lingüísticos de los Pueblos Indígenas
 abbreviation: LGDLPI
 slug: lgdlpi
 published_dof: 2003-03-13
-last_reform_dof: 2018-06-20
+last_reform_dof: 2022-01-17
 articles: 25
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/257_200618.doc
-archived: https://web.archive.org/web/20181105064430/http://www.diputados.gob.mx:80/LeyesBiblio/doc/257_200618.doc
-source_sha256: 38b3508628c1f3de5b5b60e4e1cc289b4c3f3f1a8ad54709f573dd73a0bb79d3
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDLPI.doc
+archived: https://web.archive.org/web/20220404202115/http://www.diputados.gob.mx/LeyesBiblio/doc/LGDLPI.doc
+source_sha256: e9aa532e42ec663903ae14ed7851b08a901893f4ae04ce512cc101838ae08651
+retrieved: 2022-04-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdlpi.htm
 history_since: 2003-03-13
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 13 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-06-2018
+Última reforma publicada DOF 17-01-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -211,9 +211,9 @@ Los representantes de la Administración Pública Federal son los siguientes:
 
 *Inciso reformado DOF 17-12-2015*
 
-6).- Un representante de la Comisión Nacional para el Desarrollo de los Pueblos Indígenas.
+6).- Un representante del Instituto Nacional de los Pueblos Indígenas.
 
-*Inciso reformado DOF 15-12-2015*
+*Inciso reformado DOF 15-12-2015, 17-01-2022*
 
 7).- Un representante de la Secretaría de Relaciones Exteriores.
 
@@ -446,3 +446,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 19 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 16, numeral 6) de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.
+
+*Publicado en el Diario Oficial de la Federación el 17 de enero de 2022*
+
+**Artículo Único.-** Se reforma el artículo 16, numeral 6) de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 7 de diciembre de 2021.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. María Celeste Sánchez Sugía, Secretaria.- Dip. Brenda Espinoza Lopez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
