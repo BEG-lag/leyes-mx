@@ -3,12 +3,11 @@ title: Ley General para el Control del Tabaco
 abbreviation: LGCT
 slug: lgct
 published_dof: 2008-05-30
-last_reform_dof: 2021-05-20
+last_reform_dof: 2022-02-17
 articles: 57
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCT_200521.doc
-archived: https://web.archive.org/web/20210820005943/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCT_200521.doc
-source_sha256: 0eaa73d0ad981838064d0bc382cd9e5615af420213cb1c8c49880c3c64972d5f
-retrieved: 2021-08-20
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCT.doc
+source_sha256: 5f8deac14e415f7bc1ec15d7eb55603b92d5b00edb31395aba5579c650195f5b
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgct.htm
 history_since: 2008-05-30
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de mayo de 2008
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 17-02-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -67,7 +66,9 @@ La presente Ley tiene las siguientes finalidades:
 
 I. Proteger la salud de la población de los efectos nocivos del tabaco;
 
-II. Proteger los derechos de los no fumadores a vivir y convivir en espacios 100% libres de humo de tabaco;
+II. Proteger los derechos de los no fumadores a vivir y convivir en espacios 100 por ciento libres de humo de tabaco y emisiones;
+
+*Fracción reformada DOF 17-02-2022*
 
 III. Establecer las bases para la protección contra el humo de tabaco;
 
@@ -105,7 +106,21 @@ VIII. Emisión: Es la sustancia producida y liberada cuando un producto del taba
 
 IX. Empaquetado y etiquetado externos: Expresión que se aplica a todo envasado y etiquetado utilizados en la venta al por menor del producto de tabaco;
 
-X. Espacio 100% libre de humo de tabaco: Aquélla área física cerrada con acceso al público o todo lugar de trabajo interior o de transporte público, en los que por razones de orden público e interés social queda prohibido fumar, consumir o tener encendido cualquier producto de tabaco;
+X. Espacio 100 por ciento libre de humo de tabaco y emisiones: Aquella área física con acceso al público, todo lugar de trabajo, de transporte público o espacio de concurrencia colectiva, en los que por razones de orden público e interés social queda prohibido fumar, consumir o tener encendido cualquier producto de tabaco o de nicotina;
+
+*Fracción reformada DOF 17-02-2022*
+
+X Bis. Espacio de concurrencia colectiva: Todo espacio destinado al acceso público para el desarrollo de actividades deportivas, artísticas, culturales y de entretenimiento, tanto del ámbito público como privado, independientemente si está cubierto por un techo y confinado por paredes o que la estructura sea permanente o temporal;
+
+*Fracción adicionada DOF 17-02-2022*
+
+X Ter. Lugar de trabajo: Son todos los lugares utilizados por las personas durante su trabajo. Incluye no sólo aquellos donde se realiza el trabajo, sino también todos los lugares conexos y anexos que los trabajadores suelen utilizar en el desempeño de su empleo así como los vehículos que se utilizan mientras se realiza el trabajo;
+
+*Fracción adicionada DOF 17-02-2022*
+
+X Quáter. Transporte público: Aquel vehículo individual o colectivo que circule por tierra, aire o agua utilizado para transportar personas, generalmente con fines comerciales, laborales, escolares u otros, que regularmente se obtiene una remuneración, incluye terminales, estaciones, paradas y otras instalaciones de mobiliario urbano conexo;
+
+*Fracción adicionada DOF 17-02-2022*
 
 XI. Humo de Tabaco: Se refiere a las emisiones de los productos de tabaco originadas por encender o consumir cualquier producto del tabaco y que afectan al no fumador;
 
@@ -199,9 +214,13 @@ V. Emitir las autorizaciones correspondientes para la producción, fabricación 
 
 VI. Emitir las disposiciones para la colocación y contenido de los letreros que se ubicarán en lugares donde haya venta de productos del tabaco;
 
-VII. Formular las disposiciones relativas a los espacios 100% libres de humo de tabaco;
+VII. Formular las disposiciones relativas a los espacios 100 por ciento libres de humo de tabaco y emisiones;
 
-VIII. Promover espacios 100% libres de humo de tabaco y programas de educación para un medio ambiente libre de humo de tabaco;
+*Fracción reformada DOF 17-02-2022*
+
+VIII. Promover espacios 100 por ciento libres de humo de tabaco y emisiones y programas de educación para un medio ambiente libre de humo de tabaco;
+
+*Fracción reformada DOF 17-02-2022*
 
 IX. Determinar a través de disposiciones de carácter general los requisitos o lineamientos para la importación de productos del tabaco;
 
@@ -311,11 +330,9 @@ Este requisito será aplicable para la comercialización dentro del territorio n
 
 #### Artículo 23.
 
-Queda prohibido realizar toda forma de patrocinio, como medio para posicionar los elementos de la marca de cualquier producto del tabaco o que fomente la compra y el consumo de productos del tabaco por parte de la población.
+Queda prohibido realizar toda forma de publicidad, promoción y patrocinio de los productos elaborados con tabaco, en forma directa o indirecta, a través de cualquier medio de difusión o comunicación que pretenda posicionar los elementos de la marca de éstos, que fomente la compra, el consumo o preferencia por parte de la población.
 
-La publicidad y promoción de productos del tabaco únicamente será dirigida a mayores de edad a través de revistas para adultos, comunicación personal por correo o dentro de establecimientos de acceso exclusivo para aquéllos.
-
-La industria, los propietarios y/o administradores de establecimientos donde se realice publicidad o promoción de estos productos deberán demostrar la mayoría de edad de los destinatarios de la misma.
+*Artículo reformado DOF 17-02-2022*
 
 #### Artículo 24.
 
@@ -329,27 +346,29 @@ Las publicaciones de comunicaciones internas para la distribución entre los emp
 
 #### Artículo 26.
 
-Queda prohibido a cualquier persona consumir o tener encendido cualquier producto del tabaco en los espacios 100% libres de humo de tabaco, así como en las escuelas públicas y privadas de educación básica y media superior.
+Queda prohibido a cualquier persona consumir o tener encendido cualquier producto del tabaco y nicotina en los espacios 100 por ciento libres de humo de tabaco y emisiones, en los espacios cerrados, los lugares de trabajo, el transporte público, espacios de concurrencia colectiva, las escuelas públicas y privadas en todos los niveles educativos y en cualquier otro lugar con acceso al público que en forma expresa lo establezca la Secretaría.
+
+*Párrafo reformado DOF 17-02-2022*
 
 En dichos lugares se fijará en el interior y en el exterior los letreros, logotipos y emblemas que establezca la Secretaría.
 
 #### Artículo 27.
 
-En lugares con acceso al público, o en áreas interiores de trabajo, públicas o privadas, incluidas las universidades e instituciones de educación superior, podrán existir zonas exclusivamente para fumar, las cuales deberán de conformidad con las disposiciones reglamentarias:
+En lugares con acceso al público en forma libre o restringida, lugares de trabajo con o sin atención al público, públicos o privados, podrán existir zonas exclusivamente para fumar, las cuales deberán ubicarse solamente en espacios al aire libre de conformidad con las disposiciones que establezca la Secretaría.
 
-*Párrafo reformado DOF 06-01-2010*
-
-I. Ubicarse en espacios al aire libre, o
-
-II. En espacios interiores aislados que dispongan de mecanismos que eviten el traslado de partículas hacia los espacios 100% libres de humo de tabaco y que no sea paso obligado para los no fumadores.
+*Artículo reformado DOF 06-01-2010, 17-02-2022*
 
 #### Artículo 28.
 
-El propietario, administrador o responsable de un espacio 100% libre de humo de tabaco, estará obligado a hacer respetar los ambientes libres de humo de tabaco establecidos en los artículos anteriores.
+El propietario, administrador o responsable de un espacio 100 por ciento libre de humo de tabaco y emisiones, estará obligado a hacer respetar los ambientes libres de humo de tabaco establecidos en los artículos anteriores.
+
+*Artículo reformado DOF 17-02-2022*
 
 #### Artículo 29.
 
-En todos los espacios 100% libres de humo de tabaco y en las zonas exclusivamente para fumar, se colocarán en un lugar visible letreros que indiquen claramente su naturaleza, debiéndose incluir un número telefónico para la denuncia por incumplimiento a esta Ley, sus reglamentos y demás disposiciones aplicables.
+En todos los espacios 100 por ciento libres de humo de tabaco y emisiones, y en las zonas exclusivamente para fumar, se colocarán en un lugar visible letreros que indiquen claramente su naturaleza, debiéndose incluir un número telefónico para la denuncia por incumplimiento a esta Ley, sus reglamentos y demás disposiciones aplicables.
+
+*Artículo reformado DOF 17-02-2022*
 
 ## Título Cuarto · Medidas para Combatir la Producción Ilegal y el Comercio Ilícito de Productos del Tabaco
 
@@ -391,7 +410,9 @@ La Secretaría participará en las acciones que se realicen a fin de prevenir el
 
 La Secretaría promoverá la participación de la sociedad civil en la prevención del tabaquismo y el control de los productos del tabaco en las siguientes acciones:
 
-I. Promoción de los espacios 100% libres de humo de tabaco;
+I. Promoción de los espacios 100 por ciento libres de humo de tabaco y emisiones;
+
+*Fracción reformada DOF 17-02-2022*
 
 II. Promoción de la salud comunitaria;
 
@@ -457,7 +478,9 @@ La autoridad competente salvaguardará la identidad e integridad del ciudadano d
 
 #### Artículo 44.
 
-La Secretaría pondrá en operación una línea telefónica de acceso gratuito para que los ciudadanos puedan efectuar denuncias, quejas y sugerencias sobre los espacios 100% libres de humo de tabaco así como el incumplimiento de esta Ley, sus reglamentos y demás disposiciones aplicables.
+La Secretaría pondrá en operación una línea telefónica de acceso gratuito para que los ciudadanos puedan efectuar denuncias, quejas y sugerencias sobre los espacios 100 por ciento libres de humo de tabaco y emisiones así como el incumplimiento de esta Ley, sus reglamentos y demás disposiciones aplicables.
+
+*Artículo reformado DOF 17-02-2022*
 
 ## Título Séptimo · De las Sanciones
 
@@ -698,3 +721,23 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General para el Control del Tabaco.
+
+*Publicado en el Diario Oficial de la Federación el 17 de febrero de 2022*
+
+**Artículo Único.-** Se reforman la fracción II del artículo 5; la fracción X del artículo 6; las fracciones VII y VIII del artículo 12; 23; el primer párrafo del artículo 26; 27; 28; 29; la fracción I del artículo 35; y 44; se adicionan las fracciones X Bis, X Ter y X Quáter al artículo 6; y se derogan el segundo y tercer párrafos del artículo 23; y las fracciones I y II del artículo 27 de la Ley General para el Control del Tabaco, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** En términos de lo dispuesto por los artículos 26 y 27 del presente Decreto, los propietarios, administradores o responsables de los establecimientos o lugares con acceso al público, áreas de trabajo, públicas y privadas, deberán ubicar las zonas exclusivas para fumar en espacios no interiores al aire libre en un plazo no mayor a 60 días posteriores a la publicación del presente Decreto en el Diario Oficial de la Federación.
+
+**Tercero.** Los gobiernos de las Entidades Federativas y de los municipios, deberán adecuar sus leyes, reglamentos, bandos y demás disposiciones jurídicas, de acuerdo con las competencias que a cada uno corresponda, para que sean congruentes con lo dispuesto en el presente Decreto.
+
+Ciudad de México, a 14 de diciembre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de febrero de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
