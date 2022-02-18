@@ -3,12 +3,12 @@ title: Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del
 abbreviation: LFTSE
 slug: lftse
 published_dof: 1963-12-28
-last_reform_dof: 2019-05-01
-articles: 175
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/111_010519.doc
-archived: https://web.archive.org/web/20190711030024/http://www.diputados.gob.mx:80/LeyesBiblio/doc/111_010519.doc
-source_sha256: 2c8abdee76169557f3d2fb2a73c5745a0b10f72969f5e51af8d99de0f3b20ec0
-retrieved: 2019-07-11
+last_reform_dof: 2022-02-18
+articles: 176
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFTSE.doc
+archived: https://web.archive.org/web/20240405093736/https://www.diputados.gob.mx/LeyesBiblio/doc/LFTSE.doc
+source_sha256: 133a89f39babb069043e9bf4daef22a8ea3dd532690e2eaf3544da3be154defb
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lftse.htm
 history_since: 2006-05-03
 ---
@@ -19,7 +19,9 @@ Nueva Ley Publicada en el Diario Oficial de la Federación el 28 de diciembre de
 
 TEXTO VIGENTE
 
-Ultima reforma publicada DOF 01-05-2019
+Ultima reforma publicada DOF 22-11-2021
+
+Declaratoria de invalidez de artículo transitorio de decreto de reforma por Sentencia de la SCJN DOF 18-02-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -152,6 +154,12 @@ Los trabajadores de base deberán ser de nacionalidad mexicana y sólo podrán s
 #### Artículo 10.
 
 Son irrenunciables los derechos que la presente ley otorga.
+
+#### Artículo 10 Bis.
+
+Se prohíbe la subcontratación de personal en beneficio de las dependencias e instituciones a que se refiere el artículo 1o. de la presente Ley. Se permitirá únicamente la subcontratación de servicios especializados o de ejecución de obras especializadas, siempre que el contratista esté registrado en el padrón público a que se refiere el artículo 15 de la Ley Federal del Trabajo.
+
+*Artículo adicionado DOF 23-04-2021*
 
 #### Artículo 11.
 
@@ -440,6 +448,10 @@ g) Propiciar cualquier medida que permita a los trabajadores de su Dependencia, 
 h) Constitución de depósitos en favor de los trabajadores con aportaciones sobre sus sueldos básicos o salarios, para integrar un fondo de la vivienda a fin de establecer sistemas de financiamiento que permitan otorgar a éstos, crédito barato y suficiente para que adquieran en propiedad o condominio, habitaciones cómodas e higiénicas; para construirlas, repararlas o mejorarlas o para el pago de pasivos adquiridos por dichos conceptos.
 
 Las aportaciones que se hagan a dicho fondo serán enteradas al Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, cuya Ley regulará los procedimientos y formas conforme a los cuales se otorgarán y adjudicarán los créditos correspondientes.
+
+La omisión a esta obligación constituye una falta administrativa grave, la cual será sancionada en términos de la Ley General de Responsabilidades Administrativas.
+
+*Párrafo adicionado DOF 22-11-2021*
 
 *Inciso adicionado DOF 28-12-1972*
 
@@ -1417,15 +1429,41 @@ Cuando se pida la ejecución de un laudo, el Tribunal despachará auto de ejecuc
 
 #### Artículo 152.
 
-Los conflictos entre el Poder Judicial de la Federación y sus servidores, serán resueltos en única instancia por el pleno de la Suprema Corte de Justicia de la Nación.
+Los conflictos entre el Poder Judicial de la Federación y sus servidoras o servidores, serán resueltos por una Comisión de Conflictos Laborales del Poder Judicial de la Federación.
+
+Dichas resoluciones podrán ser impugnadas mediante el correspondiente recurso de revocación que se presente ante el Pleno de la Suprema Corte de Justicia de la Nación por lo que respecta a sus trabajadoras o trabajadores o ante el Pleno del Consejo de la Judicatura Federal tratándose de sus empleadas o empleados. La resolución de este recurso será definitiva e inatacable.
+
+*Artículo reformado DOF 07-06-2021*
 
 #### Artículo 153.
 
-Para los efectos del artículo anterior, se constituye con carácter permanente, una comisión encargada de substanciar los expedientes y de emitir un dictamen, el que pasará al Pleno de la Suprema Corte de Justicia de la Nación para su resolución.
+Las cuestiones relativas a la substanciación de los asuntos a que hace referencia el presente Capítulo, incluido el recurso de revocación, se regulará a través de los acuerdos generales que para tal efecto emita el Pleno de la Suprema Corte de Justicia de la Nación o del Consejo de la Judicatura Federal, según corresponda.
+
+*Artículo reformado DOF 07-06-2021*
 
 #### Artículo 154.
 
-La Comisión substanciadora se integrará con un representante de la Suprema Corte de Justicia de la Nación, nombrado por el Pleno, otro que nombrará el Sindicato de Trabajadores del Poder Judicial de la Federación, y un tercero, ajeno a uno y otro, designado de común acuerdo por los mismos. Las resoluciones de la comisión se dictarán por mayoría de votos.
+La Comisión de Conflictos Laborales del Poder Judicial de la Federación se integrará de la siguiente forma:
+
+I. Tratándose de conflictos laborales de servidoras o servidores de la Suprema Corte de Justicia de la Nación, por las o los siguientes representantes:
+
+a) Una o uno de la Suprema Corte de Justicia de la Nación, nombrado por el Pleno de ésta, quien la presidirá;
+
+b) Una o uno nombrado por el Sindicato de Trabajadores del Poder Judicial de la Federación, y
+
+c) Una o un tercero ajeno a los mencionados en los incisos anteriores, designado de común acuerdo por las y los demás integrantes de la Comisión.
+
+II. Tratándose de conflictos laborales de servidoras y servidores del Consejo de la Judicatura Federal, por los siguientes representantes:
+
+a) Una o uno del Consejo de la Judicatura Federal, nombrado por el Pleno de dicho Consejo, quien la presidirá;
+
+b) Una o uno nombrado por el Sindicato de Trabajadores del Poder Judicial de la Federación, y
+
+c) Una o un tercero ajeno a los mencionados en los incisos anteriores, designado de común acuerdo por las y los demás integrantes de la Comisión.
+
+La o el representante del Sindicato, así como la tercera ajena o el tercero ajeno, a que se hace referencia en los incisos b) y c), de las fracciones I y II de este artículo, serán las mismas personas en ambos supuestos.
+
+*Artículo reformado DOF 07-06-2021*
 
 #### Artículo 155.
 
@@ -1433,7 +1471,9 @@ La comisión funcionará con un Secretario de Acuerdos que autorice y dé fe de 
 
 #### Artículo 156.
 
-Los miembros de la Comisión Substanciadora deberán reunir los requisitos que señala el artículo 121 de esta Ley. El designado por el Pleno de la Suprema Corte de Justicia de la Nación, y el tercer miembro, deberán ser además, licenciados en derecho y durarán en su encargo seis años. El representante del Sindicato durará en su encargo sólo tres años. Los tres integrantes disfrutarán del sueldo que les fije el presupuesto de egresos y únicamente podrán ser removidos por causas justificadas y por quienes les designaron.
+Las personas integrantes de la Comisión de Conflictos Laborales del Poder Judicial de la Federación deberán reunir los requisitos que señala el artículo 121 de esta Ley. Las personas a que se refieren los incisos a) y c) de las fracciones I y II del artículo 154 de esta Ley, deberán ser además, licenciadas y licenciados en derecho y durarán en su encargo seis años. La persona representante del Sindicato de Trabajadores del Poder Judicial de la Federación durará en su encargo sólo tres años. Las personas integrantes de la Comisión disfrutarán del sueldo que les fije el presupuesto de egresos y únicamente podrán ser removidas por causas justificadas y por quienes les designaron.
+
+*Artículo reformado DOF 07-06-2021*
 
 #### Artículo 157.
 
@@ -1447,15 +1487,21 @@ La Comisión Substanciadora, se sujetará a las disposiciones del capítulo III 
 
 #### Artículo 159.
 
-En los conflictos en que sea parte un Tribunal Colegiado de Circuito, un Magistrado Unitario de Circuito o un Juez de Distrito y tengan que desahogar diligencias encomendadas por la Comisión Substanciadora, actuarán como auxiliares de la misma con la intervención de un representante del Sindicato. El trabajador afectado tendrá derecho a estar presente.
+En los conflictos en que sea parte un Tribunal Colegiado de Circuito, una Magistrada o Magistrado Colegiado de Apelación o una Jueza o Juez de Distrito y tengan que desahogar diligencias encomendadas por la Comisión de Conflictos Laborales del Poder Judicial de la Federación, actuarán como auxiliares de la misma con la intervención de una persona representante del Sindicato. La persona trabajadora afectada tendrá derecho a estar presente.
+
+*Artículo reformado DOF 07-06-2021*
 
 #### Artículo 160.
 
-El Pleno de la Suprema Corte de Justicia de la Nación se reunirá cuantas veces sea necesario, para conocer y resolver los dictámenes que eleve a su consideración la Comisión Substanciadora.
+La Comisión de Conflictos Laborales del Poder Judicial de la Federación se reunirá cuantas veces sea necesario, para conocer y resolver por mayoría los conflictos laborales que se le presenten.
+
+*Artículo reformado DOF 07-06-2021*
 
 #### Artículo 161.
 
-La audiencia se reducirá a la lectura y discusión del dictamen de la Comisión Substanciadora y a la votación del mismo. Si fuere aprobado en todas sus partes o con alguna modificación, pasará al Presidente de la Suprema Corte para su cumplimiento; en caso de ser rechazado, se turnarán los autos al ministro que se nombre ponente para la emisión de un nuevo dictamen.
+La audiencia se reducirá a la lectura y discusión del proyecto de resolución del caso y a la votación del mismo por la Comisión de Conflictos Laborales del Poder Judicial de la Federación. Si fuere aprobado en todas sus partes o con alguna modificación, pasará a la Presidenta o Presidente de la Comisión para su cumplimiento.
+
+*Artículo reformado DOF 07-06-2021*
 
 ## TITULO DECIMO · De las Correcciones Disciplinarias y de las Sanciones
 
@@ -1606,3 +1652,249 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 30 de abril de 2019.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Dip. Ma. Sara Rocha Medina, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de abril de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Trabajo; de la Ley del Seguro Social; de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores; del Código Fiscal de la Federación; de la Ley del Impuesto sobre la Renta; de la Ley del Impuesto al Valor Agregado; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley Reglamentaria de la Fracción XIII Bis del Apartado B, del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Subcontratación Laboral.
+
+*Publicado en el Diario Oficial de la Federación el 23 de abril de 2021*
+
+**Artículo Séptimo.** Se adiciona un artículo 10 Bis, a la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, con excepción de lo previsto en los artículos Cuarto, Quinto y Sexto del presente Decreto, que entrarán en vigor el 1 de septiembre de 2021 y lo previsto en los artículos Séptimo y Octavo del presente Decreto entrarán en vigor en el ejercicio fiscal 2022.
+
+*Artículo reformado DOF 31-07-2021*
+
+**Segundo.** Dentro de los 30 días naturales siguientes a la entrada en vigor del presente Decreto, la Secretaría del Trabajo y Previsión Social deberá expedir las disposiciones de carácter general a que se refiere el artículo 15, párrafo sexto, de la Ley Federal del Trabajo.
+
+**Tercero.** A la fecha de entrada en vigor del presente Decreto, las personas físicas o morales que presten servicios de subcontratación, deberán obtener el registro ante la Secretaría del Trabajo y Previsión Social que prevé el artículo 15 de la Ley Federal del Trabajo, a más tardar el 1 de septiembre de 2021.
+
+*Artículo reformado DOF 31-07-2021*
+
+**Cuarto.** Para fines de lo dispuesto en el párrafo tercero del artículo 41 de la Ley Federal del Trabajo, tratándose de empresas que operan bajo un régimen de subcontratación, no será requisito la transmisión de los bienes objeto de la empresa o establecimiento hasta el 1 de septiembre de 2021, siempre que la persona contratista transfiera a la persona beneficiaria a los trabajadores en dicho plazo. En todo caso se deberán reconocer los derechos laborales, incluida su antigüedad, que se hubieran generado por el efecto de la relación de trabajo.
+
+*Artículo reformado DOF 31-07-2021*
+
+**Quinto.** Aquellos patrones que, en términos del segundo párrafo del artículo 75 de la Ley del Seguro Social, previo a la entrada en vigor del presente Decreto, hubiesen solicitado al Instituto Mexicano del Seguro Social la asignación de uno o más registros patronales por clase, de las señaladas en el artículo 73 de la Ley del Seguro Social, para realizar la inscripción de sus trabajadores a nivel nacional, tendrán hasta el 1 de septiembre de 2021 para dar de baja dichos registros patronales y de ser procedente, solicitar al mencionado Instituto se le otorgue un registro patronal en términos de lo dispuesto por el Reglamento de la Ley del Seguro Social en materia de Afiliación, Clasificación de Empresas, Recaudación y Fiscalización.
+
+*Párrafo reformado DOF 31-07-2021*
+
+Una vez concluido dicho plazo, aquellos registros patronales por clase que no hayan sido dados de baja, serán dados de baja por el Instituto Mexicano del Seguro Social.
+
+**Sexto.** Las personas físicas o morales que presten servicios especializados o ejecuten obras especializadas, deberán empezar a proporcionar la información a que se refieren las fracciones I y II del artículo 15 A de la Ley del Seguro Social, y tendrán hasta el 1 de septiembre de 2021 para proporcionarla. La información a que se refiere la fracción III del citado artículo deberá ser presentada, una vez que la Secretaría del Trabajo y Previsión Social ponga a disposición de dichas personas, el mecanismo para la obtención del documento de referencia.
+
+*Artículo reformado DOF 31-07-2021*
+
+**Séptimo.** Para efectos de la Ley del Seguro Social, desde la entrada en vigor de la presente reforma y hasta el 1 de septiembre de 2021, se considerará como sustitución patronal la migración de trabajadores de las empresas que operaban bajo el régimen de subcontratación laboral, siempre y cuando la empresa destino de los trabajadores reconozca sus derechos laborales, incluyendo la antigüedad de los mismos y los riesgos de trabajo terminados, ante las instancias legales correspondientes.
+
+*Párrafo reformado DOF 31-07-2021*
+
+En estos supuestos aplicarán las siguientes reglas, para efectos de la determinación de la clase, fracción y prima del Seguro de Riesgos de Trabajo:
+
+1.- La empresa que absorba a los trabajadores deberá auto clasificarse conforme a los criterios que se establecen en los artículos 71, 73 y 75 de la Ley del Seguro Social, y de acuerdo a los artículos 18, 20 y al Catálogo de Actividades previsto en el artículo 196, todos del Reglamento de la Ley del Seguro Social en materia de Afiliación, Clasificación de Empresas, Recaudación y Fiscalización, debiendo conservar la prima con la que venía cotizando la empresa que tenía los trabajadores registrados en el IMSS, siempre y cuando dicha empresa haya estado correctamente clasificada conforme a los riesgos inherentes a la actividad de la negociación de que se trataba y a las disposiciones normativas aplicables, en caso contrario deberá cotizar con la prima media de la clase que le corresponda.
+
+2.- Tratándose de una empresa que absorba a los trabajadores de otra u otras empresas, con la misma o distintas clases, y que en virtud de ello deban ajustar su clasificación a las nuevas actividades que llevará a cabo; la clase y fracción se determinará atendiendo a los riesgos inherentes a la actividad de la negociación de que se trate y la prima se obtendrá de aplicar el procedimiento siguiente:
+
+a) Por cada registro patronal, tanto de la empresa que absorbe como de la otra u otras empresas a sustituir, se multiplicará la prima asignada por el total de los salarios base de cotización de los trabajadores comprendidos en el mismo. El salario base de cotización a considerar, será el del mes previo al que se comunique la sustitución al Instituto.
+
+b) Se sumarán los productos obtenidos conforme al inciso anterior y el resultado se dividirá entre la suma de los salarios base de cotización del total de los trabajadores comprendidos en todos los registros patronales.
+
+c) La prima así obtenida se aplicará al registro patronal de la empresa que absorbe a los trabajadores y estará vigente hasta el último día del mes de febrero posterior a la sustitución.
+
+d) Para efectos de la determinación de la prima del ejercicio siguiente, la empresa que absorbe a los trabajadores deberá considerar los riesgos de trabajo terminados que les hubiesen ocurrido a dichos trabajadores en el ejercicio correspondiente.
+
+Lo anterior, siempre y cuando las empresas que se pretendan sustituir hayan estado correctamente clasificadas conforme a los riesgos inherentes a la actividad de la o las negociaciones de que se trataban y a las disposiciones normativas aplicables, en caso contrario deberán cotizar a la prima media de la clase que les corresponda.
+
+Las empresas que cuenten a la fecha de la entrada en vigor de las presentes disposiciones con un Convenio de Subrogación de Servicios Médicos con Reversión de Cuotas vigente, y que en términos de estas disposiciones lleven a cabo una sustitución patronal, no serán objeto de modificación de las condiciones pactadas en el mismo. Vencido el plazo de 90 días naturales aplicarán las reglas previstas tanto en la Ley del Seguro Social como en el Reglamento de la Ley del Seguro Social en materia de Afiliación, Clasificación de Empresas, Recaudación y Fiscalización.
+
+**Octavo.** Dentro del plazo de 60 días naturales contados a partir de la entrada en vigor del presente Decreto, el Instituto del Fondo Nacional de la Vivienda para los Trabajadores deberá expedir las reglas que establezcan los procedimientos a que se refiere el artículo 29 Bis, párrafo segundo, de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.
+
+Las personas físicas o morales que presten servicios especializados o ejecuten obras especializadas, deberán empezar a proporcionar la información a que se refiere el inciso f) del artículo 29 Bis, una vez que la Secretaría del Trabajo y Previsión Social ponga a disposición de dichas personas, el mecanismo para la obtención del documento de referencia.
+
+**Noveno.** Las conductas delictivas que hayan sido cometidas con anterioridad a la entrada en vigor del presente Decreto serán sancionadas de conformidad con la legislación vigente al momento de la comisión de los hechos.
+
+**Décimo.** Las dependencias y entidades de la Administración Pública Federal involucradas en la implementación del presente Decreto, realizarán las acciones necesarias para que las erogaciones que se generen con motivo de la entrada en vigor e implementación del mismo, se realicen con cargo al presupuesto aprobado a cada una de ellas en el presente ejercicio fiscal y subsecuentes, por lo que no requerirán recursos adicionales que tengan por objeto solventar las mismas y no se incrementará el presupuesto regularizable de éstas para el presente ejercicio fiscal ni posteriores.
+
+Ciudad de México, a 20 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Julieta Macías Rábago, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 23 de abril de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se expide la Ley Orgánica del Poder Judicial de la Federación y la Ley de Carrera Judicial del Poder Judicial de la Federación; se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del artículo 123 Constitucional; de la Ley Federal de Defensoría Pública; de la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos; de la Ley Reglamentaria de las fracciones I y II del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos y del Código Federal de Procedimientos Civiles.
+
+*Publicado en el Diario Oficial de la Federación el 7 de junio de 2021*
+
+**Artículo Tercero.** Se reforman los artículos 152; 153; 154; 156; 159; 160 y 161, y se adiciona un párrafo segundo al artículo 152; las fracciones I y II, así como un párrafo segundo al artículo 154, de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación, salvo lo siguiente:
+
+I. Las disposiciones relativas a los Tribunales Colegiados de Apelación en sustitución de los Tribunales Unitarios de Circuito, entrarán en vigor de manera gradual y escalonada en un plazo no mayor a 18 meses contados a partir de la entrada en vigor del presente Decreto, de conformidad con los acuerdos generales que para tal efecto emita el Consejo de la Judicatura Federal.
+
+II. Las disposiciones relativas a los plenos Regionales en sustitución de los plenos de Circuito, entrarán en vigor en un plazo no mayor a 18 meses contados a partir de la entrada en vigor del presente Decreto, de conformidad con los acuerdos generales que para tal efecto emita el Consejo de la Judicatura Federal.
+
+III. Entrarán en vigor en la fecha en la que el Poder Judicial de la Federación realice la declaratoria a que se refiere el artículo Séptimo Transitorio de este Decreto:
+
+a) El artículo segundo del presente Decreto;
+
+b) Las disposiciones relativas a la Escuela Federal de Formación Judicial, y
+
+c) Las nuevas categorías de la Carrera Judicial.
+
+IV. Las reformas a la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional, entrarán en vigor a los 18 meses de la publicación del presente Decreto en el Diario Oficial de la Federación.
+
+V. La reforma al artículo 218 de la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos, entrará en vigor a los 6 meses de la publicación del presente Decreto en el Diario Oficial de la Federación.
+
+**Segundo.** Dentro de los 180 días siguientes a la publicación del presente Decreto las instancias competentes del Poder Judicial de la Federación deberán realizar las adecuaciones normativas, orgánicas y administrativas conducentes, para la observancia de lo establecido en el presente Decreto.
+
+**Tercero.** El procedimiento de sustituciones por ausencia de las personas titulares de los órganos jurisdiccionales, así como la lista de personal jurisdiccional habilitado para realizar funciones jurisdiccionales a que hace referencia la Ley Orgánica del Poder Judicial de la Federación, deberá instrumentarse por el Consejo de la Judicatura Federal dentro de los 18 meses siguientes a la entrada en vigor del presente Decreto.
+
+**Cuarto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a los presupuestos aprobados a los ejecutores de gasto responsables para el presente ejercicio fiscal y los subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos.
+
+**Quinto.** Los procedimientos iniciados con anterioridad a la entrada en vigor del presente Decreto, continuarán tramitándose hasta su resolución final de conformidad con las disposiciones vigentes al momento de su inicio.
+
+**Sexto.** Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+**Séptimo.** Dentro de los 18 meses siguientes a la publicación del presente Decreto, el Poder Judicial de la Federación deberá emitir y publicar, en el Diario Oficial de la Federación y en el Semanario Judicial de la Federación, la declaratoria para el inicio de la observancia de las nuevas reglas de la Carrera Judicial contenidas en el presente Decreto.
+
+**Octavo.** Las y los actuales oficiales administrativos podrán acceder a la categoría de oficial judicial, previo cumplimiento de los requisitos y evaluación que para tal efecto implemente el Consejo de la Judicatura Federal, en los términos de las disposiciones que éste emita. En caso de que dichos oficiales administrativos no puedan acceder a la nueva categoría, conservarán su actual puesto y los derechos inherentes a este.
+
+**Noveno.** Las tesis que se hubieran emitido con anterioridad a la entrada en vigor del presente Decreto mantendrán su formato.
+
+**Décimo.** Las jurisprudencias que se hubieran emitido antes de la entrada en vigor del presente Decreto mantendrán su obligatoriedad, salvo que sean interrumpidas en los términos que se prevén en el artículo 228 de la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos, al momento de la interrupción.
+
+**Décimo Primero.** Las tesis aisladas de la Suprema Corte de Justicia de la Nación que se hubieran emitido con anterioridad a la entrada en vigor del nuevo sistema de precedentes obligatorios, mantendrán ese carácter. Únicamente las sentencias que se emitan con posterioridad a la entrada en vigor del presente Decreto podrán constituir jurisprudencia por precedente.
+
+**Décimo Segundo.** Se abroga la Ley Orgánica del Poder Judicial de la Federación, publicada en el Diario Oficial de la Federación el 26 de mayo de 1995.
+
+**Décimo Tercero.** [Con el fin de implementar la reforma constitucional al Poder Judicial de la Federación publicada en el Diario Oficial de la Federación de 11 de marzo de 2021 y las leyes reglamentarias a las que se refiere el presente Decreto, la persona que a su entrada en vigor ocupe la Presidencia de la Suprema Corte de Justicia de la Nación y del Consejo de la Judicatura Federal durará en ese encargo hasta el 30 de noviembre de 2024. Asimismo, el Consejero de la Judicatura Federal nombrado por el Pleno de la Suprema Corte de Justicia de la Nación el 1 de diciembre de 2016 concluirá su encargo el 30 de noviembre de 2023; el Consejero de la Judicatura Federal nombrado por el Pleno de la Suprema Corte de Justicia de la Nación el 24 de febrero de 2019 concluirá sus funciones el 23 de febrero de 2026; el Consejero de la Judicatura Federal nombrado por el Ejecutivo Federal el 18 de noviembre de 2019 concluirá el 17 de noviembre de 2026; las Consejeras de la Judicatura Federal designadas por el Senado de la República el 20 de noviembre de 2019 concluirán su encargo el 19 de noviembre de 2026; y el Consejero de la Judicatura Federal designado por el Pleno de la Suprema Corte de Justicia de la Nación el 1 de diciembre de 2019 durará en funciones hasta el 30 de noviembre de 2026.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 17-11-2021 y publicada DOF 18-02-2022*
+
+Ciudad de México, a 22 de abril de 2021.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. María Merced González González, Secretaria.- Dip. María Guadalupe Díaz Avilez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 1 de junio de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman los Artículos Transitorios Primero, Tercero, Cuarto, Quinto, Sexto y Séptimo del "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Trabajo; de la Ley del Seguro Social; de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores; del Código Fiscal de la Federación; de la Ley del Impuesto sobre la Renta; de la Ley del Impuesto al Valor Agregado; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley Reglamentaria de la Fracción XIII Bis del Apartado B, del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Subcontratación Laboral", publicado el 23 de abril de 2021.
+
+*Publicado en el Diario Oficial de la Federación el 31 de julio de 2021*
+
+**Artículo Único.-** Se reforman los Artículos Transitorios Primero, Tercero, Cuarto, Quinto, Sexto y Séptimo del “Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Trabajo; de la Ley del Seguro Social; de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores; del Código Fiscal de la Federación; de la Ley del Impuesto sobre la Renta; de la Ley del Impuesto al Valor Agregado; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley Reglamentaria de la Fracción XIII Bis del Apartado B, del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Subcontratación Laboral”, publicado en el Diario Oficial de la Federación el 23 de abril de 2021, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 30 de julio de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. María Guadalupe Díaz Avilez, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en Culiacán, Sinaloa, a 30 de julio de 2021.- Andrés Manuel López Obrador.- Rúbrica.
+
+La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 95/2021 y su acumulada 105/2021, promovidas por diversos integrantes de las Cámaras de Senadores y de Diputados del Congreso de la Unión.
+
+Notificados al Congreso de la Unión para efectos legales el 17 de noviembre de 2021
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/MOKM/398/2021
+
+MAESTRA CARMINA CORTÉS RODRÍGUEZ
+
+SECRETARIA DE LA SECCIÓN DE TRÁMITE
+
+DE CONTROVERSIAS CONSTITUCIONALES Y
+
+DE ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el dieciséis de noviembre de dos mil veintiuno, resolvió la acción de inconstitucionalidad 95/2021 y su acumulada 105/2021, promovidas por diversos integrantes de las Cámaras de Senadores y de Diputados del Congreso de la Unión, en los términos siguientes:
+
+“PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad y su acumulada.
+
+**SEGUNDO.** Se declara la invalidez del artículo transitorio décimo tercero del ‘DECRETO por el que se expide la Ley Orgánica del Poder Judicial de la Federación y la Ley de Carrera Judicial del Poder Judicial de la Federación; se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del artículo 123 Constitucional; de la Ley Federal de Defensoría Pública; de la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos; de la Ley Reglamentaria de las fracciones I y II del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos y del Código Federal de Procedimientos Civiles’, publicado en el Diario Oficial de la Federación el siete de junio de dos mil veintiuno, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos a las Cámaras de Senadores y de Diputados del Congreso de la Unión, así como al Titular del Poder Ejecutivo Federal, en los términos precisados en los considerandos séptimo y octavo de esta decisión.
+
+**TERCERO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Cabe señalar que el Tribunal Pleno determinó que los efectos de la decisión decretada en este fallo surtirán a partir de la notificación de estos puntos resolutivos a las Cámaras de Senadores y de Diputados del Congreso de la Unión, así como al Titular del Poder Ejecutivo Federal, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice a las Cámaras de Senadores y de Diputados del Congreso de la Unión, así como al Titular del Poder Ejecutivo Federal.
+
+Atentamente
+
+Ciudad de México; 16 de noviembre de 2021
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el miércoles 17 de noviembre de 2021 a las 13:35 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### DECRETO por el que se adicionan diversas disposiciones de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional y de la Ley General de Responsabilidades Administrativas.
+
+*Publicado en el Diario Oficial de la Federación el 22 de noviembre de 2021*
+
+**Artículo Segundo.** Se adiciona un párrafo tercero al inciso h) de la fracción VI del artículo 43 de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Ejecutivo Federal, en un plazo de ciento ochenta días, a partir de la entrada en vigor del presente Decreto, realizará las modificaciones reglamentarias necesarias para la observancia de lo dispuesto en el presente Decreto.
+
+Ciudad de México, a 14 de octubre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. María Celeste Sánchez Sugía, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de noviembre de 2021.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 95/2021 y su acumulada 105/2021, así como los Votos Aclaratorio y Concurrente del señor Ministro Alberto Pérez Dayán, Particulares y Concurrentes de la señora Ministra Norma Lucía Piña Hernández y del señor Ministro Luis María Aguilar Morales y Concurrente del señor Ministro Jorge Mario Pardo Rebolledo.
+
+*Publicada en el Diario Oficial de la Federación el 18 de febrero de 2022*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 95/2021 Y SU ACUMULADA 105/2021
+
+PROMOVENTES: DIVERSOS INTEGRANTES DE LAS CÁMARAS DE SENADORES Y DE DIPUTADOS DEL CONGRESO DE LA UNIÓN
+
+PONENTE: MINISTRO JOSÉ FERNANDO FRANCO GONZÁLEZ SALAS
+
+SECRETARIOS: ROBERTO FRAGA JIMÉNEZ
+
+MANUEL POBLETE RÍOS
+
+Ciudad de México. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación correspondiente al dieciséis de noviembre de dos mil veintiuno.
+
+………
+
+187\. Por lo expuesto y fundado, se resuelve:
+
+**PRIMERO.** Es procedente y fundada la presente acción de inconstitucionalidad y su acumulada.
+
+**SEGUNDO.** Se declara la invalidez del artículo transitorio décimo tercero del ‘DECRETO por el que se expide la Ley Orgánica del Poder Judicial de la Federación y la Ley de Carrera Judicial del Poder Judicial de la Federación; se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del artículo 123 Constitucional; de la Ley Federal de Defensoría Pública; de la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos; de la Ley Reglamentaria de las fracciones I y II del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos y del Código Federal de Procedimientos Civiles’, publicado en el Diario Oficial de la Federación el siete de junio de dos mil veintiuno, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos a las Cámaras de Senadores y de Diputados del Congreso de la Unión, así como al Titular del Poder Ejecutivo Federal, en los términos precisados en los considerandos séptimo y octavo de esta decisión.
+
+**TERCERO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese; haciéndolo por medios electrónicos y, en su oportunidad, archívese el expediente.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+……..
+
+El señor Ministro Presidente Zaldívar Lelo de Larrea declaró que el asunto se resolvió en los términos precisados. Doy fe.
+
+Firman el señor Ministro Presidente y el Ponente con el Secretario General de Acuerdos, quien da fe.
+
+Presidente, Ministro Arturo Zaldívar Lelo de Larrea.- Firmado electrónicamente.- Ponente, Ministro José Fernando Franco González Salas.- Firmado electrónicamente.- Secretario General de Acuerdos, Licenciado Rafael Coello Cetina.- Firmado electrónicamente.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de cincuenta y seis fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 95/2021 y su acumulada 105/2021, promovidas por diversos integrantes de las Cámaras de Senadores y de Diputados del Congreso de la Unión, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del dieciséis de noviembre dos mil veintiuno. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a treinta y uno de enero de dos mil veintidós.- Rúbrica.
