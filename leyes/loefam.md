@@ -3,12 +3,12 @@ title: Ley Orgánica del Ejército y Fuerza Aérea Mexicanos
 abbreviation: LOEFAM
 slug: loefam
 published_dof: 1986-12-26
-last_reform_dof: 2018-06-21
-articles: 213
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/169_210618.doc
-archived: https://web.archive.org/web/20181105063850/http://www.diputados.gob.mx:80/LeyesBiblio/doc/169_210618.doc
-source_sha256: c8fecbb79f3ca52016f82e12d337d7932d10e529b8fdbb712d57319b53139157
-retrieved: 2018-11-05
+last_reform_dof: 2022-02-18
+articles: 216
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc
+archived: https://web.archive.org/web/20220404202208/http://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc
+source_sha256: dea62bd3f216ecc9c66b2e3bf5be8086e697ea4210bdf3425dc3e62b931ea074
+retrieved: 2022-04-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/loefam.htm
 history_since: 1998-01-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 21-06-2018
+Última reforma publicada DOF 18-02-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -139,9 +139,9 @@ Son facultades del Mando Supremo:
 
 I. Nombrar al Secretario de la Defensa Nacional;
 
-II. Nombrar al Subsecretario; al Oficial Mayor; al Inspector y Contralor General del Ejército y Fuerza Aérea; al Jefe del Estado Mayor de la Defensa Nacional; al Fiscal General de Justicia Militar y al Presidente así como a los Magistrados del Tribunal Superior Militar;
+II. Nombrar al Subsecretario; al Oficial Mayor; al Inspector y Contralor General del Ejército y Fuerza Aérea; al Jefe del Estado Mayor Conjunto de la Defensa Nacional; al Fiscal General de Justicia Militar y al Presidente así como a los Magistrados del Tribunal Superior Militar;
 
-*Fracción reformada DOF 21-06-2018*
+*Fracción reformada DOF 21-06-2018, 18-02-2022*
 
 III. Nombrar al Jefe del Estado Mayor Presidencial;
 
@@ -199,7 +199,9 @@ Para el cumplimiento de las funciones del Alto Mando, la Secretaría de la Defen
 
 El Alto Mando, para el cumplimiento de sus funciones, contará con los siguientes órganos:
 
-I. Estado Mayor de la Defensa Nacional;
+I. Estado Mayor Conjunto de la Defensa Nacional;
+
+*Fracción reformada DOF 18-02-2022*
 
 II. Inspección y Contraloría General del Ejército y Fuerza Aérea;
 
@@ -207,15 +209,21 @@ III. Organos del Fuero de Guerra; y
 
 IV. Direcciones Generales de la Secretaría de la Defensa Nacional.
 
-ESTADO MAYOR DE LA DEFENSA NACIONAL
+ESTADO MAYOR CONJUNTO DE LA DEFENSA NACIONAL
+
+*Denominación reformada DOF 18-02-2022*
 
 ##### ARTICULO 22.
 
-El Estado Mayor de la Defensa Nacional es el órgano técnico operativo, colaborador inmediato del Alto Mando, a quien auxilia en la Planeación y coordinación de los asuntos relacionados con la Defensa Nacional y con la organización, adiestramiento, operación y desarrollo de las Fuerzas Armadas de tierra y aire y transforma las decisiones en directivas, instrucciones y órdenes, verificando su cumplimiento.
+El Estado Mayor Conjunto de la Defensa Nacional es el órgano técnico operativo, colaborador inmediato del Alto Mando, a quien auxilia en la Planeación y coordinación de los asuntos relacionados con la Defensa Nacional y con la organización, adiestramiento, operación y desarrollo de las Fuerzas Armadas de tierra y aire y transforma las decisiones en directivas, instrucciones y órdenes, verificando su cumplimiento.
+
+*Artículo reformado DOF 18-02-2022*
 
 ##### ARTICULO 23.
 
-El Estado Mayor de la Defensa Nacional estará formado por personal Diplomado de Estado Mayor perteneciente al Ejército y Fuerza Aérea y por aquel otro que sea necesario.
+El Estado Mayor Conjunto de la Defensa Nacional estará formado por personal Diplomado de Estado Mayor perteneciente al Ejército y Fuerza Aérea y por aquel otro que sea necesario.
+
+*Artículo reformado DOF 18-02-2022*
 
 INSPECCION Y CONTRALORIA GENERAL DEL EJERCITO Y FUERZA AEREA
 
@@ -271,7 +279,9 @@ DIRECCIONES GENERALES DE LA SECRETARIA DE LA DEFENSA NACIONAL
 
 ##### ARTICULO 32.
 
-Las Direcciones Generales de las Armas, de los servicios y de otras funciones administrativas de la Secretaría de la Defensa Nacional, tendrán a su cargo las actividades relacionadas con el asesoramiento al Alto Mando y la dirección, manejo y verificación de todos los asuntos militares no incluidos en los de carácter táctico o estratégico, que tiendan a la satisfacción de la moral militar y de las necesidades sociales y materiales del Ejército y Fuerza Aérea; de acuerdo con el Reglamento Interior de la Secretaría de la Defensa Nacional u ordenamiento que haga sus veces.
+Las Direcciones Generales de las Armas, de los servicios y de otras funciones administrativas de la Secretaría de la Defensa Nacional, tendrán a su cargo las actividades relacionadas con el asesoramiento al Alto Mando y a los Comandantes del Ejército y de la Fuerza Aérea, así como la dirección, manejo y verificación de todos los asuntos militares no incluidos en los de carácter táctico o estratégico, que tiendan a la satisfacción de la moral militar y de las necesidades sociales y materiales del Ejército y Fuerza Aérea; de acuerdo con el Reglamento Interior de la Secretaría de la Defensa Nacional u ordenamiento que haga sus veces.
+
+*Artículo reformado DOF 18-02-2022*
 
 ### CAPITULO IV · MANDOS SUPERIORES
 
@@ -285,21 +295,27 @@ Los Mandos Superiores, según su función, se dividen en Operativos y de Servici
 
 Los Mandos Superiores Operativos recaerán en:
 
-I. El Comandante de la Fuerza Aérea;
+I. El Comandante del Ejército;
 
-II. En los Comandantes de Regiones Militares;
+II. El Comandante de la Fuerza Aérea;
 
-III. En los Comandantes de Zonas Militares;
+III. Los Comandantes de Regiones Militares o Aéreas;
 
-IV. En los Comandantes de las Grandes Unidades Terrestres o Aéreas;
+IV. Los Comandantes de Zonas Militares;
 
-V. En los Comandantes de las Unidades conjuntas o combinadas; y
+V. Los Comandantes de las Grandes Unidades Terrestres o Aéreas;
 
-VI. En los Comandantes de las Unidades Circunstanciales que el Alto Mando determine implementar.
+VI. Los Comandantes de las Unidades conjuntas o combinadas, y
+
+VII. Los Comandantes de las Unidades Circunstanciales que el Alto Mando determine implementar.
+
+*Artículo reformado DOF 18-02-2022*
 
 ##### ARTICULO 35.
 
-El Secretario de la Defensa Nacional ejercerá el Mando de las Fuerzas a través del Comandante de la Fuerza Aérea, de los Comandantes de las Regiones Militares, de las Zonas Militares y de los Comandantes de Unidades, sin perjuicio de ejercerlo directamente, cuando así sea requerido por motivos del Servicio.
+El Secretario de la Defensa Nacional ejercerá el Mando de las Fuerzas a través del Comandante del Ejército, del Comandante de la Fuerza Aérea, de los Comandantes de las Regiones Militares y Aéreas, de las Zonas Militares y de los Comandantes de Unidades, sin perjuicio de ejercerlo directamente, cuando así sea requerido por motivos del Servicio.
+
+*Artículo reformado DOF 18-02-2022*
 
 ##### ARTICULO 36.
 
@@ -333,7 +349,9 @@ Cuando se requiera reunir Unidades de Armas y Servicios, con la finalidad de aux
 
 ##### ARTICULO 43.
 
-El Comandante de la Fuerza Aérea y los Comandantes de Regiones Militares; Zonas Militares y Grandes Unidades, dispondrán de un Cuartel General, según sus planillas, conforme a su nivel jerárquico; los Estados Mayores que formen parte de estos Cuarteles Generales estarán subordinados técnicamente a los Estados Mayores de la Defensa Nacional y Aéreo, según corresponda.
+El Comandante del Ejército, el de la Fuerza Aérea y los Comandantes de Regiones Militares y Aéreas; Zonas Militares y Grandes Unidades, dispondrán de un Cuartel General, según sus planillas, conforme a su nivel jerárquico; los Estados Mayores que formen parte de estos Cuarteles Generales estarán subordinados técnicamente a los Estados Mayores de la Defensa Nacional, del Ejército y Aéreo, según corresponda.
+
+*Artículo reformado DOF 18-02-2022*
 
 #### SECCION SEGUNDA
 
@@ -399,7 +417,35 @@ Está compuesta por: Unidades de Combate, Unidades de los Servicios, Cuerpos Esp
 
 ##### ARTICULO 54.
 
-El Ejército Mexicano se compone de Unidades organizadas y adiestradas para las operaciones militares terrestres y está constituido por Armas y Servicios.
+El Ejército Mexicano se compone de Unidades organizadas y adiestradas para las operaciones militares terrestres y está constituido por:
+
+I. Comandancia del Ejército;
+
+II. Estado Mayor del Ejército;
+
+III. Unidades de Armas, y
+
+IV. Unidades de Servicios.
+
+*Artículo reformado DOF 18-02-2022*
+
+##### ARTICULO 54 BIS.
+
+El mando del Ejército recae en un General de División del Ejército, al que se denominará Comandante del Ejército, quien será responsable de la operación y administración del mismo, así como del empleo de sus Unidades, de conformidad con las directivas, instrucciones, órdenes y demás disposiciones del Alto Mando.
+
+*Artículo adicionado DOF 18-02-2022*
+
+##### ARTICULO 54 TER.
+
+El Estado Mayor del Ejército es el órgano técnico operativo, colaborador inmediato del Comandante del Ejército, a quien auxilia en la planeación y coordinación de los asuntos de su competencia y de las misiones que le sean conferidas y transforma las decisiones en órdenes, directivas e instrucciones, verificando su cumplimiento.
+
+*Artículo adicionado DOF 18-02-2022*
+
+##### ARTICULO 54 QUATER.
+
+El Estado Mayor del Ejército, estará formado por personal Diplomado de Estado Mayor perteneciente al Ejército, así como de aquel otro personal que le sea necesario.
+
+*Artículo adicionado DOF 18-02-2022*
 
 ##### ARTICULO 55.
 
@@ -567,7 +613,9 @@ Los servicios podrán organizarse en equipos, escuadras, pelotones, secciones, c
 
 ##### ARTICULO 75.
 
-Las direcciones generales, direcciones y departamentos, previa autorización del Secretario de la Defensa Nacional, mantendrán estrecha colaboración con órganos afines, oficiales y particulares, a efecto de obtener los datos necesarios que sirvan de fundamento a sus informes y opiniones de carácter técnico, para controlar las obras, instalaciones y organizaciones de la misma naturaleza, cuya importancia lo amerite desde el punto de vista militar y para llevar a cabo investigaciones en los campos científico y tecnológico, relativas a sus respectivos servicios.
+Las direcciones generales, direcciones y jefaturas, previa autorización del Secretario de la Defensa Nacional y del Comandante del Ejército o de la Fuerza Aérea, según corresponda, mantendrán estrecha colaboración con órganos afines, oficiales y particulares, a efecto de obtener los datos necesarios que sirvan de fundamento a sus informes y opiniones de carácter técnico, para controlar las obras, instalaciones y organizaciones de la misma naturaleza, cuya importancia lo amerite desde el punto de vista militar y para llevar a cabo investigaciones en los campos científico y tecnológico, relativas a sus respectivos servicios.
+
+*Artículo reformado DOF 18-02-2022*
 
 Servicio de Ingenieros
 
@@ -1669,7 +1717,9 @@ De Soldado a General de Brigada; y
 
 VIII. Del Cuerpo Especial de Música Militar.
 
-De Soldado a Mayor.
+De Soldado a Teniente Coronel.
+
+*Fracción reformada DOF 22-11-2021*
 
 ##### ARTICULO 192.
 
@@ -1887,9 +1937,9 @@ De Soldado a Teniente Coronel.
 
 XIV. Del Servicio de Control de Vuelo.
 
-De Subteniente a Coronel.
+De Subteniente a General Brigadier.
 
-*Fracción recorrida DOF 06-11-2014*
+*Fracción recorrida DOF 06-11-2014. Reformada DOF 22-11-2021*
 
 XV. Del Servicio de Material Aéreo, que se divide en seis grupos;
 
@@ -1901,11 +1951,15 @@ De Subteniente a General de Brigada, y
 
 b. Especialistas en Mantenimiento de Aviación.
 
-De Soldado a Coronel;
+De Soldado a General Brigadier;
+
+*Inciso reformado DOF 22-11-2021*
 
 B. Abastecimiento de Material Aéreo.
 
-De Sargento Segundo a Coronel;
+De Sargento Segundo a General Brigadier;
+
+*Apartado reformado DOF 22-11-2021*
 
 C. Material Aéreo Electrónico, que se subdivide en:
 
@@ -1915,15 +1969,21 @@ De Subteniente a General de Brigada, y
 
 b. Especialistas en Electrónica de Aviación.
 
-De Sargento Segundo a Coronel;
+De Sargento Segundo a General Brigadier;
+
+*Inciso reformado DOF 22-11-2021*
 
 D. De Armamento Aéreo.
 
-De Soldado a Coronel;
+De Soldado a General Brigadier;
+
+*Apartado reformado DOF 22-11-2021*
 
 E. Mantenimiento de Paracaídas.
 
-De Cabo a Capitán Primero; y
+De Cabo a Mayor; y
+
+*Apartado reformado DOF 22-11-2021*
 
 F. Especialistas del Servicio de Material Aéreo.
 
@@ -2216,3 +2276,45 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 24 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 191 y 193 de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 22 de noviembre de 2021*
+
+**Artículo Único.-** Se reforman los artículos 191, fracción VIII; 193, fracciones XIV y XV, Apartado A, inciso b), Apartado B, Apartado C, inciso b), Apartado D y Apartado E de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto autorizado para la Secretaría de la Defensa Nacional, por lo que no incrementará su presupuesto regularizable, y no se autorizarán recursos adicionales para el ejercicio fiscal de que se trate.
+
+**Tercero.** Se derogan todas las disposiciones que se opongan a lo establecido en el presente Decreto.
+
+Ciudad de México, a 14 de octubre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. María Celeste Sánchez Sugía, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de noviembre de 2021.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 18 de febrero de 2022*
+
+**Artículo Único.-** Se reforman los artículos 14, fracción II; 21, fracción I; la denominación del título "ESTADO MAYOR DE LA DEFENSA NACIONAL" para quedar como "ESTADO MAYOR CONJUNTO DE LA DEFENSA NACIONAL"; 22; 23; 32; 34; 35; 43; 75 y se adicionan los artículos 54, fracciones I, II, III y IV; 54 BIS; 54 TER y 54 QUATER de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo al presupuesto autorizado para la Secretaría de la Defensa Nacional, por lo que no incrementará su presupuesto regularizable, y no se autorizarán recursos adicionales para el ejercicio fiscal de que se trate.
+
+**Tercero.-** Todas las referencias que en esta Ley y demás ordenamientos se hagan al Estado Mayor de la Defensa Nacional, se entenderán hechas al Estado Mayor Conjunto de la Defensa Nacional.
+
+**Cuarto.-** Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+Ciudad de México, a 15 de febrero de 2022.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de febrero de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
