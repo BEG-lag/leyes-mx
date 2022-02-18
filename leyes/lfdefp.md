@@ -3,12 +3,12 @@ title: Ley Federal de Defensoría Pública
 abbreviation: LFDefP
 slug: lfdefp
 published_dof: 1998-05-28
-last_reform_dof: 2019-05-01
-articles: 41
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/106_010519.doc
-archived: https://web.archive.org/web/20190711020720/http://www.diputados.gob.mx:80/LeyesBiblio/doc/106_010519.doc
-source_sha256: fa158d0cd681cf6816eda577e2996a09230ffef2688c14b682a2d6bfab2e2b8b
-retrieved: 2019-07-11
+last_reform_dof: 2022-02-18
+articles: 42
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFDefP.doc
+archived: https://web.archive.org/web/20220404202135/http://www.diputados.gob.mx/LeyesBiblio/doc/LFDefP.doc
+source_sha256: e17b0d6ec6f98e157839de8b50b95581ec9f130f9c9ebd4a33247948c1f37249
+retrieved: 2022-04-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfdefp.htm
 history_since: 1998-05-28
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 28 de mayo de 1998
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-05-2019
+Última reforma publicada DOF 07-06-2021
+
+Declaratoria de invalidez de artículo transitorio de decreto de reforma por Sentencia de la SCJN DOF 18-02-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -43,9 +45,9 @@ LEY FEDERAL DE DEFENSORÍA PÚBLICA
 
 #### Artículo 1.
 
-La presente Ley tiene por objeto regular la prestación del servicio de defensoría pública en asuntos del fuero federal, a fin de garantizar el derecho a la defensa en materia penal y laboral y el acceso a la justicia mediante la orientación, asesoría y representación jurídica en los términos que la misma establece.
+La presente Ley tiene por objeto regular la prestación del servicio de defensoría pública en asuntos del fuero federal, a fin de garantizar el derecho a la defensa en materia penal, laboral, así como amparo en materia familiar u otras materias que determine el Consejo de la Judicatura Federal, y el acceso a la justicia mediante la orientación, asesoría y representación jurídica en los términos que la misma establece.
 
-*Artículo reformado DOF 01-05-2019*
+*Artículo reformado DOF 01-05-2019, 07-06-2021*
 
 #### Artículo 2.
 
@@ -77,9 +79,9 @@ III. Tener como mínimo tres años de experiencia profesional en las materias re
 
 IV. Gozar de buena fama y solvencia moral;
 
-V. Aprobar los exámenes de ingreso y oposición correspondientes;
+V. Aprobar los exámenes de ingreso y oposición correspondientes, que para tal efecto implemente la Escuela Federal de Formación Judicial;
 
-*Fracción reformada DOF 17-06-2016*
+*Fracción reformada DOF 17-06-2016, 07-06-2021*
 
 VI. No haber sido condenado por delito doloso con sanción privativa de libertad mayor de un año, y
 
@@ -121,7 +123,9 @@ III. Actuar como mandatarios judiciales, tutores, curadores o albaceas, deposita
 
 #### Artículo 8.
 
-El servicio civil de carrera para los defensores públicos y asesores jurídicos, comprende la selección, ingreso, adscripción, permanencia, promoción, capacitación, prestaciones, estímulos y sanciones. Este servicio civil de carrera se regirá por esta Ley, por las disposiciones generales que dicte el Consejo de la Judicatura Federal y por las bases generales de organización y funcionamiento del Instituto Federal de Defensoría Pública.
+El servicio civil de carrera para las y los defensores públicos y las y los asesores jurídicos, comprende la selección, ingreso, adscripción, permanencia, promoción, capacitación, prestaciones, estímulos y sanciones. Este servicio civil de carrera se regirá por esta Ley, por las disposiciones generales que dicte el Consejo de la Judicatura Federal y por la normatividad aplicable.
+
+*Artículo reformado DOF 07-06-2021*
 
 #### Artículo 9.
 
@@ -377,17 +381,23 @@ La Junta Directiva tendrá las facultades siguientes:
 
 I. Fijar la política y las acciones relacionadas con la defensoría pública, considerando las opiniones que al respecto se le formulen;
 
-II. Promover que las instituciones, organismos y asociaciones públicas y privadas contribuyan a la elevación del nivel profesional de los defensores públicos y asesores jurídicos, e igualmente se proporcione a la Junta asesoramiento técnico en las áreas o asuntos específicos en que ésta lo requiera;
+II. Se deroga.
+
+*Fracción derogada DOF 07-06-2021*
 
 III. Propiciar que las diversas instancias públicas y privadas apoyen las modalidades del sistema de libertad provisional o de garantía económica de los defendidos que carezcan de recursos económicos suficientes para el pago de la caución que se les fije;
 
 *Fracción reformada DOF 17-06-2016*
 
-IV. Promover la realización de estudios tendientes a perfeccionar el servicio de defensoría pública;
+IV. Se deroga.
+
+*Fracción derogada DOF 07-06-2021*
 
 V. Impulsar la celebración de convenios con los distintos sectores sociales y organismos públicos y privados;
 
-VI. Aprobar los lineamientos para la selección, ingreso y promoción de los defensores públicos y asesores jurídicos;
+VI. Se deroga.
+
+*Fracción derogada DOF 07-06-2021*
 
 VII. Aprobar las bases generales de organización y funcionamiento del Instituto Federal de Defensoría Pública;
 
@@ -395,7 +405,9 @@ VIII. Aprobar la propuesta de anteproyecto de presupuesto que se someta a la con
 
 IX. Aprobar los lineamientos generales para la contratación de abogados particulares en los casos a que se refiere esta Ley, atendiendo los criterios presupuestales y de administración que determine el Consejo de la Judicatura Federal;
 
-X. Aprobar el Plan Anual de Capacitación y Estímulos del Instituto Federal de Defensoría Pública;
+X. Aprobar el Plan Anual de Estímulos del Instituto Federal de Defensoría Pública;
+
+*Fracción reformada DOF 07-06-2021*
 
 XI. Examinar y aprobar los informes periódicos que someta a su consideración el Director General, y
 
@@ -507,19 +519,49 @@ II. Sean deudores, socios, arrendatarios, herederos, tutores o curadores de la p
 
 El asesor jurídico expondrá por escrito su excusa a su superior jerárquico, el cual, después de cerciorarse que es justificada lo expondrá al solicitante designando a otro defensor.
 
-### CAPÍTULO VI · Del Plan Anual de Capacitación y Estímulo
+### CAPÍTULO VI · Del Plan Anual de Capacitación
+
+*Denominación del Capítulo reformada DOF 07-06-2021*
 
 #### Artículo 36.
 
-Para el mejor desempeño del personal del Instituto Federal de Defensoría Pública se elaborará un Plan Anual de Capacitación y Estímulo, de acuerdo con los criterios siguientes:
+Para el mejor desempeño del personal del Instituto Federal de Defensoría Pública, la Escuela Federal de Formación Judicial elaborará un Plan Anual de Capacitación, de acuerdo con los criterios siguientes:
 
-I. Se recogerán las orientaciones que proporcione la Junta Directiva del Instituto;
+*Párrafo reformado DOF 07-06-2021*
+
+I. Se recogerán las recomendaciones que proporcione la Junta Directiva del Instituto;
+
+*Fracción reformada DOF 07-06-2021*
 
 II. Se concederá amplia participación a los defensores públicos y asesores jurídicos en la formulación, aplicación y evaluación de los resultados del plan;
 
 III. Se procurará extender la capacitación a los trabajadores sociales y peritos, en lo que corresponda y para interrelacionar a todos los profesionales del Instituto Federal de Defensoría Pública y optimar su preparación y el servicio que prestan, y
 
-IV. Se preverán estímulos económicos para el personal cuyo desempeño lo amerite.
+IV. Se deroga.
+
+*Fracción derogada DOF 07-06-2021*
+
+#### Artículo 36 Bis.
+
+La Escuela Federal de Formación Judicial tendrá las atribuciones siguientes:
+
+I. La capacitación de las personas defensoras públicas y las personas asesoras jurídicas del Instituto para efectos del servicio de carrera;
+
+II. Aprobar los lineamientos para la selección, ingreso y promoción de los defensores públicos, defensoras públicas y asesores jurídicos o asesoras jurídicas;
+
+III. Llevar a cabo el proceso de selección y oposición para el ingreso al servicio de carrera;
+
+IV. Promover que las instituciones, organismos y asociaciones públicas y privadas contribuyan a la elevación del nivel profesional de las y los defensores públicos y las y los asesores jurídicos, e igualmente se proporcione a la Junta asesoramiento técnico en las áreas o asuntos específicos en que ésta lo requiera;
+
+V. Promover la realización de estudios tendientes a perfeccionar el servicio de defensoría pública;
+
+VI. Aprobar y ejecutar el Plan Anual de Capacitación del Instituto Federal de Defensoría Pública, en los términos de esta Ley y demás disposiciones aplicables;
+
+VII. Llevar a cabo la capacitación de las personas trabajadoras sociales y peritos, en lo que corresponda, para interrelacionar a todos los profesionales del Instituto Federal de Defensoría Pública, así como optimizar su preparación y el servicio que prestan, y
+
+VIII. Las demás que le otorgue esta Ley y otras disposiciones jurídicas aplicables.
+
+*Artículo adicionado DOF 07-06-2021*
 
 ### CAPÍTULO VII · De la Responsabilidad de los Defensores Públicos y Asesores Jurídicos
 
@@ -824,3 +866,145 @@ Asimismo, de incurrir los representantes trabajadores y patrones en algún tipo 
 Ciudad de México, a 29 de abril de 2019.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbricas.”
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de abril de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se expide la Ley Orgánica del Poder Judicial de la Federación y la Ley de Carrera Judicial del Poder Judicial de la Federación; se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del artículo 123 Constitucional; de la Ley Federal de Defensoría Pública; de la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos; de la Ley Reglamentaria de las fracciones I y II del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos y del Código Federal de Procedimientos Civiles.
+
+*Publicado en el Diario Oficial de la Federación el 7 de junio de 2021*
+
+**Artículo Cuarto.** Se reforman los artículos 1; 5, fracción V; 8; 29, fracción X; la denominación del Capítulo VI, del Título Segundo, y 36, párrafo primero y fracción I; se adiciona el artículo 36 Bis, y se derogan las fracciones II, IV y VI del artículo 29 y la fracción IV, del artículo 36 de la Ley Federal de Defensoría Pública, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación, salvo lo siguiente:
+
+I. Las disposiciones relativas a los Tribunales Colegiados de Apelación en sustitución de los Tribunales Unitarios de Circuito, entrarán en vigor de manera gradual y escalonada en un plazo no mayor a 18 meses contados a partir de la entrada en vigor del presente Decreto, de conformidad con los acuerdos generales que para tal efecto emita el Consejo de la Judicatura Federal.
+
+II. Las disposiciones relativas a los plenos Regionales en sustitución de los plenos de Circuito, entrarán en vigor en un plazo no mayor a 18 meses contados a partir de la entrada en vigor del presente Decreto, de conformidad con los acuerdos generales que para tal efecto emita el Consejo de la Judicatura Federal.
+
+III. Entrarán en vigor en la fecha en la que el Poder Judicial de la Federación realice la declaratoria a que se refiere el artículo Séptimo Transitorio de este Decreto:
+
+a) El artículo segundo del presente Decreto;
+
+b) Las disposiciones relativas a la Escuela Federal de Formación Judicial, y
+
+c) Las nuevas categorías de la Carrera Judicial.
+
+IV. Las reformas a la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional, entrarán en vigor a los 18 meses de la publicación del presente Decreto en el Diario Oficial de la Federación.
+
+V. La reforma al artículo 218 de la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos, entrará en vigor a los 6 meses de la publicación del presente Decreto en el Diario Oficial de la Federación.
+
+**Segundo.** Dentro de los 180 días siguientes a la publicación del presente Decreto las instancias competentes del Poder Judicial de la Federación deberán realizar las adecuaciones normativas, orgánicas y administrativas conducentes, para la observancia de lo establecido en el presente Decreto.
+
+**Tercero.** El procedimiento de sustituciones por ausencia de las personas titulares de los órganos jurisdiccionales, así como la lista de personal jurisdiccional habilitado para realizar funciones jurisdiccionales a que hace referencia la Ley Orgánica del Poder Judicial de la Federación, deberá instrumentarse por el Consejo de la Judicatura Federal dentro de los 18 meses siguientes a la entrada en vigor del presente Decreto.
+
+**Cuarto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a los presupuestos aprobados a los ejecutores de gasto responsables para el presente ejercicio fiscal y los subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos.
+
+**Quinto.** Los procedimientos iniciados con anterioridad a la entrada en vigor del presente Decreto, continuarán tramitándose hasta su resolución final de conformidad con las disposiciones vigentes al momento de su inicio.
+
+**Sexto.** Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+**Séptimo.** Dentro de los 18 meses siguientes a la publicación del presente Decreto, el Poder Judicial de la Federación deberá emitir y publicar, en el Diario Oficial de la Federación y en el Semanario Judicial de la Federación, la declaratoria para el inicio de la observancia de las nuevas reglas de la Carrera Judicial contenidas en el presente Decreto.
+
+**Octavo.** Las y los actuales oficiales administrativos podrán acceder a la categoría de oficial judicial, previo cumplimiento de los requisitos y evaluación que para tal efecto implemente el Consejo de la Judicatura Federal, en los términos de las disposiciones que éste emita. En caso de que dichos oficiales administrativos no puedan acceder a la nueva categoría, conservarán su actual puesto y los derechos inherentes a este.
+
+**Noveno.** Las tesis que se hubieran emitido con anterioridad a la entrada en vigor del presente Decreto mantendrán su formato.
+
+**Décimo.** Las jurisprudencias que se hubieran emitido antes de la entrada en vigor del presente Decreto mantendrán su obligatoriedad, salvo que sean interrumpidas en los términos que se prevén en el artículo 228 de la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos, al momento de la interrupción.
+
+**Décimo Primero.** Las tesis aisladas de la Suprema Corte de Justicia de la Nación que se hubieran emitido con anterioridad a la entrada en vigor del nuevo sistema de precedentes obligatorios, mantendrán ese carácter. Únicamente las sentencias que se emitan con posterioridad a la entrada en vigor del presente Decreto podrán constituir jurisprudencia por precedente.
+
+**Décimo Segundo.** Se abroga la Ley Orgánica del Poder Judicial de la Federación, publicada en el Diario Oficial de la Federación el 26 de mayo de 1995.
+
+**Décimo Tercero.** [Con el fin de implementar la reforma constitucional al Poder Judicial de la Federación publicada en el Diario Oficial de la Federación de 11 de marzo de 2021 y las leyes reglamentarias a las que se refiere el presente Decreto, la persona que a su entrada en vigor ocupe la Presidencia de la Suprema Corte de Justicia de la Nación y del Consejo de la Judicatura Federal durará en ese encargo hasta el 30 de noviembre de 2024. Asimismo, el Consejero de la Judicatura Federal nombrado por el Pleno de la Suprema Corte de Justicia de la Nación el 1 de diciembre de 2016 concluirá su encargo el 30 de noviembre de 2023; el Consejero de la Judicatura Federal nombrado por el Pleno de la Suprema Corte de Justicia de la Nación el 24 de febrero de 2019 concluirá sus funciones el 23 de febrero de 2026; el Consejero de la Judicatura Federal nombrado por el Ejecutivo Federal el 18 de noviembre de 2019 concluirá el 17 de noviembre de 2026; las Consejeras de la Judicatura Federal designadas por el Senado de la República el 20 de noviembre de 2019 concluirán su encargo el 19 de noviembre de 2026; y el Consejero de la Judicatura Federal designado por el Pleno de la Suprema Corte de Justicia de la Nación el 1 de diciembre de 2019 durará en funciones hasta el 30 de noviembre de 2026.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 17-11-2021 y publicada DOF 18-02-2022*
+
+Ciudad de México, a 22 de abril de 2021.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. María Merced González González, Secretaria.- Dip. María Guadalupe Díaz Avilez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 1 de junio de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 95/2021 y su acumulada 105/2021, promovidas por diversos integrantes de las Cámaras de Senadores y de Diputados del Congreso de la Unión.
+
+Notificados al Congreso de la Unión para efectos legales el 17 de noviembre de 2021
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/MOKM/398/2021
+
+MAESTRA CARMINA CORTÉS RODRÍGUEZ
+
+SECRETARIA DE LA SECCIÓN DE TRÁMITE
+
+DE CONTROVERSIAS CONSTITUCIONALES Y
+
+DE ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el dieciséis de noviembre de dos mil veintiuno, resolvió la acción de inconstitucionalidad 95/2021 y su acumulada 105/2021, promovidas por diversos integrantes de las Cámaras de Senadores y de Diputados del Congreso de la Unión, en los términos siguientes:
+
+“PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad y su acumulada.
+
+**SEGUNDO.** Se declara la invalidez del artículo transitorio décimo tercero del ‘DECRETO por el que se expide la Ley Orgánica del Poder Judicial de la Federación y la Ley de Carrera Judicial del Poder Judicial de la Federación; se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del artículo 123 Constitucional; de la Ley Federal de Defensoría Pública; de la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos; de la Ley Reglamentaria de las fracciones I y II del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos y del Código Federal de Procedimientos Civiles’, publicado en el Diario Oficial de la Federación el siete de junio de dos mil veintiuno, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos a las Cámaras de Senadores y de Diputados del Congreso de la Unión, así como al Titular del Poder Ejecutivo Federal, en los términos precisados en los considerandos séptimo y octavo de esta decisión.
+
+**TERCERO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Cabe señalar que el Tribunal Pleno determinó que los efectos de la decisión decretada en este fallo surtirán a partir de la notificación de estos puntos resolutivos a las Cámaras de Senadores y de Diputados del Congreso de la Unión, así como al Titular del Poder Ejecutivo Federal, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice a las Cámaras de Senadores y de Diputados del Congreso de la Unión, así como al Titular del Poder Ejecutivo Federal.
+
+Atentamente
+
+Ciudad de México; 16 de noviembre de 2021
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el miércoles 17 de noviembre de 2021 a las 13:35 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 95/2021 y su acumulada 105/2021, así como los Votos Aclaratorio y Concurrente del señor Ministro Alberto Pérez Dayán, Particulares y Concurrentes de la señora Ministra Norma Lucía Piña Hernández y del señor Ministro Luis María Aguilar Morales y Concurrente del señor Ministro Jorge Mario Pardo Rebolledo.
+
+*Publicada en el Diario Oficial de la Federación el 18 de febrero de 2022*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 95/2021 Y SU ACUMULADA 105/2021
+
+PROMOVENTES: DIVERSOS INTEGRANTES DE LAS CÁMARAS DE SENADORES Y DE DIPUTADOS DEL CONGRESO DE LA UNIÓN
+
+PONENTE: MINISTRO JOSÉ FERNANDO FRANCO GONZÁLEZ SALAS
+
+SECRETARIOS: ROBERTO FRAGA JIMÉNEZ
+
+MANUEL POBLETE RÍOS
+
+Ciudad de México. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación correspondiente al dieciséis de noviembre de dos mil veintiuno.
+
+………
+
+187\. Por lo expuesto y fundado, se resuelve:
+
+**PRIMERO.** Es procedente y fundada la presente acción de inconstitucionalidad y su acumulada.
+
+**SEGUNDO.** Se declara la invalidez del artículo transitorio décimo tercero del ‘DECRETO por el que se expide la Ley Orgánica del Poder Judicial de la Federación y la Ley de Carrera Judicial del Poder Judicial de la Federación; se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del artículo 123 Constitucional; de la Ley Federal de Defensoría Pública; de la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos; de la Ley Reglamentaria de las fracciones I y II del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos y del Código Federal de Procedimientos Civiles’, publicado en el Diario Oficial de la Federación el siete de junio de dos mil veintiuno, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos a las Cámaras de Senadores y de Diputados del Congreso de la Unión, así como al Titular del Poder Ejecutivo Federal, en los términos precisados en los considerandos séptimo y octavo de esta decisión.
+
+**TERCERO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese; haciéndolo por medios electrónicos y, en su oportunidad, archívese el expediente.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+……..
+
+El señor Ministro Presidente Zaldívar Lelo de Larrea declaró que el asunto se resolvió en los términos precisados. Doy fe.
+
+Firman el señor Ministro Presidente y el Ponente con el Secretario General de Acuerdos, quien da fe.
+
+Presidente, Ministro Arturo Zaldívar Lelo de Larrea.- Firmado electrónicamente.- Ponente, Ministro José Fernando Franco González Salas.- Firmado electrónicamente.- Secretario General de Acuerdos, Licenciado Rafael Coello Cetina.- Firmado electrónicamente.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de cincuenta y seis fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 95/2021 y su acumulada 105/2021, promovidas por diversos integrantes de las Cámaras de Senadores y de Diputados del Congreso de la Unión, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del dieciséis de noviembre dos mil veintiuno. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a treinta y uno de enero de dos mil veintidós.- Rúbrica.
