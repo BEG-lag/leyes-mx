@@ -3,12 +3,12 @@ title: Código Federal de Procedimientos Civiles
 abbreviation: CFPC
 slug: cfpc
 published_dof: 1943-02-24
-last_reform_dof: 2012-04-09
+last_reform_dof: 2022-02-18
 articles: 630
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/6.doc
-archived: https://web.archive.org/web/20190212181028/http://www.diputados.gob.mx/LeyesBiblio/doc/6.doc
-source_sha256: dfff1fc655fd279483270a91a609145198e63150ddbaf728a55c4678bb2dd3a3
-retrieved: 2019-02-12
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/CFPC.doc
+archived: https://web.archive.org/web/20220404202121/http://www.diputados.gob.mx/LeyesBiblio/doc/CFPC.doc
+source_sha256: afc9349a046fc00e1f9243846c04b8b73c3902d369163ba56efa91ee5c534b45
+retrieved: 2022-04-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc.htm
 history_since: 2003-06-13
 ---
@@ -19,7 +19,9 @@ Nuevo Código publicado en el Diario Oficial de la Federación el 24 de febrero 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-04-2012
+Última reforma publicada DOF 07-06-2021
+
+Declaratoria de invalidez de artículo transitorio de decreto de reforma por Sentencia de la SCJN DOF 18-02-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -67,9 +69,9 @@ Las instituciones, servicios y dependencias de la Administración Pública de la
 
 Las resoluciones dictadas en su contra serán cumplimentadas por las autoridades correspondientes, dentro de los límites de sus atribuciones.
 
-La intervención que, en diversos casos, ordena la ley que se dé al Ministerio Público, no tendrá lugar cuando, en el procedimiento, intervenga ya el Procurador General de la República o uno de sus Agentes, con cualquier carácter o representación.
+La intervención que, en diversos casos, ordena la ley que se dé al Ministerio Público, no tendrá lugar cuando, en el procedimiento, intervenga ya el Fiscal General de la República o uno de sus Agentes, con cualquier carácter o representación.
 
-*Fe de erratas al párrafo DOF 13-03-1943*
+*Fe de erratas al párrafo DOF 13-03-1943. Reformado DOF 20-05-2021*
 
 ###### ARTICULO 5º.
 
@@ -165,7 +167,9 @@ Ningún tribunal puede negarse a conocer de un asunto, sino por considerarse inc
 
 ###### ARTICULO 15.
 
-Ningún juez puede sostener competencia con su tribunal de apelación; pero sí con otro juez o tribunal que, aun superior en grado, no ejerza sobre él jurisdicción.
+Ninguna jueza o juez puede sostener competencia con su Tribunal Colegiado de Apelación; pero sí con otra jueza, juez o Tribunal que, aun superior en grado, no ejerza sobre ella o él jurisdicción.
+
+*Artículo reformado DOF 07-06-2021*
 
 ###### ARTICULO 16.
 
@@ -185,7 +189,9 @@ No obstante esta nulidad, las partes pueden convenir en reconocer como válidas 
 
 ###### ARTICULO 18.
 
-Los negocios de la competencia de la Suprema Corte de Justicia, hecha excepción de los procedimientos de amparo, se verán siempre por el Tribunal Pleno, en única instancia. Los restantes negocios de competencia federal, cuando no exista ley especial, se verán por los Juzgados de Distrito, en primer grado, y, en apelación, ante los tribunales de Circuito, en los términos en que sea procedente el recurso, de conformidad con las disposiciones de este ordenamiento.
+Los negocios de la competencia de la Suprema Corte de Justicia, hecha excepción de los procedimientos de amparo, se verán siempre por el Tribunal Pleno, en única instancia. Los restantes negocios de competencia federal, cuando no exista ley especial, se verán por los Juzgados de Distrito, en primer grado, y, en apelación, ante los Tribunales Colegiados de Apelación, en los términos en que sea procedente el recurso, de conformidad con las disposiciones de este ordenamiento.
+
+*Párrafo reformado DOF 07-06-2021*
 
 Si dentro de un negocio del orden local o de la competencia de un tribunal federal de organización especial, se hace valer un interés de la Federación en forma de tercería o de cualquiera otra manera, cesará la competencia del que esté conociendo, y pasará el negocio a la Suprema Corte de Justicia o al Juzgado de Distrito que corresponda, según sea la naturaleza del interés de la Federación. Inversamente, desaparecido el interés de la Federación en un negocio, o resuelta definitivamente la cuestión que a ella importaba, cesará la competencia de los tribunales ordinarios de la Federación.
 
@@ -195,7 +201,9 @@ Los juzgados de Distrito tienen la competencia material que detalladamente les a
 
 ###### ARTICULO 20.
 
-Los tribunales de Circuito conocerán de la segunda instancia de los negocios de la competencia de los juzgados de Distrito.
+Los Tribunales Colegiados de Apelación, conocerán de la segunda instancia de los negocios de la competencia de los juzgados de Distrito.
+
+*Artículo reformado DOF 07-06-2021*
 
 ###### ARTICULO 21.
 
@@ -1631,7 +1639,9 @@ En este caso y en el del artículo anterior, la garantía se calificará con aud
 
 ###### ARTICULO 237.
 
-Cuando el auto contra el cual se haya admitido el recurso de apelación en ambos efectos, hubiere recaído en expediente tramitado por cuerda separada, sólo serán remitidos, al tribunal de apelación, los autos relativos al punto apelado; sin perjuicio de que, en copia, se remitan las constancias que, del principal, soliciten las partes, o de que se envíe éste, si ambas lo solicitaren.
+Cuando el auto contra el cual se haya admitido el recurso de apelación en ambos efectos, hubiere recaído en expediente tramitado por cuerda separada, sólo serán remitidos, al Tribunal Colegiado de Apelación, los autos relativos al punto apelado; sin perjuicio de que, en copia, se remitan las constancias que, del principal, soliciten las partes, o de que se envíe éste, si ambas lo solicitaren.
+
+*Párrafo reformado DOF 07-06-2021*
 
 En los autos que queden en el tribunal, no podrá nunca dictarse resolución alguna que modifique, revoque o, en otra forma, afecte lo acordado en la resolución apelada, entretanto que el recurso esté pendiente, para lo cual se dejará copia de ella.
 
@@ -1655,13 +1665,15 @@ La apelación debe interponerse ante el tribunal que haya pronunciado la resoluc
 
 ###### ARTICULO 242.
 
-Interpuesta la apelación en tiempo hábil, el tribunal la admitirá sin substanciación alguna, si procede legalmente, y, dentro de los tres días siguientes a la notificación, remitirá, al tribunal de apelación, los autos originales, cuando el recurso se hubiere admitido en ambos efectos. Si se hubiere admitido sólo en el efecto devolutivo, se remitirá el testimonio correspondiente, tan pronto como quede concluido.
+Interpuesta la apelación en tiempo hábil, el tribunal la admitirá sin substanciación alguna, si procede legalmente, y, dentro de los tres días siguientes a la notificación, remitirá, al Tribunal Colegiado de Apelación, los autos originales, cuando el recurso se hubiere admitido en ambos efectos. Si se hubiere admitido sólo en el efecto devolutivo, se remitirá el testimonio correspondiente, tan pronto como quede concluido.
 
-*Fe de erratas al artículo DOF 13-03-1943*
+*Fe de erratas al artículo DOF 13-03-1943. Reformado DOF 07-06-2021*
 
 ###### ARTICULO 243.
 
-En el auto en que se admita la apelación, se emplazará, al apelante, para que, dentro de los tres días siguientes de estar notificado, ocurra al tribunal de apelación a continuar el recurso, ampliándose el término que se le señale, en su caso, por razón de la distancia.
+En el auto en que se admita la apelación, se emplazará, a la o al apelante, para que, dentro de los tres días siguientes de estar notificado, ocurra al Tribunal Colegiado de Apelación a continuar el recurso, ampliándose el término que se le señale, en su caso, por razón de la distancia.
+
+*Artículo reformado DOF 07-06-2021*
 
 ###### ARTICULO 244.
 
@@ -1669,7 +1681,9 @@ En el escrito en que el apelante se presente a continuar el recurso, expresará 
 
 ###### ARTICULO 245.
 
-El tribunal de apelación, recibidos los autos o el testimonio, en su caso, lo hará saber a las partes.
+El Tribunal Colegiado de Apelación, recibidos los autos o el testimonio, en su caso, lo hará saber a las partes.
+
+*Artículo reformado DOF 07-06-2021*
 
 ###### ARTICULO 246.
 
@@ -1765,9 +1779,9 @@ El testimonio se remitirá dentro del término de cinco días.
 
 ###### ARTICULO 263.
 
-En el auto a que se refiere el artículo 261, el juez emplazará al recurrente para que, dentro del término de tres días, que se ampliará, en su caso, con los que correspondan por razón de la distancia, se presente al tribunal de apelación, para continuar el recurso.
+En el auto a que se refiere el artículo 261, la jueza o el juez emplazará a la persona recurrente para que, dentro del término de tres días, que se ampliará, en su caso, con los que correspondan por razón de la distancia, se presente al Tribunal Colegiado de Apelación, para continuar el recurso.
 
-*Fe de erratas al artículo DOF 13-03-1943*
+*Fe de erratas al artículo DOF 13-03-1943. Reformado DOF 07-06-2021*
 
 ###### ARTICULO 264.
 
@@ -1785,7 +1799,9 @@ Cuando se reciba el testimonio y de él aparezca que transcurrió ya el término
 
 Si se revoca la calificación del grado y se declara admisible la apelación en ambos efectos, se ordenará, al inferior, que remita los autos.
 
-Si se declara admisible la apelación en el efecto devolutivo, se le ordenará que envíe testimonio de las constancias que las partes designen y de las que el juez señale, si no se consideran bastantes las conteniidas en el remitido para la denegada apelación, si se tratare de apelación de auto, o que remita los autos, si se tratare de sentencia definitiva. En el primer caso, los términos para que designen constancias las partes se contarán a partir de la notificación del auto en que el inferior les haga saber que está en su poder la resolución del tribunal de apelación.
+Si se declara admisible la apelación en el efecto devolutivo, se le ordenará que envíe testimonio de las constancias que las partes designen y de las que la jueza o el juez señale, si no se consideran bastantes las contenidas en el remitido para la denegada apelación, si se tratare de apelación de auto, o que remita los autos, si se tratare de sentencia definitiva. En el primer caso, los términos para que designen constancias las partes se contarán a partir de la notificación del auto en que el inferior les haga saber que está en su poder la resolución del Tribunal Colegiado de Apelación.
+
+*Párrafo reformado DOF 07-06-2021*
 
 ###### ARTICULO 266.
 
@@ -1869,7 +1885,9 @@ Tratándose de procedimientos en los que una o ambas partes afirmen tener la cal
 
 El juez recibirá, por sí, todas las declaraciones, y presidirá todos los actos de prueba.
 
-En los tribunales colegiados, el instructor tiene todas las facultades y obligaciones del juez singular, hasta llegar al período de alegatos de la audiencia final del juicio. Los alegatos tendrán lugar ante el personal del tribunal colegiado, y el proyecto de sentencia lo formulará el instructor.
+En los Tribunales Colegiados de Apelación, la persona instructora tiene todas las facultades y obligaciones de la Jueza o del Juez, hasta llegar al período de alegatos de la audiencia final del juicio. Los alegatos tendrán lugar ante el personal del Tribunal Colegiado de Apelación, y el proyecto de sentencia lo formulará la persona instructora.
+
+*Párrafo reformado DOF 07-06-2021*
 
 Las reclamaciones de las partes por violaciones del procedimiento se reservarán para decidir sobre ellas al pronunciar la santencia, y, si se estimase necesario, se ordenará que el instructor practique las diligencias indebidamente omitidas, o reponga el procedimiento en la parte o partes indispensables para que el reclamante no quede sin defensa, cumplido lo cual se repetirá la audiencia de alegatos y se pronunciará el fallo.
 
@@ -2413,9 +2431,9 @@ III.- Las consentidas expresamente por las partes, sus representantes legítimos
 
 ###### ARTICULO 357.
 
-En los casos de las fracciones I y III del artículo anterior, las sentencias causan ejecutoria por ministerio de la ley; en los casos de la fracción II se requiere declaración judicial, la que será hecha a petición de parte. La declaración se hará por el tribunal de apelación, en la resolución que declare desierto el recurso. Si la sentencia no fuere recurrida, previa certificación de esta circunstancia por la Secretaría, la declaración la hará el tribunal que la haya pronunciado, y, en caso de desistimiento, será hecha por el tribunal ante el que se haya hecho valer.
+En los casos de las fracciones I y III del artículo anterior, las sentencias causan ejecutoria por ministerio de la ley; en los casos de la fracción II se requiere declaración judicial, la que será hecha a petición de parte. La declaración se hará por el Tribunal Colegiado de Apelación, en la resolución que declare desierto el recurso. Si la sentencia no fuere recurrida, previa certificación de esta circunstancia por la Secretaría, la declaración la hará el tribunal que la haya pronunciado, y, en caso de desistimiento, será hecha por el tribunal ante el que se haya hecho valer.
 
-*Fe de erratas al párrafo DOF 13-03-1943*
+*Fe de erratas al párrafo DOF 13-03-1943. Reformado DOF 07-06-2021*
 
 La declaración de que una sentencia ha causado ejecutoria no admite ningún recurso.
 
@@ -4009,7 +4027,9 @@ II. El representante común de la colectividad conformada por al menos treinta m
 
 III. Las asociaciones civiles sin fines de lucro legalmente constituidas al menos un año previo al momento de presentar la acción, cuyo objeto social incluya la promoción o defensa de los derechos e intereses de la materia de que se trate y que cumplan con los requisitos establecidos en este Código, y
 
-IV. El Procurador General de la República.
+IV. El Fiscal General de la República.
+
+*Fracción reformada DOF 20-05-2021*
 
 *Artículo adicionado DOF 30-08-2011*
 
@@ -4772,3 +4792,223 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de la Fiscalía General de la República, se abroga la Ley Orgánica de la Fiscalía General de la República y se reforman, adicionan y derogan diversas disposiciones de distintos ordenamientos legales.
+
+*Publicado en el Diario Oficial de la Federación el 20 de mayo de 2021*
+
+**Artículo Décimo Octavo.-** Se reforma el párrafo tercero del artículo 4º; y la fracción IV del artículo 585, del Código Federal de Procedimientos Civiles, para quedar como sigue:
+
+………..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación y se expide en cumplimento al artículo Décimo Tercero transitorio del Decreto por el que se expidió la Ley Orgánica de la Fiscalía General de la República.
+
+**Segundo.** Se abroga la Ley Orgánica de la Fiscalía General de la República.
+
+Todas las referencias normativas a la Procuraduría General de la República o del Procurador General de la República, se entenderán referidas a la Fiscalía General de la República o a su persona titular, respectivamente, en los términos de sus funciones constitucionales vigentes.
+
+**Tercero.** Las designaciones, nombramientos y procesos en curso para designación, realizados de conformidad con las disposiciones constitucionales y legales, relativos a la persona titular de la Fiscalía General de la República, las Fiscalías Especializadas, el Órgano Interno de Control y las demás personas titulares de las unidades administrativas, órganos desconcentrados y órganos que se encuentren en el ámbito de la Fiscalía General de la República, así como de las personas integrantes del Consejo Ciudadano de la Fiscalía General de la República, continuarán vigentes por el periodo para el cual fueron designados o hasta la conclusión en el ejercicio de la función o, en su caso, hasta la terminación del proceso pendiente.
+
+**Cuarto.** La persona titular de la Fiscalía General de la República contará con un término de noventa días naturales siguientes a la entrada en vigor del presente Decreto, para expedir el Estatuto orgánico de la Fiscalía General de la República y de ciento ochenta días naturales, contados a partir de la expedición de éste, para expedir el Estatuto del Servicio Profesional de Carrera.
+
+En tanto se expiden los Estatutos y normatividad, continuarán aplicándose las normas y actos jurídicos que se han venido aplicando, en lo que no se opongan al presente Decreto.
+
+Los instrumentos jurídicos, convenios, acuerdos interinstitucionales, contratos o actos equivalentes, celebrados o emitidos por la Procuraduría General de la República o la Fiscalía General de la República se entenderán como vigentes y obligarán en sus términos a la Institución, en lo que no se opongan al presente Decreto, sin perjuicio del derecho de las partes a ratificarlos, modificarlos o rescindirlos posteriormente o, en su caso, de ser derogados o abrogados.
+
+**Quinto.** A partir de la entrada en vigor de este Decreto quedará desincorporado de la Administración Pública Federal el organismo descentralizado denominado Instituto Nacional de Ciencias Penales que pasará a ser un órgano con personalidad jurídica y patrimonio propio, que gozará de autonomía técnica y de gestión, dentro del ámbito de la Fiscalía General de la República.
+
+Las personas servidoras públicas que en ese momento se encuentren prestando sus servicios para el Instituto Nacional de Ciencias Penales tendrán derecho a participar en el proceso de evaluación para transitar al servicio profesional de carrera.
+
+Para acceder al servicio profesional de carrera, el personal que deseé continuar prestando sus servicios al Instituto Nacional de Ciencias Penales deberá sujetarse al proceso de evaluación según disponga el Estatuto del Servicio Profesional de Carrera, dándose por terminada aquella relación con aquellos servidores públicos que no se sometan o no acrediten el proceso de evaluación.
+
+El Instituto Nacional de Ciencias Penales deberá terminar sus relaciones laborales con sus personas trabajadoras una vez que se instale el servicio profesional de carrera, conforme al programa de liquidación del personal que autorice la Junta de Gobierno, hasta que esto no suceda, las relaciones laborales subsistirán.
+
+A la entrada en vigor de este Decreto, las personas integrantes de la Junta de Gobierno del Instituto Nacional de Ciencias Penales pertenecientes a la Administración Pública Federal dejarán el cargo, y sus lugares serán ocupados por las personas que determine la persona titular de la Fiscalía General de la República.
+
+Dentro de los sesenta días naturales siguientes a la entrada en vigor de este Decreto, la Junta de Gobierno emitirá un nuevo Estatuto orgánico y establecerá un servicio profesional de carrera, así como un programa de liquidación del personal que, por cualquier causa, no transite al servicio profesional de carrera que se instale.
+
+Los recursos materiales, financieros y presupuestales, incluyendo los bienes muebles, con los que cuente el Instituto a la entrada en vigor del presente Decreto, pasarán al Instituto Nacional de Ciencias Penales de la Fiscalía General de la República conforme al Décimo Primero Transitorio del presente Decreto.
+
+**Sexto.** El conocimiento y resolución de los asuntos que se encuentren en trámite a la entrada en vigor del presente Decreto o que se inicien con posterioridad a éste, corresponderá a las unidades competentes, en términos de la normatividad aplicable o a aquellas que de conformidad con las atribuciones que les otorga el presente Decreto, asuman su conocimiento, hasta en tanto se expiden los Estatutos y demás normatividad derivada del presente Decreto.
+
+**Séptimo.** El personal que a la fecha de entrada en vigor del presente Decreto tenga nombramiento o Formato Único de Personal expedido por la entonces Procuraduría General de la República, conservará los derechos que haya adquirido en virtud de su calidad de persona servidora pública, con independencia de la denominación que corresponda a sus actividades o naturaleza de la plaza que ocupe. Para acceder al servicio profesional de carrera el personal que deseé continuar prestando sus servicios con la Fiscalía General de la República deberá sujetarse al proceso de evaluación según disponga el Estatuto del servicio profesional de carrera. Se dará por terminada aquella relación con aquellas personas servidoras públicas que no se sometan o no acrediten el proceso de evaluación.
+
+El personal contratado por la Fiscalía General de la República se sujetará a la vigencia de su nombramiento, de conformidad con los Lineamientos L/001/19 y L/003/19, por los que se regula la contratación del personal de transición, así como al personal adscrito a la entonces Procuraduría General de la República que continúa en la Fiscalía General de la República, así como para el personal de transición.
+
+**Octavo.** Las personas servidoras públicas que cuenten con nombramiento o Formato Único de Personal expedido por la entonces Procuraduría General de la República a la fecha de entrada en vigor de este Decreto y que, por cualquier causa, no transiten al servicio profesional de carrera deberán adherirse a los programas de liquidación que para tales efectos se expidan.
+
+**Noveno.** La persona titular de la Oficialía Mayor contará con el plazo de noventa días naturales para constituir el Fideicomiso denominado “Fondo para el Mejoramiento de la Procuración de Justicia” o modificar el objeto de cualquier instrumento jurídico ya existente de naturaleza igual, similar o análoga.
+
+**Décimo.** La persona titular de la Oficialía Mayor emitirá los lineamientos para la transferencia de recursos humanos, materiales, financieros o presupuestales, incluyendo los muebles, con los que cuente la Fiscalía General de la República en el momento de la entrada en vigor de este Decreto, así como para la liquidación de pasivos y demás obligaciones que se encuentren pendientes respecto de la extinción de la Procuraduría General de la República.
+
+Queda sin efectos el Plan Estratégico de Transición establecido en el artículo Noveno transitorio de la Ley Orgánica de la Fiscalía General de la República que se abroga a través del presente Decreto.
+
+**Décimo Primero.** Los bienes inmuebles que sean propiedad de la Fiscalía General de la República, o de los órganos que se encuentren dentro su ámbito o de la Federación que, a la fecha de entrada en vigor del presente Decreto se encuentren dados en asignación o destino a la Fiscalía General de la República, pasarán a formar parte de su patrimonio.
+
+Los bienes muebles y demás recursos materiales, financieros o presupuestales, que hayan sido asignados o destinados, a la Fiscalía General de la República pasarán a formar parte de su patrimonio a la entrada en vigor del presente Decreto.
+
+**Décimo Segundo.** La persona titular de la Fiscalía General de la República contará con un plazo de un año a partir de la publicación del presente Decreto para emitir el Plan Estratégico de Procuración de Justicia de la Fiscalía General de la República, con el que se conducirá la labor sustantiva de la Institución conforme a la obligación a que refiere el artículo 88 del presente Decreto. Mismo que deberá ser presentado por la persona titular de la Fiscalía General de la República en términos del párrafo tercero del artículo 88 del presente Decreto.
+
+El Plan Estratégico de Procuración de Justicia se presentará ante el Senado de la República, durante el segundo periodo ordinario de sesiones, en su caso, seis meses después de la entrada en vigor del presente Decreto.
+
+Para la emisión del Plan Estratégico de Procuración de Justicia, la Fiscalía General de la República contará con la opinión del Consejo Ciudadano. La falta de instalación de dicho Consejo Ciudadano no impedirá la presentación del Plan Estratégico de Procuración de Justicia.
+
+**Décimo Tercero.** Las unidades administrativas de la Fiscalía General de la República que a la fecha de entrada en vigor del presente Decreto se encargan de los procedimientos relativos a las responsabilidades administrativas de las personas servidoras públicas de la Fiscalía General de la República, tendrán el plazo de noventa días naturales para remitirlos al Órgano Interno de Control, para que se encargue de su conocimiento y resolución, atendiendo a la competencia que se prevé en el presente Decreto.
+
+**Décimo Cuarto.** Por lo que hace a la fiscalización del Instituto Nacional de Ciencias Penales, corresponderá al Órgano Interno de Control de la Fiscalía General de la República, a la entrada en vigor del presente Decreto, sin perjuicio de las atribuciones que correspondan a la Auditoría Superior de la Federación.
+
+Los expedientes iniciados y pendientes de trámite a la entrada en vigor del presente Decreto, serán resueltos por la Secretaría de la Función Pública.
+
+Por cuanto hace a la estructura orgánica, así como a los recursos materiales, financieros o presupuestales del Órgano Interno de Control en el Instituto Nacional de Ciencias Penales, pasarán al Órgano Interno de Control de la Fiscalía General de la República.
+
+**Décimo Quinto.** Los bienes que hayan sido asegurados por la Procuraduría General de la República o Fiscalía General de la República, con anterioridad a la entrada en vigor de este Decreto, que sean susceptibles de administración o se determine su destino legal, se pondrán a disposición del Instituto para Devolver al Pueblo lo Robado, conforme a la legislación aplicable.
+
+**Décimo Sexto.** Quedan derogadas todas las disposiciones que se opongan a este Decreto.
+
+Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se expide la Ley Orgánica del Poder Judicial de la Federación y la Ley de Carrera Judicial del Poder Judicial de la Federación; se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del artículo 123 Constitucional; de la Ley Federal de Defensoría Pública; de la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos; de la Ley Reglamentaria de las fracciones I y II del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos y del Código Federal de Procedimientos Civiles.
+
+*Publicado en el Diario Oficial de la Federación el 7 de junio de 2021*
+
+**Artículo Séptimo.** Se reforman los artículos 15; 18, párrafo primero; 20; 237, párrafo primero; 242; 243; 245; 263; 265, párrafo segundo; 275, párrafo segundo, y 357, párrafo primero, del Código Federal de Procedimientos Civiles, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación, salvo lo siguiente:
+
+I. Las disposiciones relativas a los Tribunales Colegiados de Apelación en sustitución de los Tribunales Unitarios de Circuito, entrarán en vigor de manera gradual y escalonada en un plazo no mayor a 18 meses contados a partir de la entrada en vigor del presente Decreto, de conformidad con los acuerdos generales que para tal efecto emita el Consejo de la Judicatura Federal.
+
+II. Las disposiciones relativas a los plenos Regionales en sustitución de los plenos de Circuito, entrarán en vigor en un plazo no mayor a 18 meses contados a partir de la entrada en vigor del presente Decreto, de conformidad con los acuerdos generales que para tal efecto emita el Consejo de la Judicatura Federal.
+
+III. Entrarán en vigor en la fecha en la que el Poder Judicial de la Federación realice la declaratoria a que se refiere el artículo Séptimo Transitorio de este Decreto:
+
+a) El artículo segundo del presente Decreto;
+
+b) Las disposiciones relativas a la Escuela Federal de Formación Judicial, y
+
+c) Las nuevas categorías de la Carrera Judicial.
+
+IV. Las reformas a la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional, entrarán en vigor a los 18 meses de la publicación del presente Decreto en el Diario Oficial de la Federación.
+
+V. La reforma al artículo 218 de la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos, entrará en vigor a los 6 meses de la publicación del presente Decreto en el Diario Oficial de la Federación.
+
+**Segundo.** Dentro de los 180 días siguientes a la publicación del presente Decreto las instancias competentes del Poder Judicial de la Federación deberán realizar las adecuaciones normativas, orgánicas y administrativas conducentes, para la observancia de lo establecido en el presente Decreto.
+
+**Tercero.** El procedimiento de sustituciones por ausencia de las personas titulares de los órganos jurisdiccionales, así como la lista de personal jurisdiccional habilitado para realizar funciones jurisdiccionales a que hace referencia la Ley Orgánica del Poder Judicial de la Federación, deberá instrumentarse por el Consejo de la Judicatura Federal dentro de los 18 meses siguientes a la entrada en vigor del presente Decreto.
+
+**Cuarto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a los presupuestos aprobados a los ejecutores de gasto responsables para el presente ejercicio fiscal y los subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos.
+
+**Quinto.** Los procedimientos iniciados con anterioridad a la entrada en vigor del presente Decreto, continuarán tramitándose hasta su resolución final de conformidad con las disposiciones vigentes al momento de su inicio.
+
+**Sexto.** Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+**Séptimo.** Dentro de los 18 meses siguientes a la publicación del presente Decreto, el Poder Judicial de la Federación deberá emitir y publicar, en el Diario Oficial de la Federación y en el Semanario Judicial de la Federación, la declaratoria para el inicio de la observancia de las nuevas reglas de la Carrera Judicial contenidas en el presente Decreto.
+
+**Octavo.** Las y los actuales oficiales administrativos podrán acceder a la categoría de oficial judicial, previo cumplimiento de los requisitos y evaluación que para tal efecto implemente el Consejo de la Judicatura Federal, en los términos de las disposiciones que éste emita. En caso de que dichos oficiales administrativos no puedan acceder a la nueva categoría, conservarán su actual puesto y los derechos inherentes a este.
+
+**Noveno.** Las tesis que se hubieran emitido con anterioridad a la entrada en vigor del presente Decreto mantendrán su formato.
+
+**Décimo.** Las jurisprudencias que se hubieran emitido antes de la entrada en vigor del presente Decreto mantendrán su obligatoriedad, salvo que sean interrumpidas en los términos que se prevén en el artículo 228 de la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos, al momento de la interrupción.
+
+**Décimo Primero.** Las tesis aisladas de la Suprema Corte de Justicia de la Nación que se hubieran emitido con anterioridad a la entrada en vigor del nuevo sistema de precedentes obligatorios, mantendrán ese carácter. Únicamente las sentencias que se emitan con posterioridad a la entrada en vigor del presente Decreto podrán constituir jurisprudencia por precedente.
+
+**Décimo Segundo.** Se abroga la Ley Orgánica del Poder Judicial de la Federación, publicada en el Diario Oficial de la Federación el 26 de mayo de 1995.
+
+**Décimo Tercero.** [Con el fin de implementar la reforma constitucional al Poder Judicial de la Federación publicada en el Diario Oficial de la Federación de 11 de marzo de 2021 y las leyes reglamentarias a las que se refiere el presente Decreto, la persona que a su entrada en vigor ocupe la Presidencia de la Suprema Corte de Justicia de la Nación y del Consejo de la Judicatura Federal durará en ese encargo hasta el 30 de noviembre de 2024. Asimismo, el Consejero de la Judicatura Federal nombrado por el Pleno de la Suprema Corte de Justicia de la Nación el 1 de diciembre de 2016 concluirá su encargo el 30 de noviembre de 2023; el Consejero de la Judicatura Federal nombrado por el Pleno de la Suprema Corte de Justicia de la Nación el 24 de febrero de 2019 concluirá sus funciones el 23 de febrero de 2026; el Consejero de la Judicatura Federal nombrado por el Ejecutivo Federal el 18 de noviembre de 2019 concluirá el 17 de noviembre de 2026; las Consejeras de la Judicatura Federal designadas por el Senado de la República el 20 de noviembre de 2019 concluirán su encargo el 19 de noviembre de 2026; y el Consejero de la Judicatura Federal designado por el Pleno de la Suprema Corte de Justicia de la Nación el 1 de diciembre de 2019 durará en funciones hasta el 30 de noviembre de 2026.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 17-11-2021 y publicada DOF 18-02-2022*
+
+Ciudad de México, a 22 de abril de 2021.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. María Merced González González, Secretaria.- Dip. María Guadalupe Díaz Avilez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 1 de junio de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 95/2021 y su acumulada 105/2021, promovidas por diversos integrantes de las Cámaras de Senadores y de Diputados del Congreso de la Unión.
+
+Notificados al Congreso de la Unión para efectos legales el 17 de noviembre de 2021
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/MOKM/398/2021
+
+MAESTRA CARMINA CORTÉS RODRÍGUEZ
+
+SECRETARIA DE LA SECCIÓN DE TRÁMITE
+
+DE CONTROVERSIAS CONSTITUCIONALES Y
+
+DE ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el dieciséis de noviembre de dos mil veintiuno, resolvió la acción de inconstitucionalidad 95/2021 y su acumulada 105/2021, promovidas por diversos integrantes de las Cámaras de Senadores y de Diputados del Congreso de la Unión, en los términos siguientes:
+
+“PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad y su acumulada.
+
+**SEGUNDO.** Se declara la invalidez del artículo transitorio décimo tercero del ‘DECRETO por el que se expide la Ley Orgánica del Poder Judicial de la Federación y la Ley de Carrera Judicial del Poder Judicial de la Federación; se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del artículo 123 Constitucional; de la Ley Federal de Defensoría Pública; de la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos; de la Ley Reglamentaria de las fracciones I y II del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos y del Código Federal de Procedimientos Civiles’, publicado en el Diario Oficial de la Federación el siete de junio de dos mil veintiuno, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos a las Cámaras de Senadores y de Diputados del Congreso de la Unión, así como al Titular del Poder Ejecutivo Federal, en los términos precisados en los considerandos séptimo y octavo de esta decisión.
+
+**TERCERO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Cabe señalar que el Tribunal Pleno determinó que los efectos de la decisión decretada en este fallo surtirán a partir de la notificación de estos puntos resolutivos a las Cámaras de Senadores y de Diputados del Congreso de la Unión, así como al Titular del Poder Ejecutivo Federal, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice a las Cámaras de Senadores y de Diputados del Congreso de la Unión, así como al Titular del Poder Ejecutivo Federal.
+
+Atentamente
+
+Ciudad de México; 16 de noviembre de 2021
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el miércoles 17 de noviembre de 2021 a las 13:35 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 95/2021 y su acumulada 105/2021, así como los Votos Aclaratorio y Concurrente del señor Ministro Alberto Pérez Dayán, Particulares y Concurrentes de la señora Ministra Norma Lucía Piña Hernández y del señor Ministro Luis María Aguilar Morales y Concurrente del señor Ministro Jorge Mario Pardo Rebolledo.
+
+*Publicada en el Diario Oficial de la Federación el 18 de febrero de 2022*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 95/2021 Y SU ACUMULADA 105/2021
+
+PROMOVENTES: DIVERSOS INTEGRANTES DE LAS CÁMARAS DE SENADORES Y DE DIPUTADOS DEL CONGRESO DE LA UNIÓN
+
+PONENTE: MINISTRO JOSÉ FERNANDO FRANCO GONZÁLEZ SALAS
+
+SECRETARIOS: ROBERTO FRAGA JIMÉNEZ
+
+MANUEL POBLETE RÍOS
+
+Ciudad de México. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación correspondiente al dieciséis de noviembre de dos mil veintiuno.
+
+………
+
+187\. Por lo expuesto y fundado, se resuelve:
+
+**PRIMERO.** Es procedente y fundada la presente acción de inconstitucionalidad y su acumulada.
+
+**SEGUNDO.** Se declara la invalidez del artículo transitorio décimo tercero del ‘DECRETO por el que se expide la Ley Orgánica del Poder Judicial de la Federación y la Ley de Carrera Judicial del Poder Judicial de la Federación; se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del artículo 123 Constitucional; de la Ley Federal de Defensoría Pública; de la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos; de la Ley Reglamentaria de las fracciones I y II del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos y del Código Federal de Procedimientos Civiles’, publicado en el Diario Oficial de la Federación el siete de junio de dos mil veintiuno, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos a las Cámaras de Senadores y de Diputados del Congreso de la Unión, así como al Titular del Poder Ejecutivo Federal, en los términos precisados en los considerandos séptimo y octavo de esta decisión.
+
+**TERCERO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese; haciéndolo por medios electrónicos y, en su oportunidad, archívese el expediente.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+……..
+
+El señor Ministro Presidente Zaldívar Lelo de Larrea declaró que el asunto se resolvió en los términos precisados. Doy fe.
+
+Firman el señor Ministro Presidente y el Ponente con el Secretario General de Acuerdos, quien da fe.
+
+Presidente, Ministro Arturo Zaldívar Lelo de Larrea.- Firmado electrónicamente.- Ponente, Ministro José Fernando Franco González Salas.- Firmado electrónicamente.- Secretario General de Acuerdos, Licenciado Rafael Coello Cetina.- Firmado electrónicamente.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de cincuenta y seis fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 95/2021 y su acumulada 105/2021, promovidas por diversos integrantes de las Cámaras de Senadores y de Diputados del Congreso de la Unión, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del dieciséis de noviembre dos mil veintiuno. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a treinta y uno de enero de dos mil veintidós.- Rúbrica.
