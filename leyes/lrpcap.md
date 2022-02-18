@@ -3,12 +3,11 @@ title: Ley sobre Refugiados, Protección Complementaria y Asilo Político
 abbreviation: LRPCAP
 slug: lrpcap
 published_dof: 2011-01-27
-last_reform_dof: 2020-11-11
+last_reform_dof: 2022-02-18
 articles: 79
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRPCAP_111120.doc
-archived: https://web.archive.org/web/20210422143317/http://www.diputados.gob.mx/LeyesBiblio/doc/LRPCAP_111120.doc
-source_sha256: 49412aab1371b337faee2698d17e1d3c360e0ab814008de1f1c13e709ba0b4e7
-retrieved: 2021-04-22
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRPCAP.doc
+source_sha256: 08b5cd1084c6733f1e236539502850d0c1d3b478b15e90ad8a61644219375dfa
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrpcap.htm
 history_since: 2014-10-30
 ---
@@ -21,7 +20,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 27 de enero de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 11-11-2020
+Última reforma publicada DOF 18-02-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -77,13 +76,29 @@ XI. Solicitante de Asilo Político: El extranjero que solicita a la Secretaría 
 
 XII. Solicitante de la Condición de Refugiado: El extranjero que solicita a la Secretaría el reconocimiento de la condición de refugiado, independientemente de su situación migratoria.
 
+XIII. Interculturalidad. El principio de política que asegura la inclusión igualitaria en sociedades culturalmente diversas en un plano de equidad real y dignidad humana, basado en la salvaguarda, respeto y ejercicio de las libertades y derechos humanos. Fomenta la interacción e interrelación entre personas de diferentes orígenes e identidades, personales y culturales.
+
+*Fracción adicionada DOF 18-02-2022*
+
+XIV. Movilidad Humana. La movilización de personas de un lugar a otro en función de su interés por residir en un lugar distinto al de su origen de manera temporal, permanente o circular, o bien que se encuentren en tránsito en algún lugar previo a su destino, motivado por razones multifactoriales de manera voluntaria, obligatoria o forzada, ya sea interna o internacional, regular o irregular.
+
+*Fracción adicionada DOF 18-02-2022*
+
+XV. Perspectiva Intercultural. La consideración y análisis de la Interculturalidad mediante la aplicación de políticas, programas y acciones públicas con criterios de igualdad, ventaja de la diversidad e interacción basada en la salvaguarda, respeto y ejercicio de las libertades y derechos humanos para construir una identidad colectiva en la búsqueda de la inclusión y la seguridad humana.
+
+*Fracción adicionada DOF 18-02-2022*
+
+XVI. Interseccionalidad. Los procesos a través de los cuales las identidades sociales múltiples convergen y en definitiva conforman las experiencias individuales y sociales, que permite establecer relaciones entre múltiples posiciones y categorías en la construcción de la identidad, escapando de la atención a una única categoría identitaria.
+
+*Fracción adicionada DOF 18-02-2022*
+
 *Artículo reformado DOF 30-10-2014*
 
 #### Artículo 3.
 
-La presente Ley tiene por objeto regular el otorgamiento de asilo político, el reconocimiento de la condición de refugiado y el otorgamiento de protección complementaria, así como establecer las bases para la atención a los solicitantes y asistencia a los asilados y refugiados que se encuentran en territorio nacional, con la finalidad de garantizar el pleno respeto a sus derechos humanos.
+La presente Ley tiene por objeto regular el otorgamiento de asilo político, el reconocimiento de la condición de refugiado y el otorgamiento de protección complementaria, así como establecer las bases para la atención a los solicitantes y asistencia a los asilos y refugiados que se encuentran en territorio nacional, con la finalidad de garantizar el pleno respeto a sus derechos humanos y propiciar la interculturalidad.
 
-*Artículo reformado DOF 30-10-2014*
+*Artículo reformado DOF 30-10-2014, 18-02-2022*
 
 #### Artículo 4.
 
@@ -219,7 +234,9 @@ IV. Llevar un registro actualizado de los solicitantes y refugiados;
 
 V. Orientar a los solicitantes y refugiados que se encuentren en territorio nacional sobre sus derechos y obligaciones;
 
-VI. Formular, coordinar, dar seguimiento y evaluar los programas sobre refugiados;
+VI. Formular, coordinar, dar seguimiento y evaluar los programas sobre refugiados con Perspectiva Intercultural;
+
+*Fracción reformada DOF 18-02-2022*
 
 VII. Establecer y difundir criterios que deban considerarse en la atención a solicitantes y refugiados;
 
@@ -579,7 +596,9 @@ Cuando una solicitud de reconocimiento de la condición de refugiado se encuentr
 
 #### Artículo 54.
 
-La Secretaría, en el ámbito de sus atribuciones, adoptará las medidas necesarias para brindar asistencia institucional a los refugiados, así como auxiliarlos con el objeto de facilitar su integración al país, tomando en consideración el contexto social y cultural de donde provengan, así como si son niñas, niños y adolescentes, personas adultas mayores, con discapacidad, mujeres embarazadas, enfermos crónicos, víctimas de tortura u otros tratos o penas crueles, inhumanos o degradantes, de abuso sexual y violencia de género, de trata de personas o a cualquier otra persona que pudiese encontrarse en estado de vulnerabilidad.
+La Secretaría, en el ámbito de sus atribuciones, adoptará las medidas necesarias para brindar asistencia institucional a los refugiados, así como auxiliarlos con el objeto de facilitar su inclusión al país desde una Perspectiva Intercultural e Interseccional, tomando en consideración el contexto social y cultural de donde provengan, así como si son niñas, niños y adolescentes, personas adultas mayores, con discapacidad, mujeres embarazadas, enfermos crónicos, víctimas de tortura u otros tratos o penas crueles, inhumanos o degradantes, de abuso sexual y violencia de género, de trata de personas o a cualquier otra persona que pudiese encontrarse en estado de vulnerabilidad.
+
+*Artículo reformado DOF 18-02-2022*
 
 #### Artículo 55.
 
@@ -826,3 +845,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 29 de septiembre de 2020.- Sen. Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Dip. Martha Hortencia Garay Cadena, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 6 de noviembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley sobre Refugiados, Protección Complementaria y Asilo Político.
+
+*Publicado en el Diario Oficial de la Federación el 18 de febrero de 2022*
+
+**Artículo Único.-** Se reforman el artículo 3; la fracción VI del artículo 15 y 54; y se adicionan las fracciones XIII, XIV, XV y XVI al artículo 2, de la Ley sobre Refugiados, Protección Complementaria y Asilo Político, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 14 de diciembre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de febrero de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
