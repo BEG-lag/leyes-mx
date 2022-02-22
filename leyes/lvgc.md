@@ -3,12 +3,12 @@ title: Ley de Vías Generales de Comunicación
 abbreviation: LVGC
 slug: lvgc
 published_dof: 1940-02-19
-last_reform_dof: 2021-02-19
+last_reform_dof: 2022-02-22
 articles: 593
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/73_190221.doc
-archived: https://web.archive.org/web/20210422185704/http://www.diputados.gob.mx/LeyesBiblio/doc/73_190221.doc
-source_sha256: ae33fc8eed873eab4e7449709bf60c8971938fa902441cd28af2aa875daccbb5
-retrieved: 2021-04-22
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LVGC.doc
+archived: https://web.archive.org/web/20220404202147/http://www.diputados.gob.mx/LeyesBiblio/doc/LVGC.doc
+source_sha256: 715c8c03a4e4be6e0f70b6b6f61f22b2c8b51faab2bc430932d36d3c300515aa
+retrieved: 2022-04-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lvgc.htm
 history_since: 2005-10-25
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 19 de febrero de 1
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-02-2021
+Última reforma publicada DOF 22-02-2022
 
 > Nota de vigencia:
 > De conformidad con lo que establece el Artículo Segundo Transitorio del “Decreto por el que se expiden la Ley Federal de Telecomunicaciones y Radiodifusión, y la Ley del Sistema Público de Radiodifusión del Estado Mexicano; y se reforman, adicionan y derogan diversas disposiciones en materia de telecomunicaciones y radiodifusión”, publicado en el DOF 14-07-2014:
@@ -3956,9 +3956,9 @@ El empleado que sin autorización de la empresa expidiere algún pase, será cas
 
 ###### Artículo 533.
 
-A quien dañe, perjudique o destruya las vías generales de comunicación, o los medios de transporte, o interrumpa la construcción de dichas vías, o total o parcialmente interrumpa o deteriore los servicios que operen en las vías generales de comunicación o los medios de transporte, se le sancionará con pena de dos a nueve años y multa de doscientas a mil veces el valor diario de la Unidad de Medida y Actualización al momento de cometerse el delito.
+A quienes dañen, perjudiquen o destruyan las vías generales de comunicación, o los medios de transporte, o interrumpan la construcción de dichas vías, o para obtener un lucro interrumpan el tránsito de los medios de transporte y la operación de los servicios de peaje, o total o parcialmente interrumpan o deterioren los demás servicios que operen en las vías generales de comunicación o los medios de transporte, se impondrá sanción de tres meses a siete años de prisión y multa de 100 a 500 veces el valor diario de la Unidad de Medida y Actualización.
 
-*Párrafo reformado DOF 15-06-1992, 19-02-2021*
+*Párrafo reformado DOF 15-06-1992, 19-02-2021, 22-02-2022*
 
 Si el delito fuere cometido por imprudencia con motivo del tránsito de vehículos por carretera, aquél sólo se perseguirá por querella, la cual únicamente podrá formularse cuando no se repare el daño en un plazo de treinta días naturales. En este caso, el delito se sancionará con multa hasta por el valor del daño causado más la reparación de éste.
 
@@ -5606,3 +5606,21 @@ A las personas que hayan cometido un delito de los contemplados en el presente D
 Ciudad de México, a 18 de febrero de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Julieta Macías Rábago, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 19 de febrero de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforma el primer párrafo del artículo 533 de la Ley de Vías Generales de Comunicación.
+
+*Publicado en el Diario Oficial de la Federación el 22 de febrero de 2022*
+
+**Artículo Único.-** Se reforma el primer párrafo del artículo 533 de la Ley de Vías Generales de Comunicación, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Quedan derogadas todas aquellas disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+Ciudad de México, a 14 de diciembre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de febrero de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
