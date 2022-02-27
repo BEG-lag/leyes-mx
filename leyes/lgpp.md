@@ -3,12 +3,12 @@ title: Ley General de Partidos Políticos
 abbreviation: LGPP
 slug: lgpp
 published_dof: 2014-05-23
-last_reform_dof: 2020-04-13
+last_reform_dof: 2022-02-27
 articles: 97
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPP_130420.doc
-archived: https://web.archive.org/web/20200720020451/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPP_130420.doc
-source_sha256: 67faa8c7c58dbfefba01ed2e5a3a191c4955382328af553bc36a03ed7b38aefc
-retrieved: 2020-07-20
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPP.doc
+archived: https://web.archive.org/web/20220404202132/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPP.doc
+source_sha256: 8de821454d00f6f0af055201a7ba4a3caa6b7988a3170dee35658fa95505a880
+retrieved: 2022-04-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpp.htm
 history_since: 2014-05-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 23 de mayo de 2014
 
 TEXTO VIGENTE
 
-Última reforma publicada 13-04-2020
+Última reforma publicada 27-02-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -417,6 +417,18 @@ d) Acceder a las prerrogativas y recibir el financiamiento público en los térm
 
 En las entidades federativas donde exista financiamiento local para los partidos políticos nacionales que participen en las elecciones locales de la entidad, las leyes locales no podrán establecer limitaciones a dicho financiamiento, ni reducirlo por el financiamiento que reciban de sus dirigencias nacionales;
 
+Los partidos políticos podrán renunciar parcialmente y, en su caso reintegrar, en cualquier tiempo, su financiamiento para actividades ordinarias permanentes, siempre que no se vea afectado el cumplimiento de dichas actividades y prevalezcan en su financiamiento los recursos públicos sobre los de origen privado, en el caso de catástrofes sufridas en territorio nacional por cualquier desastre o fenómeno contemplado en la Ley General de Protección Civil o cualquier otro que ponga a la sociedad en grave peligro. El reintegro de recursos correspondientes a financiamiento para actividades ordinarias permanentes de los partidos políticos también será aplicable tratándose de remanentes del ejercicio respecto de este tipo de financiamiento.
+
+*Párrafo adicionado DOF 27-02-2022*
+
+Los recursos a que se refiere el párrafo anterior deberán reintegrarse a la Tesorería de la Federación por acuerdo del Consejo General de la autoridad electoral, cuando no hayan sido entregados a los partidos políticos y a solicitud del Comité Ejecutivo Nacional o instancia equivalente que ostente la representación legal del partido.
+
+*Párrafo adicionado DOF 27-02-2022*
+
+En el caso de recursos que ya se hubieran entregado a los partidos políticos o de remanente del ejercicio, por concepto de financiamiento para actividades ordinarias permanentes, el Comité Ejecutivo Nacional o instancia equivalente que ostente la representación legal del partido tramitará su reintegro ante la Tesorería de la Federación e informará al Consejo General de la autoridad electoral la decisión correspondiente. El reintegro de los remanentes del ejercicio se podrá realizar hasta en tanto no sea presentado a la Unidad Técnica, el informe anual previsto en el artículo 78, numeral 1, inciso b), de la presente Ley.
+
+*Párrafo adicionado DOF 27-02-2022*
+
 e) Organizar procesos internos para seleccionar y postular candidaturas en las elecciones garantizando la participación de mujeres y hombres en igualdad de condiciones, en los términos de esta Ley y las leyes federales o locales aplicables;
 
 *Inciso reformado DOF 13-04-2020*
@@ -518,6 +530,10 @@ x) Cumplir con las obligaciones que la legislación en materia de transparencia 
 y) Las demás que establezcan las leyes federales o locales aplicables.
 
 *Inciso recorrido DOF 13-04-2020*
+
+No constituirá una falta al inciso n) del presente numeral la renuncia o reintegro del financiamiento público que en su caso realicen los partidos políticos en los términos del inciso d) del numeral 1, del artículo 23 de esta Ley.
+
+*Párrafo adicionado DOF 27-02-2022*
 
 #### Artículo 26.
 
@@ -2008,3 +2024,19 @@ EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA
 Ciudad de México, a 18 de marzo de 2020.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Primo Dothé Mata, Secretario.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de abril de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se adicionan los artículos 23 y 25 de la Ley General de Partidos Políticos y un artículo 19 Ter a la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
+
+*Publicado en el Diario Oficial de la Federación el 27 de febrero de 2022*
+
+**Artículo Primero.-** Se adicionan los párrafos tercero, cuarto y quinto al inciso d) del numeral 1 del artículo 23, y un último párrafo al numeral 1 del artículo 25 de la Ley General de Partidos Políticos, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 23 de febrero de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 24 de febrero de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
