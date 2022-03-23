@@ -3,12 +3,12 @@ title: Ley sobre el Escudo, la Bandera y el Himno Nacionales
 abbreviation: LEBHN
 slug: lebhn
 published_dof: 1984-02-08
-last_reform_dof: 2018-11-30
+last_reform_dof: 2022-03-23
 articles: 70
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/213_301118.doc
-archived: https://web.archive.org/web/20181220173122/http://www.diputados.gob.mx:80/LeyesBiblio/doc/213_301118.doc
-source_sha256: 0019b90af3f7db763e7ec6a96f6fbdd2a38a435392ef8f69c43726150d0350b6
-retrieved: 2018-12-20
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LEBHN.doc
+archived: https://web.archive.org/web/20220404202128/http://www.diputados.gob.mx/LeyesBiblio/doc/LEBHN.doc
+source_sha256: c50d1832f27caa0f6e817e2596e733d1fc9617d3c767d4d26f4c51850cbd5160
+retrieved: 2022-04-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lebhn.htm
 history_since: 2007-10-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada 30-11-2018
+Última reforma publicada 23-03-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -363,23 +363,31 @@ Conmemoración de la gesta heroica del Batallón de San Patricio, en 1847;
 
 Aniversario del sacrificio de los Niños Héroes de Chapultepec, en 1847;
 
-14\. 2 de octubre:
+14\. 19 de septiembre.
 
-Aniversario de los caídos en la lucha por la democracia de la Plaza de las Tres Culturas en Tlatelolco,
+Conmemoración de los sismos de 1985 y 2017.
 
-en 1968;
+*Numeral adicionado DOF 23-03-2022*
 
-15\. 7 de octubre:
+15\. 2 de octubre:
+
+Aniversario de los caídos en la lucha por la democracia de la Plaza de las Tres Culturas en Tlatelolco, en 1968;
+
+*Numeral recorrido DOF 23-03-2022*
+
+16\. 7 de octubre:
 
 Conmemoración del sacrificio del senador Belisario Domínguez, en 1913, y
 
-16\. 22 de diciembre:
+*Numeral recorrido DOF 23-03-2022*
+
+17\. 22 de diciembre:
 
 Aniversario de la muerte de José María Morelos, en 1815.
 
-*Artículo reformado DOF 09-01-1991, 09-05-1995, 03-01-2005, 03-02-2006, 02-06-2006, 20-10-2007, 17-06-2011, 20-12-2011, 17-01-2012,*
+*Numeral recorrido DOF 23-03-2022*
 
-10-06-2013, 16-04-2014, 27-01-2015, 01-12-2016, 11-05-2018
+*Artículo reformado DOF 09-01-1991, 09-05-1995, 03-01-2005, 03-02-2006, 02-06-2006, 20-10-2007, 17-06-2011, 20-12-2011, 17-01-2012, 10-06-2013, 16-04-2014, 27-01-2015, 01-12-2016, 11-05-2018*
 
 ### ARTÍCULO 19.
 
@@ -1240,3 +1248,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 27 de noviembre de 2018.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Sen. Antares Vázquez Alatorre, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiocho de noviembre de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se adiciona la fracción II del artículo 18 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales.
+
+*Publicado en el Diario Oficial de la Federación el 23 de marzo de 2022*
+
+**Artículo Único.-** Se adiciona un numeral 14, recorriéndose los subsecuentes en su orden, a la fracción II del artículo 18 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 10 de febrero de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 7 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
