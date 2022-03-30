@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2021-02-19
-articles: 687
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/142_190221.doc
-archived: https://web.archive.org/web/20210422201911/http://www.diputados.gob.mx/LeyesBiblio/doc/142_190221.doc
-source_sha256: d040495b59e30ede01b3fea5f5c171abe829e59f37eb119e6d83f39a79d04ad8
-retrieved: 2021-04-22
+last_reform_dof: 2022-03-30
+articles: 690
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGS.doc
+archived: https://web.archive.org/web/20220401082220/http://www.diputados.gob.mx/LeyesBiblio/doc/LGS.doc
+source_sha256: ee177fd592887a2b6c87c84b7b5b5a1656779ab2d4424c8fff3f4af287caa0e7
+retrieved: 2022-04-01
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-02-2021
+Últimas reformas publicadas DOF 30-03-2022
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -153,9 +153,9 @@ XII. La prevención, orientación, control y vigilancia en materia de nutrición
 
 Reformada DOF 14-10-2015
 
-XIII. La prevención y el control de los efectos nocivos de los factores ambientales en la salud del hombre;
+XIII. La prevención y el control de los efectos nocivos de los factores ambientales en la salud de la persona;
 
-*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción XV) DOF 10-06-2011*
+*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción XV) DOF 10-06-2011. Reformada DOF 16-03-2022*
 
 XIV. La salud ocupacional y el saneamiento básico;
 
@@ -169,9 +169,9 @@ XV Bis. El Programa Nacional de Prevención, Atención y Control del VIH/SIDA e 
 
 *Fracción adicionada DOF 15-12-2008. Reenumerada (antes fracción XVII Bis) DOF 10-06-2011*
 
-XVI. La prevención y el control de enfermedades no transmisibles y accidentes;
+XVI. La prevención y el control de enfermedades no transmisibles, sindemias y accidentes;
 
-*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción XVIII) DOF 10-06-2011*
+*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción XVIII) DOF 10-06-2011. Reformada DOF 29-03-2022*
 
 XVI Bis. El diseño, la organización, coordinación y vigilancia del Registro Nacional de Cáncer.
 
@@ -365,7 +365,13 @@ XIII Bis. Promover e impulsar programas y campañas de información sobre los bu
 
 *Fracción adicionada DOF 14-10-2015. Reformada DOF 22-12-2020*
 
-XIV. Impulsar la permanente actualización de las disposiciones legales en materia de salud, y
+XIV. Impulsar la permanente actualización de las disposiciones legales en materia de salud;
+
+*Fracción reformada DOF 30-03-2022*
+
+XIV Bis. Promover e incorporar enfoques con perspectiva de género a las estrategias, campañas de información, y demás programas en el marco de sus atribuciones para contribuir a la igualdad entre mujeres y hombres en el acceso al derecho a la protección de la salud. Incluyendo neoplasias que afectan la salud sexual y reproductiva del hombre y de la mujer, y
+
+*Fracción adicionada DOF 30-03-2022*
 
 XV. Las demás atribuciones, afines a las anteriores, que se requieran para el cumplimiento de los objetivos del Sistema Nacional de Salud, y las que determinen las disposiciones generales aplicables.
 
@@ -391,13 +397,13 @@ Asimismo, fomentará la coordinación con los proveedores de insumos para la sal
 
 #### Artículo 10 Bis.
 
-El Personal médico y de enfermería que forme parte del Sistema Nacional de Salud, podrán ejercer la objeción de conciencia y excusarse de participar en la prestación de servicios que establece esta Ley.
+[El Personal médico y de enfermería que forme parte del Sistema Nacional de Salud, podrán ejercer la objeción de conciencia y excusarse de participar en la prestación de servicios que establece esta Ley.
 
 Cuando se ponga en riesgo la vida del paciente o se trate de una urgencia médica, no podrá invocarse la objeción de conciencia, en caso contrario se incurrirá en la causal de responsabilidad profesional.
 
-El ejercicio de la objeción de conciencia no derivará en ningún tipo de discriminación laboral.
+El ejercicio de la objeción de conciencia no derivará en ningún tipo de discriminación laboral.]
 
-*Artículo adicionado DOF 11-05-2018*
+*Artículo adicionado DOF 11-05-2018. Declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-09-2021 y publicada DOF 21-12-2021*
 
 #### Artículo 11.
 
@@ -513,7 +519,9 @@ Compete al Consejo de Salubridad General:
 
 I. Dictar medidas contra el alcoholismo, venta y producción de substancias tóxicas, así como las que tengan por objeto prevenir y combatir los efectos nocivos de la contaminación ambiental en la salud, las que serán revisadas después por el Congreso de la Unión, en los casos que le competan;
 
-II. Adicionar las listas de establecimientos destinados al proceso de medicamentos y las de enfermedades transmisibles prioritarias y no transmisibles más frecuentes, así como las de fuentes de radiaciones ionizantes y de naturaleza análoga;
+II. Adicionar las listas de establecimientos destinados al proceso de medicamentos y las de enfermedades transmisibles prioritarias, no transmisibles más frecuentes, sindemias, así como las de fuentes de radiaciones ionizantes y de naturaleza análoga;
+
+*Fracción reformada DOF 29-03-2022*
 
 III. Opinar sobre programas y proyectos de investigación científica y de formación de recursos humanos para la salud;
 
@@ -545,9 +553,9 @@ Para efectos de lo dispuesto en el párrafo anterior compete a la Comisión Fede
 
 I. Efectuar la evaluación de riesgos a la salud en las materias de su competencia, así como identificar y evaluar los riesgos para la salud humana que generen los sitios en donde se manejen residuos peligrosos;
 
-II. Proponer al Secretario de Salud la política nacional de protección contra riesgos sanitarios así como su instrumentación en materia de: establecimientos de salud; medicamentos y otros insumos para la salud; disposición de órganos, tejidos, células de seres humanos y sus componentes; alimentos y bebidas, productos cosméticos; productos de aseo; tabaco, plaguicidas, nutrientes vegetales, sustancias tóxicas o peligrosas para la salud; productos biotecnológicos, suplementos alimenticios, materias primas y aditivos que intervengan en la elaboración de los productos anteriores; así como de prevención y control de los efectos nocivos de los factores ambientales en la salud del hombre, salud ocupacional y saneamiento básico;
+II. Proponer al Secretario de Salud la política nacional de protección contra riesgos sanitarios así como su instrumentación en materia de: establecimientos de salud; medicamentos y otros insumos para la salud; disposición de órganos, tejidos, células de seres humanos y sus componentes; alimentos y bebidas, productos cosméticos; productos de aseo; tabaco, plaguicidas, nutrientes vegetales, sustancias tóxicas o peligrosas para la salud; productos biotecnológicos, suplementos alimenticios, materias primas y aditivos que intervengan en la elaboración de los productos anteriores; así como de prevención y control de los efectos nocivos de los factores ambientales en la salud de la persona, salud ocupacional y saneamiento básico;
 
-*Fracción reformada DOF 07-06-2011*
+*Fracción reformada DOF 07-06-2011, 16-03-2022*
 
 III. Elaborar y expedir las normas oficiales mexicanas relativas a los productos, actividades, servicios y establecimientos materia de su competencia, salvo en las materias a que se refieren las fracciones I y XXVI del artículo 3o. de esta Ley;
 
@@ -709,7 +717,9 @@ Para los efectos del derecho a la protección de la salud, se consideran servici
 
 I. La educación para la salud, la promoción del saneamiento básico y el mejoramiento de las condiciones sanitarias del ambiente;
 
-II. La prevención y el control de las enfermedades transmisibles de atención prioritaria, de las no transmisibles más frecuentes y de los accidentes;
+II. La prevención y el control de las enfermedades transmisibles de atención prioritaria, de las no transmisibles más frecuentes, sindemias y de los accidentes;
+
+*Fracción reformada DOF 29-03-2022*
 
 III. La atención médica integral, que comprende la atención médica integrada de carácter preventivo, acciones curativas, paliativas y de rehabilitación, incluyendo la atención de urgencias.
 
@@ -871,7 +881,9 @@ Estos servicios se regirán por lo establecido en las disposiciones legales que 
 
 *Párrafo reformado DOF 29-11-2019*
 
-Dichos servicios, en los términos de esta Ley y sin perjuicio de lo que prevengan las leyes a las que se refiere el párrafo anterior, comprenderán la atención médica, la atención materno-infantil, la planificación familiar, la salud mental, la promoción de la formación de recursos humanos, la salud ocupacional y la prevención y control de enfermedades no transmisibles y accidentes.
+Dichos servicios, en los términos de esta Ley y sin perjuicio de lo que prevengan las leyes a las que se refiere el párrafo anterior, comprenderán la atención médica, la atención materno-infantil, la planificación familiar, la salud mental, la promoción de la formación de recursos humanos, la salud ocupacional y la prevención y control de enfermedades no transmisibles, sindemias y accidentes.
+
+*Párrafo reformado DOF 29-03-2022*
 
 #### Artículo 38.
 
@@ -1084,6 +1096,10 @@ I Bis. La atención de la transmisión del VIH/Sida y otras Infecciones de Trans
 II. La atención del niño y la vigilancia de su crecimiento, desarrollo integral, incluyendo la promoción de la vacunación oportuna, atención prenatal, así como la prevención y detección de las condiciones y enfermedades hereditarias y congénitas, y en su caso atención, que incluya la aplicación de la prueba del tamiz ampliado, y su salud visual;
 
 *Fracción reformada DOF 24-02-2005, 25-01-2013*
+
+II Bis. La aplicación del tamiz neonatal para la detección de cardiopatías congénitas graves o críticas, se realizará antes del alta hospitalaria;
+
+*Fracción adicionada DOF 01-06-2021*
 
 III. La revisión de retina y tamiz auditivo al prematuro;
 
@@ -1371,7 +1387,9 @@ A estos efectos, podrán obtener orientación y asesoramiento en las institucion
 
 *Párrafo reformado DOF 15-01-2013, 04-06-2015*
 
-En caso de que el diagnóstico confirme la existencia de un trastorno mental y del comportamiento, y que se requiera el internamiento del menor, deberá respetarse lo dispuesto por el artículo 75 de esta Ley y dicho internamiento deberá efectuarse en un establecimiento o área específicamente destinada a la atención de menores. De igual manera, se deberán tomar las medidas necesarias a fin de proteger los derechos que consigna la Ley para la Protección de los Derechos de Niñas, Niños y Adolescentes.
+En caso de que el diagnóstico confirme la existencia de un trastorno mental y del comportamiento, y que se requiera el internamiento del menor, deberá respetarse lo dispuesto por el artículo 75 de esta Ley y dicho internamiento deberá efectuarse en un establecimiento o área específicamente destinada a la atención de menores. De igual manera, se deberán tomar las medidas necesarias a fin de proteger los derechos que consigna la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+*Párrafo reformado DOF 22-11-2021*
 
 *Artículo reformado DOF 05-08-2011*
 
@@ -2933,9 +2951,9 @@ III. Ejercer junto con los gobiernos de las entidades federativas, el control sa
 
 #### Artículo 130.
 
-La Secretaría de Salud, en coordinación con las autoridades laborales y las instituciones públicas de seguridad social, y los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, promoverán desarrollarán y difundirán investigación multidisciplinaria que permita prevenir y controlar las enfermedades y accidentes ocupacionales, y estudios para adecuar los instrumentos y equipos de trabajo a las características del hombre.
+La Secretaría de Salud, en coordinación con las autoridades laborales y las instituciones públicas de seguridad social, y los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, promoverán, desarrollarán y difundirán investigación multidisciplinaria que permita prevenir y controlar las enfermedades y accidentes ocupacionales, y estudios para adecuar los instrumentos y equipos de trabajo a las características de la persona.
 
-*Artículo reformado DOF 27-05-1987*
+*Artículo reformado DOF 27-05-1987, 16-03-2022*
 
 #### Artículo 131.
 
@@ -3105,9 +3123,9 @@ La Secretaría de Salud establecerá las normas oficiales mexicanas para el cont
 
 #### Artículo 146.
 
-Los laboratorios que manejen agentes patógenos estarán sujetos a control por parte de las autoridades sanitarias competentes, de conformidad con las normas oficiales mexicanas que expida la Secretaría de Salud, en lo relativo a las precauciones higiénicas que deban observar, para evitar la propagación de las enfermedades transmisibles al hombre. Cuando esto represente peligro para la salud animal, se oirá la opinión de las autoridades competentes en la materia.
+Los laboratorios que manejen agentes patógenos estarán sujetos a control por parte de las autoridades sanitarias competentes, de conformidad con las normas oficiales mexicanas que expida la Secretaría de Salud, en lo relativo a las precauciones higiénicas que deban observar, para evitar la propagación de las enfermedades transmisibles al ser humano. Cuando esto represente peligro para la salud animal, se oirá la opinión de las autoridades competentes en la materia.
 
-*Artículo reformado DOF 27-05-1987, 07-05-1997*
+*Artículo reformado DOF 27-05-1987, 07-05-1997, 16-03-2022*
 
 #### Artículo 147.
 
@@ -3147,9 +3165,9 @@ Las autoridades sanitarias determinarán los casos en que se deba proceder a la 
 
 #### Artículo 155.
 
-La Secretaría de Salud determinará la forma de disponer de los productos, subproductos, desechos y cadáveres de animales, cuando constituyan un riesgo de transmisión de enfermedades al hombre o produzcan contaminación del ambiente con riesgo para la salud.
+La Secretaría de Salud determinará la forma de disponer de los productos, subproductos, desechos y cadáveres de animales, cuando constituyan un riesgo de transmisión de enfermedades al ser humano o produzcan contaminación del ambiente con riesgo para la salud.
 
-*Artículo reformado DOF 27-05-1987*
+*Artículo reformado DOF 27-05-1987, 16-03-2022*
 
 #### Artículo 156.
 
@@ -3157,13 +3175,19 @@ Se considera peligroso para la salubridad general de la República la tenencia, 
 
 I. Fuente de infección, en el caso zoonosis;
 
-II. Huésped intermediario de vehículos que puedan contribuir a la diseminación de enfermedades transmisibles al hombre, y
+II. Huésped intermediario de vehículos que puedan contribuir a la diseminación de enfermedades transmisibles al ser humano, y
 
-III. Vehículo de enfermedades transmisibles al hombre, a través de sus productos.
+*Fracción reformada DOF 16-03-2022*
+
+III. Vehículo de enfermedades transmisibles al ser humano, a través de sus productos.
+
+*Fracción reformada DOF 16-03-2022*
 
 #### Artículo 157.
 
-Se prohíbe la introducción o el transporte por el territorio nacional de animales que padezcan una enfermedad transmisible al hombre, de cadáveres de aquéllos, así como el comercio con sus productos. Asimismo, se prohíbe la introducción o el transporte de animales que provengan de áreas que la autoridad sanitaria considere infectadas.
+Se prohíbe la introducción o el transporte por el territorio nacional de animales que padezcan una enfermedad transmisible al ser humano, de cadáveres de aquéllos, así como el comercio con sus productos. Asimismo, se prohíbe la introducción o el transporte de animales que provengan de áreas que la autoridad sanitaria considere infectadas.
+
+*Artículo reformado DOF 16-03-2022*
 
 #### Artículo 157 Bis.
 
@@ -3297,15 +3321,19 @@ La Secretaría de Salud promoverá la investigación, desarrollo y producción d
 
 #### Artículo 158.
 
-La Secretaría de Salud y los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, realizarán actividades de prevención y control de las enfermedades no transmisibles que las propias autoridades sanitarias determinen.
+La Secretaría de Salud y los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, realizarán actividades de prevención y control de las enfermedades no transmisibles y sindemias que las propias autoridades sanitarias determinen.
 
-*Artículo reformado DOF 27-05-1987*
+*Artículo reformado DOF 27-05-1987, 29-03-2022*
 
 #### Artículo 159.
 
-El ejercicio de la acción de prevención y control de las enfermedades no transmisibles comprenderá una o más de las siguientes medidas, según el caso de que se trate:
+El ejercicio de la acción de prevención y control de las enfermedades no transmisibles y sindemias comprenderá una o más de las siguientes medidas, según el caso de que se trate:
 
-I. La detección oportuna de las enfermedades no transmisibles y la evaluación del riesgo de contraerlas;
+*Párrafo reformado DOF 29-03-2022*
+
+I. La detección oportuna de las enfermedades no transmisibles, sindemias y la evaluación del riesgo de contraerlas;
+
+*Fracción reformada DOF 29-03-2022*
 
 II. La divulgación de medidas higiénicas para el control de los padecimientos;
 
@@ -3323,13 +3351,15 @@ VI. Las demás que sean necesarias para la prevención, tratamiento y control de
 
 #### Artículo 160.
 
-La Secretaría de Salud coordinará sus actividades con otras dependencias y entidades públicas y con los gobiernos de las entidades federativas, para la investigación, prevención y control de las enfermedades no transmisibles.
+La Secretaría de Salud coordinará sus actividades con otras dependencias y entidades públicas y con los gobiernos de las entidades federativas, para la investigación, prevención y control de las enfermedades no transmisibles y sindemias.
 
-*Artículo reformado DOF 27-05-1987*
+*Artículo reformado DOF 27-05-1987, 29-03-2022*
 
 #### Artículo 161.
 
-Los profesionales, técnicos y auxiliares de la salud deberán rendir los informes que la autoridad sanitaria requiera acerca de las enfermedades no transmisibles, en los términos de los reglamentos que al efecto se expidan.
+Los profesionales, técnicos y auxiliares de la salud deberán rendir los informes que la autoridad sanitaria requiera acerca de las enfermedades no transmisibles y sindemias, en los términos de los reglamentos que al efecto se expidan.
+
+*Artículo reformado DOF 29-03-2022*
 
 ### CAPÍTULO III BIS · Del Registro Nacional de Cáncer
 
@@ -4567,7 +4597,9 @@ La Secretaría de Salud implementará las medidas y acciones necesarias a efecto
 
 #### Artículo 225.
 
-Los medicamentos, para su uso y comercialización, serán identificados por sus denominaciones genérica y distintiva. La identificación genérica será obligatoria.
+Los medicamentos, para su uso, prescripción médica y comercialización, serán identificados por sus denominaciones genérica y distintiva. La identificación genérica será obligatoria.
+
+*Párrafo reformado DOF 30-03-2022*
 
 En la denominación distintiva no podrá incluirse clara o veladamente la composición del medicamento o su acción terapéutica. Tampoco indicaciones en relación con enfermedades, síndromes, síntomas, ni aquéllas que recuerden datos anatómicos o fenómenos fisiológicos, excepto en vacunas y productos biológicos.
 
@@ -4609,6 +4641,10 @@ No podrán venderse medicamentos u otros insumos para la salud en puestos semifi
 
 *Párrafo adicionado DOF 07-05-1997*
 
+El emisor de la receta médica prescribirá los medicamentos en su denominación genérica y, si lo desea, podrá indicar la denominación distintiva de su preferencia informando al paciente sobre las opciones terapéuticas.
+
+*Párrafo adicionado DOF 30-03-2022*
+
 #### Artículo 226 Bis.
 
 Tratándose de atención intrahospitalaria, se podrán prescribir dosis unitarias de conformidad con los Lineamientos que para tal efecto expida la Secretaría de Salud.
@@ -4618,6 +4654,14 @@ En el caso de medicamentos que deban suministrarse en las instituciones pública
 En lo referente a lo señalado en este artículo, estos se sujetarán a lo establecido en el artículo 195 de la presente Ley.
 
 *Artículo adicionado DOF 29-11-2019*
+
+#### Artículo 226 Bis 1.
+
+La Secretaría de Salud promoverá las medidas y acciones necesarias a efecto de comunicar a la población, sobre la seguridad, eficacia y calidad de los medicamentos genéricos y biocomparables.
+
+Así mismo, en los programas de capacitación al personal de salud, promoverá las obligaciones de prescripción médica previstas en esta Ley y demás disposiciones reglamentarias que para tal efecto se emitan y fortalecerá las acciones de profesionalización del personal de las farmacias conforme el artículo 79 de esta Ley.
+
+*Artículo adicionado DOF 30-03-2022*
 
 #### Artículo 227.
 
@@ -4941,9 +4985,9 @@ V. (Se deroga).
 
 VI. Las disposiciones relacionadas que emitan otras dependencias del Ejecutivo Federal en el ámbito de sus respectivas competencias.
 
-Los actos a que se refiere este artículo sólo podrán realizarse con fines médicos y científicos y requerirán autorización de la Secretaría de Salud.
+Los actos a que se refiere este artículo [sólo podrán realizarse con fines médicos y científicos y] requerirán autorización de la Secretaría de Salud.
 
-*Párrafo reformado DOF 27-05-1987*
+*Párrafo reformado DOF 27-05-1987. Declarado inválido por sentencia de la SCJN a Declaratoria General de Inconstitucionalidad notificada 29-06-2021 y publicada DOF 15-07-2021 (En la porción normativa “sólo podrán realizarse con fines médicos y científicos y”)*
 
 #### Artículo 235 Bis.
 
@@ -5465,9 +5509,9 @@ V. (Se deroga)
 
 VI. Las disposiciones relacionadas que emitan otras dependencias del Ejecutivo Federal en el ámbito de sus respectivas competencias.
 
-Los actos a que se refiere este artículo sólo podrán realizarse con fines médicos y científicos y requerirán, al igual que las substancias respectivas, autorización de la Secretaría de Salud.
+Los actos a que se refiere este artículo [sólo podrán realizarse con fines médicos y científicos y] requerirán, al igual que las substancias respectivas, autorización de la Secretaría de Salud.
 
-*Párrafo reformado DOF 27-05-1987*
+*Párrafo reformado DOF 27-05-1987. Declarado inválido por sentencia de la SCJN a Declaratoria General de Inconstitucionalidad notificada 29-06-2021 y publicada DOF 15-07-2021 (En la porción normativa “sólo podrán realizarse con fines médicos y científicos y”)*
 
 #### Artículo 248.
 
@@ -5725,6 +5769,10 @@ No podrán atribuirse a los productos cosméticos acciones propias de los medica
 
 Los fabricantes, importadores y comercializadores de productos cosméticos deberán contar con los estudios de seguridad, eficacia y todos los demás que se establezcan en diversos ordenamientos y normas aplicables, entregándolos a la Secretaría, en caso de que los requiera.
 
+Los estudios a los que se refiere el párrafo anterior no podrán incluir pruebas cosméticas en animales de ingredientes cosméticos, de productos cosméticos finalizados ni de sus ingredientes o la mezcla de ellos, en términos del artículo 271 Bis de esta Ley.
+
+*Párrafo adicionado DOF 14-10-2021*
+
 Los responsables de la publicidad de productos cosméticos deberán presentar aviso a la Secretaría para publicitar sus productos; el aviso se dará por marca de producto en base a los requisitos establecidos en el Reglamento y deberán al menos contener la siguiente información:
 
 Nombre y domicilio del fabricante, nombre y domicilio del importador y distribuidor, marca, nombre y Registro Federal de Contribuyentes del responsable del producto y de la publicidad.
@@ -5737,6 +5785,26 @@ Los productos para adelgazar o engrosar partes del cuerpo o variar las proporcio
 
 *Artículo reformado DOF 19-06-2007, 01-09-2011*
 
+#### Artículo 271 Bis.
+
+No podrán fabricarse, importarse ni comercializarse productos cosméticos en los siguientes supuestos:
+
+a) Cuando en su formulación final medien o hayan mediado pruebas en animales, y
+
+b) Cuando contengan ingredientes o combinaciones de éstos que sean o hayan sido objeto de pruebas en animales.
+
+Lo dispuesto en el párrafo anterior podrá exceptuarse cuando:
+
+I. Un ingrediente deba someterse a pruebas de seguridad, y no existan los métodos alternativos validados por la comunidad científica internacional o alguna disposición sanitaria relativa y aplicable. En ningún caso se podrán realizar pruebas adicionales posteriores;
+
+II. Los datos de seguridad generados a través de pruebas en animales para un ingrediente se hayan realizado para otro fin diferente al cosmético;
+
+III. La seguridad del ingrediente sea ampliamente reconocida por el uso histórico del mismo, no serán necesarias pruebas adicionales, pudiendo ser usada en cambio la información generada previamente como soporte, y
+
+IV. Sea necesario atender un requisito regulatorio establecido por otro país, para fines de exportación.
+
+*Artículo adicionado DOF 14-10-2021*
+
 #### Artículo 272.
 
 En las etiquetas de los envases y empaques en los que se presenten los productos a que se refiere este Capítulo, además de lo establecido en el artículo 210 de esta Ley, en lo conducente, figurarán las leyendas que determinen las disposiciones aplicables.
@@ -5744,6 +5812,10 @@ En las etiquetas de los envases y empaques en los que se presenten los productos
 Para la declaración de ingredientes se utilizarán las nomenclaturas técnicas internacionales que determine la normatividad aplicable.
 
 *Párrafo adicionado DOF 07-06-2011*
+
+Asimismo, para garantizar el derecho a la información del consumidor, el etiquetado de todos los productos cosméticos comercializados podrá señalar que en su fabricación no se han llevado a cabo pruebas en animales, en términos de la normatividad aplicable. No se podrá presumir de dicha condición en los casos a los que se refieren las excepciones establecidas en el artículo 271 Bis de esta Ley.
+
+*Párrafo adicionado DOF 14-10-2021*
 
 ### CAPÍTULO IX BIS · Ejercicio especializado de la Cirugía
 
@@ -7849,7 +7921,9 @@ Las acciones de inmunización extraordinaria, serán obligatorias para todos los
 
 #### Artículo 409.
 
-Las autoridades sanitarias competentes podrán ordenar o proceder a la vacunación de animales que puedan constituirse en transmisores de enfermedades al hombre o que pongan en riesgo su salud, en coordinación, en su caso, con las dependencias encargadas de la sanidad animal.
+Las autoridades sanitarias competentes podrán ordenar o proceder a la vacunación de animales que puedan constituirse en transmisores de enfermedades al ser humano o que pongan en riesgo su salud, en coordinación, en su caso, con las dependencias encargadas de la sanidad animal.
+
+*Artículo reformado DOF 16-03-2022*
 
 #### Artículo 410.
 
@@ -7899,9 +7973,13 @@ Los productos perecederos que no se reclamen por los interesados dentro de las v
 
 #### Artículo 414 Bis.
 
-Será procedente la acción de aseguramiento prevista en el artículo 414 como medida de seguridad, para el caso de que se comercialicen remedios herbolarios, suplementos alimenticios o productos cosméticos que indebidamente hubieren sido publicitados o promovidos como medicamentos o a los cuales se les hubiera atribuido cualidades o efectos terapéuticos, presentándolos como una solución definitiva en el tratamiento preventivo o rehabilitatorio de un determinado padecimiento, no siendo medicamentos y sin que los mismos cuenten con registro sanitario para ser considerados como tales.
+Será procedente la acción de aseguramiento prevista en el artículo 414 de esta Ley como medida de seguridad, para el caso de que se comercialicen:
 
-*Párrafo reformado DOF 07-06-2011*
+a) Remedios herbolarios, suplementos alimenticios o productos cosméticos que indebidamente hubieren sido publicitados o promovidos como medicamentos o a los cuales se les hubiera atribuido cualidades o efectos terapéuticos, presentándolos como una solución definitiva en el tratamiento preventivo o rehabilitatorio de un determinado padecimiento, no siendo medicamentos y sin que los mismos cuenten con registro sanitario para ser considerados como tales, y
+
+b) Los productos cosméticos a los que se refiere el artículo 271 Bis de esta Ley.
+
+*Párrafo reformado DOF 07-06-2011. Reformado con incisos DOF 14-10-2021*
 
 En caso de que se actualice el supuesto previsto en el párrafo anterior, la medida de seguridad se aplicará respecto de los productos que tenga almacenados el fabricante, así como de los que se encuentren en poder de distribuidores, comercializadores o comerciantes para efectos de su venta al público.
 
@@ -7965,11 +8043,11 @@ Se sancionará con una multa equivalente de seis mil hasta doce mil veces el sal
 
 *Artículo reformado DOF 14-06-1991, 07-05-1997, 26-05-2000, 19-01-2004, 28-06-2005, 18-01-2007, 30-05-2008*
 
-#### Artículo 421 bis.
+#### Artículo 421 Bis.
 
-Se sancionará con multa equivalente de doce mil hasta dieciséis mil veces el salario mínimo general diario vigente en la zona económica de que se trate, la violación de las disposiciones contenidas en los artículos 100, 122, 126, 146, 166 Bis 19, 166 Bis 20, 205, 235, 254, 264, 281, 289, 293, 298, 325, 327 y 333 de esta Ley.
+Se sancionará con multa equivalente a quince mil hasta veinte mil veces el valor de la Unidad de Medida y Actualización, la violación de las disposiciones contenidas en los artículos 100, 122, 126, 146, 166 Bis 19, 166 Bis 20, 205, 235, 254, 264, 271 Bis, 281, 289, 293, 298, 325, 327 y 333 de esta Ley.
 
-*Artículo adicionado DOF 18-01-2007. Reformado DOF 05-01-2009*
+*Artículo adicionado DOF 18-01-2007. Reformado DOF 05-01-2009, 14-10-2021*
 
 #### Artículo 421 Ter.
 
@@ -8007,9 +8085,17 @@ IV. Cuando por la peligrosidad de las actividades que se realicen o por la natur
 
 V. Cuando en el establecimiento se vendan o suministren estupefacientes sin cumplir con los requisitos que señalen esta Ley y sus reglamentos;
 
-VI. Cuando en un establecimiento se vendan o suministren substancias psicotrópicas sin cumplir con los requisitos que señale esta Ley y sus reglamentos, y
+VI. Cuando en un establecimiento se vendan o suministren substancias psicotrópicas sin cumplir con los requisitos que señale esta Ley y sus reglamentos;
 
-VII. Cuando se compruebe que las actividades que se realicen en un establecimiento violan la disposiciones sanitarias, constituyendo un peligro grave para la salud.
+*Fracción reformada DOF 14-10-2021*
+
+VI Bis. Cuando en un establecimiento se practiquen pruebas cosméticas en animales con el propósito de fabricar o comercializar productos cosméticos, en términos del artículo 271 Bis de esta Ley;
+
+*Fracción adicionada DOF 14-10-2021*
+
+VII. Cuando se compruebe que las actividades que se realicen en un establecimiento violan las disposiciones sanitarias, constituyendo un peligro grave para la salud, y
+
+*Fracción reformada DOF 14-10-2021*
 
 VIII. Por reincidencia en tercera ocasión.
 
@@ -8327,7 +8413,9 @@ II. A sabiendas de ello, venda las vacunas que sean propiedad de las institucion
 
 #### Artículo 463.
 
-Al que introduzca al territorio nacional, transporte o comercie con animales vivos o sus cadáveres, que padezcan o hayan padecido una enfermedad transmisible al hombre en los términos del artículo 157 de esta Ley, teniendo conocimiento de este hecho, se le sancionará con prisión de uno a ocho años y multa equivalente de cien a mil días de salario mínimo general vigente en la zona económica de que se trate.
+Al que introduzca al territorio nacional, transporte o comercie con animales vivos o sus cadáveres, que padezcan o hayan padecido una enfermedad transmisible al ser humano en los términos del artículo 157 de esta Ley, teniendo conocimiento de este hecho, se le sancionará con prisión de uno a ocho años y multa equivalente de cien a mil veces la Unidad de Medida y Actualización.
+
+*Artículo reformado DOF 16-03-2022*
 
 #### Artículo 464.
 
@@ -8385,6 +8473,12 @@ Al profesional, técnico o auxiliar de las disciplinas para la salud y, en gener
 
 Si la conducta se lleva a cabo con menores, incapaces, ancianos, sujetos privados de libertad o, en general, con personas que por cualquier circunstancia no pudieran resistirse, la pena que fija el párrafo anterior se aumentará hasta en un tanto más.
 
+#### Artículo 465 Bis.
+
+A quien contrate, autorice, conduzca, participe o desarrolle pruebas cosméticas en animales se le aplicará pena de dos a siete años de prisión y multa equivalente de doscientas a dos mil veces el valor de la Unidad de Medida y Actualización.
+
+*Artículo adicionado DOF 14-10-2021*
+
 #### Artículo 466.
 
 Al que sin consentimiento de una mujer o aun con su consentimiento, si ésta fuere menor o incapaz, realice en ella inseminación artificial, se le aplicará prisión de uno a tres años, si no se produce el embarazo como resultado de la inseminación; si resulta embarazo, se impondrá prisión de dos a ocho años.
@@ -8399,9 +8493,7 @@ Al que induzca o propicie que menores de edad o incapaces consuman, mediante cua
 
 Al que venda o suministre a menores de edad o incapaces, mediante cualquier forma, substancias que se encuentren comprendidas dentro de los supuestos a que se refieren las fracciones [IV] y V del artículo 245 de esta Ley, se aplicará de 7 a 15 años de prisión.
 
-*Artículo adicionado DOF 04-12-2013. Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 23-03-2015*
-
-(En la porción normativa que remite a la fracción IV del artículo 245 de la propia Ley)
+*Artículo adicionado DOF 04-12-2013. Declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 23-03-2015 (En la porción normativa que remite a la fracción IV del artículo 245 de la propia Ley)*
 
 #### Artículo 468.
 
@@ -10987,7 +11079,7 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 ### DECRETO por el que se adiciona un artículo 10 Bis a la Ley General de Salud.
 
-*Publicado en el Diario Oficial de la Federación el 11de mayo de 2018*
+*Publicado en el Diario Oficial de la Federación el 11 de mayo de 2018*
 
 **Artículo Único.-** Se adiciona un artículo 10 Bis a la Ley General de Salud, para quedar como sigue:
 
@@ -10997,9 +11089,13 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 **Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
 
-**Segundo.-** La Secretaría tendrá un plazo de 90 días naturales posteriores a la publicación de este Decreto para emitir las disposiciones y lineamientos necesarios para el ejercicio de este derecho en los casos que establece la Ley.
+**Segundo.-** [La Secretaría tendrá un plazo de 90 días naturales posteriores a la publicación de este Decreto para emitir las disposiciones y lineamientos necesarios para el ejercicio de este derecho en los casos que establece la Ley.]
 
-**Tercero.-** El Congreso de la Unión y las Legislaturas de las entidades federativas, en el ámbito de sus respectivas competencias, realizarán las modificaciones legislativas conforme a lo dispuesto en el presente Decreto, dentro de los 180 días naturales siguientes a su entrada en vigor.
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-09-2021 y publicada DOF 21-12-2021*
+
+**Tercero.-** [El Congreso de la Unión y las Legislaturas de las entidades federativas, en el ámbito de sus respectivas competencias, realizarán las modificaciones legislativas conforme a lo dispuesto en el presente Decreto, dentro de los 180 días naturales siguientes a su entrada en vigor.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 22-09-2021 y publicada DOF 21-12-2021*
 
 **Cuarto.-** Las acciones que se generen con motivo de la entrada en vigor del presente Decreto, se cubrirán con los recursos financieros, humanos y materiales con los que actualmente cuente la Secretaría de Salud.
 
@@ -11250,3 +11346,301 @@ A las personas que hayan cometido un delito de los contemplados en el presente D
 Ciudad de México, a 18 de febrero de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Julieta Macías Rábago, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 19 de febrero de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción II Bis al artículo 61 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 1 de junio de 2021*
+
+**Artículo Único.** Se adiciona una fracción II Bis al artículo 61 de la Ley General de Salud, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La Secretaría de Salud contará con 365 días contados a partir de la publicación del presente Decreto, para efecto de publicar la Norma Oficial Mexicana, relativa al tamiz neonatal para la detección de cardiopatías congénitas graves o críticas.
+
+**Tercero.** La aplicación del presente Decreto estará sujeta a la disponibilidad presupuestaria, que para tal efecto la Secretaría de Salud determine.
+
+Ciudad de México, a 28 de abril de 2021.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Dip. Martha Hortencia Garay Cadena, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+PUNTOS RESOLUTIVOS de la Declaratoria General de Inconstitucionalidad 1/2018, relativa a los artículos 235, último párrafo, 237, 245, fracción I, 247, último párrafo, y 248 de la Ley General de Salud.
+
+Notificados para efectos legales el 29 de junio de 2021
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.- Declaratoria General de Inconstitucionalidad: 1/2018.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+DECLARATORIA GENERAL DE INCONSTITUCIONALIDAD: 1/2018
+
+RELATIVA A LOS ARTÍCULOS 235, ÚLTIMO PÁRRAFO, 237, 245, FRACCIÓN I, 247, ÚLTIMO PÁRRAFO, Y 248 DE LA LEY GENERAL DE SALUD
+
+SOLICITANTE: PRIMERA SALA DE ESTA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+OF.SGA/FAOT/194/2021.-.CÁMARA DE DIPUTADOS DEL CONGRESO DE LA UNIÓN
+
+En el expediente que se menciona al margen, el Pleno de la Suprema Corte de Justicia de la Nación, con esta fecha, emitió el fallo correspondiente con los siguientes puntos resolutivos:
+
+“PRIMERO. Es procedente y fundada la presente declaratoria general de inconstitucionalidad.
+
+**SEGUNDO.** Se declara la inconstitucionalidad de los artículos 235, párrafo último, en su porción normativa ‘sólo podrán realizarse con fines médicos y científicos y’, y 247, párrafo último, en su porción normativa ‘sólo podrán realizarse con fines médicos y científicos y’, de la Ley General de Salud para los alcances establecidos en esta ejecutoria, la cual surtirá efectos generales a partir de la notificación de estos puntos resolutivos a la Cámara de Diputados y a la Cámara de Senadores del Congreso de la Unión, de conformidad con los apartados II y III de esta decisión.
+
+**TERCERO.** Notifíquese esta sentencia a la Secretaría de Salud y a la Comisión Federal para la Protección contra Riesgos Sanitarios (COFEPRIS) para los efectos precisados en el apartado III de esta determinación.
+
+**CUARTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Lo que notifico a usted para los efectos legales conducentes.
+
+Ciudad de México, a 28 de junio de 2021
+
+LIC. RAFAEL COELLO CETINA.- Secretario General de Acuerdos de la Suprema Corte de Justicia de la Nación.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el martes 29 de junio de 2021 a las 10:57 hrs.- Oficialía de Partes.- Sello de Recibido.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Declaratoria General de Inconstitucionalidad 1/2018, así como los Votos Aclaratorio del señor Ministro Juan Luis González Alcántara Carrancá, Concurrente del señor Ministro Javier Laynez Potisek, y Particulares de la señora Ministra Yasmín Esquivel Mossa y de los señores Ministros Alberto Pérez Dayán y Jorge Mario Pardo Rebolledo.
+
+*Publicada en el Diario Oficial de la Federación el 15 de julio de 2021*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+DECLARATORIA GENERAL DE INCONSTITUCIONALIDAD 1/2018
+
+SOLICITANTE: PRIMERA SALA DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+PONENTE: MINISTRA NORMA LUCÍA PIÑA HERNÁNDEZ
+
+SECRETARIO DE ESTUDIO Y CUENTA: ALEJANDRO GONZÁLEZ PIÑA
+
+COLABORÓ: JORGE RODRIGO ARREDONDO LÓPEZ
+
+Vo. Bo.
+
+Ministra:
+
+Ciudad de México. El Tribunal Pleno de la Suprema Corte de Justicia de la Nación, en sesión correspondiente al día veintiocho de junio de dos mil veintiuno, emite la siguiente:
+
+DECLARATORIA GENERAL DE INCONSTITUCIONALIDAD
+
+Derivada de la jurisprudencia fijada por la Primera Sala de la Suprema Corte de Justicia de la Nación en diversos amparos indirectos en revisión, en la que declaró la inconstitucionalidad del sistema de prohibiciones administrativas previsto en diversas porciones de los artículos 235, último párrafo, 237, 245, fracción I, 247, último párrafo y 248 de la Ley General de Salud, que prohíbe absolutamente a la Secretaría de Salud emitir autorizaciones para realizar las actividades relacionadas con el autoconsumo de cannabis y tetrahidrocannabinol (THC) con fines recreativos, por considerarlo violatorio del derecho fundamental al libre desarrollo de la personalidad reconocido por el artículo 1 de la Constitución Política de los Estados Unidos Mexicanos.
+
+……..
+
+SE RESUELVE
+
+**PRIMERO.** Es procedente y fundada la presente declaratoria general de inconstitucionalidad.
+
+**SEGUNDO.** Se declara la inconstitucionalidad de los artículos 235, último párrafo, en su porción normativa “sólo podrán realizarse con fines médicos y científicos y”, y 247, último párrafo, en su porción normativa “sólo podrán realizarse con fines médicos y científicos y”, de la Ley General de Salud, para los alcances establecidos en esta ejecutoria, la cual surtirá efectos generales a partir de la notificación de estos puntos resolutivos a la Cámara de Diputados y a la Cámara de Senadores del Congreso de la Unión, de conformidad con los apartados II y III de esta decisión.
+
+**TERCERO.** Notifíquese esta sentencia a la Secretaría de Salud y a la Comisión Federal para la Protección contra Riesgos Sanitarios, para los efectos precisados en el apartado III de esta determinación.
+
+**CUARTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+……..
+
+Firma el señor Ministro Presidente y la señora Ministra Ponente con el Secretario General de Acuerdos que autoriza y da fe.
+
+Ministro Presidente, Arturo Zaldívar Lelo de Larrea.- Firmado electrónicamente.- Ministra Ponente, Norma Lucía Piña Hernández.- Firmado electrónicamente.- Secretario General de Acuerdos, Rafael Coello Cetina.- Firmado electrónicamente.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de treinta y nueve fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida por el Pleno de la Suprema Corte de Justicia de la Nación en la declaratoria general de inconstitucionalidad 1/2018, solicitada por la Primera Sala de la Suprema Corte de Justicia de la Nación, en su sesión del veintiocho de junio de dos mil veintiuno. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a siete de julio de dos mil veintiuno.- Rúbrica.
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 54/2018, promovida por la Comisión Nacional de los Derechos Humanos.
+
+Notificados al Congreso de la Unión para efectos legales el 22 de septiembre de 2021
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/MOKM/320/2021
+
+MAESTRA CARMINA CORTÉS RODRÍGUEZ
+
+SECRETARIA DE LA SECCIÓN DE TRÁMITE
+
+DE CONTROVERSIAS CONSTITUCIONALES Y
+
+DE ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el veintiuno de septiembre de dos mil veintiuno, resolvió la acción de inconstitucionalidad 54/2018, promovida por la Comisión Nacional de los Derechos humanos, en los términos siguientes:
+
+“PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se declara la invalidez del artículo 10 Bis de la Ley General de Salud, adicionado mediante el Decreto publicado en el Diario Oficial de la Federación el once de mayo de dos mil dieciocho, así como de los artículos transitorios segundo y tercero del referido decreto, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, en términos de los considerandos quinto y sexto de esta decisión.
+
+**TERCERO.** Se exhorta al Congreso de la Unión a que regule la objeción de conciencia en materia sanitaria, tomando en cuenta las razones sostenidas en esta sentencia.
+
+**CUARTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Cabe señalar que el Tribunal Pleno determinó que la declaratoria de invalidez decretada en este fallo surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso de la Unión.
+
+Atentamente
+
+Ciudad de México; 21 de septiembre de 2021
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el miércoles 22 de septiembre de 2021 a las 10:55 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 14 de octubre de 2021*
+
+**Artículo Único.** Se reforman los artículos 414 Bis, primer párrafo; 421 Bis; y se adicionan un tercer párrafo al artículo 270, recorriéndose los subsecuentes; un artículo 271 Bis; un tercer párrafo al artículo 272; una fracción VI Bis al artículo 425, y un artículo 465 Bis, de la Ley General de Salud, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Poder Ejecutivo Federal, a través de las instancias competentes, contará con 180 días, contados a partir de su publicación en el Diario Oficial de la Federación, para expedir las disposiciones jurídicas necesarias para la aplicación del presente Decreto.
+
+**Tercero.** La Secretaría de Salud, en términos de lo que establece la Ley de Infraestructura de la Calidad, deberá adecuar las normas oficiales mexicanas relacionadas con las disposiciones establecidas por este Decreto.
+
+**Cuarto.** A partir de la publicación del presente Decreto, la Secretaría de Salud, en atención a su disponibilidad presupuestaria, incentivará y dará facilidades para la investigación nacional dirigida a desarrollar modelos alternativos al uso de pruebas en animales, validadas por la comunidad científica internacional.
+
+**Quinto.** A partir de la publicación de las disposiciones jurídicas a que se refiere el artículo segundo transitorio del presente Decreto, los fabricantes contarán con dos años para sustituir las pruebas cosméticas en animales por métodos alternativos para evaluar la seguridad y eficacia de los productos cosméticos.
+
+**Sexto.** Las disposiciones a las que se refiere el presente Decreto no se aplicarán a los productos e ingredientes probados y disponibles para la venta, en el momento de la publicación de este Decreto.
+
+Ciudad de México, a 2 de septiembre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Jasmine María Bugarín, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de octubre de 2021.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforma el párrafo tercero del artículo 77 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 22 de noviembre de 2021*
+
+**Artículo Único.-** Se reforma el párrafo tercero del artículo 77 de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 12 de octubre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de noviembre de 2021.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 54/2018, así como los Votos Concurrente del señor Ministro Juan Luis González Alcántara Carrancá, Particular del señor Ministro Luis María Aguilar Morales y Particular y Concurrente del señor Ministro Presidente Arturo Zaldívar Lelo de Larrea.
+
+*Publicada en el Diario Oficial de la Federación el 21 de diciembre de 2021*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 54/2018
+
+PROMOVENTE: COMISIÓN NACIONAL DE LOS DERECHOS HUMANOS
+
+MINISTRO PONENTE: LUIS MARÍA AGUILAR MORALES
+
+SECRETARIO: LUIS ALBERTO TREJO OSORNIO
+
+Visto Bueno
+
+Señor Ministro
+
+Ciudad de México. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente al veintiuno de septiembre de dos mil veintiuno.
+
+………
+
+RESUELVE:
+
+**PRIMERO.** Es procedente y fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se declara la invalidez del artículo 10 Bis de la Ley General de Salud, adicionado mediante el Decreto publicado en el Diario Oficial de la Federación el once de mayo de dos mil dieciocho, así como de los artículos transitorios segundo y tercero del referido decreto, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, en términos de los considerandos quinto y sexto de esta decisión.
+
+**TERCERO.** Se exhorta al Congreso de la Unión a que regule la objeción de conciencia en materia sanitaria, tomando en cuenta las razones sostenidas en esta sentencia.
+
+**CUARTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese; haciéndolo por medio de oficio a las partes y, en su oportunidad, archívese el expediente.
+
+………
+
+Presidente, Ministro Arturo Zaldívar Lelo de Larrea.- Firmado electrónicamente.- Ponente, Ministro Luis María Aguilar Morales.- Firmado electrónicamente.- Secretario General de Acuerdos, Licenciado Rafael Coello Cetina.- Firmado electrónicamente.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de setenta y cuatro fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 54/2018, promovida por la Comisión Nacional de los Derechos Humanos, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veintiuno de septiembre de dos mil veintiuno. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a seis de diciembre de dos mil veintiuno.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 16 de marzo de 2022*
+
+**Artículo Único.-** Se reforman los artículos 3o., fracción XIII; 17 bis, fracción II; 130; 146; 155; 156, fracciones II y III; 157; 409 y 463 de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 3 de febrero de 2022.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. María Macarena Chávez Flores, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 9 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 3o; 17; 27; 37; 158; 159; 160 y 161 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 29 de marzo de 2022*
+
+**Artículo Único.-** Se reforman los artículos 3o., fracción XVI; 17, fracción II; 27, fracción II; 37, tercer párrafo; 158; 159, primer párrafo y fracción I; 160 y 161 de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Consejo de Salubridad General, publicará en el Diario Oficial de la Federación los acuerdos que permitan instrumentar las acciones que se desarrollen conforme lo establecido en los artículos 3o., fracción XVI; 17, fracción II; 27, fracción II; 37; 158; 159, fracción I; 160 y 161 de la Ley General de Salud.
+
+Ciudad de México, a 23 de febrero de 2022.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 30 de marzo de 2022*
+
+**Artículo Único.-** Se reforma el primer párrafo del artículo 225 y se adiciona un tercer párrafo al artículo 226 y el artículo 226 Bis 1 de la Ley General de Salud, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Ejecutivo Federal adecuará los reglamentos y acuerdos que permita proveer en la esfera administrativa lo previsto en el presente Decreto, dentro de los 180 días siguientes a la entrada en vigor del presente Decreto.
+
+**Tercero.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto aprobado para los ejecutores de gasto que correspondan, por lo que no se autorizarán recursos adicionales para tales efectos, para el presente ejercicio fiscal ni subsecuentes.
+
+Ciudad de México, a 1 de marzo de 2022.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Delgadillo García, Secretaria.- Dip. Karen Michel González Márquez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, de la Ley General para la Igualdad entre Mujeres y Hombres y de la Ley de los Derechos de las Personas Adultas Mayores.
+
+*Publicado en el Diario Oficial de la Federación el 30 de marzo de 2022*
+
+**Artículo Primero.-** Se adiciona una fracción XIV Bis al artículo 7o. de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 23 de febrero de 2022.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
