@@ -3,12 +3,12 @@ title: Ley General de Cultura Física y Deporte
 abbreviation: LGCFD
 slug: lgcfd
 published_dof: 2013-06-07
-last_reform_dof: 2021-05-20
+last_reform_dof: 2022-03-30
 articles: 157
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCFD_200521.doc
-archived: https://web.archive.org/web/20210819234839/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCFD_200521.doc
-source_sha256: dbd6a8d31dd7137b5a9d44494c54d6a1361121414ba6f35eeb620252cfe73476
-retrieved: 2021-08-19
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCFD.doc
+archived: https://web.archive.org/web/20220404202656/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCFD.doc
+source_sha256: de972598dc67bf4570698229fa57558eced45bf4c6075a1265a583593c27c061
+retrieved: 2022-04-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcfd.htm
 history_since: 2013-06-07
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de junio de 2013
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 30-03-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -829,13 +829,17 @@ VI. Dar seguimiento y ejecutar las políticas y planes aprobados por el SINADE;
 
 *Fracción reformada DOF 09-05-2014*
 
-VII. Establecer procedimientos de promoción en materia de cultura física y deporte, y
+VII. Establecer procedimientos de promoción en materia de cultura física y deporte;
 
-*Fracción reformada DOF 09-05-2014*
+*Fracción reformada DOF 09-05-2014, 30-03-2022*
 
-VIII. Promover los mecanismos y acciones encaminados a prevenir la violencia en eventos deportivos y garantizar el desarrollo pacífico en los recintos donde se celebren eventos deportivos masivos y con fines de espectáculo y en sus inmediaciones, así como la seguridad y patrimonio de las personas, en coordinación con las autoridades de Seguridad Pública, Privada y de Protección Civil correspondientes.
+VIII. Promover los mecanismos y acciones encaminados a prevenir la violencia en eventos deportivos y garantizar el desarrollo pacífico en los recintos donde se celebren eventos deportivos masivos y con fines de espectáculo y en sus inmediaciones, así como la seguridad y patrimonio de las personas, en coordinación con las autoridades de Seguridad Pública, Privada y de Protección Civil correspondientes, y
 
-*Fracción adicionada DOF 09-05-2014*
+*Fracción adicionada DOF 09-05-2014. Reformada DOF 30-03-2022*
+
+IX. Promover, formular y ejecutar políticas para garantizar la participación en igualdad de condiciones entre mujeres y hombres que fomenten actividades físicas y deportivas.
+
+*Fracción adicionada DOF 30-03-2022*
 
 ##### Artículo 41 Bis.
 
@@ -953,7 +957,13 @@ Las Asociaciones y Sociedades Deportivas deberán observar los lineamientos que 
 
 La presente Ley reconoce a las Federaciones Deportivas Mexicanas el carácter de Asociaciones Deportivas Nacionales, por lo que todo lo previsto en esta Ley para las Asociaciones Deportivas, les será aplicable.
 
-Las Asociaciones Deportivas Nacionales regularán su estructura interna y funcionamiento, de conformidad con sus Estatutos Sociales, la presente Ley y su Reglamento, observando en todo momento los principios de democracia, representatividad, equidad, legalidad, transparencia y rendición de cuentas.
+Las Asociaciones Deportivas Nacionales regularán su estructura interna y funcionamiento, de conformidad con sus Estatutos Sociales, la presente Ley y su Reglamento, observando en todo momento los principios de democracia, representatividad, equidad, igualdad sustantiva, legalidad, transparencia y rendición de cuentas.
+
+*Párrafo reformado DOF 25-03-2022*
+
+Es obligación para las Asociaciones Deportivas Nacionales, la igualdad de trato y oportunidades y, la paridad entre hombres y mujeres en el acceso a sus órganos de gobierno y representación.
+
+*Párrafo adicionado DOF 25-03-2022*
 
 ##### Artículo 51.
 
@@ -1041,7 +1051,9 @@ Con el fin de garantizar el cumplimiento efectivo de las funciones que como cola
 
 Los procesos electorales de los órganos de gobierno y representación de las Asociaciones Deportivas Nacionales serán vigilados por la CONADE a través del COVED.
 
-El COVED estará adscrito orgánicamente a la CONADE y velará de forma inmediata por el ajuste a Derecho de los procesos electorales en los órganos de gobierno y representación de las Asociaciones Deportivas Nacionales, vigilando que se cumplan con los principios de legalidad, transparencia, equidad e igualdad de oportunidades dentro del marco de los principios democráticos y representativos y con estricto apego de las disposiciones estatutarias y legales aplicables.
+El COVED estará adscrito orgánicamente a la CONADE y velará de forma inmediata por el ajuste a Derecho de los procesos electorales en los órganos de gobierno y representación de las Asociaciones Deportivas Nacionales, vigilando que se cumplan con los principios de legalidad, transparencia, equidad e igualdad de oportunidades y de trato, y la paridad entre hombres y mujeres para tener acceso a los órganos de gobierno y representación, dentro del marco de los principios democráticos y representativos y con estricto apego de las disposiciones estatutarias y legales aplicables.
+
+*Párrafo reformado DOF 25-03-2022*
 
 En caso de que exista alguna controversia en cualquiera de las fases de los procesos de elección de los órganos de gobierno y representación de las Asociaciones Deportivas Nacionales, el COVED deberá resolver sobre el particular, de acuerdo con el procedimiento establecido en el Reglamento de esta Ley y los demás ordenamientos aplicables, garantizando el derecho de audiencia de los interesados.
 
@@ -2206,3 +2218,35 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 50 y 59 de la Ley General de Cultura Física y Deporte.
+
+*Publicado en el Diario Oficial de la Federación el 25 de marzo de 2022*
+
+**Artículo Único.-** Se reforma el segundo párrafo del artículo 50 y el segundo párrafo del artículo 59, y se adiciona un tercer párrafo al artículo 50 de la Ley General de Cultura Física y Deporte, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 9 de febrero de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 23 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción IX al artículo 41 de la Ley General de Cultura Física y Deporte.
+
+*Publicado en el Diario Oficial de la Federación el 30 de marzo de 2022*
+
+**Artículo Único.-** Se adiciona una fracción IX al artículo 41 de la Ley General de Cultura Física y Deporte, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el siguiente día al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 8 de marzo de 2022.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Delgadillo García, Secretaria.- Dip. Luis Enrique Martínez Ventura, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de marzo de 2022- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
