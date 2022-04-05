@@ -3,21 +3,23 @@ title: Ley General de Archivos
 abbreviation: LGA
 slug: lga
 published_dof: 2018-06-15
-last_reform_dof: null
+last_reform_dof: 2022-04-05
 articles: 123
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGA_150618.doc
-archived: https://web.archive.org/web/20191113023414/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGA_150618.doc
-source_sha256: a51c61785eb2e4fd69692238a3580167a96ad3a19f9acede166d3623dab6e3ca
-retrieved: 2019-11-13
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGA.doc
+archived: https://web.archive.org/web/20221007040426/https://www.diputados.gob.mx/LeyesBiblio/doc/LGA.doc
+source_sha256: 7e11c93a3c4cc59e019169519b89fc8d733a42edfb61f61a2dc4b410210f7288
+retrieved: 2022-10-07
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lga.htm
 history_since: 2018-06-15
 ---
 
 # LEY GENERAL DE ARCHIVOS
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 15 de junio de 2018
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 15 de junio de 2018
+Última reforma publicada DOF 05-04-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1129,6 +1131,10 @@ I. Fungir, mediante su titular, como presidente del Consejo Nacional;
 
 II. Organizar, conservar y difundir el acervo documental, gráfico, bibliográfico y hemerográfico que resguarda, con base en las mejores prácticas y las disposiciones jurídicas aplicables;
 
+II Bis. Difundir y proyectar el derecho a la memoria de la Nación, en coordinación con las dependencias y entidades de la Administración Pública Federal;
+
+*Fracción adicionada DOF 05-04-2022*
+
 III. Elaborar, actualizar y publicar en formatos abiertos los inventarios documentales de cada fondo en su acervo;
 
 IV. Fungir como órgano de consulta de los sujetos obligados del Poder Ejecutivo Federal en materia archivística;
@@ -1446,3 +1452,27 @@ Los avances de estos trabajos deberán ser publicados al final de cada año medi
 Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. Mariana Arámbula Meléndez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal y de la Ley General de Archivos.
+
+*Publicado en el Diario Oficial de la Federación el 5 de abril de 2022*
+
+**Artículo Segundo.-** Se adiciona una fracción II Bis al artículo 106 de la Ley General de Archivos, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se derogan todas aquellas disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+**Tercero.-** La Oficina de la Presidencia de la República y el Archivo General de la Nación, deberán llevar a cabo los actos necesarios para la transferencia de los recursos humanos, materiales y financieros de la Coordinación de Memoria Histórica y Cultural de México en un plazo máximo de 180 días naturales contados a partir de la entrada en vigor del presente Decreto, conforme a las disposiciones jurídicas aplicables y mediante movimientos compensados, por lo que no se autorizarán ampliaciones al presupuesto del Archivo General de la Nación para el presente ejercicio fiscal ni subsecuentes como resultado de la entrada en vigor del presente Decreto.
+
+Los Titulares de la Unidad de Administración y Finanzas de la Oficina de la Presidencia de la República y de la Dirección de Administración del Archivo General de la Nación serán Coordinadores del proceso de transferencia de los recursos mencionados en el párrafo anterior, por lo que proveerán y acordarán lo necesario para darle cumplimiento, así como de proporcionar la información necesaria para la integración de la Cuenta Pública, en el ámbito de su competencia.
+
+Ciudad de México, a 23 de febrero de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
