@@ -3,12 +3,12 @@ title: Ley Nacional sobre el Uso de la Fuerza
 abbreviation: LNUF
 slug: lnuf
 published_dof: 2019-05-27
-last_reform_dof: null
+last_reform_dof: 2022-04-08
 articles: 44
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNUF_270519.doc
-archived: https://web.archive.org/web/20190710185619/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LNUF_270519.doc
-source_sha256: 1c73cf8c6c142aaf71cac24c89e27f1dace4b9c90fdc41b6154fca64d48957b2
-retrieved: 2019-07-10
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNUF.doc
+archived: https://web.archive.org/web/20230219225655/http://www.diputados.gob.mx/LeyesBiblio/doc/LNUF.doc
+source_sha256: e8291b069f5979769e70fdc695e201d7a58e66f9aa689dda834fd4cfe0f0ac6c
+retrieved: 2023-02-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lnuf.htm
 history_since: 2019-05-27
 ---
@@ -18,6 +18,8 @@ history_since: 2019-05-27
 TEXTO VIGENTE
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 27 de mayo de 2019
+
+Declaratoria de invalidez de artículos por Sentencia de la SCJN DOF 08-04-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -125,7 +127,9 @@ IV. Inmovilización: utilizar la fuerza física con intensidad, pudiendo emplear
 
 V. Incapacitación: utilizar la fuerza física con máxima intensidad, permitiendo el empleo de armas menos letales, así como sustancias químicas irritantes que perturben las funciones sensoriales, con la finalidad de neutralizar la resistencia y la violencia, teniendo alta probabilidad de causar lesiones que no pongan en riesgo la vida del agresor;
 
-VI. Lesión grave: utilizar la fuerza epiletal, permitiendo el uso de armas menos letales o de fuego con la finalidad de neutralizar a los agresores y proteger la integridad de la autoridad o de personas ajenas, con alta probabilidad de dañar gravemente al agresor, y
+VI. Lesión grave: utilizar la fuerza [epiletal], permitiendo el uso de armas menos letales o de fuego con la finalidad de neutralizar a los agresores y proteger la integridad de la autoridad o de personas ajenas, con alta probabilidad de dañar gravemente al agresor, y
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 29-10-2021 y publicada DOF 08-04-2022 (En la porción normativa “epiletal”)*
 
 VII. Muerte: utilizar la fuerza letal como una acción excepcional, permitiendo el uso de armas menos letales o de fuego con la finalidad de repeler y neutralizar la agresión, no teniendo otra opción para proteger la vida de las personas ajenas o la propia, a sabiendas que existe un alto riesgo de causar la muerte del agresor.
 
@@ -500,3 +504,109 @@ Cualquier integrante de las instituciones de seguridad, así como de la Fuerza A
 Ciudad de México, a 23 de mayo de 2019.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Nancy de la Sierra Arámburo, Secretaria.- Dip. Julieta Macías Rábago, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 27 de mayo de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+RESOLUTIVOS DE SENTENCIA DE LA SCJN
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 64/2019, promovida por la Comisión Nacional de los Derechos Humanos.
+
+Notificados al Congreso de la Unión para efectos legales el 29 de octubre de 2021
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/MOKM/376/2021
+
+MAESTRA CARMINA CORTÉS RODRÍGUEZ
+
+SECRETARIA DE LA SECCIÓN DE TRÁMITE
+
+DE CONTROVERSIAS CONSTITUCIONALES Y
+
+DE ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el veintiséis de octubre de dos mil veintiuno, resolvió la acción de inconstitucionalidad 64/2019, promovida por la Comisión Nacional de los Derechos humanos, en los términos siguientes:
+
+“PRIMERO. Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se declaran infundadas las omisiones legislativas relativas en competencia de ejercicio obligatorio, atinentes al adiestramiento del uso de la fuerza mediante el empleo de armas incapacitantes no letales y letales, la distinción y regulación de dichas armas y la sistematización y archivo de los informes de los servidores públicos que hagan uso de armas de fuego en el desempeño de sus funciones que, como previsiones mínimas, contiene la Ley Nacional sobre el Uso de la Fuerza, expedida mediante el Decreto publicado en el Diario Oficial de la Federación el veintisiete de mayo de dos mil diecinueve, en términos del apartado III, temas 1.3 y 1.4, de esta decisión.
+
+**TERCERO.** Se reconoce la validez de los artículos 27, párrafo primero, 28 y 36, en su porción normativa ‘desde la planeación’, de la Ley Nacional sobre el Uso de la Fuerza, expedida mediante el Decreto publicado en el Diario Oficial de la Federación el veintisiete de mayo de dos mil diecinueve, de conformidad con el apartado III, temas 2.2 y 2.3, de esta determinación.
+
+**CUARTO.** Se declara la invalidez del artículo 6, fracción VI, en su porción normativa ‘epiletal’, de la Ley Nacional sobre el Uso de la Fuerza, expedida mediante el Decreto publicado en el Diario Oficial de la Federación el veintisiete de mayo de dos mil diecinueve, por las razones del apartado III, tema 2.1, de esta ejecutoria, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, como se indica en el apartado IV de esta resolución.
+
+**QUINTO.** Se declaran fundadas las omisiones legislativas relativas en competencia de ejercicio obligatorio, atinentes a la finalidad del uso de la fuerza, así como la sujeción del uso de la fuerza a los principios de racionalidad y oportunidad que, como previsiones mínimas, debe contener la Ley Nacional sobre el Uso de la Fuerza, expedida mediante el Decreto publicado en el Diario Oficial de la Federación el veintisiete de mayo de dos mil diecinueve, por los argumentos expuestos en el apartado III, temas 1.1 y 1.2, de esta sentencia.
+
+**SEXTO.** Se condena al Congreso de la Unión para que, en el siguiente período ordinario de sesiones que inicia en febrero de dos mil veintidós, legisle para establecer en la Ley Nacional sobre el Uso de la Fuerza la finalidad del uso de la fuerza y la sujeción del uso de la fuerza a los principios de racionalidad y oportunidad que, como previsiones mínimas, dicha ley debe contener, con fundamento en el artículo transitorio cuarto, fracción III, numerales 1 y 3, del decreto de reforma constitucional publicado en el Diario Oficial de la Federación el veintiséis de marzo de dos mil diecinueve, en los términos precisados en el apartado IV de este fallo.
+
+**SÉPTIMO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Cabe señalar que el Tribunal Pleno determinó que la declaratoria de invalidez decretada en este fallo surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación, inclusive al titular del Poder Ejecutivo Federal.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso de la Unión.
+
+Atentamente
+
+Ciudad de México; 26 de octubre de 2021
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el viernes 29 de octubre de 2021 a las 12:00 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 64/2019, así como los Votos Particulares de los señores Ministros Juan Luis González Alcántara Carrancá y Luis María Aguilar Morales y de Minoría de la señora Ministra Norma Lucía Piña Hernández y de los señores Ministros Alfredo Gutiérrez Ortiz Mena y Juan Luis González Alcántara Carrancá.
+
+*Publicada en el Diario Oficial de la Federación el 8 de abril de 2022*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 64/2019
+
+PROMOVENTE: COMISIÓN NACIONAL DE LOS DERECHOS HUMANOS
+
+PONENTE: MINISTRA NORMA LUCÍA PIÑA HERNÁNDEZ.
+
+SECRETARIO: RICARDO MONTERROSAS CASTORENA.
+
+Ciudad de México. El Tribunal Pleno de la Suprema Corte de Justicia de la Nación, en sesión correspondiente al día veintiséis de octubre de dos mil veintiuno, emite la siguiente:
+
+SENTENCIA
+
+Mediante la que se resuelve la acción de inconstitucionalidad 64/2019 promovida por la Comisión Nacional de los Derechos Humanos, en la que solicita la invalidez de la Ley Nacional sobre el Uso de la Fuerza en su integridad, con motivo de diversas omisiones legislativas relativas en competencia de ejercicio obligatorio, así como la invalidez, en particular, de los artículos 6, fracción VI, en la porción normativa “fuerza epiletal”, 27, primer párrafo, 28 y 36, en la porción normativa “desde la planeación”, de la Ley Nacional Sobre Uso de la Fuerza, expedida por Decreto publicado en el Diario Oficial de la Federación el veintisiete de mayo de dos mil diecinueve.
+
+………
+
+227\. En términos de lo expuesto, este Tribunal Pleno de la Suprema Corte de Justicia de la Nación,
+
+Resuelve:
+
+**PRIMERO.** Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se declaran infundadas las omisiones legislativas relativas en competencia de ejercicio obligatorio, atinentes al adiestramiento del uso de la fuerza mediante el empleo de armas incapacitantes no letales y letales, la distinción y regulación de dichas armas y la sistematización y archivo de los informes de los servidores públicos que hagan uso de armas de fuego en el desempeño de sus funciones que, como previsiones mínimas, contiene la Ley Nacional sobre el Uso de la Fuerza, expedida mediante el Decreto publicado en el Diario Oficial de la Federación el veintisiete de mayo de dos mil diecinueve, en términos del apartado III, temas 1.3 y 1.4, de esta decisión.
+
+**TERCERO.** Se reconoce la validez de los artículos 27, párrafo primero, 28 y 36, en su porción normativa ‘desde la planeación’, de la Ley Nacional sobre el Uso de la Fuerza, expedida mediante el Decreto publicado en el Diario Oficial de la Federación el veintisiete de mayo de dos mil diecinueve, de conformidad con el apartado III, temas 2.2 y 2.3, de esta determinación.
+
+**CUARTO.** Se declara la invalidez del artículo 6, fracción VI, en su porción normativa ‘epiletal’, de la Ley Nacional sobre el Uso de la Fuerza, expedida mediante el Decreto publicado en el Diario Oficial de la Federación el veintisiete de mayo de dos mil diecinueve, por las razones del apartado III, tema 2.1, de esta ejecutoria, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, como se indica en el apartado IV de esta resolución.
+
+**QUINTO.** Se declaran fundadas las omisiones legislativas relativas en competencia de ejercicio obligatorio, atinentes a la finalidad del uso de la fuerza, así como la sujeción del uso de la fuerza a los principios de racionalidad y oportunidad que, como previsiones mínimas, debe contener la Ley Nacional sobre el Uso de la Fuerza, expedida mediante el Decreto publicado en el Diario Oficial de la Federación el veintisiete de mayo de dos mil diecinueve, por los argumentos expuestos en el apartado III, temas 1.1 y 1.2, de esta sentencia.
+
+**SEXTO.** Se condena al Congreso de la Unión para que, en el siguiente período ordinario de sesiones que inicia en febrero de dos mil veintidós, legisle para establecer en la Ley Nacional sobre el Uso de la Fuerza la finalidad del uso de la fuerza y la sujeción del uso de la fuerza a los principios de racionalidad y oportunidad que, como previsiones mínimas, dicha ley debe contener, con fundamento en el artículo transitorio cuarto, fracción III, numerales 1 y 3, del decreto de reforma constitucional publicado en el Diario Oficial de la Federación el veintiséis de marzo de dos mil diecinueve, en los términos precisados en el apartado IV de este fallo.
+
+**SÉPTIMO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese; haciéndolo por medio de oficio a las partes y, en su oportunidad, archívese el expediente como asunto concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+………
+
+El señor Ministro Presidente Zaldívar Lelo de Larrea declaró que el asunto se resolvió en los términos precisados.
+
+Firman el señor Ministro Presidente y la señora Ministra Ponente con el Secretario General de Acuerdos quien da fe.
+
+Presidente, Ministro Arturo Zaldívar Lelo de Larrea.- Firmado electrónicamente.- Ponente, Ministra Norma Lucía Piña Hernández.- Firmado electrónicamente.- Secretario General de Acuerdos, Lic. Rafael Coello Cetina.- Firmado electrónicamente.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de ochenta y un fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 64/2019, promovida por la Comisión Nacional de los Derechos Humanos, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veintiséis de octubre de dos mil veintiuno. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a primero de marzo de dos mil veintidós.- Rúbrica.
