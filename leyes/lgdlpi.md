@@ -3,12 +3,12 @@ title: Ley General de Derechos Lingüísticos de los Pueblos Indígenas
 abbreviation: LGDLPI
 slug: lgdlpi
 published_dof: 2003-03-13
-last_reform_dof: 2022-01-17
+last_reform_dof: 2022-04-28
 articles: 25
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDLPI.doc
-archived: https://web.archive.org/web/20220404202115/http://www.diputados.gob.mx/LeyesBiblio/doc/LGDLPI.doc
-source_sha256: e9aa532e42ec663903ae14ed7851b08a901893f4ae04ce512cc101838ae08651
-retrieved: 2022-04-04
+archived: https://web.archive.org/web/20221014081440/https://www.diputados.gob.mx/LeyesBiblio/doc/LGDLPI.doc
+source_sha256: 5171525ee32d5b1cf85f82466a722547ce42b5080f42e9d1f5081e54d8ad3ae7
+retrieved: 2022-10-14
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdlpi.htm
 history_since: 2003-03-13
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 13 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 17-01-2022
+Última reforma publicada DOF 28-04-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -193,31 +193,27 @@ La administración del Instituto Nacional de Lenguas Indígenas estará a cargo 
 
 ### ARTÍCULO 16.
 
-El Consejo Nacional se integrará con: siete representantes de la administración pública federal, tres representantes de escuelas, instituciones de educación superior y universidades indígenas, y tres representantes de instituciones académicas y organismos civiles que se hayan distinguido por la promoción, preservación y defensa del uso de las lenguas indígenas.
+El Consejo Nacional se integrará de manera paritaria, con: siete representantes de la Administración Pública Federal, tres representantes de escuelas, instituciones de educación superior y universidades indígenas, y tres representantes de instituciones académicas y organismos civiles que se hayan distinguido por la promoción, preservación y defensa del uso de las lenguas indígenas. Para garantizar el principio de paridad de género, el total de integrantes del Consejo Nacional no deberá exceder de 7 personas del mismo género.
 
-Los representantes de la Administración Pública Federal son los siguientes:
+Quienes representan a la Administración Pública Federal son:
 
-1).- El Secretario de Cultura, quien lo presidirá en su carácter de titular de la coordinadora de sector, con fundamento en lo establecido en la Ley Federal de Entidades Paraestatales.
+1).- La persona titular de la Secretaría de Cultura, quien lo presidirá en su carácter de titular de la coordinadora de sector, con fundamento en lo establecido en la Ley Federal de las Entidades Paraestatales.
 
-*Inciso reformado DOF 17-12-2015*
+2).- Una persona representante de la Secretaría de Hacienda y Crédito Público con el nivel de Subsecretaría.
 
-2).- Un representante de la Secretaría de Hacienda y Crédito Público con el nivel de Subsecretario.
+3).- Una persona representante de la Secretaría de Bienestar.
 
-3).- Un representante de la Secretaría de Desarrollo Social.
+4).- Una persona representante de la Secretaría de Infraestructura, Comunicaciones y Transportes.
 
-4).- Un representante de la Secretaría de Comunicaciones y Transportes.
+5).- Una persona representante de la Secretaría de Educación Pública.
 
-5).- Un representante de la Secretaría de Educación Pública.
+6).- Una persona representante del Instituto Nacional de los Pueblos Indígenas.
 
-*Inciso reformado DOF 17-12-2015*
+7).- Una persona representante de la Secretaría de Relaciones Exteriores.
 
-6).- Un representante del Instituto Nacional de los Pueblos Indígenas.
+La persona titular de la Dirección General será designada por la persona titular de la Presidencia del Ejecutivo Federal, a propuesta de una terna integrada de manera paritaria y presentada por el Consejo Nacional, y podrá permanecer en el cargo por un periodo máximo de 6 años; debiendo ser preferentemente una persona hablante nativa de alguna lengua indígena; con experiencia relacionada con alguna de las actividades sustantivas del Instituto y gozar de reconocido prestigio profesional y académico en la investigación, desarrollo, difusión y uso de las lenguas indígenas.
 
-*Inciso reformado DOF 15-12-2015, 17-01-2022*
-
-7).- Un representante de la Secretaría de Relaciones Exteriores.
-
-El Director General será designado por el Presidente de los Estados Unidos Mexicanos, a propuesta de una terna presentada por el Consejo Nacional y podrá permanecer en el cargo por un periodo máximo de 6 años; preferentemente hablante nativo de alguna lengua indígena; con experiencia relacionada con alguna de las actividades sustantivas del Instituto y gozar de reconocido prestigio profesional y académico en la investigación, desarrollo, difusión y uso de las lenguas indígenas.
+*Artículo reformado DOF 15-12-2015, 17-12-2015, 17-01-2022, 28-04-2022*
 
 ### ARTÍCULO 17.
 
@@ -227,13 +223,15 @@ El órgano de gobierno se reunirá cada seis meses de manera ordinaria, y de man
 
 ### ARTÍCULO 18.
 
-Para el cumplimiento de sus atribuciones el Director General tendrá las facultades de dominio, de administración y para pleitos y cobranzas, incluyendo las que requieran de cláusula especial, sin más limitaciones que las específicas que le llegue a imponer en forma general el Estatuto o temporales por parte del Consejo Nacional.
+Para el cumplimiento de sus atribuciones la persona titular de la Dirección General tendrá las facultades de dominio, de administración y para pleitos y cobranzas, incluyendo las que requieran de cláusula especial, sin más limitaciones que las específicas que le llegue a imponer en forma general el Estatuto o temporales por parte del Consejo Nacional.
+
+*Artículo reformado DOF 28-04-2022*
 
 ### ARTÍCULO 19.
 
-El órgano de vigilancia administrativa del Instituto Nacional de Lenguas Indígenas estará integrado por un Comisario Público Propietario y un Suplente, designados por la Secretaría de la Función Pública.
+El órgano de vigilancia administrativa del Instituto Nacional de Lenguas Indígenas estará integrado por una Comisaria o Comisario Público Propietario y su correspondiente persona Suplente, designadas por la Secretaría de la Función Pública, en observancia al principio de paridad de género.
 
-*Artículo reformado DOF 09-04-2012*
+*Artículo reformado DOF 09-04-2012, 28-04-2022*
 
 ### ARTÍCULO 20.
 
@@ -462,3 +460,25 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 7 de diciembre de 2021.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. María Celeste Sánchez Sugía, Secretaria.- Dip. Brenda Espinoza Lopez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal para Prevenir y Eliminar la Discriminación, la Ley General para la Igualdad entre Mujeres y Hombres, la Ley General de Víctimas, la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, la Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas, la Ley General para Prevenir, Investigar y Sancionar la Tortura y otros Tratos o Penas Crueles, Inhumanos o Degradantes, la Ley del Instituto Nacional de los Pueblos Indígenas, la Ley General de Derechos Lingüísticos de los Pueblos Indígenas y la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 28 de abril de 2022*
+
+**ARTÍCULO OCTAVO.** Se reforman los artículos 16, 18 y 19 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94 y 115 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** El primer informe anual de seguimiento a los avances en la implementación del principio constitucional de paridad de género a los que se refiere la fracción V del artículo 26 de la Ley General para la Igualdad entre Mujeres y Hombres deberá presentarse al año de la publicación del presente Decreto.
+
+**Cuarto.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, ésta también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de abril de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
