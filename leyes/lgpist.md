@@ -3,12 +3,11 @@ title: Ley General para Prevenir, Investigar y Sancionar la Tortura y Otros Trat
 abbreviation: LGPIST
 slug: lgpist
 published_dof: 2017-06-26
-last_reform_dof: 2021-05-20
+last_reform_dof: 2022-04-28
 articles: 96
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPIST_200521.doc
-archived: https://web.archive.org/web/20210819152912/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPIST_200521.doc
-source_sha256: d88c834522fef354169d39c22ae9ab0349d33eae37d95ca7e4e82b652c3819e7
-retrieved: 2021-08-19
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPIST.doc
+source_sha256: ba4c8ae6c3ce1576a2eb824eea102a4a58d3e43ebb932b626ce817ddd96b4441
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpist.htm
 history_since: 2017-06-26
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de junio de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 28-04-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -743,7 +742,9 @@ Para garantizar su autonomía y especialización, el Mecanismo Nacional de Preve
 
 I. La persona titular de la Comisión Nacional, quien lo presidirá.
 
-II. Un Comité Técnico integrado por cuatro personas expertas en la prevención de la tortura e independientes.
+II. Un Comité Técnico integrado por cuatro personas expertas en la prevención de la tortura e independientes, en su designación se garantizará el principio de paridad de género.
+
+*Fracción reformada DOF 28-04-2022*
 
 El Reglamento determinará en todo aquello que no esté establecido en esta Ley, la estructura, integración y funcionamiento del Mecanismo Nacional de Prevención.
 
@@ -755,7 +756,9 @@ El Mecanismo Nacional de Prevención contará con los recursos humanos, material
 
 El Director Ejecutivo, así como el personal del Mecanismo Nacional de Prevención, deberán poseer experiencia y especialización en materia de prevención e investigación de la tortura y otros tratos o penas crueles, inhumanos o degradantes.
 
-El Reglamento establecerá los elementos generales para que el personal del Mecanismo Nacional de Prevención esté integrado por profesionales que integren un grupo de trabajo multidisciplinario, procurando el equilibrio de género, y sea incluyente al considerar a los grupos étnicos y minoritarios del país.
+El Reglamento establecerá los elementos generales para que el personal del Mecanismo Nacional de Prevención esté integrado por profesionales que integren un grupo de trabajo multidisciplinario, en cuya integración se garantizará el principio de paridad de género, y sea incluyente al considerar a los grupos étnicos y minoritarios del país.
+
+*Párrafo reformado DOF 28-04-2022*
 
 #### Artículo 76.
 
@@ -1144,3 +1147,25 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal para Prevenir y Eliminar la Discriminación, la Ley General para la Igualdad entre Mujeres y Hombres, la Ley General de Víctimas, la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, la Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas, la Ley General para Prevenir, Investigar y Sancionar la Tortura y otros Tratos o Penas Crueles, Inhumanos o Degradantes, la Ley del Instituto Nacional de los Pueblos Indígenas, la Ley General de Derechos Lingüísticos de los Pueblos Indígenas y la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 28 de abril de 2022*
+
+**ARTÍCULO SEXTO.** Se reforma la fracción II del artículo 73; y el segundo párrafo del artículo 75 de la Ley General para Prevenir, Investigar y Sancionar la Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94 y 115 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** El primer informe anual de seguimiento a los avances en la implementación del principio constitucional de paridad de género a los que se refiere la fracción V del artículo 26 de la Ley General para la Igualdad entre Mujeres y Hombres deberá presentarse al año de la publicación del presente Decreto.
+
+**Cuarto.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, ésta también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de abril de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
