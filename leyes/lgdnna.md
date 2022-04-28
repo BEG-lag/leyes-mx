@@ -3,12 +3,12 @@ title: Ley General de los Derechos de Niñas, Niños y Adolescentes
 abbreviation: LGDNNA
 slug: lgdnna
 published_dof: 2014-12-04
-last_reform_dof: 2022-03-23
+last_reform_dof: 2022-04-28
 articles: 174
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA.doc
-archived: https://web.archive.org/web/20220404202127/http://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA.doc
-source_sha256: e2978c3cdd4148ecf96d8088ad623f514ce145f33c4a1d7866652242c658567b
-retrieved: 2022-04-04
+archived: https://web.archive.org/web/20230219224226/http://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA.doc
+source_sha256: 0e849521338948e446429cbe56efdee1734152a10211cabac5a6707c73a0aedf
+retrieved: 2023-02-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdnna.htm
 history_since: 2014-12-04
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de diciembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 23-03-2022
+Última reforma publicada DOF 28-04-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1969,9 +1969,13 @@ VI. Dar seguimiento a cada una de las acciones del plan de restitución de derec
 
 ##### Artículo 124.
 
-Los requisitos para ser nombrado titular de la Procuraduría Federal de Protección de Niñas, Niños y Adolescentes, son los siguientes:
+Los requisitos para ser nombrada o nombrado titular de la Procuraduría Federal de Protección de Niñas, Niños y Adolescentes, son los siguientes:
 
-I. Ser ciudadano mexicano en pleno goce de sus derechos civiles y políticos;
+*Párrafo reformado DOF 28-04-2022*
+
+I. Ser persona ciudadana mexicana en pleno goce de sus derechos civiles y políticos;
+
+*Fracción reformada DOF 28-04-2022*
 
 II. Tener más de 35 años de edad;
 
@@ -1979,9 +1983,13 @@ III. Contar con título profesional de licenciatura en derecho debidamente regis
 
 IV. Contar con al menos cinco años de experiencia en materia de procuración de justicia o defensa de niñas, niños y adolescentes;
 
-V. No haber sido sentenciado por delito doloso o inhabilitado como servidor público;
+V. No haber sido sentenciada o sentenciado por delito doloso o inhabilitada o inhabilitado como servidora o servidor público.
 
-El nombramiento de Procurador Federal de Protección de Niñas, Niños y Adolescentes deberá ser aprobado por la Junta de Gobierno del Sistema Nacional DIF, a propuesta de su Titular.
+*Fracción reformada DOF 28-04-2022*
+
+El nombramiento de la persona titular de la Procuraduría Federal de Protección de Niñas, Niños y Adolescentes deberá ser aprobado por la Junta de Gobierno del Sistema Nacional DIF, a propuesta de quien sea su Titular.
+
+*Párrafo reformado DOF 28-04-2022*
 
 Las leyes de las entidades federativas establecerán las medidas necesarias que permitan la desconcentración regional de las Procuradurías de Protección, a efecto de que logren la mayor presencia y cobertura posible en los municipios y, en el caso de la Ciudad de México, en sus demarcaciones territoriales.
 
@@ -2049,53 +2057,89 @@ El Sistema Nacional de Protección Integral estará conformado por:
 
 A. Poder Ejecutivo Federal:
 
-I. El Presidente de la República, quien lo presidirá;
+I. La persona Titular del Ejecutivo Federal, quien lo presidirá;
 
-II. El Secretario de Gobernación;
+*Fracción reformada DOF 28-04-2022*
 
-III. El Secretario de Relaciones Exteriores;
+II. La persona Titular de la Secretaría de Gobernación;
 
-IV. El Secretario de Hacienda y Crédito Público;
+*Fracción reformada DOF 28-04-2022*
 
-V. El Secretario del Desarrollo Social;
+III. La persona Titular de la Secretaría de Relaciones Exteriores;
 
-VI. El Secretario de Educación Pública;
+*Fracción reformada DOF 28-04-2022*
 
-VII. El Secretario de Salud;
+IV. La persona Titular de la Secretaría de Hacienda y Crédito Público;
 
-VIII. El Secretario del Trabajo y Previsión Social, y
+*Fracción reformada DOF 28-04-2022*
 
-IX. El Titular del Sistema Nacional DIF.
+V. La persona Titular de la Secretaría de Bienestar;
+
+*Fracción reformada DOF 28-04-2022*
+
+VI. La persona Titular de la Secretaría de Educación Pública;
+
+*Fracción reformada DOF 28-04-2022*
+
+VII. La persona Titular de la Secretaría de Salud;
+
+*Fracción reformada DOF 28-04-2022*
+
+VIII. La persona Titular de la Secretaría del Trabajo y Previsión Social, y
+
+*Fracción reformada DOF 28-04-2022*
+
+IX. La persona Titular del Sistema Nacional DIF.
+
+*Fracción reformada DOF 28-04-2022*
 
 B. Entidades Federativas:
 
-I. Los Gobernadores de los Estados, y
+I. Las Gobernadoras y los Gobernadores de los Estados, y
 
-II. El Jefe de Gobierno de la Ciudad de México.
+*Fracción reformada DOF 28-04-2022*
 
-*Fracción reformada DOF 23-06-2017*
+II. La Jefa o el Jefe de Gobierno de la Ciudad de México.
+
+*Fracción reformada DOF 23-06-2017, 28-04-2022*
 
 C. Organismos Públicos:
 
-I. El Fiscal General de la República;
+I. La persona titular de la Fiscalía General de la República;
 
-II. El Presidente de la Comisión Nacional de los Derechos Humanos, y
+*Fracción reformada DOF 28-04-2022*
 
-III. El Comisionado Presidente del Instituto Federal de Telecomunicaciones.
+II. La persona titular de la presidencia de la Comisión Nacional de los Derechos Humanos, y
 
-D. Representantes de la sociedad civil que serán nombrados por el Sistema, en los términos del reglamento de esta Ley.
+*Fracción reformada DOF 28-04-2022*
 
-Para efectos de lo previsto en el apartado D, el reglamento deberá prever los términos para la emisión de una convocatoria pública, que contendrá las etapas completas para el procedimiento, sus fechas límites y plazos.
+III. La Comisionada o el Comisionado Presidente del Instituto Federal de Telecomunicaciones.
 
-Serán invitados permanentes a las sesiones del Sistema Nacional de Protección Integral, los Presidentes de las Mesas Directivas de las Cámaras de Diputados y Senadores del Congreso de la Unión, un representante del Poder Judicial de la Federación, así como representantes de la Comisión Nacional de Tribunales Superiores de Justicia de los Estados Unidos Mexicanos, las asociaciones de municipios, legalmente constituidas, quienes intervendrán con voz pero sin voto.
+*Fracción reformada DOF 28-04-2022*
 
-El Presidente de la República, en casos excepcionales, podrá ser suplido por el Secretario de Gobernación, en los términos previstos por la fracción I del artículo 27 de la Ley Orgánica de la Administración Pública Federal.
+D. Personas representantes de la sociedad civil que serán nombradas por el Sistema, en los términos del reglamento de esta Ley.
 
-Los integrantes del Sistema Nacional de Protección Integral nombrarán un suplente que deberá tener el nivel de subsecretario o equivalente.
+*Apartado reformado DOF 28-04-2022*
 
-El Presidente del Sistema podrá invitar a las sesiones respectivas a representantes de otras dependencias y entidades de la Administración Pública Federal, de los órganos con autonomía constitucional, de los gobiernos de las entidades federativas, de los municipios y de las demarcaciones territoriales de la Ciudad de México, según la naturaleza de los asuntos a tratar quienes intervendrán con voz pero sin voto.
+Para efectos de lo previsto en el apartado D, el reglamento deberá prever los términos para la emisión de una convocatoria pública, la cual deberá realizarse conforme al principio de paridad, y que contendrá las etapas completas para el procedimiento, sus fechas límites y plazos.
 
-*Párrafo reformado DOF 23-06-2017*
+*Párrafo reformado DOF 28-04-2022*
+
+Serán invitadas permanentes a las sesiones del Sistema Nacional de Protección Integral, las Presidencias de las Mesas Directivas de las Cámaras de Diputados y Senadores del Congreso de la Unión, una persona representante del Poder Judicial de la Federación, así como representantes de la Comisión Nacional de Tribunales Superiores de Justicia de los Estados Unidos Mexicanos, las asociaciones de municipios, legalmente constituidas, quienes intervendrán con voz, pero sin voto.
+
+*Párrafo reformado DOF 28-04-2022*
+
+La persona titular del Ejecutivo Federal, en casos excepcionales, podrá ser suplida por la persona titular de la Secretaría de Gobernación, en los términos previstos por la fracción I del artículo 27 de la Ley Orgánica de la Administración Pública Federal.
+
+*Párrafo reformado DOF 28-04-2022*
+
+Las personas integrantes del Sistema Nacional de Protección Integral nombrarán una persona suplente, que deberá tener el nivel de titular de subsecretaría o equivalente.
+
+*Párrafo reformado DOF 28-04-2022*
+
+Quien presida el Sistema podrá invitar a las sesiones respectivas a personas representantes de otras dependencias y entidades de la Administración Pública Federal, de los órganos con autonomía constitucional, de los gobiernos de las entidades federativas, de los municipios y de las demarcaciones territoriales de la Ciudad de México, según la naturaleza de los asuntos a tratar quienes intervendrán con voz, pero sin voto.
+
+*Párrafo reformado DOF 23-06-2017, 28-04-2022*
 
 En las sesiones del Sistema Nacional de Protección Integral, participarán de forma permanente, sólo con voz, niñas, niños y adolescentes, que serán seleccionados por el propio Sistema. De igual forma, se podrá invitar a personas o instituciones, nacionales o internacionales, especializadas en la materia.
 
@@ -2636,3 +2680,25 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 2 de febrero de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. María Celeste Sánchez Sugía, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 7 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal para Prevenir y Eliminar la Discriminación, la Ley General para la Igualdad entre Mujeres y Hombres, la Ley General de Víctimas, la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, la Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas, la Ley General para Prevenir, Investigar y Sancionar la Tortura y otros Tratos o Penas Crueles, Inhumanos o Degradantes, la Ley del Instituto Nacional de los Pueblos Indígenas, la Ley General de Derechos Lingüísticos de los Pueblos Indígenas y la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación 28 de abril de 2022*
+
+**ARTÍCULO NOVENO.** Se reforma el primer párrafo y sus fracciones I y V y, el segundo párrafo del artículo 124; y el artículo 127 de la Ley General de los Derechos de Niñas, Niños y Adolescentes, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94 y 115 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** El primer informe anual de seguimiento a los avances en la implementación del principio constitucional de paridad de género a los que se refiere la fracción V del artículo 26 de la Ley General para la Igualdad entre Mujeres y Hombres deberá presentarse al año de la publicación del presente Decreto.
+
+**Cuarto.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, ésta también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de abril de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
