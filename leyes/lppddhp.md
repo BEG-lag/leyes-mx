@@ -3,12 +3,11 @@ title: Ley para la Protección de Personas Defensoras de Derechos Humanos y Peri
 abbreviation: LPPDDHP
 slug: lppddhp
 published_dof: 2012-06-25
-last_reform_dof: 2021-05-20
+last_reform_dof: 2022-04-28
 articles: 67
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LPPDDHP_200521.doc
-archived: https://web.archive.org/web/20220404202730/http://www.diputados.gob.mx/LeyesBiblio/doc/LPPDDHP_200521.doc
-source_sha256: 7bb04df586b262380858ebf5b58563397430a5ea660a1ff780ab53c79fecb19f
-retrieved: 2022-04-04
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LPPDDHP.doc
+source_sha256: 7e8f5d20c4ac1ef1531c110f3a1f26918a95f30c440430edc773c3c2c879be32
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lppddhp.htm
 history_since: 2012-06-25
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de junio de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 28-04-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -93,27 +92,25 @@ Las resoluciones que emita la Junta de Gobierno serán obligatorias para las aut
 
 ### Artículo 5.
 
-La Junta de Gobierno está conformada por nueve miembros permanentes con derecho a voz y voto, y serán:
+La Junta de Gobierno está conformada por nueve integrantes permanentes con derecho a voz y voto, procurando observar el principio de paridad de género, y serán:
 
-I. Un representante de la Secretaría de Gobernación;
+I. Una persona representante de la Secretaría de Gobernación;
 
-II. Un representante de la Fiscalía General de la República, quien participará dentro del sistema con pleno respeto a la autonomía constitucional que le confiere a la institución el artículo 102, Apartado A, de la Constitución Política de los Estados Unidos Mexicanos;
+II. Una persona representante de la Fiscalía General de la República;
 
-*Fracción reformada DOF 20-05-2021*
+III. Una persona representante de la Secretaría de Seguridad y Protección Ciudadana;
 
-III. Un representante de la Secretaría de Seguridad Pública;
+IV. Una persona representante de la Secretaría de Relaciones Exteriores;
 
-IV. Un representante de la Secretaría de Relaciones Exteriores;
+V. Una persona representante de la Comisión Nacional de los Derechos Humanos, y
 
-V. Un representante de la Comisión Nacional de los Derechos Humanos, y
+VI. Cuatro personas representantes del Consejo Consultivo elegidas de entre sus integrantes conforme al principio de paridad de género.
 
-VI. Cuatro representantes del Consejo Consultivo elegidos de entre sus miembros.
+Las cuatro personas representantes del Poder Ejecutivo Federal deberán tener un nivel mínimo de titular de Subsecretaría y la de la Comisión Nacional de los Derechos Humanos, de titular de Visitaduría o sus equivalentes.
 
-Los tres representantes del Poder Ejecutivo Federal deberán tener un nivel mínimo de Subsecretario; en el caso de la Fiscalía General de la República, se deberá atender a lo que señala la Ley de la Fiscalía General de la República; y el de la Comisión Nacional de Derechos Humanos, el de Visitador o sus equivalentes.
+La persona representante de la Secretaría de Gobernación presidirá la Junta de Gobierno y en aquellos casos en que no sea posible su presencia se elegirá una presidenta o presidente sustituto para esa única ocasión de entre sus integrantes permanentes.
 
-*Párrafo reformado DOF 20-05-2021*
-
-El representante de la Secretaría de Gobernación presidirá la Junta de Gobierno y en aquellos casos en que no sea posible su presencia se elegirá un presidente sustituto para esa única ocasión de entre los miembros permanentes.
+*Artículo reformado DOF 20-05-2021, 28-04-2022*
 
 ### Artículo 6.
 
@@ -177,7 +174,9 @@ XVII. Se deroga.
 
 ### Artículo 9.
 
-El Consejo Consultivo es el órgano de consulta de la Junta de Gobierno y estará integrado por nueve consejeros, uno de ellos será el presidente por un periodo de dos años y se elegirá por mayoría simple por el mismo Consejo. En ausencia del presidente, el Consejo elegirá a un presidente interino por el tiempo que dure la ausencia o hasta que culmine el periodo. En la integración del Consejo se buscará un equilibrio entre personas expertas en la defensa de los derechos humanos y del ejercicio de la libertad de expresión y el periodismo.
+El Consejo Consultivo es el órgano de consulta de la Junta de Gobierno y estará integrado por nueve consejeras y consejeros; entre quienes se elegirá por mayoría simple del mismo Consejo y por un periodo de dos años, a la persona titular de la Presidencia. En ausencia de la persona titular de la Presidencia, el Consejo elegirá a quien ocupe interinamente la Presidencia por el tiempo que dure la ausencia o hasta que culmine el periodo. En la integración del Consejo se garantizará el principio de paridad de género y se buscará un equilibrio entre personas expertas en la defensa de los derechos humanos y del ejercicio de la libertad de expresión y el periodismo.
+
+*Artículo reformado DOF 28-04-2022*
 
 ### Artículo 10.
 
@@ -840,3 +839,25 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal para Prevenir y Eliminar la Discriminación, la Ley General para la Igualdad entre Mujeres y Hombres, la Ley General de Víctimas, la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, la Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas, la Ley General para Prevenir, Investigar y Sancionar la Tortura y otros Tratos o Penas Crueles, Inhumanos o Degradantes, la Ley del Instituto Nacional de los Pueblos Indígenas, la Ley General de Derechos Lingüísticos de los Pueblos Indígenas y la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 28 de abril de 2022*
+
+**ARTÍCULO QUINTO.** Se reforman los artículos 5 y 9 de la Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94 y 115 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** El primer informe anual de seguimiento a los avances en la implementación del principio constitucional de paridad de género a los que se refiere la fracción V del artículo 26 de la Ley General para la Igualdad entre Mujeres y Hombres deberá presentarse al año de la publicación del presente Decreto.
+
+**Cuarto.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, ésta también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de abril de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
