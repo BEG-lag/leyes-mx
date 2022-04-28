@@ -3,12 +3,12 @@ title: Ley General de Víctimas
 abbreviation: LGV
 slug: lgv
 published_dof: 2013-01-09
-last_reform_dof: 2021-05-20
+last_reform_dof: 2022-04-28
 articles: 203
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGV_200521.doc
-archived: https://web.archive.org/web/20210827182846/http://www.diputados.gob.mx/LeyesBiblio/doc/LGV_200521.doc
-source_sha256: 367c719e045369be4cd5efc3dcfe664dad336635e5422193f142b743830b1997
-retrieved: 2021-08-27
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGV.doc
+archived: https://web.archive.org/web/20220818001849/https://www.diputados.gob.mx/LeyesBiblio/doc/LGV.doc
+source_sha256: 3402703444dd196814613fba496994c4ad9aad05ea81dbff6aaa8d9244e4919c
+retrieved: 2022-08-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgv.htm
 history_since: 2013-01-09
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de enero de 2013
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 28-04-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Congreso de la Unión.
 
@@ -1419,55 +1419,71 @@ El Sistema Nacional de Atención a Víctimas estará integrado por las instituci
 
 I. Poder Ejecutivo:
 
-a) El Presidente de la República, quien lo presidirá;
+a) La persona titular de la Presidencia de la República, quien lo presidirá;
 
-b) El Presidente de la Comisión de Justicia de la Conferencia Nacional de Gobernadores, y
+*Inciso reformado DOF 28-04-2022*
 
-c) El Secretario de Gobernación.
+b) La persona titular de la Presidencia de la Comisión de Justicia de la Conferencia Nacional de Gobernadores, y
+
+*Inciso reformado DOF 28-04-2022*
+
+c) La persona titular de la Secretaría de Gobernación.
+
+*Inciso reformado DOF 28-04-2022*
 
 II. Poder Legislativo:
 
-a) El Presidente de la Comisión de Justicia de la Cámara de Diputados;
+a) La persona titular de la Presidencia de la Comisión de Justicia de la Cámara de Diputados;
 
-b) El Presidente de la Comisión de Justicia de la Cámara de Senadores, y
+*Inciso reformado DOF 28-04-2022*
 
-c) Un integrante del poder legislativo de los estados y de la Asamblea Legislativa del Distrito Federal.
+b) La persona titular de la Presidencia de la Comisión de Justicia del Senado de la República, y
+
+*Inciso reformado DOF 28-04-2022*
+
+c) Una persona integrante del poder legislativo de los estados y del Congreso de la Ciudad de México.
+
+*Inciso reformado DOF 28-04-2022*
 
 III. Poder Judicial:
 
-a) El Presidente del Consejo de la Judicatura Federal.
+a) La persona titular de la Presidencia del Consejo de la Judicatura Federal.
+
+*Inciso reformado DOF 28-04-2022*
 
 IV. Organismos Públicos:
 
-a) El Presidente de la Comisión Nacional de los Derechos Humanos, y
+a) La persona titular de la Presidencia de la Comisión Nacional de los Derechos Humanos, y
 
-b) Un representante de organismos públicos de protección de los derechos humanos de las entidades federativas.
+*Inciso reformado DOF 28-04-2022*
 
-*Inciso reformado DOF 03-01-2017*
+b) Una persona representante de organismos públicos de protección de los derechos humanos de las entidades federativas.
 
-V. La Comisión Ejecutiva de Atención a Víctimas y un representante de las comisiones ejecutivas locales.
+*Inciso reformado DOF 03-01-2017, 28-04-2022*
+
+V. La Comisión Ejecutiva de Atención a Víctimas y una persona representante de las comisiones ejecutivas locales.
+
+*Fracción reformada DOF 28-04-2022*
 
 *Artículo reformado DOF 03-05-2013*
 
 #### Artículo 83.
 
-Los integrantes del Sistema se reunirán en Pleno o en comisiones las cuales se deberán crear de conformidad con lo establecido en el Reglamento de esta Ley.
+Quienes integren el Sistema se reunirán en Pleno o en comisiones las cuales se deberán crear de conformidad con lo establecido en el Reglamento de esta Ley.
 
-El Pleno se reunirá por lo menos una vez cada seis meses a convocatoria de su Presidente, quien integrará la agenda de los asuntos a tratar y en forma extraordinaria, cada que una situación urgente así lo requiera. Los integrantes tienen obligación de comparecer a las sesiones.
+El Pleno se reunirá por lo menos una vez cada seis meses a convocatoria de su Presidencia quien integrará la agenda de los asuntos a tratar y en forma extraordinaria, cada que una situación urgente así lo requiera. Las personas integrantes tienen obligación de comparecer a las sesiones.
 
-El quórum para las reuniones del Sistema se conformará con la mitad más uno de sus integrantes. Los acuerdos se tomarán por la mayoría de los integrantes presentes con derecho a voto.
+El quórum para las reuniones del Sistema se conformará con la mitad más una de sus personas integrantes. Los acuerdos se tomarán por la mayoría de las personas presentes con derecho a voto.
 
-Corresponderá al Presidente del Sistema la facultad de promover en todo tiempo la efectiva coordinación y funcionamiento del Sistema. Los integrantes del mismo podrán formular propuestas de acuerdos que permitan el mejor funcionamiento del Sistema.
+Corresponderá a la Presidencia del Sistema la facultad de promover en todo tiempo la efectiva coordinación y funcionamiento del Sistema. Las personas integrantes del mismo podrán formular propuestas de acuerdos que permitan el mejor funcionamiento del Sistema.
 
-El Presidente del Sistema será suplido en sus ausencias por el Secretario de Gobernación. Los integrantes del Sistema deberán asistir personalmente.
+La persona que presida el Sistema será suplida en sus ausencias por la persona titular de la Secretaría de Gobernación. Quienes integren el Sistema deberán asistir personalmente.
 
-Tendrán el carácter de invitados a las sesiones del Sistema o de las comisiones previstas en esta Ley, las instituciones u organizaciones privadas o sociales, los colectivos o grupos de víctimas o las demás instituciones nacionales o extranjeras, que por acuerdo del Titular de la Comisión Ejecutiva deban participar en la sesión que corresponda.
+Tendrán el carácter de personas invitadas a las sesiones del Sistema o de las comisiones previstas en esta Ley, las instituciones u organizaciones privadas o sociales, los colectivos o grupos de víctimas o las demás instituciones nacionales o extranjeras, que por acuerdo de la persona titular de la Comisión Ejecutiva deban participar en la sesión que corresponda.
 
-*Párrafo reformado DOF 03-01-2017*
+El Reglamento establecerá el mecanismo de invitación correspondiente. Las personas invitadas acudirán a las reuniones con derecho a voz, pero sin voto.
 
-El Reglamento establecerá el mecanismo de invitación correspondiente. Los invitados acudirán a las reuniones con derecho a voz pero sin voto.
-
-*Artículo reformado DOF 03-05-2013*
+*Artículo reformado DOF 03-05-2013, 03-01-2017, 28-04-2022*
 
 ### CAPÍTULO III · DE LA ESTRUCTURA OPERATIVA DEL SISTEMA NACIONAL DE ATENCIÓN A VÍCTIMAS
 
@@ -1521,15 +1537,17 @@ III. Los demás ingresos, rendimientos, bienes, derechos y obligaciones que adqu
 
 #### Artículo 84 Ter.
 
-La Comisión Ejecutiva cuenta con una Junta de Gobierno y un Comisionado Ejecutivo para su administración, así como con una Asamblea Consultiva, como órgano de consulta y vinculación con las víctimas y la sociedad.
+La Comisión Ejecutiva cuenta con una Junta de Gobierno y un Comisionado o Comisionada Ejecutiva para su administración, así como con una Asamblea Consultiva, como órgano de consulta y vinculación con las víctimas y la sociedad.
 
-*Artículo adicionado DOF 03-01-2017*
+*Artículo adicionado DOF 03-01-2017. Reformado DOF 28-04-2022*
 
 #### Artículo 84 Quáter.
 
 La organización y funcionamiento de la Junta de Gobierno se regirá por lo dispuesto en esta Ley y las demás disposiciones aplicables, estará integrada de la siguiente manera:
 
-I. Un representante de las siguientes secretarías de Estado:
+I. Una persona representante de las siguientes secretarías de Estado:
+
+*Párrafo reformado DOF 28-04-2022*
 
 a) Gobernación quien la presidirá;
 
@@ -1539,13 +1557,21 @@ c) Educación Pública;
 
 d) Salud;
 
-II. Cuatro representantes de la Asamblea Consultiva, designados por ésta, y
+II. Cuatro personas representantes de la Asamblea Consultiva, designadas por ésta, y
 
-III. El titular de la Comisión Ejecutiva.
+*Fracción reformada DOF 28-04-2022*
 
-Las y los integrantes referidos en la fracción I del párrafo anterior, serán las personas titulares de cada Institución y sus suplentes tendrán el nivel de Subsecretaría, Dirección General o su equivalente. En sus decisiones los integrantes tendrán derecho a voz y voto.
+III. La persona titular de la Comisión Ejecutiva.
 
-La Junta de Gobierno contará con un Secretario Técnico.
+*Fracción reformada DOF 28-04-2022*
+
+Las personas integrantes referidas en la fracción I del párrafo anterior, serán las personas titulares de cada Institución y sus suplentes tendrán el nivel de Subsecretaría, Dirección General o su equivalente. En sus decisiones las personas integrantes tendrán derecho de voz y voto. En la integración de la Junta de Gobierno se garantizará en todo momento el principio de paridad de género establecido en el artículo 41 de la Constitución Política de los Estados Unidos Mexicanos.
+
+*Párrafo reformado DOF 28-04-2022*
+
+La Junta de Gobierno contará con una Secretaría Técnica.
+
+*Párrafo reformado DOF 28-04-2022*
 
 *Artículo adicionado DOF 03-01-2017*
 
@@ -1557,19 +1583,25 @@ La Junta de Gobierno celebrará sesiones ordinarias por lo menos cuatro veces al
 
 #### Artículo 84 Sexíes.
 
-La Junta de Gobierno sesionará válidamente con la asistencia de la mayoría de sus integrantes, siempre que esté presente el Presidente de la Junta de Gobierno. Los acuerdos se adoptarán por mayoría de votos de los miembros presentes.
+La Junta de Gobierno sesionará válidamente con la asistencia de la mayoría de sus integrantes, siempre que esté presente la persona Titular de la Presidencia de la Junta de Gobierno. Los acuerdos se adoptarán por mayoría de votos de sus integrantes presentes.
 
-*Artículo adicionado DOF 03-01-2017*
+*Artículo adicionado DOF 03-01-2017. Reformado DOF 28-04-2022*
 
 #### Artículo 84 Septies.
 
 La Junta de Gobierno tendrá exclusivamente las siguientes atribuciones:
 
-I. Aprobar y modificar su reglamento de sesiones, con base en la propuesta que presente el Comisionado Ejecutivo;
+I. Aprobar y modificar su reglamento de sesiones, con base en la propuesta que presente el Comisionado o Comisionada Ejecutiva;
 
-II. Aprobar las disposiciones normativas que el Comisionado Ejecutivo someta a su consideración en términos de la Ley y el Reglamento;
+*Fracción reformada DOF 28-04-2022*
 
-III. Definir los criterios, prioridades y metas de la Comisión Ejecutiva que proponga el Comisionado Ejecutivo;
+II. Aprobar las disposiciones normativas que el Comisionado o Comisionada Ejecutiva someta a su consideración en términos de la Ley y el Reglamento;
+
+*Fracción reformada DOF 28-04-2022*
+
+III. Definir los criterios, prioridades y metas de la Comisión Ejecutiva que proponga el Comisionado o Comisionada Ejecutiva;
+
+*Fracción reformada DOF 28-04-2022*
 
 IV. Conocer de los convenios y acuerdos de colaboración, coordinación y concertación que celebre la Comisión Ejecutiva de acuerdo con esta Ley, y
 
@@ -1589,9 +1621,13 @@ Para efectos del párrafo anterior, la Comisión Ejecutiva emitirá una convocat
 
 La convocatoria para integrar la Asamblea Consultiva atenderá a un criterio de representación regional rotativa de cuando menos una institución, organización, colectivo o grupo por región.
 
-Las bases de la convocatoria pública deben ser emitidas por el Comisionado Ejecutivo y atender, cuando menos, a criterios de experiencia nacional o internacional en trabajos de protección, atención, asistencia, justicia, verdad y reparación integral de víctimas; desempeño destacado en actividades profesionales, de servicio público, sociedad civil o académicas así como experiencia laboral, académica o de conocimientos especializados, en materias afines a la Ley.
+Las bases de la convocatoria pública deben ser emitidas por la Comisionada o el Comisionado Ejecutivo y atender, cuando menos, a criterios de experiencia nacional o internacional en trabajos de protección, atención, asistencia, justicia, verdad y reparación integral de víctimas; desempeño destacado en actividades profesionales, de servicio público, sociedad civil o académicas, así como experiencia laboral o de conocimientos especializados, en materias afines a la Ley.
 
-La elección de los miembros de la Asamblea Consultiva deberá garantizar el respeto a los principios que dan marco a esta Ley, especialmente los de paridad y enfoque diferencial.
+*Párrafo reformado DOF 28-04-2022*
+
+La elección de las personas que integren la Asamblea Consultiva deberá garantizar el respeto a los principios que dan marco a esta Ley, especialmente los de paridad y enfoque diferencial.
+
+*Párrafo reformado DOF 28-04-2022*
 
 Las funciones de la Asamblea Consultiva estarán previstas en el Reglamento de la Ley, las personas integrantes durarán en su cargo cuatro años, y podrán ser ratificadas sólo por un período igual, en los términos de lo dispuesto en dicho ordenamiento.
 
@@ -1599,19 +1635,23 @@ Las funciones de la Asamblea Consultiva estarán previstas en el Reglamento de l
 
 #### Artículo 85.
 
-La Comisión Ejecutiva estará a cargo de un Comisionado Ejecutivo elegido por el voto de las dos terceras partes de los miembros presentes de la Cámara de Senadores, de la terna que enviará el Ejecutivo Federal, previa consulta pública a los colectivos de víctimas, expertos y organizaciones de la sociedad civil especializadas en la materia.
+La Comisión Ejecutiva estará a cargo de una Comisionada o Comisionado Ejecutivo quien se elegirá por el voto de las dos terceras partes de los miembros presentes del Senado de la República, de la terna que enviará el Ejecutivo Federal, previa consulta pública a los colectivos de víctimas, personas expertas y organizaciones de la sociedad civil especializadas en la materia.
 
-*Artículo reformado DOF 03-05-2013, 03-01-2017*
+*Artículo reformado DOF 03-05-2013, 03-01-2017, 28-04-2022*
 
 #### Artículo 86.
 
-Para ser Comisionado Ejecutivo se requiere:
+Para ser Comisionada o Comisionado Ejecutivo se requiere:
 
-*Párrafo reformado DOF 03-01-2017*
+*Párrafo reformado DOF 03-01-2017, 28-04-2022*
 
-I. Ser ciudadano mexicano;
+I. Contar con ciudadanía mexicana;
 
-II. No haber sido condenado por la comisión de un delito doloso o inhabilitado como servidor público;
+*Fracción reformada DOF 28-04-2022*
+
+II. No haber sido condenada o condenado por la comisión de un delito doloso o inhabilitado como servidora o servidor público;
+
+*Fracción reformada DOF 28-04-2022*
 
 III. Haberse desempeñado destacadamente en actividades profesionales, de servicio público, en sociedad civil o académicas relacionadas con la materia de esta Ley, por lo menos en los dos años previos a su designación;
 
@@ -1625,13 +1665,13 @@ V. No haber desempeñado cargo de dirección nacional o estatal en algún partid
 
 *Fracción adicionada DOF 03-01-2017*
 
-En la elección del Comisionado Ejecutivo, deberá garantizarse el respeto a los principios que dan marco a esta Ley, especialmente los de enfoque transversal de género y diferencial.
+En la elección de la titularidad de la Comisión Ejecutiva, deberá garantizarse el respeto a los principios que dan marco a esta Ley, especialmente los de enfoque transversal de género y diferencial.
 
-*Párrafo reformado DOF 03-01-2017*
+*Párrafo reformado DOF 03-01-2017, 28-04-2022*
 
-El Comisionado Ejecutivo se desempeñará en su cargo por cinco años sin posibilidad de reelección. Durante el mismo no podrá tener ningún otro empleo, cargo o comisión, salvo en instituciones docentes, científicas o de beneficencia.
+La persona titular de la Comisión Ejecutiva se desempeñará en su cargo por cinco años sin posibilidad de reelección. Durante el mismo no podrá tener ningún otro empleo, cargo o comisión, salvo en instituciones docentes, científicas o de beneficencia.
 
-*Párrafo reformado DOF 03-01-2017*
+*Párrafo reformado DOF 03-01-2017, 28-04-2022*
 
 *Artículo reformado DOF 03-05-2013*
 
@@ -3037,7 +3077,9 @@ Las Asesorías Jurídicas de Atención a Víctimas de las entidades federativas 
 
 #### Artículo 166.
 
-La Asesoría Jurídica estará integrada por asesores jurídicos de atención a víctimas, peritos y profesionistas técnicos de diversas disciplinas que se requieran para la defensa de los derechos de las víctimas.
+La Asesoría Jurídica estará integrada por asesores jurídicos de atención a víctimas, peritos, intérpretes o traductores lingüísticos y profesionistas técnicos de diversas disciplinas que se requieran para la defensa de los derechos de las víctimas.
+
+*Párrafo reformado DOF 18-02-2022*
 
 Con independencia de lo anterior, cuando no se cuente con el personal profesional necesario, la Asesoría Jurídica podrá contar, de manera excepcional, con el servicio de particulares para ejercer las funciones de asesores jurídicos, en términos de lo dispuesto en el artículo 121 y 125 de esta Ley.
 
@@ -3067,11 +3109,13 @@ La Asesoría Jurídica de las entidades federativas tendrán las mismas funcione
 
 #### Artículo 168.
 
-La víctima tendrá derecho a solicitar a la Comisión Ejecutiva o a las Comisiones de víctimas, según corresponda, que le proporcione un Asesor Jurídico en caso de que no quiera o no pueda contratar un abogado particular, el cual elegirá libremente desde el momento de su ingreso al Registro. En este caso, la Comisión Ejecutiva del Sistema Nacional de Víctimas deberá nombrarle uno a través de la Asesoría Jurídica Federal.
+La víctima tendrá derecho a solicitar a la Comisión Ejecutiva o a las Comisiones de víctimas, según corresponda, que le proporcione un Asesor Jurídico en caso de que no quiera o no pueda contratar un abogado particular, el cual elegirá libremente desde el momento de su ingreso al Registro. En este caso, la Comisión Ejecutiva del Sistema Nacional de Víctimas deberá nombrarle uno a través de la Asesoría Jurídica Federal, así como un intérprete o traductor lingüístico cuando la víctima no comprenda el idioma español o tenga discapacidad auditiva, verbal o visual.
 
-*Párrafo reformado DOF 03-01-2017*
+*Párrafo reformado DOF 03-01-2017, 18-02-2022*
 
-La víctima tendrá el derecho de que su abogado comparezca a todos los actos en los que ésta sea requerida.
+La víctima tendrá el derecho de que su abogado comparezca a todos los actos en los que ésta sea requerida, y de contar con un intérprete o traductor de su lengua, cuando así se requiera.
+
+*Párrafo reformado DOF 18-02-2022*
 
 El servicio de la Asesoría Jurídica será gratuito y se prestará a todas las víctimas que quieran o pueden contratar a un abogado particular y en especial a:
 
@@ -3115,9 +3159,9 @@ X. Las demás que se requieran para la defensa integral de los derechos de las v
 
 #### Artículo 170.
 
-Las entidades federativas contarán con Asesores Jurídicos de Atención a Víctimas adscritos a su respectiva unidad de Asesoría Jurídica de Atención a Víctimas, los cuales tendrán las funciones enunciadas en el artículo anterior, en su ámbito de competencia.
+Las entidades federativas contarán con Asesores Jurídicos de Atención a Víctimas adscritos a su respectiva unidad de Asesoría Jurídica de Atención a Víctimas, los cuales tendrán las funciones enunciadas en el artículo anterior, en su ámbito de competencia. También contarán con intérpretes o traductores lingüísticos que darán atención a las víctimas que no comprendan el idioma español o tengan discapacidad auditiva, verbal o visual.
 
-*Artículo reformado DOF 03-05-2013*
+*Artículo reformado DOF 03-05-2013, 18-02-2022*
 
 #### Artículo 171.
 
@@ -3552,3 +3596,45 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 166, 168 y 170 de la Ley General de Víctimas.
+
+*Publicado en el Diario Oficial de la Federación el 18 de febrero de 2022*
+
+**Artículo Único.-** Se reforman el primer párrafo del artículo 166; el primer y segundo párrafos del artículo 168 y el artículo 170 de la Ley General de Víctimas, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la entrada en vigor del presente Decreto, los Congresos de las Entidades Federativas contarán con un plazo de 120 días para armonizar su respectiva legislación conforme a lo establecido en este Decreto.
+
+**Tercero.** Las erogaciones que pudieran presentarse con motivo de la entrada en vigor del presente Decreto se realizarán con cargo a los presupuestos aprobados a los ejecutores de gasto correspondientes, para el ejercicio fiscal que corresponda.
+
+Ciudad de México, a 14 de diciembre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de febrero de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal para Prevenir y Eliminar la Discriminación, la Ley General para la Igualdad entre Mujeres y Hombres, la Ley General de Víctimas, la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, la Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas, la Ley General para Prevenir, Investigar y Sancionar la Tortura y otros Tratos o Penas Crueles, Inhumanos o Degradantes, la Ley del Instituto Nacional de los Pueblos Indígenas, la Ley General de Derechos Lingüísticos de los Pueblos Indígenas y la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 28 de abril de 2022*
+
+**ARTÍCULO TERCERO.** Se reforman los incisos a), b) y c) de la fracción I, los incisos a), b) y c) de la fracción II, el inciso a) de la fracción III, los incisos a) y b) de la fracción IV y la fracción V del artículo 82; los artículos 83 y 84 Ter; las fracciones I, II y III, el segundo y tercer párrafo del artículo 84 Quáter; el artículo 84 Sexíes; las fracciones I, II y III del artículo 84 Septies; el quinto y sexto párrafo del artículo 84 Octies; el artículo 85; el primer párrafo y sus fracciones I y II, el segundo y tercer párrafos del artículo 86 de la Ley General de Víctimas, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94 y 115 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** El primer informe anual de seguimiento a los avances en la implementación del principio constitucional de paridad de género a los que se refiere la fracción V del artículo 26 de la Ley General para la Igualdad entre Mujeres y Hombres deberá presentarse al año de la publicación del presente Decreto.
+
+**Cuarto.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, ésta también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de abril de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
