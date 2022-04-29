@@ -3,12 +3,12 @@ title: Ley de Migración
 abbreviation: LMigra
 slug: lmigra
 published_dof: 2011-05-25
-last_reform_dof: 2021-05-20
+last_reform_dof: 2022-04-29
 articles: 162
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMigra_200521.doc
-archived: https://web.archive.org/web/20210827182839/http://www.diputados.gob.mx/LeyesBiblio/doc/LMigra_200521.doc
-source_sha256: c92f445d8711d9944d89287f29b180a1a1ad178a8f191b823368e84ff41f0db8
-retrieved: 2021-08-27
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMigra.doc
+archived: https://web.archive.org/web/20220715143225/http://www.diputados.gob.mx/LeyesBiblio/doc/LMigra.doc
+source_sha256: 11deb2cbab64b816841e030981dcf1221ccc5d0b5d2252896d6133cec7a264f9
+retrieved: 2022-07-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmigra.htm
 history_since: 2011-05-25
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de mayo de 2011
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 29-04-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -567,7 +567,9 @@ La internación regular al país se efectuará en el momento en que la persona p
 
 Para entrar y salir del país, los mexicanos y extranjeros deben cumplir con los requisitos exigidos por la presente Ley, su Reglamento y demás disposiciones jurídicas aplicables.
 
-Corresponde de forma exclusiva al personal del Instituto vigilar la entrada y salida de los nacionales y extranjeros y revisar la documentación de los mismos.
+Corresponde de forma exclusiva al personal del Instituto vigilar la entrada y salida de los nacionales y extranjeros y revisar la documentación de los mismos, para lo cual se podrán auxiliar de herramientas tecnológicas automatizadas, observando lo dispuesto en el artículo 16 de esta Ley.
+
+*Artículo reformado DOF 29-04-2022*
 
 #### Artículo 36.
 
@@ -2152,3 +2154,19 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforma el segundo párrafo del artículo 35 de la Ley de Migración.
+
+*Publicado en el Diario Oficial de la Federación el 29 de abril de 2022*
+
+**Artículo Único.-** Se reforma el segundo párrafo del artículo 35 de la Ley de Migración, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, para que el personal del Instituto Nacional de Migración pueda auxiliarse de herramientas tecnológicas automatizadas en la vigilancia de entrada y salida de nacionales y extranjeros.
+
+Ciudad de México, a 24 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Sen. Verónica Delgadillo García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de abril de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
