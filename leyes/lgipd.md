@@ -3,12 +3,12 @@ title: Ley General para la Inclusión de las Personas con Discapacidad
 abbreviation: LGIPD
 slug: lgipd
 published_dof: 2011-05-30
-last_reform_dof: 2018-07-12
+last_reform_dof: 2022-04-29
 articles: 60
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD_120718.doc
-archived: https://web.archive.org/web/20191113060225/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGIPD_120718.doc
-source_sha256: 95e2c4a97b83476c0127af846e69e4934eba15f1d2eb1fdf050cef4a90b0e8bd
-retrieved: 2019-11-13
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD.doc
+archived: https://web.archive.org/web/20220715225421/https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD.doc
+source_sha256: 2a36bf5e6de162219e2ff28b30caa845911040d0e071bc45842254f259fe7a81
+retrieved: 2022-07-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgipd.htm
 history_since: 2011-05-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de mayo de 2011
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 12-07-2018
+Última reforma publicada DOF 29-04-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -187,7 +187,9 @@ Las medidas contra la discriminación consisten en la prohibición de conductas 
 
 Las acciones afirmativas positivas consisten en apoyos de carácter específico destinados a prevenir o compensar las desventajas o dificultades que tienen las personas con discapacidad en la incorporación y participación plena en los ámbitos de la vida política, económica, social y cultural.
 
-La Administración Pública, de conformidad con su ámbito de competencia, impulsará el derecho a la igualdad de oportunidades de las personas con discapacidad, a través del establecimiento de medidas contra la discriminación y acciones afirmativas positivas que permitan la integración social de las personas con discapacidad. Será prioridad de la Administración Pública adoptar medidas de acción afirmativa positiva para aquellas personas con discapacidad que sufren un grado mayor de discriminación, como son las mujeres, las personas con discapacidad con grado severo, las que viven en el área rural, o bien, no pueden representarse a sí mismas.
+Para efectos del párrafo anterior, la Administración Pública, de conformidad con su ámbito de competencia, impulsará el derecho a la igualdad de oportunidades de las personas con discapacidad, el pleno desarrollo, adelanto y empoderamiento de las mujeres, a través del establecimiento de medidas contra la discriminación y acciones afirmativas positivas que permitan la inclusión social de las personas con discapacidad. Será prioridad de la Administración Pública adoptar medidas de acción afirmativa positiva para aquellas personas con discapacidad que sufren un grado mayor de discriminación, como son las mujeres, las personas con discapacidad con grado severo, las que viven en el área rural, o bien, no pueden representarse a sí mismas.
+
+*Párrafo reformado DOF 29-04-2022*
 
 #### Artículo 5.
 
@@ -984,3 +986,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a seis de julio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforma el párrafo cuarto del artículo 4 de la Ley General para la Inclusión de las Personas con Discapacidad.
+
+*Publicado en el Diario Oficial de la Federación el 29 de abril de 2022*
+
+**Artículo Único.-** Se reforma el párrafo cuarto del artículo 4 de la Ley General para la Inclusión de las Personas con Discapacidad, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
