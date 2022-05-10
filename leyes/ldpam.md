@@ -3,12 +3,12 @@ title: Ley de los Derechos de las Personas Adultas Mayores
 abbreviation: LDPAM
 slug: ldpam
 published_dof: 2002-06-25
-last_reform_dof: 2022-03-30
+last_reform_dof: 2022-05-10
 articles: 52
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LDPAM.doc
-archived: https://web.archive.org/web/20220404202119/http://www.diputados.gob.mx/LeyesBiblio/doc/LDPAM.doc
-source_sha256: 90421ef29ddf8871fbc5c468e8540701fb37fc208234275894438ee51a4a3970
-retrieved: 2022-04-04
+archived: https://web.archive.org/web/20221006211302/https://www.diputados.gob.mx/LeyesBiblio/doc/LDPAM.doc
+source_sha256: d5f913242898198a4d11e0bd47872d97c04f4a6d98307c4ca89e004fdbf3b0be
+retrieved: 2022-10-06
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldpam.htm
 history_since: 2006-01-26
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-03-2022
+Última reforma publicada DOF 10-05-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -240,6 +240,10 @@ b. Los servicios y establecimientos de uso público deberán implementar medidas
 c. A contar con asientos preferentes en los establecimientos que prestan servicios al público y en los servicios de autotransporte de pasajeros.
 
 *Fracción adicionada DOF 26-01-2006*
+
+X. De la información, plural, oportuna y accesible, la cual será garantizada por el Estado.
+
+*Fracción adicionada DOF 10-05-2022*
 
 ## TÍTULO TERCERO · DE LOS DEBERES DEL ESTADO, LA SOCIEDAD Y LA FAMILIA
 
@@ -1234,3 +1238,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 23 de febrero de 2022.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción X al artículo 5o. de la Ley de los Derechos de las Personas Adultas Mayores.
+
+*Publicado en el Diario Oficial de la Federación el 10 de mayo de 2022*
+
+**Artículo Único.-** Se adiciona una fracción X al artículo 5o. de la Ley de los Derechos de las Personas Adultas Mayores, para quedar como sigue:
+
+…….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 29 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
