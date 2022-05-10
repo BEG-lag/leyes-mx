@@ -3,12 +3,11 @@ title: Ley de Disciplina Financiera de las Entidades Federativas y los Municipio
 abbreviation: LDFEFM
 slug: ldfefm
 published_dof: 2016-04-27
-last_reform_dof: 2018-01-30
+last_reform_dof: 2022-05-10
 articles: 65
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LDFEFM_300118.doc
-archived: https://web.archive.org/web/20190711031954/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LDFEFM_300118.doc
-source_sha256: 43e72eb6484833d5317c73a1a66479010a203a8afbddde8335e2e227029cf943
-retrieved: 2019-07-11
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LDFEFM.doc
+source_sha256: 3b7d36517a0444dcaeae65bf89838361745a83d2ec8575c4075d86cd1a1c0818
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldfefm.htm
 history_since: 2016-04-27
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 27 de abril de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-01-2018
+Última reforma publicada DOF 10-05-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -86,6 +85,10 @@ XII. Financiamiento Neto: la suma de las disposiciones realizadas de un Financia
 *Fracción reformada DOF 30-01-2018*
 
 XIII. Fuente de pago: los recursos utilizados por los Entes Públicos para el pago de cualquier Financiamiento u Obligación;
+
+XIII Bis. Gastos y costos relacionados con la contratación: aquellos que estén relacionados con la celebración del Financiamiento, que, de manera enunciativa mas no limitativa, son: comisiones de apertura, comisiones por disposición, comisiones por estructuración, costos por la contratación de calificadoras, de instrumentos derivados y garantías de pago, sin incluir honorarios por asesoría profesional, técnica, legal y financiera.
+
+*Fracción adicionada DOF 10-05-2022*
 
 XIV. Gasto corriente: las erogaciones que no tienen como contrapartida la creación de un activo, incluyendo, de manera enunciativa, el gasto en servicios personales, materiales y suministros, y los servicios generales, así como las transferencias, asignaciones, subsidios, donativos y apoyos;
 
@@ -396,6 +399,10 @@ Las autorizaciones a las que se hace mención en dichos artículos serán realiz
 #### Artículo 22.
 
 Los Entes Públicos no podrán contraer, directa o indirectamente, Financiamientos u Obligaciones con gobiernos de otras naciones, con sociedades o particulares extranjeros, ni cuando deban pagarse en moneda extranjera o fuera del territorio nacional. Asimismo, sólo podrán contraer Obligaciones o Financiamientos cuando se destinen a Inversiones públicas productivas y a Refinanciamiento o Reestructura, incluyendo los gastos y costos relacionados con la contratación de dichas Obligaciones y Financiamientos, así como las reservas que deban constituirse en relación con las mismas.
+
+Para efectos de lo anterior, los entes públicos, sólo podrán destinar hasta un 0.15 por ciento del monto de los Financiamientos para cubrir los Gastos y costos relacionados con la contratación.
+
+*Párrafo adicionado DOF 10-05-2022*
 
 Cuando las Obligaciones se deriven de esquemas de Asociaciones Público-Privadas, el destino podrá ser la contratación de servicios, cuyo componente de pago incluya la Inversión pública productiva realizada.
 
@@ -968,3 +975,21 @@ Para efectos del cuarto párrafo del artículo 14 de la Ley de Disciplina Financ
 Ciudad de México, a 13 de diciembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintinueve de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se adicionan diversas disposiciones de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
+
+*Publicado en el Diario Oficial de la Federación el 10 de mayo de 2022*
+
+**Artículo Único.-** Se adicionan los artículos 2, con una fracción XIII Bis; y, 22 con un segundo párrafo, recorriéndose los subsecuentes, de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Ejecutivo Federal, en un plazo de ciento ochenta días a partir de la entrada en vigor del presente Decreto, realizará las modificaciones reglamentarias necesarias para la observancia de lo dispuesto en el presente Decreto.
+
+Ciudad de México, a 5 de abril de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
