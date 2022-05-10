@@ -3,12 +3,12 @@ title: Ley de Premios, Estímulos y Recompensas Civiles
 abbreviation: LPERC
 slug: lperc
 published_dof: 1975-12-31
-last_reform_dof: 2022-03-29
-articles: 145
+last_reform_dof: 2022-05-10
+articles: 146
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LPERC.doc
-archived: https://web.archive.org/web/20220404202116/http://www.diputados.gob.mx/LeyesBiblio/doc/LPERC.doc
-source_sha256: 8e3adc26c9d44bfcc8960a18f7548c1b42abfcb3ec2ee83a07a93e71b4beb165
-retrieved: 2022-04-04
+archived: https://web.archive.org/web/20221104222740/https://www.diputados.gob.mx/LeyesBiblio/doc/LPERC.doc
+source_sha256: 829f7fc25147efae9d03f32c74fa6fd3f70fd1e99f8f123a529f37a1d23dc046
+retrieved: 2022-11-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lperc.htm
 history_since: 2006-06-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 29-03-2022
+Última reforma publicada DOF 10-05-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -73,9 +73,9 @@ I.- Condecoración Miguel Hidalgo;
 
 II.- Orden Mexicana del Aguila Azteca;
 
-II Bis. De Ciencias;
+II Bis.- De Ciencias, "José Mario Molina Pasquel y Henríquez";
 
-*Fracción adicionada DOF 17-12-2015*
+*Fracción adicionada DOF 17-12-2015. Reformada DOF 10-05-2022*
 
 III. De Artes y Literatura;
 
@@ -131,9 +131,9 @@ XIV.- De Derechos Humanos.
 
 *Fracción adicionada DOF 15-06-2004*
 
-XV.- De Preservación del Medio Ambiente.
+XV.- Al Mérito Ecológico;
 
-*Fracción adicionada DOF 15-06-2004*
+*Fracción adicionada DOF 15-06-2004. Reformada DOF 10-05-2022*
 
 XVI.- De Seguridad Pública.
 
@@ -441,13 +441,15 @@ A los diplomáticos extranjeros acreditados en México, sólo se les otorgará l
 
 *Artículo reformado DOF 01-06-2011*
 
-## CAPÍTULO VII · Premio Nacional de Ciencias
+## CAPÍTULO VII · Premio Nacional de Ciencias, "José Mario Molina Pasquel y Henríquez"
 
-*Denominación del Capítulo reformada DOF 17-12-2015*
+*Denominación del Capítulo reformada DOF 17-12-2015, 10-05-2022*
 
 ### Artículo 44.
 
-Habrá Premio Nacional de Ciencias en cada uno de los siguientes campos:
+Habrá Premio Nacional de Ciencias, "José Mario Molina Pasquel y Henríquez" en cada uno de los siguientes campos:
+
+*Párrafo reformado DOF 10-05-2022*
 
 I. Ciencias Físico-Matemáticas y Naturales, y
 
@@ -463,9 +465,9 @@ Merecerán estos premios quienes, por sus producciones o trabajos docentes de in
 
 ### Artículo 46.
 
-El premio se tramitará en la Secretaría de Educación Pública, cuyo titular presidirá el Consejo de Premiación. Este se integrará, además, con el Rector de la Universidad Nacional Autónoma de México, el de la Universidad Autónoma Metropolitana, los Directores Generales del Instituto Politécnico Nacional y del Consejo Nacional de Ciencia y Tecnología y por sendos representantes de la Asociación Nacional de Universidades e Institutos de Enseñanza Superior y del Colegio Nacional.
+El premio se tramitará en la Secretaría de Educación Pública, cuyo titular presidirá el Consejo de Premiación. Este se integrará, además, con el Rector de la Universidad Nacional Autónoma de México, el de la Universidad Autónoma Metropolitana, los Directores Generales del Instituto Politécnico Nacional y del Consejo Nacional de Ciencia y Tecnología y por sendos representantes de la Asociación Nacional de Universidades e Institutos de Enseñanza Superior y del Colegio Nacional y por los presidentes de las comisiones de Ciencia y Tecnología de las Cámaras del Congreso de la Unión.
 
-*Reforma DOF 17-12-2015: Derogó del artículo el entonces párrafo segundo (antes adicionado por DOF 27-12-1983)*
+*Artículo reformado DOF 27-12-1983, 17-12-2015, 10-05-2022*
 
 ### Artículo 47.
 
@@ -488,6 +490,10 @@ El Consejo integrará un Jurado por cada campo de premiación. A tal fin dará p
 ### Artículo 51.
 
 La convocatoria fijará plazos dentro de los cuales las instituciones y agrupaciones incluidas en la lista que prevé el artículo 49, podrán ampliar informaciones ante el Consejo.
+
+El premio se entregará el 7 de octubre de cada año.
+
+*Párrafo adicionado DOF 10-05-2022*
 
 ## CAPÍTULO VII BIS · Premio Nacional de Artes y Literatura
 
@@ -1159,19 +1165,37 @@ En casos excepcionales y cuando las circunstancias así lo ameriten, el Premio N
 
 *Artículo adicionado DOF 15-06-2004*
 
-## Capítulo XX · Premio Nacional de Preservación del Medio Ambiente
+## Capítulo XX · Premio al Mérito Ecológico
 
-*Capítulo adicionado DOF 15-06-2004*
+*Capítulo adicionado DOF 15-06-2004. Denominación reformada DOF 10-05-2022*
 
 ### Artículo 113.
 
-El Premio Nacional de Preservación del Medio Ambiente es el reconocimiento que el gobierno federal otorga a las personas, agrupaciones y comunidades, que se han destacado por su trabajo, empeño y dedicación en favor de la defensa, conservación y preservación del medio ambiente, así como del uso racional de los recursos naturales y de las acciones tendientes al desarrollo sustentable. El Premio Nacional de Preservación del Medio Ambiente consistirá en diploma, medalla y numerario.
+El Premio al Mérito Ecológico, es el reconocimiento nacional que el gobierno federal otorga a las personas, instituciones, organizaciones públicas y privadas y comunidades, que han realizado acciones, proyectos y/o programas ambientales trascendentes que contribuyen a la sustentabilidad en nuestro país. El Premio al Mérito Ecológico consistirá en un diploma, medalla y podrá adicionarse un numerario.
 
-*Artículo adicionado DOF 15-06-2004*
+*Artículo adicionado DOF 15-06-2004. Reformado DOF 10-05-2022*
 
 ### Artículo 114.
 
-El Premio Nacional de Preservación del Medio Ambiente se entregará en las siguientes categorías:
+El Premio al Mérito Ecológico, se entregará en las siguientes categorías:
+
+I.- Comunitaria;
+
+II.- Cultura y Comunicación Ambiental;
+
+III.- Educación Ambiental Formal;
+
+IV.- Educación Ambiental No Formal;
+
+V.- Individual, y
+
+VI.- Investigador.
+
+*Artículo adicionado DOF 15-06-2004. Reformado DOF 12-01-2006, 10-05-2022*
+
+### Artículo 114 Bis.
+
+Cada categoría del Premio al Mérito Ecológico podrá referirse a cualquiera de los siguientes temas:
 
 I.- Preservación y Calidad del Aire;
 
@@ -1181,29 +1205,21 @@ III.- Conservación y Uso del Suelo;
 
 IV.- Biodiversidad;
 
-V.- (Derogada).
+V.- Preservación;
 
-*Fracción derogada DOF 12-01-2006*
+VI.- Desarrollo Sustentable, y
 
-VI.- (Derogada).
+VII.- Reuso, Reutilización y Reciclaje.
 
-*Fracción derogada DOF 12-01-2006*
-
-VII.- Preservación;
-
-VIII.- Desarrollo Sustentable, y
-
-IX.- Reuso, Reutilización y Reciclaje.
-
-*Artículo adicionado DOF 15-06-2004*
+*Artículo adicionado DOF 10-05-2022*
 
 ### Artículo 115.
 
-Para la entrega del Premio Nacional de Preservación del Medio Ambiente, el Consejo de Premiación se integrará con un representante de la Secretaría de Medio Ambiente y Recursos Naturales, quien lo presidirá, un representante de la Secretaría de Educación Pública, un representante de la Secretaría de Economía, un representante de cada una de las Cámaras del Congreso de la Unión, que sean integrantes de las Comisiones competentes, un representante de la Comisión Nacional del Agua, un representante de la Procuraduría Federal de Protección al Ambiente y un representante del Instituto Nacional de Ecología, que realizará la función de Secretario Técnico del Consejo de Premiación.
+Para la entrega del Premio al Mérito Ecológico, el Consejo de Premiación se integrará por nueve miembros integrados por las personas titulares de la Secretaría de Medio Ambiente y Recursos Naturales, quien lo presidirá, un representante de cada una de las Cámaras del Congreso de la Unión, que sean integrantes de las Comisiones competentes, del Instituto Nacional de Ecología y Cambio Climático y de la Comisión Nacional del Agua y reconocidos representantes de cada una de las categorías que integran el Premio.
 
-La convocatoria para el otorgamiento de este premio, podrá considerar la participación de sociedades mercantiles o cooperativas, pero en ese caso el Premio no consistirá en numerario, sino que únicamente se integrará por la medalla y el diploma que acredite que le fue concedido el reconocimiento a que se hicieron merecedoras.
+El Premio al Mérito Ecológico será entregado de forma anual y preferentemente en la celebración del Día Mundial del Medio Ambiente.
 
-*Artículo adicionado DOF 15-06-2004*
+*Artículo adicionado DOF 15-06-2004. Reformado DOF 10-05-2022*
 
 ## Capítulo XXI · Premio Nacional de Seguridad Pública
 
@@ -1838,3 +1854,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 2 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Delgadillo García, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversos artículos de la Ley de Premios, Estímulos y Recompensas Civiles.
+
+*Publicado en el Diario Oficial de la Federación el 10 de mayo de 2022*
+
+**Artículo Único.-** Se reforman las fracciones II Bis y XV del artículo 6, así como la denominación de los Capítulos VII y XX y los artículos 44, 46, 113, 114 y 115; y se adiciona un segundo párrafo al artículo 51 y un artículo 114 Bis, a la Ley de Premios, Estímulos y Recompensas Civiles, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Los trámites para la entrega del Premio al Mérito Ecológico, del Premio Nacional de Preservación del Medio Ambiente y del Premio Nacional de Ciencias que se hayan iniciado antes de la entrada en vigor del presente Decreto continuarán su trámite conforme a las disposiciones jurídicas vigentes correspondientes al año que se curse.
+
+**Tercero.-** Quedan sin efectos los reglamentos, acuerdos y disposiciones de carácter general contrarias a este Decreto, en consecuencia, las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto aprobado a los ejecutores de gasto responsables, por lo que no se requerirán recursos adicionales y no se incrementará el presupuesto de éstas para el presente ejercicio fiscal ni posteriores.
+
+Ciudad de México, a 05 de abril de 2022.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Karen Michel González Márquez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
