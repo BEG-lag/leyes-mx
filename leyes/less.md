@@ -3,12 +3,12 @@ title: Ley de la Economía Social y Solidaria
 abbreviation: LESS
 slug: less
 published_dof: 2012-05-23
-last_reform_dof: 2019-04-12
+last_reform_dof: 2022-05-11
 articles: 58
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LESS_120419.doc
-archived: https://web.archive.org/web/20190711024115/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LESS_120419.doc
-source_sha256: f002935c83773918f8ea0d415417a8d302fa4f90104ec0e2c44ec2921b93a11e
-retrieved: 2019-07-11
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc
+archived: https://web.archive.org/web/20221006172217/https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc
+source_sha256: 5876a0b2dbdef173972eed7c01f6d21f667dcf9f74b79a7a93d87b75b44593d5
+retrieved: 2022-10-06
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/less.htm
 history_since: 2012-05-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 23 de mayo de 2012
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 12-04-2019
+Última reforma publicada DOF 11-05-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -505,15 +505,25 @@ X. Expedir su Reglamento Interno.
 
 El Consejo estará integrado por:
 
-I. Un Presidente que será el titular del Instituto;
+I. Una Presidencia que será la persona titular del Instituto;
 
-II. Un Secretario Ejecutivo que designará éste, y
+*Fracción reformada DOF 11-05-2022*
 
-III. Los consejeros invitados por el Instituto, que deberán ser personas reconocidas por sus aportaciones al Sector Social de la Economía, pudiendo ser representantes de organismos del sector, del ámbito académico, científico, profesional, empresarial, del poder legislativo y/o de organismos internacionales vinculados con el tema.
+II. Una Secretaría Ejecutiva que designará ésta, y
 
-El Presidente del Consejo será suplido en sus ausencias por el Secretario Ejecutivo.
+*Fracción reformada DOF 11-05-2022*
 
-La participación de los Consejeros será con carácter honorario.
+III. Las consejeras y los consejeros invitados por el Instituto, que deberán ser personas reconocidas por sus aportaciones al Sector Social de la Economía, pudiendo ser representantes de organismos del sector, del ámbito académico, científico, profesional, empresarial, del poder legislativo y/o de organismos internacionales vinculados con el tema. Dichas designaciones se realizarán garantizando el principio de paridad de género.
+
+*Fracción reformada DOF 11-05-2022*
+
+La persona titular de la Presidencia del Consejo será suplida en sus ausencias por la Secretaría Ejecutiva.
+
+*Párrafo reformado DOF 11-05-2022*
+
+La participación de las Consejeras y los Consejeros será con carácter honorario.
+
+*Párrafo reformado DOF 11-05-2022*
 
 Su temporalidad será definida en el Reglamento Interno del Consejo.
 
@@ -966,3 +976,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de febrero de 2019.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Lizeth Sánchez García, Secretaria.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 9 de abril de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Defensoría Pública, de la Ley General de Salud, de la Ley General de Cultura Física y Deporte, de la Ley General de Cambio Climático, de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente, de la Ley Orgánica del Seminario de Cultura Mexicana, de la Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos, de la Ley de la Comisión Federal de Electricidad, de la Ley de la Comisión Nacional Bancaria y de Valores, de la Ley que Crea la Agencia de Noticias del Estado Mexicano, de la Ley del Sistema Público de Radiodifusión del Estado Mexicano, de la Ley de Instituciones de Seguros y de Fianzas, de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo, de la Ley de la Industria Eléctrica, de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al Sector Social de la Economía, de la Ley de la Casa de Moneda de México, de la Ley de Concursos Mercantiles, de la Ley de Bioseguridad de Organismos Genéticamente Modificados, de la Ley de Aguas Nacionales, de la Ley de Asistencia Social, de la Ley General de Desarrollo Social, de la Ley Orgánica de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, de la Ley Federal de Variedades Vegetales, de la Ley Federal de Sanidad Vegetal, de la Ley Federal de Sanidad Animal, de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, de la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, de la Ley de Protección al Ahorro Bancario, de la Ley de los Institutos Nacionales de Salud, de la Ley de Ciencia y Tecnología, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 11 de mayo de 2022*
+
+**Artículo Décimo Quinto.** Se reforma el artículo 25, fracciones I, II y III, así como los párrafos segundo y tercero de Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al Sector Social de la Economía, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94, y 115; de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros, se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, está también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
