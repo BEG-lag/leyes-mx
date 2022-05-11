@@ -3,12 +3,12 @@ title: Ley de Instituciones de Seguros y de Fianzas
 abbreviation: LISF
 slug: lisf
 published_dof: 2013-04-04
-last_reform_dof: 2018-06-22
+last_reform_dof: 2022-05-11
 articles: 510
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISF_220618.doc
-archived: https://web.archive.org/web/20190711024351/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISF_220618.doc
-source_sha256: c69d7211e0ce05d4d43cacec4ad207d811e90b2b6283383a0876cd5da09df4e1
-retrieved: 2019-07-11
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc
+archived: https://web.archive.org/web/20221017163850/https://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc
+source_sha256: 949fa627a1ec08bc7746b28210cb0a58cb15fb4958db961f431bf9e2f196b8af
+retrieved: 2022-10-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lisf.htm
 history_since: 2013-04-04
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de abril de 2013
 
 TEXTO VIGENTE
 
-Ultima reforma publicada DOF 22-06-2018
+Ultima reforma publicada DOF 11-05-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -5241,25 +5241,31 @@ Las Delegaciones Regionales de la Comisión podrán realizar, dentro del área d
 
 ##### ARTÍCULO 368.
 
-La Junta de Gobierno de la Comisión estará integrada por el Presidente de la Comisión, quien lo será también de la Junta de Gobierno, tres vicepresidentes nombrados por éste, y nueve vocales conforme a lo siguiente:
+La Junta de Gobierno de la Comisión estará integrada por la persona titular de la Presidencia de la Comisión, quien lo será también de la Junta de Gobierno, tres vicepresidencias nombradas por ésta, garantizando el principio de paridad de género, y nueve vocalías conforme a lo siguiente:
 
-I. Cuatro vocales designados por la Secretaría;
+I. Cuatro vocalías designadas por la Secretaría;
 
-II. Un vocal designado por la Comisión Nacional Bancaria y de Valores;
+II. Una vocalía designada por la Comisión Nacional Bancaria y de Valores;
 
-III. Un vocal designado por la Comisión Nacional del Sistema de Ahorro para el Retiro;
+III. Una vocalía designada por la Comisión Nacional del Sistema de Ahorro para el Retiro;
 
-IV. Un vocal designado por el Banco de México, y
+IV. Una vocalía designada por el Banco de México, y
 
-V. Dos vocales independientes.
+V. Dos vocalías independientes.
 
-Por cada vocal propietario se nombrará un suplente, quien en todo caso deberá ser un funcionario con el rango inmediato inferior al del miembro propietario. Los vocales a que se refieren las fracciones I a IV de este artículo, deberán ocupar, cuando menos, el cargo de director general de la Administración Pública Federal o su equivalente. Los vocales independientes a que se refiere la fracción V de este precepto, así como sus suplentes, serán designados por la Secretaría y no podrán ser servidores públicos.
+*Párrafo con fracciones reformado DOF 11-05-2022*
+
+Por cada vocalía titular se nombrará una suplencia, quien en todo caso deberá ser una funcionaria o un funcionario con el rango inmediato inferior al de la persona titular. Las vocalías a que se refieren las fracciones I a IV de este artículo, deberán ocupar, cuando menos, un cargo de dirección general de la Administración Pública Federal o su equivalente. Las vocalías independientes a que se refiere la fracción V de este precepto, así como sus suplentes, serán designadas por la Secretaría y no podrán ser personas servidoras públicas. En la designación de las vocalías referidas en las fracciones I y V se garantizará el principio de paridad de género.
+
+*Párrafo reformado DOF 11-05-2022*
 
 Sin perjuicio de lo señalado en el último párrafo del artículo 371 de la presente Ley, no podrán fungir como vocales, propietarios o suplentes, de la Junta de Gobierno de la Comisión: las personas que ostenten un cargo, mandato, comisión o cualquier otro título jurídico otorgado por alguna Institución de Seguros, por una Institución de Fianzas o por una Sociedad Mutualista, así como por cualquiera otra de las personas o entidades sujetas a la inspección y vigilancia de la Comisión; o las personas que funjan como auditores externos o actuarios independientes que dictaminen sobre la situación y suficiencia de las reservas técnicas de alguna Institución o Sociedad Mutualista, o quienes actúen como expertos independientes que opinen sobre los modelos internos de una Institución.
 
 La Junta de Gobierno de la Comisión podrá constituir comités con fines específicos, los cuales se integrarán y funcionarán de conformidad con las normas que, en su caso, determine la propia Junta de Gobierno.
 
-La Junta de Gobierno de la Comisión, a propuesta del Presidente, nombrará un secretario y un prosecretario de actas, quienes deberán ser servidores públicos de la Comisión.
+La Junta de Gobierno de la Comisión, a propuesta de la persona titular de la Presidencia, nombrará una secretaría y una prosecretaría de actas, quienes deberán ser personas servidoras públicas de la Comisión.
+
+*Párrafo reformado DOF 11-05-2022*
 
 ##### ARTÍCULO 369.
 
@@ -7168,3 +7174,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 19 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinte de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Defensoría Pública, de la Ley General de Salud, de la Ley General de Cultura Física y Deporte, de la Ley General de Cambio Climático, de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente, de la Ley Orgánica del Seminario de Cultura Mexicana, de la Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos, de la Ley de la Comisión Federal de Electricidad, de la Ley de la Comisión Nacional Bancaria y de Valores, de la Ley que Crea la Agencia de Noticias del Estado Mexicano, de la Ley del Sistema Público de Radiodifusión del Estado Mexicano, de la Ley de Instituciones de Seguros y de Fianzas, de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo, de la Ley de la Industria Eléctrica, de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al Sector Social de la Economía, de la Ley de la Casa de Moneda de México, de la Ley de Concursos Mercantiles, de la Ley de Bioseguridad de Organismos Genéticamente Modificados, de la Ley de Aguas Nacionales, de la Ley de Asistencia Social, de la Ley General de Desarrollo Social, de la Ley Orgánica de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, de la Ley Federal de Variedades Vegetales, de la Ley Federal de Sanidad Vegetal, de la Ley Federal de Sanidad Animal, de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, de la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, de la Ley de Protección al Ahorro Bancario, de la Ley de los Institutos Nacionales de Salud, de la Ley de Ciencia y Tecnología, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 11 de mayo de 2022*
+
+**Artículo Décimo Segundo.** Se reforma el primer, segundo y quinto párrafos, así como las fracciones I, II, III, IV y V del artículo 368 de la Ley de Instituciones de Seguros y de Fianzas, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94, y 115; de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros, se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, está también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
