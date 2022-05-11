@@ -3,12 +3,12 @@ title: Ley Federal para la Administración y Enajenación de Bienes del Sector P
 abbreviation: LFAEBSP
 slug: lfaebsp
 published_dof: 2002-12-19
-last_reform_dof: 2021-09-14
+last_reform_dof: 2022-05-11
 articles: 100
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFAEBSP.doc
-archived: https://web.archive.org/web/20220404202124/http://www.diputados.gob.mx/LeyesBiblio/doc/LFAEBSP.doc
-source_sha256: 2a30ee681a90b28da5d6b6bdb15d66192b234bc0ea9d178d5e5171fbb6f0cb4c
-retrieved: 2022-04-04
+archived: https://web.archive.org/web/20221014084932/https://www.diputados.gob.mx/LeyesBiblio/doc/LFAEBSP.doc
+source_sha256: 338ed1ae6c03a35443d5798cb5ed3de8c1ad774556cfe1480f69b75280d5041f
+retrieved: 2022-10-14
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfaebsp.htm
 history_since: 2005-02-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 19 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 14-09-2021
+Última reforma publicada DOF 11-05-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1275,15 +1275,17 @@ Las personas servidoras públicas integrantes de la Junta de Gobierno designará
 
 *Párrafo reformado DOF 09-08-2019*
 
-La Junta de Gobierno contará con un Secretario Técnico y un Prosecretario. El Secretario Técnico, tendrá la representación de la misma para todos sus efectos legales, rendirá los informes previos y justificados en los juicios de amparo en que la propia Junta sea señalada como autoridad responsable.
+La Junta de Gobierno contará con una Secretaría Técnica y una Prosecretaría. La Secretaría Técnica, tendrá la representación de la misma para todos sus efectos legales, rendirá los informes previos y justificados en los juicios de amparo en que la propia Junta sea señalada como autoridad responsable.
+
+*Párrafo reformado DOF 11-05-2022*
 
 Las personas servidoras públicas a cargo de la Secretaría Técnica y la Prosecretaría de la Junta de Gobierno, asistirán indistintamente a las sesiones con voz, pero sin voto.
 
 *Párrafo reformado DOF 09-08-2019*
 
-La Junta de Gobierno se reunirá, de manera ordinaria, cuando menos cuatro veces al año, de acuerdo con el calendario que apruebe en la última sesión ordinaria del ejercicio anterior, pudiéndose además celebrar reuniones extraordinarias, conforme a lo previsto en el Estatuto Orgánico del Instituto. Sus reuniones podrán ser presenciales o mediante el auxilio de las tecnologías de la información y comunicación, conforme lo disponga el Estatuto Orgánico; serán válidas con la asistencia de por lo menos la mitad de sus miembros con la asistencia del Presidente. Las resoluciones se tomarán por mayoría de los votos, teniendo el Presidente voto de calidad para el caso de empate.
+La Junta de Gobierno se reunirá, de manera ordinaria, cuando menos cuatro veces al año, de acuerdo con el calendario que apruebe en la última sesión ordinaria del ejercicio anterior, pudiéndose además celebrar reuniones extraordinarias, conforme a lo previsto en el Estatuto Orgánico del Instituto. Sus reuniones podrán ser presenciales o mediante el auxilio de las tecnologías de la información y comunicación, conforme lo disponga el Estatuto Orgánico; serán válidas con la asistencia de por lo menos la mitad de sus miembros con la asistencia de la persona titular de la Presidencia. Las resoluciones se tomarán por mayoría de los votos, teniendo la Presidencia voto de calidad para el caso de empate.
 
-*Párrafo reformado DOF 23-02-2005, 09-08-2019*
+*Párrafo reformado DOF 23-02-2005, 09-08-2019, 11-05-2022*
 
 ##### Artículo 81.
 
@@ -1682,3 +1684,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 13 de septiembre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Brenda Espinoza López, Secretaria.- Sen. María Celeste Sánchez Sugía, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 14 de septiembre de 2021.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Defensoría Pública, de la Ley General de Salud, de la Ley General de Cultura Física y Deporte, de la Ley General de Cambio Climático, de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente, de la Ley Orgánica del Seminario de Cultura Mexicana, de la Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos, de la Ley de la Comisión Federal de Electricidad, de la Ley de la Comisión Nacional Bancaria y de Valores, de la Ley que Crea la Agencia de Noticias del Estado Mexicano, de la Ley del Sistema Público de Radiodifusión del Estado Mexicano, de la Ley de Instituciones de Seguros y de Fianzas, de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo, de la Ley de la Industria Eléctrica, de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al Sector Social de la Economía, de la Ley de la Casa de Moneda de México, de la Ley de Concursos Mercantiles, de la Ley de Bioseguridad de Organismos Genéticamente Modificados, de la Ley de Aguas Nacionales, de la Ley de Asistencia Social, de la Ley General de Desarrollo Social, de la Ley Orgánica de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, de la Ley Federal de Variedades Vegetales, de la Ley Federal de Sanidad Vegetal, de la Ley Federal de Sanidad Animal, de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, de la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, de la Ley de Protección al Ahorro Bancario, de la Ley de los Institutos Nacionales de Salud, de la Ley de Ciencia y Tecnología, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 11 de mayo de 2022*
+
+**Artículo Vigésimo Tercero.** Se reforman el tercer y quinto párrafos del artículo 80 de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94, y 115; de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros, se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, está también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
