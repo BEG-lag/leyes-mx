@@ -3,12 +3,12 @@ title: Ley del Sistema Público de Radiodifusión del Estado Mexicano
 abbreviation: LSPREM
 slug: lsprem
 published_dof: 2014-07-14
-last_reform_dof: 2021-05-20
+last_reform_dof: 2022-05-11
 articles: 32
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSPREM_200521.doc
-archived: https://web.archive.org/web/20210819152514/http://www.diputados.gob.mx/LeyesBiblio/doc/LSPREM_200521.doc
-source_sha256: 8976aa85b2a4b941be4ff0e35610b4d70061cc05fb495912ffdd1603a816897c
-retrieved: 2021-08-19
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSPREM.doc
+archived: https://web.archive.org/web/20221014081421/https://www.diputados.gob.mx/LeyesBiblio/doc/LSPREM.doc
+source_sha256: 88816b9061432ff2c23685b78deb7cae5d38db9547a57117e4ac837f54ebc9eb
+retrieved: 2022-10-14
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsprem.htm
 history_since: 2014-07-14
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 14 de julio de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 11-05-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -219,27 +219,29 @@ La Presidencia contará con la estructura administrativa que se establezca en el
 
 ### Artículo 14.
 
-La Junta de Gobierno se integrará por:
+La Junta de Gobierno se integrará conforme al principio de paridad de género por:
 
-a) El Presidente del Sistema;
+a) La persona que presida el Sistema;
 
-b) Un representante de la Secretaría de Gobernación;
+b) Una persona representante de la Secretaría de Gobernación;
 
-c) Un representante de la Secretaría de Educación Pública;
+c) Una persona representante de la Secretaría de Educación Pública;
 
-d) Un representante de la Secretaría de Salud, y
+d) Una persona representante de la Secretaría de Salud, y
 
-e) Tres representantes del Consejo Ciudadano.
+e) Tres personas representantes del Consejo Ciudadano.
 
-Los representantes del Ejecutivo Federal deberán tener nivel mínimo de Director General y sus respectivos suplentes el nivel jerárquico inmediato inferior, los cuales contarán con las mismas facultades que los propietarios en caso de ausencia de éstos.
+Las y los representantes del Ejecutivo Federal deberán tener nivel mínimo de Dirección General y las personas que las y los suplan el nivel jerárquico inmediato inferior, quienes contarán con las mismas facultades que sus propietarias o propietarios en caso de ausencia.
 
-Los integrantes designados por el Consejo Ciudadano durarán en su encargo cuatro años, pudiendo ser ratificados por otro período igual.
+Las y los integrantes designados por el Consejo Ciudadano durarán en su encargo cuatro años, con posibilidad de ratificación por otro período igual.
 
-La Presidencia de la Junta de Gobierno estará a cargo del Presidente del Sistema.
+La Presidencia de la Junta de Gobierno estará a cargo de quien presida el Sistema.
 
-La Junta de Gobierno adoptará sus decisiones por mayoría de votos de los integrantes presentes. El Presidente de la Junta tendrá voto de calidad en caso de empate.
+La Junta de Gobierno adoptará sus decisiones por mayoría de votos de sus integrantes presentes. La Presidencia de la Junta tendrá voto de calidad en caso de empate.
 
-Los integrantes de la Junta de Gobierno deberán excusarse de participar en la atención, tramitación o resolución de cualquier asunto de la competencia de dicho órgano colegiado, cuando exista algún interés personal, familiar o de negocios, incluyendo aquéllos en los que pueda resultar un beneficio para él, su cónyuge o parientes consanguíneos o por afinidad hasta el cuarto grado, o parientes civiles, o para terceros con los que tenga relaciones profesionales, laborales o de negocios, o para socios o sociedades de las que el servidor público o las personas antes referidas formen o hayan formado parte.
+Las y los integrantes de la Junta de Gobierno deberán excusarse de participar en la atención, tramitación o resolución de cualquier asunto de la competencia de dicho órgano colegiado, cuando exista algún interés personal, familiar o de negocios, incluyendo aquéllos en los que puedan recibir un beneficio personal, su cónyuge o parientes consanguíneos o por afinidad hasta el cuarto grado, o parientes civiles; o para terceros con los que tenga relaciones profesionales, laborales o de negocios, o para socios o sociedades de las que el servidor público o las personas antes referidas formen o hayan formado parte.
+
+*Artículo reformado DOF 11-05-2022*
 
 ### Artículo 15.
 
@@ -401,11 +403,13 @@ El Sistema contará con un Consejo Ciudadano con el objeto de asegurar su indepe
 
 ### Artículo 23.
 
-El Consejo Ciudadano se integrará por nueve consejeros que serán elegidos mediante una amplia consulta pública por el voto de dos terceras partes de los miembros presentes de la Cámara de Senadores o, en sus recesos, de la Comisión Permanente. Los consejeros desempeñarán su encargo de manera honorífica.
+El Consejo Ciudadano se integrará conforme al principio de paridad de género por nueve consejeras y consejeros elegidos mediante una amplia consulta pública por el voto de dos terceras partes de integrantes presentes del Senado de la República o, en sus recesos, de la Comisión Permanente. Este encargo tendrá el carácter de honorífico.
 
-El cargo de consejero será por cinco años.
+El cargo de consejera o consejero será por cinco años.
 
-Los consejeros desempeñarán su encargo en forma escalonada, por lo que anualmente serán sustituidos los dos de mayor antigüedad en el cargo, salvo que fuesen ratificados por el Senado para un segundo periodo.
+Las personas consejeras desempeñarán su encargo en forma escalonada, por lo que anualmente serán sustituidas las dos de mayor antigüedad en el cargo, salvo que fuesen ratificadas por el Senado para un segundo periodo.
+
+*Artículo reformado DOF 11-05-2022*
 
 ### Artículo 24.
 
@@ -453,13 +457,19 @@ X. Las demás que señalen las disposiciones aplicables.
 
 ### Artículo 26.
 
-Los miembros podrán ser substituidos de su cargo antes de la conclusión de su período, en los siguientes casos:
+Las personas que integren el Consejo Ciudadano podrán ser substituidas de su cargo antes de la conclusión de su período, en los siguientes casos:
+
+*Párrafo reformado DOF 11-05-2022*
 
 I. Dejar de asistir en forma injustificada a tres sesiones consecutivas o seis aisladas en un plazo de dos años;
 
 II. No cumplir o violentar los fines del Sistema, o
 
 III. Renunciar expresamente.
+
+En la sustitución se deberá aplicar el principio de paridad de género.
+
+*Párrafo adicionado DOF 11-05-2022*
 
 ### Artículo 27.
 
@@ -854,3 +864,23 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Defensoría Pública, de la Ley General de Salud, de la Ley General de Cultura Física y Deporte, de la Ley General de Cambio Climático, de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente, de la Ley Orgánica del Seminario de Cultura Mexicana, de la Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos, de la Ley de la Comisión Federal de Electricidad, de la Ley de la Comisión Nacional Bancaria y de Valores, de la Ley que Crea la Agencia de Noticias del Estado Mexicano, de la Ley del Sistema Público de Radiodifusión del Estado Mexicano, de la Ley de Instituciones de Seguros y de Fianzas, de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo, de la Ley de la Industria Eléctrica, de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al Sector Social de la Economía, de la Ley de la Casa de Moneda de México, de la Ley de Concursos Mercantiles, de la Ley de Bioseguridad de Organismos Genéticamente Modificados, de la Ley de Aguas Nacionales, de la Ley de Asistencia Social, de la Ley General de Desarrollo Social, de la Ley Orgánica de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, de la Ley Federal de Variedades Vegetales, de la Ley Federal de Sanidad Vegetal, de la Ley Federal de Sanidad Animal, de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, de la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, de la Ley de Protección al Ahorro Bancario, de la Ley de los Institutos Nacionales de Salud, de la Ley de Ciencia y Tecnología, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 11 de mayo de 2022*
+
+**Artículo Décimo Primero.** Se reforman los artículos 14; 23; se reforma el primer párrafo y se adiciona un segundo párrafo al artículo 26 de la Ley del Sistema Público de Radiodifusión del Estado Mexicano, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94, y 115; de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros, se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, está también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
