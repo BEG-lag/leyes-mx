@@ -3,12 +3,11 @@ title: Ley de Bioseguridad de Organismos Genéticamente Modificados
 abbreviation: LBOGM
 slug: lbogm
 published_dof: 2005-03-18
-last_reform_dof: 2020-11-06
+last_reform_dof: 2022-05-11
 articles: 124
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LBOGM_061120.doc
-archived: https://web.archive.org/web/20210422200250/http://www.diputados.gob.mx/LeyesBiblio/doc/LBOGM_061120.doc
-source_sha256: 96d9171d09e137782f5b012ca2ff1b9d590a17f0ea1b1e17a76438bc09820ac9
-retrieved: 2021-04-22
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LBOGM.doc
+source_sha256: 6f2483a158433b2b8fbad3462f082d3da3ca324f47c07f49fb2cfd968e6d2491
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lbogm.htm
 history_since: 2005-03-18
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 18 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 06-11-2020
+Última reforma publicada DOF 11-05-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -405,13 +404,17 @@ VI. La CIBIOGEM también contará con un Comité Técnico integrado por los coor
 
 ##### ARTÍCULO 20.
 
-Se crea el Consejo Consultivo Científico de la CIBIOGEM que fungirá como órgano de consulta obligatoria de la propia CIBIOGEM en aspectos técnicos y científicos en biotecnología moderna y bioseguridad de OGMs. Se integrará por un conjunto de expertos en diferentes disciplinas, provenientes de centros, instituciones de investigación, academias o sociedades científicas de reconocido prestigio, que ejercerán su función a título personal, con independencia de la institución, asociación o empresa de la que formen parte o en la que presten sus servicios. Dichos expertos manifestarán expresamente en carta compromiso, al momento de ser designados como integrantes del Consejo Consultivo Científico, no tener ningún conflicto de interés.
+Se crea el Consejo Consultivo Científico de la CIBIOGEM que fungirá como órgano de consulta obligatoria de la propia CIBIOGEM en aspectos técnicos y científicos en biotecnología moderna y bioseguridad de OGMs. Se integrará por un conjunto de personas expertas en diferentes disciplinas, provenientes de centros, instituciones de investigación, academias o sociedades científicas de reconocido prestigio, que ejercerán su función a título personal, con independencia de la institución, asociación o empresa de la que formen parte o en la que presten sus servicios. Dichas personas expertas manifestarán expresamente en carta compromiso, al momento de ser designadas como integrantes del Consejo Consultivo Científico, no tener ningún conflicto de interés.
 
-La selección de los integrantes del Consejo Consultivo Científico se realizará mediante convocatoria pública que emitan conjuntamente el CONACyT y el Foro Consultivo Científico y Tecnológico previsto en la Ley de Ciencia y Tecnología. Entre las funciones del Consejo Consultivo se preverá la formulación de protocolos de investigación, análisis y metodologías y dictámenes técnicos, que podrán ser remunerados. Las funciones específicas del Consejo Consultivo y los mecanismos para que la renovación de sus miembros sea progresiva y escalonada, se establecerán en las disposiciones reglamentarias que deriven de esta Ley. Los dictámenes técnicos que emita el Consejo Consultivo Científico deberán ser considerados por la CIBIOGEM en las decisiones que adopte.
+La selección de las personas integrantes del Consejo Consultivo Científico se realizará mediante convocatoria pública que emitan conjuntamente el CONACyT y el Foro Consultivo Científico y Tecnológico previsto en la Ley de Ciencia y Tecnología, garantizando el principio de paridad de género. Entre las funciones del Consejo Consultivo se preverá la formulación de protocolos de investigación, análisis y metodologías y dictámenes técnicos, que podrán ser remunerados. Las funciones específicas del Consejo Consultivo y los mecanismos para que la renovación de sus integrantes sea progresiva y escalonada, se establecerán en las disposiciones reglamentarias que deriven de esta Ley. Los dictámenes técnicos que emita el Consejo Consultivo Científico deberán ser considerados por la CIBIOGEM en las decisiones que adopte.
+
+*Artículo reformado DOF 11-05-2022*
 
 ##### ARTÍCULO 21.
 
-Se crea el Consejo Consultivo Mixto de la CIBIOGEM que fungirá como órgano auxiliar de consulta y opinión de la propia CIBIOGEM. Se integrará por representantes de asociaciones, cámaras o empresas de los sectores privado, social y productivo. Su función fundamental será conocer y opinar sobre aspectos sociales, económicos, y otros aspectos relativos a las políticas regulatorias y de fomento, así como sobre las prioridades en la normalización y el mejoramiento de trámites y procedimientos en materia de bioseguridad de los OGMs. Las funciones específicas del Consejo Consultivo Mixto y los mecanismos para la incorporación de sus integrantes serán establecidas por la CIBIOGEM.
+Se crea el Consejo Consultivo Mixto de la CIBIOGEM que fungirá como órgano auxiliar de consulta y opinión de la propia CIBIOGEM. Se integrará garantizando el principio de paridad de género, por representantes de asociaciones, cámaras o empresas de los sectores privado, social y productivo. Su función fundamental será conocer y opinar sobre aspectos sociales, económicos, y otros aspectos relativos a las políticas regulatorias y de fomento, así como sobre las prioridades en la normalización y el mejoramiento de trámites y procedimientos en materia de bioseguridad de los OGMs. Las funciones específicas del Consejo Consultivo Mixto y los mecanismos para la incorporación de sus integrantes serán establecidas por la CIBIOGEM.
+
+*Artículo reformado DOF 11-05-2022*
 
 ##### ARTÍCULO 22.
 
@@ -1516,3 +1519,23 @@ Los remanentes de recursos de este Fideicomiso se deberán concentrar a más tar
 Ciudad de México, a 20 de octubre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. María Guadalupe Díaz Avilez, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 4 de noviembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Defensoría Pública, de la Ley General de Salud, de la Ley General de Cultura Física y Deporte, de la Ley General de Cambio Climático, de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente, de la Ley Orgánica del Seminario de Cultura Mexicana, de la Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos, de la Ley de la Comisión Federal de Electricidad, de la Ley de la Comisión Nacional Bancaria y de Valores, de la Ley que Crea la Agencia de Noticias del Estado Mexicano, de la Ley del Sistema Público de Radiodifusión del Estado Mexicano, de la Ley de Instituciones de Seguros y de Fianzas, de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo, de la Ley de la Industria Eléctrica, de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al Sector Social de la Economía, de la Ley de la Casa de Moneda de México, de la Ley de Concursos Mercantiles, de la Ley de Bioseguridad de Organismos Genéticamente Modificados, de la Ley de Aguas Nacionales, de la Ley de Asistencia Social, de la Ley General de Desarrollo Social, de la Ley Orgánica de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, de la Ley Federal de Variedades Vegetales, de la Ley Federal de Sanidad Vegetal, de la Ley Federal de Sanidad Animal, de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, de la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, de la Ley de Protección al Ahorro Bancario, de la Ley de los Institutos Nacionales de Salud, de la Ley de Ciencia y Tecnología, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 11 de mayo de 2022*
+
+**Artículo Décimo Octavo.** Se reforman los artículos 20 y 21 de la Ley de Bioseguridad de Organismos Genéticamente Modificados, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94, y 115; de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros, se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, está también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
