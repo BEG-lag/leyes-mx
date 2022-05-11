@@ -3,12 +3,12 @@ title: Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarro
 abbreviation: LFMPED
 slug: lfmped
 published_dof: 2014-08-11
-last_reform_dof: 2020-11-06
+last_reform_dof: 2022-05-11
 articles: 25
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFMPED_061120.doc
-archived: https://web.archive.org/web/20210422200505/http://www.diputados.gob.mx/LeyesBiblio/doc/LFMPED_061120.doc
-source_sha256: 7a9c82613969bea9669cc61187d6a4efa6f96891358c868b7ae88f69e01f4ee0
-retrieved: 2021-04-22
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFMPED.doc
+archived: https://web.archive.org/web/20220818015058/https://www.diputados.gob.mx/LeyesBiblio/doc/LFMPED.doc
+source_sha256: 3850a9df36adf425091693af1f8e4a97d4891c00b4c6baafbd5ba0da320d8a48
+retrieved: 2022-08-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfmped.htm
 history_since: 2014-08-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de agosto de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 06-11-2020
+Última reforma publicada DOF 11-05-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -85,11 +85,17 @@ El fideicomitente no podrá, bajo ninguna circunstancia, disminuir el patrimonio
 
 El Comité del Fondo Mexicano del Petróleo estará integrado por tres representantes del Estado y cuatro miembros independientes.
 
-Los miembros representantes del Estado serán los titulares de la Secretaría de Hacienda y Crédito Público, quien presidirá el Comité, y de la Secretaría de Energía, así como el Gobernador del Banco de México. Los cuatro miembros independientes serán nombrados en los términos del artículo 9 de esta Ley.
+Las personas integrantes representantes del Estado serán las titulares de la Secretaría de Hacienda y Crédito Público, quien presidirá el Comité, y de la Secretaría de Energía, así como quien ejerza la Gubernatura del Banco de México. Las cuatro personas integrantes independientes serán nombradas en los términos del artículo 9 de esta Ley, y en su nombramiento se garantizará el principio de paridad de género.
 
-Los miembros representantes del Estado podrán designar suplentes para asistir a las sesiones del Comité, quienes deberán tener nivel de subsecretario, tratándose de los titulares de las secretarías citadas, o de subgobernador tratándose del Gobernador del Banco de México. Los miembros independientes no podrán designar suplentes bajo ninguna circunstancia.
+*Párrafo reformado DOF 11-05-2022*
 
-El Comité designará un Secretario y un Prosecretario, debiendo recaer tales nombramientos en servidores públicos del Banco de México.
+Las personas integrantes representantes del Estado podrán designar suplentes para asistir a las sesiones del Comité, quienes deberán tener nivel de subsecretaría, tratándose de las personas titulares de las secretarías citadas, o de subgubernatura tratándose de la Gubernatura del Banco de México. Las personas integrantes independientes no podrán designar suplencias bajo ninguna circunstancia.
+
+*Párrafo reformado DOF 11-05-2022*
+
+El Comité designará una Secretaría y una Prosecretaría, debiendo recaer tales nombramientos en servidoras y servidores públicos del Banco de México.
+
+*Párrafo reformado DOF 11-05-2022*
 
 ### Artículo 7.
 
@@ -490,3 +496,23 @@ Los remanentes de recursos de este Fideicomiso se deberán concentrar a más tar
 Ciudad de México, a 20 de octubre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. María Guadalupe Díaz Avilez, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 4 de noviembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Defensoría Pública, de la Ley General de Salud, de la Ley General de Cultura Física y Deporte, de la Ley General de Cambio Climático, de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente, de la Ley Orgánica del Seminario de Cultura Mexicana, de la Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos, de la Ley de la Comisión Federal de Electricidad, de la Ley de la Comisión Nacional Bancaria y de Valores, de la Ley que Crea la Agencia de Noticias del Estado Mexicano, de la Ley del Sistema Público de Radiodifusión del Estado Mexicano, de la Ley de Instituciones de Seguros y de Fianzas, de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo, de la Ley de la Industria Eléctrica, de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al Sector Social de la Economía, de la Ley de la Casa de Moneda de México, de la Ley de Concursos Mercantiles, de la Ley de Bioseguridad de Organismos Genéticamente Modificados, de la Ley de Aguas Nacionales, de la Ley de Asistencia Social, de la Ley General de Desarrollo Social, de la Ley Orgánica de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, de la Ley Federal de Variedades Vegetales, de la Ley Federal de Sanidad Vegetal, de la Ley Federal de Sanidad Animal, de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, de la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, de la Ley de Protección al Ahorro Bancario, de la Ley de los Institutos Nacionales de Salud, de la Ley de Ciencia y Tecnología, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 11 de mayo de 2022*
+
+**Artículo Décimo Tercero.** Se reforma el segundo, tercer y cuarto párrafos del artículo 6 de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94, y 115; de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros, se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, está también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
