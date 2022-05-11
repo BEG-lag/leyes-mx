@@ -3,12 +3,11 @@ title: Ley de los Institutos Nacionales de Salud
 abbreviation: LINS
 slug: lins
 published_dof: 2000-05-26
-last_reform_dof: 2019-11-29
+last_reform_dof: 2022-05-11
 articles: 60
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/51_291119.doc
-archived: https://web.archive.org/web/20191221223131/http://www.diputados.gob.mx:80/LeyesBiblio/doc/51_291119.doc
-source_sha256: bb8386cc6cb3dc11bc78fb25a3232e1d187c4350fb1271392f49fb4fdb01f36d
-retrieved: 2019-12-21
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LINS.doc
+source_sha256: 6f7d9380b1370fb43d24f0a61a0fbf5897ef60d4aaa9441cf8694feccf16f919
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lins.htm
 history_since: 2006-06-22
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de mayo de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 29-11-2019
+Última reforma publicada DOF 11-05-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -249,11 +248,13 @@ La administración de cada uno de los Institutos Nacionales de Salud estará a c
 
 #### ARTÍCULO 15.
 
-Las juntas de gobierno de cada uno de los Institutos Nacionales de Salud se integrarán por el Secretario de Salud, quien las presidirá; por el servidor público de la Secretaría que tenga a su cargo la coordinación sectorial de estos organismos descentralizados; por un representante de la Secretaría de Hacienda y Crédito Público; otro del patronato del Instituto, y otro que, a invitación del Presidente de la Junta, designe una institución del sector educativo vinculado con la investigación, así como por cuatro vocales, designados por el Secretario de Salud, quienes serán personas ajenas laboralmente al Instituto y de reconocida calidad moral, méritos, prestigio y experiencia en su campo de especialidad. Estos últimos durarán en su cargo cuatro años y podrán ser ratificados por una sola ocasión.
+Las juntas de gobierno de cada uno de los Institutos Nacionales de Salud se integrarán conforme al principio de paridad de género, por la persona titular de la Secretaría de Salud, quien las presidirá; por la servidora o el servidor público de la Secretaría que tenga a su cargo la coordinación sectorial de estos organismos descentralizados; por una persona representante de la Secretaría de Hacienda y Crédito Público; otra persona representante del patronato del Instituto, y otra persona que, a invitación de la Presidencia de la Junta, designe una institución del sector educativo vinculado con la investigación, así como por cuatro vocales, designadas por la persona titular de la Secretaría de Salud, quienes serán personas ajenas laboralmente al Instituto y de reconocida calidad moral, méritos, prestigio y experiencia en su campo de especialidad. Estas últimas durarán en su cargo cuatro años y se podrán ratificar por una sola ocasión.
 
-El presidente de cada una de las juntas de gobierno será suplido en sus ausencias por el servidor público de la Secretaría que tenga a su cargo la coordinación sectorial de los Institutos Nacionales de Salud. Los demás integrantes de las juntas de gobierno designarán a sus respectivos suplentes.
+La persona que presida cada una de las juntas de gobierno será suplida en sus ausencias por la servidora o servidor público de la Secretaría que tenga a su cargo la coordinación sectorial de los Institutos Nacionales de Salud. Las demás personas integrantes de las juntas de gobierno designarán a quien los supla respectivamente.
 
-Las juntas de gobierno contarán con un secretario y un prosecretario.
+Las juntas de gobierno contarán con una Secretaría y una Prosecretaría.
+
+*Artículo reformado DOF 11-05-2022*
 
 #### ARTÍCULO 16.
 
@@ -267,7 +268,9 @@ III. Establecer los lineamientos para la aplicación de los recursos autogenerad
 
 IV. Autorizar el uso oneroso de espacios en las áreas e instalaciones del Instituto de que se trate, que no sean de uso hospitalario.
 
-V. Aprobar y modificar la estructura básica de la entidad de acuerdo con el monto total autorizado de su presupuesto de servicios personales, así como definir los lineamientos y normas para conformar la estructura ocupacional y salarial, las conversiones de plazas y renivelaciones de puestos y categorías;
+V. Aprobar y modificar la estructura básica de la entidad de acuerdo con el monto total autorizado de su presupuesto de servicios personales, así como definir los lineamientos y normas para conformar la estructura ocupacional y salarial, las conversiones de plazas y renivelaciones de puestos y categorías, en donde deberá de integrarse el principio de paridad de género.
+
+*Fracción reformada DOF 11-05-2022*
 
 VI. Establecer el sistema de profesionalización del personal del Instituto de que se trate, con criterios orientados a la estabilidad y desarrollo del personal en la especialidad respectiva, para lo cual se considerarán los recursos previstos en el presupuesto;
 
@@ -894,3 +897,23 @@ El Instituto de Salud para el Bienestar deberá actualizar, como parte del anál
 Ciudad de México, a 14 de noviembre de 2019.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Maribel Martínez Ruiz, Secretaria.- Sen. Primo Dothé Mata, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 28 de noviembre de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Defensoría Pública, de la Ley General de Salud, de la Ley General de Cultura Física y Deporte, de la Ley General de Cambio Climático, de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente, de la Ley Orgánica del Seminario de Cultura Mexicana, de la Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos, de la Ley de la Comisión Federal de Electricidad, de la Ley de la Comisión Nacional Bancaria y de Valores, de la Ley que Crea la Agencia de Noticias del Estado Mexicano, de la Ley del Sistema Público de Radiodifusión del Estado Mexicano, de la Ley de Instituciones de Seguros y de Fianzas, de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo, de la Ley de la Industria Eléctrica, de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al Sector Social de la Economía, de la Ley de la Casa de Moneda de México, de la Ley de Concursos Mercantiles, de la Ley de Bioseguridad de Organismos Genéticamente Modificados, de la Ley de Aguas Nacionales, de la Ley de Asistencia Social, de la Ley General de Desarrollo Social, de la Ley Orgánica de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, de la Ley Federal de Variedades Vegetales, de la Ley Federal de Sanidad Vegetal, de la Ley Federal de Sanidad Animal, de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, de la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, de la Ley de Protección al Ahorro Bancario, de la Ley de los Institutos Nacionales de Salud, de la Ley de Ciencia y Tecnología, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 11 de mayo de 2022*
+
+**Artículo Trigésimo.** Se reforman los artículos 15 y 16, fracción V de la Ley de los Institutos Nacionales de Salud, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94, y 115; de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros, se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, está también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
