@@ -3,12 +3,11 @@ title: Ley Orgánica de la Procuraduría de la Defensa del Contribuyente
 abbreviation: LOPDC
 slug: lopdc
 published_dof: 2006-09-04
-last_reform_dof: 2009-09-07
+last_reform_dof: 2022-05-11
 articles: 28
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOPDC.doc
-archived: https://web.archive.org/web/20181105070259/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LOPDC.doc
-source_sha256: 4f2fdab880c2dbc96e22b35ce58d1126c50400c034295b697f05e568c4f4a0dc
-retrieved: 2018-11-05
+source_sha256: 01d18aea162f399a58994838d07690f31294e139730b5843af9567a0761b8758
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lopdc.htm
 history_since: 2006-09-04
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de septiembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-09-2009
+Última reforma publicada DOF 11-05-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -155,13 +154,17 @@ VI. Ser de reconocida competencia profesional y honorabilidad.
 
 ### Artículo 8.
 
-El Procurador de la Defensa del Contribuyente está obligado a:
+La persona titular de la Procuraduría de la Defensa del Contribuyente está obligada a:
+
+*Párrafo reformado DOF 11-05-2022*
 
 I. Velar por el cumplimiento de las funciones de la Procuraduría;
 
 II. Ejercer con probidad los recursos presupuestales que se le asignen;
 
-III. Determinar los nombramientos de los asesores;
+III. Determinar los nombramientos de las personas que prestarán sus servicios de asesoría;
+
+*Fracción reformada DOF 11-05-2022*
 
 IV. Elaborar y presentar al Órgano de Gobierno, para su aprobación, el proyecto de presupuesto de la Procuraduría. Dicha aprobación estará sujeta a las reglas que para el efecto se establezcan en el Estatuto Orgánico;
 
@@ -185,15 +188,19 @@ Las funciones establecidas en las fracciones IV, VI, VII, IX y X, son indelegabl
 
 ### Artículo 9.
 
-La designación del Procurador de la Defensa del Contribuyente, será realizada por el Senado de la República o, en su caso, por la Comisión Permanente del Congreso de la Unión, de entre la terna que someta a su consideración el Presidente de la República.
+La designación de la persona titular de la Procuraduría de la Defensa del Contribuyente, será realizada por el Senado de la República o, en su caso, por la Comisión Permanente del Congreso de la Unión, de entre la terna que someta a su consideración la persona titular de la Presidencia de la República.
 
-El Procurador de la Defensa del Contribuyente durará en su encargo cuatro años y podrá ser ratificado para un segundo período. Podrá ser destituido y sujeto a responsabilidad por las causas y conforme a las disposiciones aplicables de la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos, sin perjuicio de la responsabilidad penal en que pudiere incurrir.
+La persona titular de la Procuraduría de la Defensa del Contribuyente durará en su encargo cuatro años y podrá ser ratificada para un segundo período. Podrá ser destituida y sujeta a responsabilidad por las causas y conforme a las disposiciones aplicables de la Ley General de Responsabilidades Administrativas, sin perjuicio de la responsabilidad penal en que pudiere incurrir.
 
-El Procurador de la Defensa del Contribuyente, durante el ejercicio de su encargo, no podrá desempeñar ningún otro cargo público, de elección popular, empleo o comisión, salvo que se trate de actividades estrictamente académicas.
+La persona titular de la Procuraduría de la Defensa del Contribuyente, durante el ejercicio de su encargo, no podrá desempeñar ningún otro cargo público, de elección popular, empleo o comisión, salvo que se trate de actividades estrictamente académicas.
+
+*Artículo reformado DOF 11-05-2022*
 
 ### Artículo 10.
 
-Los asesores jurídicos deberán reunir para su nombramiento, los mismos requisitos que el Procurador, exceptuando las fracciones III y IV del artículo 7, ya que será necesario que cuenten con experiencia acreditada en materia fiscal por un período continuo de dos años inmediato anterior a su nombramiento.
+Las y los asesores jurídicos deberán reunir para su nombramiento, los mismos requisitos que la persona titular de la Procuraduría de la Defensa del Contribuyente, exceptuando las fracciones III y IV del artículo 7, ya que será necesario que cuenten con experiencia acreditada en materia fiscal por un período continuo de dos años inmediato anterior a su nombramiento, en la selección se deberá garantizar el principio de paridad de género.
+
+*Artículo reformado DOF 11-05-2022*
 
 ### Artículo 11.
 
@@ -209,29 +216,27 @@ IV.- Las demás que resulten de la naturaleza de su función, de la disposición
 
 ### Artículo 12.
 
-El Órgano de Gobierno de la Procuraduría es un cuerpo colegiado que se integra de la siguiente manera:
+El Órgano de Gobierno de la Procuraduría es un cuerpo colegiado integrado, procurando observar el principio de paridad, por:
 
-I.- El Procurador de la Defensa del Contribuyente, quien tendrá voto de calidad en caso de empate en las decisiones del Órgano de Gobierno, y
+I.- La persona titular de la Procuraduría de la Defensa del Contribuyente, quien tendrá voto de calidad en caso de empate en las decisiones del Órgano de Gobierno, y
 
-II.- Seis consejeros independientes, los cuales serán designados por el titular del Ejecutivo Federal.
+II.- Seis personas que fungirán como consejeras o consejeros independientes, quienes serán designadas por la persona titular del Ejecutivo Federal.
 
-*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 16-05-2008. Reformada DOF 07-09-2009*
+La persona titular de la Presidencia de la República preservará un adecuado equilibrio al designar a dichas consejeras y consejeros, tomando en cuenta a las representaciones de las principales universidades del país, a las representaciones de asociaciones profesionales, así como a las principales cámaras empresariales, observando en todo momento el principio de paridad de género. Estos nombramientos deberán recaer en personas que cuenten con amplia experiencia en la materia tributaria y quienes por sus conocimientos, honorabilidad, prestigio profesional y experiencia sean ampliamente reconocidos y puedan contribuir a mejorar las funciones de la Procuraduría.
 
-El Presidente de la República preservará un adecuado equilibrio al designar a dichos consejeros, tomando en cuenta a los representantes de las principales universidades del país, a los representantes de asociaciones profesionales, así como a las principales cámaras empresariales. Estos nombramientos deberán recaer en personas que cuenten con amplia experiencia en la materia tributaria y quienes por sus conocimientos, honorabilidad, prestigio profesional y experiencia sean ampliamente reconocidos y puedan constituir a mejorar las funciones de la Procuraduría.
+Al aceptar el cargo cada consejera o consejero independiente deberá suscribir un documento donde declare, bajo protesta de decir verdad, que no tiene impedimento alguno para desempeñarse como consejera o consejero, así como aceptar los derechos y obligaciones derivados del mismo.
 
-*Párrafo reformado DOF 07-09-2009*
+Las personas que funjan como consejeras y consejeros independientes deberán cumplir para su nombramiento, los mismos requisitos que quien encabece la Procuraduría, exceptuando lo dispuesto en la fracción III del artículo 7.
 
-Al aceptar el cargo cada consejero independiente deberá suscribir un documento donde declare, bajo protesta de decir verdad, que no tiene impedimento alguno para desempeñarse como consejero, así como aceptar los derechos y obligaciones derivados de tal cargo.
+Cada persona que funja como consejera o consejero independiente tendrá una suplencia. Esa suplencia se designará junto con el nombramiento de la consejería independiente de que se trate y deberá ser del mismo género para mantener el principio de paridad. El cargo de consejera o consejero es honorífico y durará en su encargo hasta cuatro años.
 
-Los consejeros independientes deberán cumplir para su nombramiento, los mismos requisitos que el Procurador, exceptuando lo dispuesto en la fracción III del artículo 7.
+El Órgano de Gobierno sesionará de manera ordinaria, cuando menos, una vez cada tres meses y extraordinariamente cuando sea necesario. En ambos casos, se requiere un quórum de mayoría simple de sus integrantes para su funcionamiento, y las resoluciones que adopten para su validez serán tomadas por la mitad más uno de sus integrantes presentes con derecho a voto.
 
-Cada Consejero Independiente tendrá un suplente. El suplente se designará junto con el nombramiento del consejero independiente de que se trate. El cargo de consejero es honorífico y durará en su encargo hasta cuatro años.
+Todas las personas integrantes del Órgano de Gobierno tienen derecho de voz y voto.
 
-El Órgano de Gobierno sesionará de manera ordinaria, cuando menos, una vez cada tres meses y extraordinariamente cuando sea necesario. En ambos casos, se requiere un quórum de mayoría simple de sus integrantes para su funcionamiento, y las resoluciones que adopten para su validez serán tomadas por la mitad más uno de los consejeros presentes con derecho a voto.
+Las sesiones del Órgano de Gobierno serán convocadas por la persona titular de la Procuraduría, o mediante solicitud formulada por cuando menos tres de sus integrantes. Las reglas para el debido funcionamiento del Órgano de Gobierno se establecerán en el Estatuto Orgánico.
 
-Todos los miembros del Órgano de Gobierno tienen derecho de voz y voto.
-
-Las sesiones del Órgano de Gobierno serán convocadas por el Procurador, o mediante solicitud que formulen a éste cuando menos tres de sus miembros. Las demás reglas para el debido funcionamiento del Órgano de Gobierno se establecerán en el Estatuto Orgánico.
+*Artículo parcialmente declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 16-05-2008. Reformado DOF 07-09-2009, 11-05-2022*
 
 ### Artículo 13.
 
@@ -508,3 +513,23 @@ El Presidente, Ministro Guillermo I. Ortíz Mayagoitia.- Rúbrica.- El Ponente, 
 México, D. F., a 14 de abril de 2009.- Sen. Gustavo E. Madero Muñoz, Presidente.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Claudia S. Corichi Garcia, Secretaria.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinte de agosto de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Defensoría Pública, de la Ley General de Salud, de la Ley General de Cultura Física y Deporte, de la Ley General de Cambio Climático, de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente, de la Ley Orgánica del Seminario de Cultura Mexicana, de la Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos, de la Ley de la Comisión Federal de Electricidad, de la Ley de la Comisión Nacional Bancaria y de Valores, de la Ley que Crea la Agencia de Noticias del Estado Mexicano, de la Ley del Sistema Público de Radiodifusión del Estado Mexicano, de la Ley de Instituciones de Seguros y de Fianzas, de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo, de la Ley de la Industria Eléctrica, de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al Sector Social de la Economía, de la Ley de la Casa de Moneda de México, de la Ley de Concursos Mercantiles, de la Ley de Bioseguridad de Organismos Genéticamente Modificados, de la Ley de Aguas Nacionales, de la Ley de Asistencia Social, de la Ley General de Desarrollo Social, de la Ley Orgánica de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, de la Ley Federal de Variedades Vegetales, de la Ley Federal de Sanidad Vegetal, de la Ley Federal de Sanidad Animal, de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, de la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, de la Ley de Protección al Ahorro Bancario, de la Ley de los Institutos Nacionales de Salud, de la Ley de Ciencia y Tecnología, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 11 de mayo de 2022*
+
+**Artículo Quinto.** Se reforman los artículos 8, primer párrafo y fracción III; 9; 10 y 12 de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94, y 115; de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros, se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, está también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
