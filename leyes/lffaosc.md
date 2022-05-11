@@ -3,12 +3,12 @@ title: Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de
 abbreviation: LFFAOSC
 slug: lffaosc
 published_dof: 2004-02-09
-last_reform_dof: 2018-04-24
+last_reform_dof: 2022-05-11
 articles: 32
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/266_240418.doc
-archived: https://web.archive.org/web/20181105064509/http://www.diputados.gob.mx:80/LeyesBiblio/doc/266_240418.doc
-source_sha256: 2f0094cd6f7cd130aa8a8d48c667cdf1a2a2c93d3b0c8a3a6c923204fe23bf6b
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFFAOSC.doc
+archived: https://web.archive.org/web/20220617232211/http://www.diputados.gob.mx/LeyesBiblio/doc/LFFAOSC.doc
+source_sha256: 4b03e888d396a2d252624c562e709c5697276edc5a0d5ed99f245d8c3a86b43a
+retrieved: 2022-06-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lffaosc.htm
 history_since: 2004-02-09
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de febrero de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 24-04-2018
+Última reforma publicada DOF 11-05-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -403,17 +403,25 @@ El Consejo concurrirá anualmente con la Comisión para realizar una evaluación
 
 El Consejo estará integrado de la siguiente forma:
 
-I. Un servidor público que designe la Comisión, quien lo presidirá;
+I. Una servidora o un servidor público que designe la Comisión, quien lo presidirá;
 
-II. Nueve representantes de organizaciones, cuya presencia en el Consejo será por tres años, renovándose por tercios cada año. La Comisión emitirá la convocatoria para elegir a los representantes de las organizaciones inscritas en el Registro, en la cual deberán señalarse los requisitos de elegibilidad, atendiendo a criterios de representatividad, antigüedad, membresía y desempeño de las organizaciones;
+*Fracción reformada DOF 11-05-2022*
 
-III. Cuatro representantes de los sectores académico, profesional, científico y cultural; la Comisión emitirá las bases para la selección de estos representantes;
+II. Nueve representantes de organizaciones, cuya elección se realizará garantizando el principio de paridad y su presencia en el Consejo será por tres años, renovándose por tercios cada año. La Comisión emitirá la convocatoria para elegir a las personas representantes de las organizaciones inscritas en el Registro, en la cual deberán señalarse los requisitos de elegibilidad, atendiendo a criterios de representatividad, antigüedad, membresía y desempeño de las organizaciones;
 
-IV. Dos representantes del Poder Legislativo Federal, uno por cada Cámara, cuyo desempeño legislativo sea afín a la materia que regula esta ley, y
+*Fracción reformada DOF 11-05-2022*
 
-V. Un Secretario Ejecutivo, designado por el Presidente del Consejo con base en la terna propuesta por los integrantes del mismo.
+III. Cuatro representantes de los sectores académico, profesional, científico y cultural; la Comisión emitirá las bases para la selección de las personas representantes, observando el principio de paridad de género;
 
-*Fracción reformada DOF 05-08-2011*
+*Fracción reformada DOF 11-05-2022*
+
+IV. Dos personas representantes del Poder Legislativo Federal, una por cada Cámara, cuyo desempeño legislativo sea afín a la materia que regula esta ley, y
+
+*Fracción reformada DOF 11-05-2022*
+
+V. Una Secretaría Ejecutiva, designada por la persona titular de la Presidencia del Consejo con base en la terna propuesta por las personas integrantes del mismo.
+
+*Fracción reformada DOF 05-08-2011, 11-05-2022*
 
 ### Artículo 28.
 
@@ -596,3 +604,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 22 de febrero de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ernestina Godoy Ramos, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a diecisiete de abril de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Defensoría Pública, de la Ley General de Salud, de la Ley General de Cultura Física y Deporte, de la Ley General de Cambio Climático, de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente, de la Ley Orgánica del Seminario de Cultura Mexicana, de la Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos, de la Ley de la Comisión Federal de Electricidad, de la Ley de la Comisión Nacional Bancaria y de Valores, de la Ley que Crea la Agencia de Noticias del Estado Mexicano, de la Ley del Sistema Público de Radiodifusión del Estado Mexicano, de la Ley de Instituciones de Seguros y de Fianzas, de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo, de la Ley de la Industria Eléctrica, de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al Sector Social de la Economía, de la Ley de la Casa de Moneda de México, de la Ley de Concursos Mercantiles, de la Ley de Bioseguridad de Organismos Genéticamente Modificados, de la Ley de Aguas Nacionales, de la Ley de Asistencia Social, de la Ley General de Desarrollo Social, de la Ley Orgánica de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, de la Ley Federal de Variedades Vegetales, de la Ley Federal de Sanidad Vegetal, de la Ley Federal de Sanidad Animal, de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, de la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, de la Ley de Protección al Ahorro Bancario, de la Ley de los Institutos Nacionales de Salud, de la Ley de Ciencia y Tecnología, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 11 de mayo de 2022*
+
+**Artículo Vigésimo Séptimo.** Se reforman las fracciones I, II, III, IV y V del artículo 27 de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94, y 115; de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros, se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, está también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
