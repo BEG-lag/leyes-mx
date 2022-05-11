@@ -3,21 +3,22 @@ title: Ley Orgánica del Seminario de Cultura Mexicana
 abbreviation: LOSCM
 slug: loscm
 published_dof: 1949-12-31
-last_reform_dof: null
+last_reform_dof: 2022-05-11
 articles: 16
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/173.doc
-archived: https://web.archive.org/web/20181105063919/http://www.diputados.gob.mx:80/LeyesBiblio/doc/173.doc
-source_sha256: b3f0ac2549c78a0925e7ba5f5e9b965afa4416ebfc90909a2acac80942210a89
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOSCM.doc
+source_sha256: 05229df7a97c50e7410d7fbd682a53de8c2c4d0f57610c8b0addc17bb431d2dc
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/loscm.htm
 history_since: 1949-12-31
 ---
 
 # LEY ORGÁNICA DEL SEMINARIO DE CULTURA MEXICANA
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de 1949
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de 1949
+Última reforma publicada DOF 11-05-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -53,7 +54,9 @@ VI.- Colaborar con la Secretaría de Educación Pública, con otras dependencias
 
 ## ARTICULO 3o.
 
-El Seminario de Cultura Mexicana estará integrado por veinticinco miembros titulares, cuyo conjunto formará el Consejo, autoridad suprema de la institución.
+El Seminario de Cultura Mexicana estará conformado por veinticinco personas integrantes titulares, cuyo conjunto formará el Consejo, autoridad suprema de la institución. Su integración se realizará conforme al principio de paridad de género.
+
+*Artículo reformado DOF 11-05-2022*
 
 ## ARTICULO 4o.
 
@@ -120,3 +123,25 @@ Es facultad del Consejo del Seminario darse su Reglamento Interior, en el que se
 Francisco Hernández Hernández, D. P.- Edmundo Games Orozco, S. P.- Rafael Suárez Ocaña, D. S.- Alfonso Corona del Rosal, S. S.- Rúbricas".
 
 En cumplimiento por lo dispuesto por la fracción I del artículo 89 de la Constitución Política de los Estados Unidos Mexicanos y para su debida publicación y observancia, expido la presente Ley en la residencia del Poder Ejecutivo Federal, en la ciudad de México, D.F., a los treinta días del mes de diciembre de mil novecientos cuarenta y nueve.- Miguel Alemán.- Rúbrica.- El Secretario de Educación Pública, Manuel Gual Vidal.- Rúbrica.- El Secretario de Comunicaciones y Obras Públicas, Agustín García López.- Rúbrica.- El Subsecretario de Crédito y Presupuesto, Encargado del Despacho, Rafael Mancera O.- Rúbrica.- El Secretario de Gobernación, Adolfo Ruiz Cortines.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Defensoría Pública, de la Ley General de Salud, de la Ley General de Cultura Física y Deporte, de la Ley General de Cambio Climático, de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente, de la Ley Orgánica del Seminario de Cultura Mexicana, de la Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos, de la Ley de la Comisión Federal de Electricidad, de la Ley de la Comisión Nacional Bancaria y de Valores, de la Ley que Crea la Agencia de Noticias del Estado Mexicano, de la Ley del Sistema Público de Radiodifusión del Estado Mexicano, de la Ley de Instituciones de Seguros y de Fianzas, de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo, de la Ley de la Industria Eléctrica, de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al Sector Social de la Economía, de la Ley de la Casa de Moneda de México, de la Ley de Concursos Mercantiles, de la Ley de Bioseguridad de Organismos Genéticamente Modificados, de la Ley de Aguas Nacionales, de la Ley de Asistencia Social, de la Ley General de Desarrollo Social, de la Ley Orgánica de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, de la Ley Federal de Variedades Vegetales, de la Ley Federal de Sanidad Vegetal, de la Ley Federal de Sanidad Animal, de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, de la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, de la Ley de Protección al Ahorro Bancario, de la Ley de los Institutos Nacionales de Salud, de la Ley de Ciencia y Tecnología, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 11 de mayo de 2022*
+
+**Artículo Sexto.** Se reforma el artículo 3o. de la Ley Orgánica del Seminario de Cultura Mexicana, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94, y 115; de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros, se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, está también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
