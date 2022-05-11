@@ -3,12 +3,11 @@ title: Ley Federal de Variedades Vegetales
 abbreviation: LFVV
 slug: lfvv
 published_dof: 1996-10-25
-last_reform_dof: 2012-04-09
+last_reform_dof: 2022-05-11
 articles: 48
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/120.doc
-archived: https://web.archive.org/web/20210422201333/http://www.diputados.gob.mx/LeyesBiblio/doc/120.doc
-source_sha256: 0c5378ba25b72887f57a11c3c7971ef5b6c5042b06d5f825b8f8743a2c4ce3b3
-retrieved: 2021-04-22
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFVV.doc
+source_sha256: 3a7dac84546aeee340c83f8dc612a4c5b1b32677703729487128e248c9c717c2
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfvv.htm
 history_since: 1996-10-25
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de octubre de 1
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-04-2012
+Última reforma publicada DOF 11-05-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -285,21 +284,21 @@ En las situaciones en que, por la gravedad y magnitud de la emergencia, un solo 
 
 #### Artículo 29.
 
-El Comité se integrará con los siguientes miembros propietarios:
+El Comité se integrará garantizando el principio de paridad de género con las siguientes personas integrantes propietarias:
 
-I.- El Presidente, el Secretario Técnico y tres representantes más, designados por la Secretaría;
+I.- La Presidencia, la Secretaría Técnica y tres personas representantes más, designadas por la Secretaría;
 
-II.- Un representante del Instituto Mexicano de la Propiedad Industrial;
+II.- Una persona representante del Instituto Mexicano de la Propiedad Industrial;
 
-III.- Un representante de la Secretaría de Medio Ambiente y Recursos Naturales y;
+III.- Una persona representante de la Secretaría de Medio Ambiente y Recursos Naturales, y
 
-*Fracción reformada DOF 09-04-2012*
+IV.- Una persona representante de las instituciones públicas nacionales de investigación agrícola.
 
-IV.- Un representante de las instituciones públicas nacionales de investigación agrícola.
+El Comité contará con una secretaría de actas, con voz, pero sin voto, designada por la persona titular de la Presidencia. Por cada persona titular se designará a su respectiva suplente, quien deberá ser del mismo género que la persona propietaria.
 
-El Comité contará con un secretario de actas, con voz pero sin voto, designado por el Presidente. Por cada propietario se designará a su respectivo suplente.
+El cargo de integrante titular o suplente del Comité será estrictamente personal y no podrá desempeñarse por medio de representantes.
 
-El cargo de miembro propietario o suplente del Comité será estrictamente personal y no podrá desempeñarse por medio de representantes.
+*Artículo reformado DOF 09-04-2012, 11-05-2022*
 
 #### Artículo 30.
 
@@ -520,3 +519,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Defensoría Pública, de la Ley General de Salud, de la Ley General de Cultura Física y Deporte, de la Ley General de Cambio Climático, de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente, de la Ley Orgánica del Seminario de Cultura Mexicana, de la Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos, de la Ley de la Comisión Federal de Electricidad, de la Ley de la Comisión Nacional Bancaria y de Valores, de la Ley que Crea la Agencia de Noticias del Estado Mexicano, de la Ley del Sistema Público de Radiodifusión del Estado Mexicano, de la Ley de Instituciones de Seguros y de Fianzas, de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo, de la Ley de la Industria Eléctrica, de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al Sector Social de la Economía, de la Ley de la Casa de Moneda de México, de la Ley de Concursos Mercantiles, de la Ley de Bioseguridad de Organismos Genéticamente Modificados, de la Ley de Aguas Nacionales, de la Ley de Asistencia Social, de la Ley General de Desarrollo Social, de la Ley Orgánica de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, de la Ley Federal de Variedades Vegetales, de la Ley Federal de Sanidad Vegetal, de la Ley Federal de Sanidad Animal, de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, de la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, de la Ley de Protección al Ahorro Bancario, de la Ley de los Institutos Nacionales de Salud, de la Ley de Ciencia y Tecnología, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 11 de mayo de 2022*
+
+**Artículo Vigésimo Cuarto.** Se reforma el artículo 29 de la Ley Federal de Variedades Vegetales, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94, y 115; de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros, se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, está también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
