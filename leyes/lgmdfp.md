@@ -3,12 +3,12 @@ title: Ley General en Materia de Desaparición Forzada de Personas, Desaparició
 abbreviation: LGMDFP
 slug: lgmdfp
 published_dof: 2017-11-17
-last_reform_dof: 2021-05-20
+last_reform_dof: 2022-05-13
 articles: 173
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGMDFP_200521.doc
-archived: https://web.archive.org/web/20210827013912/http://www.diputados.gob.mx/LeyesBiblio/doc/LGMDFP_200521.doc
-source_sha256: ac97a93cac9acc6ef78f6bf58e89fe3bc690a62f4bf986c5345c0105651760e9
-retrieved: 2021-08-27
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGMDFP.doc
+archived: https://web.archive.org/web/20230219225044/http://www.diputados.gob.mx/LeyesBiblio/doc/LGMDFP.doc
+source_sha256: 4a268fa69fc6a2a2b7aee5f9d2010baf8b8f9a1ab4ce69222e039fdfdfbcd8c1
+retrieved: 2023-02-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgmdfp.htm
 history_since: 2017-11-17
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 17 de noviembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 13-05-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -59,6 +59,10 @@ IV. Crear la Comisión Nacional de Búsqueda y ordenar la creación de Comisione
 
 V. Garantizar la protección integral de los derechos de las Personas Desaparecidas hasta que se conozca su suerte o paradero; así como la atención, la asistencia, la protección y, en su caso, la reparación integral y las garantías de no repetición, en términos de esta Ley y la legislación aplicable;
 
+V Bis. Crear el Centro Nacional de Identificación Humana como una unidad administrativa, con independencia técnico-científica, adscrita a la Comisión Nacional de Búsqueda;
+
+*Fracción adicionada DOF 13-05-2022*
+
 VI. Crear el Registro Nacional de Personas Desaparecidas y No Localizadas, y
 
 VII. Establecer la forma de participación de los Familiares en el diseño, implementación, monitoreo y evaluación de las acciones de búsqueda e identificación de Personas Desaparecidas y No Localizadas; así como garantizar la coadyuvancia en las etapas de la investigación, de manera que puedan verter sus opiniones, recibir información, aportar indicios o evidencias.
@@ -73,6 +77,10 @@ Para efectos de esta Ley se entiende por:
 
 I. Banco Nacional de Datos Forenses: a la herramienta del Sistema Nacional que concentra las bases de datos de las Entidades Federativas y de la Federación; así como, otras bases de datos que tengan información forense relevante para la búsqueda e identificación de Personas Desaparecidas y No Localizadas;
 
+I Bis. Centro Nacional: al Centro Nacional de Identificación Humana adscrito orgánicamente a la Comisión Nacional de Búsqueda;
+
+*Fracción adicionada DOF 13-05-2022*
+
 II. Comisión Ejecutiva: a la Comisión Ejecutiva de Atención a Víctimas;
 
 III. Comisiones de Víctimas: a las Comisiones de Atención a Víctimas de las Entidades Federativas;
@@ -84,6 +92,18 @@ V. Comisiones Locales de Búsqueda: a las Comisiones de Búsqueda de Personas en
 VI. Consejo Ciudadano: al Consejo Nacional Ciudadano, órgano del Sistema Nacional de Búsqueda de Personas;
 
 VII. Declaración Especial de Ausencia: a la Declaración Especial de Ausencia por Desaparición;
+
+VII Bis. Enfoque de identificación humana complementario: al Sistema forense que combina la investigación forense de pequeña, moderada escala, individualizado o tradicional con una de enfoque integral de investigación forense de gran escala. Ambos se complementan y si las circunstancias lo exigen, pueden combinarse;
+
+*Fracción adicionada DOF 13-05-2022*
+
+VII Ter. Enfoque individualizado o tradicional: al Sistema forense multidisciplinario en el que se busca la identificación humana contrastando información caso por caso;
+
+*Fracción adicionada DOF 13-05-2022*
+
+VII Quater. Enfoque masivo o a gran escala: al Sistema forense multidisciplinario de identificación humana, que tiene como objetivo analizar toda la información forense disponible y útil para la identificación, priorizando los procedimientos técnicos que aumenten las probabilidades de identificación, incluyendo el análisis de toda la información ante mortem y post mortem disponible, basado en el contexto de cada caso;
+
+*Fracción adicionada DOF 13-05-2022*
 
 VIII. Entidades Federativas: a las partes integrantes de la Federación a que se refiere el artículo 43 de la Constitución Política de los Estados Unidos Mexicanos;
 
@@ -477,6 +497,10 @@ V. El Registro Administrativo de Detenciones;
 
 VI. La Alerta Amber;
 
+VI Bis. El Centro Nacional;
+
+*Fracción adicionada DOF 13-05-2022*
+
 VII. El Protocolo Homologado de Búsqueda y los protocolos previstos en el artículo 73 de esta Ley, y
 
 VIII. Otros registros necesarios para su operación en términos de lo que prevé esta Ley.
@@ -507,6 +531,10 @@ X. Evaluar el cumplimiento de los lineamientos que regulen el funcionamiento del
 
 XI. Evaluar el cumplimiento de los lineamientos que regulen el funcionamiento del Registro Nacional de Fosas;
 
+XI Bis. Evaluar el cumplimiento de la implementación del Centro Nacional y generar mecanismos y acuerdos para coadyuvar con el logro de su objetivo;
+
+*Fracción adicionada DOF 13-05-2022*
+
 XII. Recomendar a las Procuradurías Locales el empleo de técnicas y tecnologías para mejorar las acciones de búsqueda, así como la evaluación de las mismas;
 
 XIII. Proporcionar la información que sea solicitada por el Consejo Ciudadano para el ejercicio de sus funciones;
@@ -523,7 +551,9 @@ XVII. Las demás que se requieran para el cumplimiento de los objetivos de esta 
 
 ##### Artículo 50.
 
-La Comisión Nacional de Búsqueda es un órgano administrativo desconcentrado de la Secretaría de Gobernación, que determina, ejecuta y da seguimiento a las acciones de búsqueda de Personas Desaparecidas y No Localizadas, en todo el territorio nacional, de conformidad con lo dispuesto en esta Ley. Tiene por objeto impulsar los esfuerzos de vinculación, operación, gestión, evaluación y seguimiento de las acciones entre autoridades que participan en la búsqueda, localización e identificación de personas.
+La Comisión Nacional de Búsqueda es un órgano administrativo desconcentrado de la Secretaría de Gobernación, que determina, ejecuta y da seguimiento a las acciones de búsqueda de Personas Desaparecidas y No Localizadas, en todo el territorio nacional. Esto incluye, además de la búsqueda en vida, la búsqueda forense con fines de identificación de cuerpos y restos humanos desde la perspectiva individualizada o generalizada a través de un enfoque masivo o a gran escala o, en su caso, de identificación humana complementario y de la operación de un Centro Nacional con competencia en todo el territorio nacional, el cual debe interconectarse y compartir la información con el resto de las herramientas precisadas en el artículo 48 de la presente Ley y demás disposiciones jurídicas aplicables.
+
+*Párrafo reformado DOF 13-05-2022*
 
 Todas las autoridades, en el ámbito de sus competencias, están obligadas a colaborar de forma eficaz con la Comisión Nacional de Búsqueda para el cumplimiento de esta Ley.
 
@@ -618,6 +648,38 @@ XXIV. Mantener comunicación continua y permanente con el Mecanismo de Apoyo Ext
 XXV. Evaluar las políticas y estrategias para la búsqueda y localización de Personas Desaparecidas o No Localizadas, así como vigilar su cumplimiento por parte de las instituciones federales y Entidades Federativas;
 
 XXVI. Conocer y opinar sobre las políticas y estrategias para la identificación de personas localizadas con vida y personas fallecidas localizadas en fosas comunes y clandestinas, así como vigilar su cumplimiento por parte de las instituciones federales y Entidades Federativas;
+
+XXVI Bis. Diseñar, ejecutar y dar seguimiento a las acciones de búsqueda forense con fines de identificación humana en coadyuvancia con las Comisiones Locales de Búsqueda, la Fiscalía, las Fiscalías Especializadas y las instituciones que presten servicios forenses y otras instancias creadas con el fin de contribuir a la identificación humana dentro del Sistema Nacional;
+
+*Fracción adicionada DOF 13-05-2022*
+
+XXVI Ter. Recuperar, recolectar, resguardar, trasladar, transportar y analizar con fines de identificación humana los cuerpos, restos humanos y muestras óseas con fines de procesamiento genético;
+
+*Fracción adicionada DOF 13-05-2022*
+
+XXVI Quater. Resguardar, a través del Centro Nacional, la información tendiente a la identificación humana la cual, una vez procesada, será remitida a la autoridad competente y dada a conocer a las familias interesadas en términos de las disposiciones jurídicas aplicables;
+
+*Fracción adicionada DOF 13-05-2022*
+
+XXVI Quinquies. Solicitar a las instituciones de los tres órdenes de gobierno, servicios forenses o periciales, Fiscalía, Fiscalías Especializadas y demás autoridades competentes la información concerniente a la búsqueda de personas desaparecidas, incluida la de identificación de cuerpos y restos humanos que tengan bajo su resguardo, sin perjuicio del cumplimiento de las obligaciones en materia de protección de datos personales y reserva de información pública;
+
+*Fracción adicionada DOF 13-05-2022*
+
+XXVI Sexies. Realizar campañas de toma de muestras referenciales con fines de procesamiento a nivel nacional, que permitan recabar información genética de los familiares de Personas Desaparecidas o No Localizadas, sin necesidad de denuncia;
+
+*Fracción adicionada DOF 13-05-2022*
+
+XXVI Septies. Emitir los lineamientos que regulen el procesamiento de la información proporcionada por la Fiscalía, las Fiscalías y demás autoridades competentes;
+
+*Fracción adicionada DOF 13-05-2022*
+
+XXVI Octies. Coordinar la operación del Centro Nacional en términos de esta Ley, su Reglamento y demás disposiciones jurídicas aplicables;
+
+*Fracción adicionada DOF 13-05-2022*
+
+XXVI Nonies. Inspeccionar centros de resguardo, cementerios, fosas comunes y todo sitio en el que se encuentren cuerpos o restos humanos e indicios biológicos sin identificar;
+
+*Fracción adicionada DOF 13-05-2022*
 
 XXVII. Celebrar, de conformidad con las disposiciones aplicables, convenios de coordinación, colaboración y concertación, o cualquier otro instrumento jurídico necesarios para el cumplimiento de los objetivos del Sistema Nacional, así como de sus atribuciones;
 
@@ -743,19 +805,29 @@ II. Cuatro especialistas de reconocido prestigio en la protección y defensa de 
 
 III. Cuatro representantes de organizaciones de la sociedad civil de derechos humanos.
 
-Los integrantes a que se refieren las fracciones anteriores deben ser nombrados por el Senado de la República previa consulta pública con las organizaciones de Familiares, de las organizaciones defensoras de los derechos humanos, de los grupos organizados de Víctimas y expertos en las materias de esta Ley.
+Las personas integrantes a que se refieren las fracciones anteriores deben ser nombrados por el Senado de la República previa consulta pública con las organizaciones de Familiares, de las organizaciones defensoras de los derechos humanos, de los grupos organizados de Víctimas y de las personas expertas en las materias de esta Ley, garantizando en todo momento el principio de paridad de género.
+
+*Párrafo reformado DOF 28-04-2022*
 
 La duración de su función será de tres años, sin posibilidad de reelección, y no deberán desempeñar ningún cargo como servidor público.
 
 ##### Artículo 61.
 
-Los integrantes del Consejo Ciudadano ejercerán su función en forma honorífica, y no deben recibir emolumento o contraprestación económica alguna por su desempeño.
+Quienes integren el Consejo Ciudadano ejercerán su función en forma honorífica, y no deben recibir emolumento o contraprestación económica alguna por su desempeño.
 
-Los integrantes del Consejo Ciudadano deben elegir a quien coordine los trabajos de sus sesiones, por mayoría de votos, quien durará en su encargo un año.
+*Párrafo reformado DOF 28-04-2022*
 
-El Consejo Ciudadano emitirá sus reglas de funcionamiento en las que determinará los requisitos y procedimientos para nombrar a su Secretario Técnico, la convocatoria a sus sesiones bimestrales y contenidos del orden del día de cada sesión.
+Quienes integren el Consejo Ciudadano deben elegir a quien coordine los trabajos de sus sesiones, por mayoría de votos, quien durará en su encargo un año.
 
-Las recomendaciones, propuestas y opiniones del Consejo Ciudadano deberán ser comunicadas a los integrantes del Sistema Nacional, y podrán ser consideradas para la toma de decisiones. El integrante del Sistema Nacional que determine no adoptar las recomendaciones que formule el Consejo Ciudadano, deberá explicar las razones para ello.
+*Párrafo reformado DOF 28-04-2022*
+
+El Consejo Ciudadano emitirá sus reglas de funcionamiento en las que determinará los requisitos y procedimientos para nombrar a la persona titular de la Secretaría Técnica, la convocatoria a sus sesiones bimestrales y contenidos del orden del día de cada sesión.
+
+*Párrafo reformado DOF 28-04-2022*
+
+Las recomendaciones, propuestas y opiniones del Consejo Ciudadano deberán ser comunicadas a quienes integren el Sistema Nacional, y podrán ser consideradas para la toma de decisiones. Quien formando parte del Sistema Nacional determine no adoptar las recomendaciones que formule el Consejo Ciudadano, deberá explicar las razones para ello.
+
+*Párrafo reformado DOF 28-04-2022*
 
 La Secretaría de Gobernación proveerá al Consejo Ciudadano de los recursos financieros, técnicos, de infraestructura y humanos necesarios para el desempeño de sus funciones.
 
@@ -869,6 +941,10 @@ II. Mantener coordinación con la Comisión Nacional de Búsqueda para realizar 
 
 III. Dar aviso de manera inmediata, a través del Registro Nacional, a la Comisión Nacional de Búsqueda sobre el inicio de una investigación de los delitos materia de esta Ley, a fin de que se inicien las acciones correspondientes a la búsqueda; así como compartir la información relevante, de conformidad con el Protocolo Homologado de Investigación y demás disposiciones aplicables;
 
+III Bis. Proporcionar a la Comisión Nacional de Búsqueda la información ministerial y pericial que ésta le solicite, tendiente a la búsqueda de personas con fines de identificación humana y entregar al Centro Nacional la información correspondiente bajo los criterios de homologación definidos por la Comisión;
+
+*Fracción adicionada DOF 13-05-2022*
+
 IV. Mantener comunicación continua y permanente con la Comisión Nacional de Búsqueda y las Comisiones Locales de Búsqueda, a fin de compartir información que pudiera contribuir en las acciones para la búsqueda y localización de personas, en términos de las disposiciones aplicables;
 
 V. Informar de manera inmediata a la Comisión Nacional de Búsqueda o a la Comisión Local de Búsqueda, según sea el caso, la localización o identificación de una Persona;
@@ -898,6 +974,12 @@ XVI. Establecer mecanismos de cooperación destinados al intercambio de informac
 XVII. Localizar a las familias de las personas fallecidas identificadas no reclamadas, en coordinación con las instituciones correspondientes, para poder hacer la entrega de cadáveres o restos humanos, conforme a lo señalado por el Protocolo Homologado de Investigación y demás normas aplicables;
 
 XVIII. Solicitar a las autoridades jurisdiccionales competentes la autorización para la realización de las exhumaciones en cementerios, fosas o de otros sitios en los que se encuentren o se tengan razones fundadas para creer que se encuentran cadáveres o restos humanos de Personas Desaparecidas;
+
+XVIII Bis. Realizar las investigaciones que requieran control judicial solicitadas por la Comisión Nacional de Búsqueda o las Comisiones Locales de Búsqueda, en el contexto de la búsqueda forense de personas desaparecidas con un enfoque masivo o a gran escala o, en su caso, de identificación humana complementario.
+
+Las investigaciones deben realizarse en un término no mayor de setenta y dos horas salvo que, por su naturaleza, se requiera un término mayor, en cuyo caso lo podrá ampliar hasta ciento cuarenta y cuatro horas;
+
+*Fracción adicionada DOF 13-05-2022*
 
 XIX. Solicitar a las autoridades jurisdiccionales competentes el traslado de las personas internas a otros centros de reclusión salvaguardando sus derechos humanos, siempre que esta medida favorezca la búsqueda o localización de las Personas Desaparecidas o a la investigación de los delitos materia de esta Ley, en términos de la Ley Nacional de Ejecución Penal;
 
@@ -2242,3 +2324,51 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal para Prevenir y Eliminar la Discriminación, la Ley General para la Igualdad entre Mujeres y Hombres, la Ley General de Víctimas, la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, la Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas, la Ley General para Prevenir, Investigar y Sancionar la Tortura y otros Tratos o Penas Crueles, Inhumanos o Degradantes, la Ley del Instituto Nacional de los Pueblos Indígenas, la Ley General de Derechos Lingüísticos de los Pueblos Indígenas y la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 28 de abril de 2022*
+
+**ARTÍCULO CUARTO.** Se reforma el párrafo segundo del artículo 60; y los párrafos primero, segundo, tercero y cuarto del artículo 61 de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94 y 115 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** El primer informe anual de seguimiento a los avances en la implementación del principio constitucional de paridad de género a los que se refiere la fracción V del artículo 26 de la Ley General para la Igualdad entre Mujeres y Hombres deberá presentarse al año de la publicación del presente Decreto.
+
+**Cuarto.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, ésta también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de abril de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas.
+
+*Publicado en el Diario Oficial de la Federación el 13 de mayo de 2022*
+
+**Artículo Único.-** Se reforma el primer párrafo del artículo 50 y se adicionan la fracción V Bis al artículo 2; las fracciones I Bis, VII Bis, VII Ter y VII Quater al artículo 4; la fracción VI Bis al artículo 48; la fracción XI Bis al artículo 49; las fracciones XXVI Bis, XXVI Ter, XXVI Quater, XXVI Quinquies, XXVI Sexies, XXVI Septies, XXVI Octies y XXVI Nonies al artículo 53, y las fracciones III Bis y XVIII Bis al artículo 70, de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Centro Nacional deberá comenzar a operar a los noventa días siguientes de la entrada en vigor del presente Decreto.
+
+**Tercero.-** Iniciada la operación del Centro Nacional, la Comisión Nacional de Búsqueda tendrá noventa días para emitir los Lineamientos a que se refiere la fracción XXVI Septies del artículo 53 de la presente Ley.
+
+**Cuarto.-** El Sistema Nacional y la Conferencia Nacional de Procuración de Justicia tendrán ciento ochenta días para realizar las adecuaciones necesarias en el Protocolo Homologado de Investigación y el Protocolo Homologado de Búsqueda, respectivamente, conforme al presente Decreto.
+
+**Quinto.-** Quedan derogadas todas las disposiciones que se opongan al contenido del presente Decreto.
+
+**Sexto.-** Las erogaciones que, en su caso, deban realizar las dependencias y entidades de la Administración Pública Federal y cualquier otro ente público en el ámbito de sus competencias, para dar cumplimiento a lo dispuesto en el presente Decreto, deberán cubrirse con cargo a sus respectivos presupuestos aprobados para el presente ejercicio fiscal y subsecuentes, por lo que no se incrementarán sus respectivos presupuestos regularizables.
+
+Ciudad de México, a 27 de abril de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
