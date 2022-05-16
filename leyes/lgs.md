@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2022-03-30
-articles: 690
+last_reform_dof: 2022-05-16
+articles: 697
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGS.doc
-archived: https://web.archive.org/web/20220401082220/http://www.diputados.gob.mx/LeyesBiblio/doc/LGS.doc
-source_sha256: ee177fd592887a2b6c87c84b7b5b5a1656779ab2d4424c8fff3f4af287caa0e7
-retrieved: 2022-04-01
+archived: https://web.archive.org/web/20230219224657/http://www.diputados.gob.mx/LeyesBiblio/doc/LGS.doc
+source_sha256: c1f141bb9db6ea563a8669a7fface2d4530eceb1f2c651af829e35d25313ae06
+retrieved: 2023-02-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 30-03-2022
+Última reforma publicada DOF 16-05-2022
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -505,9 +505,9 @@ C. Corresponde a la Federación y a las entidades federativas la prevención del
 
 #### Artículo 15.
 
-El Consejo de Salubridad General es un órgano que depende directamente del Presidente de la República en los términos del artículo 73, fracción XVI, base 1a. de la Constitución Política de los Estados Unidos Mexicanos. Está integrado por un presidente que será el Secretario de Salud, un secretario y trece vocales titulares, dos de los cuales serán los presidentes de la Academia Nacional de Medicina y de la Academia Mexicana de Cirugía, y los vocales que su propio reglamento determine. Los miembros del Consejo serán designados y removidos por el Presidente de la República, quien deberá nombrar para tales cargos, a profesionales especializados en cualquiera de las ramas sanitarias.
+El Consejo de Salubridad General es un órgano que depende directamente de la persona titular de la Presidencia de la República en los términos del artículo 73, fracción XVI, base 1a. de la Constitución Política de los Estados Unidos Mexicanos. Está integrado por una presidencia que será la persona titular de la Secretaría de Salud, una secretaría y trece vocalías titulares, dos de las cuáles serán las presidentas o presidentes de la Academia Nacional de Medicina y de la Academia Mexicana de Cirugía, y las vocalías que su propio reglamento determine, observando el principio de paridad de género. Las personas integrantes del Consejo serán designadas y removidas por la persona titular de la Presidencia de la República, quien deberá nombrar para tales cargos, a profesionistas con especialidad en cualquiera de las ramas sanitarias.
 
-*Artículo reformado DOF 27-05-1987, 14-06-1991*
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 11-05-2022*
 
 #### Artículo 16.
 
@@ -599,9 +599,9 @@ Los ingresos que la Comisión Federal para la Protección contra Riesgos Sanitar
 
 #### Artículo 17 bis 2.
 
-Al frente de la Comisión Federal para la Protección contra Riesgos Sanitarios estará un Comisionado Federal el cual será nombrado por el Presidente de la República, a propuesta del Secretario de Salud; siendo la Secretaría de Salud a quien corresponderá la supervisión de este órgano desconcentrado.
+Al frente de la Comisión Federal para la Protección contra Riesgos Sanitarios estará una persona Comisionada Federal, quien será nombrada por la persona titular de la Presidencia de la República, a propuesta de la persona titular de la Secretaría de Salud; siendo la Secretaría de Salud a quien corresponderá la supervisión de este órgano desconcentrado, su conformación será conforme al principio de paridad.
 
-*Artículo adicionado DOF 30-06-2003*
+*Artículo adicionado DOF 30-06-2003. Reformado DOF 11-05-2022*
 
 #### Artículo 18.
 
@@ -997,6 +997,38 @@ Los usuarios tienen derecho a decidir libremente sobre la aplicación de los pro
 
 Los usuarios de los servicios públicos de salud en general, contarán con facilidades para acceder a una segunda opinión.
 
+El consentimiento informado, que constituye el núcleo del derecho a la salud, tanto desde la perspectiva de la libertad individual como de las salvaguardas para el disfrute del mayor estándar de salud.
+
+*Párrafo adicionado DOF 16-05-2022*
+
+El consentimiento informado es la conformidad expresa de una persona, manifestada por escrito, para la realización de un diagnóstico o tratamiento de salud.
+
+*Párrafo adicionado DOF 16-05-2022*
+
+Todos los prestadores de servicios de salud, públicos o privados, están obligados a comunicar a la persona, de manera accesible, oportuna y en lenguaje comprensible, la información veraz y completa, incluyendo los objetivos, los posibles beneficios y riesgos esperados, y las alternativas de tratamiento, para asegurar que los servicios se proporcionen sobre la base del consentimiento libre e informado.
+
+*Párrafo adicionado DOF 16-05-2022*
+
+Una vez garantizada la comprensión de la información a través de los medios y apoyos necesarios, la población usuaria de los servicios de salud tiene el derecho de aceptarlos o rechazarlos.
+
+*Párrafo adicionado DOF 16-05-2022*
+
+En situaciones en las que una persona no pueda dar su consentimiento para un tratamiento en un momento específico por ningún medio, no exista un documento de voluntad anticipada, y su salud se encuentre en tal estado que, si el tratamiento no se administra de inmediato, su vida estaría expuesta a un riesgo inminente o su integridad física a un daño irreversible, el prestador de servicios de salud procederá de inmediato para preservar la vida y salud del usuario, dejando constancia en el expediente clínico, otorgando informe justificado a los Comités de Ética y a la autoridad judicial competente.
+
+*Párrafo adicionado DOF 16-05-2022*
+
+En el caso de las niñas, niños y adolescentes constituye una obligación por parte de los prestadores de servicios de atención a la salud implementar los apoyos y ajustes razonables, adecuados a su edad para que su voluntad y preferencias sean tomadas en cuenta en la determinación del tipo de intervenciones encaminadas a garantizar su recuperación y bienestar.
+
+*Párrafo adicionado DOF 16-05-2022*
+
+Se entenderá como ajustes razonables a las modificaciones y adaptaciones necesarias y adecuadas que no impongan una carga desproporcionada o indebida, cuando se requieran en un caso particular, para garantizar a las personas con discapacidad el goce o ejercicio, en igualdad de condiciones con las demás, de todos los derechos humanos y libertades fundamentales.
+
+*Párrafo adicionado DOF 16-05-2022*
+
+No se entenderá que la persona no puede dar su consentimiento cuando se estime que está en un error o que no tiene conciencia de lo que hace.
+
+*Párrafo adicionado DOF 16-05-2022*
+
 *Artículo adicionado DOF 17-04-2009*
 
 #### Artículo 51 Bis 3.
@@ -1259,119 +1291,203 @@ La Secretaría de Salud prestará, a través del Consejo Nacional de Población,
 
 #### Artículo 72.
 
-La prevención y atención de los trastornos mentales y del comportamiento es de carácter prioritario. Se basará en el conocimiento de los factores que afectan la salud mental, las causas de las alteraciones de la conducta, los métodos de prevención y control multidisciplinario de dichos trastornos, así como otros aspectos relacionados con el diagnóstico, conservación y mejoramiento de la salud mental.
+La salud mental y la prevención de las adicciones tendrán carácter prioritario dentro de las políticas de salud y deberán brindarse conforme a lo establecido en la Constitución y en los tratados internacionales en materia de derechos humanos. El Estado garantizará el acceso universal, igualitario y equitativo a la atención de la salud mental y de las adicciones a las personas en el territorio nacional.
 
-Para los efectos de esta Ley, se entiende por salud mental el estado de bienestar que una persona experimenta como resultado de su buen funcionamiento en los aspectos cognoscitivos, afectivos y conductuales, y, en última instancia el despliegue óptimo de sus potencialidades individuales para la convivencia, el trabajo y la recreación.
+Toda persona tiene derecho a gozar del más alto nivel posible de salud mental, sin discriminación por motivos de origen étnico o nacional, el color de piel, la cultura, el sexo, el género, la edad, las discapacidades, la condición social, económica, de salud o jurídica, la religión, la apariencia física, las características genéticas, la situación migratoria, el embarazo, la lengua, las opiniones, las preferencias sexuales, la identidad, la expresión de género, la filiación política, el estado civil, el idioma, los antecedentes penales o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades de las personas.
 
-La atención de los trastornos mentales y del comportamiento deberá brindarse con un enfoque comunitario, de reinserción psicosocial y con estricto respeto a los derechos humanos de los usuarios de estos servicios.
+Para los efectos de esta Ley, se entiende por salud mental un estado de bienestar físico, mental, emocional y social determinado por la interacción del individuo con la sociedad y vinculado al ejercicio pleno de los derechos humanos; y por adicción a la enfermedad física y psico-emocional que crea una dependencia o necesidad hacia una sustancia, actividad o relación.
 
-*Artículo reformado DOF 05-08-2011, 15-01-2013*
+*Artículo reformado DOF 05-08-2011, 15-01-2013, 16-05-2022*
+
+#### Artículo 72 Bis.
+
+El propósito último de los servicios de salud mental es la recuperación y el bienestar, el despliegue óptimo de sus potencialidades individuales para la convivencia, el trabajo y la recreación.
+
+La recuperación varía de persona a persona, de acuerdo con las preferencias individuales, significa el empoderamiento de la persona para poder tener una vida autónoma, superando o manejando el trauma.
+
+La atención a la salud mental deberá brindarse con un enfoque comunitario, de recuperación y con estricto respeto a los derechos humanos de los usuarios de estos servicios, en apego a los principios de interculturalidad, interdisciplinariedad, integralidad, intersectorialidad, perspectiva de género y participación social.
+
+*Artículo adicionado DOF 16-05-2022*
+
+#### Artículo 72 Ter.
+
+La atención de la salud mental y las adicciones del comportamiento comprende todas las acciones a las que se refiere el artículo 33 de esta Ley.
+
+*Artículo adicionado DOF 16-05-2022*
 
 #### Artículo 73.
 
-Para la promoción de la salud mental y la atención de las personas con trastornos mentales y del comportamiento, la Secretaría de Salud, las instituciones de salud y los gobiernos de las entidades federativas, en coordinación con las autoridades competentes en cada materia, fomentarán y apoyarán:
+Los servicios y programas en materia de salud mental y adicciones deberán privilegiar la atención comunitaria, integral, interdisciplinaria, intercultural, intersectorial, con perspectiva de género y participativa de las personas desde el primer nivel de atención y los hospitales generales.
 
-*Párrafo reformado DOF 15-01-2013*
+*Párrafo adicionado DOF 16-05-2022*
 
-I. El desarrollo de actividades educativas, socioculturales y recreativas con carácter permanente que contribuyan a la salud mental, preferentemente a grupos en situación de vulnerabilidad.
+La Secretaría de Salud, las instituciones de salud y los gobiernos de las entidades federativas, en coordinación con las autoridades competentes en cada materia, fomentarán y apoyarán:
 
-*Fracción reformada DOF 15-01-2013, 04-11-2015*
+*Párrafo reformado DOF 15-01-2013, 16-05-2022*
 
-II. La difusión de las orientaciones para la promoción de la salud mental, así como el conocimiento y prevención de los trastornos mentales y del comportamiento;
+I. El desarrollo de actividades educativas, socioculturales y recreativas con carácter permanente que contribuyan a la salud mental y a la prevención de adicciones, preferentemente a grupos en situación de vulnerabilidad;
 
-III. La realización de programas para la prevención y control del uso de substancias psicotrópicas, estupefacientes, inhalantes y otras substancias que puedan causar alteraciones mentales o dependencia;
+*Fracción reformada DOF 15-01-2013, 04-11-2015, 16-05-2022*
 
-IV. Las acciones y campañas de promoción de los derechos de las personas con trastornos mentales y del comportamiento, así como de sensibilización para reducir el estigma y la discriminación, a fin de favorecer el acceso oportuno de la atención;
+II. La difusión de las orientaciones para la promoción de la salud mental, así como el conocimiento y prevención de los trastornos mentales y por consumo de sustancias psicoactivas, y de adicciones;
 
-*Fracción reformada DOF 15-01-2013*
+*Fracción reformada DOF 16-05-2022*
 
-V. La implementación estratégica y gradual de servicios de salud mental en establecimientos de la red del Sistema Nacional de Salud en todos sus niveles de atención, que permita abatir la brecha de atención;
+III. La realización de programas para la prevención y control del uso de sustancias psicoactivas y de adicciones;
 
-*Fracción adicionada DOF 15-01-2013. Reformada DOF 04-06-2015*
+*Fracción reformada DOF 16-05-2022*
 
-V Bis. La promoción de programas de atención, que consideren, entre otros, los hospitales de día, servicios de consulta externa, centros de día, casas de medio camino y talleres protegidos;
+IV. Las acciones y campañas de promoción de los derechos de la población, sobre salud mental y adicciones, así como de sensibilización para reducir el estigma y la discriminación, a fin de favorecer el acceso oportuno de la atención;
 
-*Fracción adicionada DOF 04-06-2015*
+*Fracción reformada DOF 15-01-2013, 16-05-2022*
+
+V. La implementación estratégica de servicios de atención de salud mental y adicciones en establecimientos de la red integral de servicios de salud del Sistema Nacional de Salud, que permita abatir la brecha de atención;
+
+*Fracción adicionada DOF 15-01-2013. Reformada DOF 04-06-2015, 16-05-2022*
+
+V Bis. Se deroga.
+
+*Fracción adicionada DOF 04-06-2015. Derogada DOF 16-05-2022*
 
 VI. La investigación multidisciplinaria en materia de salud mental;
 
 *Fracción adicionada DOF 15-01-2013*
 
-VII. La participación de observadores externos para vigilar el pleno respeto de los derechos humanos de las personas con trastornos mentales y del comportamiento, que son atendidas en los establecimientos de la red del Sistema Nacional de Salud;
+VII. La participación de observadores externos en derechos humanos y la implementación de un mecanismo de supervisión y el desarrollo de programas que promuevan, protejan y garanticen los derechos humanos en cualquier establecimiento de salud;
 
-*Fracción adicionada DOF 15-01-2013. Reformada DOF 04-11-2015*
+*Fracción adicionada DOF 15-01-2013. Reformada DOF 04-11-2015, 16-05-2022*
 
-VIII. La detección de los grupos poblacionales en riesgo de sufrir trastornos mentales y del comportamiento, preferentemente niñas, niños y adolescentes, y
+VIII. La detección de los grupos poblacionales en riesgo de presentar trastornos mentales y por consumo de sustancias psicoactivas, y de adicciones, preferentemente niñas, niños y adolescentes y miembros de grupos vulnerables;
 
-*Fracción adicionada DOF 04-11-2015*
+*Fracción adicionada DOF 04-11-2015. Reformada DOF 16-05-2022*
 
-IX. Las demás acciones que directa o indirectamente contribuyan a la prevención, atención y fomento de la salud mental de la población.
+IX. El desarrollo de equipos de respuesta inmediata para situaciones de crisis, capacitados en técnicas para atenuar el escalamiento de crisis;
 
-*Fracción reformada y recorrida DOF 15-01-2013. Recorrida DOF 04-11-2015*
+*Fracción adicionada DOF 16-05-2022*
+
+X. La capacitación y educación en salud mental al personal de salud en el Sistema Nacional de Salud;
+
+*Fracción adicionada DOF 16-05-2022*
+
+XI. El desarrollo de acciones y programas para detectar, atender y prevenir el suicidio, y
+
+*Fracción adicionada DOF 16-05-2022*
+
+XII. Las demás acciones que directa o indirectamente contribuyan a la prevención, atención, recuperación y fomento de la salud mental de la población.
+
+*Fracción reformada y recorrida DOF 15-01-2013. Recorrida DOF 04-11-2015. Reformada y recorrida DOF 16-05-2022*
 
 *Artículo reformado DOF 27-05-1987, 05-08-2011*
+
+#### Artículo 73 Bis.
+
+Las instituciones públicas del Sistema Nacional de Salud deberán brindar acceso a los servicios de atención de salud mental y por consumo de sustancias psicoactivas, y de adicciones en cumplimiento con los principios siguientes:
+
+I. Cercanía al lugar de residencia de la población usuaria de los servicios de salud mental y las personas con consumo de sustancias psicoactivas, y de adicciones;
+
+II. Respeto a la dignidad y a los derechos humanos de las personas, con un enfoque de género, equidad, interseccionalidad e interculturalidad, poniendo énfasis en la prevención, detección temprana y promoción de la salud mental, incluyendo acciones enfocadas a la prevención de trastornos por el consumo de sustancias psicoactivas y de adicciones;
+
+III. Promover y desarrollar medidas para la toma de conciencia sobre la salud mental, la erradicación de estigmas y estereotipos, para la concientización de la sociedad y el personal de salud, a fin de disminuir todo tipo de discriminación hacia la población usuaria de los servicios de salud mental y las personas con consumo de sustancias psicoactivas, y de adicciones;
+
+IV. Reducción del daño de los diversos factores de riesgo que vive la población usuaria de los servicios de salud mental y las personas con consumo de sustancias psicoactivas, y de adicciones;
+
+V. Atención prioritaria a la población en situación de vulnerabilidad como las niñas, niños, adolescentes, mujeres, personas adultas mayores, personas con discapacidad, indígenas, afromexicanas, personas en situación de calle y pobreza, migrantes, víctimas de violencia y personas discriminadas por su orientación sexual o su identidad de género;
+
+VI. Atención primaria a la salud como el eje principal sobre el que se estructure la atención comunitaria de la salud mental y de adicciones, en el marco del modelo de atención de la salud;
+
+VII. Acceso y atención integral continua e interdisciplinaria que requiera la población usuaria de los servicios de salud mental y las personas con consumo de sustancias psicoactivas, y de adicciones, y
+
+VIII. Participación de los familiares y de las organizaciones de usuarios de ayuda mutua para la atención.
+
+*Artículo adicionado DOF 16-05-2022*
+
+#### Artículo 73 Ter.
+
+Para combatir los estereotipos u otras ideas o imágenes ampliamente difundidas, sobresimplificadas y con frecuencia equivocadas sobre la población que requiere de los servicios de salud mental y adicciones, las autoridades de salud mental y proveedores de servicios llevarán a cabo:
+
+I. Programas de capacitación para profesionales de la salud mental, profesorado y autoridades educativas;
+
+II. Difusión de campañas de comunicación social en lenguaje claro, formatos accesibles y con pertinencia lingüística en los diferentes medios de comunicación, tanto convencionales, como otras tecnologías de la información, dirigidas hacia la población en general para enfatizar una imagen respetuosa de la dignidad y los derechos humanos de la población que requiere de los servicios de salud mental y adicciones, con protección a la confidencialidad y el derecho a no identificarse como persona con discapacidad psicosocial;
+
+III. Programas educativos en salud mental con enfoque de derechos humanos y perspectiva de género para familias, escuelas y centros de trabajo, y
+
+IV. Programas en los medios de comunicación masiva en lenguaje claro, formatos accesibles y con pertinencia lingüística.
+
+*Artículo adicionado DOF 16-05-2022*
 
 #### Artículo 74.
 
-La atención de los trastornos mentales y del comportamiento comprende:
+Para garantizar el acceso y continuidad de la atención de la salud mental y adicciones, se deberá de disponer de establecimientos ambulatorios de atención primaria y servicios de psiquiatría en hospitales generales, hospitales regionales de alta especialidad e institutos nacionales de salud.
 
-I. La atención de personas con trastornos mentales y del comportamiento, la evaluación diagnóstica integral y tratamientos integrales, y la rehabilitación psiquiátrica de enfermos mentales crónicos, deficientes mentales, alcohólicos y personas que usen habitualmente estupefacientes o substancias psicotrópicas;
+Asimismo, para eliminar el modelo psiquiátrico asilar, no se deberán construir más hospitales monoespecializados en psiquiatría; y los actuales hospitales psiquiátricos deberán, progresivamente, convertirse en centros ambulatorios o en hospitales generales dentro de la red integrada de servicios de salud.
 
-II. La organización, operación y supervisión de establecimientos dedicados al estudio, tratamiento y rehabilitación de personas con trastornos mentales y del comportamiento, y
-
-*Fracción reformada DOF 15-01-2013*
-
-III. La reintegración de la persona con trastornos mentales y del comportamiento a su familia y comunidad, mediante la creación de programas sociales y asistenciales como residencias y talleres protegidos, en coordinación con otros sectores, para la debida atención de estos pacientes.
-
-*Fracción reformada DOF 15-01-2013*
-
-*Artículo reformado DOF 05-08-2011*
+*Artículo reformado DOF 05-08-2011, 15-01-2013, 16-05-2022*
 
 #### Artículo 74 Bis.
 
-La persona con trastornos mentales y del comportamiento tendrá los siguientes derechos:
+La Secretaría de Salud, de acuerdo con el enfoque de derechos humanos, deberá hacer explícitas las intervenciones prioritarias de salud mental y adicciones que permita garantizar el acceso a las acciones de prevención y atención en la materia.
 
-I. Derecho a la mejor atención disponible en materia de salud mental y acorde con sus antecedentes culturales, lo que incluye el trato sin discriminación y con respeto a la dignidad de la persona, en establecimientos de la red del Sistema Nacional de Salud;
+*Artículo adicionado DOF 05-08-2011. Reformado DOF 15-01-2013, 16-05-2022*
 
-*Fracción reformada DOF 15-01-2013*
+#### Artículo 74 Ter.
 
-II. Derecho a contar con un representante que cuide en todo momento sus intereses. Para esto, la autoridad judicial deberá cuidar que no exista conflicto de intereses por parte del representante;
+La población usuaria de los servicios de salud mental tendrán los derechos siguientes:
 
-III. Derecho al consentimiento informado de la persona o su representante, en relación al tratamiento a recibir. Esto sólo se exceptuará en el caso de internamiento involuntario, cuando se trate de un caso urgente o cuando se compruebe que el tratamiento es el más indicado para atender las necesidades del paciente;
+I. Derecho a la mejor atención disponible en materia de salud mental con perspectiva intercultural, pertinencia lingüística y perspectiva de género, lo que incluye el trato sin discriminación y con respeto a la dignidad de la persona, en establecimientos de la red del Sistema Nacional de Salud;
 
-IV. Derecho a que le sean impuestas únicamente las restricciones necesarias para garantizar su protección y la de terceros. En todo caso, se deberá procurar que el internamiento sea lo menos restrictivo posible y a que el tratamiento a recibir sea lo menos alterador posible;
+II. Derecho a contar con mecanismos de apoyo en la toma de decisiones y a directrices de voluntad anticipada sobre el consentimiento informado;
 
-V. Derecho a que el tratamiento que reciba esté basado en un plan prescrito individualmente con historial clínico, revisado periódicamente y modificado llegado el caso;
+III. Derecho al consentimiento informado de la persona con relación al tratamiento a recibir;
+
+IV. Derecho a no ser sometido a medidas de aislamiento, contención coercitiva o cualquier práctica que constituya tratos crueles, inhumanos o degradantes y, en su caso, ser sujeto a medios para atenuar el escalamiento de crisis;
+
+V. Derecho a un diagnóstico integral e interdisciplinario y a un tratamiento basado en un plan prescrito individualmente con historial clínico, revisado periódicamente y modificado de acuerdo con la evolución del paciente, que garantice el respeto a su dignidad de persona humana y sus derechos humanos;
 
 VI. Derecho a no ser sometido a tratamientos irreversibles o que modifiquen la integridad de la persona;
 
-VII. Derecho a ser tratado y atendido en su comunidad o lo más cerca posible al lugar en donde habiten sus familiares o amigos, y
+VII. Derecho a ser tratado y atendido en su comunidad o lo más cerca posible al lugar en donde habiten sus familiares o amigos;
 
-VIII. Derecho a la confidencialidad de la información psiquiátrica sobre su persona.
+VIII. Derecho a la confidencialidad de la información sobre su salud;
 
-*Artículo adicionado DOF 05-08-2011*
+IX. Derecho a tener acceso y disponibilidad a servicios de salud mental y adicciones, y
+
+X. Los derechos establecidos en la legislación nacional y los tratados y convenciones internacionales, vinculantes, de los que México forma parte.
+
+*Artículo adicionado DOF 16-05-2022*
 
 #### Artículo 75.
 
-El internamiento de personas con trastornos mentales y del comportamiento, como último recurso terapéutico, se ajustará a principios éticos, sociales, de respeto a los derechos humanos y a los requisitos que determine la Secretaría de Salud y demás disposiciones jurídicas aplicables.
+El internamiento de la población usuaria de los servicios de salud mental y las personas con consumo de sustancias psicoactivas, y de adicciones, como último recurso terapéutico, se ajustará a principios éticos, sociales, de respeto a los derechos humanos, la dignidad de la persona, así como los requisitos que determine la Secretaría de Salud y demás disposiciones jurídicas aplicables.
 
-*Párrafo reformado DOF 15-01-2013*
+El internamiento sólo podrá llevarse a cabo de manera voluntaria y cuando aporte mayores beneficios terapéuticos para la persona que el resto de las intervenciones posibles; se realizará por el tiempo estrictamente necesario y en el Hospital General o de pediatría más cercano al domicilio del usuario.
 
-Será involuntario el internamiento, cuando por encontrarse la persona impedida para solicitarlo por sí misma, por incapacidad transitoria o permanente, sea solicitado por un familiar, tutor, representante legal o, a falta de los anteriores, otra persona interesada, que en caso de urgencia solicite el servicio y siempre que exista la intervención de un médico calificado, que determine la existencia de un trastorno mental y del comportamiento y que debido a dicho trastorno existe un peligro grave o inmediato para sí mismo o para terceros.
+Por ningún motivo el internamiento puede ser indicado o prolongado, si tiene el fin de resolver problemas familiares, sociales, laborales o de vivienda y de cuidado del paciente.
 
-La decisión de internar a una persona deberá ser notificada a su representante, así como a la autoridad judicial.
+En el caso de niñas, niños o adolescentes se privilegiarán alternativas comunitarias; en caso de que exista la justificación clínica para el internamiento, este se llevará a cabo en hospitales generales o en hospitales de pediatría, asimismo se recabará la opinión de niñas, niños o adolescentes y se dejará registro en la historia clínica. En caso de no estar de acuerdo con el internamiento la institución, junto con la madre, el padre o tutor, deberán valorar otras alternativas de atención.
 
-El internamiento involuntario será revisado por la autoridad judicial a petición de la persona internada o de su representante. La resolución de la autoridad judicial deberá estar fundada en dictamen pericial y, en caso de que se resuelva la terminación del internamiento, deberá establecer un plazo para que se ejecute la misma. En todo caso, durante dicho procedimiento deberá garantizarse la defensa de los intereses de la persona internada.
+*Artículo reformado DOF 27-05-1987, 05-08-2011, 15-01-2013, 16-05-2022*
 
-Las autoridades sanitarias deberán coordinarse con los organismos públicos de protección a los derechos humanos para que los establecimientos dedicados a la atención y tratamiento de las personas con trastornos mentales y del comportamiento sean supervisados continuamente, a fin de garantizar el respeto a los derechos de las personas internadas.
+#### Artículo 75 Bis.
 
-*Artículo reformado DOF 27-05-1987, 05-08-2011*
+Todo tratamiento e internamiento de la población usuaria de los servicios de salud mental y las personas con consumo de sustancias psicoactivas, y de adicciones, deberá prescribirse previo consentimiento informado.
+
+Los prestadores de servicios de salud mental, públicos o privados, están obligados a comunicar a la persona, de manera accesible, oportuna y en lenguaje comprensible, la información veraz y completa, incluyendo los objetivos, los beneficios, los posibles riesgos, y las alternativas de un determinado tratamiento, para asegurar que los servicios se proporcionen sobre la base del consentimiento libre e informado. Una vez garantizada la comprensión de la información a través de los medios y apoyos necesarios, la población usuaria de los servicios de salud mental tiene el derecho de aceptarlos o rechazarlos.
+
+La persona con trastornos mentales y por consumo de sustancias psicoactivas, y de adicciones, es quien ostenta el derecho a consentir o denegar el permiso para cualquier tratamiento o internamiento, por lo que deberá presumirse que todos los pacientes tienen capacidad de discernir y deberán agotarse los esfuerzos para permitir que una persona acepte voluntariamente el tratamiento o el internamiento.
+
+*Artículo adicionado DOF 16-05-2022*
+
+#### Artículo 75 Ter.
+
+En previsión de requerir en el futuro servicios de atención médica, las personas tienen derecho a elaborar su voluntad anticipada en la que podrán determinar el tipo de acciones que desean sean tomadas para su tratamiento, o su negativa a recibir un tratamiento. En dicha manifestación de voluntad anticipada se establecerá, en su caso, la forma, alcance, duración y directrices de dicho apoyo, así como el momento o circunstancias en que su designación de apoyos a futuro surtirá eficacia. La persona podrá revocar en cualquier tiempo el contenido de la voluntad anticipada previamente adoptada.
+
+*Artículo adicionado DOF 16-05-2022*
 
 #### Artículo 76.
 
-La Secretaría de Salud establecerá las normas oficiales mexicanas para los establecimientos que prestan atención a las personas con trastornos mentales y del comportamiento, de la red del Sistema Nacional de Salud.
+La Secretaría de Salud establecerá las normas oficiales mexicanas para los establecimientos que prestan atención a la población usuaria de los servicios de salud mental y con consumo de sustancias psicoactivas, y de adicciones, de la red del Sistema Nacional de Salud de conformidad con los principios establecidos en esta ley.
 
-*Párrafo reformado DOF 07-05-1997, 15-01-2013*
+*Párrafo reformado DOF 07-05-1997, 15-01-2013, 16-05-2022*
 
 A estos efectos, se establecerá la coordinación necesaria entre las autoridades sanitarias, judiciales, administrativas y otras, según corresponda.
 
@@ -1379,19 +1495,9 @@ A estos efectos, se establecerá la coordinación necesaria entre las autoridade
 
 #### Artículo 77.
 
-Los padres, tutores, quienes ejercen la patria potestad o quienes ostenten la representación legal de personas con trastornos mentales y del comportamiento, serán responsables de la guardia o custodia. Las autoridades educativas y cualquier persona que esté en contacto con las personas con trastornos mentales y del comportamiento, procurarán la oportuna y debida atención de los mismos.
+Los establecimientos del Sistema Nacional de Salud elaborarán programas para la atención de los familiares y el círculo social cercano de las personas que experimentan dificultades psicoemocionales o condiciones de salud mental, sin que puedan traducirse en la afectación de la voluntad y preferencias de estas últimas. Los programas podrán versar sobre canalizaciones a servicios, psicoterapias breves, promoción de apoyos grupales, entre otros.
 
-*Párrafo reformado DOF 15-01-2013*
-
-A estos efectos, podrán obtener orientación y asesoramiento en las instituciones públicas dedicadas a la atención de las personas con trastornos mentales y del comportamiento, con énfasis en niñas, niños, adolescentes y personas adultas mayores.
-
-*Párrafo reformado DOF 15-01-2013, 04-06-2015*
-
-En caso de que el diagnóstico confirme la existencia de un trastorno mental y del comportamiento, y que se requiera el internamiento del menor, deberá respetarse lo dispuesto por el artículo 75 de esta Ley y dicho internamiento deberá efectuarse en un establecimiento o área específicamente destinada a la atención de menores. De igual manera, se deberán tomar las medidas necesarias a fin de proteger los derechos que consigna la Ley General de los Derechos de Niñas, Niños y Adolescentes.
-
-*Párrafo reformado DOF 22-11-2021*
-
-*Artículo reformado DOF 05-08-2011*
+*Artículo reformado DOF 05-08-2011, 15-01-2013, 04-06-2015, 22-11-2021, 16-05-2022*
 
 ## TÍTULO TERCERO BIS · De la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados para las personas sin seguridad social.
 
@@ -3857,17 +3963,15 @@ V. Las demás que determine la propia Secretaría.
 
 ### CAPITULO I · Consejo Nacional Contra las Adicciones
 
-*Capítulo adicionado DOF 27-05-1987*
+Se deroga
+
+*Capítulo adicionado DOF 27-05-1987. Derogado DOF 16-05-2022*
 
 #### Artículo 184 Bis.
 
-Se crea el Consejo Nacional Contra las Adicciones, que tendrá por objeto promover y apoyar las acciones de los sectores público, social y privado tendientes a la prevención y combate de los problemas de salud pública causados por las Adicciones que regula la presente Ley, así como proponer y evaluar los programas a que se refieren los artículos 185 y 191 de esta Ley, así como el Programa contra el Tabaquismo previsto en la Ley General para Control del Tabaco. Dicho Consejo estará integrado por el Secretario de Salud, quien lo presidirá, por los titulares de las dependencias y entidades de la Administración Pública Federal cuyas atribuciones tengan relación con el objeto del Consejo y por representantes de organizaciones sociales y privadas relacionadas con la salud. El Secretario de Salud podrá invitar, cuando lo estime conveniente, a los titulares de los gobiernos de las entidades federativas a asistir a las sesiones del Consejo.
+Se deroga
 
-*Párrafo reformado DOF 20-04-2015*
-
-La organización y funcionamiento del Consejo se regirán por las disposiciones que expida el Ejecutivo Federal.
-
-*Artículo adicionado DOF 27-05-1987*
+*Artículo adicionado DOF 27-05-1987. Reformado DOF 20-04-2015. Derogado DOF 16-05-2022*
 
 ### CAPITULO II · Programa para la Prevención, Reducción y Tratamiento del uso nocivo del Alcohol, la Atención del Alcoholismo y la Prevención de Enfermedades derivadas del mismo
 
@@ -11644,3 +11748,45 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 23 de febrero de 2022.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Defensoría Pública, de la Ley General de Salud, de la Ley General de Cultura Física y Deporte, de la Ley General de Cambio Climático, de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente, de la Ley Orgánica del Seminario de Cultura Mexicana, de la Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos, de la Ley de la Comisión Federal de Electricidad, de la Ley de la Comisión Nacional Bancaria y de Valores, de la Ley que Crea la Agencia de Noticias del Estado Mexicano, de la Ley del Sistema Público de Radiodifusión del Estado Mexicano, de la Ley de Instituciones de Seguros y de Fianzas, de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo, de la Ley de la Industria Eléctrica, de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al Sector Social de la Economía, de la Ley de la Casa de Moneda de México, de la Ley de Concursos Mercantiles, de la Ley de Bioseguridad de Organismos Genéticamente Modificados, de la Ley de Aguas Nacionales, de la Ley de Asistencia Social, de la Ley General de Desarrollo Social, de la Ley Orgánica de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, de la Ley Federal de Variedades Vegetales, de la Ley Federal de Sanidad Vegetal, de la Ley Federal de Sanidad Animal, de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, de la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, de la Ley de Protección al Ahorro Bancario, de la Ley de los Institutos Nacionales de Salud, de la Ley de Ciencia y Tecnología, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 11 de mayo de 2022*
+
+**Artículo Segundo.** Se reforma el artículo 15 y 17 bis 2 de la Ley General de Salud, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94, y 115; de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros, se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, está también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud, en materia de Salud Mental y Adicciones.
+
+*Publicado en el Diario Oficial de la Federación el 16 de mayo de 2022*
+
+**Artículo Único.-** Se reforman los artículos 72; 73, actual primer párrafo y las fracciones I, II, III, IV, V, VII, VIII y actual IX; 74; actual 74 Bis, 75; 76, primer párrafo; y 77; se adicionan los párrafos tercero, cuarto, quinto, sexto, séptimo, octavo, noveno y décimo al artículo 51 Bis 2; el artículo 72 Bis; el artículo 72 Ter; un primer párrafo, recorriéndose el actual, y las fracciones IX, X y XI, recorriéndose la actual IX en su orden, al artículo 73; 73 Bis; 73 Ter; 74 Ter; 75 Bis y 75 Ter; se deroga la fracción V Bis del artículo 73; el Capítulo I del Título Décimo Primero y el artículo 184 Bis de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Para la ejecución y cumplimiento de las disposiciones contenidas en el presente Decreto, se realizarán de forma gradual y progresiva en los tres niveles de atención, considerando los recursos disponibles.
+
+**Tercero.** El Ejecutivo Federal tendrá un plazo no mayor a 180 días naturales a partir de la entrada en vigor del presente Decreto para emitir las disposiciones reglamentarias que permitan proveer en la esfera administrativa lo previsto en el presente Decreto y actualizar las ya existentes con el fin de su armonización incluidas las normas oficiales mexicanas en la materia.
+
+**Cuarto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo al presupuesto autorizado de los ejecutores de gasto correspondientes, y en caso de que se realice alguna modificación a la estructura orgánica de los mismos, ésta deberá realizarse mediante movimientos compensados conforme a las disposiciones jurídicas aplicables, por lo que no se autorizarán ampliaciones a su presupuesto para el presente ejercicio fiscal ni subsecuentes como resultado de la entrada en vigor del presente Decreto.
+
+Ciudad de México, a 31 de marzo de 2022.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Karen Michel González Márquez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
