@@ -3,12 +3,11 @@ title: Ley del Servicio Militar
 abbreviation: LSM
 slug: lsm
 published_dof: 1940-09-11
-last_reform_dof: 2022-01-17
+last_reform_dof: 2022-05-18
 articles: 65
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSM.doc
-archived: https://web.archive.org/web/20220404202118/http://www.diputados.gob.mx/LeyesBiblio/doc/LSM.doc
-source_sha256: 6233c61a85e4d0c8255873bec270d1a643c241986973b482191c48df7df7ccf2
-retrieved: 2022-04-04
+source_sha256: 6ecb08ebe503e91b3ed7c7e0b53807dcac2df82abe17e653866a814bec93e865
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsm.htm
 history_since: 1998-01-23
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de septiembre d
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 17-01-2022
+Última reforma publicada DOF 18-05-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -55,7 +54,9 @@ La Secretaría de la Defensa Nacional prestará toda clase de ayuda a las autori
 
 ## ARTICULO 4º.
 
-Los preliminares del alistamiento de cada clase para el servicio de las armas, se llevarán a cabo durante el segundo semestre del año en que cumplan los individuos 18 años de edad, comenzando su servicio militar el 1o. de enero del año siguiente. Sus obligaciones militares terminan el 31 de diciembre del año en que cumplan los 45 años de edad.
+Los preliminares del alistamiento de cada clase para el servicio de las armas, se llevarán a cabo durante el segundo semestre del año en que cumplan los individuos 18 años de edad, comenzando su servicio militar el 1o. de enero del año siguiente. Sus obligaciones militares terminan el 31 de diciembre del año en que cumplan los 40 años de edad.
+
+*Artículo reformado DOF 18-05-2022*
 
 ## ARTICULO 5º.
 
@@ -67,9 +68,9 @@ Hasta los 30 años, en la 1a. Reserva.
 
 Hasta los 40 años, en la 2a. Reserva.
 
-Hasta los 45 años, en la Guardia Nacional.
-
 Las clases y oficiales servirán en la 1a. Reserva hasta los 33 y 36 años respectivamente y hasta los 45 y 50 en la 2a. Reserva.
+
+*Reforma DOF 18-05-2022: Derogó del artículo el entonces párrafo quinto*
 
 ## ARTICULO 5 BIS.
 
@@ -79,7 +80,9 @@ En tiempo de paz, los mexicanos por nacimiento que adquieran otra nacionalidad, 
 
 ## ARTICULO 6º.
 
-En caso de guerra internacional, los mexicanos de más de 45 años de edad, hasta el límite que exijan las circunstancias, pueden ser llamados a servir en la Guardia Nacional, de acuerdo con sus condiciones físicas.
+Se deroga.
+
+*Artículo derogado DOF 18-05-2022*
 
 ## ARTICULO 7º.
 
@@ -159,11 +162,13 @@ I.- Hacer una solicitud.
 
 II.- Ser mexicano mayor de 18 y menor de 30 años de edad, y hasta los 40 años para el personal de especialistas del Ejército.
 
-Se admitirán menores de 18 y mayores de 16 años de edad, en las unidades de transmisiones para su preparación como técnicos mediante contrato con el Estado que no deberá exceder de 5 años.
+*Reforma DOF 18-05-2022: Derogó de la fracción el entonces párrafo segundo*
 
 *Fracción reformada DOF 18-08-1944*
 
-III.- Ser soltero, viudo o divorciado sin hijos.
+III.- Se deroga.
+
+*Fracción derogada DOF 18-05-2022*
 
 IV.- Satisfacer los requisitos que determine el Reglamento de esta Ley.
 
@@ -520,3 +525,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 9 de diciembre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Karen Michel González Márquez, Secretaria.- Sen. María Celeste Sánchez Sugía, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y derogan diversas disposiciones de la Ley del Servicio Militar.
+
+*Publicado en el Diario Oficial de la Federación el 18 de mayo de 2022*
+
+**Artículo Único.-** Se reforma el artículo 4o.; y se derogan el párrafo quinto del artículo 5o., el artículo 6o.; el párrafo segundo de la fracción II y la fracción III del artículo 24 de la Ley del Servicio Militar, para quedar como sigue:
+
+…….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
