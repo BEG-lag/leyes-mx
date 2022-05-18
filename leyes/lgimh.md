@@ -3,12 +3,12 @@ title: Ley General para la Igualdad Sustantiva entre Mujeres y Hombres
 abbreviation: LGIMH
 slug: lgimh
 published_dof: 2006-08-02
-last_reform_dof: 2021-10-21
+last_reform_dof: 2022-05-18
 articles: 49
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
-archived: https://web.archive.org/web/20220121115531/http://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
-source_sha256: af288a231592e2933d901ad6447fa53e0961f1f28c1953a6a848c9b8a1ca7378
-retrieved: 2022-01-21
+archived: https://web.archive.org/web/20220818001950/https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
+source_sha256: affa81fafdd46b103c9aecff26adee520facfffe66f9a0762828b79686c947bf
+retrieved: 2022-08-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgimh.htm
 history_since: 2006-08-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 2 de agosto de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 21-10-2021
+Última reforma publicada DOF 18-05-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -39,9 +39,9 @@ SE EXPIDE LA LEY GENERAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES.
 
 #### Artículo 1.
 
-La presente Ley tiene por objeto regular y garantizar la igualdad de oportunidades y de trato entre mujeres y hombres, proponer los lineamientos y mecanismos institucionales que orienten a la Nación hacia el cumplimiento de la igualdad sustantiva en los ámbitos público y privado, promoviendo el empoderamiento de las mujeres y la lucha contra toda discriminación basada en el sexo. Sus disposiciones son de orden público e interés social y de observancia general en todo el Territorio Nacional.
+La presente Ley tiene por objeto regular y garantizar la igualdad de oportunidades y de trato entre mujeres y hombres, proponer los lineamientos y mecanismos institucionales que orienten a la Nación hacia el cumplimiento de la igualdad sustantiva en los ámbitos público y privado, promoviendo el empoderamiento de las mujeres, la paridad de género y la lucha contra toda discriminación basada en el sexo. Sus disposiciones son de orden público e interés social y de observancia general en todo el Territorio Nacional.
 
-*Artículo reformado DOF 14-11-2013*
+*Artículo reformado DOF 14-11-2013, 28-04-2022*
 
 #### Artículo 2.
 
@@ -77,9 +77,9 @@ III. Discriminación contra la Mujer. Toda distinción, exclusión o restricció
 
 *Fracción adicionada DOF 14-11-2013*
 
-IV. Igualdad de Género. Situación en la cual mujeres y hombres acceden con las mismas posibilidades y oportunidades al uso, control y beneficio de bienes, servicios y recursos de la sociedad, así como a la toma de decisiones en todos los ámbitos de la vida social, económica, política, cultural y familiar;
+IV. Igualdad de Género. Situación en la cual mujeres y hombres acceden con las mismas posibilidades y oportunidades al uso, control y beneficio de bienes, servicios y recursos de la sociedad, así como a la toma de decisiones en todos los ámbitos de la vida social, económica, política, saludable, cultural y familiar;
 
-*Fracción adicionada DOF 14-11-2013*
+*Fracción adicionada DOF 14-11-2013. Reformada DOF 30-03-2022*
 
 V. Igualdad Sustantiva. Es el acceso al mismo trato y oportunidades para el reconocimiento, goce o ejercicio de los derechos humanos y las libertades fundamentales;
 
@@ -215,15 +215,23 @@ V. Fomentar la participación social, política y ciudadana dirigida a lograr la
 
 #### Artículo 17.
 
-La Política Nacional en Materia de Igualdad entre mujeres y hombres deberá establecer las acciones conducentes a lograr la igualdad sustantiva en el ámbito, económico, político, social y cultural.
+La Política Nacional en Materia de Igualdad entre mujeres y hombres deberá establecer las acciones conducentes a lograr la igualdad sustantiva en el ámbito, económico, político, saludable, social y cultural.
+
+*Párrafo reformado DOF 30-03-2022*
 
 La Política Nacional que desarrolle el Ejecutivo Federal deberá considerar los siguientes lineamientos:
 
-I. Fomentar la igualdad entre mujeres y hombres en todos los ámbitos de la vida;
+I. Fomentar la igualdad entre mujeres y hombres en todos los ámbitos de la vida; económico, político, saludable, social y cultural;
 
-II. Asegurar que la planeación presupuestal incorpore la perspectiva de género, apoye la transversalidad y prevea el cumplimiento de los programas, proyectos y acciones para la igualdad entre mujeres y hombres;
+*Fracción reformada DOF 30-03-2022*
 
-III. Fomentar la participación y representación política equilibrada entre mujeres y hombres;
+II. Asegurar que la planeación presupuestal incorpore la perspectiva de género, apoye la transversalidad y prevea el cumplimiento de los programas, proyectos y acciones para la igualdad y la paridad entre mujeres y hombres;
+
+*Fracción reformada DOF 28-04-2022*
+
+III. Fomentar la participación y representación política paritaria entre mujeres y hombres;
+
+*Fracción reformada DOF 28-04-2022, 18-05-2022*
 
 IV. Promover la igualdad de acceso y el pleno disfrute de los derechos sociales para las mujeres y los hombres;
 
@@ -255,13 +263,17 @@ XI. Incluir en la formulación, desarrollo y evaluación de políticas, estrateg
 
 *Fracción adicionada DOF 14-11-2013. Reformada DOF 05-12-2014, 23-04-2018*
 
-XII. Promover que en las prácticas de comunicación social de las dependencias de la Administración Pública Federal, así como en los medios masivos de comunicación electrónicos e impresos, se eliminen el uso de estereotipos sexistas y discriminatorios e incorporen un lenguaje incluyente, y
+XII. Promover que en las prácticas de comunicación social de las dependencias de la Administración Pública Federal, así como en los medios masivos de comunicación electrónicos e impresos, se eliminen el uso de estereotipos sexistas y discriminatorios e incorporen un lenguaje incluyente;
 
-*Fracción adicionada DOF 05-12-2014. Reformada DOF 23-04-2018*
+*Fracción adicionada DOF 05-12-2014. Reformada DOF 23-04-2018, 29-04-2022*
 
-XIII. Fomentar el desarrollo, participación y reconocimiento de las mujeres en las diferentes disciplinas deportivas, así como en la vida deportiva.
+XIII. Fomentar el desarrollo, participación y reconocimiento de las mujeres en las diferentes disciplinas deportivas, así como en la vida deportiva, y
 
-*Fracción adicionada DOF 23-04-2018*
+*Fracción adicionada DOF 23-04-2018. Reformada DOF 29-04-2022*
+
+XIV. Fomentar el desarrollo, participación y reconocimiento de las mujeres en la ciencia y la tecnología, así como el desarrollo de investigadoras profesionales.
+
+*Fracción adicionada DOF 29-04-2022*
 
 ### CAPÍTULO SEGUNDO · DE LOS INSTRUMENTOS DE POLÍTICA EN MATERIA DE IGUALDAD ENTRE MUJERES Y HOMBRES
 
@@ -325,13 +337,23 @@ VIII. Las demás, que se requieran para el cumplimiento de los objetivos del Sis
 
 El Sistema Nacional tiene los siguientes objetivos:
 
-I. Promover la igualdad entre mujeres y hombres y contribuir a la erradicación de todo tipo de discriminación;
+I. Promover la igualdad entre mujeres y hombres y contribuir a la erradicación de todo tipo de discriminación; sin distinción de ningún tipo, en los términos del último párrafo del artículo 1o. de la Constitución Política de los Estados Unidos Mexicanos;
+
+*Fracción reformada DOF 30-03-2022*
 
 II. Contribuir al adelanto de las mujeres;
 
-III. Coadyuvar a la modificación de estereotipos que discriminan y fomentan la violencia de género, y
+III. Coadyuvar a la modificación de estereotipos que discriminan y fomentan la violencia de género;
 
-IV. Promover el desarrollo de programas y servicios que fomenten la igualdad entre mujeres y hombres.
+*Fracción reformada DOF 28-04-2022*
+
+IV. Promover el desarrollo de programas y servicios que fomenten la igualdad entre mujeres y hombres, y
+
+*Fracción reformada DOF 28-04-2022*
+
+V. Dar seguimiento a la implementación del principio constitucional de paridad de género; y en tal virtud deberá presentar un informe anual de los avances en la materia.
+
+*Fracción adicionada DOF 28-04-2022*
 
 #### Artículo 27.
 
@@ -445,11 +467,15 @@ XIII. Promover la participación de mujeres rurales en programas sectoriales en 
 
 *Fracción adicionada DOF 14-06-2018*
 
-### CAPÍTULO TERCERO · DE LA PARTICIPACIÓN Y REPRESENTACIÓN POLÍTICA EQUILIBRADA DE LAS MUJERES Y LOS HOMBRES
+### CAPÍTULO TERCERO · DE LA PARTICIPACIÓN Y REPRESENTACIÓN POLÍTICA PARITARIA DE LAS MUJERES Y LOS HOMBRES
+
+*Denominación del Capítulo reformada DOF 18-05-2022*
 
 #### Artículo 35.
 
-La Política Nacional propondrá los mecanismos de operación adecuados para la participación equitativa entre mujeres y hombres en la toma de decisiones políticas y socioeconómicas.
+La Política Nacional propondrá los mecanismos de operación adecuados para la participación paritaria entre mujeres y hombres en la toma de decisiones políticas y socioeconómicas.
+
+*Artículo reformado DOF 18-05-2022*
 
 #### Artículo 36.
 
@@ -459,15 +485,23 @@ I. Favorecer el trabajo parlamentario con la perspectiva de género;
 
 II. Garantizar que la educación en todos sus niveles se realice en el marco de la igualdad entre mujeres y hombres y se cree conciencia de la necesidad de eliminar toda forma de discriminación;
 
-III. Evaluar por medio del área competente de la Comisión Nacional de los Derechos Humanos, la participación equilibrada entre mujeres y hombres en los cargos de elección popular;
+III. Evaluar por medio del área competente de la Comisión Nacional de los Derechos Humanos, la participación paritaria entre mujeres y hombres en los cargos de elección popular;
 
-IV. Promover participación y representación equilibrada entre mujeres y hombres dentro de las estructuras de los partidos políticos;
+*Fracción reformada DOF 18-05-2022*
 
-V. Fomentar la participación equitativa de mujeres y hombres en altos cargos públicos;
+IV. Promover participación y representación paritaria entre mujeres y hombres dentro de las estructuras de los partidos políticos;
+
+*Fracción reformada DOF 18-05-2022*
+
+V. Fomentar la participación paritaria de mujeres y hombres en altos cargos públicos;
+
+*Fracción reformada DOF 28-04-2022, 18-05-2022*
 
 VI. Desarrollar y actualizar estadísticas desagregadas por sexo, sobre puestos decisorios y cargos directivos en los sectores público, privado y de la sociedad civil, y
 
-VII. Fomentar la participación equilibrada y sin discriminación de mujeres y hombres en los procesos de selección, contratación y ascensos en el servicio civil de carrera de los poderes Ejecutivo, Legislativo y Judicial.
+VII. Fomentar la participación paritaria y sin discriminación de mujeres y hombres en los procesos de selección, contratación y ascensos en el servicio civil de carrera de los poderes Ejecutivo, Legislativo y Judicial.
+
+*Fracción reformada DOF 18-05-2022*
 
 ### CAPÍTULO CUARTO · DE LA IGUALDAD DE ACCESO Y EL PLENO DISFRUTE DE LOS DERECHOS SOCIALES PARA LAS MUJERES Y LOS HOMBRES
 
@@ -800,3 +834,75 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 23 de septiembre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Jessica María Guadalupe Ortega de la Cruz, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de octubre de 2021.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, de la Ley General para la Igualdad entre Mujeres y Hombres y de la Ley de los Derechos de las Personas Adultas Mayores.
+
+*Publicado en el Diario Oficial de la Federación el 30 de marzo de 2022*
+
+**Artículo Segundo.-** Se reforman los artículos 5, fracción IV; 17, párrafo primero y fracción I y, 26, fracción I, de la Ley General para la Igualdad entre Mujeres y Hombres, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 23 de febrero de 2022.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal para Prevenir y Eliminar la Discriminación, la Ley General para la Igualdad entre Mujeres y Hombres, la Ley General de Víctimas, la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, la Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas, la Ley General para Prevenir, Investigar y Sancionar la Tortura y otros Tratos o Penas Crueles, Inhumanos o Degradantes, la Ley del Instituto Nacional de los Pueblos Indígenas, la Ley General de Derechos Lingüísticos de los Pueblos Indígenas y la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 28 de abril de 2022*
+
+**ARTÍCULO SEGUNDO.** Se reforma el artículo 1; las fracciones II y III del artículo 17; la fracción V del artículo 36, y se adiciona una fracción V al artículo 26 de la Ley General para la Igualdad entre Mujeres y Hombres, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94 y 115 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** El primer informe anual de seguimiento a los avances en la implementación del principio constitucional de paridad de género a los que se refiere la fracción V del artículo 26 de la Ley General para la Igualdad entre Mujeres y Hombres deberá presentarse al año de la publicación del presente Decreto.
+
+**Cuarto.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, ésta también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de abril de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción XIV al artículo 17 de la Ley General para la Igualdad entre Mujeres y Hombres.
+
+*Publicado en el Diario Oficial de la Federación el 29 de abril de 2022*
+
+**Artículo Único.-** Se adiciona una fracción XIV al artículo 17 de la Ley General para la Igualdad entre Mujeres y Hombres, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 31 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 17, 35 y 36 de la Ley General para la Igualdad entre Mujeres y Hombres.
+
+*Publicado en el Diario Oficial de la Federación el 18 de mayo de 2022*
+
+**Artículo Único.-** Se reforman los artículos 17, fracción III; la denominación del Capítulo Tercero "De la participación y representación política paritaria de las mujeres y los hombres" del Título IV; 35; 36, fracciones III, IV, V y VII de la Ley General para la Igualdad entre Mujeres y Hombres, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se derogan todas las disposiciones que contravengan lo establecido en el presente Decreto.
+
+Ciudad de México, a 26 de abril de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
