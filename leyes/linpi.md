@@ -3,21 +3,23 @@ title: Ley del Instituto Nacional de los Pueblos Indígenas
 abbreviation: LINPI
 slug: linpi
 published_dof: 2018-12-04
-last_reform_dof: null
+last_reform_dof: 2022-05-18
 articles: 29
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LINPI_041218.doc
-archived: https://web.archive.org/web/20181220212145/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LINPI_041218.doc
-source_sha256: b583231da937b93a364518de819b204f9d6365197237c5987d6aa5c6b83e4fea
-retrieved: 2018-12-20
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LINPI.doc
+archived: https://web.archive.org/web/20220609015246/http://www.diputados.gob.mx/LeyesBiblio/doc/LINPI.doc
+source_sha256: 1967dc5584c1fad6a1582732b2b2c8828f60283a19bcb0ec140c1c8abccad2cf
+retrieved: 2022-06-09
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/linpi.htm
 history_since: 2018-12-04
 ---
 
 # LEY DEL INSTITUTO NACIONAL DE LOS PUEBLOS INDÍGENAS
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 4 de diciembre de 2018
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 4 de diciembre de 2018
+Última reforma publicada DOF 18-05-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -231,9 +233,13 @@ El Instituto tendrá las áreas administrativas necesarias para garantizar la at
 
 La Junta de Gobierno estará integrada por:
 
-I. El Titular del Poder Ejecutivo y su suplente será el Titular del Instituto;
+I. La persona Titular del Poder Ejecutivo y su suplente será la persona Titular del Instituto;
 
-II. El o la titular de cada una de las siguientes Secretarías de Estado:
+*Fracción reformada DOF 28-04-2022*
+
+II. La persona titular de cada una de las siguientes Secretarías de Estado:
+
+*Párrafo reformado DOF 28-04-2022*
 
 a) Gobernación;
 
@@ -253,15 +259,27 @@ h) Educación Pública;
 
 i) Salud;
 
-j) Desarrollo Agrario, Territorial y Urbano, y
+j) Desarrollo Agrario, Territorial y Urbano;
 
-k) Relaciones Exteriores.
+*Inciso reformado DOF 18-05-2022*
+
+k) Relaciones Exteriores, y
+
+*Inciso reformado DOF 18-05-2022*
+
+l) Cultura.
+
+*Inciso adicionado DOF 18-05-2022*
 
 III. Una representación del Consejo Nacional de Pueblos Indígenas.
 
-La persona titular de la Comisión de Asuntos Indígenas de la Cámara de Senadores, así como de la Comisión de Pueblos Indígenas de la Cámara de Diputados del Congreso de la Unión; participarán como invitados permanentes con derecho a voz sin voto.
+La persona titular de la Comisión de Asuntos Indígenas del Senado de la República, así como de la Comisión de Pueblos Indígenas de la Cámara de Diputados del Congreso de la Unión; participarán como invitadas permanentes con derecho a voz sin voto.
 
-En los casos a los que se refieren las fracciones I y II, cada miembro propietario contará con un suplente. Los suplentes tendrán derecho a voz y voto en ausencia de su titular.
+*Párrafo reformado DOF 28-04-2022*
+
+En los casos a los que se refieren las fracciones I y II, cada integrante contará con una persona suplente. Las personas suplentes tendrán derecho a voz y voto en ausencia de su titular.
+
+*Párrafo reformado DOF 28-04-2022*
 
 ### Artículo 13.
 
@@ -301,9 +319,11 @@ XII. Aprobar el Estatuto Orgánico del Instituto.
 
 ### Artículo 16.
 
-El Director o Directora General del Instituto será designado y removido por el Presidente de la República, de quien dependerá directamente, debiendo reunir los requisitos previstos en el artículo 21 de la Ley Federal de las Entidades Paraestatales.
+La persona titular de la Dirección General del Instituto será designada y removida por la persona titular de la Presidencia del Ejecutivo Federal, de quien dependerá directamente, debiendo reunir los requisitos previstos en el artículo 21 de la Ley Federal de las Entidades Paraestatales.
 
-Además de los requisitos señalados, el Director o Directora General deberá pertenecer a un pueblo indígena o afromexicano y preferentemente hablar una lengua indígena. Asimismo, deberá tener la experiencia y los conocimientos relacionados con el objeto del Instituto, que le permitan desarrollar sus actividades con solvencia profesional y técnica.
+Además de los requisitos señalados, la persona titular de la Dirección General deberá pertenecer a un pueblo indígena o afromexicanos y preferentemente hablar una lengua indígena. Asimismo, deberá tener la experiencia y los conocimientos relacionados con el objeto del Instituto, que le permitan desarrollar sus actividades con solvencia profesional y técnica.
+
+*Artículo reformado DOF 28-04-2022*
 
 ### Artículo 17.
 
@@ -383,6 +403,10 @@ El Instituto establecerá los Centros Coordinadores de Pueblos Indígenas en cad
 
 Cada Centro contará con un Consejo Regional de Pueblos Indígenas, que analizará, opinará y hará propuestas al Centro sobre las políticas, programas y acciones públicas para el reconocimiento e implementación de los derechos y el desarrollo de los pueblos indígenas.
 
+Cada Consejo Regional de Pueblos Indígenas deberá integrarse de manera paritaria, con una mayoría de representantes indígenas.
+
+*Párrafo adicionado DOF 28-04-2022*
+
 ### Artículo 22.
 
 El patrimonio del Instituto se integrará con:
@@ -427,7 +451,9 @@ Para el debido funcionamiento del Mecanismo y el cumplimiento de sus atribucione
 
 El Mecanismo está integrado por las dependencias, entidades, organismos, instituciones y demás participantes, que se enlistan a continuación:
 
-I. Un representante de las siguientes dependencias y entidades:
+I. Una persona representante de las siguientes dependencias y entidades:
+
+*Párrafo reformado DOF 28-04-2022*
 
 a) Secretaría de Gobernación, quien lo presidirá;
 
@@ -471,27 +497,49 @@ s) Instituto Nacional de las Mujeres, e
 
 t) Instituto Nacional de Antropología e Historia;
 
-II. Un representante del Instituto Nacional Electoral;
+II. Una persona representante del Instituto Nacional Electoral;
 
-III. Un representante del Instituto Federal de Telecomunicaciones;
+*Fracción reformada DOF 28-04-2022*
 
-IV. Un representante del Consejo Nacional de Evaluación de la Política de Desarrollo Social;
+III. Una persona representante del Instituto Federal de Telecomunicaciones;
 
-V. Un representante del Consejo Nacional para Prevenir la Discriminación;
+*Fracción reformada DOF 28-04-2022*
 
-VI. Un representante del Sistema Nacional de Protección Integral de Niñas, Niños y Adolescentes;
+IV. Una persona representante del Consejo Nacional de Evaluación de la Política de Desarrollo Social;
 
-VII. Un representante de la Comisión de Asuntos Indígenas de la Cámara de Senadores y un representante de la Comisión de Pueblos Indígenas de la Cámara de Diputados del Congreso de la Unión;
+*Fracción reformada DOF 28-04-2022*
 
-VIII. Un representante del Consejo de la Judicatura Federal;
+V. Una persona representante del Consejo Nacional para Prevenir la Discriminación;
 
-IX. Un representante de la Comisión Nacional de los Derechos Humanos;
+*Fracción reformada DOF 28-04-2022*
 
-X. El o la Titular de la Dirección General del Instituto, quien fungirá como Secretario Técnico;
+VI. Una persona representante del Sistema Nacional de Protección Integral de Niñas, Niños y Adolescentes;
 
-XI. La persona que presida el Consejo Nacional de Pueblos Indígenas y cuatro de sus integrantes, elegidos de conformidad con lo que establezca su Reglamento.
+*Fracción reformada DOF 28-04-2022*
 
-Los integrantes del Mecanismo antes mencionados serán los titulares de las instituciones que representan o, en suplencia, un servidor público con el nivel mínimo de Subsecretario o equivalente.
+VII. Una persona representante de la Comisión de Asuntos Indígenas del Senado de la República y un representante de la Comisión de Pueblos Indígenas de la Cámara de Diputados del Congreso de la Unión;
+
+*Fracción reformada DOF 28-04-2022*
+
+VIII. Una persona representante del Consejo de la Judicatura Federal;
+
+*Fracción reformada DOF 28-04-2022*
+
+IX. Una persona representante de la Comisión Nacional de los Derechos Humanos;
+
+*Fracción reformada DOF 28-04-2022*
+
+X. La persona Titular de la Dirección General del Instituto, quien fungirá como Secretaria o Secretario Técnico, y
+
+*Fracción reformada DOF 28-04-2022*
+
+XI. La persona que presida el Consejo Nacional de Pueblos Indígenas y cuatro de sus integrantes, elegidos conforme al principio de paridad de género y de acuerdo con lo que establezca su Reglamento.
+
+*Fracción reformada DOF 28-04-2022*
+
+Las personas integrantes del Mecanismo antes mencionado serán las titulares de las instituciones que representan o, en suplencia, el subsecretario, subsecretaría o equivalente.
+
+*Párrafo reformado DOF 28-04-2022*
 
 ### Artículo 29.
 
@@ -530,3 +578,43 @@ Los recursos materiales, financieros y activos con que cuente la Comisión Nacio
 Ciudad de México, a 28 de noviembre de 2018.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Dip. Mariana Dunyaska García Rojas, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a los cuatro días del mes de diciembre de dos mil dieciocho.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal para Prevenir y Eliminar la Discriminación, la Ley General para la Igualdad entre Mujeres y Hombres, la Ley General de Víctimas, la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, la Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas, la Ley General para Prevenir, Investigar y Sancionar la Tortura y otros Tratos o Penas Crueles, Inhumanos o Degradantes, la Ley del Instituto Nacional de los Pueblos Indígenas, la Ley General de Derechos Lingüísticos de los Pueblos Indígenas y la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 28 de abril de 2022*
+
+**ARTÍCULO SÉPTIMO.** Se reforma las fracciones I y II y los párrafos segundo y tercero del artículo 12; el artículo 16 y el artículo 28, y se adiciona un párrafo tercero al artículo 21 de la Ley del Instituto Nacional de los Pueblos indígenas, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94 y 115 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** El primer informe anual de seguimiento a los avances en la implementación del principio constitucional de paridad de género a los que se refiere la fracción V del artículo 26 de la Ley General para la Igualdad entre Mujeres y Hombres deberá presentarse al año de la publicación del presente Decreto.
+
+**Cuarto.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, ésta también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de abril de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se adiciona un inciso l) a la fracción II del artículo 12 de la Ley del Instituto Nacional de los Pueblos Indígenas.
+
+*Publicado en el Diario Oficial de la Federación el 18 de mayo de 2022*
+
+**Artículo Único.-** Se adiciona un inciso l) a la fracción II del artículo 12 de la Ley del Instituto Nacional de los Pueblos Indígenas, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
