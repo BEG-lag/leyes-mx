@@ -1,0 +1,77 @@
+{
+  "slug": "lsm",
+  "title": "Ley del Servicio Militar",
+  "abbreviation": "LSM",
+  "published_dof": "1940-09-11",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsm.htm",
+  "original": {
+    "dof_date": "1940-09-11",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsm/LSM_orig_11sep40_ima.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO que pone en vigor la Ley del Servicio Militar.",
+      "dof_date": "1942-08-31",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsm/LSM_ref01_31ago42_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el cual se reforma el artículo 1º de la Ley que establece el Servicio Militar.",
+      "dof_date": "1942-11-25",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsm/LSM_ref02_25nov42_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 3,
+      "title": "DECRETO que reforma la fracción II del artículo 24 de la Ley del Servicio Militar.",
+      "dof_date": "1944-08-18",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsm/LSM_ref03_18ago44_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 4,
+      "title": "DECRETO que reforma el artículo 63 de la Ley del Servicio Militar.",
+      "dof_date": "1944-10-25",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsm/LSM_ref04_25oct44_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 5,
+      "title": "DECRETO por el que se reforman diversos ordenamientos legales.",
+      "dof_date": "1998-01-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsm/LSM_ref05_23ene98.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsm/LSM_ref05_23ene98.doc"
+    },
+    {
+      "number": 6,
+      "title": "DECRETO por el que se deroga el artículo 2o. de la Ley del Servicio Militar.",
+      "dof_date": "2017-06-22",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsm/LSM_ref06_22jun17.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsm/LSM_ref06_22jun17.doc"
+    },
+    {
+      "number": 7,
+      "title": "DECRETO por el que se deroga el artículo 60 de la Ley del Servicio Militar.",
+      "dof_date": "2021-04-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsm/LSM_ref07_30abr21.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsm/LSM_ref07_30abr21.doc"
+    },
+    {
+      "number": 8,
+      "title": "DECRETO por el que se deroga el artículo 25 de la Ley del Servicio Militar.",
+      "dof_date": "2022-01-17",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsm/LSM_ref08_17ene22.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsm/LSM_ref08_17ene22.doc"
+    },
+    {
+      "number": 9,
+      "title": "DECRETO por el que se reforman y derogan diversas disposiciones de la Ley del Servicio Militar.",
+      "dof_date": "2022-05-18",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsm/LSM_ref09_18may22.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsm/LSM_ref09_18may22.doc"
+    }
+  ]
+}
