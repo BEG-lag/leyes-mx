@@ -3,12 +3,12 @@ title: Ley Federal de Defensoría Pública
 abbreviation: LFDefP
 slug: lfdefp
 published_dof: 1998-05-28
-last_reform_dof: 2022-02-18
+last_reform_dof: 2022-05-18
 articles: 42
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFDefP.doc
-archived: https://web.archive.org/web/20220404202135/http://www.diputados.gob.mx/LeyesBiblio/doc/LFDefP.doc
-source_sha256: e17b0d6ec6f98e157839de8b50b95581ec9f130f9c9ebd4a33247948c1f37249
-retrieved: 2022-04-04
+archived: https://web.archive.org/web/20230219221843/http://www.diputados.gob.mx/LeyesBiblio/doc/LFDefP.doc
+source_sha256: 0fcde161f31d9650f39c702c3138a5423f97b92e3227a32555d6f0292f79bbba
+retrieved: 2023-02-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfdefp.htm
 history_since: 1998-05-28
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 28 de mayo de 1998
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-06-2021
-
-Declaratoria de invalidez de artículo transitorio de decreto de reforma por Sentencia de la SCJN DOF 18-02-2022
+Última reforma publicada DOF 18-05-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -347,7 +345,9 @@ Los servicios que se realicen por prestadores de servicio social en todo momento
 
 #### Artículo 23.
 
-El Instituto Federal de Defensoría Pública contará con una Junta Directiva, un Director General y las unidades administrativas y personal técnico que para el adecuado desempeño de sus funciones se determinen en el presupuesto.
+El Instituto Federal de Defensoría Pública contará con una Junta Directiva, una Dirección General y las unidades administrativas y personal técnico que para el adecuado desempeño de sus funciones se determinen en el presupuesto.
+
+*Artículo reformado DOF 11-05-2022*
 
 #### Artículo 24.
 
@@ -365,15 +365,19 @@ Para el adecuado cumplimiento de sus funciones, el Instituto Federal de Defensor
 
 #### Artículo 27.
 
-La Junta Directiva estará integrada por el Director General del Instituto Federal de Defensoría Pública, quien la presidirá y por seis profesionales del Derecho de reconocido prestigio, nombrados por el Consejo de la Judicatura Federal, a propuesta de su Presidente.
+La Junta Directiva estará integrada por la persona titular de la Dirección General del Instituto Federal de Defensoría Pública, quien la presidirá y por seis personas profesionales del Derecho de reconocido prestigio, nombrados por el Consejo de la Judicatura Federal, a propuesta de su Presidencia, observando el principio de paridad de género.
 
-Los miembros de la Junta Directiva realizarán sus funciones de manera personal e indelegable. Durarán en su cargo tres años y podrán ser reelectos por una sola ocasión.
+Las personas que integren la Junta Directiva realizarán sus funciones de manera personal e indelegable. Durarán en su cargo tres años y podrán reelegirse por una sola ocasión.
+
+*Artículo reformado DOF 11-05-2022*
 
 #### Artículo 28.
 
-La Junta Directiva sesionará con un mínimo de cuatro miembros y tomará sus decisiones por mayoría de votos de los miembros presentes. En caso de empate el Director General tendrá voto de calidad.
+La Junta Directiva sesionará con un mínimo de cuatro integrantes y tomará sus decisiones por mayoría de votos de las personas integrantes que se encuentren presentes. En caso de empate la persona titular de la Dirección General tendrá voto de calidad.
 
-Las sesiones ordinarias se verificarán cuando menos cada seis meses, sin perjuicio de que puedan convocarse por el Director General o mediante solicitud que a éste formulen por lo menos tres miembros de la Junta Directiva, cuando se estime que hay razones de importancia para ello.
+Las sesiones ordinarias se verificarán cuando menos cada seis meses, sin perjuicio de que puedan convocarse por la persona titular de la Dirección General o mediante solicitud que a éste formulen por lo menos tres integrantes de la Junta Directiva, cuando se estime que hay razones de importancia para ello.
+
+*Artículo reformado DOF 11-05-2022*
 
 #### Artículo 29.
 
@@ -413,53 +417,67 @@ XI. Examinar y aprobar los informes periódicos que someta a su consideración e
 
 XII. Las demás que le otorgue esta Ley y otras disposiciones jurídicas aplicables.
 
-### CAPÍTULO III · Del Director General
+### CAPÍTULO III · De la Dirección General
+
+*Denominación del Capítulo reformada DOF 11-05-2022*
 
 #### Artículo 30.
 
-El Director General del Instituto Federal de Defensoría Pública será nombrado por el Consejo de la Judicatura Federal, a propuesta de su Presidente y durará tres años en su cargo, pudiendo ser reelecto.
+La persona titular de la Dirección General del Instituto Federal de Defensoría Pública será nombrada por el Consejo de la Judicatura Federal, a propuesta de su Presidencia, y durará tres años en su cargo, pudiendo ser reelecta.
+
+*Artículo reformado DOF 11-05-2022*
 
 #### Artículo 31.
 
-El Director General del Instituto deberá reunir para su designación, los requisitos siguientes:
+La persona titular de la Dirección General del Instituto deberá reunir para su designación, los requisitos siguientes:
 
-I. Ser ciudadano mexicano por nacimiento, no haber adquirido otra nacionalidad y estar en pleno ejercicio de sus derechos civiles y políticos;
+*Párrafo reformado DOF 11-05-2022*
+
+I. Contar con la ciudadanía mexicana por nacimiento, no haber adquirido otra nacionalidad y estar en pleno ejercicio de sus derechos civiles y políticos;
+
+*Fracción reformada DOF 11-05-2022*
 
 II. Tener cuando menos treinta años de edad, el día de su designación;
 
-III. Acreditar experiencia de tres años en el ejercicio de la abogacía, relacionada especialmente, con las materias afines a sus funciones; y poseer, al día de la designación, título y cédula profesional de licenciado en derecho, expedido por la autoridad o institución legalmente facultada para ello con antigüedad mínima de cinco años computada al día de su designación, y
+III. Acreditar experiencia de tres años en el ejercicio de la abogacía, relacionada especialmente, con las materias afines a sus funciones; y poseer, al día de la designación, título y cédula profesional de licenciatura en derecho, expedido por la autoridad o institución legalmente facultada para ello con antigüedad mínima de cinco años computada al día de su designación, y
 
-IV. Gozar de buena reputación, prestigio profesional y no haber sido condenado por delito doloso con sanción privativa de libertad mayor de un año. Empero, si se tratare de ilícitos como el robo, fraude, falsificación, abuso de confianza u otro que lesione seriamente la buena fama de la persona en el concepto público, inhabilitará a ésta para ocupar el cargo cualquiera que haya sido la penalidad impuesta.
+*Fracción reformada DOF 11-05-2022*
 
-El Consejo de la Judicatura Federal procurará preferir, en igualdad de circunstancias, a quien haya desempeñado el cargo de defensor público o similar.
+IV. Gozar de buena reputación, prestigio profesional y no contar con condena por delito doloso con sanción privativa de libertad mayor de un año. Empero, si se tratare de ilícitos como el robo, fraude, falsificación, abuso de confianza u otro que lesione seriamente la buena fama de la persona en el concepto público, inhabilitará a ésta para ocupar el cargo cualquiera que haya sido la penalidad impuesta.
+
+*Fracción reformada DOF 11-05-2022*
+
+El Consejo de la Judicatura Federal procurará preferir, en igualdad de circunstancias, a quien haya desempeñado el cargo en la defensoría pública o similar.
+
+*Párrafo reformado DOF 11-05-2022*
 
 #### Artículo 32.
 
-El director general del Instituto Federal de Defensoría Pública tendrá las atribuciones siguientes:
+La persona titular de la Dirección General del Instituto Federal de Defensoría Pública tendrá las atribuciones siguientes:
 
-*Párrafo reformado DOF 17-06-2016*
+*Párrafo reformado DOF 17-06-2016, 11-05-2022*
 
 I. Organizar, dirigir, evaluar y controlar los servicios de defensoría pública que preste el Instituto Federal de Defensoría Pública, así como sus unidades administrativas;
 
-II. Dar seguimiento a los asuntos penales cuya defensa esté a cargo de los defensores públicos federales, mediante el sistema que corresponda;
+II. Dar seguimiento a los asuntos penales cuya defensa esté a cargo de la defensoría pública federal, mediante el sistema que corresponda;
 
-*Fracción reformada DOF 17-06-2016*
+*Fracción reformada DOF 17-06-2016, 11-05-2022*
 
-III. Particularmente dar seguimiento a los asuntos penales que se estén asistiendo por defensores públicos federales a efecto de conocer si los procesados o imputados con derecho a libertad caucional o medida cautelar distinta a la prisión preventiva están haciendo uso de esa prerrogativa, si cumplen con la obligación de presentarse en los plazos fijados, así como si los procesos se encuentran suspendidos o ha transcurrido el término de prescripción de la acción penal;
+III. Particularmente dar seguimiento a los asuntos penales que se estén asistiendo por la defensoría pública federal a efecto de conocer si las personas procesadas o imputadas con derecho a libertad caucional o medida cautelar distinta a la prisión preventiva están haciendo uso de esa prerrogativa, si cumplen con la obligación de presentarse en los plazos fijados, así como si los procesos se encuentran suspendidos o ha transcurrido el término de prescripción de la acción penal;
 
-*Fracción adicionada DOF 17-06-2016*
+*Fracción adicionada DOF 17-06-2016. Reformada DOF 11-05-2022*
 
-IV. Enviar las quejas que se presenten contra los defensores públicos y asesores jurídicos al Consejo de la Judicatura Federal, para que éste investigue la probable responsabilidad de los empleados del Instituto Federal de Defensoría Pública;
+IV. Enviar las quejas que se presenten contra las defensoras y los defensores públicos, así como las presentadas contra las asesoras y los asesores jurídicos al Consejo de la Judicatura Federal, para que éste investigue la probable responsabilidad de las y los empleados del Instituto Federal de Defensoría Pública;
 
-*Fracción reformada y recorrida DOF 17-06-2016*
+*Fracción reformada y recorrida DOF 17-06-2016. Reformada DOF 11-05-2022*
 
-V. Vigilar que se cumplan todas y cada una de las obligaciones impuestas a los defensores públicos y asesores jurídicos; determinando, si han incurrido en alguna causal de responsabilidad por parte de éstos o de los empleados del Instituto Federal de Defensoría Pública;
+V. Vigilar que se cumplan todas y cada una de las obligaciones impuestas a las defensoras y defensores públicos, así como a las asesoras y asesores jurídicos; determinando, si han incurrido en alguna causal de responsabilidad por parte de éstos o de las personas trabajadoras del Instituto Federal de Defensoría Pública;
 
-*Fracción recorrida DOF 17-06-2016*
+*Fracción recorrida DOF 17-06-2016. Reformada DOF 11-05-2022*
 
-VI. Proponer a la Junta Directiva las políticas que estime convenientes para la mayor eficacia de la defensa de los inculpados;
+VI. Proponer a la Junta Directiva las políticas que estime convenientes para la mayor eficacia de la defensa de las personas inculpadas;
 
-*Fracción recorrida DOF 17-06-2016*
+*Fracción recorrida DOF 17-06-2016. Reformada DOF 11-05-2022*
 
 VII. Proponer a la Junta Directiva las bases generales de organización y funcionamiento del Instituto Federal de Defensoría Pública, incluyendo los objetivos estratégicos y los indicadores clave del desempeño para la evaluación y rendición de cuentas del Instituto;
 
@@ -477,9 +495,9 @@ X. Proponer a la Junta Directiva el proyecto de Plan Anual de Capacitación y es
 
 *Fracción reformada y recorrida DOF 17-06-2016*
 
-XI. Elaborar un informe anual de labores sobre las actividades integrales desarrolladas por todos y cada uno de los defensores públicos y asesores jurídicos que pertenezcan al Instituto Federal de Defensoría Pública, el cual deberá ser publicado;
+XI. Elaborar un informe anual de labores sobre las actividades integrales desarrolladas por todos y cada una de las defensorías públicas y asesorías jurídicas que pertenezcan al Instituto Federal de Defensoría Pública, el cual deberá ser publicado;
 
-*Fracción recorrida DOF 17-06-2016*
+*Fracción recorrida DOF 17-06-2016. Reformada DOF 11-05-2022*
 
 XII. Elaborar la propuesta de anteproyecto de presupuesto que se someta a la consideración de la Junta Directiva, y
 
@@ -493,15 +511,21 @@ XIII. Las demás que sean necesarias para cumplir con el objeto de esta Ley.
 
 #### Artículo 33.
 
-Los titulares de las Unidades Administrativas, deberán reunir para su designación, los siguientes requisitos:
+Las personas titulares de las Unidades Administrativas deberán reunir para su designación, los siguientes requisitos:
 
-I. Ser ciudadano mexicano y estar en pleno ejercicio de sus derechos civiles y políticos;
+*Párrafo reformado DOF 11-05-2022*
+
+I. Contar con la ciudadanía mexicana y estar en pleno ejercicio de sus derechos civiles y políticos;
+
+*Fracción reformada DOF 11-05-2022*
 
 II. Ser mayor de treinta años de edad, el día de su nombramiento;
 
 III. Tener título profesional legalmente expedido y registrado y experiencia en la materia, de acuerdo con las funciones que deba desempeñar, cuando menos con cinco años de antigüedad, y
 
-IV. Gozar de buena reputación, prestigio profesional y no haber sido condenado por delito doloso con sanción privativa de libertad mayor de un año o cualquier otro delito que dañe la buena fama de la persona, cualquiera que haya sido la pena.
+IV. Gozar de buena reputación, prestigio profesional y no contar con condena por delito doloso con sanción privativa de libertad mayor de un año o cualquier otro delito que dañe la buena fama de la persona, cualquiera que haya sido la pena.
+
+*Fracción reformada DOF 11-05-2022*
 
 ### CAPÍTULO V · De los impedimentos
 
@@ -741,7 +765,9 @@ Para efecto de lo anterior, dichas autoridades establecerán y difundirán las f
 
 El traslado físico de los expedientes de todas las dependencias tanto federales como locales deberá concluir en un plazo no mayor a un año posterior al inicio de las funciones registrales de dicho Centro Federal; dicho Centro establecerá los mecanismos de coordinación conducentes con las autoridades referidas y emitirá los lineamientos necesarios para garantizar que la transferencia de expedientes y registros se realice bajo condiciones que brinden seguridad, certeza, exactitud, transparencia, publicidad y confiabilidad al procedimiento de entrega-recepción.
 
-**Quinto.** Plazo de inicio de funciones de la Autoridad Conciliadora Local y Tribunales Locales. Los Centros de Conciliación locales y los Tribunales del Poder Judicial de las Entidades Federativas iniciarán actividades dentro del plazo máximo de tres años a partir de la entrada en vigor del presente decreto, en términos de lo que establezca su propia normatividad y posibilidades presupuestales, conforme a lo que determinen sus poderes locales. Los Centro de Conciliación locales deberán entrar en operación en cada entidad federativa, en la misma fecha en que lo hagan los Tribunales Locales, conforme a las disposiciones previstas en el presente Decreto.
+**Quinto.** Plazo de inicio de funciones de la Autoridad Conciliadora Local y Tribunales Locales. Los Centros de Conciliación locales y los Tribunales del Poder Judicial de las Entidades Federativas iniciarán actividades a más tardar el 3 de octubre de 2022, en términos de lo que establezca su propia normatividad y posibilidades presupuestales, conforme a lo que determinen sus poderes locales. Los Centros de Conciliación locales deberán entrar en operación en cada entidad federativa, en la misma fecha en que lo hagan los Tribunales Locales, conforme a las disposiciones previstas en el presente Decreto.
+
+*Artículo reformado DOF 18-05-2022*
 
 **Sexto.** Plazo para el inicio de funciones de la Autoridad Conciliadora Federal y Tribunales Federales. Dentro del plazo máximo de cuatro años a partir de la entrada en vigor de este Decreto, cada delegación u oficina regional del Centro Federal de Conciliación y Registro Laboral iniciará la tramitación de solicitudes de conciliación que sean de su competencia al mismo tiempo que los Tribunales del Poder Judicial de la Federación inicien su operación en el circuito judicial al que correspondan. Cada circuito judicial iniciará sus funciones en el orden y secuencia en que se determine en las declaratorias que emita el Senado de la República, a propuesta del Consejo de la Judicatura Federal, conforme a las disposiciones previstas en el presente Decreto.
 
@@ -1008,3 +1034,39 @@ Firman el señor Ministro Presidente y el Ponente con el Secretario General de A
 Presidente, Ministro Arturo Zaldívar Lelo de Larrea.- Firmado electrónicamente.- Ponente, Ministro José Fernando Franco González Salas.- Firmado electrónicamente.- Secretario General de Acuerdos, Licenciado Rafael Coello Cetina.- Firmado electrónicamente.
 
 EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de cincuenta y seis fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 95/2021 y su acumulada 105/2021, promovidas por diversos integrantes de las Cámaras de Senadores y de Diputados del Congreso de la Unión, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del dieciséis de noviembre dos mil veintiuno. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a treinta y uno de enero de dos mil veintidós.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Defensoría Pública, de la Ley General de Salud, de la Ley General de Cultura Física y Deporte, de la Ley General de Cambio Climático, de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente, de la Ley Orgánica del Seminario de Cultura Mexicana, de la Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos, de la Ley de la Comisión Federal de Electricidad, de la Ley de la Comisión Nacional Bancaria y de Valores, de la Ley que Crea la Agencia de Noticias del Estado Mexicano, de la Ley del Sistema Público de Radiodifusión del Estado Mexicano, de la Ley de Instituciones de Seguros y de Fianzas, de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo, de la Ley de la Industria Eléctrica, de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al Sector Social de la Economía, de la Ley de la Casa de Moneda de México, de la Ley de Concursos Mercantiles, de la Ley de Bioseguridad de Organismos Genéticamente Modificados, de la Ley de Aguas Nacionales, de la Ley de Asistencia Social, de la Ley General de Desarrollo Social, de la Ley Orgánica de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, de la Ley Federal de Variedades Vegetales, de la Ley Federal de Sanidad Vegetal, de la Ley Federal de Sanidad Animal, de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, de la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, de la Ley de Protección al Ahorro Bancario, de la Ley de los Institutos Nacionales de Salud, de la Ley de Ciencia y Tecnología, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 11 de mayo de 2022*
+
+**Artículo Primero.** Se reforman los artículos 23; 27; 28; 30; 31, primer y último párrafo y las fracciones I, III y IV; 32, primer párrafo y las fracciones II, III, IV, V, VI y XI; 33, primer párrafo y las fracciones I y IV y la denominación del Capítulo III de la Ley Federal de Defensoría Pública, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94, y 115; de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros, se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, está también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo Quinto Transitorio del "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Trabajo, de la Ley Orgánica del Poder Judicial de la Federación, de la Ley Federal de la Defensoría Pública, de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores y de la Ley del Seguro Social, en materia de justicia laboral, libertad sindical y negociación colectiva", publicado en el Diario Oficial de la Federación el 1 de mayo de 2019.
+
+*Publicado en el Diario Oficial de la Federación el 18 de mayo de 2022*
+
+**Artículo Único.-** Se reforma el artículo Quinto Transitorio del “Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Trabajo, de la Ley Orgánica del Poder Judicial de la Federación, de la Ley Federal de la Defensoría Pública, de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores y de la Ley del Seguro Social, en materia de justicia laboral, libertad sindical y negociación colectiva”, publicado en el Diario Oficial de la Federación el 1 de mayo de 2019, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
