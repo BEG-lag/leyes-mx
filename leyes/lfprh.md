@@ -3,12 +3,12 @@ title: Ley Federal de Presupuesto y Responsabilidad Hacendaria
 abbreviation: LFPRH
 slug: lfprh
 published_dof: 2006-03-30
-last_reform_dof: 2020-11-06
-articles: 120
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH_061120.doc
-archived: https://web.archive.org/web/20210422142649/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH_061120.doc
-source_sha256: 79520151b034a6fd8829402c3ccf4a088ba57dbe2e737a49cd51ca02fd0b3887
-retrieved: 2021-04-22
+last_reform_dof: 2022-09-02
+articles: 121
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc
+archived: https://web.archive.org/web/20221006175804/https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc
+source_sha256: 4e114a7a79b86dbf6432a898ae73b75e60be28e6de1d7aa7c49e01f601d97cb0
+retrieved: 2022-10-06
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfprh.htm
 history_since: 2006-03-30
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 06-11-2020
+Última reforma publicada DOF 27-02-2022
+
+Declaratoria de invalidez de artículos por Sentencia de la SCJN notificada al Congreso de la Unión para efectos legales el 06-04-2022 y publicada DOF 02-09-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -159,7 +161,9 @@ XXXIX. Proyectos de inversión: las acciones que implican erogaciones de gasto d
 
 XL. Ramo: la previsión de gasto con el mayor nivel de agregación en el Presupuesto de Egresos;
 
-XLI. Ramos administrativos: los ramos por medio de los cuales se asignan recursos en el Presupuesto de Egresos a las dependencias y en su caso entidades, a la Presidencia de la República, a la Procuraduría General de la República y a los tribunales administrativos;
+XLI. Ramos administrativos: los ramos por medio de los cuales se asignan recursos en el Presupuesto de Egresos a las dependencias y en su caso entidades, a la Presidencia de la República y a los tribunales administrativos;
+
+*Fracción reformada DOF 20-05-2021*
 
 XLII. Ramos autónomos: los ramos por medio de los cuales se asignan recursos en el Presupuesto de Egresos a los Poderes Legislativo y Judicial, y a los entes autónomos;
 
@@ -225,7 +229,9 @@ III. Los entes autónomos;
 
 IV. Los tribunales administrativos;
 
-V. La Procuraduría General de la República;
+V. Se deroga.
+
+*Fracción derogada DOF 20-05-2021*
 
 VI. La Presidencia de la República;
 
@@ -237,7 +243,9 @@ Los ejecutores de gasto antes mencionados están obligados a rendir cuentas por 
 
 Las disposiciones presupuestarias y administrativas fortalecerán la operación y la toma de decisiones de los ejecutores, procurando que exista un adecuado equilibrio entre el control, el costo de la fiscalización, el costo de la implantación y la obtención de resultados en los programas y proyectos.
 
-La Presidencia de la República se sujetará a las mismas disposiciones que rigen a las dependencias. Asimismo, la Procuraduría General de la República y los tribunales administrativos se sujetarán a las disposiciones aplicables a las dependencias, así como a lo dispuesto en sus leyes específicas dentro del margen de autonomía previsto en el artículo 5 de esta Ley.
+La Presidencia de la República se sujetará a las mismas disposiciones que rigen a las dependencias. Asimismo, los tribunales administrativos se sujetarán a las disposiciones aplicables a las dependencias, así como a lo dispuesto en sus leyes específicas dentro del margen de autonomía previsto en el artículo 5 de esta Ley.
+
+*Párrafo reformado DOF 20-05-2021*
 
 Los ejecutores de gasto contarán con una unidad de administración, encargada de planear, programar, presupuestar, en su caso establecer medidas para la administración interna, controlar y evaluar sus actividades respecto al gasto público.
 
@@ -540,6 +548,12 @@ II. El monto restante, a fortalecer el Fondo de Estabilización de los Ingresos 
 La Secretaría deberá dar a conocer la aplicación específica de los recursos del remanente de operación que, en su caso, hubiese recibido del Banco de México, así como la reducción que ésta hubiere generado en el Saldo Histórico de los Requerimientos Financieros del Sector Público, en el último informe trimestral del ejercicio fiscal de que se trate.
 
 *Artículo adicionado DOF 18-11-2015*
+
+#### Artículo 19 Ter.
+
+Los ingresos, por concepto de aprovechamientos, que correspondan a las disponibilidades o remanentes de recursos que los partidos políticos enteren a la Tesorería de la Federación en términos del artículo 23, numeral 1, inciso d), cuarto párrafo, de la Ley General de Partidos Políticos, podrán ser destinados por la Secretaría preferentemente para atender los efectos de cualquier desastre o fenómeno contemplado en la Ley General de Protección Civil o cualquier otro que ponga a la sociedad en grave peligro.
+
+*Artículo adicionado DOF 27-02-2022*
 
 #### Artículo 20.
 
@@ -1351,7 +1365,7 @@ Cuando las adecuaciones presupuestarias representen en su conjunto o por una sol
 
 No se podrán realizar reducciones a los programas presupuestarios ni a las inversiones dirigidas a la atención de la Igualdad entre Mujeres y Hombres, al Programa de Ciencia, Tecnología e Innovación; las erogaciones correspondientes al Desarrollo Integral de los Pueblos Indígenas y Comunidades Indígenas y la Atención a Grupos Vulnerables, salvo en los supuestos establecidos en la presente Ley y con la opinión de la Cámara de Diputados.
 
-*Párrafo adicionado DOF 19-01-2012*
+*Párrafo adicionado DOF 19-01-2012. Publicado sin modificaciones DOF 20-05-2021*
 
 #### Artículo 59.
 
@@ -1383,9 +1397,11 @@ Los Poderes Legislativo y Judicial y los entes autónomos, a través de sus resp
 
 Los ejecutores de gasto, en el ejercicio de sus respectivos presupuestos, deberán tomar medidas para racionalizar el gasto destinado a las actividades administrativas y de apoyo, sin afectar el cumplimiento de las metas de los programas aprobados en el Presupuesto de Egresos.
 
-Los ahorros generados como resultado de la aplicación de dichas medidas deberán destinarse, en los términos de las disposiciones generales aplicables a los programas del ejecutor del gasto que los genere. Por cuanto hace al Poder Ejecutivo Federal, dichos ahorros se destinarán a los programas previstos en el Plan Nacional de Desarrollo o al destino que por Decreto determine el Titular.
+Los ahorros generados como resultado de la aplicación de dichas medidas deberán destinarse, en los términos de las disposiciones generales aplicables a los programas del ejecutor del gasto que los genere. Por cuanto hace al Poder Ejecutivo Federal, dichos ahorros se destinarán a los programas previstos en el Plan Nacional de Desarrollo [o al destino que por Decreto determine el Titular].
 
 *Párrafo reformado DOF 19-11-2019*
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 06-04-2022 y publicada DOF 02-09-2022 (En la porción normativa “o al destino que por Decreto determine el Titular”)*
 
 El Ejecutivo Federal, por conducto de las dependencias competentes, establecerá los criterios generales para promover el uso eficiente de los recursos humanos y materiales de la Administración Pública Federal, a fin de reorientarlos al logro de objetivos, evitar la duplicidad de funciones, promover la eficiencia y eficacia en la gestión pública, modernizar y mejorar la prestación de los servicios públicos, promover la productividad en el desempeño de las funciones de las dependencias y entidades y reducir gastos de operación. Dichas acciones deberán orientarse a lograr mejoras continuas de mediano plazo que permitan, como mínimo, medir con base anual su progreso.
 
@@ -2844,3 +2860,191 @@ Los remanentes de recursos de este Fideicomiso se deberán concentrar a más tar
 Ciudad de México, a 20 de octubre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. María Guadalupe Díaz Avilez, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 4 de noviembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de la Fiscalía General de la República, se abroga la Ley Orgánica de la Fiscalía General de la República y se reforman, adicionan y derogan diversas disposiciones de distintos ordenamientos legales.
+
+*Publicado en el Diario Oficial de la Federación el 20 de mayo de 2021*
+
+**Artículo Trigésimo Segundo.-** Se reforma la fracción XLI del artículo 2; el párrafo cuarto del artículo 4; el último párrafo del artículo 58, y se deroga la fracción V del artículo 4, todos de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación y se expide en cumplimento al artículo Décimo Tercero transitorio del Decreto por el que se expidió la Ley Orgánica de la Fiscalía General de la República.
+
+**Segundo.** Se abroga la Ley Orgánica de la Fiscalía General de la República.
+
+Todas las referencias normativas a la Procuraduría General de la República o del Procurador General de la República, se entenderán referidas a la Fiscalía General de la República o a su persona titular, respectivamente, en los términos de sus funciones constitucionales vigentes.
+
+**Tercero.** Las designaciones, nombramientos y procesos en curso para designación, realizados de conformidad con las disposiciones constitucionales y legales, relativos a la persona titular de la Fiscalía General de la República, las Fiscalías Especializadas, el Órgano Interno de Control y las demás personas titulares de las unidades administrativas, órganos desconcentrados y órganos que se encuentren en el ámbito de la Fiscalía General de la República, así como de las personas integrantes del Consejo Ciudadano de la Fiscalía General de la República, continuarán vigentes por el periodo para el cual fueron designados o hasta la conclusión en el ejercicio de la función o, en su caso, hasta la terminación del proceso pendiente.
+
+**Cuarto.** La persona titular de la Fiscalía General de la República contará con un término de noventa días naturales siguientes a la entrada en vigor del presente Decreto, para expedir el Estatuto orgánico de la Fiscalía General de la República y de ciento ochenta días naturales, contados a partir de la expedición de éste, para expedir el Estatuto del Servicio Profesional de Carrera.
+
+En tanto se expiden los Estatutos y normatividad, continuarán aplicándose las normas y actos jurídicos que se han venido aplicando, en lo que no se opongan al presente Decreto.
+
+Los instrumentos jurídicos, convenios, acuerdos interinstitucionales, contratos o actos equivalentes, celebrados o emitidos por la Procuraduría General de la República o la Fiscalía General de la República se entenderán como vigentes y obligarán en sus términos a la Institución, en lo que no se opongan al presente Decreto, sin perjuicio del derecho de las partes a ratificarlos, modificarlos o rescindirlos posteriormente o, en su caso, de ser derogados o abrogados.
+
+**Quinto.** A partir de la entrada en vigor de este Decreto quedará desincorporado de la Administración Pública Federal el organismo descentralizado denominado Instituto Nacional de Ciencias Penales que pasará a ser un órgano con personalidad jurídica y patrimonio propio, que gozará de autonomía técnica y de gestión, dentro del ámbito de la Fiscalía General de la República.
+
+Las personas servidoras públicas que en ese momento se encuentren prestando sus servicios para el Instituto Nacional de Ciencias Penales tendrán derecho a participar en el proceso de evaluación para transitar al servicio profesional de carrera.
+
+Para acceder al servicio profesional de carrera, el personal que deseé continuar prestando sus servicios al Instituto Nacional de Ciencias Penales deberá sujetarse al proceso de evaluación según disponga el Estatuto del Servicio Profesional de Carrera, dándose por terminada aquella relación con aquellos servidores públicos que no se sometan o no acrediten el proceso de evaluación.
+
+El Instituto Nacional de Ciencias Penales deberá terminar sus relaciones laborales con sus personas trabajadoras una vez que se instale el servicio profesional de carrera, conforme al programa de liquidación del personal que autorice la Junta de Gobierno, hasta que esto no suceda, las relaciones laborales subsistirán.
+
+A la entrada en vigor de este Decreto, las personas integrantes de la Junta de Gobierno del Instituto Nacional de Ciencias Penales pertenecientes a la Administración Pública Federal dejarán el cargo, y sus lugares serán ocupados por las personas que determine la persona titular de la Fiscalía General de la República.
+
+Dentro de los sesenta días naturales siguientes a la entrada en vigor de este Decreto, la Junta de Gobierno emitirá un nuevo Estatuto orgánico y establecerá un servicio profesional de carrera, así como un programa de liquidación del personal que, por cualquier causa, no transite al servicio profesional de carrera que se instale.
+
+Los recursos materiales, financieros y presupuestales, incluyendo los bienes muebles, con los que cuente el Instituto a la entrada en vigor del presente Decreto, pasarán al Instituto Nacional de Ciencias Penales de la Fiscalía General de la República conforme al Décimo Primero Transitorio del presente Decreto.
+
+**Sexto.** El conocimiento y resolución de los asuntos que se encuentren en trámite a la entrada en vigor del presente Decreto o que se inicien con posterioridad a éste, corresponderá a las unidades competentes, en términos de la normatividad aplicable o a aquellas que de conformidad con las atribuciones que les otorga el presente Decreto, asuman su conocimiento, hasta en tanto se expiden los Estatutos y demás normatividad derivada del presente Decreto.
+
+**Séptimo.** El personal que a la fecha de entrada en vigor del presente Decreto tenga nombramiento o Formato Único de Personal expedido por la entonces Procuraduría General de la República, conservará los derechos que haya adquirido en virtud de su calidad de persona servidora pública, con independencia de la denominación que corresponda a sus actividades o naturaleza de la plaza que ocupe. Para acceder al servicio profesional de carrera el personal que deseé continuar prestando sus servicios con la Fiscalía General de la República deberá sujetarse al proceso de evaluación según disponga el Estatuto del servicio profesional de carrera. Se dará por terminada aquella relación con aquellas personas servidoras públicas que no se sometan o no acrediten el proceso de evaluación.
+
+El personal contratado por la Fiscalía General de la República se sujetará a la vigencia de su nombramiento, de conformidad con los Lineamientos L/001/19 y L/003/19, por los que se regula la contratación del personal de transición, así como al personal adscrito a la entonces Procuraduría General de la República que continúa en la Fiscalía General de la República, así como para el personal de transición.
+
+**Octavo.** Las personas servidoras públicas que cuenten con nombramiento o Formato Único de Personal expedido por la entonces Procuraduría General de la República a la fecha de entrada en vigor de este Decreto y que, por cualquier causa, no transiten al servicio profesional de carrera deberán adherirse a los programas de liquidación que para tales efectos se expidan.
+
+**Noveno.** La persona titular de la Oficialía Mayor contará con el plazo de noventa días naturales para constituir el Fideicomiso denominado “Fondo para el Mejoramiento de la Procuración de Justicia” o modificar el objeto de cualquier instrumento jurídico ya existente de naturaleza igual, similar o análoga.
+
+**Décimo.** La persona titular de la Oficialía Mayor emitirá los lineamientos para la transferencia de recursos humanos, materiales, financieros o presupuestales, incluyendo los muebles, con los que cuente la Fiscalía General de la República en el momento de la entrada en vigor de este Decreto, así como para la liquidación de pasivos y demás obligaciones que se encuentren pendientes respecto de la extinción de la Procuraduría General de la República.
+
+Queda sin efectos el Plan Estratégico de Transición establecido en el artículo Noveno transitorio de la Ley Orgánica de la Fiscalía General de la República que se abroga a través del presente Decreto.
+
+**Décimo Primero.** Los bienes inmuebles que sean propiedad de la Fiscalía General de la República, o de los órganos que se encuentren dentro su ámbito o de la Federación que, a la fecha de entrada en vigor del presente Decreto se encuentren dados en asignación o destino a la Fiscalía General de la República, pasarán a formar parte de su patrimonio.
+
+Los bienes muebles y demás recursos materiales, financieros o presupuestales, que hayan sido asignados o destinados, a la Fiscalía General de la República pasarán a formar parte de su patrimonio a la entrada en vigor del presente Decreto.
+
+**Décimo Segundo.** La persona titular de la Fiscalía General de la República contará con un plazo de un año a partir de la publicación del presente Decreto para emitir el Plan Estratégico de Procuración de Justicia de la Fiscalía General de la República, con el que se conducirá la labor sustantiva de la Institución conforme a la obligación a que refiere el artículo 88 del presente Decreto. Mismo que deberá ser presentado por la persona titular de la Fiscalía General de la República en términos del párrafo tercero del artículo 88 del presente Decreto.
+
+El Plan Estratégico de Procuración de Justicia se presentará ante el Senado de la República, durante el segundo periodo ordinario de sesiones, en su caso, seis meses después de la entrada en vigor del presente Decreto.
+
+Para la emisión del Plan Estratégico de Procuración de Justicia, la Fiscalía General de la República contará con la opinión del Consejo Ciudadano. La falta de instalación de dicho Consejo Ciudadano no impedirá la presentación del Plan Estratégico de Procuración de Justicia.
+
+**Décimo Tercero.** Las unidades administrativas de la Fiscalía General de la República que a la fecha de entrada en vigor del presente Decreto se encargan de los procedimientos relativos a las responsabilidades administrativas de las personas servidoras públicas de la Fiscalía General de la República, tendrán el plazo de noventa días naturales para remitirlos al Órgano Interno de Control, para que se encargue de su conocimiento y resolución, atendiendo a la competencia que se prevé en el presente Decreto.
+
+**Décimo Cuarto.** Por lo que hace a la fiscalización del Instituto Nacional de Ciencias Penales, corresponderá al Órgano Interno de Control de la Fiscalía General de la República, a la entrada en vigor del presente Decreto, sin perjuicio de las atribuciones que correspondan a la Auditoría Superior de la Federación.
+
+Los expedientes iniciados y pendientes de trámite a la entrada en vigor del presente Decreto, serán resueltos por la Secretaría de la Función Pública.
+
+Por cuanto hace a la estructura orgánica, así como a los recursos materiales, financieros o presupuestales del Órgano Interno de Control en el Instituto Nacional de Ciencias Penales, pasarán al Órgano Interno de Control de la Fiscalía General de la República.
+
+**Décimo Quinto.** Los bienes que hayan sido asegurados por la Procuraduría General de la República o Fiscalía General de la República, con anterioridad a la entrada en vigor de este Decreto, que sean susceptibles de administración o se determine su destino legal, se pondrán a disposición del Instituto para Devolver al Pueblo lo Robado, conforme a la legislación aplicable.
+
+**Décimo Sexto.** Quedan derogadas todas las disposiciones que se opongan a este Decreto.
+
+Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se adicionan los artículos 23 y 25 de la Ley General de Partidos Políticos y un artículo 19 Ter a la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
+
+*Publicado en el Diario Oficial de la Federación el 27 de febrero de 2022*
+
+**Artículo Segundo.-** Se adiciona un artículo 19 Ter a la Ley Federal de Presupuesto y Responsabilidad Hacendaria, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 23 de febrero de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 24 de febrero de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 139/2019, promovida por Senadoras y Senadores de la República.
+
+Notificados al Congreso de la Unión para efectos legales el 6 de abril de 2022
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/MOKM/107/2022
+
+MAESTRA CARMINA CORTÉS RODRÍGUEZ
+
+SECRETARIA DE LA SECCIÓN DE TRÁMITE
+
+DE CONTROVERSIAS CONSTITUCIONALES Y
+
+DE ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el cinco de abril de dos mil veintidós, resolvió la acción de inconstitucionalidad 139/2019, promovida por Senadoras y Senadores de la República, en los términos siguientes:
+
+“PRIMERO. Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se reconoce la validez de los artículos 1, párrafo segundo, 4, fracciones I y II, 7, párrafo segundo, 16, párrafos primero, en su porción normativa ‘de manera enunciativa y no limitativa’, y segundo, en su porción normativa ‘pudiendo ampliar los supuestos regulados en este artículo’, 26 y 27 de la Ley Federal de Austeridad Republicana, expedida mediante el decreto publicado en el Diario Oficial de la Federación el diecinueve de noviembre de dos mil diecinueve, así como la de los artículos transitorios séptimo y octavo del referido decreto.
+
+**TERCERO.** Se declara la invalidez del artículo 24, párrafo segundo, de la Ley Federal de Austeridad Republicana, expedida mediante el decreto publicado en el Diario Oficial de la Federación el diecinueve de noviembre de dos mil diecinueve, así como la del 61, párrafo segundo, en su porción normativa ‘o al destino que por Decreto determine el Titular’, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, reformado mediante el referido decreto, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión.
+
+**CUARTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Cabe señalar que el Tribunal Pleno determinó que la declaratoria de invalidez decretada en este fallo surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación, inclusive al Titular del Poder Ejecutivo de la Federación.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso de la Unión.
+
+Atentamente
+
+Ciudad de México; 5 de abril de 2022
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el miércoles 6 de abril de 2022 a las 11:11 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 139/2019, así como los Votos Concurrentes de los señores Ministros Luis María Aguilar Morales, Jorge Mario Pardo Rebolledo y Presidente Arturo Zaldívar Lelo de Larrea, Concurrente y Particular del señor Ministro Juan Luis González Alcántara Carrancá y Concurrente de Minoría de la señora Ministra Loretta Ortiz Ahlf y del señor Ministro Presidente Arturo Zaldívar Lelo de Larrea.
+
+*Publicada en el Diario Oficial de la Federación el 2 de septiembre de 2022*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 139/2019
+
+PROMOVENTE: SENADORAS Y SENADORES DE LA REPÚBLICA
+
+PONENTE: MINISTRA NORMA LUCÍA PIÑA HERNÁNDEZ
+
+SECRETARIO DE ESTUDIO Y CUENTA: ALEJANDRO GONZÁLEZ PIÑA
+
+Vo.Bo.
+
+Ministra
+
+Ciudad de México. El Tribunal Pleno de la Suprema Corte de Justicia de la Nación, en sesión correspondiente al día cinco de abril de dos mil veintidós, emite la siguiente:
+
+SENTENCIA
+
+Mediante la que se resuelve la acción de inconstitucionalidad 139/2019 promovida por una minoría del Senado de la República en contra del decreto publicado en el Diario Oficial de la Federación el diecinueve de noviembre de dos mil diecinueve, emitido por el Congreso General de los Estados Unidos Mexicanos, mediante el cual se expidió la Ley Federal de Austeridad Republicana (LFAR en adelante) y se reformaron y adicionaron diversas disposiciones de la Ley General de Responsabilidades Administrativas y de la Ley Federal de Presupuesto y Responsabilidad Hacendaria (LFPRH en lo subsiguiente).
+
+………
+
+RESUELVE:
+
+**PRIMERO.** Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se reconoce la validez de los artículos 1, párrafo segundo, 4, fracciones I y II, 7, párrafo segundo, 16, párrafos primero, en su porción normativa “de manera enunciativa y no limitativa”, y segundo, en su porción normativa “pudiendo ampliar los supuestos regulados en este artículo”, 26 y 27 de la Ley Federal de Austeridad Republicana, expedida mediante el decreto publicado en el Diario Oficial de la Federación el diecinueve de noviembre de dos mil diecinueve, así como la de los artículos transitorios séptimo y octavo del referido decreto.
+
+**TERCERO.** Se declara la invalidez del artículo 24, párrafo segundo, de la Ley Federal de Austeridad Republicana, expedida mediante el decreto publicado en el Diario Oficial de la Federación el diecinueve de noviembre de dos mil diecinueve, así como la del 61, párrafo segundo, en su porción normativa “o al destino que por Decreto determine el Titular”, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, reformado mediante el referido decreto, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión.
+
+**CUARTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese; haciéndolo por medio de oficio a las partes y, en su oportunidad, archívese el expediente.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+……..
+
+El señor Ministro Presidente Zaldívar Lelo de Larrea declaró que el asunto se resolvió en los términos precisados. Doy fe.
+
+Firman el señor Ministro Presidente y la señora Ministra Ponente con el Secretario General de Acuerdos, quien da fe.
+
+Ministro Presidente, Arturo Zaldívar Lelo de Larrea.- Firmado electrónicamente.- Ministra Ponente, Norma Lucía Piña Hernández.- Firmado electrónicamente.- Secretario General de Acuerdos, Rafael Coello Cetina.- Firmado electrónicamente.
+
+LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de ciento treinta y uno fojas útiles, las que se cuenta esta certificación, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 139/2019, promovida por Senadoras y Senadores de la República, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión de cinco de abril de dos mil veintidós. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a primero de agosto de dos mil veintidós.- Rúbrica.
