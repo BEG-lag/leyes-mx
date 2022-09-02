@@ -3,12 +3,12 @@ title: Ley Federal de Austeridad Republicana
 abbreviation: LFAR
 slug: lfar
 published_dof: 2019-11-19
-last_reform_dof: null
+last_reform_dof: 2022-09-02
 articles: 30
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFAR_191119.doc
-archived: https://web.archive.org/web/20191221225227/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFAR_191119.doc
-source_sha256: 2e51aa680df841b9a2e7fd393e9661cf60929d57e330a1412da823ed37128fd3
-retrieved: 2019-12-21
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFAR.doc
+archived: https://web.archive.org/web/20230219221416/http://www.diputados.gob.mx/LeyesBiblio/doc/LFAR.doc
+source_sha256: 37dff2b830e81f281c2220a5bebe9fe9eea7b6450ff6f68770e6be6e657f6f28
+retrieved: 2023-02-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfar.htm
 history_since: 2019-11-19
 ---
@@ -18,6 +18,8 @@ history_since: 2019-11-19
 TEXTO VIGENTE
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 19 de noviembre de 2019
+
+Declaratoria de invalidez de artículos por Sentencia de la SCJN notificada al Congreso de la Unión para efectos legales el 06-04-2022 y publicada DOF 02-09-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -273,7 +275,9 @@ Los entes públicos deberán emitir su correspondiente código de conducta en co
 
 Para ocupar cualquier empleo, cargo o comisión en algún ente público, las personas interesadas se verán obligadas a separarse legalmente de los activos e intereses económicos particulares que estén relacionados con la materia o afecten de manera directa el ejercicio de sus responsabilidades públicas, y que signifiquen un conflicto de interés conforme a lo establecido en la Ley General de Responsabilidades Administrativas.
 
-Los servidores públicos comprendidos en los grupos jerárquicos de mando superior a que se refiere el manual de percepciones previsto en la Ley Federal de Presupuesto y Responsabilidad Hacendaria del Gobierno Federal, que por cualquier motivo se separen de su cargo, no podrán ocupar puestos en empresas que hayan supervisado, regulado o respecto de las cuales hayan tenido información privilegiada en el ejercicio de su cargo público, salvo que hubiesen transcurrido al menos diez años.
+[Los servidores públicos comprendidos en los grupos jerárquicos de mando superior a que se refiere el manual de percepciones previsto en la Ley Federal de Presupuesto y Responsabilidad Hacendaria del Gobierno Federal, que por cualquier motivo se separen de su cargo, no podrán ocupar puestos en empresas que hayan supervisado, regulado o respecto de las cuales hayan tenido información privilegiada en el ejercicio de su cargo público, salvo que hubiesen transcurrido al menos diez años.]
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 06-04-2022 y publicada DOF 02-09-2022*
 
 #### Artículo 25.
 
@@ -358,3 +362,99 @@ La presidencia de dicho Comité estará a cargo de las secretarías de Hacienda 
 Ciudad de México, a 8 de octubre de 2019.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Verónica Delgadillo García, Secretaria.- Dip. Ma. Sara Rocha Medina, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 14 de noviembre de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+RESOLUTIVOS DE SENTENCIA DE LA SCJN
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 139/2019, promovida por Senadoras y Senadores de la República.
+
+Notificados al Congreso de la Unión para efectos legales el 6 de abril de 2022
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/MOKM/107/2022
+
+MAESTRA CARMINA CORTÉS RODRÍGUEZ
+
+SECRETARIA DE LA SECCIÓN DE TRÁMITE
+
+DE CONTROVERSIAS CONSTITUCIONALES Y
+
+DE ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el cinco de abril de dos mil veintidós, resolvió la acción de inconstitucionalidad 139/2019, promovida por Senadoras y Senadores de la República, en los términos siguientes:
+
+“PRIMERO. Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se reconoce la validez de los artículos 1, párrafo segundo, 4, fracciones I y II, 7, párrafo segundo, 16, párrafos primero, en su porción normativa ‘de manera enunciativa y no limitativa’, y segundo, en su porción normativa ‘pudiendo ampliar los supuestos regulados en este artículo’, 26 y 27 de la Ley Federal de Austeridad Republicana, expedida mediante el decreto publicado en el Diario Oficial de la Federación el diecinueve de noviembre de dos mil diecinueve, así como la de los artículos transitorios séptimo y octavo del referido decreto.
+
+**TERCERO.** Se declara la invalidez del artículo 24, párrafo segundo, de la Ley Federal de Austeridad Republicana, expedida mediante el decreto publicado en el Diario Oficial de la Federación el diecinueve de noviembre de dos mil diecinueve, así como la del 61, párrafo segundo, en su porción normativa ‘o al destino que por Decreto determine el Titular’, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, reformado mediante el referido decreto, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión.
+
+**CUARTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Cabe señalar que el Tribunal Pleno determinó que la declaratoria de invalidez decretada en este fallo surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación, inclusive al Titular del Poder Ejecutivo de la Federación.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso de la Unión.
+
+Atentamente
+
+Ciudad de México; 5 de abril de 2022
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el miércoles 6 de abril de 2022 a las 11:11 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 139/2019, así como los Votos Concurrentes de los señores Ministros Luis María Aguilar Morales, Jorge Mario Pardo Rebolledo y Presidente Arturo Zaldívar Lelo de Larrea, Concurrente y Particular del señor Ministro Juan Luis González Alcántara Carrancá y Concurrente de Minoría de la señora Ministra Loretta Ortiz Ahlf y del señor Ministro Presidente Arturo Zaldívar Lelo de Larrea.
+
+*Publicada en el Diario Oficial de la Federación el 2 de septiembre de 2022*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 139/2019
+
+PROMOVENTE: SENADORAS Y SENADORES DE LA REPÚBLICA
+
+PONENTE: MINISTRA NORMA LUCÍA PIÑA HERNÁNDEZ
+
+SECRETARIO DE ESTUDIO Y CUENTA: ALEJANDRO GONZÁLEZ PIÑA
+
+Vo.Bo.
+
+Ministra
+
+Ciudad de México. El Tribunal Pleno de la Suprema Corte de Justicia de la Nación, en sesión correspondiente al día cinco de abril de dos mil veintidós, emite la siguiente:
+
+SENTENCIA
+
+Mediante la que se resuelve la acción de inconstitucionalidad 139/2019 promovida por una minoría del Senado de la República en contra del decreto publicado en el Diario Oficial de la Federación el diecinueve de noviembre de dos mil diecinueve, emitido por el Congreso General de los Estados Unidos Mexicanos, mediante el cual se expidió la Ley Federal de Austeridad Republicana (LFAR en adelante) y se reformaron y adicionaron diversas disposiciones de la Ley General de Responsabilidades Administrativas y de la Ley Federal de Presupuesto y Responsabilidad Hacendaria (LFPRH en lo subsiguiente).
+
+………
+
+RESUELVE:
+
+**PRIMERO.** Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se reconoce la validez de los artículos 1, párrafo segundo, 4, fracciones I y II, 7, párrafo segundo, 16, párrafos primero, en su porción normativa “de manera enunciativa y no limitativa”, y segundo, en su porción normativa “pudiendo ampliar los supuestos regulados en este artículo”, 26 y 27 de la Ley Federal de Austeridad Republicana, expedida mediante el decreto publicado en el Diario Oficial de la Federación el diecinueve de noviembre de dos mil diecinueve, así como la de los artículos transitorios séptimo y octavo del referido decreto.
+
+**TERCERO.** Se declara la invalidez del artículo 24, párrafo segundo, de la Ley Federal de Austeridad Republicana, expedida mediante el decreto publicado en el Diario Oficial de la Federación el diecinueve de noviembre de dos mil diecinueve, así como la del 61, párrafo segundo, en su porción normativa “o al destino que por Decreto determine el Titular”, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, reformado mediante el referido decreto, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión.
+
+**CUARTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese; haciéndolo por medio de oficio a las partes y, en su oportunidad, archívese el expediente.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+……..
+
+El señor Ministro Presidente Zaldívar Lelo de Larrea declaró que el asunto se resolvió en los términos precisados. Doy fe.
+
+Firman el señor Ministro Presidente y la señora Ministra Ponente con el Secretario General de Acuerdos, quien da fe.
+
+Ministro Presidente, Arturo Zaldívar Lelo de Larrea.- Firmado electrónicamente.- Ministra Ponente, Norma Lucía Piña Hernández.- Firmado electrónicamente.- Secretario General de Acuerdos, Rafael Coello Cetina.- Firmado electrónicamente.
+
+LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de ciento treinta y uno fojas útiles, las que se cuenta esta certificación, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 139/2019, promovida por Senadoras y Senadores de la República, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión de cinco de abril de dos mil veintidós. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a primero de agosto de dos mil veintidós.- Rúbrica.
