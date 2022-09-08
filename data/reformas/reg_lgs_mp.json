@@ -1,0 +1,49 @@
+{
+  "slug": "reg_lgs_mp",
+  "title": "Reglamento de la Ley General de Salud en Materia de Publicidad",
+  "abbreviation": "RLGS MP",
+  "published_dof": "2000-05-04",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2000-05-04",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MP_orig_04may00.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO que reforma, adiciona y deroga diversas disposiciones del Reglamento de la Ley General de Salud en Materia de Publicidad y del Reglamento de Control Sanitario de Productos y Servicios.",
+      "dof_date": "2006-04-06",
+      "pdf_url": null,
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "REGLAMENTO de la Ley General para el Control del Tabaco.",
+      "dof_date": "2009-05-31",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MP_ref02_31may09.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento de la Ley General de Salud en Materia de Publicidad.",
+      "dof_date": "2012-01-19",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/REG_LGS_MP_ref03_19ene12.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley General de Salud en materia de Publicidad.",
+      "dof_date": "2014-02-14",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MP_ref04_14feb14.doc"
+    },
+    {
+      "number": 5,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de Control Sanitario de Productos y Servicios y del Reglamento de la Ley General de Salud en Materia de Publicidad.",
+      "dof_date": "2022-09-08",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MP_ref05_08sep22.doc"
+    }
+  ]
+}
