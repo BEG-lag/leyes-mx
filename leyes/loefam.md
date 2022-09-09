@@ -3,12 +3,12 @@ title: Ley Orgánica del Ejército y Fuerza Aérea Mexicanos
 abbreviation: LOEFAM
 slug: loefam
 published_dof: 1986-12-26
-last_reform_dof: 2022-02-18
-articles: 216
+last_reform_dof: 2022-09-09
+articles: 217
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc
-archived: https://web.archive.org/web/20220404202208/http://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc
-source_sha256: dea62bd3f216ecc9c66b2e3bf5be8086e697ea4210bdf3425dc3e62b931ea074
-retrieved: 2022-04-04
+archived: https://web.archive.org/web/20220926223124/http://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc
+source_sha256: 34042e38405fbef55302c6b5bfe7c84a925ef4e50f122f9e46e62237b0be16f1
+retrieved: 2022-09-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/loefam.htm
 history_since: 1998-01-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 18-02-2022
+Última reforma publicada DOF 09-09-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -54,6 +54,12 @@ V. En caso de desastre prestar ayuda para el mantenimiento del orden, auxilio de
 ##### ARTICULO 2/o.
 
 Las misiones enunciadas, podrán realizarlas el Ejército y la Fuerza Aérea, por si o en forma conjunta con la Armada o con otras Dependencias de los Gobiernos Federal, Estatales o Municipales, todo, conforme lo ordene o lo apruebe el Presidente de la República, en ejercicio de sus facultades constitucionales.
+
+##### ARTICULO 2/o BIS.
+
+El personal militar podrá efectuar operaciones de apoyo a las instituciones de seguridad pública en los términos que señale el marco jurídico aplicable.
+
+*Artículo adicionado DOF 09-09-2022*
 
 ##### ARTICULO 3/o.
 
@@ -1231,7 +1237,9 @@ De acuerdo con su situación en el Ejército y Fuerza Aérea, los militares se c
 
 ##### ARTICULO 138.
 
-El Activo, del Ejército y Fuerza Aérea, estará constituido por el personal militar que se encuentre:
+El Activo del Ejército y Fuerza Aérea está constituido por el personal militar que se encuentre:
+
+*Párrafo reformado DOF 09-09-2022*
 
 I. Encuadrado, agregado o comisionado en Unidades, Dependencias e Instalaciones Militares;
 
@@ -1241,9 +1249,17 @@ III. Con licencia;
 
 IV. Hospitalizado;
 
-V. Sujeto a Proceso; y
+V. Sujeto a Proceso;
 
-VI. Compurgando una Sentencia.
+*Fracción reformada DOF 09-09-2022*
+
+VI. Compurgando una Sentencia, y
+
+*Fracción reformada DOF 09-09-2022*
+
+VII. Asignado, prestando sus servicios en la Guardia Nacional.
+
+*Fracción adicionada DOF 09-09-2022*
 
 Generalidades
 
@@ -1479,13 +1495,17 @@ Si la baja se le da al Auxiliar sin que la hubiera motivado su mala conducta y h
 
 *Párrafo reformado DOF 01-06-2011*
 
-F. Por adquirir otra nacionalidad, y
+F. Por adquirir otra nacionalidad;
 
-*Inciso adicionado DOF 23-01-1998. Reformado DOF 01-06-2011*
+*Inciso adicionado DOF 23-01-1998. Reformado DOF 01-06-2011, 09-09-2022*
 
-G. Para los Soldados y Cabos, por la rescisión del contrato de enganche o del de su renovación, otorgándoles la garantía de audiencia por quince días hábiles en los términos del Reglamento de Reclutamiento de Personal para el Ejército y Fuerza Aérea Mexicanos.
+G. Para los Soldados y Cabos, por la rescisión del contrato de enganche o del de su renovación, otorgándoles la garantía de audiencia por quince días hábiles en los términos del Reglamento de Reclutamiento de Personal para el Ejército y Fuerza Aérea Mexicanos, y
 
-*Inciso adicionado DOF 01-06-2011. Reformado DOF 06-11-2014*
+*Inciso adicionado DOF 01-06-2011. Reformado DOF 06-11-2014, 09-09-2022*
+
+H. Para el personal de Tropa y de los militares de la clase de Auxiliares asignado a la Guardia Nacional, por remoción, previo otorgamiento de garantía de audiencia.
+
+*Inciso adicionado DOF 09-09-2022*
 
 Salvo los casos de la Fracción I apartado A y Fracción II apartado E, la baja del Ejército y Fuerza Aérea, implica la pérdida del derecho a reclamar prestaciones o beneficios con base en el tiempo de servicios que se tuvo y en todos los casos el de usar uniformes, condecoraciones y divisas militares.
 
@@ -2318,3 +2338,53 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 15 de febrero de 2022.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de febrero de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal; de la Ley de la Guardia Nacional; de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, y de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, en Materia de Guardia Nacional y Seguridad Pública.
+
+*Publicado en el Diario Oficial de la Federación el 9 de septiembre de 2022*
+
+**Artículo Tercero.-** Se reforma el artículo 138, párrafo primero; se adicionan los artículos 2/o Bis; 138, fracción VII, y 170, párrafo primero, fracción II, apartado H, de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El personal naval que fue asignado a la Guardia Nacional en cumplimiento del Acuerdo por el que se establecen los elementos de la Policía Federal, Policía Militar y de la Policía Naval que integrarán la Guardia Nacional, publicado en el Diario Oficial de la Federación el 28 de junio de 2019, que solicite formar parte de dicha institución de seguridad pública o que, transcurridos sesenta días naturales de la entrada en vigor del presente Decreto, no solicite su reasignación a la Fuerza Armada de origen se le cancelará el documento que legalmente acredite el grado jerárquico con que cuente y se le expedirá uno nuevo con el grado equivalente que corresponda dentro de la Policía Militar, cesando de prestar servicios en la Armada para pasar a prestarlos en el Ejército y Fuerza Aérea Mexicanos.
+
+Al personal naval reclutado para conformar la Guardia Nacional se le cancelará el documento que legalmente acredite el grado jerárquico con que cuente y se le expedirá uno nuevo con el grado equivalente que corresponda dentro de la Policía Militar en el Ejército y Fuerza Aérea Mexicanos. La Secretaría de Marina transferirá las plazas correspondientes, en términos de las disposiciones aplicables.
+
+En todo caso, al personal a que se refiere esta disposición le serán respetados su antigüedad, derechos y beneficios adquiridos.
+
+**Tercero.-** En tanto no exista personal con formación de Guardia Nacional con grado de Comisario General en activo, la persona titular de la Comandancia de la Guardia Nacional será designada por la persona titular de la Presidencia de la República a propuesta de la persona titular de la Secretaría de la Defensa Nacional.
+
+**Cuarto.-** El personal militar que actualmente integra la Guardia Nacional continuará en esa situación bajo el mando de la persona Comandante de dicha institución de seguridad pública.
+
+**Quinto.-** La Secretaría de Marina transferirá a la Secretaría de la Defensa Nacional los recursos financieros y presupuestarios que correspondan en el presente ejercicio fiscal para cubrir las erogaciones por concepto de servicios personales respecto del personal naval que se transfiera a la Guardia Nacional, conforme a lo señalado en los párrafos primero y segundo del transitorio segundo del presente Decreto.
+
+**Sexto.-** La Secretaría de Seguridad y Protección Ciudadana:
+
+I. Coordinará con la Secretaría de la Defensa Nacional la homologación del adiestramiento especializado, considerando la Estrategia Nacional de Seguridad Pública;
+
+II. Transferirá a la Secretaría de la Defensa Nacional, dentro de un plazo de sesenta días naturales, los recursos presupuestarios y financieros que correspondan para cubrir las erogaciones por concepto de servicios personales y gastos de operación de la Guardia Nacional, así como los recursos materiales destinados a su operación, con excepción de aquéllos requeridos para el personal que seguirá bajo la adscripción de la Secretaría de Seguridad y Protección Ciudadana. Asimismo, destinará dichos recursos a la Secretaría de la Defensa Nacional conforme vayan quedando vacantes las plazas;
+
+III. Dispondrá que el personal procedente de la extinta Policía Federal cese de prestar sus servicios en la Guardia Nacional, por lo que seguirá bajo su adscripción, conservando sus derechos laborales adquiridos. El personal que pertenezca a los organismos especializados de la Guardia Nacional continuará prestando sus servicios en dicha institución de seguridad pública de manera temporal, conforme a los convenios de colaboración que para tal efecto se formalicen entre las Secretarías de Defensa Nacional y del ramo de seguridad pública, y
+
+IV. Relevará gradualmente al personal que integra la Coordinación de Administración y Finanzas de la Guardia Nacional, por aquél que proponga la persona Comandante de esa institución. El personal relevado mantendrá su adscripción a la propia dependencia.
+
+**Séptimo.-** La Secretaría de Hacienda y Crédito Público en uso de sus atribuciones:
+
+I. Observará lo señalado en el tercero transitorio del Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2022, para dar cumplimiento a lo previsto en el presente Decreto;
+
+II. Realizará las acciones que correspondan para que la Secretaría de la Defensa Nacional cuente con los recursos presupuestarios para cubrir las vacantes a que se refiere la fracción II del artículo sexto transitorio del presente Decreto.
+
+Conforme el personal naval sea reasignado a la Secretaría de Marina en términos del segundo transitorio del presente Decreto, la Secretaría de la Defensa Nacional solicitará a la Secretaría de Hacienda y Crédito Público que realice las acciones necesarias, en términos de las disposiciones jurídicas aplicables, para contar con los recursos presupuestarios y las plazas correspondientes para dar cumplimiento con lo establecido en el presente Decreto.
+
+**Octavo.-** Las Secretarías de Seguridad y Protección Ciudadana, de la Defensa Nacional y de Marina son responsables de la instrumentación del presente Decreto. Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo a los presupuestos aprobados de la Secretaría de la Defensa Nacional, de la Secretaría de Marina y de la Secretaría de Seguridad y Protección Ciudadana para el presente ejercicio fiscal, por lo que no se autorizarán recursos adicionales para tales efectos, lo anterior, con independencia de lo señalado en los transitorios quinto y sexto, fracción II, del presente Decreto.
+
+**Noveno.-** A partir de la entrada en vigor de este Decreto, se derogan todas las disposiciones que se opongan a su contenido, comprendidas en leyes secundarias, reglamentos, acuerdos y cualquier otra de carácter administrativo.
+
+Ciudad de México, a 8 de septiembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 9 de septiembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
