@@ -3,12 +3,12 @@ title: Ley General para la Igualdad Sustantiva entre Mujeres y Hombres
 abbreviation: LGIMH
 slug: lgimh
 published_dof: 2006-08-02
-last_reform_dof: 2022-05-18
+last_reform_dof: 2022-10-31
 articles: 49
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
-archived: https://web.archive.org/web/20220818001950/https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
-source_sha256: affa81fafdd46b103c9aecff26adee520facfffe66f9a0762828b79686c947bf
-retrieved: 2022-08-18
+archived: https://web.archive.org/web/20230219225206/http://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
+source_sha256: cac7bde7eedf6c60b92ef3011d3a89d11b61e5509f20850569b42a7754c3522f
+retrieved: 2023-02-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgimh.htm
 history_since: 2006-08-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 2 de agosto de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 18-05-2022
+Última reforma publicada DOF 31-10-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -444,6 +444,10 @@ IX. Diseñar y aplicar lineamientos que aseguren la igualdad en la contratación
 X. Diseñar políticas y programas de desarrollo y de reducción de la pobreza con perspectiva de género;
 
 *Fracción reformada DOF 14-11-2013*
+
+X Bis. Diseñar políticas y programas de desarrollo empresarial, industrial y comercial en favor del empoderamiento igualitario entre mujeres y hombres;
+
+*Fracción adicionada DOF 31-10-2022*
 
 XI. Establecer estímulos y certificados de igualdad que se concederán anualmente a las empresas que hayan aplicado políticas y prácticas en la materia. Para la expedición del certificado a empresas se observará lo siguiente:
 
@@ -906,3 +910,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción X Bis al artículo 34 de la Ley General para la Igualdad entre Mujeres y Hombres.
+
+*Publicado en el Diario Oficial de la Federación el 31 de octubre de 2022*
+
+**Artículo Único.-** Se adiciona una fracción X Bis al artículo 34 de la Ley General para la Igualdad entre Mujeres y Hombres, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las obligaciones que se generen con motivo de la entrada en vigor del presente Decreto se sujetarán a la disponibilidad presupuestaria de los ejecutores de gasto responsables para el presente ejercicio fiscal y los subsecuentes.
+
+Ciudad de México, a 13 de septiembre de 2022.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Santiago Creel Miranda, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. María del Carmen Pinete Vargas, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 25 de octubre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
