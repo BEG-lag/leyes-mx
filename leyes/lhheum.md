@@ -3,12 +3,12 @@ title: Ley de los Husos Horarios en los Estados Unidos Mexicanos
 abbreviation: LHHEUM
 slug: lhheum
 published_dof: 2022-10-28
-last_reform_dof: null
+last_reform_dof: 2022-11-02
 articles: 7
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LHHEUM.doc
-archived: https://web.archive.org/web/20221030083913/http://www.diputados.gob.mx/LeyesBiblio/doc/LHHEUM.doc
-source_sha256: ec1dfd199ff9edd6b3bce50bf50168e771ca70d22a0af892eb9029b9ff0ff9fb
-retrieved: 2022-10-30
+archived: https://web.archive.org/web/20221129213217/https://www.diputados.gob.mx/LeyesBiblio/doc/LHHEUM.doc
+source_sha256: 30d6ebeddb878c325e653207e750a5b68d3f5a70d1540670ab7f5c48fe85450e
+retrieved: 2022-11-29
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lhheum.htm
 history_since: 2022-10-28
 ---
@@ -18,6 +18,8 @@ history_since: 2022-10-28
 TEXTO VIGENTE
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 28 de octubre de 2022
+
+Fe de erratas DOF 02-11-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -103,4 +105,20 @@ En las iniciativas presentadas de conformidad con las fracciones I y II del art�
 
 Ciudad de México, a 25 de octubre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
-En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en La Paz, Baja California Sur, a los 28 días del mes de octubre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en La Paz, Baja California Sur, a los 28 días del mes de octubre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+*Fe de erratas al párrafo DOF 02-11-2022*
+
+FE DE ERRATAS A DECRETO DE LEY
+
+### FE de erratas al Decreto por el que se expide la Ley de los Husos Horarios en los Estados Unidos Mexicanos, publicado el 28 de octubre de 2022 en la edición vespertina.
+
+*Publicada en el Diario Oficial de la Federación el 2 de noviembre de 2022*
+
+En el último párrafo del Decreto, dice:
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en La Paz, Baja California Sur, a los 28 días del mes de octubre de 2022…
+
+Debe decir:
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en La Paz, Baja California Sur, a los 28 días del mes de octubre de 2022…
