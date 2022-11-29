@@ -3,23 +3,22 @@ title: Ley de los Husos Horarios en los Estados Unidos Mexicanos
 abbreviation: LHHEUM
 slug: lhheum
 published_dof: 2022-10-28
-last_reform_dof: 2022-11-02
+last_reform_dof: 2022-11-29
 articles: 7
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LHHEUM.doc
-archived: https://web.archive.org/web/20221129213217/https://www.diputados.gob.mx/LeyesBiblio/doc/LHHEUM.doc
-source_sha256: 30d6ebeddb878c325e653207e750a5b68d3f5a70d1540670ab7f5c48fe85450e
-retrieved: 2022-11-29
+source_sha256: 94689fec02ac8c1fed05a539b68a1e4a93d4a483c890bd6a9360925f7c5a56ab
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lhheum.htm
 history_since: 2022-10-28
 ---
 
 # LEY DE LOS HUSOS HORARIOS EN LOS ESTADOS UNIDOS MEXICANOS
 
-TEXTO VIGENTE
-
 Nueva Ley publicada en el Diario Oficial de la Federación el 28 de octubre de 2022
 
-Fe de erratas DOF 02-11-2022
+TEXTO VIGENTE
+
+Última reforma publicada DOF 29-11-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -73,7 +72,13 @@ En el territorio nacional habrá un horario estándar que se establecerá de acu
 
 I. Para los municipios de Acuña, Allende, Guerrero, Hidalgo, Jiménez, Morelos, Nava, Ocampo, Piedras Negras, Villa Unión y Zaragoza, en el estado de Coahuila de Zaragoza; Anáhuac, en el estado de Nuevo León; Nuevo Laredo, Guerrero, Mier, Miguel Alemán, Camargo, Gustavo Díaz Ordaz, Reynosa, Río Bravo, Valle Hermoso y Matamoros, en el estado de Tamaulipas, se aplica el meridiano 75 grados al oeste de Greenwich;
 
-II. Para el estado de Baja California se aplica el meridiano 105 grados al oeste de Greenwich.
+II. Para los municipios de Coyame del Sotol, Ojinaga y Manuel Benavides, del Estado de Chihuahua, acorde a sus correlativos a su franja fronteriza, se aplica el meridiano 90 grados al oeste de Greenwich;
+
+*Fracción reformada DOF 29-11-2022*
+
+III. Para el Estado de Baja California, así como para los municipios de Janos, Ascensión, Juárez, Praxedis G. Guerrero y Guadalupe, del Estado de Chihuahua, acorde a sus correlativos a su franja fronteriza, se aplica el meridiano 105 grados al oeste de Greenwich.
+
+*Fracción adicionada DOF 29-11-2022*
 
 El horario estacional fronterizo norte surtirá efecto desde las dos horas del segundo domingo de marzo, y concluirá a las dos horas del primer domingo de noviembre.
 
@@ -109,7 +114,7 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 *Fe de erratas al párrafo DOF 02-11-2022*
 
-FE DE ERRATAS A DECRETO DE LEY
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
 
 ### FE de erratas al Decreto por el que se expide la Ley de los Husos Horarios en los Estados Unidos Mexicanos, publicado el 28 de octubre de 2022 en la edición vespertina.
 
@@ -122,3 +127,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Debe decir:
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en La Paz, Baja California Sur, a los 28 días del mes de octubre de 2022…
+
+### DECRETO por el que se reforma la fracción II y se adiciona una fracción III al artículo 5 de la Ley de los Husos Horarios en los Estados Unidos Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 29 de noviembre de 2022*
+
+**Artículo Único.-** Se reforma la fracción II y se adiciona una fracción III al artículo 5 de la Ley de los Husos Horarios en los Estados Unidos Mexicanos, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 24 de noviembre de 2022.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Karla Yuritzi Almazán Burgos, Vicepresidenta en Funciones de Presidenta.- Sen. José Narro Céspedes, Secretario.- Dip. María Macarena Chávez Flores, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 28 de noviembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
