@@ -3,12 +3,12 @@ title: Ley Federal de Armas de Fuego y Explosivos
 abbreviation: LFAFE
 slug: lfafe
 published_dof: 1972-01-11
-last_reform_dof: 2021-02-19
+last_reform_dof: 2022-12-06
 articles: 100
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/102_190221.doc
-archived: https://web.archive.org/web/20210422192753/http://www.diputados.gob.mx/LeyesBiblio/doc/102_190221.doc
-source_sha256: d7623f8ad4e3e29ddc532b8df4d104d475264376fc4e8fbd3aef62d9b1bfd249
-retrieved: 2021-04-22
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFAFE.doc
+archived: https://web.archive.org/web/20240405093656/https://www.diputados.gob.mx/LeyesBiblio/doc/LFAFE.doc
+source_sha256: 0c457bcba293e383ca0129fcea82a3b6a01685d3437f15c998fb39b418092037
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfafe.htm
 history_since: 2004-01-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de enero de 197
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-02-2021
+Última reforma publicada DOF 06-12-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -55,9 +55,9 @@ IV.- A las demás autoridades federales en los casos de su competencia.
 
 #### Artículo 3o.
 
-Las autoridades de los Estados, del Distrito Federal y de los Municipios, en sus correspondientes ámbitos de competencia, tendrán la intervención que esta Ley y su Reglamento señalan.
+Las autoridades de las Entidades Federativas, de los Municipios y de las Demarcaciones Territoriales de la Ciudad de México, en sus correspondientes ámbitos de competencia, tendrán la intervención que esta Ley y su Reglamento señalan.
 
-*Artículo reformado DOF 23-12-1974, 08-02-1985*
+*Artículo reformado DOF 23-12-1974, 08-02-1985, 06-12-2022*
 
 #### Artículo 4o.
 
@@ -65,9 +65,9 @@ Corresponde al Ejecutivo de la Unión por conducto de las Secretarías de Gobern
 
 #### Artículo 5o.
 
-El Ejecutivo Federal, los Gobiernos de los Estados, del Distrito Federal y los Ayuntamientos, realizarán campañas educativas permanentes que induzcan a reducir la posesión, la portación y el uso de armas de cualquier tipo.
+El Ejecutivo Federal, los gobiernos de las Entidades Federativas, de los Municipios y de las Demarcaciones Territoriales de la Ciudad de México, realizarán campañas educativas permanentes que induzcan a reducir la posesión, la portación y el uso de armas de cualquier tipo.
 
-*Párrafo reformado DOF 23-12-1974, 08-02-1985*
+*Párrafo reformado DOF 23-12-1974, 08-02-1985, 06-12-2022*
 
 Por razones de interés público, sólo se autorizará la publicidad de las armas deportivas para fines cinegéticos y de tiro, en los términos del Reglamento de esta Ley.
 
@@ -165,9 +165,9 @@ l).- Artificios de guerra, gases y substancias químicas de aplicación exclusiv
 
 En general, todas las armas, municiones y materiales destinados exclusivamente para la guerra.
 
-Las de este destino, mediante la justificación de la necesidad, podrán autorizarse por la Secretaría de la Defensa Nacional, individualmente o como corporación, a quienes desempeñen empleos o cargos de la Federación, del Distrito Federal, de los Estados o de los Municipios, así como a servidores públicos extranjeros en los casos a que se refieren los artículos 28 y 28 Bis de esta Ley.
+Las de este destino, mediante la justificación de la necesidad, podrán autorizarse por la Secretaría de la Defensa Nacional, individualmente o como corporación, a quienes desempeñen empleos o cargos de la Federación, de las Entidades Federativas, de los Municipios y de las Demarcaciones Territoriales de la Ciudad de México, así como a servidores públicos extranjeros en los casos a que se refieren los artículos 28 y 28 Bis de esta Ley.
 
-*Párrafo reformado DOF 23-12-1974, 08-02-1985, 22-05-2015*
+*Párrafo reformado DOF 23-12-1974, 08-02-1985, 22-05-2015, 06-12-2022*
 
 #### Artículo 12.
 
@@ -207,9 +207,9 @@ Toda persona que adquiera una o más armas, está obligada a manifestarlo a la S
 
 #### Artículo 18.
 
-Los servidores públicos y jefes de los cuerpos de policía federales, del Distrito Federal, de los Estados y de los Municipios, están obligados a hacer la manifestación a que se refiere el artículo anterior.
+Los servidores públicos y jefes de los cuerpos de policía federales, de las Entidades Federativas, de los Municipios y de las Demarcaciones Territoriales de la Ciudad de México, están obligados a hacer la manifestación a que se refiere el artículo anterior.
 
-*Artículo reformado DOF 23-12-1974, 08-02-1985*
+*Artículo reformado DOF 23-12-1974, 08-02-1985, 06-12-2022*
 
 #### Artículo 19.
 
@@ -249,9 +249,9 @@ Los miembros del Ejército, Armada y Fuerza Aérea quedan exceptuados de lo ante
 
 *Párrafo reformado DOF 21-12-1995*
 
-Los integrantes de las instituciones policiales, federales, estatales, del Distrito Federal y municipales, así como de los servicios privados de seguridad, podrán portar armas en los casos, condiciones y requisitos que establecen la presente ley y las demás disposiciones legales aplicables
+Los integrantes de las instituciones policiales, federales, estatales, de la Ciudad de México, municipales y alcaldías, así como de los servicios privados de seguridad, podrán portar armas en los casos, condiciones y requisitos que establecen la presente Ley y las demás disposiciones legales aplicables.
 
-*Párrafo adicionado DOF 21-12-1995*
+*Párrafo adicionado DOF 21-12-1995. Reformado DOF 06-12-2022*
 
 #### Artículo 25.
 
@@ -643,7 +643,9 @@ La compraventa de armas y cartuchos de uso exclusivo del Ejército, Armada y Fue
 
 #### Artículo 52.
 
-La Secretaría de la Defensa Nacional podrá establecer, mediante disposiciones administrativas generales, términos y condiciones relativos a la adquisición de armas y municiones que realicen las dependencias y entidades del Ejecutivo Federal, de los estados, del Distrito Federal y de los municipios, así como los particulares para los servicios de seguridad autorizados o para actividades deportivas de tiro y cacería.
+La Secretaría de la Defensa Nacional podrá establecer, mediante disposiciones administrativas generales, términos y condiciones relativos a la adquisición de armas y municiones que realicen las dependencias y entidades del Ejecutivo Federal, de las Entidades Federativas, de los Municipios y de las Demarcaciones Territoriales de la Ciudad de México, así como los particulares para los servicios de seguridad autorizados o para actividades deportivas de tiro y cacería.
+
+*Párrafo reformado DOF 06-12-2022*
 
 Dichas disposiciones deberán coadyuvar a lograr los fines de esta ley y propiciar las condiciones que permitan a las autoridades federales y locales cumplir con la función de seguridad pública a su cargo.
 
@@ -777,7 +779,9 @@ Para efectos de la imposición de las sanciones administrativas a que se refiere
 
 #### Artículo 78.
 
-La Secretaría de la Defensa Nacional, así como las demás autoridades federales, estatales, del Distrito Federal o municipales que desempeñen funciones de seguridad, recogerán las armas, previa expedición obligatoria del recibo correspondiente, a todas aquellas personas que las porten sin licencia, sin llevar ésta consigo, o a quienes teniéndola, hayan hecho mal uso de las armas.
+La Secretaría de la Defensa Nacional, así como las demás autoridades federales, estatales, municipales o alcaldías en la Ciudad de México, que desempeñen funciones de seguridad, recogerán las armas, previa expedición obligatoria del recibo correspondiente, a todas aquellas personas que las porten sin licencia, sin llevar ésta consigo, o a quienes teniéndola, hayan hecho mal uso de las armas.
+
+*Párrafo reformado DOF 06-12-2022*
 
 El arma recogida por no llevar el interesado la licencia, será devuelta previo pago de diez días multa y la exhibición de la licencia. El plazo para exhibir la licencia será de quince días.
 
@@ -1232,3 +1236,19 @@ A las personas que hayan cometido un delito de los contemplados en el presente D
 Ciudad de México, a 18 de febrero de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Julieta Macías Rábago, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 19 de febrero de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Federal de Armas de Fuego y Explosivos, en Materia de Armonización Normativa con la denominación de la Ciudad de México.
+
+*Publicado en el Diario Oficial de la Federación el 6 de diciembre de 2022*
+
+**Artículo Único.-** Se reforman los artículos 3o.; 5o., párrafo primero; 11, párrafo último; 18; 24, párrafo tercero; 52, párrafo primero y 78, párrafo primero de la Ley Federal de Armas de Fuego y Explosivos, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 18 de octubre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Sarai Núñez Cerón, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 6 de diciembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
