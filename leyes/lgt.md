@@ -3,12 +3,12 @@ title: Ley General de Turismo
 abbreviation: LGT
 slug: lgt
 published_dof: 2009-06-17
-last_reform_dof: 2019-07-31
+last_reform_dof: 2022-12-07
 articles: 73
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGT_310719.doc
-archived: https://web.archive.org/web/20191113060544/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGT_310719.doc
-source_sha256: 5ca069673677fd53c0e0d747a95b6c39208edd92e69b7a4a3a3b1626f00ec02e
-retrieved: 2019-11-13
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGT.doc
+archived: https://web.archive.org/web/20230219224725/http://www.diputados.gob.mx/LeyesBiblio/doc/LGT.doc
+source_sha256: 1768460f5efdd37c8da608814fe5ea5f854781853958884c60794e4f7b01fdfe
+retrieved: 2023-02-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgt.htm
 history_since: 2009-06-17
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 17 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 31-07-2019
+Últimas reformas publicadas DOF 07-12-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -249,6 +249,10 @@ IX. Analizar y coadyuvar con la Secretaría de Seguridad Pública, en los casos 
 
 X. Promover y fomentar con la Secretaría de Educación Pública la investigación, educación y la cultura turística;
 
+X Bis. Colaborar y participar con la Secretaría de Salud en el establecimiento de programas, lineamientos, criterios y estándares respecto a la calidad en la prestación de servicios médicos en la industria de Turismo Médico y de Salud, así como, celebrar convenios o cualquier otro acto tendiente a la promoción y fomento del Turismo Médico y de Salud;
+
+*Fracción adicionada DOF 07-12-2022*
+
 XI. Colaborar con la Secretaría del Trabajo y Previsión Social, en el desarrollo de programas de fomento al empleo turístico, así como de capacitación y profesionalización de la actividad turística, incorporando a las personas con discapacidad;
 
 XII. Coadyuvar con los comités locales de seguridad aeroportuaria y marítima de los destinos turísticos, que determine la propia Secretaría;
@@ -375,7 +379,9 @@ XVII. Las demás previstas en éste y otros ordenamientos.
 
 La Comisión Ejecutiva de Turismo es una comisión de carácter intersecretarial, que tendrá por objeto conocer, atender y resolver los asuntos de naturaleza turística relacionados con la competencia de dos o más dependencias o entidades de la Administración Pública Federal, así como fungir como órgano de consulta para los asuntos que la Secretaría considere oportuno poner a su consideración.
 
-La Comisión será presidida por el titular de la Secretaría, quien tendrá voto de calidad, y estará integrada por los subsecretarios que designen los titulares de las dependencias y sus equivalentes en las entidades de la Administración Pública Federal, en los términos de las disposiciones aplicables. Asimismo, podrán ser invitados a participar las principales organizaciones sectoriales de turismo, instituciones de educación superior, representantes de los sectores social y privado, exclusivamente con derecho a voz.
+La Comisión será presidida por la persona titular de la Secretaría, quién tendrá voto de calidad, y estará integrada por personas con el nivel de subsecretaría que designen las personas titulares de las dependencias y sus equivalentes en la entidades de la Administración Pública Federal, en los términos de las disposiciones aplicables. Asimismo, podrán ser invitados a participar las principales organizaciones sectoriales de turismo, instituciones de educación superior, representantes de los sectores social y privado, exclusivamente con derecho a voz, garantizando en todo momento el principio de paridad de género.
+
+*Párrafo reformado DOF 07-12-2022*
 
 ### CAPÍTULO VI · De los Consejos Consultivos
 
@@ -383,7 +389,9 @@ La Comisión será presidida por el titular de la Secretaría, quien tendrá vot
 
 El Consejo Consultivo de Turismo es un órgano de consulta de la Secretaría, que tendrá por objeto proponer la formulación de las estrategias y acciones de coordinación de las dependencias y entidades de la Administración Pública Federal, con el fin de lograr un desarrollo integral de la actividad turística nacional, utilizando entre otros mecanismo los foros de consulta y memorias publicadas.
 
-Será presidido por el titular de la Secretaría, y estará integrado por representantes de las dependencias y entidades relacionadas con la actividad turística, así como miembros del sector académico, conforme a lo que establezcan las disposiciones reglamentarias.
+Será presidido por la persona titular de la Secretaría, y estará integrado por representantes de las dependencias y entidades relacionadas con la actividad turística, así como integrantes del sector académico, conforme a lo que establezcan las disposiciones reglamentarias, garantizando en todo momento el principio de paridad de género.
+
+*Párrafo reformado DOF 07-12-2022*
 
 Podrán ser invitadas las instituciones y demás entidades públicas, federales o locales, privadas y sociales, que se determinen, y demás personas relacionadas con el turismo, las cuales participarán únicamente con derecho a voz.
 
@@ -391,7 +399,9 @@ Podrán ser invitadas las instituciones y demás entidades públicas, federales 
 
 Los Estados y la Ciudad de México conformarán sus Consejos Consultivos Locales de Turismo, con el fin de lograr un desarrollo integral de la actividad turística local.
 
-Los Consejos Consultivos Locales de Turismo serán presididos por el titular del Ejecutivo Estatal y en su caso por el Jefe de Gobierno de la Ciudad de México, y estarán integrados por los funcionarios locales que tengan a su cargo la materia turística, y aquéllos que determine el Titular del Ejecutivo Local, y presidentes municipales conforme a lo que establezcan las disposiciones reglamentarias.
+Los Consejos Consultivos Locales de Turismo serán presididos por la persona titular del Ejecutivo Estatal y, en su caso, por la persona titular de la Jefatura de Gobierno de la Ciudad de México, y estarán integrados por las o los funcionarios locales que tengan a su cargo la materia turística, y aquéllos que determine la persona titular del Ejecutivo Local, y las presidentas o presidentes municipales conforme a lo que establezcan las disposiciones reglamentarias, garantizando en todo momento el principio de paridad de género.
+
+*Párrafo reformado DOF 07-12-2022*
 
 Podrán ser invitadas las instituciones y entidades públicas, federales, locales y municipales, privadas y sociales, que se determinen, y demás personas relacionadas con el turismo en el Estado o en la Ciudad de México, las cuales participarán únicamente con derecho a voz.
 
@@ -1324,3 +1334,37 @@ Los remanentes del proceso de liquidación del Consejo de Promoción Turística 
 Ciudad de México, a 19 de junio de 2019.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Ma. Sara Rocha Medina, Secretaria.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de julio de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción X Bis al artículo 7 de la Ley General de Turismo, en materia de Turismo Médico.
+
+*Publicado en el Diario Oficial de la Federación el 7 de diciembre de 2022*
+
+**Artículo Único.-** Se adiciona una fracción X Bis al artículo 7 de la Ley General de Turismo, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se cubrirán con cargo al presupuesto autorizado a la Secretaría de Turismo, por lo que no se autorizarán ampliaciones a su presupuesto para el presente ejercicio fiscal ni subsecuentes como resultado de la entrada en vigor del presente Decreto.
+
+Ciudad de México, a 3 de noviembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 29 de noviembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 11, 12 y 13 de la Ley General de Turismo.
+
+*Publicado en el Diario Oficial de la Federación el 7 de diciembre de 2022*
+
+**Artículo Único.-** Se reforman los artículos 11, segundo párrafo; 12, segundo párrafo y 13, segundo párrafo, de la Ley General de Turismo, para quedar como sigue:
+
+…….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 3 de noviembre de 2022.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Santiago Creel Miranda, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 29 de noviembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
