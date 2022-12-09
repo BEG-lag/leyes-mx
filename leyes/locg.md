@@ -3,12 +3,12 @@ title: Ley Orgánica del Congreso General de los Estados Unidos Mexicanos
 abbreviation: LOCG
 slug: locg
 published_dof: 1999-09-03
-last_reform_dof: 2021-10-06
-articles: 150
+last_reform_dof: 2022-12-09
+articles: 151
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOCGEUM.doc
-archived: https://web.archive.org/web/20220404202119/http://www.diputados.gob.mx/LeyesBiblio/doc/LOCGEUM.doc
-source_sha256: 97ed8d2006523f53f332f0221fbf9736c2f098fbda59565d73d178f63d7f4f6d
-retrieved: 2022-04-04
+archived: https://web.archive.org/web/20230219230517/http://www.diputados.gob.mx/LeyesBiblio/doc/LOCGEUM.doc
+source_sha256: 7941533debe1fb3196b62664d2ce0d7aa784128d2d342c2a64c8eb8e4123e078
+retrieved: 2023-02-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/locg.htm
 history_since: 2021-10-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 3 de septiembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 06-10-2021
+Última reforma publicada DOF 09-12-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Congreso de la Unión.
 
@@ -1701,6 +1701,16 @@ b) A la sesión solemne se invitará a las y los titulares del Poder Ejecutivo F
 
 *Artículo adicionado DOF 15-10-2013*
 
+##### ARTICULO 100 Ter.
+
+1\. De acuerdo con el Decreto que crea la medalla de honor “Armada de México”, en conmemoración de la creación de la Armada de México, que otorga el Senado, se deberá cumplir lo siguiente:
+
+a) El Senado de la República celebrará sesión solemne preferentemente el 04 de octubre de cada año, o en la fecha que se señale, para imponer la medalla de honor “Armada de México”, a la persona que haya sido acreedora a la misma, por sus méritos académicos, profesionales, cívicos, su relevancia social, o cualquier otra circunstancia que la Comisión de Marina estime que constituyan acciones o hechos sobresalientes durante la prestación de los servicios que, ordinaria o extraordinariamente les sean encomendados.
+
+b) A la sesión solemne se invitará a las y los titulares del Poder Ejecutivo Federal, la Suprema Corte de Justicia de la Nación, la Cámara de Diputados y a los demás funcionarios y personalidades que la Mesa Directiva determine.
+
+*Artículo adicionado DOF 09-12-2022*
+
 ##### ARTICULO 101.
 
 1\. La Comisión Jurisdiccional se integrará por un mínimo de 8 Senadores y un máximo de 12, con la finalidad de que entre ellos se designe a los que habrán de conformar, cuando así se requiera, la sección de enjuiciamiento encargada de las funciones a que se refiere la Ley Federal de Responsabilidades de los Servidores Públicos; en dicha sección deberán estar representados los grupos parlamentarios.
@@ -3034,3 +3044,17 @@ Ciudad de México, a 29 de abril de 2019.- Sen. Martí Batres Guadarrama, Presid
 **Segundo.** La Mesa Directiva de la Cámara de Diputados resolverá el turno de los asuntos que han sido presentados y turnados durante la LXV Legislatura en la Cámara de Diputados hasta antes de la entrada en vigor del presente Decreto, conforme a sus atribuciones, publicando en la Gaceta Parlamentaria el turno que corresponda atendiendo el contenido y la materia de las nuevas denominaciones de las comisiones ordinarias.
 
 Ciudad de México, a 5 de octubre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Rúbrica.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Rúbrica.- Dip. Luis Enrique Martínez Ventura, Secretario.- Rúbrica.- Sen. María Celeste Sánchez Sugía, Secretaria.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 100 Ter a la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 9 de diciembre de 2022*
+
+**Artículo Único.-** Se adiciona un artículo 100 Ter a la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 4 de noviembre de 2022.- Sen. Alejandro Armenta Mier, Presidente.- Rúbrica.- Dip. Santiago Creel Miranda, Presidente.- Rúbrica.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbrica.- Dip. María del Carmen Pinete Vargas, Secretaria.- Rúbrica.
