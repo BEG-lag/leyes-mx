@@ -1,0 +1,28 @@
+{
+  "slug": "reg_lgct",
+  "title": "Reglamento de la Ley General para el Control del Tabaco",
+  "abbreviation": "RLGCT",
+  "published_dof": "2009-05-31",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2009-05-31",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGCT_orig_31may09.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se adicionan diversas disposiciones del Reglamento de Control Sanitario de Productos y Servicios, del Reglamento de la Ley General para el Control del Tabaco y del Reglamento de Insumos para la Salud.",
+      "dof_date": "2012-10-09",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGCT_ref01_09oct12.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se Reforman, Adicionan y Derogan diversas disposiciones del Reglamento de la Ley General para el Control del Tabaco.",
+      "dof_date": "2022-12-16",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGCT_ref02_16dic22.doc"
+    }
+  ]
+}
