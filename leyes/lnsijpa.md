@@ -3,12 +3,11 @@ title: Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes
 abbreviation: LNSIJPA
 slug: lnsijpa
 published_dof: 2016-06-16
-last_reform_dof: 2020-12-01
+last_reform_dof: 2022-12-20
 articles: 266
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNSIJPA_011220.doc
-archived: https://web.archive.org/web/20210422141627/http://www.diputados.gob.mx/LeyesBiblio/doc/LNSIJPA_011220.doc
-source_sha256: 64a55ab851455fb1e95bb108fd7fc6da4182f3683f229e48cfed017a0d00a602
-retrieved: 2021-04-22
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNSIJPA.doc
+source_sha256: 16150724c44ce8acc99636cb2e575afc204201719eb4d5e384eee7221304ed95
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lnsijpa.htm
 history_since: 2016-06-16
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 16 de junio de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-12-2020
+Última reforma publicada DOF 20-12-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -503,7 +502,9 @@ IV. Recibir información sobre las leyes, reglamentos u otras disposiciones que 
 
 V. No recibir castigos corporales ni cualquier tipo de medida que vulnere sus derechos o ponga en peligro su salud física o mental;
 
-VI. Recibir asistencia médica preventiva y de tratamiento para el cuidado de la salud, atendiendo a las necesidades propias de su edad y sexo en, por lo menos, centros de salud que brinden asistencia médica de primer nivel en términos de la Ley General de Salud; en el Centro Especializado y, en caso de que sea insuficiente la atención brindada dentro de reclusión o se necesite asistencia médica avanzada, se podrá solicitar el ingreso de atención especializada a dicho Centro o bien, que la persona sea remitida a un Centro de salud público en los términos que establezca la ley;
+VI. Recibir asistencia médica preventiva y de tratamiento para el cuidado de la salud, así como atención y tratamiento psicológico atendiendo a las necesidades propias de su edad y sexo en, por lo menos, centros de salud que brinden asistencia médica y psicológica de primer nivel en términos de la Ley General de Salud; en el Centro Especializado y, en caso de que sea insuficiente la atención brindada dentro de reclusión o se necesite asistencia médica avanzada, se podrá solicitar el ingreso de atención especializada a dicho Centro o bien, que la persona sea remitida a un Centro de salud público en los términos que establezca la ley;
+
+*Fracción reformada DOF 20-12-2022*
 
 VII. Recibir en todo momento una alimentación nutritiva, adecuada y suficiente para su desarrollo, así como vestimenta suficiente y digna que garantice su salud y formación integral;
 
@@ -517,7 +518,9 @@ XI. Salir del Centro Especializado, bajo las medidas de seguridad pertinentes pa
 
 a) Recibir atención médica especializada, cuando ésta no pueda ser proporcionada en el mismo.
 
-b) Acudir al sepelio de sus ascendientes o descendientes en primer grado, su cónyuge, concubina o concubinario, así como para visitarlos en su lecho de muerte, siempre y cuando las condiciones de seguridad lo permitan, de conformidad con el Reglamento aplicable.
+b) Acudir al sepelio de sus ascendientes o descendientes en primer grado, su cónyuge, concubina o concubinario o de quien ejerciera la patria potestad, tutela o cuidado, así como para visitarlos en su lecho de muerte, siempre y cuando las condiciones de seguridad lo permitan, de conformidad con el Reglamento aplicable.
+
+*Inciso reformado DOF 20-12-2022*
 
 En ambos casos, las salidas serán bajo la vigilancia que determinen las autoridades del Centro Especializado;
 
@@ -3221,7 +3224,9 @@ V. Alentar a las personas adolescentes a comprender y respetar opiniones y punto
 
 VI. Suministrar información y orientación en lo que se refiere a la formación profesional, las oportunidades de empleo y las perspectivas laborales;
 
-VII. Proporcionarles apoyo emocional positivo;
+VII. Proporcionarles tratamiento psicológico;
+
+*Fracción reformada DOF 20-12-2022*
 
 VIII. Reconocer, atender, erradicar y prevenir los distintos tipos de violencia, con el objeto de lograr una convivencia libre de violencia en el entorno escolar;
 
@@ -3356,3 +3361,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 22 de septiembre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Óscar Eduardo Ramírez Aguilar, Presidente.- Dip. Mónica Bautista Rodríguez, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de noviembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes.
+
+*Publicado en el Diario Oficial de la Federación el 20 de diciembre de 2022*
+
+**Artículo Único.-** Se reforman las fracciones VI y XI, inciso b), primer párrafo del artículo 46 y la fracción VII del artículo 263 de la Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Las erogaciones que pudieran presentarse con motivo de la entrada en vigor del presente Decreto se realizarán con cargo a los presupuestos aprobados a los ejecutores del gasto correspondiente, para el ejercicio fiscal que corresponda, por lo que no se autorizarán ampliaciones a su presupuesto para el presente ejercicio fiscal ni subsecuentes.
+
+Ciudad de México, a 9 de noviembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de diciembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
