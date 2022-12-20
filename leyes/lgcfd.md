@@ -3,12 +3,12 @@ title: Ley General de Cultura Física y Deporte
 abbreviation: LGCFD
 slug: lgcfd
 published_dof: 2013-06-07
-last_reform_dof: 2022-03-30
+last_reform_dof: 2022-12-20
 articles: 157
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCFD.doc
-archived: https://web.archive.org/web/20220404202656/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCFD.doc
-source_sha256: de972598dc67bf4570698229fa57558eced45bf4c6075a1265a583593c27c061
-retrieved: 2022-04-04
+archived: https://web.archive.org/web/20230219224154/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCFD.doc
+source_sha256: b2765899e1706a7849e5632d2a7c1b2ae07f62966a11e15adf1b33e3d9c69843
+retrieved: 2023-02-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcfd.htm
 history_since: 2013-06-07
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de junio de 2013
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-03-2022
+Últimas reformas publicadas DOF 20-12-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -159,29 +159,37 @@ V. Deporte: Actividad física, organizada y reglamentada, que tiene por finalida
 
 VI. Deporte Social: El deporte que promueve, fomenta y estimula el que todas las personas sin distinción de género, edad, discapacidad, condición social, religión, opiniones, preferencias o estado civil, tengan igualdad de participación en actividades deportivas con finalidades recreativas, educativas y de salud o rehabilitación;
 
-VII. Deporte de Rendimiento: El deporte que promueve, fomenta y estimula el que todas las personas puedan mejorar su nivel de calidad deportiva como aficionados, pudiendo integrarse al deporte de alto rendimiento, o en su caso, sujetarse adecuadamente a una relación laboral por la práctica del deporte;
+VII. Deporte Adaptado: Al que realizan las personas con discapacidad en condiciones de equidad, que es reglamentado e institucionalizado;
 
-VIII. Deporte de Alto Rendimiento: El deporte que se practica con altas exigencias técnicas y científicas de preparación y entrenamiento, que permite al deportista la participación en preselecciones y selecciones nacionales que representan al país en competiciones y pruebas oficiales de carácter internacional;
+*Fracción adicionada DOF 20-12-2022*
 
-IX. Activación Física: Ejercicio o movimiento del cuerpo humano que se realiza para mejora de la aptitud y la salud física y mental de las personas;
+VIII. Deporte de Rendimiento: El deporte que promueve, fomenta y estimula el que todas las personas puedan mejorar su nivel de calidad deportiva como aficionados, pudiendo integrarse al deporte de alto rendimiento, o en su caso, sujetarse adecuadamente a una relación laboral por la práctica del deporte;
 
-*Fracción reformada DOF 09-05-2014*
+*Fracción recorrida DOF 20-12-2022*
 
-X. Rehabilitación Física: Actividades para restablecer a una persona sus capacidades físicas, reeducando por medio de ellas a su cuerpo;
+IX. Deporte de Alto Rendimiento: El deporte que se practica con altas exigencias técnicas y científicas de preparación y entrenamiento, que permite al deportista la participación en preselecciones y selecciones nacionales que representan al país en competiciones y pruebas oficiales de carácter internacional;
 
-*Fracción reformada DOF 09-05-2014*
+*Fracción recorrida DOF 20-12-2022*
 
-XI. Evento Deportivo: Cualquier encuentro entre deportistas afiliados a las asociaciones o sociedades deportivas, que se realice conforme a las normas establecidas por éstas y por los organismos rectores del deporte;
+X. Activación Física: Ejercicio o movimiento del cuerpo humano que se realiza para mejora de la aptitud y la salud física y mental de las personas;
 
-*Fracción adicionada DOF 09-05-2014*
+*Fracción reformada DOF 09-05-2014. Recorrida DOF 20-12-2022*
 
-XII. Evento Deportivo Masivo: Sin importar el número de personas que se encuentren reunidas, será cualquier evento deportivo abierto al público, que se realice en instalaciones deportivas, estadios, recintos o edificios deportivos, que tenga una capacidad de aforo igual o superior al resultado de multiplicar por cien el número mínimo de competidores que, conforme al reglamento o normatividad de la disciplina que corresponda, deba estar activo dentro de un área de competencia; o bien, aquél que se realice en lugares abiertos, cuando el número de competidores sea igual o mayor a doscientos, y
+XI. Rehabilitación Física: Actividades para restablecer a una persona sus capacidades físicas, reeducando por medio de ellas a su cuerpo;
 
-*Fracción adicionada DOF 09-05-2014*
+*Fracción reformada DOF 09-05-2014. Recorrida DOF 20-12-2022*
 
-XIII. Evento Deportivo con fines de espectáculo: Cualquier evento deportivo en el que se condicione el acceso de los aficionados o espectadores al pago de una tarifa para presenciarlo.
+XII. Evento Deportivo: Cualquier encuentro entre deportistas afiliados a las asociaciones o sociedades deportivas, que se realice conforme a las normas establecidas por éstas y por los organismos rectores del deporte;
 
-*Fracción adicionada DOF 09-05-2014*
+*Fracción adicionada DOF 09-05-2014. Recorrida DOF 20-12-2022*
+
+XIII. Evento Deportivo Masivo: Sin importar el número de personas que se encuentren reunidas, será cualquier evento deportivo abierto al público, que se realice en instalaciones deportivas, estadios, recintos o edificios deportivos, que tenga una capacidad de aforo igual o superior al resultado de multiplicar por cien el número mínimo de competidores que, conforme al reglamento o normatividad de la disciplina que corresponda, deba estar activo dentro de un área de competencia; o bien, aquél que se realice en lugares abiertos, cuando el número de competidores sea igual o mayor a doscientos, y
+
+*Fracción adicionada DOF 09-05-2014. Recorrida DOF 20-12-2022*
+
+XIV. Evento Deportivo con fines de espectáculo: Cualquier evento deportivo en el que se condicione el acceso de los aficionados o espectadores al pago de una tarifa para presenciarlo.
+
+*Fracción adicionada DOF 09-05-2014. Recorrida DOF 20-12-2022*
 
 ##### Artículo 6.
 
@@ -265,7 +273,13 @@ III. Proponer planes y programas que contribuyan a fomentar, promover y estimula
 
 IV. Promover mecanismos de integración institucional y sectorial para fomentar, promover y estimular el desarrollo de la activación física, la cultura física y el deporte, y
 
-V. Las demás que le otorgue esta Ley u otros ordenamientos legales.
+V. Promover mecanismos que posibiliten la detección oportuna de niñas, niños, adolescentes y jóvenes con talento deportivo en la educación básica y educación media superior, y
+
+*Fracción adicionada DOF 20-12-2022*
+
+VI. Las demás que le otorgue esta Ley u otros ordenamientos legales.
+
+*Fracción recorrida DOF 20-12-2022*
 
 ##### Artículo 14.
 
@@ -677,7 +691,9 @@ XXVI. Se deroga.
 
 XXVII. Fomentar la cultura física, la recreación, la rehabilitación y el deporte entre la población en general, como medio para la prevención del delito;
 
-XXVIII. Formular programas para promover la cultura física y deporte entre las personas con discapacidad;
+XXVIII. Formular programas para promover la cultura física y deporte adaptado entre las personas con discapacidad;
+
+*Fracción reformada DOF 20-12-2022*
 
 XXIX. Celebrar todos aquellos contratos y convenios que le permitan cumplir con el objetivo para el cual fue creado, y
 
@@ -1141,7 +1157,9 @@ V. Colaborar y apoyar a la CONADE en todo lo relacionado al desarrollo del depor
 
 ##### Artículo 73.
 
-El Comité Paralímpico Mexicano es una asociación civil autónoma, con personalidad jurídica y patrimonio propios, constituida por las Asociaciones Deportivas Nacionales que rigen y organizan los deportes y modalidades deportivas para las personas con discapacidad, debidamente afiliadas a las Federaciones Deportivas Internacionales que cuenten con el reconocimiento del Comité Paralímpico Internacional.
+El Comité Paralímpico Mexicano es una asociación civil autónoma, con personalidad jurídica y patrimonio propios, constituida por las Asociaciones Deportivas Nacionales que rigen y organizan el deporte adaptado y sus modalidades deportivas para las personas con discapacidad, debidamente afiliadas a las Federaciones Deportivas Internacionales que cuenten con el reconocimiento del Comité Paralímpico Internacional.
+
+*Párrafo reformado DOF 20-12-2022*
 
 Su objeto consiste fundamentalmente en fomentar, proteger y velar por el desarrollo del deporte y el movimiento paralímpicos, así como la difusión de los ideales paralímpicos en nuestro país y representar al Comité Paralímpico Internacional en México y su actividad es considerada de utilidad pública.
 
@@ -1187,19 +1205,33 @@ VI. Coordinar un área de mediación y conciliación con la participación de pe
 
 Para efectos de esta fracción se entiende por mediación la función de establecer comunicación y negociación entre las partes para prevenir o resolver un conflicto, y por conciliación el método para proponer a las partes alternativas concretas de solución para que resuelvan de común sus diferencias;
 
-VII. Imponer correcciones disciplinarias y medidas de apremio a todas aquellas personas físicas o morales, organismos y entidades deportivas por conducto de sus titulares que se nieguen a acatar y ejecutar o que no acaten y ejecuten en sus términos, los acuerdos, decisiones, laudos y resoluciones emitidos por la propia CAAD, y
+VII. Imponer correcciones disciplinarias y medidas de apremio a todas aquellas personas físicas o morales, organismos y entidades deportivas por conducto de sus titulares que se nieguen a acatar y ejecutar o que no acaten y ejecuten en sus términos, los acuerdos, decisiones, laudos y resoluciones emitidos por la propia CAAD;
 
-VIII. Las demás que establezca la presente Ley y otras disposiciones reglamentarias.
+*Fracción reformada DOF 20-12-2022*
+
+VIII. Garantizar a los deportistas con discapacidad la defensa de sus derechos en los procesos de apelación en los que intervengan, en términos de la fracción III de este artículo, y
+
+*Fracción adicionada DOF 20-12-2022*
+
+IX. Las demás que establezca la presente Ley y otras disposiciones reglamentarias.
+
+*Fracción recorrida DOF 20-12-2022*
 
 ##### Artículo 80.
 
 La CAAD se integrará por un Pleno, por las unidades administrativas y Oficinas Regionales, necesarias para el cabal desempeño de sus funciones.
 
-El Pleno se integrará por un Presidente y cuatro Miembros Titulares. El Ejecutivo Federal designará al Presidente y a los Miembros Titulares.
+El Pleno se integrará por una Presidencia y cuatro personas integrantes Titulares. El Ejecutivo Federal designará a quien presida y a las personas integrantes Titulares, observando el principio de paridad de género.
 
-Los nombramientos antes citados, deberán recaer en personas con profesión de Licenciado en Derecho o Abogado, amplio conocimiento del ámbito deportivo, y reconocido prestigio y calidad moral.
+*Párrafo reformado DOF 11-05-2022*
 
-El Presidente y los Miembros Titulares de la CAAD, durarán tres años en su encargo, pudiendo ser reelectos para un periodo más.
+Los nombramientos antes citados, deberán recaer en personas con profesión de Licenciatura en Derecho o Abogacía, amplio conocimiento del ámbito deportivo, y reconocido prestigio y calidad moral.
+
+*Párrafo reformado DOF 11-05-2022*
+
+La Presidencia y las personas integrantes Titulares de la CAAD, durarán tres años en su encargo, pudiendo ser reelectas para un periodo más.
+
+*Párrafo reformado DOF 11-05-2022*
 
 ##### Artículo 81.
 
@@ -1373,9 +1405,9 @@ En el desarrollo de la investigación y conocimientos científicos, deberán par
 
 ##### Artículo 101.
 
-La CONADE participará en la elaboración de programas de capacitación en actividades de activación física, cultura física y deporte con las Dependencias y Entidades de la Administración Pública Federal, Gobiernos de las Entidades Federativas, Municipales y de las demarcaciones territoriales de la Ciudad de México, organismos públicos, sociales y privados, nacionales e internacionales para el establecimiento de escuelas y centros de educación y capacitación para la formación de profesionales y técnicos en ramas de la cultura física y el deporte. En los citados programas, se deberá contemplar la capacitación respecto a la atención de las personas con algún tipo de discapacidad.
+La CONADE participará en la elaboración de programas de capacitación en actividades de activación física, cultura física y deporte con las Dependencias y Entidades de la Administración Pública Federal, Gobiernos de las Entidades Federativas, Municipales y de las demarcaciones territoriales de la Ciudad de México, organismos públicos, sociales y privados, nacionales e internacionales para el establecimiento de escuelas y centros de educación y capacitación para la formación de profesionales y técnicos en ramas de la cultura física y el deporte. En los citados programas, se deberá contemplar la capacitación y especialización con respecto del deporte adaptado y sus modalidades que practican las personas con algún tipo de discapacidad.
 
-*Artículo reformado DOF 19-01-2018*
+*Artículo reformado DOF 19-01-2018, 20-12-2022*
 
 ##### Artículo 102.
 
@@ -2250,3 +2282,55 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 8 de marzo de 2022.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Delgadillo García, Secretaria.- Dip. Luis Enrique Martínez Ventura, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de marzo de 2022- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Defensoría Pública, de la Ley General de Salud, de la Ley General de Cultura Física y Deporte, de la Ley General de Cambio Climático, de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente, de la Ley Orgánica del Seminario de Cultura Mexicana, de la Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos, de la Ley de la Comisión Federal de Electricidad, de la Ley de la Comisión Nacional Bancaria y de Valores, de la Ley que Crea la Agencia de Noticias del Estado Mexicano, de la Ley del Sistema Público de Radiodifusión del Estado Mexicano, de la Ley de Instituciones de Seguros y de Fianzas, de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo, de la Ley de la Industria Eléctrica, de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al Sector Social de la Economía, de la Ley de la Casa de Moneda de México, de la Ley de Concursos Mercantiles, de la Ley de Bioseguridad de Organismos Genéticamente Modificados, de la Ley de Aguas Nacionales, de la Ley de Asistencia Social, de la Ley General de Desarrollo Social, de la Ley Orgánica de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, de la Ley Federal de Variedades Vegetales, de la Ley Federal de Sanidad Vegetal, de la Ley Federal de Sanidad Animal, de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, de la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, de la Ley de Protección al Ahorro Bancario, de la Ley de los Institutos Nacionales de Salud, de la Ley de Ciencia y Tecnología, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 11 de mayo de 2022*
+
+**Artículo Tercero.** Se reforma el artículo 80, párrafos segundo, tercero y cuarto de la Ley General de Cultura Física y Deporte, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94, y 115; de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros, se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, está también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Cultura Física y Deporte, en materia de deporte adaptado.
+
+*Publicado en el Diario Oficial de la Federación el 20 de diciembre de 2022*
+
+**Artículo Único.-** Se reforman la fracción XXVIII del artículo 30; el primer párrafo del artículo 73; y el artículo 101; y se adicionan una fracción VII, recorriéndose en su orden las fracciones subsecuentes al artículo 5, y una fracción VIII, recorriéndose en su orden las fracciones subsecuentes al artículo 79 de la Ley General de Cultura Física y Deporte, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 9 de noviembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de diciembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción V al artículo 13 de la Ley General de Cultura Física y Deporte.
+
+*Publicado en el Diario Oficial de la Federación el 20 de diciembre de 2022*
+
+**Artículo Único.-** Se adiciona una fracción V, recorriéndose en su orden la fracción subsecuente, al artículo 13 de la Ley General de Cultura Física y Deporte, para quedar como sigue:
+
+…….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 9 de noviembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de diciembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
