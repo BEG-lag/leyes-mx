@@ -3,12 +3,12 @@ title: Ley General del Sistema de Medios de Impugnación en Materia Electoral
 abbreviation: LGSMIME
 slug: lgsmime
 published_dof: 1996-11-22
-last_reform_dof: 2020-04-13
+last_reform_dof: 2022-12-20
 articles: 115
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/149_130420.doc
-archived: https://web.archive.org/web/20200720020344/http://www.diputados.gob.mx:80/LeyesBiblio/doc/149_130420.doc
-source_sha256: 29fee025cd7d8a528479541fe932fdcddd94436587dc0d1555840b0eb68472ee
-retrieved: 2020-07-20
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGSMIME.doc
+archived: https://web.archive.org/web/20230219224901/http://www.diputados.gob.mx/LeyesBiblio/doc/LGSMIME.doc
+source_sha256: c1c76a30b077418a68a81b7cb7ce8061683fb2bd700ccf3d32e3691668ddeaed
+retrieved: 2023-02-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgsmime.htm
 history_since: 1996-11-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 22 de noviembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 13-04-2020
+Última reforma publicada DOF 20-12-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -185,13 +185,19 @@ d) Cuando no se hayan agotado las instancias previas establecidas por las leyes,
 
 e) Cuando en un mismo escrito se pretenda impugnar más de una elección, salvo los casos señalados en los párrafos 2 y 3 del artículo 52 del presente ordenamiento.
 
-f) Cuando en el medio de impugnación se solicite, en forma exclusiva, la no aplicación de una norma general en materia electoral, cuya validez haya sido declarada por la Suprema Corte de Justicia de la Nación, en los términos de la fracción II del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos, y
+f) Cuando en el medio de impugnación se solicite, en forma exclusiva, la no aplicación de una norma general en materia electoral, cuya validez haya sido declarada por la Suprema Corte de Justicia de la Nación, en los términos de la fracción II del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos;
 
-*Inciso adicionado DOF 01-07-2008*
+*Inciso adicionado DOF 01-07-2008. Reformado DOF 19-04-2022*
 
-g) Cuando se pretenda impugnar resoluciones dictadas por las Salas del Tribunal en los medios de impugnación que son de su exclusiva competencia.
+g) Cuando se pretenda impugnar resoluciones dictadas por las Salas del Tribunal en los medios de impugnación que son de su exclusiva competencia, y
 
-*Inciso adicionado DOF 01-07-2008*
+*Inciso adicionado DOF 01-07-2008. Reformado DOF 19-04-2022*
+
+h) [Cuando se pretenda impugnar cualquier acto parlamentario del Congreso de la Unión, su Comisión Permanente o cualquiera de sus Cámaras, emitido por sus órganos de gobierno, como los concernientes a la integración, organización y funcionamiento internos de sus órganos y comisiones legislativas.]
+
+*Inciso adicionado DOF 19-04-2022*
+
+Inciso declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 23-08-2022
 
 ##### Artículo 11.
 
@@ -583,9 +589,9 @@ a) Apercibimiento;
 
 b) Amonestación;
 
-c) Multa de cincuenta hasta cinco mil veces el salario mínimo diario general vigente en el Distrito Federal. En caso de reincidencia se podrá aplicar hasta el doble de la cantidad señalada;
+c) Multa de cincuenta hasta cinco mil veces la Unidad de Medida y Actualización. En caso de reincidencia se podrá aplicar hasta el doble de la cantidad señalada;
 
-*Inciso reformado DOF 01-07-2008*
+*Inciso reformado DOF 01-07-2008, 20-12-2022*
 
 d) Auxilio de la fuerza pública; y
 
@@ -1824,3 +1830,77 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 18 de marzo de 2020.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Primo Dothé Mata, Secretario.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de abril de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se adiciona un inciso h) al numeral 1 del artículo 10 de la Ley General del Sistema de Medios de Impugnación en Materia Electoral.
+
+*Publicado en el Diario Oficial de la Federación el 19 de abril de 2022*
+
+**Artículo Único.-** Se adiciona un inciso h) al numeral 1 del artículo 10 de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 16 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 31 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 62/2022 y su acumulada 77/2022, promovidas por el Partido Político Movimiento Ciudadano y diversos integrantes de la Sexagésima Quinta Legislatura de la Cámara de Senadores del Congreso de la Unión.
+
+Notificados al Congreso de la Unión para efectos legales el 23 de agosto de 2022
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/MOKM/282/2022
+
+MAESTRA CARMINA CORTÉS RODRÍGUEZ
+
+SECRETARIA DE LA SECCIÓN DE TRÁMITE
+
+DE CONTROVERSIAS CONSTITUCIONALES Y
+
+DE ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el veintidós de agosto de dos mil veintidós, resolvió la acción de inconstitucionalidad 62/2022 y su acumulada 77/2022, promovidas por el Partido Político Movimiento Ciudadano y diversos integrantes de la Sexagésima Quinta Legislatura de la Cámara de Senadores del Congreso de la Unión, en los términos siguientes:
+
+"PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad y su acumulada.
+
+**SEGUNDO.** Se declara la invalidez del artículo 10, numeral 1, inciso h), de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, adicionado mediante el DECRETO publicado en el Diario Oficial de la Federación el diecinueve de abril de dos mil veintidós, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, en términos de los apartados V y VI de esta decisión.
+
+**TERCERO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Cabe señalar que el Tribunal Pleno determinó que la declaratoria de invalidez decretada surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación, inclusive al titular del Poder Ejecutivo Federal.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso de la Unión.
+
+Atentamente
+
+Ciudad de México; 22 de agosto de 2022
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el martes 23 de agosto de 2022 a las 10:55 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales y de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, en materia de desindexación del salario mínimo.
+
+*Publicado en el Diario Oficial de la Federación el 20 de diciembre de 2022*
+
+**Artículo Segundo.-** Se reforma el inciso c) del numeral 1 del artículo 32 de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 9 de noviembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 19 de diciembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
