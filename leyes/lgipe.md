@@ -3,12 +3,12 @@ title: Ley General de Instituciones y Procedimientos Electorales
 abbreviation: LGIPE
 slug: lgipe
 published_dof: 2014-05-23
-last_reform_dof: 2020-04-13
+last_reform_dof: 2022-12-20
 articles: 497
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPE_130420.doc
-archived: https://web.archive.org/web/20200720020441/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGIPE_130420.doc
-source_sha256: 527f5c6e7565032cd30f2c810c225a5729cbc5126791f1c32d9968098ad9b667
-retrieved: 2020-07-20
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPE.doc
+archived: https://web.archive.org/web/20230107020445/http://www.diputados.gob.mx/LeyesBiblio/doc/LGIPE.doc
+source_sha256: f79e7d4c81ab84753cb35169cd285dbec30dc0bc30a9011b5e2a100b53a94cef
+retrieved: 2023-01-07
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgipe.htm
 history_since: 2014-05-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 23 de mayo de 2014
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 13-04-2020
+Última reforma publicada DOF 20-12-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -3805,7 +3805,9 @@ I. El tope máximo de gastos de campaña será equivalente al veinte por ciento 
 
 b) Para la elección de diputados y senadores, a más tardar el día último de diciembre del año de la elección, procederá en los siguientes términos:
 
-I. El tope máximo de gastos de campaña para la elección de diputados por el principio de mayoría relativa será la cantidad que resulte de dividir el tope de gasto de campaña establecido para la elección presidencial entre trescientos. Para el año en que solamente se renueve la Cámara de Diputados, la cantidad a que se refiere esta fracción será actualizada con el índice de crecimiento del salario mínimo diario en el Distrito Federal, y
+I. El tope máximo de gastos de campaña para la elección de diputados por el principio de mayoría relativa será la cantidad que resulte de dividir el tope de gasto de campaña establecido para la elección presidencial entre trescientos. Para el año en que solamente se renueve la Cámara de Diputados, la cantidad a que se refiere esta fracción será actualizada con el valor de la Unidad de Medida y Actualización, y
+
+*Fracción reformada DOF 20-12-2022*
 
 II. Para cada fórmula en la elección de senadores por el principio de mayoría relativa, el tope máximo para gastos de campaña será la cantidad que resulte de multiplicar la suma del tope de gasto de campaña para la elección de diputados por el número de distritos que comprenda la entidad de que se trate. En ningún caso el número de distritos que se considerará será mayor de veinte.
 
@@ -6297,7 +6299,9 @@ a) Respecto de los partidos políticos:
 
 I. Con amonestación pública;
 
-II. Con multa de hasta diez mil días de salario mínimo general vigente para el Distrito Federal, según la gravedad de la falta. En los casos de infracción a lo dispuesto en materia de topes a los gastos de campaña, o a los límites aplicables en materia de donativos o aportaciones de simpatizantes, o de los candidatos para sus propias campañas, con un tanto igual al del monto ejercido en exceso. En caso de reincidencia, la sanción será de hasta el doble de lo anterior;
+II. Con multa de hasta diez mil veces la Unidad de Medida y Actualización, según la gravedad de la falta. En los casos de infracción a lo dispuesto en materia de topes a los gastos de campaña, o a los límites aplicables en materia de donativos o aportaciones de simpatizantes, o de los candidatos para sus propias campañas, con un tanto igual al del monto ejercido en exceso. En caso de reincidencia, la sanción será de hasta el doble de lo anterior;
+
+*Fracción reformada DOF 20-12-2022*
 
 III. Según la gravedad de la falta, con la reducción de hasta el cincuenta por ciento de las ministraciones del financiamiento público que les corresponda, por el periodo que señale la resolución;
 
@@ -6315,7 +6319,9 @@ b) Respecto de las agrupaciones políticas:
 
 I. Con amonestación pública;
 
-II. Con multa de hasta diez mil días de salario mínimo general vigente para el Distrito Federal, según la gravedad de la falta, y
+II. Con multa de hasta diez mil veces la Unidad de Medida y Actualización, según la gravedad de la falta, y
+
+*Fracción reformada DOF 20-12-2022*
 
 III. Con la suspensión o cancelación de su registro, que en el primer caso no podrá ser menor a seis meses.
 
@@ -6329,7 +6335,9 @@ c) Respecto de las personas aspirantes, precandidatas o candidatas a cargos de e
 
 I. Con amonestación pública;
 
-II. Con multa de hasta cinco mil días de salario mínimo general vigente para el Distrito Federal, y
+II. Con multa de hasta cinco mil veces la Unidad de Medida y Actualización, y
+
+*Fracción reformada DOF 20-12-2022*
 
 III. Con la pérdida del derecho del precandidato infractor a ser registrado como candidato o, en su caso, si ya está hecho el registro, con la cancelación del mismo. Cuando las infracciones cometidas por aspirantes o precandidatos a cargos de elección popular, cuando sean imputables exclusivamente a aquéllos, no procederá sanción alguna en contra del partido político de que se trate. Cuando el precandidato resulte electo en el proceso interno, el partido político no podrá registrarlo como candidato.
 
@@ -6339,7 +6347,9 @@ d) Respecto de las Candidatas y los Candidatos Independientes:
 
 I. Con amonestación pública;
 
-II. Con multa de hasta cinco mil días de salario mínimo general vigente para el Distrito Federal;
+II. Con multa de hasta cinco mil veces la Unidad de Medida y Actualización;
+
+*Fracción reformada DOF 20-12-2022*
 
 III. Con la pérdida del derecho del aspirante infractor a ser registrado como Candidato Independiente o, en su caso, si ya hubiera sido registrado, con la cancelación del mismo;
 
@@ -6351,11 +6361,17 @@ e) Respecto de los ciudadanos, de los dirigentes y afiliados a los partidos pol�
 
 I. Con amonestación pública;
 
-II. Respecto de los ciudadanos, o de los dirigentes y afiliados a los partidos políticos: con multa de hasta quinientos días de salario mínimo general vigente para el Distrito Federal; en el caso de aportaciones que violen lo dispuesto en esta Ley, o tratándose de la compra de tiempo en radio y televisión para la difusión de propaganda política o electoral, con multa de hasta el doble del precio comercial de dicho tiempo;
+II. Respecto de los ciudadanos, o de los dirigentes y afiliados a los partidos políticos: con multa de hasta quinientas veces la Unidad de Medida y Actualización; en el caso de aportaciones que violen lo dispuesto en esta Ley, o tratándose de la compra de tiempo en radio y televisión para la difusión de propaganda política o electoral, con multa de hasta el doble del precio comercial de dicho tiempo;
 
-III. Respecto de las personas morales por las conductas señaladas en la fracción anterior: con multa de hasta cien mil días de salario mínimo general vigente para el Distrito Federal, en el caso de aportaciones que violen lo dispuesto en esta Ley, o tratándose de la compra de tiempo en radio y televisión para la difusión de propaganda política o electoral, con multa de hasta el doble del precio comercial de dicho tiempo, y
+*Fracción reformada DOF 20-12-2022*
 
-IV. Respecto de los ciudadanos, de los dirigentes y afiliados a los partidos políticos, o cualquier persona física o moral, con amonestación pública y, en caso de reincidencia, con multa de hasta dos mil días de salario mínimo general vigente para el Distrito Federal, en el caso de que promuevan una denuncia frívola. Para la individualización de las sanciones a que se refiere esta fracción, la autoridad electoral deberá tomar en cuenta la gravedad de la responsabilidad en que se incurra y la conveniencia de suprimir la práctica en atención al bien jurídico tutelado, o las que se dicten con base en él; las circunstancias de modo, tiempo y lugar de la infracción; las condiciones socioeconómicas del infractor; las condiciones externas y los medios de ejecución; la reincidencia en el incumplimiento de obligaciones y, en su caso, el monto del beneficio, lucro, daño o perjuicio derivado del incumplimiento de obligaciones.
+III. Respecto de las personas morales por las conductas señaladas en la fracción anterior: con multa de hasta cien mil veces la Unidad de Medida y Actualización, en el caso de aportaciones que violen lo dispuesto en esta Ley, o tratándose de la compra de tiempo en radio y televisión para la difusión de propaganda política o electoral, con multa de hasta el doble del precio comercial de dicho tiempo, y
+
+*Fracción reformada DOF 20-12-2022*
+
+IV. Respecto de los ciudadanos, de los dirigentes y afiliados a los partidos políticos, o cualquier persona física o moral, con amonestación pública y, en caso de reincidencia, con multa de hasta dos mil veces la Unidad de Medida y Actualización, en el caso de que promuevan una denuncia frívola. Para la individualización de las sanciones a que se refiere esta fracción, la autoridad electoral deberá tomar en cuenta la gravedad de la responsabilidad en que se incurra y la conveniencia de suprimir la práctica en atención al bien jurídico tutelado, o las que se dicten con base en él; las circunstancias de modo, tiempo y lugar de la infracción; las condiciones socioeconómicas del infractor; las condiciones externas y los medios de ejecución; la reincidencia en el incumplimiento de obligaciones y, en su caso, el monto del beneficio, lucro, daño o perjuicio derivado del incumplimiento de obligaciones.
+
+*Fracción reformada DOF 20-12-2022*
 
 f) Respecto de observadores electorales u organizaciones de observadores electorales:
 
@@ -6363,13 +6379,17 @@ I. Con amonestación pública;
 
 II. Con la cancelación inmediata de la acreditación como observadores electorales y la inhabilitación para acreditarlos como tales en al menos dos procesos electorales federales o locales, según sea el caso, y
 
-III. Con multa de hasta doscientos días de salario mínimo general vigente para el Distrito Federal, tratándose de las organizaciones a las que pertenezcan los observadores electorales;
+III. Con multa de hasta doscientas veces la Unidad de Medida y Actualización, tratándose de las organizaciones a las que pertenezcan los observadores electorales.
+
+*Fracción reformada DOF 20-12-2022*
 
 g) Respecto de los concesionarios de radio y televisión:
 
 I. Con amonestación pública;
 
-II. Con multa de hasta cien mil días de salario mínimo general vigente para el Distrito Federal, que en el caso de concesionarios de radio será de hasta cincuenta mil días de salario mínimo; en caso de reincidencia hasta con el doble de los montos antes señalados, según corresponda;
+II. Con multa de hasta cien mil veces la Unidad de Medida y Actualización, que en el caso de concesionarios de radio será de hasta cincuenta mil veces la Unidad de Medida y Actualización; en caso de reincidencia hasta con el doble de los montos antes señalados, según corresponda;
+
+*Fracción reformada DOF 20-12-2022*
 
 III. Cuando no transmitan, conforme a las pautas aprobadas por el Instituto, los mensajes a que se refiere este Capítulo, además de la multa que, en su caso se imponga, deberán subsanar de inmediato la omisión, utilizando para tal efecto el tiempo comercializable o para fines propios que la ley les autoriza;
 
@@ -6381,7 +6401,9 @@ h) Respecto de las organizaciones de ciudadanos que pretendan constituir partido
 
 I. Con amonestación pública;
 
-II. Con multa de hasta cinco mil días de salario mínimo general vigente para el Distrito Federal, según la gravedad de la falta, y
+II. Con multa de hasta cinco mil veces la Unidad de Medida y Actualización, según la gravedad de la falta, y
+
+*Fracción reformada DOF 20-12-2022*
 
 III. Con la cancelación del procedimiento tendente a obtener el registro como partido político nacional, y
 
@@ -6389,7 +6411,9 @@ i) Respecto de las organizaciones sindicales, laborales o patronales, o de cualq
 
 I. Con amonestación pública, y
 
-II. Con multa de hasta cinco mil días de salario mínimo general vigente para el Distrito Federal, según la gravedad de la falta.
+II. Con multa de hasta cinco mil veces la Unidad de Medida y Actualización, según la gravedad de la falta.
+
+*Fracción reformada DOF 20-12-2022*
 
 ###### Artículo 457.
 
@@ -7434,3 +7458,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 18 de marzo de 2020.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Primo Dothé Mata, Secretario.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de abril de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales y de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, en materia de desindexación del salario mínimo.
+
+*Publicado en el Diario Oficial de la Federación el 20 de diciembre de 2022*
+
+**Artículo Primero.-** Se reforman la fracción I, del inciso b), del numeral 4, del artículo 243; la fracción II del inciso a), la fracción II del inciso b), la fracción II del inciso c), la fracción II del inciso d), las fracciones II, III y IV del inciso e), la fracción III del inciso f), la fracción II del inciso g), la fracción II del inciso h) y la fracción II del inciso i) del artículo 456 de la Ley General de Instituciones y Procedimientos Electorales, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 9 de noviembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 19 de diciembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
