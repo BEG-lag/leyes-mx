@@ -3,12 +3,12 @@ title: Ley Federal del Impuesto sobre Automóviles Nuevos
 abbreviation: LFISAN
 slug: lfisan
 published_dof: 1996-12-30
-last_reform_dof: 2021-12-28
+last_reform_dof: 2022-12-27
 articles: 14
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFISAN.doc
-archived: https://web.archive.org/web/20220404202209/http://www.diputados.gob.mx/LeyesBiblio/doc/LFISAN.doc
-source_sha256: c576927b6b1d033fb175b5c494a9e9a4d13fa4345d52c83ef9382cfb8c7360cd
-retrieved: 2022-04-04
+archived: https://web.archive.org/web/20230307185653/https://www.diputados.gob.mx/LeyesBiblio/doc/LFISAN.doc
+source_sha256: be3df7c3c3c0ef7321ffa9e537a47491db35acaa85502fbf075d71579a847562
+retrieved: 2023-03-07
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan.htm
 history_since: 2006-12-27
 ---
@@ -21,7 +21,7 @@ TEXTO VIGENTE
 
 Última reforma publicada DOF 12-11-2021
 
-Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 28-12-2021
+Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 27-12-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -93,21 +93,21 @@ TARIFA
 |---|---|---|---|
 | Límite Inferior | Límite Superior | Cuota fija | Por ciento para aplicarse sobre el excedente del Límite inferior |
 | \$ | \$ | \$ | % |
-| 0.01 | 313,163.32 | 0.00 | 2 |
-| 313,163.33 | 375,795.92 | 6,263.16 | 5 |
-| 375,795.93 | 438,428.76 | 9,394.94 | 10 |
-| 438,428.77 | 563,693.73 | 15,658.19 | 15 |
-| 563,693.74 | En adelante | 34,447.90 | 17 |
+| 0.01 | 339,469.04 | 0.00 | 2 |
+| 339,469.05 | 407,362.78 | 6,789.27 | 5 |
+| 407,362.79 | 475,256.78 | 10,184.11 | 10 |
+| 475,256.79 | 611,044.00 | 16,973.48 | 15 |
+| 611,044.01 | En adelante | 37,341.52 | 17 |
 
 Cantidades de la Tabla actualizadas por resolución miscelánea fiscal DOF 13-01-2016, 12-01-2017, 19-01-2018, 26-12-2018, 06-05-2019,
 
-14-01-2020, 19-01-2021, 28-12-2021
+14-01-2020, 19-01-2021, 28-12-2021, 27-12-2022
 
-Si el precio del automóvil es superior a \$864,750.45, se reducirá del monto del impuesto determinado, la cantidad que resulte de aplicar el 7% sobre la diferencia entre el precio de la unidad y \$864,750.45.
+Si el precio del automóvil es superior a \$937,389.49, se reducirá del monto del impuesto determinado, la cantidad que resulte de aplicar el 7% sobre la diferencia entre el precio de la unidad y \$937,389.49.
 
 Cantidades del párrafo actualizadas por resolución miscelánea fiscal DOF 13-01-2016, 12-01-2017, 19-01-2018, 26-12-2018, 06-05-2019,
 
-14-01-2020, 19-01-2021, 28-12-2021
+14-01-2020, 19-01-2021, 28-12-2021, 27-12-2022
 
 Las cantidades que correspondan a cada uno de los tramos de la tarifa de este artículo, así como las contenidas en el párrafo que antecede, se actualizarán en el mes de enero de cada año, con el factor de actualización correspondiente al periodo comprendido desde el mes de noviembre del penúltimo año hasta el mes de noviembre inmediato anterior a aquél por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación durante el mes de diciembre de cada año.
 
@@ -163,21 +163,21 @@ No se pagará el impuesto establecido en esta Ley, en los siguientes casos:
 
 I.- En la exportación de automóviles con carácter definitivo, en los términos de la legislación aduanera.
 
-II. En la enajenación al consumidor por el fabricante, ensamblador, distribuidor autorizado o comerciante en el ramo de vehículos, cuyo precio de enajenación, incluyendo materiales o equipo opcional, especial, común o de lujo, sin disminuir el monto de descuentos, rebajas o bonificaciones no exceda de la cantidad de \$292,552.57. En el precio mencionado no se considerará el impuesto al valor agregado.
+II. En la enajenación al consumidor por el fabricante, ensamblador, distribuidor autorizado o comerciante en el ramo de vehículos, cuyo precio de enajenación, incluyendo materiales o equipo opcional, especial, común o de lujo, sin disminuir el monto de descuentos, rebajas o bonificaciones no exceda de la cantidad de \$315,342.42. En el precio mencionado no se considerará el impuesto al valor agregado.
 
 *Párrafo reformado DOF 26-12-2005, 12-11-2021*
 
 Cantidad del párrafo actualizada por resolución miscelánea fiscal DOF 27-12-2006, 07-11-2007, 09-01-2008, 02-07-2008, 26-12-2008, 17-08-2009, 28-12-2009, 09-12-2010, 31-12-2010, 15-07-2011, 05-01-2012, 03-01-2013, 09-01-2014, 13-01-2015, 13-01-2016,
 
-12-01-2017, 19-01-2018, 26-12-2018, 06-05-2019, 14-01-2020, 19-01-2021, 28-12-2021
+12-01-2017, 19-01-2018, 26-12-2018, 06-05-2019, 14-01-2020, 19-01-2021, 28-12-2021, 27-12-2022
 
-Tratándose de automóviles cuyo precio de enajenación se encuentre comprendido entre \$292,552.58 y hasta \$370,566.61, la exención será del cincuenta por ciento del pago del impuesto que establece esta Ley. Lo dispuesto en este párrafo y en el anterior, también se aplicará a la importación de automóviles.
+Tratándose de automóviles cuyo precio de enajenación se encuentre comprendido entre \$315,342.43 y hasta \$399,433.75, la exención será del cincuenta por ciento del pago del impuesto que establece esta Ley. Lo dispuesto en este párrafo y en el anterior, también se aplicará a la importación de automóviles.
 
 *Párrafo reformado DOF 26-12-2005, 12-11-2021*
 
 Cantidad del párrafo actualizada por resolución miscelánea fiscal DOF 27-12-2006, 07-11-2007, 09-01-2008, 02-07-2008, 26-12-2008, 17-08-2009, 28-12-2009, 09-12-2010, 31-12-2010, 15-07-2011, 05-01-2012, 03-01-2013, 09-01-2014, 13-01-2015, 13-01-2016,
 
-12-01-2017, 19-01-2018, 26-12-2018, 06-05-2019, 14-01-2020, 19-01-2021, 28-12-2021
+12-01-2017, 19-01-2018, 26-12-2018, 06-05-2019, 14-01-2020, 19-01-2021, 28-12-2021, 27-12-2022
 
 El precio a que se refiere el párrafo anterior, se actualizará en el mes de enero de cada año, aplicando el factor correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquel por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el articulo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación dentro de los tres primeros días de enero de cada año.
 
@@ -1020,3 +1020,36 @@ B. Cantidades correspondientes a la fracción II del artículo 8o. de la Ley Fed
 Atentamente.
 
 Ciudad de México, a 17 de diciembre de 2021.- Jefa del Servicio de Administración Tributaria, Mtra. Raquel Buenrostro Sánchez.- Rúbrica.
+
+### RESOLUCIÓN Miscelánea Fiscal para 2023 y sus Anexos 1, 5, 8, 15, 19, 26 y 27.
+
+*Publicada en el Diario Oficial de la Federación el 27 de diciembre de 2022*
+
+Modificación al Anexo 15 de la Resolución Miscelánea Fiscal para 2022
+
+A. Tarifa para determinar el impuesto sobre automóviles nuevos para el año 2023.
+
+TARIFA
+
+|   |   |   |   |
+|---|---|---|---|
+| Límite inferior<br>\$ | Límite superior<br>\$ | Cuota fija<br>\$ | Tasa para aplicarse sobre el excedente del límite inferior<br>% |
+| 0.01 | 339,469.04 | 0.00 | 2.0 |
+| 339,469.05 | 407,362.78 | 6,789.27 | 5.0 |
+| 407,362.79 | 475,256.78 | 10,184.11 | 10.0 |
+| 475,256.79 | 611,044.00 | 16,973.48 | 15.0 |
+| 611,044.01 | En adelante | 37,341.52 | 17.0 |
+
+Si el precio del automóvil es superior a \$937,389.49 se reducirá del monto del impuesto determinado la cantidad que resulte de aplicar el 7% sobre la diferencia entre el precio de la unidad y los \$937,389.49
+
+B. Cantidades correspondientes a la fracción II del artículo 8o. de la Ley Federal del ISAN para el año 2023.
+
+**Artículo 8o.** fracción II primer párrafo: \$315,342.42
+
+**Artículo 8o.** fracción II segundo párrafo: \$315,342.43 y hasta \$399,433.75
+
+……..
+
+Atentamente,
+
+Ciudad de México, a 16 de diciembre de 2022.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria, con fundamento en el artículo 4, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria, firma el Administrador General Jurídico, Lic. Ricardo Carrasco Varona.- Rúbrica.
