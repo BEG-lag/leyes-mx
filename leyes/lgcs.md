@@ -3,21 +3,23 @@ title: Ley General de Comunicación Social
 abbreviation: LGCS
 slug: lgcs
 published_dof: 2018-05-11
-last_reform_dof: null
-articles: 45
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCS_110518.doc
-archived: https://web.archive.org/web/20190711024239/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCS_110518.doc
-source_sha256: 1f7fbcdca71c39581806775ca7d7c09a48e968cff67660eb6da4be641a84c1e3
-retrieved: 2019-07-11
+last_reform_dof: 2022-12-27
+articles: 52
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCS.doc
+archived: https://web.archive.org/web/20230219223755/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCS.doc
+source_sha256: 4ab835fc1ff824b358b4f8958fc696169ded18fa8454c2cd648c87614f55f375
+retrieved: 2023-02-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcs.htm
 history_since: 2018-05-11
 ---
 
 # LEY GENERAL DE COMUNICACIÓN SOCIAL
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 11 de mayo de 2018
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 11 de mayo de 2018
+Última reforma publicada DOF 27-12-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -41,43 +43,123 @@ LEY GENERAL DE COMUNICACIÓN SOCIAL
 
 #### Artículo 1.
 
-La presente Ley es de orden público e interés social, de observancia general en toda la República y reglamentaria del párrafo octavo del artículo 134 de la Constitución Política de los Estados Unidos Mexicanos, relativo a la propaganda, bajo cualquier modalidad de Comunicación Social.
+La presente Ley es de orden público e interés social, de observancia general en toda la República y reglamentaria del párrafo octavo del artículo 134 de la Constitución Política de los Estados Unidos Mexicanos, relativo a la Propaganda gubernamental, bajo cualquier modalidad de Comunicación Social, que difundan los Entes Públicos señalados en el artículo 3 de esta Ley.
+
+*Artículo reformado DOF 27-12-2022*
 
 #### Artículo 2.
 
-La presente Ley tiene por objeto establecer las normas a que deberán sujetarse los Entes Públicos a fin de garantizar que el gasto en Comunicación Social cumpla con los criterios de eficiencia, eficacia, economía, transparencia y honradez, y respete los topes presupuestales, límites y condiciones de ejercicio que establezcan los presupuestos de egresos respectivos.
+La presente Ley tiene por objeto garantizar el derecho de la ciudadanía a la información sobre la actuación y rendición de cuentas de los Entes Públicos, a través de la Propaganda gubernamental.
+
+Las Campañas de Comunicación Social que impliquen Propaganda gubernamental deben apegarse a los principios rectores, criterios para la aplicación de gasto y reglas de asignación establecidas en la Constitución Política de los Estados Unidos Mexicanos y la presente Ley.
+
+La Propaganda gubernamental debe ser de carácter institucional; tener fines informativos, educativos o de orientación social; corresponder al interés público, y ser objetiva, oportuna, necesaria, clara, útil, accesible e incluyente.
+
+El concepto de publicidad oficial a que se refieran otras disposiciones nacionales o instrumentos internacionales debe entenderse como Propaganda gubernamental o como Comunicación Social con cargo al presupuesto público, etiquetado específicamente para ese fin por un Ente Público.
+
+*Artículo reformado DOF 27-12-2022*
 
 #### Artículo 3.
 
-Son sujetos obligados al cumplimiento de lo dispuesto en esta Ley, los poderes públicos, los órganos a los que la Constitución Política de los Estados Unidos Mexicanos dota de autonomía, las dependencias y entidades de la administración pública y cualquier otro Ente Público de los tres órdenes de gobierno.
+Son Entes Públicos al cumplimiento de lo dispuesto en esta Ley los Entes Públicos que integran a los tres poderes de la Federación, de las Entidades Federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, así como los órganos a los que la Constitución Política de los Estados Unidos Mexicanos dota de autonomía y cualquier otra institución o entidad de carácter público.
+
+*Artículo reformado DOF 27-12-2022*
+
+#### Artículo 3 Bis.
+
+Los Entes Públicos pueden difundir, por medio de Campañas de Comunicación Social, información respecto de:
+
+I. Ejecución de obras de infraestructura, prestación de servicios públicos y desarrollo de programas económicos y sociales;
+
+II. Aspectos relevantes de las políticas públicas, rendición de cuentas, promoción y garantía de los derechos humanos;
+
+III. Funcionamiento de las instituciones públicas y ejercicio de sus atribuciones;
+
+IV. Contenidos que fomenten el derecho al acceso a la información, y
+
+V. Acciones que tengan relevancia directa para la población, como las siguientes:
+
+a) Protección de la salud y alimentación;
+
+b) Respeto a la integridad física y familiar;
+
+c) Protección a los grupos de personas en situación de vulnerabilidad o de sectores de población históricamente desprotegidos;
+
+d) Igualdad de género;
+
+e) Educación y valores culturales;
+
+f) Educación cívica y participación ciudadana;
+
+g) Historia, patrimonio cultural y social de México;
+
+h) Fomento del derecho a la memoria y reconocimiento de las violaciones graves a derechos humanos;
+
+i) Valores y principios constitucionales;
+
+j) Cuidado del medio ambiente, y
+
+k) Promoción de la igualdad y no discriminación.
+
+*Artículo adicionado DOF 27-12-2022*
 
 #### Artículo 4.
 
-Para los efectos de esta Ley, se entenderá por:
+Para los efectos de esta Ley, se entiende por:
 
-I. Campañas de Comunicación Social: Aquéllas que difunden el quehacer gubernamental, acciones o logros de Gobierno o estimulan acciones de la ciudadanía para acceder a algún beneficio o servicio público;
+*Párrafo reformado DOF 27-12-2022*
 
-II. Coemisión de Campaña: Es la difusión de una Campaña de Comunicación Social en la que participan de manera coordinada, con cargo a sus respectivos recursos presupuestarios, dos o más Entes Públicos que tienen temas afines o líneas de acción compartidas;
+I. Campaña de Comunicación Social: Estrategia específicamente diseñada y ejecutada por
+
+los Entes Públicos en diversos medios de comunicación para promocionar e informar sobre los servicios públicos, programas, obras, normas y demás acciones relevantes a la población, de conformidad con el artículo 6o. de la Constitución Política de los Estados Unidos Mexicanos;
+
+*Fracción reformada DOF 27-12-2022*
+
+II. Coemisión de Campaña: Difusión de una Campaña de Comunicación Social en la que participan de manera coordinada, con cargo a sus respectivos recursos presupuestarios, dos o más Entes Públicos que tienen temas afines o líneas de acción compartidas;
+
+*Fracción reformada DOF 27-12-2022*
 
 III. Entes Públicos: En singular o plural, los poderes de la Federación, de las Entidades Federativas; los municipios y las demarcaciones territoriales de la Ciudad de México, así como los órganos constitucionales autónomos y cualquier otra dependencia o entidad de carácter público;
 
-IV. Estrategia anual de Comunicación Social: Instrumento de planeación que expresa los temas gubernamentales prioritarios a ser difundidos durante el ejercicio fiscal por los Entes Públicos;
+IV. Estrategia de Comunicación Social: Instrumento de planeación que expresa los temas gubernamentales prioritarios a ser difundidos durante el ejercicio fiscal por los Entes Públicos;
+
+*Fracción reformada DOF 27-12-2022*
 
 V. Informe anual de labores o de gestión: Aquél a que se refiere la Ley General de Instituciones y Procedimientos Electorales;
 
-VI. Medios de Comunicación: Son los que pueden ser captados simultáneamente por gran cantidad de individuos. Se entenderán como tales a los medios electrónicos, medios impresos, medios complementarios, medios digitales y medios públicos;
+VI. Medios de Comunicación: Canales o instrumentos que difunden mensajes a un amplio conjunto de personas. Pueden ser electrónicos, impresos, digitales y complementarios, así como de carácter público, privado o social, en los términos que señalen los lineamientos que emita la Unidad Administradora;
 
-VII. Padrón: El Padrón Nacional de Medios de Comunicación;
+*Fracción reformada DOF 27-12-2022*
 
-VIII. Programa Anual de Comunicación Social: Conjunto de Campañas de Comunicación Social, derivadas de la Estrategia anual de Comunicación Social, encaminadas al cumplimiento de las acciones establecidas por el Ente Público que coadyuvarán al logro de sus atribuciones, y que se costean con cargo a sus recursos presupuestarios;
+VII. Padrón: Padrón Nacional de Medios de Comunicación;
+
+*Fracción reformada DOF 27-12-2022*
+
+VIII. Programa Anual de Comunicación Social: Conjunto de Campañas de Comunicación Social a difundirse en un ejercicio fiscal, derivadas de la Estrategia de Comunicación Social del Ente Público;
+
+*Fracción reformada DOF 27-12-2022*
+
+VIII Bis. Propaganda gubernamental: Conjunto de escritos, publicaciones, imágenes, grabaciones y proyecciones difundidas con cargo al presupuesto público, etiquetado de manera específica para ese fin, o mediante el uso de tiempos oficiales, por un Ente Público, con el objeto de difundir el quehacer, las acciones o los logros relacionados con sus fines; información
+
+de interés público tendiente al bienestar de la población o a estimular acciones de la ciudadanía para ejercer derechos, obligaciones o acceder a beneficios, bienes o servicios públicos, a través de cualquier medio de comunicación. Sus características deben ajustarse a lo señalado en el artículo 134, párrafo octavo, de la Constitución Política de los Estados Unidos Mexicanos.
+
+No constituyen Propaganda gubernamental las manifestaciones de las personas servidoras públicas que realicen en uso de su libertad de expresión y en el ejercicio de sus funciones públicas.
+
+Tampoco constituye Propaganda gubernamental la información de interés público que realicen las personas servidoras públicas, conforme a la Ley General de Transparencia y Acceso a la Información Pública, difundida en cualquier formato de manera gratuita;
+
+*Fracción adicionada DOF 27-12-2022*
 
 IX. Recursos presupuestarios: Presupuesto autorizado para gasto en materia de comunicación social para el Ente Público de conformidad con lo previsto en el Presupuesto de Egresos de la Federación o presupuestos correspondientes;
 
-X. Secretaría Administradora: La Secretaría de Gobernación y la dependencia o unidad administrativa equivalente en el ámbito de las Entidades Federativas y los municipios, encargada de regular el gasto en materia de Comunicación Social, así como las áreas o unidades administrativas con funciones o atribuciones equivalentes o similares que determinen el resto de los Entes Públicos;
+X. Unidad Administradora: Unidad administrativa encargada de regular el gasto en materia de Comunicación Social y vigilar que se cumpla con las disposiciones de la presente Ley;
+
+*Fracción reformada DOF 27-12-2022*
 
 XI. Sistema Público: En singular o plural, se refiere al Sistema que es administrado por las Secretarías responsables del control interno de los poderes ejecutivos federal y locales, así como las autoridades que determinen el resto de los Entes Públicos, mediante el cual se registra y se da seguimiento a las erogaciones que realizan las dependencias y entidades en materia de Comunicación Social;
 
-XII. Sistema de Información de Normatividad de Comunicación: Sistema a cargo de la Secretaría Administradora mediante el cual se registran los Programas Anuales de Comunicación Social, a través de formatos preestablecidos y contraseñas de acceso;
+XII. Sistema de Información de Normatividad de Comunicación: Sistema a cargo de la Unidad Administradora mediante el cual se registran los Programas Anuales de Comunicación Social, a través de formatos preestablecidos y contraseñas de acceso;
+
+*Fracción reformada DOF 27-12-2022*
 
 XIII. Tiempos Comerciales: Corresponde a los espacios de radio y televisión que los Entes Públicos utilizan para la difusión de campañas, de conformidad con el Presupuesto de Egresos correspondiente;
 
@@ -89,57 +171,117 @@ XVI. Tiempos Oficiales: Comprende tanto los Tiempos de Estado como los Tiempos F
 
 #### Artículo 5.
 
-En el ejercicio del gasto público en materia de Comunicación Social, los Entes Públicos deberán observar con los siguientes principios rectores:
+En materia de Comunicación Social, los Entes Públicos deben observar los siguientes principios rectores:
 
-a) La eficacia, en uso de los recursos públicos;
+*Párrafo reformado DOF 27-12-2022*
 
-b) La eficiencia, de los recursos públicos destinados a la contratación o gasto de Comunicación Social;
+a) Eficacia: Capacidad de hacer llegar el contenido de la Comunicación Social al público al que va dirigido;
 
-c) La economía y racionalidad presupuestaria, que comprende la administración prudente de los recursos destinados a la Comunicación Social;
+*Inciso reformado DOF 27-12-2022*
 
-d) La transparencia y máxima publicidad, garantizándose el acceso a toda información relacionada con la contratación y manejo de recursos públicos destinados a la Comunicación Social de los Entes Públicos, conforme a lo dispuesto en la Ley General de Transparencia y Acceso a la Información Pública y otras disposiciones jurídicas aplicables;
+b) Eficiencia: Selección de los Medios de Comunicación para el cumplimiento de los fines de Comunicación Social al menor costo posible o bien, ofrezcan las mejores condiciones para el Ente Público;
 
-e) La honradez, que comprende el manejo de recursos públicos conforme a las leyes y otras disposiciones jurídicas aplicables, que justifique la contratación sujetándose a criterios de calidad cumpliendo los propósitos de la Comunicación Social;
+*Inciso reformado DOF 27-12-2022*
 
-f) La objetividad e imparcialidad, que implica que la Comunicación Social en los procesos electorales no debe estar dirigida a influir en la equidad de la competencia entre los partidos políticos, precandidatos y candidatos;
+c) Derogado.
 
-g) La institucionalidad, en virtud de sus fines informativos, educativos o de orientación social;
+*Inciso derogado DOF 27-12-2022*
 
-h) La necesidad, de comunicar los asuntos públicos a la sociedad para su información y/o atención;
+d) Transparencia y máxima publicidad: Difusión de la información relativa al gasto en materia de Comunicación Social, a través de sistemas y registros de datos abiertos, públicos y accesibles, conforme a lo dispuesto en la Ley General de Transparencia y Acceso a la Información Pública y demás disposiciones jurídicas aplicables;
 
-i) La congruencia, entre el contenido del mensaje, el objetivo de comunicación y la población objetivo, y
+*Inciso reformado DOF 27-12-2022*
 
-j) La veracidad de la información que se difunde.
+e) Honradez: Abstención de utilizar un cargo en el servicio público para obtener provecho o ventaja personal o a favor de terceras personas, mediante criterios objetivos que impidan actos de corrupción;
 
-Adicionalmente, deberá atender al respeto a la libertad de expresión y al fomento del acceso ciudadano a la información; y debe contribuir a fomentar la igualdad entre hombres y mujeres, respetará la diversidad social y cultural de la Nación.
+*Inciso reformado DOF 27-12-2022*
 
-La Secretaría Administradora deberá contemplar en los Lineamientos que emita, los criterios de selección del medio de comunicación correspondiente, a fin de garantizar el cumplimiento de los principios previstos en el presente artículo.
+f) Objetividad e imparcialidad: Asignación del gasto de Comunicación Social en congruencia con los principios de no discriminación, eficacia y eficiencia, así como de respeto al pluralismo, la diversidad de opiniones y la libertad de expresión;
+
+*Inciso reformado DOF 27-12-2022*
+
+g) Institucionalidad: Contratación de campañas de Comunicación Social adecuadas al objeto, programas y fines del Ente Público;
+
+*Inciso reformado DOF 27-12-2022*
+
+h) Necesidad: Justificación de la Campaña de Comunicación Social con base en derechos y servicios públicos para la población;
+
+*Inciso reformado DOF 27-12-2022*
+
+i) Congruencia: Alineación del contenido del mensaje con objetivos programáticos del Ente Público, derechos humanos, el fin de la Campaña de Comunicación Social y la población objetivo;
+
+*Inciso reformado DOF 27-12-2022*
+
+j) Veracidad de la información: Respeto al derecho de las personas a recibir información pública cierta, y
+
+*Inciso reformado DOF 27-12-2022*
+
+k) Interculturalidad: Con el pleno reconocimiento de la Nación como una composición pluricultural sustentada originalmente en sus pueblos y comunidades indígenas y afromexicanas; el contenido deberá promover la convivencia armónica entre personas y comunidades para el respeto y reconocimiento de sus diferencias y derechos, en un marco de inclusión social.
+
+*Inciso adicionado DOF 27-12-2022*
+
+La Unidad Administradora debe prever en los Lineamientos que emita los criterios de selección del medio de comunicación correspondiente, a fin de garantizar el cumplimiento de los principios previstos en el presente artículo.
+
+*Párrafo reformado DOF 27-12-2022*
+
+*Reforma DOF 27-12-2022: Derogó del artículo el entonces párrafo segundo*
+
+#### Artículo 5 Bis.
+
+Los criterios para aplicación de gasto público en Propaganda gubernamental, conforme a los principios señalados en el artículo anterior, serán los siguientes:
+
+I. Austeridad Republicana: Medidas que los Entes Públicos están obligados a acatar de conformidad con el orden jurídico, para combatir la desigualdad social, la corrupción y el despilfarro de los bienes y recursos nacionales, y administrar los recursos con eficiencia, eficacia, economía, transparencia y honradez, así como satisfacer los objetivos a los que están destinados;
+
+II. Economía y racionalidad presupuestaria: Administración recta y prudente del erario, así como respeto irrestricto a los topes presupuestales establecidos para cada ejercicio fiscal.
+
+Los Entes Públicos no podrán reclasificar el gasto público en materia de Comunicación Social de una manera distinta a la aprobada en el presupuesto de egresos respectivo, salvo los casos que sean autorizados por las autoridades correspondientes. Toda vez que provienen de un proceso enfocado en la administración de resultados.
+
+Se prohíbe contratar Campañas de Comunicación Social a precios superiores a los que pagan anunciantes privados. Los Entes Públicos tomarán como referencia las tarifas registradas ante la Secretaría de Hacienda y Crédito Público;
+
+III. Finalidad: Beneficio informativo que genera a la población en términos del artículo 2 de esta Ley;
+
+IV. Legalidad: Administración de bienes y recursos públicos con estricta sujeción a la normativa en la materia;
+
+V. Oportunidad: La relación de contenidos de interés general y atención prioritaria en un momento determinado, y
+
+VI. Territorialidad: Área geográfica donde se difunde la información que puede ser nacional, regional, estatal o municipal, conforme a la competencia territorial de los Entes Públicos.
+
+*Artículo adicionado DOF 27-12-2022*
 
 #### Artículo 6.
 
-Serán aplicables de manera supletoria, en lo conducente, las disposiciones contenidas en la Ley Federal de Procedimiento Administrativo, la Ley General de Instituciones y Procedimientos Electorales, la Ley General de Responsabilidades Administrativas, la Ley de Fiscalización y Rendición de Cuentas de la Federación y la Ley General de Transparencia y Acceso a la Información Pública.
+Son aplicables de manera supletoria a la presente Ley, en lo conducente, las disposiciones contenidas en la Ley Federal de Procedimiento Administrativo, la Ley General de Instituciones y Procedimientos Electorales, la Ley General de Responsabilidades Administrativas, la Ley Federal de Presupuesto y Responsabilidad Hacendaria, la Ley de Fiscalización y Rendición de Cuentas de la Federación, la Ley General de Transparencia y Acceso a la Información Pública, la Ley Federal de Austeridad Republicana y la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público.
 
-Los Medios de Comunicación tienen garantizado el pleno ejercicio del desarrollo a la libertad de expresión en la contratación y difusión de propaganda gubernamental, en términos de los artículos 6o. y 7o. de la Constitución Política de los Estados Unidos Mexicanos.
+Los Medios de Comunicación tienen garantizado el pleno ejercicio de la libertad de expresión, que permite el establecimiento de un espacio abierto informativo esencial para la formación y el mantenimiento de una opinión pública independiente y bien informada, en términos de los artículos 6o. y 7o. de la Constitución Política de los Estados Unidos Mexicanos.
+
+*Artículo reformado DOF 27-12-2022*
 
 #### Artículo 7.
 
-Esta Ley es aplicable a cualquier Campaña de Comunicación Social pagada con recursos públicos, que sea transmitida en el territorio nacional o en el extranjero.
+Esta Ley es aplicable a cualquier Campaña de Comunicación Social pagada con recursos públicos, que sea difundida en el territorio nacional o en el extranjero.
 
-No será aplicable esta Ley en los casos de aquellas disposiciones normativas, resoluciones y actos administrativos o judiciales y demás información sobre las actuaciones gubernamentales que deban publicarse o difundirse por mandato legal.
+No es aplicable en los casos de resoluciones y actos administrativos o judiciales y demás información sobre actos de los Entes Públicos que deban publicarse por mandato legal.
+
+*Artículo reformado DOF 27-12-2022*
 
 ## Título II · De la Comunicación Social de los Entes Públicos
 
-### Capítulo I · De las Reglas de la Comunicación Social
+### Capítulo I · De las Campañas de Comunicación Social
+
+*Denominación del Capítulo reformada DOF 27-12-2022*
 
 #### Artículo 8.
 
-Las Campañas de Comunicación Social, deberán:
+Las Campañas de Comunicación Social deben:
+
+*Párrafo reformado DOF 27-12-2022*
 
 I. Promover la difusión y conocimiento de los valores, principios y derechos constitucionales;
 
 II. Promover campañas de turismo, educación, salud y protección civil, entre otras;
 
-III. Informar a los ciudadanos de sus derechos y obligaciones legales, de aspectos relevantes del funcionamiento de los sujetos obligados, y de las condiciones de acceso y uso de los espacios y servicios públicos;
+III. Informar a la ciudadanía de sus derechos y obligaciones de aspectos relevantes del funcionamiento de los Entes Públicos, y de las condiciones de acceso y uso de los espacios y servicios públicos;
+
+*Fracción reformada DOF 27-12-2022*
 
 IV. Cumplir con las obligaciones que en materia electoral establezca la legislación aplicable;
 
@@ -147,25 +289,61 @@ V. Anunciar medidas preventivas de riesgos o que contribuyan a la eliminación d
 
 VI. Difundir las lenguas nacionales y el patrimonio histórico de la Nación;
 
+VI Bis. Utilizar un lenguaje incluyente, libre de discriminación eliminando cualquier tipo de violencia en contra de las mujeres;
+
+*Fracción adicionada DOF 12-04-2022*
+
 VII. Comunicar programas y actuaciones públicas, y
 
-VIII. Otros establecidos en las leyes.
+VIII. Cumplir cualquier otro objetivo señalado en las demás disposiciones jurídicas aplicables.
+
+*Fracción reformada DOF 27-12-2022*
 
 #### Artículo 9.
 
-Además de lo previsto en el artículo 21 de esta Ley, no se podrán difundir Campañas de Comunicación Social, cuyos contenidos:
+Queda prohibido difundir Campañas de Comunicación Social:
 
-I. Tengan por finalidad destacar, de manera personalizada, nombres, imágenes, voces o símbolos de cualquier servidor público, con excepción de lo previsto en el artículo 14;
+*Párrafo reformado DOF 27-12-2022*
 
-II. Incluyan mensajes discriminatorios, sexistas o contrarios a los valores, principios y derechos constitucionales;
+I. Cuyo contenido:
 
-III. Inciten, de forma directa o indirecta, a la violencia o a comportamientos contrarios al ordenamiento jurídico, y
+a) Tenga por finalidad destacar, de manera personalizada, nombres, imágenes, voces o símbolos de cualquier persona servidora pública, con excepción de lo previsto en el artículo 14 de esta Ley;
 
-IV. Induzcan a la confusión con los símbolos, ideas, expresiones, diseños o imágenes empleadas por cualquier organización política o social.
+b) Incluya mensajes discriminatorios, estigmatizantes, sexistas o contrarios a los valores, principios constitucionales y derechos humanos;
+
+c) Incite, de forma directa o indirecta, al odio, la violencia o a comportamientos contrarios al ordenamiento jurídico;
+
+d) Induzca a la confusión utilizando los símbolos, ideas, expresiones, diseños o imágenes empleadas por cualquier organización política o social;
+
+e) Presente como información con fines periodísticos menciones, notas, entrevistas o imágenes pagadas con recursos públicos, y
+
+f) Se dirija a influir en la competencia entre los partidos políticos, o personas precandidatas o candidatas, en periodo electoral y no electoral, y
+
+*Fracción con incisos reformada DOF 27-12-2022*
+
+II. Sea utilizada para:
+
+a) Presionar, castigar, premiar, privilegiar o coaccionar a comunicadores o Medios de Comunicación determinados;
+
+b) Otorgar recursos públicos encubiertos que beneficien, directa o indirectamente, a Medios de Comunicación o terceras personas, y
+
+c) Difundir publicidad con contenidos y demás fines prohibidos por las disposiciones jurídicas aplicables.
+
+*Fracción con incisos reformada DOF 27-12-2022*
+
+III. Derogada.
+
+*Fracción derogada DOF 27-12-2022*
+
+IV. Derogada.
+
+*Fracción derogada DOF 27-12-2022*
 
 #### Artículo 10.
 
-Por ningún motivo el contenido de la Comunicación Social que difundan los Entes Públicos podrá incluir mensajes que impliquen un ataque a la moral, la vida privada o los derechos de terceros, provoque algún delito, o perturbe el orden público.
+Por ningún motivo el contenido de la Comunicación Social que difundan los Entes Públicos puede incluir mensajes que impliquen un ataque a la moral, la vida privada o los derechos de terceras personas, provoquen algún delito, o perturben el orden público.
+
+*Artículo reformado DOF 27-12-2022*
 
 #### Artículo 11.
 
@@ -189,13 +367,17 @@ La propaganda electoral se sujetará a las disposiciones legales y normativas en
 
 #### Artículo 14.
 
-El informe anual de labores o gestión de los Servidores Públicos, así como los mensajes que para darlos a conocer que se difundan en canales de televisión y estaciones de radio, no serán considerados como Comunicación Social, siempre que la difusión se limite a una vez al año con cobertura geográfica regional correspondiente al ámbito de responsabilidad del servidor público y no exceda de los 7 días anteriores y 5 posteriores a la fecha en que se rinda el informe.
+El informe anual de labores o gestión de las personas servidoras públicas, así como los mensajes que para darlos a conocer se difundan en canales de televisión y estaciones de radio, deben cumplir con lo que resulte aplicable de esta Ley y con la Ley General de Instituciones y Procedimientos Electorales.
 
-En ningún caso la difusión de tales informes podrá tener fines electorales, ni realizarse dentro del periodo de campaña electoral.
+*Artículo reformado (y párrafos segundo a cuarto derogados) DOF 27-12-2022*
 
-Las Secretarías Administradoras podrán vincular las Campañas de Comunicación Social de los Entes Públicos que consideren temas afines o líneas de acción compartidas en el marco de sus respectivas competencias, señalando debidamente al o los Entes Públicos que participen en la Coemisión de Campaña.
+#### Artículo 14 Bis.
 
-Para lo anterior, la Secretaría Administradora coordinará y dará seguimiento a la vinculación de los esfuerzos comunicacionales con base en las Estrategias y Programas anuales recibidos.
+Las Unidades Administradoras deben vincular las Campañas de Comunicación Social de los Entes Públicos que consideren temas afines o líneas de acción compartidas en el marco de sus respectivas competencias, y señalar al o a los Entes Públicos que participen en la Coemisión de Campaña.
+
+Corresponde a la Unidad Administradora coordinar y dar seguimiento a la vinculación de los esfuerzos comunicacionales con base en las Estrategias y Programas anuales presentados por los Entes Públicos.
+
+*Artículo adicionado DOF 27-12-2022*
 
 ### Capítulo II · De los Tiempos Oficiales
 
@@ -219,7 +401,9 @@ II. Treinta por ciento al Poder Legislativo Federal, tiempos que se distribuirá
 
 III. Diez por ciento al Poder Judicial Federal, y
 
-IV. Veinte por ciento a los Entes Autónomos Constitucionales.
+IV. Veinte por ciento a los órganos constitucionales autónomos.
+
+*Fracción reformada DOF 27-12-2022*
 
 La Secretaría de Gobernación dará seguimiento a la utilización de los tiempos fiscales. Asimismo, estará facultada para reasignar estos tiempos cuando no hubieren sido utilizados con oportunidad o se encuentren subutilizados, de conformidad con las disposiciones generales que al efecto emita.
 
@@ -237,21 +421,65 @@ Los Entes Públicos no podrán convenir el pago de créditos fiscales, ni de cua
 
 Los medios de difusión del sector público podrán convenir con los del sector privado la prestación recíproca de servicios de publicidad.
 
+#### Artículo 18 Bis.
+
+Sin perjuicio de los principios rectores y criterios establecidos en esta Ley, los Entes Públicos deben cumplir las siguientes reglas de asignación de Campañas de Comunicación Social:
+
+I. Verificar la idoneidad del Medio de Comunicación para difundir un mensaje determinado en una población objetivo;
+
+II. Revisar el alcance, circulación e impacto en el público de los medios impresos o en la audiencia de los medios electrónicos y digitales adecuados respecto de las condiciones previstas en la campaña;
+
+III. Observar que la contratación se realice en igualdad de condiciones entre los Medios de Comunicación establecidos como idóneos para cada campaña, así como entre los diferentes tipos de Medios respecto de la totalidad de campañas;
+
+IV. Considerar las características, tarifas, público o audiencia, cobertura territorial y especialidad del Medio de Comunicación, y
+
+V. Se pueden realizar contrataciones directas de espacios para la difusión de Campañas de Comunicación Social, en casos de emergencia o extrema urgencia ante situaciones que pongan en riesgo o peligro a las personas en términos de lo que determinen las leyes y autoridades correspondientes.
+
+Los Entes Públicos deben ponderar las reglas establecidas en este artículo, a fin de seleccionar la combinación de Medios de Comunicación requeridos para la campaña, en función de la equidad del gasto y los objetivos de comunicación para difundir el mensaje.
+
+*Artículo adicionado DOF 27-12-2022*
+
+#### Artículo 18 Ter.
+
+Los Entes Públicos pueden realizar estudios previos para el análisis de los mensajes, de conformidad con los Lineamientos que emitan para tal efecto.
+
+Los estudios de pertinencia o efectividad podrán considerarse en el proceso de planificación de las campañas conforme a los Lineamientos a que hace referencia el párrafo anterior.
+
+*Artículo adicionado DOF 27-12-2022*
+
+#### Artículo 18 Quater.
+
+Para la evaluación de las campañas, los Entes Públicos pueden elaborar estudios posteriores, los que, en su caso, procurarán medir:
+
+I. El grado de cumplimiento de las metas y objetivos de la información difundida, y
+
+II. El impacto en la población objetivo por medio de evaluaciones para valorar su efectividad.
+
+*Artículo adicionado DOF 27-12-2022*
+
 #### Artículo 19.
 
-Las contrataciones de Tiempos Comerciales que realicen los Entes Públicos con los Medios de Comunicación para la difusión de Campañas de Comunicación Social, deberá apegarse a la legislación y normatividad en materia de adquisiciones, arrendamientos y servicios que les sea aplicable.
+Las contrataciones de Tiempos Comerciales que realicen los Entes Públicos con los Medios de Comunicación para la difusión de Campañas de Comunicación Social deben apegarse a la normativa en materia de adquisiciones, arrendamientos y servicios aplicables.
+
+*Artículo reformado DOF 27-12-2022*
 
 #### Artículo 20.
 
-Las Secretarías Administradoras, de conformidad con lo establecido en el Presupuesto de Egresos respectivo y en las leyes competentes en la materia, emitirán anualmente los Lineamientos que contengan las reglas relativas a la difusión de las campañas de carácter industrial, comercial, mercantil y de promoción y publicidad que promuevan o publiciten la venta de productos o servicios que generan algún ingreso para el Estado, mismos que no podrán difundirse en los Tiempos Oficiales.
+Las Campañas de Comunicación Social dirigidas a promover actividades, productos o servicios de carácter industrial o mercantil que generen algún ingreso para el Estado deben cumplir las mismas normas señaladas en la presente Ley y no podrán difundirse en Tiempos Oficiales.
+
+*Artículo reformado DOF 27-12-2022*
 
 ### Capítulo IV · De la Difusión de la Comunicación Social durante los Procesos Electorales
 
 #### Artículo 21.
 
-Durante el tiempo que comprendan las campañas electorales federales y locales, y hasta la conclusión de la respectiva jornada comicial, deberá suspenderse la difusión de toda Campaña de Comunicación Social en los Medios de Comunicación.
+Durante el tiempo que comprendan los procesos de consulta popular y de revocación de mandato, así como las campañas electorales, debe suspenderse la difusión de Propaganda gubernamental, en los términos establecidos en la legislación de la materia.
 
-Para los efectos del párrafo anterior, en el caso de los procesos electorales locales, deberá suspenderse la difusión de Campañas de Comunicación Social en los Medios de Comunicación con Cobertura Geográfica y ubicación exclusivamente en la Entidad Federativa de que se trate.
+*Párrafo reformado DOF 27-12-2022*
+
+Para los efectos del párrafo primero del presente artículo, en el caso de los procesos electorales locales, deberá suspenderse la difusión de Campañas de Comunicación Social en los Medios de Comunicación con Cobertura Geográfica y ubicación exclusivamente en la Entidad Federativa de que se trate.
+
+*Párrafo reformado DOF 27-12-2022*
 
 Se exceptúan de lo anterior:
 
@@ -265,111 +493,137 @@ IV. Cualquier otra que autorice el Consejo General del Instituto Nacional Electo
 
 Cuando existan procesos electorales, las dependencias y entidades de la administración pública deben acatar la normatividad aplicable que ordene la suspensión de las campañas gubernamentales.
 
-### Capítulo V · De la Estrategia, Programa Anual y Campañas de Comunicación Social
+### Capítulo V · Del procedimiento para la autorización de Campañas de Comunicación Social
+
+*Denominación del Capítulo reformada DOF 27-12-2022*
 
 #### Artículo 22.
 
-La Secretaría Administradora será la encargada, en el ámbito de su competencia, de prestar asistencia técnica y evaluación de las Estrategias, Programas y las Campañas de Comunicación Social de las dependencias y entidades de la administración pública, a fin de que se lleven a cabo bajo los principios a los que se hace referencia en esta Ley.
+La Unidad Administradora es la encargada, en el ámbito de su competencia, de prestar asistencia técnica y evaluación de las Estrategias, Programas y las Campañas de Comunicación Social de los Entes Públicos, a fin de que se lleven a cabo bajo los principios a los que se hace referencia en esta Ley.
 
-La Secretaría Administradora será la encargada de la planeación y evaluación de los Programas Anuales de Comunicación Social que elaboren los Entes Públicos respectivos, a fin de que se lleven a cabo bajo los principios a los que se hace referencia en esta Ley.
+La Unidad Administradora es la encargada de la planeación y evaluación de los Programas Anuales de Comunicación Social que elaboren los Entes Públicos respectivos, a fin de que se lleven a cabo conforme a la presente Ley.
+
+*Artículo reformado DOF 27-12-2022*
 
 #### Artículo 23.
 
-Los Entes Públicos deben elaborar una Estrategia anual de Comunicación Social, para efectos de la difusión de mensajes sobre programas y actividades gubernamentales.
+Los Entes Públicos deben elaborar una estrategia anual de Comunicación Social para efectos de la difusión de mensajes sobre programas y actividades gubernamentales o servicios que prestan.
 
-La Estrategia Anual deberá contener, cuando sea aplicable:
+La Estrategia de Comunicación Social debe contener:
 
-I. Misión y Visión oficiales del Ente Público;
+I. Misión y visión del Ente Público;
 
-II. Objetivo u objetivos institucionales y objetivo de la Estrategia anual de Comunicación Social;
+II. Los objetivos generales en materia de Comunicación Social del Ente Público, relacionados con sus funciones y los objetivos establecidos en el Plan Nacional de Desarrollo;
 
-III. Metas nacionales y/o Estrategias transversales relacionadas con los objetivos señalados en el inciso anterior, establecidas en el Plan Nacional de Desarrollo;
+III. Los objetivos específicos en congruencia con los programas sectoriales o especiales que rijan la actuación del Ente Público;
 
-IV. Programa o programas sectoriales o especiales correspondientes al Ente Público, de ser aplicable;
+IV. Los objetivos específicos relacionados con el programa institucional del Ente Público;
 
-V. Objetivo estratégico o transversal, según corresponda, alineado y vinculado al Plan Nacional de Desarrollo, y
+V. Metas nacionales o estrategias transversales relacionadas con los objetivos señalados, y
 
-VI. Temas específicos derivados de los objetivos estratégicos o transversales que abordarán en las Campañas del Programa anual de Comunicación Social.
+VI. Temas específicos que se prevean abordar en las Campañas de Comunicación Social, conforme a los objetivos generales y específicos señalados en la propia Estrategia.
+
+La Unidad Administradora evaluará la Estrategia de Comunicación Social presentada por cada Ente Público con base en el contenido señalado y, en su caso, realizará las observaciones pertinentes, que deberán ser atendidas por el Ente Público.
+
+*Artículo reformado DOF 27-12-2022*
 
 #### Artículo 24.
 
-Los Entes Públicos que cuenten con recursos en el Presupuesto de Egresos para Comunicación Social, deben elaborar un Programa Anual de Comunicación Social.
+Con base en su Estrategia de Comunicación Social y en el Presupuesto de Egresos correspondiente aprobado en cada ejercicio fiscal, en el mes de enero de cada año, el Ente Público debe elaborar y presentar a la Unidad Administradora su Programa Anual de Comunicación Social.
 
-El Programa Anual de Comunicación Social deberá comprender el conjunto de Campañas de Comunicación Social a difundirse en el ejercicio fiscal respectivo, mismas que estarán encaminadas al cumplimiento del objetivo institucional y de los principios rectores, y que podrán incluir:
+Dicho programa debe comprender el conjunto de Campañas de Comunicación Social que se difundirá durante el año fiscal que corresponda.
 
-I. Mensajes sobre programas y actividades gubernamentales;
-
-II. Acciones o logros del Gobierno, y
-
-III. Mensajes tendientes a estimular acciones de la ciudadanía para acceder a algún beneficio o servicio público.
+*Artículo reformado (con fracciones I a III derogadas) DOF 27-12-2022*
 
 #### Artículo 25.
 
-Las dependencias y entidades de las administraciones públicas deberán presentar su Estrategia y Programa anual correspondiente y enviarla a la Secretaría Administradora, previo registro en el Sistema de Información de Normatividad de Comunicación u homólogo, en la primera quincena de enero de cada año, primero de manera electrónica, y posteriormente, con plazos establecidos para la entrega documental con firmas autógrafas.
+El Programa Anual de Comunicación Social debe presentarse ante la Unidad Administradora acompañado por el documento que acredite la disponibilidad de recursos asignados en el Presupuesto de Egresos correspondiente o, en su caso, por la Junta de Gobierno o equivalente.
 
-La Secretaría Administradora emitirá las observaciones pertinentes o, en su caso, autorizará las Estrategias y Programas Anuales que corresponda.
+La Unidad Administradora emitirá los lineamientos que especifiquen los requisitos específicos que se deban presentar para la autorización del Programa Anual de Comunicación Social.
+
+*Artículo reformado DOF 27-12-2022*
 
 #### Artículo 26.
 
-Los Entes Públicos deberán elaborar el Programa Anual considerando la prioridad temática y cronología de la difusión de las campañas a efecto de dar cumplimiento con la Estrategia anual. Las campañas deben ser acordes al objetivo de comunicación que persiguen los Entes Públicos con la difusión de las mismas.
+Los Entes Públicos deben elaborar el Programa Anual de Comunicación Social considerando la prioridad temática y cronología de la difusión de las Campañas a efecto de dar cumplimiento con la Estrategia de Comunicación Social. Las Campañas se sujetarán al objetivo de comunicación que persigan los Entes Públicos.
 
-En la ejecución de sus Programas Anuales de Comunicación Social, los Entes Públicos deberán atender los siguientes criterios:
+En los Programas Anuales de Comunicación Social, los Entes Públicos deben observar:
 
-I. Que las Campañas de Comunicación Social tengan relación directa con las atribuciones y facultades de los sujetos obligados;
+I. Que las Campañas de Comunicación Social tengan relación directa con sus atribuciones y facultades;
 
-II. Que los recursos a utilizar sean proporcionales a los objetivos de la campaña;
+II. Que los recursos a utilizar sean proporcionales a los objetivos de la campaña no rebasen los límites de ejercicio establecidos en esta Ley;
 
-III. Que las herramientas y medios utilizados para la difusión de la campaña sean seleccionados de manera efectiva a fin de que la hagan llegar al público al que vaya dirigida;
+III. Que las herramientas y medios previstos para la difusión de la campaña sean idóneos para tener impacto en el público objetivo;
 
-IV. Que haya objetivos claros y precisos para comunicar;
+IV. Que sus objetivos sean claros y precisos para comunicar;
 
-V. Que se establezcan metas de resultados y procedimientos de evaluación de las campañas;
+V. Que establezcan metas y procedimientos de evaluación de las campañas;
 
-VI. Utilizar, en primera instancia, los tiempos oficiales conforme a las disposiciones legales y administrativas aplicables, en el caso de los sujetos obligados que tengan derecho a ello, y
+VI. Que utilicen, en primera instancia, los tiempos oficiales conforme a las disposiciones legales y administrativas aplicables, en el caso de los Entes Públicos que tengan derecho a ello, y
 
-VII. Que tengan un carácter institucional y fines informativos, educativos o de orientación social.
+VII. Que cumplan con los principios rectores de la Comunicación Social, los criterios para la aplicación del gasto y las reglas para la asignación de Campañas de Comunicación Social previstas en esta Ley.
+
+El límite del gasto del Programa Anual de Comunicación Social, en su conjunto, no debe rebasar el 0.1 por ciento del Presupuesto de Egresos Anual correspondiente.
+
+En las Entidades Federativas, el límite de gasto que se haga en Comunicación Social a que refiere este artículo deberá estar homologado con lo dispuesto en el párrafo anterior.
+
+*Artículo reformado DOF 27-12-2022*
 
 #### Artículo 27.
 
-Las dependencias y entidades remitirán sus propuestas de Estrategias, Programas Anuales y respectivas Campañas de Comunicación Social a la Secretaría Administradora, observando los Lineamientos que éstas emitan en el marco de sus respectivas competencias y atendiendo aquellos que en materia presupuestal establezca la Secretaría de Hacienda y Crédito Público o su equivalente en las Entidades Federativas, según corresponda.
+Los Entes Públicos pueden presentar a la Unidad Administradora modificaciones al contenido del Programa Anual de Comunicación Social, a más tardar, el último día hábil de febrero del siguiente ejercicio fiscal.
+
+En caso de que la modificación implique un incremento del gasto asignado, el Ente Público debe explicar en la solicitud las situaciones de carácter emergente, caso fortuito, fuerza mayor o, en su caso, si fueran necesarias para generar ingresos para el Estado.
+
+Corresponde a la Secretaría de Hacienda y Crédito Público autorizar las adecuaciones presupuestarias en los términos de la normativa aplicable.
+
+*Artículo reformado DOF 27-12-2022*
+
+#### Artículo 27 Bis.
+
+En caso de que un Ente Público cancele por alguna circunstancia el Programa Anual de Comunicación Social, lo comunicará a la Unidad Administradora a más tardar al concluir el bimestre en que se encuentre.
+
+El Ente Público debe justificar bajo su más estricta responsabilidad la cancelación del Programa.
+
+*Artículo adicionado DOF 27-12-2022*
 
 #### Artículo 28.
 
-La Secretaría Administradora deberá tener registro de las campañas que cada dependencia y entidad prevé realizar, las vigencias generales, los montos del techo presupuestal y la inversión que representaría en el marco de su programación.
+Los Entes Públicos deben presentar ante la Unidad Administradora la solicitud de autorización de cada Campaña incluida en el Programa Anual de Comunicación Social autorizado.
+
+Salvo los mensajes extraordinarios previstos en el Capítulo VI del Título II de esta Ley, la Unidad Administradora no autorizará solicitudes de Campañas que hayan iniciado su difusión, por lo que los Entes Públicos deben considerar los tiempos del procedimiento de autorización para llevar a cabo la planeación de sus Campañas de Comunicación Social, los cuales se establecerán en los Lineamientos respectivos.
+
+Salvo los mensajes extraordinarios señalados en el Capítulo VI del Título II de esta Ley, la Unidad Administradora no autorizará solicitudes de campañas que hayan iniciado su difusión sin estar previstos en el Programa Anual de Comunicación Social respectivo.
+
+*Artículo reformado DOF 27-12-2022*
 
 #### Artículo 29.
 
-Una vez autorizada la Estrategia y el Programa Anual conforme al artículo 25 y de acuerdo a las vigencias establecidas en el mismo, las dependencias y entidades deberán presentar ante la Secretaría Administradora, la solicitud de autorización por cada campaña registrada en el Programa.
+La Unidad Administradora debe tener registro de las Campañas de Comunicación Social que cada Ente Público prevé realizar, las vigencias generales, los montos del techo presupuestal y la inversión que representa en el marco de su programación.
 
-Salvo los mensajes extraordinarios previstos en el Capítulo VI del Título II de esta Ley, la Secretaría Administradora no autorizará solicitudes de campañas que hayan iniciado su difusión, por lo que las dependencias y entidades deben considerar los tiempos del procedimiento de autorización para llevar a cabo la planeación de sus campañas, mismos que se establecerán en los Lineamientos respectivos.
-
-Cada solicitud de campaña registrada deberá contener, por lo menos:
-
-I. Los Medios de Comunicación a utilizar;
-
-II. Los recursos a erogar, y
-
-III. Los requisitos adicionales que establezcan las autoridades correspondientes de conformidad con las disposiciones que para tal efecto emitan en el marco de sus respectivas competencias.
+*Artículo reformado (y párrafos segundo y tercero derogados) DOF 27-12-2022*
 
 #### Artículo 30.
 
-Las dos Cámaras del Congreso de la Unión, el Poder Judicial de la Federación, así como los Órganos a los que la Constitución Política de los Estados Unidos Mexicanos les otorga autonomía, deberán prever en su Reglamento Interior u ordenamiento equivalente, el mecanismo para la elaboración, aprobación y registro de sus Estrategias y Programas Anuales, de conformidad con lo establecido en el presente Capítulo.
+Los órganos de los Poderes Legislativos y Judiciales federal y de las Entidades Federativas, así como los Órganos autónomos federales o locales, deben prever en su Reglamento Interior u ordenamiento equivalente, el mecanismo para la elaboración y aprobación de sus Estrategias y Programas Anuales de Comunicación Social, de conformidad con lo establecido en el presente Capítulo.
 
-Los Poderes Legislativos y Judiciales de las Entidades Federativas, así como los organismos constitucionales autónomos locales deberán prever en su Reglamento Interior u ordenamiento equivalente, el mecanismo para la elaboración, aprobación y registro de sus Estrategias y Programas Anuales, de conformidad con lo establecido en el presente Capítulo.
+*Artículo reformado (y párrafo segundo derogado) DOF 27-12-2022*
 
 ### Capítulo VI · Del Mensaje Extraordinario
 
 #### Artículo 31.
 
-Las dependencias y entidades de las administraciones públicas podrán difundir a través de Medios de Comunicación, Mensajes extraordinarios que comprendan información relevante para atender una situación de carácter emergente o coyuntural y que, por no ser previsible, no estén incluidos en el Programa anual de Comunicación Social.
+Los Entes Públicos podrán difundir a través de Medios de Comunicación, Mensajes Extraordinarios que comprendan información relevante para atender una situación de carácter emergente o coyuntural y que, por no ser previsible, no estén incluidos en el Programa Anual de Comunicación Social.
 
-El registro posterior de los Mensajes Extraordinarios debe solicitarse a la Secretaría Administradora, justificando las razones de su emisión. Una vez autorizado el Mensaje Extraordinario, las dependencias y entidades deben integrar dicho mensaje en el Programa Anual.
+El registro posterior de los Mensajes Extraordinarios debe solicitarse a la Unidad Administradora, justificando las razones de su emisión. Una vez autorizado el Mensaje Extraordinario, los Entes Públicos deben integrar dicho mensaje en su Programa Anual de Comunicación Social.
+
+*Artículo reformado DOF 27-12-2022*
 
 #### Artículo 32.
 
-Las dos Cámaras del Congreso de la Unión, el Poder Judicial de la Federación, así como los Órganos a los que la Constitución Política de los Estados Unidos Mexicanos les otorga autonomía, deberán prever en su Reglamento Interior u ordenamiento equivalente, el mecanismo para la difusión de Mensajes Extraordinarios, en caso de que la legislación aplicable así lo prevea.
+Los órganos de los Poderes Legislativos y Judiciales federal y de las Entidades Federativas, así como los Órganos autónomos federales o locales, deben prever en su Reglamento Interior u ordenamiento equivalente los casos específicos en que proceda la difusión de Mensajes Extraordinarios.
 
-Los Poderes Legislativos y Judiciales de las Entidades Federativas, así como los organismos constitucionales autónomos locales deberán prever en su Reglamento Interior u ordenamiento equivalente, el mecanismo para la difusión de Mensajes extraordinarios, en caso de que la legislación aplicable así lo prevea.
+*Artículo reformado (y párrafo segundo derogado) DOF 27-12-2022*
 
 ### Capítulo VII · De la Vigilancia y Control de la Contratación de la Comunicación Social
 
@@ -427,13 +681,17 @@ La Secretaría de Gobernación llevará a cabo la organización del Padrón, de 
 
 #### Artículo 38.
 
-La revisión y fiscalización de los recursos públicos federales en materia de Comunicación Social se realizará a través de la Auditoría Superior de la Federación, en términos de lo dispuesto por la Ley de Fiscalización y Rendición de Cuentas de la Federación.
+La revisión y fiscalización de los recursos públicos que en materia de Comunicación Social ejerzan los Entes Públicos se realizará a través de la Auditoría Superior de la Federación, en términos de lo dispuesto por la Ley de Fiscalización y Rendición de Cuentas de la Federación.
+
+*Párrafo reformado DOF 27-12-2022*
 
 La revisión y fiscalización de los recursos públicos en materia de Comunicación Social de los Entes Públicos de las Entidades Federativas, los municipios, la Ciudad de México y sus demarcaciones territoriales, se realizará a través de la Contraloría estatal o equivalente en las Entidades Federativas, en términos de lo dispuesto por la legislación aplicable en cada caso en materia de fiscalización.
 
 #### Artículo 39.
 
-Cuando en un mismo acto o hecho estuvieren involucradas tanto autoridades de la Federación, como de las Entidades Federativas y recursos federales, la competencia se surtirá en favor de la Auditoría Superior de la Federación.
+Cuando en un mismo acto o hecho estuvieren involucradas tanto autoridades de la Federación, como de las Entidades Federativas y recursos federales, la Auditoría Superior de la Federación es el órgano competente fiscalizador.
+
+*Artículo reformado DOF 27-12-2022*
 
 ## Título IV · De la Transparencia y Rendición de Cuentas
 
@@ -441,7 +699,9 @@ Cuando en un mismo acto o hecho estuvieren involucradas tanto autoridades de la 
 
 #### Artículo 40.
 
-Los Entes Públicos deberán poner a disposición del público y mantener actualizada, en los respectivos sitios de Internet, de acuerdo con sus facultades, atribuciones, funciones u objeto social, según corresponda, la información, sobre los montos destinados a gastos relativos a Campañas de Comunicación Social desglosada por tipo de medio, proveedores, número de contrato y concepto o campaña, de conformidad con la legislación aplicable.
+Los Entes Públicos deben brindar información sobre los montos destinados a gastos relativos a Campañas de Comunicación Social desglosada por tipo de medio, proveedores, número de contrato y concepto o campaña de manera pública, completa, oportuna y accesible, así como cumplir, en general, con lo señalado en la normativa aplicable en materia de transparencia y acceso a la información pública.
+
+*Artículo reformado DOF 27-12-2022*
 
 #### Artículo 41.
 
@@ -457,11 +717,17 @@ IV. Pago realizado a los Medios de Comunicación.
 
 #### Artículo 42.
 
-La Secretaría Administradora informará bimestralmente a la Cámara de Diputados o los Congresos locales, respectivamente, a través de la Comisión competente, sobre la ejecución de los programas y actividades gubernamentales.
+La Unidad Administradora informará bimestralmente a la Cámara de Diputados o Congreso local correspondiente, sobre la ejecución de los programas y actividades gubernamentales.
 
-Dichos informes deberán contener, al menos, lo siguiente:
+*Párrafo reformado DOF 27-12-2022*
 
-I. Monto total erogado por dependencia y entidad;
+Dichos informes deben contener, al menos, lo siguiente:
+
+*Párrafo reformado DOF 27-12-2022*
+
+I. Monto total erogado por el Ente Público;
+
+*Fracción reformada DOF 27-12-2022*
 
 II. Empresas prestadoras de los servicios;
 
@@ -471,7 +737,9 @@ IV. Para el caso de la Administración Pública Federal, el reporte del uso de l
 
 #### Artículo 43.
 
-La Secretaría Administradora, remitirá anualmente a la Cámara de Diputados o los Congresos locales, respectivamente, a través de la Comisión competente, la relación de todos los programas y Campañas de Comunicación Social, desglosadas por dependencias y entidades, así como la programación de las erogaciones destinadas a sufragarlos.
+La Unidad Administradora remitirá anualmente a la Cámara de Diputados o Congreso local correspondiente la relación de todos los programas y Campañas de Comunicación Social, desglosadas por Entes Públicos, así como la programación de las erogaciones destinadas a sufragarlos.
+
+*Párrafo reformado DOF 27-12-2022*
 
 Asimismo, en lo que respecta a la Administración Pública Federal, deberá contener la descripción de las fórmulas, modalidades y reglas para la asignación de tiempos oficiales. Dicho informe deberá presentarse una vez autorizados los Programas Anuales de comunicación correspondientes.
 
@@ -483,17 +751,27 @@ Los Poderes Legislativos y Judiciales, así como los órganos constitucionales a
 
 #### Artículo 44.
 
-Constituyen infracciones a la presente Ley de los Entes y Servidores Públicos, según sea el caso:
+Son infracciones en los términos de la Ley General de Responsabilidades Administrativas, las siguientes conductas que cometan las personas servidoras públicas:
 
-I. Difundir Campañas de Comunicación Social violatorias de los principios establecidos en el artículo 5 de la presente Ley;
+*Párrafo reformado DOF 27-12-2022*
 
-II. Exceder los límites y condiciones establecidas para los informes anuales de labores de los Servidores Públicos, y
+I. Difusión de Campañas de Comunicación Social ajenas al Programa Anual de Comunicación Social autorizado, y
 
-III. El incumplimiento de cualquiera de las disposiciones contenidas en esta Ley.
+*Fracción reformada DOF 27-12-2022*
+
+II. Abstenerse de presentar los informes a que se refiere el título anterior.
+
+*Fracción reformada DOF 27-12-2022*
+
+III. Derogada.
+
+*Fracción derogada DOF 27-12-2022*
 
 #### Artículo 45.
 
-Cuando las autoridades federales, estatales o municipales cometan alguna infracción prevista en esta Ley, se dará vista al superior jerárquico y, en su caso, presentará la queja ante la autoridad competente por hechos que pudieran constituir responsabilidades administrativas o las denuncias o querellas ante el agente del Ministerio Público que deba conocer de ellas, a fin de que se proceda en los términos de las leyes aplicables.
+Cuando las personas servidoras públicas federales, de las Entidades Federativas, los municipios o las demarcaciones territoriales de la Ciudad de México cometan alguna infracción prevista en esta Ley, se dará vista a la autoridad competente para conocer de los hechos que pudieran constituir responsabilidades administrativas, a fin de que se proceda en los términos de las leyes aplicables.
+
+*Artículo reformado DOF 27-12-2022*
 
 ## Transitorios
 
@@ -522,3 +800,51 @@ Dicha legislación deberá entrar en vigor el mismo día que lo haga la Ley que 
 Ciudad de México, a 25 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de mayo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se adiciona una fracción VI Bis al artículo 8 de la Ley General de Comunicación Social.
+
+*Publicado en el Diario Oficial de la Federación el 12 de abril de 2022*
+
+**Artículo Único.-** Se adiciona una fracción VI Bis al artículo 8 de la Ley General de Comunicación Social, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 2 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Sen. Verónica Delgadillo García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Comunicación Social y de la Ley General de Responsabilidades Administrativas.
+
+*Publicado en el Diario Oficial de la Federación el 27 de diciembre de 2022*
+
+**Artículo Primero.-** Se reforman los artículos 1; 2; 3; el párrafo primero y sus fracciones I, II, IV, VI, VII, VIII, X y XII del artículo 4; el párrafo primero y sus incisos a), b), d), e), f), g), h), i) y j), y actual párrafo tercero del artículo 5; los artículos 6 y 7; el párrafo primero y sus fracciones III y VIII del artículo 8; el párrafo primero y las fracciones I y II del artículo 9; el artículo 10; el párrafo primero del artículo 14; el párrafo segundo, fracción IV del artículo 17; los artículos 19 y 20; los párrafos primero y segundo del artículo 21; el artículo 22; el párrafo primero y párrafo segundo, fracciones I, II, III, IV, V y VI del artículo 23; los párrafos primero y segundo del artículo 24; el artículo 25; el párrafo primero y el párrafo segundo y sus fracciones I, II, III, IV, V, VI y VII del artículo 26; los artículos 27 y 28; el párrafo primero del artículo 29; el párrafo primero del artículo 30; el artículo 31; el párrafo primero del artículo 32; el párrafo primero del artículo 38; los artículos 39 y 40; el párrafo primero, el párrafo segundo y su fracción I del artículo 42; el párrafo primero del artículo 43; el párrafo primero y sus fracciones I y II del artículo 44, y el artículo 45, así como las denominaciones de los Capítulos I y V del Título II; se adicionan los párrafos segundo, tercero y cuarto al artículo 2; el artículo 3 Bis; la fracción VIII Bis al artículo 4; el inciso k) al artículo 5; el artículo 5 Bis; los incisos a), b), c), d), e) y f) a la fracción I, y los incisos a), b) y c) a la fracción II del artículo 9; el artículo 14 Bis; el artículo 18 Bis; el artículo 18 Ter; el artículo 18 Quater; el párrafo tercero al artículo 23; los párrafos tercero y cuarto al artículo 26; los párrafos segundo y tercero al artículo 27; el artículo 27 Bis y los párrafos segundo y tercero al artículo 28, y se derogan el inciso c) del párrafo primero y el párrafo segundo del artículo 5; las fracciones III y IV del artículo 9; los párrafos segundo, tercero y cuarto del artículo 14; las fracciones I, II y III del párrafo segundo del artículo 24; los párrafos segundo y tercero del artículo 29; el párrafo segundo del artículo 30; el párrafo segundo del artículo 32, y la fracción III del artículo 44, de la Ley General de Comunicación Social, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La persona titular del Ejecutivo Federal debe realizar las adecuaciones reglamentarias correspondientes en un plazo no mayor a 180 días hábiles a partir de la publicación del presente Decreto.
+
+En el mismo plazo, la Secretaría de Gobernación emitirá los Lineamientos a que se refieren los artículos 4, 25, 28 y 37 de la Ley General de Comunicación Social.
+
+**Tercero.** Los Entes Públicos, en un plazo máximo de 120 días hábiles siguientes a la entrada en vigor del presente Decreto, adecuarán conforme a éste, sus disposiciones legales y reglamentarias.
+
+**Cuarto.** Se derogan las disposiciones que se opongan al presente Decreto.
+
+**Quinto.** En caso de inicio de labores o de gestión, los Entes Públicos emitirán su Estrategia y Programa Anual de Comunicación Social de ese ejercicio fiscal a los tres meses siguientes a que se haya emitido y publicado su Programa de trabajo, o equivalente.
+
+En los ordenamientos locales se establecerán las disposiciones transitorias conducentes para el procedimiento referido en el párrafo anterior.
+
+**Sexto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo a los presupuestos aprobados a los ejecutores de gasto responsables para el presente ejercicio fiscal, por lo que no se autorizarán recursos adicionales para tales efectos.
+
+Ciudad de México, a 15 de diciembre de 2022.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Santiago Creel Miranda, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. María Macarena Chávez Flores, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de diciembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
