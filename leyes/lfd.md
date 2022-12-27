@@ -3,12 +3,12 @@ title: Ley Federal de Derechos
 abbreviation: LFD
 slug: lfd
 published_dof: 1981-12-31
-last_reform_dof: 2022-11-14
+last_reform_dof: 2022-12-27
 articles: 775
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFD.doc
-archived: https://web.archive.org/web/20230219221843/http://www.diputados.gob.mx/LeyesBiblio/doc/LFD.doc
-source_sha256: df5065b7d3e8fd872596ae570a18dab81ec57d47c581a54ee2a3ec41709bf0e2
-retrieved: 2023-02-19
+archived: https://web.archive.org/web/20230307185341/https://www.diputados.gob.mx/LeyesBiblio/doc/LFD.doc
+source_sha256: 5fe367ca2cb0caed502297e652b0adcab10ff1f75ccd2e19dcfca0ca27774da8
+retrieved: 2023-03-07
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfd.htm
 history_since: 2006-02-03
 ---
@@ -21,12 +21,14 @@ TEXTO VIGENTE
 
 Última reforma publicada DOF 14-11-2022
 
+Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 27-12-2022
+
 > Notas de vigencia:
 > La derogación de la fracción XI del artículo 232, publicada por Decreto DOF 09-12-2019, “surtirá efectos a partir de la entrada en vigor de las disposiciones a que se refieren los artículos 12, fracción XXXIV y 72 de la Ley de la Industria Eléctrica, que emita la Comisión Reguladora de Energía”, de conformidad con la fracción II del artículo Primero Transitorio de dicho Decreto.
 > La adición de los artículos 244-H y 244-I, publicada por Decreto DOF 08-12-2020, entrará en vigor de conformidad con lo establecido en el artículo Primero Transitorio de dicho Decreto.
 >
 > Nota sobre las Cantidades de la Ley:
-> Todas las cantidades de esta Ley establecidas para el año 2022, han sido actualizadas con base en la “cuota sin ajuste” del Anexo 19 de la Resolución Miscelánea Fiscal para 2022, publicado en el DOF 27-12-2021.
+> Para la actualización de las cantidades de esta Ley establecidas para el año 2023, véase la “cuota sin ajuste” del Anexo 19 de la Resolución Miscelánea Fiscal para 2023, contenido en la Resolución Miscelánea Fiscal para 2023 y sus Anexos 1, 5, 8, 15, 19, 26 y 27, publicada en el DOF 27-12-2022.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -20196,3 +20198,19 @@ Los concesionarios de las bandas de frecuencias del espectro radioeléctrico suj
 Ciudad de México, a 25 de octubre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 14 de noviembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### RESOLUCIÓN Miscelánea Fiscal para 2023 y sus Anexos 1, 5, 8, 15, 19, 26 y 27.
+
+*Publicada en el Diario Oficial de la Federación el 27 de diciembre de 2022*
+
+Anexo 19 de la Resolución Miscelánea Fiscal para 2023
+
+Contenido
+
+Cantidades actualizadas establecidas en la Ley Federal de Derechos del año 2023
+
+…….
+
+Atentamente,
+
+Ciudad de México, a 16 de diciembre de 2022.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria, con fundamento en el artículo 4, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria, firma el Administrador General Jurídico, Lic. Ricardo Carrasco Varona.- Rúbrica.
