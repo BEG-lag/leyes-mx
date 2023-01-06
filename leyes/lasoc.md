@@ -3,12 +3,12 @@ title: Ley de Asistencia Social
 abbreviation: LASoc
 slug: lasoc
 published_dof: 2004-09-02
-last_reform_dof: 2021-05-20
+last_reform_dof: 2023-01-06
 articles: 68
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/270_200521.doc
-archived: https://web.archive.org/web/20220325202922/http://www.diputados.gob.mx/LeyesBiblio/doc/270_200521.doc
-source_sha256: ce7a149523cefc0fade7ca24a0e8e9dea809c899ffa07ca4cef0621c519290a0
-retrieved: 2022-03-25
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LASoc.doc
+archived: https://web.archive.org/web/20230219212224/http://www.diputados.gob.mx/LeyesBiblio/doc/LASoc.doc
+source_sha256: 6b70a6f34f0adb245a2656549ff7a4c0d67e2333e7efc9311779e3d342aa7b87
+retrieved: 2023-02-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lasoc.htm
 history_since: 2004-09-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 2 de septiembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 06-01-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -95,7 +95,9 @@ m) Ser huérfanos.
 
 *Inciso adicionado DOF 19-12-2014*
 
-Para los efectos de esta Ley son niñas y niños las personas hasta 12 años incompletos, y adolescentes los que tienen entre 12 años cumplidos y 18 años incumplidos, tal como lo establece el Artículo 2 de la Ley para la Protección de los Derechos de Niñas, Niños y Adolescentes.
+Para los efectos de esta Ley son niñas, niños y adolescentes las personas comprendidas en el artículo 5 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+*Párrafo reformado DOF 06-01-2023*
 
 II. Las mujeres:
 
@@ -419,7 +421,9 @@ a) Vigilar el estricto cumplimiento de la presente Ley;
 
 b) Elaborar un Programa Nacional de Asistencia Social conforme a las disposiciones de la Ley de Planeación, los lineamientos del Plan Nacional de Desarrollo, y demás instrumentos de planeación de la Administración Pública Federal;
 
-c) Con fundamento en lo establecido en los artículos 1o., 4o., 7o. y 8o. de la Ley para la Protección de los Derechos de las Niñas, Niños y Adolescentes, y atendiendo al interés superior de la infancia, El Organismo tendrá como responsabilidad coadyuvar en el cumplimiento de esa Ley;
+c) Con fundamento en lo establecido en la Ley General de los Derechos de Niñas, Niños y Adolescentes, el organismo coadyuvará a atender y garantizar el interés superior de la niñez;
+
+*Inciso reformado DOF 06-01-2023*
 
 d) Prestar servicios de representación y asistencia jurídica y de orientación social a niñas y niños, jóvenes, adultos mayores, personas con alguna discapacidad, madres adolescentes y solteras, indigentes, indígenas migrantes o desplazados y todas aquellas personas que por distintas circunstancias no puedan ejercer plenamente sus derechos;
 
@@ -595,7 +599,9 @@ e) Las demás que otras leyes le atribuyan y las que sean necesarias para el eje
 
 ### Artículo 40.
 
-El Organismo, contará además con un Consejo Ciudadano Consultivo que emitirá opiniones y recomendaciones sobre sus políticas y programas nacionales, apoyará sus actividades y contribuirá a la obtención de recursos que permitan el incremento de su patrimonio. El Titular de la Secretaría de Salud y el Director General del Organismo representarán a la Junta de Gobierno ante el Consejo Ciudadano Consultivo, cuyos miembros no percibirán retribución, emolumento o compensación alguna, y se seleccionarán de entre los sectores público y privado, de acuerdo con el Reglamento que la Junta de Gobierno emita.
+El Organismo, contará además con un Consejo Ciudadano Consultivo que emitirá opiniones y recomendaciones sobre sus políticas y programas nacionales, apoyará sus actividades y contribuirá a la obtención de recursos que permitan el incremento de su patrimonio. La persona titular de la Secretaría de Salud y la de la Dirección General del Organismo representarán a la Junta de Gobierno ante el Consejo Ciudadano Consultivo, cuyos integrantes no percibirán retribución, emolumento o compensación alguna, y se seleccionarán de entre los sectores público y privado, observando el principio de paridad de género y de acuerdo con el Reglamento que la Junta de Gobierno emita.
+
+*Artículo reformado DOF 11-05-2022*
 
 ### Artículo 41.
 
@@ -932,3 +938,39 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Defensoría Pública, de la Ley General de Salud, de la Ley General de Cultura Física y Deporte, de la Ley General de Cambio Climático, de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente, de la Ley Orgánica del Seminario de Cultura Mexicana, de la Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos, de la Ley de la Comisión Federal de Electricidad, de la Ley de la Comisión Nacional Bancaria y de Valores, de la Ley que Crea la Agencia de Noticias del Estado Mexicano, de la Ley del Sistema Público de Radiodifusión del Estado Mexicano, de la Ley de Instituciones de Seguros y de Fianzas, de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo, de la Ley de la Industria Eléctrica, de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al Sector Social de la Economía, de la Ley de la Casa de Moneda de México, de la Ley de Concursos Mercantiles, de la Ley de Bioseguridad de Organismos Genéticamente Modificados, de la Ley de Aguas Nacionales, de la Ley de Asistencia Social, de la Ley General de Desarrollo Social, de la Ley Orgánica de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, de la Ley Federal de Variedades Vegetales, de la Ley Federal de Sanidad Vegetal, de la Ley Federal de Sanidad Animal, de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, de la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, de la Ley de Protección al Ahorro Bancario, de la Ley de los Institutos Nacionales de Salud, de la Ley de Ciencia y Tecnología, en materia de paridad de género.
+
+*Publicado en el Diario Oficial de la Federación el 11 de mayo de 2022*
+
+**Artículo Vigésimo.** Se reforma el artículo 40 de la Ley de Asistencia Social, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** De acuerdo con el artículo transitorio Tercero del Decreto por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94, y 115; de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros, se deberá observar el principio de paridad de manera progresiva, a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+
+**Tercero.** Todas las obligaciones que se generen con la entrada en vigor del presente Decreto se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos y, en caso de que se realice alguna modificación a su estructura orgánica, está también deberá ser cubierta con su presupuesto autorizado y conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 4 y 28 de la Ley de Asistencia Social.
+
+*Publicado en el Diario Oficial de la Federación el 6 de enero de 2023*
+
+**Artículo Único.-** Se reforman los artículos 4, fracción I, segundo párrafo y 28, inciso C, de la Ley de Asistencia Social, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 16 de noviembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 4 de enero de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
