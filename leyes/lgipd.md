@@ -3,12 +3,12 @@ title: Ley General para la Inclusión de las Personas con Discapacidad
 abbreviation: LGIPD
 slug: lgipd
 published_dof: 2011-05-30
-last_reform_dof: 2022-04-29
+last_reform_dof: 2023-01-06
 articles: 60
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD.doc
-archived: https://web.archive.org/web/20220715225421/https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD.doc
-source_sha256: 2a36bf5e6de162219e2ff28b30caa845911040d0e071bc45842254f259fe7a81
-retrieved: 2022-07-15
+archived: https://web.archive.org/web/20230219225254/http://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD.doc
+source_sha256: 07e2c85a1a94d352c4500cecd6c7b2a63b196bbd9f83f173b48ed171cbdb1a89
+retrieved: 2023-02-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgipd.htm
 history_since: 2011-05-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de mayo de 2011
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 29-04-2022
+Última reforma publicada DOF 06-01-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -112,6 +112,10 @@ XVIII. Estenografía Proyectada. Es el oficio y la técnica de transcribir un mo
 XIX. Estimulación Temprana. Atención brindada a niños y niñas de entre 0 y 6 años para potenciar y desarrollar al máximo sus posibilidades físicas, intelectuales, sensoriales y afectivas, mediante programas sistemáticos y secuenciados que abarquen todas las áreas del desarrollo humano, sin forzar el curso natural de su maduración;
 
 *Fracción recorrida DOF 22-06-2018*
+
+XIX Bis. Formato de Lectura Fácil: Texto complementario al principal redactado en un lenguaje simple, directo, cotidiano y personalizado, con tipografía clara y tamaño accesible, la cual puede utilizar ejemplos para su mejor comprensión y está libre de tecnicismo y conceptos abstractos;
+
+*Fracción adicionada DOF 06-01-2023*
 
 XX. Igualdad de Oportunidades. Proceso de adecuaciones, ajustes, mejoras o adopción de acciones afirmativas necesarias en el entorno jurídico, social, cultural y de bienes y servicios, que faciliten a las personas con discapacidad su inclusión, integración, convivencia y participación, en igualdad de oportunidades con el resto de la población;
 
@@ -309,15 +313,25 @@ El Sector Salud expedirá a las personas con discapacidad un certificado de reco
 
 #### Artículo 11.
 
-La Secretaría del Trabajo y Previsión Social promoverá el derecho al trabajo y empleo de las personas con discapacidad en igualdad de oportunidades y equidad, que les otorgue certeza en su desarrollo personal, social y laboral. Para tal efecto, realizará las siguientes acciones:
+La Secretaría del Trabajo y Previsión Social promoverá el derecho de las personas con discapacidad al trabajo digno y al empleo, en igualdad de oportunidades y equidad, de manera que se les otorgue certeza en su desarrollo personal, social y laboral. Para tal efecto, realizará las siguientes acciones:
 
-I. Prohibir cualquier tipo de discriminación por motivo de discapacidad en la selección, contratación, remuneración, tipo de empleo, reinserción, continuidad, capacitación, liquidación laboral, promoción profesional y asegurar condiciones de trabajo accesibles, seguras y saludables;
+*Párrafo reformado DOF 27-10-2022*
 
-II. Diseñar, ejecutar, evaluar y promover políticas públicas para la inclusión laboral de las personas con discapacidad atendiendo a su clasificación, en el sector público o privado, que protejan la capacitación, empleo, contratación y derechos sindicales, en su caso, de las personas con discapacidad;
+I. Prohibir cualquier tipo de discriminación por motivo de discapacidad en la selección, contratación, remuneración, tipo de empleo, reinserción, continuidad, capacitación, liquidación laboral y promoción profesional; asegurando condiciones de trabajo accesibles, seguras y saludables;
 
-III. Elaborar e instrumentar el programa nacional de trabajo y empleo para las personas con discapacidad, que comprenda la capacitación, creación de agencias de integración laboral, acceso a bolsas de trabajo públicas o privadas, centros de trabajo protegido, talleres, asistencia técnica, formación vocacional o profesional, becas en cualquiera de sus modalidades, inserción laboral de las personas con discapacidad en la administración pública de los tres órdenes de gobierno, a través de convenios con los sectores público, social y privado;
+*Fracción reformada DOF 27-10-2022*
 
-IV. Proporcionar asistencia técnica y legal a los sectores productivos, social y privado, en materia laboral de discapacidad, que así lo soliciten;
+II. Diseñar, ejecutar, evaluar y promover políticas públicas para la inclusión laboral de las personas con discapacidad atendiendo a sus competencias laborales, tanto en el sector público como en el privado, de modo que se proteja la capacitación, el empleo digno, la contratación y los derechos laborales, en su caso, de las personas con discapacidad;
+
+*Fracción reformada DOF 27-10-2022*
+
+III. Elaborar e instrumentar el programa nacional de trabajo y empleo para las personas con discapacidad, que comprenda la capacitación, creación de agencias de inclusión laboral, acceso a bolsas de trabajo públicas o privadas, centros de trabajo con infraestructura, talleres, asistencia técnica, formación vocacional o profesional, becas en cualquiera de sus modalidades, inserción laboral de las personas con discapacidad en la administración pública de los tres órdenes de gobierno, a través de convenios con los sectores público, social y privado;
+
+*Fracción reformada DOF 27-10-2022*
+
+IV. Proporcionar asistencia técnica y legal a los sectores productivos que así lo soliciten, tanto sociales como privados, en materia de derechos e inclusión laboral para personas con discapacidad;
+
+*Fracción reformada DOF 27-10-2022*
 
 V. Revisar las Normas Oficiales Mexicanas a efecto de permitir el pleno acceso y goce de los derechos en materia laboral establecidos por la presente Ley y demás disposiciones aplicables;
 
@@ -521,7 +535,9 @@ Las personas con discapacidad tendrán derecho a recibir un trato digno y apropi
 
 #### Artículo 29.
 
-Las instituciones de administración e impartición de justicia contarán con peritos especializados en las diversas discapacidades, apoyo de intérpretes de Lengua de Señas Mexicana, así como la emisión de documentos en Sistema de escritura Braille.
+Las instituciones de administración e impartición de justicia contarán con peritos especializados en las diversas discapacidades, apoyo de intérpretes de Lengua de Señas Mexicana, así como la emisión de documentos en sistema de escritura Braille y formato de lectura fácil.
+
+*Artículo reformado DOF 06-01-2023*
 
 #### Artículo 30.
 
@@ -537,7 +553,9 @@ El Poder Ejecutivo Federal y los Gobiernos de las Entidades Federativas, en coor
 
 Las personas con discapacidad tienen derecho a la libertad de expresión y opinión; incluida la libertad de recabar, recibir y facilitar información mediante cualquier forma de comunicación que les facilite una participación e integración en igualdad de condiciones que el resto de la población. Para tales efectos, las autoridades competentes establecerán entre otras, las siguientes medidas:
 
-I. Facilitar de manera oportuna y sin costo adicional, la información dirigida al público en general, en formatos accesibles y con las tecnologías adecuadas a los diferentes tipos de discapacidad;
+I. Facilitar de manera oportuna y sin costo adicional, la información dirigida al público en general, accesibles, en formato de lectura fácil y con las tecnologías adecuadas a los diferentes tipos de discapacidad;
+
+*Fracción reformada DOF 06-01-2023*
 
 II. Promover la utilización de la Lengua de Señas Mexicana, el Sistema Braille, y otros modos, medios y formatos de comunicación, así como el acceso a los nuevos sistemas y tecnologías de la información y las comunicaciones, incluido Internet;
 
@@ -1002,3 +1020,37 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 11 de la Ley General para la Inclusión de las Personas con Discapacidad.
+
+*Publicado en el Diario Oficial de la Federación el 27 de octubre de 2022*
+
+**Artículo Único.-** Se reforma el primer párrafo y las fracciones I, II, III y IV del artículo 11 de la Ley General para la Inclusión de las Personas con Discapacidad, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de septiembre de 2022.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Santiago Creel Miranda, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Sarai Núñez Cerón, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de octubre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan los artículos 2, 29 y 32 de la Ley General para la Inclusión de las Personas con Discapacidad.
+
+*Publicado en el Diario Oficial de la Federación el 6 de enero de 2023*
+
+**Artículo Único.-** Se reforman los artículos 29 y 32, fracción I y se adiciona una fracción XIX Bis al artículo 2 de la Ley General para la Inclusión de las Personas con Discapacidad, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las obligaciones que se generen con motivo de la entrada en vigor del presente Decreto se sujetarán a la disponibilidad presupuestaria de los ejecutores del gasto responsable para el presente ejercicio fiscal y los subsecuentes.
+
+Ciudad de México, a 16 de noviembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Sarai Núñez Cerón, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 4 de enero de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
