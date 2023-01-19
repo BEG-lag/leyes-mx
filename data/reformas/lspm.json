@@ -1,0 +1,42 @@
+{
+  "slug": "lspm",
+  "title": "Ley del Servicio Postal Mexicano",
+  "abbreviation": "LSPM",
+  "published_dof": "1986-12-24",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lspm.htm",
+  "original": {
+    "dof_date": "1986-12-24",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lspm/LSPM_orig_24dic86_ima.zip"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se adiciona el Capítulo XXIV “De las Franquicias Postales”, con los artículos 69, 70, 71 y 72 a la Ley del Servicio Postal Mexicano.",
+      "dof_date": "2010-03-26",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lspm/LSPM_ref01_26mar10.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lspm/LSPM_ref01_26mar10.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se adiciona un párrafo segundo al artículo 4o. de la Ley del Servicio Postal Mexicano.",
+      "dof_date": "2015-06-04",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lspm/LSPM_ref02_04jun15.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lspm/LSPM_ref02_04jun15.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforma el artículo 4o. de la Ley del Servicio Postal Mexicano.",
+      "dof_date": "2018-05-31",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lspm/LSPM_ref03_31may18.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lspm/LSPM_ref03_31may18.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforma la fracción II y se adiciona una fracción VIII al artículo 15 de la Ley del Servicio Postal Mexicano.",
+      "dof_date": "2023-01-19",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lspm/LSPM_ref04_19ene23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lspm/LSPM_ref04_19ene23.doc"
+    }
+  ]
+}
