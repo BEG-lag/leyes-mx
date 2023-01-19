@@ -3,12 +3,12 @@ title: Ley Federal de las Entidades Paraestatales
 abbreviation: LFEP
 slug: lfep
 published_dof: 1986-05-14
-last_reform_dof: 2019-03-01
+last_reform_dof: 2023-01-19
 articles: 68
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/110_010319.doc
-archived: https://web.archive.org/web/20190711030017/http://www.diputados.gob.mx:80/LeyesBiblio/doc/110_010319.doc
-source_sha256: 198375f68f66e87be6273e597193beb6c15841af379842e99513a42c8cbf1a01
-retrieved: 2019-07-11
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFEP.doc
+archived: https://web.archive.org/web/20230219221930/http://www.diputados.gob.mx/LeyesBiblio/doc/LFEP.doc
+source_sha256: 7a20ebc89026ffbd9c44336b0fe3f39a329541c802480d2ab075ee60cd137d45
+retrieved: 2023-02-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfep.htm
 history_since: 2006-06-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 14 de mayo de 1986
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-03-2019
+Última reforma publicada DOF 19-01-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -112,6 +112,10 @@ Las entidades paraestatales gozarán de autonomía de gestión para el cabal cum
 #### ARTICULO 12.
 
 La Secretaría de Hacienda y Crédito Público publicará anualmente en el Diario Oficial de la Federación, la relación de las entidades paraestatales que formen parte de la Administración Pública Federal.
+
+Además de la difusión en el Diario Oficial de la Federación, la relación a la que hace referencia el presente artículo, podrá ser difundida en los medios físicos y digitales que dispongan las dependencias de la administración pública, para el mayor conocimiento de la misma.
+
+*Párrafo adicionado DOF 19-01-2023*
 
 *Artículo reformado DOF 24-07-1992*
 
@@ -1204,3 +1208,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 7 de febrero de 2019.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Dip. Héctor René Cruz Aparicio, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de febrero de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se adiciona un segundo párrafo al artículo 12 de la Ley Federal de las Entidades Paraestatales.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2023*
+
+**Artículo Único.-** Se adiciona un segundo párrafo al artículo 12 de la Ley Federal de las Entidades Paraestatales, para quedar como sigue:
+
+…….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 6 de diciembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de enero de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
