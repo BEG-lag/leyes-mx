@@ -3,12 +3,12 @@ title: Ley de la Comisión Nacional de los Derechos Humanos
 abbreviation: LCNDH
 slug: lcndh
 published_dof: 1992-06-29
-last_reform_dof: 2021-05-20
+last_reform_dof: 2023-01-19
 articles: 86
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/47_200521.doc
-archived: https://web.archive.org/web/20210824083943/http://www.diputados.gob.mx/LeyesBiblio/doc/47_200521.doc
-source_sha256: f285329160ecab67f2442a0df24b5b20fb925619b6a10f4cd1c26c77c9491b6c
-retrieved: 2021-08-24
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCNDH.doc
+archived: https://web.archive.org/web/20230219214736/http://www.diputados.gob.mx/LeyesBiblio/doc/LCNDH.doc
+source_sha256: a6b55f0ffad4e7d2574957599b1d2f695d7a69af3da0c513781d9b1e651bc43e
+retrieved: 2023-02-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcndh.htm
 history_since: 2006-06-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 29 de junio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 19-01-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -563,9 +563,9 @@ La queja sólo podrá presentarse dentro del plazo de un año, a partir de que s
 
 #### Artículo 27.
 
-La instancia respectiva deberá presentarse de forma oral, por escrito o por lenguaje de señas mexicanas y podrá formularse por cualquier medio de comunicación eléctrica, electrónica o telefónica y a través de mecanismos accesibles para personas con discapacidad. No se admitirán comunicaciones anónimas, por lo que toda queja o reclamación deberá ratificarse dentro de los tres días siguientes a su presentación, si el quejoso no se identifica y la suscribe en un primer momento.
+La instancia respectiva deberá presentarse de forma oral, por escrito o por lenguaje de señas mexicanas y podrá formularse por cualquier medio de comunicación eléctrica, electrónica o telefónica y a través de mecanismos accesibles para personas con discapacidad. No se admitirán comunicaciones anónimas, por lo que toda queja o reclamación deberá ratificarse dentro de los cinco días siguientes a su presentación, si el quejoso no se identifica y la suscribe en un primer momento.
 
-*Párrafo reformado DOF 10-06-2013*
+*Párrafo reformado DOF 10-06-2013, 19-01-2023*
 
 Cuando los quejosos o denunciantes se encuentren recluidos en un centro de detención o reclusorio, sus escritos deberán ser trasmitidos a la Comisión Nacional sin demora alguna por los encargados de dichos centros o reclusorios o aquéllos podrán entregarse directamente a los Visitadores Generales o adjuntos.
 
@@ -1356,3 +1356,19 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 27 de la Ley de la Comisión Nacional de los Derechos Humanos.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2023*
+
+**Artículo Único.-** Se reforma el párrafo primero del artículo 27 de la Ley de la Comisión Nacional de los Derechos Humanos, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de diciembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de enero de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
