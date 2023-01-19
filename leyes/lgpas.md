@@ -3,12 +3,12 @@ title: Ley General de Pesca y Acuacultura Sustentables
 abbreviation: LGPAS
 slug: lgpas
 published_dof: 2007-07-24
-last_reform_dof: 2018-04-24
+last_reform_dof: 2023-01-19
 articles: 167
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS_240418.doc
-archived: https://web.archive.org/web/20181105070019/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPAS_240418.doc
-source_sha256: 4899b52a74cb2df4f3e42c659056358401844f3b40cbe506086eee3ab7890d18
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS.doc
+archived: https://web.archive.org/web/20230219224659/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS.doc
+source_sha256: 913c428a552172819c62144971ee75b775d7b35f564ebbfdc849d25cede2c6d9
+retrieved: 2023-02-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpas.htm
 history_since: 2007-07-24
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de julio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 24-04-2018
+Últimas reformas publicadas DOF 19-01-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -595,7 +595,9 @@ VIII. Estudios para identificar los cuerpos de agua susceptibles de ser restaura
 
 IX. Mecanismos específicos para el impulso a la producción, comercialización y consumo en la población nacional;
 
-X. Programas que promuevan proyectos de infraestructura productiva y social que fomenten el desarrollo de las comunidades pesqueras;
+X. Programas que promuevan proyectos de infraestructura productiva y social que fomenten el desarrollo de las comunidades pesqueras y acuícolas, de conformidad con la Política Nacional;
+
+*Fracción reformada DOF 19-01-2023*
 
 XI. Planes de manejo pesquero y de acuacultura publicados por la autoridad correspondiente;
 
@@ -807,7 +809,9 @@ El INAPESCA evaluará los resultados de las investigaciones realizadas por las i
 
 La Carta Nacional Pesquera es la presentación cartográfica y escrita que contiene el resumen de la información necesaria del diagnóstico y evaluación integral de la actividad pesquera y acuícola, así como de los indicadores sobre la disponibilidad y conservación de los recursos pesqueros y acuícolas, en aguas de jurisdicción federal. Su contenido tendrá carácter informativo para los sectores productivos y será vinculante en la toma de decisiones de la autoridad pesquera en la adopción e implementación de instrumentos y medidas para el control del esfuerzo pesquero, en la resolución de solicitudes de concesiones y permisos para la realización de actividades pesqueras y acuícolas, y en la implementación y ejecución de acciones y medidas relacionadas con dichos actos administrativos.
 
-La elaboración y actualización de la Carta Nacional Pesquera estará a cargo de la INAPESCA, con la participación que le corresponda a las demás unidades administrativas de la Secretaría y las contribuciones del sector académico y productivo, que deberán hacerse del conocimiento del Comité Asesor Técnico Científico del INAPESCA y deberá publicarse en el Diario Oficial de la Federación anualmente y podrán publicarse actualizaciones de las fichas individuales, sin que el total de la Carta pierda su validez.
+La elaboración y actualización de la Carta Nacional Pesquera estará a cargo de la INAPESCA, con la participación que le corresponda a las demás unidades administrativas de la Secretaría y las contribuciones del sector académico y productivo, que deberán hacerse del conocimiento del Comité Asesor Técnico Científico del INAPESCA y deberá publicarse en el Diario Oficial de la Federación cada dos años y podrán publicarse actualizaciones de las fichas individuales, sin que el total de la Carta pierda su validez.
+
+*Párrafo reformado DOF 07-12-2022*
 
 ##### ARTÍCULO 33.
 
@@ -2039,15 +2043,25 @@ La amonestación servirá de apoyo para determinar la multa a los reincidentes.
 
 La imposición de las multas a que se refiere el artículo 133 se determinará en la forma siguiente:
 
-I. Con el equivalente de 10 a 100 días de salario mínimo vigente a quien cometa las infracciones señaladas en las fracciones: VI, XXV del artículo 132;
+I. Con el equivalente de 10 a 100 veces la Unidad de Medida y Actualización a quien cometa las infracciones señaladas en las fracciones: VI, XXV del artículo 132;
 
-II. Con el equivalente de 101 a 1,000 días de salario mínimo vigente a quien cometa las infracciones señaladas en las fracciones: I, II, V, VII, IX, XV, XVII, XVIII, XXI, XXII, XXIII, XXVI, XXVIII, XXXI del artículo 132;
+*Fracción reformada DOF 19-01-2023*
 
-III. Con el equivalente de 1,001 a 10,000 días de salario mínimo vigente a quien cometa las infracciones señaladas en las fracciones: VIII, XI, XII, XIV, XX, XXIV, XXVII, XXX del artículo 132, y
+II. Con el equivalente de 101 a 1,000 veces la Unidad de Medida y Actualización a quien cometa las infracciones señaladas en las fracciones: I, II, V, VII, IX, XV, XVII, XVIII, XXI, XXII, XXIII, XXVI, XXVIII, XXXI del artículo 132;
 
-IV. Con el equivalente de 10,001 a 30,000 días de salario mínimo vigente a quien cometa las infracciones señaladas en las fracciones: III, IV, X, XIII, XVI, XIX, XXIX del artículo 132.
+*Fracción reformada DOF 19-01-2023*
 
-Para la imposición de las multas servirá de base el salario mínimo vigente para el Distrito Federal al momento de cometerse la infracción.
+III. Con el equivalente de 1,001 a 10,000 veces la Unidad de Medida y Actualización a quien cometa las infracciones señaladas en las fracciones: VIII, XI, XII, XIV, XX, XXIV, XXVII, XXX del artículo 132, y
+
+*Fracción reformada DOF 19-01-2023*
+
+IV. Con el equivalente de 10,001 a 30,000 veces la Unidad de Medida y Actualización a quien cometa las infracciones señaladas en las fracciones: III, IV, X, XIII, XVI, XIX, XXIX del artículo 132.
+
+*Fracción reformada DOF 19-01-2023*
+
+Para la imposición de las multas servirá de base la Unidad de Medida y Actualización vigente al momento de cometerse la infracción.
+
+*Párrafo reformado DOF 19-01-2023*
 
 En caso de reincidencia se duplicará el monto establecido para cada una de las fracciones anteriores.
 
@@ -2404,3 +2418,53 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 22 de febrero de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a diecisiete de abril de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforma el párrafo segundo del artículo 32 de la Ley General de Pesca y Acuacultura Sustentables.
+
+*Publicado en el Diario Oficial de la Federación el 7 de diciembre de 2022*
+
+**Artículo Único.-** Se reforma el párrafo segundo del artículo 32 de la Ley General de Pesca y Acuacultura Sustentables, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El plazo establecido en el artículo 32 del presente Decreto, correrá a partir de la próxima publicación de la Carta Nacional Pesquera en el Diario Oficial de la Federación.
+
+Ciudad de México, a 4 de noviembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 29 de noviembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción X del artículo 20 de la Ley General de Pesca y Acuacultura Sustentables.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2023*
+
+**Artículo Único.** Se reforma la fracción X del artículo 20 de la Ley General de Pesca y Acuacultura Sustentables, para quedar como sigue:
+
+…….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 7 de diciembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de enero de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 138 de la Ley General de Pesca y Acuacultura Sustentables.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2023*
+
+**Artículo Único.-** Se reforman las fracciones I, II, III y IV y, el segundo párrafo del artículo 138 de la Ley General de Pesca y Acuacultura Sustentables, para quedar como sigue:
+
+…….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 7 de diciembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de enero de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
