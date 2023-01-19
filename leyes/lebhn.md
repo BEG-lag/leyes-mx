@@ -3,12 +3,12 @@ title: Ley sobre el Escudo, la Bandera y el Himno Nacionales
 abbreviation: LEBHN
 slug: lebhn
 published_dof: 1984-02-08
-last_reform_dof: 2022-03-23
+last_reform_dof: 2023-01-19
 articles: 70
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LEBHN.doc
-archived: https://web.archive.org/web/20220404202128/http://www.diputados.gob.mx/LeyesBiblio/doc/LEBHN.doc
-source_sha256: c50d1832f27caa0f6e817e2596e733d1fc9617d3c767d4d26f4c51850cbd5160
-retrieved: 2022-04-04
+archived: https://web.archive.org/web/20230220001056/http://www.diputados.gob.mx/LeyesBiblio/doc/LEBHN.doc
+source_sha256: 63c3c7bc71bc7642ab3c782e0f3a1b8315ccbae0d7eb37396c55327d2b3c758b
+retrieved: 2023-02-20
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lebhn.htm
 history_since: 2007-10-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada 23-03-2022
+Última reforma publicada 19-01-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -275,39 +275,63 @@ Aniversario del nacimiento de José María Morelos, en 1765;
 
 "Día de la Raza" y Aniversario del Descubrimiento de América, en 1492;
 
-29\. 22 de octubre:
+29\. 18 de octubre:
+
+Aniversario del Natalicio de Servando Teresa de Mier, en 1765;
+
+*Numeral adicionado DOF 19-01-2023*
+
+30\. 22 de octubre:
 
 Aniversario de la constitución del Ejército Insurgente Libertador, en 1810;
 
-30\. 23 de octubre:
+*Numeral recorrido DOF 19-01-2023*
+
+31\. 23 de octubre:
 
 "Día Nacional de la Aviación";
 
-31\. 24 de octubre:
+*Numeral recorrido DOF 19-01-2023*
+
+32\. 24 de octubre:
 
 "Día de las Naciones Unidas";
 
-32\. 30 de octubre:
+*Numeral recorrido DOF 19-01-2023*
+
+33\. 30 de octubre:
 
 Aniversario del nacimiento de Francisco I. Madero, en 1873;
 
-33\. 6 de noviembre:
+*Numeral recorrido DOF 19-01-2023*
+
+34\. 6 de noviembre:
 
 Conmemoración de la promulgación del Acta Solemne de la Declaratoria de Independencia de la América Septentrional por el Primer Congreso de Anáhuac sancionada en el Palacio de Chilpancingo, en 1813;
 
-34\. 20 de noviembre:
+*Numeral recorrido DOF 19-01-2023*
+
+35\. 20 de noviembre:
 
 Aniversario del inicio de la Revolución Mexicana, en 1910;
 
-35\. 23 de noviembre:
+*Numeral recorrido DOF 19-01-2023*
+
+36\. 23 de noviembre:
 
 "Día de la Armada de México";
 
-36\. 29 de diciembre:
+*Numeral recorrido DOF 19-01-2023*
+
+37\. 29 de diciembre:
 
 Aniversario del nacimiento de Venustiano Carranza, en 1859, y
 
-37\. Los días de clausura de los periodos de sesiones ordinarias del Congreso de la Unión.
+*Numeral recorrido DOF 19-01-2023*
+
+38\. Los días de clausura de los periodos de sesiones ordinarias del Congreso de la Unión.
+
+*Numeral recorrido DOF 19-01-2023*
 
 II. A media asta en las fechas y conmemoraciones siguientes:
 
@@ -1264,3 +1288,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 10 de febrero de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 7 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se adiciona el artículo 18 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2023*
+
+**Artículo Único.-** Se adiciona un numeral 29, recorriéndose en su orden los subsecuentes de la fracción I al artículo 18 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales, para quedar como sigue:
+
+…….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 6 de diciembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de enero de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
