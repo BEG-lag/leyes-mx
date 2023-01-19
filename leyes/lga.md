@@ -3,12 +3,12 @@ title: Ley General de Archivos
 abbreviation: LGA
 slug: lga
 published_dof: 2018-06-15
-last_reform_dof: 2022-04-05
+last_reform_dof: 2023-01-19
 articles: 123
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGA.doc
-archived: https://web.archive.org/web/20221007040426/https://www.diputados.gob.mx/LeyesBiblio/doc/LGA.doc
-source_sha256: 7e11c93a3c4cc59e019169519b89fc8d733a42edfb61f61a2dc4b410210f7288
-retrieved: 2022-10-07
+archived: https://web.archive.org/web/20230219223545/http://www.diputados.gob.mx/LeyesBiblio/doc/LGA.doc
+source_sha256: fca042ae9aaad395e2648ab8f88076eb91d5237da4123307997b3a100d4eea74
+retrieved: 2023-02-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lga.htm
 history_since: 2018-06-15
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 15 de junio de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 05-04-2022
+Última reforma publicada DOF 19-01-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -303,7 +303,9 @@ Además de los instrumentos de control y consulta archivísticos, los sujetos ob
 
 ##### Artículo 15.
 
-Los sujetos obligados que son entes públicos del ámbito federal deberán donar preferentemente a la Comisión Nacional de Libros de Texto, para fines de reciclaje, y sin carga alguna el desecho de papel derivado de las bajas documentales en términos de las disposiciones jurídicas aplicables.
+Los sujetos obligados que son entes públicos del ámbito federal deberán donar únicamente a la Comisión Nacional de Libros de Texto, para fines de reciclaje, y sin carga alguna el desecho de papel derivado de las bajas documentales en términos de las disposiciones jurídicas aplicables.
+
+*Artículo reformado DOF 19-01-2023*
 
 ##### Artículo 16.
 
@@ -1476,3 +1478,19 @@ Los Titulares de la Unidad de Administración y Finanzas de la Oficina de la Pre
 Ciudad de México, a 23 de febrero de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 15 de la Ley General de Archivos.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2023*
+
+**Artículo Único.-** Se reforma el artículo 15 de la Ley General de Archivos, para quedar como sigue:
+
+…….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 6 de diciembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de enero de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
