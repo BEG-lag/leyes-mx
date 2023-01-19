@@ -3,12 +3,11 @@ title: Ley del Servicio Postal Mexicano
 abbreviation: LSPM
 slug: lspm
 published_dof: 1986-12-24
-last_reform_dof: 2018-05-31
+last_reform_dof: 2023-01-19
 articles: 72
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/98_310518.doc
-archived: https://web.archive.org/web/20181105065136/http://www.diputados.gob.mx:80/LeyesBiblio/doc/98_310518.doc
-source_sha256: 9d3141e20154b8a32cfe5c5097b1230dec4e1bafba240c30af18c6a221804751
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSPM.doc
+source_sha256: 39cf2eaacf38fc3cde800ccbe8a18bc8ac833b32268859b41deca07609e08a01
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lspm.htm
 history_since: 1986-12-24
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 31-05-2018
+Última reforma publicada DOF 19-01-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -163,7 +162,9 @@ Queda prohibida la circulación por correo de los siguientes envíos y correspon
 
 I.- Los cerrados que en su envoltura y los abiertos que por su texto, forma, mecanismo o aplicación sean contrarios a la Ley, a la moral o a las buenas costumbres.
 
-II.- Los que contengan materias corrosivas, inflamables, explosivas o cualquiera otras que puedan causar daños.
+II.- Los que contengan materias corrosivas, inflamables, explosivas o cualquier otra que puedan causar daños.
+
+*Fracción reformada DOF 19-01-2023*
 
 III.- Los que contengan objetos de fácil descomposición o con mal olor.
 
@@ -174,6 +175,10 @@ V.- Los que sean ofensivos o denigrantes para la Nación.
 VI.- Los que contengan billetes o anuncios de loterías extranjeras y, en general, de juegos prohibidos como texto principal. Si se trata de envíos o correspondencia internacional se estará a lo dispuesto por el Artículo 29.
 
 VII.- Los que contengan animales vivos.
+
+VIII.- Los que contengan sustancias ilegales, psicotrópicos o estupefacientes.
+
+*Fracción adicionada DOF 19-01-2023*
 
 #### ARTICULO 16.
 
@@ -646,3 +651,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 24 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Itzel Sarahí Ríos de la Mora, Secretaria.- Dip. Sofía del Sagrario De León Maza, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinticinco de mayo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción II y se adiciona una fracción VIII al artículo 15 de la Ley del Servicio Postal Mexicano.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2023*
+
+**Artículo Único.** Se reforma la fracción II y se adiciona una fracción VIII al artículo 15 de la Ley del Servicio Postal Mexicano, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 6 de diciembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de enero de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
