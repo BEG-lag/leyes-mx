@@ -3,12 +3,12 @@ title: Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores d
 abbreviation: LISSSTE
 slug: lissste
 published_dof: 2007-03-31
-last_reform_dof: 2021-11-22
+last_reform_dof: 2023-01-20
 articles: 258
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc
-archived: https://web.archive.org/web/20221006212843/https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc
-source_sha256: 0ddc15559235b09a3a0d1fa51cbbad9b9ff0252a7788cbf32ff1816c99927a5a
-retrieved: 2022-10-06
+archived: https://web.archive.org/web/20230129184439/https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc
+source_sha256: 430c39d3a8e02bb7a473de4229ca6dcda49a5edcac5ff310201aa6dbbf00f423
+retrieved: 2023-01-29
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissste.htm
 history_since: 2007-03-31
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 22-11-2021
+Última reforma publicada DOF 20-01-2023
+
+> Nota de vigencia: Las reformas a los artículos 6, fracciones XII, inciso a), XXVIII y XXIX; 39, párrafo primero; 40 párrafo primero; 41, párrafo primero y fracción I; 70; 129, párrafo primero; 131, fracciones I, II, párrafo primero y III; 133, párrafos segundo y tercero; 135, párrafo primero y fracción II; 136; y las adiciones de los artículos 6, con una fracción XXX; y un último párrafo, y 129, con un segundo párrafo, de esta Ley, publicadas en el DOF 20-01-2023, entrarán en vigor el 20 de julio de 2023.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -159,7 +161,9 @@ XII. Familiares derechohabientes a:
 
 *Párrafo reformado DOF 27-05-2011*
 
-a) El cónyuge, o a falta de éste, el varón o la mujer con quien, la Trabajadora o la Pensionada con relación al primero, o el Trabajador o el Pensionado, con relación a la segunda, ha vivido como si fuera su cónyuge durante los cinco años anteriores o con quien tuviese uno o más hijos(as), siempre que ambos permanezcan libres de matrimonio. Si el Trabajador o el Pensionado, tiene varias concubinas o concubinarios, según sea el caso, ninguno de estos dos últimos sujetos tendrá derecho a los seguros, prestaciones y servicios previstos en esta Ley;
+a) La o el cónyuge del Trabajador o el Pensionado, o falta de éstos, la concubina o concubinario que haya vivido como si fuera su cónyuge durante los cinco años anteriores o con quien tuviese uno o más hijos (as), siempre que ambos permanezcan libres de matrimonio o de unión civil, o la persona con quien haya suscrito una unión civil. Si la o el Trabajador o la o el Pensionado tiene varias concubinas o concubinarios, ninguno de éstos últimos sujetos tendrá derecho a los seguros, prestaciones y servicios previstos en esta Ley;
+
+*Inciso reformado DOF 20-01-2023*
 
 b) Los hijos del Trabajador menores de dieciocho años;
 
@@ -205,9 +209,21 @@ XXVI. Seguro de Sobrevivencia, aquel que contratarán los Pensionados por, retir
 
 XXVII. Subcuenta, cualquiera de las Subcuentas de retiro, cesantía en edad avanzada y vejez, del Fondo de la Vivienda, de ahorro solidario, de aportaciones complementarias de retiro, de aportaciones voluntarias y de ahorro a largo plazo que integran la Cuenta Individual;
 
-XXVIII. Sueldo Básico, el definido en el artículo 17 de esta Ley, y
+XXVIII. Sueldo Básico, el definido en el artículo 17 de esta Ley;
 
-XXIX. Trabajador, las personas a las que se refiere el artículo 1o. de esta Ley que presten sus servicios en las Dependencias o Entidades, mediante designación legal o nombramiento, o por estar incluidas en las listas de raya de los Trabajadores temporales, incluidas aquéllas que presten sus servicios mediante contrato personal sujeto a la legislación común, que perciban sus emolumentos exclusivamente con cargo a la partida de honorarios por contrato, o que estén incluidos en las listas de raya, siempre y cuando hayan laborado una jornada completa de acuerdo con las condiciones generales de trabajo y el contrato sea por un periodo mínimo de un año.
+*Fracción reformada DOF 20-01-2023*
+
+XXIX. Trabajador, las personas a las que se refiere el artículo 1o. de esta Ley que presten sus servicios en las Dependencias o Entidades, mediante designación legal o nombramiento, o por estar incluidas en las listas de raya de los Trabajadores temporales, incluidas las que presten sus servicios mediante contrato personal sujeto a la legislación común, que perciban sus emolumentos exclusivamente con cargo a la partida de honorarios por contrato, o que estén incluidos en las listas de raya, siempre y cuando hayan laborado una jornada completa de acuerdo con las condiciones generales de trabajo y el contrato sea por un periodo mínimo de un año, y
+
+*Fracción reformada DOF 20-01-2023*
+
+XXX. Unión civil, es el acto jurídico bilateral que se constituye cuando las personas físicas de diferente o del mismo sexo, mayores de edad y con capacidad jurídica plena, establecen un hogar común con voluntad de permanencia y ayuda mutua, por el que se deriven obligaciones alimentarias, de sucesión o semejantes y que esté reconocido en la legislación de las entidades federativas, como los pactos civiles de solidaridad y las sociedades de convivencia.
+
+*Fracción adicionada DOF 20-01-2023*
+
+Por lo que respecta a los matrimonios celebrados entre personas del mismo sexo, esta Ley reconoce tales uniones con los mismos derechos y obligaciones que los celebrados entre hombre y mujer.
+
+*Párrafo adicionado DOF 20-01-2023*
 
 ##### Artículo 7.
 
@@ -553,7 +569,9 @@ Se suspenderá el pago del subsidio en caso de incumplimiento a la orden del Ins
 
 ##### Artículo 39.
 
-La mujer Trabajadora, la pensionada, la cónyuge del Trabajador o del Pensionado o, en su caso, la concubina de uno u otro, y la hija del Trabajador o Pensionado, soltera, menor de dieciocho años que dependa económicamente de éstos, según las condiciones del artículo siguiente, tendrán derecho a:
+La mujer Trabajadora, la pensionada, la cónyuge, la concubina o, en su caso, la mujer con quien la o el Trabajador o la o el Pensionado haya suscrito una unión civil, así como la hija de la o el Trabajador o de la o el Pensionado, soltera, menor de dieciocho años que dependa económicamente de éstos, según las condiciones del artículo siguiente, tendrán derecho a:
+
+*Párrafo reformado DOF 20-01-2023*
 
 I. Asistencia obstétrica necesaria a partir del día en que el Instituto certifique el estado de embarazo. La certificación señalará la fecha probable del parto para los efectos del artículo 28 de la Ley Federal de los Trabajadores al Servicio del Estado, reglamentaria del Apartado B del artículo 123 Constitucional;
 
@@ -571,15 +589,21 @@ IV. Con cargo al seguro de salud, una canastilla de maternidad, al nacer el hijo
 
 ##### Artículo 40.
 
-Para que la Trabajadora, Pensionada, cónyuge o hija menor de dieciocho años y soltera, o en su caso, la concubina, tengan derecho a las prestaciones que establece el artículo previo, será necesario que, durante los seis meses anteriores al parto, se hayan mantenido vigentes sus derechos o los del Trabajador o Pensionado del que se deriven estas prestaciones.
+Para que la Trabajadora, Pensionada, cónyuge, concubina o la mujer con quien la o el Trabajador o la o el Pensionado haya suscrito una unión civil, así como la hija menor de dieciocho años y soltera, según sea el caso, tengan derecho a las prestaciones que establece el artículo previo, será necesario que, durante los seis meses anteriores al parto, se hayan mantenido vigentes sus derechos o los de la o el Trabajador o la o el Pensionado del que se deriven estas prestaciones.
+
+*Párrafo reformado DOF 20-01-2023*
 
 En el caso de que la Trabajadora no cumpla con el requisito de seis meses de antigüedad, la Dependencia o Entidad de su adscripción, cubrirá el costo del servicio de acuerdo con el tabulador que autorice la Junta Directiva.
 
 ##### Artículo 41.
 
-También tendrán derecho a los servicios del seguro de salud en caso de enfermedad, los Familiares Derechohabientes del Trabajador o del Pensionado que en seguida se enumeran:
+También tendrán derecho a los servicios del seguro de salud en caso de enfermedad, los Familiares Derechohabientes de la Trabajadora o del Trabajador o de la Pensionada o del Pensionado que enseguida se enumeran:
 
-I. El cónyuge, o a falta de éste, el varón o la mujer con quien, la Trabajadora o la Pensionada con relación al primero, o el Trabajador o el Pensionado, con relación a la segunda, ha vivido como si fuera su cónyuge durante los cinco años anteriores a la enfermedad o con quien tuviese uno o más hijos(as), siempre que ambos permanezcan libres de matrimonio. Si el Trabajador o Pensionado tiene varias concubinas o concubinarios, según sea el caso, ninguno de estos dos últimos sujetos tendrá derecho a recibir la prestación;
+*Párrafo reformado DOF 20-01-2023*
+
+I. La o el cónyuge del Trabajador o Pensionado, o a falta de éstos la concubina o concubinario que haya vivido como si fuera su cónyuge durante los cinco años anteriores a la enfermedad o con quien tuviese uno o más hijos (as), siempre que ambos permanezcan libres de matrimonio o de unión civil, o la persona que haya suscrito una unión civil con la o el Trabajador o Pensionado. Si la o el Trabajador o la o el Pensionado, tiene varias concubinas o concubinarios, ninguno de ellos tendrá derecho a recibir la prestación;
+
+*Fracción reformada DOF 20-01-2023*
 
 II. Los hijos menores de dieciocho años de ambos o de sólo uno de los cónyuges, siempre que dependan económicamente de alguno de ellos;
 
@@ -863,7 +887,9 @@ La seguridad y salud en el trabajo, en las Dependencias y Entidades, se normará
 
 ##### Artículo 70.
 
-Para la división de la Pensión derivada de este Capítulo, entre los familiares del Trabajador, así como en cuanto a la asignación de la Pensión para el viudo, concubinario, hijos, ascendientes, o quien, en su caso, tenga derecho a la ministración de alimentos, se estará a lo previsto en la sección de Pensión por causa de muerte del seguro de invalidez y vida.
+Para la división de la Pensión derivada de este Capítulo, entre los familiares de la o el Trabajador, así como en cuanto la asignación de la Pensión para el viudo o viuda, o en su caso para la concubina o concubinario, o para quien haya suscrito una unión civil y que sobreviva, hijos, ascendientes, o quien, en su caso, tenga derecho a la ministración de alimentos, se estará a lo previsto en la sección de Pensión por causa de muerte del seguro de invalidez y vida.
+
+*Artículo reformado DOF 20-01-2023*
 
 ##### Artículo 71.
 
@@ -1421,7 +1447,13 @@ Si el Trabajador no fuere restituido a su empleo o no se le asignara otro en los
 
 ##### Artículo 129.
 
-La muerte del Trabajador por causas ajenas al servicio, cualquiera que sea su edad, y siempre que hubiere cotizado al Instituto por tres años o más, dará origen a las Pensiones de viudez, concubinato, orfandad o ascendencia en su caso, según lo prevenido por esta Ley.
+La muerte de la o el Trabajador por causas ajenas al servicio, cualquiera que sea su edad, y siempre que hubiere cotizado al Instituto por tres años o más, dará origen a las Pensiones de viudez, concubinato, orfandad o ascendencia en su caso, según lo prevenido en esta Ley.
+
+*Párrafo reformado DOF 20-01-2023*
+
+Respecto de las pensiones de viudez a que se refiere el presente artículo, estas considerarán tanto a la viuda o viudo como a quienes hubieran suscrito una unión civil con la o el trabajador.
+
+*Párrafo adicionado DOF 20-01-2023*
 
 En este caso, las Pensiones se otorgarán por la Aseguradora que elijan los Familiares Derechohabientes para la contratación de su Seguro de Pensión. A tal efecto, se deberá integrar un Monto Constitutivo en la Aseguradora elegida, el cual deberá ser suficiente para cubrir la Pensión y las demás prestaciones de carácter económico previstas en este Capítulo. Para ello, el Instituto cubrirá el Monto Constitutivo con cargo al cual se pagará la Pensión y las demás prestaciones de carácter económico previstas en este Capítulo, por la Aseguradora.
 
@@ -1437,13 +1469,19 @@ El derecho al pago de la Pensión por causa de muerte se iniciará a partir del 
 
 El orden para gozar de las Pensiones a que se refiere este artículo por los Familiares Derechohabientes será el siguiente:
 
-I. El cónyuge supérstite sólo si no hay hijos o en concurrencia con éstos si los hay y son menores de dieciocho años o que no sean menores de dieciocho años pero estén incapacitados o imposibilitados parcial o totalmente para trabajar; o bien hasta veinticinco años previa comprobación de que están realizando estudios de nivel medio o superior de cualquier rama del conocimiento en planteles oficiales o reconocidos y que no tengan trabajo;
+I. La o el cónyuge, o quien haya suscrito una unión civil que le sobreviva, sólo si no hay hijos o en concurrencia con éstos si los hay y son menores de dieciocho años o que no sean menores de dieciocho años que vivan con discapacidad o imposibilitados parcial o totalmente para trabajar; o bien hasta veinticinco años previa comprobación de que están realizando estudios de nivel medio o superior de cualquier rama del conocimiento en planteles oficiales o reconocidos y que no tengan trabajo;
 
-II. A falta de cónyuge, la concubina o concubinario solo o en concurrencia con los hijos o éstos solos cuando reúnan las condiciones señaladas en la fracción anterior, siempre que la concubina hubiere tenido hijos con el Trabajador o Pensionado o el concubinario con la Trabajadora o Pensionada, o vivido en su compañía durante los cinco años que precedieron a su muerte y ambos hayan permanecido libres de matrimonio durante el concubinato. Si al morir el Trabajador o Pensionado tuviere varias concubinas o la Trabajadora o Pensionada tuviere varios concubinarios, ninguno tendrá derecho a Pensión.
+*Fracción reformada DOF 20-01-2023*
+
+II. A falta de cónyuge, la concubina o concubinario o quien haya suscrito una unión civil que le sobreviva, solo o en concurrencia con los hijos, o éstos solos cuando reúnan las condiciones señaladas en la fracción anterior, siempre que la concubina o el concubinario hubieren tenido hijos con la o el trabajador o con la o el pensionado o vivido en su compañía durante los cinco años que precedieron a su muerte y ambos hayan permanecido libres de matrimonio o de unión civil durante el concubinato. Si al morir la o el Trabajador o la o el Pensionado tuviere varias concubinas o varios concubinarios ninguno tendrá derecho a Pensión.
+
+*Párrafo reformado DOF 20-01-2023*
 
 Para efectos de esta Ley, para considerarse como tales los concubinos deberán acreditar haber vivido en común con el Trabajador en forma constante y permanente por un periodo mínimo de cinco años que precedan inmediatamente a la generación de la Pensión o haber tenido por lo menos un hijo en común;
 
-III. A falta de cónyuge, hijos, concubina o concubinario la Pensión se entregará a la madre o padre conjunta o separadamente y a falta de éstos a los demás ascendientes, en caso de que hubiesen dependido económicamente del Trabajador o Pensionado;
+III. A falta de cónyuge, o de hijos, o en su caso de concubina o concubinario, o de quien haya suscrito una unión civil que le sobreviva, la Pensión se entregará a la madre o padre conjunta o separadamente y a falta de estos a los demás ascendientes, en caso de que hubiesen dependido económicamente de la o el Trabajador o de la o el Pensionado.
+
+*Fracción reformada DOF 20-01-2023*
 
 IV. La cantidad total a que tengan derecho los deudos señalados en cada una de las fracciones, se dividirá por partes iguales entre ellos. Cuando fuesen varios los beneficiarios de una Pensión y alguno de ellos perdiese el derecho, la parte que le corresponda será repartida proporcionalmente entre los restantes, y
 
@@ -1457,9 +1495,13 @@ Los Familiares Derechohabientes del Trabajador o Pensionado fallecido, en el ord
 
 Si otorgada una Pensión aparecen otros familiares con derecho a la misma, se les hará extensiva, pero percibirán su parte a partir de la fecha en que sea recibida la solicitud en el Instituto, sin que puedan reclamar el pago de las cantidades cobradas por los primeros beneficiarios. A efecto de lo anterior, el Instituto deberá solicitar por escrito a la Aseguradora con la que se hubiere contratado el Seguro de Pensión, que se incluya a los beneficiarios supervenientes en el pago de la Pensión.
 
-En caso de que dos o más interesados reclamen derecho a Pensión como cónyuges supérstites del Trabajador o Pensionado, exhibiendo su respectiva documentación se suspenderá el trámite del beneficio hasta que se defina judicialmente la situación, sin perjuicio de continuarlo por lo que respecta a los hijos, reservándose una parte de la cuota a quien acredite su derecho como cónyuge supérstite.
+En caso de que dos o más interesados reclamen derecho a Pensión como cónyuges o con quienes hayan suscrito una unión civil, la o el Trabajador o la o el Pensionado, exhibiendo su respectiva documentación se suspenderá el trámite del beneficio hasta que se defina judicialmente la situación, sin perjuicio de continuarlo por lo que respecta a los hijos, reservándose una parte de la cuota a quien acredite su derecho en la calidad que lo reclame.
 
-Cuando un solicitante, ostentándose como cónyuge supérstite del Trabajador o Pensionado reclame un beneficio que ya se haya concedido a otra persona por el mismo concepto, sólo se revocará el anteriormente otorgado, si existe sentencia ejecutoriada en la que se declare la nulidad del matrimonio que sirvió de base para la concesión de la Pensión. Si el segundo solicitante reúne los requisitos que esta Ley establece, se le concederá Pensión, la cual percibirá a partir de la fecha en que se reciba la solicitud en el Instituto, sin que tenga derecho a reclamar al Instituto las cantidades cobradas por el primer beneficiario.
+*Párrafo reformado DOF 20-01-2023*
+
+Cuando un solicitante, ostentándose como cónyuge supérstite de la o el Trabajador o de la o el Pensionado, o como quien haya suscrito una unión civil con la o el Trabajador o con la o el Pensionado reclame un beneficio que ya se haya concedido a otra persona por el mismo concepto, solo se revocará el anteriormente otorgado, si existe sentencia ejecutoriada en la que se declare la nulidad del matrimonio o de la unión civil, según el caso, que sirvió de base para la concesión de la Pensión. Si el segundo solicitante reúne los requisitos que esta Ley establece, se le concederá Pensión, la cual percibirá a partir de la fecha en que se reciba la solicitud en el Instituto, sin que tenga derecho a reclamar al Instituto las cantidades cobradas por el primer beneficiario.
+
+*Párrafo reformado DOF 20-01-2023*
 
 ##### Artículo 134.
 
@@ -1469,27 +1511,33 @@ Si el Pensionado por orfandad llegare a los dieciocho años y no pudiere mantene
 
 ##### Artículo 135.
 
-Los derechos a percibir Pensión se pierden para los Familiares Derechohabientes del Trabajador o Pensionado por alguna de las siguientes causas:
+Los derechos a percibir Pensión se pierden para los Familiares Derechohabientes de la o el Trabajador o de la o el Pensionado, por alguna de las siguientes causas:
+
+*Párrafo reformado DOF 20-01-2023*
 
 I. Llegar a cumplir dieciocho años de edad los hijos e hijas del Trabajador o Pensionado, salvo lo dispuesto en el artículo anterior, siempre que no estén incapacitados legalmente o imposibilitados físicamente para trabajar;
 
-II. Porque la mujer o el varón Pensionado contraigan nupcias o llegasen a vivir en concubinato. Al contraer matrimonio la viuda, viudo, concubina o concubinario, recibirán como única y última prestación el importe de seis meses de la Pensión que venían disfrutando.
+II. Porque la o el Pensionado contraigan matrimonio, llegasen a vivir en concubinato o suscriban una unión civil. Al contraer matrimonio, vivir en concubinato o suscribir una unión civil, la viuda, viudo, concubina o concubinario o quien haya suscrito una unión civil y le sobreviva, recibirán como única y última prestación el importe de seis meses de la Pensión que venían disfrutando.
 
-La divorciada o divorciado no tendrán derecho a la Pensión de quien haya sido su cónyuge, a menos que a la muerte del causante, éste estuviese ministrándole alimentos por condena judicial y siempre que no existan viuda o viudo, hijos, concubina o concubinario y ascendientes con derecho a la misma. Cuando la divorciada o divorciado disfrutasen de la Pensión en los términos de este artículo, perderán dicho derecho si contraen nuevas nupcias, o si viviesen en concubinato, y
+La divorciada o divorciado, o las o los legalmente separados de alguna unión civil, no tendrán derecho a la Pensión de quien haya sido su cónyuge o de quien hubiese suscrito una unión civil, a menos que a la muerte del causante, éste estuviese ministrándole alimentos por condena judicial y siempre que no exista viuda o viudo, concubina o concubinario, sobreviviente de alguna unión civil, hijos y ascendientes con derecho a la misma. Cuando la divorciada o divorciado, o los legalmente separados de alguna unión civil disfrutasen de la Pensión en los términos de este artículo, perderán dicho derecho si contraen nuevo matrimonio o suscriben otra unión civil o si viviesen en concubinato, y
+
+*Fracción reformada DOF 20-01-2023*
 
 III. Por fallecimiento.
 
 ##### Artículo 136.
 
-No tendrá derecho a Pensión el cónyuge supérstite, en los siguientes casos:
+No tendrá derecho a Pensión la o el cónyuge, o quienes hayan suscrito unión civil que sobrevivan, en los siguientes casos:
 
-I. Cuando la muerte del Trabajador o Pensionado acaeciera antes de cumplir seis meses de matrimonio;
+I. Cuando la muerte de la o el Trabajador o de la o el Pensionado acaeciera antes de cumplir seis meses de matrimonio o de haber suscrito una unión civil;
 
-II. Cuando hubiese contraído matrimonio con el Trabajador después de haber cumplido éste los cincuenta y cinco años de edad, a menos que a la fecha de la muerte haya transcurrido un año desde la celebración del matrimonio, y
+II. Cuando hubiese contraído matrimonio o suscrito una unión civil con la o el Trabajador después de haber cumplido éstos los cincuenta y cinco años de edad, a menos que a la fecha de la muerte haya transcurrido un año desde la celebración del matrimonio o unión civil, y
 
-III. Cuando al contraer matrimonio el Pensionado recibía una Pensión de riesgos del trabajo o invalidez, a menos de que a la fecha de la muerte haya transcurrido un año desde la celebración del matrimonio.
+III. Cuando al contraer matrimonio o suscribir una unión civil, la o el Pensionado recibía una Pensión de riesgos del trabajo o invalidez, a menos de que a la fecha de la muerte haya transcurrido un año desde la celebración del matrimonio o la unión civil.
 
-Las limitaciones que establece este artículo no regirán cuando al morir el Trabajador o Pensionado, el cónyuge compruebe tener hijos con él.
+Las limitaciones que establece este artículo no regirán cuando al morir la o el Trabajador o la o el Pensionado, la o el cónyuge o quien haya suscrito una unión civil y le sobreviva compruebe tener hijos con ella o él.
+
+*Artículo reformado DOF 20-01-2023*
 
 ##### Artículo 137.
 
@@ -3474,3 +3522,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 14 de octubre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. María Celeste Sánchez Sugía, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de noviembre de 2021.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley del Seguro Social, y de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 20 de enero de 2023*
+
+**Artículo Segundo.** Se reforman los artículos 6, fracciones XII, inciso a), XXVIII y XXIX; 39, párrafo primero; 40 párrafo primero; 41, párrafo primero y fracción I; 70; 129, párrafo primero; 131, fracciones I, II, párrafo primero y III; 133, párrafos segundo y tercero; 135, párrafo primero y fracción II; 136; y se adicionan los artículos 6, con una fracción XXX; y un último párrafo, y 129, con un segundo párrafo, recorriéndose los párrafos subsecuentes, de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+……
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor seis meses después de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Instituto Mexicano del Seguro Social y el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, adecuarán las disposiciones reglamentarias, normativas, administrativas y demás disposiciones de su régimen interno que correspondan, conforme al presente Decreto, dentro de los 180 días naturales siguientes a su entrada en vigor.
+
+**Tercero.** Se autoriza al Instituto Mexicano del Seguro Social y al Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, a solicitar los recursos financieros necesarios que garanticen el cumplimiento del presente Decreto.
+
+Ciudad de México, a 6 de diciembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de enero de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
