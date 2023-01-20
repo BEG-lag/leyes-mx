@@ -3,12 +3,12 @@ title: Ley del Seguro Social
 abbreviation: LSS
 slug: lss
 published_dof: 1995-12-21
-last_reform_dof: 2022-05-18
-articles: 375
+last_reform_dof: 2023-01-20
+articles: 383
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSS.doc
-archived: https://web.archive.org/web/20220722210708/https://www.diputados.gob.mx/LeyesBiblio/doc/LSS.doc
-source_sha256: 86132317280e814fedc52df78c05a697f87f6670ef0ff1661c13f251f19a4105
-retrieved: 2022-07-22
+archived: https://web.archive.org/web/20230219221100/http://www.diputados.gob.mx/LeyesBiblio/doc/LSS.doc
+source_sha256: 5f974b5deb30581b9ae9cb3d1deb21d50a76eede81560e8df6cff9b53dbe1d9b
+retrieved: 2023-02-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lss.htm
 history_since: 2006-08-11
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 21 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 18-05-2022
+Última reforma publicada DOF 20-01-2023
+
+> Nota de vigencia: Las reformas a los artículos 5 A, fracción XII; 64, párrafo tercero, fracción II; 65; 66, párrafos primero, tercero y cuarto; 69; 84, fracciones I, II, III y IV; 127, párrafo primero, fracción IV y párrafos segundo y tercero, 130; 137; 138, párrafo primero, fracciones I, III y IV; 165, párrafos primero y segundo; 166, párrafo primero; y las adiciones de los artículos 5 A, con las fracciones XX y XXI; y 140, con un párrafo segundo, de esta Ley, publicadas en el DOF 20-01-2023, entrarán en vigor el 20 de julio de 2023.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -69,7 +71,9 @@ II. Código: el Código Fiscal de la Federación;
 
 III. Instituto: el Instituto Mexicano del Seguro Social;
 
-IV. Patrones o patrón: la persona física o moral que tenga ese carácter en los términos de la Ley Federal del Trabajo;
+IV. Patrones, patrón o persona empleadora: la persona física o moral que tenga ese carácter en los términos de la Ley Federal del Trabajo;
+
+*Fracción reformada DOF 16-11-2022*
 
 V. Trabajadores o trabajador: la persona física que la Ley Federal del Trabajo define como tal;
 
@@ -87,7 +91,9 @@ X. Responsables o responsable solidario: para los efectos de las aportaciones de
 
 XI. Asegurados o asegurado: el trabajador o sujeto de aseguramiento inscrito ante el Instituto, en los términos de la Ley;
 
-XII. Beneficiarios: el cónyuge del asegurado o pensionado y a falta de éste, la concubina o el concubinario en su caso, así como los ascendientes y descendientes del asegurado o pensionado señalados en la Ley;
+XII. Beneficiarios: la o el cónyuge del asegurado o asegurada o del pensionado o pensionada y a falta de éstos, a la concubina o el concubinario en su caso, a quien haya suscrito una unión civil con el asegurado o asegurada o el pensionado o pensionada, cualquiera que fuere su sexo, así como los ascendientes y descendientes de la o el asegurado o de la o el pensionado señalados en la ley;
+
+*Fracción reformada DOF 20-01-2023*
 
 XIII. Derechohabientes o derechohabiente: el asegurado, el pensionado y los beneficiarios de ambos, que en los términos de la Ley tengan vigente su derecho a recibir las prestaciones del Instituto;
 
@@ -101,13 +107,25 @@ XVII. Cédulas o cédula de liquidación: el medio magnético, digital, electró
 
 *Fracción reformada DOF 29-04-2005*
 
-XVIII. Salarios o salario: la retribución que la Ley Federal del Trabajo define como tal, y
+XVIII. Salarios o salario: la retribución que la Ley Federal del Trabajo define como tal;
 
-*Fracción reformada DOF 29-04-2005, 16-01-2009*
+*Fracción reformada DOF 29-04-2005, 16-01-2009, 20-01-2023*
 
-XIX. Trabajador eventual del campo: persona física que es contratada para labores de siembra, deshije, cosecha, recolección, preparación de productos para su primera enajenación y otras de análoga naturaleza agrícola, ganadera, forestal o mixta, a cielo abierto o en invernadero. Puede ser contratada por uno o más patrones durante un año, por períodos que en ningún caso podrán ser superiores a veintisiete semanas por cada patrón. En caso de rebasar dicho período por patrón será considerado trabajador permanente. Para calcular las semanas laboradas y determinar la forma de cotización se estará a lo previsto en la ley y en el reglamento respectivo.
+XIX. Trabajador eventual del campo: persona física que es contratada para labores de siembra, deshije, cosecha, recolección, preparación de productos para su primera enajenación y otras de análoga naturaleza agrícola, ganadera, forestal o mixta, a cielo abierto o en invernadero. Puede ser contratada por uno o más patrones durante un año, por períodos que en ningún caso podrán ser superiores a veintisiete semanas por cada patrón. En caso de rebasar dicho período por patrón será considerado trabajador permanente. Para calcular las semanas laboradas y determinar la forma de cotización se estará a lo previsto en la ley y en el reglamento respectivo;
 
-*Fracción adicionada DOF 29-04-2005*
+*Fracción adicionada DOF 29-04-2005. Reformada DOF 20-01-2023*
+
+XX. Unión civil: es el acto jurídico bilateral que se constituye cuando las personas físicas de diferente o del mismo sexo, mayores de edad y con capacidad jurídica plena, establecen un hogar común con voluntad de permanencia y ayuda mutua, por el que se deriven obligaciones alimentarias, de sucesión o semejantes y que esté reconocido en la legislación de los estados, cualquiera que sea la denominación que adquiera, y
+
+*Fracción adicionada DOF 20-01-2023*
+
+XXI. Servicio de guardería: derecho de las madres y padres trabajadores asegurados, viudas y viudos o divorciados con la custodia de sus hijos, durante su jornada laboral.
+
+*Fracción adicionada DOF 20-01-2023*
+
+Por lo que respecta a los matrimonios celebrados entre personas del mismo sexo, esta ley reconoce tales uniones con los mismos derechos y obligaciones que los celebrados entre hombre y mujer.
+
+*Párrafo adicionado DOF 20-01-2023*
 
 *Artículo adicionado DOF 20-12-2001*
 
@@ -855,7 +873,9 @@ I. El pago de una cantidad igual a sesenta días de salario mínimo general que 
 
 Este pago se hará a la persona preferentemente familiar del asegurado, que presente copia del acta de defunción y la cuenta original de los gastos de funeral;
 
-II. A la viuda del asegurado se le otorgará una pensión equivalente al cuarenta por ciento de la que hubiese correspondido a aquél, tratándose de incapacidad permanente total. La misma pensión corresponde al viudo o concubinario que hubiera dependido económicamente de la asegurada. El importe de esta prestación no podrá ser inferior a la cuantía mínima que corresponda a la pensión de viudez del seguro de invalidez y vida;
+II. A la viuda o viudo de la o el asegurado, a la concubina o concubinario que le sobreviva o a quien haya suscrito una unión civil con la o el asegurado, se le otorgará una pensión equivalente al cuarenta por ciento de la que hubiese correspondido a aquél, tratándose de incapacidad permanente total. El importe de esta prestación no podrá ser inferior a la cuantía mínima que corresponda a la pensión de viudez del seguro de invalidez y vida;
+
+*Fracción reformada DOF 20-01-2023*
 
 III. A cada uno de los huérfanos que lo sean de padre o madre, que se encuentren totalmente incapacitados, se les otorgará una pensión equivalente al veinte por ciento de la que hubiese correspondido al asegurado tratándose de incapacidad permanente total. Esta pensión se extinguirá cuando el huérfano recupere su capacidad para el trabajo;
 
@@ -877,19 +897,25 @@ A las personas señaladas en las fracciones II y VI de este artículo, así como
 
 ##### Artículo 65.
 
-Sólo a falta de esposa tendrá derecho a recibir la pensión señalada en la fracción II del artículo anterior, la mujer con quien el asegurado vivió como si fuera su marido durante los cinco años que precedieron inmediatamente a su muerte o con la que tuvo hijos, siempre que ambos hubieran permanecido libres de matrimonio durante el concubinato. Si al morir el asegurado tenía varias concubinas, ninguna de ellas gozará de pensión.
+Sólo a falta de la o el cónyuge, tendrá derecho a recibir la pensión señalada en la fracción II del artículo anterior, la persona con quien la o el asegurado vivió como si fueran matrimonio durante los cinco años que precedieron inmediatamente a su muerte o con quien procreó o registró hijos, siempre que ambos hubieran permanecido libres de matrimonio durante el concubinato o la persona con quien suscribió una unión civil. Si al morir la o el asegurado tenía varias o varios concubinas o concubinarios ninguno de ellos gozará la pensión.
+
+*Artículo reformado DOF 20-01-2023*
 
 ##### Artículo 66.
 
-El total de las pensiones atribuidas a las personas señaladas en los artículos anteriores, en caso de fallecimiento del asegurado, no excederá de la que correspondería a éste si hubiese sufrido incapacidad permanente total. En caso de exceso, se reducirán proporcionalmente cada una de las pensiones.
+El total de las pensiones atribuidas a las personas señaladas en los artículos anteriores, en caso de fallecimiento de la o el asegurado, no excederá de la que correspondería a éste sí hubiese sufrido incapacidad permanente total. En caso de exceso, se reducirán proporcionalmente cada una de las pensiones.
+
+*Párrafo reformado DOF 20-01-2023*
 
 Cuando se extinga el derecho de alguno de los pensionados se hará nueva distribución de las pensiones que queden vigentes, entre los restantes, sin que se rebasen las cuotas parciales ni el monto total de dichas pensiones.
 
-A falta de viuda o viudo, huérfanos, concubina o concubinario con derecho a pensión, a cada uno de los ascendientes que dependían económicamente del trabajador fallecido, se le pensionará con una cantidad igual al veinte por ciento de la pensión que hubiese correspondido al asegurado, en el caso de incapacidad permanente total.
+A falta de viuda o viudo, huérfanos, concubina o concubinario con derecho a pensión, o de quien haya suscrito una unión civil, a cada uno de los ascendientes que dependían económicamente del trabajador fallecido, se le pensionará con una cantidad igual al veinte por ciento de la pensión que hubiese correspondido al asegurado, en el caso de incapacidad permanente total.
 
-Tratándose de la viuda o concubina o, en su caso, del viudo o concubinario, la pensión se pagará mientras no contraigan nupcias o entren en concubinato. Al contraer matrimonio, cualquiera de los beneficiarios mencionados recibirá una suma global equivalente a tres anualidades de la pensión otorgada. En esta última situación, la aseguradora respectiva deberá devolver al Instituto el fondo de reserva de las obligaciones futuras pendientes de cubrir, previo descuento de la suma global que se otorgue.
+*Párrafo reformado DOF 20-01-2023*
 
-*Párrafo reformado DOF 20-12-2001*
+Tratándose de la viuda o del viudo, o de la concubina o concubinario, o de quien haya suscrito una unión civil y que sobreviva, la pensión se pagará mientras éstos no contraigan matrimonio o suscriban una unión civil o vivan en concubinato. Al contraer matrimonio o al suscribir alguna unión civil, cualquiera de los beneficiarios mencionados recibirá una suma global equivalente a tres anualidades de la pensión otorgada. En esta última situación, la aseguradora respectiva deberá devolver al Instituto el fondo de reserva de las obligaciones futuras pendientes de cubrir, previo descuento de la suma global que se otorgue.
+
+*Párrafo reformado DOF 20-12-2001, 20-01-2023*
 
 ##### Artículo 67.
 
@@ -903,7 +929,9 @@ La cuantía de las pensiones por incapacidad permanente será actualizada anualm
 
 ##### Artículo 69.
 
-Las pensiones de viudez, orfandad y ascendientes del asegurado por riesgos de trabajo serán revisadas e incrementadas en la proporción que corresponda, en términos de lo dispuesto en el artículo anterior.
+Las pensiones de viudez, orfandad y ascendientes del asegurado o asegurada por riesgos de trabajo serán revisadas e incrementadas en la proporción que corresponda, en términos de lo dispuesto en el artículo anterior.
+
+*Artículo reformado DOF 20-01-2023*
 
 #### SECCION QUINTA · DEL REGIMEN FINANCIERO
 
@@ -1090,9 +1118,13 @@ III. Colaborar en el ámbito de sus empresas a la adopción y difusión de las n
 
 Quedan amparados por este seguro:
 
-I. El asegurado;
+I. El asegurado o asegurada;
 
-II. El pensionado por:
+*Fracción reformada DOF 20-01-2023*
+
+II. El pensionado o pensionada por:
+
+*Párrafo reformado DOF 20-01-2023*
 
 a) Incapacidad permanente total o parcial;
 
@@ -1102,13 +1134,13 @@ c) Cesantía en edad avanzada y vejez, y
 
 d) Viudez, orfandad o ascendencia;
 
-III. La esposa del asegurado o, a falta de ésta, la mujer con quien ha hecho vida marital durante los cinco años anteriores a la enfermedad, o con la que haya procreado hijos, siempre que ambos permanezcan libres de matrimonio. Si el asegurado tiene varias concubinas ninguna de ellas tendrá derecho a la protección.
+III. La o el cónyuge del asegurado o asegurada o, a falta de éstos, la concubina o el concubinario con quien ha hecho vida marital durante los cinco años anteriores a la enfermedad, con quien ha procreado o registrado hijos, siempre que ambos permanezcan libres de matrimonio, unión civil o concubinato, o la persona con quien haya suscrito una unión civil con el asegurado o asegurada. Si la o el asegurado tiene varias o varios concubinas o concubinarios ninguno de ellos tendrá derecho a la protección;
 
-Del mismo derecho gozará el esposo de la asegurada o, a falta de éste el concubinario, siempre que hubiera dependido económicamente de la asegurada, y reúnan, en su caso, los requisitos del párrafo anterior;
+*Fracción reformada DOF 20-01-2023*
 
-IV. La esposa del pensionado en los términos de los incisos a), b) y c) de la fracción II, a falta de esposa, la concubina si se reúnen los requisitos de la fracción III.
+IV. La esposa o esposo del pensionado o pensionada en los términos de los incisos a), b) y c) de la fracción II, a falta de esposa o esposo, a la concubina o el concubinario si reúnen los requisitos de la fracción III, o a quien haya suscrito una unión civil con el asegurado o asegurada;
 
-Del mismo derecho gozará el esposo de la pensionada o a falta de éste el concubinario, si reúne los requisitos de la fracción III;
+*Fracción reformada DOF 20-01-2023*
 
 V. Los hijos menores de dieciséis años del asegurado y de los pensionados, en los términos consignados en las fracciones anteriores;
 
@@ -1480,7 +1512,9 @@ Cuando el asegurado al que se le haya determinado invalidez que le dé derecho a
 
 ##### Artículo 127.
 
-Cuando ocurra la muerte del asegurado o del pensionado por invalidez, el Instituto otorgará a sus beneficiarios, conforme a lo dispuesto en el presente capítulo, las siguientes prestaciones:
+Cuando ocurra la muerte de la o el asegurado o del pensionado por invalidez, el Instituto otorgará a sus beneficiarios, conforme a lo dispuesto en el presente capítulo, las siguientes prestaciones:
+
+*Párrafo reformado DOF 20-01-2023*
 
 I. Pensión de viudez;
 
@@ -1488,13 +1522,19 @@ II. Pensión de orfandad;
 
 III. Pensión a ascendientes;
 
-IV. Ayuda asistencial a la pensionada por viudez, en los casos en que lo requiera, de acuerdo con el dictamen médico que al efecto se formule, y
+IV. Ayuda asistencial al pensionado o a la pensionada por viudez, en los casos en que lo requiera, de acuerdo con el dictamen médico que al efecto se formule, y
+
+*Fracción reformada DOF 20-01-2023*
 
 V. Asistencia médica, en los términos del capítulo IV de este Título.
 
-En caso de fallecimiento de un asegurado, las pensiones a que se refieren las fracciones I, II y III de este artículo se otorgarán por la institución de seguros que elijan los beneficiarios para la contratación de su renta vitalicia. A tal efecto, se deberán integrar un monto constitutivo en la aseguradora elegida, el cual deberá ser suficiente para cubrir la pensión, las ayudas asistenciales y las demás prestaciones de carácter económico previstas en este capítulo. Para ello, el Instituto Mexicano del Seguro Social otorgará una suma asegurada que, adicionada a los recursos acumulados en la cuenta individual del trabajador fallecido, deberá ser suficiente para integrar el monto constitutivo con cargo al cual se pagará la pensión, las ayudas asistenciales y las demás prestaciones de carácter económico previstas en este capítulo, por la institución de seguros.
+En caso de fallecimiento de un asegurado o de una asegurada, las pensiones a que se refieren las fracciones I, II y III de este artículo se otorgarán por la institución de seguros que elijan los beneficiarios para la contratación de su renta vitalicia. A tal efecto, se deberán integrar un monto constitutivo en la aseguradora elegida, el cual deberá ser suficiente para cubrir la pensión, las ayudas asistenciales y las demás prestaciones de carácter económico previstas en este capítulo. Para ello, el Instituto Mexicano del Seguro Social otorgará una suma asegurada que, adicionada a los recursos acumulados en la cuenta individual del trabajador fallecido, deberá ser suficiente para integrar el monto constitutivo con cargo al cual se pagará la pensión, las ayudas asistenciales y las demás prestaciones de carácter económico previstas en este capítulo, por la institución de seguros.
 
-Cuando el trabajador fallecido haya tenido un saldo acumulado en su cuenta individual que sea mayor al necesario para integrar el monto constitutivo para contratar una renta que sea superior a la pensión a que tengan derecho sus beneficiarios, en los términos de este capítulo, estos podrán retirar la suma excedente en una sola exhibición de la cuenta individual del trabajador fallecido, o contratar una renta por una suma mayor.
+*Párrafo reformado DOF 20-01-2023*
+
+Cuando el trabajador o la trabajadora fallecidos, hayan tenido un saldo acumulado en su cuenta individual que sea mayor al necesario para integrar el monto constitutivo para contratar una renta que sea superior a la pensión a que tengan derecho sus beneficiarios, en los términos de este capítulo, estos podrán retirar la suma excedente en una sola exhibición de la cuenta individual del trabajador o trabajadora fallecidos, o contratar una renta por una suma mayor.
+
+*Párrafo reformado DOF 20-01-2023*
 
 La renta vitalicia se sujetará a lo dispuesto en el artículo 159 fracción IV de esta Ley.
 
@@ -1516,9 +1556,9 @@ Si el asegurado disfrutaba de una pensión de incapacidad permanente total y fal
 
 ##### Artículo 130.
 
-Tendrá derecho a la pensión de viudez la que fue esposa del asegurado o pensionado por invalidez. A falta de esposa, tendrá derecho a recibir la pensión, la mujer con quien el asegurado o pensionado por invalidez vivió como si fuera su marido, durante los cinco años que precedieron inmediatamente a la muerte de aquél, o con la que hubiera tenido hijos, siempre que ambos hayan permanecido libres de matrimonio durante el concubinato. Si al morir el asegurado o pensionado por invalidez tenía varias concubinas, ninguna de ellas tendrá derecho a recibir la pensión.
+Tendrá derecho a la pensión de viudez la o el que fuera cónyuge de la o el asegurado o la o el pensionado por invalidez. A falta de cónyuge, tendrán derecho a recibir la pensión la concubina o el concubinario de la o el asegurado o pensionado por invalidez, que haya vivido durante al menos los cinco años que precedieron inmediatamente a la muerte de aquél, o la persona con la que hubiera tenido hijos, siempre que ambos hayan permanecido libres de matrimonio durante el concubinato, o la persona que hubiera suscrito una unión civil con la o el asegurado o la o el pensionado. Si al morir el asegurado o pensionado por invalidez tenía varias o varios concubinas o concubinarios, ninguno de ellos tendrá derecho a recibir la pensión.
 
-La misma pensión le corresponderá al viudo o concubinario que dependiera económicamente de la trabajadora asegurada o pensionada por invalidez.
+*Artículo reformado DOF 20-01-2023*
 
 ##### Artículo 131.
 
@@ -1564,9 +1604,9 @@ Con la última mensualidad se otorgará al huérfano un pago finiquito equivalen
 
 ##### Artículo 137.
 
-Si no existieran viuda, viudo, huérfanos ni concubina o concubinario con derecho a pensión, ésta se otorgará a cada uno de los ascendientes que dependían económicamente del asegurado o pensionado por invalidez fallecido, por una cantidad igual al veinte por ciento de la pensión que el asegurado estuviese gozando al fallecer, o de la que le hubiera correspondido suponiendo realizado el estado de invalidez.
+Si no existieran viuda, viudo, huérfanos, ni concubina o concubinario con derecho a pensión, o quien haya suscrito una unión civil y que le sobreviva, ésta se otorgará a cada uno de los ascendientes que dependían económicamente de la o el asegurado o pensionado por invalidez fallecido, por una cantidad igual al veinte por ciento de la pensión que el asegurado o asegurada estuviese gozando al fallecer, o de la que le hubiera correspondido suponiendo realizado el estado de invalidez.
 
-*Artículo reformado DOF 20-12-2001*
+*Artículo reformado DOF 20-12-2001, 20-01-2023*
 
 ##### Artículo 137 Bis.
 
@@ -1578,15 +1618,23 @@ Si un pensionado desaparece de su domicilio por más de un mes sin que se tengan
 
 ##### Artículo 138.
 
-Las asignaciones familiares consisten en una ayuda por concepto de carga familiar y se concederá a los beneficiarios del pensionado por invalidez, de acuerdo con las reglas siguientes:
+Las asignaciones familiares consisten en una ayuda por concepto de carga familiar y se concederá a los beneficiarios del pensionado o pensionada por invalidez, de acuerdo con las reglas siguientes:
 
-I. Para la esposa o concubina del pensionado, el quince por ciento de la cuantía de la pensión;
+*Párrafo reformado DOF 20-01-2023*
+
+I. Para la o el cónyuge, o para quien hubiere mantenido relación de concubinato, o a quien haya suscrito una unión civil, el quince por ciento de la cuantía de la pensión;
+
+*Fracción reformada DOF 20-01-2023*
 
 II. Para cada uno de los hijos menores de dieciséis años del pensionado, el diez por ciento de la cuantía de la pensión;
 
-III. Si el pensionado no tuviera ni esposa o concubina, ni hijos menores de dieciséis años se concederá una asignación del diez por ciento para cada uno de los padres del pensionado si dependieran económicamente de él;
+III. Si el pensionado o pensionada no tuviera cónyuge o no mantuviere relación de concubinato o no haya suscrito una unión civil, ni tuviera hijos menores de dieciséis años, se concederá una asignación del diez por ciento para cada uno de los padres de la o el pensionado si dependieran económicamente de él o de ella;
 
-IV. Si el pensionado no tuviera ni esposa o concubina, ni hijos, ni ascendientes que dependan económicamente de él, se le concederá una ayuda asistencial equivalente al quince por ciento de la cuantía de la pensión que le corresponda, y
+*Fracción reformada DOF 20-01-2023*
+
+IV. Si el pensionado o pensionada no estuviera casado civilmente o no mantuviere relación de concubinato o no tuviera suscrita una unión civil, ni tuviera hijos, ni ascendientes que dependan económicamente de él o ella, se le concederá una ayuda asistencial equivalente al quince por ciento de la cuantía de la pensión que le corresponda, y
+
+*Fracción reformada DOF 20-01-2023*
 
 V. Si el pensionado sólo tuviera un ascendiente con derecho al disfrute de asignación familiar, se le concederá una ayuda asistencial equivalente al diez por ciento de la cuantía de la pensión que deba disfrutar.
 
@@ -1609,6 +1657,10 @@ Los pensionados por retiro, cesantía en edad avanzada y vejez recibirán, inclu
 ##### Artículo 140.
 
 El Instituto concederá ayuda asistencial al pensionado por invalidez, con excepción de los casos comprendidos en las fracciones IV y V del artículo 138, así como a los viudos o viudas pensionados, cuando su estado físico requiera ineludiblemente, que lo asista otra persona de manera permanente o continua. Con base en el dictamen médico que al efecto se formule, la ayuda asistencial consistirá en el aumento hasta del veinte por ciento de la pensión de invalidez o viudez que esté disfrutando el pensionado.
+
+Igual derecho que las viudas o viudos pensionados, corresponderá a quienes hayan suscrito una unión civil y que le sobrevivan.
+
+*Párrafo adicionado DOF 20-01-2023*
 
 ##### Artículo 140 Bis.
 
@@ -1878,9 +1930,9 @@ El asegurado que elija la opción prevista en la fracción II o ambas podrá, en
 
 ##### Artículo 165.
 
-El asegurado tiene derecho a retirar, como ayuda para gastos de matrimonio, una cantidad equivalente a treinta Unidades de Medida y Actualización, proveniente de la cuota social que aporte el Estado en los términos de la fracción IV del artículo 168 de esta Ley para los trabajadores que reciban ésta, y con las aportaciones patronales a la Subcuenta de Retiro, Cesantía en Edad Avanzada y Vejez para los trabajadores que no reciban cuota social en sus cuentas individuales, conforme a los siguientes requisitos:
+La o el asegurado tiene derecho a retirar, como ayuda para gastos de matrimonio o unión civil, y proveniente de la cuota social aportada por el gobierno federal en su cuenta individual, una cantidad equivalente a treinta días de salario mínimo general, conforme a los siguientes requisitos:
 
-*Párrafo reformado DOF 26-05-2009, 16-12-2020*
+*Párrafo reformado DOF 26-05-2009, 16-12-2020, 20-01-2023*
 
 I. Que tenga acreditado un mínimo de ciento cincuenta semanas de cotización en el seguro de retiro, cesantía en edad avanzada y vejez, en la fecha de celebración del matrimonio;
 
@@ -1892,11 +1944,15 @@ III.- Que cualquiera de los cónyuges no haya sido registrado con anterioridad e
 
 *Fracción reformada DOF 11-08-2006*
 
-Este derecho se ejercerá por una sola vez y el asegurado no tendrá derecho por posteriores matrimonios.
+Este derecho se ejercerá por una sola vez y el asegurado o asegurada no tendrá derecho por posteriores matrimonios o uniones civiles.
+
+*Párrafo reformado DOF 20-01-2023*
 
 ##### Artículo 166.
 
-El asegurado que deje de pertenecer al régimen obligatorio conservará sus derechos a la ayuda para gastos de matrimonio, si lo contrae dentro de noventa días hábiles contados a partir de la fecha de su baja.
+El asegurado o asegurada que deje de pertenecer al régimen obligatorio conservará sus derechos a la ayuda para gastos de matrimonio o de unión civil, si los firma dentro de noventa días hábiles contados a partir de la fecha de su baja.
+
+*Párrafo reformado DOF 20-01-2023*
 
 El asegurado que suministre datos falsos en relación a su estado civil, pierde todo derecho a la ayuda para gastos de matrimonio.
 
@@ -2503,7 +2559,9 @@ a) Para los sujetos a que se refieren las fracciones I y III del artículo 13 de
 
 *Inciso reformado DOF 20-12-2001*
 
-b) Para los sujetos a que se refiere la fracción II del artículo 13 de esta Ley, las prestaciones en especie de los seguros de riesgos de trabajo y de enfermedades y maternidad y las correspondientes de los seguros de invalidez y vida, así como de retiro, cesantía en edad avanzada y vejez, en los términos de los capítulos respectivos;
+b) Se deroga.
+
+*Inciso derogado DOF 16-11-2022*
 
 c) Para los sujetos a que se refiere la fracción IV del artículo 13 de esta Ley, las prestaciones del seguro de riesgos de trabajo, las prestaciones en especie del seguro de enfermedades y maternidad y las correspondientes de los seguros de invalidez y vida, así como de retiro y vejez, en los términos de los capítulos respectivos;
 
@@ -2551,7 +2609,9 @@ I. Un salario mínimo del Distrito Federal vigente en el momento de la incorpora
 
 *Fracción reformada DOF 20-12-2001*
 
-II. Conforme al salario real integrado de acuerdo al artículo 27 de este ordenamiento, para los sujetos a que se refieren las fracciones II y V del artículo 13 de esta Ley.
+II. Conforme al salario real integrado de acuerdo con el artículo 27 de este ordenamiento, para las personas a que se refiere la fracción V del artículo 13 de esta Ley.
+
+*Fracción reformada DOF 16-11-2022*
 
 Las bases de las fracciones anteriores serán aplicables, para todos los seguros que comprenda el aseguramiento en cada caso, con la excepción del seguro de enfermedades y maternidad, respecto del cual se estará a lo dispuesto por el artículo 106 de esta Ley.
 
@@ -2563,7 +2623,9 @@ A las bases de cotización señaladas en el artículo anterior, se les aplicará
 
 La cuota así determinada se cubrirá de la manera siguiente:
 
-I. Para los sujetos a que se refieren las fracciones II y V del artículo 13, de acuerdo a lo establecido tratándose de los sujetos del artículo 12 de esta Ley, y
+I. Para las y los sujetos a que se refiere la fracción V del artículo 13, de acuerdo con lo establecido tratándose de las personas del artículo 12 de esta Ley, y
+
+*Fracción reformada DOF 16-11-2022*
 
 II. Para los sujetos a que se refieren las fracciones I, III y IV del artículo 13 de esta Ley, les corresponderá cubrir íntegramente la cuota obrero-patronal, contribuyendo el Estado conforme le corresponda a cada ramo de seguro, de acuerdo a lo dispuesto en esta Ley, incluyendo la cuota social.
 
@@ -2591,7 +2653,9 @@ a) Declaración expresa firmada por el sujeto o grupo de asegurados, y
 
 b) No pagar la cuota;
 
-II. Para los sujetos a que se refiere la fracción II del artículo 13 de esta Ley, cuando se termine la relación laboral que le dio origen y se comunique esta circunstancia al Instituto.
+II. Se deroga.
+
+*Fracción derogada DOF 16-11-2022*
 
 ##### Artículo 232.
 
@@ -2674,6 +2738,86 @@ Los indígenas, campesinos temporaleros de zonas de alta marginalidad y todas aq
 ##### Artículo 239.
 
 El acceso a la seguridad social de los sujetos a que se refiere el presente capítulo, podrá ser apoyado por el tercer aportante establecido en el artículo 230 de esta Ley. En cualquier caso éstos podrán acceder al seguro de salud para la familia regulado por este ordenamiento.
+
+### CAPITULO XI · DE LAS PERSONAS TRABAJADORAS DEL HOGAR
+
+*Capítulo adicionado DOF 16-11-2022*
+
+##### Artículo 239-A.
+
+Persona trabajadora del hogar es aquella que, de manera remunerada, realice actividades de cuidados, aseo, asistencia o cualquier otra actividad inherente al hogar en el marco de una relación laboral que no aporte para la persona empleadora beneficio económico directo, en cualquiera de las siguientes modalidades:
+
+I. Quien trabaje para una persona empleadora y resida en el domicilio donde realice sus actividades;
+
+II. Quien trabaje para una sola persona empleadora y que no resida en el domicilio donde realice sus actividades, y
+
+III. Quien trabaje para diferentes personas empleadoras y que no resida en el domicilio de ninguna de ellas.
+
+*Artículo adicionado DOF 16-11-2022*
+
+##### Artículo 239-B.
+
+No se considera persona trabajadora del hogar:
+
+I. Quien realice trabajo del hogar únicamente de forma ocasional o esporádica, y
+
+II. Quien preste servicios de aseo, asistencia, atención de clientes y otros semejantes, en hoteles, casas de asistencia, restaurantes, fondas, bares, hospitales, sanatorios, colegios, internados y otros establecimientos análogos.
+
+*Artículo adicionado DOF 16-11-2022*
+
+##### Artículo 239-C.
+
+La persona empleadora de la persona trabajadora del hogar tendrá las obligaciones inherentes que establezcan la presente Ley y sus reglamentos; adicionalmente, deberá cumplir lo siguiente:
+
+I. Deberá registrar e inscribir a la persona trabajadora del hogar a la fecha de inicio de la relación laboral, para salvaguardar sus derechos, por los días que labore durante el mes calendario, así como presentar los documentos y datos que el Instituto solicite para tal efecto;
+
+II. Con base en la información proporcionada por la persona empleadora de la persona trabajadora del hogar, el Instituto calculará la propuesta de cédula de determinación de las cuotas obrero patronales correspondientes, distinguiendo la cuota obrera de la patronal. La persona empleadora no determinará las cuotas obrero patronales. La persona empleadora deberá retener la cuota obrera que corresponde a la persona trabajadora del hogar por su aseguramiento y enterarla junto con la cuota patronal a su cargo;
+
+III. La persona empleadora de la persona trabajadora del hogar está obligada a pagar los importes determinados de las cuotas obrero patronales en los formatos impresos o usando el programa informático autorizado por el Instituto;
+
+IV. El pago de las cuotas obrero patronales correspondientes al mes de inicio de la relación laboral deberá efectuarse en términos de la periodicidad establecida en el artículo 39 de esta Ley;
+
+V. El aseguramiento y el entero de las cuotas obrero patronales correspondientes a los meses subsecuentes al mes de inicio de la relación laboral, se deberá hacer por anticipado, con la periodicidad por la que opte la persona empleadora, ya sea periodo mensual, bimestral, semestral o anual;
+
+VI. Tratándose del pago por anticipado, el aseguramiento iniciará en el mes inmediato posterior al del pago;
+
+VII. Tratándose del mes de inicio de la relación laboral, la cobertura se otorgará a partir del primer día de aseguramiento y hasta el último día del mes calendario que corresponda, siempre y cuando se entere al menos el monto de las cuotas obrero patronales equivalentes al valor del salario base de cotización mínimo integrado de la Ciudad de México por los días comprendidos en la cobertura. En caso contrario, la persona trabajadora del hogar quedará cubierta por los días que la o las personas empleadoras reportaron, y
+
+VIII. En caso de pago anticipado, el aseguramiento será por el mes completo, siempre y cuando se entere al menos el monto de las cuotas obrero patronales equivalentes al valor del salario base de cotización mínimo integrado mensual de la Ciudad de México. En caso contrario, la persona trabajadora del hogar quedará cubierta por los días que la o las personas empleadoras reportaron.
+
+Para las periodicidades bimestrales, semestrales y anuales, la persona empleadora deberá cubrir al menos el monto de las cuotas obrero patronales equivalentes al valor del salario base de cotización mínimo integrado mensual de la Ciudad de México, por cada uno de los meses que abarque el periodo de pago elegido.
+
+*Artículo adicionado DOF 16-11-2022*
+
+##### Artículo 239-D.
+
+El aseguramiento de las personas trabajadoras del hogar termina cuando concluya la relación laboral que le dio origen, por la falta del entero de las cuotas obrero patronales, al término de los periodos cubiertos por adelantado o por simulación de la relación laboral. Esta última con independencia de las sanciones que correspondan. La persona empleadora de las personas trabajadoras del hogar deberá presentar el aviso de baja en los medios que el Instituto disponga para tal efecto.
+
+*Artículo adicionado DOF 16-11-2022*
+
+##### Artículo 239-E.
+
+Tratándose de incapacidades médicas expedidas por el Instituto, la persona empleadora deberá continuar con el entero de las cuotas obrero patronales, como lo establece la fracción IV del artículo 31 de esta Ley, por el periodo de incapacidad establecido por el Instituto.
+
+*Artículo adicionado DOF 16-11-2022*
+
+##### Artículo 239-F.
+
+Tratándose de las personas que realicen actividades de cuidados, aseo, asistencia o cualquier otra actividad inherente al hogar, de manera ocasional o esporádica, podrán optar por asegurarse como personas trabajadoras independientes, en términos de la fracción I del artículo 13 de esta Ley.
+
+*Artículo adicionado DOF 16-11-2022*
+
+##### Artículo 239-G.
+
+El factor de integración del salario base de cotización deberá considerar los días de descanso y vacaciones a que tienen derecho las personas trabajadoras del hogar, en términos de las disposiciones establecidas en la Ley Federal del Trabajo. Para estos efectos, el Consejo Técnico, con base en dichas prestaciones, así como en lo establecido en el artículo 28 de esta Ley, definirá mediante reglas de carácter general el factor de integración, con el objetivo de vigilar y promover el equilibrio financiero de todos los ramos de aseguramiento comprendidos en esta Ley.
+
+*Artículo adicionado DOF 16-11-2022*
+
+##### Artículo 239-H.
+
+El Consejo Técnico podrá autorizar una periodicidad diferente para el aseguramiento y pago de las cuotas, así como expedir las reglas de carácter general que en su caso resulten aplicables para el aseguramiento de las y los sujetos a que se refiere el presente Capítulo de esta Ley.
+
+*Artículo adicionado DOF 16-11-2022*
 
 ## TITULO TERCERO · DEL REGIMEN VOLUNTARIO
 
@@ -5187,3 +5331,45 @@ La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dáv
 Ciudad de México, a 26 de abril de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Seguro Social, en materia de personas trabajadoras del hogar.
+
+*Publicado en el Diario Oficial de la Federación el 16 de noviembre de 2022*
+
+**Artículo Único.** Se reforman la fracción IV del artículo 5 A; la fracción II del artículo 227 y la fracción I del artículo 228; se adicionan un Capítulo XI al Título Segundo y los artículos 239-A; 239-B; 239-C; 239-D; 239-E; 239-F; 239-G y 239-H; y se derogan el inciso b) de la fracción II del artículo 222, y la fracción II del artículo 231 de la Ley del Seguro Social, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Las reformas y adiciones a la Ley del Seguro Social publicadas en el Diario Oficial de la Federación el 2 de julio de 2019, iniciarán su vigencia al día siguiente de la publicación del presente Decreto.
+
+**Tercero.** El Instituto Mexicano del Seguro Social deberá realizar las modificaciones para la debida operación del contenido de la presente reforma, para lo cual contará con un plazo de 180 días naturales, contados a partir de la entrada en vigor del presente Decreto.
+
+**Cuarto.** Se derogan las disposiciones legales, administrativas y reglamentarias que se opongan a las contenidas en el presente Decreto.
+
+Ciudad de México, a 27 de octubre de 2022.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Santiago Creel Miranda, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. María Macarena Chávez Flores, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de noviembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley del Seguro Social, y de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 20 de enero de 2023*
+
+**Artículo Primero.** Se reforman los artículos 5 A, fracción XII; 64, párrafo tercero, fracción II; 65; 66, párrafos primero, tercero y cuarto; 69; 84, fracciones I, II, III y IV; 127, párrafo primero, fracción IV y párrafos segundo y tercero, 130; 137; 138, párrafo primero, fracciones I, III y IV; 165, párrafos primero y segundo; 166, párrafo primero; y se adicionan los artículos 5 A, con las fracciones XX y XXI; y 140, con un párrafo segundo, de la Ley del Seguro Social, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor seis meses después de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Instituto Mexicano del Seguro Social y el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, adecuarán las disposiciones reglamentarias, normativas, administrativas y demás disposiciones de su régimen interno que correspondan, conforme al presente Decreto, dentro de los 180 días naturales siguientes a su entrada en vigor.
+
+**Tercero.** Se autoriza al Instituto Mexicano del Seguro Social y al Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, a solicitar los recursos financieros necesarios que garanticen el cumplimiento del presente Decreto.
+
+Ciudad de México, a 6 de diciembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de enero de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
