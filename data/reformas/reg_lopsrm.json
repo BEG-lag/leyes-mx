@@ -1,0 +1,35 @@
+{
+  "slug": "reg_lopsrm",
+  "title": "Reglamento de la Ley de Obras Públicas y Servicios Relacionados con las Mismas",
+  "abbreviation": "RLOPSRM",
+  "published_dof": "2010-07-28",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2010-07-28",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LOPSRM_orig_28jul10.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se adicionan diversas disposiciones del Reglamento de la Ley de Obras Públicas y Servicios Relacionados con las Mismas.",
+      "dof_date": "2022-06-02",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LOPSRM_ref01_02jun22.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley de Obras Públicas y Servicios Relacionados con las Mismas.",
+      "dof_date": "2022-09-27",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LOPSRM_ref02_27sep22.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman diversas disposiciones del Reglamento de la Ley de Obras Públicas y Servicios Relacionados con las Mismas.",
+      "dof_date": "2023-02-24",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LOPSRM_ref03_24feb23.doc"
+    }
+  ]
+}
