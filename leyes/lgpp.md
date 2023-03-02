@@ -3,12 +3,11 @@ title: Ley General de Partidos Políticos
 abbreviation: LGPP
 slug: lgpp
 published_dof: 2014-05-23
-last_reform_dof: 2022-02-27
+last_reform_dof: 2023-03-02
 articles: 97
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPP.doc
-archived: https://web.archive.org/web/20220404202132/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPP.doc
-source_sha256: 8de821454d00f6f0af055201a7ba4a3caa6b7988a3170dee35658fa95505a880
-retrieved: 2022-04-04
+source_sha256: fd46beface8b21bc6fbbe4d7da6f1de3ba4ea742029591b977295cfc8ad44d0e
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpp.htm
 history_since: 2014-05-23
 ---
@@ -17,9 +16,11 @@ history_since: 2014-05-23
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 23 de mayo de 2014
 
+Última reforma publicada DOF 02-03-2023
+
 TEXTO VIGENTE
 
-Última reforma publicada 27-02-2022
+Sentencia de la SCJN con declaratoria de invalidez del Decreto de reforma DOF 02-03-2023, publicada en el Diario Oficial de la Federación el 24 de noviembre de 2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -101,6 +102,12 @@ En caso de incumplimiento a esta disposición serán acreedores a las sanciones 
 
 5\. En ningún caso se admitirán criterios que tengan como resultado que alguno de los géneros le sean asignados exclusivamente aquellos distritos en los que el partido haya obtenido los porcentajes de votación más bajos en el proceso electoral anterior.
 
+[6. Suprimido]
+
+*Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 #### Artículo 4.
 
 1\. Para los efectos de esta Ley, se entiende por:
@@ -129,9 +136,11 @@ i) Organismos Públicos Locales: Los organismos públicos electorales de las ent
 
 *Inciso recorrido DOF 13-04-2020*
 
-j) Unidad Técnica: La Unidad Técnica de Fiscalización del Instituto Nacional Electoral;
+j) [Unidad Técnica: La Unidad Técnica de Fiscalización del Instituto Nacional Electoral;]
 
-*Inciso recorrido DOF 13-04-2020*
+*Inciso recorrido DOF 13-04-2020. Reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 k) Partidos Políticos: Los partidos políticos nacionales y locales, y
 
@@ -145,7 +154,17 @@ l) Tribunal: El Tribunal Electoral del Poder Judicial de la Federación.
 
 1\. La aplicación de esta Ley corresponde, en los términos que establece la Constitución, al Instituto y al Tribunal, así como a los Organismos Públicos Locales y a las autoridades jurisdiccionales locales.
 
-2\. La interpretación sobre la resolución de conflictos de asuntos internos de los partidos políticos deberá tomar en cuenta el carácter de entidad de interés público de éstos como organización de ciudadanos, así como su libertad de decisión interna, el derecho a la auto organización de los mismos y el ejercicio de los derechos de sus afiliados o militantes.
+2\. [La interpretación sobre la resolución de conflictos de asuntos internos de los partidos políticos deberá tomar en cuenta el carácter de entidad de interés público de éstos como organización de ciudadanos, así como su libertad de decisión interna, el derecho a la auto organización de los mismos y el ejercicio de los derechos de sus afiliados o militantes.]
+
+*Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[3. Suprimido]
+
+*Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### Artículo 6.
 
@@ -163,15 +182,27 @@ b) El reconocimiento de los derechos y el acceso a las prerrogativas de los part
 
 c) La organización de la elección de los dirigentes de los partidos políticos, cuando éstos lo soliciten, con cargo a sus prerrogativas, en los términos que establezca esta Ley;
 
-d) La fiscalización de ingresos y egresos de los partidos políticos, sus coaliciones, las agrupaciones políticas nacionales y de los candidatos a cargos de elección popular federal y local, y
+d) [La fiscalización de ingresos y egresos de los partidos políticos, sus coaliciones, las agrupaciones políticas nacionales y de los candidatos a cargos de elección popular federal y local, y]
+
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 e) Las demás que establezca la Constitución y esta Ley.
 
 #### Artículo 8.
 
-1\. El Instituto contará con los recursos presupuestarios, técnicos, humanos y materiales que requiera para el ejercicio directo de sus facultades y atribuciones en materia de fiscalización.
+1\. [El Instituto contará con los recursos presupuestarios, técnicos, humanos y materiales que requiera para el ejercicio directo de sus facultades y atribuciones en materia de fiscalización.]
 
-2\. El Instituto podrá, excepcionalmente y con la aprobación de una mayoría de cuando menos ocho votos de los integrantes del Consejo General, delegar en los Organismos Públicos Locales la fiscalización de los ingresos y egresos de los partidos políticos locales, sus coaliciones y de los candidatos a cargos de elección popular en las entidades federativas.
+*Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+2\. [El Instituto podrá, excepcionalmente y con la aprobación de una mayoría de cuando menos ocho votos de los integrantes del Consejo General, delegar en los Organismos Públicos Locales la fiscalización de los ingresos y egresos de los partidos políticos locales, sus coaliciones y de los candidatos a cargos de elección popular en las entidades federativas.]
+
+*Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. La Secretaría Ejecutiva del Instituto someterá al Consejo General los acuerdos de resolución en los que se deberá fundar y motivar el uso de esta facultad.
 
@@ -199,21 +230,41 @@ a) Reconocer los derechos y el acceso a las prerrogativas de los partidos polít
 
 b) Registrar los partidos políticos locales;
 
-c) Verificar que la Legislatura de la entidad federativa se integre con diputados electos, según los principios de mayoría relativa y de representación proporcional, en los términos que señalen sus leyes. En ningún caso, un partido político podrá contar con un número de diputados por ambos principios que representen un porcentaje del total de la Legislatura que exceda en ocho puntos su porcentaje de votación emitida. Esta norma no se aplicará al partido político que por sus triunfos en distritos uninominales obtenga un porcentaje de curules del total de la Legislatura, superior a la suma del porcentaje de su votación emitida más el ocho por ciento. Para reconocer y garantizar la representación y pluralidad de las fuerzas políticas que contiendan en la entidad federativa, la asignación de diputados locales y diputados a la Asamblea Legislativa del Distrito Federal de representación proporcional, se realizará conforme a lo siguiente:
+c) [Verificar que la Legislatura de la entidad federativa se integre con diputados electos, según los principios de mayoría relativa y de representación proporcional, en los términos que señalen sus leyes. En ningún caso, un partido político podrá contar con un número de diputados por ambos principios que representen un porcentaje del total de la Legislatura que exceda en ocho puntos su porcentaje de votación emitida. Esta norma no se aplicará al partido político que por sus triunfos en distritos uninominales obtenga un porcentaje de curules del total de la Legislatura, superior a la suma del porcentaje de su votación emitida más el ocho por ciento. Para reconocer y garantizar la representación y pluralidad de las fuerzas políticas que contiendan en la entidad federativa, la asignación de diputados locales y diputados a la Asamblea Legislativa del Distrito Federal de representación proporcional, se realizará conforme a lo siguiente:]
 
-I. [Al partido político que obtenga en las respectivas elecciones el tres por ciento de la votación válida emitida, se le asignará una curul por el principio de representación proporcional, independientemente de los triunfos de mayoría que hubiese obtenido;]
+*Párrafo reformado DOF 02-03-2023*
 
-*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015*
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-II. [Realizada la distribución anterior, se procederá a asignar el resto de las diputaciones de representación proporcional conforme a la fórmula establecida en las leyes locales, y]
-
-*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015*
-
-III. En la integración de la Legislatura, el porcentaje de representación de un partido político no podrá ser menor al porcentaje de votación que hubiere recibido menos ocho puntos porcentuales. En todo caso, la fórmula establecerá las reglas para la deducción del número de diputados de representación proporcional que sean necesarios para asignar diputados a los partidos políticos que se encuentren en ese supuesto, de mayor o menor subrepresentación. [Esta fórmula se aplicará una vez que le sea asignado un diputado por la vía de representación proporcional a los partidos políticos que hayan obtenido el porcentaje de votación mínima para conservar el registro de conformidad a la normatividad electoral.]
+I. [(Al partido político que obtenga en las respectivas elecciones el tres por ciento de la votación válida emitida, se le asignará una curul por el principio de representación proporcional, independientemente de los triunfos de mayoría que hubiese obtenido;)]
 
 *Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015*
 
-(En la porción normativa que indica “Esta fórmula se aplicará una vez que le sea asignado un diputado por la vía de representación proporcional a los partidos políticos que hayan obtenido el porcentaje de votación mínima para conservar el registro de conformidad a la normatividad electoral.”)
+*Fracción derogada DOF 02-03-2023*
+
+Derogación de la fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+II. [(Realizada la distribución anterior, se procederá a asignar el resto de las diputaciones de representación proporcional conforme a la fórmula establecida en las leyes locales, y)]
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015*
+
+*Fracción derogada DOF 02-03-2023*
+
+Derogación de la fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+III. [En la integración de la Legislatura, el porcentaje de representación de un partido político no podrá ser menor al porcentaje de votación que hubiere recibido menos ocho puntos porcentuales. En todo caso, la fórmula establecerá las reglas para la deducción del número de diputados de representación proporcional que sean necesarios para asignar diputados a los partidos políticos que se encuentren en ese supuesto, de mayor o menor subrepresentación. (Esta fórmula se aplicará una vez que le sea asignado un diputado por la vía de representación proporcional a los partidos políticos que hayan obtenido el porcentaje de votación mínima para conservar el registro de conformidad a la normatividad electoral.)]
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015 (En la porción normativa “Esta fórmula se aplicará una vez que le sea asignado un diputado por la vía de representación proporcional a los partidos políticos que hayan obtenido el porcentaje de votación mínima para conservar el registro de conformidad a la normatividad electoral.”)*
+
+*Fracción reformada DOF 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[IV. Suprimida]
+
+*Fracción adicionada DOF 02-03-2023*
+
+*Fracción declarada inválida y suprimida conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 d) Las demás que establezca la Constitución y esta Ley.
 
@@ -231,17 +282,25 @@ a) Presentar una declaración de principios y, en congruencia con éstos, su pro
 
 b) Tratándose de partidos políticos nacionales, contar con tres mil militantes en por lo menos veinte entidades federativas, o bien tener trescientos militantes, en por lo menos doscientos distritos electorales uninominales, los cuales deberán contar con credencial para votar en dicha entidad o distrito, según sea el caso; bajo ninguna circunstancia, el número total de sus militantes en el país podrá ser inferior al 0.26 por ciento del padrón electoral federal que haya sido utilizado en la elección federal ordinaria inmediata anterior a la presentación de la solicitud de que se trate, y
 
-c) Tratándose de partidos políticos locales, contar con militantes en cuando menos dos terceras partes de los municipios de la entidad o de las demarcaciones territoriales del Distrito Federal; los cuales deberán contar con credencial para votar en dichos municipios o demarcaciones; bajo ninguna circunstancia, el número total de sus militantes en la entidad podrá ser inferior al 0.26 por ciento del padrón electoral que haya sido utilizado en la elección local ordinaria inmediata anterior a la presentación de la solicitud de que se trate.
+c) [Tratándose de partidos políticos locales, contar con militantes en cuando menos dos terceras partes de los municipios de la entidad o de las demarcaciones territoriales del Distrito Federal; los cuales deberán contar con credencial para votar en dichos municipios o demarcaciones; bajo ninguna circunstancia, el número total de sus militantes en la entidad podrá ser inferior al 0.26 por ciento del padrón electoral que haya sido utilizado en la elección local ordinaria inmediata anterior a la presentación de la solicitud de que se trate.]
+
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### Artículo 11.
 
-1\. La organización de ciudadanos que pretenda constituirse en partido político para obtener su registro ante el Instituto deberá, tratándose de partidos políticos nacionales, o ante el Organismo Público Local que corresponda, en el caso de partidos políticos locales informar tal propósito a la autoridad que corresponda en el mes de enero del año siguiente al de la elección de Presidente de los Estados Unidos Mexicanos, en el caso de registro nacional, o de Gobernador o Jefe de Gobierno del Distrito Federal, tratándose de registro local.
+1\. [La organización de ciudadanos que pretenda constituirse en partido político para obtener su registro ante el Instituto deberá, tratándose de partidos políticos nacionales, o ante el Organismo Público Local que corresponda, en el caso de partidos políticos locales informar tal propósito a la autoridad que corresponda en el mes de enero del año siguiente al de la elección de Presidente de los Estados Unidos Mexicanos, en el caso de registro nacional, o de Gobernador o Jefe de Gobierno del Distrito Federal, tratándose de registro local.]
+
+*Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. A partir del momento del aviso a que se refiere el párrafo anterior, hasta la resolución sobre la procedencia del registro, la organización informará mensualmente al Instituto sobre el origen y destino de sus recursos, dentro de los primeros diez días de cada mes.
 
 #### Artículo 12.
 
-1\. Para la constitución de un partido político nacional se deberá acreditar lo siguiente:
+[1. Para la constitución de un partido político nacional se deberá acreditar lo siguiente:
 
 a) La celebración de asambleas, por lo menos en veinte entidades federativas o en doscientos distritos electorales, en presencia de un funcionario del Instituto, quien certificará:
 
@@ -261,13 +320,21 @@ III. Que se comprobó la identidad y residencia de los delegados a la asamblea n
 
 IV. Que los delegados aprobaron la declaración de principios, programa de acción y estatutos, y
 
-V. Que se presentaron las listas de afiliados con los demás ciudadanos con que cuenta la organización en el país, con el objeto de satisfacer el requisito del porcentaje mínimo exigido por esta Ley. Estas listas contendrán los datos requeridos en la fracción II del inciso anterior.
+V. Que se presentaron las listas de afiliados con los demás ciudadanos con que cuenta la organización en el país, con el objeto de satisfacer el requisito del porcentaje mínimo exigido por esta Ley. Estas listas contendrán los datos requeridos en la fracción II del inciso anterior.]
+
+*Artículo publicado íntegro sin cambios DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### Artículo 13.
 
 1\. Para el caso de las organizaciones de ciudadanos que pretendan constituirse en partido político local, se deberá acreditar:
 
-a) La celebración, por lo menos en dos terceras partes de los distritos electorales locales, o bien, de los municipios o demarcaciones territoriales del Distrito Federal, según sea el caso, de una asamblea en presencia de un funcionario del Organismo Público Local competente, quien certificará:
+a) [La celebración, por lo menos en dos terceras partes de los distritos electorales locales, o bien, de los municipios o demarcaciones territoriales del Distrito Federal, según sea el caso, de una asamblea en presencia de un funcionario del Organismo Público Local competente, quien certificará:]
+
+*Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 I. El número de afiliados que concurrieron y participaron en las asambleas, que en ningún caso podrá ser menor del 0.26% del padrón electoral del distrito, Municipio o demarcación, según sea el caso; que suscribieron el documento de manifestación formal de afiliación; que asistieron libremente; que conocieron y aprobaron la declaración de principios, el programa de acción y los estatutos; y que eligieron a los delegados propietarios y suplentes a la asamblea local constitutiva;
 
@@ -277,7 +344,11 @@ III. Que en la realización de las asambleas de que se trate no existió interve
 
 b) La celebración de una asamblea local constitutiva ante la presencia del funcionario designado por el Organismo Público Local competente, quien certificará:
 
-I. Que asistieron los delegados propietarios o suplentes, elegidos en las asambleas distritales, municipales o de las demarcaciones territoriales del Distrito Federal, según sea el caso;
+I. [Que asistieron los delegados propietarios o suplentes, elegidos en las asambleas distritales, municipales o de las demarcaciones territoriales del Distrito Federal, según sea el caso;]
+
+*Fracción reformada DOF 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 II. Que acreditaron, por medio de las actas correspondientes, que las asambleas se celebraron de conformidad con lo prescrito en el inciso anterior;
 
@@ -299,9 +370,17 @@ V. Que se presentaron las listas de afiliados con los demás ciudadanos con que 
 
 a) La declaración de principios, el programa de acción y los estatutos aprobados por sus afiliados;
 
-b) Las listas nominales de afiliados por entidades, distritos electorales, municipios o demarcaciones territoriales del Distrito Federal, según sea el caso, a que se refieren los artículos 12 y 13 de esta Ley. Esta información deberá presentarse en archivos en medio digital, y
+b) [Las listas nominales de afiliados por entidades, distritos electorales, municipios o demarcaciones territoriales del Distrito Federal, según sea el caso, a que se refieren los artículos 12 y 13 de esta Ley. Esta información deberá presentarse en archivos en medio digital, y]
 
-c) Las actas de las asambleas celebradas en las entidades federativas, distritos electorales, municipios o demarcaciones territoriales del Distrito Federal, según sea el caso, y la de su asamblea nacional o local constitutiva, correspondiente.
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+c) [Las actas de las asambleas celebradas en las entidades federativas, distritos electorales, municipios o demarcaciones territoriales del Distrito Federal, según sea el caso, y la de su asamblea nacional o local constitutiva, correspondiente.]
+
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### Artículo 16.
 
@@ -315,7 +394,11 @@ c) Las actas de las asambleas celebradas en las entidades federativas, distritos
 
 2\. El Organismo Público Local que corresponda, notificará al Instituto para que realice la verificación del número de afiliados y de la autenticidad de las afiliaciones al nuevo partido, conforme al cual se constatará que se cuenta con el número mínimo de afiliados, cerciorándose de que dichas afiliaciones cuenten con un año de antigüedad como máximo dentro del partido político de nueva creación.
 
-3\. El Instituto llevará un libro de registro de los partidos políticos locales que contendrá, al menos:
+3\. [El Instituto llevará un libro de registro de los partidos políticos locales que contendrá, al menos:]
+
+*Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Denominación del partido político;
 
@@ -337,6 +420,18 @@ g) Padrón de afiliados.
 
 2\. En el caso de que un ciudadano aparezca en más de un padrón de afiliados de partidos políticos, el Instituto o el Organismo Público Local competente, dará vista a los partidos políticos involucrados para que manifiesten lo que a su derecho convenga; de subsistir la doble afiliación, el Instituto requerirá al ciudadano para que se manifieste al respecto y, en caso de que no se manifieste, subsistirá la más reciente.
 
+[3. Suprimido]
+
+*Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[4. Suprimido]
+
+*Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 #### Artículo 19.
 
 1\. El Instituto o el Organismo Público Local que corresponda, elaborará el proyecto de dictamen y dentro del plazo de sesenta días contados a partir de que tenga conocimiento de la presentación de la solicitud de registro, resolverá lo conducente.
@@ -357,7 +452,11 @@ g) Padrón de afiliados.
 
 1\. Las agrupaciones políticas nacionales sólo podrán participar en procesos electorales federales mediante acuerdos de participación con un partido político o coalición. Las candidaturas surgidas de los acuerdos de participación serán registradas por un partido político y serán votadas con la denominación, emblema, color o colores de éste.
 
-2\. El acuerdo de participación a que se refiere el párrafo anterior deberá presentarse para su registro ante el Presidente del Consejo General en los plazos previstos en el párrafo 1 del artículo 92, de esta Ley, según corresponda.
+2\. [El acuerdo de participación a que se refiere el párrafo anterior deberá presentarse para su registro ante el Presidente del Consejo General en los plazos previstos en el párrafo 1 del artículo 92, de esta Ley, según corresponda.]
+
+*Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. En la propaganda y campaña electoral, se podrá mencionar a la agrupación participante.
 
@@ -381,7 +480,11 @@ b) Contar con documentos básicos, así como una denominación distinta a cualqu
 
 6\. Las agrupaciones políticas con registro, gozarán del régimen fiscal previsto para los partidos políticos en esta Ley.
 
-7\. Las agrupaciones políticas con registro deberán presentar al Instituto un informe anual del ejercicio anterior sobre el origen y destino de los recursos que reciban por cualquier modalidad.
+7\. [Las agrupaciones políticas con registro deberán presentar al Instituto un informe anual del ejercicio anterior sobre el origen y destino de los recursos que reciban por cualquier modalidad.]
+
+*Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 8\. El informe a que se refiere el párrafo anterior deberá presentarse a más tardar dentro de los noventa días siguientes al último día de diciembre del año del ejercicio que se reporte.
 
@@ -411,29 +514,77 @@ a) Participar, conforme a lo dispuesto en la Constitución y las leyes aplicable
 
 b) Participar en las elecciones conforme a lo dispuesto en la Base I del artículo 41 de la Constitución, así como en esta Ley, la Ley General de Instituciones y Procedimientos Electorales y demás disposiciones en la materia;
 
-c) Gozar de facultades para regular su vida interna y determinar su organización interior y los procedimientos correspondientes;
+c) [Gozar de facultades para regular su vida interna y determinar su organización interior y los procedimientos correspondientes;]
+
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 d) Acceder a las prerrogativas y recibir el financiamiento público en los términos del artículo 41 de la Constitución, esta Ley y demás leyes federales o locales aplicables.
 
-En las entidades federativas donde exista financiamiento local para los partidos políticos nacionales que participen en las elecciones locales de la entidad, las leyes locales no podrán establecer limitaciones a dicho financiamiento, ni reducirlo por el financiamiento que reciban de sus dirigencias nacionales;
+[En las entidades federativas donde exista financiamiento local para los partidos políticos nacionales que participen en las elecciones locales de la entidad, las leyes locales no podrán establecer limitaciones a dicho financiamiento, ni reducirlo por el financiamiento que reciban de sus dirigencias nacionales;]
 
-Los partidos políticos podrán renunciar parcialmente y, en su caso reintegrar, en cualquier tiempo, su financiamiento para actividades ordinarias permanentes, siempre que no se vea afectado el cumplimiento de dichas actividades y prevalezcan en su financiamiento los recursos públicos sobre los de origen privado, en el caso de catástrofes sufridas en territorio nacional por cualquier desastre o fenómeno contemplado en la Ley General de Protección Civil o cualquier otro que ponga a la sociedad en grave peligro. El reintegro de recursos correspondientes a financiamiento para actividades ordinarias permanentes de los partidos políticos también será aplicable tratándose de remanentes del ejercicio respecto de este tipo de financiamiento.
+*Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[Párrafo tercero. Suprimido]
+
+*Párrafo adicionado DOF 02-03-2023*
+
+*Párrafo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[Los partidos políticos podrán renunciar parcialmente y, en su caso reintegrar, en cualquier tiempo, su financiamiento para actividades ordinarias permanentes, siempre que no se vea afectado el cumplimiento de dichas actividades y prevalezcan en su financiamiento los recursos públicos sobre los de origen privado, en el caso de catástrofes sufridas en territorio nacional por cualquier desastre o fenómeno contemplado en la Ley General de Protección Civil o cualquier otro que ponga a la sociedad en grave peligro. (El reintegro de recursos correspondientes a financiamiento para actividades ordinarias permanentes de los partidos políticos también será aplicable tratándose de remanentes del ejercicio respecto de este tipo de financiamiento.)]
 
 *Párrafo adicionado DOF 27-02-2022*
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 11-10-2022 y publicada DOF 26-06-2023 (En la porción normativa “El reintegro de recursos correspondientes a financiamiento para actividades ordinarias permanentes de los partidos políticos también será aplicable tratándose de remanentes del ejercicio respecto de este tipo de financiamiento”)*
+
+*Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 Los recursos a que se refiere el párrafo anterior deberán reintegrarse a la Tesorería de la Federación por acuerdo del Consejo General de la autoridad electoral, cuando no hayan sido entregados a los partidos políticos y a solicitud del Comité Ejecutivo Nacional o instancia equivalente que ostente la representación legal del partido.
 
 *Párrafo adicionado DOF 27-02-2022*
 
-En el caso de recursos que ya se hubieran entregado a los partidos políticos o de remanente del ejercicio, por concepto de financiamiento para actividades ordinarias permanentes, el Comité Ejecutivo Nacional o instancia equivalente que ostente la representación legal del partido tramitará su reintegro ante la Tesorería de la Federación e informará al Consejo General de la autoridad electoral la decisión correspondiente. El reintegro de los remanentes del ejercicio se podrá realizar hasta en tanto no sea presentado a la Unidad Técnica, el informe anual previsto en el artículo 78, numeral 1, inciso b), de la presente Ley.
+[En el caso de recursos que ya se hubieran entregado a los partidos políticos (o de remanente del ejercicio), por concepto de financiamiento para actividades ordinarias permanentes, el Comité Ejecutivo Nacional o instancia equivalente que ostente la representación legal del partido tramitará su reintegro ante la Tesorería de la Federación e informará al Consejo General de la autoridad electoral la decisión correspondiente. (El reintegro de los remanentes del ejercicio se podrá realizar hasta en tanto no sea presentado a la Unidad Técnica, el informe anual previsto en el artículo 78, numeral 1, inciso b), de la presente Ley.)]
 
 *Párrafo adicionado DOF 27-02-2022*
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 11-10-2022 y publicada DOF 26-06-2023 (En las porciones normativas “o de remanente del ejercicio” y “El reintegro de los remanentes del ejercicio se podrá realizar hasta en tanto no sea presentado a la Unidad Técnica, el informe anual previsto en el artículo 78, numeral 1, inciso b), de la presente Ley”)*
+
+*Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[Párrafo séptimo. Suprimido]
+
+*Párrafo adicionado DOF 02-03-2023*
+
+*Párrafo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[Párrafo octavo. Suprimido]
+
+*Párrafo adicionado DOF 02-03-2023*
+
+*Párrafo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[Párrafo noveno. Suprimido]
+
+*Párrafo adicionado DOF 02-03-2023*
+
+*Párrafo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 e) Organizar procesos internos para seleccionar y postular candidaturas en las elecciones garantizando la participación de mujeres y hombres en igualdad de condiciones, en los términos de esta Ley y las leyes federales o locales aplicables;
 
 *Inciso reformado DOF 13-04-2020*
 
-f) Formar coaliciones, frentes y fusiones, las que en todo caso deberán ser aprobadas por el órgano de dirección nacional que establezca el Estatuto de cada uno de los partidos, en los términos de esta Ley y las leyes federales o locales aplicables;
+f) [Formar coaliciones, frentes y fusiones, las que en todo caso deberán ser aprobadas por el órgano de dirección nacional que establezca el Estatuto de cada uno de los partidos, en los términos de esta Ley y las leyes federales o locales aplicables;]
+
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 g) Ser propietarios, poseedores o administradores sólo de los bienes inmuebles que sean indispensables para el cumplimiento directo e inmediato de sus fines;
 
@@ -471,7 +622,11 @@ b) Abstenerse de recurrir a la violencia y a cualquier acto que tenga por objeto
 
 c) Mantener el mínimo de militantes requeridos en las leyes respectivas para su constitución y registro;
 
-d) Ostentar la denominación, emblema y color o colores que tengan registrados, los cuales no podrán ser iguales o semejantes a los utilizados por partidos políticos ya existentes;
+d) [Ostentar la denominación, emblema y color o colores que tengan registrados, los cuales no podrán ser iguales o semejantes a los utilizados por partidos políticos ya existentes;]
+
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 e) Cumplir sus normas de afiliación y observar los procedimientos que señalen sus estatutos para la postulación de candidaturas;
 
@@ -481,15 +636,27 @@ f) Mantener en funcionamiento efectivo a sus órganos estatutarios;
 
 g) Contar con domicilio social para sus órganos internos;
 
-h) Editar por lo menos una publicación trimestral de divulgación, y otra semestral de carácter teórico;
+h) [Editar por lo menos una publicación trimestral de divulgación, y otra semestral de carácter teórico;]
+
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 i) Rechazar toda clase de apoyo económico, político o propagandístico proveniente de extranjeros o de ministros de culto de cualquier religión, así como de las asociaciones y organizaciones religiosas e iglesias y de cualquiera de las personas a las que las leyes prohíban financiar a los partidos políticos;
 
 j) Publicar y difundir en las demarcaciones electorales en que participen, así como en los tiempos que les corresponden en las estaciones de radio y en los canales de televisión, la plataforma electoral que sostendrán en la elección de que se trate;
 
-k) Permitir la práctica de auditorías y verificaciones por los órganos del Instituto facultados para ello, o de los Organismos Públicos Locales cuando se deleguen en éstos las facultades de fiscalización previstas en el artículo 41 de la Constitución para el Instituto, así como entregar la documentación que dichos órganos les requieran respecto a sus ingresos y egresos;
+k) [Permitir la práctica de auditorías y verificaciones por los órganos del Instituto facultados para ello, o de los Organismos Públicos Locales cuando se deleguen en éstos las facultades de fiscalización previstas en el artículo 41 de la Constitución para el Instituto, así como entregar la documentación que dichos órganos les requieran respecto a sus ingresos y egresos;]
 
-l) Comunicar al Instituto o a los Organismos Públicos Locales, según corresponda, cualquier modificación a sus documentos básicos, dentro de los diez días siguientes a la fecha en que se tome el acuerdo correspondiente por el partido político. Las modificaciones no surtirán efectos hasta que el Consejo General del Instituto declare la procedencia constitucional y legal de las mismas. La resolución deberá dictarse en un plazo que no exceda de 30 días naturales contados a partir de la presentación de la documentación correspondiente, así como los cambios de los integrantes de sus órganos directivos y de su domicilio social, en términos de las disposiciones aplicables;
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+l) [Comunicar al Instituto o a los Organismos Públicos Locales, según corresponda, cualquier modificación a sus documentos básicos, dentro de los diez días siguientes a la fecha en que se tome el acuerdo correspondiente por el partido político. Las modificaciones no surtirán efectos hasta que el Consejo General del Instituto declare la procedencia constitucional y legal de las mismas. La resolución deberá dictarse en un plazo que no exceda de 30 días naturales contados a partir de la presentación de la documentación correspondiente, así como los cambios de los integrantes de sus órganos directivos y de su domicilio social, en términos de las disposiciones aplicables;]
+
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 m) Actuar y conducirse sin ligas de dependencia o subordinación con partidos políticos, personas físicas o morales extranjeras, organismos o entidades internacionales y de ministros de culto de cualquier religión;
 
@@ -535,6 +702,24 @@ No constituirá una falta al inciso n) del presente numeral la renuncia o reinte
 
 *Párrafo adicionado DOF 27-02-2022*
 
+[2. Suprimido]
+
+*Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[3. Suprimido]
+
+*Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[4. Suprimido]
+
+*Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 #### Artículo 26.
 
 1\. Son prerrogativas de los partidos políticos:
@@ -545,7 +730,11 @@ b) Participar, en los términos de esta Ley, del financiamiento público corresp
 
 c) Gozar del régimen fiscal que se establece en esta Ley y en las leyes de la materia, y
 
-d) Usar las franquicias postales y telegráficas que sean necesarias para el cumplimiento de sus funciones.
+d) [Usar las franquicias postales y telegráficas que sean necesarias para el cumplimiento de sus funciones.]
+
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ### CAPÍTULO IV · De las Obligaciones de los Partidos Políticos en Materia de Transparencia
 
@@ -585,7 +774,11 @@ c) Los reglamentos, acuerdos y demás disposiciones de carácter general, aproba
 
 d) El padrón de sus militantes, conteniendo exclusivamente el apellido paterno, materno, nombre o nombres, fecha de afiliación y entidad de residencia;
 
-e) El directorio de sus órganos nacionales, estatales, municipales, del Distrito Federal y, en su caso, regionales, delegacionales y distritales;
+e) [El directorio de sus órganos nacionales, estatales, municipales, del Distrito Federal y, en su caso, regionales, delegacionales y distritales;]
+
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 f) Las remuneraciones ordinarias y extraordinarias que perciben los integrantes de los órganos a que se refiere el inciso anterior, así como de cualquier persona que reciba ingresos por parte del partido político, independientemente de la función o cargo que desempeñe dentro o fuera de éste;
 
@@ -597,7 +790,11 @@ i) Los convenios de frente, coalición o fusión que celebren, o de participaci�
 
 j) Las convocatorias que emitan para la elección de sus dirigentes o la postulación de sus candidatos a cargos de elección popular;
 
-k) Los montos de financiamiento público otorgados en cualquier modalidad, a sus órganos nacionales, estatales, municipales y del Distrito Federal, durante los últimos cinco años y hasta el mes más reciente, así como los descuentos correspondientes a sanciones;
+k) [Los montos de financiamiento público otorgados en cualquier modalidad, a sus órganos nacionales, estatales, municipales y del Distrito Federal, durante los últimos cinco años y hasta el mes más reciente, así como los descuentos correspondientes a sanciones;]
+
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 l) Los informes que estén obligados a entregar en términos de lo dispuesto en la presente Ley, el estado de la situación patrimonial del partido político, el inventario de los bienes inmuebles de los que sean propietarios, tengan arrendados o estén en su posesión bajo cualquier figura jurídica, así como los anexos que formen parte integrante de los documentos anteriores, la relación de donantes y los montos aportados por cada uno;
 
@@ -641,7 +838,11 @@ t) La demás que señale esta Ley y las leyes aplicables en materia de transpare
 
 2\. Son asuntos internos de los partidos políticos:
 
-a) La elaboración y modificación de sus documentos básicos, las cuales en ningún caso se podrán hacer una vez iniciado el proceso electoral;
+a) [La elaboración y modificación de sus documentos básicos, las cuales en ningún caso se podrán hacer una vez iniciado el proceso electoral;]
+
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) La determinación de los requisitos y mecanismos para la libre y voluntaria afiliación de los ciudadanos a éstos;
 
@@ -649,9 +850,29 @@ c) La elección de los integrantes de sus órganos internos;
 
 d) Los procedimientos y requisitos para la selección de sus precandidatos y candidatos a cargos de elección popular;
 
-e) Los procesos deliberativos para la definición de sus estrategias políticas y electorales y, en general, para la toma de decisiones por sus órganos internos y de los organismos que agrupen a sus militantes, y
+e) [Los procesos deliberativos para la definición de sus estrategias políticas y electorales y, en general, para la toma de decisiones por sus órganos internos y de los organismos que agrupen a sus militantes, y]
 
-f) La emisión de los reglamentos internos y acuerdos de carácter general que se requieran para el cumplimiento de sus documentos básicos.
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+f) [La emisión de los reglamentos internos y acuerdos de carácter general que se requieran para el cumplimiento de sus documentos básicos.]
+
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[g) Suprimido]
+
+*Inciso adicionado DOF 02-03-2023*
+
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[h) Suprimido]
+
+*Inciso adicionado DOF 02-03-2023*
+
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ### CAPÍTULO II · De los Documentos Básicos de los Partidos Políticos
 
@@ -669,7 +890,11 @@ c) Los estatutos.
 
 1\. Para la declaratoria de procedencia constitucional y legal de los documentos básicos de los partidos políticos, el Consejo General atenderá el derecho de los partidos para dictar las normas y procedimientos de organización que les permitan funcionar de acuerdo con sus fines.
 
-2\. Los partidos políticos deberán comunicar al Instituto los reglamentos que emitan, en un plazo no mayor de diez días posteriores a su aprobación. El propio Instituto verificará el apego de dichos reglamentos a las normas legales y estatutarias y los registrará en el libro respectivo.
+2\. [Los partidos políticos deberán comunicar al Instituto los reglamentos que emitan, en un plazo no mayor de diez días posteriores a su aprobación. El propio Instituto verificará el apego de dichos reglamentos a las normas legales y estatutarias y los registrará en el libro respectivo.]
+
+*Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### Artículo 37.
 
@@ -747,25 +972,37 @@ h) Las normas y procedimientos democráticos para la postulación de candidatura
 
 *Inciso reformado y recorrido DOF 13-04-2020*
 
-i) La obligación de presentar una plataforma electoral, para cada elección en que participe, sustentada en su declaración de principios y programa de acción;
+[i)] La obligación de presentar una plataforma electoral, para cada elección en que participe, sustentada en su declaración de principios y programa de acción;
 
-*Inciso recorrido DOF 13-04-2020*
+*Inciso recorrido DOF 13-04-2020, 02-03-2023*
 
-j) La obligación de sus candidatas o candidatos de sostener y difundir la plataforma electoral durante la campaña electoral en que participen;
+*Recorrido del inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-*Inciso reformado y recorrido DOF 13-04-2020*
+[j)] La obligación de sus candidatas o candidatos de sostener y difundir la plataforma electoral durante la campaña electoral en que participen;
 
-k) Los tipos y las reglas de financiamiento privado a los que recurrirán los partidos políticos;
+*Inciso reformado y recorrido DOF 13-04-2020. Recorrido DOF 02-03-2023*
 
-*Inciso recorrido DOF 13-04-2020*
+*Recorrido del inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-l) Las normas, plazos y procedimientos de justicia intrapartidaria y los mecanismos alternativos de solución de controversias internas, con los cuales se garanticen los derechos de las y los militantes, así como la oportunidad y legalidad de las resoluciones, y
+[k)] Los tipos y las reglas de financiamiento privado a los que recurrirán los partidos políticos;
 
-*Inciso reformado y recorrido DOF 13-04-2020*
+*Inciso recorrido DOF 13-04-2020, 02-03-2023*
 
-m) Las sanciones aplicables a los miembros que infrinjan sus disposiciones internas, mediante un procedimiento disciplinario intrapartidario, con las garantías procesales mínimas que incluyan los derechos de audiencia y defensa, la descripción de las posibles infracciones a la normatividad interna o causales de expulsión y la obligación de motivar y fundar la resolución respectiva.
+*Recorrido del inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-*Inciso recorrido DOF 13-04-2020*
+[l)] Las normas, plazos y procedimientos de justicia intrapartidaria y los mecanismos alternativos de solución de controversias internas, con los cuales se garanticen los derechos de las y los militantes, así como la oportunidad y legalidad de las resoluciones, y
+
+*Inciso reformado y recorrido DOF 13-04-2020. Recorrido DOF 02-03-2023*
+
+*Recorrido del inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[m)] Las sanciones aplicables a los miembros que infrinjan sus disposiciones internas, mediante un procedimiento disciplinario intrapartidario, con las garantías procesales mínimas que incluyan los derechos de audiencia y defensa, la descripción de las posibles infracciones a la normatividad interna o causales de expulsión y la obligación de motivar y fundar la resolución respectiva.
+
+*Inciso recorrido DOF 13-04-2020, 02-03-2023*
+
+*Recorrido del inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+*Declaratoria de invalidez notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023: Suprimió del artículo, conforme al texto de la ley “que tenía al 2 de marzo de 2023”, el entonces inciso i) (antes adicionado DOF 02-03-2023)*
 
 ### CAPÍTULO III · De los Derechos y Obligaciones de los Militantes
 
@@ -815,9 +1052,13 @@ h) Formarse y capacitarse a través de los programas de formación del partido p
 
 #### Artículo 42.
 
-1\. El Instituto verificará que una misma persona no se encuentre afiliada en más de un partido político y establecerá mecanismos de consulta de los padrones respectivos.
+[1. El Instituto verificará que una misma persona no se encuentre afiliada en más de un partido político y establecerá mecanismos de consulta de los padrones respectivos.
 
-2\. En caso de que un ciudadano aparezca en más de un padrón de afiliados de partidos políticos, se procederá conforme al artículo 18 de esta Ley.
+2\. En caso de que un ciudadano aparezca en más de un padrón de afiliados de partidos políticos, se procederá conforme al artículo 18 de esta Ley.]
+
+*Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ### CAPÍTULO IV · De los Órganos Internos de los Partidos Políticos
 
@@ -880,6 +1121,12 @@ I. Registrará a los precandidatos o candidatos y dictaminará sobre su elegibil
 II. Garantizará la imparcialidad, igualdad, equidad, transparencia, paridad y legalidad de las etapas del proceso.
 
 *Fracción reformada DOF 13-04-2020*
+
+[2. Suprimido]
+
+*Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### Artículo 45.
 
@@ -961,7 +1208,11 @@ d) Ser eficaces formal y materialmente para, en su caso, restituir a los afiliad
 
 a) Para el sostenimiento de actividades ordinarias permanentes:
 
-I. El Consejo General, en el caso de los partidos políticos nacionales, o el Organismo Público Local, tratándose de partidos políticos locales, determinará anualmente el monto total por distribuir entre los partidos políticos conforme a lo siguiente: multiplicará el número total de ciudadanos inscritos en el padrón electoral federal o local, según sea el caso, a la fecha de corte de julio de cada año, por el sesenta y cinco por ciento del salario mínimo diario vigente para el Distrito Federal, para los partidos políticos nacionales, o el salario mínimo de la región en la cual se encuentre la entidad federativa, para el caso de los partidos políticos locales;
+I. [El Consejo General, en el caso de los partidos políticos nacionales, o el Organismo Público Local, tratándose de partidos políticos locales, determinará anualmente el monto total por distribuir entre los partidos políticos conforme a lo siguiente: multiplicará el número total de ciudadanos inscritos en el padrón electoral federal o local, según sea el caso, a la fecha de corte de julio de cada año, por el sesenta y cinco por ciento del salario mínimo diario vigente para el Distrito Federal, para los partidos políticos nacionales, o el salario mínimo de la región en la cual se encuentre la entidad federativa, para el caso de los partidos políticos locales;]
+
+*Fracción reformada DOF 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 II. El resultado de la operación señalada en el inciso anterior constituye el financiamiento público anual a los partidos políticos por sus actividades ordinarias permanentes y se distribuirá en la forma que establece el inciso a), de la Base II, del artículo 41 de la Constitución;
 
@@ -983,7 +1234,11 @@ c) Por actividades específicas como entidades de interés público:
 
 I. La educación y capacitación política, investigación socioeconómica y política, así como las tareas editoriales de los partidos políticos nacionales, serán apoyadas mediante financiamiento público por un monto total anual equivalente al tres por ciento del que corresponda en el mismo año para las actividades ordinarias a que se refiere el inciso a) de este artículo; el monto total será distribuido en los términos establecidos en la fracción II del inciso antes citado;
 
-II. El Consejo General, a través de la Unidad Técnica, vigilará que éstos destinen el financiamiento a que se refiere el presente inciso exclusivamente a las actividades señaladas en la fracción inmediata anterior, y
+II. [El Consejo General, a través de la Unidad Técnica, vigilará que éstos destinen el financiamiento a que se refiere el presente inciso exclusivamente a las actividades señaladas en la fracción inmediata anterior, y]
+
+*Fracción reformada DOF 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 III. Las cantidades que en su caso se determinen para cada partido, serán entregadas en ministraciones mensuales conforme al calendario presupuestal que se apruebe anualmente.
 
@@ -997,9 +1252,13 @@ b) Participarán del financiamiento público para actividades específicas como 
 
 #### Artículo 52.
 
-1\. Para que un partido político nacional cuente con recursos públicos locales deberá haber obtenido el tres por ciento de la votación válida emitida en el proceso electoral local anterior en la entidad federativa de que se trate.
+[1. Para que un partido político nacional cuente con recursos públicos locales deberá haber obtenido el tres por ciento de la votación válida emitida en el proceso electoral local anterior en la entidad federativa de que se trate.
 
-2\. Las reglas que determinen el financiamiento local de los partidos que cumplan con lo previsto en el párrafo anterior se establecerán en las legislaciones locales respectivas.
+2\. Las reglas que determinen el financiamiento local de los partidos que cumplan con lo previsto en el párrafo anterior se establecerán en las legislaciones locales respectivas.]
+
+*Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ### CAPÍTULO II · Del Financiamiento Privado
 
@@ -1021,9 +1280,17 @@ d) Financiamiento por rendimientos financieros, fondos y fideicomisos.
 
 a) Los poderes Ejecutivo, Legislativo y Judicial de la Federación y de las entidades federativas, y los ayuntamientos, salvo en el caso del financiamiento público establecido en la Constitución y esta Ley;
 
-b) Las dependencias, entidades u organismos de la Administración Pública Federal, estatal o municipal, centralizada o paraestatal, y los órganos de gobierno del Distrito Federal;
+b) [Las dependencias, entidades u organismos de la Administración Pública Federal, estatal o municipal, centralizada o paraestatal, y los órganos de gobierno del Distrito Federal;]
 
-c) Los organismos autónomos federales, estatales y del Distrito Federal;
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+c) [Los organismos autónomos federales, estatales y del Distrito Federal;]
+
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 d) Los partidos políticos, personas físicas o morales extranjeras;
 
@@ -1063,7 +1330,11 @@ d) Las aportaciones de simpatizantes tendrán como límite individual anual el 0
 
 3\. Los partidos políticos deberán expedir recibos foliados en los que se hagan constar el nombre completo y domicilio, clave de elector y, en su caso, Registro Federal de Contribuyentes del aportante. Para el caso de que la aportación se realice con cheque o transferencia bancaria, la cuenta de origen deberá estar a nombre del aportante. Invariablemente las aportaciones o cuotas deberán depositarse en cuentas bancarias a nombre del partido político, de conformidad con lo que establezca el Reglamento.
 
-4\. Las aportaciones en especie se harán constar en un contrato celebrado entre el partido político y el aportante, en el cual se precise el valor unitario de los bienes o servicios aportados, el monto total de la aportación y, en caso de ser aplicable, el número de unidades aportadas; de igual forma se deberá anexar factura en la que se precise la forma de pago; conforme a lo previsto en el artículo 29 A, fracción VII, inciso c), del Código Fiscal de la Federación.
+4\. [Las aportaciones en especie se harán constar en un contrato celebrado entre el partido político y el aportante, en el cual se precise el valor unitario de los bienes o servicios aportados, el monto total de la aportación y, en caso de ser aplicable, el número de unidades aportadas; de igual forma se deberá anexar factura en la que se precise la forma de pago; conforme a lo previsto en el artículo 29 A, fracción VII, inciso c), del Código Fiscal de la Federación.]
+
+*Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 5\. El partido político deberá entregar una relación mensual de los nombres de los aportantes y, en su caso, las cuentas del origen del recurso que necesariamente deberán estar a nombre de quien realice la aportación.
 
@@ -1085,9 +1356,19 @@ d) Los rendimientos financieros obtenidos a través de esta modalidad deberán d
 
 #### Artículo 58.
 
-1\. El Consejo General del Instituto a través de su Unidad Técnica, podrá solicitar a la unidad administrativa competente en materia de inteligencia financiera de la Secretaría de Hacienda y Crédito Público informes de operaciones financieras ante la presunción sobre el origen ilícito de los recursos aportados a los partidos políticos.
+1\. [El Consejo General del Instituto a través de su Unidad Técnica, podrá solicitar a la unidad administrativa competente en materia de inteligencia financiera de la Secretaría de Hacienda y Crédito Público informes de operaciones financieras ante la presunción sobre el origen ilícito de los recursos aportados a los partidos políticos.]
+
+*Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. Asimismo a solicitud del órgano de fiscalización la unidad administrativa competente en materia de inteligencia financiera de la Secretaría de Hacienda y Crédito Público informará respecto de disposiciones en efectivo que realice cualquier órgano o dependencia de la Federación, de las entidades federativas y de los municipios durante cualquier proceso electoral, cuando tales operaciones se consideren relevantes o inusuales de conformidad con los ordenamientos aplicables.
+
+[3. Suprimido]
+
+*Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ## TÍTULO SEXTO · DEL RÉGIMEN FINANCIERO DE LOS PARTIDOS POLÍTICOS
 
@@ -1096,6 +1377,12 @@ d) Los rendimientos financieros obtenidos a través de esta modalidad deberán d
 #### Artículo 59.
 
 1\. Cada partido político será responsable de su contabilidad y de la operación del sistema de contabilidad, así como del cumplimiento de lo dispuesto en esta Ley y las decisiones que en la materia emita el Consejo General del Instituto y la Comisión de Fiscalización.
+
+[2. Suprimido]
+
+*Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### Artículo 60.
 
@@ -1107,7 +1394,11 @@ b) Las disposiciones que en materia de fiscalización establezcan las obligacion
 
 c) Reconocer la naturaleza jurídica de las operaciones realizadas por los partidos políticos con terceros, en términos de las disposiciones civiles y mercantiles;
 
-d) Registrar de manera armónica, delimitada y específica sus operaciones presupuestarias y contables, así como otros flujos económicos;
+d) [Registrar de manera armónica, delimitada y específica sus operaciones presupuestarias y contables, así como otros flujos económicos;]
+
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 e) Reflejar la aplicación de los principios, normas contables generales y específicas e instrumentos que establezca el Consejo General del Instituto;
 
@@ -1123,7 +1414,11 @@ j) Generar, en tiempo real, estados financieros, de ejecución presupuestaria y 
 
 k) Facilitar el registro y control de los inventarios de los bienes muebles e inmuebles.
 
-2\. El sistema de contabilidad se desplegará en un sistema informático que contará con dispositivos de seguridad. Los partidos harán su registro contable en línea y el Instituto podrá tener acceso irrestricto a esos sistemas en ejercicio de sus facultades de vigilancia y fiscalización.
+2\. [El sistema de contabilidad se desplegará en un sistema informático que contará con dispositivos de seguridad. Los partidos harán su registro contable en línea y el Instituto podrá tener acceso irrestricto a esos sistemas en ejercicio de sus facultades de vigilancia y fiscalización.]
+
+*Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. En su caso, el Instituto formulará recomendaciones preventivas a partidos políticos y candidatos, con vistas a mejorar la eficacia, eficiencia, oportunidad, consistencia y veracidad de los informes que esta Ley señala.
 
@@ -1173,7 +1468,11 @@ e) La penalización en caso de incumplimiento.
 
 a) Estar amparados con un comprobante que cumpla los requisitos fiscales;
 
-b) Efectuar mediante transferencia electrónica, cheque nominativo para abono en cuenta del beneficiario, los pagos cuyo monto exceda de noventa días de salario mínimo general vigente para el Distrito Federal;
+b) [Efectuar mediante transferencia electrónica, cheque nominativo para abono en cuenta del beneficiario, los pagos cuyo monto exceda de noventa días de salario mínimo general vigente para el Distrito Federal;]
+
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 c) Estar debidamente registrados en la contabilidad;
 
@@ -1183,15 +1482,31 @@ e) Sujetar los gastos asociados a adquisiciones, a los criterios de legalidad, h
 
 #### Artículo 64.
 
-1\. Los partidos políticos pueden optar por realizar los pagos relativos a sus actividades ordinarias permanentes, a las precampañas y campañas, o bien únicamente los relativos a propaganda en vía pública durante el periodo de precampaña y campaña, por conducto de la Unidad Técnica.
+1\. [Los partidos políticos pueden optar por realizar los pagos relativos a sus actividades ordinarias permanentes, a las precampañas y campañas, o bien únicamente los relativos a propaganda en vía pública durante el periodo de precampaña y campaña, por conducto de la Unidad Técnica.]
+
+*Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. Se entiende por propaganda en vía pública toda propaganda que se contrate o difunda en espectaculares, buzones, cajas de luz, carteleras, marquesinas, muebles urbanos de publicidad con o sin movimiento, muros, panorámicos, para buses, puentes, vallas, vehículos o cualquier otro medio similar.
 
-3\. En el supuesto que el partido opte porque el Instituto a través de la Unidad Técnica pague la totalidad de las obligaciones contractuales contraídas por el partido en la etapa de campaña, la Unidad Técnica tendrá en todo momento a lo largo de la campaña el uso exclusivo de las chequeras.
+3\. [En el supuesto que el partido opte porque el Instituto a través de la Unidad Técnica pague la totalidad de las obligaciones contractuales contraídas por el partido en la etapa de campaña, la Unidad Técnica tendrá en todo momento a lo largo de la campaña el uso exclusivo de las chequeras.]
 
-4\. Para el caso de que el partido político opte por que el Instituto, a través de la Unidad Técnica, pague únicamente la propaganda en vía pública se utilizará una cuenta para tal fin cuya chequera será exclusiva de la autoridad.
+*Numeral reformado DOF 02-03-2023*
 
-5\. El Consejo General expedirá los lineamientos para la realización de los pagos por conducto de la Unidad Técnica, los cuales deberán garantizar, entre otros aspectos, la transparencia en el uso de los recursos; la realización de los pagos en forma oportuna; el cumplimiento de las disposiciones en materia fiscal, y la conciliación de saldos.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+4\. [Para el caso de que el partido político opte por que el Instituto, a través de la Unidad Técnica, pague únicamente la propaganda en vía pública se utilizará una cuenta para tal fin cuya chequera será exclusiva de la autoridad.]
+
+*Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+5\. [El Consejo General expedirá los lineamientos para la realización de los pagos por conducto de la Unidad Técnica, los cuales deberán garantizar, entre otros aspectos, la transparencia en el uso de los recursos; la realización de los pagos en forma oportuna; el cumplimiento de las disposiciones en materia fiscal, y la conciliación de saldos.]
+
+*Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### Artículo 65.
 
@@ -1217,9 +1532,17 @@ d) Respecto a los demás que establezcan las disposiciones legales aplicables.
 
 1\. Los supuestos a que se refiere el artículo anterior no se aplicarán en los siguientes casos:
 
-a) En el de contribuciones, incluyendo tasas adicionales que establezcan los estados o el Distrito Federal, sobre la propiedad inmobiliaria, de su fraccionamiento, adicionales que se establezcan sobre la propiedad, división, consolidación, traslación y mejora, así como los que tengan por base el cambio de valor de los inmuebles, y
+a) [En el de contribuciones, incluyendo tasas adicionales que establezcan los estados o el Distrito Federal, sobre la propiedad inmobiliaria, de su fraccionamiento, adicionales que se establezcan sobre la propiedad, división, consolidación, traslación y mejora, así como los que tengan por base el cambio de valor de los inmuebles, y]
 
-b) De los impuestos y derechos que establezcan los estados, los municipios o el Distrito Federal por la prestación de los servicios públicos.
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+b) [De los impuestos y derechos que establezcan los estados, los municipios o el Distrito Federal por la prestación de los servicios públicos.]
+
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### Artículo 68.
 
@@ -1227,11 +1550,25 @@ b) De los impuestos y derechos que establezcan los estados, los municipios o el 
 
 2\. Los partidos políticos deberán retener y enterar a las autoridades fiscales, conforme a las leyes aplicables, el Impuesto Sobre la Renta que corresponda por los sueldos, salarios, honorarios y cualquier otra retribución equivalente que realicen a sus dirigentes, empleados, trabajadores o profesionistas independientes que les presten servicios. La Comisión de Fiscalización de los Recursos de los Partidos Políticos dará aviso a las autoridades fiscales competentes de la omisión en el pago de impuestos y otras contribuciones en que incurran los partidos políticos.
 
-### CAPÍTULO II · De las Franquicias Postales y Telegráficas
+[3. Suprimido]
+
+*Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+### CAPÍTULO II · [De las Franquicias Postales y Telegráficas]
+
+*Denominación del Capítulo reformada DOF 02-03-2023*
+
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### Artículo 69.
 
-1\. Los partidos políticos nacionales disfrutarán de las franquicias postales y telegráficas, dentro del territorio nacional, que sean necesarias para el desarrollo de sus actividades.
+[1. Los partidos políticos nacionales disfrutarán de las franquicias postales y telegráficas, dentro del territorio nacional, que sean necesarias para el desarrollo de sus actividades.]
+
+*Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### Artículo 70.
 
@@ -1245,7 +1582,11 @@ c) El Instituto informará al Servicio Postal Mexicano del presupuesto que corre
 
 d) Sólo podrán hacer uso de la franquicia postal los comités directivos de cada partido. Los representantes de los partidos ante el Consejo General informarán oportunamente al Instituto, sobre la asignación anual entre dichos comités de la prerrogativa que les corresponda;
 
-e) Los partidos políticos acreditarán ante la Dirección Ejecutiva de Prerrogativas y Partidos Políticos y ante las Juntas Locales y Distritales Ejecutivas, dos representantes autorizados por cada uno de sus comités para facturar el envío de su correspondencia ordinaria, su propaganda y sus publicaciones periódicas. La propia Dirección Ejecutiva comunicará al Servicio Postal Mexicano los nombres de los representantes autorizados y hará las gestiones necesarias para que se les tenga por acreditados;
+e) [Los partidos políticos acreditarán ante la Dirección Ejecutiva de Prerrogativas y Partidos Políticos y ante las Juntas Locales y Distritales Ejecutivas, dos representantes autorizados por cada uno de sus comités para facturar el envío de su correspondencia ordinaria, su propaganda y sus publicaciones periódicas. La propia Dirección Ejecutiva comunicará al Servicio Postal Mexicano los nombres de los representantes autorizados y hará las gestiones necesarias para que se les tenga por acreditados;]
+
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 f) Los comités nacionales podrán remitir a toda la República, además de su correspondencia, la propaganda y sus publicaciones periódicas; los comités estatales, distritales y municipales podrán remitirlas a su comité nacional y dentro de sus respectivas demarcaciones territoriales;
 
@@ -1259,7 +1600,7 @@ j) Los partidos políticos informarán oportunamente a la Dirección Ejecutiva d
 
 #### Artículo 71.
 
-1\. Las franquicias telegráficas se otorgarán exclusivamente para su utilización dentro del territorio nacional y se sujetarán a las siguientes reglas:
+[1. Las franquicias telegráficas se otorgarán exclusivamente para su utilización dentro del territorio nacional y se sujetarán a las siguientes reglas:
 
 a) Sólo podrán hacer uso de las franquicias telegráficas los comités nacionales de cada partido político;
 
@@ -1271,7 +1612,11 @@ d) La vía telegráfica sólo se utilizará en casos de apremio y los textos de 
 
 e) La franquicia telegráfica no surtirá efecto para fines de propaganda, asuntos de interés personal, ni para mensajes cuyos destinatarios se encuentren en la misma ciudad o zona urbana de giro.
 
-2\. El Instituto dispondrá lo necesario en su presupuesto anual a fin de cubrir al organismo público competente el costo en que éste incurra por la atención de las presentes disposiciones.
+2\. El Instituto dispondrá lo necesario en su presupuesto anual a fin de cubrir al organismo público competente el costo en que éste incurra por la atención de las presentes disposiciones.]
+
+*Artículo derogado DOF 02-03-2023*
+
+Derogación del artículo declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 ## TÍTULO OCTAVO · DE LA FISCALIZACIÓN DE PARTIDOS POLÍTICOS
 
@@ -1381,9 +1726,7 @@ h) Los gastos que el Consejo General a propuesta de la Comisión de Fiscalizaci�
 
 3\. Todos los bienes o servicios que se destinen a la campaña deberán tener como propósito directo la obtención del voto en las elecciones federales o locales; [con excepción del gasto relativo a estructuras electorales mismo que será estimado como un gasto operativo ordinario.]
 
-*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015*
-
-(En la porción normativa que indica “…con excepción del gasto relativo a estructuras electorales mismo que será estimado como un gasto operativo ordinario.”)
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015 (En la porción normativa “…con excepción del gasto relativo a estructuras electorales mismo que será estimado como un gasto operativo ordinario.”)*
 
 ### CAPÍTULO III · De los Informes de Ingresos y Gastos de los Partidos Políticos
 
@@ -1405,7 +1748,11 @@ II. En el informe será reportado el resultado de los ingresos y gastos ordinari
 
 III. Durante el año del proceso electoral federal se suspenderá la obligación establecida en este inciso, y
 
-IV. Si de la revisión que realice la Comisión a través de la Unidad Técnica, se encuentran anomalías, errores u omisiones, se notificará al partido político a fin de que las subsane o realice las aclaraciones conducentes. Los informes constituyen un precedente para la revisión anual que realizará la autoridad.
+IV. [Si de la revisión que realice la Comisión a través de la Unidad Técnica, se encuentran anomalías, errores u omisiones, se notificará al partido político a fin de que las subsane o realice las aclaraciones conducentes. Los informes constituyen un precedente para la revisión anual que realizará la autoridad.]
+
+*Fracción reformada DOF 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) Informes anuales de gasto ordinario:
 
@@ -1441,7 +1788,11 @@ I. Deberán ser presentados por los partidos políticos, para cada una de las ca
 
 II. El candidato es responsable solidario del cumplimiento de los informes de gastos que se refieren en el inciso anterior, y
 
-III. Los partidos políticos presentarán informes de ingresos y gastos por periodos de treinta días contados a partir de que dé inicio la etapa de campaña, los cuales deberán entregar a la Unidad Técnica dentro de los siguientes tres días concluido cada periodo.
+III. [Los partidos políticos presentarán informes de ingresos y gastos por periodos de treinta días contados a partir de que dé inicio la etapa de campaña, los cuales deberán entregar a la Unidad Técnica dentro de los siguientes tres días concluido cada periodo.]
+
+*Fracción reformada DOF 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### Artículo 80.
 
@@ -1449,53 +1800,109 @@ III. Los partidos políticos presentarán informes de ingresos y gastos por peri
 
 a) Informes trimestrales de avance del ejercicio:
 
-I. Una vez entregados los informes trimestrales, si de la revisión que realice la Unidad Técnica se encuentran anomalías, errores u omisiones, se notificará al partido a fin de que las subsane o realice las aclaraciones conducentes, y
+I. [Una vez entregados los informes trimestrales, si de la revisión que realice la Unidad Técnica se encuentran anomalías, errores u omisiones, se notificará al partido a fin de que las subsane o realice las aclaraciones conducentes, y]
+
+*Fracción reformada DOF 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 II. En todo caso los informes trimestrales tienen carácter exclusivamente informativo para la autoridad.
 
 b) Informes anuales:
 
-I. Una vez entregados los informes anuales, la Unidad Técnica tendrá un término de sesenta días para su revisión y estará facultado en todo momento para solicitar al órgano previsto en el artículo 43, inciso c) de esta Ley de cada partido, la documentación necesaria para comprobar la veracidad de lo reportado en los informes;
+I. [Una vez entregados los informes anuales, la Unidad Técnica tendrá un término de sesenta días para su revisión y estará facultado en todo momento para solicitar al órgano previsto en el artículo 43, inciso c) de esta Ley de cada partido, la documentación necesaria para comprobar la veracidad de lo reportado en los informes;]
 
-II. Si durante la revisión de los informes la Unidad Técnica advierte la existencia de errores u omisiones técnicas, prevendrá al partido político que haya incurrido en ellos para que en un plazo de diez días, contados a partir de dicha prevención, presente las aclaraciones o rectificaciones que considere pertinentes;
+*Fracción reformada DOF 02-03-2023*
 
-III. La Unidad Técnica está obligada a informar al partido político si las aclaraciones o rectificaciones realizadas por éste subsanan los errores u omisiones encontrados, otorgándole, en su caso, un plazo improrrogable de cinco días para que los subsane. La Unidad Técnica informará igualmente del resultado antes del vencimiento del plazo para la elaboración del dictamen consolidado a que se refiere la fracción siguiente;
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+II. [Si durante la revisión de los informes la Unidad Técnica advierte la existencia de errores u omisiones técnicas, prevendrá al partido político que haya incurrido en ellos para que en un plazo de diez días, contados a partir de dicha prevención, presente las aclaraciones o rectificaciones que considere pertinentes;]
+
+*Fracción reformada DOF 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+III. [La Unidad Técnica está obligada a informar al partido político si las aclaraciones o rectificaciones realizadas por éste subsanan los errores u omisiones encontrados, otorgándole, en su caso, un plazo improrrogable de cinco días para que los subsane. La Unidad Técnica informará igualmente del resultado antes del vencimiento del plazo para la elaboración del dictamen consolidado a que se refiere la fracción siguiente;]
+
+*Fracción reformada DOF 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 IV. Una vez concluido el plazo referido en la fracción I de este inciso o, en su caso, el concedido para la rectificación de errores u omisiones, contará con un plazo de veinte días para emitir el dictamen consolidado, así como el proyecto de resolución respectivo, para someterlos a consideración de la Comisión de Fiscalización;
 
-V. La Comisión de Fiscalización contará con diez días para aprobar los proyectos emitidos por la Unidad Técnica, y
+V. [La Comisión de Fiscalización contará con diez días para aprobar los proyectos emitidos por la Unidad Técnica, y]
+
+*Fracción reformada DOF 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 VI. Una vez concluido el plazo a que se refiere la fracción anterior, la Comisión de Fiscalización presentará en un término de setenta y dos horas, el proyecto ante el Consejo General, el cual contará con diez días para su discusión y aprobación.
 
 c) Informes de Precampaña:
 
-I. Una vez entregados los informes de gastos de precampaña, la Unidad Técnica tendrá un término de quince días para la revisión de dichos informes;
+I. [Una vez entregados los informes de gastos de precampaña, la Unidad Técnica tendrá un término de quince días para la revisión de dichos informes;]
 
-II. La Unidad Técnica informará a los partidos políticos, en su caso, la existencia de errores u omisiones técnicas y los prevendrá para que en el término de siete días contados a partir de dicha notificación, presente las aclaraciones o rectificaciones que considere pertinentes;
+*Fracción reformada DOF 02-03-2023*
 
-III. Una vez concluido el término referido en la fracción anterior, la Unidad Técnica contará con un término de diez días para emitir el dictamen consolidado, así como el proyecto de resolución respectivo y para someterlo a consideración de la Comisión de Fiscalización;
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-IV. La Comisión de Fiscalización contará con seis días para aprobar los proyectos emitidos por la Unidad Técnica, y
+II. [La Unidad Técnica informará a los partidos políticos, en su caso, la existencia de errores u omisiones técnicas y los prevendrá para que en el término de siete días contados a partir de dicha notificación, presente las aclaraciones o rectificaciones que considere pertinentes;]
+
+*Fracción reformada DOF 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+III. [Una vez concluido el término referido en la fracción anterior, la Unidad Técnica contará con un término de diez días para emitir el dictamen consolidado, así como el proyecto de resolución respectivo y para someterlo a consideración de la Comisión de Fiscalización;]
+
+*Fracción reformada DOF 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+IV. [La Comisión de Fiscalización contará con seis días para aprobar los proyectos emitidos por la Unidad Técnica, y]
+
+*Fracción reformada DOF 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 V. Una vez concluido el periodo de seis días, la Comisión de Fiscalización presentará en un plazo de setenta y dos horas el proyecto ante el Consejo General, el cual contará con un plazo de seis días, para su discusión y aprobación.
 
 d) Informes de Campaña:
 
-I. La Unidad Técnica revisará y auditará, simultáneamente al desarrollo de la campaña, el destino que le den los partidos políticos a los recursos de campaña;
+I. [La Unidad Técnica revisará y auditará, simultáneamente al desarrollo de la campaña, el destino que le den los partidos políticos a los recursos de campaña;]
 
-II. Una vez entregados los informes de campaña, la Unidad Técnica contará con diez días para revisar la documentación soporte y la contabilidad presentada;
+*Fracción reformada DOF 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+II. [Una vez entregados los informes de campaña, la Unidad Técnica contará con diez días para revisar la documentación soporte y la contabilidad presentada;]
+
+*Fracción reformada DOF 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 III. En el caso que la autoridad se percate de la existencia de errores u omisiones técnicas en la documentación soporte y contabilidad presentada, otorgará un plazo de cinco días contados a partir de la notificación que al respecto realice al partido, para que éste presente las aclaraciones o rectificaciones que considere pertinentes;
 
-IV. Una vez concluida la revisión del último informe, la Unidad Técnica contará con un término de diez días para realizar el dictamen consolidado y la propuesta de resolución, así como para someterlos a consideración de la Comisión de Fiscalización;
+IV. [Una vez concluida la revisión del último informe, la Unidad Técnica contará con un término de diez días para realizar el dictamen consolidado y la propuesta de resolución, así como para someterlos a consideración de la Comisión de Fiscalización;]
 
-V. Una vez que la Unidad Técnica someta a consideración de la Comisión de Fiscalización el dictamen consolidado y la propuesta de resolución, ésta última tendrá un término de seis días para votar dichos proyectos y presentarlos al Consejo General, y
+*Fracción reformada DOF 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+V. [Una vez que la Unidad Técnica someta a consideración de la Comisión de Fiscalización el dictamen consolidado y la propuesta de resolución, ésta última tendrá un término de seis días para votar dichos proyectos y presentarlos al Consejo General, y]
+
+*Fracción reformada DOF 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 VI. Una vez aprobado el dictamen consolidado así como el proyecto de resolución respectivo, la Comisión de Fiscalización, a través de su Presidente, someterá a consideración del Consejo General los proyectos para que éstos sean votados en un término improrrogable de seis días.
 
 #### Artículo 81.
 
-1\. Todos los dictámenes y proyectos de resolución emitidos por la Unidad Técnica deberán contener como mínimo:
+1\. [Todos los dictámenes y proyectos de resolución emitidos por la Unidad Técnica deberán contener como mínimo:]
+
+*Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) El resultado y las conclusiones de la revisión de los informes que hayan presentado los partidos políticos;
 
@@ -1507,7 +1914,11 @@ c) El señalamiento de las aclaraciones o rectificaciones que presentaron los pa
 
 1\. Los partidos políticos podrán impugnar ante el Tribunal el dictamen consolidado y resolución que emita el Consejo General, en la forma y términos previstos en la ley de la materia, en cuyo caso, el Consejo General del Instituto deberá:
 
-a) Remitir al Tribunal, junto con el recurso, el dictamen consolidado de la Unidad Técnica y el informe respectivo;
+a) [Remitir al Tribunal, junto con el recurso, el dictamen consolidado de la Unidad Técnica y el informe respectivo;]
+
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) Remitir al Diario Oficial de la Federación para su publicación, una vez cumplido el plazo para la interposición del recurso, o presentado éste una vez que el Tribunal emita la resolución correspondiente, una sinopsis del dictamen, de la resolución aprobada por el Consejo General y, en su caso, la resolución recaída al recurso, y
 
@@ -1577,7 +1988,11 @@ c) Se promueva el voto a favor de dicha campaña de manera expresa.
 
 4\. Los partidos de nuevo registro no podrán convenir frentes, coaliciones o fusiones con otro partido político antes de la conclusión de la primera elección federal o local inmediata posterior a su registro según corresponda.
 
-5\. Será facultad de las entidades federativas establecer en sus Constituciones Locales otras formas de participación o asociación de los partidos políticos con el fin de postular candidatos.
+5\. [Será facultad de las entidades federativas establecer en sus Constituciones Locales otras formas de participación o asociación de los partidos políticos con el fin de postular candidatos.]
+
+*Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 6\. Se presumirá la validez del convenio de coalición, del acto de asociación o participación, siempre y cuando se hubiese realizado en los términos establecidos en sus estatutos y aprobados por los órganos competentes, salvo prueba en contrario.
 
@@ -1605,7 +2020,11 @@ d) La forma que convengan los partidos políticos para ejercer en común sus pre
 
 1\. Los partidos políticos nacionales podrán formar coaliciones para las elecciones de Presidente de los Estados Unidos Mexicanos, así como de senadores y de diputados por el principio de mayoría relativa.
 
-2\. Los partidos políticos nacionales y locales podrán formar coaliciones para las elecciones de Gobernador, diputados a las legislaturas locales de mayoría relativa y ayuntamientos, así como de Jefe de Gobierno, diputados a la Asamblea Legislativa de mayoría relativa y los titulares de los órganos político-administrativos de las demarcaciones territoriales del Distrito Federal.
+2\. [Los partidos políticos nacionales y locales podrán formar coaliciones para las elecciones de Gobernador, diputados a las legislaturas locales de mayoría relativa y ayuntamientos, así como de Jefe de Gobierno, diputados a la Asamblea Legislativa de mayoría relativa y los titulares de los órganos político-administrativos de las demarcaciones territoriales del Distrito Federal.]
+
+*Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. Los partidos políticos no podrán postular candidatos propios donde ya hubiere candidatos de la coalición de la que ellos formen parte.
 
@@ -1629,9 +2048,7 @@ d) La forma que convengan los partidos políticos para ejercer en común sus pre
 
 13\. Los votos en los que se hubiesen marcado más de una opción de los partidos coaligados, serán considerados válidos para el candidato postulado, contarán como un solo voto [y sin que puedan ser tomados en cuenta para la asignación de representación proporcional u otras prerrogativas].
 
-*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015*
-
-(En la porción normativa que indica “…y sin que puedan ser tomados en cuenta para la asignación de representación proporcional u otras prerrogativas.”)
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015 (En la porción normativa “…y sin que puedan ser tomados en cuenta para la asignación de representación proporcional u otras prerrogativas.”)*
 
 14\. En todo caso, cada uno de los partidos coaligados deberá registrar listas propias de candidatos a diputados por el principio de representación proporcional y su propia lista de candidatos a senadores por el mismo principio.
 
@@ -1643,7 +2060,11 @@ d) La forma que convengan los partidos políticos para ejercer en común sus pre
 
 2\. Se entiende como coalición total, aquélla en la que los partidos políticos coaligados postulan en un mismo proceso federal o local, a la totalidad de sus candidatos a puestos de elección popular bajo una misma plataforma electoral.
 
-3\. Si dos o más partidos se coaligan en forma total para las elecciones de senadores o diputados, deberán coaligarse para la elección de Presidente de los Estados Unidos Mexicanos. En el caso de las elecciones locales si dos o más partidos se coaligan en forma total para las elecciones de diputados locales o de diputados a la Asamblea Legislativa, deberán coaligarse para la elección de Gobernador o Jefe de Gobierno.
+3\. [Si dos o más partidos se coaligan en forma total para las elecciones de senadores o diputados, deberán coaligarse para la elección de Presidente de los Estados Unidos Mexicanos. En el caso de las elecciones locales si dos o más partidos se coaligan en forma total para las elecciones de diputados locales o de diputados a la Asamblea Legislativa, deberán coaligarse para la elección de Gobernador o Jefe de Gobierno.]
+
+*Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 4\. Si una vez registrada la coalición total, la misma no registrara a los candidatos a los cargos de elección, en los términos del párrafo anterior, y dentro de los plazos señalados para tal efecto en la presente Ley, la coalición y el registro del candidato para la elección de Presidente de los Estados Unidos Mexicanos, Gobernador o Jefe de Gobierno quedarán automáticamente sin efectos.
 
@@ -1693,7 +2114,11 @@ f) Para el caso de la interposición de los medios de impugnación previstos en 
 
 #### Artículo 92.
 
-1\. La solicitud de registro del convenio de coalición, según sea el caso, deberá presentarse al presidente del Consejo General del Instituto o del Organismo Público Local, según la elección que lo motive, acompañado de la documentación pertinente, a más tardar treinta días antes de que se inicie el periodo de precampaña de la elección de que se trate. Durante las ausencias del presidente del Consejo General el convenio se podrá presentar ante el secretario ejecutivo del Instituto o del Organismo Público Local, según la elección que lo motive.
+1\. [La solicitud de registro del convenio de coalición, según sea el caso, deberá presentarse al presidente del Consejo General del Instituto o del Organismo Público Local, según la elección que lo motive, acompañado de la documentación pertinente, a más tardar treinta días antes de que se inicie el periodo de precampaña de la elección de que se trate. Durante las ausencias del presidente del Consejo General el convenio se podrá presentar ante el secretario ejecutivo del Instituto o del Organismo Público Local, según la elección que lo motive.]
+
+*Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. El presidente del Consejo General del Instituto o del Organismo Público Local, integrará el expediente e informará al Consejo General.
 
@@ -1711,7 +2136,11 @@ f) Para el caso de la interposición de los medios de impugnación previstos en 
 
 3\. Para todos los efectos legales, la vigencia del registro del nuevo partido será la que corresponda al registro del partido más antiguo entre los que se fusionen.
 
-4\. Los derechos y prerrogativas que correspondan al nuevo partido le serán reconocidos y asignados tomando como base la suma de los porcentajes de votación que los partidos fusionados obtuvieron en la última elección para diputados federales, y en su caso, para diputados locales o diputados a la Asamblea Legislativa por el principio de representación proporcional.
+4\. [Los derechos y prerrogativas que correspondan al nuevo partido le serán reconocidos y asignados tomando como base la suma de los porcentajes de votación que los partidos fusionados obtuvieron en la última elección para diputados federales, y en su caso, para diputados locales o diputados a la Asamblea Legislativa por el principio de representación proporcional.]
+
+*Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 5\. El convenio de fusión deberá presentarse al presidente del Consejo General del Instituto o del Organismo Público Local, para que, una vez hecha la revisión a que se refiere el párrafo 2 del artículo 93 de esta Ley lo someta a la consideración del Consejo General.
 
@@ -1729,9 +2158,17 @@ f) Para el caso de la interposición de los medios de impugnación previstos en 
 
 a) No participar en un proceso electoral ordinario;
 
-b) No obtener en la elección ordinaria inmediata anterior, por lo menos el tres por ciento de la votación válida emitida en alguna de las elecciones para diputados, senadores o Presidente de los Estados Unidos Mexicanos, tratándose de partidos políticos nacionales, y de Gobernador, diputados a las legislaturas locales y ayuntamientos, así como de Jefe de Gobierno, diputados a la Asamblea Legislativa y los titulares de los órganos político-administrativos de las demarcaciones territoriales del Distrito Federal, tratándose de un partido político local;
+b) [No obtener en la elección ordinaria inmediata anterior, por lo menos el tres por ciento de la votación válida emitida en alguna de las elecciones para diputados, senadores o Presidente de los Estados Unidos Mexicanos, tratándose de partidos políticos nacionales, y de Gobernador, diputados a las legislaturas locales y ayuntamientos, así como de Jefe de Gobierno, diputados a la Asamblea Legislativa y los titulares de los órganos político-administrativos de las demarcaciones territoriales del Distrito Federal, tratándose de un partido político local;]
 
-c) No obtener por lo menos el tres por ciento de la votación válida emitida en alguna de las elecciones federales ordinarias para Diputados, Senadores o Presidente de los Estados Unidos Mexicanos, tratándose de un partido político nacional, o de Gobernador, diputados a las legislaturas locales y ayuntamientos, así como de Jefe de Gobierno, diputados a la Asamblea Legislativa y los titulares de los órganos político-administrativos de las demarcaciones territoriales del Distrito Federal, tratándose de un partido político local, si participa coaligado;
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+c) [No obtener por lo menos el tres por ciento de la votación válida emitida en alguna de las elecciones federales ordinarias para Diputados, Senadores o Presidente de los Estados Unidos Mexicanos, tratándose de un partido político nacional, o de Gobernador, diputados a las legislaturas locales y ayuntamientos, así como de Jefe de Gobierno, diputados a la Asamblea Legislativa y los titulares de los órganos político-administrativos de las demarcaciones territoriales del Distrito Federal, tratándose de un partido político local, si participa coaligado;]
+
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 d) Haber dejado de cumplir con los requisitos necesarios para obtener el registro;
 
@@ -1743,7 +2180,11 @@ g) Haberse fusionado con otro partido político.
 
 #### Artículo 95.
 
-1\. Para la pérdida del registro a que se refieren los incisos a) al c) del párrafo 1 del artículo anterior, la Junta General Ejecutiva del Instituto emitirá la declaratoria correspondiente, misma que deberá fundarse en los resultados de los cómputos y declaraciones de validez respectivas de los consejos del Instituto, así como en las resoluciones del Tribunal Electoral, debiéndola publicar en el Diario Oficial de la Federación.
+1\. [Para la pérdida del registro a que se refieren los incisos a) al c) del párrafo 1 del artículo anterior, la Junta General Ejecutiva del Instituto emitirá la declaratoria correspondiente, misma que deberá fundarse en los resultados de los cómputos y declaraciones de validez respectivas de los consejos del Instituto, así como en las resoluciones del Tribunal Electoral, debiéndola publicar en el Diario Oficial de la Federación.]
+
+*Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. En los casos a que se refieren los incisos d) al g), del párrafo 9 del artículo 22, y e) al g) del párrafo 1 del artículo anterior, la resolución del Consejo General del Instituto sobre la pérdida del registro de una agrupación política o de un partido político, según sea el caso, se publicará en el Diario Oficial de la Federación. No podrá resolverse sobre la pérdida de registro en los supuestos previstos en los incisos e) y f) del párrafo 9 del artículo 22 y d) y e) del párrafo 1 del artículo anterior, sin que previamente se oiga en defensa a la agrupación política o al partido político interesado.
 
@@ -1771,7 +2212,11 @@ b) La designación del interventor será notificada de inmediato, por conducto d
 
 c) A partir de su designación el interventor tendrá las más amplias facultades para actos de administración y dominio sobre el conjunto de bienes y recursos del partido político que no haya alcanzado el porcentaje mínimo de votación a que se refiere el inciso a) de este párrafo, por lo que todos los gastos que realice el partido deberán ser autorizados expresamente por el interventor. No podrán enajenarse, gravarse o donarse los bienes muebles e inmuebles que integren el patrimonio del partido político, y
 
-d) Una vez que la Junta General Ejecutiva emita la declaratoria de pérdida de registro legal a que se refiere el artículo 95 de esta Ley, o que el Consejo General, en uso de sus facultades, haya declarado y publicado en el Diario Oficial de la Federación su resolución sobre la cancelación del registro legal de un partido político nacional por cualquiera de las causas establecidas en esta Ley, el interventor designado deberá:
+d) [Una vez que la Junta General Ejecutiva emita la declaratoria de pérdida de registro legal a que se refiere el artículo 95 de esta Ley, o que el Consejo General, en uso de sus facultades, haya declarado y publicado en el Diario Oficial de la Federación su resolución sobre la cancelación del registro legal de un partido político nacional por cualquiera de las causas establecidas en esta Ley, el interventor designado deberá:]
+
+*Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 I. Emitir aviso de liquidación del partido político de que se trate, mismo que deberá publicarse en el Diario Oficial de la Federación tratándose de un partido político nacional o en la gaceta o periódico oficial de la entidad federativa, tratándose de un partido político local, para los efectos legales procedentes;
 
@@ -2040,3 +2485,327 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 23 de febrero de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 24 de febrero de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 52/2022, promovida por diversos integrantes de la Cámara de Senadores del Congreso de la Unión.
+
+Notificados al Congreso de la Unión para efectos legales el 11 de octubre de 2022
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/MOKM/330/2022
+
+MAESTRA CARMINA CORTÉS RODRÍGUEZ
+
+SECRETARIA DE LA SECCIÓN DE TRÁMITE
+
+DE CONTROVERSIAS CONSTITUCIONALES Y
+
+DE ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el diez de octubre de dos mil veintidós, resolvió la acción de inconstitucionalidad 52/2022, promovida por diversos integrantes de la Cámara de Senadores del Congreso de la Unión, en los términos siguientes:
+
+“PRIMERO: Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se desestima en la presente acción de inconstitucionalidad respecto de los artículos 23, numeral 1, inciso d), párrafos tercero, en sus porciones normativas ‘en su caso reintegrar’ y ‘o cualquier otro que ponga a la sociedad en grave peligro’, cuarto y quinto –con la salvedad precisada en el punto resolutivo cuarto–, y 25, numeral 1, párrafo último, en su porción normativa ‘o reintegro’, de la Ley General de Partidos Políticos y 19 Ter –con las salvedades precisadas en el punto resolutivo cuarto– de Ley Federal de Presupuesto y Responsabilidad Hacendaria, adicionados mediante el DECRETO publicado en el Diario Oficial de la Federación el veintisiete de febrero de dos mil veintidós.
+
+**TERCERO.** Se reconoce la validez de los artículos 23, numeral 1, inciso d), párrafo tercero –con las salvedades precisadas en los puntos resolutivos segundo y cuarto–, y 25, numeral 1, párrafo último –con la salvedad precisada en el punto resolutivo segundo–, de la Ley General de Partidos Políticos, adicionados mediante el DECRETO publicado en el Diario Oficial de la Federación el veintisiete de febrero de dos mil veintidós.
+
+**CUARTO:** Se declara la invalidez de los artículos 23, numeral 1, inciso d), párrafos tercero, en su porción normativa ‘El reintegro de recursos correspondientes a financiamiento para actividades ordinarias permanentes de los partidos políticos también será aplicable tratándose de remanentes del ejercicio respecto de este tipo de financiamiento’, y quinto, en sus porciones normativas ‘o de remanente de ejercicio’ y ‘El reintegro de los remanentes del ejercicio se podrá realizar hasta en tanto no sea presentado a la Unidad Técnica, el informe anual previsto en el artículo 78, numeral 1, inciso b), de la presente Ley’, de la Ley General de Partidos Políticos y 19 Ter, en sus porciones normativas ‘o remanentes de recursos’ y ‘preferentemente’, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, adicionados mediante el DECRETO publicado en el Diario Oficial de la Federación el veintisiete de febrero de dos mil veintidós, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión.
+
+**QUINTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Cabe señalar que el Tribunal Pleno determinó que la declaratoria de invalidez decretada surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación, inclusive al titular del Poder Ejecutivo Federal.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso de la Unión.
+
+Atentamente
+
+Ciudad de México; 10 de octubre de 2022
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el martes 11 de octubre de 2022 a las 11:00 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+[DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación y se expide la Ley General de los Medios de Impugnación en Materia Electoral.]
+
+### Decreto declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+*Publicado en el Diario Oficial de la Federación el 2 de marzo de 2023*
+
+[Artículo Segundo. Se reforma el numeral 4 del artículo 1; inciso j) del numeral 1 del artículo 4; el numeral 2 al artículo 5; el inciso d) del numeral 1 del artículo 7; los numerales 1 y 2 al artículo 8; la fracción III y el párrafo primero del inciso c) del numeral 1 del artículo 9; el inciso c) del numeral 2 del artículo 10; el numeral 1 al artículo 11; la fracción I del inciso a) del numeral 1 del artículo 12; la fracción I del inciso b) y el párrafo primero del inciso a) del numeral 1 del artículo 13; los incisos b) y c) del numeral 1 del artículo 15; el párrafo primero del numeral 3 del artículo 17; el numeral 2 del artículo 21; el numeral 7 del artículo 22; los actuales párrafos segundo, tercero y quinto del inciso d) y los incisos c) y f) del numeral 1 del artículo 23; los incisos d), h), k) y l) del numeral 1 del artículo 25; el inciso d) del numeral 1 del artículo 26; los incisos e) y k) del numeral 1 del artículo 30; los incisos a), e) y f) del numeral 2 del artículo 34; el numeral 2 del artículo 36; el numeral 1 del artículo 42; la fracción I del inciso a) y la fracción II del inciso c) ambos del numeral 1 del artículo 51; el numeral 1 del artículo 52; los incisos b) y c) del numeral 1 del artículo 54; el numeral 4 del artículo 56; el numeral 1 del artículo 58; el numeral 2 del artículo 60; el inciso b) del numeral 1 del artículo 63; los numerales 1, 3, 4 y 5 del artículo 64; los incisos a) y b) del numeral 1 del artículo 67; el numeral 1 del artículo 69; el inciso e) del numeral 1 del artículo 70; la fracción IV del inciso a) del numeral 1 del artículo 78; la fracción III del inciso b) del numeral 1 del artículo 79; fracción I del inciso a), fracciones I, II, III y V del inciso b), fracciones I, II, III y IV del inciso c) y fracciones I, II, IV y V del inciso d) del numeral 1 del artículo 80; el párrafo primero del numeral 1 del artículo 81; inciso a) del numeral 1 del artículo 82; el numeral 5 del artículo 85; el numeral 2 del artículo 87; numeral 3 del artículo 88; el numeral 1 del artículo 92; el numeral 4 del artículo 93; los incisos b) y c) del numeral 1 del artículo 94; el numeral 1 del artículo 95; el párrafo primero del inciso d) del numeral 1 del artículo 97, así como la denominación del Capítulo II del Título Séptimo; se adiciona un numeral 5 al artículo 1; dos párrafos al numeral 6 del artículo 3; el numeral 3 al artículo 5; un segundo párrafo al numeral 2 del artículo 8; la fracción IV al inciso c) del numeral 1 del artículo 9; un segundo párrafo al inciso c) del numeral 2 del artículo 10; los párrafos segundo y tercero al numeral 1 del artículo 11; los numerales 3 y 4 al artículo 18; un párrafo tercero al inciso d) del numeral 1 del artículo 23, recorriéndose los párrafos tercero, cuarto y quinto para ser los párrafos cuarto, quinto y sexto, respectivamente y los párrafos séptimo, octavo y noveno; el párrafo segundo al inciso d), el segundo párrafo al inciso l) del numeral 1 y los numerales 2, 3 y 4 al artículo 25; los incisos g) y h) al numeral 2 del artículo 34; un inciso i) al numeral 1 del artículo 39, recorriéndose en su orden los subsecuentes; un numeral 2 al artículo 44; un párrafo segundo al numeral 1 del artículo 52; un numeral 3 al artículo 58; un numeral 2 al artículo 59; un segundo, tercer y cuarto párrafo al inciso d) del artículo 60; un numeral 3 al artículo 68 y un segundo párrafo al numeral 3 del artículo 88; y se derogan las fracciones I y II del inciso c) del numeral 1 del artículo 9, y el artículo 71, todos de la Ley General de Partidos Políticos, para quedar como sigue:]
+
+………
+
+[Transitorios]
+
+[Primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.]
+
+[Segundo. Se abroga la Ley General del Sistema de Medios de Impugnación en Materia Electoral, publicada el 22 de noviembre de 1996 en el Diario Oficial de la Federación.]
+
+[Tercero. Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
+
+Las disposiciones generales emitidas por el Instituto Nacional Electoral con antelación a la entrada en vigor del presente Decreto seguirán vigentes, en lo que no se opongan a la Constitución y el presente Decreto, hasta en tanto el Consejo General del Instituto Nacional Electoral emita aquéllas que deban sustituirlas.]
+
+[Cuarto. El presente Decreto no será aplicable en los procesos electorales del Estado de México y de Coahuila en 2023.]
+
+[Quinto. Los módulos de atención ciudadana del Registro Federal de Electores con que cuente el Instituto Nacional Electoral seguirán operando de forma normal. No deberá alterarse su cantidad con motivo de la restructuración administrativa.]
+
+[Sexto. Los procedimientos, medios de impugnación y actos jurídicos en general que se encuentren en trámite a la entrada en vigor del presente Decreto, se resolverán conforme a las disposiciones jurídicas vigentes al momento de su inicio.]
+
+[Séptimo. Entre enero y abril de 2023, el Consejo General del Instituto Nacional Electoral identificará la normativa que se deberá adecuar conforme al presente Decreto, para garantizar que, antes del inicio del proceso electoral 2023-2024, haya emitido la necesaria para proveer el cumplimiento de lo dispuesto en las reformas contenidas.]
+
+[Octavo. Los acuerdos mediante los cuales el Instituto Nacional Electoral haya ejercido la facultad de atracción a la entrada en vigor del presente Decreto, conservarán su vigencia y objeto en sus términos y, en lo aplicable, se ejecutarán en la organización de los procesos electorales federal y locales de 2023-2024.]
+
+[Noveno. Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto aprobado al Instituto Nacional Electoral, por lo que no se autorizarán recursos adicionales para tales efectos ni en los ejercicios fiscales subsecuentes.]
+
+[Décimo. A más tardar en abril de 2023, el Consejo General identificará las medidas, adecuaciones administrativas y el costo que implicará la reestructuración orgánica del Instituto para el cumplimiento de las disposiciones establecidas en el presente Decreto, y planificará su ejecución para que, a más tardar el 1 de agosto de 2023, se haya concluido. Los remanentes presupuestales que se generen con motivo de la presente disposición, deben ser reintegrados a la Tesorería de la Federación.]
+
+[Décimo Primero. El Instituto garantizará que la reestructuración orgánica que derive del presente Decreto se realice con pleno respeto a los derechos laborales de las personas trabajadoras que se encuentren adscritas bajo cualquier régimen laboral.
+
+Para cubrir el pago de posibles indemnizaciones, se destinarán los recursos que integran los fideicomisos de pasivo laboral y de infraestructura inmobiliaria del Instituto Nacional Electoral. Una vez ejecutada la totalidad de los pagos correspondientes, se extinguirán y liquidarán dichos fideicomisos; sus remanentes se entregarán a la Tesorería Federación.]
+
+[Décimo Segundo. Entre enero y mayo de 2023, el Consejo General tomará opinión de los órganos desconcentrados con relación al perfil y competencias idóneas de los vocales operativos, con el fin de que, a más tardar el 1o. de junio siguiente, se tenga concluido el diseño del proceso de evaluación de los actuales vocales de las Juntas Distritales para determinar de entre ellos, quiénes ocuparán el cargo de vocal operativo en las oficinas auxiliares que se instalarán con motivo de la entrada en vigor del presente Decreto.
+
+El mismo mecanismo se seguirá respecto de las actuales Juntas Locales para diseñar el proceso de evaluación y determinar la integración de los órganos locales.
+
+A más tardar el 15 de agosto de 2023, deberán quedar instalados los órganos locales y las oficinas auxiliares de conformidad con el presente Decreto, para operar en los siguientes procesos electorales.]
+
+[Décimo Tercero. La Secretaría Ejecutiva revisará con las unidades administrativas, órganos delegacionales y subdelegacionales del Instituto las estructuras orgánicas no incluidas en la reestructuración prevista en el presente Decreto, con el fin de compactarlas al mínimo indispensable para su operación.]
+
+[Décimo Cuarto. A más tardar el 1o. de mayo de 2023, el Consejo General emitirá los lineamientos para la revisión, redimensionamiento y compactación de la estructura orgánica de las unidades administrativas del Instituto ordenada en el presente Decreto, así como de la Coordinación Nacional de Comunicación Social, la Coordinación de Asuntos Internacionales, la Dirección del Secretariado y la Unidad Técnica de Servicios de Informática.
+
+Los lineamientos deberán establecer la metodología y políticas para cumplir tal fin, así como criterios técnicos para garantizar la debida alineación de las estructuras orgánicas y ocupacionales con las atribuciones conferidas en los ordenamientos jurídicos aplicables; evitar la duplicidad de funciones con otras unidades administrativas; establecer y justificar la descripción y perfiles de puestos; ejecutar una efectiva valuación de puestos; propiciar el equilibrio en los tramos de control, y evitar saltos jerárquicos en la línea de mando.
+
+Las propuestas que se realicen para cada una de las unidades administrativas serán validadas técnicamente por el Órgano Interno de Control.]
+
+[Décimo Quinto. La Dirección Ejecutiva de Administración auxiliará a la Comisión de Administración para definir y realizar, a más tardar el 1o. de agosto de 2023, los cambios en las asignaciones presupuestales, adscripción de personal, mobiliario, vehículos, instrumentos, aparatos, maquinaria, archivos y demás bienes utilizados por las unidades administrativas sujetas a la reestructuración señalada en el presente Decreto.]
+
+[Décimo Sexto. En la sesión ordinaria del mes de mayo de 2023, el Consejo General del Instituto emitirá los nombramientos de titulares de Direcciones Ejecutivas conforme a la reestructuración ordenada en el presente Decreto.]
+
+[Décimo Séptimo. Dada la modificación de las facultades de Secretaría Ejecutiva con la entrada en vigor del presente Decreto, la persona titular de dicho cargo cesará en sus funciones a partir de su publicación.
+
+De inmediato, el Consejo General nombrará de entre los directores ejecutivos, a un encargado de despacho. En la sesión ordinaria del mes de mayo de 2023, designará a la persona titular de la Secretaría Ejecutiva para el periodo 2023-2029 que cumpla los requisitos correspondientes.]
+
+[Décimo Octavo. El Instituto expedirá un nuevo Estatuto del Servicio Profesional Electoral Nacional a más tardar el 30 de julio de 2023, con el fin de unificar sus dos sistemas: del Instituto y de los organismos públicos locales.]
+
+[Décimo Noveno. Los Congresos de los Estados realizarán las adecuaciones necesarias a su legislación secundaria conforme al presente Decreto antes de noventa días del inicio del proceso electoral de 2023-2024.]
+
+[Vigésimo. Los Organismos Públicos Locales realizarán las adecuaciones de sus estructuras orgánicas para establecer la estructura ocupacional mínima señalada en el artículo 99, párrafos 3 y 4 de la reforma a la Ley General de Instituciones y Procedimientos Electorales contenida en el presente Decreto, antes de noventa días del inicio del proceso electoral local de 2023-2024.]
+
+[Vigésimo Primero. Se ratifica a los actuales Consejeros Electorales del Consejo Generales y al titular del Órgano Interno de Control del Instituto Nacional Electoral para seguir en funciones hasta en tanto concluyan su encargo para el periodo en que fueron designados por la Cámara de Diputados.]
+
+[Vigésimo Segundo. El Congreso de la Unión creará una comisión de estudio para la implementación del voto electrónico, con la participación del Instituto Nacional Electoral y el Consejo Nacional de Ciencia y Tecnología para diseñar de manera gradual, cierta, segura y austera, un sistema de votación que utilice las tecnologías de la información y telecomunicaciones para facilitar la emisión del voto, con certeza absoluta y seguridad comprobada, en resguardo del ejercicio del voto libre y secreto. En un lapso máximo de cinco años deberá presentar al Congreso sus resultados. Mientras tanto, el Instituto Nacional Electoral y los Organismos Públicos Locales se abstendrán de destinar recursos para el diseño e implementación de sistemas de votación que ajenos a los resultados de la Comisión señalada en el presente transitorio.]
+
+[Vigésimo Tercero. A más tardar en la sesión ordinaria de mayo de 2023, el Consejo General del Instituto Nacional Electoral emitirá un reglamento único que regule el funcionamiento de su estructura orgánica, así como la organización y el funcionamiento de las comisiones del Consejo General y los órganos del Instituto.]
+
+[Vigésimo Cuarto. Los “libros de registro” a que se refieren la Ley General de Instituciones y Procedimientos Electorales y la Ley General de Partidos Políticos podrán convertirse en sistemas informáticos que permitan garantizar la generación de bases de datos oficiales sobre los asuntos mandatados por dichos ordenamientos.]
+
+[Vigésimo Quinto. El Instituto Nacional Electoral, a partir de la entrada en vigor del presente Decreto, realizará un nuevo cálculo y revisión integral de los tabuladores salariales de su personal y de los organismos públicos locales, para ser aplicados dentro de los 180 días siguientes a la fecha referida, con el fin de adecuar las remuneraciones a los topes establecidos en el artículo 127 constitucional. En ningún caso, se considerará que el personal de Instituto Nacional Electoral y organismos públicos locales realizan un trabajo especializado o técnico calificado que justifique una excepción al límite establecido en la fracción II del párrafo segundo de la disposición constitucional señalada.]
+
+[Vigésimo Sexto. El Consejo General del Instituto Nacional Electoral, a propuesta de la Dirección Ejecutiva de Administración, deberá emitir lineamientos que regulen las funciones de su personal de la rama administrativa, conforme a las disposiciones contenidas en el presente Decreto.]
+
+[Vigésimo Séptimo. La Comisión de Administración y el Pleno de la Sala Superior emitirán los acuerdos necesarios para garantizar que la entrada en vigor del presente Decreto se realice con pleno respeto a los derechos laborales de las personas trabajadoras que se encuentren adscritas bajo cualquier régimen laboral.]
+
+[Vigésimo Octavo. Las normas establecidas en los artículos 11 bis, párrafo 1, de la Ley General de instituciones y Procedimientos Electorales y 44, párrafo 2, de la Ley General de Partidos Políticos serán vigentes, en tanto no se homogenicen las fechas de elección de las personas titulares de los poderes ejecutivos de las entidades federativas para garantizar que la elección paritaria de dichos ejecutivos en una sola circunscripción.]
+
+[Vigésimo Noveno. Se abrogan todos los acuerdos o resoluciones emitidos por la autoridad electoral que vulneren el derecho a la libertad de expresión o al libre ejercicio periodístico.]
+
+[Trigésimo. Para efectos de lo dispuesto en el numeral 1 del artículo 11 Bis de la Ley General de Instituciones y Procedimientos Electorales, se computará el inicio del ciclo de las postulaciones a las gubernaturas y jefatura de gobierno de las entidades federativas a partir de la elección de 2024.]
+
+[Ciudad de México, a 22 de febrero de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."]
+
+[En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 1 de marzo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.]
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 71/2023 y sus acumuladas 75/2023, 89/2023, 90/2023, 91/2023, 92/2023 y 93/2023, promovidas por los Partidos Políticos Movimiento Ciudadano, de la Revolución Democrática y Acción Nacional, diversos diputados y senadores del Congreso de la Unión, el Partido Político Revolucionario Institucional y el Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales.
+
+Notificados al Congreso de la Unión para efectos legales el 23 de junio de 2023
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/MOKM/252/2023
+
+SEÑOR LICENCIADO EDUARDO ARANDA MARTÍNEZ
+
+SECRETARIO DE LA SECCIÓN DE TRÁMITE DE
+
+CONTROVERSIAS CONSTITUCIONALES Y DE
+
+ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el veintidós de junio de dos mil veintitrés, resolvió la acción de inconstitucionalidad 71/2023 y sus acumuladas 75/2023, 89/2023, 90/2023, 91/2023, 92/2023 y 93/2023, promovidas por los Partidos Políticos Movimiento Ciudadano, de la Revolución Democrática y Acción Nacional, diversos diputados y senadores del Congreso de la Unión, el Partido Político Revolucionario Institucional y el Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales, en los términos siguientes:
+
+“PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad y sus acumuladas.
+
+**SEGUNDO.** Se declara la invalidez del DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación y se expide la Ley General de los Medios de Impugnación en Materia Electoral, publicado en el Diario Oficial de la Federación el dos de marzo de dos mil veintitrés, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, de conformidad con los apartados VI y VII de esta decisión.
+
+**TERCERO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Cabe señalar que el Tribunal Pleno determinó que la declaratoria de invalidez surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación, inclusive al titular del Poder Ejecutivo Federal, al Instituto Nacional Electoral, al Tribunal Electoral del Poder Judicial de la Federación y a la Fiscalía General de la República.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso de la Unión.
+
+Atentamente
+
+Ciudad de México; 22 de junio de 2023
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el viernes 23 de junio de 2023 a las 13:00 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 52/2022, así como los Votos Concurrente y Particular de la señora Ministra Yasmín Esquivel Mossa y Particulares de los señores Ministros Juan Luis González Alcántara Carrancá y Luis María Aguilar Morales.
+
+*Publicada en el Diario Oficial de la Federación el 26 de junio de 2023*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 52/2022
+
+PROMOVENTES: DIVERSOS INTEGRANTES DE LA CÁMARA DE SENADORES DEL CONGRESO DE LA UNIÓN
+
+VISTO BUENO
+
+SRA. MINISTRA
+
+PONENTE: Ministra loretta ortiz ahlf
+
+COTEJÓ
+
+SECRETARIA: DIANA RANGEL LEÓN
+
+SECRETARIOS AUXILIARES: ESTEFANÍA ALCÁZAR JAVIER Y RAMÓN JURADO GUERRERO
+
+Colaboró: Gustavo Cruz Miranda
+
+Ciudad de México. El Tribunal Pleno de la Suprema Corte de Justicia de la Nación, en sesión correspondiente al diez de octubre de dos mil veintidós, emite la siguiente:
+
+SENTENCIA
+
+Mediante la cual se resuelve la acción de inconstitucionalidad 52/2022, promovida por diversas y diversos integrantes de la Cámara de Senadores del Congreso de la Unión, en contra de la adición de los párrafos tercero, cuarto y quinto del inciso d) del numeral 1 del artículo 23, y un último párrafo del numeral 1 del artículo 25 de la Ley General de Partidos Políticos, así como un artículo 19 Ter a la Ley Federal de Presupuesto y Responsabilidad Hacendaria, realizadas mediante Decreto publicado en el Diario Oficial de la Federación el veintisiete de febrero de dos mil veintidós.
+
+……..
+
+RESUELVE:
+
+**PRIMERO.** Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se desestima en la presente acción de inconstitucionalidad respecto de los artículos 23, numeral 1, inciso d), párrafos tercero, en sus porciones normativas “en su caso reintegrar” y “o cualquier otro que ponga a la sociedad en grave peligro”, cuarto y quinto -con la salvedad precisada en el punto resolutivo cuarto-, y 25, numeral 1, párrafo último, en su porción normativa “o reintegro”, de la Ley General de Partidos Políticos, y 19 Ter -con las salvedades precisadas en el punto resolutivo cuarto- de Ley Federal de Presupuesto y Responsabilidad Hacendaria, adicionados mediante el DECRETO publicado en el Diario Oficial de la Federación el veintisiete de febrero de dos mil veintidós.
+
+**TERCERO.** Se reconoce la validez de los artículos 23, numeral 1, inciso d), párrafo tercero -con las salvedades precisadas en los puntos resolutivos segundo y cuarto-, y 25, numeral 1, párrafo último -con la salvedad precisada en el punto resolutivo segundo-, de la Ley General de Partidos Políticos, adicionados mediante el DECRETO publicado en el Diario Oficial de la Federación el veintisiete de febrero de dos mil veintidós.
+
+**CUARTO.** Se declara la invalidez de los artículos 23, numeral 1, inciso d), párrafos tercero, en su porción normativa “El reintegro de recursos correspondientes a financiamiento para actividades ordinarias permanentes de los partidos políticos también será aplicable tratándose de remanentes del ejercicio respecto de este tipo de financiamiento”, y quinto, en sus porciones normativas “o de remanente de ejercicio” y “El reintegro de los remanentes del ejercicio se podrá realizar hasta en tanto no sea presentado a la Unidad Técnica, el informe anual previsto en el artículo 78, numeral 1, inciso b), de la presente Ley”, de la Ley General de Partidos Políticos y 19 Ter, en sus porciones normativas “o remanentes de recursos” y “preferentemente”, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, adicionados mediante el DECRETO publicado en el Diario Oficial de la Federación el veintisiete de febrero de dos mil veintidós, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión.
+
+**QUINTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese; haciéndolo por medio de oficio a las partes y, en su oportunidad, archívese el expediente como asunto concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+…….
+
+El señor Ministro Presidente Zaldívar Lelo de Larrea declaró que el asunto se resolvió en los términos propuestos.
+
+Firman el señor Ministro Presidente y la señora Ministra Ponente con el Secretario General de Acuerdos que autoriza y da fe.
+
+Presidente, Ministro Arturo Zaldívar Lelo de Larrea.- Firmado electrónicamente.- Ponente, Ministra Loretta Ortiz Ahlf.- Firmado electrónicamente.- Secretario General de Acuerdos, Lic. Rafael Coello Cetina.- Firmado electrónicamente.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de cuarenta y ocho fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 52/2022, promovida por los diversos integrantes de la Cámara de Senadores del Congreso de la Unión, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del diez de octubre de dos mil veintidós. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a treinta de mayo de dos mil veintitrés.- Rúbrica.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 71/2023 y sus acumuladas 75/2023, 89/2023, 90/2023, 91/2023, 92/2023 y 93/2023, así como los Votos Particular de la señora Ministra Loretta Ortiz Ahlf, Concurrentes de las señoras Ministras Ana Margarita Ríos Farjat y Presidenta Norma Lucía Piña Hernández, y Concurrente y Particular del señor Ministro Arturo Zaldívar Lelo de Larrea.
+
+*Publicada en el Diario Oficial de la Federación el 24 de noviembre de 2023*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 71/2023 Y SUS ACUMULADAS 75/2023, 89/2023, 90/2023, 91/2023, 92/2023 y 93/2023
+
+PROMOVENTES: PARTIDO MOVIMIENTO CIUDADANO, PARTIDO DE LA REVOLUCIÓN DEMOCRÁTICA, PARTIDO ACCIÓN NACIONAL, DIPUTADOS Y SENADORES DEL CONGRESO DE LA UNIÓN, PARTIDO REVOLUCIONARIO INSTITUCIONAL E INSTITUTO NACIONAL DE TRANSPARENCIA, ACCESO A LA INFORMACIÓN Y PROTECCIÓN DE DATOS PERSONALES
+
+VISTO BUENO
+
+SR. MINISTRO
+
+MINISTRO PONENTE: JAVIER LAYNEZ POTISEK
+
+COTEJÓ
+
+SECRETARIO: ALFREDO NARVÁEZ MEDÉCIGO
+
+COLABORARON: HÉCTOR ARMANDO SALINAS OLIVARES Y RAFAEL DE LEÓN DEL ÁNGEL
+
+Ciudad de México. El Tribunal Pleno de la Suprema Corte de Justicia de la Nación, en sesión correspondiente al veintidós de junio de dos mil veintitrés, emite la siguiente:
+
+SENTENCIA
+
+………
+
+VII. EFECTOS.
+
+200\. En términos de los artículos 41, fracción IV, y 73 de la Ley Reglamentaria, en las sentencias dictadas en acciones de inconstitucionalidad la Suprema Corte de Justicia de la Nación debe fijar los alcances y efectos, así como cualquier otro elemento que resulte indispensable para la plena eficacia del fallo.
+
+201\. Declaratoria de invalidez. En el apartado relativo al estudio de fondo se determinó que resultaban fundados algunos de los conceptos de invalidez relacionados con el procedimiento legislativo.
+
+202\. Toda vez que estos motivos de inconstitucionalidad afectan a todas las disposiciones del decreto impugnado, se declara la invalidez del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación, y se expide la Ley General de los Medios de Impugnación en Materia Electoral, publicado en el Diario Oficial de la Federación el dos de marzo de dos mil veintitrés, en su totalidad.
+
+203\. Vigencia de las normas anteriores al decreto. Tal como se resolvió en la acción de inconstitucionalidad 29/2023 y sus acumuladas 30/2023, 31/2023, 37/2023, 38/2023, 43/2023 y 47/2023, a fin de preservar el principio de certeza que rige en materia electoral, este Tribunal Pleno estima conveniente precisar que, toda vez que se determinó la invalidez del decreto impugnado en su totalidad, éste deja de tener eficacia por completo. En consecuencia, las normas vinculadas por él recuperan su vigencia con el texto que tenían al dos de marzo de dos mil veintitrés. Esto abarca, desde luego, las disposiciones reformadas, adicionadas y derogadas de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación, así como la totalidad de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, que se encontraban vigentes hasta antes de la entrada en vigor del decreto impugnado.
+
+204\. Adicionalmente, tal como se hizo en la acción de inconstitucionalidad 142/2022 y sus acumuladas 145/2022, 146/2022, 148/2022, 150/2022 y 151/2022, resulta pertinente aclarar que, de conformidad con el artículo 105, fracción II, penúltimo párrafo, de la Constitución Federal, la legislación electoral que recupera su vigencia por virtud de esta ejecutoria ya no puede ser objeto de modificaciones legales fundamentales para su aplicación en el proceso electoral a nivel federal que, en términos del artículo 225, numeral 1, de la Ley General de Instituciones y Procedimientos Electorales, iniciará partir de la primera semana de septiembre de dos mil veintitrés.
+
+205\. Asimismo, si con posterioridad a la conclusión de dicho proceso electoral el Congreso de la Unión decide en ejercicio de sus facultades legislar nuevamente sobre la materia del decreto invalidado, no deberá incurrir en el vicio de inconstitucionalidad relativo a la ausencia de consulta previa a los pueblos y comunidades indígenas y afromexicanas, así como a las personas con discapacidad. Aunque en el presente caso esta Suprema Corte estimó innecesario pronunciarse sobre el tema porque ya había determinado declarar la invalidez del decreto impugnado, los accionantes expusieron múltiples conceptos de invalidez en ese sentido sobre todo en relación con las reformas a la regulación de acciones afirmativas.
+
+206\. Fecha a partir de la cual surtirá efectos la declaratoria general de invalidez. De conformidad con el artículo 45 de la Ley Reglamentaria, esta declaratoria de inconstitucionalidad surtirá sus efectos a partir de la notificación de los puntos resolutivos de la presente sentencia al Congreso de la Unión.
+
+207\. Notificaciones. Por último, esta resolución deberá ser notificada, además de a las partes, al Instituto Nacional Electoral, al Tribunal Electoral del Poder Judicial de la Federación y a la Fiscalía General de la República.
+
+208\. Estas consideraciones son obligatorias al haberse aprobado por mayoría de ocho votos.
+
+VIII. DECISIÓN.
+
+209\. Por lo antes expuesto, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación resuelve:
+
+**PRIMERO.** Es procedente y fundada la presente acción de inconstitucionalidad y sus acumuladas.
+
+**SEGUNDO.** Se declara la invalidez del DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación, y se expide la Ley General de los Medios de Impugnación en Materia Electoral, publicado en el Diario Oficial de la Federación el dos de marzo de dos mil veintitrés, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, de conformidad con los apartados VI y VII de esta decisión.
+
+**TERCERO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese; mediante oficio a las partes y, en su oportunidad, archívese el expediente como asunto concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+En relación con el punto resolutivo primero:
+
+Se aprobó por unanimidad de once votos de las señoras ministras y de los señores ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá en contra de la nota al pie 58, Esquivel Mossa, Ortiz Ahlf, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández, respecto de los apartados del I al V relativos, respectivamente, a la competencia, a la precisión de las normas reclamadas, a la oportunidad, a la legitimación y a las causas de improcedencia.
+
+En relación con el punto resolutivo segundo:
+
+Se aprobó por mayoría de diez votos de las señoras ministras y de los señores ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá, Esquivel Mossa, Ortiz Ahlf, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández, respecto del apartado VI, relativo al estudio de fondo, en su subapartado VI.1, denominado “Violación a la veda electoral”, consistente en declarar infundado el argumento respectivo. El señor ministro Aguilar Morales votó en contra. El señor ministro Gutiérrez Ortiz Mena anunció voto aclaratorio.
+
+Se aprobó por mayoría de nueve votos de las señoras ministras y de los señores ministros Gutiérrez Ortiz Mena apartándose de las consideraciones, González Alcántara Carrancá, Aguilar Morales, Pardo Rebolledo en contra de algunas consideraciones, Zaldívar Lelo de Larrea en contra de las consideraciones, Ríos Farjat apartándose de algunas consideraciones, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández apartándose de algunas consideraciones, respecto del apartado VI, relativo al estudio de fondo, en su subapartado VI.2, denominado “Violaciones al procedimiento legislativo”, consistente en declarar la invalidez del DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación y se expide la Ley General de los Medios de Impugnación en Materia Electoral, publicado en el Diario Oficial de la Federación el dos de marzo de dos mil veintitrés. Las señoras ministras Esquivel Mossa y Ortiz Ahlf votaron en contra y anunciaron sendos votos particulares. El señor ministro Zaldívar Lelo de Larrea y la señora ministra Presidenta Piña Hernández anunciaron sendos votos concurrentes.
+
+Se aprobó por mayoría de nueve votos de las señoras ministras y de los señores ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández, respecto del apartado VII, relativo a los efectos, consistente en: 1) determinar que la declaratoria de invalidez surta sus efectos a partir de la notificación de los puntos resolutivos de esta sentencia al Congreso de la Unión, 2) precisar que las normas vinculadas por el decreto impugnado recuperan su vigencia con el texto que tenían al dos de marzo de dos mil veintitrés y 4) determinar que esta resolución deberá ser notificada al Instituto Nacional Electoral, al Tribunal Electoral del Poder Judicial de la Federación y a la Fiscalía General de la República. Las señoras ministras Esquivel Mossa y Ortiz Ahlf votaron en contra y anunciaron sendos votos particulares.
+
+Se aprobó por mayoría de ocho votos de las señoras ministras y de los señores ministros Gutiérrez Ortiz Mena, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández, respecto del apartado VII, relativo a los efectos, consistente en: 3) determinar que, si el Congreso de la Unión decide, en ejercicio de sus facultades, legislar nuevamente sobre la materia del decreto invalidado, no deberá incurrir en el vicio de inconstitucionalidad relativo a la ausencia de consulta previa a los pueblos y comunidades indígenas y afromexicanas, así como a las personas con discapacidad. Las señoras ministras y el señor ministro González Alcántara Carrancá, Esquivel Mossa y Ortiz Ahlf votaron en contra. Las señoras ministras Esquivel Mossa y Ortiz Ahlf anunciaron sendos votos particulares.
+
+En relación con el punto resolutivo tercero:
+
+Se aprobó por unanimidad de once votos de las señoras ministras y de los señores ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá, Esquivel Mossa, Ortiz Ahlf, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández.
+
+La señora Ministra Presidenta Piña Hernández declaró que el asunto se resolvió en los términos precisados.
+
+Firman la señora Ministra Presidenta y el señor Ministro Ponente con el Secretario General de Acuerdos, quien da fe.
+
+Presidenta, Ministra Norma Lucía Piña Hernández.- Firmado electrónicamente.- Ponente, Ministro Javier Laynez Potisek.- Firmado electrónicamente.- Secretario General de Acuerdos, Lic. Rafael Coello Cetina.- Firmado electrónicamente.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de setenta y tres fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 71/2023 y sus acumuladas 75/2023, 89/2023, 90/2023, 91/2023, 92/2023 y 93/2023, promovidas por el Partido Movimiento Ciudadano, el Partido de la Revolución Democrática, el Partido Acción Nacional, por Diputados y Senadores del Congreso de la Unión, por el Partido Revolucionario Institucional y el Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veintidós de junio de dos mil veintitrés. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a veintitrés de octubre de dos mil veintitrés.- Rúbrica.
