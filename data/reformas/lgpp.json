@@ -1,0 +1,35 @@
+{
+  "slug": "lgpp",
+  "title": "Ley General de Partidos Políticos",
+  "abbreviation": "LGPP",
+  "published_dof": "2014-05-23",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgpp.htm",
+  "original": {
+    "dof_date": "2014-05-23",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgpp/LGPP_orig_23may14.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, de la Ley General de Partidos Políticos, de la Ley General en Materia de Delitos Electorales, de la Ley Orgánica de la Fiscalía General de la República, de la Ley Orgánica del Poder Judicial de la Federación y de la Ley General de Responsabilidades Administrativas.",
+      "dof_date": "2020-04-13",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgpp/LGPP_ref01_13abr20.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgpp/LGPP_ref01_13abr20.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se adicionan los artículos 23 y 25 de la Ley General de Partidos Políticos y un artículo 19 Ter a la Ley Federal de Presupuesto y Responsabilidad Hacendaria.",
+      "dof_date": "2022-02-27",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgpp/LGPP_ref02_27feb22.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgpp/LGPP_ref02_27feb22.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación y se expide la Ley General de los Medios de Impugnación en Materia Electoral.",
+      "dof_date": "2023-03-02",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgpp/LGPP_ref03_02mar23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgpp/LGPP_ref03_02mar23.doc"
+    }
+  ]
+}
