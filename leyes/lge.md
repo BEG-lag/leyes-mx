@@ -3,12 +3,12 @@ title: Ley General de Educación
 abbreviation: LGE
 slug: lge
 published_dof: 2019-09-30
-last_reform_dof: null
+last_reform_dof: 2023-03-13
 articles: 181
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGE_300919.doc
-archived: https://web.archive.org/web/20191012071416/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGE_300919.doc
-source_sha256: 7568ebaaeece5f71bce5baaa90b14d9c6222c7b1be8f91cd264f6570679ee1b2
-retrieved: 2019-10-12
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGE.doc
+archived: https://web.archive.org/web/20230602031730/https://www.diputados.gob.mx/LeyesBiblio/doc/LGE.doc
+source_sha256: a4e8e5d76718fa3218155859345f8624cc68852b37daeca8dda2438db667c7b5
+retrieved: 2023-06-02
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lge.htm
 history_since: 2019-09-30
 ---
@@ -18,6 +18,8 @@ history_since: 2019-09-30
 TEXTO VIGENTE
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 30 de septiembre de 2019
+
+Declaratoria de invalidez de artículos por Sentencia de la SCJN DOF 13-03-2023 y notificados los puntos resolutivos previamente al Congreso de la Unión para efectos legales el 30-06-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -691,23 +693,31 @@ El Estado apoyará la difusión e investigación científica, humanística y tec
 
 La Secretaría, en coordinación con los organismos y autoridades correspondientes, y de acuerdo con lo dispuesto en las leyes en la materia, establecerá los mecanismos de colaboración para impulsar programas de investigación e innovación tecnológica en las distintas instituciones públicas de educación superior.
 
-### Capítulo VI · De la educación indígena
+[Capítulo VI
+
+De la educación indígena]
+
+*Capítulo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
 
 #### Artículo 56.
 
-El Estado garantizará el ejercicio de los derechos educativos, culturales y lingüísticos a todas las personas, pueblos y comunidades indígenas o afromexicanas, migrantes y jornaleros agrícolas. Contribuirá al conocimiento, aprendizaje, reconocimiento, valoración, preservación y desarrollo tanto de la tradición oral y escrita indígena, como de las lenguas indígenas nacionales como medio de comunicación, de enseñanza, objeto y fuente de conocimiento.
+[El Estado garantizará el ejercicio de los derechos educativos, culturales y lingüísticos a todas las personas, pueblos y comunidades indígenas o afromexicanas, migrantes y jornaleros agrícolas. Contribuirá al conocimiento, aprendizaje, reconocimiento, valoración, preservación y desarrollo tanto de la tradición oral y escrita indígena, como de las lenguas indígenas nacionales como medio de comunicación, de enseñanza, objeto y fuente de conocimiento.
 
-La educación indígena debe atender las necesidades educativas de las personas, pueblos y comunidades indígenas con pertinencia cultural y lingüística; además de basarse en el respeto, promoción y preservación del patrimonio histórico y de nuestras culturas.
+La educación indígena debe atender las necesidades educativas de las personas, pueblos y comunidades indígenas con pertinencia cultural y lingüística; además de basarse en el respeto, promoción y preservación del patrimonio histórico y de nuestras culturas.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
 
 #### Artículo 57.
 
-Las autoridades educativas consultarán de buena fe y de manera previa, libre e informada, de acuerdo con las disposiciones legales nacionales e internacionales en la materia, cada vez que prevea medidas en materia educativa, relacionadas con los pueblos y comunidades indígenas o afromexicanas, respetando su autodeterminación en los términos del artículo 2o. de la Constitución Política de los Estados Unidos Mexicanos.
+[Las autoridades educativas consultarán de buena fe y de manera previa, libre e informada, de acuerdo con las disposiciones legales nacionales e internacionales en la materia, cada vez que prevea medidas en materia educativa, relacionadas con los pueblos y comunidades indígenas o afromexicanas, respetando su autodeterminación en los términos del artículo 2o. de la Constitución Política de los Estados Unidos Mexicanos.
 
-La Secretaría deberá coordinarse con el Instituto Nacional de los Pueblos Indígenas y el Instituto Nacional de Lenguas Indígenas para el reconocimiento e implementación de la educación indígena en todos sus tipos y niveles, así como para la elaboración de planes y programas de estudio y materiales educativos dirigidos a pueblos y comunidades indígenas.
+La Secretaría deberá coordinarse con el Instituto Nacional de los Pueblos Indígenas y el Instituto Nacional de Lenguas Indígenas para el reconocimiento e implementación de la educación indígena en todos sus tipos y niveles, así como para la elaboración de planes y programas de estudio y materiales educativos dirigidos a pueblos y comunidades indígenas.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
 
 #### Artículo 58.
 
-Para efectos de dar cumplimiento a lo dispuesto en este Capítulo, las autoridades educativas realizarán lo siguiente:
+[Para efectos de dar cumplimiento a lo dispuesto en este Capítulo, las autoridades educativas realizarán lo siguiente:
 
 I. Fortalecer las escuelas de educación indígena, los centros educativos integrales y albergues escolares indígenas, en especial en lo concerniente a la infraestructura escolar, los servicios básicos y la conectividad;
 
@@ -721,7 +731,9 @@ V. Tomar en consideración, en la elaboración de los planes y programas de estu
 
 VI. Crear mecanismos y estrategias para incentivar el acceso, permanencia, tránsito, formación y desarrollo de los educandos con un enfoque intercultural y plurilingüe, y
 
-VII. Establecer esquemas de coordinación entre las diferentes instancias de gobierno para asegurar que existan programas de movilidad e intercambio, nacional e internacional, dando especial apoyo a estudiantes de los pueblos y comunidades indígenas o afromexicanas, en un marco de inclusión y enriquecimiento de las diferentes culturas.
+VII. Establecer esquemas de coordinación entre las diferentes instancias de gobierno para asegurar que existan programas de movilidad e intercambio, nacional e internacional, dando especial apoyo a estudiantes de los pueblos y comunidades indígenas o afromexicanas, en un marco de inclusión y enriquecimiento de las diferentes culturas.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
 
 ### Capítulo VII · De la educación humanista
 
@@ -739,17 +751,23 @@ El Estado generará mecanismos para apoyar y promover la creación y difusión a
 
 Se adoptarán medidas para que, dentro de la orientación integral del educando, se promuevan métodos de enseñanza aprendizaje, con la finalidad de que exprese sus emociones a través de manifestaciones artísticas y se contribuya al desarrollo cultural y cognoscitivo de las personas.
 
-### Capítulo VIII · De la educación inclusiva
+[Capítulo VIII
+
+De la educación inclusiva]
+
+*Capítulo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
 
 #### Artículo 61.
 
-La educación inclusiva se refiere al conjunto de acciones orientadas a identificar, prevenir y reducir las barreras que limitan el acceso, permanencia, participación y aprendizaje de todos los educandos, al eliminar prácticas de discriminación, exclusión y segregación.
+[La educación inclusiva se refiere al conjunto de acciones orientadas a identificar, prevenir y reducir las barreras que limitan el acceso, permanencia, participación y aprendizaje de todos los educandos, al eliminar prácticas de discriminación, exclusión y segregación.
 
-La educación inclusiva se basa en la valoración de la diversidad, adaptando el sistema para responder con equidad a las características, necesidades, intereses, capacidades, habilidades y estilos de aprendizaje de todos y cada uno de los educandos.
+La educación inclusiva se basa en la valoración de la diversidad, adaptando el sistema para responder con equidad a las características, necesidades, intereses, capacidades, habilidades y estilos de aprendizaje de todos y cada uno de los educandos.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
 
 #### Artículo 62.
 
-El Estado asegurará la educación inclusiva en todos los tipos y niveles, con el fin de favorecer el aprendizaje de todos los estudiantes, con énfasis en los que están excluidos, marginados o en riesgo de estarlo, para lo cual buscará:
+[El Estado asegurará la educación inclusiva en todos los tipos y niveles, con el fin de favorecer el aprendizaje de todos los estudiantes, con énfasis en los que están excluidos, marginados o en riesgo de estarlo, para lo cual buscará:
 
 I. Favorecer el máximo logro de aprendizaje de los educandos con respeto a su dignidad, derechos humanos y libertades fundamentales, reforzando su autoestima y aprecio por la diversidad humana;
 
@@ -759,15 +777,19 @@ III. Favorecer la plena participación de los educandos, su educación y facilit
 
 IV. Instrumentar acciones para que ninguna persona quede excluida del Sistema Educativo Nacional por motivos de origen étnico o nacional, creencias religiosas, convicciones éticas o de conciencia, sexo, orientación sexual o de género, así como por sus características, necesidades, intereses, capacidades, habilidades y estilos de aprendizaje, entre otras, y
 
-V. Realizar los ajustes razonables en función de las necesidades de las personas y otorgar los apoyos necesarios para facilitar su formación.
+V. Realizar los ajustes razonables en función de las necesidades de las personas y otorgar los apoyos necesarios para facilitar su formación.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
 
 #### Artículo 63.
 
-El Estado proporcionará a las personas con discapacidad la posibilidad de aprender y desarrollar habilidades para la vida que favorezcan su inclusión laboral, a fin de propiciar su participación plena y en igualdad de condiciones en la educación y en la sociedad.
+[El Estado proporcionará a las personas con discapacidad la posibilidad de aprender y desarrollar habilidades para la vida que favorezcan su inclusión laboral, a fin de propiciar su participación plena y en igualdad de condiciones en la educación y en la sociedad.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
 
 #### Artículo 64.
 
-En la aplicación de esta Ley, se garantizará el derecho a la educación a los educandos con condiciones especiales o que enfrenten barreras para el aprendizaje y la participación.
+[En la aplicación de esta Ley, se garantizará el derecho a la educación a los educandos con condiciones especiales o que enfrenten barreras para el aprendizaje y la participación.
 
 Las autoridades educativas, en el ámbito de su competencia, para atender a los educandos con capacidades, circunstancias, necesidades, estilos y ritmo de aprendizaje diversos, realizarán lo siguiente:
 
@@ -785,11 +807,13 @@ VI. Garantizar la satisfacción de las necesidades básicas de aprendizaje de lo
 
 VII. Promover actitudes, prácticas y políticas incluyentes para la eliminación de las barreras del aprendizaje en todos los actores sociales involucrados en educación.
 
-La Secretaría emitirá lineamientos en los cuales se determinen los criterios orientadores para la prestación de los servicios de educación especial a los que se refiere el presente artículo y se cumpla con el principio de inclusión.
+La Secretaría emitirá lineamientos en los cuales se determinen los criterios orientadores para la prestación de los servicios de educación especial a los que se refiere el presente artículo y se cumpla con el principio de inclusión.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
 
 #### Artículo 65.
 
-Para garantizar la educación inclusiva, las autoridades educativas, en el ámbito de su competencia, ofrecerán las medidas pertinentes, entre ellas:
+[Para garantizar la educación inclusiva, las autoridades educativas, en el ámbito de su competencia, ofrecerán las medidas pertinentes, entre ellas:
 
 I. Facilitar el aprendizaje del sistema Braille, otros modos, medios y formatos de comunicación aumentativos o alternativos y habilidades de orientación y de movilidad, así como la tutoría y el apoyo necesario;
 
@@ -799,21 +823,29 @@ III. Asegurar que los educandos ciegos, sordos o sordociegos reciban educación 
 
 IV. Asegurar que se realicen ajustes razonables para las personas con discapacidad, y
 
-V. Proporcionar a los educandos con aptitudes sobresalientes la atención que requieran de acuerdo con sus capacidades, intereses y necesidades.
+V. Proporcionar a los educandos con aptitudes sobresalientes la atención que requieran de acuerdo con sus capacidades, intereses y necesidades.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
 
 #### Artículo 66.
 
-La autoridad educativa federal, con base en sus facultades, establecerá los lineamientos necesarios que orienten la toma de decisiones relacionadas con los mecanismos de acreditación, promoción y certificación en los casos del personal que preste educación especial.
+[La autoridad educativa federal, con base en sus facultades, establecerá los lineamientos necesarios que orienten la toma de decisiones relacionadas con los mecanismos de acreditación, promoción y certificación en los casos del personal que preste educación especial.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
 
 #### Artículo 67.
 
-Para la identificación y atención educativa de los estudiantes con aptitudes sobresalientes, la autoridad educativa federal, con base en sus facultades y la disponibilidad presupuestal, establecerá los lineamientos para la evaluación diagnóstica, los modelos pedagógicos y los mecanismos de acreditación y certificación necesarios en los tipos de educación básica, así como la educación media superior y superior en el ámbito de su competencia. Las instituciones que integran el Sistema Educativo Nacional se sujetarán a dichos lineamientos.
+[Para la identificación y atención educativa de los estudiantes con aptitudes sobresalientes, la autoridad educativa federal, con base en sus facultades y la disponibilidad presupuestal, establecerá los lineamientos para la evaluación diagnóstica, los modelos pedagógicos y los mecanismos de acreditación y certificación necesarios en los tipos de educación básica, así como la educación media superior y superior en el ámbito de su competencia. Las instituciones que integran el Sistema Educativo Nacional se sujetarán a dichos lineamientos.
 
-Las instituciones de educación superior autónomas por ley podrán establecer convenios con la autoridad educativa federal a fin de homologar criterios para la atención, evaluación, acreditación y certificación, dirigidos a educandos con aptitudes sobresalientes.
+Las instituciones de educación superior autónomas por ley podrán establecer convenios con la autoridad educativa federal a fin de homologar criterios para la atención, evaluación, acreditación y certificación, dirigidos a educandos con aptitudes sobresalientes.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
 
 #### Artículo 68.
 
-En el Sistema Educativo Nacional, se atenderán las disposiciones en materia de accesibilidad señaladas en la presente Ley, la Ley General para la Inclusión de las Personas con Discapacidad, la Ley Federal para Prevenir y Eliminar la Discriminación y en las demás normas aplicables.
+[En el Sistema Educativo Nacional, se atenderán las disposiciones en materia de accesibilidad señaladas en la presente Ley, la Ley General para la Inclusión de las Personas con Discapacidad, la Ley Federal para Prevenir y Eliminar la Discriminación y en las demás normas aplicables.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
 
 ### Capítulo IX · De la educación para personas adultas
 
@@ -2170,3 +2202,121 @@ Conforme a lo que se establezca en los convenios a que se refiere el párrafo an
 Ciudad de México, a 25 de septiembre de 2019.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Sen. Primo Dothé Mata, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 27 de septiembre de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+PUNTOS RESOLUTIVOS DE SENTENCIA DE LA SCJN
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 121/2019, promovida por la Comisión Nacional de los Derechos Humanos.
+
+Notificados al Congreso de la Unión para efectos legales el 30 de junio de 2021
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/MOKM/242/2021
+
+MAESTRA CARMINA CORTÉS RODRÍGUEZ
+
+SECRETARIA DE LA SECCIÓN DE TRÁMITE
+
+DE CONTROVERSIAS CONSTITUCIONALES Y
+
+DE ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el veintinueve de junio de dos mil veintiuno, resolvió la acción de inconstitucionalidad 121/2019, promovida por la Comisión Nacional de los Derechos humanos, en los términos siguientes:
+
+“PRIMERO. Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se reconoce la validez de los artículos 106, párrafo último, en su porción normativa ‘a partir del 4o. grado de primaria’, y 109 de la Ley General de Educación, expedida mediante el decreto publicado en el Diario Oficial de la Federación el treinta de septiembre de dos mil diecinueve, al tenor del considerando séptimo de esta decisión.
+
+**TERCERO.** Se declara la invalidez de los artículos 56, 57 y 58 –Capítulo VI ‘De la educación indígena’–, así como del 61 al 68 –Capítulo VIII ‘De la educación inclusiva’– de la Ley General de Educación, expedida mediante el decreto publicado en el Diario Oficial de la Federación el treinta de septiembre de dos mil diecinueve, en los términos del considerando sexto de esta determinación.
+
+**CUARTO.** La declaratoria de invalidez decretada surtirá sus efectos a los dieciocho meses siguientes a la notificación de estos puntos resolutivos al Congreso de la Unión, en la inteligencia de que, dentro del referido plazo, previo desarrollo de la respectiva consulta a los pueblos y comunidades indígenas y afromexicanas, así como a las personas con discapacidad, dicho Congreso deberá legislar en las materias de educación indígena y de educación inclusiva, en los términos precisados en el considerando octavo de esta sentencia.
+
+**QUINTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Cabe señalar que el Tribunal Pleno determinó que la declaratoria de invalidez decretada en este fallo surtirá sus efectos a los dieciocho meses siguientes a la notificación de estos puntos resolutivos al Congreso de la Unión, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación, inclusive, al titular del Poder Ejecutivo Federal.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso de la Unión.
+
+Atentamente
+
+Ciudad de México; 29 de junio de 2021
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el miércoles 30 de junio de 2021 a las 12:02 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 121/2019, así como los Votos Aclaratorio de la señora Ministra Ana Margarita Ríos Farjat y Concurrentes de los señores Ministros Juan Luis González Alcántara Carrancá y Arturo Zaldívar Lelo de Larrea.
+
+*Publicada en el Diario Oficial de la Federación el 13 de marzo de 2023 y notificados los puntos resolutivos previamente al Congreso de la Unión para efectos legales el 30 de junio de 2021*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 121/2019
+
+PROMOVENTE: COMISIÓN NACIONAL DE LOS DERECHOS HUMANOS
+
+PONENTE:
+
+MINISTRO ALBERTO PÉREZ DAYÁN
+
+SECRETARIA:
+
+IVETH LÓPEZ VERGARA
+
+Ciudad de México. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente al día veintinueve de junio de dos mil veintiuno.
+
+VISTOS, para resolver el expediente relativo a la acción de inconstitucionalidad identificada al rubro; y
+
+RESULTANDO:
+
+……..
+
+**OCTAVO.** Decisión y declaración de invalidez. En la acción de inconstitucionalidad 212/2020 fallada el uno de marzo de dos mil veintiuno, este Tribunal Pleno destacó una evolución de criterio en cuanto a que la determinación de si el vicio de ausencia de consulta tiene el potencial de invalidar toda la ley o solamente determinados preceptos legales dependerá de si las normas que regulan a las comunidades indígenas y afromexicanas y personas con discapacidad tienen un impacto en el ordenamiento en su integridad –porque la ley tiene como objeto específico su regulación– o no.
+
+Esta determinación que, se insiste, constituye una evolución en el criterio de esta Suprema Corte de Justicia de la Nación, precisa que en el supuesto de que una norma o un ordenamiento general no esté específicamente relacionado con los grupos vulnerables que deben ser privilegiados con una consulta, esto es, que no se refieran única y exclusivamente a ellos, sino que, en el contexto general, estén inmiscuidos, las normas por invalidar son precisamente las que les afecten, pero sin alcanzar a invalidar toda la norma. Por el contrario, cuando las normas se dirijan específicamente a estos grupos vulnerables, la falta de consulta invalida todo ese ordenamiento.
+
+En el asunto que se resuelve, sólo se impugnaron los artículos 56, 57 y 58 contenidos en el Capítulo VI, y 61 a 68 contenidos en el Capítulo VIII, en los que el legislador federal reguló la educación indígena y la inclusiva; de ahí que la determinación de cómo invalidar la ley impugnada debe sustentarse en una consideración sustantiva y relevante, a saber, que la ley tiene un ámbito material y personal más amplio que desborda la regulación de comunidades originarias y personas con discapacidad, puesto que, aunque las atañe, esta ley no tiene por objeto central o específico una regulación que les sea exclusiva.
+
+Efectivamente, la Ley General de Educación se emitió en cumplimiento al deber impuesto en el artículo séptimo transitorio del decreto de reforma constitucional en materia educativa publicado en el Diario Oficial de la Federación el quince de mayo de dos mil diecinueve, a efecto de garantizar el derecho a la educación que reconoce el artículo 3 de la Constitución general y los tratados internacionales de los que México es parte.
+
+Así, el vicio de la falta de consultas como etapa del proceso legislativo que dio origen a la ley impugnada no tiene un impacto en toda la Ley General de Educación, ya que ésta no tiene como objeto específico y exclusivo la regulación de la educación indígena y afromexicana y la inclusiva, sino diversos aspectos vinculados con todo el sistema educativo nacional.
+
+Por tanto, dada la facultad de este Tribunal Pleno de establecer y fijar los alcances de sus sentencias para, por una parte, lograr la mayor efectividad de sus decisiones y, por otra, evitar que se generen daños a la sociedad mayores que la permanencia de la inconstitucionalidad decretada; y en atención a que, en la especie, una declaratoria de invalidez total generaría un vacío normativo con daños graves a la sociedad mayores que los generados con la permanencia de los preceptos declarados inconstitucionales, porque dejaría al país sin Ley General de Educación, impactando en los derechos de toda la sociedad; con fundamento en los artículos 41, fracción IV, y 42, párrafos primero y tercero, de la Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos, se declara la invalidez de la Ley General de Educación publicada en el Diario Oficial de la Federación el treinta de septiembre de dos mil diecinueve, únicamente en sus artículos 56, 57 y 58 –contenidos en el Capítulo VI "De la educación indígena"–, y 61 a 68 –contenidos en el Capítulo VIII "De la educación inclusiva"–.
+
+Al respecto, tomando en consideración las serias dificultades y riesgos que implicaría celebrar las consultas respectivas durante la pandemia por el virus SARS-COV2, y el desarrollo de las elecciones que se han celebrado en el país y que, consecuentemente, tendrán implicaciones en el relevo de las autoridades, con fundamento en el artículo 45 de la propia Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos, así como con apoyo en la jurisprudencia del Tribunal Pleno P./J. 84/2007 de rubro: "ACCIÓN DE INCONSTITUCIONALIDAD. LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN CUENTA CON AMPLIAS FACULTADES PARA DETERMINAR LOS EFECTOS DE LAS SENTENCIAS ESTIMATORIAS", la invalidez declarada no tendrá efectos retroactivos, pero surtirá efectos a partir de los dieciocho meses siguientes a la notificación que se haga al Congreso de la Unión de los puntos resolutivos de esta resolución, a efecto de que, por una parte, no se provoque un vacío legislativo en relación con la materia del artículo 3 de la Constitución Federal y, por otra, no se prive a los grupos indígenas y a las personas con discapacidad de los posibles efectos benéficos de las normas que se declaran inválidas.
+
+Invalidez que no se limita a la expulsión del orden jurídico de las normas declaradas inconstitucionales, sino que conlleva la obligación constitucional de que el referido órgano legislativo desarrolle las consultas correspondientes –cumpliendo con los parámetros establecidos en el considerando sexto de esta determinación– y, dentro del plazo de postergación de los efectos de invalidez antes precisado, con base en los resultados de dichas consultas, emita la regulación que corresponda en materia de educación indígena y afromexicana, así como de educación inclusiva.
+
+En el entendido de que las consultas no deben limitarse a los preceptos declarados inconstitucionales, sino que deberán tener un carácter abierto, a efecto de otorgar la posibilidad de que se facilite el diálogo democrático y busque la participación de los grupos involucrados en relación con cualquier aspecto regulado en la Ley General de Educación que esté relacionado directamente con su condición indígena y afromexicana o de discapacidad.
+
+Por lo expuesto y fundado, se resuelve:
+
+**PRIMERO.** Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se reconoce la validez de los artículos 106, párrafo último, en su porción normativa "a partir del 4o. grado de primaria", y 109 de la Ley General de Educación, expedida mediante el decreto publicado en el Diario Oficial de la Federación el treinta de septiembre de dos mil diecinueve, al tenor del considerando séptimo de esta decisión.
+
+**TERCERO.** Se declara la invalidez de los artículos 56, 57 y 58 –Capítulo VI "De la educación indígena"–, así como del 61 al 68 –Capítulo VIII "De la educación inclusiva"– de la Ley General de Educación, expedida mediante el decreto publicado en el Diario Oficial de la Federación el treinta de septiembre de dos mil diecinueve, en los términos del considerando sexto de esta determinación.
+
+**CUARTO.** La declaratoria de invalidez decretada surtirá sus efectos a los dieciocho meses siguientes a la notificación de estos puntos resolutivos al Congreso de la Unión, en la inteligencia de que, dentro del referido plazo, previo desarrollo de la respectiva consulta a los pueblos y comunidades indígenas y afromexicanas, así como a las personas con discapacidad, dicho Congreso deberá legislar en las materias de educación indígena y de educación inclusiva, en los términos precisados en el considerando octavo de esta sentencia.
+
+**QUINTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese; haciéndolo por medio de oficio a las partes y, en su oportunidad, archívese el expediente como asunto concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+……..
+
+El señor Ministro Presidente Zaldívar Lelo de Larrea declaró que el asunto se resolvió en los términos precisados. Doy fe.
+
+Firman el señor Ministro Presidente y el Ministro Ponente con el Secretario General de Acuerdos, quien da fe.
+
+Presidente, Ministro Arturo Zaldívar Lelo de Larrea.- Firmado electrónicamente.- Ponente, Ministro Alberto Pérez Dayán.- Firmado electrónicamente.- Secretario General de Acuerdos, Licenciado Rafael Coello Cetina.- Firmado electrónicamente.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de setenta y un fojas útiles en las que se cuenta esta certificación, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 121/2019, promovida por la Comisión Nacional de los Derechos Humanos, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veintinueve de junio de dos mil veintiuno. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a diez de enero de dos mil veintitrés.- Rúbrica.
