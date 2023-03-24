@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2022-05-16
-articles: 697
+last_reform_dof: 2023-03-24
+articles: 698
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGS.doc
-archived: https://web.archive.org/web/20230219224657/http://www.diputados.gob.mx/LeyesBiblio/doc/LGS.doc
-source_sha256: c1f141bb9db6ea563a8669a7fface2d4530eceb1f2c651af829e35d25313ae06
-retrieved: 2023-02-19
+archived: https://web.archive.org/web/20230602121018/https://www.diputados.gob.mx/LeyesBiblio/doc/LGS.doc
+source_sha256: 98134cfff879600fa8b670889e9e7bc90e902e79779be598b1f08898dea04dd4
+retrieved: 2023-06-02
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 16-05-2022
+Última reforma publicada DOF 24-03-2023
+
+> Nota de vigencia: La adición de un artículo 216 Bis, publicada en el DOF 24-03-2023, entrará en vigor el 20 de septiembre de 2023.
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -4582,6 +4584,16 @@ Los alimentos o bebidas que se pretendan expender o suministrar al público en p
 *Párrafo reformado DOF 14-06-1991*
 
 *Artículo reformado DOF 27-05-1987*
+
+#### Artículo 216 Bis.
+
+Los aceites y grasas comestibles, así como los alimentos y bebidas no alcohólicas, no podrán contener en su presentación para venta al público aceites parcialmente hidrogenados, conocidos como grasas trans, que hayan sido añadidos durante su proceso de elaboración industrial.
+
+Los alimentos, bebidas no alcohólicas, aceites y grasas no podrán exceder dos partes de ácidos grasos trans de producción industrial por cada cien partes del total de ácidos grasos.
+
+La Secretaría de Salud establecerá las bases de regulación para los ácidos grasos trans de producción industrial en los términos de este precepto.
+
+*Artículo adicionado DOF 24-03-2023*
 
 ### CAPITULO III · Bebidas Alcohólicas
 
@@ -11790,3 +11802,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 31 de marzo de 2022.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Karen Michel González Márquez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 216 Bis a la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 24 de marzo de 2023*
+
+**Artículo Único.-** Se adiciona un artículo 216 Bis a la Ley General de Salud, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor a los 180 días de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Ejecutivo Federal adecuará los reglamentos y acuerdos que permita proveer en la esfera administrativa lo previsto en el presente Decreto.
+
+Ciudad de México, a 9 de febrero de 2023.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Santiago Creel Miranda, Presidente.- Sen. Verónica Delgadillo García, Secretaria.- Dip. Sarai Núñez Cerón, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 14 de marzo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
