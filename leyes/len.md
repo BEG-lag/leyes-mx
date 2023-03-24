@@ -3,21 +3,22 @@ title: Ley de Educación Naval
 abbreviation: LEN
 slug: len
 published_dof: 2019-03-12
-last_reform_dof: null
+last_reform_dof: 2023-03-24
 articles: 24
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LEN_120319.doc
-archived: https://web.archive.org/web/20190711024111/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LEN_120319.doc
-source_sha256: 8bd6925f90a9ea63740d10d31511f9f28b6f73eeee578a869a1726d336274aaa
-retrieved: 2019-07-11
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LEN.doc
+source_sha256: becdf65ca2028af9fd96cc4d5f5f09e9001aa52e02e11b7748e870ead01407ce
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/len.htm
 history_since: 2019-03-12
 ---
 
 # LEY DE EDUCACIÓN NAVAL
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 12 de marzo de 2019
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 12 de marzo de 2019
+Última reforma publicada DOF 24-03-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -131,7 +132,9 @@ I. Desarrollar en los Discentes de la Armada de México, una formación académi
 
 II. Vincular permanentemente la educación del personal naval;
 
-III. Preparar profesionistas competitivos con una formación naval, científica, tecnológica, incluyente, humanista y de calidad ciudadana;
+III. Preparar profesionistas competitivos con una formación naval, científica, tecnológica, incluyente, humanista, de calidad ciudadana, intercultural, con enfoque de derechos humanos y perspectiva de género;
+
+*Fracción reformada DOF 24-03-2023*
 
 IV. Fortalecer la educación naval, implementando en el proceso educativo estrategias educativas innovadoras de acuerdo a los avances tecnológicos vigentes, con el propósito de realizar eficaz y eficientemente las actividades educativas;
 
@@ -274,3 +277,21 @@ La difusión de la Cultura Naval de la Secretaría estará a cargo de la Univers
 Ciudad de México, a 19 de febrero de 2019.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Lizeth Sánchez García, Secretaria.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 8 de marzo de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforma la fracción III del artículo 10 de la Ley de Educación Naval.
+
+*Publicado en el Diario Oficial de la Federación el 24 de marzo de 2023*
+
+**Artículo Único.-** Se reforma la fracción III del artículo 10 de la Ley de Educación Naval, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 02 de febrero de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Delgadillo García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 14 de marzo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
