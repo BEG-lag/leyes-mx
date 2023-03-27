@@ -3,12 +3,11 @@ title: Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal
 abbreviation: LFFMAA
 slug: lffmaa
 published_dof: 1988-01-26
-last_reform_dof: 2012-04-09
+last_reform_dof: 2023-03-27
 articles: 45
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/127.doc
-archived: https://web.archive.org/web/20210422142735/http://www.diputados.gob.mx/LeyesBiblio/doc/127.doc
-source_sha256: be8810709d51a9555ab75b94de1064bbf6a6c2a22cb761bfaa02d8ef7f788aff
-retrieved: 2021-04-22
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFFMAA.doc
+source_sha256: c8b3ca370ffe6e01cc556d6f7c54acfb9be055884a8a800e0e6ea76216ea9d66
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lffmaa.htm
 history_since: 1991-07-22
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de enero de 198
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-04-2012
+Últimas reformas publicadas DOF 27-03-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -81,21 +80,27 @@ Los empresarios de las microindustrias sólo están obligados a llevar su contab
 
 La Secretaría, con la participación, en su caso, de las demás dependencias y entidades competentes de la Administración Pública Federal, así como de los Gobiernos de los Estados y Municipios, procurará la aplicación y vigilará el cumplimiento de esta Ley y, en particular, realizará lo siguiente:
 
-I.- Determinar las actividades que sea más conveniente desarrollen las microindustrias y señalar las zonas prioritarias para su instalación, a fin de otorgar mayores estímulos;
+I.- Determinar las actividades que sea más conveniente desarrollen las microindustrias y señalar las zonas prioritarias para su instalación, incluyendo a las comunidades indígenas, a fin de otorgar mayores estímulos;
 
-II.- Fomentar la agrupación de empresas de microindustrias para obtener financiamientos, establecer sistemas de ventas y compras en común de materias primas y productos y, en su caso, prestación de servicios de subcontratación y maquila; y
+*Fracción reformada DOF 27-03-2023*
+
+II.- Fomentar la agrupación de empresas de microindustrias para obtener financiamientos, con especial atención a las y los artesanos de los pueblos y comunidades indígenas, para establecer sistemas de ventas y compras en común de materias primas y productos y, en su caso, prestación de servicios de subcontratación y maquila;
+
+*Fracción reformada DOF 27-03-2023*
 
 III.- Elaborar programas de difusión, gestión, formación y capacitación empresarial, así como de servicios de extensionismo, para identificar y resolver problemas relacionados con la organización, producción y mercado de las microindustrias;
 
-IV.- Impulsar las tareas de investigación y de aplicación de técnicas de mejoramiento para el fomento y desarrollo de la producción artesanal; y
+IV.- Impulsar las tareas de investigación y de aplicación de técnicas de mejoramiento para el fomento y desarrollo de la producción artesanal;
 
-*Fracción adicionada DOF 22-07-1991. Reformada DOF 18-01-2012*
+*Fracción adicionada DOF 22-07-1991. Reformada DOF 18-01-2012, 27-03-2023*
 
-V.- Promoverá la participación del sector turístico en el desarrollo de acciones que permitan a las microindustrias en regiones turísticas mejorar su desempeño en la producción artesanal.
+V.- Promoverá la participación del sector turístico en el desarrollo de acciones que permitan a las microindustrias en regiones turísticas mejorar su desempeño en la producción artesanal, y
 
-*Fracción adicionada DOF 15-12-2011. Reformada DOF 18-01-2012*
+*Fracción adicionada DOF 15-12-2011. Reformada DOF 18-01-2012, 27-03-2023*
 
-> Nota: El Decreto DOF 15-12-2011 determinó la “adición” de una fracción V al artículo 7o. Posteriormente el Decreto DOF 18-01-2012 estableció nuevamente la “adición” de la fracción V al artículo 7o., sin embargo este último decreto en el articulado propuesto no indicó la existencia de la correspondiente fracción VI derivada de recorrer la anterior fracción V, por lo que dejó sin efecto la adición del DOF 15-12-2011.
+VI.- Podrá establecer programas emergentes de apoyo a la microindustria y la actividad artesanal en caso de que sea emitida una declaratoria de emergencia o desastre, que imposibiliten su desarrollo total o parcial.
+
+*Fracción adicionada DOF 27-03-2023*
 
 ## CAPITULO II · De los Empresarios Personas Físicas
 
@@ -313,9 +318,17 @@ A). Formular las recomendaciones pertinentes a las dependencias y entidades de l
 
 B). Proponer los criterios para otorgar los certificados de origen, así como las normas mínimas de calidad que deben cumplir las artesanías para su exportación;
 
-C). Promover la celebración de acuerdos de coordinación con las entidades federativas, para fomentar la producción de artesanías, involucrando la participación de organismos especializados en la materia, y
+C). Promover la celebración de acuerdos de coordinación con las entidades federativas, para fomentar la producción de artesanías, involucrando la participación de organismos especializados en la materia;
 
-D). Propiciar la concentración regional de la producción artesanal con el fin de facilitar su promoción, a través de la celebración de ferias y exposiciones artesanales, a nivel nacional e internacional, conforme a las disposiciones aplicables.
+*Inciso reformado DOF 27-03-2023*
+
+D). Propiciar la concentración regional de la producción artesanal con el fin de facilitar su promoción, a través de la celebración de ferias y exposiciones artesanales, a nivel nacional e internacional, conforme a las disposiciones aplicables, y
+
+*Inciso reformado DOF 27-03-2023*
+
+E). Proponer mecanismos para la inclusión de aquellos artesanos que, sin estar formalmente constituidos como una microindustria, su actividad económica y comercial recae en la elaboración de artesanías.
+
+*Inciso adicionado DOF 27-03-2023*
 
 *Fracción adicionada DOF 22-07-1991*
 
@@ -496,3 +509,39 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción VI al artículo 7o. de la Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal.
+
+*Publicado en el Diario Oficial de la Federación el 27 de marzo de 2023*
+
+**Artículo Único.-** Se adiciona una fracción VI al artículo 7o. de la Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las obligaciones que se generen con motivo de la entrada en vigor del presente Decreto se sujetarán a la disponibilidad presupuestaria de los ejecutores de gasto responsable para el presente ejercicio fiscal y los subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos.
+
+Ciudad de México, a 8 de febrero de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María Del Carmen Pinete Vargas, Secretaria.- Sen. Verónica Delgadillo García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 14 de marzo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan los artículos 7o. y 37 de la Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal.
+
+*Publicado en el Diario Oficial de la Federación el 27 de marzo de 2023*
+
+**Artículo Único.-** Se reforman las fracciones I y II del artículo 7o.; y se adiciona un inciso E) a la fracción IX del artículo 37 de la Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las obligaciones que se generen con motivo de la entrada en vigor del presente Decreto se sujetarán a la disponibilidad presupuestaria de los ejecutores de gasto responsables para el presente ejercicio fiscal y los subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos.
+
+Ciudad de México, a 8 de febrero de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Sarai Núñez Cerón, Secretaria.- Sen. Verónica Delgadillo García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 14 de marzo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
