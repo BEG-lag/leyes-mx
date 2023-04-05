@@ -3,12 +3,12 @@ title: Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia d
 abbreviation: LGPSEDMTP
 slug: lgpsedmtp
 published_dof: 2012-06-14
-last_reform_dof: 2021-05-20
+last_reform_dof: 2023-04-05
 articles: 126
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP_200521.doc
-archived: https://web.archive.org/web/20220404202117/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP_200521.doc
-source_sha256: a064bde067c83e4d16ad33eca2afe6276da379c45b02ec69eef9eb047bcd6571
-retrieved: 2022-04-04
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP.doc
+archived: https://web.archive.org/web/20230602040120/https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP.doc
+source_sha256: 14f976542867fce8d2fc623839958831b499a93b5577882e3d97f144923842fd
+retrieved: 2023-06-02
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpsedmtp.htm
 history_since: 2012-06-14
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 14 de junio de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 05-04-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1363,6 +1363,10 @@ Las Autoridades Municipales y de las Demarcaciones Territoriales de la Ciudad de
 
 Las autoridades de procuración de justicia y policiales de los distintos órdenes de gobierno, procederán a la búsqueda inmediata de cualquier mujer, niña, niño o adolescente o cualquier persona que le sea reportado como extraviado, sustraído o ausente, librando una alerta general a todas las instancias de procuración de justicia y policiales en todo el territorio nacional y fuera de éste, así como al Instituto Nacional de Migración y a la Secretaría de Relaciones Exteriores para impedir que la persona reportada pueda ser sacada del país.
 
+Cuando la persona reportada sea niña, niño o adolescente, al momento de presentar la denuncia formal ante la autoridad competente y sin dilación alguna, además, se emitirá la Alerta Amber de conformidad con el Protocolo Nacional Amber México.
+
+*Párrafo adicionado DOF 05-04-2023*
+
 ##### Artículo 106.
 
 Queda prohibida toda publicidad o inserciones pagadas en los medios de comunicación masiva de cualquier índole, que incluya en sus publicaciones anuncios de contacto sexual o que promueva la prostitución y la pornografía que pueda propiciar la trata de personas y demás delitos previstos en el presente ordenamiento.
@@ -1850,3 +1854,19 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se adiciona un párrafo segundo al artículo 105 de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos.
+
+*Publicado en el Diario Oficial de la Federación el 5 de abril de 2023*
+
+**Artículo Único.-** Se adiciona un párrafo segundo al artículo 105 de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, para quedar como sigue:
+
+…….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 21 de febrero de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Delgadillo García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 23 de marzo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
