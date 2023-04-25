@@ -3,12 +3,12 @@ title: Ley General de Víctimas
 abbreviation: LGV
 slug: lgv
 published_dof: 2013-01-09
-last_reform_dof: 2022-04-28
+last_reform_dof: 2023-04-25
 articles: 203
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGV.doc
-archived: https://web.archive.org/web/20220818001849/https://www.diputados.gob.mx/LeyesBiblio/doc/LGV.doc
-source_sha256: 3402703444dd196814613fba496994c4ad9aad05ea81dbff6aaa8d9244e4919c
-retrieved: 2022-08-18
+archived: https://web.archive.org/web/20240405093425/https://www.diputados.gob.mx/LeyesBiblio/doc/LGV.doc
+source_sha256: 5b5f6a3d5e32f2b7c2b2bfc01faf56c104a604d90cd89f97ed4273040afd1989
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgv.htm
 history_since: 2013-01-09
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de enero de 2013
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 28-04-2022
+Última reforma publicada DOF 25-04-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Congreso de la Unión.
 
@@ -375,17 +375,29 @@ XXXIV. Toda comparecencia ante el órgano investigador, el juez o tribunal, orga
 
 *Fracción reformada DOF 03-01-2017*
 
-XXXV. La protección de las víctimas del delito de secuestro, desaparición forzada de personas, otras formas de privación de la libertad contrarias a la Ley, trata de personas, tortura y otros tratos o penas crueles, inhumanos o degradantes, de los intervinientes o colaboradores en un procedimiento penal, así como de las personas o familiares cercanas a todos ellos, se otorgará además de los dispuesto por esta Ley en términos de la legislación aplicable;
+XXXV. La protección de las víctimas del delito de feminicidio, secuestro, desaparición forzada de personas, otras formas de privación de la libertad contrarias a la Ley, trata de personas, tortura y otros tratos o penas crueles, inhumanos o degradantes, de los intervinientes o colaboradores en un procedimiento penal, así como de las personas o familiares cercanas a todos ellos, se otorgará además de lo dispuesto por esta Ley en términos de la legislación aplicable.
 
-*Fracción adicionada DOF 03-01-2017*
+*Fracción adicionada DOF 03-01-2017. Reformada DOF 25-04-2023*
 
-XXXVI. Tener acceso ágil, eficaz y transparente a los Recursos de Ayuda y Fondos Estatales en términos de esta Ley, y
+XXXVI. Acceso universal a la justicia, mediante la asesoría jurídica especializada que el Estado proporcione por sí, a través de convenios con organizaciones de defensa de derechos humanos pertenecientes a la sociedad civil o de instituciones privadas, debidamente especializadas y certificadas en el rubro de la representación y la asesoría en materia penal; el órgano jurisdiccional; el tribunal de enjuiciamiento; el tribunal de alzada y, en su caso, los jueces de ejecución dictarán las medidas conducentes encaminadas a que se materialice este derecho en la respectiva etapa procesal, en todo lugar en que se desarrolle el proceso;
 
-*Fracción adicionada DOF 03-01-2017. Reformada DOF 06-11-2020*
+*Fracción adicionada DOF 25-04-2023*
 
-XXXVII. Los demás señalados por la Constitución, los Tratados Internacionales, esta Ley y cualquier otra disposición en la materia o legislación especial.
+XXXVII. Que se proporcione a las víctimas, ofendidos y sus familiares que así lo requieran, un traductor o intérprete según su nacionalidad, idioma, lengua o condición de discapacidad;
 
-*Fracción adicionada DOF 03-01-2017*
+*Fracción adicionada DOF 25-04-2023*
+
+XXXVIII. El Ministerio Público y los órganos jurisdiccionales, de verificar que la víctima u ofendidos no se encuentran en condiciones para rendir su declaración, deberán reconocer su derecho a tener un periodo de espera y estabilización física y psicoemocional;
+
+*Fracción adicionada DOF 25-04-2023*
+
+XXXIX. Tener acceso ágil, eficaz y transparente a los Recursos de Ayuda y Fondos Estatales en términos de esta Ley, y
+
+*Fracción adicionada DOF 03-01-2017. Reformada DOF 06-11-2020. Recorrida DOF 25-04-2023*
+
+XL. Los demás señalados por la Constitución, los Tratados Internacionales, esta Ley y cualquier otra disposición en la materia o legislación especial.
+
+*Fracción adicionada DOF 03-01-2017. Recorrida DOF 25-04-2023*
 
 *Artículo reformado DOF 03-05-2013*
 
@@ -672,6 +684,22 @@ IV. La satisfacción busca reconocer y restablecer la dignidad de las víctimas;
 V. Las medidas de no repetición buscan que el hecho punible o la violación de derechos sufrida por la víctima no vuelva a ocurrir;
 
 VI. Para los efectos de la presente Ley, la reparación colectiva se entenderá como un derecho del que son titulares los grupos, comunidades u organizaciones sociales que hayan sido afectadas por la violación de los derechos individuales de los miembros de los colectivos, o cuando el daño comporte un impacto colectivo. La restitución de los derechos afectados estará orientada a la reconstrucción del tejido social y cultural colectivo que reconozca la afectación en la capacidad institucional de garantizar el goce, la protección y la promoción de los derechos en las comunidades, grupos y pueblos afectados.
+
+VII. La declaración que restablezca la dignidad y la reputación de la víctima u ofendido y de las personas vinculadas a ella, a través de los medios que solicite, y
+
+*Fracción adicionada DOF 25-04-2023*
+
+VIII. La disculpa pública de reconocimiento de hechos y aceptación de responsabilidad, cuando en el delito participe un servidor público o agente de autoridad, lo anterior con independencia de otras responsabilidades en que incurra el Estado por la omisión de cumplimiento en la presente Ley.
+
+*Fracción adicionada DOF 25-04-2023*
+
+Cuando una persona sea declarada penalmente responsable de la comisión del delito de feminicidio, el órgano jurisdiccional de conocimiento deberá condenarla al pago de la reparación integral del daño, a favor de la víctima u ofendidos, en todos los casos.
+
+*Párrafo adicionado DOF 25-04-2023*
+
+Cuando sean servidores o agentes estatales los que actúen a título oficial y cometan cualquiera de los delitos materia de esta Ley, las víctimas serán resarcidas por el Estado, conforme a la legislación en materia de responsabilidad patrimonial estatal.
+
+*Párrafo adicionado DOF 25-04-2023*
 
 Las medidas colectivas que deberán implementarse tenderán al reconocimiento y dignificación de los sujetos colectivos victimizados; la reconstrucción del proyecto de vida colectivo, y el tejido social y cultural; la recuperación psicosocial de las poblaciones y grupos afectados y la promoción de la reconciliación y la cultura de la protección y promoción de los derechos humanos en las comunidades y colectivos afectados.
 
@@ -1827,7 +1855,9 @@ Estos programas también podrán ser creados por la Comisión Ejecutiva a propue
 
 #### Artículo 91.
 
-Los diagnósticos nacionales que elabore la Comisión Ejecutiva deberán ser situacionales y focalizados a situaciones específicas que se enfrenten en determinado territorio o que enfrentan ciertos grupos de víctimas tales como niños y niñas, indígenas, migrantes, mujeres, personas con discapacidad, de delitos tales como violencia familiar, sexual, secuestro, homicidios o de determinadas violaciones a derechos humanos tales como desaparición forzada, ejecución arbitraria, tortura, tratos crueles, inhumanos o degradantes, detención arbitraria, entre otros.
+Los diagnósticos nacionales que elabore la Comisión Ejecutiva deberán ser situacionales y focalizados a situaciones específicas que se enfrenten en determinado territorio o que enfrentan ciertos grupos de víctimas tales como niños y niñas, indígenas, migrantes, mujeres, personas con discapacidad, de delitos tales como feminicidio, violencia familiar, sexual, secuestro, homicidios o de determinadas violaciones a derechos humanos tales como desaparición forzada, ejecución arbitraria, tortura, tratos crueles, inhumanos o degradantes, detención arbitraria, entre otros.
+
+*Párrafo reformado DOF 25-04-2023*
 
 Los diagnósticos servirán de base para crear programas especiales, reorganizar o redireccionar acciones, políticas públicas o leyes que de acuerdo a su naturaleza y competencia llevan a cabo los integrantes del Sistema, así como para canalizar o distribuir los recursos necesarios.
 
@@ -3638,3 +3668,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de abril de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Código Penal Federal, del Código Nacional de Procedimientos Penales, de la Ley General del Sistema Nacional de Seguridad Pública, de la Ley General de Víctimas y de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, en materia de Investigación, Sanción y Reparación Integral del Delito de Feminicidio.
+
+*Publicado en el Diario Oficial de la Federación el 25 de abril de 2023*
+
+**Artículo Tercero.-** Se reforman la fracción XXXV del artículo 7, y el primer párrafo del artículo 91, y se adicionan las fracciones XXXVI, XXXVII y XXXVIII, recorriendo las actuales XXXVI y XXXVII, que pasan a ser XXXIX y XL, al artículo 7; y las fracciones VII, VIII, y un segundo y tercer párrafos, recorriéndose en su orden los subsecuentes, al artículo 27 de la Ley General de Víctimas, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Las erogaciones que pudieran presentarse con motivo de la entrada en vigor del presente Decreto se realizarán con cargo a los presupuestos aprobados a los ejecutores de gasto correspondientes, para el ejercicio fiscal que corresponda, por lo que no se autorizarán ampliaciones a su presupuesto para el presente ejercicio fiscal ni subsecuentes.
+
+Ciudad de México, a 15 de marzo de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 20 de abril de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
