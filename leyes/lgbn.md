@@ -3,12 +3,12 @@ title: Ley General de Bienes Nacionales
 abbreviation: LGBN
 slug: lgbn
 published_dof: 2004-05-20
-last_reform_dof: 2021-09-14
+last_reform_dof: 2023-05-03
 articles: 158
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGBN.doc
-archived: https://web.archive.org/web/20220404202151/http://www.diputados.gob.mx/LeyesBiblio/doc/LGBN.doc
-source_sha256: 9c242b54d4392b7eeba4b1fd3e08359c6ad3990108f63edd5eb4d2bbc8961cef
-retrieved: 2022-04-04
+archived: https://web.archive.org/web/20230602141322/https://www.diputados.gob.mx/LeyesBiblio/doc/LGBN.doc
+source_sha256: 825efbea13fc9ed918e30fb3c3c7d3e71e6e1aef653df9a5d2c26c63e02c98cf
+retrieved: 2023-06-02
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgbn.htm
 history_since: 2004-05-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 20 de mayo de 2004
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 14-09-2021
+Última reforma publicada DOF 03-05-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -65,9 +65,9 @@ Para los efectos de esta Ley, se entiende por:
 
 I.- Dependencias: aquéllas que la Ley Orgánica de la Administración Pública Federal determina como tales incluyendo, en su caso, a sus órganos desconcentrados;
 
-II. Dependencias administradoras de inmuebles: la Secretaría y las secretarías de Gobernación; Medio Ambiente y Recursos Naturales; Comunicaciones y Transportes; Cultura, y Desarrollo Agrario, Territorial y Urbano, mismas que, en relación a los inmuebles federales de su competencia, ejercerán las facultades que esta Ley y las demás leyes les confieran. Las dependencias que tengan destinados a su servicio inmuebles federales no se considerarán como dependencias administradoras de inmuebles;
+II.- Dependencias administradoras de inmuebles: la Secretaría y las secretarías de Gobernación; Medio Ambiente y Recursos Naturales; Infraestructura, Comunicaciones y Transportes; Cultura, y Desarrollo Agrario, Territorial y Urbano, mismas que, en relación a los inmuebles federales de su competencia, ejercerán las facultades que esta Ley y las demás leyes les confieran. Las dependencias que tengan destinados a su servicio inmuebles federales no se considerarán como dependencias administradoras de inmuebles;
 
-*Fracción reformada DOF 17-12-2015*
+*Fracción reformada DOF 17-12-2015, 03-05-2023*
 
 III.- Entidades: las entidades paraestatales que con tal carácter determina la Ley Orgánica de la Administración Pública Federal;
 
@@ -83,7 +83,9 @@ VII.- Inmueble federal: el terreno con o sin construcciones de la Federación, a
 
 VIII.- Patrimonio inmobiliario federal y paraestatal: el conjunto de inmuebles federales y aquellos propiedad de las entidades, y
 
-IX.- Secretaría: a la Secretaría de la Función Pública.
+IX.- Secretaría: a la Secretaría de Hacienda y Crédito Público.
+
+*Fracción reformada DOF 03-05-2023*
 
 ##### ARTÍCULO 3.
 
@@ -375,7 +377,9 @@ III.- Coadyuvar a que los recursos presupuestarios destinados a la adquisición,
 
 ##### ARTÍCULO 27.
 
-Para la operación del Sistema de Administración Inmobiliaria Federal y Paraestatal, se establece un Comité del Patrimonio Inmobiliario Federal y Paraestatal, que se integrará con las dependencias administradoras de inmuebles, la Secretaría de Hacienda y Crédito Público y las cinco entidades que cuenten con mayor número de inmuebles dentro de su patrimonio, cuyos titulares designarán al representante correspondiente. El Comité será presidido por la Secretaría y operará de acuerdo con las normas que para su organización y funcionamiento emita.
+Para la operación del Sistema de Administración Inmobiliaria Federal y Paraestatal, se establece un Comité del Patrimonio Inmobiliario Federal y Paraestatal, que se integrará con las dependencias administradoras de inmuebles y las cinco entidades que cuenten con mayor número de inmuebles dentro de su patrimonio, cuyos titulares designarán al representante correspondiente. El Comité será presidido por la Secretaría y operará de acuerdo con las normas que para su organización y funcionamiento emita.
+
+*Párrafo reformado DOF 03-05-2023*
 
 El Comité será un foro para el análisis, discusión y adopción de criterios comunes y de medidas eficaces y oportunas para lograr los fines del Sistema de Administración Inmobiliaria Federal y Paraestatal, que tendrá por objeto:
 
@@ -549,7 +553,9 @@ I.- El importe del uno al millar a que se refiere el artículo 53 de esta Ley, y
 
 II.- El importe de los derechos y aprovechamientos por los servicios prestados por la Secretaría en materia inmobiliaria y valuatoria.
 
-La Secretaría, en coordinación con la Secretaría de Hacienda y Crédito Público, establecerá las bases para la operación del Fondo.
+La Secretaría establecerá las bases para la operación del Fondo.
+
+*Párrafo reformado DOF 03-05-2023*
 
 #### Sección Segunda · Del Sistema de Información Inmobiliaria Federal y Paraestatal
 
@@ -759,7 +765,9 @@ I.- Localizar el inmueble más adecuado a sus necesidades, considerando las cara
 
 II.- Obtener de la autoridad competente la respectiva constancia de uso del suelo;
 
-III.- Contar con la disponibilidad presupuestaria y la autorización de inversión que, en su caso, emita la Secretaría de Hacienda y Crédito Público, previamente a la celebración del contrato correspondiente;
+III.- Contar con la disponibilidad presupuestaria y la autorización de inversión que, en su caso, emita la Secretaría, previamente a la celebración del contrato correspondiente;
+
+*Fracción reformada DOF 03-05-2023*
 
 IV.- Obtener el plano topográfico del inmueble o, en su defecto, efectuar el levantamiento topográfico y el correspondiente plano;
 
@@ -771,11 +779,13 @@ Las dependencias o las unidades administrativas de la Presidencia de la Repúbli
 
 *Párrafo reformado DOF 20-05-2021*
 
-La Secretaría, con la participación que en el ámbito de su competencia corresponda a la Secretaría de Hacienda y Crédito Público, emitirá los lineamientos sobre el arrendamiento de inmuebles, para establecer, entre otros aspectos, el procedimiento de contratación, la justipreciación de rentas, la forma y términos en que deberá efectuarse el pago de las mismas y las obras, mejoras, adaptaciones e instalaciones de equipos especiales que podrán realizarse en los inmuebles, así como los procedimientos para desocuparlos o continuar su ocupación.
+La Secretaría emitirá los lineamientos sobre el arrendamiento de inmuebles, para establecer, entre otros aspectos, el procedimiento de contratación, la justipreciación de rentas, la forma y términos en que deberá efectuarse el pago de las mismas y las obras, mejoras, adaptaciones e instalaciones de equipos especiales que podrán realizarse en los inmuebles, así como los procedimientos para desocuparlos o continuar su ocupación.
 
-Las dependencias o las unidades administrativas de la Presidencia de la República podrán celebrar, como arrendatarias, contratos de arrendamiento financiero con opción a compra. El ejercicio de esta opción será obligatorio, salvo que a juicio de la Secretaría no sea favorable a los intereses de la Federación. Para la celebración de estos contratos, se deberán atender las disposiciones presupuestarias aplicables y obtener la autorización previa de la Secretaría de Hacienda y Crédito Público.
+*Párrafo reformado DOF 03-05-2023*
 
-*Párrafo reformado DOF 20-05-2021*
+Las dependencias o las unidades administrativas de la Presidencia de la República podrán celebrar, como arrendatarias, contratos de arrendamiento financiero con opción a compra. El ejercicio de esta opción será obligatorio, salvo que a juicio de la Secretaría no sea favorable a los intereses de la Federación. Para la celebración de estos contratos, se deberán atender las disposiciones presupuestarias aplicables y obtener la autorización previa de la Secretaría.
+
+*Párrafo reformado DOF 20-05-2021, 03-05-2023*
 
 ##### ARTÍCULO 51.
 
@@ -809,7 +819,9 @@ Las negociaciones podrán incluir, con estricta responsabilidad de los servidore
 
 ##### ARTÍCULO 54 Bis.
 
-Para efecto de determinar el valor de los inmuebles respecto de los cuales las dependencias y entidades pretendan adquirir la propiedad por cualquier medio, dichas dependencias y entidades podrán solicitar los avalúos correspondientes a la Secretaría de la Función Pública, a las instituciones de crédito o a corredores públicos.
+Para efecto de determinar el valor de los inmuebles respecto de los cuales las dependencias y entidades pretendan adquirir la propiedad por cualquier medio, dichas dependencias y entidades podrán solicitar los avalúos correspondientes a la Secretaría, a las instituciones de crédito o a corredores públicos.
+
+*Párrafo reformado DOF 03-05-2023*
 
 Dicha Secretaría emitirá las normas, procedimientos, criterios y metodologías de carácter técnico, conforme a los cuales se realizarán los avalúos, considerando la diversidad de bienes y derechos objeto de valuación, así como sus posibles usos y demás características particulares.
 
@@ -1355,7 +1367,9 @@ En los casos en que la Federación ejerza la posesión, control o administració
 
 Para llevar a cabo los actos de disposición que tengan el carácter de gratuitos a que se refiere este artículo, deberá contarse con el respectivo dictamen que justifique la operación.
 
-Los ingresos que se obtengan por la venta de inmuebles federales deberán concentrarse en la Tesorería de la Federación. Las contribuciones y demás gastos que cubra la Secretaría para efectuar la venta de los inmuebles federales, serán con cargo al producto de la venta. Para recuperar dichos gastos, la Secretaría efectuará los trámites presupuestarios procedentes ante la Secretaría de Hacienda y Crédito Público, conforme a lo que dispongan los ordenamientos en materia presupuestaria y fiscal que resulten aplicables.
+Los ingresos que se obtengan por la venta de inmuebles federales deberán concentrarse en la Tesorería de la Federación. Las contribuciones y demás gastos que cubra la Secretaría para efectuar la venta de los inmuebles federales, serán con cargo al producto de la venta. Para recuperar dichos gastos, la Secretaría efectuará los trámites presupuestarios procedentes, conforme a lo que dispongan los ordenamientos en materia presupuestaria y fiscal que resulten aplicables.
+
+*Párrafo reformado DOF 03-05-2023*
 
 Cuando las dependencias pongan a disposición de la Secretaría para su venta los inmuebles federales que estén a su servicio, o la propia Secretaría proceda a su enajenación, se les podrá otorgar un porcentaje de los ingresos que se obtengan por su venta para que el monto correspondiente lo apliquen al mejoramiento de las áreas en las que se presten servicios a la ciudadanía en términos de lo que disponga el Presupuesto de Egresos de la Federación.
 
@@ -1367,7 +1381,9 @@ El valor base de venta será el que determine el avalúo que practique la Secret
 
 Si realizada una licitación pública, el inmueble federal de que se trate no se vende, la Secretaría podrá optar, en función de asegurar al Gobierno Federal las mejores condiciones en cuanto a precio, oportunidad y demás circunstancias pertinentes, por alguna de las siguientes alternativas para venderlo:
 
-I.- Celebrar una segunda licitación pública, señalando como postura legal el ochenta por ciento del valor base. De no venderse el inmueble, se procederá a celebrar una tercera licitación pública, estableciéndose como postura legal el sesenta por ciento del valor base;
+I.- Celebrar una segunda licitación pública, señalando como postura legal el noventa y cinco por ciento del valor base. De no venderse el inmueble, se procederá a celebrar una tercera licitación pública, estableciéndose como postura legal el noventa por ciento del valor base;
+
+*Fracción reformada DOF 03-05-2023*
 
 II.- Adjudicar el inmueble a la persona que llegare a cubrir el valor base, o
 
@@ -1541,7 +1557,9 @@ La Secretaría de Cultura, a través del Instituto Nacional de Antropología e H
 
 ##### ARTÍCULO 104.
 
-La Secretaría de Hacienda y Crédito Público y la Secretaría intervendrán en los términos de la Ley de Obras Públicas y Servicios Relacionados con las Mismas y de la Ley de Presupuesto, Contabilidad y Gasto Público Federal, de acuerdo a su competencia en la materia, cuando se requieran ejecutar obras de construcción, reconstrucción, modificación, adaptación, conservación y mantenimiento de inmuebles federales, así como para el óptimo aprovechamiento de espacios.
+La Secretaría intervendrá en los términos de la Ley de Obras Públicas y Servicios Relacionados con las Mismas y de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, de acuerdo con su competencia en la materia, cuando se requieran ejecutar obras de construcción, reconstrucción, modificación, adaptación, conservación y mantenimiento de inmuebles federales, así como para el óptimo aprovechamiento de espacios.
+
+*Párrafo reformado DOF 03-05-2023*
 
 Para la realización de obras en inmuebles federales considerados como monumentos históricos o artísticos conforme a la ley de la materia o la declaratoria correspondiente, que estén destinados al servicio de las instituciones públicas, se requerirá de la autorización previa de la Secretaría de Cultura.
 
@@ -1683,7 +1701,9 @@ Los organismos descentralizados que tengan por objeto la adquisición, desarroll
 
 ##### ARTÍCULO 118.
 
-Los inmuebles propiedad de los organismos descentralizados, excepto los que por disposición constitucional sean inalienables, sólo podrán gravarse con autorización expresa del Ejecutivo Federal, que se dictará por conducto de la Secretaría de Hacienda y Crédito Público cuando a juicio de ésta, así convenga para el mejor financiamiento de las obras o servicios a cargo del organismo descentralizado de que se trate.
+Los inmuebles propiedad de los organismos descentralizados, excepto los que por disposición constitucional sean inalienables, sólo podrán gravarse con autorización expresa del Ejecutivo Federal, que se dictará por conducto de la Secretaría cuando a juicio de ésta, así convenga para el mejor financiamiento de las obras o servicios a cargo del organismo descentralizado de que se trate.
+
+*Artículo reformado DOF 03-05-2023*
 
 ## TÍTULO CUARTO · DE LA ZONA FEDERAL MARÍTIMO TERRESTRE Y TERRENOS GANADOS AL MAR
 
@@ -2428,3 +2448,25 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 13 de septiembre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Brenda Espinoza López, Secretaria.- Sen. María Celeste Sánchez Sugía, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 14 de septiembre de 2021.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley General de Bienes Nacionales.
+
+*Publicado en el Diario Oficial de la Federación el 3 de mayo de 2023*
+
+**Artículo Único.** Se reforman los artículos 2, fracciones II y IX; 27, párrafo primero; 33, párrafo tercero; 50, párrafos tercero, fracción III, quinto y sexto; 54 Bis, párrafo primero; 84, párrafo sexto; 85, párrafo tercero, fracción I; 104, párrafo primero, y 118 de la Ley General de Bienes Nacionales, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se derogan aquellas disposiciones que se opongan a lo previsto en el presente Decreto.
+
+**Tercero.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo a los recursos aprobados expresamente para esos fines por la Cámara de Diputados en los respectivos presupuestos de egresos de los ejecutores de gasto correspondientes, por lo que en ningún caso se autorizarán ampliaciones a sus presupuestos de egresos para el presente ejercicio fiscal.
+
+**Cuarto.** Los asuntos que se encuentren pendientes de resolución a la entrada en vigor de este Decreto deberán concluirse y ejecutarse conforme a la legislación vigente al momento de su inicio.
+
+Ciudad de México, a 28 de abril de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María del Carmen Pinete Vargas, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 3 de mayo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
