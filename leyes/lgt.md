@@ -3,12 +3,12 @@ title: Ley General de Turismo
 abbreviation: LGT
 slug: lgt
 published_dof: 2009-06-17
-last_reform_dof: 2022-12-07
+last_reform_dof: 2023-05-03
 articles: 73
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGT.doc
-archived: https://web.archive.org/web/20230219224725/http://www.diputados.gob.mx/LeyesBiblio/doc/LGT.doc
-source_sha256: 1768460f5efdd37c8da608814fe5ea5f854781853958884c60794e4f7b01fdfe
-retrieved: 2023-02-19
+archived: https://web.archive.org/web/20230602033022/https://www.diputados.gob.mx/LeyesBiblio/doc/LGT.doc
+source_sha256: 7e9707018cfe69befa4f8a9f478b742e93f576723260e0a28dcd41577e6ecaea
+retrieved: 2023-06-02
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgt.htm
 history_since: 2009-06-17
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 17 de junio de 200
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 07-12-2022
+Última reforma publicada DOF 03-05-2023
+
+> Nota de vigencia: La derogación de la fracción IV del artículo 43 de esta Ley, publicada en el DOF 03-05-2023, entrará en vigor el 1 de enero de 2024.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -671,11 +673,13 @@ I. Las aportaciones que efectúen el Gobierno Federal, los gobiernos locales, lo
 
 II. Los créditos que obtenga de fuentes nacionales e internacionales;
 
-III. Los productos de sus operaciones y de las inversiones de fondos;
+III. Los productos de sus operaciones y de las inversiones de fondos, y
 
-IV. Los ingresos fiscales que se obtengan de manera proporcional por la recaudación del Derecho por la autorización de la condición de estancia a los extranjeros, en los términos establecidos por la Ley Federal de Derechos, y
+*Fracción reformada DOF 03-05-2023*
 
-*Fracción reformada DOF 25-05-2011*
+IV. Se deroga
+
+*Fracción reformada DOF 25-05-2011. Derogada DOF 03-05-2023*
 
 V. Los demás recursos que obtenga por cualquier otro concepto.
 
@@ -1368,3 +1372,27 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 3 de noviembre de 2022.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Santiago Creel Miranda, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 29 de noviembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Derechos y de la Ley General de Turismo.
+
+*Publicado en el Diario Oficial de la Federación el 3 de mayo de 2023*
+
+**Artículo Segundo.-** Se reforma la fracción III y se deroga la fracción IV del artículo 43 de la Ley General de Turismo, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, salvo lo establecido en el transitorio tercero del presente Decreto.
+
+**Segundo.-** El fideicomiso público federal a que se refiere el segundo párrafo del artículo 18-A de la Ley Federal de Derechos deberá constituirse dentro de los 120 días hábiles siguientes a la entrada en vigor del presente Decreto.
+
+**Tercero.-** La derogación de la fracción IV del artículo 43 de la Ley General de Turismo surtirá efectos a partir del 1 de enero de 2024.
+
+**Cuarto.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo a los presupuestos aprobados a los ejecutores de gasto responsables de su aplicación, por lo que en ningún caso se autorizarán ampliaciones a sus presupuestos para el presente ejercicio fiscal ni en subsecuentes.
+
+**Quinto.-** A partir de la entrada en vigor de este Decreto, se derogan todas las disposiciones que se opongan a su contenido, comprendidas en leyes secundarias, reglamentos, acuerdos y cualquier otra de carácter administrativo.
+
+Ciudad de México, a 28 de abril de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María del Carmen Pinete Vargas, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 3 de mayo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
