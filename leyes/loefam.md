@@ -3,12 +3,12 @@ title: Ley Orgánica del Ejército y Fuerza Aérea Mexicanos
 abbreviation: LOEFAM
 slug: loefam
 published_dof: 1986-12-26
-last_reform_dof: 2022-09-09
-articles: 217
+last_reform_dof: 2023-05-03
+articles: 232
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc
-archived: https://web.archive.org/web/20220926223124/http://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc
-source_sha256: 34042e38405fbef55302c6b5bfe7c84a925ef4e50f122f9e46e62237b0be16f1
-retrieved: 2022-09-26
+archived: https://web.archive.org/web/20230602084304/https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc
+source_sha256: 413e72553383e83765750282bce29e50727627a1c9169ee8155d4e12cf843865
+retrieved: 2023-06-02
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/loefam.htm
 history_since: 1998-01-23
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-09-2022
+Última reforma publicada DOF 03-05-2023
+
+> Nota de vigencia de los efectos de la declaratoria de invalidez: La declaratoria de invalidez de los artículos 138, fracción VII y 170, fracción II, apartado H, de esta Ley, contenidos en el “Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal; de la Ley de la Guardia Nacional; de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, y de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, en Materia de Guardia Nacional y Seguridad Pública”, publicado en el Diario Oficial de la Federación el 9 de septiembre de 2022; así como de los artículos transitorios tercero, sexto y séptimo del referido Decreto, y notificada dicha declaratoria al Congreso de la Unión el 25 de abril de 2023, surtirá sus efectos a partir del 1 de enero de 2024.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -211,9 +213,17 @@ I. Estado Mayor Conjunto de la Defensa Nacional;
 
 II. Inspección y Contraloría General del Ejército y Fuerza Aérea;
 
-III. Organos del Fuero de Guerra; y
+III. Órganos del Fuero de Guerra;
 
-IV. Direcciones Generales de la Secretaría de la Defensa Nacional.
+*Fracción reformada DOF 03-05-2023*
+
+IV. Direcciones Generales de la Secretaría de la Defensa Nacional, y
+
+*Fracción reformada DOF 03-05-2023*
+
+V. Centro Nacional de Vigilancia y Protección del Espacio Aéreo.
+
+*Fracción adicionada DOF 03-05-2023*
 
 ESTADO MAYOR CONJUNTO DE LA DEFENSA NACIONAL
 
@@ -227,9 +237,9 @@ El Estado Mayor Conjunto de la Defensa Nacional es el órgano técnico operativo
 
 ##### ARTICULO 23.
 
-El Estado Mayor Conjunto de la Defensa Nacional estará formado por personal Diplomado de Estado Mayor perteneciente al Ejército y Fuerza Aérea y por aquel otro que sea necesario.
+El Estado Mayor Conjunto de la Defensa Nacional estará formado por personal de Estado Mayor perteneciente al Ejército y Fuerza Aérea y por aquel otro que sea necesario.
 
-*Artículo reformado DOF 18-02-2022*
+*Artículo reformado DOF 18-02-2022, 03-05-2023*
 
 INSPECCION Y CONTRALORIA GENERAL DEL EJERCITO Y FUERZA AEREA
 
@@ -289,6 +299,22 @@ Las Direcciones Generales de las Armas, de los servicios y de otras funciones ad
 
 *Artículo reformado DOF 18-02-2022*
 
+EL CENTRO NACIONAL DE VIGILANCIA Y PROTECCIÓN DEL ESPACIO AÉREO
+
+Subsección adicionada DOF 03-05-2023
+
+##### ARTICULO 32 BIS.
+
+El Centro Nacional de Vigilancia y Protección del Espacio Aéreo es un órgano dependiente de la Secretaría de la Defensa Nacional, responsable de la vigilancia y protección del espacio aéreo mexicano.
+
+*Artículo adicionado DOF 03-05-2023*
+
+##### ARTICULO 32 TER.
+
+Para desarrollar sus funciones, el Centro Nacional de Vigilancia y Protección del Espacio Aéreo empleará los medios para la detección, identificación, interceptación y salvamento puestos a su disposición.
+
+*Artículo adicionado DOF 03-05-2023*
+
 ### CAPITULO IV · MANDOS SUPERIORES
 
 ##### ARTICULO 33.
@@ -301,31 +327,55 @@ Los Mandos Superiores, según su función, se dividen en Operativos y de Servici
 
 Los Mandos Superiores Operativos recaerán en:
 
-I. El Comandante del Ejército;
+I. La persona Comandante del Ejército;
 
-II. El Comandante de la Fuerza Aérea;
+*Fracción reformada DOF 03-05-2023*
 
-III. Los Comandantes de Regiones Militares o Aéreas;
+II. La persona Comandante de la Fuerza Aérea;
 
-IV. Los Comandantes de Zonas Militares;
+*Fracción reformada DOF 03-05-2023*
 
-V. Los Comandantes de las Grandes Unidades Terrestres o Aéreas;
+III. Las personas Comandantes de Regiones Militares o Aéreas;
 
-VI. Los Comandantes de las Unidades conjuntas o combinadas, y
+*Fracción reformada DOF 03-05-2023*
 
-VII. Los Comandantes de las Unidades Circunstanciales que el Alto Mando determine implementar.
+IV. Las personas Comandantes de Zonas Militares;
+
+*Fracción reformada DOF 03-05-2023*
+
+IV BIS. Las personas Comandantes de Bases Aéreas Militares;
+
+*Fracción adicionada DOF 03-05-2023*
+
+V. Las personas Comandantes de las Grandes Unidades Terrestres o Aéreas;
+
+*Fracción reformada DOF 03-05-2023*
+
+VI. Las personas Comandantes de las Unidades conjuntas o combinadas, y
+
+*Fracción reformada DOF 03-05-2023*
+
+VII. Las personas Comandantes de las Unidades Circunstanciales que el Alto Mando determine implementar.
+
+*Fracción reformada DOF 03-05-2023*
 
 *Artículo reformado DOF 18-02-2022*
 
 ##### ARTICULO 35.
 
-El Secretario de la Defensa Nacional ejercerá el Mando de las Fuerzas a través del Comandante del Ejército, del Comandante de la Fuerza Aérea, de los Comandantes de las Regiones Militares y Aéreas, de las Zonas Militares y de los Comandantes de Unidades, sin perjuicio de ejercerlo directamente, cuando así sea requerido por motivos del Servicio.
+La persona titular de la Secretaría de la Defensa Nacional ejercerá el Mando de las Fuerzas a través de la persona Comandante del Ejército o de la Fuerza Aérea, y de las personas Comandantes de las Regiones Militares y Aéreas, de las Zonas Militares, de las Bases Aéreas Militares y de las personas Comandantes de Unidades del Ejército o de la Fuerza Aérea, sin perjuicio de ejercerlo directamente cuando así se requiera por motivos del Servicio.
 
-*Artículo reformado DOF 18-02-2022*
+*Artículo reformado DOF 18-02-2022, 03-05-2023*
 
 ##### ARTICULO 36.
 
 Las Regiones Militares se integran con una o más Zonas Militares, atendiendo a necesidades estratégicas, y estarán al Mando de un Comandante, con el grado de General de División o de Brigada, procedente de Arma.
+
+##### ARTICULO 36 BIS.
+
+Las Regiones Aéreas Militares se integran con las Bases Aéreas, Estaciones Aéreas y otros organismos de la Fuerza Aérea que se encuentren dentro de su jurisdicción, atendiendo a necesidades estratégicas, y estarán al mando de una persona Comandante con el grado de General de División Piloto Aviador.
+
+*Artículo adicionado DOF 03-05-2023*
 
 ##### ARTICULO 37.
 
@@ -333,9 +383,23 @@ Las Zonas Militares se establecen, atendiendo en principio a la División Polít
 
 ##### ARTICULO 38.
 
-Las Zonas Militares se integran con organismos del Ejército y Fuerza Aérea que se encuentran dentro de su jurisdicción. Se dividen en Sectores y Subsectores Militares en los que radican Unidades del Ejército, pudiendo encontrarse Comandancias de Guarnición y Bases Aéreas, que en todo caso estarán subordinadas al Comandante de la Zona Militar correspondiente.
+Las Zonas Militares se integran con organismos del Ejército que se encuentran dentro de su jurisdicción. Se dividen en Sectores y Subsectores Militares en los que radican Unidades del Ejército, pudiendo encontrarse Comandancias de Guarnición, que en todo caso estarán subordinadas a la persona Comandante de la Zona Militar correspondiente.
+
+*Párrafo reformado DOF 03-05-2023*
 
 Es facultad de los Comandantes de las Zonas asignar el mando de los Sectores y Subsectores Militares entre los Comandantes de Unidades del Ejército de su jurisdicción, que estimen pertinentes.
+
+##### ARTICULO 38 BIS.
+
+Las Bases Aéreas Militares se integran con organismos de la Fuerza Aérea que se encuentren dentro de su adscripción, pudiendo incluir unidades de vuelo, de los Servicios y organismos aéreos.
+
+*Artículo adicionado DOF 03-05-2023*
+
+##### ARTICULO 38 TER.
+
+La Secretaría de la Defensa Nacional por conducto de las personas Comandantes de la Fuerza Aérea, Región Aérea, Base Aérea Militar o Estación Aérea Militar ejercerá sus funciones en materia de defensa aérea.
+
+*Artículo adicionado DOF 03-05-2023*
 
 ##### ARTICULO 39.
 
@@ -355,9 +419,9 @@ Cuando se requiera reunir Unidades de Armas y Servicios, con la finalidad de aux
 
 ##### ARTICULO 43.
 
-El Comandante del Ejército, el de la Fuerza Aérea y los Comandantes de Regiones Militares y Aéreas; Zonas Militares y Grandes Unidades, dispondrán de un Cuartel General, según sus planillas, conforme a su nivel jerárquico; los Estados Mayores que formen parte de estos Cuarteles Generales estarán subordinados técnicamente a los Estados Mayores de la Defensa Nacional, del Ejército y Aéreo, según corresponda.
+Las personas Comandantes del Ejército, de la Fuerza Aérea, de las Regiones Militares y Aéreas, y las Zonas Militares, Bases Aéreas Militares y Grandes Unidades dispondrán de un Cuartel General, según sus planillas, conforme a su nivel jerárquico. Los Estados Mayores que formen parte de estos Cuarteles Generales estarán subordinados técnicamente a los Estados Mayores de la Defensa Nacional, del Ejército y de la Fuerza Aérea, según corresponda.
 
-*Artículo reformado DOF 18-02-2022*
+*Artículo reformado DOF 18-02-2022, 03-05-2023*
 
 #### SECCION SEGUNDA
 
@@ -449,9 +513,9 @@ El Estado Mayor del Ejército es el órgano técnico operativo, colaborador inme
 
 ##### ARTICULO 54 QUATER.
 
-El Estado Mayor del Ejército, estará formado por personal Diplomado de Estado Mayor perteneciente al Ejército, así como de aquel otro personal que le sea necesario.
+El Estado Mayor del Ejército, estará formado por personal de Estado Mayor perteneciente al Ejército, así como de aquel otro personal que le sea necesario.
 
-*Artículo adicionado DOF 18-02-2022*
+*Artículo adicionado DOF 18-02-2022. Reformado DOF 03-05-2023*
 
 ##### ARTICULO 55.
 
@@ -497,31 +561,65 @@ La Fuerza Aérea Mexicana se compone de Unidades organizadas, equipadas y adiest
 
 I. Comandancia de la Fuerza Aérea;
 
-II. Estado Mayor Aéreo;
+II. Estado Mayor de la Fuerza Aérea;
+
+*Fracción reformada DOF 03-05-2023*
 
 III. Unidades de Vuelo;
+
+III BIS. Pilotos Aviadores;
+
+*Fracción adicionada DOF 03-05-2023*
 
 IV. Tropas Terrestres de la Fuerza Aérea; y
 
 V. Servicios.
 
+##### ARTICULO 59 BIS.
+
+La Fuerza Aérea tiene a su cargo las siguientes acciones:
+
+I. La defensa del espacio aéreo nacional;
+
+II. Conducir operaciones de inteligencia aérea;
+
+III. Establecer las zonas de vigilancia y protección del espacio aéreo nacional controlando las operaciones aéreas en dicha zona, así como las zonas de identificación de defensa aérea;
+
+IV. Realizar operaciones de búsqueda y salvamento aéreo para salvaguardar la vida de las personas en el territorio nacional, sin perjuicio de las atribuciones que correspondan a otras dependencias, y
+
+V. Ejercer sus atribuciones en materia de seguridad en el espacio aéreo, en coordinación con las autoridades que correspondan.
+
+*Artículo adicionado DOF 03-05-2023*
+
 ##### ARTICULO 60.
 
-El mando de la Fuerza Aérea recae en un General Piloto Aviador, al que se denominará Comandante de la Fuerza Aérea, quien será responsable de la operación y administración de la misma, así como del empleo de sus Unidades, de conformidad con las Directivas, Instrucciones, Ordenes y demás disposiciones del Secretario de la Defensa Nacional.
+El mando de la Fuerza Aérea recae en una persona con el grado de General de División Piloto Aviador, que se denominará Comandante de la Fuerza Aérea, quien será responsable de su operación y administración, así como del empleo de sus Unidades, de conformidad con las Directivas, Instrucciones, Órdenes y demás disposiciones de la persona titular de la Secretaría de la Defensa Nacional.
+
+*Artículo reformado DOF 03-05-2023*
 
 ##### ARTICULO 61.
 
-El Estado Mayor Aéreo es el órgano técnico colaborador inmediato del Comandante de la Fuerza Aérea, a quien auxilia en la planeación y coordinación de las Misiones que le sean conferidas y transforma las decisiones en órdenes, directivas e instrucciones verificando su cumplimiento.
+El Estado Mayor de la Fuerza Aérea es el órgano técnico colaborador inmediato de la persona Comandante de la Fuerza Aérea, a quien auxilia en la planeación y coordinación de las Misiones que tiene a su cargo y transforma las decisiones en órdenes, directivas e instrucciones verificando su cumplimiento.
 
-*Fe de erratas al artículo DOF 13-02-1987*
+*Fe de erratas al artículo DOF 13-02-1987. Reformado DOF 03-05-2023*
 
 ##### ARTICULO 62.
 
-El Estado Mayor Aéreo, estará formado por Pilotos Aviadores Diplomados de Estado Mayor Aéreo, así como de aquel otro personal que le sea necesario.
+El Estado Mayor de la Fuerza Aérea estará formado por personal de Estado Mayor, así como de aquél que le sea necesario.
+
+*Artículo reformado DOF 03-05-2023*
 
 ##### ARTICULO 63.
 
-Las Unidades de Vuelo son los componentes de la Fuerza Aérea, cuya misión principal es el combate Aéreo y las operaciones conexas, y que actúan en la forma peculiar que les impone la misión y el material de vuelo de que están dotadas.
+Las Unidades de Vuelo son los componentes de la Fuerza Aérea cuya misión principal es el combate Aéreo, así como la ejecución de operaciones aéreas militares en tiempo de paz y de guerra, que actúan en la forma peculiar que les impone la misión y el material de vuelo de que están dotadas.
+
+*Artículo reformado DOF 03-05-2023*
+
+##### ARTICULO 63 BIS.
+
+Las personas Pilotos Aviadores son el componente humano de la Fuerza Aérea formado, capacitado y entrenado para la conducción de los organismos aéreos y de las aeronaves con que se encuentren dotados.
+
+*Artículo adicionado DOF 03-05-2023*
 
 ##### ARTICULO 64.
 
@@ -581,17 +679,33 @@ XI. Informática;
 
 *Fracción adicionada DOF 06-11-2014*
 
+XI BIS. Archivo;
+
+*Fracción adicionada DOF 03-05-2023*
+
 XII. Meteorológico;
 
 *Fracción recorrida DOF 06-11-2014*
 
-XIII. Control de vuelo; y
+XIII. Defensa aérea;
 
-*Fracción reformada y recorrida DOF 06-11-2014*
+*Fracción reformada y recorrida DOF 06-11-2014. Reformada DOF 03-05-2023*
 
-XIV. Material aéreo.
+XIV. Mantenimiento de material aéreo;
 
-*Fracción reformada y recorrida DOF 06-11-2014*
+*Fracción reformada y recorrida DOF 06-11-2014. Reformada DOF 03-05-2023*
+
+XV. Logística aérea;
+
+*Fracción adicionada DOF 03-05-2023*
+
+XVI. Material aéreo electrónico, y
+
+*Fracción adicionada DOF 03-05-2023*
+
+XVII. Material bélico de Fuerza Aérea.
+
+*Fracción adicionada DOF 03-05-2023*
 
 ##### ARTICULO 69.
 
@@ -615,13 +729,17 @@ Los órganos de ejecución de los servicios, tienen por misión llevar a cabo la
 
 ##### ARTICULO 74.
 
-Los servicios podrán organizarse en equipos, escuadras, pelotones, secciones, compañías y batallones, exceptuando al de justicia que adoptará su organización de acuerdo con sus necesidades.
+Los servicios del Ejército podrán organizarse en equipos, escuadras, pelotones, secciones, compañías y batallones, exceptuando al de justicia que adoptará su organización de acuerdo con sus necesidades.
+
+Los servicios de la Fuerza Aérea podrán organizarse en equipos, escuadrillas, escuadrones y grupos, con una denominación igual a las Unidades de Vuelo, pero que no serán equiparables en nivel orgánico debido a la cantidad de los elementos que las constituyen y la función que desempeñan.
+
+*Artículo reformado DOF 03-05-2023*
 
 ##### ARTICULO 75.
 
-Las direcciones generales, direcciones y jefaturas, previa autorización del Secretario de la Defensa Nacional y del Comandante del Ejército o de la Fuerza Aérea, según corresponda, mantendrán estrecha colaboración con órganos afines, oficiales y particulares, a efecto de obtener los datos necesarios que sirvan de fundamento a sus informes y opiniones de carácter técnico, para controlar las obras, instalaciones y organizaciones de la misma naturaleza, cuya importancia lo amerite desde el punto de vista militar y para llevar a cabo investigaciones en los campos científico y tecnológico, relativas a sus respectivos servicios.
+Las direcciones generales, direcciones, jefaturas y el Centro Nacional de Vigilancia y Protección del Espacio Aéreo, previa autorización de la persona titular de la Secretaría de la Defensa Nacional y de la persona Comandante del Ejército o de la Fuerza Aérea, según corresponda, mantendrán estrecha colaboración con órganos afines, oficiales y particulares, a efecto de obtener los datos necesarios que sirvan de fundamento a sus informes y opiniones de carácter técnico, para controlar las obras, instalaciones y organizaciones de la misma naturaleza, cuya importancia lo amerite desde el punto de vista militar y para llevar a cabo investigaciones en los campos científico y tecnológico, relativas a sus respectivos servicios.
 
-*Artículo reformado DOF 18-02-2022*
+*Artículo reformado DOF 18-02-2022, 03-05-2023*
 
 Servicio de Ingenieros
 
@@ -869,39 +987,187 @@ El Director del Servicio de informática será un General Ingeniero en Computaci
 
 *Artículo adicionado DOF 06-11-2014*
 
+Servicio de Archivo
+
+*Apartado adicionado DOF 03-05-2023*
+
+##### ARTICULO 95 QUATER.
+
+El servicio de archivo tendrá a su cargo la organización, administración y conservación de los archivos, museos y bibliotecas de la Secretaría; además realizará las actividades siguientes:
+
+I. Llevar a cabo la administración del personal del Servicio;
+
+II. Promover la aplicación de nuevas tecnologías de la información y comunicaciones, que tiendan a la innovación de la organización, administración y conservación de los archivos, museos y bibliotecas, en coordinación con otras áreas de la Secretaría y de la Administración Pública Federal, así como de la iniciativa privada, tanto nacional como internacional;
+
+III. Elaborar, proponer y aplicar las normas, criterios y lineamientos archivísticos basados en la normatividad aplicable;
+
+IV. Promover la creación, organización, establecimiento y sostenimiento de bibliotecas y museos, impulsando el equipamiento, mantenimiento y actualización permanente de los servicios culturales que a través de ellos se otorguen, y
+
+V. Las demás que le confieran esta Ley y la normatividad aplicable.
+
+*Artículo adicionado DOF 03-05-2023*
+
+##### ARTICULO 95 QUINQUIES.
+
+La persona titular de la Dirección del servicio de archivo deberá contar con el grado de General procedente de Arma.
+
+*Artículo adicionado DOF 03-05-2023*
+
 Servicio Meteorológico
 
 ##### ARTICULO 96.
 
-El Servicio Meteorológico tendrá a su cargo proporcionar al Ejército y Fuerza Aérea, la información Meteorológica, así como el resultado de los estudios sobre la materia que requieran. Estas actividades podrán coordinarse con las de otros organismos oficiales semejantes, además realizará la recepción, abastecimiento, instalación, operación y mantenimiento del material del Servicio.
+El Servicio Meteorológico tendrá a su cargo:
+
+I. Proporcionar información meteorológica a los organismos del Ejército y Fuerza Aérea Mexicanos;
+
+II. Elaborar los estudios sobre la materia que se requieran;
+
+III. Establecer coordinación en asuntos de su especialidad con organismos gubernamentales y afines, y
+
+IV. Recibir, abastecer, instalar, operar y mantener en condiciones operativas el material del Servicio.
+
+*Artículo reformado DOF 03-05-2023*
 
 ##### ARTICULO 97.
 
 El Servicio Meteorológico, operará bajo la supervisión de la Comandancia de la Fuerza Aérea y su Director será un General perteneciente a dicho servicio.
 
-Servicio de Control de Vuelo
+Servicio de Defensa Aérea
+
+*Denominación del apartado reformada DOF 03-05-2023*
 
 ##### ARTICULO 98.
 
-El Servicio de Control de Vuelo, tendrá a su cargo, despachar y coordinar los vuelos de las aeronaves del Ejército y Fuerza Aérea, así como establecer las medidas técnicas que garanticen la seguridad del vuelo. Estas actividades podrán coordinarse con las de otros órganos oficiales semejantes. Cuando así se requiera, constituirá parte de la infraestructura del sistema de control de operaciones de defensa aérea y de apoyo Aéreo-Táctico.
+El Servicio de Defensa Aérea se constituye como parte de la infraestructura del sistema de Vigilancia y Protección del Espacio Aéreo Mexicano. Tendrá a su cargo:
+
+I. Proporcionar control de tránsito aéreo, despacho y coordinación de aeronaves militares y civiles que operen dentro de una base aérea militar, en términos de la normatividad aplicable;
+
+II. Elaborar estudios en materia de defensa aérea que se requieran;
+
+III. Establecer coordinación en asuntos de su especialidad con organismos gubernamentales y afines, en términos de las disposiciones normativas aplicables;
+
+IV. Recibir, operar y mantener en condiciones operativas el material del Servicio, y
+
+V. Formar parte de las tripulaciones de vuelo de la Fuerza Aérea en tareas propias de su especialidad, cuando la misión lo requiera.
+
+*Artículo reformado DOF 03-05-2023*
 
 ##### ARTICULO 99.
 
-El Servicio de Control de Vuelo, operará bajo la supervisión de la Comandancia de la Fuerza Aérea y su Director será un General Piloto Aviador.
+La persona titular de la Dirección del Servicio de Defensa Aérea deberá contar con el grado de General perteneciente a dicho Servicio.
 
-Servicio del Material Aéreo
+*Artículo reformado DOF 03-05-2023*
+
+Servicio de Mantenimiento de Material Aéreo
+
+*Denominación del apartado reformada DOF 03-05-2023*
 
 ##### ARTICULO 100.
 
-El Servicio del Material Aéreo tendrá a su cargo, el abastecimiento y mantenimiento del material de vuelo y de aquel otro que le es característico, y además realizará las actividades siguientes:
+El Servicio de Mantenimiento de Material Aéreo tendrá a su cargo:
 
-I. Diseñar, fabricar, recibir, almacenar, mantener, evacuar y recuperar el material de vuelo, así como aquel otro característico de la Fuerza Aérea y el del propio Servicio; y
+I. Proporcionar el mantenimiento preventivo y correctivo de los diversos sistemas instalados en las aeronaves militares, así como el equipo de apoyo en tierra característico de la Fuerza Aérea;
 
-II. Recibir, manejar, almacenar y distribuir los combustibles y lubricantes de la Fuerza Aérea.
+II. Elaborar los estudios de carácter técnico para la adquisición y reparación de componentes de las aeronaves de la Fuerza Aérea;
+
+III. Diseñar, fabricar, reconstruir y recuperar el material de vuelo, así como aquel otro característico de la Fuerza Aérea y el del propio Servicio;
+
+IV. Llevar a cabo la investigación científica y tecnológica en aspectos del Servicio, y
+
+V. Formar parte de las tripulaciones de vuelo de la Fuerza Aérea en tareas propias de su especialidad, cuando la misión lo requiera.
+
+*Artículo reformado DOF 03-05-2023*
 
 ##### ARTICULO 101.
 
-El Servicio del Material Aéreo, dependerá de la Fuerza Aérea y su Director será un General Piloto Aviador.
+La persona titular de la Dirección del Servicio de Mantenimiento de Material Aéreo deberá contar con el grado de General perteneciente a dicho Servicio.
+
+*Artículo reformado DOF 03-05-2023*
+
+Servicio de Logística Aérea
+
+*Apartado adicionado DOF 03-05-2023*
+
+##### ARTICULO 101 BIS.
+
+El Servicio de Logística Aérea tendrá a su cargo:
+
+I. Proporcionar el apoyo logístico a los organismos aéreos en aspectos relacionados con el Servicio;
+
+II. Elaborar los estudios en materia de logística aérea que se requieran;
+
+III. Adquirir, recibir, clasificar, almacenar, mantener, conservar, controlar, distribuir y evacuar toda clase de abastecimientos característicos de la Fuerza Aérea y equipo afín, así como los combustibles y lubricantes de aviación y otros necesarios para su funcionamiento;
+
+IV. Llevar a cabo la investigación científica y tecnológica en aspectos del Servicio, y
+
+V. Llevar el registro estadístico de las refacciones y partes de aviación de la Fuerza Aérea, con el objeto de elaborar los programas presupuestarios y logísticos correspondientes.
+
+*Artículo adicionado DOF 03-05-2023*
+
+##### ARTICULO 101 TER.
+
+La persona titular de la Dirección del Servicio de Logística Aérea deberá contar con el grado de General perteneciente a dicho Servicio.
+
+*Artículo adicionado DOF 03-05-2023*
+
+Servicio de Material Aéreo Electrónico
+
+*Apartado adicionado DOF 03-05-2023*
+
+##### ARTICULO 101 QUATER.
+
+El Servicio de Material Aéreo Electrónico tiene a su cargo:
+
+I. Proporcionar el mantenimiento electrónico preventivo y correctivo de los diversos sistemas instalados en las aeronaves militares, así como el equipo de apoyo en tierra característico de la Fuerza Aérea;
+
+II. Elaborar los estudios de carácter técnico para la reparación y, en su caso, adquisición de componentes electrónicos de las aeronaves de la Fuerza Aérea;
+
+III. Diseñar, fabricar y recuperar el material de vuelo electrónico, así como aquel otro característico de la Fuerza Aérea y el del propio Servicio;
+
+IV. Llevar a cabo la investigación científica y tecnológica en aspectos del Servicio, y
+
+V. Formar parte de las tripulaciones de vuelo de la Fuerza Aérea en tareas propias de su especialidad, cuando la misión lo requiera.
+
+*Artículo adicionado DOF 03-05-2023*
+
+##### ARTICULO 101 QUINQUIES.
+
+La persona titular de la Dirección del Servicio de Material Aéreo Electrónico deberá contar con el grado de General perteneciente a dicho Servicio.
+
+*Artículo adicionado DOF 03-05-2023*
+
+Servicio de Material Bélico de Fuerza Aérea
+
+*Apartado adicionado DOF 03-05-2023*
+
+##### ARTICULO 101 SEXIES.
+
+El Servicio de Material Bélico de Fuerza Aérea tendrá a su cargo:
+
+I. Otorgar apoyo logístico a los organismos aéreos en aspectos relacionados con el servicio y proponer la adquisición de material bélico;
+
+II. Elaborar los estudios de carácter técnico para la reparación y, en su caso, adquisición de componentes del sistema de armas de las aeronaves;
+
+III. Adquirir, recibir, clasificar, almacenar, mantener, conservar, controlar, distribuir y evacuar el material bélico de la Fuerza Aérea, equipos afines y otros necesarios para su funcionamiento;
+
+IV. Diseñar, fabricar, reconstruir, recuperar y modificar el material bélico de la Fuerza Aérea y equipos complementarios de carga explosiva;
+
+V. Llevar a cabo la investigación científica y tecnológica en aspectos del Servicio;
+
+VI. Dictaminar y materializar los métodos y procedimientos para la desactivación y destrucción de material bélico de la Fuerza Aérea;
+
+VII. Controlar y operar los sistemas de armas antiaéreas, en coordinación con el Servicio de Defensa Aérea, y
+
+VIII. Formar parte de las tripulaciones de vuelo de la Fuerza Aérea en tareas propias de su especialidad cuando la misión lo requiera.
+
+*Artículo adicionado DOF 03-05-2023*
+
+##### ARTICULO 101 SEPTIES.
+
+La persona titular de la Dirección del Servicio de Material Bélico de Fuerza Aérea deberá contar con el grado de General perteneciente a dicho Servicio.
+
+*Artículo adicionado DOF 03-05-2023*
 
 ### CAPITULO V · CUERPOS ESPECIALES
 
@@ -1257,9 +1523,11 @@ VI. Compurgando una Sentencia, y
 
 *Fracción reformada DOF 09-09-2022*
 
-VII. Asignado, prestando sus servicios en la Guardia Nacional.
+VII. [Asignado, prestando sus servicios en la Guardia Nacional.]
 
 *Fracción adicionada DOF 09-09-2022*
+
+Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 25-04-2023
 
 Generalidades
 
@@ -1387,7 +1655,9 @@ De conformidad con las posibilidades de la Secretaría de la Defensa Nacional, l
 
 ##### ARTICULO 160.
 
-El personal del Ejército y Fuerza Aérea que apruebe el curso de Mando y Estado Mayor en la Escuela Superior de Guerra, recibirá la denominación de Diplomado de Estado Mayor o Diplomado de Estado Mayor Aéreo, según sean los estudios efectuados, precedida de la correspondiente a la de su Arma, Servicio o Especialidad.
+El personal del Ejército y Fuerza Aérea que apruebe los estudios de Estado Mayor en la Escuela Superior de Guerra recibirá la denominación “De Estado Mayor”, precedida de la correspondiente a la de su Arma, Servicio o Especialidad.
+
+*Artículo reformado DOF 03-05-2023*
 
 ##### ARTICULO 161.
 
@@ -1503,9 +1773,11 @@ G. Para los Soldados y Cabos, por la rescisión del contrato de enganche o del d
 
 *Inciso adicionado DOF 01-06-2011. Reformado DOF 06-11-2014, 09-09-2022*
 
-H. Para el personal de Tropa y de los militares de la clase de Auxiliares asignado a la Guardia Nacional, por remoción, previo otorgamiento de garantía de audiencia.
+H. [Para el personal de Tropa y de los militares de la clase de Auxiliares asignado a la Guardia Nacional, por remoción, previo otorgamiento de garantía de audiencia.]
 
 *Inciso adicionado DOF 09-09-2022*
+
+Inciso declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 25-04-2023
 
 Salvo los casos de la Fracción I apartado A y Fracción II apartado E, la baja del Ejército y Fuerza Aérea, implica la pérdida del derecho a reclamar prestaciones o beneficios con base en el tiempo de servicios que se tuvo y en todos los casos el de usar uniformes, condecoraciones y divisas militares.
 
@@ -1731,15 +2003,25 @@ De Soldado a General de División.
 
 VII. Del Cuerpo Especial de Policía Militar.
 
-De Soldado a General de Brigada; y
+De Soldado a General de Brigada;
+
+*Párrafo reformado DOF 03-05-2023*
 
 *Fe de erratas a la fracción DOF 13-02-1987. Reformada DOF 30-11-2017*
 
 VIII. Del Cuerpo Especial de Música Militar.
 
-De Soldado a Teniente Coronel.
+De Soldado a Teniente Coronel, y
+
+*Párrafo reformado DOF 03-05-2023*
 
 *Fracción reformada DOF 22-11-2021*
+
+IX. Del Cuerpo Especial de Aerotropas.
+
+De Soldado a Sargento Primero.
+
+*Fracción adicionada DOF 03-05-2023*
 
 ##### ARTICULO 192.
 
@@ -1753,15 +2035,19 @@ B. Generales de División, de Brigada y Brigadieres de Tropas Terrestres.
 
 II. De Pilotos Aviadores.
 
-De Subteniente a General de División;
+De Subteniente a General de División, y
+
+*Párrafo reformado DOF 03-05-2023*
 
 III. De Fusileros de Fuerza Aérea.
 
-De Soldado a General de División; y
+De Soldado a General de División.
 
-IV. Del Cuerpo Especial de Aerotropas.
+*Párrafo reformado DOF 03-05-2023*
 
-De Soldado a Sargento Primero.
+IV. Derogada.
+
+*Fracción derogada DOF 03-05-2023*
 
 ##### ARTICULO 193.
 
@@ -1791,7 +2077,9 @@ De Subteniente a General de Brigada, y
 
 B. Fotogrametristas.
 
-De Soldado a Mayor.
+De Soldado a Teniente Coronel.
+
+*Párrafo reformado DOF 03-05-2023*
 
 IV. De Transmisiones, que se divide en cuatro grupos:
 
@@ -1847,7 +2135,9 @@ D. Especialistas del Servicio de Transportes.
 
 De Soldado a Capitán Primero.
 
-VII. De Administración, que se divide en cuatro grupos:
+VII. De Administración, que se divide en cinco grupos:
+
+*Párrafo reformado DOF 03-05-2023*
 
 A. Personal de Administración.
 
@@ -1861,11 +2151,21 @@ De Subteniente a General Brigadier;
 
 C. Oficinistas.
 
-De Cabo a Teniente Coronel; y
+De Cabo a Teniente Coronel;
+
+*Párrafo reformado DOF 03-05-2023*
 
 D. Especialistas del Servicio de Administración.
 
-De Soldado a Teniente Coronel.
+De Soldado a Teniente Coronel, y
+
+*Párrafo reformado DOF 03-05-2023*
+
+E. Pagadores.
+
+De Capitán Segundo a Coronel.
+
+*Inciso adicionado DOF 03-05-2023*
 
 VIII. De Intendencia.
 
@@ -1937,7 +2237,33 @@ De Soldado a Teniente Coronel.
 
 *Fracción adicionada DOF 06-11-2014*
 
-XIII. Del Servicio Meteorológico Militar, que se divide en tres grupos:
+XII BIS. Del Servicio de Archivo, que se divide en cinco grupos:
+
+A. Licenciados en Archivonomía.
+
+De Subteniente a Teniente Coronel.
+
+B. Licenciados en Historia.
+
+De Subteniente a Teniente Coronel.
+
+C. Licenciados en Biblioteconomía.
+
+De Subteniente a Teniente Coronel.
+
+D. Archivistas.
+
+De Soldado a Teniente Coronel.
+
+E. Especialistas del Servicio de Archivo.
+
+De Soldado a Teniente Coronel.
+
+*Fracción adicionada DOF 03-05-2023*
+
+XIII. Del Servicio Meteorológico, que se divide en tres grupos:
+
+*Párrafo reformado DOF 03-05-2023*
 
 A. Meteorólogos.
 
@@ -1955,61 +2281,103 @@ De Soldado a Teniente Coronel.
 
 *Fracción recorrida DOF 06-11-2014*
 
-XIV. Del Servicio de Control de Vuelo.
+XIV. Del Servicio de Defensa Aérea.
+
+*Párrafo reformado DOF 03-05-2023*
+
+Controladores de vuelo.
+
+*Párrafo adicionado DOF 03-05-2023*
 
 De Subteniente a General Brigadier.
 
 *Fracción recorrida DOF 06-11-2014. Reformada DOF 22-11-2021*
 
-XV. Del Servicio de Material Aéreo, que se divide en seis grupos;
+XV. Del Servicio de Mantenimiento de Material Aéreo, que se divide en cuatro grupos:
 
-A. Mantenimiento de Material Aéreo, que se subdivide en:
+*Párrafo reformado DOF 03-05-2023*
 
-a. Ingenieros en Aeronáutica.
+A. Ingenieros en Aeronáutica.
 
-De Subteniente a General de Brigada, y
+*Párrafo reformado DOF 03-05-2023*
 
-b. Especialistas en Mantenimiento de Aviación.
+De Subteniente a General de Brigada;
 
-De Soldado a General Brigadier;
+*Párrafo adicionado DOF 03-05-2023*
 
-*Inciso reformado DOF 22-11-2021*
+a. Derogado.
 
-B. Abastecimiento de Material Aéreo.
+*Subinciso derogado DOF 03-05-2023*
 
-De Sargento Segundo a General Brigadier;
+b. Derogado.
 
-*Apartado reformado DOF 22-11-2021*
+*Subinciso reformado DOF 22-11-2021. Derogado DOF 03-05-2023*
 
-C. Material Aéreo Electrónico, que se subdivide en:
-
-a. Ingenieros en Electrónica de Aviación.
-
-De Subteniente a General de Brigada, y
-
-b. Especialistas en Electrónica de Aviación.
-
-De Sargento Segundo a General Brigadier;
-
-*Inciso reformado DOF 22-11-2021*
-
-D. De Armamento Aéreo.
+B. Especialistas en Mantenimiento de Aviación.
 
 De Soldado a General Brigadier;
 
-*Apartado reformado DOF 22-11-2021*
+*Inciso reformado DOF 22-11-2021, 03-05-2023*
 
-E. Mantenimiento de Paracaídas.
+C. Mantenimiento de Paracaídas.
 
-De Cabo a Mayor; y
+*Párrafo reformado DOF 03-05-2023*
 
-*Apartado reformado DOF 22-11-2021*
+De Cabo a Mayor, y
 
-F. Especialistas del Servicio de Material Aéreo.
+*Párrafo adicionado DOF 03-05-2023*
+
+a. Derogado.
+
+*Subinciso derogado DOF 03-05-2023*
+
+b. Derogado.
+
+*Subinciso reformado DOF 22-11-2021. Derogado DOF 03-05-2023*
+
+D. Especialistas del Servicio de Mantenimiento Material Aéreo.
 
 De Soldado a Teniente Coronel.
 
-*Fe de erratas a la fracción DOF 13-02-1987. Reformada DOF 01-06-2011. Fracción reformada y recorrida DOF 06-11-2014*
+*Inciso reformado DOF 22-11-2021, 03-05-2023*
+
+E. Derogado.
+
+*Inciso reformado DOF 22-11-2021. Derogado DOF 03-05-2023*
+
+F. Derogado.
+
+*Inciso derogado DOF 03-05-2023*
+
+*Fe de erratas a la fracción DOF 13-02-1987. Reformada DOF 01-06-2011. Reformada y recorrida DOF 06-11-2014*
+
+XVI. Del Servicio de Logística Aérea.
+
+Abastecimiento de Material Aéreo.
+
+De Sargento Segundo a General Brigadier;
+
+*Fracción adicionada DOF 03-05-2023*
+
+XVII. Del Servicio de Material Aéreo Electrónico, que se divide en dos grupos:
+
+A. Ingenieros en Electrónica de Aviación.
+
+De Subteniente a General de Brigada, y
+
+B. Especialistas en Electrónica de Aviación.
+
+De Sargento Segundo a General Brigadier, y
+
+*Fracción adicionada DOF 03-05-2023*
+
+XVIII. Del Servicio de Material Bélico de Fuerza Aérea.
+
+Armamento Aéreo.
+
+De Soldado a General Brigadier.
+
+*Fracción adicionada DOF 03-05-2023*
 
 ##### ARTICULO 194.
 
@@ -2357,13 +2725,15 @@ Al personal naval reclutado para conformar la Guardia Nacional se le cancelará 
 
 En todo caso, al personal a que se refiere esta disposición le serán respetados su antigüedad, derechos y beneficios adquiridos.
 
-**Tercero.-** En tanto no exista personal con formación de Guardia Nacional con grado de Comisario General en activo, la persona titular de la Comandancia de la Guardia Nacional será designada por la persona titular de la Presidencia de la República a propuesta de la persona titular de la Secretaría de la Defensa Nacional.
+**Tercero.-** [En tanto no exista personal con formación de Guardia Nacional con grado de Comisario General en activo, la persona titular de la Comandancia de la Guardia Nacional será designada por la persona titular de la Presidencia de la República a propuesta de la persona titular de la Secretaría de la Defensa Nacional.]
+
+Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 25-04-2023
 
 **Cuarto.-** El personal militar que actualmente integra la Guardia Nacional continuará en esa situación bajo el mando de la persona Comandante de dicha institución de seguridad pública.
 
 **Quinto.-** La Secretaría de Marina transferirá a la Secretaría de la Defensa Nacional los recursos financieros y presupuestarios que correspondan en el presente ejercicio fiscal para cubrir las erogaciones por concepto de servicios personales respecto del personal naval que se transfiera a la Guardia Nacional, conforme a lo señalado en los párrafos primero y segundo del transitorio segundo del presente Decreto.
 
-**Sexto.-** La Secretaría de Seguridad y Protección Ciudadana:
+**Sexto.-** [La Secretaría de Seguridad y Protección Ciudadana:
 
 I. Coordinará con la Secretaría de la Defensa Nacional la homologación del adiestramiento especializado, considerando la Estrategia Nacional de Seguridad Pública;
 
@@ -2371,15 +2741,19 @@ II. Transferirá a la Secretaría de la Defensa Nacional, dentro de un plazo de 
 
 III. Dispondrá que el personal procedente de la extinta Policía Federal cese de prestar sus servicios en la Guardia Nacional, por lo que seguirá bajo su adscripción, conservando sus derechos laborales adquiridos. El personal que pertenezca a los organismos especializados de la Guardia Nacional continuará prestando sus servicios en dicha institución de seguridad pública de manera temporal, conforme a los convenios de colaboración que para tal efecto se formalicen entre las Secretarías de Defensa Nacional y del ramo de seguridad pública, y
 
-IV. Relevará gradualmente al personal que integra la Coordinación de Administración y Finanzas de la Guardia Nacional, por aquél que proponga la persona Comandante de esa institución. El personal relevado mantendrá su adscripción a la propia dependencia.
+IV. Relevará gradualmente al personal que integra la Coordinación de Administración y Finanzas de la Guardia Nacional, por aquél que proponga la persona Comandante de esa institución. El personal relevado mantendrá su adscripción a la propia dependencia.]
 
-**Séptimo.-** La Secretaría de Hacienda y Crédito Público en uso de sus atribuciones:
+Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 25-04-2023
+
+**Séptimo.-** [La Secretaría de Hacienda y Crédito Público en uso de sus atribuciones:
 
 I. Observará lo señalado en el tercero transitorio del Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2022, para dar cumplimiento a lo previsto en el presente Decreto;
 
 II. Realizará las acciones que correspondan para que la Secretaría de la Defensa Nacional cuente con los recursos presupuestarios para cubrir las vacantes a que se refiere la fracción II del artículo sexto transitorio del presente Decreto.
 
-Conforme el personal naval sea reasignado a la Secretaría de Marina en términos del segundo transitorio del presente Decreto, la Secretaría de la Defensa Nacional solicitará a la Secretaría de Hacienda y Crédito Público que realice las acciones necesarias, en términos de las disposiciones jurídicas aplicables, para contar con los recursos presupuestarios y las plazas correspondientes para dar cumplimiento con lo establecido en el presente Decreto.
+Conforme el personal naval sea reasignado a la Secretaría de Marina en términos del segundo transitorio del presente Decreto, la Secretaría de la Defensa Nacional solicitará a la Secretaría de Hacienda y Crédito Público que realice las acciones necesarias, en términos de las disposiciones jurídicas aplicables, para contar con los recursos presupuestarios y las plazas correspondientes para dar cumplimiento con lo establecido en el presente Decreto.]
+
+Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 25-04-2023
 
 **Octavo.-** Las Secretarías de Seguridad y Protección Ciudadana, de la Defensa Nacional y de Marina son responsables de la instrumentación del presente Decreto. Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo a los presupuestos aprobados de la Secretaría de la Defensa Nacional, de la Secretaría de Marina y de la Secretaría de Seguridad y Protección Ciudadana para el presente ejercicio fiscal, por lo que no se autorizarán recursos adicionales para tales efectos, lo anterior, con independencia de lo señalado en los transitorios quinto y sexto, fracción II, del presente Decreto.
 
@@ -2388,3 +2762,79 @@ Conforme el personal naval sea reasignado a la Secretaría de Marina en término
 Ciudad de México, a 8 de septiembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 9 de septiembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 137/2022, promovida por senadoras y senadores de la LXV Legislatura del Congreso de la Unión.
+
+Notificados al Congreso de la Unión para efectos legales el 25 de abril de 2023
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/HMS/149/2023
+
+SEÑOR LICENCIADO EDUARDO ARANDA MARTÍNEZ
+
+SECRETARIO DE LA SECCIÓN DE TRÁMITE DE
+
+CONTROVERSIAS CONSTITUCIONALES Y DE
+
+ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el veinte de abril de dos mil veintitrés, resolvió la acción de inconstitucionalidad 137/2022, promovida por senadoras y senadores de la LXV Legislatura del Congreso de la Unión, en los términos siguientes:
+
+“PRIMERO. Es parcialmente procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se sobresee en la presente acción de inconstitucionalidad respecto de los artículos 30 Bis, fracción XXVII de la Ley Orgánica de la Administración Pública Federal; 7, fracciones VII y VIII, 15, fracción XVII, 34, fracciones I y III, numerales b) y c), de la Ley de la Guardia Nacional; y, 138, fracciones V y VI y 170, fracción II, apartados F y G, de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, contenidos en el Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal; de la Ley de la Guardia Nacional; de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, y de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, en Materia de Guardia Nacional y Seguridad Pública, publicado en el Diario Oficial de la Federación el nueve de septiembre de dos mil veintidós, en términos del apartado VI de esta decisión.
+
+**TERCERO.** Se reconoce la validez de los artículos 29, fracciones IV, en su porción normativa “Manejar el activo del Ejército y la Fuerza Aérea”, y XVI, así como 30 Bis, fracciones I, II, III, XXV y XXVI, de la Ley Orgánica de la Administración Pública Federal; 7, fracción IX, 12, -con la salvedad precisada en el punto resolutivo cuarto de esta sentencia-, 13, 13 Bis, -con la salvedad precisada en el punto resolutivo cuarto de esta sentencia-, 14, párrafo primero, -con la salvedad precisada en el punto resolutivo cuarto de esta sentencia- y fracción III, -con la salvedad precisada en el punto resolutivo cuarto de esta sentencia-, 15, fracciones II, IV, V, VI VII, -con la salvedad precisada en el punto resolutivo cuarto de esta sentencia-, VIII, VIII Bis, XII, XV y XVI, 17, párrafo tercero, 18, párrafo cuarto, 19, fracción I, 21, fracciones III y VII, 22, párrafo primero, 23, párrafo segundo, -con la salvedad precisada en el punto resolutivo cuarto de esta sentencia-, 25, fracción IX, 26, fracciones V, VI, VII y VIII, 32 Bis, 34, fracción III, inciso d), 39, fracción III y 86, párrafo segundo, de la Ley de la Guardia Nacional; y, 2 Bis de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, contenidos en el Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal; de la Ley de la Guardia Nacional; de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, y de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, en Materia de Guardia Nacional y Seguridad Pública, publicado en el Diario Oficial de la Federación el nueve de septiembre de dos mil veintidós; así como de los artículos transitorios primero, segundo, cuarto, quinto, octavo y noveno del referido Decreto, conforme a lo sostenido en el apartado VII de esta ejecutoria.
+
+**CUARTO.** Se declara la invalidez de los artículos 29, fracción IV, en su porción normativa “, y ejercer el control operativo y administrativo de la Guardia Nacional, conforme a la Estrategia Nacional de Seguridad Pública que defina la Secretaría de Seguridad y Protección Ciudadana”, de la Ley Orgánica de la Administración Pública Federal; 12, fracción I, en su porción normativa “de la Defensa Nacional”, 13 Bis, en su porción normativa “de la Defensa Nacional”, 14, párrafo primero, en su porción normativa “a propuesta de la persona titular de la Secretaría de la Defensa Nacional”, y fracción III, en su porción normativa “grado jerárquico de Comisario General y”, 15, fracción VII, en su porción normativa “de la Defensa Nacional”, 23, párrafo segundo, en su porción normativa “de la Defensa Nacional”, y 57, párrafo segundo, de la Ley de la Guardia Nacional; 138, fracción VII y 170, fracción II, apartado H, de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos; y, 1º, párrafo segundo, de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos; contenidos en el Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal; de la Ley de la Guardia Nacional; de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, y de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, en Materia de Guardia Nacional y Seguridad Pública, publicado en el Diario Oficial de la Federación el nueve de septiembre de dos mil veintidós; así como de los artículos transitorios tercero, sexto y séptimo del referido Decreto, de conformidad con su apartado VII.
+
+**QUINTO.** La declaratoria de invalidez decretada surtirá sus efectos al primero de enero de dos mil veinticuatro, en términos del apartado VIII de esta decisión.
+
+**SEXTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Cabe señalar que el Tribunal Pleno determinó que se notifiquen los puntos resolutivos al Congreso de la Unión y, al Titular del Poder Ejecutivo Federal, por conducto de la Secretaría de Seguridad y Protección Ciudadana, la Secretaría de la Defensa Nacional y la Secretaría de Hacienda y Crédito Público, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso de la Unión.
+
+Atentamente
+
+Ciudad de México; 20 de abril de 2023
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el martes 25 de abril de 2023 a las 11:11 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### DECRETO por el que se reforman, adicionan y derogan diversos artículos de la Ley Orgánica de la Administración Pública Federal, de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, de la Ley de Aeropuertos y de la Ley de Aviación Civil, en Materia de Protección del Espacio Aéreo Mexicano.
+
+*Publicado en el Diario Oficial de la Federación el 3 de mayo de 2023*
+
+**Artículo Segundo.-** Se reforman los artículos 21, fracciones III y IV; 23; 34, fracciones I, II, III, IV, V y VI; 35; 38, párrafo primero; 43; 54 QUATER; 59, fracción II; 60; 61; 62; 63; 68, fracciones XIII y XIV; 74; 75; 96; 98, párrafo primero; 99; 100, párrafo primero y sus fracciones I y II; 101; 160; 191, fracciones VII, párrafo segundo y VIII, párrafo segundo; 192, fracciones II, párrafo segundo y III, párrafo segundo, y 193, fracciones III, apartado B, párrafo segundo, VII, párrafo primero y sus apartados C, párrafo segundo, y D, párrafo segundo, XIII, párrafo primero; XIV, párrafo primero, y XV, párrafo primero y sus incisos A, párrafo primero, B, C, párrafo primero, y D, así como las denominaciones de los apartados Servicio de Control de Vuelo y Servicio del Material Aéreo del Capítulo IV del Título Cuarto; se adicionan los artículos 21, fracción V; 34, fracción IV Bis; 36 BIS; 38 BIS; 38 TER; 59, fracción III Bis; 59 BIS; 63 BIS; 68, fracciones XI Bis, XV, XVI y XVII; 74, párrafo segundo; 96, fracciones I, II, III y IV; 98, fracciones I, II, III, IV y V; 100, fracciones III, IV y V; 191, fracción IX; 193, fracciones VII, apartado E, XII Bis, XIV, párrafo segundo, recorriéndose el subsecuente, XV, apartados A, segundo párrafo y C, segundo párrafo; XVI, XVII, y XVIII; así como las divisiones, y la Subsección denominada EL CENTRO NACIONAL DE VIGILANCIA Y PROTECCIÓN DEL ESPACIO AÉREO, que se integra con los artículos 32 BIS y 32 TER a la Sección Segunda del Capítulo III del Título Tercero y los apartados denominados Servicio de Archivo que se integra con los artículos 95 QUÁTER y 95 QUINQUIES; Servicio de Logística Aérea que se integra con los artículos 101 BIS y 101 TER; “Servicio de Material Aéreo Electrónico” que se integra con los artículos 101 QUÁTER y 101 QUINQUIES, y “Servicio de Material Bélico de Fuerza Aérea” que se integra con los artículos 101 SEXIES y 101 SEPTIES al Capítulo IV del Título Cuarto, y se derogan los artículos 192, fracción IV; 193, fracción XV, apartados A, incisos a y b, C, incisos a y b, E y F, de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto autorizado para la Secretaría de la Defensa Nacional, por lo que no incrementará su presupuesto regularizable, y no se autorizarán recursos adicionales para el ejercicio fiscal de que se trate.
+
+**Tercero.** Se derogan todas las disposiciones que se opongan a lo establecido en el presente Decreto.
+
+**Cuarto.** A partir de la entrada en vigor del presente Decreto, las menciones contenidas en otras leyes, reglamentos y en general en cualquier disposición, que se realice al personal “Diplomado de Estado Mayor” y “Diplomado de Estado Mayor Aéreo”, se entenderán hechas al personal “De Estado Mayor”.
+
+**Quinto.** A la entrada en vigor del presente Decreto, la designación del personal “Diplomado de Estado Mayor” y “Diplomado de Estado Mayor Aéreo”, será reconocida plenamente en igualdad de circunstancias que el “De Estado Mayor”.
+
+**Sexto.** Los documentos expedidos al personal “Diplomado de Estado Mayor” y “Diplomado de Estado Mayor Aéreo”, mantendrán su validez y vigencia, por lo que no será necesaria su reexpedición como “De Estado Mayor”.
+
+**Séptimo.** A la entrada en vigor del presente Decreto, las menciones contenidas en otras leyes, reglamentos, decretos, acuerdos y demás disposiciones administrativas respecto del Cuartel General Superior del Ejército y Fuerza Aérea, del Estado Mayor Aéreo, del Servicio de Control de Vuelo y del Servicio de Material Aéreo, se entenderán referidas al Cuartel General Superior Conjunto del Ejército y Fuerza Aérea, al Estado Mayor de la Fuerza Aérea, al Servicio de Defensa Aérea y al Servicio de Mantenimiento de Material Aéreo, respectivamente.
+
+Ciudad de México, a 28 de abril de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María del Carmen Pinete Vargas, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 3 de mayo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
