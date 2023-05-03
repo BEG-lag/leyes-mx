@@ -3,12 +3,12 @@ title: Ley de Vías Generales de Comunicación
 abbreviation: LVGC
 slug: lvgc
 published_dof: 1940-02-19
-last_reform_dof: 2022-02-22
+last_reform_dof: 2023-05-03
 articles: 593
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LVGC.doc
-archived: https://web.archive.org/web/20220404202147/http://www.diputados.gob.mx/LeyesBiblio/doc/LVGC.doc
-source_sha256: 715c8c03a4e4be6e0f70b6b6f61f22b2c8b51faab2bc430932d36d3c300515aa
-retrieved: 2022-04-04
+archived: https://web.archive.org/web/20240405093505/https://www.diputados.gob.mx/LeyesBiblio/doc/LVGC.doc
+source_sha256: eb3827499edc9172981a2df7a5b1f1e66877189af8b04f6e59727087ec691e0c
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lvgc.htm
 history_since: 2005-10-25
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 19 de febrero de 1
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 22-02-2022
+Última reforma publicada DOF 03-05-2023
 
 > Nota de vigencia:
 > De conformidad con lo que establece el Artículo Segundo Transitorio del “Decreto por el que se expiden la Ley Federal de Telecomunicaciones y Radiodifusión, y la Ley del Sistema Público de Radiodifusión del Estado Mexicano; y se reforman, adicionan y derogan diversas disposiciones en materia de telecomunicaciones y radiodifusión”, publicado en el DOF 14-07-2014:
@@ -112,7 +112,9 @@ II.- Vigilancia, verificación e inspección de sus aspectos técnicos y normati
 
 *Fracción reformada DOF 04-01-1999*
 
-III.- Otorgamiento, interpretación y cumplimiento de concesiones;
+III.- Otorgamiento, interpretación y cumplimiento de concesiones y asignaciones;
+
+*Fracción reformada DOF 03-05-2023*
 
 IV.- Celebración de contratos con el Gobierno Federal;
 
@@ -5624,3 +5626,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 14 de diciembre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de febrero de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 3o. de la Ley de Vías Generales de Comunicación, y se adicionan un segundo párrafo al artículo 10 de la Ley Reglamentaria del Servicio Ferroviario y un artículo 59 Bis a la Ley Federal de las Entidades Paraestatales.
+
+*Publicado en el Diario Oficial de la Federación el 3 de mayo de 2023*
+
+**Artículo Primero.** Se reforma la fracción III del artículo 3o. de la Ley de Vías Generales de Comunicación, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se adecuarán y armonizarán las normas que se opongan a la presente reforma y se da un plazo de ciento ochenta días hábiles a partir de su publicación para la adecuación de la normatividad aplicable.
+
+Ciudad de México, a 28 de abril de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María del Carmen Pinete Vargas, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 3 de mayo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
