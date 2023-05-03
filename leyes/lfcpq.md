@@ -3,12 +3,11 @@ title: Ley Federal para el Control de Precursores Químicos, Productos Químicos
 abbreviation: LFCPQ
 slug: lfcpq
 published_dof: 1997-12-26
-last_reform_dof: 2021-05-20
-articles: 23
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/126_200521.doc
-archived: https://web.archive.org/web/20210822070322/http://www.diputados.gob.mx/LeyesBiblio/doc/126_200521.doc
-source_sha256: 830eb48067a63826949fcc434ccb113337921f408e76c933e9ad9b5442eb82f4
-retrieved: 2021-08-22
+last_reform_dof: 2023-05-03
+articles: 31
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFCPQ.doc
+source_sha256: bf0da6040c41f74e27315615f087c1ca6cfcea04c642a511a2e3140b969a6dd9
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfcpq.htm
 history_since: 1997-12-26
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 03-05-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -37,33 +36,65 @@ LEY FEDERAL PARA EL CONTROL DE PRECURSORES QUÍMICOS, PRODUCTOS QUÍMICOS ESENCI
 
 #### Artículo 1.
 
-La presente Ley tiene por objeto controlar la producción, preparación, enajenación, adquisición, importación, exportación, transporte, almacenaje y distribución de precursores químicos, productos químicos esenciales y máquinas para elaborar cápsulas, tabletas y/o comprimidos, a fin de evitar su desvío para la producción ilícita de narcóticos. Sus disposiciones son de orden público y de observancia general en todo el territorio nacional.
+La presente Ley es de orden público, de interés general y de observancia en todo el territorio nacional. Tiene por objeto controlar la producción, preparación, enajenación, adquisición, importación, exportación, transporte, almacenaje y distribución de precursores químicos, productos químicos esenciales y máquinas para elaborar cápsulas, tabletas o comprimidos, a través de la coordinación interinstitucional para prevenir, detectar y evitar su desvío o uso para la producción de drogas sintéticas.
+
+*Párrafo reformado DOF 03-05-2023*
 
 Este ordenamiento se aplicará sin perjuicio de lo establecido en la Ley General de Salud y otras normas aplicables.
 
 A falta de disposición expresa en esta Ley se aplicará supletoriamente la Ley Federal de Procedimiento Administrativo.
 
+La presente Ley se regirá bajo los principios de transparencia y rendición de cuentas.
+
+*Párrafo adicionado DOF 03-05-2023*
+
 #### Artículo 2.
 
 Para los efectos de esta Ley se entenderá por:
 
-I. Actividades reguladas: La producción, preparación, enajenación, adquisición, importación, exportación, transporte, almacenaje y distribución de precursores químicos, productos químicos esenciales o máquinas.
+I. Actividades reguladas: Producción, preparación, enajenación, adquisición, importación, exportación, transporte, almacenaje y distribución de precursores químicos, productos químicos esenciales o máquinas para elaborar cápsulas, tabletas o comprimidos;
 
-II. Consejo: El Consejo de Salubridad General;
+*Fracción reformada DOF 03-05-2023*
 
-III. Dependencias: Las listadas en las fracciones II a VI del artículo 3 de esta Ley;
+II. Derogada.
 
-*Fracción reformada DOF 20-05-2021*
+*Fracción derogada DOF 03-05-2023*
 
-IV. Desvío: El destino de precursores químicos, productos químicos esenciales o máquinas, para la producción ilícita de narcóticos;
+III. Dependencias: Las listadas en las fracciones II a VI del artículo 3 de la presente Ley;
 
-V. Máquinas: Los equipos para procesar materias sólidas, semisólidas o líquidas, en presentaciones de cápsulas, tabletas y/o comprimidos;
+*Fracción reformada DOF 20-05-2021, 03-05-2023*
 
-VI. Precursores químicos: Las substancias fundamentales para producir narcóticos, por incorporar a éstos su estructura molecular;
+IV. Desvío: Cambiar el destino de precursores químicos, productos químicos esenciales o máquinas, para destinarlos a la producción de drogas sintéticas;
 
-VII. Productos químicos esenciales: Las substancias que, sin ser precursores químicos, pueden utilizarse para producir narcóticos, tales como solventes, reactivos o catalizadores;
+*Fracción reformada DOF 03-05-2023*
 
-VIII. Sujetos: Las personas físicas o morales que realicen cualquiera de las actividades reguladas, y
+IV Bis. Droga sintética: Cualquier sustancia de origen sintético con efectos psicoactivos disponible en el mercado de drogas ilícitas y utilizada con fines no médicos;
+
+*Fracción adicionada DOF 03-05-2023*
+
+V. Máquinas: Conjunto de elementos móviles o fijos fabricados industrial o artesanalmente, utilizados para procesar materias sólidas, semisólidas o líquidas, en presentaciones de cápsulas, tabletas o comprimidos;
+
+*Fracción reformada DOF 03-05-2023*
+
+V Bis. Personas físicas o morales: Aquéllas que realizan actividades reguladas en la presente Ley;
+
+*Fracción adicionada DOF 03-05-2023*
+
+VI. Precursores químicos: Sustancias fundamentales para la producción de drogas sintéticas, que incorporan su estructura molecular al producto final;
+
+*Fracción reformada DOF 03-05-2023*
+
+VII. Productos químicos esenciales: Sustancias que, sin ser precursores químicos, pueden utilizarse para producir drogas sintéticas, tales como solventes, reactivos y catalizadores;
+
+*Fracción reformada DOF 03-05-2023*
+
+VII Bis. Sistema Integral de Sustancias: Plataforma de control, registro y autorizaciones perteneciente a la Comisión Federal para la Protección contra Riesgos Sanitarios;
+
+*Fracción adicionada DOF 03-05-2023*
+
+VIII. Derogada.
+
+*Fracción derogada DOF 03-05-2023*
 
 IX. Merma inusual: Conforme defina el Reglamento lo procedente para cada producto, proceso y medio de transporte.
 
@@ -71,19 +102,39 @@ IX. Merma inusual: Conforme defina el Reglamento lo procedente para cada product
 
 Corresponde la aplicación de la presente Ley al Ejecutivo Federal, por conducto de:
 
-I. El Consejo de Salubridad General;
+I. Derogada.
+
+*Fracción derogada DOF 03-05-2023*
 
 II. La Secretaría de Relaciones Exteriores;
 
-III. La Secretaría de Hacienda y Crédito Público;
+II Bis. La Secretaría de Marina;
+
+*Fracción adicionada DOF 03-05-2023*
+
+III. La Secretaría de Hacienda y Crédito Público, a través de la Unidad de Inteligencia Financiera, el Servicio de Administración Tributaria y la Agencia Nacional de Aduanas de México;
+
+*Fracción reformada DOF 03-05-2023*
 
 IV. La Secretaría de Economía;
 
 *Fracción reformada DOF 09-04-2012*
 
-V. La Secretaría de Comunicaciones y Transportes, y
+V. La Secretaría de Infraestructura, Comunicaciones y Transportes, y
 
-VI. La Secretaría de Salud.
+*Fracción reformada DOF 03-05-2023*
+
+VI. La Secretaría de Salud, a través de la Comisión Federal para la Protección contra Riesgos Sanitarios.
+
+*Fracción reformada DOF 03-05-2023*
+
+La Secretaría de la Defensa Nacional, la Secretaría de Seguridad y Protección Ciudadana, la Secretaría de Medio Ambiente y Recursos Naturales, y la Guardia Nacional coadyuvarán con las instituciones antes enunciadas para prevenir, detectar y evitar el desvío de precursores químicos, productos químicos esenciales y máquinas para elaborar cápsulas, tabletas o comprimidos, desviados para la producción de drogas sintéticas.
+
+*Párrafo adicionado DOF 03-05-2023*
+
+Todas las dependencias intervendrán, en el ámbito de su competencia, conforme a las disposiciones de la presente Ley y su Reglamento.
+
+*Párrafo adicionado DOF 03-05-2023*
 
 La Fiscalía General de la República tendrá la intervención que le corresponda de acuerdo con sus facultades constitucionales y legales.
 
@@ -217,23 +268,29 @@ También quedan incluidos en esta categoría, en caso de que su existencia sea p
 
 #### Artículo 5.
 
-El Consejo, previa opinión favorable de las dependencias, determinará mediante acuerdo que deberá publicarse en el Diario Oficial de la Federación, la adición o supresión de precursores químicos o productos químicos esenciales que se sujetarán o excluirán de la aplicación de esta Ley.
+La Secretaría de Salud, previa opinión favorable de las dependencias, determinará mediante acuerdo que deberá publicarse en el Diario Oficial de la Federación, la adición o supresión de precursores químicos o productos químicos esenciales que se sujetarán o excluirán de la aplicación de esta Ley. La Secretaría de Salud deberá tomar en cuenta para adicionar sustancias:
 
-El Consejo deberá tomar en cuenta para adicionar substancias:
+I. La importancia, necesidad y diversidad de su uso lícito en la salud y la industria en general, así como el costo que implica su regulación;
 
-I. La importancia y diversidad de su uso lícito, así como el costo que implica su regulación;
+II. La frecuencia con la que se emplean en la fabricación de drogas sintéticas, y
 
-II. La frecuencia con la que se emplean en la fabricación ilícita de narcóticos, y
+III. El volumen de drogas sintéticas producidas con las sustancias de que se trate y la gravedad del problema en la seguridad pública y la salud pública, así como sus repercusiones en el medio ambiente y la economía por los costos que ocasiona, y su impacto en el ámbito internacional.
 
-III. El volumen de narcóticos producidos ilícitamente con las substancias de que se trate y la gravedad del problema de salud pública que se ocasione.
+*Artículo reformado DOF 03-05-2023*
 
 #### Artículo 6.
 
-El Consejo, previa opinión favorable de las dependencias, determinará mediante acuerdo que deberá publicarse en el Diario Oficial de la Federación, las cantidades o volúmenes de productos químicos esenciales a partir de los cuales serán aplicables las disposiciones de esta Ley a las personas que realicen las actividades reguladas, así como respecto de los terceros con quienes las realicen.
+La Secretaría de Salud, previa opinión favorable de las dependencias, determinará mediante acuerdo que deberá publicarse en el Diario Oficial de la Federación, las cantidades o volúmenes de productos químicos esenciales a partir de los cuales serán aplicables las disposiciones de esta Ley a las personas que realicen las actividades reguladas, así como respecto de los terceros con quienes las realicen.
 
-Para lo anterior el Consejo tomará en cuenta:
+*Párrafo reformado DOF 03-05-2023*
 
-I. Las características y propiedades de las substancias;
+Para lo anterior la Secretaría de Salud tomará en cuenta:
+
+*Párrafo reformado DOF 03-05-2023*
+
+I. Las características y propiedades de las sustancias;
+
+*Fracción reformada DOF 03-05-2023*
 
 II. Los procesos industriales y comerciales en los que se apliquen, así como el cambio en el costo de los mismos, y
 
@@ -245,25 +302,41 @@ No se podrá separar o reducir la cantidad o volumen de cada operación que se r
 
 #### Artículo 7.
 
-Los sujetos, con excepción de los transportistas, informarán anualmente a la Secretaría de Salud lo siguiente:
+Las personas físicas o morales que realicen cualquiera de las actividades reguladas por esta Ley, con excepción de los permisionarios o concesionarios transportistas, informarán anualmente a la Secretaría de Salud, a través de la Comisión Federal para la Protección contra Riesgos Sanitarios, lo siguiente:
 
-I. Nombre, domicilio y, en su caso, registro federal de contribuyentes de los sujetos con los que hubieren realizado alguna actividad regulada, y
+*Párrafo reformado DOF 03-05-2023*
+
+I. Nombre, denominación o razón social, Registro Federal de Contribuyentes, domicilio y aquellos datos referentes a su constitución, objeto social y nombre de las personas socias, licencia sanitaria o aviso de funcionamiento y los mismos datos de aquellas personas con las que realicen alguna actividad regulada, y
+
+*Fracción reformada DOF 03-05-2023*
 
 II. Cantidad o volumen de precursores químicos o productos químicos esenciales que hayan sido objeto de cada actividad regulada.
 
+Asimismo, las personas físicas o morales deben acreditar que las actividades reguladas que realicen coinciden con su actividad comercial u objeto social y que corresponden a los permisos de importación y exportación obtenidos.
+
+*Párrafo adicionado DOF 03-05-2023*
+
 #### Artículo 8.
 
-Quienes realicen el transporte terrestre, marítimo o aéreo de precursores químicos o productos químicos esenciales, deben presentar aviso por única vez a la Secretaría de Comunicaciones y Transportes, dentro de los treinta días siguientes a la fecha en que lo realicen por primera ocasión. Dicho aviso debe contener lo siguiente:
+Las personas físicas o morales que realicen el transporte terrestre, marítimo o aéreo de precursores químicos o productos químicos esenciales deben presentar aviso, dentro de los treinta días siguientes a la fecha en que lo realicen por primera ocasión, a la Secretaría de Infraestructura, Comunicaciones y Transportes o a la Secretaría de Marina, según corresponda. Dicho aviso debe contener lo siguiente:
 
-I. Nombre, registro federal de contribuyentes y domicilio;
+*Párrafo reformado DOF 03-05-2023*
+
+I. Nombre, Registro Federal de Contribuyentes y domicilio y, en el caso de las personas morales, además, denominación o razón social, y todos aquellos datos referentes a su constitución, objeto social y nombre de las personas socias.
+
+*Fracción reformada DOF 03-05-2023*
 
 II. Datos de identificación de los vehículos terrestres, marítimos o aéreos que serán utilizados, y
 
-III. Los datos de la concesión, autorización o permiso emitido por la Secretaría de Comunicaciones y Transportes, en los términos de las disposiciones aplicables.
+III. Datos de la concesión, autorización o permiso emitido por la Secretaría de Infraestructura, Comunicaciones y Transportes o por la Secretaría de Marina, según corresponda, en los términos de las disposiciones aplicables.
+
+*Fracción reformada DOF 03-05-2023*
 
 #### Artículo 9.
 
-Quienes estén obligados a dar el aviso a que se refiere el artículo anterior, informarán anualmente a la Secretaría de Comunicaciones y Transportes, las cantidades o volúmenes de precursores químicos o productos químicos esenciales que hubieren transportado durante el período, los sujetos a los que se hubiere prestado el servicio y, en su caso, las modificaciones de los datos contenidos en el aviso único.
+Las personas físicas y morales obligadas a dar el aviso a que se refiere el artículo anterior informarán anualmente a la Secretaría de Infraestructura, Comunicaciones y Transportes o a la Secretaría de Marina, según corresponda, las cantidades o volúmenes de precursores químicos o productos químicos esenciales que hubieren transportado durante el período, las personas físicas o morales con las que se hubiere prestado el servicio y, en su caso, las modificaciones de los datos contenidos en el aviso único.
+
+*Artículo reformado DOF 03-05-2023*
 
 #### Artículo 10.
 
@@ -271,43 +344,79 @@ Quienes transporten precursores químicos o productos químicos esenciales por s
 
 #### Artículo 11.
 
-Los informes anuales a que se refieren los artículos 7 y 9 de esta Ley deben presentarse dentro de los sesenta días siguientes a aquel en el que concluya el año de que se trate, en los formatos que las Secretarías de Salud y de Comunicaciones y Transportes determinen mediante acuerdo que deberá publicarse en el Diario Oficial de la Federación.
+Los informes anuales a que se refieren los artículos 7 y 9 de esta Ley deben presentarse dentro de los sesenta días naturales siguientes a aquél en el que concluya el año de que se trate, en los formatos que las Secretarías de Salud, de Infraestructura, Comunicaciones y Transportes, y de Marina determinen mediante acuerdo publicado en el Diario Oficial de la Federación.
+
+*Artículo reformado DOF 03-05-2023*
 
 ### Sección Tercera · De los registros
 
 #### Artículo 12.
 
-Los sujetos llevarán un registro de cada actividad regulada que realicen, que deberán conservar por un período de tres años. El registro contendrá lo siguiente:
+Las personas físicas o morales deben registrar cada actividad regulada que realicen en el Sistema Integral de Sustancias, en un plazo que no exceda de veinticuatro horas, contadas a partir de que lleven a cabo la actividad. Para tal efecto, deben proporcionar los siguientes datos:
 
-I. Fecha en que se realice la actividad regulada;
+I. Identidad de las personas físicas o morales con las que se efectúe;
 
-II. Datos de identidad de los sujetos con los que se efectúe;
+II. De la factura generada por cada actividad regulada: folio, Registro Federal de Contribuyentes, régimen fiscal, domicilio, lugar y fecha de expedición, cantidad, unidad de medida y clase de mercancía (precursor químico, producto químico esencial o máquina), valor unitario, importe total en número o letra, forma en que se realizó el pago, número y fecha del documento aduanero cuando se trate de ventas de primera mano en mercancías de importación;
 
-III. Descripción, volumen, origen, medio de transporte y destino de los precursores químicos o productos químicos esenciales, y
+III. Descripción, volumen, origen y destino de los precursores químicos o productos químicos esenciales, así como cada una de las etapas de la cadena de suministro;
 
-IV. Forma de entrega y pago.
+IV. Lugar, forma de entrega y pago;
+
+V. Rendimiento teórico;
+
+VI. Órdenes de producción, y
+
+VII. Demás información que se deba reportar en el Sistema Integral de Sustancias, en los términos que señale el Reglamento de esta Ley.
+
+*Artículo reformado DOF 03-05-2023*
 
 #### Artículo 13.
 
-Para los efectos del artículo anterior, los sujetos deben recabar de las personas con las que realicen cualquier actividad regulada, copia de los documentos siguientes:
+Para los efectos del artículo anterior, las personas físicas o morales deben recabar, de aquéllas con las que realicen cualquier actividad regulada, copia de los documentos siguientes:
+
+*Párrafo reformado DOF 03-05-2023*
 
 I. Las autorizaciones sanitarias o avisos de funcionamiento de los establecimientos respectivos, en los términos de la Ley General de Salud y demás disposiciones aplicables;
 
-II. Tratándose de personas morales, la documentación que acredite que se encuentran legalmente constituidas y que su representante legal cuenta con facultades para la celebración del acto;
+II. De personas morales: la documentación que acredite que se encuentran legalmente constituidas, que contenga su objeto social, domicilio, nombre de las personas socias a la fecha de la realización de la actividad regulada y que su representante legal cuenta con facultades para la celebración del acto;
 
-III. Tratándose de sujetos que no tengan domicilio en territorio nacional, en su caso, la documentación que acredite que se encuentran autorizados o registrados por las autoridades competentes de su país para efectuar la operación de que se trate, y
+*Fracción reformada DOF 03-05-2023*
 
-IV. Los demás documentos que el Consejo determine previa opinión favorable de las dependencias, publicados en el Diario Oficial de la Federación para el cumplimiento del objeto de esta Ley.
+III. De personas físicas o morales que no tengan domicilio en territorio nacional: la documentación certificada por el o la funcionaria del país de origen y su legalización o apostilla con la que acredite su objeto social, su domicilio, nombre de las personas socias y que se encuentran autorizadas o registradas por las autoridades competentes de su país para efectuar la operación de que se trate, y
 
-La documentación respectiva deberá recabarse una sola vez y conservarse por un período de tres años.
+*Fracción reformada DOF 03-05-2023*
+
+IV. Los demás documentos que la Secretaría de Salud determine previa opinión favorable de las dependencias, publicados en el Diario Oficial de la Federación para el cumplimiento del objeto de esta Ley.
+
+*Fracción reformada DOF 03-05-2023*
+
+Las personas físicas o morales que realicen las actividades reguladas a que se refiere esta Ley deben verificar la identidad de aquéllas con las que realicen actividades reguladas mediante identificaciones o documentos oficiales, así como recabar y conservar copia de esos documentos.
+
+*Párrafo adicionado DOF 03-05-2023*
+
+La documentación respectiva debe recabarse una sola vez y conservarse de manera física por un periodo de cinco años contados a partir de la realización de la actividad regulada.
+
+*Párrafo reformado DOF 03-05-2023*
+
+Las personas físicas o morales deben custodiar, proteger, resguardar y evitar la destrucción u ocultamiento de la documentación señalada en el presente artículo, así como brindar las facilidades necesarias para que las autoridades lleven a cabo las visitas de verificación en los términos de la presente Ley.
+
+*Párrafo adicionado DOF 03-05-2023*
+
+Asimismo las personas físicas o morales deben reportar en el Sistema Integral de Sustancias la información de la documentación señalada en este artículo respecto de las personas físicas o morales con las que realicen actividades reguladas.
+
+*Párrafo adicionado DOF 03-05-2023*
 
 #### Artículo 14.
 
-Los sujetos deben comunicar inmediatamente a la Secretaría de Salud lo siguiente:
+Las personas físicas o morales deben comunicar inmediatamente a la Comisión Federal para la Protección contra Riesgos Sanitarios mediante el Sistema Integral de Sustancias, lo siguiente:
+
+*Párrafo reformado DOF 03-05-2023*
 
 I. Cualquier actividad regulada que involucre un volumen extraordinario de precursores químicos o productos químicos esenciales, un método de pago o entrega inusual, o cualquier circunstancia que pueda implicar un desvío;
 
-II. La propuesta para realizar cualquiera de las actividades reguladas, por sujetos cuya descripción o características coincidan con información proporcionada previamente por cualquiera de las dependencias, y
+II. La propuesta para realizar cualquiera de las actividades reguladas cuya descripción o características coincidan con la información proporcionada previamente por cualquiera de las dependencias, y
+
+*Fracción reformada DOF 03-05-2023*
 
 III. La desaparición o merma inusual de precursores químicos o productos químicos esenciales.
 
@@ -315,21 +424,31 @@ III. La desaparición o merma inusual de precursores químicos o productos quím
 
 #### Artículo 15.
 
-Para la importación o exportación de precursores químicos o productos químicos esenciales que no requieran autorización, licencia o permiso conforme a las disposiciones aplicables, se deberá dar aviso a la Secretaría de Salud con cinco días de anticipación a la fecha en que se efectúe la operación o de acuerdo con lo que dispongan los tratados internacionales de los que México sea parte.
+La importación o exportación de precursores químicos o productos químicos esenciales se realizará conforme a la normativa aplicable. La persona física o moral que realice la actividad regulada deberá informar en el Sistema Integral de Sustancias, de la autorización, licencia sanitaria o permiso obtenido, en su caso.
+
+*Artículo reformado DOF 03-05-2023*
 
 #### Artículo 16.
 
-La importación o exportación de precursores químicos únicamente podrá realizarse por las aduanas que determine la Secretaría de Salud, previa opinión de las dependencias. En ningún caso podrá efectuarse por vía postal o mensajería.
+La importación o exportación de precursores químicos y productos químicos esenciales únicamente podrá realizarse por las aduanas que determine la Secretaría de Salud, previa opinión de las dependencias, así como con la verificación de dicha Secretaría, que llevará a cabo a través de la Comisión Federal para la Protección contra Riesgos Sanitarios.
+
+Queda prohibida la importación o exportación de estas sustancias por vía postal, mensajería o paquetería.
+
+*Artículo reformado DOF 03-05-2023*
 
 ## CAPÍTULO TERCERO · De las máquinas
 
 #### Artículo 17.
 
-Los sujetos que produzcan, enajenen, adquieran, importen, exporten o almacenen máquinas, informarán anualmente a la Secretaría de Economía lo siguiente:
+Las personas físicas o morales que produzcan, enajenen, adquieran, importen, exporten o almacenen las máquinas a que se refiere la fracción V del artículo 2 de esta Ley deben informar anualmente a la Secretaría de Economía lo siguiente:
 
-*Párrafo reformado DOF 09-04-2012*
+*Párrafo reformado DOF 09-04-2012, 03-05-2023*
 
-I. Nombre, registro federal de contribuyentes y domicilio de los sujetos con los que hubieren realizado cada operación a que se refiere este artículo, y
+I. Nombre, denominación o razón social, Registro Federal de Contribuyentes y domicilio de las personas físicas o morales con las que hubieren realizado cada operación a que se refiere este artículo.
+
+Cuando la operación se lleve a cabo con personas morales, se debe informar su denominación o razón social y objeto social, así como los datos de su registro legal en el territorio nacional, y
+
+*Fracción reformada DOF 03-05-2023*
 
 II. Datos de identificación y cantidad de máquinas.
 
@@ -345,23 +464,43 @@ El informe a que se refiere este artículo se presentará dentro de los sesenta 
 
 La verificación de las actividades reguladas se realizará por:
 
-I. La Secretaría de Salud respecto de las obligaciones previstas en los artículos 7, 11, 12, 13, 14 y 15, en relación a la producción, preparación, enajenación, adquisición, almacenaje, exportación e importación de precursores químicos o productos químicos esenciales;
+I. La Secretaría de Salud, a través de la Comisión Federal para la Protección contra Riesgos Sanitarios, respecto de las obligaciones previstas en los artículos 7, 11, 12, 13, 14 y 15 de la presente Ley, en relación con la producción, preparación, enajenación, adquisición, almacenaje, exportación e importación de precursores químicos o productos químicos esenciales.
 
-II. La Secretaría de Comunicaciones y Transportes respecto de las obligaciones previstas en los artículos 8, 9, 11, 12 y 13, en relación al transporte de precursores químicos o productos químicos esenciales, y
+Para el cumplimiento de la presente Ley, la Comisión Federal para la Protección contra Riesgos Sanitarios, tendrá las facultades siguientes:
 
-III. La Secretaría de Economía respecto de las obligaciones a que se refiere el artículo 17.
+a) Requerir a las personas físicas o morales la información, documentación y datos que requieran de las actividades reguladas que lleven a cabo;
 
-*Fracción reformada DOF 09-04-2012*
+b) Confirmar la veracidad y concordancia de las actividades reportadas en el Sistema Integral de Sustancias con las autoridades competentes, y
+
+c) Coordinarse con las autoridades administrativas de verificación y de seguridad pública en el ámbito de sus respectivas competencias.
+
+La Comisión Federal para la Protección contra Riesgos Sanitarios contará con el Sistema Integral de Sustancias, para simplificar los trámites administrativos a las personas físicas o morales que realicen las actividades reguladas, en observancia a los principios de legalidad, economía, celeridad, gratuidad, eficiencia y eficacia.
+
+La información que contenga el Sistema Integral de Sustancias es de carácter reservado y sólo será proporcionada por orden de Juez de Control Federal en materia penal en delitos contra la salud por delincuencia organizada;
+
+*Fracción reformada DOF 03-05-2023*
+
+II. La Secretaría de Infraestructura, Comunicaciones y Transportes y la Secretaría de Marina, en el ámbito de sus competencias, respecto de las obligaciones previstas en los artículos 8, 9, 11, 12 y 13 de la presente Ley, en relación con el transporte de precursores químicos o productos químicos esenciales, y
+
+*Fracción reformada DOF 03-05-2023*
+
+III. La Secretaría de Economía, respecto de las obligaciones a que se refiere el artículo 17 de la presente Ley.
+
+*Fracción reformada DOF 09-04-2012, 03-05-2023*
 
 #### Artículo 19.
 
-Sin perjuicio de lo que establezcan otras disposiciones, las dependencias que detecten cualquier operación en que exista un posible desvío de precursores químicos, productos químicos esenciales o máquinas, lo denunciarán inmediatamente al Ministerio Público de la Federación.
+Sin perjuicio de lo que establezcan otras disposiciones, las dependencias que detecten cualquier operación en que exista un posible desvío o uso de precursores químicos, productos químicos esenciales o máquinas para la producción de drogas sintéticas lo denunciarán inmediatamente al Ministerio Público de la Federación.
+
+*Artículo reformado DOF 03-05-2023*
 
 ### Sección Segunda · De la base de datos
 
 #### Artículo 20.
 
-Las dependencias integrarán de manera conjunta una base de datos con información sobre los sujetos, establecimientos y actividades reguladas, cuya operación y resguardo corresponderá al Consejo de Salubridad General.
+Las dependencias integrarán de manera conjunta una base de datos con información sobre las personas físicas o morales, establecimientos y actividades reguladas, cuya operación y resguardo corresponderá a la Secretaría de Salud.
+
+*Párrafo reformado DOF 03-05-2023*
 
 Las dependencias determinarán la información que contendrá la base de datos y establecerán los criterios técnicos para su integración, actualización, consulta y niveles de acceso.
 
@@ -375,19 +514,97 @@ Las dependencias designarán a las unidades administrativas responsables de dar 
 
 #### Artículo 22.
 
-La Secretaría de Relaciones Exteriores, a través de los cónsules mexicanos en el extranjero que conforme a las disposiciones aplicables intervengan en los procedimientos relacionados con actividades reguladas, notificarán inmediatamente a la Secretaría de Salud sobre los actos en los que intervengan.
+La Secretaría de Relaciones Exteriores, a través de las oficinas consulares mexicanas en el extranjero, que conforme a las disposiciones aplicables, intervengan en los procedimientos relacionados con actividades reguladas, notificarán inmediatamente a la Secretaría de Salud sobre los actos en los que intervengan.
+
+*Artículo reformado DOF 03-05-2023*
 
 ## CAPÍTULO SEXTO · De las sanciones
 
 #### Artículo 23.
 
-Las dependencias facultadas para verificar en los términos del artículo 18 de este ordenamiento, son competentes para sancionar las infracciones a esta Ley, conforme a lo siguiente:
+La Secretaría de Salud, a través de la Comisión Federal para la Protección contra Riesgos Sanitarios aplicará las siguientes sanciones:
 
-I. Las infracciones a los artículos 7, 8, 9, 11, 15 y 17, con multa de quinientas a mil veces el salario mínimo diario general en el Distrito Federal, vigente al momento de la infracción, y
+*Párrafo reformado DOF 03-05-2023*
 
-II. Las infracciones a los artículos 12, 13 y 14 con multa de mil a tres mil veces el salario mínimo diario general en el Distrito Federal, vigente al momento de la infracción.
+I. Por infracción a los artículos 7, 8, 9, 11, 15 y 17 de esta Ley, multa de mil a tres mil veces el valor diario de la Unidad de Medida y Actualización, y
+
+*Fracción reformada DOF 03-05-2023*
+
+II. Por infracción a los artículos 12, 13 y 14 de esta Ley, multa de tres mil a cinco mil veces el valor diario de la Unidad de Medida y Actualización.
+
+*Fracción reformada DOF 03-05-2023*
 
 Las sanciones previstas en este artículo se aplicarán sin perjuicio de la responsabilidad penal que corresponda.
+
+#### Artículo 24.
+
+Cuando las personas morales realicen actividades reguladas no incluidas en su objeto social, se les impondrá una multa por el equivalente al diez por ciento de los ingresos obtenidos por dichas actividades, con independencia de las responsabilidades civiles, penales y fiscales en que incurran.
+
+*Artículo adicionado DOF 03-05-2023*
+
+## CAPÍTULO SÉPTIMO · De los Delitos en Materia de Precursores Químicos o de Productos Químicos Esenciales
+
+*Capítulo adicionado DOF 03-05-2023*
+
+#### Artículo 25.
+
+A la persona que desvíe o haga uso de precursores químicos o químicos esenciales para la producción de drogas sintéticas, se le impondrá pena de diez a quince años de prisión y multa por el equivalente al diez por ciento de los ingresos obtenidos por dichas actividades.
+
+Cuando la conducta típica anteriormente descrita sea cometida por una persona servidora pública, la pena impuesta se aumentará en dos terceras partes de la que corresponda por el o los delitos cometidos y se le destituirá del empleo, cargo o comisión, e inhabilitará de cinco a diez años para desempeñar otro.
+
+*Artículo adicionado DOF 03-05-2023*
+
+#### Artículo 26.
+
+A la persona que tenga en posesión precursores químicos, productos químicos esenciales o máquinas para elaborar cápsulas, tabletas o comprimidos en el territorio nacional, que no cuente con las autorizaciones o permisos correspondientes, se le impondrá pena de siete a diez años de prisión y multa de mil a cinco mil veces el valor diario de la Unidad de Medida y Actualización.
+
+*Artículo adicionado DOF 03-05-2023*
+
+#### Artículo 27.
+
+Se impondrá pena de cinco a diez años de prisión y multa de cinco mil a diez mil veces el valor diario de la Unidad de Medida y Actualización, a las personas físicas o morales que para desviar precursores químicos, productos químicos esenciales o máquinas para elaborar cápsulas, tabletas o comprimidos en el territorio nacional, utilicen como instrumento a sociedades mercantiles que:
+
+a) Simulen operaciones a través de la emisión de facturas o comprobantes fiscales, o
+
+b) Emitan comprobantes sin contar con los activos, personal, infraestructura o capacidad material, directa o indirectamente, para prestar los servicios o producir, comercializar o entregar los bienes que amparan tales comprobantes o su objeto social.
+
+Las mismas penas se aplicarán a las empresas y a las personas socias que sean utilizadas como instrumentos para desviar precursores químicos, productos químicos esenciales o máquinas para elaborar cápsulas, tabletas o comprimidos en el territorio nacional, sin perjuicio de las sanciones a que se hagan acreedoras por otros delitos.
+
+*Artículo adicionado DOF 03-05-2023*
+
+#### Artículo 28.
+
+Se impondrá pena de ocho a quince años de prisión y multa por el equivalente al diez por ciento del total de sus ingresos, al que:
+
+I. Falsifique o altere autorizaciones o permisos de importación o exportación de precursores químicos, químicos esenciales o máquinas para elaborar cápsulas, tabletas o comprimidos en el territorio nacional, y
+
+II. Haga uso de documentos falsos o alterados para introducir ilegalmente al país precursores químicos, productos químicos esenciales o máquinas para elaborar cápsulas, tabletas o comprimidos en el territorio nacional.
+
+Cuando la conducta típica anteriormente descrita se cometa por una persona servidora pública, la pena impuesta se aumentará en dos terceras partes de la que corresponda por el o los delitos cometidos y se le destituirá del empleo, cargo o comisión, e inhabilitará de cinco a diez años para desempeñar otro.
+
+*Artículo adicionado DOF 03-05-2023*
+
+#### Artículo 29.
+
+A quien, en contravención a lo dispuesto en el artículo 16 de la presente Ley, importe, exporte o transporte precursores químicos o productos químicos esenciales por vía postal, mensajería o paquetería, se le impondrá pena de seis a ocho años de prisión y multa hasta por el equivalente al diez por ciento del total de sus ingresos.
+
+*Artículo adicionado DOF 03-05-2023*
+
+#### Artículo 30.
+
+Al que, indebidamente, introduzca, sustraiga o haga uso de la información del Sistema Integral de Sustancias, sin derecho o sin la autorización correspondiente, se le impondrá pena de cuatro a siete años de prisión y multa hasta por el equivalente al diez por ciento del total de sus ingresos.
+
+Cuando la conducta típica anteriormente descrita se cometa por una persona servidora pública, la pena impuesta se aumentará en dos terceras partes de la que corresponda por el o los delitos cometidos y se le destituirá del empleo, cargo o comisión, e inhabilitará de cinco a diez años para desempeñar otro.
+
+*Artículo adicionado DOF 03-05-2023*
+
+#### Artículo 31.
+
+Las penas previstas en el presente capítulo se aplicarán sin perjuicio de las penas y medidas cautelares que resulten aplicables conforme al Código Penal Federal, al Código Nacional de Procedimientos Penales y demás disposiciones jurídicas aplicables.
+
+Además de las penas previstas en los artículos 25, 26, 27, 28, 29 y 30 de la presente Ley, en estos casos la autoridad jurisdiccional decretará el decomiso de bienes que sean instrumentos, objetos o productos del delito, conforme al artículo 40 del Código Penal Federal.
+
+*Artículo adicionado DOF 03-05-2023*
 
 ## TRANSITORIOS
 
@@ -784,3 +1001,25 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos.
+
+*Publicado en el Diario Oficial de la Federación el 3 de mayo de 2023*
+
+**Artículo Único.-** Se reforman los artículos 1, párrafo primero; 2, fracciones I, III, IV, V, VI y VII; 3, fracciones III, V y VI; 5, actuales párrafos primero y segundo, fracciones I, II y III; 6, párrafos primero y segundo, y fracción I; 7, párrafo primero, fracción I; 8, párrafo primero, fracciones I y III; 9; 11; 12, primer párrafo y fracciones I, II, III y IV; 13, párrafos primero, fracciones II, III y IV, y actual segundo; 14, párrafo primero, fracción II; 15; 16; 17, párrafo primero, fracción I; 18, fracciones I, II y III; 19; 20; 22 y 23, párrafo primero, fracciones I y II; se adicionan un párrafo cuarto al artículo 1, las fracciones IV Bis, V Bis y VII Bis al artículo 2; la fracción II Bis, y los párrafos segundo y tercero al artículo 3, y se recorre en su orden el actual segundo para quedar como cuarto; el párrafo segundo al artículo 7; las fracciones V, VI, y VII al artículo 12; los párrafos segundo, cuarto y quinto al artículo 13, y se recorre el actual segundo para quedar como tercero; el párrafo segundo al artículo 16; el párrafo segundo de la fracción I del párrafo primero al artículo 17; los párrafos segundo, con sus incisos a), b) y c), tercero y cuarto, a la fracción I del artículo 18, y el artículo 24; así como el Capítulo Séptimo De los Delitos en Materia de Precursores Químicos o de Productos Químicos Esenciales, con sus artículos 25, 26, 27, 28, 29, 30 y 31, y se derogan las fracciones II, y VIII del artículo 2; la fracción I del artículo 3, de la Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** La persona titular del Ejecutivo Federal publicará la reforma al Reglamento de esta Ley conforme al presente Decreto dentro de los ciento ochenta días naturales siguientes al de su publicación.
+
+En tanto la persona titular del Ejecutivo Federal expida las modificaciones a las disposiciones que sean necesarias para ejecutar el presente Decreto, se seguirán aplicando, en lo que no se opongan, las disposiciones emitidas con anterioridad a la entrada en vigor del presente Decreto.
+
+**Tercero.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto aprobado para los ejecutores de gasto en el presente ejercicio fiscal, por lo que no se autorizarán recursos adicionales para tales efectos.
+
+Ciudad de México, a 28 de abril de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María del Carmen Pinete Vargas, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 3 de mayo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
