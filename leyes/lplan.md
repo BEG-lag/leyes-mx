@@ -3,12 +3,12 @@ title: Ley de Planeación
 abbreviation: LPlan
 slug: lplan
 published_dof: 1983-01-05
-last_reform_dof: 2018-02-16
+last_reform_dof: 2023-05-08
 articles: 48
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/59_160218.doc
-archived: https://web.archive.org/web/20181105064737/http://www.diputados.gob.mx:80/LeyesBiblio/doc/59_160218.doc
-source_sha256: 4dd6e0af43c353222a41053721d7ceac43810a89610c60992ccf501793a83fc2
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LPlan.doc
+archived: https://web.archive.org/web/20260228095204/https://www.diputados.gob.mx/LeyesBiblio/doc/LPlan.doc
+source_sha256: 1e20409dd8cc4279b52ef39de54ed235838cf2327006c83f0a83ced6569204c1
+retrieved: 2026-02-28
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lplan.htm
 history_since: 2003-06-13
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 5 de enero de 1983
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 16-02-2018
+Última reforma publicada DOF 08-05-2023
 
 > Nota de vigencia: La reforma al primer párrafo del artículo 21, publicada en el DOF 16-02-2018, entrará en vigor el 1o. de octubre de 2024.
 
@@ -271,9 +271,11 @@ VIII.- Coordinar la elaboración y ejecución de los programas especiales y regi
 
 Las entidades paraestatales deberán:
 
-I.- Participar en la elaboración de los programas sectoriales, mediante la presentación de las propuestas que procedan con relación a sus funciones y objeto observando siempre las variables ambientales, económicas, sociales y culturales que incidan en el desarrollo de éstos;
+I.- Participar en la elaboración de los programas sectoriales, mediante la presentación de las propuestas que procedan con relación a sus funciones y objeto observando siempre las variables ambientales, económicas, sociales y culturales que incidan en el desarrollo de éstos.
 
-*Fracción reformada DOF 23-05-2002*
+Respecto del programa sectorial en materia de investigación humanística y científica, desarrollo tecnológico e innovación, el Consejo Nacional de Humanidades, Ciencias y Tecnologías realizará la elaboración y presentación de la propuesta;
+
+*Fracción reformada DOF 23-05-2002, 08-05-2023*
 
 II.- Elaborar sus respectivos programas institucionales, en los términos previstos en esta Ley, la Ley Federal de las Entidades Paraestatales o, en su caso, por las disposiciones que regulen su organización y funcionamiento, atendiendo a las previsiones contenidas en el programa sectorial correspondiente observando en lo conducente las variables ambientales, económicas, sociales y culturales respectivas;
 
@@ -431,9 +433,9 @@ VI.- Los demás que se establezcan en las disposiciones jurídicas aplicables.
 
 ### Artículo 27.
 
-Para la ejecución del Plan y los programas sectoriales, institucionales, regionales y especiales, las dependencias y entidades elaborarán sus anteproyectos de presupuestos, considerando los aspectos administrativos y de política económica, social, ambiental y cultural correspondientes.
+Para la ejecución del Plan y los programas sectoriales, institucionales, regionales y especiales, las dependencias, entidades y el Consejo Nacional de Humanidades, Ciencias y Tecnologías elaborarán sus anteproyectos de presupuestos, considerando los aspectos administrativos y de política económica, social, ambiental, cultural y desarrollo de proyectos, en materia de humanidades, ciencias, tecnologías e innovación correspondientes.
 
-*Artículo reformado DOF 23-05-2002, 27-01-2012, 16-02-2018*
+*Artículo reformado DOF 23-05-2002, 27-01-2012, 16-02-2018, 08-05-2023*
 
 ### Artículo 28.
 
@@ -447,9 +449,9 @@ Los programas regionales y especiales deberán ser sometidos por la Secretaría 
 
 *Párrafo reformado DOF 13-06-2003, 16-02-2018*
 
-Los programas sectoriales deberán ser sometidos a la consideración y aprobación del Presidente de la República por la dependencia coordinadora del sector correspondiente, previo dictamen de la Secretaría de Hacienda y Crédito Público.
+Los programas sectoriales deberán ser sometidos a la consideración y aprobación del Presidente de la República por la dependencia coordinadora del sector correspondiente y por el Consejo Nacional de Humanidades, Ciencias y Tecnologías en la materia de su competencia, previo dictamen de la Secretaría de Hacienda y Crédito Público.
 
-*Párrafo reformado DOF 09-04-2012*
+*Párrafo reformado DOF 09-04-2012, 08-05-2023*
 
 Los programas institucionales deberán ser sometidos por el órgano de gobierno y administración de la entidad paraestatal de que se trate, a la aprobación del titular de la dependencia coordinadora del sector.
 
@@ -818,3 +820,67 @@ Para efectos de lo anterior, en los procesos de elaboración de los proyectos de
 Ciudad de México, a 13 de diciembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de febrero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se expide la Ley General en Materia de Humanidades, Ciencias, Tecnologías e Innovación, y se reforman y adicionan diversas disposiciones de la Ley Federal de las Entidades Paraestatales y de la Ley de Planeación.
+
+*Publicado en el Diario Oficial de la Federación el 8 de mayo de 2023*
+
+**Artículo Tercero.** Se reforman los artículos 17, fracción I; 27 y 29, párrafo segundo y se adiciona al artículo 17, fracción I, el párrafo segundo, de la Ley de Planeación, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** La presente Ley entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se abrogan la Ley de Ciencia y Tecnología y la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, ambas publicadas en el Diario Oficial de la Federación el 5 de junio de 2002.
+
+**Tercero.** Se derogan todas aquellas disposiciones que se opongan a la presente Ley.
+
+**Cuarto.** A partir de la entrada en vigor de esta Ley, todas las referencias en otros ordenamientos, normas, procedimientos, actos e instrumentos jurídicos y de política pública que hagan mención a la Ley de Ciencia y Tecnología o a la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, se entenderán hechas a la Ley General en materia de Humanidades, Ciencias, Tecnologías e Innovación.
+
+**Quinto.** A partir de la entrada en vigor de esta Ley, todas las referencias en otros ordenamientos, normas, procedimientos, actos e instrumentos jurídicos que hagan mención al Consejo Nacional de Ciencia y Tecnología se entenderán hechas al Consejo Nacional de Humanidades, Ciencias y Tecnologías.
+
+**Sexto.** En un plazo de un año, contado a partir de la entrada en vigor de esta Ley, el Consejo Nacional expedirá las disposiciones reglamentarias y administrativas a que se refiere este ordenamiento legal, así como aquéllas necesarias para su cabal cumplimiento, en concordancia con su contenido.
+
+**Séptimo.** Las atribuciones con que cuentan las unidades administrativas del Consejo Nacional de Ciencia y Tecnología y que en virtud de la presente ley deban ser modificadas, continuarán vigentes en términos de la normativa aplicable hasta que entren en vigor las nuevas disposiciones. Hasta que esto suceda, en caso de controversia y con el propósito de dar cumplimiento a los principios y reglas previstos en esta Ley, la persona titular de la Dirección General del Consejo Nacional definirá la distribución necesaria de facultades.
+
+**Octavo.** En el plazo de un año, contado a partir de la entrada en vigor del presente Decreto y de conformidad con lo previsto en esta Ley, los poderes legislativos de las entidades federativas, en el ámbito de su competencia, deberán emitir las disposiciones legales necesarias para armonizar su marco jurídico y regular las atribuciones de las autoridades locales, así como de los municipios y de las demarcaciones, en materia de humanidades, ciencias, tecnologías e innovación.
+
+En caso de que, agotado el plazo señalado, no se hubieran emitido las disposiciones correspondientes, se aplicará la presente Ley de manera directa a las autoridades y Centros locales de Investigación.
+
+**Noveno.** Los procedimientos y actos jurídicos en general cuya tramitación haya iniciado con anterioridad a la entrada en vigor de esta Ley, que se encuentren pendientes de resolución, se atenderán de conformidad con las disposiciones jurídicas y administrativas vigentes al momento en que fueron iniciados.
+
+**Décimo.** Las autoridades competentes deberán realizar las acciones necesarias para terminar anticipadamente los convenios y contratos que se opongan a la presente Ley, en beneficio del interés público.
+
+**Décimo Primero.** El Consejo Nacional, las autoridades y las instancias competentes realizarán las gestiones necesarias para adecuar la normativa aplicable a los mecanismos e instrumentos públicos de fomento y apoyo a que se refiere esta Ley, en los términos que ésta prevé.
+
+**Décimo Segundo.** A partir de la entrada en vigor de esta Ley, las referencias en otros ordenamientos, normas, procedimientos, actos e instrumentos jurídicos que hagan mención al Sistema Integrado de Información sobre Investigación Científica, Desarrollo Tecnológico e Innovación se entenderán hechas al Sistema Nacional de Información.
+
+**Décimo Tercero.** A las constancias de inscripción definitiva y cualquier otra que haya emitido el Consejo Nacional de Ciencia y Tecnología en el marco del Registro Nacional de Instituciones y Empresas Científicas y Tecnológicas de conformidad con la Ley de Ciencia y Tecnología, únicamente se les reconocerá su vigencia hasta por un año, contado a partir de la entrada en vigor de esta Ley.
+
+Al término del plazo señalado en el párrafo anterior, sólo se reconocerá el registro que para el efecto se realice en el Sistema Nacional de Información.
+
+**Décimo Cuarto.** A partir de la entrada en vigor de esta Ley, las referencias en otros ordenamientos, normas, procedimientos, actos e instrumentos jurídicos que hagan mención al Repositorio Nacional de Acceso Abierto a Recursos de Información Científica, Tecnológica y de Innovación, de Calidad e Interés Social y Cultural, se entenderán hechas al Repositorio Nacional en Materia de Humanidades, Ciencias, Tecnologías e Innovación.
+
+**Décimo Quinto.** En un plazo no mayor a un año, contado a partir de la entrada en vigor de esta Ley, los Órganos de Gobierno de los Centros Públicos de Investigación previstos y regulados en las leyes que se abrogan conforme al transitorio segundo, aprobarán las modificaciones necesarias en su normativa para cumplir con los principios y reglas de esta Ley. Transcurrido dicho plazo sin que se hubieren realizado las modificaciones señaladas, el Consejo Nacional, a través de su Junta de Gobierno, quedará facultado para realizarlas directamente.
+
+**Décimo Sexto.** En un plazo no mayor a ciento ochenta días, el Consejo Nacional y los Centros Públicos llevarán a cabo las gestiones necesarias para terminar anticipadamente los convenios de administración por resultados que hubieren celebrado el Consejo Nacional de Ciencia y Tecnología y los Centros Públicos de Investigación, respectivamente.
+
+Asimismo, en un plazo igual, los Centros Públicos realizarán las gestiones necesarias para elaborar los Programas Institucionales a que se refiere esta Ley.
+
+**Décimo Séptimo.** La entrada en vigor de esta Ley no afectará el régimen ni los derechos laborales de los trabajadores del Consejo Nacional de Ciencia y Tecnología y de los Centros Públicos de Investigación.
+
+**Décimo Octavo.** En un plazo no mayor a ciento ochenta días, las instancias competentes deberán adecuar el Programa Especial de Ciencia, Tecnología e Innovación a lo dispuesto en la presente Ley. A partir de dicha adecuación, se deberán expedir los instrumentos de planeación que correspondan, dentro de un plazo de ciento ochenta días.
+
+**Décimo Noveno.** Las erogaciones que se generen con motivo de la entrada en vigor de la presente Ley, se cubrirán con cargo al respectivo presupuesto aprobado del Consejo Nacional de Ciencia y Tecnología (ahora Consejo Nacional de Humanidades, Ciencias y Tecnologías), así como de las entidades paraestatales reconocidas como Centros Públicos de Investigación, y demás entes de la Administración Pública Federal involucrados en la implementación de la presente Ley, por lo que no se autorizarán recursos adicionales para tal efecto durante el ejercicio fiscal que corresponda y subsecuentes. Asimismo, cualquier modificación a su estructura orgánica se deberá realizar mediante movimientos compensados conforme a las disposiciones jurídicas aplicables.
+
+**Vigésimo.** Las legislaturas de las entidades federativas, en los términos de la legislación aplicable, deberán destinar los recursos para el cumplimiento de las obligaciones que les compete en términos de la presente Ley.
+
+**Vigésimo Primero.** Las entidades paraestatales reconocidas como Centros Públicos de Investigación con anterioridad a la entrada en vigor de este decreto conservarán esa calidad y deberán sujetarse a lo dispuesto en la presente Ley.
+
+**Vigésimo Segundo.** Los Centros Públicos sin estructura propia constituirán los órganos de gobierno, dirección, consulta y evaluación mencionados en la presente Ley, con apego a sus instrumentos de creación y la demás normativa que les resulte aplicable.
+
+Ciudad de México, a 28 de abril de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María del Carmen Pinete Vargas, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 8 de mayo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
