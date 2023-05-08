@@ -3,12 +3,12 @@ title: Ley Federal de las Entidades Paraestatales
 abbreviation: LFEP
 slug: lfep
 published_dof: 1986-05-14
-last_reform_dof: 2023-01-19
-articles: 68
+last_reform_dof: 2023-05-08
+articles: 69
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFEP.doc
-archived: https://web.archive.org/web/20230219221930/http://www.diputados.gob.mx/LeyesBiblio/doc/LFEP.doc
-source_sha256: 7a20ebc89026ffbd9c44336b0fe3f39a329541c802480d2ab075ee60cd137d45
-retrieved: 2023-02-19
+archived: https://web.archive.org/web/20240116232234/https://www.diputados.gob.mx/LeyesBiblio/doc/LFEP.doc
+source_sha256: e48bbb657b510cced34143e5d0144de7408cbcd1f5e0a3f2a8d290be52b74e3a
+retrieved: 2024-01-16
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfep.htm
 history_since: 2006-06-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 14 de mayo de 1986
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-01-2023
+Última reforma publicada DOF 08-05-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -65,9 +65,9 @@ El Banco de México, las sociedades nacionales de crédito, las organizaciones a
 
 #### ARTICULO 5o.
 
-El Instituto Mexicano del Seguro Social, el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, el Instituto del Fondo Nacional de Vivienda para los Trabajadores, el Instituto de Seguridad Social de las Fuerzas Armadas, el Instituto Nacional de las Mujeres, la Comisión Nacional para el Desarrollo de los Pueblos Indígenas y los demás organismos de estructura análoga que hubiere, se regirán por sus leyes específicas en cuanto a las estructuras de sus órganos de gobierno y vigilancia, pero en cuanto a su funcionamiento, operación, desarrollo y control, en lo que no se oponga a aquellas leyes específicas, se sujetarán a las disposiciones de la presente Ley.
+El Instituto Mexicano del Seguro Social, el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, el Instituto del Fondo Nacional de Vivienda para los Trabajadores, el Instituto de Seguridad Social de las Fuerzas Armadas, el Instituto Nacional de las Mujeres, la Comisión Nacional para el Desarrollo de los Pueblos Indígenas, el Consejo Nacional de Humanidades, Ciencias y Tecnologías y los demás organismos de estructura análoga que hubiere, se regirán por sus leyes específicas en cuanto a las estructuras de sus órganos de gobierno y vigilancia, pero en cuanto a su funcionamiento, operación, desarrollo y control, en lo que no se oponga a aquellas leyes específicas, se sujetarán a las disposiciones de la presente Ley.
 
-*Párrafo reformado DOF 04-01-2001, 21-05-2003*
+*Párrafo reformado DOF 04-01-2001, 21-05-2003, 08-05-2023*
 
 Aquellas entidades que además de Organo de Gobierno, Dirección General y Organo de Vigilancia cuenten con patronatos, comisiones ejecutivas o sus equivalentes, se seguirán rigiendo en cuanto a estos órganos especiales de acuerdo a sus leyes u ordenamientos relativos.
 
@@ -592,6 +592,16 @@ XII. Ejecutar los acuerdos que dicte el Organo de Gobierno;
 XIII. Suscribir, en su caso, los contratos colectivos e individuales que regulen las relaciones laborales de la entidad con sus trabajadores; y
 
 XIV. Las que señalen las otras Leyes, Reglamentos, Decretos, Acuerdos y demás disposiciones administrativas aplicables con las únicas salvedades a que se contrae este ordenamiento.
+
+#### ARTICULO 59 BIS.
+
+La persona titular del Ejecutivo Federal puede asignar directamente a entidades paraestatales la prestación de servicios públicos, así como el uso, aprovechamiento y explotación de bienes sujetos al régimen de dominio público de la Federación, por causas de utilidad e interés públicos, interés general, interés social o de seguridad nacional, cuando no contravenga su objeto social.
+
+Cuando la ley en la materia no regule de manera específica la asignación para la prestación de servicios, esta se regirá, en lo conducente, por las mismas disposiciones que se aplican a las concesiones.
+
+El título de asignación de prestación de servicios públicos, así como el uso y aprovechamiento de bienes sujetos al régimen de dominio público de la Federación a favor de entidades paraestatales tendrá una vigencia indefinida. En ningún caso, la asignación podrá cederse o transferirse a particulares; solo podrá modificarse o cancelarse cuando se acredite fehacientemente la extinción de las causas de utilidad e interés públicos, interés general, interés social o de seguridad nacional que le dieron origen.
+
+*Artículo adicionado DOF 03-05-2023*
 
 ## CAPITULO VI · Del Control y Evaluación
 
@@ -1224,3 +1234,85 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 6 de diciembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de enero de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 3o. de la Ley de Vías Generales de Comunicación, y se adicionan un segundo párrafo al artículo 10 de la Ley Reglamentaria del Servicio Ferroviario y un artículo 59 Bis a la Ley Federal de las Entidades Paraestatales.
+
+*Publicado en el Diario Oficial de la Federación el 3 de mayo de 2023*
+
+**Artículo Tercero.-** Se adiciona un artículo 59 BIS a la Ley Federal de las Entidades Paraestatales, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se adecuarán y armonizarán las normas que se opongan a la presente reforma y se da un plazo de ciento ochenta días hábiles a partir de su publicación para la adecuación de la normatividad aplicable.
+
+Ciudad de México, a 28 de abril de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María del Carmen Pinete Vargas, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 3 de mayo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se expide la Ley General en Materia de Humanidades, Ciencias, Tecnologías e Innovación, y se reforman y adicionan diversas disposiciones de la Ley Federal de las Entidades Paraestatales y de la Ley de Planeación.
+
+*Publicado en el Diario Oficial de la Federación el 8 de mayo de 2023*
+
+**Artículo Segundo.** Se reforma el artículo 5, párrafo primero de la Ley Federal de las Entidades Paraestatales, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** La presente Ley entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se abrogan la Ley de Ciencia y Tecnología y la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, ambas publicadas en el Diario Oficial de la Federación el 5 de junio de 2002.
+
+**Tercero.** Se derogan todas aquellas disposiciones que se opongan a la presente Ley.
+
+**Cuarto.** A partir de la entrada en vigor de esta Ley, todas las referencias en otros ordenamientos, normas, procedimientos, actos e instrumentos jurídicos y de política pública que hagan mención a la Ley de Ciencia y Tecnología o a la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, se entenderán hechas a la Ley General en materia de Humanidades, Ciencias, Tecnologías e Innovación.
+
+**Quinto.** A partir de la entrada en vigor de esta Ley, todas las referencias en otros ordenamientos, normas, procedimientos, actos e instrumentos jurídicos que hagan mención al Consejo Nacional de Ciencia y Tecnología se entenderán hechas al Consejo Nacional de Humanidades, Ciencias y Tecnologías.
+
+**Sexto.** En un plazo de un año, contado a partir de la entrada en vigor de esta Ley, el Consejo Nacional expedirá las disposiciones reglamentarias y administrativas a que se refiere este ordenamiento legal, así como aquéllas necesarias para su cabal cumplimiento, en concordancia con su contenido.
+
+**Séptimo.** Las atribuciones con que cuentan las unidades administrativas del Consejo Nacional de Ciencia y Tecnología y que en virtud de la presente ley deban ser modificadas, continuarán vigentes en términos de la normativa aplicable hasta que entren en vigor las nuevas disposiciones. Hasta que esto suceda, en caso de controversia y con el propósito de dar cumplimiento a los principios y reglas previstos en esta Ley, la persona titular de la Dirección General del Consejo Nacional definirá la distribución necesaria de facultades.
+
+**Octavo.** En el plazo de un año, contado a partir de la entrada en vigor del presente Decreto y de conformidad con lo previsto en esta Ley, los poderes legislativos de las entidades federativas, en el ámbito de su competencia, deberán emitir las disposiciones legales necesarias para armonizar su marco jurídico y regular las atribuciones de las autoridades locales, así como de los municipios y de las demarcaciones, en materia de humanidades, ciencias, tecnologías e innovación.
+
+En caso de que, agotado el plazo señalado, no se hubieran emitido las disposiciones correspondientes, se aplicará la presente Ley de manera directa a las autoridades y Centros locales de Investigación.
+
+**Noveno.** Los procedimientos y actos jurídicos en general cuya tramitación haya iniciado con anterioridad a la entrada en vigor de esta Ley, que se encuentren pendientes de resolución, se atenderán de conformidad con las disposiciones jurídicas y administrativas vigentes al momento en que fueron iniciados.
+
+**Décimo.** Las autoridades competentes deberán realizar las acciones necesarias para terminar anticipadamente los convenios y contratos que se opongan a la presente Ley, en beneficio del interés público.
+
+**Décimo Primero.** El Consejo Nacional, las autoridades y las instancias competentes realizarán las gestiones necesarias para adecuar la normativa aplicable a los mecanismos e instrumentos públicos de fomento y apoyo a que se refiere esta Ley, en los términos que ésta prevé.
+
+**Décimo Segundo.** A partir de la entrada en vigor de esta Ley, las referencias en otros ordenamientos, normas, procedimientos, actos e instrumentos jurídicos que hagan mención al Sistema Integrado de Información sobre Investigación Científica, Desarrollo Tecnológico e Innovación se entenderán hechas al Sistema Nacional de Información.
+
+**Décimo Tercero.** A las constancias de inscripción definitiva y cualquier otra que haya emitido el Consejo Nacional de Ciencia y Tecnología en el marco del Registro Nacional de Instituciones y Empresas Científicas y Tecnológicas de conformidad con la Ley de Ciencia y Tecnología, únicamente se les reconocerá su vigencia hasta por un año, contado a partir de la entrada en vigor de esta Ley.
+
+Al término del plazo señalado en el párrafo anterior, sólo se reconocerá el registro que para el efecto se realice en el Sistema Nacional de Información.
+
+**Décimo Cuarto.** A partir de la entrada en vigor de esta Ley, las referencias en otros ordenamientos, normas, procedimientos, actos e instrumentos jurídicos que hagan mención al Repositorio Nacional de Acceso Abierto a Recursos de Información Científica, Tecnológica y de Innovación, de Calidad e Interés Social y Cultural, se entenderán hechas al Repositorio Nacional en Materia de Humanidades, Ciencias, Tecnologías e Innovación.
+
+**Décimo Quinto.** En un plazo no mayor a un año, contado a partir de la entrada en vigor de esta Ley, los Órganos de Gobierno de los Centros Públicos de Investigación previstos y regulados en las leyes que se abrogan conforme al transitorio segundo, aprobarán las modificaciones necesarias en su normativa para cumplir con los principios y reglas de esta Ley. Transcurrido dicho plazo sin que se hubieren realizado las modificaciones señaladas, el Consejo Nacional, a través de su Junta de Gobierno, quedará facultado para realizarlas directamente.
+
+**Décimo Sexto.** En un plazo no mayor a ciento ochenta días, el Consejo Nacional y los Centros Públicos llevarán a cabo las gestiones necesarias para terminar anticipadamente los convenios de administración por resultados que hubieren celebrado el Consejo Nacional de Ciencia y Tecnología y los Centros Públicos de Investigación, respectivamente.
+
+Asimismo, en un plazo igual, los Centros Públicos realizarán las gestiones necesarias para elaborar los Programas Institucionales a que se refiere esta Ley.
+
+**Décimo Séptimo.** La entrada en vigor de esta Ley no afectará el régimen ni los derechos laborales de los trabajadores del Consejo Nacional de Ciencia y Tecnología y de los Centros Públicos de Investigación.
+
+**Décimo Octavo.** En un plazo no mayor a ciento ochenta días, las instancias competentes deberán adecuar el Programa Especial de Ciencia, Tecnología e Innovación a lo dispuesto en la presente Ley. A partir de dicha adecuación, se deberán expedir los instrumentos de planeación que correspondan, dentro de un plazo de ciento ochenta días.
+
+**Décimo Noveno.** Las erogaciones que se generen con motivo de la entrada en vigor de la presente Ley, se cubrirán con cargo al respectivo presupuesto aprobado del Consejo Nacional de Ciencia y Tecnología (ahora Consejo Nacional de Humanidades, Ciencias y Tecnologías), así como de las entidades paraestatales reconocidas como Centros Públicos de Investigación, y demás entes de la Administración Pública Federal involucrados en la implementación de la presente Ley, por lo que no se autorizarán recursos adicionales para tal efecto durante el ejercicio fiscal que corresponda y subsecuentes. Asimismo, cualquier modificación a su estructura orgánica se deberá realizar mediante movimientos compensados conforme a las disposiciones jurídicas aplicables.
+
+**Vigésimo.** Las legislaturas de las entidades federativas, en los términos de la legislación aplicable, deberán destinar los recursos para el cumplimiento de las obligaciones que les compete en términos de la presente Ley.
+
+**Vigésimo Primero.** Las entidades paraestatales reconocidas como Centros Públicos de Investigación con anterioridad a la entrada en vigor de este decreto conservarán esa calidad y deberán sujetarse a lo dispuesto en la presente Ley.
+
+**Vigésimo Segundo.** Los Centros Públicos sin estructura propia constituirán los órganos de gobierno, dirección, consulta y evaluación mencionados en la presente Ley, con apego a sus instrumentos de creación y la demás normativa que les resulte aplicable.
+
+Ciudad de México, a 28 de abril de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María del Carmen Pinete Vargas, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 8 de mayo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
