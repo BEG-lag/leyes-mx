@@ -3,12 +3,12 @@ title: Ley General para la Prevención y Gestión Integral de los Residuos
 abbreviation: LGPGIR
 slug: lgpgir
 published_dof: 2003-10-08
-last_reform_dof: 2021-01-18
+last_reform_dof: 2023-05-08
 articles: 126
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/263_180121.doc
-archived: https://web.archive.org/web/20210422174845/http://www.diputados.gob.mx/LeyesBiblio/doc/263_180121.doc
-source_sha256: 6b326ae12d9bd1ef981e083052294c7dd0701d22171622d9a11746beb80ad309
-retrieved: 2021-04-22
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPGIR.doc
+archived: https://web.archive.org/web/20240405093453/https://www.diputados.gob.mx/LeyesBiblio/doc/LGPGIR.doc
+source_sha256: a26333d681cf7719c9f69e19451e3d2b96245a49c727ec01a12fca1a31b71e9e
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpgir.htm
 history_since: 2006-05-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de octubre de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 18-01-2021
+Última reforma publicada DOF 08-05-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -41,9 +41,9 @@ LEY GENERAL PARA LA PREVENCIÓN Y GESTIÓN INTEGRAL DE LOS RESIDUOS
 
 La presente Ley es reglamentaria de las disposiciones de la Constitución Política de los Estados Unidos Mexicanos que se refieren a la protección al ambiente en materia de prevención y gestión integral de residuos, en el territorio nacional.
 
-Sus disposiciones son de orden público e interés social y tienen por objeto garantizar el derecho de toda persona al medio ambiente sano y propiciar el desarrollo sustentable a través de la prevención de la generación, la valorización y la gestión integral de los residuos peligrosos, de los residuos sólidos urbanos y de manejo especial; prevenir la contaminación de sitios con estos residuos y llevar a cabo su remediación, así como establecer las bases para:
+Sus disposiciones son de orden público e interés social y tienen por objeto garantizar el derecho de toda persona al medio ambiente sano y propiciar el desarrollo sustentable a través de la prevención de la generación, valorización y gestión integral de los residuos peligrosos, mineros y metalúrgicos, sólidos urbanos, de manejo especial; prevenir la contaminación de sitios con estos residuos y llevar a cabo su remediación, así como establecer las bases para:
 
-*Párrafo reformado DOF 05-11-2013*
+*Párrafo reformado DOF 05-11-2013, 08-05-2023*
 
 I. Aplicar los principios de valorización, responsabilidad compartida y manejo integral de residuos, bajo criterios de eficiencia ambiental, tecnológica, económica y social, los cuales deben de considerarse en el diseño de instrumentos, programas y planes de política ambiental para la gestión de residuos;
 
@@ -53,7 +53,9 @@ III. Establecer los mecanismos de coordinación que, en materia de prevención d
 
 IV. Formular una clasificación básica y general de los residuos que permita uniformar sus inventarios, así como orientar y fomentar la prevención de su generación, la valorización y el desarrollo de sistemas de gestión integral de los mismos;
 
-V. Regular la generación y manejo integral de residuos peligrosos, así como establecer las disposiciones que serán consideradas por los gobiernos locales en la regulación de los residuos que conforme a esta Ley sean de su competencia;
+V. Regular la generación y manejo integral de residuos peligrosos, los residuos mineros y los residuos metalúrgicos, así como establecer las disposiciones que deben considerar los gobiernos locales en la regulación de los residuos que conforme a esta Ley sean de su competencia;
+
+*Fracción reformada DOF 08-05-2023*
 
 VI. Definir las responsabilidades de los productores, importadores, exportadores, comerciantes, consumidores y autoridades de los diferentes niveles de gobierno, así como de los prestadores de servicios en el manejo integral de los residuos;
 
@@ -185,6 +187,14 @@ XXIX. Residuo: Material o producto cuyo propietario o poseedor desecha y que se 
 
 XXX. Residuos de Manejo Especial: Son aquellos generados en los procesos productivos, que no reúnen las características para ser considerados como peligrosos o como residuos sólidos urbanos, o que son producidos por grandes generadores de residuos sólidos urbanos;
 
+XXX Bis. Residuos metalúrgicos: Son aquellos provenientes de los procesos de fundición, refinación y transformación de metales;
+
+*Fracción adicionada DOF 08-05-2023*
+
+XXX Bis 1. Residuos mineros: Son aquellos provenientes de las actividades de la explotación y beneficio de minerales o sustancias;
+
+*Fracción adicionada DOF 08-05-2023*
+
 XXXI. Residuos Incompatibles: Aquellos que al entrar en contacto o al ser mezclados con agua u otros materiales o residuos, reaccionan produciendo calor, presión, fuego, partículas, gases o vapores dañinos;
 
 XXXII. Residuos Peligrosos: Son aquellos que posean alguna de las características de corrosividad, reactividad, explosividad, toxicidad, inflamabilidad, o que contengan agentes infecciosos que les confieran peligrosidad, así como envases, recipientes, embalajes y suelos que hayan sido contaminados cuando se transfieran a otro sitio, de conformidad con lo que se establece en esta Ley;
@@ -243,7 +253,9 @@ I. Formular, conducir y evaluar la política nacional en materia de residuos as�
 
 II. Expedir reglamentos, normas oficiales mexicanas y demás disposiciones jurídicas para regular el manejo integral de los residuos peligrosos, su clasificación, prevenir la contaminación de sitios o llevar a cabo su remediación cuando ello ocurra;
 
-III. Expedir reglamentos, normas oficiales mexicanas y demás disposiciones jurídicas para regular el manejo integral de los residuos de la industria minero-metalúrgica que corresponden a su competencia de conformidad con esta Ley y la Ley Minera;
+III. Expedir reglamentos, normas oficiales mexicanas y demás disposiciones jurídicas para regular el manejo integral de los residuos mineros y los residuos metalúrgicos que corresponden a su competencia de conformidad con esta Ley y la Ley de Minería;
+
+*Fracción reformada DOF 08-05-2023*
 
 IV. Expedir las normas oficiales mexicanas relativas al desempeño ambiental que deberá prevalecer en el manejo integral de residuos sólidos urbanos y de manejo especial, así como para establecer las especificaciones que deban cumplir los sitios de disposición final de residuos sólidos urbanos para el aprovechamiento de la materia orgánica en procesos de generación de energía;
 
@@ -473,7 +485,9 @@ La Federación, por conducto de la Secretaría, podrá suscribir con los gobiern
 
 I. La autorización y el control de las actividades realizadas por los microgeneradores de residuos peligrosos de conformidad con las normas oficiales mexicanas correspondientes;
 
-II. El control de los residuos peligrosos que estén sujetos a los planes de manejo, de conformidad con lo previsto en la presente Ley;
+II. El control de los residuos peligrosos, de los residuos mineros y de los residuos metalúrgicos que estén sujetos a los planes de manejo, de conformidad con lo previsto en la presente Ley;
+
+*Fracción reformada DOF 08-05-2023*
 
 III. El establecimiento y actualización de los registros que correspondan en los casos anteriores, y
 
@@ -507,13 +521,21 @@ IV. Identificar las fuentes generadoras de los residuos cuya disposición final 
 
 #### Artículo 16.
 
-La clasificación de un residuo como peligroso, se establecerá en las normas oficiales mexicanas que especifiquen la forma de determinar sus características, que incluyan los listados de los mismos y fijen los límites de concentración de las sustancias contenidas en ellos, con base en los conocimientos científicos y las evidencias acerca de su peligrosidad y riesgo.
+La clasificación de un residuo como peligroso, minero o metalúrgico, se debe establecer en las normas oficiales mexicanas que especifiquen la forma de determinar sus características, que incluyan los listados de los mismos y fijen los límites de concentración de las sustancias contenidas en ellos, con base en los conocimientos científicos y las evidencias acerca de su peligrosidad y riesgo.
+
+*Artículo reformado DOF 08-05-2023*
 
 #### Artículo 17.
 
-Los residuos de la industria minera-metalúrgica provenientes del minado y tratamiento de minerales tales como jales, residuos de los patios de lixiviación abandonados, así como los metalúrgicos provenientes de los procesos de fundición, refinación y transformación de metales, que se definirán en forma genérica en el reglamento según lo estipulado en el artículo 7 fracción III de esta Ley, son de regulación y competencia federal. Podrán disponerse finalmente en el sitio de su generación; su peligrosidad y manejo integral, se determinará conforme a las normas oficiales mexicanas aplicables, y estarán sujetos a los planes de manejo previstos en esta Ley. Se exceptúan de esta clasificación los referidos en el artículo 19, fracción I de este ordenamiento.
+Los residuos mineros provenientes del minado y tratamiento de minerales tales como jales, residuos de los patios de lixiviación abandonados, así como los metalúrgicos provenientes de los procesos de fundición, refinación y transformación de metales, que se definan en forma genérica en el reglamento según lo estipulado en el artículo 7, fracción III, de esta Ley, son de regulación y competencia federal y están sujetos a los planes de manejo previstos en esta Ley y demás instrumentos jurídicos de gestión ambiental. Se exceptúan de esta clasificación los referidos en el artículo 19, fracción I, de este ordenamiento.
 
-*Artículo reformado DOF 19-06-2007, 07-06-2013*
+Los residuos mineros y metalúrgicos, según sea el caso, pueden disponerse finalmente en el sitio de su generación; su peligrosidad y manejo integral se determina conforme a la presente Ley y las disposiciones jurídicas aplicables.
+
+Queda prohibida la disposición final de los residuos mineros y residuos metalúrgicos en áreas naturales protegidas, humedales, cauces y zonas federales de aguas nacionales o en lugares que por el trayecto que seguirían los residuos ante su ruptura afecten núcleos de población.
+
+Los residuos que se generen por la exploración, explotación, beneficio o aprovechamiento de una concesión minera son responsabilidad permanente e intransferible de la persona titular de la concesión, sin importar que su gestión sea realizada a través de un tercero que compartirá solidariamente dicha responsabilidad.
+
+*Artículo reformado DOF 19-06-2007, 07-06-2013, 08-05-2023*
 
 #### Artículo 18.
 
@@ -635,9 +657,17 @@ II. Establecer modalidades de manejo que respondan a las particularidades de los
 
 III. Atender a las necesidades específicas de ciertos generadores que presentan características peculiares;
 
-IV. Establecer esquemas de manejo en los que aplique el principio de responsabilidad compartida de los distintos sectores involucrados, y
+IV. Establecer esquemas de manejo en los que aplique el principio de responsabilidad compartida de los distintos sectores involucrados;
 
-V. Alentar la innovación de procesos, métodos y tecnologías, para lograr un manejo integral de los residuos, que sea económicamente factible.
+*Fracción reformada DOF 08-05-2023*
+
+V. Alentar la innovación de procesos, métodos y tecnologías, para lograr un manejo integral de los residuos, que sea económicamente factible, y
+
+*Fracción reformada DOF 08-05-2023*
+
+VI. Evitar derrames, infiltraciones, descargas o vertidos accidentales de materiales peligrosos, residuos peligrosos, residuos mineros o residuos metalúrgicos que afecten al medio ambiente y a la salud, mediante propuestas ambientales, tecnológicas, económicas y socialmente viables.
+
+*Fracción adicionada DOF 08-05-2023*
 
 #### Artículo 28.
 
@@ -727,7 +757,9 @@ Los elementos y procedimientos que se deben considerar al formular los planes de
 
 #### Artículo 33.
 
-Las empresas o establecimientos responsables de los planes de manejo presentarán, para su registro a la Secretaría, los relativos a los residuos peligrosos; y para efectos de su conocimiento a las autoridades estatales los residuos de manejo especial, y a las municipales para el mismo efecto los residuos sólidos urbanos, de conformidad con lo dispuesto en esta Ley y según lo determinen su Reglamento y demás ordenamientos que de ella deriven.
+Las empresas o establecimientos responsables de los planes de manejo deben presentar, para su registro a la Secretaría, los relativos a los residuos peligrosos, a los residuos mineros y a los residuos metalúrgicos; y para efectos de su conocimiento a las autoridades estatales los residuos de manejo especial, y a las municipales para el mismo efecto los residuos sólidos urbanos, de conformidad con lo dispuesto en esta Ley y según lo determinen su Reglamento y demás ordenamientos que de ella deriven.
+
+*Párrafo reformado DOF 08-05-2023*
 
 En caso de que los planes de manejo planteen formas de manejo contrarias a esta Ley y a la normatividad aplicable, el plan de manejo no deberá aplicarse.
 
@@ -775,7 +807,9 @@ Las autoridades de los tres órdenes de gobierno elaborarán y difundirán, anua
 
 #### Artículo 39.
 
-Los tres órdenes de gobierno elaborarán, actualizarán y difundirán los inventarios de generación de residuos peligrosos, residuos sólidos urbanos y residuos de manejo especial, de acuerdo con sus atribuciones respectivas, para lo cual se basarán en los datos que les sean proporcionados por los generadores y las empresas de servicios de manejo de residuos, conforme a lo dispuesto en la presente Ley y en los ordenamientos jurídicos que de ella deriven.
+Los tres órdenes de gobierno deben elaborar, actualizar y difundir los inventarios de generación de residuos peligrosos, residuos mineros, residuos metalúrgicos, residuos sólidos urbanos y residuos de manejo especial, de acuerdo con sus atribuciones respectivas, para lo cual se deben basar en los datos que les sean proporcionados por los generadores y las empresas de servicios de manejo de residuos, conforme a lo dispuesto en la presente Ley y en los ordenamientos jurídicos que de ella deriven.
+
+*Párrafo reformado DOF 08-05-2023*
 
 Además, integrarán inventarios de tiraderos de residuos o sitios donde se han abandonado clandestinamente residuos de diferente índole en cada entidad, en los cuales se asienten datos acerca de su ubicación, el origen, características y otros elementos de información que sean útiles a las autoridades, para desarrollar medidas tendientes a evitar o reducir riesgos. La integración de inventarios se sustentará en criterios, métodos y sistemas informáticos, previamente acordados, estandarizados y difundidos.
 
@@ -785,21 +819,31 @@ Además, integrarán inventarios de tiraderos de residuos o sitios donde se han 
 
 #### Artículo 40.
 
-Los residuos peligrosos deberán ser manejados conforme a lo dispuesto en la presente Ley, su Reglamento, las normas oficiales mexicanas y las demás disposiciones que de este ordenamiento se deriven.
+Los residuos peligrosos, mineros y metalúrgicos deben ser manejados conforme a lo dispuesto en la presente Ley, su Reglamento, las normas oficiales mexicanas y las demás disposiciones que de este ordenamiento se deriven.
+
+*Párrafo reformado DOF 08-05-2023*
 
 En las actividades en las que se generen o manejen residuos peligrosos, se deberán observar los principios previstos en el artículo 2 de este ordenamiento, en lo que resulten aplicables.
 
 #### Artículo 41.
 
-Los generadores de residuos peligrosos y los gestores de este tipo de residuos, deberán manejarlos de manera segura y ambientalmente adecuada conforme a los términos señalados en esta Ley.
+Los generadores de residuos peligrosos, mineros y metalúrgicos, así como los gestores de este tipo de residuos, deben manejarlos de manera segura y ambientalmente adecuada conforme a los términos señalados en esta Ley.
+
+*Artículo reformado DOF 08-05-2023*
 
 #### Artículo 42.
 
-Los generadores y demás poseedores de residuos peligrosos, podrán contratar los servicios de manejo de estos residuos con empresas o gestores autorizados para tales efectos por la Secretaría, o bien transferirlos a industrias para su utilización como insumos dentro de sus procesos, cuando previamente haya sido hecho del conocimiento de esta dependencia, mediante un plan de manejo para dichos insumos, basado en la minimización de sus riesgos.
+Los generadores y demás poseedores de residuos peligrosos, mineros y metalúrgicos, pueden contratar los servicios de manejo de estos residuos con empresas o gestores autorizados para tales efectos por la Secretaría, o bien transferirlos a industrias para su utilización como insumos dentro de sus procesos, cuando previamente haya sido autorizado por esta dependencia, mediante un plan de manejo para dichos insumos, basado en la minimización de sus riesgos. No obstante, compartirán de manera solidaria la responsabilidad.
+
+*Párrafo reformado DOF 08-05-2023*
 
 La responsabilidad del manejo y disposición final de los residuos peligrosos corresponde a quien los genera. En el caso de que se contraten los servicios de manejo y disposición final de residuos peligrosos por empresas autorizadas por la Secretaría y los residuos sean entregados a dichas empresas, la responsabilidad por las operaciones será de éstas, independientemente de la responsabilidad que tiene el generador.
 
 Los generadores de residuos peligrosos que transfieran éstos a empresas o gestores que presten los servicios de manejo, deberán cerciorarse ante la Secretaría que cuentan con las autorizaciones respectivas y vigentes, en caso contrario serán responsables de los daños que ocasione su manejo.
+
+El manejo y disposición final de los residuos mineros y metalúrgicos es responsabilidad de quien los genera, por lo que debe presentar evidencia verificable de que opera bajo el estricto cumplimiento de la normativa aplicable.
+
+*Párrafo adicionado DOF 08-05-2023*
 
 #### Artículo 43.
 
@@ -819,7 +863,9 @@ III. Microgeneradores.
 
 #### Artículo 45.
 
-Los generadores de residuos peligrosos, deberán identificar, clasificar y manejar sus residuos de conformidad con las disposiciones contenidas en esta Ley y en su Reglamento, así como en las normas oficiales mexicanas que al respecto expida la Secretaría.
+Los generadores de residuos peligrosos, mineros y metalúrgicos deben identificar, clasificar y manejar sus residuos de conformidad con las disposiciones contenidas en esta Ley y en su Reglamento, así como en las normas oficiales mexicanas que al respecto expida la Secretaría.
+
+*Párrafo reformado DOF 08-05-2023*
 
 En cualquier caso los generadores deberán dejar libres de residuos peligrosos y de contaminación que pueda representar un riesgo a la salud y al ambiente, las instalaciones en las que se hayan generado éstos, cuando se cierren o se dejen de realizar en ellas las actividades generadoras de tales residuos.
 
@@ -1854,3 +1900,49 @@ En el cumplimiento de lo dispuesto en el párrafo anterior, la Secretaría de Me
 Ciudad de México, a 15 de diciembre de 2020.- Sen. Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Nancy de la Sierra Arámburo, Secretaria.- Dip. María Guadalupe Díaz Avilez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Minera, de la Ley de Aguas Nacionales, de la Ley General del Equilibrio Ecológico y la Protección al Ambiente y de la Ley General para la Prevención y Gestión Integral de los Residuos, en materia de concesiones para minería y agua.
+
+*Publicado en el Diario Oficial de la Federación el 8 de mayo de 2023*
+
+**Artículo Cuarto.** Se reforman los artículos 1, párrafo segundo, y la fracción V; 7, fracción III; 12, fracción II; 16; 17; 33, párrafo primero; 39, párrafo primero; 40, párrafo primero; 41; 42, párrafo primero; 45, párrafo primero, y se adicionan las fracciones XXX Bis y XXX Bis 1 al artículo 5; los párrafos segundo, tercero y cuarto al artículo 17; la fracción VI al artículo 27, y un párrafo cuarto al artículo 42, de la Ley General para la Prevención y Gestión Integral de los Residuos, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se derogan las disposiciones jurídicas que se opongan al presente Decreto.
+
+**Tercero.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo a los recursos aprobados expresamente para esos fines por la Cámara de Diputados en los respectivos presupuestos de egresos de los ejecutores de gasto correspondientes; en caso de que se realice alguna modificación a la estructura orgánica de los mismos, ésta deberá llevarse a cabo mediante movimientos compensados conforme a las disposiciones jurídicas aplicables, por lo que en ningún caso se autorizarán ampliaciones a sus presupuestos de egresos para el presente ejercicio fiscal.
+
+**Cuarto.** La persona titular del Ejecutivo Federal, dentro de un plazo que no excederá los ciento ochenta días contados a partir de la entrada en vigor del presente Decreto, deberá expedir las reformas correspondientes a las disposiciones reglamentarias respectivas.
+
+**Quinto.** En tanto se emite la normativa señalada en el artículo anterior, se seguirán aplicando las disposiciones que se encontraban vigentes antes de la entrada en vigor del presente Decreto, siempre que no se opongan a éste.
+
+Las menciones a la Ley Minera contenidas en otras leyes, reglamentos y en cualquier disposición de carácter general se entienden referidas a la Ley de Minería.
+
+Las solicitudes en trámite de nueva concesión de exploración y explotación se desecharán sin mayor trámite, en virtud de lo dispuesto por el presente Decreto.
+
+**Sexto.** Las concesiones de exploración y explotación otorgadas con anterioridad a la entrada en vigor del presente Decreto tendrán la duración prevista en el título respectivo.
+
+**Séptimo.** A partir de la entrada en vigor del presente Decreto, no se otorgarán prórrogas a las concesiones en Áreas Naturales Protegidas, así como a las ya emitidas para la exploración, explotación y beneficio del mercurio dentro del territorio nacional.
+
+**Octavo.** Para efectos de la caducidad a que se refiere el artículo 53 Bis de la Ley de Minería, los plazos se computarán a partir de la entrada en vigor del presente Decreto.
+
+**Noveno.** Los procedimientos y recursos administrativos relacionados con las actividades de minería y aguas iniciados con anterioridad a la entrada en vigor del presente Decreto, se tramitarán y resolverán conforme a las disposiciones vigentes en el momento de su inicio, y las demás disposiciones aplicables en la materia de que se trate, siempre que no se opongan a lo previsto en el presente Decreto.
+
+**Décimo.** Las personas titulares de concesiones mineras, dentro de los trescientos sesenta y cinco días naturales contados a partir de la entrada en vigor del presente Decreto, deberán presentar el vehículo financiero a que se refiere la Ley de Minería, que garantice los posibles daños que se generen durante la ejecución de las actividades mineras, así como presentar para autorización de la Secretaría de Medio Ambiente y Recursos Naturales el Programa de Restauración, Cierre y Post-cierre de Minas.
+
+**Décimo Primero.** Las personas titulares de concesiones mineras deben garantizar que los depósitos o sitios de disposición final de terreros, presas de jales o escorias no afecten núcleos de población, zonas productivas o ecosistemas, de conformidad con las disposiciones jurídicas aplicables.
+
+Cuando las autoridades competentes determinen que los depósitos o sitios de disposición final de terreros, presas de jales o escorias presenten riesgos para la seguridad o salud de la población, zonas productivas o de los ecosistemas, las personas concesionarias tendrán un plazo de trescientos sesenta y cinco días naturales contados a partir de la notificación correspondiente por parte de la autoridad competente para realizar la remoción o remediación necesaria.
+
+**Décimo Segundo.** En los ciento ochenta días siguientes a la entrada en vigor del presente Decreto, el Servicio Geológico Mexicano deberá retirar su participación de fondos de inversión de riesgo compartido en los que tenga activos, en tanto no le genere pérdidas. Para tales efectos, podrá mantener su posición hasta que éstos se encuentren en los valores en los que se adquirieron.
+
+**Décimo Tercero.** Las personas titulares de concesiones de aguas nacionales que realicen actividades de exploración, explotación, beneficio y aprovechamiento minero, dentro de los noventa días naturales posteriores a la entrada en vigor del presente Decreto, deberán solicitar a “la Autoridad del Agua” el cambio de uso industrial al uso industrial en la minería, a efecto de regularizar su situación jurídica, de conformidad con las disposiciones normativas aplicables.
+
+Ciudad de México, a 28 de abril de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María del Carmen Pinete Vargas, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 8 de mayo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
