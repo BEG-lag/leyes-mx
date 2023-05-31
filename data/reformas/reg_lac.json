@@ -1,0 +1,63 @@
+{
+  "slug": "reg_lac",
+  "title": "Reglamento de la Ley de Aviación Civil",
+  "abbreviation": "RLAC",
+  "published_dof": "1998-12-07",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "1998-12-07",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAC_orig_07dic98.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman diversos reglamentos del sector de comunicaciones y transportes.",
+      "dof_date": "2000-08-08",
+      "pdf_url": null,
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforma el Reglamento de la Ley de Aviación Civil",
+      "dof_date": "2000-10-05",
+      "pdf_url": null,
+      "doc_url": null
+    },
+    {
+      "number": 3,
+      "title": "REGLAMENTO para la expedición de permisos, licencias y certificados de capacidad del personal técnico aeronáutico.",
+      "dof_date": "2004-06-24",
+      "pdf_url": null,
+      "doc_url": null
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento de la Ley de Aviación Civil.",
+      "dof_date": "2014-03-14",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAC_ref04_14mar14.doc"
+    },
+    {
+      "number": 5,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento de la Ley de Aviación Civil.",
+      "dof_date": "2020-06-29",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAC_ref05_29jun20.doc"
+    },
+    {
+      "number": 6,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley de Aviación Civil.",
+      "dof_date": "2022-01-21",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAC_ref06_21ene22.doc"
+    },
+    {
+      "number": 7,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley de Aviación Civil.",
+      "dof_date": "2023-05-31",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAC_ref07_31may23.doc"
+    }
+  ]
+}
