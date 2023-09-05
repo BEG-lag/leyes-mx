@@ -3,12 +3,12 @@ title: Código de Justicia Militar
 abbreviation: CJM
 slug: cjm
 published_dof: 1933-08-31
-last_reform_dof: 2018-06-21
+last_reform_dof: 2023-09-05
 articles: 949
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/4_210618.doc
-archived: https://web.archive.org/web/20181105064702/http://www.diputados.gob.mx:80/LeyesBiblio/doc/4_210618.doc
-source_sha256: aa0770ae6726a84f77ee0129622da9d185cbf31085a90d923c965b37abf3a540
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/CJM.doc
+archived: https://web.archive.org/web/20240405093616/https://www.diputados.gob.mx/LeyesBiblio/doc/CJM.doc
+source_sha256: 13f7f5243cdfdde27b1c5cf4d6ef888070f4349d28c4379acc488d7aca798010
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cjm.htm
 history_since: 2005-06-29
 ---
@@ -20,6 +20,8 @@ Nuevo Código publicado en el Diario Oficial de la Federación el 31 de agosto d
 TEXTO VIGENTE
 
 Última reforma publicada DOF 21-06-2018
+
+Declaratoria de invalidez de artículos por Sentencia de la SCJN DOF 05-09-2023 y notificados los puntos resolutivos previamente al Congreso de la Unión para efectos legales el 19-04-2023
 
 Al margen un sello que dice: Poder Ejecutivo Federal.- Estados Unidos Mexicanos.- México.- Secretaría de Gobernación.
 
@@ -1315,7 +1317,9 @@ V. Autorizar al Ministerio Público la aplicación de los criterios de oportunid
 
 VI. Solicitar a la Autoridad Judicial Federal, la autorización para practicar intervención a comunicaciones privadas exclusivamente respecto a los hechos que se investigan en el ámbito de su competencia a personal militar y en términos del Código Militar de Procedimientos Penales;
 
-VII. Solicitar previa autorización judicial a los concesionarios o permisionarios o comercializadoras del servicio de telecomunicaciones o comunicación vía satélite, la localización geográfica en tiempo real de los equipos de comunicación móvil asociados a una línea que se encuentren relacionados exclusivamente con los hechos que se investigan a personal militar en el ámbito de su competencia y en términos del Código Militar de Procedimientos Penales;
+VII. [Solicitar previa autorización judicial a los concesionarios o permisionarios o comercializadoras del servicio de telecomunicaciones o comunicación vía satélite, la localización geográfica en tiempo real de los equipos de comunicación móvil asociados a una línea que se encuentren relacionados exclusivamente con los hechos que se investigan a personal militar en el ámbito de su competencia y en términos del Código Militar de Procedimientos Penales;]
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
 
 VIII. Pronunciarse cuando el Juez Militar de Control haga de su conocimiento el incumplimiento del Ministerio Público de los deberes previstos en el Código Militar de Procedimientos Penales;
 
@@ -1383,7 +1387,9 @@ XI. Solicitar al Fiscal General o al Fiscal General Adjunto, requieran la autori
 
 XII. Gestionar en coordinación con la Policía Ministerial Militar la autorización del Fiscal General o Fiscal General Adjunto, para realizar dentro de la investigación la entrega vigilada y las operaciones encubiertas;
 
-XIII. Solicitar al Fiscal General o Fiscal General Adjunto, que requiera a los concesionarios o permisionarios o comercializadoras del servicio de telecomunicaciones o comunicación vía satélite, la localización geográfica en tiempo real de los equipos de comunicación móvil asociados a una línea que se encuentren relacionados con los hechos que se investigan, probablemente cometidos por personal militar, exclusivamente en el ámbito de competencia de la justicia militar;
+XIII. [Solicitar al Fiscal General o Fiscal General Adjunto, que requiera a los concesionarios o permisionarios o comercializadoras del servicio de telecomunicaciones o comunicación vía satélite, la localización geográfica en tiempo real de los equipos de comunicación móvil asociados a una línea que se encuentren relacionados con los hechos que se investigan, probablemente cometidos por personal militar, exclusivamente en el ámbito de competencia de la justicia militar;]
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
 
 XIV. Solicitar al Órgano jurisdiccional militar la autorización de actos de investigación y demás actuaciones que sean necesarias dentro de la misma;
 
@@ -7996,3 +8002,123 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Sofía Del Sagrario De León Maza, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 46/2016, promovida por la Comisión Nacional de los Derechos Humanos.
+
+Notificados al Congreso de la Unión para efectos legales el 19 de abril de 2023
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/HMS/146/2023
+
+SEÑOR LICENCIADO EDUARDO ARANDA MARTÍNEZ
+
+SECRETARIO DE LA SECCIÓN DE TRÁMITE DE
+
+CONTROVERSIAS CONSTITUCIONALES Y DE
+
+ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACION
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el diecisiete de abril de dos mil veintitrés, resolvió la acción de inconstitucionalidad 46/2016, promovida por la Comisión Nacional de los Derechos Humanos, en los términos siguientes:
+
+“PRIMERO. Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se desestima en la presente acción de inconstitucionalidad respecto de los artículos 10, párrafo primero, 215, 267 y 363 del Código Militar de Procedimientos Penales, expedido mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis.
+
+**TERCERO.** Se reconoce la validez de los artículos 2, 73, 87, 101, fracciones I, inciso b) y II, inciso b), 103, 105, 123, 128, fracción VIII, en su porción normativa “y a los particulares”, 129, párrafo segundo, fracciones VI, VII, XI, en su porción normativa “a las personas físicas o morales”, y XII, 136, fracciones VI y VII, 145, fracción II, inciso b), 146, 151, párrafo primero, 153, fracción XI, 171, párrafo tercero, 212, en su porción normativa “persona o”, 247, fracción III, 248, 262, 264, 283, 286, 352, 357, 364 y 367 del Código Militar de Procedimientos Penales, expedido mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis; así como de los artículos 38, 49 Bis, fracción XII, en su porción normativa “y solicitar a las personas físicas o colectivas”, y 83, fracciones XIV, XIX, XXIII, XLIII, XLV y XLIX del Código de Justicia Militar, reformados y adicionados mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis.
+
+**CUARTO.** Se declara la invalidez de los artículos 162, párrafo tercero, en su porción normativa “o en los siguientes casos:”, así como de sus fracciones I a IV, 238, 245, en su porción normativa “decretará o”, 247, fracción V, 263, 278, 282, 291, 295, 296, 299 y 361 del Código Militar de Procedimientos Penales, expedido mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis; así como de los artículos 81 Bis, fracción VII, y 83 fracción XIII, del Código de Justicia Militar, reformado y adicionado mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis, la cual surtirá sus efectos retroactivos al diecisiete de mayo de dos mil dieciséis, a partir de la notificación de estos puntos resolutivos al Congreso de la Unión.
+
+**QUINTO.** Se declara la invalidez de los artículos 10, párrafo segundo y 43, párrafos del primero al cuarto y sexto, del Código Militar de Procedimientos Penales, expedido mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis, la cual surtirá efectos a los doce meses siguientes a la notificación de estos puntos resolutivos al Congreso de la Unión, en la inteligencia de que, dentro del referido plazo, previo desarrollo de las respectivas consultas indígena y afromexicana, así como a las personas con discapacidad, ese Congreso deberá legislar en la materia.
+
+**SEXTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Cabe señalar que el Tribunal Pleno determinó que la declaratoria de invalidez surtirá sus efectos retroactivos al diecisiete de mayo de dos mil dieciséis, a partir de la notificación de estos puntos resolutivos al Congreso de la Unión y, la de los artículos 10, párrafo segundo y 43, párrafos del primero al cuarto y sexto, del Código Militar de Procedimientos Penales, a los doce meses siguientes a la citada notificación, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación, inclusive al Titular del Poder Ejecutivo Federal.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso de la Unión.
+
+Atentamente
+
+Ciudad de México; 17 de abril de 2023
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el miércoles 19 de abril de 2023 a las 11:50 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 46/2016, así como los Votos Particulares de la señora Ministra Presidenta Norma Lucía Piña Hernández y del señor Ministro Luis María Aguilar Morales, Particular, Concurrente y Aclaratorio del señor Ministro Juan Luis González Alcántara Carrancá, Concurrentes de la señora Ministra Yasmín Esquivel Mossa y del señor Ministro Alfredo Gutiérrez Ortiz Mena, Concurrente, Particular y Aclaratorio del señor Ministro Arturo Zaldívar Lelo de Larrea y Aclaratorio y Particular de la señora Ministra Loretta Ortiz Ahlf.
+
+*Publicada en el Diario Oficial de la Federación el 5 de septiembre de 2023*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 46/2016
+
+PROMOVENTE: comisión nacional
+
+de los derechos humanos
+
+PONENTE: MINISTRO LUIS MARÍA AGUILAR MORALES
+
+SECRETARIO: oliver chaim camacho
+
+Ciudad de México. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente al diecisiete de abril de dos mil veintitrés.
+
+VISTOS; para resolver los autos de la acción de inconstitucionalidad promovida por la Comisión Nacional de los Derechos Humanos; y,
+
+RESULTANDO:
+
+……..
+
+449\. DÉCIMO CUARTO. EFECTOS. Se precisa que los efectos de la invalidez decretada respecto de las normas especificadas en este fallo surtirán a partir de que se notifiquen los puntos resolutivos del presente fallo al Congreso de la Unión, sin perjuicio de que se apliquen los principios en materia penal, de conformidad con los artículos 105 constitucional y 45 de la Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos.
+
+450\. Ahora bien, en relación con los efectos específicos de invalidez, se precisa que atendiendo a la facultad de esta Suprema Corte de Justicia de la Nación para determinar los efectos de las sentencias estimatorias que emite, conforme a lo dispuesto en los citados artículos 41 y 73 de la Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos, y que conforme a jurisprudencia P./J. 84/2007, cuyo rubro es: “ACCIÓN DE INCONSTITUCIONALIDAD. LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN CUENTA CON AMPLIAS FACULTADES PARA DETERMINAR LOS EFECTOS DE LAS SENTENCIAS ESTIMATORIAS.”
+
+451\. En esa jurisprudencia se sostiene que los efectos que este Tribunal Constitucional imprima a sus sentencias estimatorias en la vía de acción de inconstitucionalidad deben, de manera prioritaria, salvaguardar de manera eficaz la norma constitucional violada, aunque al mismo tiempo se debe evitar generar una situación de mayor incertidumbre jurídica que la ocasionada por las normas impugnadas, así como afectar injustificadamente el ámbito decisorio establecido constitucionalmente a favor de otros poderes públicos (federales, estatales y/o municipales).
+
+452\. Lo anterior determina que este Tribunal Pleno cuenta con un amplio margen de apreciación para salvaguardar eficazmente la norma constitucional o convencional violada. Por ello, este Tribunal Pleno ha tomado decisiones en que el efecto consistió únicamente en la expulsión de las porciones normativas que presentaban vicios de inconstitucionalidad; en otros casos, el efecto ha consistido en la expulsión de todo un conjunto armónico de normas dentro del ordenamiento legal impugnado; e, inclusive, se han expulsado del orden jurídico nacional leyes u ordenamientos completos por existir violaciones muy graves a las normas que rigen el procedimiento para su creación. Asimismo, en ocasiones, el efecto de la sentencia se ha postergado por un lapso razonable y, en otros casos, el efecto ha consistido en la reviviscencia de las normas vigentes con anterioridad a las que han sido expulsadas del ordenamiento jurídico, para garantizar un mínimo indispensable de certeza jurídica.
+
+453\. En esos términos, por tratarse de normas en materia penal, la invalidez decretada surtirá efectos retroactivos al diecisiete de mayo de dos mil dieciséis; fecha en que entró en vigor el Decreto impugnado.
+
+454\. Corresponderá a los operadores jurídicos competentes decidir y resolver, en cada caso concreto sujeto a su conocimiento, de acuerdo con los principios generales y disposiciones legales aplicables en esta materia.
+
+455\. Por su parte, por cuanto hace específicamente a la declaración de invalidez de los artículos 10, párrafo segundo, y 43, párrafos primero al cuarto y sexto, del Código Militar de Procedimientos Penales, por las razones precisadas en el Considerando Quinto, cabe puntualizar que en diversos precedentes, esta Suprema Corte de Justicia de la Nación ha establecido un plazo de seis meses para que se dé cumplimiento a las declaraciones de invalidez derivadas de la falta de consulta de los pueblos y comunidades indígenas, o de doce meses, tal como se determinó en las acciones de inconstitucionalidad 84/2016, 81/2018 y 201/2020, e incluso, de ciento ochenta días naturales para el surtimiento de efectos de la declaración de invalidez de actos legislativos respecto de los cuales se omitió la consulta previa a las personas con discapacidad, en tanto que, al resolver la acción de inconstitucionalidad 212/2020, el Pleno otorgó un plazo de dieciocho meses, ante las serias dificultades y riesgos que implicaría celebrar las consultas respectivas durante la pandemia por el virus SARS-COV2, de lo que se deduce que el plazo depende de las circunstancias específicas de cada caso.
+
+456\. De esta manera, con fundamento en lo previsto en el artículo 45, párrafo primero, de la Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos, la declaración de invalidez debe postergarse por doce meses con el objeto de que la regulación respectiva continúe vigente en tanto el Congreso de la Unión cumple con los efectos vinculatorios precisados en el apartado respectivo, lo que permitirá, incluso, la eficacia de los derechos humanos a la consulta de las personas con discapacidad y a las personas indígenas y afromexicanas. Asimismo, se precisa que la declaración de invalidez de los referidos preceptos no se limita a su expulsión del orden jurídico, sino que conlleva la obligación constitucional de que el órgano legislativo desarrolle la consulta correspondiente, cumpliendo con los parámetros establecidos en esta determinación y, dentro del plazo de postergación de los efectos de invalidez antes precisado, con base en los resultados de dicha consulta, emita la regulación que corresponda.
+
+457\. Por lo expuesto, se vincula al Congreso de la Unión para que, dentro de los doce meses siguientes a la notificación que se le haga de los puntos resolutivos de esta resolución lleve a cabo, conforme a los parámetros fijados en esta decisión, la consulta a las personas con discapacidad y personas indígenas y afromexicanas, dentro del mismo plazo, emita la regulación correspondiente. Lo anterior, en el entendido de que la consulta no debe limitarse a los preceptos declarados inconstitucionales, sino que deberá tener un carácter abierto, a efecto de otorgar la posibilidad de que se facilite el diálogo democrático y busque la participación del grupo involucrado, en relación con cualquier aspecto regulado en el Código Militar de Procedimientos Penales.
+
+458\. El plazo establecido, además, permite que no se prive a los grupos vulnerables involucrados, de los posibles efectos benéficos de las normas, y al mismo tiempo permitir al Congreso de la Unión atender a lo resuelto en la presente ejecutoria; sin perjuicio de que, en un tiempo menor, se pudiera legislar en relación con los preceptos declarados inconstitucionales, bajo el presupuesto ineludible de que efectivamente se realice la consulta en los términos fijados por esta Suprema Corte de Justicia de la Nación.
+
+459\. Por lo expuesto y fundado, se RESUELVE:
+
+**PRIMERO.** Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se desestima en la presente acción de inconstitucionalidad respecto de los artículos 10, párrafo primero, 215, 267 y 363 del Código Militar de Procedimientos Penales, expedido mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis.
+
+**TERCERO.** Se reconoce la validez de los artículos 2, 73, 87, 101, fracciones I, inciso b) y II, inciso b), 103, 105, 123, 128, fracción VIII, en su porción normativa “y a particulares”, 129, párrafo segundo, fracciones VI, VII, XI, en su porción normativa “a las personas físicas o morales”, y XII, 136, fracciones VI y VII, 145, fracción II, inciso b), 146, 151, párrafo primero, 153, fracción XI, 171, párrafo tercero, 212, en su porción normativa “persona o”, 247, fracción III, 248, 262, 264, 283, 286, 352, 357, 364 y 367 del Código Militar de Procedimientos Penales, expedido mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis; así como de los artículos 38, 49 Bis, fracción XII, en su porción normativa “y solicitar a las personas físicas o colectivas”, y 83, fracciones XIV, XIX, XXIII, XLIII, XLV y XLIX del Código de Justicia Militar, reformados y adicionados mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis.
+
+**CUARTO.** Se declara la invalidez de los artículos 162, párrafo tercero, en su porción normativa “o en los siguientes casos:”, así como de sus fracciones I a IV, 238, 245, en su porción normativa “decretará o”, 247, fracción V, 263, 278, 282, 291, 295, 296, 299 y 361 del Código Militar de Procedimientos Penales, expedido mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis; así como de los artículos 81 Bis, fracción VII, y 83, fracción XIII, del Código de Justicia Militar, reformado y adicionado mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis, la cual surtirá sus efectos retroactivos al diecisiete de mayo de dos mil dieciséis, a partir de la notificación de estos puntos resolutivos al Congreso de la Unión.
+
+**QUINTO.** Se declara la invalidez de los artículos 10, párrafo segundo y 43, párrafos del primero al cuarto y sexto, del Código Militar de Procedimientos Penales, expedido mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis, la cual surtirá efectos a los doce meses siguientes a la notificación de estos puntos resolutivos al Congreso de la Unión, en la inteligencia de que dentro del referido plazo, previo desarrollo de las respectivas consultas indígena y afromexicana, así como a las personas con discapacidad, ese Congreso deberá legislar en la materia.
+
+**SEXTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese; con testimonio de la presente resolución, devuélvanse los autos a su lugar de origen y, en su oportunidad, archívese el presente toca como asunto concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+……..
+
+La señora Ministra Presidenta Norma Lucía Piña Hernández declaró que el asunto se resolvió en los términos precisados.
+
+Firman la señora Ministra Presidenta y el señor Ministro Ponente con el Secretario General de Acuerdos, quien da fe.
+
+Presidenta, Ministra Norma Lucía Piña Hernández.- Firmado electrónicamente.- Ponente, Ministro Luis María Aguilar Morales.- Firmado electrónicamente.- Secretario General de Acuerdos, Lic. Rafael Coello Cetina.- Firmado electrónicamente.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de ciento cuatro fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 46/2016, promovida por la Comisión Nacional de los Derechos Humanos, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del diecisiete de abril de dos mil veintitrés. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a siete de agosto de dos mil veintitrés.- Rúbrica.
