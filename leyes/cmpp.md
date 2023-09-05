@@ -3,12 +3,12 @@ title: Código Militar de Procedimientos Penales
 abbreviation: CMPP
 slug: cmpp
 published_dof: 2016-05-16
-last_reform_dof: 2018-06-21
+last_reform_dof: 2023-09-05
 articles: 452
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP_210618.doc
-archived: https://web.archive.org/web/20191113022430/http://www.diputados.gob.mx:80/LeyesBiblio/doc/CMPP_210618.doc
-source_sha256: 5e4e61668d38f83ef269376a791bdb4cd7cf9275cdb454ee2c2a3472563ae3ec
-retrieved: 2019-11-13
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP.doc
+archived: https://web.archive.org/web/20240405093804/https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP.doc
+source_sha256: dae92b49fc5522a175d0d2e74eb4ca9a1fd197e716fff3f392b84943cad69045
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cmpp.htm
 history_since: 2016-05-16
 ---
@@ -20,6 +20,10 @@ Nuevo Código publicado en el Diario Oficial de la Federación el 16 de mayo de 
 TEXTO VIGENTE
 
 Última reforma publicada DOF 21-06-2018
+
+Declaratoria de invalidez de artículos por Sentencia de la SCJN DOF 05-09-2023 y notificados los puntos resolutivos previamente al Congreso de la Unión para efectos legales el 19-04-2023
+
+> Nota de vigencia de los efectos de la declaratoria de invalidez: La declaratoria de invalidez de los artículos 10, párrafo segundo y 43, párrafos del primero al cuarto y sexto de este Código, contenidos en el Decreto publicado en el DOF 16-05-2016, notificada dicha declaratoria al Congreso de la Unión el 19 de abril de 2023 y publicada en el DOF 05-09-2023, surtirá sus efectos el 19 de abril de 2024.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -33,9 +37,7 @@ DECRETO
 
 SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO DE JUSTICIA MILITAR Y SE EXPIDE EL CÓDIGO MILITAR DE PROCEDIMIENTOS PENALES.
 
-ARTÍCULO PRIMERO. ………
-
-ARTÍCULO SEGUNDO. ………
+ARTÍCULOS PRIMERO Y SEGUNDO. ………
 
 ARTÍCULO TERCERO. Se expide el Código Militar de Procedimientos Penales.
 
@@ -163,7 +165,9 @@ Principio de igualdad ante la ley
 
 Quienes intervengan en el procedimiento penal recibirán el mismo trato y tendrán las mismas oportunidades para sostener la acusación o la defensa. No se admitirá discriminación motivada por origen étnico o nacional, género, edad, personas con discapacidad, condición social, condición de salud, religión, opinión, preferencia sexual, estado civil o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y las libertades de las personas.
 
-Para efecto de lo anterior, las autoridades velarán porque a quien intervenga en el procedimiento penal se le garantice la igualdad sobre la base de la equidad en el ejercicio de sus derechos. En el caso de las personas con capacidades limitadas, deberán preverse ajustes razonables al procedimiento cuando se requiera.
+[Para efecto de lo anterior, las autoridades velarán porque a quien intervenga en el procedimiento penal se le garantice la igualdad sobre la base de la equidad en el ejercicio de sus derechos. En el caso de las personas con capacidades limitadas, deberán preverse ajustes razonables al procedimiento cuando se requiera.]
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
 
 ###### Artículo 11.
 
@@ -493,17 +497,27 @@ El Órgano jurisdiccional propiciará que las partes se abstengan de leer docume
 
 Idioma
 
-Los actos procesales deberán realizarse en idioma español.
+[Los actos procesales deberán realizarse en idioma español.]
 
-Cuando las personas no hablen o no entiendan el idioma español, deberá proveerse traductor o intérprete, y se les permitirá hacer uso de su propia lengua o idioma, al igual que las personas que tengan algún impedimento para darse a entender. El imputado podrá nombrar traductor o intérprete de su confianza, por su cuenta.
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
 
-Si se trata de una persona con algún tipo de capacidad limitada, tiene derecho a que se le facilite un intérprete o aquellos medios tecnológicos que le permitan obtener de forma comprensible la información solicitada o, a falta de éstos, a alguien que sepa comunicarse con ella. En los actos de comunicación, los Órganos jurisdiccionales militares deberán tener certeza de que la persona con capacidad limitada ha sido informada de las decisiones judiciales que deba conocer y de que comprende su alcance. Para ello deberá utilizarse el medio que, según el caso, garantice que tal comprensión exista.
+[Cuando las personas no hablen o no entiendan el idioma español, deberá proveerse traductor o intérprete, y se les permitirá hacer uso de su propia lengua o idioma, al igual que las personas que tengan algún impedimento para darse a entender. El imputado podrá nombrar traductor o intérprete de su confianza, por su cuenta.]
 
-Cuando a solicitud fundada de la persona con discapacidad, o a juicio de la autoridad competente, sea necesario adoptar otras medidas para salvaguardar su derecho a ser debidamente asistida, la persona con discapacidad podrá recibir asistencia en materia de estenografía proyectada, en los términos de la ley de la materia, por un intérprete de lengua de señas o a través de cualquier otro medio que permita un entendimiento cabal de todas y cada una de las actuaciones.
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
+
+[Si se trata de una persona con algún tipo de capacidad limitada, tiene derecho a que se le facilite un intérprete o aquellos medios tecnológicos que le permitan obtener de forma comprensible la información solicitada o, a falta de éstos, a alguien que sepa comunicarse con ella. En los actos de comunicación, los Órganos jurisdiccionales militares deberán tener certeza de que la persona con capacidad limitada ha sido informada de las decisiones judiciales que deba conocer y de que comprende su alcance. Para ello deberá utilizarse el medio que, según el caso, garantice que tal comprensión exista.]
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
+
+[Cuando a solicitud fundada de la persona con discapacidad, o a juicio de la autoridad competente, sea necesario adoptar otras medidas para salvaguardar su derecho a ser debidamente asistida, la persona con discapacidad podrá recibir asistencia en materia de estenografía proyectada, en los términos de la ley de la materia, por un intérprete de lengua de señas o a través de cualquier otro medio que permita un entendimiento cabal de todas y cada una de las actuaciones.]
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
 
 Los medios de prueba cuyo contenido se encuentra en un idioma distinto al español deberán ser traducidos y, a fin de dar certeza jurídica sobre las manifestaciones del declarante, se dejará registro de su declaración en el idioma de origen.
 
-En el caso de los miembros de pueblos o comunidades indígenas, se les nombrará intérprete que tenga conocimiento de su lengua y cultura, aun cuando hablen el español, si así lo solicitan.
+[En el caso de los miembros de pueblos o comunidades indígenas, se les nombrará intérprete que tenga conocimiento de su lengua y cultura, aun cuando hablen el español, si así lo solicitan.]
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
 
 El Órgano jurisdiccional militar garantizará el acceso a traductores e intérpretes que coadyuvarán en el proceso según se requiera.
 
@@ -2015,15 +2029,25 @@ Aplicación de la prisión preventiva
 
 Sólo por delito que merezca pena privativa de libertad habrá lugar a prisión preventiva. La prisión preventiva será ordenada conforme a los términos y las condiciones de este Código.
 
-La prisión preventiva no podrá exceder de dos años, salvo que su prolongación se deba al ejercicio del derecho de defensa del imputado o en los siguientes casos:
+La prisión preventiva no podrá exceder de dos años, salvo que su prolongación se deba al ejercicio del derecho de defensa del imputado [o en los siguientes casos:]
 
-I. Cuando el imputado o su defensor gestionen incidencias evidentemente dilatorias, con el fin de prolongar el proceso para que transcurra el tiempo para dictar sentencia;
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023 (En la porción normativa “o en los siguientes casos:”)*
 
-II. Cuando el imputado o su defensor manifieste o el juzgador advierta la existencia de tortura y esta deba resolverse primeramente;
+I. [Cuando el imputado o su defensor gestionen incidencias evidentemente dilatorias, con el fin de prolongar el proceso para que transcurra el tiempo para dictar sentencia;]
 
-III. Durante el tiempo en que el proceso penal esté suspendido a causa de un mandato judicial, o
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
 
-IV. Cuando el proceso se encuentre suspendido o se aplace por impedimento o por inasistencia del imputado o su defensor.
+II. [Cuando el imputado o su defensor manifieste o el juzgador advierta la existencia de tortura y esta deba resolverse primeramente;]
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
+
+III. [Durante el tiempo en que el proceso penal esté suspendido a causa de un mandato judicial, o]
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
+
+IV. [Cuando el proceso se encuentre suspendido o se aplace por impedimento o por inasistencia del imputado o su defensor.]
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
 
 ###### Artículo 163.
 
@@ -2869,9 +2893,11 @@ Cuando se aseguren armas de fuego o explosivos se hará del conocimiento de la S
 
 ###### Artículo 238.
 
-Aseguramiento de bienes o derechos relacionados con operaciones financieras
+[Aseguramiento de bienes o derechos relacionados con operaciones financieras
 
-El Ministerio Público o a solicitud de la Policía ministerial militar podrá ordenar la suspensión, o el aseguramiento de cuentas, títulos de crédito y en general cualquier bien o derecho relativos a operaciones que las instituciones financieras establecidas en el país celebren con sus clientes y dará aviso inmediato a la autoridad encargada de la administración de los bienes asegurados y a las autoridades competentes, quienes tomarán las medidas necesarias para evitar que los titulares respectivos realicen cualquier acto contrario al aseguramiento.
+El Ministerio Público o a solicitud de la Policía ministerial militar podrá ordenar la suspensión, o el aseguramiento de cuentas, títulos de crédito y en general cualquier bien o derecho relativos a operaciones que las instituciones financieras establecidas en el país celebren con sus clientes y dará aviso inmediato a la autoridad encargada de la administración de los bienes asegurados y a las autoridades competentes, quienes tomarán las medidas necesarias para evitar que los titulares respectivos realicen cualquier acto contrario al aseguramiento.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
 
 ###### Artículo 239.
 
@@ -2931,7 +2957,9 @@ Cuando se determine por la autoridad competente la devolución de los bienes que
 
 Aseguramiento por valor equivalente
 
-En caso de que el producto, los instrumentos u objetos del hecho delictivo hayan desaparecido o no se localicen por causa atribuible al imputado, el Ministerio Público decretará o solicitará al Órgano jurisdiccional militar correspondiente el embargo precautorio, el aseguramiento y, en su caso, el decomiso de bienes propiedad del o de los imputados, así como de aquellos respecto de los cuales se conduzcan como dueños, cuyo valor equivalga a dicho producto, sin menoscabo de las disposiciones aplicables en materia de extinción de dominio.
+En caso de que el producto, los instrumentos u objetos del hecho delictivo hayan desaparecido o no se localicen por causa atribuible al imputado, el Ministerio Público [decretará o] solicitará al Órgano jurisdiccional militar correspondiente el embargo precautorio, el aseguramiento y, en su caso, el decomiso de bienes propiedad del o de los imputados, así como de aquellos respecto de los cuales se conduzcan como dueños, cuyo valor equivalga a dicho producto, sin menoscabo de las disposiciones aplicables en materia de extinción de dominio.
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023 (En la porción normativa “decretará o”)*
 
 ###### Artículo 246.
 
@@ -2955,7 +2983,9 @@ III. La inspección de personas;
 
 IV. La revisión corporal;
 
-V. La inspección de vehículos;
+V. [La inspección de vehículos;]
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
 
 VI. El levantamiento e identificación de cadáver;
 
@@ -3133,13 +3163,15 @@ Todo acto de molestia deberá llevarse a cabo con respeto a la dignidad de la pe
 
 ###### Artículo 263.
 
-Inspección
+[Inspección
 
 La inspección es un acto de investigación sobre el estado que guardan lugares, objetos, instrumentos o productos del delito.
 
 Será materia de la inspección todo aquello que pueda ser directamente apreciado por los sentidos. Si se considera necesario, la Policía se hará asistir de peritos.
 
-Al practicarse una inspección podrá entrevistarse a quienes se encuentren presentes en el lugar de la inspección que puedan proporcionar algún dato útil para el esclarecimiento de los hechos. Toda inspección deberá constar en un registro.
+Al practicarse una inspección podrá entrevistarse a quienes se encuentren presentes en el lugar de la inspección que puedan proporcionar algún dato útil para el esclarecimiento de los hechos. Toda inspección deberá constar en un registro.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
 
 ###### Artículo 264.
 
@@ -3269,11 +3301,13 @@ Cuando se deban reconocer voces, sonidos y cuanto pueda ser objeto de percepció
 
 ###### Artículo 278.
 
-Solicitud de orden de cateo
+[Solicitud de orden de cateo
 
 Cuando en la investigación el Ministerio Público estime necesaria la práctica de un cateo, en razón de que el lugar a inspeccionar es un domicilio o una propiedad privada, solicitará por cualquier medio la autorización judicial para practicar el acto de investigación correspondiente. En la solicitud, que contará con un registro, se expresará el lugar que ha de inspeccionarse, la persona o personas que han de aprehenderse y los objetos que se buscan, señalando los motivos e indicios que sustentan la necesidad de la orden, así como los servidores públicos que podrán practicar o intervenir en dicho acto de investigación.
 
-Si el lugar a inspeccionar es de acceso público y forma parte del domicilio particular, este último no será sujeto de cateo, a menos que así se haya ordenado.
+Si el lugar a inspeccionar es de acceso público y forma parte del domicilio particular, este último no será sujeto de cateo, a menos que así se haya ordenado.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
 
 ###### Artículo 279.
 
@@ -3309,9 +3343,11 @@ Aún antes de que el Juez de control competente dicte la orden de cateo, el Mini
 
 ###### Artículo 282.
 
-Cateo en residencia u oficinas públicas
+[Cateo en residencia u oficinas públicas
 
-Para la práctica de un cateo en la residencia u oficina de cualquiera de los Poderes Ejecutivo, Legislativo o Judicial de los tres órdenes de gobierno o en su caso organismos constitucionales autónomos, la Policía o el Ministerio Público recabarán la autorización correspondiente en los términos previstos en este Código; salvo lo previsto en el artículo 280 de este Código.
+Para la práctica de un cateo en la residencia u oficina de cualquiera de los Poderes Ejecutivo, Legislativo o Judicial de los tres órdenes de gobierno o en su caso organismos constitucionales autónomos, la Policía o el Ministerio Público recabarán la autorización correspondiente en los términos previstos en este Código; salvo lo previsto en el artículo 280 de este Código.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
 
 ###### Artículo 283.
 
@@ -3401,9 +3437,11 @@ El Juez de control podrá en cualquier momento verificar que las intervenciones 
 
 ###### Artículo 291.
 
-Conocimiento de delito diverso
+[Conocimiento de delito diverso
 
-Si en la práctica de una intervención de comunicaciones privadas se tuviera conocimiento de la comisión de un delito diverso de aquellos que motivan la medida, se hará constar esta circunstancia en el registro para dar inicio a una nueva investigación.
+Si en la práctica de una intervención de comunicaciones privadas se tuviera conocimiento de la comisión de un delito diverso de aquellos que motivan la medida, se hará constar esta circunstancia en el registro para dar inicio a una nueva investigación.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
 
 ###### Artículo 292.
 
@@ -3425,21 +3463,25 @@ El registro a que se refiere el artículo anterior contendrá las fechas de inic
 
 ###### Artículo 295.
 
-Conclusión de la intervención
+[Conclusión de la intervención
 
 Al concluir la intervención, la Policía ministerial militar o el perito, de manera inmediata, informará al Ministerio Público sobre su desarrollo, así como de sus resultados y levantará el acta respectiva. A su vez, con la misma prontitud el Ministerio Público que haya solicitado la intervención o su prórroga lo informará al Juez de control.
 
-Las intervenciones realizadas sin las autorizaciones antes citadas o fuera de los términos en ellas ordenados, carecerán de valor probatorio, sin perjuicio de la responsabilidad administrativa o penal a que haya lugar.
+Las intervenciones realizadas sin las autorizaciones antes citadas o fuera de los términos en ellas ordenados, carecerán de valor probatorio, sin perjuicio de la responsabilidad administrativa o penal a que haya lugar.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
 
 ###### Artículo 296.
 
-Destrucción de los registros
+[Destrucción de los registros
 
 El Órgano jurisdiccional militar ordenará la destrucción de aquellos registros de intervención de comunicaciones privadas que no se relacionen con los delitos investigados o con otros delitos que hayan ameritado la apertura de una investigación diversa, salvo que la defensa solicite que sean preservados por considerarlos útiles para su labor.
 
 Asimismo, ordenará la destrucción de los registros de intervenciones no autorizadas o cuando éstos rebasen los términos de la autorización judicial respectiva.
 
-Los registros serán destruidos cuando se decrete el archivo definitivo, el sobreseimiento o la absolución del imputado. Cuando el Ministerio Público decida archivar temporalmente la investigación, los registros podrán ser conservados hasta que el delito prescriba.
+Los registros serán destruidos cuando se decrete el archivo definitivo, el sobreseimiento o la absolución del imputado. Cuando el Ministerio Público decida archivar temporalmente la investigación, los registros podrán ser conservados hasta que el delito prescriba.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
 
 ###### Artículo 297.
 
@@ -3457,7 +3499,7 @@ Quienes participen en alguna intervención de comunicaciones privadas deberán o
 
 ###### Artículo 299.
 
-Localización geográfica en tiempo real, respecto de hechos que se investigan, probablemente cometidos por personal militar, en el ámbito de competencia de la justicia castrense
+[Localización geográfica en tiempo real, respecto de hechos que se investigan, probablemente cometidos por personal militar, en el ámbito de competencia de la justicia castrense
 
 Cuando el Ministerio Público considere necesaria la localización geográfica en tiempo real o entrega de datos conservados de los equipos de comunicación móvil asociados a una línea que se encuentre relacionada con los hechos que se investigan; el Fiscal General de Justicia Militar, o el servidor público en quien se delegue la facultad, podrá solicitar al Juez de control competente, por cualquier medio, requiera a los concesionarios de telecomunicaciones, los autorizados o proveedores de servicios de aplicaciones y contenidos, para que proporcionen con la oportunidad y suficiencia necesaria a la autoridad investigadora, la información solicitada para el inmediato desahogo de dichos actos de investigación.
 
@@ -3471,7 +3513,9 @@ En caso de que el Juez de control niegue la orden de localización geográfica e
 
 Excepcionalmente, cuando esté en peligro la integridad física o la vida de personal militar o se encuentre en riesgo el objeto del delito, el Fiscal General de Justicia Militar, o el servidor público en quien se delegue la facultad, bajo su más estricta responsabilidad, formulará directamente la solicitud de localización geográfica en tiempo real o la entrega de los datos conservados a los concesionarios de telecomunicaciones, los autorizados o proveedores de servicios de aplicaciones y contenidos, quienes deberán atenderla de inmediato y con la suficiencia necesaria. A partir de que se haya cumplimentado el requerimiento, el Ministerio Público deberá hacerlo del conocimiento del Juez de control competente dentro del plazo de seis horas a efecto de que ratifique, modifique o revoque la subsistencia de la medida.
 
-Asimismo, el Fiscal General de Justicia Militar, o el servidor público en quien se delegue la facultad podrá requerir a los sujetos obligados que establece la Ley Federal de Telecomunicaciones y Radiodifusión, la conservación inmediata de datos contenidos en redes, sistemas o equipos de informática, hasta por un tiempo máximo de noventa días, lo cual deberá realizarse de forma inmediata. La solicitud y entrega de los datos contenidos en redes, sistemas o equipos de informática se llevará a cabo de conformidad por lo previsto en este artículo.
+Asimismo, el Fiscal General de Justicia Militar, o el servidor público en quien se delegue la facultad podrá requerir a los sujetos obligados que establece la Ley Federal de Telecomunicaciones y Radiodifusión, la conservación inmediata de datos contenidos en redes, sistemas o equipos de informática, hasta por un tiempo máximo de noventa días, lo cual deberá realizarse de forma inmediata. La solicitud y entrega de los datos contenidos en redes, sistemas o equipos de informática se llevará a cabo de conformidad por lo previsto en este artículo.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
 
 #### CAPÍTULO III · PRUEBA ANTICIPADA
 
@@ -4179,11 +4223,13 @@ Tratándose de testigos que sean servidores públicos, la dependencia en la que 
 
 ###### Artículo 361.
 
-Comparecencia obligatoria de testigos
+[Comparecencia obligatoria de testigos
 
 Si el testigo debidamente citado no se presentara a la citación o haya temor fundado de que se ausente o se oculte, se le hará comparecer en ese acto por medio de la fuerza pública sin necesidad de agotar ningún otro medio de apremio.
 
-Las autoridades están obligadas a auxiliar oportuna y diligentemente al Tribunal Militar de Juicio Oral para garantizar la comparecencia obligatoria de los testigos. El Órgano jurisdiccional militar podrá emplear contra las autoridades los medios de apremio que establece este Código en caso de incumplimiento o retardo a sus determinaciones.
+Las autoridades están obligadas a auxiliar oportuna y diligentemente al Tribunal Militar de Juicio Oral para garantizar la comparecencia obligatoria de los testigos. El Órgano jurisdiccional militar podrá emplear contra las autoridades los medios de apremio que establece este Código en caso de incumplimiento o retardo a sus determinaciones.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
 
 ###### Artículo 362.
 
@@ -5130,3 +5176,123 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Sofía Del Sagrario De León Maza, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 46/2016, promovida por la Comisión Nacional de los Derechos Humanos.
+
+Notificados al Congreso de la Unión para efectos legales el 19 de abril de 2023
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/HMS/146/2023
+
+SEÑOR LICENCIADO EDUARDO ARANDA MARTÍNEZ
+
+SECRETARIO DE LA SECCIÓN DE TRÁMITE DE
+
+CONTROVERSIAS CONSTITUCIONALES Y DE
+
+ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACION
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el diecisiete de abril de dos mil veintitrés, resolvió la acción de inconstitucionalidad 46/2016, promovida por la Comisión Nacional de los Derechos Humanos, en los términos siguientes:
+
+“PRIMERO. Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se desestima en la presente acción de inconstitucionalidad respecto de los artículos 10, párrafo primero, 215, 267 y 363 del Código Militar de Procedimientos Penales, expedido mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis.
+
+**TERCERO.** Se reconoce la validez de los artículos 2, 73, 87, 101, fracciones I, inciso b) y II, inciso b), 103, 105, 123, 128, fracción VIII, en su porción normativa “y a los particulares”, 129, párrafo segundo, fracciones VI, VII, XI, en su porción normativa “a las personas físicas o morales”, y XII, 136, fracciones VI y VII, 145, fracción II, inciso b), 146, 151, párrafo primero, 153, fracción XI, 171, párrafo tercero, 212, en su porción normativa “persona o”, 247, fracción III, 248, 262, 264, 283, 286, 352, 357, 364 y 367 del Código Militar de Procedimientos Penales, expedido mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis; así como de los artículos 38, 49 Bis, fracción XII, en su porción normativa “y solicitar a las personas físicas o colectivas”, y 83, fracciones XIV, XIX, XXIII, XLIII, XLV y XLIX del Código de Justicia Militar, reformados y adicionados mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis.
+
+**CUARTO.** Se declara la invalidez de los artículos 162, párrafo tercero, en su porción normativa “o en los siguientes casos:”, así como de sus fracciones I a IV, 238, 245, en su porción normativa “decretará o”, 247, fracción V, 263, 278, 282, 291, 295, 296, 299 y 361 del Código Militar de Procedimientos Penales, expedido mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis; así como de los artículos 81 Bis, fracción VII, y 83 fracción XIII, del Código de Justicia Militar, reformado y adicionado mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis, la cual surtirá sus efectos retroactivos al diecisiete de mayo de dos mil dieciséis, a partir de la notificación de estos puntos resolutivos al Congreso de la Unión.
+
+**QUINTO.** Se declara la invalidez de los artículos 10, párrafo segundo y 43, párrafos del primero al cuarto y sexto, del Código Militar de Procedimientos Penales, expedido mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis, la cual surtirá efectos a los doce meses siguientes a la notificación de estos puntos resolutivos al Congreso de la Unión, en la inteligencia de que, dentro del referido plazo, previo desarrollo de las respectivas consultas indígena y afromexicana, así como a las personas con discapacidad, ese Congreso deberá legislar en la materia.
+
+**SEXTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Cabe señalar que el Tribunal Pleno determinó que la declaratoria de invalidez surtirá sus efectos retroactivos al diecisiete de mayo de dos mil dieciséis, a partir de la notificación de estos puntos resolutivos al Congreso de la Unión y, la de los artículos 10, párrafo segundo y 43, párrafos del primero al cuarto y sexto, del Código Militar de Procedimientos Penales, a los doce meses siguientes a la citada notificación, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación, inclusive al Titular del Poder Ejecutivo Federal.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso de la Unión.
+
+Atentamente
+
+Ciudad de México; 17 de abril de 2023
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el miércoles 19 de abril de 2023 a las 11:50 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 46/2016, así como los Votos Particulares de la señora Ministra Presidenta Norma Lucía Piña Hernández y del señor Ministro Luis María Aguilar Morales, Particular, Concurrente y Aclaratorio del señor Ministro Juan Luis González Alcántara Carrancá, Concurrentes de la señora Ministra Yasmín Esquivel Mossa y del señor Ministro Alfredo Gutiérrez Ortiz Mena, Concurrente, Particular y Aclaratorio del señor Ministro Arturo Zaldívar Lelo de Larrea y Aclaratorio y Particular de la señora Ministra Loretta Ortiz Ahlf.
+
+*Publicada en el Diario Oficial de la Federación el 5 de septiembre de 2023*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 46/2016
+
+PROMOVENTE: comisión nacional
+
+de los derechos humanos
+
+PONENTE: MINISTRO LUIS MARÍA AGUILAR MORALES
+
+SECRETARIO: oliver chaim camacho
+
+Ciudad de México. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente al diecisiete de abril de dos mil veintitrés.
+
+VISTOS; para resolver los autos de la acción de inconstitucionalidad promovida por la Comisión Nacional de los Derechos Humanos; y,
+
+RESULTANDO:
+
+……..
+
+449\. DÉCIMO CUARTO. EFECTOS. Se precisa que los efectos de la invalidez decretada respecto de las normas especificadas en este fallo surtirán a partir de que se notifiquen los puntos resolutivos del presente fallo al Congreso de la Unión, sin perjuicio de que se apliquen los principios en materia penal, de conformidad con los artículos 105 constitucional y 45 de la Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos.
+
+450\. Ahora bien, en relación con los efectos específicos de invalidez, se precisa que atendiendo a la facultad de esta Suprema Corte de Justicia de la Nación para determinar los efectos de las sentencias estimatorias que emite, conforme a lo dispuesto en los citados artículos 41 y 73 de la Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos, y que conforme a jurisprudencia P./J. 84/2007, cuyo rubro es: “ACCIÓN DE INCONSTITUCIONALIDAD. LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN CUENTA CON AMPLIAS FACULTADES PARA DETERMINAR LOS EFECTOS DE LAS SENTENCIAS ESTIMATORIAS.”
+
+451\. En esa jurisprudencia se sostiene que los efectos que este Tribunal Constitucional imprima a sus sentencias estimatorias en la vía de acción de inconstitucionalidad deben, de manera prioritaria, salvaguardar de manera eficaz la norma constitucional violada, aunque al mismo tiempo se debe evitar generar una situación de mayor incertidumbre jurídica que la ocasionada por las normas impugnadas, así como afectar injustificadamente el ámbito decisorio establecido constitucionalmente a favor de otros poderes públicos (federales, estatales y/o municipales).
+
+452\. Lo anterior determina que este Tribunal Pleno cuenta con un amplio margen de apreciación para salvaguardar eficazmente la norma constitucional o convencional violada. Por ello, este Tribunal Pleno ha tomado decisiones en que el efecto consistió únicamente en la expulsión de las porciones normativas que presentaban vicios de inconstitucionalidad; en otros casos, el efecto ha consistido en la expulsión de todo un conjunto armónico de normas dentro del ordenamiento legal impugnado; e, inclusive, se han expulsado del orden jurídico nacional leyes u ordenamientos completos por existir violaciones muy graves a las normas que rigen el procedimiento para su creación. Asimismo, en ocasiones, el efecto de la sentencia se ha postergado por un lapso razonable y, en otros casos, el efecto ha consistido en la reviviscencia de las normas vigentes con anterioridad a las que han sido expulsadas del ordenamiento jurídico, para garantizar un mínimo indispensable de certeza jurídica.
+
+453\. En esos términos, por tratarse de normas en materia penal, la invalidez decretada surtirá efectos retroactivos al diecisiete de mayo de dos mil dieciséis; fecha en que entró en vigor el Decreto impugnado.
+
+454\. Corresponderá a los operadores jurídicos competentes decidir y resolver, en cada caso concreto sujeto a su conocimiento, de acuerdo con los principios generales y disposiciones legales aplicables en esta materia.
+
+455\. Por su parte, por cuanto hace específicamente a la declaración de invalidez de los artículos 10, párrafo segundo, y 43, párrafos primero al cuarto y sexto, del Código Militar de Procedimientos Penales, por las razones precisadas en el Considerando Quinto, cabe puntualizar que en diversos precedentes, esta Suprema Corte de Justicia de la Nación ha establecido un plazo de seis meses para que se dé cumplimiento a las declaraciones de invalidez derivadas de la falta de consulta de los pueblos y comunidades indígenas, o de doce meses, tal como se determinó en las acciones de inconstitucionalidad 84/2016, 81/2018 y 201/2020, e incluso, de ciento ochenta días naturales para el surtimiento de efectos de la declaración de invalidez de actos legislativos respecto de los cuales se omitió la consulta previa a las personas con discapacidad, en tanto que, al resolver la acción de inconstitucionalidad 212/2020, el Pleno otorgó un plazo de dieciocho meses, ante las serias dificultades y riesgos que implicaría celebrar las consultas respectivas durante la pandemia por el virus SARS-COV2, de lo que se deduce que el plazo depende de las circunstancias específicas de cada caso.
+
+456\. De esta manera, con fundamento en lo previsto en el artículo 45, párrafo primero, de la Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos, la declaración de invalidez debe postergarse por doce meses con el objeto de que la regulación respectiva continúe vigente en tanto el Congreso de la Unión cumple con los efectos vinculatorios precisados en el apartado respectivo, lo que permitirá, incluso, la eficacia de los derechos humanos a la consulta de las personas con discapacidad y a las personas indígenas y afromexicanas. Asimismo, se precisa que la declaración de invalidez de los referidos preceptos no se limita a su expulsión del orden jurídico, sino que conlleva la obligación constitucional de que el órgano legislativo desarrolle la consulta correspondiente, cumpliendo con los parámetros establecidos en esta determinación y, dentro del plazo de postergación de los efectos de invalidez antes precisado, con base en los resultados de dicha consulta, emita la regulación que corresponda.
+
+457\. Por lo expuesto, se vincula al Congreso de la Unión para que, dentro de los doce meses siguientes a la notificación que se le haga de los puntos resolutivos de esta resolución lleve a cabo, conforme a los parámetros fijados en esta decisión, la consulta a las personas con discapacidad y personas indígenas y afromexicanas, dentro del mismo plazo, emita la regulación correspondiente. Lo anterior, en el entendido de que la consulta no debe limitarse a los preceptos declarados inconstitucionales, sino que deberá tener un carácter abierto, a efecto de otorgar la posibilidad de que se facilite el diálogo democrático y busque la participación del grupo involucrado, en relación con cualquier aspecto regulado en el Código Militar de Procedimientos Penales.
+
+458\. El plazo establecido, además, permite que no se prive a los grupos vulnerables involucrados, de los posibles efectos benéficos de las normas, y al mismo tiempo permitir al Congreso de la Unión atender a lo resuelto en la presente ejecutoria; sin perjuicio de que, en un tiempo menor, se pudiera legislar en relación con los preceptos declarados inconstitucionales, bajo el presupuesto ineludible de que efectivamente se realice la consulta en los términos fijados por esta Suprema Corte de Justicia de la Nación.
+
+459\. Por lo expuesto y fundado, se RESUELVE:
+
+**PRIMERO.** Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se desestima en la presente acción de inconstitucionalidad respecto de los artículos 10, párrafo primero, 215, 267 y 363 del Código Militar de Procedimientos Penales, expedido mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis.
+
+**TERCERO.** Se reconoce la validez de los artículos 2, 73, 87, 101, fracciones I, inciso b) y II, inciso b), 103, 105, 123, 128, fracción VIII, en su porción normativa “y a particulares”, 129, párrafo segundo, fracciones VI, VII, XI, en su porción normativa “a las personas físicas o morales”, y XII, 136, fracciones VI y VII, 145, fracción II, inciso b), 146, 151, párrafo primero, 153, fracción XI, 171, párrafo tercero, 212, en su porción normativa “persona o”, 247, fracción III, 248, 262, 264, 283, 286, 352, 357, 364 y 367 del Código Militar de Procedimientos Penales, expedido mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis; así como de los artículos 38, 49 Bis, fracción XII, en su porción normativa “y solicitar a las personas físicas o colectivas”, y 83, fracciones XIV, XIX, XXIII, XLIII, XLV y XLIX del Código de Justicia Militar, reformados y adicionados mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis.
+
+**CUARTO.** Se declara la invalidez de los artículos 162, párrafo tercero, en su porción normativa “o en los siguientes casos:”, así como de sus fracciones I a IV, 238, 245, en su porción normativa “decretará o”, 247, fracción V, 263, 278, 282, 291, 295, 296, 299 y 361 del Código Militar de Procedimientos Penales, expedido mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis; así como de los artículos 81 Bis, fracción VII, y 83, fracción XIII, del Código de Justicia Militar, reformado y adicionado mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis, la cual surtirá sus efectos retroactivos al diecisiete de mayo de dos mil dieciséis, a partir de la notificación de estos puntos resolutivos al Congreso de la Unión.
+
+**QUINTO.** Se declara la invalidez de los artículos 10, párrafo segundo y 43, párrafos del primero al cuarto y sexto, del Código Militar de Procedimientos Penales, expedido mediante Decreto publicado en el Diario Oficial de la Federación el dieciséis de mayo de dos mil dieciséis, la cual surtirá efectos a los doce meses siguientes a la notificación de estos puntos resolutivos al Congreso de la Unión, en la inteligencia de que dentro del referido plazo, previo desarrollo de las respectivas consultas indígena y afromexicana, así como a las personas con discapacidad, ese Congreso deberá legislar en la materia.
+
+**SEXTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese; con testimonio de la presente resolución, devuélvanse los autos a su lugar de origen y, en su oportunidad, archívese el presente toca como asunto concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+……..
+
+La señora Ministra Presidenta Norma Lucía Piña Hernández declaró que el asunto se resolvió en los términos precisados.
+
+Firman la señora Ministra Presidenta y el señor Ministro Ponente con el Secretario General de Acuerdos, quien da fe.
+
+Presidenta, Ministra Norma Lucía Piña Hernández.- Firmado electrónicamente.- Ponente, Ministro Luis María Aguilar Morales.- Firmado electrónicamente.- Secretario General de Acuerdos, Lic. Rafael Coello Cetina.- Firmado electrónicamente.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de ciento cuatro fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 46/2016, promovida por la Comisión Nacional de los Derechos Humanos, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del diecisiete de abril de dos mil veintitrés. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a siete de agosto de dos mil veintitrés.- Rúbrica.
