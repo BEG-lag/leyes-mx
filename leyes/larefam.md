@@ -3,12 +3,12 @@ title: Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Naci
 abbreviation: LAREFAM
 slug: larefam
 published_dof: 2003-10-30
-last_reform_dof: 2022-09-09
+last_reform_dof: 2023-09-20
 articles: 78
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LAREFAM.doc
-archived: https://web.archive.org/web/20230219212224/http://www.diputados.gob.mx/LeyesBiblio/doc/LAREFAM.doc
-source_sha256: d4a20557d07b925f645594e42305b650be4788e868df1867f88b018cdc1eeadb
-retrieved: 2023-02-19
+archived: https://web.archive.org/web/20240405093649/https://www.diputados.gob.mx/LeyesBiblio/doc/LAREFAM.doc
+source_sha256: 52ecd7e9eda8a1e16ead4f36ff4adfaf139af7393c6f2cf70dcf53a7ef769bf8
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/larefam.htm
 history_since: 2003-10-30
 ---
@@ -20,6 +20,10 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de octubre de 2
 TEXTO VIGENTE
 
 Última reforma publicada DOF 09-09-2022
+
+Declaratoria de invalidez de artículos por Sentencia de la SCJN DOF 20-09-2023 y notificados los puntos resolutivos previamente al Congreso de la Unión para efectos legales el 25-04-2023
+
+> Nota de vigencia de los efectos de la declaratoria de invalidez: La declaratoria de invalidez del artículo 1º, párrafo segundo, de esta Ley, contenido en el “Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal; de la Ley de la Guardia Nacional; de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, y de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, en Materia de Guardia Nacional y Seguridad Pública”, publicado en el Diario Oficial de la Federación el 9 de septiembre de 2022; así como de los artículos transitorios tercero, sexto y séptimo del referido Decreto, notificada dicha declaratoria al Congreso de la Unión el 25 de abril de 2023 y publicada en el DOF 20-09-2023, surtirá sus efectos a partir del 1 de enero de 2024.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -39,9 +43,11 @@ LEY DE ASCENSOS Y RECOMPENSAS DEL EJÉRCITO Y FUERZA AÉREA MEXICANOS
 
 La presente Ley regula los ascensos y las recompensas de los militares pertenecientes al Ejército y Fuerza Aérea Mexicanos y su aplicación corresponderá al Presidente de los Estados Unidos Mexicanos y a la Secretaría de la Defensa Nacional.
 
-Asimismo, es aplicable al personal de las citadas Fuerzas Armadas que se encuentre asignado en la Guardia Nacional, homologándosele el tiempo de servicios en esta situación como tiempo en unidades del Ejército y unidades de vuelo de la Fuerza Aérea.
+[Asimismo, es aplicable al personal de las citadas Fuerzas Armadas que se encuentre asignado en la Guardia Nacional, homologándosele el tiempo de servicios en esta situación como tiempo en unidades del Ejército y unidades de vuelo de la Fuerza Aérea.]
 
 *Párrafo adicionado DOF 09-09-2022*
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 25-04-2023 y publicada DOF 20-09-2023*
 
 #### ARTÍCULO 2.
 
@@ -1069,13 +1075,15 @@ Al personal naval reclutado para conformar la Guardia Nacional se le cancelará 
 
 En todo caso, al personal a que se refiere esta disposición le serán respetados su antigüedad, derechos y beneficios adquiridos.
 
-**Tercero.-** En tanto no exista personal con formación de Guardia Nacional con grado de Comisario General en activo, la persona titular de la Comandancia de la Guardia Nacional será designada por la persona titular de la Presidencia de la República a propuesta de la persona titular de la Secretaría de la Defensa Nacional.
+**Tercero.-** [En tanto no exista personal con formación de Guardia Nacional con grado de Comisario General en activo, la persona titular de la Comandancia de la Guardia Nacional será designada por la persona titular de la Presidencia de la República a propuesta de la persona titular de la Secretaría de la Defensa Nacional.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 25-04-2023 y publicada DOF 20-09-2023*
 
 **Cuarto.-** El personal militar que actualmente integra la Guardia Nacional continuará en esa situación bajo el mando de la persona Comandante de dicha institución de seguridad pública.
 
 **Quinto.-** La Secretaría de Marina transferirá a la Secretaría de la Defensa Nacional los recursos financieros y presupuestarios que correspondan en el presente ejercicio fiscal para cubrir las erogaciones por concepto de servicios personales respecto del personal naval que se transfiera a la Guardia Nacional, conforme a lo señalado en los párrafos primero y segundo del transitorio segundo del presente Decreto.
 
-**Sexto.-** La Secretaría de Seguridad y Protección Ciudadana:
+**Sexto.-** [La Secretaría de Seguridad y Protección Ciudadana:
 
 I. Coordinará con la Secretaría de la Defensa Nacional la homologación del adiestramiento especializado, considerando la Estrategia Nacional de Seguridad Pública;
 
@@ -1083,15 +1091,19 @@ II. Transferirá a la Secretaría de la Defensa Nacional, dentro de un plazo de 
 
 III. Dispondrá que el personal procedente de la extinta Policía Federal cese de prestar sus servicios en la Guardia Nacional, por lo que seguirá bajo su adscripción, conservando sus derechos laborales adquiridos. El personal que pertenezca a los organismos especializados de la Guardia Nacional continuará prestando sus servicios en dicha institución de seguridad pública de manera temporal, conforme a los convenios de colaboración que para tal efecto se formalicen entre las Secretarías de Defensa Nacional y del ramo de seguridad pública, y
 
-IV. Relevará gradualmente al personal que integra la Coordinación de Administración y Finanzas de la Guardia Nacional, por aquél que proponga la persona Comandante de esa institución. El personal relevado mantendrá su adscripción a la propia dependencia.
+IV. Relevará gradualmente al personal que integra la Coordinación de Administración y Finanzas de la Guardia Nacional, por aquél que proponga la persona Comandante de esa institución. El personal relevado mantendrá su adscripción a la propia dependencia.]
 
-**Séptimo.-** La Secretaría de Hacienda y Crédito Público en uso de sus atribuciones:
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 25-04-2023 y publicada DOF 20-09-2023*
+
+**Séptimo.-** [La Secretaría de Hacienda y Crédito Público en uso de sus atribuciones:
 
 I. Observará lo señalado en el tercero transitorio del Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2022, para dar cumplimiento a lo previsto en el presente Decreto;
 
 II. Realizará las acciones que correspondan para que la Secretaría de la Defensa Nacional cuente con los recursos presupuestarios para cubrir las vacantes a que se refiere la fracción II del artículo sexto transitorio del presente Decreto.
 
-Conforme el personal naval sea reasignado a la Secretaría de Marina en términos del segundo transitorio del presente Decreto, la Secretaría de la Defensa Nacional solicitará a la Secretaría de Hacienda y Crédito Público que realice las acciones necesarias, en términos de las disposiciones jurídicas aplicables, para contar con los recursos presupuestarios y las plazas correspondientes para dar cumplimiento con lo establecido en el presente Decreto.
+Conforme el personal naval sea reasignado a la Secretaría de Marina en términos del segundo transitorio del presente Decreto, la Secretaría de la Defensa Nacional solicitará a la Secretaría de Hacienda y Crédito Público que realice las acciones necesarias, en términos de las disposiciones jurídicas aplicables, para contar con los recursos presupuestarios y las plazas correspondientes para dar cumplimiento con lo establecido en el presente Decreto.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 25-04-2023 y publicada DOF 20-09-2023*
 
 **Octavo.-** Las Secretarías de Seguridad y Protección Ciudadana, de la Defensa Nacional y de Marina son responsables de la instrumentación del presente Decreto. Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo a los presupuestos aprobados de la Secretaría de la Defensa Nacional, de la Secretaría de Marina y de la Secretaría de Seguridad y Protección Ciudadana para el presente ejercicio fiscal, por lo que no se autorizarán recursos adicionales para tales efectos, lo anterior, con independencia de lo señalado en los transitorios quinto y sexto, fracción II, del presente Decreto.
 
@@ -1100,3 +1112,125 @@ Conforme el personal naval sea reasignado a la Secretaría de Marina en término
 Ciudad de México, a 8 de septiembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 9 de septiembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 137/2022, promovida por senadoras y senadores de la LXV Legislatura del Congreso de la Unión.
+
+Notificados al Congreso de la Unión para efectos legales el 25 de abril de 2023
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/HMS/149/2023
+
+SEÑOR LICENCIADO EDUARDO ARANDA MARTÍNEZ
+
+SECRETARIO DE LA SECCIÓN DE TRÁMITE DE
+
+CONTROVERSIAS CONSTITUCIONALES Y DE
+
+ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el veinte de abril de dos mil veintitrés, resolvió la acción de inconstitucionalidad 137/2022, promovida por senadoras y senadores de la LXV Legislatura del Congreso de la Unión, en los términos siguientes:
+
+“PRIMERO. Es parcialmente procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se sobresee en la presente acción de inconstitucionalidad respecto de los artículos 30 Bis, fracción XXVII de la Ley Orgánica de la Administración Pública Federal; 7, fracciones VII y VIII, 15, fracción XVII, 34, fracciones I y III, numerales b) y c), de la Ley de la Guardia Nacional; y, 138, fracciones V y VI y 170, fracción II, apartados F y G, de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, contenidos en el Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal; de la Ley de la Guardia Nacional; de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, y de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, en Materia de Guardia Nacional y Seguridad Pública, publicado en el Diario Oficial de la Federación el nueve de septiembre de dos mil veintidós, en términos del apartado VI de esta decisión.
+
+**TERCERO.** Se reconoce la validez de los artículos 29, fracciones IV, en su porción normativa “Manejar el activo del Ejército y la Fuerza Aérea”, y XVI, así como 30 Bis, fracciones I, II, III, XXV y XXVI, de la Ley Orgánica de la Administración Pública Federal; 7, fracción IX, 12, -con la salvedad precisada en el punto resolutivo cuarto de esta sentencia-, 13, 13 Bis, -con la salvedad precisada en el punto resolutivo cuarto de esta sentencia-, 14, párrafo primero, -con la salvedad precisada en el punto resolutivo cuarto de esta sentencia- y fracción III, -con la salvedad precisada en el punto resolutivo cuarto de esta sentencia-, 15, fracciones II, IV, V, VI VII, -con la salvedad precisada en el punto resolutivo cuarto de esta sentencia-, VIII, VIII Bis, XII, XV y XVI, 17, párrafo tercero, 18, párrafo cuarto, 19, fracción I, 21, fracciones III y VII, 22, párrafo primero, 23, párrafo segundo, -con la salvedad precisada en el punto resolutivo cuarto de esta sentencia-, 25, fracción IX, 26, fracciones V, VI, VII y VIII, 32 Bis, 34, fracción III, inciso d), 39, fracción III y 86, párrafo segundo, de la Ley de la Guardia Nacional; y, 2 Bis de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, contenidos en el Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal; de la Ley de la Guardia Nacional; de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, y de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, en Materia de Guardia Nacional y Seguridad Pública, publicado en el Diario Oficial de la Federación el nueve de septiembre de dos mil veintidós; así como de los artículos transitorios primero, segundo, cuarto, quinto, octavo y noveno del referido Decreto, conforme a lo sostenido en el apartado VII de esta ejecutoria.
+
+**CUARTO.** Se declara la invalidez de los artículos 29, fracción IV, en su porción normativa “, y ejercer el control operativo y administrativo de la Guardia Nacional, conforme a la Estrategia Nacional de Seguridad Pública que defina la Secretaría de Seguridad y Protección Ciudadana”, de la Ley Orgánica de la Administración Pública Federal; 12, fracción I, en su porción normativa “de la Defensa Nacional”, 13 Bis, en su porción normativa “de la Defensa Nacional”, 14, párrafo primero, en su porción normativa “a propuesta de la persona titular de la Secretaría de la Defensa Nacional”, y fracción III, en su porción normativa “grado jerárquico de Comisario General y”, 15, fracción VII, en su porción normativa “de la Defensa Nacional”, 23, párrafo segundo, en su porción normativa “de la Defensa Nacional”, y 57, párrafo segundo, de la Ley de la Guardia Nacional; 138, fracción VII y 170, fracción II, apartado H, de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos; y, 1º, párrafo segundo, de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos; contenidos en el Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal; de la Ley de la Guardia Nacional; de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, y de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, en Materia de Guardia Nacional y Seguridad Pública, publicado en el Diario Oficial de la Federación el nueve de septiembre de dos mil veintidós; así como de los artículos transitorios tercero, sexto y séptimo del referido Decreto, de conformidad con su apartado VII.
+
+**QUINTO.** La declaratoria de invalidez decretada surtirá sus efectos al primero de enero de dos mil veinticuatro, en términos del apartado VIII de esta decisión.
+
+**SEXTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Cabe señalar que el Tribunal Pleno determinó que se notifiquen los puntos resolutivos al Congreso de la Unión y, al Titular del Poder Ejecutivo Federal, por conducto de la Secretaría de Seguridad y Protección Ciudadana, la Secretaría de la Defensa Nacional y la Secretaría de Hacienda y Crédito Público, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso de la Unión.
+
+Atentamente
+
+Ciudad de México; 20 de abril de 2023
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el martes 25 de abril de 2023 a las 11:11 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 137/2022, así como los Votos Particulares de la señora Ministra Yasmín Esquivel Mossa y de los señores Ministros Juan Luis González Alcántara Carrancá y Arturo Zaldívar Lelo de Larrea, y Particulares y Concurrentes de la señora Ministra Loretta Ortiz Ahlf y Alfredo Gutiérrez Ortiz Mena.
+
+*Publicada en el Diario Oficial de la Federación el 20 de septiembre de 2023*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 137/2022
+
+PROMOVENTES: DIVERSAS SENADORAS Y SENADORES INTEGRANTES DEL CONGRESO DE LA UNIÓN
+
+VISTO BUENO
+
+SR. MINISTRO
+
+PONENTE: MINISTRO JUAN LUIS GONZÁLEZ ALCÁNTARA CARRANCÁ
+
+COTEJÓ
+
+SECRETARIOS: DANIELA CARRASCO BERGE Y FERNANDO SOSA PASTRANA
+
+Ciudad de México. El Tribunal Pleno de la Suprema Corte de Justicia de la Nación, en la sesión correspondiente al día veinte de abril de dos mil veintitrés, emite la siguiente:
+
+SENTENCIA
+
+……..
+
+VIII. EFECTOS
+
+369\. De conformidad con los artículos 73 y 41 de la Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Federal, y para añadir claridad en la fijación de los efectos, se retoman a continuación las declaratorias de invalidez alcanzadas:
+
+a. En el Apartado A, se declaró la invalidez del artículo 29, fracción IV, en su porción normativa “y ejercer el control operativo y administrativo de la Guardia Nacional, conforme a la Estrategia Nacional de Seguridad Pública que defina la Secretaría de Seguridad y Protección Ciudadana;” de la Ley Orgánica de la Administración Pública Federal; de la porción normativa “de la Defensa Nacional” contenida en los artículos 12, fracción I, del artículo 13 Bis y del artículo 23, párrafo segundo, de la Ley de la Guardia Nacional; y, de los artículos transitorios sexto y séptimo del Decreto impugnado.
+
+b. En el Apartado B, se declaró la invalidez de las porciones normativas “a propuesta de la persona titular de la Secretaría de la Defensa Nacional” y “grado jerárquico de Comisario General” del artículo 14, párrafo primero y fracción III, respectivamente; así como del artículo 15, fracción VII, en su porción normativa “de la Defensa Nacional” de la Ley de la Guardia Nacional; y, del artículo transitorio tercero del Decreto impugnado.
+
+c. En el Apartado C, se declaró la invalidez del artículo 57, párrafo segundo, de la Ley de la Guardia Nacional; los artículos 138, fracción VII, y 170, fracción II, apartado H, de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos; y, del segundo párrafo del artículo 1 de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos.
+
+370\. De acuerdo con la Ley Reglamentaria de la materia, este Tribunal Pleno deberá fijar los alcances y efectos de la sentencia estableciendo con precisión los elementos necesarios para su plena eficacia en el ámbito que corresponda. En ese sentido, es importante considerar que las declaratorias alcanzadas en la presente acción de inconstitucionalidad, como quedó de manifiesto en esta ejecutoria, involucran un reajuste en el control administrativo, presupuestal y operativo de la Guardia Nacional que corresponde, por mandato del artículo 21 constitucional, a la Secretaría del ramo de la seguridad pública.
+
+371\. Por ello, en aras de proveer los elementos necesarios para la plena eficacia de la sentencia, este Pleno determina que las declaratorias de invalidez alcanzadas surtirán sus efectos el primero de enero de dos mil veinticuatro. En ese plazo, las dependencias involucradas contarán con el tiempo requerido para realizar gradualmente el reajuste mencionado. Además, este aplazamiento permitirá llevar a cabo el reajuste mencionado de forma plena, paulatina y ordenada.
+
+372\. Con la prórroga en el surtimiento de los efectos de la presente ejecutoria se privilegia la certeza jurídica en el control y en la operación de la Guardia Nacional, así como en el estatus jurídico de quienes la componen, asegurando la integración de las provisiones necesarias para tal efecto en el Presupuesto de Egresos de la Federación.
+
+373\. Finalmente, de conformidad con la Ley Reglamentaria en la materia, se ordena que la presente ejecutoria sea notificada al Congreso de la Unión y, por la materia del Decreto impugnado, al Poder Ejecutivo Federal por conducto de la Secretaría de Seguridad y Protección Ciudadana, de la Secretaría de la Defensa Nacional y de la Secretaría de Hacienda y Crédito Público.
+
+374\. Por lo expuesto y fundado, este Tribunal Pleno
+
+RESUELVE:
+
+**PRIMERO.** Es parcialmente procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se sobresee en la presente acción de inconstitucionalidad respecto de los artículos 30 Bis, fracción XXVII, de la Ley Orgánica de la Administración Pública Federal; 7, fracciones VII y VIII, 15, fracción XVII, 34, fracciones I y III, numerales b) y c), de la Ley de la Guardia Nacional; y 138, fracciones V y VI, y 170, fracción II, apartados F y G, de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, contenidos en el Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal; de la Ley de la Guardia Nacional; de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, y de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, en Materia de Guardia Nacional y Seguridad Publica, publicado en el Diario Oficial de la Federación el nueve de septiembre de dos mil veintidós, en términos del apartado VI de esta decisión.
+
+**TERCERO.** Se reconoce la validez de los artículos 29, fracciones IV, en su porción normativa “Manejar el activo del Ejército y la Fuerza Aérea”, y XVI, así como 30 Bis, fracciones I, II, III, XXV y XXVI, de la Ley Orgánica de la Administración Pública Federal; 7, fracción IX, 12 -con la salvedad precisada en el punto resolutivo cuarto de esta sentencia-, 13, 13 Bis -con la salvedad precisada en el punto resolutivo cuarto de esta sentencia-, 14, párrafo primero -con la salvedad precisada en el punto resolutivo cuarto de esta sentencia- y fracción III -con la salvedad precisada en el punto resolutivo cuarto de esta sentencia-, 15, fracciones II, IV, V, VI, VII -con la salvedad precisada en el punto resolutivo cuarto de esta sentencia-, VIII, VIII Bis, XII, XV y XVI, 17, párrafo tercero, 18, párrafo cuarto, 19, fracción I, 21, fracciones III y VII, 22, párrafo primero, 23, párrafo segundo -con la salvedad precisada en el punto resolutivo cuarto de esta sentencia-, 25, fracción IX, 26, fracciones V, VI, VII y VIII, 32 Bis, 34, fracción III, inciso d), 39, fracción III, y 86, párrafo segundo, de la Ley de la Guardia Nacional; y 2 Bis de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, contenidos en el Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal; de la Ley de la Guardia Nacional; de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, y de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, en Materia de Guardia Nacional y Seguridad Publica, publicado en el Diario Oficial de la Federación el nueve de septiembre de dos mil veintidós; así como de los artículos transitorios primero, segundo, cuarto, quinto, octavo y noveno del referido Decreto, conforme a lo sostenido en el apartado VII de esta ejecutoria.
+
+**CUARTO.** Se declara la invalidez de los artículos 29, fracción IV, en su porción normativa “, y ejercer el control operativo y administrativo de la Guardia Nacional, conforme a la Estrategia Nacional de Seguridad Pública que defina la Secretaría de Seguridad y Protección Ciudadana”, de la Ley Orgánica de la Administración Pública Federal; 12, fracción I, en su porción normativa “de la Defensa Nacional”, 13 Bis, en su porción normativa “de la Defensa Nacional”, 14, párrafo primero, en su porción normativa “a propuesta de la persona titular de la Secretaría de la Defensa Nacional”, y fracción III, en su porción normativa “grado jerárquico de Comisario General y”, 15, fracción VII, en su porción normativa “de la Defensa Nacional”, 23, párrafo segundo, en su porción normativa “de la Defensa Nacional”, y 57, párrafo segundo, de la Ley de la Guardia Nacional; 138, fracción VII, y 170, fracción II, apartado H, de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos; y 1°, párrafo segundo, de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos; contenidos en el Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal; de la Ley de la Guardia Nacional; de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, y de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, en Materia de Guardia Nacional y Seguridad Publica, publicado en el Diario Oficial de la Federación el nueve de septiembre de dos mil veintidós; así como de los artículos transitorios tercero, sexto y séptimo del referido Decreto, de conformidad con su apartado VII.
+
+**QUINTO.** La declaratoria de invalidez decretada surtirá sus efectos al primero de enero de dos mil veinticuatro, en términos del apartado VIII de esta decisión.
+
+**SEXTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese, haciéndolo por medio de oficio a las partes, y, en su oportunidad, archívese el expediente.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+………
+
+La señora Ministra Presidenta Piña Hernández declaró que el asunto se resolvió en los términos precisados. Doy fe.
+
+Firman la señora Ministra Presidenta y el señor Ministro Ponente con el Secretario General de Acuerdos, quien da fe.
+
+Ministra Presidenta, Norma Lucía Piña Hernández.- Firmado electrónicamente.- Ministro Ponente, Juan Luis González Alcántara Carrancá.- Firmado electrónicamente.- Secretario General de Acuerdos, Rafael Coello Cetina.- Firmado electrónicamente.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de ciento doce fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 137/2022, promovida por diversas Senadoras y Senadores integrantes del Congreso de la Unión, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veinte de abril de dos mil veintitrés. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a ocho de agosto de dos mil veintitrés.- Rúbrica.
