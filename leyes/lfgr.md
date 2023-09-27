@@ -3,12 +3,12 @@ title: Ley de la Fiscalía General de la República
 abbreviation: LFGR
 slug: lfgr
 published_dof: 2021-05-20
-last_reform_dof: null
+last_reform_dof: 2023-09-27
 articles: 101
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFGR_200521.doc
-archived: https://web.archive.org/web/20220404202126/http://www.diputados.gob.mx/LeyesBiblio/doc/LFGR_200521.doc
-source_sha256: 58f2fa8ec25b56c6128b168b23dabb39e540a8a57332087253243aeb6699bd97
-retrieved: 2022-04-04
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFGR.doc
+archived: https://web.archive.org/web/20240405093357/https://www.diputados.gob.mx/LeyesBiblio/doc/LFGR.doc
+source_sha256: 2ba29282d77d70e1a6372dcc7d3e0f10d29160d6efade7f08cb587597acfe3b0
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfgr.htm
 history_since: 2021-05-20
 ---
@@ -18,6 +18,8 @@ history_since: 2021-05-20
 TEXTO VIGENTE
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 20 de mayo de 2021
+
+Declaratoria de invalidez de artículos por Sentencia de la SCJN DOF 27-09-2023 y notificados los puntos resolutivos previamente al Congreso de la Unión para efectos legales el 28-03-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1105,7 +1107,9 @@ b) Tener acreditado, en su caso, el Servicio Militar Nacional;
 
 c) Contar con el título profesional que corresponda a la función a desempeñar o en su caso, tener los conocimientos y habilidades necesarias para desempeñar las funciones que se le asignen, en caso de que se trate de profesiones que para su ejercicio requieran título en términos de ley, deberán contar con el mismo debidamente registrado y la correspondiente cédula profesional;
 
-d) No encontrarse sujeta o sujeto a proceso penal;
+d) [No encontrarse sujeta o sujeto a proceso penal;]
+
+*Inciso declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 28-03-2023 y publicada DOF 27-09-2023*
 
 e) Ser de notoria buena conducta y no haber sido condenada o condenado por sentencia ejecutoriada como responsable de un delito doloso o culposo por el que proceda la prisión preventiva oficiosa;
 
@@ -1319,13 +1323,15 @@ La persona titular de la Fiscalía General, así como todas las demás personas 
 
 #### Artículo 71.
 
-Las personas servidoras públicas de la Fiscalía General estarán sujetas al régimen de responsabilidades de la Ley General de Responsabilidades Administrativas y a las disposiciones especiales que establece esta Ley.
+[Las personas servidoras públicas de la Fiscalía General estarán sujetas al régimen de responsabilidades de la Ley General de Responsabilidades Administrativas y a las disposiciones especiales que establece esta Ley.
 
-La persona servidora pública que forme parte del servicio profesional de carrera cuando incumpla o transgreda el contenido de las obligaciones previstas en los artículos 47 y 48, de este ordenamiento, incurrirá en faltas administrativas por lo que serán causas de responsabilidad administrativa, sin perjuicio de cualquier otra responsabilidad y sanción a que haya lugar, prevista en las disposiciones normativas y administrativas aplicables.
+La persona servidora pública que forme parte del servicio profesional de carrera cuando incumpla o transgreda el contenido de las obligaciones previstas en los artículos 47 y 48, de este ordenamiento, incurrirá en faltas administrativas por lo que serán causas de responsabilidad administrativa, sin perjuicio de cualquier otra responsabilidad y sanción a que haya lugar, prevista en las disposiciones normativas y administrativas aplicables.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 28-03-2023 y publicada DOF 27-09-2023*
 
 #### Artículo 72.
 
-La persona servidora pública que forme parte del servicio profesional de carrera de la rama sustantiva e incurra en faltas administrativas por incumplimiento o transgresión al contenido de las obligaciones previstas en los artículos 47 y 48, se le sancionará, según la gravedad de la infracción, con:
+[La persona servidora pública que forme parte del servicio profesional de carrera de la rama sustantiva e incurra en faltas administrativas por incumplimiento o transgresión al contenido de las obligaciones previstas en los artículos 47 y 48, se le sancionará, según la gravedad de la infracción, con:
 
 I. Amonestación privada;
 
@@ -1335,27 +1341,35 @@ III. Suspensión de empleo cargo o comisión hasta por 90 días sin goce de suel
 
 IV. Remoción.
 
-Lo anterior, sin perjuicio de cualquier otra responsabilidad y sanción a que haya lugar, previstas en las disposiciones legales aplicables.
+Lo anterior, sin perjuicio de cualquier otra responsabilidad y sanción a que haya lugar, previstas en las disposiciones legales aplicables.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 28-03-2023 y publicada DOF 27-09-2023*
 
 #### Artículo 73.
 
-A la persona que incurra en las faltas administrativas señaladas en el artículo anterior, se le impondrá la remoción en los casos de incumplimiento de las obligaciones establecidas en las fracciones I, cuando tenga como consecuencia violaciones graves a los derechos humanos IV, VII, VIII incisos a), b), c), d), e), f), g), h), i), j), X, XII, del artículo 47, y las fracciones IV, VI y VII del artículo 48 de esta Ley.
+[A la persona que incurra en las faltas administrativas señaladas en el artículo anterior, se le impondrá la remoción en los casos de incumplimiento de las obligaciones establecidas en las fracciones I, cuando tenga como consecuencia violaciones graves a los derechos humanos IV, VII, VIII incisos a), b), c), d), e), f), g), h), i), j), X, XII, del artículo 47, y las fracciones IV, VI y VII del artículo 48 de esta Ley.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 28-03-2023 y publicada DOF 27-09-2023*
 
 #### Artículo 74.
 
-En los casos de reincidencia, además de las sanciones que correspondan de conformidad con el artículo 73 de esta Ley, se impondrá multa de cincuenta a mil veces la Unidad de Medida y Actualización vigente.
+[En los casos de reincidencia, además de las sanciones que correspondan de conformidad con el artículo 73 de esta Ley, se impondrá multa de cincuenta a mil veces la Unidad de Medida y Actualización vigente.
 
-Para los efectos de esta Ley se considerará reincidente a la persona servidora pública que habiendo sido declarada responsable, mediante resolución administrativa firme, dentro del plazo de cinco años contados a partir de la fecha de dicha resolución, vuelva a realizar la misma conducta u otra que merezca sanción por responsabilidad administrativa.
+Para los efectos de esta Ley se considerará reincidente a la persona servidora pública que habiendo sido declarada responsable, mediante resolución administrativa firme, dentro del plazo de cinco años contados a partir de la fecha de dicha resolución, vuelva a realizar la misma conducta u otra que merezca sanción por responsabilidad administrativa.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 28-03-2023 y publicada DOF 27-09-2023*
 
 #### Artículo 75.
 
-Las sanciones por faltas administrativas del personal de la Fiscalía General que forme parte del servicio profesional de carrera de la rama administrativa, por el incumplimiento de las obligaciones a que refiere el artículo 47 de esta Ley, serán impuestas por el Órgano Interno de Control conforme a la competencia y procedimiento previsto por la Ley General de Responsabilidades Administrativas.
+[Las sanciones por faltas administrativas del personal de la Fiscalía General que forme parte del servicio profesional de carrera de la rama administrativa, por el incumplimiento de las obligaciones a que refiere el artículo 47 de esta Ley, serán impuestas por el Órgano Interno de Control conforme a la competencia y procedimiento previsto por la Ley General de Responsabilidades Administrativas.
 
-Lo anterior, sin perjuicio de cualquier otra responsabilidad y sanción a que haya lugar, previstas en las disposiciones legales aplicables.
+Lo anterior, sin perjuicio de cualquier otra responsabilidad y sanción a que haya lugar, previstas en las disposiciones legales aplicables.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 28-03-2023 y publicada DOF 27-09-2023*
 
 #### Artículo 76.
 
-Para la imposición de las sanciones administrativas serán tomados en consideración los elementos siguientes:
+[Para la imposición de las sanciones administrativas serán tomados en consideración los elementos siguientes:
 
 I. La gravedad de la conducta que se atribuya a la persona servidora pública;
 
@@ -1369,11 +1383,13 @@ V. Las circunstancias y medios de ejecución;
 
 VI. Las circunstancias socioeconómicas de la persona servidora pública, y
 
-VII. En su caso, el monto del beneficio obtenido a raíz de la conducta sancionada; o bien, el daño o perjuicio económico ocasionado con el incumplimiento de las obligaciones.
+VII. En su caso, el monto del beneficio obtenido a raíz de la conducta sancionada; o bien, el daño o perjuicio económico ocasionado con el incumplimiento de las obligaciones.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 28-03-2023 y publicada DOF 27-09-2023*
 
 #### Artículo 77.
 
-El Órgano Interno de Control impondrá la sanción que corresponda en los casos de los artículos 72, 73 y 74 de esta Ley, conforme al procedimiento siguiente:
+[El Órgano Interno de Control impondrá la sanción que corresponda en los casos de los artículos 72, 73 y 74 de esta Ley, conforme al procedimiento siguiente:
 
 I. Se iniciará de oficio o, por queja presentada ante el Órgano Interno de Control, por las personas titulares de las Fiscalías Especializadas, fiscalías o unidades administrativas o la Fiscalía Especializada de Asuntos Internos, o por vista que realicen las personas servidoras públicas adscritas a las unidades administrativas, en el ejercicio de sus atribuciones, previo desahogo de las diligencias de investigación que estimen pertinentes y que permitan advertir la existencia de la falta administrativa y la probabilidad de que la persona servidora pública participó en su comisión;
 
@@ -1393,15 +1409,21 @@ VII. En cualquier momento, previo o posterior a la celebración de la audiencia,
 
 La suspensión no prejuzga sobre la responsabilidad que se impute, lo cual se hará constar expresamente en la determinación de la misma. Mientras dure la suspensión temporal se deberán decretar, al mismo tiempo, las medidas necesarias que le garanticen a la persona presunta responsable mantener su mínimo vital y de sus dependientes económicos, la cual deberá ser equivalente al treinta por ciento de sus percepciones netas y nunca inferior al salario tabular más bajo que se cubra en la Institución.
 
-Si la persona servidora pública suspendida conforme a esta fracción no resultare responsable será restituida en el goce de sus derechos.
+Si la persona servidora pública suspendida conforme a esta fracción no resultare responsable será restituida en el goce de sus derechos.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 28-03-2023 y publicada DOF 27-09-2023*
 
 #### Artículo 78.
 
-La resolución que se emita en el procedimiento a que refiere el artículo 77 de esta Ley, será notificada a todas las partes.
+[La resolución que se emita en el procedimiento a que refiere el artículo 77 de esta Ley, será notificada a todas las partes.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 28-03-2023 y publicada DOF 27-09-2023*
 
 #### Artículo 79.
 
-Para todo lo no dispuesto en el presente Capítulo, serán aplicables supletoriamente las disposiciones de la Ley General de Responsabilidades Administrativas y en el procedimiento de responsabilidad administrativa, será lo dispuesto en la Ley Federal de Procedimiento Contencioso Administrativo.
+[Para todo lo no dispuesto en el presente Capítulo, serán aplicables supletoriamente las disposiciones de la Ley General de Responsabilidades Administrativas y en el procedimiento de responsabilidad administrativa, será lo dispuesto en la Ley Federal de Procedimiento Contencioso Administrativo.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 28-03-2023 y publicada DOF 27-09-2023*
 
 ### CAPÍTULO III · MEDIDAS DISCIPLINARIAS PARA PERSONAS AGENTES DE LA POLICÍA FEDERAL MINISTERIAL Y PERSONAS ANALISTAS
 
@@ -1411,13 +1433,17 @@ Sin perjuicio de otras sanciones en las cuales pudiesen incurrir las personas ag
 
 I. Amonestación pública o privada;
 
-II. Arresto hasta por veinticuatro horas, o
+II. [Arresto hasta por veinticuatro horas, o]
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 28-03-2023 y publicada DOF 27-09-2023*
 
 III. Suspensión temporal, sin derecho a goce de sueldo hasta por tres días.
 
 #### Artículo 81.
 
-Para efectos de este Capítulo, el arresto consiste en el confinamiento en espacios especiales destinado a ese fin; la amonestación, es el acto mediante el cual se le llama la atención a la persona servidora pública y la conmina a rectificar su conducta.
+Para efectos de este Capítulo, [el arresto consiste en el confinamiento en espacios especiales destinado a ese fin;] la amonestación, es el acto mediante el cual se le llama la atención a la persona servidora pública y la conmina a rectificar su conducta.
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 28-03-2023 y publicada DOF 27-09-2023 (En la porción normativa “el arresto consiste en el confinamiento en espacios especiales destinado a ese fin;”)*
 
 Quien amoneste lo hará de manera que ninguna persona de menor jerarquía a la persona amonestada, conozca de la aplicación de la medida y observará la discreción que exige la disciplina.
 
@@ -1429,9 +1455,13 @@ I. Las personas superiores jerárquicas o de cargo impondrán las medidas discip
 
 II. La persona titular de la Unidad encargada de la Policía Federal Ministerial tendrá la facultad para graduar las medidas disciplinarias; teniendo en consideración la jerarquía de quien lo impuso, la falta cometida y los antecedentes de la persona subordinada, y
 
-III. Toda orden de arresto deberá darse por escrito y estar debidamente fundada y motivada.
+III. [Toda orden de arresto deberá darse por escrito y estar debidamente fundada y motivada.]
 
-La persona que impida el cumplimiento de un arresto, permita que se quebrante o no lo cumpla, será sancionada conforme a una falta considerada como grave. La reincidencia significará en cualquier caso la aplicación de la sanción establecida en la fracción III del artículo 72 de esta Ley, y sustanciado el procedimiento correspondiente y determinada su responsabilidad implicará la separación en términos del Capítulo IX, del Título VI de esta Ley.
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 28-03-2023 y publicada DOF 27-09-2023*
+
+[La persona que impida el cumplimiento de un arresto, permita que se quebrante o no lo cumpla, será sancionada conforme a una falta considerada como grave. La reincidencia significará en cualquier caso la aplicación de la sanción establecida en la fracción III del artículo 72 de esta Ley, y sustanciado el procedimiento correspondiente y determinada su responsabilidad implicará la separación en términos del Capítulo IX, del Título VI de esta Ley.]
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 28-03-2023 y publicada DOF 27-09-2023*
 
 ## TÍTULO VIII · PATRIMONIO Y PRESUPUESTO DE LA FISCALÍA GENERAL
 
@@ -1770,3 +1800,133 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+RESOLUTIVOS DE SENTENCIA DE LA SCJN
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 98/2021, promovida por la Comisión Nacional de los Derechos Humanos.
+
+Notificados al Congreso de la Unión para efectos legales el 28 de marzo de 2023
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/HMS/121/2023
+
+SEÑOR LICENCIADO EDUARDO ARANDA MARTÍNEZ
+
+SECRETARIO DE LA SECCIÓN DE TRÁMITE DE
+
+CONTROVERSIAS CONSTITUCIONALES Y DE
+
+ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACION
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el veintitrés de marzo de dos mil veintitrés, resolvió la acción de inconstitucionalidad 98/2021, promovida por la Comisión Nacional de los Derechos Humanos, en los términos siguientes:
+
+“PRIMERO. Es parcialmente procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se sobresee en la presente acción de inconstitucionalidad respecto del artículo 5, fracción II, de la Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas, reformado mediante el Decreto publicado en el Diario Oficial de la Federación el veinte de mayo de dos mil veintiuno, en términos del considerando cuarto de esta decisión.
+
+**TERCERO.** Se desestima en la presente acción de inconstitucionalidad respecto del artículo 94, párrafo segundo, fracción II, en su porción normativa “y no haber sido condenado por delito doloso que amerite pena de prisión por más de un año”, de la Ley de la Fiscalía General de la República, expedida mediante el Decreto publicado en el Diario Oficial de la Federación el veinte de mayo de dos mil veintiuno.
+
+**CUARTO.** Se reconoce la validez de los artículos 10, fracción I, 19, fracción XIV, 80, fracciones I y III, 81, -con la salvedad precisada en el punto resolutivo sexto-, y 82, fracciones I y II, de la Ley de la Fiscalía General de la República; 85, párrafo segundo, de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos; 36, fracción IV, de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; y 45, fracción III, de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, publicadas mediante el Decreto en el Diario Oficial de la Federación el veinte de mayo de dos mil veintiuno, de conformidad con su considerando quinto.
+
+**QUINTO.** Se declara la invalidez del artículo 56, fracción I, inciso d), de la Ley de la Fiscalía General de la República, expedida mediante el Decreto publicado en el Diario Oficial de la Federación el veinte de mayo de dos mil veintiuno, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, en términos de los considerandos quinto y sexto de este fallo.
+
+**SEXTO.** Se declara la invalidez de los artículos del 71 al 79; 80, fracción II, 81, párrafo primero, en su porción normativa “el arresto consiste en el confinamiento en espacios especiales destinado a ese fin;”, y 82, fracción III y párrafo último, en su porción normativa “La persona que impida el cumplimiento de un arresto, permita que se quebrante o no lo cumpla, será sancionada conforme a una falta considerada como grave.”, de la Ley de la Fiscalía General de la República, expedida mediante el Decreto publicado en el Diario Oficial de la Federación el veinte de mayo de dos mil veintiuno, y, por extensión, la del artículo 82, párrafo último, en su porción normativa “La reincidencia significará en cualquier caso la aplicación de la sanción establecida en la fracción III del artículo 72 de esta Ley, y sustanciado el procedimiento correspondiente y determinada su responsabilidad implicará la separación en términos del Capítulo IX, del Título VI de esta Ley”, de esta Ley, las cuales surtirán sus efectos retroactivos al veintiuno de mayo de dos mil veintiuno, a partir de la notificación de estos puntos resolutivos a Congreso de la Unión, en términos de los considerandos quinto y sexto de esta determinación.
+
+**SÉPTIMO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Cabe señalar que el Tribunal Pleno determinó que la declaratoria de invalidez decretada en este fallo respecto del artículo 56, fracción I, inciso d), surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión y, la de los diversos del 71 al 79; 80, fracción II, 81, párrafo primero, en su porción normativa “el arresto consiste en el confinamiento en espacios especiales destinado a ese fin;”, y 82, fracción III y párrafo último, surtirá sus efectos retroactivos al veintiuno de mayo de dos mil veintiuno, a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación, inclusive al Titular del Poder Ejecutivo Federal.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso de la Unión.
+
+Atentamente
+
+Ciudad de México; 23 de marzo de 2023
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el martes 28 de marzo de 2023 a las 11:50 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 98/2021, así como los Votos Particular del señor Ministro Arturo Saldívar Lelo de Larrea y Concurrentes de las señoras Ministras Loretta Ortiz Ahlf y Presidenta Norma Lucía Piña Hernández, y del señor Ministro Juan Luis González Alcántara Carrancá.
+
+*Publicada en el Diario Oficial de la Federación el 27 de septiembre de 2023*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 98/2021
+
+PROMOVENTE: COMISIÓN NACIONAL DE LOS DERECHOS HUMANOS
+
+PONENTE: MINISTRA ANA MARGARITA RÍOS FARJAT
+
+SECRETARIOS: SAÚL ARMANDO PATIÑO LARA Y
+
+JONATHAN SANTACRUZ MORALES
+
+Ciudad de México. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación correspondiente al veintitrés de marzo de dos mil veintitrés.
+
+VISTOS los autos para resolver la acción de inconstitucionalidad 98/2021, promovida por la Comisión Nacional de los Derechos Humanos, y
+
+RESULTANDO:
+
+……..
+
+391\. SEXTO. Efectos. De acuerdo con el artículo 41, fracción IV, de la Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos, este Tribunal Pleno puede extender los efectos a todas aquellas normas cuya validez dependa de la norma invalidada.
+
+392\. Es procedente declarar la invalidez por extensión del artículo 82, último párrafo, de la Ley de la Fiscalía General de la República, que establece lo siguiente:
+
+**Artículo 82.** Las medidas disciplinarias a que refiere el artículo 80 de esta Ley se impondrán de conformidad con las reglas siguientes:
+
+[…]
+
+La persona que impida el cumplimiento de un arresto, permita que se quebrante o no lo cumpla, será sancionada conforme a una falta considerada como grave. La reincidencia significará en cualquier caso la aplicación de la sanción establecida en la fracción III del artículo 72 de esta Ley, y sustanciado el procedimiento correspondiente y determinada su responsabilidad implicará la separación en términos del Capítulo IX, del Título VI de esta Ley.
+
+393\. Del precepto transcrito se advierte que el legislador federal incorporó una sanción por reincidencia de las personas agentes de la Policía Federal Ministerial y personas analistas, cuando se hagan acreedores a una medida disciplinaria por faltar a la línea de mando o no ejecutar las órdenes recibidas, al remitirse al artículo 72, fracción II, de la Ley de la Fiscalía general de la República.
+
+394\. En consecuencia, al reiterar los argumentos vertidos en el apartado 3.2 de esta resolución, relativo a la inconstitucionalidad del sistema normativo previsto en los artículos 71 a 79 de la Ley de la Fiscalía General de la República, del cual depende la aplicación de la norma que aquí se analiza, en términos de lo previsto en el artículo 41, fracción IV, de la Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los estados Unidos Mexicanos, los procedente es hacer extensiva la invalidez de la norma de forma indirecta horizontal a la sanción prevista en el artículo 82, último párrafo, de la Ley Federal de la Fiscalía General de la República, únicamente por lo que hace a la porción normativa “La reincidencia significará en cualquier caso la aplicación de la sanción establecida en la fracción III del artículo 72 de esta Ley, y sustanciado el procedimiento correspondiente y determinada su responsabilidad implicará la separación en términos del Capítulo IX, del Título VI de esta Ley”.
+
+395\. De acuerdo con todo lo anterior, conforme a lo dispuesto en los artículos 41, 43, 44, 45 y 73 de la Ley Reglamentaria de la materia, enseguida este Tribunal Pleno precisará el reconocimiento de validez y las declaratorias de invalidez determinadas en la presente ejecutoria:
+
+( Se reconoce la validez de los artículos 10, fracción I, 19, fracción XIV, 80, fracciones I y III, 81 -con excepción de la medida disciplinaria de arresto- y 82, fracciones I y II, de la Ley de la Fiscalía General de la República; 85, párrafo segundo, de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos; 36, fracción IV, de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; y 45, fracción III, de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas.
+
+( Se declara la invalidez de los artículos 56, fracción I, inciso d); 71 a 79; 80, fracción II; 81, párrafo primero, en su porción normativa “el arresto consiste en el confinamiento en espacios especiales destinado a ese fin”; y 82, fracción III y último párrafo, en su porción normativa “La persona que impida el cumplimiento de un arresto, permita que se quebrante o no lo cumpla, será sancionada conforme a una falta considerada como grave”; de la Ley de la Fiscalía General de la República y, por extensión, la de su artículo 82, párrafo último, en su porción normativa “La reincidencia significará en cualquier caso la aplicación de la sanción establecida en la fracción III del artículo 72 de esta Ley, y sustanciado el procedimiento correspondiente y determinada su responsabilidad implicará la separación en términos del Capítulo IX, del Título VI de esta Ley”.
+
+396\. Finalmente, las declaratorias de inconstitucionalidad a las que se ha llegado en la presente ejecutoria surtirán efectos retroactivos al veintiuno de mayo de dos mil veintiuno a partir de la notificación de los puntos resolutivos de esta sentencia al Congreso de la Unión.
+
+397\. Por lo expuesto y fundado, este Tribunal Pleno de la Suprema Corte de Justicia de la Nación
+
+RESUELVE:
+
+**PRIMERO.** Es parcialmente procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se sobresee en la presente acción de inconstitucionalidad respecto del artículo 5, fracción II, de la Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas, reformado mediante el Decreto publicado en el Diario Oficial de la Federación el veinte de mayo de dos mil veintiuno, en términos del considerando cuarto de esta decisión.
+
+**TERCERO.** Se desestima en la presente acción de inconstitucionalidad respecto del artículo 94, párrafo segundo, fracción II, en su porción normativa “y no haber sido condenado por delito doloso que amerite pena de prisión por más de un año”, de la Ley de la Fiscalía General de la República, expedida mediante el Decreto publicado en el Diario Oficial de la Federación el veinte de mayo de dos mil veintiuno.
+
+**CUARTO.** Se reconoce la validez de los artículos 10, fracción I, 19, fracción XIV, 80, fracciones I y III, 81 -con la salvedad precisada en el punto resolutivo sexto- y 82, fracciones I y II, de la Ley de la Fiscalía General de la República; 85, párrafo segundo, de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos; 36, fracción IV, de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia y 45, fracción III, de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, publicadas mediante el Decreto en el Diario Oficial de la Federación el veinte de mayo de dos mil veintiuno, de conformidad con su considerando quinto.
+
+**QUINTO.** Se declara la invalidez del artículo 56, fracción I, inciso d), de la Ley de la Fiscalía General de la República, expedida mediante el Decreto publicado en el Diario Oficial de la Federación el veinte de mayo de dos mil veintiuno, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, en términos de los considerandos quinto y sexto de este fallo.
+
+**SEXTO.** Se declara la invalidez de los artículos del 71 al 79; 80, fracción II; 81, párrafo primero, en su porción normativa “el arresto consiste en el confinamiento en espacios especiales destinado a ese fin;”; y 82, fracción III y párrafo último, en su porción normativa “La persona que impida el cumplimiento de un arresto, permita que se quebrante o no lo cumpla, será sancionada conforme a una falta considerada como grave.”, de la Ley de la Fiscalía General de la República, expedida mediante el Decreto publicado en el Diario Oficial de la Federación el veinte de mayo de dos mil veintiuno, y, por extensión, la del artículo 82, párrafo último, en su porción normativa “La reincidencia significará en cualquier caso la aplicación de la sanción establecida en la fracción III del artículo 72 de esta Ley, y sustanciado el procedimiento correspondiente y determinada su responsabilidad implicará la separación en términos del Capítulo IX, del Título VI de esta Ley”, de esta Ley, las cuales surtirán sus efectos retroactivos al veintiuno de mayo de dos mil veintiuno, a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, en términos de los considerandos quinto y sexto de esta determinación.
+
+**SÉPTIMO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese por medio de oficio a las partes y, en su oportunidad, archívese el expediente como asunto concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+……..
+
+La señora Ministra Presidenta Piña Hernández declaró que el asunto se resolvió en los términos precisados. Doy fe.
+
+Firman la señora Ministra Presidenta y la señora Ministra Ponente con el Secretario General de Acuerdos, quien da fe.
+
+Ministra Presidenta, Norma Lucía Piña Hernández.- Firmado electrónicamente.- Ministra Ponente, Ana Margarita Ríos Farjat.- Firmado electrónicamente.- Secretario General de Acuerdos, Rafael Coello Cetina.- Firmado electrónicamente.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de noventa y tres fojas útiles en las que se cuenta esta certificación, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 98/2021, promovida por la Comisión Nacional de los Derechos Humanos, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veintitrés de marzo de dos mil veintitrés. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a catorce de agosto de dos mil veintitrés.- Rúbrica.
