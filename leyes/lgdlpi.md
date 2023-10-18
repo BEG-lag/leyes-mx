@@ -3,12 +3,11 @@ title: Ley General de Derechos Lingüísticos de los Pueblos Indígenas
 abbreviation: LGDLPI
 slug: lgdlpi
 published_dof: 2003-03-13
-last_reform_dof: 2022-04-28
+last_reform_dof: 2023-10-18
 articles: 25
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDLPI.doc
-archived: https://web.archive.org/web/20221014081440/https://www.diputados.gob.mx/LeyesBiblio/doc/LGDLPI.doc
-source_sha256: 5171525ee32d5b1cf85f82466a722547ce42b5080f42e9d1f5081e54d8ad3ae7
-retrieved: 2022-10-14
+source_sha256: 3af125f9c66d47ae0a934c144e7f3963f1ee93079096e71a1d5287bbbaac41da
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdlpi.htm
 history_since: 2003-03-13
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 13 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 28-04-2022
+Última reforma publicada DOF 18-10-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -149,9 +148,9 @@ XIV. Propiciar y fomentar que los hablantes de las lenguas indígenas nacionales
 
 *Fracción reformada DOF 06-04-2010*
 
-XV. Instrumentar las medidas necesarias para que en los municipios indígenas del país, las señales informativas de nomenclatura oficial así como sus topónimos, sean inscritos en español y en las lenguas originarias de uso en el territorio.
+XV. Instrumentar las medidas necesarias para que en los municipios en donde al menos un 20% de la población hable una lengua indígena, las señales informativas de nomenclatura oficial, así como sus topónimos, sean inscritos en español y en las lenguas indígenas de uso en el territorio.
 
-*Fracción adicionada DOF 06-04-2010*
+*Fracción adicionada DOF 06-04-2010. Reformada DOF 18-10-2023*
 
 ## Capítulo IV · DEL INSTITUTO NACIONAL DE LENGUAS INDÍGENAS
 
@@ -482,3 +481,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de abril de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción XV del artículo 13 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.
+
+*Publicado en el Diario Oficial de la Federación el 18 de octubre de 2023*
+
+**Artículo Único.-** Se reforma la fracción XV del artículo 13 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 12 de septiembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Olga Luz Espinosa Morales, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de octubre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
