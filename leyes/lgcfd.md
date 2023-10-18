@@ -3,12 +3,12 @@ title: Ley General de Cultura Física y Deporte
 abbreviation: LGCFD
 slug: lgcfd
 published_dof: 2013-06-07
-last_reform_dof: 2022-12-20
+last_reform_dof: 2023-10-18
 articles: 157
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCFD.doc
-archived: https://web.archive.org/web/20230219224154/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCFD.doc
-source_sha256: b2765899e1706a7849e5632d2a7c1b2ae07f62966a11e15adf1b33e3d9c69843
-retrieved: 2023-02-19
+archived: https://web.archive.org/web/20240405093532/https://www.diputados.gob.mx/LeyesBiblio/doc/LGCFD.doc
+source_sha256: 1124f19688e17a40ef74dbc51ec67a5532a3a2eb3e3c577bb2c793eb71e9347e
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcfd.htm
 history_since: 2013-06-07
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de junio de 2013
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 20-12-2022
+Última reforma publicada DOF 18-10-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -107,13 +107,17 @@ XI. En el desarrollo del deporte debe protegerse la dignidad, integridad, salud 
 
 *Fracción reformada DOF 25-01-2017*
 
-XII. La existencia de una adecuada cooperación a nivel internacional es necesaria para el desarrollo equilibrado y universal de la cultura física y deporte, y
+XII. La existencia de una adecuada cooperación a nivel internacional es necesaria para el desarrollo equilibrado y universal de la cultura física y deporte;
 
-*Fracción reformada DOF 25-01-2017*
+*Fracción reformada DOF 25-01-2017, 18-10-2023*
 
-XIII. Fomentar actitudes solidarias, propiciar la cultura de paz, de la legalidad y la no violencia en cualquier tipo de sus manifestaciones.
+XIII. Fomentar actitudes solidarias, propiciar la cultura de paz, de la legalidad y la no violencia en cualquier tipo de sus manifestaciones, y
 
-*Fracción adicionada DOF 25-01-2017*
+*Fracción adicionada DOF 25-01-2017. Reformada DOF 18-10-2023*
+
+XIV. La igualdad sustantiva entre mujeres y hombres y la no discriminación por razón de género.
+
+*Fracción adicionada DOF 18-10-2023*
 
 ##### Artículo 4.
 
@@ -2334,3 +2338,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 9 de noviembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de diciembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción XIV al artículo 3 de la Ley General de Cultura Física y Deporte.
+
+*Publicado en el Diario Oficial de la Federación el 18 de octubre de 2023*
+
+**Artículo Único.** Se adiciona una fracción XIV al artículo 3 de la Ley General de Cultura Física y Deporte, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 12 de septiembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de octubre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
