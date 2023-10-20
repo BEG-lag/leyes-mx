@@ -3,12 +3,11 @@ title: Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Media
 abbreviation: LDCMPME
 slug: ldcmpme
 published_dof: 2002-12-30
-last_reform_dof: 2019-08-13
+last_reform_dof: 2023-10-20
 articles: 26
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/247_130819.doc
-archived: https://web.archive.org/web/20191113044031/http://www.diputados.gob.mx:80/LeyesBiblio/doc/247_130819.doc
-source_sha256: 8a46edc5d19b1e369aa79b9bd81f75ffaf4e97e2d16a2e98c2768a7e0462a5fa
-retrieved: 2019-11-13
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LDCMPME.doc
+source_sha256: 832e5fac3550fc7568daf1c5baf72593c280bfee87b9c1ae947b5505e159155d
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldcmpme.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 13-08-2019
+Última reforma publicada DOF 20-10-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -221,11 +220,17 @@ VI. Enfocar estrategias y proyectos de modernización, innovación y desarrollo 
 
 VII. Propiciar nuevos instrumentos de apoyo a las MIPYMES considerando las tendencias internacionales de los países con los que México tenga mayor interacción;
 
-VIII. Contar con mecanismos de medición de avances para evaluar el impacto de las políticas de apoyo a las MIPYMES, y
+VIII. Contar con mecanismos de medición de avances para evaluar el impacto de las políticas de apoyo a las MIPYMES;
 
-IX. Promover que las dependencias y entidades de la Administración Pública Federal y sus delegaciones en las Entidades Federativas realicen la planeación de sus adquisiciones de bienes, contratación de servicios y realización de obra pública para destinarlas a las MIPYMES de manera gradual, hasta alcanzar un mínimo del 35%, conforme a la normativa aplicable.
+*Fracción reformada DOF 20-10-2023*
 
-*Fracción reformada DOF 19-05-2017*
+IX. Promover que las dependencias y entidades de la Administración Pública Federal y sus delegaciones en las Entidades Federativas realicen la planeación de sus adquisiciones de bienes, contratación de servicios y realización de obra pública para destinarlas a las MIPYMES de manera gradual, hasta alcanzar un mínimo del 35%, conforme a la normativa aplicable, y
+
+*Fracción reformada DOF 19-05-2017, 20-10-2023*
+
+X. Fomentar la inserción de las actividades productivas y servicios de los pueblos y comunidades indígenas y afromexicanas a nivel regional, estatal y municipal.
+
+*Fracción adicionada DOF 20-10-2023*
 
 Con el objeto de lograr la coordinación efectiva de los Programas de fomento a las MIPYMES y lograr una mayor efectividad en la aplicación de los recursos, en las Entidades Federativas donde exista el Consejo Estatal, todos los convenios serán firmados por el gobierno estatal o de la Ciudad de México, en donde no existan, la Secretaría podrá firmar los convenios de manera directa con los Municipios, las demarcaciones territoriales de la Ciudad de México y los Sectores.
 
@@ -662,3 +667,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 En tanto no se realicen las modificaciones a las que se refiere el párrafo anterior, respecto a las facultades y obligaciones del Instituto Nacional del Emprendedor, continuarán aplicándose las mismas en lo que no contravengan al presente Decreto.
 
 Ciudad de México, a 20 de junio de 2019.- Dip. Porfirio Muñoz Ledo, Presidente, Sen. Martí Batres Guadarrama, Presidente.- Dip. Ma. Sara Rocha Medina, Secretaria.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbricas.
+
+### DECRETO por el que se adiciona una fracción X al artículo 10 de la Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa.
+
+*Publicado en el Diario Oficial de la Federación el 20 de octubre de 2023*
+
+**Artículo Único.-** Se adiciona una fracción X al artículo 10 de la Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 12 de septiembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Olga Luz Espinosa Morales, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de octubre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
