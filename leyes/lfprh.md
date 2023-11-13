@@ -3,12 +3,12 @@ title: Ley Federal de Presupuesto y Responsabilidad Hacendaria
 abbreviation: LFPRH
 slug: lfprh
 published_dof: 2006-03-30
-last_reform_dof: 2022-09-02
+last_reform_dof: 2023-11-13
 articles: 121
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc
-archived: https://web.archive.org/web/20221006175804/https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc
-source_sha256: 4e114a7a79b86dbf6432a898ae73b75e60be28e6de1d7aa7c49e01f601d97cb0
-retrieved: 2022-10-06
+archived: https://web.archive.org/web/20240405093519/https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc
+source_sha256: 10e33c6225d4298a9286c406eeeb1b968f7495358d28bc0aabe963bf79b4cd97
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfprh.htm
 history_since: 2006-03-30
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 27-02-2022
-
-Declaratoria de invalidez de artículos por Sentencia de la SCJN notificada al Congreso de la Unión para efectos legales el 06-04-2022 y publicada DOF 02-09-2022
+Última reforma publicada DOF 13-11-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -61,9 +59,9 @@ II. Adecuaciones presupuestarias: las modificaciones a las estructuras funcional
 
 III. Ahorro presupuestario: los remanentes de recursos del presupuesto modificado una vez que se hayan cumplido las metas establecidas;
 
-III Bis. Anexos Transversales: anexos del Presupuesto donde concurren Programas Presupuestarios, componentes de éstos y/o Unidades Responsables, cuyos recursos son destinados a obras, acciones y servicios vinculados con el desarrollo de los siguientes sectores: Igualdad entre Mujeres y Hombres; Atención de Niños, Niñas y Adolescentes; Desarrollo Integral de los Pueblos y Comunidades Indígenas; Desarrollo de los Jóvenes; Programa Especial Concurrente para el Desarrollo Rural Sustentable; Programa de Ciencia, Tecnología e Innovación; Estrategia Nacional para la Transición Energética y el Aprovechamiento Sustentable de la Energía; Atención a Grupos Vulnerables; y los Recursos para la Mitigación de los efectos del Cambio Climático;
+III Bis. Anexos Transversales: anexos del Presupuesto donde concurren Programas Presupuestarios, componentes de éstos y/o Unidades Responsables, cuyos recursos son destinados a obras, acciones y servicios vinculados con el desarrollo de los siguientes sectores: Igualdad entre Mujeres y Hombres; Atención de Niños, Niñas y Adolescentes; Desarrollo Integral de los Pueblos y Comunidades Indígenas; Desarrollo de los Jóvenes; Programa Especial Concurrente para el Desarrollo Rural Sustentable; Programa de Ciencia, Tecnología e Innovación; Estrategia Nacional para la Transición Energética y el Aprovechamiento Sustentable de la Energía; Atención a Grupos Vulnerables; los Recursos para la Mitigación de los efectos del Cambio Climático; y Anticorrupción;
 
-*Fracción adicionada DOF 19-01-2012. Reformada DOF 24-01-2014*
+*Fracción adicionada DOF 19-01-2012. Reformada DOF 24-01-2014, 13-11-2023*
 
 IV. Auditoría: la Auditoría Superior de la Federación;
 
@@ -551,9 +549,11 @@ La Secretaría deberá dar a conocer la aplicación específica de los recursos 
 
 #### Artículo 19 Ter.
 
-Los ingresos, por concepto de aprovechamientos, que correspondan a las disponibilidades o remanentes de recursos que los partidos políticos enteren a la Tesorería de la Federación en términos del artículo 23, numeral 1, inciso d), cuarto párrafo, de la Ley General de Partidos Políticos, podrán ser destinados por la Secretaría preferentemente para atender los efectos de cualquier desastre o fenómeno contemplado en la Ley General de Protección Civil o cualquier otro que ponga a la sociedad en grave peligro.
+Los ingresos, por concepto de aprovechamientos, que correspondan a las disponibilidades [o remanentes de recursos] que los partidos políticos enteren a la Tesorería de la Federación en términos del artículo 23, numeral 1, inciso d), cuarto párrafo, de la Ley General de Partidos Políticos, podrán ser destinados por la Secretaría [preferentemente] para atender los efectos de cualquier desastre o fenómeno contemplado en la Ley General de Protección Civil o cualquier otro que ponga a la sociedad en grave peligro.
 
 *Artículo adicionado DOF 27-02-2022*
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 11-10-2022 y publicada DOF 26-06-2023 (En las porciones normativas “o remanentes de recursos” y “preferentemente”)*
 
 #### Artículo 20.
 
@@ -643,9 +643,9 @@ Los calendarios de presupuesto deberán comunicarse por la Secretaría a las dep
 
 Los calendarios a que se refiere el párrafo anterior deberán ser en términos mensuales.
 
-La Secretaría deberá elaborar los calendarios de presupuesto, en términos mensuales, de los Anexos Transversales a que se refiere el artículo 41, fracción II, incisos j), o), p), q), r), s), t), u), y v) de esta Ley y deberá publicarlos en el Diario Oficial de la Federación a más tardar 15 días hábiles posteriores a la publicación del Presupuesto en el propio Diario Oficial de la Federación.
+La Secretaría deberá elaborar los calendarios de presupuesto, en términos mensuales, de los Anexos Transversales a que se refiere el artículo 41, fracción II, incisos j), o), p), q), r), s), t), u), v) y w) de esta Ley y deberá publicarlos en el Diario Oficial de la Federación a más tardar 15 días hábiles posteriores a la publicación del Presupuesto en el propio Diario Oficial de la Federación.
 
-*Párrafo adicionado DOF 19-01-2012. Reformado DOF 24-01-2014*
+*Párrafo adicionado DOF 19-01-2012. Reformado DOF 24-01-2014, 13-11-2023*
 
 También se publicará en el Diario Oficial de la Federación el calendario mensual de ingresos derivado de la Ley de Ingresos de la Federación, 15 días hábiles después de la publicación de dicha Ley. La Secretaría deberá entregar a la Cámara de Diputados, la metodología y criterios que hubiese utilizado para la estimación de los ingresos, misma que deberá ser incluida en la citada publicación.
 
@@ -1049,6 +1049,10 @@ v) Las previsiones de gasto que correspondan a la Atención de Niños, Niñas y 
 
 *Inciso adicionado DOF 24-01-2014*
 
+w) Las previsiones de gasto que correspondan a la prevención, detección, investigación y sanción de hechos de corrupción, así como a las acciones de fiscalización y control de recursos públicos;
+
+*Inciso adicionado DOF 13-11-2023*
+
 III. Los anexos informativos, los cuales contendrán:
 
 a) La metodología empleada para determinar la estacionalidad y el volumen de la recaudación por tipo de ingreso, así como la utilizada para calendarizar el gasto según su clasificación económica;
@@ -1057,9 +1061,9 @@ b) La distribución del presupuesto de las dependencias y entidades por unidad r
 
 *Inciso reformado DOF 19-01-2012*
 
-c) La metodología, factores, variables y fórmulas utilizadas para la elaboración de los Anexos Transversales a los que se refieren los incisos j), o), p), q), r), s), t), u) y v) de la fracción anterior, estableciendo con claridad los porcentajes o cuotas que del presupuesto de los Programas Presupuestarios y/o de las Unidades Responsables son considerados para la integración de dichos Anexos. En caso de que existan modificaciones en la metodología con respecto a la utilizada en el ejercicio fiscal anterior, se deberá incluir un apartado donde se explique y justifique plenamente el motivo de dichas modificaciones, y
+c) La metodología, factores, variables y fórmulas utilizadas para la elaboración de los Anexos Transversales a los que se refieren los incisos j), o), p), q), r), s), t), u), v) y w) de la fracción anterior, estableciendo con claridad los porcentajes o cuotas que del presupuesto de los Programas Presupuestarios y/o de las Unidades Responsables son considerados para la integración de dichos Anexos. En caso de que existan modificaciones en la metodología con respecto a la utilizada en el ejercicio fiscal anterior, se deberá incluir un apartado donde se explique y justifique plenamente el motivo de dichas modificaciones, y
 
-*Inciso adicionado DOF 19-01-2012. Reformado DOF 24-01-2014*
+*Inciso adicionado DOF 19-01-2012. Reformado DOF 24-01-2014, 13-11-2023*
 
 d) La demás información que contribuya a la comprensión de los proyectos a que se refiere este artículo así como la que solicite la Cámara de Diputados a través de la Comisión de Presupuesto y Cuenta Pública y, en su caso, el Centro de Estudios de las Finanzas Públicas.
 
@@ -2093,9 +2097,9 @@ iii) La evolución del gasto público, incluyendo el gasto programable y no prog
 
 *Subinciso reformado DOF 24-01-2014*
 
-iv) La evolución del gasto público previsto en los Anexos Transversales a los que se refiere el artículo 41, fracción II, incisos j), o), p), q), r), s), t), u) y v) de esta Ley.
+iv) La evolución del gasto público previsto en los Anexos Transversales a los que se refiere el artículo 41, fracción II, incisos j), o), p), q), r), s), t), u), v) y w) de esta Ley.
 
-*Subinciso adicionado DOF 19-01-2012. Reformado DOF 24-01-2014*
+*Subinciso adicionado DOF 19-01-2012. Reformado DOF 24-01-2014, 13-11-2023*
 
 c) Un informe que contenga la evolución detallada de la deuda pública en el trimestre, incluyendo los montos de endeudamiento interno neto, el canje o refinanciamiento de obligaciones del Erario Federal, en los términos de la Ley General de Deuda Pública, y el costo total de las emisiones de deuda pública interna y externa.
 
@@ -2147,9 +2151,9 @@ La Secretaría presentará al Congreso de la Unión los datos estadísticos y la
 
 La información que la Secretaría proporcione al Congreso de la Unión deberá ser completa y oportuna. En caso de incumplimiento procederán las responsabilidades que correspondan.
 
-La Cuenta Pública deberá contener los resultados del ejercicio del Presupuesto establecido en los Anexos Transversales a los que se refiere el artículo 41, fracción II, incisos j), o), p), q), r), s), t), u) y v) de esta Ley, en los mismos términos y el mismo grado de desagregación en los que se presente la evolución del gasto público al que hace referencia el sub inciso iv), inciso b) fracción I del presente artículo.
+La Cuenta Pública deberá contener los resultados del ejercicio del Presupuesto establecido en los Anexos Transversales a los que se refiere el artículo 41, fracción II, incisos j), o), p), q), r), s), t), u), v) y w) de esta Ley, en los mismos términos y el mismo grado de desagregación en los que se presente la evolución del gasto público al que hace referencia el subinciso iv), inciso b) fracción I del presente artículo.
 
-*Párrafo adicionado DOF 19-01-2012. Reformado DOF 24-01-2014*
+*Párrafo adicionado DOF 19-01-2012. Reformado DOF 24-01-2014, 13-11-2023*
 
 Con el propósito de transparentar el monto y la composición de los pasivos financieros del Gobierno Federal, la Secretaría de Hacienda y Crédito Público deberá publicar en su página de Internet y hacer llegar a las comisiones de Hacienda y Crédito Público y de Presupuesto y Cuenta Pública de la Cámara de Diputados, a más tardar el 30 de abril de cada año, un documento que explique cómo se computan los balances fiscales y los requerimientos financieros del sector público, junto con la metodología respectiva, en el que se incluyan de manera integral todas las obligaciones financieras del Gobierno Federal, así como los pasivos públicos, pasivos contingentes y pasivos laborales.
 
@@ -3048,3 +3052,127 @@ Firman el señor Ministro Presidente y la señora Ministra Ponente con el Secret
 Ministro Presidente, Arturo Zaldívar Lelo de Larrea.- Firmado electrónicamente.- Ministra Ponente, Norma Lucía Piña Hernández.- Firmado electrónicamente.- Secretario General de Acuerdos, Rafael Coello Cetina.- Firmado electrónicamente.
 
 LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de ciento treinta y uno fojas útiles, las que se cuenta esta certificación, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 139/2019, promovida por Senadoras y Senadores de la República, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión de cinco de abril de dos mil veintidós. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a primero de agosto de dos mil veintidós.- Rúbrica.
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 52/2022, promovida por diversos integrantes de la Cámara de Senadores del Congreso de la Unión.
+
+Notificados al Congreso de la Unión para efectos legales el 11 de octubre de 2022
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/MOKM/330/2022
+
+MAESTRA CARMINA CORTÉS RODRÍGUEZ
+
+SECRETARIA DE LA SECCIÓN DE TRÁMITE
+
+DE CONTROVERSIAS CONSTITUCIONALES Y
+
+DE ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el diez de octubre de dos mil veintidós, resolvió la acción de inconstitucionalidad 52/2022, promovida por diversos integrantes de la Cámara de Senadores del Congreso de la Unión, en los términos siguientes:
+
+“PRIMERO: Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se desestima en la presente acción de inconstitucionalidad respecto de los artículos 23, numeral 1, inciso d), párrafos tercero, en sus porciones normativas ‘en su caso reintegrar’ y ‘o cualquier otro que ponga a la sociedad en grave peligro’, cuarto y quinto –con la salvedad precisada en el punto resolutivo cuarto–, y 25, numeral 1, párrafo último, en su porción normativa ‘o reintegro’, de la Ley General de Partidos Políticos y 19 Ter –con las salvedades precisadas en el punto resolutivo cuarto– de Ley Federal de Presupuesto y Responsabilidad Hacendaria, adicionados mediante el DECRETO publicado en el Diario Oficial de la Federación el veintisiete de febrero de dos mil veintidós.
+
+**TERCERO.** Se reconoce la validez de los artículos 23, numeral 1, inciso d), párrafo tercero –con las salvedades precisadas en los puntos resolutivos segundo y cuarto–, y 25, numeral 1, párrafo último –con la salvedad precisada en el punto resolutivo segundo–, de la Ley General de Partidos Políticos, adicionados mediante el DECRETO publicado en el Diario Oficial de la Federación el veintisiete de febrero de dos mil veintidós.
+
+**CUARTO:** Se declara la invalidez de los artículos 23, numeral 1, inciso d), párrafos tercero, en su porción normativa ‘El reintegro de recursos correspondientes a financiamiento para actividades ordinarias permanentes de los partidos políticos también será aplicable tratándose de remanentes del ejercicio respecto de este tipo de financiamiento’, y quinto, en sus porciones normativas ‘o de remanente de ejercicio’ y ‘El reintegro de los remanentes del ejercicio se podrá realizar hasta en tanto no sea presentado a la Unidad Técnica, el informe anual previsto en el artículo 78, numeral 1, inciso b), de la presente Ley’, de la Ley General de Partidos Políticos y 19 Ter, en sus porciones normativas ‘o remanentes de recursos’ y ‘preferentemente’, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, adicionados mediante el DECRETO publicado en el Diario Oficial de la Federación el veintisiete de febrero de dos mil veintidós, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión.
+
+**QUINTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Cabe señalar que el Tribunal Pleno determinó que la declaratoria de invalidez decretada surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación, inclusive al titular del Poder Ejecutivo Federal.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso de la Unión.
+
+Atentamente
+
+Ciudad de México; 10 de octubre de 2022
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el martes 11 de octubre de 2022 a las 11:00 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 52/2022, así como los Votos Concurrente y Particular de la señora Ministra Yasmín Esquivel Mossa y Particulares de los señores Ministros Juan Luis González Alcántara Carrancá y Luis María Aguilar Morales.
+
+*Publicada en el Diario Oficial de la Federación el 26 de junio de 2023*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 52/2022
+
+PROMOVENTES: DIVERSOS INTEGRANTES DE LA CÁMARA DE SENADORES DEL CONGRESO DE LA UNIÓN
+
+VISTO BUENO
+
+SRA. MINISTRA
+
+PONENTE: Ministra loretta ortiz ahlf
+
+COTEJÓ
+
+SECRETARIA: DIANA RANGEL LEÓN
+
+SECRETARIOS AUXILIARES: ESTEFANÍA ALCÁZAR JAVIER Y RAMÓN JURADO GUERRERO
+
+Colaboró: Gustavo Cruz Miranda
+
+Ciudad de México. El Tribunal Pleno de la Suprema Corte de Justicia de la Nación, en sesión correspondiente al diez de octubre de dos mil veintidós, emite la siguiente:
+
+SENTENCIA
+
+Mediante la cual se resuelve la acción de inconstitucionalidad 52/2022, promovida por diversas y diversos integrantes de la Cámara de Senadores del Congreso de la Unión, en contra de la adición de los párrafos tercero, cuarto y quinto del inciso d) del numeral 1 del artículo 23, y un último párrafo del numeral 1 del artículo 25 de la Ley General de Partidos Políticos, así como un artículo 19 Ter a la Ley Federal de Presupuesto y Responsabilidad Hacendaria, realizadas mediante Decreto publicado en el Diario Oficial de la Federación el veintisiete de febrero de dos mil veintidós.
+
+……..
+
+RESUELVE:
+
+**PRIMERO.** Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se desestima en la presente acción de inconstitucionalidad respecto de los artículos 23, numeral 1, inciso d), párrafos tercero, en sus porciones normativas “en su caso reintegrar” y “o cualquier otro que ponga a la sociedad en grave peligro”, cuarto y quinto -con la salvedad precisada en el punto resolutivo cuarto-, y 25, numeral 1, párrafo último, en su porción normativa “o reintegro”, de la Ley General de Partidos Políticos, y 19 Ter -con las salvedades precisadas en el punto resolutivo cuarto- de Ley Federal de Presupuesto y Responsabilidad Hacendaria, adicionados mediante el DECRETO publicado en el Diario Oficial de la Federación el veintisiete de febrero de dos mil veintidós.
+
+**TERCERO.** Se reconoce la validez de los artículos 23, numeral 1, inciso d), párrafo tercero -con las salvedades precisadas en los puntos resolutivos segundo y cuarto-, y 25, numeral 1, párrafo último -con la salvedad precisada en el punto resolutivo segundo-, de la Ley General de Partidos Políticos, adicionados mediante el DECRETO publicado en el Diario Oficial de la Federación el veintisiete de febrero de dos mil veintidós.
+
+**CUARTO.** Se declara la invalidez de los artículos 23, numeral 1, inciso d), párrafos tercero, en su porción normativa “El reintegro de recursos correspondientes a financiamiento para actividades ordinarias permanentes de los partidos políticos también será aplicable tratándose de remanentes del ejercicio respecto de este tipo de financiamiento”, y quinto, en sus porciones normativas “o de remanente de ejercicio” y “El reintegro de los remanentes del ejercicio se podrá realizar hasta en tanto no sea presentado a la Unidad Técnica, el informe anual previsto en el artículo 78, numeral 1, inciso b), de la presente Ley”, de la Ley General de Partidos Políticos y 19 Ter, en sus porciones normativas “o remanentes de recursos” y “preferentemente”, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, adicionados mediante el DECRETO publicado en el Diario Oficial de la Federación el veintisiete de febrero de dos mil veintidós, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión.
+
+**QUINTO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese; haciéndolo por medio de oficio a las partes y, en su oportunidad, archívese el expediente como asunto concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+…….
+
+El señor Ministro Presidente Zaldívar Lelo de Larrea declaró que el asunto se resolvió en los términos propuestos.
+
+Firman el señor Ministro Presidente y la señora Ministra Ponente con el Secretario General de Acuerdos que autoriza y da fe.
+
+Presidente, Ministro Arturo Zaldívar Lelo de Larrea.- Firmado electrónicamente.- Ponente, Ministra Loretta Ortiz Ahlf.- Firmado electrónicamente.- Secretario General de Acuerdos, Lic. Rafael Coello Cetina.- Firmado electrónicamente.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de cuarenta y ocho fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 52/2022, promovida por los diversos integrantes de la Cámara de Senadores del Congreso de la Unión, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del diez de octubre de dos mil veintidós. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a treinta de mayo de dos mil veintitrés.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, con el fin de incluir el Anexo Transversal Anticorrupción.
+
+*Publicado en el Diario Oficial de la Federación el 13 de noviembre de 2023*
+
+**Artículo Primero.-** Se reforman los artículos 2, fracción III Bis; 23, párrafo sexto; 41, fracción III, inciso c); 107, fracción I, inciso b), subinciso iv), y penúltimo párrafo de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, para quedar como sigue:
+
+………
+
+**Artículo Segundo.-** Se adiciona un inciso w) a la fracción II del artículo 41 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 25 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 8 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
