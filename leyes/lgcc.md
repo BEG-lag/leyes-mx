@@ -3,12 +3,12 @@ title: Ley General de Cambio Climático
 abbreviation: LGCC
 slug: lgcc
 published_dof: 2012-06-06
-last_reform_dof: 2022-05-11
+last_reform_dof: 2023-11-15
 articles: 116
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc
-archived: https://web.archive.org/web/20220815134020/https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc
-source_sha256: 57cf95dfae3116c77f1585c02b84e6fa8aabfc45593f6b0b9a4394549885f281
-retrieved: 2022-08-15
+archived: https://web.archive.org/web/20240405093705/https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc
+source_sha256: 1f5ad6780b3845386e94de6b93a21ddc9961c3edbb6792dfa4df36afd3824c44
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcc.htm
 history_since: 2012-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 6 de junio de 2012
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 11-05-2022
+Última reforma publicada DOF 15-11-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -90,6 +90,10 @@ II. Adaptación: Medidas y ajustes en sistemas humanos o naturales, como respues
 III. Atlas de riesgo: Documento dinámico cuyas evaluaciones de riesgo en asentamientos humanos, regiones o zonas geográficas vulnerables, consideran los actuales y futuros escenarios climáticos.
 
 *Fracción reformada DOF 16-10-2014. Recorrida DOF 13-07-2018*
+
+III Bis. Atlas Nacional de Vulnerabilidad al Cambio Climático: Conjunto estructurado y sistemático de mapas que muestran la vulnerabilidad ante el cambio climático y orientan la realización de estrategias dentro del proceso de planeación y adaptación.
+
+*Fracción adicionada DOF 15-11-2023*
 
 IV. Cambio climático: Variación del clima atribuido directa o indirectamente a la actividad humana, que altera la composición de la atmósfera global y se suma a la variabilidad natural del clima observada durante períodos comparables.
 
@@ -277,9 +281,9 @@ III. Formular, conducir y publicar, con la participación de la sociedad, la Est
 
 *Fracción reformada DOF 13-07-2018*
 
-IV. Elaborar, actualizar, publicar y aplicar el atlas nacional de riesgo y la Política Nacional de Adaptación, y emitir los criterios para la elaboración de los atlas de riesgo estatales;
+IV. Elaborar, actualizar, publicar y aplicar el Atlas Nacional de Riesgo y la Política Nacional de Adaptación, y emitir los criterios para la elaboración de los atlas de riesgo de las entidades federativas, considerando la información del Atlas Nacional de Vulnerabilidad al Cambio Climático;
 
-*Fracción reformada DOF 13-07-2018*
+*Fracción reformada DOF 13-07-2018, 15-11-2023*
 
 V. Establecer procedimientos para realizar consultas públicas a la sociedad en general, los sectores público y privado, con el fin de formular la Estrategia Nacional y el Programa;
 
@@ -423,7 +427,9 @@ XI. Promover la participación corresponsable de la sociedad en la adaptación y
 
 XII. Elaborar e integrar, en colaboración con el INECC, la información de las categorías de fuentes emisoras de su jurisdicción, para su incorporación al Inventario Nacional de Emisiones y en su caso, integrar el inventario estatal de emisiones, conforme a los criterios e indicadores elaborados por la federación en la materia;
 
-XIII. Elaborar, publicar y actualizar el atlas estatal de riesgo, en coordinación con sus municipios o delegaciones, conforme a los criterios emitidos por la federación;
+XIII. Elaborar, publicar y actualizar los atlas de riesgo de su competencia, con información proporcionada por el Atlas Nacional de Riesgo y el Atlas Nacional de Vulnerabilidad al Cambio Climático, en coordinación con sus municipios o demarcaciones territoriales, conforme a los criterios emitidos por la federación;
+
+*Fracción reformada DOF 15-11-2023*
 
 XIV. Establecer las bases e instrumentos para promover el fortalecimiento de capacidades institucionales y sectoriales para enfrentar al cambio climático;
 
@@ -687,9 +693,17 @@ XXVI. Publicar libros, publicaciones periódicas, catálogos, manuales, artícul
 
 XXVII. Participar en la difusión de la información científica ambiental entre los sectores productivos, gubernamentales y sociales;
 
-XXVIII. Funcionar como laboratorios de referencia en materia de análisis y calibración de equipos de medición de contaminantes atmosféricos, residuos peligrosos, así como en la detección e identificación de organismos genéticamente modificados, y
+XXVIII. Funcionar como laboratorios de referencia en materia de análisis y calibración de equipos de medición de contaminantes atmosféricos, residuos peligrosos, así como en la detección e identificación de organismos genéticamente modificados;
 
-XXIX. Ejercer las atribuciones que expresamente le confieran otras leyes como organismo público descentralizado y las que se determinen en su Estatuto Orgánico.
+*Fracción reformada DOF 15-11-2023*
+
+XXIX. Elaborar, actualizar, publicar y difundir el Atlas Nacional de Vulnerabilidad al Cambio Climático, y
+
+*Fracción adicionada DOF 15-11-2023*
+
+XXX. Ejercer las atribuciones que expresamente le confieran otras leyes como organismo público descentralizado y las que se determinen en su Estatuto Orgánico.
+
+*Fracción recorrida DOF 15-11-2023*
 
 ### CAPÍTULO II · DE LA COORDINACIÓN DE EVALUACIÓN
 
@@ -829,7 +843,13 @@ IX. El aprovechamiento sustentable en los distritos de desarrollo rural;
 
 X. El establecimiento y conservación de las áreas naturales protegidas y corredores biológicos;
 
-XI. La elaboración de los atlas de riesgo;
+X Bis. La elaboración y actualización del Atlas Nacional de Vulnerabilidad al Cambio Climático;
+
+*Fracción adicionada DOF 15-11-2023*
+
+XI. La elaboración y actualización de los atlas de riesgo tomando en consideración la información del Atlas Nacional de Vulnerabilidad al Cambio Climático;
+
+*Fracción reformada DOF 15-11-2023*
 
 XII. La elaboración y aplicación de las reglas de operación de programas de subsidio y proyectos de inversión;
 
@@ -849,11 +869,13 @@ XVIII. La infraestructura estratégica en materia de abasto de agua, servicios d
 
 Las dependencias y entidades de la administración pública federal centralizada y paraestatal, las entidades federativas y los municipios, en el ámbito de sus competencias, implementarán acciones para la adaptación conforme a las disposiciones siguientes:
 
-I. Elaborar y publicar los atlas de riesgo que consideren los escenarios de vulnerabilidad actual y futura ante el cambio climático, atendiendo de manera preferencial a la población más vulnerable y a las zonas de mayor riesgo, así como a las islas, zonas costeras y deltas de ríos;
+I. Elaborar y publicar los atlas de riesgo que consideren los escenarios de vulnerabilidad actual y futura ante el cambio climático, tomando en consideración la información del Atlas Nacional de Vulnerabilidad al Cambio Climático, atendiendo de manera preferencial a la población más vulnerable y a las zonas de mayor riesgo, así como a las islas, zonas costeras y deltas de ríos;
 
-II. Utilizar la información contenida en los atlas de riesgo para la elaboración de los planes de desarrollo urbano, reglamentos de construcción y ordenamiento territorial de las entidades federativas y municipios; y para prevenir y atender el posible desplazamiento interno de personas provocado por fenómenos relacionados con el cambio climático;
+*Fracción reformada DOF 15-11-2023*
 
-*Fracción reformada DOF 01-06-2016*
+II. Utilizar la información contenida tanto en los atlas de riesgo como en el Atlas Nacional de Vulnerabilidad al Cambio Climático, para la elaboración de los planes de desarrollo urbano, reglamentos de construcción y ordenamiento territorial de las entidades federativas, los municipios; y para prevenir y atender el posible desplazamiento interno de personas provocado por fenómenos relacionados con el cambio climático;
+
+*Fracción reformada DOF 01-06-2016, 15-11-2023*
 
 III. Proponer e impulsar mecanismos de recaudación y obtención de recursos, para destinarlos a la protección y reubicación de los asentamientos humanos más vulnerables ante los efectos del cambio climático;
 
@@ -2214,3 +2236,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Cambio Climático.
+
+*Publicado en el Diario Oficial de la Federación el 15 de noviembre de 2023*
+
+**Artículo Único.-** Se reforman los artículos 7o., fracción IV; 8o., fracción XIII; 29, fracción XI; 30, fracciones I y II; se adiciona una fracción III Bis al artículo 3o.; una fracción XXIX, recorriéndose en su orden la subsecuente, al artículo 22 y una fracción X Bis al artículo 29 de la Ley General de Cambio Climático, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 4 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Sen. Claudia Esther Balderas Espinoza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 8 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
