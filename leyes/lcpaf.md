@@ -3,12 +3,12 @@ title: Ley de Caminos, Puentes y Autotransporte Federal
 abbreviation: LCPAF
 slug: lcpaf
 published_dof: 1993-12-22
-last_reform_dof: 2020-12-01
-articles: 92
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/27_011220.doc
-archived: https://web.archive.org/web/20210422183829/http://www.diputados.gob.mx/LeyesBiblio/doc/27_011220.doc
-source_sha256: c152be0f4356ae336acf6af1dbfd9b199dc00360b9cb94bc3e2ab86007fb2fda
-retrieved: 2021-04-22
+last_reform_dof: 2023-11-15
+articles: 93
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCPAF.doc
+archived: https://web.archive.org/web/20240405093356/https://www.diputados.gob.mx/LeyesBiblio/doc/LCPAF.doc
+source_sha256: 5caf140d8f1bfd1dd47fbde8514907f69b5cabaa6f5053951e27c467a4db7e5f
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcpaf.htm
 history_since: 2005-10-25
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 22 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-12-2020
+Últimas reformas publicadas DOF 15-11-2023
+
+> Nota de vigencia: La adición de un artículo 22 Bis, publicada en el DOF 15-11-2023, entrará en vigor el 13 de febrero de 2024.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -142,6 +144,10 @@ VII. Derogada
 VIII. Establecer las bases generales de regulación tarifaria.
 
 Las motocicletas deberán pagar el 50 por ciento del peaje que paguen los automóviles, y
+
+Los permisionarios del servicio de autotransporte federal de pasajeros, con apego en la ley y en su normatividad interna, podrán ofrecer el 50 por ciento de descuento a estudiantes de educación media superior y superior, durante todo el año, y
+
+*Párrafo adicionado DOF 15-11-2023*
 
 *Fracción reformada DOF 18-05-2012*
 
@@ -406,6 +412,14 @@ Es de utilidad pública la construcción, conservación y mantenimiento de los c
 En el caso de compra venta, ésta podrá llevarse a cabo a través de los interesados, por cuenta de la Secretaría.
 
 Los terrenos y aguas nacionales así como los materiales existentes en ellos, podrán ser utilizados para la construcción, conservación y mantenimiento de los caminos y puentes conforme a las disposiciones legales.
+
+#### Artículo 22 Bis.
+
+Para el diseño de nuevas construcciones de caminos, carreteras y autopistas, así como en la modernización de las existentes, la Secretaría, observando la protección y conservación de los ecosistemas, deberá contemplar, en su diseño y en su plan de conservación, la implantación de pasos de fauna.
+
+Para los efectos del presente artículo se entenderá como pasos de fauna a las estructuras transversales a un camino, carretera o autopista con el objetivo de habilitar el paso seguro de fauna silvestre a los hábitat fragmentados por la construcción de dichas vías de comunicación.
+
+*Artículo adicionado DOF 15-11-2023*
 
 #### Artículo 23.
 
@@ -1304,3 +1318,37 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 23 de septiembre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Óscar Eduardo Ramírez Aguilar, Presidente.- Dip. María Guadalupe Díaz Avilez, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de noviembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se adiciona un tercer párrafo a la fracción VIII del artículo 5o. de la Ley de Caminos, Puentes y Autotransporte Federal.
+
+*Publicado en el Diario Oficial de la Federación el 15 de noviembre de 2023*
+
+**Artículo Único.-** Se adiciona un tercer párrafo a la fracción VIII del artículo 5o. de la Ley de Caminos, Puentes y Autotransporte Federal, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 4 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Claudia Esther Balderas Espinoza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 8 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 22 Bis a la Ley de Caminos, Puentes y Autotransporte Federal.
+
+*Publicado en el Diario Oficial de la Federación el 15 de noviembre de 2023*
+
+**Artículo Único.-** Se adiciona un artículo 22 Bis a la Ley de Caminos, Puentes y Autotransporte Federal, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor a los 90 días naturales siguientes al día de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Titular del Ejecutivo Federal, por conducto de la Secretaría de Infraestructura, Comunicaciones y Transportes deberá modificar la norma N-LEG-3/07 correspondiente al libro legislación parte 3, "Ejecución de obras", en un plazo no mayor de 90 días naturales, contados a partir de la publicación del presente Decreto en el Diario Oficial de la Federación.
+
+Ciudad de México, a 4 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Claudia Esther Balderas Espinoza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 8 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
