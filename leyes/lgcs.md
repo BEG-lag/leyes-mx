@@ -3,12 +3,12 @@ title: Ley General de Comunicación Social
 abbreviation: LGCS
 slug: lgcs
 published_dof: 2018-05-11
-last_reform_dof: 2022-12-27
-articles: 52
+last_reform_dof: 2023-06-02
+articles: 45
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCS.doc
-archived: https://web.archive.org/web/20230219223755/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCS.doc
-source_sha256: 4ab835fc1ff824b358b4f8958fc696169ded18fa8454c2cd648c87614f55f375
-retrieved: 2023-02-19
+archived: https://web.archive.org/web/20240405093840/https://www.diputados.gob.mx/LeyesBiblio/doc/LGCS.doc
+source_sha256: c78e665b19e115cc8c053e23fca8ace04083cee15017e443798b5a442c871951
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcs.htm
 history_since: 2018-05-11
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de mayo de 2018
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 27-12-2022
+Última reforma publicada DOF 02-06-2023
+
+Sentencia de la SCJN con declaratoria de invalidez del Decreto de reforma DOF 27-12-2022, publicada en el Diario Oficial de la Federación el 24 de noviembre de 2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -43,123 +45,131 @@ LEY GENERAL DE COMUNICACIÓN SOCIAL
 
 #### Artículo 1.
 
-La presente Ley es de orden público e interés social, de observancia general en toda la República y reglamentaria del párrafo octavo del artículo 134 de la Constitución Política de los Estados Unidos Mexicanos, relativo a la Propaganda gubernamental, bajo cualquier modalidad de Comunicación Social, que difundan los Entes Públicos señalados en el artículo 3 de esta Ley.
+[La presente Ley es de orden público e interés social, de observancia general en toda la República y reglamentaria del párrafo octavo del artículo 134 de la Constitución Política de los Estados Unidos Mexicanos, relativo a la propaganda, bajo cualquier modalidad de Comunicación Social.]
 
 *Artículo reformado DOF 27-12-2022*
+
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Artículo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 #### Artículo 2.
 
-La presente Ley tiene por objeto garantizar el derecho de la ciudadanía a la información sobre la actuación y rendición de cuentas de los Entes Públicos, a través de la Propaganda gubernamental.
-
-Las Campañas de Comunicación Social que impliquen Propaganda gubernamental deben apegarse a los principios rectores, criterios para la aplicación de gasto y reglas de asignación establecidas en la Constitución Política de los Estados Unidos Mexicanos y la presente Ley.
-
-La Propaganda gubernamental debe ser de carácter institucional; tener fines informativos, educativos o de orientación social; corresponder al interés público, y ser objetiva, oportuna, necesaria, clara, útil, accesible e incluyente.
-
-El concepto de publicidad oficial a que se refieran otras disposiciones nacionales o instrumentos internacionales debe entenderse como Propaganda gubernamental o como Comunicación Social con cargo al presupuesto público, etiquetado específicamente para ese fin por un Ente Público.
+[La presente Ley tiene por objeto establecer las normas a que deberán sujetarse los Entes Públicos a fin de garantizar que el gasto en Comunicación Social cumpla con los criterios de eficiencia, eficacia, economía, transparencia y honradez, y respete los topes presupuestales, límites y condiciones de ejercicio que establezcan los presupuestos de egresos respectivos.]
 
 *Artículo reformado DOF 27-12-2022*
+
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Artículo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 #### Artículo 3.
 
-Son Entes Públicos al cumplimiento de lo dispuesto en esta Ley los Entes Públicos que integran a los tres poderes de la Federación, de las Entidades Federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, así como los órganos a los que la Constitución Política de los Estados Unidos Mexicanos dota de autonomía y cualquier otra institución o entidad de carácter público.
+[Son sujetos obligados al cumplimiento de lo dispuesto en esta Ley, los poderes públicos, los órganos a los que la Constitución Política de los Estados Unidos Mexicanos dota de autonomía, las dependencias y entidades de la administración pública y cualquier otro Ente Público de los tres órdenes de gobierno.]
 
 *Artículo reformado DOF 27-12-2022*
 
-#### Artículo 3 Bis.
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
 
-Los Entes Públicos pueden difundir, por medio de Campañas de Comunicación Social, información respecto de:
+*Artículo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
-I. Ejecución de obras de infraestructura, prestación de servicios públicos y desarrollo de programas económicos y sociales;
-
-II. Aspectos relevantes de las políticas públicas, rendición de cuentas, promoción y garantía de los derechos humanos;
-
-III. Funcionamiento de las instituciones públicas y ejercicio de sus atribuciones;
-
-IV. Contenidos que fomenten el derecho al acceso a la información, y
-
-V. Acciones que tengan relevancia directa para la población, como las siguientes:
-
-a) Protección de la salud y alimentación;
-
-b) Respeto a la integridad física y familiar;
-
-c) Protección a los grupos de personas en situación de vulnerabilidad o de sectores de población históricamente desprotegidos;
-
-d) Igualdad de género;
-
-e) Educación y valores culturales;
-
-f) Educación cívica y participación ciudadana;
-
-g) Historia, patrimonio cultural y social de México;
-
-h) Fomento del derecho a la memoria y reconocimiento de las violaciones graves a derechos humanos;
-
-i) Valores y principios constitucionales;
-
-j) Cuidado del medio ambiente, y
-
-k) Promoción de la igualdad y no discriminación.
+[Artículo 3 Bis.- Suprimido]
 
 *Artículo adicionado DOF 27-12-2022*
 
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Artículo suprimido conforme al texto de la ley “que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
 #### Artículo 4.
 
-Para los efectos de esta Ley, se entiende por:
+[Para los efectos de esta Ley, se entenderá por:]
 
 *Párrafo reformado DOF 27-12-2022*
 
-I. Campaña de Comunicación Social: Estrategia específicamente diseñada y ejecutada por
+Párrafo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
 
-los Entes Públicos en diversos medios de comunicación para promocionar e informar sobre los servicios públicos, programas, obras, normas y demás acciones relevantes a la población, de conformidad con el artículo 6o. de la Constitución Política de los Estados Unidos Mexicanos;
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+I. [Campañas de Comunicación Social: Aquéllas que difunden el quehacer gubernamental, acciones o logros de Gobierno o estimulan acciones de la ciudadanía para acceder a algún beneficio o servicio público;]
+
+*Fracción reformada DOF 27-12-2022*
+
+Fracción declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+II. [Coemisión de Campaña: Es la difusión de una Campaña de Comunicación Social en la que participan de manera coordinada, con cargo a sus respectivos recursos presupuestarios, dos o más Entes Públicos que tienen temas afines o líneas de acción compartidas;]
 
 *Fracción reformada DOF 27-12-2022*
 
-II. Coemisión de Campaña: Difusión de una Campaña de Comunicación Social en la que participan de manera coordinada, con cargo a sus respectivos recursos presupuestarios, dos o más Entes Públicos que tienen temas afines o líneas de acción compartidas;
+Fracción declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
 
-*Fracción reformada DOF 27-12-2022*
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 III. Entes Públicos: En singular o plural, los poderes de la Federación, de las Entidades Federativas; los municipios y las demarcaciones territoriales de la Ciudad de México, así como los órganos constitucionales autónomos y cualquier otra dependencia o entidad de carácter público;
 
-IV. Estrategia de Comunicación Social: Instrumento de planeación que expresa los temas gubernamentales prioritarios a ser difundidos durante el ejercicio fiscal por los Entes Públicos;
+IV. [Estrategia anual de Comunicación Social: Instrumento de planeación que expresa los temas gubernamentales prioritarios a ser difundidos durante el ejercicio fiscal por los Entes Públicos;]
 
 *Fracción reformada DOF 27-12-2022*
+
+Fracción declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 V. Informe anual de labores o de gestión: Aquél a que se refiere la Ley General de Instituciones y Procedimientos Electorales;
 
-VI. Medios de Comunicación: Canales o instrumentos que difunden mensajes a un amplio conjunto de personas. Pueden ser electrónicos, impresos, digitales y complementarios, así como de carácter público, privado o social, en los términos que señalen los lineamientos que emita la Unidad Administradora;
+VI. [Medios de Comunicación: Son los que pueden ser captados simultáneamente por gran cantidad de individuos. Se entenderán como tales a los medios electrónicos, medios impresos, medios complementarios, medios digitales y medios públicos;]
 
 *Fracción reformada DOF 27-12-2022*
 
-VII. Padrón: Padrón Nacional de Medios de Comunicación;
+Fracción declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+VII. [Padrón: El Padrón Nacional de Medios de Comunicación;]
 
 *Fracción reformada DOF 27-12-2022*
 
-VIII. Programa Anual de Comunicación Social: Conjunto de Campañas de Comunicación Social a difundirse en un ejercicio fiscal, derivadas de la Estrategia de Comunicación Social del Ente Público;
+Fracción declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+VIII. [Programa Anual de Comunicación Social: Conjunto de Campañas de Comunicación Social, derivadas de la Estrategia anual de Comunicación Social, encaminadas al cumplimiento de las acciones establecidas por el Ente Público que coadyuvarán al logro de sus atribuciones, y que se costean con cargo a sus recursos presupuestarios;]
 
 *Fracción reformada DOF 27-12-2022*
 
-VIII Bis. Propaganda gubernamental: Conjunto de escritos, publicaciones, imágenes, grabaciones y proyecciones difundidas con cargo al presupuesto público, etiquetado de manera específica para ese fin, o mediante el uso de tiempos oficiales, por un Ente Público, con el objeto de difundir el quehacer, las acciones o los logros relacionados con sus fines; información
+Fracción declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
 
-de interés público tendiente al bienestar de la población o a estimular acciones de la ciudadanía para ejercer derechos, obligaciones o acceder a beneficios, bienes o servicios públicos, a través de cualquier medio de comunicación. Sus características deben ajustarse a lo señalado en el artículo 134, párrafo octavo, de la Constitución Política de los Estados Unidos Mexicanos.
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
-No constituyen Propaganda gubernamental las manifestaciones de las personas servidoras públicas que realicen en uso de su libertad de expresión y en el ejercicio de sus funciones públicas.
-
-Tampoco constituye Propaganda gubernamental la información de interés público que realicen las personas servidoras públicas, conforme a la Ley General de Transparencia y Acceso a la Información Pública, difundida en cualquier formato de manera gratuita;
+[VIII Bis. Suprimida]
 
 *Fracción adicionada DOF 27-12-2022*
 
+Fracción declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Fracción suprimida conforme al texto de la ley “que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
 IX. Recursos presupuestarios: Presupuesto autorizado para gasto en materia de comunicación social para el Ente Público de conformidad con lo previsto en el Presupuesto de Egresos de la Federación o presupuestos correspondientes;
 
-X. Unidad Administradora: Unidad administrativa encargada de regular el gasto en materia de Comunicación Social y vigilar que se cumpla con las disposiciones de la presente Ley;
+X. [Secretaría Administradora: La Secretaría de Gobernación y la dependencia o unidad administrativa equivalente en el ámbito de las Entidades Federativas y los municipios, encargada de regular el gasto en materia de Comunicación Social, así como las áreas o unidades administrativas con funciones o atribuciones equivalentes o similares que determinen el resto de los Entes Públicos;]
 
 *Fracción reformada DOF 27-12-2022*
+
+Fracción declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 XI. Sistema Público: En singular o plural, se refiere al Sistema que es administrado por las Secretarías responsables del control interno de los poderes ejecutivos federal y locales, así como las autoridades que determinen el resto de los Entes Públicos, mediante el cual se registra y se da seguimiento a las erogaciones que realizan las dependencias y entidades en materia de Comunicación Social;
 
-XII. Sistema de Información de Normatividad de Comunicación: Sistema a cargo de la Unidad Administradora mediante el cual se registran los Programas Anuales de Comunicación Social, a través de formatos preestablecidos y contraseñas de acceso;
+XII. [Sistema de Información de Normatividad de Comunicación: Sistema a cargo de la Secretaría Administradora mediante el cual se registran los Programas Anuales de Comunicación Social, a través de formatos preestablecidos y contraseñas de acceso;]
 
 *Fracción reformada DOF 27-12-2022*
+
+Fracción declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 XIII. Tiempos Comerciales: Corresponde a los espacios de radio y televisión que los Entes Públicos utilizan para la difusión de campañas, de conformidad con el Presupuesto de Egresos correspondiente;
 
@@ -171,117 +181,181 @@ XVI. Tiempos Oficiales: Comprende tanto los Tiempos de Estado como los Tiempos F
 
 #### Artículo 5.
 
-En materia de Comunicación Social, los Entes Públicos deben observar los siguientes principios rectores:
+[En el ejercicio del gasto público en materia de Comunicación Social, los Entes Públicos deberán observar con los siguientes principios rectores:]
 
 *Párrafo reformado DOF 27-12-2022*
 
-a) Eficacia: Capacidad de hacer llegar el contenido de la Comunicación Social al público al que va dirigido;
+Párrafo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+a) [La eficacia, en uso de los recursos públicos;]
 
 *Inciso reformado DOF 27-12-2022*
 
-b) Eficiencia: Selección de los Medios de Comunicación para el cumplimiento de los fines de Comunicación Social al menor costo posible o bien, ofrezcan las mejores condiciones para el Ente Público;
+Inciso declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Inciso que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+b) [La eficiencia, de los recursos públicos destinados a la contratación o gasto de Comunicación Social;]
 
 *Inciso reformado DOF 27-12-2022*
 
-c) Derogado.
+Inciso declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Inciso que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+c) [La economía y racionalidad presupuestaria, que comprende la administración prudente de los recursos destinados a la Comunicación Social;]
 
 *Inciso derogado DOF 27-12-2022*
 
-d) Transparencia y máxima publicidad: Difusión de la información relativa al gasto en materia de Comunicación Social, a través de sistemas y registros de datos abiertos, públicos y accesibles, conforme a lo dispuesto en la Ley General de Transparencia y Acceso a la Información Pública y demás disposiciones jurídicas aplicables;
+Derogación declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Inciso que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+d) [La transparencia y máxima publicidad, garantizándose el acceso a toda información relacionada con la contratación y manejo de recursos públicos destinados a la Comunicación Social de los Entes Públicos, conforme a lo dispuesto en la Ley General de Transparencia y Acceso a la Información Pública y otras disposiciones jurídicas aplicables;]
 
 *Inciso reformado DOF 27-12-2022*
 
-e) Honradez: Abstención de utilizar un cargo en el servicio público para obtener provecho o ventaja personal o a favor de terceras personas, mediante criterios objetivos que impidan actos de corrupción;
+Inciso declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Inciso que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+e) [La honradez, que comprende el manejo de recursos públicos conforme a las leyes y otras disposiciones jurídicas aplicables, que justifique la contratación sujetándose a criterios de calidad cumpliendo los propósitos de la Comunicación Social;]
 
 *Inciso reformado DOF 27-12-2022*
 
-f) Objetividad e imparcialidad: Asignación del gasto de Comunicación Social en congruencia con los principios de no discriminación, eficacia y eficiencia, así como de respeto al pluralismo, la diversidad de opiniones y la libertad de expresión;
+Inciso declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Inciso que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+f) [La objetividad e imparcialidad, que implica que la Comunicación Social en los procesos electorales no debe estar dirigida a influir en la equidad de la competencia entre los partidos políticos, precandidatos y candidatos;]
 
 *Inciso reformado DOF 27-12-2022*
 
-g) Institucionalidad: Contratación de campañas de Comunicación Social adecuadas al objeto, programas y fines del Ente Público;
+Inciso declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Inciso que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+g) [La institucionalidad, en virtud de sus fines informativos, educativos o de orientación social;]
 
 *Inciso reformado DOF 27-12-2022*
 
-h) Necesidad: Justificación de la Campaña de Comunicación Social con base en derechos y servicios públicos para la población;
+Inciso declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Inciso que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+h) [La necesidad, de comunicar los asuntos públicos a la sociedad para su información y/o atención;]
 
 *Inciso reformado DOF 27-12-2022*
 
-i) Congruencia: Alineación del contenido del mensaje con objetivos programáticos del Ente Público, derechos humanos, el fin de la Campaña de Comunicación Social y la población objetivo;
+Inciso declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Inciso que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+i) [La congruencia, entre el contenido del mensaje, el objetivo de comunicación y la población objetivo, y]
 
 *Inciso reformado DOF 27-12-2022*
 
-j) Veracidad de la información: Respeto al derecho de las personas a recibir información pública cierta, y
+Inciso declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Inciso que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+j) [La veracidad de la información que se difunde.]
 
 *Inciso reformado DOF 27-12-2022*
 
-k) Interculturalidad: Con el pleno reconocimiento de la Nación como una composición pluricultural sustentada originalmente en sus pueblos y comunidades indígenas y afromexicanas; el contenido deberá promover la convivencia armónica entre personas y comunidades para el respeto y reconocimiento de sus diferencias y derechos, en un marco de inclusión social.
+Inciso declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Inciso que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+[k) Suprimido]
 
 *Inciso adicionado DOF 27-12-2022*
 
-La Unidad Administradora debe prever en los Lineamientos que emita los criterios de selección del medio de comunicación correspondiente, a fin de garantizar el cumplimiento de los principios previstos en el presente artículo.
+Inciso declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Inciso suprimido conforme al texto de la ley “que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+[Adicionalmente, deberá atender al respeto a la libertad de expresión y al fomento del acceso ciudadano a la información; y debe contribuir a fomentar la igualdad entre hombres y mujeres, respetará la diversidad social y cultural de la Nación.]
+
+*Párrafo derogado DOF 27-12-2022*
+
+Derogación declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+[La Secretaría Administradora deberá contemplar en los Lineamientos que emita, los criterios de selección del medio de comunicación correspondiente, a fin de garantizar el cumplimiento de los principios previstos en el presente artículo.]
 
 *Párrafo reformado DOF 27-12-2022*
 
-*Reforma DOF 27-12-2022: Derogó del artículo el entonces párrafo segundo*
+Párrafo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
 
-#### Artículo 5 Bis.
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
-Los criterios para aplicación de gasto público en Propaganda gubernamental, conforme a los principios señalados en el artículo anterior, serán los siguientes:
-
-I. Austeridad Republicana: Medidas que los Entes Públicos están obligados a acatar de conformidad con el orden jurídico, para combatir la desigualdad social, la corrupción y el despilfarro de los bienes y recursos nacionales, y administrar los recursos con eficiencia, eficacia, economía, transparencia y honradez, así como satisfacer los objetivos a los que están destinados;
-
-II. Economía y racionalidad presupuestaria: Administración recta y prudente del erario, así como respeto irrestricto a los topes presupuestales establecidos para cada ejercicio fiscal.
-
-Los Entes Públicos no podrán reclasificar el gasto público en materia de Comunicación Social de una manera distinta a la aprobada en el presupuesto de egresos respectivo, salvo los casos que sean autorizados por las autoridades correspondientes. Toda vez que provienen de un proceso enfocado en la administración de resultados.
-
-Se prohíbe contratar Campañas de Comunicación Social a precios superiores a los que pagan anunciantes privados. Los Entes Públicos tomarán como referencia las tarifas registradas ante la Secretaría de Hacienda y Crédito Público;
-
-III. Finalidad: Beneficio informativo que genera a la población en términos del artículo 2 de esta Ley;
-
-IV. Legalidad: Administración de bienes y recursos públicos con estricta sujeción a la normativa en la materia;
-
-V. Oportunidad: La relación de contenidos de interés general y atención prioritaria en un momento determinado, y
-
-VI. Territorialidad: Área geográfica donde se difunde la información que puede ser nacional, regional, estatal o municipal, conforme a la competencia territorial de los Entes Públicos.
+[Artículo 5 Bis.- Suprimido]
 
 *Artículo adicionado DOF 27-12-2022*
 
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Artículo suprimido conforme al texto de la ley “que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
 #### Artículo 6.
 
-Son aplicables de manera supletoria a la presente Ley, en lo conducente, las disposiciones contenidas en la Ley Federal de Procedimiento Administrativo, la Ley General de Instituciones y Procedimientos Electorales, la Ley General de Responsabilidades Administrativas, la Ley Federal de Presupuesto y Responsabilidad Hacendaria, la Ley de Fiscalización y Rendición de Cuentas de la Federación, la Ley General de Transparencia y Acceso a la Información Pública, la Ley Federal de Austeridad Republicana y la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público.
+[Serán aplicables de manera supletoria, en lo conducente, las disposiciones contenidas en la Ley Federal de Procedimiento Administrativo, la Ley General de Instituciones y Procedimientos Electorales, la Ley General de Responsabilidades Administrativas, la Ley de Fiscalización y Rendición de Cuentas de la Federación y la Ley General de Transparencia y Acceso a la Información Pública.
 
-Los Medios de Comunicación tienen garantizado el pleno ejercicio de la libertad de expresión, que permite el establecimiento de un espacio abierto informativo esencial para la formación y el mantenimiento de una opinión pública independiente y bien informada, en términos de los artículos 6o. y 7o. de la Constitución Política de los Estados Unidos Mexicanos.
+Los Medios de Comunicación tienen garantizado el pleno ejercicio del desarrollo a la libertad de expresión en la contratación y difusión de propaganda gubernamental, en términos de los artículos 6o. y 7o. de la Constitución Política de los Estados Unidos Mexicanos.]
 
 *Artículo reformado DOF 27-12-2022*
+
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Artículo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 #### Artículo 7.
 
-Esta Ley es aplicable a cualquier Campaña de Comunicación Social pagada con recursos públicos, que sea difundida en el territorio nacional o en el extranjero.
+[Esta Ley es aplicable a cualquier Campaña de Comunicación Social pagada con recursos públicos, que sea transmitida en el territorio nacional o en el extranjero.
 
-No es aplicable en los casos de resoluciones y actos administrativos o judiciales y demás información sobre actos de los Entes Públicos que deban publicarse por mandato legal.
+No será aplicable esta Ley en los casos de aquellas disposiciones normativas, resoluciones y actos administrativos o judiciales y demás información sobre las actuaciones gubernamentales que deban publicarse o difundirse por mandato legal.]
 
 *Artículo reformado DOF 27-12-2022*
 
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Artículo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
 ## Título II · De la Comunicación Social de los Entes Públicos
 
-### Capítulo I · De las Campañas de Comunicación Social
+### Capítulo I · [De las Reglas de la Comunicación Social]
 
 *Denominación del Capítulo reformada DOF 27-12-2022*
 
+Denominación declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Denominación que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
 #### Artículo 8.
 
-Las Campañas de Comunicación Social deben:
+[Las Campañas de Comunicación Social, deberán:]
 
 *Párrafo reformado DOF 27-12-2022*
+
+Párrafo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 I. Promover la difusión y conocimiento de los valores, principios y derechos constitucionales;
 
 II. Promover campañas de turismo, educación, salud y protección civil, entre otras;
 
-III. Informar a la ciudadanía de sus derechos y obligaciones de aspectos relevantes del funcionamiento de los Entes Públicos, y de las condiciones de acceso y uso de los espacios y servicios públicos;
+III. [Informar a los ciudadanos de sus derechos y obligaciones legales, de aspectos relevantes del funcionamiento de los sujetos obligados, y de las condiciones de acceso y uso de los espacios y servicios públicos;]
 
 *Fracción reformada DOF 27-12-2022*
+
+Fracción declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 IV. Cumplir con las obligaciones que en materia electoral establezca la legislación aplicable;
 
@@ -295,55 +369,65 @@ VI Bis. Utilizar un lenguaje incluyente, libre de discriminación eliminando cua
 
 VII. Comunicar programas y actuaciones públicas, y
 
-VIII. Cumplir cualquier otro objetivo señalado en las demás disposiciones jurídicas aplicables.
+VIII. [Otros establecidos en las leyes.]
 
 *Fracción reformada DOF 27-12-2022*
 
+Fracción declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
 #### Artículo 9.
 
-Queda prohibido difundir Campañas de Comunicación Social:
+[Además de lo previsto en el artículo 21 de esta Ley, no se podrán difundir Campañas de Comunicación Social, cuyos contenidos:]
 
 *Párrafo reformado DOF 27-12-2022*
 
-I. Cuyo contenido:
+Párrafo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
 
-a) Tenga por finalidad destacar, de manera personalizada, nombres, imágenes, voces o símbolos de cualquier persona servidora pública, con excepción de lo previsto en el artículo 14 de esta Ley;
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
-b) Incluya mensajes discriminatorios, estigmatizantes, sexistas o contrarios a los valores, principios constitucionales y derechos humanos;
+I. [Tengan por finalidad destacar, de manera personalizada, nombres, imágenes, voces o símbolos de cualquier servidor público, con excepción de lo previsto en el artículo 14;]
 
-c) Incite, de forma directa o indirecta, al odio, la violencia o a comportamientos contrarios al ordenamiento jurídico;
+*Fracción reformada DOF 27-12-2022*
 
-d) Induzca a la confusión utilizando los símbolos, ideas, expresiones, diseños o imágenes empleadas por cualquier organización política o social;
+Fracción declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
 
-e) Presente como información con fines periodísticos menciones, notas, entrevistas o imágenes pagadas con recursos públicos, y
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
-f) Se dirija a influir en la competencia entre los partidos políticos, o personas precandidatas o candidatas, en periodo electoral y no electoral, y
+II. [Incluyan mensajes discriminatorios, sexistas o contrarios a los valores, principios y derechos constitucionales;]
 
-*Fracción con incisos reformada DOF 27-12-2022*
+*Fracción reformada DOF 27-12-2022*
 
-II. Sea utilizada para:
+Fracción declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
 
-a) Presionar, castigar, premiar, privilegiar o coaccionar a comunicadores o Medios de Comunicación determinados;
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
-b) Otorgar recursos públicos encubiertos que beneficien, directa o indirectamente, a Medios de Comunicación o terceras personas, y
-
-c) Difundir publicidad con contenidos y demás fines prohibidos por las disposiciones jurídicas aplicables.
-
-*Fracción con incisos reformada DOF 27-12-2022*
-
-III. Derogada.
+III. [Inciten, de forma directa o indirecta, a la violencia o a comportamientos contrarios al ordenamiento jurídico, y]
 
 *Fracción derogada DOF 27-12-2022*
 
-IV. Derogada.
+Derogación declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+IV. [Induzcan a la confusión con los símbolos, ideas, expresiones, diseños o imágenes empleadas por cualquier organización política o social.]
 
 *Fracción derogada DOF 27-12-2022*
+
+Derogación declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 #### Artículo 10.
 
-Por ningún motivo el contenido de la Comunicación Social que difundan los Entes Públicos puede incluir mensajes que impliquen un ataque a la moral, la vida privada o los derechos de terceras personas, provoquen algún delito, o perturben el orden público.
+[Por ningún motivo el contenido de la Comunicación Social que difundan los Entes Públicos podrá incluir mensajes que impliquen un ataque a la moral, la vida privada o los derechos de terceros, provoque algún delito, o perturbe el orden público.]
 
 *Artículo reformado DOF 27-12-2022*
+
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Artículo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 #### Artículo 11.
 
@@ -367,17 +451,45 @@ La propaganda electoral se sujetará a las disposiciones legales y normativas en
 
 #### Artículo 14.
 
-El informe anual de labores o gestión de las personas servidoras públicas, así como los mensajes que para darlos a conocer se difundan en canales de televisión y estaciones de radio, deben cumplir con lo que resulte aplicable de esta Ley y con la Ley General de Instituciones y Procedimientos Electorales.
+[El informe anual de labores o gestión de los Servidores Públicos, así como los mensajes que para darlos a conocer que se difundan en canales de televisión y estaciones de radio, no serán considerados como Comunicación Social, siempre que la difusión se limite a una vez al año con cobertura geográfica regional correspondiente al ámbito de responsabilidad del servidor público y no exceda de los 7 días anteriores y 5 posteriores a la fecha en que se rinda el informe.]
 
-*Artículo reformado (y párrafos segundo a cuarto derogados) DOF 27-12-2022*
+*Párrafo reformado DOF 27-12-2022*
 
-#### Artículo 14 Bis.
+Párrafo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
 
-Las Unidades Administradoras deben vincular las Campañas de Comunicación Social de los Entes Públicos que consideren temas afines o líneas de acción compartidas en el marco de sus respectivas competencias, y señalar al o a los Entes Públicos que participen en la Coemisión de Campaña.
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
-Corresponde a la Unidad Administradora coordinar y dar seguimiento a la vinculación de los esfuerzos comunicacionales con base en las Estrategias y Programas anuales presentados por los Entes Públicos.
+[En ningún caso la difusión de tales informes podrá tener fines electorales, ni realizarse dentro del periodo de campaña electoral.]
+
+*Párrafo derogado DOF 27-12-2022*
+
+Derogación declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+[Las Secretarías Administradoras podrán vincular las Campañas de Comunicación Social de los Entes Públicos que consideren temas afines o líneas de acción compartidas en el marco de sus respectivas competencias, señalando debidamente al o los Entes Públicos que participen en la Coemisión de Campaña.]
+
+*Párrafo derogado DOF 27-12-2022*
+
+Derogación declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+[Para lo anterior, la Secretaría Administradora coordinará y dará seguimiento a la vinculación de los esfuerzos comunicacionales con base en las Estrategias y Programas anuales recibidos.]
+
+*Párrafo derogado DOF 27-12-2022*
+
+Derogación declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+[Artículo 14 Bis.- Suprimido]
 
 *Artículo adicionado DOF 27-12-2022*
+
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Artículo suprimido conforme al texto de la ley “que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 ### Capítulo II · De los Tiempos Oficiales
 
@@ -401,9 +513,13 @@ II. Treinta por ciento al Poder Legislativo Federal, tiempos que se distribuirá
 
 III. Diez por ciento al Poder Judicial Federal, y
 
-IV. Veinte por ciento a los órganos constitucionales autónomos.
+IV. [Veinte por ciento a los Entes Autónomos Constitucionales.]
 
 *Fracción reformada DOF 27-12-2022*
+
+Fracción declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 La Secretaría de Gobernación dará seguimiento a la utilización de los tiempos fiscales. Asimismo, estará facultada para reasignar estos tiempos cuando no hubieren sido utilizados con oportunidad o se encuentren subutilizados, de conformidad con las disposiciones generales que al efecto emita.
 
@@ -421,65 +537,69 @@ Los Entes Públicos no podrán convenir el pago de créditos fiscales, ni de cua
 
 Los medios de difusión del sector público podrán convenir con los del sector privado la prestación recíproca de servicios de publicidad.
 
-#### Artículo 18 Bis.
-
-Sin perjuicio de los principios rectores y criterios establecidos en esta Ley, los Entes Públicos deben cumplir las siguientes reglas de asignación de Campañas de Comunicación Social:
-
-I. Verificar la idoneidad del Medio de Comunicación para difundir un mensaje determinado en una población objetivo;
-
-II. Revisar el alcance, circulación e impacto en el público de los medios impresos o en la audiencia de los medios electrónicos y digitales adecuados respecto de las condiciones previstas en la campaña;
-
-III. Observar que la contratación se realice en igualdad de condiciones entre los Medios de Comunicación establecidos como idóneos para cada campaña, así como entre los diferentes tipos de Medios respecto de la totalidad de campañas;
-
-IV. Considerar las características, tarifas, público o audiencia, cobertura territorial y especialidad del Medio de Comunicación, y
-
-V. Se pueden realizar contrataciones directas de espacios para la difusión de Campañas de Comunicación Social, en casos de emergencia o extrema urgencia ante situaciones que pongan en riesgo o peligro a las personas en términos de lo que determinen las leyes y autoridades correspondientes.
-
-Los Entes Públicos deben ponderar las reglas establecidas en este artículo, a fin de seleccionar la combinación de Medios de Comunicación requeridos para la campaña, en función de la equidad del gasto y los objetivos de comunicación para difundir el mensaje.
+[Artículo 18 Bis.- Suprimido]
 
 *Artículo adicionado DOF 27-12-2022*
 
-#### Artículo 18 Ter.
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
 
-Los Entes Públicos pueden realizar estudios previos para el análisis de los mensajes, de conformidad con los Lineamientos que emitan para tal efecto.
+*Artículo suprimido conforme al texto de la ley “que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
-Los estudios de pertinencia o efectividad podrán considerarse en el proceso de planificación de las campañas conforme a los Lineamientos a que hace referencia el párrafo anterior.
+[Artículo 18 Ter.- Suprimido]
+
+*Artículo adicionado DOF 27-12-2022*
+
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Artículo suprimido conforme al texto de la ley “que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+[Artículo 18 Quater.- Suprimido]
 
 *Artículo adicionado DOF 27-12-2022*
 
-#### Artículo 18 Quater.
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
 
-Para la evaluación de las campañas, los Entes Públicos pueden elaborar estudios posteriores, los que, en su caso, procurarán medir:
-
-I. El grado de cumplimiento de las metas y objetivos de la información difundida, y
-
-II. El impacto en la población objetivo por medio de evaluaciones para valorar su efectividad.
-
-*Artículo adicionado DOF 27-12-2022*
+*Artículo suprimido conforme al texto de la ley “que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 #### Artículo 19.
 
-Las contrataciones de Tiempos Comerciales que realicen los Entes Públicos con los Medios de Comunicación para la difusión de Campañas de Comunicación Social deben apegarse a la normativa en materia de adquisiciones, arrendamientos y servicios aplicables.
+[Las contrataciones de Tiempos Comerciales que realicen los Entes Públicos con los Medios de Comunicación para la difusión de Campañas de Comunicación Social, deberá apegarse a la legislación y normatividad en materia de adquisiciones, arrendamientos y servicios que les sea aplicable.]
 
 *Artículo reformado DOF 27-12-2022*
+
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Artículo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 #### Artículo 20.
 
-Las Campañas de Comunicación Social dirigidas a promover actividades, productos o servicios de carácter industrial o mercantil que generen algún ingreso para el Estado deben cumplir las mismas normas señaladas en la presente Ley y no podrán difundirse en Tiempos Oficiales.
+[Las Secretarías Administradoras, de conformidad con lo establecido en el Presupuesto de Egresos respectivo y en las leyes competentes en la materia, emitirán anualmente los Lineamientos que contengan las reglas relativas a la difusión de las campañas de carácter industrial, comercial, mercantil y de promoción y publicidad que promuevan o publiciten la venta de productos o servicios que generan algún ingreso para el Estado, mismos que no podrán difundirse en los Tiempos Oficiales.]
 
 *Artículo reformado DOF 27-12-2022*
+
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Artículo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 ### Capítulo IV · De la Difusión de la Comunicación Social durante los Procesos Electorales
 
 #### Artículo 21.
 
-Durante el tiempo que comprendan los procesos de consulta popular y de revocación de mandato, así como las campañas electorales, debe suspenderse la difusión de Propaganda gubernamental, en los términos establecidos en la legislación de la materia.
+[Durante el tiempo que comprendan las campañas electorales federales y locales, y hasta la conclusión de la respectiva jornada comicial, deberá suspenderse la difusión de toda Campaña de Comunicación Social en los Medios de Comunicación.]
 
 *Párrafo reformado DOF 27-12-2022*
 
-Para los efectos del párrafo primero del presente artículo, en el caso de los procesos electorales locales, deberá suspenderse la difusión de Campañas de Comunicación Social en los Medios de Comunicación con Cobertura Geográfica y ubicación exclusivamente en la Entidad Federativa de que se trate.
+Párrafo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+[Para los efectos del párrafo anterior, en el caso de los procesos electorales locales, deberá suspenderse la difusión de Campañas de Comunicación Social en los Medios de Comunicación con Cobertura Geográfica y ubicación exclusivamente en la Entidad Federativa de que se trate.]
 
 *Párrafo reformado DOF 27-12-2022*
+
+Párrafo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 Se exceptúan de lo anterior:
 
@@ -493,137 +613,269 @@ IV. Cualquier otra que autorice el Consejo General del Instituto Nacional Electo
 
 Cuando existan procesos electorales, las dependencias y entidades de la administración pública deben acatar la normatividad aplicable que ordene la suspensión de las campañas gubernamentales.
 
-### Capítulo V · Del procedimiento para la autorización de Campañas de Comunicación Social
+### Capítulo V · [De la Estrategia, Programa Anual y Campañas de Comunicación Social]
 
 *Denominación del Capítulo reformada DOF 27-12-2022*
 
+Denominación declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Denominación que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
 #### Artículo 22.
 
-La Unidad Administradora es la encargada, en el ámbito de su competencia, de prestar asistencia técnica y evaluación de las Estrategias, Programas y las Campañas de Comunicación Social de los Entes Públicos, a fin de que se lleven a cabo bajo los principios a los que se hace referencia en esta Ley.
+[La Secretaría Administradora será la encargada, en el ámbito de su competencia, de prestar asistencia técnica y evaluación de las Estrategias, Programas y las Campañas de Comunicación Social de las dependencias y entidades de la administración pública, a fin de que se lleven a cabo bajo los principios a los que se hace referencia en esta Ley.
 
-La Unidad Administradora es la encargada de la planeación y evaluación de los Programas Anuales de Comunicación Social que elaboren los Entes Públicos respectivos, a fin de que se lleven a cabo conforme a la presente Ley.
+La Secretaría Administradora será la encargada de la planeación y evaluación de los Programas Anuales de Comunicación Social que elaboren los Entes Públicos respectivos, a fin de que se lleven a cabo bajo los principios a los que se hace referencia en esta Ley.]
 
 *Artículo reformado DOF 27-12-2022*
+
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Artículo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 #### Artículo 23.
 
-Los Entes Públicos deben elaborar una estrategia anual de Comunicación Social para efectos de la difusión de mensajes sobre programas y actividades gubernamentales o servicios que prestan.
+[Los Entes Públicos deben elaborar una Estrategia anual de Comunicación Social, para efectos de la difusión de mensajes sobre programas y actividades gubernamentales.
 
-La Estrategia de Comunicación Social debe contener:
+La Estrategia Anual deberá contener, cuando sea aplicable:
 
-I. Misión y visión del Ente Público;
+I. Misión y Visión oficiales del Ente Público;
 
-II. Los objetivos generales en materia de Comunicación Social del Ente Público, relacionados con sus funciones y los objetivos establecidos en el Plan Nacional de Desarrollo;
+II. Objetivo u objetivos institucionales y objetivo de la Estrategia anual de Comunicación Social;
 
-III. Los objetivos específicos en congruencia con los programas sectoriales o especiales que rijan la actuación del Ente Público;
+III. Metas nacionales y/o Estrategias transversales relacionadas con los objetivos señalados en el inciso anterior, establecidas en el Plan Nacional de Desarrollo;
 
-IV. Los objetivos específicos relacionados con el programa institucional del Ente Público;
+IV. Programa o programas sectoriales o especiales correspondientes al Ente Público, de ser aplicable;
 
-V. Metas nacionales o estrategias transversales relacionadas con los objetivos señalados, y
+V. Objetivo estratégico o transversal, según corresponda, alineado y vinculado al Plan Nacional de Desarrollo, y
 
-VI. Temas específicos que se prevean abordar en las Campañas de Comunicación Social, conforme a los objetivos generales y específicos señalados en la propia Estrategia.
-
-La Unidad Administradora evaluará la Estrategia de Comunicación Social presentada por cada Ente Público con base en el contenido señalado y, en su caso, realizará las observaciones pertinentes, que deberán ser atendidas por el Ente Público.
+VI. Temas específicos derivados de los objetivos estratégicos o transversales que abordarán en las Campañas del Programa anual de Comunicación Social.]
 
 *Artículo reformado DOF 27-12-2022*
+
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Artículo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 #### Artículo 24.
 
-Con base en su Estrategia de Comunicación Social y en el Presupuesto de Egresos correspondiente aprobado en cada ejercicio fiscal, en el mes de enero de cada año, el Ente Público debe elaborar y presentar a la Unidad Administradora su Programa Anual de Comunicación Social.
+[Los Entes Públicos que cuenten con recursos en el Presupuesto de Egresos para Comunicación Social, deben elaborar un Programa Anual de Comunicación Social.]
 
-Dicho programa debe comprender el conjunto de Campañas de Comunicación Social que se difundirá durante el año fiscal que corresponda.
+*Párrafo reformado DOF 27-12-2022*
 
-*Artículo reformado (con fracciones I a III derogadas) DOF 27-12-2022*
+Párrafo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+[El Programa Anual de Comunicación Social deberá comprender el conjunto de Campañas de Comunicación Social a difundirse en el ejercicio fiscal respectivo, mismas que estarán encaminadas al cumplimiento del objetivo institucional y de los principios rectores, y que podrán incluir:]
+
+*Párrafo reformado DOF 27-12-2022*
+
+Párrafo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+I. [Mensajes sobre programas y actividades gubernamentales;]
+
+*Fracción derogada DOF 27-12-2022*
+
+Derogación declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+II. [Acciones o logros del Gobierno, y]
+
+*Fracción derogada DOF 27-12-2022*
+
+Derogación declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+III. [Mensajes tendientes a estimular acciones de la ciudadanía para acceder a algún beneficio o servicio público.]
+
+*Fracción derogada DOF 27-12-2022*
+
+Derogación declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 #### Artículo 25.
 
-El Programa Anual de Comunicación Social debe presentarse ante la Unidad Administradora acompañado por el documento que acredite la disponibilidad de recursos asignados en el Presupuesto de Egresos correspondiente o, en su caso, por la Junta de Gobierno o equivalente.
+[Las dependencias y entidades de las administraciones públicas deberán presentar su Estrategia y Programa anual correspondiente y enviarla a la Secretaría Administradora, previo registro en el Sistema de Información de Normatividad de Comunicación u homólogo, en la primera quincena de enero de cada año, primero de manera electrónica, y posteriormente, con plazos establecidos para la entrega documental con firmas autógrafas.
 
-La Unidad Administradora emitirá los lineamientos que especifiquen los requisitos específicos que se deban presentar para la autorización del Programa Anual de Comunicación Social.
+La Secretaría Administradora emitirá las observaciones pertinentes o, en su caso, autorizará las Estrategias y Programas Anuales que corresponda.]
 
 *Artículo reformado DOF 27-12-2022*
+
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Artículo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 #### Artículo 26.
 
-Los Entes Públicos deben elaborar el Programa Anual de Comunicación Social considerando la prioridad temática y cronología de la difusión de las Campañas a efecto de dar cumplimiento con la Estrategia de Comunicación Social. Las Campañas se sujetarán al objetivo de comunicación que persigan los Entes Públicos.
+[Los Entes Públicos deberán elaborar el Programa Anual considerando la prioridad temática y cronología de la difusión de las campañas a efecto de dar cumplimiento con la Estrategia anual. Las campañas deben ser acordes al objetivo de comunicación que persiguen los Entes Públicos con la difusión de las mismas.]
 
-En los Programas Anuales de Comunicación Social, los Entes Públicos deben observar:
+*Párrafo primero reformado DOF 27-12-2022*
 
-I. Que las Campañas de Comunicación Social tengan relación directa con sus atribuciones y facultades;
+Párrafo primero declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
 
-II. Que los recursos a utilizar sean proporcionales a los objetivos de la campaña no rebasen los límites de ejercicio establecidos en esta Ley;
+*Párrafo primero que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
-III. Que las herramientas y medios previstos para la difusión de la campaña sean idóneos para tener impacto en el público objetivo;
+[En la ejecución de sus Programas Anuales de Comunicación Social, los Entes Públicos deberán atender los siguientes criterios:
 
-IV. Que sus objetivos sean claros y precisos para comunicar;
+I. Que las Campañas de Comunicación Social tengan relación directa con las atribuciones y facultades de los sujetos obligados;
 
-V. Que establezcan metas y procedimientos de evaluación de las campañas;
+II. Que los recursos a utilizar sean proporcionales a los objetivos de la campaña;
 
-VI. Que utilicen, en primera instancia, los tiempos oficiales conforme a las disposiciones legales y administrativas aplicables, en el caso de los Entes Públicos que tengan derecho a ello, y
+III. Que las herramientas y medios utilizados para la difusión de la campaña sean seleccionados de manera efectiva a fin de que la hagan llegar al público al que vaya dirigida;
 
-VII. Que cumplan con los principios rectores de la Comunicación Social, los criterios para la aplicación del gasto y las reglas para la asignación de Campañas de Comunicación Social previstas en esta Ley.
+IV. Que haya objetivos claros y precisos para comunicar;
 
-El límite del gasto del Programa Anual de Comunicación Social, en su conjunto, no debe rebasar el 0.1 por ciento del Presupuesto de Egresos Anual correspondiente.
+V. Que se establezcan metas de resultados y procedimientos de evaluación de las campañas;
 
-En las Entidades Federativas, el límite de gasto que se haga en Comunicación Social a que refiere este artículo deberá estar homologado con lo dispuesto en el párrafo anterior.
+VI. Utilizar, en primera instancia, los tiempos oficiales conforme a las disposiciones legales y administrativas aplicables, en el caso de los sujetos obligados que tengan derecho a ello, y
 
-*Artículo reformado DOF 27-12-2022*
+VII. Que tengan un carácter institucional y fines informativos, educativos o de orientación social.]
+
+*Párrafo segundo con fracciones reformado DOF 27-12-2022*
+
+Párrafo segundo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo segundo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+[Párrafo tercero. Suprimido]
+
+*Párrafo tercero adicionado DOF 27-12-2022*
+
+Párrafo tercero declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo tercero suprimido conforme al texto de la ley “que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+Las Entidades Federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, determinarán su propio límite del gasto del Programa Anual de Comunicación Social, considerando los principios previstos en el artículo 5 Bis de esta Ley.
+
+*Párrafo cuarto adicionado DOF 27-12-2022*
+
+Párrafo cuarto declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo cuarto suprimido conforme al texto de la ley “que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+*Párrafo cuarto o último reformado (adicionado) DOF 02-06-2023*
+
+> Nota: El texto vigente del artículo 26 de esta Ley se integra con:
+>
+> El párrafo primero y el párrafo segundo, con sus fracciones I a VII, los cuales recuperaron su vigencia con el texto que tenían al 27 de diciembre 2022, por efectos de la sentencia de la SCJN en la Acción de Inconstitucionalidad 29/2023 notificada el 8 de mayo de 2023 y en cuyo engrose, notificado a su vez el 31 de mayo del mismo año y publicado en el DOF 24-11-2023, se estableció que al determinarse la invalidez del Decreto DOF 27-12-2022 “éste deja de tener eficacia y, en consecuencia, las normas vinculadas por él, recuperan su vigencia con el texto que tenían al 27 de diciembre 2022”.
+>
+> El párrafo último publicado en el DOF 02-06-2023. Dicho párrafo fue adicionado al artículo 26 como párrafo cuarto por Decreto DOF 27-12-2022 y posteriormente fue suprimido por los mismos efectos de la declaratoria de invalidez de la sentencia de la SCJN arriba mencionada. El Decreto DOF 02-06-2023 establece que “se reforma el párrafo último del artículo 26 de la Ley General de Comunicación Social”, sin embargo, al haber sido publicado este Decreto con posterioridad a la invalidez y supresión declarada por la SCJN, el párrafo último se aplicó como adición al texto vigente del artículo 26.
 
 #### Artículo 27.
 
-Los Entes Públicos pueden presentar a la Unidad Administradora modificaciones al contenido del Programa Anual de Comunicación Social, a más tardar, el último día hábil de febrero del siguiente ejercicio fiscal.
-
-En caso de que la modificación implique un incremento del gasto asignado, el Ente Público debe explicar en la solicitud las situaciones de carácter emergente, caso fortuito, fuerza mayor o, en su caso, si fueran necesarias para generar ingresos para el Estado.
-
-Corresponde a la Secretaría de Hacienda y Crédito Público autorizar las adecuaciones presupuestarias en los términos de la normativa aplicable.
+[Las dependencias y entidades remitirán sus propuestas de Estrategias, Programas Anuales y respectivas Campañas de Comunicación Social a la Secretaría Administradora, observando los Lineamientos que éstas emitan en el marco de sus respectivas competencias y atendiendo aquellos que en materia presupuestal establezca la Secretaría de Hacienda y Crédito Público o su equivalente en las Entidades Federativas, según corresponda.]
 
 *Artículo reformado DOF 27-12-2022*
 
-#### Artículo 27 Bis.
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
 
-En caso de que un Ente Público cancele por alguna circunstancia el Programa Anual de Comunicación Social, lo comunicará a la Unidad Administradora a más tardar al concluir el bimestre en que se encuentre.
+*Artículo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
-El Ente Público debe justificar bajo su más estricta responsabilidad la cancelación del Programa.
+[Artículo 27 Bis.- Suprimido]
 
 *Artículo adicionado DOF 27-12-2022*
 
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Artículo suprimido conforme al texto de la ley “que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
 #### Artículo 28.
 
-Los Entes Públicos deben presentar ante la Unidad Administradora la solicitud de autorización de cada Campaña incluida en el Programa Anual de Comunicación Social autorizado.
-
-Salvo los mensajes extraordinarios previstos en el Capítulo VI del Título II de esta Ley, la Unidad Administradora no autorizará solicitudes de Campañas que hayan iniciado su difusión, por lo que los Entes Públicos deben considerar los tiempos del procedimiento de autorización para llevar a cabo la planeación de sus Campañas de Comunicación Social, los cuales se establecerán en los Lineamientos respectivos.
-
-Salvo los mensajes extraordinarios señalados en el Capítulo VI del Título II de esta Ley, la Unidad Administradora no autorizará solicitudes de campañas que hayan iniciado su difusión sin estar previstos en el Programa Anual de Comunicación Social respectivo.
+[La Secretaría Administradora deberá tener registro de las campañas que cada dependencia y entidad prevé realizar, las vigencias generales, los montos del techo presupuestal y la inversión que representaría en el marco de su programación.]
 
 *Artículo reformado DOF 27-12-2022*
 
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Artículo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
 #### Artículo 29.
 
-La Unidad Administradora debe tener registro de las Campañas de Comunicación Social que cada Ente Público prevé realizar, las vigencias generales, los montos del techo presupuestal y la inversión que representa en el marco de su programación.
+[Una vez autorizada la Estrategia y el Programa Anual conforme al artículo 25 y de acuerdo a las vigencias establecidas en el mismo, las dependencias y entidades deberán presentar ante la Secretaría Administradora, la solicitud de autorización por cada campaña registrada en el Programa.]
 
-*Artículo reformado (y párrafos segundo y tercero derogados) DOF 27-12-2022*
+*Párrafo reformado DOF 27-12-2022*
+
+Párrafo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+[Salvo los mensajes extraordinarios previstos en el Capítulo VI del Título II de esta Ley, la Secretaría Administradora no autorizará solicitudes de campañas que hayan iniciado su difusión, por lo que las dependencias y entidades deben considerar los tiempos del procedimiento de autorización para llevar a cabo la planeación de sus campañas, mismos que se establecerán en los Lineamientos respectivos.]
+
+*Párrafo derogado DOF 27-12-2022*
+
+Derogación declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+[Cada solicitud de campaña registrada deberá contener, por lo menos:
+
+I. Los Medios de Comunicación a utilizar;
+
+II. Los recursos a erogar, y
+
+III. Los requisitos adicionales que establezcan las autoridades correspondientes de conformidad con las disposiciones que para tal efecto emitan en el marco de sus respectivas competencias.]
+
+*Párrafo derogado DOF 27-12-2022*
+
+Derogación declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 #### Artículo 30.
 
-Los órganos de los Poderes Legislativos y Judiciales federal y de las Entidades Federativas, así como los Órganos autónomos federales o locales, deben prever en su Reglamento Interior u ordenamiento equivalente, el mecanismo para la elaboración y aprobación de sus Estrategias y Programas Anuales de Comunicación Social, de conformidad con lo establecido en el presente Capítulo.
+[Las dos Cámaras del Congreso de la Unión, el Poder Judicial de la Federación, así como los Órganos a los que la Constitución Política de los Estados Unidos Mexicanos les otorga autonomía, deberán prever en su Reglamento Interior u ordenamiento equivalente, el mecanismo para la elaboración, aprobación y registro de sus Estrategias y Programas Anuales, de conformidad con lo establecido en el presente Capítulo.]
 
-*Artículo reformado (y párrafo segundo derogado) DOF 27-12-2022*
+*Párrafo reformado DOF 27-12-2022*
+
+Párrafo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+[Los Poderes Legislativos y Judiciales de las Entidades Federativas, así como los organismos constitucionales autónomos locales deberán prever en su Reglamento Interior u ordenamiento equivalente, el mecanismo para la elaboración, aprobación y registro de sus Estrategias y Programas Anuales, de conformidad con lo establecido en el presente Capítulo.]
+
+*Párrafo derogado DOF 27-12-2022*
+
+Derogación declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 ### Capítulo VI · Del Mensaje Extraordinario
 
 #### Artículo 31.
 
-Los Entes Públicos podrán difundir a través de Medios de Comunicación, Mensajes Extraordinarios que comprendan información relevante para atender una situación de carácter emergente o coyuntural y que, por no ser previsible, no estén incluidos en el Programa Anual de Comunicación Social.
+[Las dependencias y entidades de las administraciones públicas podrán difundir a través de Medios de Comunicación, Mensajes extraordinarios que comprendan información relevante para atender una situación de carácter emergente o coyuntural y que, por no ser previsible, no estén incluidos en el Programa anual de Comunicación Social.
 
-El registro posterior de los Mensajes Extraordinarios debe solicitarse a la Unidad Administradora, justificando las razones de su emisión. Una vez autorizado el Mensaje Extraordinario, los Entes Públicos deben integrar dicho mensaje en su Programa Anual de Comunicación Social.
+El registro posterior de los Mensajes Extraordinarios debe solicitarse a la Secretaría Administradora, justificando las razones de su emisión. Una vez autorizado el Mensaje Extraordinario, las dependencias y entidades deben integrar dicho mensaje en el Programa Anual.]
 
 *Artículo reformado DOF 27-12-2022*
 
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Artículo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
 #### Artículo 32.
 
-Los órganos de los Poderes Legislativos y Judiciales federal y de las Entidades Federativas, así como los Órganos autónomos federales o locales, deben prever en su Reglamento Interior u ordenamiento equivalente los casos específicos en que proceda la difusión de Mensajes Extraordinarios.
+[Las dos Cámaras del Congreso de la Unión, el Poder Judicial de la Federación, así como los Órganos a los que la Constitución Política de los Estados Unidos Mexicanos les otorga autonomía, deberán prever en su Reglamento Interior u ordenamiento equivalente, el mecanismo para la difusión de Mensajes Extraordinarios, en caso de que la legislación aplicable así lo prevea.]
 
-*Artículo reformado (y párrafo segundo derogado) DOF 27-12-2022*
+*Párrafo reformado DOF 27-12-2022*
+
+Párrafo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+[Los Poderes Legislativos y Judiciales de las Entidades Federativas, así como los organismos constitucionales autónomos locales deberán prever en su Reglamento Interior u ordenamiento equivalente, el mecanismo para la difusión de Mensajes extraordinarios, en caso de que la legislación aplicable así lo prevea.]
+
+*Párrafo derogado DOF 27-12-2022*
+
+Derogación declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 ### Capítulo VII · De la Vigilancia y Control de la Contratación de la Comunicación Social
 
@@ -681,17 +933,25 @@ La Secretaría de Gobernación llevará a cabo la organización del Padrón, de 
 
 #### Artículo 38.
 
-La revisión y fiscalización de los recursos públicos que en materia de Comunicación Social ejerzan los Entes Públicos se realizará a través de la Auditoría Superior de la Federación, en términos de lo dispuesto por la Ley de Fiscalización y Rendición de Cuentas de la Federación.
+[La revisión y fiscalización de los recursos públicos federales en materia de Comunicación Social se realizará a través de la Auditoría Superior de la Federación, en términos de lo dispuesto por la Ley de Fiscalización y Rendición de Cuentas de la Federación.]
 
 *Párrafo reformado DOF 27-12-2022*
+
+Párrafo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 La revisión y fiscalización de los recursos públicos en materia de Comunicación Social de los Entes Públicos de las Entidades Federativas, los municipios, la Ciudad de México y sus demarcaciones territoriales, se realizará a través de la Contraloría estatal o equivalente en las Entidades Federativas, en términos de lo dispuesto por la legislación aplicable en cada caso en materia de fiscalización.
 
 #### Artículo 39.
 
-Cuando en un mismo acto o hecho estuvieren involucradas tanto autoridades de la Federación, como de las Entidades Federativas y recursos federales, la Auditoría Superior de la Federación es el órgano competente fiscalizador.
+[Cuando en un mismo acto o hecho estuvieren involucradas tanto autoridades de la Federación, como de las Entidades Federativas y recursos federales, la competencia se surtirá en favor de la Auditoría Superior de la Federación.]
 
 *Artículo reformado DOF 27-12-2022*
+
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Artículo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 ## Título IV · De la Transparencia y Rendición de Cuentas
 
@@ -699,9 +959,13 @@ Cuando en un mismo acto o hecho estuvieren involucradas tanto autoridades de la 
 
 #### Artículo 40.
 
-Los Entes Públicos deben brindar información sobre los montos destinados a gastos relativos a Campañas de Comunicación Social desglosada por tipo de medio, proveedores, número de contrato y concepto o campaña de manera pública, completa, oportuna y accesible, así como cumplir, en general, con lo señalado en la normativa aplicable en materia de transparencia y acceso a la información pública.
+[Los Entes Públicos deberán poner a disposición del público y mantener actualizada, en los respectivos sitios de Internet, de acuerdo con sus facultades, atribuciones, funciones u objeto social, según corresponda, la información, sobre los montos destinados a gastos relativos a Campañas de Comunicación Social desglosada por tipo de medio, proveedores, número de contrato y concepto o campaña, de conformidad con la legislación aplicable.]
 
 *Artículo reformado DOF 27-12-2022*
+
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Artículo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 #### Artículo 41.
 
@@ -717,17 +981,29 @@ IV. Pago realizado a los Medios de Comunicación.
 
 #### Artículo 42.
 
-La Unidad Administradora informará bimestralmente a la Cámara de Diputados o Congreso local correspondiente, sobre la ejecución de los programas y actividades gubernamentales.
+[La Secretaría Administradora informará bimestralmente a la Cámara de Diputados o los Congresos locales, respectivamente, a través de la Comisión competente, sobre la ejecución de los programas y actividades gubernamentales.]
 
 *Párrafo reformado DOF 27-12-2022*
 
-Dichos informes deben contener, al menos, lo siguiente:
+Párrafo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+[Dichos informes deberán contener, al menos, lo siguiente:]
 
 *Párrafo reformado DOF 27-12-2022*
 
-I. Monto total erogado por el Ente Público;
+Párrafo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+I. [Monto total erogado por dependencia y entidad;]
 
 *Fracción reformada DOF 27-12-2022*
+
+Fracción declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 II. Empresas prestadoras de los servicios;
 
@@ -737,9 +1013,13 @@ IV. Para el caso de la Administración Pública Federal, el reporte del uso de l
 
 #### Artículo 43.
 
-La Unidad Administradora remitirá anualmente a la Cámara de Diputados o Congreso local correspondiente la relación de todos los programas y Campañas de Comunicación Social, desglosadas por Entes Públicos, así como la programación de las erogaciones destinadas a sufragarlos.
+[La Secretaría Administradora, remitirá anualmente a la Cámara de Diputados o los Congresos locales, respectivamente, a través de la Comisión competente, la relación de todos los programas y Campañas de Comunicación Social, desglosadas por dependencias y entidades, así como la programación de las erogaciones destinadas a sufragarlos.]
 
 *Párrafo reformado DOF 27-12-2022*
+
+Párrafo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 Asimismo, en lo que respecta a la Administración Pública Federal, deberá contener la descripción de las fórmulas, modalidades y reglas para la asignación de tiempos oficiales. Dicho informe deberá presentarse una vez autorizados los Programas Anuales de comunicación correspondientes.
 
@@ -751,27 +1031,47 @@ Los Poderes Legislativos y Judiciales, así como los órganos constitucionales a
 
 #### Artículo 44.
 
-Son infracciones en los términos de la Ley General de Responsabilidades Administrativas, las siguientes conductas que cometan las personas servidoras públicas:
+[Constituyen infracciones a la presente Ley de los Entes y Servidores Públicos, según sea el caso:]
 
 *Párrafo reformado DOF 27-12-2022*
 
-I. Difusión de Campañas de Comunicación Social ajenas al Programa Anual de Comunicación Social autorizado, y
+Párrafo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Párrafo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+I. [Difundir Campañas de Comunicación Social violatorias de los principios establecidos en el artículo 5 de la presente Ley;]
 
 *Fracción reformada DOF 27-12-2022*
 
-II. Abstenerse de presentar los informes a que se refiere el título anterior.
+Fracción declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+II. [Exceder los límites y condiciones establecidas para los informes anuales de labores de los Servidores Públicos, y]
 
 *Fracción reformada DOF 27-12-2022*
 
-III. Derogada.
+Fracción declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
+III. [El incumplimiento de cualquiera de las disposiciones contenidas en esta Ley.]
 
 *Fracción derogada DOF 27-12-2022*
 
+Derogación declarada inválida por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Fracción que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
+
 #### Artículo 45.
 
-Cuando las personas servidoras públicas federales, de las Entidades Federativas, los municipios o las demarcaciones territoriales de la Ciudad de México cometan alguna infracción prevista en esta Ley, se dará vista a la autoridad competente para conocer de los hechos que pudieran constituir responsabilidades administrativas, a fin de que se proceda en los términos de las leyes aplicables.
+[Cuando las autoridades federales, estatales o municipales cometan alguna infracción prevista en esta Ley, se dará vista al superior jerárquico y, en su caso, presentará la queja ante la autoridad competente por hechos que pudieran constituir responsabilidades administrativas o las denuncias o querellas ante el agente del Ministerio Público que deba conocer de ellas, a fin de que se proceda en los términos de las leyes aplicables.]
 
 *Artículo reformado DOF 27-12-2022*
+
+Artículo declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023
+
+*Artículo que “recupera su vigencia con el texto que tenía al 27 de diciembre de 2022” por Engrose de sentencia de la SCJN a Acción de Inconstitucionalidad notificado el 31-05-2023 y publicado DOF 24-11-2023*
 
 ## Transitorios
 
@@ -819,32 +1119,252 @@ Ciudad de México, a 2 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Pr
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
 
-### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Comunicación Social y de la Ley General de Responsabilidades Administrativas.
+[DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Comunicación Social y de la Ley General de Responsabilidades Administrativas.]
+
+### Decreto declarado inválido por Resolutivos de la SCJN a Acción de Inconstitucionalidad notificados para efectos legales el 08-05-2023, con Engrose notificado a su vez el 31-05-2023 y publicado DOF 24-11-2023
 
 *Publicado en el Diario Oficial de la Federación el 27 de diciembre de 2022*
 
-**Artículo Primero.-** Se reforman los artículos 1; 2; 3; el párrafo primero y sus fracciones I, II, IV, VI, VII, VIII, X y XII del artículo 4; el párrafo primero y sus incisos a), b), d), e), f), g), h), i) y j), y actual párrafo tercero del artículo 5; los artículos 6 y 7; el párrafo primero y sus fracciones III y VIII del artículo 8; el párrafo primero y las fracciones I y II del artículo 9; el artículo 10; el párrafo primero del artículo 14; el párrafo segundo, fracción IV del artículo 17; los artículos 19 y 20; los párrafos primero y segundo del artículo 21; el artículo 22; el párrafo primero y párrafo segundo, fracciones I, II, III, IV, V y VI del artículo 23; los párrafos primero y segundo del artículo 24; el artículo 25; el párrafo primero y el párrafo segundo y sus fracciones I, II, III, IV, V, VI y VII del artículo 26; los artículos 27 y 28; el párrafo primero del artículo 29; el párrafo primero del artículo 30; el artículo 31; el párrafo primero del artículo 32; el párrafo primero del artículo 38; los artículos 39 y 40; el párrafo primero, el párrafo segundo y su fracción I del artículo 42; el párrafo primero del artículo 43; el párrafo primero y sus fracciones I y II del artículo 44, y el artículo 45, así como las denominaciones de los Capítulos I y V del Título II; se adicionan los párrafos segundo, tercero y cuarto al artículo 2; el artículo 3 Bis; la fracción VIII Bis al artículo 4; el inciso k) al artículo 5; el artículo 5 Bis; los incisos a), b), c), d), e) y f) a la fracción I, y los incisos a), b) y c) a la fracción II del artículo 9; el artículo 14 Bis; el artículo 18 Bis; el artículo 18 Ter; el artículo 18 Quater; el párrafo tercero al artículo 23; los párrafos tercero y cuarto al artículo 26; los párrafos segundo y tercero al artículo 27; el artículo 27 Bis y los párrafos segundo y tercero al artículo 28, y se derogan el inciso c) del párrafo primero y el párrafo segundo del artículo 5; las fracciones III y IV del artículo 9; los párrafos segundo, tercero y cuarto del artículo 14; las fracciones I, II y III del párrafo segundo del artículo 24; los párrafos segundo y tercero del artículo 29; el párrafo segundo del artículo 30; el párrafo segundo del artículo 32, y la fracción III del artículo 44, de la Ley General de Comunicación Social, para quedar como sigue:
+[Artículo Primero.- Se reforman los artículos 1; 2; 3; el párrafo primero y sus fracciones I, II, IV, VI, VII, VIII, X y XII del artículo 4; el párrafo primero y sus incisos a), b), d), e), f), g), h), i) y j), y actual párrafo tercero del artículo 5; los artículos 6 y 7; el párrafo primero y sus fracciones III y VIII del artículo 8; el párrafo primero y las fracciones I y II del artículo 9; el artículo 10; el párrafo primero del artículo 14; el párrafo segundo, fracción IV del artículo 17; los artículos 19 y 20; los párrafos primero y segundo del artículo 21; el artículo 22; el párrafo primero y párrafo segundo, fracciones I, II, III, IV, V y VI del artículo 23; los párrafos primero y segundo del artículo 24; el artículo 25; el párrafo primero y el párrafo segundo y sus fracciones I, II, III, IV, V, VI y VII del artículo 26; los artículos 27 y 28; el párrafo primero del artículo 29; el párrafo primero del artículo 30; el artículo 31; el párrafo primero del artículo 32; el párrafo primero del artículo 38; los artículos 39 y 40; el párrafo primero, el párrafo segundo y su fracción I del artículo 42; el párrafo primero del artículo 43; el párrafo primero y sus fracciones I y II del artículo 44, y el artículo 45, así como las denominaciones de los Capítulos I y V del Título II; se adicionan los párrafos segundo, tercero y cuarto al artículo 2; el artículo 3 Bis; la fracción VIII Bis al artículo 4; el inciso k) al artículo 5; el artículo 5 Bis; los incisos a), b), c), d), e) y f) a la fracción I, y los incisos a), b) y c) a la fracción II del artículo 9; el artículo 14 Bis; el artículo 18 Bis; el artículo 18 Ter; el artículo 18 Quater; el párrafo tercero al artículo 23; los párrafos tercero y cuarto al artículo 26; los párrafos segundo y tercero al artículo 27; el artículo 27 Bis y los párrafos segundo y tercero al artículo 28, y se derogan el inciso c) del párrafo primero y el párrafo segundo del artículo 5; las fracciones III y IV del artículo 9; los párrafos segundo, tercero y cuarto del artículo 14; las fracciones I, II y III del párrafo segundo del artículo 24; los párrafos segundo y tercero del artículo 29; el párrafo segundo del artículo 30; el párrafo segundo del artículo 32, y la fracción III del artículo 44, de la Ley General de Comunicación Social, para quedar como sigue:]
 
 ……..
 
-**Transitorios**
+[Transitorios]
 
-**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+[Primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.]
 
-**Segundo.** La persona titular del Ejecutivo Federal debe realizar las adecuaciones reglamentarias correspondientes en un plazo no mayor a 180 días hábiles a partir de la publicación del presente Decreto.
+[Segundo. La persona titular del Ejecutivo Federal debe realizar las adecuaciones reglamentarias correspondientes en un plazo no mayor a 180 días hábiles a partir de la publicación del presente Decreto.
 
-En el mismo plazo, la Secretaría de Gobernación emitirá los Lineamientos a que se refieren los artículos 4, 25, 28 y 37 de la Ley General de Comunicación Social.
+En el mismo plazo, la Secretaría de Gobernación emitirá los Lineamientos a que se refieren los artículos 4, 25, 28 y 37 de la Ley General de Comunicación Social.]
 
-**Tercero.** Los Entes Públicos, en un plazo máximo de 120 días hábiles siguientes a la entrada en vigor del presente Decreto, adecuarán conforme a éste, sus disposiciones legales y reglamentarias.
+[Tercero. Los Entes Públicos, en un plazo máximo de 120 días hábiles siguientes a la entrada en vigor del presente Decreto, adecuarán conforme a éste, sus disposiciones legales y reglamentarias.]
 
-**Cuarto.** Se derogan las disposiciones que se opongan al presente Decreto.
+[Cuarto. Se derogan las disposiciones que se opongan al presente Decreto.]
 
-**Quinto.** En caso de inicio de labores o de gestión, los Entes Públicos emitirán su Estrategia y Programa Anual de Comunicación Social de ese ejercicio fiscal a los tres meses siguientes a que se haya emitido y publicado su Programa de trabajo, o equivalente.
+[Quinto. En caso de inicio de labores o de gestión, los Entes Públicos emitirán su Estrategia y Programa Anual de Comunicación Social de ese ejercicio fiscal a los tres meses siguientes a que se haya emitido y publicado su Programa de trabajo, o equivalente.
 
-En los ordenamientos locales se establecerán las disposiciones transitorias conducentes para el procedimiento referido en el párrafo anterior.
+En los ordenamientos locales se establecerán las disposiciones transitorias conducentes para el procedimiento referido en el párrafo anterior.]
 
-**Sexto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo a los presupuestos aprobados a los ejecutores de gasto responsables para el presente ejercicio fiscal, por lo que no se autorizarán recursos adicionales para tales efectos.
+[Sexto. Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo a los presupuestos aprobados a los ejecutores de gasto responsables para el presente ejercicio fiscal, por lo que no se autorizarán recursos adicionales para tales efectos.]
 
-Ciudad de México, a 15 de diciembre de 2022.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Santiago Creel Miranda, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. María Macarena Chávez Flores, Secretaria.- Rúbricas."
+[Ciudad de México, a 15 de diciembre de 2022.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Santiago Creel Miranda, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. María Macarena Chávez Flores, Secretaria.- Rúbricas."]
 
-En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de diciembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+[En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de diciembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.]
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 29/2023 y sus acumuladas 30/2023, 31/2023, 37/2023, 38/2023, 43/2023 y 47/2023, promovida por los Partidos Políticos de la Revolución Democrática, Acción Nacional, Revolucionario Institucional, diversos diputados y diversos senadores integrantes de la Sexagésima Quinta Legislatura del Congreso de la Unión, Partido Político Movimiento Ciudadano y Partido Político del Estado de Jalisco denominado Hagamos.
+
+Notificados al Congreso de la Unión para efectos legales el 8 de mayo de 2023
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/MOKM/172/2023
+
+SEÑOR LICENCIADO EDUARDO ARANDA MARTÍNEZ
+
+SECRETARIO DE LA SECCIÓN DE TRÁMITE DE
+
+CONTROVERSIAS CONSTITUCIONALES Y DE
+
+ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el ocho de mayo de dos mil veintitrés, resolvió la acción de inconstitucionalidad 29/2023 y sus acumuladas 30/2023, 31/2023, 37/2023, 38/2023, 43/2023 y 47/2023, promovida por los Partidos Políticos de la Revolución Democrática, Acción Nacional, Revolucionario Institucional, diversos diputados y diversos senadores integrantes de la Sexagésima Quinta Legislatura del Congreso de la Unión, Partido Político Movimiento Ciudadano y Partido Político del Estado de Jalisco denominado Hagamos, en los términos siguientes:
+
+“PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad y sus acumuladas.
+
+**SEGUNDO.** Se declara la invalidez del DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Comunicación Social y de la Ley General de Responsabilidades Administrativas, publicado en el Diario Oficial de la Federación el veintisiete de diciembre de dos mil veintidós, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, de conformidad con los apartados V y VI de esta decisión.
+
+**TERCERO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Cabe señalar que el Tribunal Pleno determinó que la declaratoria de invalidez surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación, inclusive al Titular del Poder Ejecutivo Federal.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso de la Unión.
+
+Atentamente
+
+Ciudad de México; 8 de mayo de 2023
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el lunes 8 de mayo de 2023 a las 16:40 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+ENGROSE de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 29/2023 y sus acumuladas 30/2023, 31/2023, 37/2023, 38/2023, 43/2023 y 47/2023, promovida por los Partidos Políticos de la Revolución Democrática, Acción Nacional, Revolucionario Institucional, diversos diputados y diversos senadores integrantes de la Sexagésima Quinta Legislatura del Congreso de la Unión, Partido Político Movimiento Ciudadano y Partido Político del Estado de Jalisco denominado Hagamos.
+
+Notificado al Congreso de la Unión 31 de mayo de 2023
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 29/2023 Y SUS ACUMULADAS 30/2023, 31/2023, 37/2023, 38/2023, 43/2023 Y 47/2023
+
+PROMOVENTES: PARTIDOS POLÍTICOS DE LA REVOLUCIÓN DEMOCRÁTICA, ACCIÓN NACIONAL, REVOLUCIONARIO INSTITUCIONAL, DIVERSOS DIPUTADOS Y DIVERSOS SENADORES INTEGRANTES DE LA SEXAGÉSIMA QUINTA LEGISLATURA DEL CONGRESO DE LA UNIÓN, PARTIDO POLÍTICO MOVIMIENTO CIUDADANO Y PARTIDO POLÍTICO DEL ESTADO DE JALISCO DENOMINADO HAGAMOS
+
+PONENTE:
+
+MINISTRO alberto pérez DAYÁN
+
+SECRETARIA:
+
+GUADALUPE DE LA PAZ VARELA DOMÍNGUEZ
+
+COLABORARON:
+
+EDITH guadalupe esquivel adame
+
+valeria palma limón y
+
+aurea hernández meza
+
+……….
+
+VI. EFECTOS
+
+252\. De conformidad con los artículos 41, fracción IV, y 73 de la Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Federal, las sentencias dictadas en acciones de inconstitucionalidad deberán establecer sus alcances y efectos, fijando con precisión, las normas o actos respecto de los cuales opere y todos aquellos elementos necesarios para su plena eficacia en el ámbito que corresponda.
+
+253\. Así, de acuerdo con la parte considerativa de este fallo, se declara la invalidez de la totalidad del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Comunicación Social y de la Ley General de Responsabilidades Administrativas, publicado en el Diario Oficial de la Federación de veintisiete de diciembre de dos mil veintidós.
+
+254\. Toda vez que se determinó la invalidez del Decreto arriba precisado, éste deja de tener eficacia y, en consecuencia, las normas vinculadas por él, recuperan su vigencia con el texto que tenían al veintisiete de diciembre de dos mil veintidós.
+
+255\. Ello es así, en virtud de que con este fallo no se invalidaron disposiciones legales en lo específico, sino el Decreto que las modificó, en su integridad.
+
+256\. La presente resolución surtirá sus efectos a partir de la notificación de sus puntos resolutivos al Congreso de la Unión.
+
+VII. DECISIÓN
+
+257\. Por lo antes expuesto, este Pleno de la Suprema Corte de Justicia de la Nación resuelve:
+
+**PRIMERO.** Es procedente y fundada la presente acción de inconstitucionalidad y sus acumuladas.
+
+**SEGUNDO.** Se declara la invalidez del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Comunicación Social y de la Ley General de Responsabilidades Administrativas, publicado en el Diario Oficial de la Federación el veintisiete de diciembre de dos mil veintidós, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, de conformidad con los apartados V y VI de esta decisión.
+
+**TERCERO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese por medio de oficio a las partes y, en su oportunidad, archívese el expediente como asunto concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+……..
+
+La señora Ministra Presidenta Piña Hernández declaró que el asunto se resolvió en los términos precisados. Doy fe.
+
+En la sesión privada ordinaria celebrada el veintidós de mayo de dos mil veintitrés se aprobó el agregado de los párrafos 254 y 255 del engrose, por mayoría de nueve votos de las señoras Ministras y los señores Ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández. Votaron en contra del agregado de esos párrafos las señoras Ministras Esquivel Mossa y Ortiz Ahlf.
+
+La señora Ministra Presidenta Piña Hernández declaró que en los términos antes precisados se aprobó el texto del engrose de la sentencia emitida en la acción de inconstitucionalidad 29/2023 y sus acumuladas 30/2023, 31/2023, 37/2023, 38/2023, 43/2023 y 47/2023. Doy fe.
+
+Firman la señora Ministra Presidenta y el señor Ministro Ponente con el Secretario General de Acuerdos que da fe.
+
+Ministra Presidenta, Norma Lucía Piña Hernández.- Ministro Ponente, Alberto Pérez Dayán.- Secretario General de Acuerdos, Rafael Coello Cetina.- Rúbricas.
+
+Notificado el engrose a la Cámara de Diputados del H. Congreso de la Unión el miércoles 31 de mayo de 2023 a las 17:05 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### DECRETO por el que se reforma el párrafo último del artículo 26 de la Ley General de Comunicación Social.
+
+*Publicado en el Diario Oficial de la Federación el 2 de junio de 2023*
+
+**Artículo Único.-** Se reforma el párrafo último del artículo 26 de la Ley General de Comunicación Social, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 25 de abril de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Sarai Núñez Cerón, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 8 de mayo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 29/2023 y sus acumuladas 30/2023, 31/2023, 37/2023, 38/2023, 43/2023 y 47/2023, así como los Votos Particulares de las señoras Ministras Yasmín Esquivel Mossa y Loretta Ortiz Ahlf, Particular y Concurrente del señor Ministro Arturo Zaldívar Lelo de Larrea, y Concurrentes de las señoras Ministras Ana Margarita Ríos Farjat y Presidenta Norma Lucía Piña Hernández y de los señores Ministros Alfredo Gutiérrez Ortiz Mena y Juan Luis González Alcántara Carrancá.
+
+*Publicada en el Diario Oficial de la Federación el 24 de noviembre de 2023*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 29/2023 Y SUS ACUMULADAS 30/2023, 31/2023, 37/2023, 38/2023, 43/2023 Y 47/2023
+
+PROMOVENTES: PARTIDOS POLÍTICOS DE LA REVOLUCIÓN DEMOCRÁTICA, ACCIÓN NACIONAL, REVOLUCIONARIO INSTITUCIONAL, DIVERSOS DIPUTADOS Y DIVERSOS SENADORES INTEGRANTES DE LA SEXAGÉSIMA QUINTA LEGISLATURA DEL CONGRESO DE LA UNIÓN, PARTIDO POLÍTICO MOVIMIENTO CIUDADANO Y PARTIDO POLÍTICO DEL ESTADO DE JALISCO DENOMINADO HAGAMOS
+
+PONENTE:
+
+MINISTRO ALBERTO PÉREZ DAYÁN
+
+SECRETARIA:
+
+GUADALUPE DE LA PAZ VARELA DOMÍNGUEZ
+
+COLABORARON:
+
+EDITH GUADALUPE ESQUIVEL ADAME
+
+VALERIA PALMA LIMÓN Y
+
+AUREA HERNÁNDEZ MEZA
+
+Ciudad de México. El Pleno de la Suprema Corte de Justicia de la Nación, en sesión correspondiente al ocho de mayo de dos mil veintitrés, emite la siguiente:
+
+SENTENCIA
+
+……..
+
+VI. EFECTOS
+
+252\. De conformidad con los artículos 41, fracción IV, y 73 de la Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Federal, las sentencias dictadas en acciones de inconstitucionalidad deberán establecer sus alcances y efectos, fijando con precisión, las normas o actos respecto de los cuales opere y todos aquellos elementos necesarios para su plena eficacia en el ámbito que corresponda.
+
+253\. Así, de acuerdo con la parte considerativa de este fallo, se declara la invalidez de la totalidad del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Comunicación Social y de la Ley General de Responsabilidades Administrativas, publicado en el Diario Oficial de la Federación de veintisiete de diciembre de dos mil veintidós.
+
+254\. Toda vez que se determinó la invalidez del Decreto arriba precisado, éste deja de tener eficacia y, en consecuencia, las normas vinculadas por él, recuperan su vigencia con el texto que tenían al veintisiete de diciembre de dos mil veintidós.
+
+255\. Ello es así, en virtud de que con este fallo no se invalidaron disposiciones legales en lo específico, sino el Decreto que las modificó, en su integridad.
+
+256\. La presente resolución surtirá sus efectos a partir de la notificación de sus puntos resolutivos al Congreso de la Unión.
+
+VII. DECISIÓN
+
+257\. Por lo antes expuesto, este Pleno de la Suprema Corte de Justicia de la Nación resuelve:
+
+**PRIMERO.** Es procedente y fundada la presente acción de inconstitucionalidad y sus acumuladas.
+
+**SEGUNDO.** Se declara la invalidez del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Comunicación Social y de la Ley General de Responsabilidades Administrativas, publicado en el Diario Oficial de la Federación el veintisiete de diciembre de dos mil veintidós, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, de conformidad con los apartados V y VI de esta decisión.
+
+**TERCERO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese por medio de oficio a las partes y, en su oportunidad, archívese el expediente como asunto concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+En relación con el punto resolutivo primero:
+
+Se aprobó por unanimidad de once votos de las señoras Ministras y de los señores Ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá, Esquivel Mossa, Ortiz Ahlf, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández, respecto de los apartados I y II relativos, respectivamente, a la competencia y a la oportunidad.
+
+Se aprobó por unanimidad de once votos de las señoras Ministras y de los señores Ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá apartándose del párrafo 53, Esquivel Mossa, Ortiz Ahlf, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández, respecto del apartado III, relativo a la legitimación.
+
+Se aprobó por unanimidad de once votos de las señoras Ministras y de los señores Ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá, Esquivel Mossa, Ortiz Ahlf, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández, respecto del apartado IV, relativo a las causas de improcedencia y sobreseimiento.
+
+En relación con el punto resolutivo segundo:
+
+Se aprobó por unanimidad de once votos de las señoras Ministras y de los señores Ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá, Esquivel Mossa, Ortiz Ahlf, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández, respecto del apartado V, relativo al estudio de fondo, en su tema 1, denominado “Parlamento abierto”, consistente en declarar infundado el concepto de invalidez relativo.
+
+Se aprobó por mayoría de diez votos de las señoras Ministras y de los señores Ministros González Alcántara Carrancá, Esquivel Mossa con excepción del inciso k) del artículo 5, Ortiz Ahlf con excepción de los incisos c) de la fracción V del artículo 3 Bis y k) del artículo 5, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea con excepción de los incisos c) de la fracción V del artículo 3 Bis y k) del artículo 5, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández con excepción del inciso k) del artículo 5, respecto del apartado V, relativo al estudio de fondo, en su tema 2, denominado “Consulta previa a los pueblos y comunidades indígenas”, consistente en declarar infundado el concepto de invalidez relativo. El señor Ministro Gutiérrez Ortiz Mena votó en contra y anunció voto particular. La señora Ministra Esquivel Mossa anunció voto concurrente. La señora Ministra Ríos Farjat anunció voto aclaratorio.
+
+Se aprobó por mayoría de nueve votos de las señoras Ministras y de los señores Ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá por razones adicionales, Aguilar Morales con el proyecto original, Pardo Rebolledo separándose de las consideraciones, Zaldívar Lelo de Larrea separándose de las consideraciones, Ríos Farjat con precisiones, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández apartándose de algunas consideraciones, respecto del apartado V, relativo al estudio de fondo, en su tema 3, denominado “Violaciones al procedimiento legislativo”, consistente en declarar la invalidez del DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Comunicación Social y de la Ley General de Responsabilidades Administrativas. Las señoras Ministras Esquivel Mossa y Ortiz Ahlf votaron en contra y anunciaron sendos votos particulares. Los señores Ministros González Alcántara Carrancá, Pardo Rebolledo y Zaldívar Lelo de Larrea, así como la señora Ministra Presidenta Piña Hernández anunciaron sendos votos concurrentes. El señor Ministro Gutiérrez Ortiz Mena y la señora Ministra Ríos Farjat reservaron su derecho de formular sendos votos concurrentes.
+
+Se aprobó por mayoría de nueve votos de las señoras Ministras y de los señores Ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández, respecto del apartado VI, relativo a los efectos, consistente en determinar que la declaratoria de invalidez surta efectos a partir de la notificación de los puntos resolutivos de esta sentencia al Congreso de la Unión. Las señoras Ministras Esquivel Mossa y Ortiz Ahlf votaron en contra.
+
+En relación con el punto resolutivo tercero:
+
+Se aprobó por unanimidad de once votos de las señoras Ministras y de los señores Ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá, Esquivel Mossa, Ortiz Alf, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández.
+
+La señora Ministra Presidenta Piña Hernández declaró que el asunto se resolvió en los términos precisados. Doy fe.
+
+En la sesión privada ordinaria celebrada el veintidós de mayo de dos mil veintitrés se aprobó el agregado de los párrafos 254 y 255 del engrose, por mayoría de nueve votos de las señoras Ministras y los señores Ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández. Votaron en contra del agregado de esos párrafos las señoras Ministras Esquivel Mossa y Ortiz Ahlf.
+
+La señora Ministra Presidenta Piña Hernández declaró que en los términos antes precisados se aprobó el texto del engrose de la sentencia emitida en la acción de inconstitucionalidad 29/2023 y sus acumuladas 30/2023, 31/2023, 37/2023, 38/2023, 43/2023 y 47/2023. Doy fe.
+
+Firman la señora Ministra Presidenta y el señor Ministro Ponente con el Secretario General de Acuerdos que da fe.
+
+Ministra Presidenta, Norma Lucía Piña Hernández.- Firmado electrónicamente.- Ministro Ponente, Alberto Pérez Dayán.- Firmado electrónicamente.- Secretario General de Acuerdos, Lic. Rafael Coello Cetina.- Firmado electrónicamente.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: la presente copia fotostática constante de noventa y ocho fojas útiles en las que se cuenta esta certificación, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 29/2023 y sus acumuladas 30/2023, 31/2023, 37/2023, 38/2023, 43/2023 y 47/2023, promovidas por los partidos políticos de la Revolución Democrática, Acción Nacional, Revolucionario Institucional, diversos Diputados y diversos Senadores integrantes de la Sexagésima Quinta Legislatura del Congreso de la Unión, Partido Político Movimiento Ciudadano y Partido Político del Estado de Jalisco denominado Hagamos, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del ocho de mayo de dos mil veintitrés. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a treinta de mayo de dos mil veintitrés.- Rúbrica.
