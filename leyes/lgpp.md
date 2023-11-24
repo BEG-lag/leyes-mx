@@ -3,11 +3,12 @@ title: Ley General de Partidos Políticos
 abbreviation: LGPP
 slug: lgpp
 published_dof: 2014-05-23
-last_reform_dof: 2023-03-02
+last_reform_dof: 2023-11-24
+last_decree_dof: 2023-03-02
 articles: 97
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPP.doc
 source_sha256: fd46beface8b21bc6fbbe4d7da6f1de3ba4ea742029591b977295cfc8ad44d0e
-retrieved: 2026-12-18
+retrieved: 2026-12-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpp.htm
 history_since: 2014-05-23
 ---
