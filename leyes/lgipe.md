@@ -4,11 +4,11 @@ abbreviation: LGIPE
 slug: lgipe
 published_dof: 2014-05-23
 last_reform_dof: 2023-03-02
-articles: 519
+articles: 497
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPE.doc
-archived: https://web.archive.org/web/20230602010757/https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPE.doc
-source_sha256: be0965947fe585499629e60b0d12f7004394b651cb48681fbfc5a2f3fc4dd6a0
-retrieved: 2023-06-02
+archived: https://web.archive.org/web/20240405093802/https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPE.doc
+source_sha256: 827ea54557a3435a4e80e424d3f2268823f2deca9f469df432dfaed098639d50
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgipe.htm
 history_since: 2014-05-23
 ---
@@ -17,9 +17,11 @@ history_since: 2014-05-23
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 23 de mayo de 2014
 
+Última reforma publicada DOF 02-03-2023
+
 TEXTO VIGENTE
 
-Última reforma publicada DOF 02-03-2023
+Sentencia de la SCJN con declaratoria de invalidez del Decreto de reforma DOF 02-03-2023, publicada en el Diario Oficial de la Federación el 24 de noviembre de 2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -37,13 +39,17 @@ ARTÍCULO PRIMERO. Se expide la Ley General de Instituciones y Procedimientos El
 
 LEY GENERAL DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES
 
-## LIBRO PRIMERO · DISPOSICIONES GENERALES
+## LIBRO PRIMERO · [Denominación suprimida]
 
-*Denominación del Libro adicionada DOF 02-03-2023*
+*Denominación del Libro Primero “Disposiciones Generales” adicionada DOF 02-03-2023*
 
-### TÍTULO ÚNICO · Disposiciones Comunes
+*Denominación declarada inválida y suprimida conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+### TÍTULO ÚNICO · [Disposiciones Generales]
 
 *Denominación del Título reformada DOF 02-03-2023*
+
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 1.
 
@@ -53,9 +59,11 @@ LEY GENERAL DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES
 
 3\. Las Constituciones y leyes locales se ajustarán a lo previsto en la Constitución y en esta Ley.
 
-4\. La renovación de los poderes Ejecutivo y Legislativo de la Federación y de las entidades federativas, así como de los Ayuntamientos de los estados y las alcaldías de la Ciudad de México, se realizarán mediante elecciones libres, auténticas y periódicas, mediante sufragio universal, libre, secreto y directo.
+4\. [La renovación de los poderes Ejecutivo y Legislativo de la Federación, así como las correspondientes a los poderes Ejecutivo, Legislativo y de los Ayuntamientos en los estados de la Federación, y del Jefe de Gobierno, diputados a la Asamblea Legislativa y los jefes delegacionales del Distrito Federal, se realizarán mediante elecciones libres, auténticas y periódicas, mediante sufragio universal, libre, secreto y directo.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 2.
 
@@ -65,27 +73,35 @@ a) Los derechos y obligaciones político-electorales de las ciudadanas y los ciu
 
 *Inciso reformado DOF 13-04-2020*
 
-b) La función estatal de organizar elecciones mediante un Sistema Nacional Electoral de facultades concurrentes;
+b) [La función estatal de organizar las elecciones de los integrantes de los Poderes Legislativo y Ejecutivo de la Unión;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 c) Las reglas comunes a los procesos electorales federales y locales, y
 
-d) La integración de los órganos administrativos nacional y locales electorales, así como de los Tribunales electorales de las entidades federativas.
+d) [La integración de los organismos electorales.]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 3.
 
 1\. Para los efectos de esta Ley se entiende por:
 
-a) Actos Anticipados de Campaña: Los señalados en el artículo 242 de esta Ley, que se realicen bajo cualquier modalidad y en cualquier momento y en un espacio público o virtual desde el inicio del proceso electoral correspondiente y hasta antes de la etapa de campaña electoral, que de manera expresa promuevan directa y explícitamente el voto en contra o a favor de una candidatura o un partido, o soliciten directa y explícitamente a la ciudadanía cualquier tipo de apoyo para contender en el proceso electoral por alguna candidatura o para un partido;
+a) [Actos Anticipados de Campaña: Los actos de expresión que se realicen bajo cualquier modalidad y en cualquier momento fuera de la etapa de campañas, que contengan llamados expresos al voto en contra o a favor de una candidatura o un partido, o expresiones solicitando cualquier tipo de apoyo para contender en el proceso electoral por alguna candidatura o para un partido;]
 
 *Inciso reformado DOF 02-03-2023*
 
-b) Actos Anticipados de Precampaña: Los señalados en el artículo 227 de esta Ley que se realicen bajo cualquier modalidad y en cualquier momento y en un espacio público o virtual durante el lapso que va desde el inicio del proceso electoral hasta antes del plazo legal para el inicio de las precampañas, que contengan directa y explícitamente llamados expresos al voto en contra o a favor de una precandidatura;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+b) [Actos Anticipados de Precampaña: Las expresiones que se realicen bajo cualquier modalidad y en cualquier momento durante el lapso que va desde el inicio del proceso electoral hasta antes del plazo legal para el inicio de las precampañas, que contengan llamados expresos al voto en contra o a favor de una precandidatura;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 c) Candidato Independiente: El ciudadano que obtenga por parte de la autoridad electoral el acuerdo de registro, habiendo cumplido los requisitos que para tal efecto establece la presente Ley;
 
@@ -93,13 +109,17 @@ d) Ciudadanos o Ciudadanas: Las personas que teniendo la calidad de mexicanas re
 
 *Inciso reformado DOF 13-04-2020*
 
-d bis) Persona Mexicana Migrante: Toda persona mexicana que se traslada fuera de su lugar de residencia habitual a través de una frontera internacional, de manera temporal o permanente;
+d bis) [Paridad de género: Igualdad política entre mujeres y hombres, se garantiza con la asignación del 50% mujeres y 50% hombres en candidaturas a cargos de elección popular y en nombramientos de cargos por designación;]
 
 *Inciso adicionado DOF 13-04-2020. Reformado DOF 02-03-2023*
 
-d ter) Paridad de género: Igualdad política entre mujeres y hombres, se garantiza con la asignación del cincuenta por ciento mujeres y cincuenta por ciento hombres en candidaturas a cargos de elección popular y en nombramientos de cargos por designación;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[d ter) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
+
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 e) Consejo General: El Consejo General del Instituto;
 
@@ -139,21 +159,27 @@ Puede manifestarse en cualquiera de los tipos de violencia reconocidos en la Ley
 
 2\. La interpretación de esta Ley se hará conforme a los criterios gramatical, sistemático y funcional, atendiendo a lo dispuesto en el último párrafo del artículo 14 de la Constitución.
 
-3\. Las sanciones administrativas o jurisdiccionales en materia electoral deben ser aplicadas bajo el principio de estricto derecho. No podrán imponerse por simple analogía o por mayoría de razón.
+[3. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
 
-4\. Las autoridades electorales, administrativas y jurisdiccionales, no podrán condicionar el ejercicio de derechos o prerrogativas político-electorales de la ciudadanía solicitando mayores requisitos que los que expresamente determinan la Constitución y esta ley.
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[4. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 6.
 
 1\. La promoción de la participación ciudadana para el ejercicio del derecho al sufragio corresponde al Instituto, a los Organismos Públicos Locales, a los partidos políticos y sus candidatos. El Instituto emitirá las reglas a las que se sujetarán las campañas de promoción del voto que realicen otras organizaciones.
 
-La promoción que realicen los organismos electorales, en todo caso, será objetiva, imparcial y con fines informativos y de ninguna manera podrá estar dirigida a influir en las preferencias de la ciudadanía, deberá enfocarse en promover la discusión informada y la reflexión ciudadana. Los artículos promocionales utilitarios que tengan por objeto difundir la imagen y propuestas del partido político, coalición o candidato no podrán consistir en dádivas. La entrega o promesa de despensas, animales, tinacos, láminas, tarjetas, aparatos electrodomésticos, lentes, juguetes, cubetas, utensilios de cocina, útiles escolares, cosméticos y, en general, bienes o beneficios directos, indirectos, mediatos o inmediatos, en especie o efectivo, a través de cualquier sistema que implique la entrega de un bien o servicio, ya sea por sí o por interpósita persona, está estrictamente prohibida a los partidos, aspirantes, candidatos, sus equipos de campaña o cualquier persona. Dichas conductas serán sancionadas de conformidad con esta Ley y se presumirán como indicio de presión al elector para obtener su voto. El Instituto podrá ordenar la suspensión de la entrega de los bienes a que se refiere este párrafo y dará vista a la Fiscalía Especializada en Delitos Electorales.
+[Párrafo segundo. Suprimido]
 
 *Párrafo adicionado DOF 02-03-2023*
+
+*Párrafo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. El Instituto, los Organismos Públicos Locales, los partidos políticos, personas precandidatas y candidatas, deberán garantizar el principio de paridad de género en el ejercicio de los derechos políticos y electorales, así como el respeto a los derechos humanos de las mujeres.
 
@@ -163,13 +189,17 @@ La promoción que realicen los organismos electorales, en todo caso, será objet
 
 *Numeral recorrido DOF 13-04-2020*
 
-## LIBRO SEGUNDO · De la Integración de los Poderes Legislativo y Ejecutivo de la Unión y de las Entidades Federativas, así como de los Ayuntamientos y Alcaldías
+## LIBRO SEGUNDO · [De la Integración de los Poderes Legislativo y Ejecutivo de la Unión y de las Entidades Federativas, así como de los Ayuntamientos]
 
 *Denominación del Libro reformada DOF 02-03-2023*
 
-### TÍTULO PRIMERO · De la Participación de la Ciudadanía en las Elecciones y Consultas
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+### TÍTULO PRIMERO · [De la Participación de los Ciudadanos en las Elecciones]
 
 *Denominación del Título reformada DOF 02-03-2023*
+
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### CAPÍTULO I · De los Derechos y Obligaciones
 
@@ -183,17 +213,21 @@ La promoción que realicen los organismos electorales, en todo caso, será objet
 
 *Numeral reformado DOF 13-04-2020*
 
-4\. Es derecho y obligación de la ciudadanía, votar en las consultas populares sobre temas de trascendencia nacional y en los procesos de revocación de mandato, en los términos que determine la ley de la materia y en los procesos de participación ciudadana que estén previstos en la legislación correspondiente.
+4\. [Es derecho y obligación de los ciudadanos, votar en las consultas populares sobre temas de trascendencia nacional, en los términos que determine la ley de la materia y en los procesos de participación ciudadana que estén previstos en la legislación correspondiente.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 5\. Los derechos político-electorales, se ejercerán libres de violencia política contra las mujeres en razón de género, sin discriminación por origen étnico o nacional, género, edad, discapacidades, condición social, condiciones de salud, religión, opiniones, preferencias sexuales, estado civil o cualquier otra que atente contra la dignidad humana o tenga por objeto anular o menoscabar los derechos y libertades de las personas.
 
 *Numeral adicionado DOF 13-04-2020*
 
-6\. En ningún caso se podrán suspender derechos o prerrogativas político-electorales de la ciudadanía por sanciones administrativas, o judiciales distintas de las penales.
+[6. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 8.
 
@@ -207,9 +241,11 @@ La promoción que realicen los organismos electorales, en todo caso, será objet
 
 a) Estar inscritos en el Registro Federal de Electores en los términos dispuestos por esta Ley, y
 
-b) Contar con la credencial para votar, con las excepciones previstas en esta Ley.
+b) [Contar con la credencial para votar.]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. En cada distrito electoral el sufragio se emitirá en la sección electoral que comprenda al domicilio del ciudadano, salvo en los casos de excepción expresamente señalados por esta Ley.
 
@@ -229,13 +265,17 @@ c) No ser Secretario Ejecutivo o Director Ejecutivo del Instituto, salvo que se 
 
 d) No ser Consejero Presidente o Consejero Electoral en los consejos General, locales o distritales del Instituto, salvo que se separe del cargo tres años antes de la fecha de inicio del proceso electoral de que se trate;
 
-e) No pertenecer al Servicio Profesional Electoral Nacional, salvo que se separe del cargo tres años antes de la fecha de inicio del proceso electoral de que se trate;
+e) [No pertenecer al Servicio Profesional Electoral Nacional, salvo que se separe del cargo tres años antes de la fecha de inicio del proceso electoral de que se trate, y]
 
 *Inciso reformado DOF 02-03-2023*
 
-f) No ser Presidente Municipal o titular de algún órgano político-administrativo en el caso de la Ciudad de México, ni ejercer bajo circunstancia alguna las mismas funciones, salvo que se separe del cargo noventa días antes de la fecha de la elección, y
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+f) [No ser Presidente Municipal o titular de algún órgano político-administrativo en el caso del Distrito Federal, ni ejercer bajo circunstancia alguna las mismas funciones, salvo que se separe del cargo noventa días antes de la fecha de la elección.]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 g) No estar condenada o condenado por el delito de violencia política contra las mujeres en razón de género.
 
@@ -243,51 +283,33 @@ g) No estar condenada o condenado por el delito de violencia política contra la
 
 ###### Artículo 11.
 
-1\. A ninguna persona podrá registrársele como candidata a distintos cargos de elección popular en el mismo proceso electoral; tampoco podrá ser candidato para un cargo federal de elección popular y simultáneamente para otro de las entidades federativas, municipios o demarcaciones territoriales.
-
-En este supuesto, si el registro para el cargo de la elección federal ya estuviere hecho, se procederá a la cancelación automática del registro respectivo.
+1\. [A ninguna persona podrá registrársele como candidato a distintos cargos de elección popular en el mismo proceso electoral; tampoco podrá ser candidato para un cargo federal de elección popular y simultáneamente para otro de los estados, de los municipios o del Distrito Federal. En este supuesto, si el registro para el cargo de la elección federal ya estuviere hecho, se procederá a la cancelación automática del registro respectivo.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. Los partidos políticos no podrán registrar simultáneamente, en un mismo proceso electoral, más de sesenta candidatos a diputados federales por mayoría relativa y por representación proporcional distribuidos en sus cinco listas regionales. En el caso de las legislaturas locales, se aplicarán las normas que especifique la legislación respectiva.
 
 3\. Los partidos políticos no podrán registrar simultáneamente, en un mismo proceso electoral, más de seis candidatos a Senador por mayoría relativa y por representación proporcional.
 
-4\. En observancia al principio de igualdad sustantiva, los partidos políticos nacionales deberán incluir en la postulación de sus candidaturas a diputaciones por ambos principios, al menos 25 postulaciones:
-
-a) Personas pertenecientes a una comunidad indígena;
-
-b) Personas Afromexicanas;
-
-c) Personas con discapacidad;
-
-d) Personas de la diversidad sexual;
-
-e) Personas residentes en el extranjero, y
-
-f) Personas jóvenes.
-
-En las diputaciones de mayoría relativa, las anteriores acciones afirmativas podrán ser postuladas en cualquier distrito electoral federal.
-
-En el caso de las diputaciones por el principio de representación proporcional, las referidas acciones afirmativas se ubicarán en dos bloques ubicados en los primeros veinte lugares.
-
-Es facultad exclusiva del Congreso de la Unión emitir mediante el proceso legislativo establecido en la Constitución, las normas que regulen el proceso de postulación de candidaturas, lo cual constituye la reserva de dicha materia, que no podrá ser regulada, contrariada o modificada por otras de carácter secundario como acuerdos, lineamientos o reglamentos que por jerarquía normativa se encuentren subordinados a la ley.
-
-Será obligatoria la configuración paritaria en cada una de las cámaras del Congreso de la Unión, para cuyo efecto, los partidos políticos respetarán la postulación de ambos géneros en dos bloques de alta y baja competencia.
+4\. [Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
 
-###### Artículo 11 Bis.
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-1\. Los partidos políticos y coaliciones deberán respetar la paridad de género en las postulaciones a cargos de elección popular. En el caso de titulares de órganos ejecutivos de las entidades federativas, los partidos y coaliciones, en ejercicio de su autodeterminación, garantizarán que el cincuenta por ciento de sus postulaciones correspondan a cada género, considerando el ciclo completo de renovación de las gubernaturas y jefatura de gobierno de las 32 entidades federativas, de manera que en el ciclo correspondiente, al menos, 16 postulaciones sean para mujeres.
-
-2\. Las autoridades electorales sólo podrán intervenir en los asuntos internos de los partidos políticos para efecto de reposición de procedimientos por violaciones a su normativa interna o a derechos de la ciudadanía. En ningún caso podrán resolver nombrando dirigentes y candidatos o determinando cualquier acto que interfiera en forma directa en las decisiones de la vida interna de los partidos.
+[Artículo 11 Bis. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
 
-### TÍTULO SEGUNDO · Disposiciones Generales para la Elección de Cargos de Elección Popular
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+### TÍTULO SEGUNDO · [De la Elección del Presidente de los Estados Unidos Mexicanos y de los Integrantes de la Cámara de Senadores y de la Cámara de Diputados]
 
 *Denominación del Título reformada DOF 02-03-2023*
+
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### CAPÍTULO I · De los Sistemas Electorales
 
@@ -305,9 +327,11 @@ Será obligatoria la configuración paritaria en cada una de las cámaras del Co
 
 1\. La Cámara de Diputados se integra por 300 diputados electos según el principio de votación mayoritaria relativa, mediante el sistema de distritos electorales uninominales, y 200 diputados que serán electos según el principio de representación proporcional, mediante el sistema de listas regionales votadas en circunscripciones plurinominales. La Cámara de Diputados se renovará en su totalidad cada tres años.
 
-2\. El Senado de la República se integrará por 128 senadores y senadoras, de los cuales, en cada entidad federativa, dos se elegirán según el principio de votación mayoritaria relativa y uno o una se asignará a la primera minoría. 32 senadoras y senadores restantes se elegirán por el principio de representación proporcional, en una sola circunscripción plurinominal nacional. El Senado de la República se renovará en su totalidad cada seis años.
+2\. [La Cámara de Senadores se integrará por 128 senadores, de los cuales, en cada Estado y en el Distrito Federal, dos serán electos según el principio de votación mayoritaria relativa y uno será asignado a la primera minoría. Los 32 senadores restantes serán elegidos por el principio de representación proporcional, votados en una sola circunscripción plurinominal nacional. La Cámara de Senadores se renovará en su totalidad cada seis años.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. Para cada entidad federativa, los partidos políticos deberán registrar una lista con dos fórmulas de candidatos a senadores. La senaduría de primera minoría le será asignada a la fórmula de candidatos que encabece la lista del partido político que, por sí mismo, haya ocupado el segundo lugar en número de votos en la entidad de que se trate. Asimismo, deberán registrar una lista nacional de 32 fórmulas de candidatos para ser votada por el principio de representación proporcional.
 
@@ -325,9 +349,11 @@ Será obligatoria la configuración paritaria en cada una de las cámaras del Co
 
 2\. En la aplicación de la fracción III del artículo 54 de la Constitución, para la asignación de diputados de representación proporcional, se entenderá como votación nacional emitida la que resulte de deducir de la votación total emitida, los votos a favor de los partidos políticos que no hayan obtenido el tres por ciento de dicha votación, los votos emitidos para Candidatos Independientes y los votos nulos.
 
-3\. Ningún partido político podrá contar con más de 300 diputaciones por ambos principios. En ningún caso, un partido político podrá contar con un número de diputadas o diputados por ambos principios que representen un porcentaje del total de la Cámara que exceda en ocho puntos a su porcentaje de votación nacional emitida. Esta base no se aplicará al partido político que, por sus triunfos en distritos uninominales, obtenga un porcentaje de curules del total de la Cámara, superior a la suma del porcentaje de su votación nacional emitida más el ocho por ciento.
+3\. [Ningún partido político podrá contar con más de 300 diputados por ambos principios. En ningún caso, un partido político podrá contar con un número de diputados por ambos principios que representen un porcentaje del total de la Cámara que exceda en ocho puntos a su porcentaje de votación nacional emitida. Esta base no se aplicará al partido político que, por sus triunfos en distritos uninominales, obtenga un porcentaje de curules del total de la Cámara, superior a la suma del porcentaje de su votación nacional emitida más el ocho por ciento.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 16.
 
@@ -455,17 +481,21 @@ c) Presidente de los Estados Unidos Mexicanos, cada seis años.
 
 3\. En ningún caso podrá participar en elecciones ordinarias o extraordinarias el partido político que hubiere perdido su registro con anterioridad a la fecha en que éstas deban realizarse. No obstante, podrá participar en una elección extraordinaria el partido que hubiese perdido su registro, siempre y cuando hubiera participado con candidato en la elección ordinaria que fue anulada.
 
-### TÍTULO TERCERO · De los Cargos de Elección Popular en las Entidades Federativas
+### TÍTULO TERCERO · [De la Elección de Gobernadores, Legislaturas Locales y Ayuntamientos, así como de Jefe de Gobierno, Diputados a la Asamblea Legislativa y los Titulares de los Órganos Político-Administrativos de las Demarcaciones Territoriales del Distrito Federal]
 
 *Denominación del Título reformada DOF 02-03-2023*
+
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### CAPÍTULO ÚNICO · Disposiciones Generales
 
 ###### Artículo 25.
 
-1\. Las elecciones locales ordinarias en las que se elijan titulares de los Poderes Ejecutivo y Legislativo de las entidades federativas, así como integrantes de los Ayuntamientos y Alcaldías en los municipios y demarcaciones territoriales, se celebrarán el primer domingo de junio del año que corresponda.
+1\. [Las elecciones locales ordinarias en las que se elijan gobernadores, miembros de las legislaturas locales, integrantes de los Ayuntamientos en los estados de la República, así como Jefe de Gobierno, diputados a la Asamblea Legislativa y titulares de los órganos político-administrativos de las demarcaciones territoriales del Distrito Federal, se celebrarán el primer domingo de junio del año que corresponda.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. El día en que deban celebrarse las elecciones locales ordinarias será considerado como no laborable en todo el territorio de la entidad.
 
@@ -489,9 +519,11 @@ Las fórmulas de candidaturas deberán considerar suplentes del mismo género qu
 
 ###### Artículo 27.
 
-1\. Las Legislaturas de las entidades federativas se integrarán con diputadas y diputados electos según los principios de mayoría relativa y de representación proporcional, en los términos que señalan esta Ley, las constituciones locales y las Leyes locales respectivas.
+1\. [Las Legislaturas de los estados y la Asamblea Legislativa del Distrito Federal se integrarán con diputados electos según los principios de mayoría relativa y de representación proporcional, en los términos que señalan esta Ley, las constituciones locales, el Estatuto de Gobierno del Distrito Federal y las leyes locales respectivas.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. El Instituto y los Organismos Públicos Locales, en el ámbito de sus respectivas competencias, garantizarán la correcta aplicación de las normas correspondientes en cada entidad.
 
@@ -501,75 +533,57 @@ Las fórmulas de candidaturas deberán considerar suplentes del mismo género qu
 
 2\. En ningún caso, un partido político podrá contar con un número de diputados por ambos principios que representen un porcentaje del total de la legislatura que exceda en ocho puntos su porcentaje de votación emitida. Esta base no se aplicará al partido político que por sus triunfos en distritos uninominales obtenga un porcentaje de curules del total de la legislatura, superior a la suma del porcentaje de su votación emitida más el ocho por ciento. Para reconocer y garantizar la representación y pluralidad de las fuerzas políticas que contiendan en la entidad federativa, la asignación de diputados locales de representación proporcional se realizará conforme a lo siguiente:
 
-a) Derogado.
+a) [(Al partido político que obtenga en las respectivas elecciones el tres por ciento de la votación válida emitida, se le asignará una curul por el principio de representación proporcional, independientemente de los triunfos de mayoría que hubiese obtenido, y)]
 
 *Inciso declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015*
 
-*Derogado DOF 02-03-2023*
+*Inciso derogado DOF 02-03-2023*
 
-b) Derogado.
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+b) [(Realizada la distribución anterior, se procederá a asignar el resto de las diputaciones de representación proporcional conforme a la fórmula establecida en las leyes locales.)]
 
 *Inciso declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015*
 
-*Derogado DOF 02-03-2023*
+*Inciso derogado DOF 02-03-2023*
 
-c) En la integración de la legislatura, el porcentaje de representación de un partido político no podrá ser menor al porcentaje de votación que hubiere recibido menos ocho puntos porcentuales. En todo caso, la fórmula establecerá las reglas para la deducción del número de diputados de representación proporcional que sean necesarios para asignar diputados a los partidos políticos que se encuentren en ese supuesto, de mayor o menor subrepresentación.
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
-*Inciso declarado parcialmente inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015*
+c) [En la integración de la legislatura, el porcentaje de representación de un partido político no podrá ser menor al porcentaje de votación que hubiere recibido menos ocho puntos porcentuales. En todo caso, la fórmula establecerá las reglas para la deducción del número de diputados de representación proporcional que sean necesarios para asignar diputados a los partidos políticos que se encuentren en ese supuesto, de mayor o menor subrepresentación. (Esta fórmula se aplicará una vez que le sea asignado un diputado por la vía de representación proporcional a los partidos políticos que hayan obtenido el porcentaje de votación mínima para conservar el registro de conformidad a la normatividad electoral.)]
 
-*Reformado DOF 02-03-2023*
+*Inciso declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015 (En la porción normativa “Esta fórmula se aplicará una vez que le sea asignado un diputado por la vía de representación proporcional a los partidos políticos que hayan obtenido el porcentaje de votación mínima para conservar el registro de conformidad a la normatividad electoral.”)*
 
-## LIBRO TERCERO · Del Sistema Nacional Electoral
+*Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+## LIBRO TERCERO · [De los Organismos Electorales]
 
 *Denominación del Libro reformada DOF 02-03-2023*
 
-### TÍTULO PRIMERO · De la concurrencia en la organización de las elecciones y consultas populares
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-*Título adicionado DOF 02-03-2023*
+> Nota: Por declaratoria de invalidez notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023, y conforme al texto de la ley “que tenía al 2 de marzo de 2023”, se suprimió el Título Primero “De la concurrencia en la organización de las elecciones y consultas populares” con su Capítulo Único “Disposiciones Generales”, los cuales habían sido adicionados mediante el Decreto DOF 02-03-2023 declarado inválido.
 
-#### CAPÍTULO ÚNICO · Disposiciones Generales
-
-*Capítulo adicionado DOF 02-03-2023*
-
-###### Artículo 28 Bis.
-
-1\. El Instituto y los Órganos Públicos Locales de las entidades federativas integran el Sistema Nacional Electoral y tienen a cargo la función de organizar elecciones y consultas en su ámbito de competencia.
-
-2\. El Instituto se regirá para su organización, funcionamiento y control, por las disposiciones constitucionales relativas y las demás aplicables. Además se organizará conforme al principio de desconcentración administrativa.
-
-3\. El Instituto administrará los recursos públicos a su cargo con austeridad y conforme a los principios de eficiencia, eficacia, economía, transparencia y honradez y de acuerdo con los criterios establecidos en el artículo 134 de la Constitución. Para ello, está obligado a cumplir lo dispuesto en la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público y en la Ley de Obras Públicas y Servicios Relacionados con las Mismas, en sus respectivas materias, así como lo señalado en la Ley Federal de Austeridad Republicana, por sus propios órganos. Su Órgano Interno de Control será competente para vigilar su cumplimiento.
-
-4\. Todas las actividades de los organismos del Sistema Nacional Electoral se regirán por los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad, objetividad, paridad y se realizarán con perspectiva de género. Los recursos públicos a su cargo se administrarán con austeridad y conforme a los principios de eficiencia, eficacia, economía, transparencia y honradez y de acuerdo con los criterios establecidos en el artículo 134 de la Constitución.
-
-5\. Los Órganos Públicos Locales Electorales deberán coordinarse con los órganos del Instituto en los términos previstos en esta Ley. El Consejo General determinará las bases de coordinación necesarias para ello.
+[Artículo 28 Bis. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
 
-###### Artículo 28 Ter.
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-1\. En el marco del Sistema Nacional Electoral toda la información institucional que obre en poder del Instituto, debe garantizarse a los Organismos Públicos y a los Partidos Políticos.
-
-2\. El flujo de información institucional debe sujetarse a las siguientes normas:
-
-a) El Consejo o cualquiera de sus integrantes, podrá requerir en forma directa, información a todos los órganos centrales, locales o auxiliares.
-
-b) Los Organismos Públicos Locales podrán requerir, por medio de su presidencia, toda la documentación necesaria para el cumplimiento de sus atribuciones.
-
-c) El flujo de información al interior del Instituto se llevará a cabo mediante un sistema de archivos institucional y repositorio documental, del cual deberán tener acceso todos los integrantes del Consejo General.
-
-d) Cualquier documento que obre en posesión del Instituto puede ser empleado por los partidos políticos para el cumplimiento de sus obligaciones.
-
-e) Cuando obre en poder del Instituto la documentación necesaria para que los partidos políticos cumplan con sus obligaciones, el Instituto lo comunicará al partido político y coadyuvará con éste para esos efectos.
-
-3\. El Instituto y los Organismos Públicos Locales deberán mantener un constante flujo de la información que obre en su poder, para efecto de que toda la información que obre en poder de una autoridad pueda estar disponible para la consulta de la otra.
-
-4\. Se deberá asegurar en todo momento la protección de la información reservada o confidencial. No se podrán compartir los datos personales, salvo cuando resulte indispensable para el cumplimiento de las funciones del órgano o área de que se trate, previa motivación y fundamentación que conste tanto en el requerimiento de información, como en la atención correspondiente. En todo momento, el servidor público encargado del tratamiento de datos personales deberá observar los principios y medidas de seguridad señaladas por las leyes en la materia.
+[Artículo 28 Ter. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
 
-### TÍTULO PRIMERO BIS · Del Instituto Nacional Electoral
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-*Título recorrido (antes Título Primero) DOF 02-03-2023*
+[TÍTULO PRIMERO]
+
+Del Instituto Nacional Electoral
+
+*Título recorrido y renumerado a Título Primero Bis DOF 02-03-2023*
+
+Renumeración declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 #### CAPÍTULO I · Disposiciones Preliminares
 
@@ -605,95 +619,97 @@ i) Fungir como autoridad única para la administración del tiempo que correspon
 
 *Inciso recorrido DOF 13-04-2020*
 
-2\. Derogado.
+2\. [Todas las actividades del Instituto se regirán por los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad, objetividad, paridad, y se realizarán con perspectiva de género.]
 
 *Numeral reformado DOF 13-04-2020. Derogado DOF 02-03-2023*
 
-3\. Para el desempeño de sus actividades, el Instituto y los Organismos Públicos Locales contarán con un cuerpo de servidores públicos en sus órganos ejecutivos y técnicos, integrados en un Servicio Profesional Electoral Nacional que se regirá por el Estatuto que al efecto apruebe el Consejo General. El Servicio Profesional Electoral Nacional comprenderá los mecanismos de selección, ingreso, capacitación, profesionalización, promoción, evaluación, rotación, permanencia y disciplina, así como el catálogo general de los cargos y puestos del personal ejecutivo y técnico. El Instituto regulará la organización y funcionamiento de este Servicio, y ejercerá su rectoría. El Instituto ejercerá la rectoría del Sistema y regulará su organización, funcionamiento y la aplicación de los mecanismos a los que se refiere el presente artículo.
+Derogación del numeral declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+3\. [Para el desempeño de sus actividades, el Instituto y los Organismos Públicos Locales contarán con un cuerpo de servidores públicos en sus órganos ejecutivos y técnicos, integrados en un Servicio Profesional Electoral Nacional que se regirá por el Estatuto que al efecto apruebe el Consejo General. El Servicio Profesional Electoral Nacional, tendrá dos sistemas, uno para el Instituto y otro para los Organismos Públicos Locales, que contendrán los respectivos mecanismos de selección, ingreso, capacitación, profesionalización, promoción, evaluación, rotación, permanencia y disciplina, así como el catálogo general de los cargos y puestos del personal ejecutivo y técnico. El Instituto regulará la organización y funcionamiento de este Servicio, y ejercerá su rectoría. El Instituto ejercerá la rectoría del Sistema y regulará su organización, funcionamiento y la aplicación de los mecanismos a los que se refiere el presente artículo.]
 
 *Numeral reformado DOF 02-03-2023*
 
-4\. Derogado.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+4\. [Adicionalmente, el Instituto contará con personal adscrito a una rama administrativa, para el óptimo desempeño de las funciones institucionales, que se regirá por el estatuto a que se hace referencia en el párrafo anterior.]
 
 *Numeral derogado DOF 02-03-2023*
+
+Derogación del numeral declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 ###### Artículo 31.
 
 1\. El Instituto es autoridad en la materia electoral, independiente en sus decisiones y funcionamiento y profesional en su desempeño.
 
-2\. El patrimonio del Instituto se integra con los bienes muebles e inmuebles que se destinen al cumplimiento de su objeto y las partidas que anualmente se le señalen expresamente en el Presupuesto de Egresos de la Federación o las leyes en la materia, así como con los ingresos que reciba por cualquier concepto, derivados de la aplicación de las disposiciones de esta Ley.
+2\. [El patrimonio del Instituto se integra con los bienes muebles e inmuebles que se destinen al cumplimiento de su objeto y las partidas que anualmente se le señalen en el Presupuesto de Egresos de la Federación, así como con los ingresos que reciba por cualquier concepto, derivados de la aplicación de las disposiciones de esta Ley.]
 
 *Numeral reformado DOF 02-03-2023*
 
-3\. El Instituto debe ejercer sus recursos presupuestarios conforme a lo dispuesto en la Ley Federal de Presupuesto y Responsabilidad Hacendaria. No puede destinar ahorros, economías o remanentes presupuestales a la constitución u operación de fideicomisos. Tampoco puede contratar seguros de gastos médicos mayores o de separación individualizada, o esquemas similares de contratación. Si al ejecutarse los programas, proyectos o actividades que sustentaron el presupuesto del Instituto, se presentarán subejercicios, economías ahorros o remanentes presupuestales, éstos serán reintegrados a la Tesorería de la Federación al concluir el ejercicio fiscal. Queda prohibido al Instituto realizar erogaciones, reasignaciones o crear nuevos programas o proyectos con cargo a ahorros y economías de su Presupuesto que tengan por objeto evitar el reintegro de recursos a que se refiere este párrafo. El Consejo General debe crear, anualmente al inicio del segundo trimestre del ejercicio fiscal que corresponda, una comisión temporal de presupuesto que deberá explicar abierta y ampliamente la forma en que se integrará su anteproyecto de presupuesto, los rubros de gasto y las proyecciones de su ejercicio.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+3\. [Los recursos presupuestarios destinados al financiamiento público de los partidos políticos no forman parte del patrimonio del Instituto, por lo que éste no podrá alterar el cálculo para su determinación ni los montos que del mismo resulten conforme a la presente Ley.]
 
 *Numeral reformado DOF 02-03-2023*
 
-4\. Los recursos presupuestarios destinados al financiamiento público de los partidos políticos no forman parte del patrimonio del Instituto, por lo que éste no puede alterar el cálculo para su determinación ni los montos que del mismo resulten conforme a la presente Ley.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+4\. [El Instituto se regirá para su organización, funcionamiento y control, por las disposiciones constitucionales relativas y las demás aplicables. Además se organizará conforme al principio de desconcentración administrativa.]
 
 *Numeral reformado DOF 02-03-2023*
 
-5\. El Instituto se regirá para su organización, funcionamiento y control, por las disposiciones constitucionales relativas y las demás aplicables. Además, se organizará conforme al principio de desconcentración administrativa a través de sus órganos locales y auxiliares.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[5. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 32.
 
-1\. El Instituto ejercerá la rectoría del Sistema Nacional Electoral y tendrá las siguientes atribuciones:
+1\. [El Instituto tendrá las siguientes atribuciones:
 
-a) Integrar el Registro Federal de Electores, el padrón y las listas de electores;
+a) Para los procesos electorales federales y locales:
 
-b) Fungir como autoridad única para la administración del tiempo que corresponda al Estado en radio y televisión destinado a los objetivos propios del Instituto, a los de otras autoridades electorales y a garantizar el ejercicio de los derechos que la Constitución otorga a los partidos políticos en la materia, y
+I. La capacitación electoral;
 
-c) Regular e integrar el Servicio Profesional Electoral Nacional, en los términos previstos en esta Ley.
+II. La geografía electoral, que incluirá la determinación de los distritos electorales y su división en secciones electorales, así como la delimitación de las circunscripciones plurinominales y el establecimiento de cabeceras;
+
+III. El padrón y la lista de electores;
+
+IV. La ubicación de las casillas y la designación de los funcionarios de sus mesas directivas;
+
+V. Las reglas, lineamientos, criterios y formatos en materia de resultados preliminares; encuestas o sondeos de opinión; observación electoral; conteos rápidos; impresión de documentos y producción de materiales electorales, y
+
+VI. La fiscalización de los ingresos y egresos de los partidos políticos y candidatos.
+
+b) Para los procesos electorales federales:
+
+I. El registro de los partidos políticos nacionales;
+
+II. El reconocimiento a los derechos y el acceso a las prerrogativas de los partidos políticos nacionales y de los candidatos a cargos de elección popular federal;
+
+III. La preparación de la jornada electoral;
+
+IV. La impresión de documentos y la producción de materiales electorales;
+
+V. Los escrutinios y cómputos en los términos que señale esta Ley;
+
+VI. El cómputo de la elección de Presidente de los Estados Unidos Mexicanos en cada uno de los distritos electorales uninominales;
+
+VII. La declaración de validez y el otorgamiento de constancias en las elecciones de diputados y senadores;
+
+VIII. La educación cívica en procesos electorales federales;
+
+IX. Garantizar el cumplimiento del principio de paridad de género, así como el respeto de los derechos políticos y electorales de las mujeres, y
+
+X. Las demás que le señale esta Ley y demás disposiciones aplicables.]
 
 *Numeral reformado DOF 13-04-2020, 02-03-2023*
 
-2\. Corresponde al Instituto para los procesos electorales federales y locales:
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-a) La capacitación electoral y de participación o consulta ciudadana;
-
-b) La geografía electoral, que incluirá la determinación de los distritos electorales y su división en secciones electorales, así como la delimitación de las circunscripciones plurinominales y el establecimiento de cabeceras;
-
-c) El padrón y la lista de electores;
-
-d) La ubicación de las casillas y la designación de los funcionarios de sus mesas directivas;
-
-e) La emisión de reglas, lineamientos, criterios y formatos en materia de resultados preliminares; encuestas o sondeos de opinión; observación electoral; impresión de documentos y producción de materiales electorales y de participación ciudadana;
-
-f) La fiscalización de los procesos electorales y de participación o consulta ciudadana y actividades ordinarias del sistema de partidos políticos, en los que expresamente esté facultado;
-
-g) La realización de conteos rápidos para la elección de las gubernaturas de las entidades federativas y la elección de la persona titular de la Presidencia de los Estados Unidos Mexicanos, y
-
-h) Las no previstas expresamente para los Organismos Públicos Locales y las dispuestas en esta Ley.
-
-*Numeral adicionado DOF 02-03-2023*
-
-3\. Para los procesos electorales federales el Instituto tendrá las atribuciones siguientes:
-
-a) El registro de los partidos políticos nacionales;
-
-b) El reconocimiento a los derechos y el acceso a las prerrogativas de los partidos políticos nacionales y de las personas candidatas a cargos de elección popular federal;
-
-c) La preparación de la jornada electoral;
-
-d) La impresión de documentos y la producción de materiales electorales, los cuales, en su caso, podrán contar con una traducción a las lenguas indígenas preponderantes en las regiones correspondientes, para lo anterior se apoyará en la Secretaría de Educación Pública, así como otras instancias gubernamentales;
-
-e) Los escrutinios y cómputos en los términos que señale esta Ley;
-
-f) El cómputo de la elección de la persona electa Presidenta o Presidente de los Estados Unidos Mexicanos en cada uno de los distritos electorales uninominales;
-
-g) La declaración de validez y el otorgamiento de constancias en las elecciones de personas diputadas y senadoras;
-
-h) La educación cívica en procesos electorales federales;
-
-i) El cumplimiento del principio de paridad de género, así como el respeto de los derechos políticos y electorales de las mujeres, en los términos que señale esta Ley y las disposiciones internas de los partidos políticos, y
-
-j) Las demás que le señale esta Ley y otros ordenamientos aplicables.
-
-*Numeral adicionado DOF 02-03-2023*
-
-4\. Además de las anteriores, el Instituto, en los términos que establece esta Ley, contará con las siguientes atribuciones:
+[2.] Además de las anteriores, el Instituto, en los términos que establece esta Ley, contará con las siguientes atribuciones:
 
 a) La organización de la elección de los dirigentes de los partidos políticos, cuando éstos lo soliciten y con cargo a sus prerrogativas, en los términos que establezca la Ley;
 
@@ -711,27 +727,31 @@ g) Delegar las atribuciones a los Organismos Públicos Locales, sin perjuicio de
 
 h) Atraer a su conocimiento cualquier asunto de la competencia de los Organismos Públicos Locales, cuando su trascendencia así lo amerite o para sentar un criterio de interpretación;
 
-i) Derogado.
+i) [Emitir criterios generales para garantizar el desarrollo de los mecanismos de participación ciudadana previstos en las leyes federales que para tal efecto se emitan, con el fin de que los ciudadanos participen, individual o colectivamente, en las decisiones públicas, y]
 
 *Inciso derogado DOF 02-03-2023*
+
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 j) Las demás que le señale esta Ley y demás disposiciones aplicables.
 
 *Numeral recorrido DOF 02-03-2023*
 
+*Recorrido del numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+*Declaratoria de invalidez notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023: Suprimió del artículo, conforme al texto de la ley “que tenía al 2 de marzo de 2023”, los entonces numerales 2 y 3 (antes adicionados DOF 02-03-2023)*
+
 ###### Artículo 33.
 
-1\. El Instituto tiene su domicilio en la Ciudad de México y ejercerá sus funciones en todo el territorio nacional a través de 32 órganos locales, uno por entidad federativa, y hasta 300 órganos auxiliares denominados oficinas auxiliares, máximo uno por distrito electoral uninominal, los cuales pueden ser permanentes o temporales, como determine el Consejo General en la aplicación de esta Ley.
+1\. [El Instituto tiene su domicilio en el Distrito Federal y ejercerá sus funciones en todo el territorio nacional conforme a la siguiente estructura:
 
-*Párrafo reformado DOF 02-03-2023*
+a) 32 delegaciones, una en cada entidad federativa, y
 
-a) Derogado.
+b) 300 subdelegaciones, una en cada distrito electoral uninominal.]
 
-*Inciso derogado DOF 02-03-2023*
+*Numeral reformado DOF 02-03-2023*
 
-b) Derogado.
-
-*Inciso derogado DOF 02-03-2023*
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. Podrá contar también con oficinas municipales en los lugares en que el Consejo General determine su instalación.
 
@@ -741,21 +761,29 @@ b) Derogado.
 
 1\. Los órganos centrales del Instituto son:
 
-a) El Consejo General, y
+a) [El Consejo General;]
 
 *Inciso reformado DOF 02-03-2023*
 
-b) La Presidencia del Consejo General.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+b) [La Presidencia del Consejo General;]
 
 *Inciso reformado DOF 02-03-2023*
 
-c) Derogado.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+c) [La Junta General Ejecutiva, y]
 
 *Inciso derogado DOF 02-03-2023*
 
-d) Derogado.
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+d) [La Secretaría Ejecutiva.]
 
 *Inciso derogado DOF 02-03-2023*
+
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 ##### Sección Primera · Del Consejo General y de su Presidencia
 
@@ -763,9 +791,11 @@ d) Derogado.
 
 1\. El Consejo General es el órgano superior de dirección, responsable de vigilar el cumplimiento de las disposiciones constitucionales y legales en materia electoral, así como de velar porque los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad, objetividad y paridad de género guíen todas las actividades del Instituto. En su desempeño aplicará la perspectiva de género.
 
-2\. El principio de austeridad debe ser observado en el desempeño de sus actividades y en la aplicación de los principios rectores de la función electoral atendiendo a lo dispuesto en el artículo 134 constitucional.
+[2. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 *Artículo reformado DOF 13-04-2020*
 
@@ -781,11 +811,11 @@ La conformación del mismo deberá garantizar el principio de paridad de género
 
 3\. El Consejero Presidente del Consejo General debe reunir los mismos requisitos que se establecen en el artículo 38 de esta Ley para ser Consejero Electoral. Durará en su cargo nueve años y no podrá ser reelecto.
 
-4\. Las personas Consejeras del Poder Legislativo serán propuestos en la Cámara de las y los Diputados por los grupos parlamentarios con afiliación de partido en alguna de las Cámaras. Sólo habrá una persona Consejera por cada grupo parlamentario, no obstante su reconocimiento en ambas Cámaras del Congreso de la Unión. Durante los recesos de la Cámara de las y los Diputados, la designación la hará la Comisión Permanente del Congreso de la Unión. Por cada persona propietaria podrán designarse hasta dos suplentes.
-
-Las personas Consejeras del Poder Legislativo concurrirán a las sesiones del Consejo General con voz, pero sin voto, de manera honorífica, por lo que no recibirán recurso público alguno por las funciones que desempeñen con tal carácter por parte del Instituto.
+4\. [Los Consejeros del Poder Legislativo serán propuestos en la Cámara de Diputados por los grupos parlamentarios con afiliación de partido en alguna de las Cámaras. Sólo habrá un Consejero por cada grupo parlamentario, no obstante su reconocimiento en ambas Cámaras del Congreso de la Unión. Los Consejeros del Poder Legislativo concurrirán a las sesiones del Consejo General con voz, pero sin voto. Por cada propietario podrán designarse hasta dos suplentes. Durante los recesos de la Cámara de Diputados, la designación la hará la Comisión Permanente del Congreso de la Unión.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 5\. Los Consejeros Electorales serán elegidos de conformidad con el procedimiento establecido por el Apartado A de la Base V del artículo 41 de la Constitución.
 
@@ -807,9 +837,11 @@ Las personas Consejeras del Poder Legislativo concurrirán a las sesiones del Co
 
 ###### Artículo 38.
 
-1\. Las personas Consejeros Electorales deben reunir los siguientes requisitos:
+1\. [Los Consejeros Electorales deberán reunir los siguientes requisitos:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Ser ciudadano por nacimiento que no adquiera otra nacionalidad, además de estar en pleno goce y ejercicio de sus derechos civiles y políticos;
 
@@ -827,17 +859,21 @@ g) No haber sido registrado como candidato, ni haber desempeñado cargo alguno d
 
 h) No desempeñar ni haber desempeñado cargo de dirección nacional o estatal en algún partido político en los últimos cuatro años anteriores a la designación;
 
-i) No ser persona titular de alguna secretaría de Estado, ni de la Fiscalía General de la República o Fiscalía o Procuraduría de Justicia de alguna entidad federativa, subsecretaría u oficialía mayor en la Administración Pública Federal o estatal, de la Jefatura de Gobierno del Ciudad de México, ni Gubernatura, ni secretaría de Gobierno, a menos que se separe de su encargo con cuatro años de anticipación al día de su nombramiento, y
+i) [No ser secretario de Estado, ni Fiscal General de la República o Procurador de Justicia de alguna entidad federativa, subsecretario u oficial mayor en la Administración Pública Federal o estatal, Jefe de Gobierno del Distrito Federal, ni Gobernador, ni secretario de Gobierno, a menos que se separe de su encargo con cuatro años de anticipación al día de su nombramiento, y]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 j) No ser ni haber sido miembro del Servicio Profesional Electoral, ni ser o haber sido miembro del Servicio Profesional Electoral Nacional durante el último proceso electoral federal ordinario.
 
 2\. El Secretario Ejecutivo del Consejo General deberá reunir los mismos requisitos que se exigen para ser Consejero Electoral, con excepción de lo dispuesto en el inciso j) del párrafo anterior.
 
-3\. Las personas Consejeras electorales del Instituto recibirán una remuneración adecuada e irrenunciable por el desempeño de su función, misma que no podrá justificar la excepción de especialización o trabajo técnico calificado para rebasar el límite establecido en la fracción II del párrafo segundo del artículo 127 de la Constitución.
+3\. [La retribución que reciban el Consejero Presidente y los Consejeros Electorales se ajustará a lo establecido en el artículo 127 de la Constitución.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 39.
 
@@ -855,9 +891,11 @@ j) No ser ni haber sido miembro del Servicio Profesional Electoral, ni ser o hab
 
 *Numeral reformado DOF 27-01-2017*
 
-6\. La persona titular del Órgano Interno de Control durará seis años en el cargo y podrá ser reelecta por una sola vez. Estará adscrita administrativamente a la Presidencia del Consejo General y mantendrá la coordinación técnica necesaria con la Auditoria Superior de la Federación.
+6\. [Durará seis años en el cargo y podrá ser reelecto por una sola vez. Estará adscrito administrativamente a la presidencia del Consejo General y mantendrá la coordinación técnica necesaria con la Auditoria Superior de la Federación.]
 
 *Numeral reformado DOF 27-01-2017, 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 7\. Para la elección del titular del Órgano Interno de Control, además de lo dispuesto por la Constitución, se observará el procedimiento previsto en la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos.
 
@@ -867,17 +905,21 @@ j) No ser ni haber sido miembro del Servicio Profesional Electoral, ni ser o hab
 
 1\. El Consejo General se reunirá en sesión ordinaria cada tres meses. Su presidente podrá convocar a sesión extraordinaria cuando lo estime necesario o a petición que le sea formulada por la mayoría de los Consejeros Electorales o de los representantes de los partidos políticos, conjunta o indistintamente.
 
-2\. Para la preparación del proceso electoral el Consejo General se reunirá dentro de la tercera semana de noviembre del año anterior a aquél en que se celebren las elecciones federales ordinarias. A partir de esa fecha y hasta la conclusión del proceso, el Consejo General sesionará por lo menos una vez al mes.
+2\. [Para la preparación del proceso electoral el Consejo General se reunirá dentro de la primera semana de septiembre del año anterior a aquél en que se celebren las elecciones federales ordinarias. A partir de esa fecha y hasta la conclusión del proceso, el Consejo General sesionará por lo menos una vez al mes.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 41.
 
 1\. Para que el Consejo General pueda sesionar es necesario que esté presente la mayoría de sus integrantes, entre los que deberá estar el Consejero Presidente, quien será suplido en sus ausencias momentáneas por el consejero que él mismo designe. En el supuesto de que el Consejero Presidente no asista o se ausente en forma definitiva de la sesión, el Consejo General designará a uno de los Consejeros Electorales presentes para que presida.
 
-2\. La persona Secretaria Ejecutiva asistirá a las sesiones con voz, pero sin voto. En caso de ausencia a la sesión, sus funciones serán realizadas por una persona titular de la Dirección Ejecutiva que al efecto designe el Consejo General para esa sesión.
+2\. [El Secretario Ejecutivo del Instituto asistirá a las sesiones con voz, pero sin voto. La Secretaría Ejecutiva del Consejo General estará a cargo del Secretario Ejecutivo del Instituto. En caso de ausencia del Secretario Ejecutivo a la sesión, sus funciones serán realizadas por alguno de los integrantes de la Junta General Ejecutiva que al efecto designe el Consejo General para esa sesión.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. En caso de que no se reúna la mayoría a la que se refiere el párrafo 1 de este artículo, la sesión tendrá lugar dentro de las veinticuatro horas siguientes, con los consejeros y representantes que asistan.
 
@@ -891,65 +933,93 @@ j) No ser ni haber sido miembro del Servicio Profesional Electoral, ni ser o hab
 
 *Numeral reformado DOF 13-04-2020*
 
-2\. El Consejo General para el desempeño de sus atribuciones y para la supervisión de sus órganos ejecutivos y técnicos, integrará de manera permanente las comisiones siguientes: Administración; Organización y Capacitación Electoral; Igualdad de Género y Atención a Grupos en Situación de Vulnerabilidad; Partidos Políticos; Registro Federal de Electores; Jurídica y de lo Contencioso Electoral, y Fiscalización. Las personas Consejeras Electorales podrán participar hasta en cuatro de las comisiones antes mencionadas por un periodo de tres años. La presidencia de tales comisiones será rotativa en forma anual entre sus integrantes y se deberá renovar a la totalidad de sus integrantes cada tres años. No pueden ser parte de la misma Comisión ninguna Consejera o Consejero Electoral de forma consecutiva.
+2\. [Independientemente de lo señalado en el párrafo anterior, las comisiones de: Capacitación Electoral y Educación Cívica; Organización Electoral; Prerrogativas y Partidos Políticos; Servicio Profesional Electoral Nacional; Registro Federal de Electores; Quejas y Denuncias; Fiscalización, y Vinculación con los Organismos Públicos Locales; e Igualdad de Género y no Discriminación, funcionarán permanentemente y se integrarán exclusivamente por Consejeras o Consejeros Electorales designados por el Consejo General. Las Consejeras y los Consejeros Electorales podrán participar hasta en cuatro de las comisiones antes mencionadas por un periodo de tres años; la presidencia de tales comisiones será rotativa en forma anual entre sus integrantes.]
 
 *Numeral reformado DOF 13-04-2020, 02-03-2023*
 
-3\. Derogado.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+3\. [Para cada proceso electoral, se fusionarán las comisiones de Capacitación Electoral y Educación Cívica y de Organización Electoral, a fin de integrar la Comisión de Capacitación y Organización Electoral; el Consejo General designará, en septiembre del año previo al de la elección, a sus integrantes y al Consejero Electoral que la presidirá.]
 
 *Numeral derogado DOF 02-03-2023*
 
-4\. Todas las comisiones se integrarán con un mínimo de tres y un máximo de cinco personas Consejeras Electorales bajo el principio de paridad de género; podrán participar en ellas, con voz, pero sin voto, las personas Consejeras del Poder Legislativo, así como las personas representantes de los partidos políticos, salvo en las comisiones de Administración, Jurídica y de lo Contencioso Electoral y Fiscalización. La Comisión Jurídica y de lo Contencioso Electoral, se integrará por siete Consejerías.
+Derogación del numeral declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+4\. [Todas las comisiones se integrarán con un mínimo de tres y un máximo de cinco Consejeras y Consejeros Electorales bajo el principio de paridad de género; podrán participar en ellas, con voz pero sin voto, las Consejeras y los Consejeros del Poder Legislativo, así como las personas representantes de los partidos políticos, salvo las del Servicio Profesional Electoral Nacional, Quejas y Denuncias, y Fiscalización.]
 
 *Numeral reformado DOF 13-04-2020, 02-03-2023*
 
-5\. Derogado.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+5\. [El Consejo General integrará la Comisión de Vinculación con los Organismos Públicos Locales, que funcionará permanentemente y se conforma por cuatro Consejeras y Consejeros Electorales designados por mayoría de cuando menos ocho votos del Consejo General, bajo el principio de paridad de género, por un periodo de tres años y la presidencia será rotatoria en forma anual entre sus integrantes.]
 
 *Numeral reformado DOF 13-04-2020. Derogado DOF 02-03-2023*
 
-6\. La Comisión de Administración será integrada por cinco personas Consejeras Electorales, con derecho a voz y voto; y por las personas Directoras Ejecutivas del Instituto, únicamente con derecho a voz. Sus determinaciones serán adoptadas por mayoría de votos. Sus integrantes serán renovados cada tres años y su presidencia cada año, siendo su presidente el o la Consejera que designe para tales efectos el Consejo General.
+Derogación del numeral declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+6\. [Las comisiones permanentes contarán con un secretario técnico que será el titular de la Dirección Ejecutiva o Unidad Técnica correspondiente.]
 
 *Numeral reformado DOF 02-03-2023*
 
-7\. La Comisión de Partidos Políticos conocerá de las atribuciones del Instituto en materia de Radio y Televisión. Asimismo, la Comisión de Administración conocerá de las atribuciones del Instituto en materia del Servicio Profesional Electoral Nacional y la Comisión de Organización y Capacitación Electoral será competente respecto de las atribuciones del Instituto en materia de Vinculación con Organismos Públicos Locales.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+7\. [El titular de la Dirección Ejecutiva o de la unidad técnica podrá ser suplido en sus funciones de secretario técnico, por el servidor público de nivel inmediato inferior que determine.]
 
 *Numeral reformado DOF 02-03-2023*
 
-8\. La Comisión de Partidos Políticos procurará realizar sesiones específicas para tratar los asuntos relacionados con las atribuciones del Instituto en materia de Radio y Televisión; del mismo modo la Comisión de Organización y Capacitación Electoral procurará realizar sesiones específicas para abordar los asuntos relacionados con las atribuciones del Instituto en materia de Vinculación con Organismos Públicos Locales.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+8\. [En todos los asuntos que les encomienden, las comisiones deberán presentar un informe, dictamen o proyecto de resolución, según el caso, dentro del plazo que determine esta Ley o los reglamentos y acuerdos del Consejo General.]
 
 *Numeral reformado DOF 02-03-2023*
 
-9\. Las comisiones permanentes contarán con una persona titular de la secretaría técnica que será la titular de la Dirección Ejecutiva correspondiente conforme lo determina esta Ley.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+9\. [El Secretario Ejecutivo del Consejo General colaborará con las comisiones para el cumplimiento de las tareas que se les hayan encomendado.]
 
 *Numeral reformado DOF 02-03-2023*
 
-10\. La persona titular de la Dirección Ejecutiva podrá ser suplida en sus funciones de secretaria técnica, por la persona servidora pública de nivel inmediato inferior.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+10\. [El Consejo General, de acuerdo con la disponibilidad presupuestal del Instituto, podrá crear comités técnicos especiales para actividades o programas específicos, en que requiera del auxilio o asesoría técnico-científica de especialistas en las materias en que así lo estime conveniente.]
 
 *Numeral reformado DOF 02-03-2023*
 
-11\. En todos los asuntos que les encomienden, las comisiones deberán presentar un informe, dictamen o proyecto de resolución, según el caso, dentro del plazo que determine esta Ley o los reglamentos y acuerdos del Consejo General.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[11. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
 
-12\. La persona titular de la Secretaría Ejecutiva podrá brindar auxilio logístico a las comisiones para el cumplimiento de las tareas que se les hayan encomendado.
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[12. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
 
-13\. El Consejo General, de acuerdo con la disponibilidad presupuestal del Instituto y con la aprobación de por lo menos ocho votos a favor de las personas Consejeras Electorales, podrá crear comités técnicos especiales para actividades o programas específicos, en que requiera del auxilio o asesoría técnico-científica de especialistas en las materias en que así lo estime conveniente, estrictamente para el cumplimiento de tareas especializadas que le son encomendadas por esta Ley al Instituto y, en ningún caso, para el desarrollo o con motivo de concursos, convocatorias, planes o equivalentes que emita el Instituto en ejercicio de sus facultades de capacitación, educación cívica o promoción de la participación ciudadana en democracia.
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[13. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 43.
 
 1\. El Consejo General ordenará la publicación en el Diario Oficial de la Federación de los acuerdos y resoluciones de carácter general que pronuncie y, de aquéllos que así lo determine, así como los nombres de los miembros de los consejos locales, de los Organismos Públicos Locales y de los consejos distritales designados en los términos de esta Ley.
 
-2\. Las resoluciones o acuerdos del Consejo General podrán publicarse en extractos en el Diario Oficial de la Federación, en los que se indicará la dirección electrónica en que se encuentre el texto íntegro disponible para garantizar su consulta.
+2\. [El Secretario Ejecutivo del Consejo General establecerá los acuerdos para asegurar la oportuna publicación a que se refiere el párrafo anterior. El servicio que proporcione el Diario Oficial de la Federación al Instituto será gratuito.]
 
 *Numeral reformado DOF 02-03-2023*
 
-3\. La persona titular de la Secretaría Ejecutiva del Consejo General realizará, bajo la supervisión y auxilio de las y los Consejeros Electorales, las acciones necesarias para asegurar la oportuna publicación a que se refiere el párrafo anterior. El servicio que proporcione el Diario Oficial de la Federación al Instituto será gratuito para éste y todos sus órganos.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[3. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ##### Sección Segunda · De las Atribuciones del Consejo General
 
@@ -957,31 +1027,41 @@ j) No ser ni haber sido miembro del Servicio Profesional Electoral, ni ser o hab
 
 1\. El Consejo General tiene las siguientes atribuciones:
 
-a) Aprobar y expedir los reglamentos interiores de carácter orgánico necesarios para el debido ejercicio de las facultades y atribuciones del Instituto, en los términos que señalen las leyes respectivas;
+a) [Aprobar y expedir los reglamentos interiores necesarios para el debido ejercicio de las facultades y atribuciones del Instituto;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) Vigilar la oportuna integración y adecuado funcionamiento de los órganos del Instituto, y conocer, por conducto de su Presidente, del Secretario Ejecutivo o de sus comisiones, las actividades de los mismos, así como de los informes específicos que el Consejo General estime necesario solicitarles;
 
 c) Designar al Secretario Ejecutivo por el voto de las dos terceras partes de sus miembros, conforme a la propuesta que presente su Presidente;
 
-d) Designar en caso de ausencia de la persona titular de la Secretaría Ejecutiva del Instituto, de entre las personas titulares de las Direcciones Ejecutivas, a la persona que fungirá como secretaria del Consejo General en la sesión;
+d) [Designar en caso de ausencia del Secretario Ejecutivo del Consejo General, de entre los integrantes de la Junta General Ejecutiva, a la persona que fungirá como Secretario del Consejo General en la sesión;]
 
 *Inciso reformado DOF 02-03-2023*
 
-e) Designar a las personas titulares de las Direcciones Ejecutivas del Instituto, a propuesta de la persona titular de la Presidencia del Consejo General. En el caso de las Direcciones Ejecutivas previstas en esta Ley, el nombramiento de sus titulares deberá realizarse por mayoría de cuando menos ocho votos;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+e) [Designar a los directores ejecutivos y de unidades técnicas del Instituto, a propuesta que presente el Consejero Presidente. En el caso de las direcciones ejecutivas y unidades técnicas previstas en esta Ley, el nombramiento de sus titulares deberá realizarse por mayoría de cuando menos ocho votos.]
 
 *Inciso reformado DOF 02-03-2023*
 
-f) Designar a las personas funcionarias que durante los procesos electorales actuarán como personas titulares de las presidencias de los Consejos Locales y Distritales, y que en todo tiempo fungirán como vocales del Instituto, en los términos señalados en esta Ley;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+f) [Designar a los funcionarios que durante los procesos electorales actuarán como presidentes de los consejos locales y distritales, y que en todo tiempo fungirán como vocales ejecutivos de las juntas correspondientes;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 g) Designar y remover, en su caso, a los presidentes y Consejeros Electorales de los Organismos Públicos Locales, conforme a los procedimientos establecidos en esta Ley;
 
-h) Designar por mayoría absoluta, a más tardar la última semana de noviembre del año anterior al de la elección, de entre las propuestas que al efecto realicen las personas titulares de la presidencia del Consejo y Consejeras Electorales del propio Consejo General, a las personas Consejeras Electorales de los Consejos Locales;
+h) [Designar por mayoría absoluta, a más tardar el día 30 de septiembre del año anterior al de la elección, de entre las propuestas que al efecto hagan el Consejero Presidente y los Consejeros Electorales del propio Consejo General, a los Consejeros Electorales de los Consejos Locales;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 i) Resolver sobre los convenios de fusión, frente y coalición que celebren los partidos políticos nacionales, así como sobre los acuerdos de participación que efectúen las agrupaciones políticas con los partidos políticos, en los términos de la Ley General de Partidos Políticos;
 
@@ -989,111 +1069,151 @@ j) Vigilar que las actividades de los partidos políticos nacionales y las agrup
 
 *Inciso reformado DOF 13-04-2020*
 
-k) Vigilar que en lo relativo a las prerrogativas de los partidos políticos se actúe con estricto apego a esta Ley y la Ley General de Partidos Políticos;
+k) [Vigilar que en lo relativo a las prerrogativas de los partidos políticos se actúe con apego a esta Ley y la Ley General de Partidos Políticos, así como a lo dispuesto en los reglamentos que al efecto expida el Consejo General;]
 
 *Inciso reformado DOF 02-03-2023*
 
-l) Dictar los lineamientos relativos al Registro Federal de Electores y ordenar a la Dirección Ejecutiva del Registro Federal de Electores hacer los estudios y formular los proyectos para la división del territorio de la República en 300 distritos electorales uninominales y su cabecera, su división en secciones electorales, para determinar el ámbito territorial de las cinco circunscripciones electorales plurinominales y la capital de la entidad federativa que será cabecera de cada una de ellas, así como la división territorial de los distritos en el ámbito local y, en su caso, aprobarlos;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+l) [Dictar los lineamientos relativos al Registro Federal de Electores y ordenar a la Junta General Ejecutiva hacer los estudios y formular los proyectos para la división del territorio de la República en 300 distritos electorales uninominales y su cabecera, su división en secciones electorales, para determinar el ámbito territorial de las cinco circunscripciones electorales plurinominales y la capital de la entidad federativa que será cabecera de cada una de ellas; así como la división territorial de los distritos en el ámbito local y, en su caso, aprobarlos;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 m) Resolver, en los términos de esta Ley, el otorgamiento del registro a los partidos políticos nacionales y a las agrupaciones políticas nacionales, así como sobre la pérdida del mismo en los casos previstos en la Ley General de Partidos Políticos, emitir la declaratoria correspondiente y solicitar su publicación en el Diario Oficial de la Federación;
 
 n) Vigilar de manera permanente que el Instituto ejerza sus facultades como autoridad única en la administración del tiempo que corresponda al Estado en radio y televisión destinado a sus propios fines, a los de otras autoridades electorales federales y locales y al ejercicio del derecho de los partidos políticos nacionales, agrupaciones políticas y candidatos de conformidad con lo establecido en esta Ley y demás leyes aplicables;
 
-ñ) Aprobar el calendario integral del proceso electoral federal, a propuesta de la Dirección Ejecutiva de Organización y Capacitación Electoral; los modelos de las credenciales para votar con fotografía que se expidan en el territorio nacional, así como en el extranjero; el de las boletas electorales, de las actas de la jornada electoral y los formatos de la demás documentación electoral;
+ñ) [Aprobar el calendario integral del proceso electoral federal, a propuesta de la Junta General Ejecutiva; los modelos de las credenciales para votar con fotografía que se expidan en el territorio nacional, así como en el extranjero; el de las boletas electorales, de las actas de la jornada electoral y los formatos de la demás documentación electoral;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 o) Conocer y aprobar los informes que rinda la Comisión de Fiscalización;
 
-p) Determinar los topes máximos de gastos de precampaña y campaña que puedan erogarse en las elecciones de las personas titulares de los Poderes Ejecutivo y Legislativo federales;
+p) [Determinar los topes máximos de gastos de precampaña y campaña que puedan erogarse en las elecciones de Presidente de los Estados Unidos Mexicanos, senadores y diputados;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 q) Registrar la plataforma electoral que para cada proceso electoral deben presentar los partidos políticos nacionales y candidatos en los términos de esta Ley;
 
-r) Expedir el reglamento de sesiones de los órganos del Instituto;
+r) [Expedir el Reglamento de Sesiones de los consejos locales y distritales del Instituto;]
 
 *Inciso reformado DOF 02-03-2023*
 
-s) Registrar las candidaturas a Presidente o Presidenta de los Estados Unidos Mexicanos y las de las senadurías por el principio de representación proporcional, así como las listas regionales de candidaturas a diputaciones de representación proporcional que presenten los partidos políticos nacionales y personas candidatas, en su caso, comunicando lo anterior a los consejos locales de las Cabeceras de Circunscripción correspondiente;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+s) [Registrar las candidaturas a Presidente de los Estados Unidos Mexicanos y las de senadores por el principio de representación proporcional; así como las listas regionales de candidatos a diputados de representación proporcional que presenten los partidos políticos nacionales y candidatos, en su caso, comunicando lo anterior a los consejos locales de las Cabeceras de Circunscripción correspondiente;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 t) Registrar supletoriamente las fórmulas de candidatos a senadores y diputados por el principio de mayoría relativa;
 
-u) Efectuar el cómputo total de la elección de senadurías por el principio de representación proporcional, así como el cómputo total de la elección de todas las listas de diputaciones electas según el principio de representación proporcional, hacer la declaración de validez de la elección de senadurías y diputaciones por este principio, determinar la asignación de senadurías y diputaciones para cada partido político y otorgar las constancias respectivas, en los términos de esta Ley, a más tardar el 21 de agosto del año de la elección; así como definir antes de la jornada electoral, el método estadístico que los consejos locales implementarán para que los respectivos consejos locales realicen el recuento de los paquetes electorales de hasta el diez por ciento de las casillas respecto de la elección de senadurías cuando la diferencia entre las fórmulas ganadoras y las ubicadas en segundo lugar sea igual o menor a un punto porcentual;
+u) [Efectuar el cómputo total de la elección de senadores por el principio de representación proporcional, así como el cómputo total de la elección de todas las listas de diputados electos según el principio de representación proporcional, hacer la declaración de validez de la elección de senadores y diputados por este principio, determinar la asignación de senadores y diputados para cada partido político y otorgar las constancias respectivas, en los términos de esta Ley, a más tardar el 23 de agosto del año de la elección; así como definir antes de la jornada electoral, el método estadístico que los consejos locales implementarán para que los respectivos consejos distritales realicen el recuento de los paquetes electorales de hasta el diez por ciento de las casillas respecto de la elección de senadores cuando la diferencia entre las fórmulas ganadoras y las ubicadas en segundo lugar sea igual o menor a un punto porcentual;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 v) Informar a las Cámaras de Senadores y Diputados sobre el otorgamiento de las constancias de asignación de senadores y diputados electos por el principio de representación proporcional, respectivamente, así como de los medios de impugnación interpuestos;
 
-w) Conocer los informes, trimestrales y anual, que rinda la Comisión de Administración, elaborados por las Direcciones Ejecutivas, así como los que, en su caso, deba rendir el titular del Órgano Interno de Control;
+w) [Conocer los informes, trimestrales y anual, que la Junta General Ejecutiva rinda por conducto del Secretario Ejecutivo del Instituto, así como los que, en su caso, deba rendir el titular del Órgano Interno de Control;]
 
 *Inciso reformado DOF 27-01-2017, 02-03-2023*
 
-x) Requerir a la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral que investigue, por los medios a su alcance, hechos que afecten de modo relevante los derechos de los partidos políticos o el proceso electoral federal;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+x) [Requerir a la Junta General Ejecutiva investigue, por los medios a su alcance, hechos que afecten de modo relevante los derechos de los partidos políticos o el proceso electoral federal;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 y) Resolver los recursos de revisión que le competan en los términos de la ley de la materia;
 
-z) Aprobar anualmente el anteproyecto de presupuesto del Instituto, a propuesta de la Comisión de Administración, previo desarrollo de la Dirección Ejecutiva de Administración y del Servicio Profesional Electoral Nacional, conforme a los principios de austeridad y racionalidad, y remitirlo una vez aprobado, al titular del Ejecutivo Federal para su inclusión en el proyecto de Presupuesto de Egresos de la Federación;
+z) [Aprobar anualmente el anteproyecto de presupuesto del Instituto que le proponga el Presidente del Consejo General y remitirlo una vez aprobado, al titular del Ejecutivo Federal para su inclusión en el proyecto de Presupuesto de Egresos de la Federación;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 aa) Conocer de las infracciones y, en su caso, imponer las sanciones que correspondan, en los términos previstos en esta Ley;
 
-bb) Fijar las políticas y los programas generales del Instituto a propuesta de la Comisión de Administración, previa sugerencia de las Direcciones Ejecutivas que correspondan al ámbito de su competencia;
+bb) [Fijar las políticas y los programas generales del Instituto a propuesta de la Junta General Ejecutiva;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 cc) Nombrar de entre los Consejeros Electorales del Consejo General, a quien deba sustituir provisionalmente al Consejero Presidente en caso de ausencia definitiva e informarlo a la Cámara de Diputados para los efectos conducentes;
 
-dd) Resolver, por mayoría de ocho votos, y siempre y cuando se cuente con disponibilidad presupuestaria expresamente etiquetada para tales efectos en el Presupuesto de Egresos de la Federación, la creación de órganos técnicos, en los términos de esta Ley;
+dd) [Resolver, por mayoría calificada, sobre la creación de unidades técnicas y comisiones, en los términos de esta Ley;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ee) Ejercer las facultades de asunción, atracción y delegación, así como en su caso, aprobar la suscripción de convenios, respecto de procesos electorales locales, conforme a las normas contenidas en esta Ley;
 
 ff) Dictar los acuerdos necesarios para organizar las elecciones de las dirigencias de los partidos políticos que así lo soliciten, con cargo a sus prerrogativas, en los términos que establece esta Ley. La solicitud deberá realizarse al Instituto cuando menos con cuatro meses de anticipación. El Instituto establecerá mediante acuerdo las modalidades que deberán cumplir los partidos políticos para la solicitud respectiva, siendo obligación tener actualizado el padrón de afiliados en el registro de partidos políticos. Tratándose de las dirigencias de los partidos políticos locales, la organización corresponderá a los Organismos Públicos Locales;
 
-gg) Aprobar y expedir las reglas, lineamientos, criterios y formatos en las materias previstas en el numeral 5 del Apartado B de la Base V del artículo 41 de la Constitución, conforme a lo que expresamente determine esta Ley;
+gg) [Aprobar y expedir los reglamentos, lineamientos y acuerdos para ejercer las facultades previstas en el Apartado B de la Base V del artículo 41 de la Constitución;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 hh) Aprobar la geografía electoral federal y de las entidades federativas, de conformidad con los resultados del censo nacional de población;
 
 ii) Emitir los reglamentos de quejas y de fiscalización, y
 
-jj) Resolver, por mayoría de votos de sus integrantes presentes, sobre la creación de comisiones temporales, evitando toda duplicidad de funciones;
+jj) [Dictar los acuerdos necesarios para hacer efectivas las anteriores atribuciones y las demás señaladas en esta Ley o en otra legislación aplicable.]
 
 *Inciso reformado DOF 02-03-2023*
 
-kk) Auxiliar a los partidos políticos en la acreditación de sus representantes en todos los niveles;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[kk) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
-ll) Dar aviso, en forma oportuna, del vencimiento de términos para el cumplimiento de obligaciones de los partidos políticos. Deberá abstenerse de requerirles documentación que ya se encuentre en sus archivos;
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[ll) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
-mm) Ejecutar, en los términos en que disponga la autoridad competente, el Presupuesto de Egresos de la Federación, ajustando su actuar a los principios de austeridad y racionalidad;
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[mm) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
-nn) Recibir informes de la persona titular del Órgano Interno de Control respecto de los expedientes relativos a las faltas administrativas y, en su caso, sobre imposición de sanciones a las personas servidoras públicas del Instituto;
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[nn) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
-ññ) Nombrar a las personas integrantes de los órganos centrales, locales o auxiliares, de entre las personas integrantes del Servicio Profesional Electoral Nacional, a propuesta de la Dirección Ejecutiva de Administración y del Servicio Profesional Electoral Nacional, de conformidad con las disposiciones aplicables, y
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[ññ) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
-oo) Las demás señaladas en esta Ley o en otra legislación aplicable.
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[oo) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
+
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. El Consejo General, en ocasión de la celebración de los procesos electorales federales, podrá acordar las bases y criterios en que habrá de invitar, atender e informar a los visitantes extranjeros que acudan a conocer las modalidades de su desarrollo en cualquiera de sus etapas.
 
@@ -1113,41 +1233,53 @@ c) Convocar y conducir las sesiones del Consejo General;
 
 d) Vigilar el cumplimiento de los acuerdos adoptados por el propio Consejo General;
 
-e) Proponer al Consejo General el nombramiento de las personas titulares de la Secretaría Ejecutiva y de las Direcciones Ejecutivas del Instituto;
+e) [Proponer al Consejo General el nombramiento del Secretario Ejecutivo, de los Directores Ejecutivos y demás titulares de unidades técnicas del Instituto;]
 
 *Inciso reformado DOF 02-03-2023*
 
-f) Derogado.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+f) [Designar de entre los integrantes de la Junta General Ejecutiva a quien sustanciará en términos de la ley de la materia, el medio de impugnación que se interponga en contra de los actos o resoluciones del Secretario Ejecutivo;]
 
 *Inciso derogado DOF 02-03-2023*
+
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 g) Recibir del titular del Órgano Interno de Control los informes de las revisiones y auditorías que se realicen para verificar la correcta y legal aplicación de los recursos y bienes del Instituto, así como hacerlos del conocimiento del Consejo General;
 
 *Inciso reformado DOF 27-01-2017*
 
-h) Derogado.
+h) [Proponer anualmente al Consejo General el anteproyecto de presupuesto del Instituto para su aprobación;]
 
 *Inciso derogado DOF 02-03-2023*
+
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 i) Remitir al titular del Poder Ejecutivo el proyecto de presupuesto del Instituto aprobado por el Consejo General, en los términos de la ley de la materia;
 
 j) Recibir de los partidos políticos nacionales las solicitudes de registro de candidatos a la Presidencia de la República y las de candidatos a senadores y diputados por el principio de representación proporcional y someterlas al Consejo General para su registro;
 
-k) Derogado.
+k) [Presidir la Junta General Ejecutiva e informar al Consejo General de los trabajos de la misma;]
 
 *Inciso derogado DOF 02-03-2023*
 
-l) Previa aprobación del Consejo General, en donde también se considere su difusión, ordenar la realización de encuestas nacionales basadas en actas de escrutinio y cómputo de casilla a fin de conocer las tendencias de los resultados el día de la jornada electoral. Los resultados de dichos estudios deben ser difundidos por la o el Consejero Presidente después de las veintidós horas del día de la jornada electoral;
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+l) [Previa aprobación del Consejo General, ordenar la realización de encuestas nacionales basadas en actas de escrutinio y cómputo de casilla a fin de conocer las tendencias de los resultados el día de la jornada electoral. Los resultados de dichos estudios deberán ser difundidos por el Consejero Presidente, previa aprobación del Consejo General, después de las veintidós horas del día de la jornada electoral;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 m) Dar a conocer la estadística electoral, por sección, municipio, distrito, entidad federativa y circunscripción plurinominal, una vez concluido el proceso electoral;
 
 n) Convenir con las autoridades competentes la información y documentos que habrá de aportar la Dirección Ejecutiva del Registro Federal de Electores para los procesos electorales locales;
 
-ñ) Someter al Consejo General las propuestas para la creación de nuevas direcciones para el mejor funcionamiento del Instituto, siempre que se encuentren expresamente etiquetadas en el Presupuesto de Egresos de la Federación;
+ñ) [Someter al Consejo General las propuestas para la creación de nuevas direcciones o unidades técnicas para el mejor funcionamiento del Instituto;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 o) Ordenar, en su caso, la publicación en el Diario Oficial de la Federación de los acuerdos y resoluciones que pronuncie el Consejo General, y
 
@@ -1155,9 +1287,11 @@ p) Las demás que le confiera esta Ley.
 
 ###### Artículo 46.
 
-1\. Corresponde al titular de la Secretaría Ejecutiva, en auxilio del Consejo General:
+1\. [Corresponde al Secretario del Consejo General:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Auxiliar al propio Consejo General y a su presidente en el ejercicio de sus atribuciones;
 
@@ -1165,13 +1299,17 @@ b) Preparar el orden del día de las sesiones del Consejo General, declarar la e
 
 c) Informar sobre el cumplimiento de los acuerdos del Consejo General;
 
-d) Dar cuenta con los proyectos de dictamen de las comisiones y de los asuntos que se sometan a la consideración del Consejo General;
+d) [Dar cuenta con los proyectos de dictamen de las comisiones;]
 
 *Inciso reformado DOF 02-03-2023*
 
-e) Derogado.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+e) [Recibir y sustanciar los recursos de revisión que se interpongan en contra de los actos o resoluciones de los órganos locales del Instituto y preparar el proyecto correspondiente;]
 
 *Inciso derogado DOF 02-03-2023*
+
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 f) Recibir y dar el trámite previsto en la ley de la materia, a los medios de impugnación que se interpongan en contra de los actos o resoluciones del Consejo General, informándole sobre los mismos en la sesión inmediata;
 
@@ -1189,9 +1327,11 @@ l) Integrar los expedientes con las actas de cómputo de entidad federativa de l
 
 m) Integrar los expedientes con las actas del cómputo de las circunscripciones plurinominales de la elección de diputados por el principio de representación proporcional y presentarlos oportunamente al Consejo General;
 
-n) Dar cuenta al Consejo General con los informes que sobre las elecciones reciba de los Consejos Locales, distritales y de los correspondientes a los Órganos Públicos Locales;
+n) [Dar cuenta al Consejo General con los informes que sobre las elecciones reciba de los consejos locales, distritales y de los correspondientes a los Organismos Públicos Locales;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ñ) Recibir, para efectos de información y estadísticas electorales, copias de los expedientes de todas las elecciones;
 
@@ -1199,117 +1339,163 @@ o) Cumplir las instrucciones del Presidente del Consejo General y auxiliarlo en 
 
 p) Lo demás que le sea conferido por esta Ley, el Consejo General y su presidente.
 
-##### Sección Cuarta · De la Comisión de Administración
+##### Sección Cuarta · [De la Junta General Ejecutiva]
 
 *Denominación de la Sección reformada DOF 02-03-2023*
 
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 47.
 
-1\. La Comisión de Administración del Consejo General será integrada en los términos de esta Ley y la persona titular de la Dirección Ejecutiva de Administración y del Servicio Profesional Electoral Nacional fungirá como titular de su Secretaría Técnica.
+[1. La Junta General Ejecutiva será presidida por el Presidente del Consejo General y se integrará con el Secretario Ejecutivo y con los directores ejecutivos del Registro Federal de Electores, de Prerrogativas y Partidos Políticos, de Organización Electoral, del Servicio Profesional Electoral Nacional, de Capacitación Electoral y Educación Cívica y de Administración, así como los titulares de la Unidad Técnica de Fiscalización, de la Unidad Técnica de lo Contencioso Electoral y de la Unidad Técnica de Vinculación con los Organismos Públicos Locales.
 
-2\. La persona titular del Órgano Interno de Control debe participar en las sesiones de la Comisión de Administración, sólo con derecho a voz.
+2\. El titular del Órgano Interno de Control podrá participar, a convocatoria del Consejero Presidente, en las sesiones de la Junta General Ejecutiva.]
 
 *Artículo reformado DOF 27-01-2017, 02-03-2023*
 
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 48.
 
-1\. La Comisión de Administración se reunirá por lo menos una vez al mes, siendo sus atribuciones las siguientes:
+1\. [La Junta General Ejecutiva se reunirá por lo menos una vez al mes, siendo sus atribuciones las siguientes:]
 
 *Párrafo reformado DOF 02-03-2023*
 
-a) Proponer al Consejo General, a propuesta de las Direcciones Ejecutivas correspondientes dentro del ámbito de sus competencias, las políticas y los programas generales del Instituto;
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+a) [Proponer al Consejo General las políticas y los programas generales del Instituto;]
 
 *Inciso reformado DOF 02-03-2023*
 
-b) Establecer los procedimientos administrativos, previa propuesta de las Direcciones Ejecutivas, conforme a las políticas y programas generales del Instituto;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+b) [Fijar los procedimientos administrativos, conforme a las políticas y programas generales del Instituto;]
 
 *Inciso reformado DOF 02-03-2023*
 
-c) Derogado.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+c) [Supervisar el cumplimiento de los programas relativos al Registro Federal de Electores;]
 
 *Inciso derogado DOF 02-03-2023*
 
-d) Derogado.
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+d) [Supervisar el cumplimiento de las normas aplicables a los partidos políticos nacionales y a las agrupaciones políticas y las prerrogativas de ambos;]
 
 *Inciso derogado DOF 02-03-2023*
 
-e) Aprobar la evaluación al desempeño del Servicio Profesional Electoral Nacional, que realice la Dirección Ejecutiva de Administración y del Servicio Profesional Electoral Nacional;
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+e) [Evaluar el desempeño del Servicio Profesional Electoral Nacional;]
 
 *Inciso reformado DOF 02-03-2023*
 
-f) Derogado.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+f) [Supervisar el cumplimiento de los programas de capacitación electoral y educación cívica del Instituto;]
 
 *Inciso derogado DOF 02-03-2023*
 
-g) Proponer al Consejo General el establecimiento de oficinas municipales de acuerdo con los estudios que formule la Dirección Ejecutiva de Organización y Capacitación Electoral;
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+g) [Proponer al Consejo General el establecimiento de oficinas municipales de acuerdo con los estudios que formule y la disponibilidad presupuestal;]
 
 *Inciso reformado DOF 02-03-2023*
 
-h) Derogado.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+h) [Desarrollar las acciones necesarias para asegurar que las comisiones de vigilancia nacional, locales y distritales se integren, sesionen y funcionen en los términos previstos por esta Ley;]
 
 *Inciso derogado DOF 02-03-2023*
 
-i) Derogado.
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+i) [Presentar a consideración del Consejo General el proyecto de dictamen de pérdida de registro del partido político que se encuentre en la Ley General de Partidos Políticos, a más tardar el último día del mes siguiente a aquél en que concluya el proceso electoral;]
 
 *Inciso derogado DOF 02-03-2023*
 
-j) Derogado.
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+j) [Presentar a consideración del Consejo General el proyecto de dictamen de pérdida de registro de la agrupación política que se encuentre en los supuestos previstos por la Ley General de Partidos Políticos;]
 
 *Inciso derogado DOF 02-03-2023*
 
-k) Derogado.
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+k) [Resolver los medios de impugnación que le competan, en contra de los actos o resoluciones del Secretario Ejecutivo y de las juntas locales del Instituto, en los términos establecidos en la ley de la materia;]
 
 *Inciso derogado DOF 02-03-2023*
 
-l) Derogado.
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+l) [Integrar los expedientes relativos a las faltas administrativas en materia electoral y, en su caso, proponer las sanciones, en los términos que establece esta Ley;]
 
 *Inciso derogado DOF 02-03-2023*
 
-m) Derogado.
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+m) [Recibir informes del titular del Órgano Interno de Control respecto de los expedientes relativos a las faltas administrativas y, en su caso, sobre imposición de sanciones a los servidores públicos del Instituto;]
 
 *Inciso reformado DOF 27-01-2017. Derogado DOF 02-03-2023*
 
-n) Derogado.
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+n) [Formular los estudios en los que se establezcan las condiciones, costos y plazos para que el Instituto asuma la organización de procesos electorales locales, formulando el proyecto de convenio correspondiente que, en su caso, deberá ser aprobado por el Consejo General antes de que inicie el proceso electoral local de que se trate;]
 
 *Inciso derogado DOF 02-03-2023*
 
-ñ) Derogado.
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+ñ) [Aprobar el calendario y el plan integral del proceso electoral federal y de los procesos federales electorales extraordinarios que se convoquen, para ser puestos a consideración del Consejo General, y]
 
 *Inciso derogado DOF 02-03-2023*
 
-o) Aprobar la estructura de las Direcciones Ejecutivas, vocalías y demás órganos del Instituto conforme a las necesidades del servicio y los recursos presupuestales autorizados, previa propuesta que realice cada Dirección Ejecutiva dentro del ámbito de su competencia;
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+o) [Las demás que le encomienden esta Ley, el Consejo General o su presidente.]
 
 *Inciso reformado DOF 02-03-2023*
 
-p) Ordenar a la Dirección Ejecutiva de Administración y del Servicio Profesional Electoral Nacional proveer a los órganos del Instituto de los elementos necesarios para el cumplimiento de sus funciones, y
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[p) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
-q) Las demás que le encomienden esta Ley, el Consejo General o su presidente.
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[q) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
+
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ##### Sección Quinta · Del Secretario Ejecutivo del Instituto
 
 ###### Artículo 49.
 
-1\. La persona titular de la Secretaría Ejecutiva auxiliará al Consejo General en la coordinación de las Direcciones Ejecutivas, en la conducción de la administración y en la supervisión del desarrollo adecuado de las actividades de los órganos ejecutivos y técnicos del Instituto, de lo cual dará cuenta al Consejo General.
-
-2\. Para la coordinación de las actividades de los órganos ejecutivos y técnicos del Instituto, la persona titular de la Secretaría Ejecutiva realizará reuniones de trabajo en las que participará la o el consejero presidente del instituto y la persona titular del Órgano Interno de Control. De dichas reuniones de coordinación, se deberán rendir informes al Consejo General para su conocimiento.
+[1. El Secretario Ejecutivo coordina la Junta General, conduce la administración y supervisa el desarrollo adecuado de las actividades de los órganos ejecutivos y técnicos del Instituto.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 50.
 
-1\. La persona titular de la Secretaría Ejecutiva durará en el cargo seis años y podrá ser reelecta por única ocasión por un periodo de tres años; estará obligada a rendir un informe anual, y podrá ser removida de sus funciones en los términos de la presente Ley.
+[1. El Secretario Ejecutivo del Instituto durará en el cargo seis años y podrá ser reelecto una sola vez.]
 
 *Artículo reformado DOF 02-03-2023*
 
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 51.
 
-1\. Son atribuciones de la Secretaría Ejecutiva del Instituto:
+1\. [Son atribuciones del Secretario Ejecutivo:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Representar legalmente al Instituto;
 
@@ -1319,13 +1505,17 @@ c) Cumplir los acuerdos del Consejo General;
 
 d) Someter al conocimiento y, en su caso, a la aprobación del Consejo General los asuntos de su competencia;
 
-e) Derogado.
+e) [Ejercer y atender oportunamente la función de oficialía electoral por sí, o por conducto de los vocales secretarios de las juntas ejecutivas locales y distritales, u otros servidores públicos del Instituto en los que delegue dicha función respecto de actos o hechos exclusivamente de naturaleza electoral. El Secretario Ejecutivo podrá delegar la atribución en servidores públicos a su cargo;]
 
 *Inciso derogado DOF 02-03-2023*
 
-f) Auxiliar al Consejo General en la orientación y coordinación de las acciones de las Direcciones Ejecutivas y de los órganos locales y auxiliares del Instituto, informando permanentemente al Consejo General;
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+f) [Orientar y coordinar las acciones de las direcciones ejecutivas y de las juntas locales y distritales ejecutivas del Instituto, informando permanentemente al Presidente del Consejo General;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 g) Participar en los convenios que se celebren con las autoridades competentes respecto a la información y documentos que habrá de aportar la Dirección Ejecutiva del Registro Federal de Electores para los procesos electorales locales;
 
@@ -1335,97 +1525,143 @@ i) Coadyuvar con el titular del Órgano Interno de Control en los procedimientos
 
 *Inciso reformado DOF 27-01-2017*
 
-j) Derogado.
+j) [Aprobar la estructura de las direcciones ejecutivas, vocalías y demás órganos del Instituto conforme a las necesidades del servicio y los recursos presupuestales autorizados;]
 
 *Inciso derogado DOF 02-03-2023*
 
-k) Derogado.
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+k) [Nombrar a los integrantes de las juntas locales y distritales ejecutivas, de entre los miembros del Servicio Profesional Electoral Nacional, de conformidad con las disposiciones aplicables;]
 
 *Inciso derogado DOF 02-03-2023*
 
-l) Derogado.
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+l) [Proveer a los órganos del Instituto de los elementos necesarios para el cumplimiento de sus funciones;]
 
 *Inciso derogado DOF 02-03-2023*
 
-m) Proponer al Consejo General un mecanismo para la difusión inmediata entre sus integrantes, de los resultados preliminares de las elecciones de los y las diputadas, senadoras y la persona titular del Ejecutivo Federal, obtenidos por los partidos políticos y candidaturas; para este efecto se dispondrá de un sistema de informática para recabar los resultados preliminares. En este caso se podrán transmitir los resultados en forma previa a la recepción de los paquetes electorales en la sede del órgano que compute la elección correspondiente. Al sistema que se establezca tendrán acceso en forma permanente las personas consejeras y representantes de los partidos políticos acreditados ante el Consejo General;
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+m) [Establecer un mecanismo para la difusión inmediata en el Consejo General, de los resultados preliminares de las elecciones de diputados, senadores y Presidente de los Estados Unidos Mexicanos, obtenidos por los partidos políticos y candidatos; para este efecto se dispondrá de un sistema de informática para recabar los resultados preliminares. En este caso se podrán transmitir los resultados en forma previa al procedimiento establecido en los incisos a) y b) del párrafo 1 del artículo 307 de esta Ley. Al sistema que se establezca tendrán acceso en forma permanente los consejeros y representantes de los partidos políticos acreditados ante el Consejo General;]
 
 *Inciso reformado DOF 02-03-2023*
 
-n) Derogado.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+n) [Actuar como secretario de la Junta General Ejecutiva y preparar el orden del día de sus sesiones;]
 
 *Inciso derogado DOF 02-03-2023*
 
-ñ) Recibir los informes de las y los vocales de los órganos locales y auxiliares del Instituto y dar cuenta a la persona titular de la presidencia del Consejo General sobre los mismos;
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+ñ) [Recibir los informes de los vocales ejecutivos de las juntas locales y distritales ejecutivas y dar cuenta al presidente del Consejo General sobre los mismos;]
 
 *Inciso reformado DOF 02-03-2023*
 
-o) Derogado.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+o) [Sustanciar los recursos que deban ser resueltos por la Junta General Ejecutiva o, en su caso, tramitar los que se interpongan contra los actos o resoluciones de ésta, en los términos de la ley de la materia;]
 
 *Inciso derogado DOF 02-03-2023*
+
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 p) Apoyar la realización de los estudios o procedimientos pertinentes, a fin de conocer las tendencias electorales el día de la jornada electoral, cuando así lo ordene el consejero presidente;
 
-q) Derogado.
+q) [Elaborar anualmente, de acuerdo con las leyes aplicables, el anteproyecto de presupuesto del Instituto para someterlo a la consideración del presidente del Consejo General;]
 
 *Inciso derogado DOF 02-03-2023*
 
-r) Ejercer, conforme lo disponga la Comisión de Administración, las partidas presupuestarias aprobadas;
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+r) [Ejercer las partidas presupuestales aprobadas;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 s) Otorgar poderes a nombre del Instituto para actos de dominio, de administración y para ser representado ante cualquier autoridad administrativa o judicial, o ante particulares. Para realizar actos de dominio sobre inmuebles destinados al Instituto o para otorgar poderes para dichos efectos, el Secretario Ejecutivo requerirá de la autorización previa del Consejo General;
 
-t) Derogado.
+t) [Preparar, para la aprobación del Consejo General, el proyecto de calendario integral de los procesos electorales ordinarios, así como de elecciones extraordinarias, que se sujetará a la convocatoria respectiva;]
 
 *Inciso derogado DOF 02-03-2023*
 
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
 u) Informar a la Cámara solicitante del Congreso de la Unión dentro de un plazo no mayor a treinta días naturales, contados a partir de la recepción del expediente que le remita el presidente de la Mesa Directiva de dicha Cámara, sobre el resultado de la revisión del porcentaje señalado en el artículo 71, fracción IV, de la Constitución;
 
-v) Expedir las certificaciones que se requieran, y
+v) [Ejercer la función de la oficialía electoral y expedir las certificaciones que se requieran, y]
 
 *Inciso reformado DOF 02-03-2023*
 
-w) Las demás que le encomienden el Consejo General, la persona titular de la presidencia, la Comisión de Administración y la presente Ley.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+w) [Las demás que le encomienden el Consejo General, su presidente, la Junta General Ejecutiva y esta Ley.]
 
 *Inciso reformado DOF 02-03-2023*
 
-2\. Derogado.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+2\. [La Secretaría Ejecutiva tendrá adscrita una Unidad Técnica de lo Contencioso Electoral que será competente para la tramitación de los procedimientos sancionadores y demás que determine esta Ley y las disposiciones aplicables.]
 
 *Numeral derogado DOF 02-03-2023*
 
-3\. Derogado.
+Derogación del numeral declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+3\. [En el ejercicio de la función de oficialía electoral, el Secretario Ejecutivo, los vocales secretarios de las juntas ejecutivas locales y distritales, así como los demás funcionarios en quien se delegue esta función tendrán las siguientes atribuciones, las cuales deberán de realizarlas de manera oportuna:
+
+a) A petición de los partidos políticos, dar fe de la realización de actos y hechos en materia electoral que pudieran influir o afectar la equidad en las contiendas electorales;
+
+b) A petición de los órganos delegacionales del Instituto, constatar hechos que influyan o afecten la organización del proceso electoral;
+
+c) Solicitar la colaboración de los notarios públicos para el auxilio de la función electoral durante el desarrollo de la jornada electoral en los procesos locales o federales, y
+
+d) Las demás que establezca la ley y demás disposiciones aplicables.]
 
 *Numeral derogado DOF 02-03-2023*
 
-##### Sección Sexta · De las Direcciones Ejecutivas
+Derogación del numeral declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+##### Sección Sexta · [De las Direcciones Ejecutivas y Unidades Técnicas]
 
 *Denominación de la Sección reformada DOF 02-03-2023*
 
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 52.
 
-1\. Para el desarrollo de sus actividades, el Instituto contará con Direcciones Ejecutivas, cuyas personas titulares serán nombradas por el Consejo General.
+[1. Al frente de cada una de las direcciones de la Junta General habrá un Director Ejecutivo o Director de Unidad Técnica, según el caso, quien será nombrado por el Consejo General.
 
-2\. Los requisitos para ocupar las Direcciones Ejecutivas se establecerán en el Estatuto del Servicio Profesional Electoral y deben ser equivalentes a los requeridos para las personas consejeras electorales del Consejo General. Para ocupar la Dirección Ejecutiva de Fiscalización, se debe comprobar una experiencia mínima de nivel directivo de cinco años en materia de fiscalización.
-
-3\. El Consejo General hará los nombramientos a que se refiere el párrafo anterior, de conformidad con lo dispuesto en el inciso e) del párrafo 1 del artículo 44 de esta Ley.
-
-4\. Los salarios de las personas titulares de las Direcciones Ejecutivas del Instituto no podrán ser mayores a los salarios de las y los Consejeros Electorales. En ningún caso se justificará la excepción de especialización o trabajo técnico calificado para rebasar el límite establecido en la fracción II del párrafo segundo del artículo 127 de la Constitución.
+2\. El Consejo General hará los nombramientos a que se refiere el párrafo anterior, de conformidad con lo dispuesto en el inciso e) del párrafo 1 del artículo 44 de esta Ley.]
 
 *Artículo reformado DOF 02-03-2023*
 
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 53.
 
-Derogado.
+[1. Los directores ejecutivos o de unidades técnicas deberán satisfacer los mismos requisitos que los establecidos en el párrafo 1 del artículo 38 de esta Ley para los Consejeros Electorales del Consejo General, salvo el establecido en el inciso j) del citado párrafo.
+
+2\. El Secretario Ejecutivo presentará a la consideración del Presidente del Consejo General las propuestas para la creación de nuevas unidades técnicas para el mejor funcionamiento del Instituto.
+
+3\. La creación de unidades técnicas distintas a las previstas en esta Ley, deberá ser aprobada por mayoría calificada del Consejo General, siempre que su creación no implique duplicidad de funciones con cualquier otra área del Instituto y se cuente con la disponibilidad presupuestaria necesaria para su funcionamiento.
+
+4\. De acuerdo con sus funciones las unidades técnicas podrán ser permanentes o transitorias.]
 
 *Artículo derogado DOF 02-03-2023*
+
+Derogación del artículo declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 ###### Artículo 54.
 
 1\. La Dirección Ejecutiva del Registro Federal de Electores tiene las siguientes atribuciones:
 
-a) Aplicar la técnica censal en forma parcial en el ámbito territorial que determine el Consejo General;
+a) [Aplicar la técnica censal en forma parcial en el ámbito territorial que determine la Junta General Ejecutiva;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) Formar el Padrón Electoral;
 
@@ -1441,33 +1677,45 @@ g) Formular, con base en los estudios que realice, el proyecto de división del 
 
 h) Mantener actualizada la cartografía electoral del país, clasificada por entidad, distrito electoral federal, distrito electoral local, municipio y sección electoral;
 
-i) Asegurar que los órganos de vigilancia se integren, sesionen y funcionen en los términos previstos por esta Ley;
+i) [Asegurar que las comisiones de vigilancia nacional, estatales y distritales se integren, sesionen y funcionen en los términos previstos por esta Ley;]
 
 *Inciso reformado DOF 02-03-2023*
 
-j) Llevar el registro y asistencia de representantes de los partidos políticos en los órganos de vigilancia;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+j) [Llevar los libros de registro y asistencia de los representantes de los partidos políticos a las comisiones de vigilancia;]
 
 *Inciso reformado DOF 02-03-2023*
 
-k) Solicitar a los órganos de vigilancia los estudios y el desahogo de las consultas sobre los asuntos que estime conveniente dentro de la esfera de su competencia;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+k) [Solicitar a las comisiones de vigilancia los estudios y el desahogo de las consultas sobre los asuntos que estime conveniente dentro de la esfera de su competencia;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 l) Acordar con el Secretario Ejecutivo del Instituto los asuntos de su competencia;
 
-m) Asistir a las sesiones de la Comisión del Registro Federal de Electores sólo con derecho a voz y fungir como su Secretaría Técnica;
+m) [Asistir a las sesiones de la Comisión del Registro Federal de Electores sólo con derecho de voz;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 n) Proceder a la verificación del porcentaje de ciudadanos inscritos en la lista nominal de electores requerido para solicitar consulta popular o iniciar leyes o decretos ante el Congreso de la Unión, en términos de lo previsto en las leyes, y
 
-ñ) Supervisar el cumplimiento de los programas relativos al Registro Federal de Electores, y
+ñ) [Las demás que le confiera esta Ley.]
 
 *Inciso reformado DOF 02-03-2023*
 
-o) Las demás que le confiera esta Ley.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[o) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
+
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. Para coadyuvar en los trabajos relativos al Padrón Electoral se integrará la Comisión Nacional de Vigilancia, que presidirá el Director Ejecutivo del Registro Federal de Electores, con la participación de los partidos políticos nacionales.
 
@@ -1493,31 +1741,39 @@ d) Los ciudadanos que hayan sido dados de baja de la lista nominal por alguno de
 
 ###### Artículo 55.
 
-1\. La Dirección Ejecutiva de Partidos Políticos tiene las siguientes atribuciones:
+1\. [La Dirección Ejecutiva de Prerrogativas y Partidos Políticos tiene las siguientes atribuciones:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Conocer de las notificaciones que formulen las organizaciones que pretendan constituirse como partidos políticos nacionales o como agrupaciones políticas y realizar las actividades pertinentes;
 
 b) Recibir las solicitudes de registro de las organizaciones de ciudadanos que hayan cumplido los requisitos establecidos en esta Ley para constituirse como partido político o como agrupación política, e integrar el expediente respectivo para que el Secretario Ejecutivo lo someta a la consideración del Consejo General;
 
-c) Integrar el Registro de partidos políticos nacionales y locales, agrupaciones políticas, así como los convenios de fusión, frentes, coaliciones y acuerdos de participación;
+c) [Inscribir en el libro respectivo el registro de partidos y agrupaciones políticas, así como los convenios de fusión, frentes, coaliciones y acuerdos de participación;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 d) Ministrar a los partidos políticos nacionales y a las agrupaciones políticas el financiamiento público al que tienen derecho conforme a lo señalado en esta Ley;
 
-e) Llevar a cabo los trámites necesarios para que los partidos políticos puedan disponer de las franquicias postales que les corresponden;
+e) [Llevar a cabo los trámites necesarios para que los partidos políticos puedan disponer de las franquicias postales y telegráficas que les corresponden;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 f) Apoyar las gestiones de los partidos políticos y las agrupaciones políticas para hacer efectivas las prerrogativas que tienen conferidas en materia fiscal;
 
 g) Realizar lo necesario para que los partidos políticos y candidatos ejerzan sus prerrogativas de acceso a los tiempos en radio y televisión, en los términos establecidos por la Base III del artículo 41 de la Constitución y lo dispuesto en esta Ley;
 
-h) Elaborar y presentar a la Comisión de Partidos Políticos las pautas para la asignación del tiempo en radio y televisión que corresponde a los partidos políticos y las personas con candidatura independiente en dichos medios, conforme a lo establecido en esta Ley y en el Reglamento aplicable que apruebe el Consejo General;
+h) [Elaborar y presentar al Comité de Radio y Televisión las pautas para la asignación del tiempo que corresponde a los partidos políticos y los Candidatos Independientes en dichos medios, conforme a lo establecido en esta Ley y en el Reglamento aplicable que apruebe el Consejo General;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 i) Llevar el libro de registro de los integrantes de los órganos directivos de los partidos políticos y de sus representantes acreditados ante los órganos del Instituto a nivel nacional, local y distrital, así como el de los dirigentes de las agrupaciones políticas;
 
@@ -1527,57 +1783,81 @@ k) Organizar la elección de los dirigentes de los partidos políticos, cuando a
 
 l) Acordar con el Secretario Ejecutivo del Instituto, los asuntos de su competencia;
 
-m) Asistir a las sesiones de la Comisión de Partidos Políticos sólo con derecho a voz;
+m) [Asistir a las sesiones de la Comisión de Prerrogativas y Partidos Políticos sólo con derecho de voz y actuar como Secretario Técnico en el Comité de Radio y Televisión;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 n) Integrar el Libro de Registro de partidos políticos locales a que se refiere la Ley General de Partidos Políticos;
 
-ñ) Integrar los informes sobre el uso del sistema único de registro de candidaturas que realicen para cada elección local los Organismos Públicos Locales, en los términos que para tales efectos emita el Consejo General;
+ñ) [Integrar los informes sobre el registro de candidaturas que realicen para cada elección local los Organismos Públicos Locales, y]
 
 *Inciso reformado DOF 02-03-2023*
 
-o) Auxiliar a los partidos políticos en la acreditación de sus representantes en todos los niveles;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+o) [Las demás que le confiera esta Ley.]
 
 *Inciso reformado DOF 02-03-2023*
 
-p) Dar aviso, en forma oportuna, del vencimiento de términos para el cumplimiento de obligaciones de los partidos políticos. Deberá abstenerse de requerirles documentación que ya se encuentre en sus archivos;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[p) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
-q) Presentar a consideración del Consejo General el proyecto de dictamen de pérdida de registro del partido político que se encuentre en la Ley General de Partidos Políticos, a más tardar el último día del mes siguiente a aquél en que concluya el proceso electoral;
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[q) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
-r) Presentar a consideración del Consejo General el proyecto de dictamen de pérdida de registro de la agrupación política que se encuentre en los supuestos previstos por la Ley General de Partidos Políticos;
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[r) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
-s) Proponer un formato o lista única para el registro de candidatos de los partidos políticos y coaliciones, el cual contenga las protestas y el contenido al cual estén obligados de conformidad a la ley, y
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[s) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
-t) Las demás que le confiera esta Ley.
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[t) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
-2\. La persona titular de la Dirección Ejecutiva de Partidos Políticos asistirá, con derecho a voz, pero sin voto, a las Comisiones de Partidos Políticos y de Igualdad de Género y Atención a Grupos en Situación de Vulnerabilidad y será, respectivamente, su Secretaría Técnica.
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[2. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
 
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 56.
 
-1\. La Dirección Ejecutiva de Organización y Capacitación Electoral, en materia de organización electoral, tiene las siguientes atribuciones:
+1\. [La Dirección Ejecutiva de Organización Electoral tiene las siguientes atribuciones:]
 
 *Párrafo reformado DOF 02-03-2023*
 
-a) Apoyar la integración, instalación y funcionamiento de los órganos del Instituto;
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+a) [Apoyar la integración, instalación y funcionamiento de las juntas ejecutivas locales y distritales;]
 
 *Inciso reformado DOF 02-03-2023*
 
-b) Elaborar los diseños y formatos de la documentación electoral, para someterlos a la aprobación del Consejo General;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+b) [Elaborar los formatos de la documentación electoral, para someterlos por conducto del Secretario Ejecutivo a la aprobación del Consejo General;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 c) Proveer lo necesario para la impresión y distribución de la documentación electoral autorizada;
 
@@ -1587,79 +1867,109 @@ e) Recabar la documentación necesaria e integrar los expedientes a fin de que e
 
 f) Llevar la estadística de las elecciones federales;
 
-g) Asistir a las sesiones de la Comisión de Organización y Capacitación Electoral, sólo con derecho a voz;
+g) [Asistir a las sesiones, sólo con derecho de voz, de la Comisión de Organización Electoral y, durante el proceso electoral, a la de Capacitación y Organización Electoral;]
 
 *Inciso reformado DOF 02-03-2023*
 
-h) Acordar con la persona titular de la Secretaría Ejecutiva los asuntos de su competencia;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+h) [Acordar con el Secretario Ejecutivo los asuntos de su competencia, y]
 
 *Inciso reformado DOF 02-03-2023*
 
-i) Proponer al Consejo General la emisión de los lineamientos y formatos que deben observarse por los Organismos Públicos Locales en la producción y diseño de sus documentos y materiales electorales dentro de los procesos electorales locales;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+i) [Las demás que le confiera esta Ley.]
 
 *Inciso reformado DOF 02-03-2023*
 
-j) Promover y facilitar la coordinación entre el Instituto y los Organismos Públicos Locales para el desarrollo de la función electoral;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[j) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
-k) Las que determina esta Ley en materia de vinculación con Organismos Públicos Locales;
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[k) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
-l) Coadyuvar con la Comisión de Organización y Capacitación Electoral en la integración de la propuesta para conformar los Consejos de los Organismos Públicos Locales;
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[l) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
-m) Proponer al Consejo General el calendario y el plan integral del proceso electoral federal y de los procesos federales electorales extraordinarios que se convoquen;
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[m) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
-n) Formular los estudios en los que se establezcan las condiciones, costos y plazos para que el Instituto asuma la organización de procesos electorales locales, y presentar el proyecto de convenio correspondiente que, en su caso, deberá ser aprobado por el Consejo General antes de que inicie el proceso electoral local de que se trate, y
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[n) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
-ñ) Las demás que le confiera esta Ley.
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[ñ) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
+
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 57.
 
-1\. La Dirección Ejecutiva de Administración y del Servicio Profesional Electoral Nacional tiene las siguientes atribuciones:
+1\. [La Dirección Ejecutiva del Servicio Profesional Electoral Nacional tiene las siguientes atribuciones:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Formular el anteproyecto de Estatuto que regirá a los integrantes del Servicio Profesional Electoral Nacional;
 
 b) Cumplir y hacer cumplir las normas y procedimientos del Servicio Profesional Electoral Nacional;
 
-c) Integrar y actualizar el catálogo de cargos y puestos del Servicio Profesional Electoral Nacional, considerando como parámetro orientador los tabuladores de la Administración Pública Federal. En ningún caso se puede establecer una remuneración mayor al límite establecido en la fracción II del párrafo segundo del artículo 127 constitucional, y someterlo para su aprobación a la Comisión de Administración;
+c) [Integrar y actualizar el catálogo de cargos y puestos del Servicio Profesional Electoral Nacional y someterlo para su aprobación a la Junta General Ejecutiva;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 d) Llevar a cabo los programas de reclutamiento, selección, ingreso, capacitación, profesionalización, promoción, evaluación, rotación, permanencia y disciplina del personal profesional;
 
 e) Acordar con el Secretario Ejecutivo los asuntos de su competencia;
 
-f) Derogado.
+f) [Asistir a las sesiones de la Comisión del Servicio Profesional Electoral Nacional sólo con derecho de voz, y]
 
 *Inciso derogado DOF 02-03-2023*
 
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
 g) Las demás que le confiera esta Ley.
 
-2\. La persona titular de la Dirección Ejecutiva de Administración y Servicio Profesional Electoral Nacional asistirá, con derecho a voz, pero sin voto, a la Comisión de Administración y será su Secretaría Técnica.
+[2. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
 
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 58.
 
-1\. La Dirección Ejecutiva de Organización y Capacitación Electoral en materia de capacitación y educación cívica, tiene las atribuciones siguientes:
+1\. [La Dirección Ejecutiva de Capacitación Electoral y Educación Cívica tiene las siguientes atribuciones:]
 
 *Párrafo reformado DOF 02-03-2023*
 
-a) Elaborar, proponer y coordinar los programas de educación cívica, paridad de género y respeto a los derechos humanos de las mujeres en el ámbito político, que desarrollen los órganos locales y auxiliares;
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+a) [Elaborar, proponer y coordinar los programas de educación cívica, paridad de género y respeto a los derechos humanos de las mujeres en el ámbito político, que desarrollen las juntas locales y distritales ejecutivas;]
 
 *Inciso reformado DOF 13-04-2020, 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) Promover la suscripción de convenios en materia de educación cívica, paridad de género y respeto a los derechos humanos de las mujeres en el ámbito político, con los Organismos Públicos Locales sugiriendo la articulación de políticas nacionales orientadas a la promoción de la cultura político-democrática, la igualdad política entre mujeres y hombres, así como la construcción de ciudadanía;
 
@@ -1679,9 +1989,11 @@ g) Orientar a las ciudadanas y los ciudadanos en el ejercicio de sus derechos y 
 
 h) Llevar a cabo las acciones necesarias para exhortar a los ciudadanos que se inscriban y actualicen su registro en el Registro Federal de electores y para que acudan a votar;
 
-i) Derogado.
+i) [Asistir a las sesiones de la Comisión de Capacitación Electoral y Educación Cívica sólo con derecho de voz;]
 
 *Inciso derogado DOF 02-03-2023*
+
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 j) Diseñar y proponer campañas de educación cívica, paridad de género y cultura de respeto de los derechos humanos de las mujeres en el ámbito político y electoral, en coordinación con la Fiscalía Especializada de Delitos Electorales;
 
@@ -1699,57 +2011,79 @@ m) Capacitar al personal del Instituto, organismos públicos locales e integrant
 
 *Inciso adicionado DOF 13-04-2020*
 
-n) Supervisar el cumplimiento de los programas de capacitación electoral y educación cívica del Instituto;
+n) [Las demás que le confiera esta Ley.]
 
 *Inciso recorrido DOF 13-04-2020. Reformado DOF 02-03-2023*
 
-ñ) Preparar el material didáctico y los instructivos electorales para los procesos electorales federales y locales, y
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[ñ) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
-o) Las demás que le confiera esta Ley.
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[o) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
-2\. La persona titular de la Dirección Ejecutiva de Organización y Capacitación Electoral asistirá a las sesiones de la Comisión de Capacitación y Organización Electoral sólo con derecho a voz y fungirá como su secretaria técnica.
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[2. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
 
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 59.
 
-1\. La Dirección Ejecutiva de Administración y del Servicio Profesional Electoral Nacional, en materia de administración, tiene las siguientes atribuciones:
+1\. [La Dirección Ejecutiva de Administración tiene las siguientes atribuciones:]
 
 *Párrafo reformado DOF 02-03-2023*
 
-a) Aplicar las políticas, normas y procedimientos para la administración de los recursos financieros y materiales del Instituto, que apruebe el Consejo General;
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+a) [Aplicar las políticas, normas y procedimientos para la administración de los recursos financieros y materiales del Instituto;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) Organizar, dirigir y controlar la administración de los recursos materiales y financieros, así como la prestación de los servicios generales en el Instituto;
 
-c) Formular el anteproyecto anual del presupuesto del Instituto, bajo los principios señalados en esta Ley;
+c) [Formular el anteproyecto anual del presupuesto del Instituto;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 d) Establecer y operar los sistemas administrativos para el ejercicio y control presupuestales;
 
-e) Derogado.
+e) [Elaborar el proyecto de manual de organización y el catálogo de cargos y puestos de la rama administrativa del Instituto y someterlo para su aprobación a la Junta General Ejecutiva;]
 
 *Inciso derogado DOF 02-03-2023*
 
-f) Derogado.
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+f) [Proveer lo necesario para el adecuado funcionamiento de la rama administrativa del personal al servicio del Instituto y someter a consideración de la Junta General Ejecutiva los programas de capacitación permanente o especial y los procedimientos para la promoción y estímulo del personal administrativo;]
 
 *Inciso derogado DOF 02-03-2023*
 
-g) Derogado.
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+g) [Presentar a la Junta General Ejecutiva, previo acuerdo con el Director Ejecutivo del Servicio Profesional Electoral Nacional, los procedimientos de selección, capacitación y promoción que permitan al personal de la rama administrativa aspirar a su incorporación al Servicio Profesional Electoral Nacional;]
 
 *Inciso derogado DOF 02-03-2023*
+
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 h) Atender las necesidades administrativas de los órganos del Instituto;
 
-i) Presentar al Consejo General, un informe anual respecto del ejercicio presupuestal del Instituto;
+i) [Presentar al Consejo General, por conducto del Secretario Ejecutivo, un informe anual respecto del ejercicio presupuestal del Instituto;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 j) Acordar con el Secretario Ejecutivo los asuntos de su competencia, y
 
@@ -1757,129 +2091,95 @@ k) Las demás que le confiera esta Ley.
 
 ###### Artículo 60.
 
-Derogado.
+[1. La Unidad Técnica de Vinculación con los Organismos Públicos Locales, estará adscrita a la Secretaría Ejecutiva y tiene las siguientes atribuciones:
+
+a) Proponer a la Comisión de Vinculación los lineamientos, criterios y disposiciones que emita el Instituto para el cumplimiento de las funciones que en términos de lo previsto en esta Ley, delegue en los Organismos Públicos Locales;
+
+b) Dar seguimiento e informar a la Comisión de Vinculación con relación a las funciones delegadas a los Organismos Públicos Locales;
+
+c) Promover la coordinación entre el Instituto y los Organismos Públicos Locales para el desarrollo de la función electoral;
+
+d) Realizar los estudios e informes que le solicite la Comisión de Vinculación con los Organismos Públicos Locales;
+
+e) Coadyuvar con la Comisión de Vinculación con los Organismos Públicos Locales en la integración de la propuesta para conformar los Consejos de los Organismos Públicos Locales;
+
+f) Elaborar el año anterior al de la elección que corresponda, el calendario y el plan integral de coordinación con los Organismos Públicos Locales para los procesos electorales de las entidades federativas que realicen comicios, y coordinar su entrega para conocimiento del Consejo General;
+
+g) Poner a disposición de la Comisión de Vinculación con los Organismos Públicos Locales los informes anuales que rindan los Organismos Públicos Locales, respecto del ejercicio de facultades delegadas u otras materias que correspondan conocer al Instituto, para conocimiento del Consejo General;
+
+h) Elaborar los proyectos de acuerdos y disposiciones necesarios para coordinar la organización de los procesos electorales en las entidades federativas, en términos de lo dispuesto por el inciso a) del Apartado B de la Base V del artículo 41 de la Constitución, esta Ley y demás legislación aplicable;
+
+i) Facilitar la coordinación entre las distintas áreas del Instituto y los Organismos Públicos Locales, y
+
+j) Las demás que le confiera esta Ley.]
 
 *Artículo derogado DOF 02-03-2023*
 
-###### Artículo 60 Bis.
+Derogación del artículo declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
-1\. La Dirección Ejecutiva Jurídica y de lo Contencioso Electoral tiene las atribuciones siguientes:
-
-a) Auxiliar a la persona titular de la Secretaría Ejecutiva en la sustanciación de los procedimientos sancionadores previstos en esta Ley y formular el proyecto de resolución correspondiente, que será sometido al Consejo General;
-
-b) Integrar el expediente del procedimiento especial sancionador y turnarlo a las instancias competentes del Tribunal Electoral del Poder Judicial de la Federación para su resolución;
-
-c) Brindar servicios de asesoría jurídica en general y electoral en particular a todos los órganos e instancias del Instituto, incluyendo aquélla necesaria para la atención de los escritos que la ciudadanía formule en ejercicio del derecho de petición;
-
-d) Ejercer y atender oportunamente, bajo los criterios y vigilancia del Consejo General, la función de oficialía electoral por sí, o por conducto de los órganos locales y auxiliares, u otras personas servidoras públicas del Instituto en las que delegue dicha función respecto de actos o hechos exclusivamente de naturaleza electoral. La persona titular de la Dirección Ejecutiva podrá delegar la atribución en personas servidoras públicas a su cargo;
-
-e) Remitir a la Comisión Jurídica y de lo Contencioso Electoral los proyectos de resolución que correspondan y los relacionados con la adopción de medidas cautelares que fueren necesarias, así como la emisión de las medidas de protección correspondientes en los procedimientos relacionados con violencia política contra las mujeres en razón de género de competencia del Instituto;
-
-f) Dar trámite a las diligencias relativas a los procedimientos sancionadores que establece esta Ley;
-
-g) Sistematizar la emisión y adecuación de la normativa en términos de esta Ley y los lineamientos que al efecto emita el Instituto;
-
-h) Coadyuvar con la Dirección Ejecutiva de Administración y Servicio Profesional Electoral Nacional en los asuntos derivados de la regulación del Estatuto del Servicio Profesional Electoral Nacional;
-
-i) Atender las consultas sobre la aplicación de la ley electoral, del Estatuto y demás normativa del Instituto que le sean formuladas. La respuesta que se otorgue, de la cual se enviará copia a los integrantes del Consejo General, no comprometerá en modo alguno la postura institucional, ni tendrá carácter vinculante;
-
-j) Intervenir en el trámite, desahogo y sustanciación de los medios de impugnación a cargo de la persona Secretaria Ejecutiva y de otros órganos del Instituto; así como para la realización y desahogo de requerimientos;
-
-k) Acordar con la Presidencia y Secretaría Ejecutiva los asuntos de su competencia;
-
-l) Sustanciar los recursos que deban ser resueltos por el Consejo General o, en su caso, tramitar los que se interpongan contra los actos o resoluciones de ésta, en los términos de la ley de la materia;
-
-m) Coadyuvar con la Dirección Ejecutiva de Fiscalización en la tramitación de las quejas relacionadas con la materia de fiscalización;
-
-n) Sustanciar en términos de la ley de la materia, el medio de impugnación que se interponga en contra de los actos o resoluciones de la Secretaría Ejecutiva;
-
-ñ) Ejercer la figura de representante legal del Instituto, en todo tipo de procedimientos administrativos y jurisdiccionales del orden federal y local, en que el Instituto sea parte o tenga injerencia;
-
-o) Recibir y sustanciar los recursos de revisión que se interpongan en contra de los actos o resoluciones de los órganos del Instituto y preparar el proyecto correspondiente, y
-
-p) Las demás que determine esta Ley y las disposiciones aplicables.
-
-2\. La persona titular de la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral asistirá, con derecho a voz, pero sin voto, a las sesiones de la Comisión Jurídica y de lo Contencioso Electoral y fungirá como su Secretaría Técnica.
+[Artículo 60 Bis. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
 
-#### CAPÍTULO III · De los Órganos Locales y Auxiliares del Instituto
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+#### CAPÍTULO III · [De los Órganos del Instituto en las Delegaciones]
 
 *Denominación del Capítulo reformada DOF 02-03-2023*
 
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 61.
 
-1\. El Instituto contará en su estructura con los siguientes órganos de carácter permanente:
+[1. En cada una de las Entidades Federativas, el Instituto contará con una delegación integrada por:
 
-a) A nivel local, un órgano local, integrado por tres vocales: de Organización y Capacitación; del Registro Federal de Electores, y Ejecutivo, que se coordinará con los dos anteriores, y
+a) La junta local ejecutiva y juntas distritales ejecutivas;
 
-b) A nivel distrital, una Oficina Auxiliar a cargo de un Vocal Operativo.
+b) El vocal ejecutivo, y
 
-2\. Durante los procesos electorales, el Instituto contará también con los siguientes órganos de carácter temporal:
+c) El consejo local o el consejo distrital, según corresponda, de forma temporal durante el proceso electoral federal.
 
-a) Un consejo local por entidad federativa, y
-
-b) Un consejo distrital por cada distrito electoral.
-
-3\. En cada una de las Entidades Federativas, el Instituto contará con un órgano local de forma permanente.
-
-4\. Las oficinas auxiliares permanentes se instalarán conforme a las siguientes reglas:
-
-a) En los municipios o demarcaciones territoriales que contengan dos o más distritos electorales en su ámbito territorial, habrá una Oficina Auxiliar;
-
-b) En las zonas metropolitanas que abarquen más de un distrito, habrá una Oficina Auxiliar;
-
-c) En casos distintos a los dos anteriores, se instalará una Oficina Auxiliar por cada distrito electoral federal, y
-
-d) Para determinar la ubicación de las oficinas auxiliares, el Consejo General privilegiará las condiciones de accesibilidad y tiempos de traslado, tanto en el ámbito municipal como en las zonas metropolitanas de una misma entidad federativa.
-
-5\. Los vocales operativos supervisarán las funciones de las oficinas auxiliares, atenderán los asuntos relacionados con el Registro Federal de Electores y desarrollarán, en general, las tareas que le encomiende el Consejo General. Durante los procesos electorales presidirán los Consejos Distritales.
-
-6\. Durante los procesos electorales el Instituto contará de manera temporal con Consejos Locales que se instalarán el 30 de noviembre del año previo de la elección.
-
-7\. Durante los procesos electorales, el Instituto contará de manera temporal con un Consejo Distrital por cada distrito electoral federal que tendrá como funciones las que se determinen en esta Ley y se instalará en la última semana del mes de diciembre del año de la elección.
-
-8\. Los órganos locales tendrán su sede en la capital de cada entidad federativa, las oficinas auxiliares se instalarán dentro la cabecera Distrital que corresponda y los Consejos Locales y Distritales tendrán su sede en las oficinas de los órganos locales u oficinas auxiliares que correspondan, según sea el caso. Los Vocales Ejecutivos informarán al Consejo General sobre la instalación y funcionamientos de las oficinas auxiliares y Consejos, conforme corresponda.
-
-9\. Los vocales ejecutivos y operativos deberán ser personas que formen parte del Servicio Profesional Electoral Nacional. El Consejo General desarrollará un mecanismo de evaluación permanente que asegure la imparcialidad y objetividad en el desempeño de sus labores respecto de las personas que ocupen los puestos de vocalía antes referido.
-
-10\. Los módulos de atención ciudadana que instale el Registro Federal de Electores se deben ubicarse, preferentemente, en bienes inmuebles de dominio público de los municipios, entidades federativas o de la Federación.
+2\. Los órganos mencionados en el párrafo anterior tendrán su sede en el Distrito Federal y en cada una de las capitales de los Estados.]
 
 *Artículo reformado DOF 02-03-2023*
 
-#### CAPÍTULO III Bis · De los Órganos Locales del Instituto
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-*Capítulo adicionado DOF 02-03-2023*
+> Nota: Por declaratoria de invalidez notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023, y conforme al texto de la ley “que tenía al 2 de marzo de 2023”, se suprimió el Capítulo III Bis "De los Órganos Locales del Instituto", el cual habían sido adicionado mediante el Decreto DOF 02-03-2023 declarado inválido.
 
-##### Sección Primera · De los Órganos Locales
+##### Sección Primera · [De las Juntas Locales Ejecutivas]
 
 *Denominación de la Sección reformada DOF 02-03-2023*
 
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 62.
 
-1\. Los órganos locales se integran por tres vocales: de Organización y Capacitación; del Registro Federal de Electores, y Ejecutivo, que se coordinará con los dos anteriores.
+[1. Las juntas locales ejecutivas son órganos permanentes que se integran por: el Vocal Ejecutivo y los vocales de Organización Electoral, del Registro Federal de Electores, de Capacitación Electoral y Educación Cívica y el vocal secretario.
 
-2\. La persona Vocal Ejecutiva es responsable del órgano local y de la coordinación con las autoridades electorales de la entidad federativa que corresponda para el acceso a los tiempos de radio y televisión de los partidos políticos en las campañas locales, así como de los Organismos Públicos Locales, en los términos establecidos en esta Ley.
+2\. El Vocal Ejecutivo presidirá la Junta y será el responsable de la coordinación con las autoridades electorales de la entidad federativa que corresponda para el acceso a radio y televisión de los partidos políticos en las campañas locales, así como de los Organismos Públicos Locales, en los términos establecidos en esta Ley.
 
-3\. La persona Vocal Ejecutiva debe desarrollar las tareas administrativas, sustanciar los recursos de revisión que deban ser resueltos por el órgano local y ejercer las funciones de la oficialía electoral. Puede auxiliar de personal del Servicio Profesional Electoral Nacional para estos efectos.
+3\. El vocal secretario auxiliará al Vocal Ejecutivo en las tareas administrativas, sustanciará los recursos de revisión que deban ser resueltos por la Junta y ejercerá las funciones de la oficialía electoral.
 
-4\. Los órganos locales contarán con personal para el desempeño de las tareas administrativas que les correspondan, mismas que se realizarán bajo los principios de austeridad y racionalidad, sin duplicidad de funciones. La Comisión de Administración establecerá plantillas de personal tipo atendiendo al principio de austeridad en su integración y salarios. Lo anterior, previa opinión del órgano interno de control.
-
-5\. Corresponde a los órganos locales permanentes, a través de sus vocales, y previa aprobación de la Comisión de Administración, prever el personal administrativo que integre las oficinas auxiliares, para lo cual debe tomar en consideración la disponibilidad presupuestaria con la que cuente el Instituto y conforme a los límites de remuneraciones determinados en el Presupuesto de Egresos de la Federación respectivo, que en ningún caso podrá rebasar el límite establecido en la fracción II del párrafo segundo del artículo 127 de la Constitución, dado que no justifican la excepción de trabajo calificado o especialización señalada en dicho precepto.
-
-6\. Para el desarrollo de las tareas registrales el Vocal Operativo, durante proceso electoral se apoyará en un funcionario de nivel inferior a él, que deberá pertenecer al personal del Servicio Profesional Electoral Nacional para apoyarle en las tareas y seguimiento del Registro Federal de Electores.
+4\. Las juntas locales ejecutivas estarán integradas invariablemente por funcionarios del Servicio Profesional Electoral Nacional.]
 
 *Artículo reformado DOF 02-03-2023*
 
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 63.
 
-1\. Las personas vocales ejecutivas tendrán, dentro del ámbito de su competencia territorial, las siguientes atribuciones:
+1\. [Las juntas locales ejecutivas sesionarán por lo menos una vez al mes, y tendrán, dentro del ámbito de su competencia territorial, las siguientes atribuciones:]
 
 *Párrafo reformado DOF 02-03-2023*
 
-a) Supervisar y evaluar el cumplimiento de los programas y las acciones de sus vocalías y de sus oficinas auxiliares;
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+a) [Supervisar y evaluar el cumplimiento de los programas y las acciones de sus vocalías y de los órganos distritales;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) Supervisar y evaluar el cumplimiento de los programas relativos al Registro Federal de Electores; Organización Electoral; Servicio Profesional Electoral Nacional, y Capacitación Electoral y Educación Cívica;
 
@@ -1887,27 +2187,35 @@ c) Desarrollar en su ámbito territorial la coordinación con las autoridades el
 
 d) Informar mensualmente al Secretario Ejecutivo del Instituto sobre el desarrollo de sus actividades;
 
-e) Recibir, sustanciar y resolver los medios de impugnación que se presenten, en los términos establecidos en la ley de la materia;
+e) [Recibir, sustanciar y resolver los medios de impugnación que se presenten durante el tiempo que transcurra entre dos procesos electorales contra los actos o resoluciones de los órganos distritales, en los términos establecidos en la ley de la materia;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 f) Llevar a cabo las funciones electorales que directamente le corresponden ejercer al Instituto en los procesos electorales locales, de conformidad con lo previsto en la Constitución, y supervisar el ejercicio, por parte de los Organismos Públicos Locales, de las facultades que les delegue el Instituto en términos de la Constitución y esta Ley, y
 
 g) Las demás que les confiera esta Ley.
 
-##### Sección Segunda · De los Vocales Ejecutivos de los Órganos Locales
+##### Sección Segunda · [De los Vocales Ejecutivos de las Juntas Locales]
 
 *Denominación de la Sección reformada DOF 02-03-2023*
 
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 64.
 
-1\. Son atribuciones de las vocalías ejecutivas, dentro del ámbito de su competencia y en lo que corresponda durante los procesos electorales, tienen las siguientes:
+1\. [Son atribuciones de las vocalías ejecutivas, dentro del ámbito de su competencia, las siguientes:]
 
 *Párrafo reformado DOF 13-04-2020, 02-03-2023*
 
-a) Presidir el Consejo local;
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+a) [Presidir la junta local ejecutiva y, durante el proceso electoral, el consejo local;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) Coordinar los trabajos de los vocales de la junta y distribuir entre ellas los asuntos de su competencia;
 
@@ -1915,13 +2223,17 @@ c) Someter a la aprobación del consejo local los asuntos de su competencia;
 
 d) Cumplir los programas relativos al Registro Federal de Electores;
 
-e) Expedir las certificaciones que le soliciten los partidos políticos;
+e) [Ordenar al vocal secretario que expida las certificaciones que le soliciten los partidos políticos;]
 
 *Inciso reformado DOF 02-03-2023*
 
-f) Proveer a las oficinas auxiliares y a los Consejos Distritales los elementos necesarios para el cumplimiento de sus funciones;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+f) [Proveer a las juntas distritales ejecutivas y a los consejos distritales los elementos necesarios para el cumplimiento de sus funciones;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 g) Llevar la estadística de las elecciones federales;
 
@@ -1931,31 +2243,37 @@ h) Ejecutar los programas de capacitación electoral y educación cívica, parid
 
 i) Las demás que les señale esta Ley.
 
-2\. En cada entidad federativa se integrará una Comisión Local de Vigilancia, para coadyuvar en los trabajos relativos al Padrón Electoral.
+2\. [Para coadyuvar en los trabajos relativos al Padrón Electoral en cada entidad federativa se integrará una Comisión Local de Vigilancia.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ##### Sección Tercera · De los Consejos Locales
 
 ###### Artículo 65.
 
-1\. Durante los procesos electorales se instalará un Consejo Local, que será presidido por la persona Vocal Ejecutiva, e integrado por personas representantes de partidos políticos nacionales y hasta cuatro personas Consejeras Locales que designadas conforme al artículo 44, párrafo 1, inciso f), de esta Ley. La persona titular de la presidencia del Consejo y las y los Consejeros Locales tendrán derecho a voz y voto para la toma de decisiones.
+[1. Los consejos locales funcionarán durante el proceso electoral federal y se integrarán con un consejero presidente designado por el Consejo General en los términos del artículo 44, párrafo 1, inciso f) de esta Ley, quien, en todo tiempo, fungirá a la vez como Vocal Ejecutivo; seis Consejeros Electorales, y representantes de los partidos políticos nacionales. Los vocales de Organización Electoral, del Registro Federal de Electores y de Capacitación Electoral y Educación Cívica de la Junta Local concurrirán a sus sesiones con voz pero sin voto.
 
-2\. La persona titular de la Vocalía de Organización del Consejo Local fungirá como secretaria del Consejo y tendrá voz, pero no voto.
+2\. El vocal secretario de la Junta, será secretario del consejo local y tendrá voz pero no voto.
 
-3\. Las y los Consejeros Electorales serán designados conforme a lo dispuesto en el inciso h) del párrafo 1 del artículo 44 de esta Ley. Por cada persona Consejera Electoral propietaria habrá una suplente. En caso de ausencia definitiva de la persona consejera propietaria, o de incurrir en dos inasistencias de manera consecutiva sin causa justificada, la persona suplente será llamada a que concurra a la siguiente sesión a rendir la protesta de ley. Las designaciones podrán ser impugnadas ante la Sala correspondiente del Tribunal Electoral cuando no se cumplan los requisitos del artículo siguiente.
+3\. Los Consejeros Electorales serán designados conforme a lo dispuesto en el inciso h) del párrafo 1 del artículo 44 de esta Ley. Por cada Consejero Electoral propietario habrá un suplente. De producirse una ausencia definitiva, o en su caso, de incurrir el consejero propietario en dos inasistencias de manera consecutiva sin causa justificada, el suplente será llamado para que concurra a la siguiente sesión a rendir la protesta de ley. Las designaciones podrán ser impugnadas ante la Sala correspondiente del Tribunal Electoral, cuando no se reúna alguno de los requisitos señalados en el artículo siguiente.
 
-4\. Los partidos políticos tendrán voz, pero no voto, en los Consejos Locales.
+4\. Los representantes de los partidos políticos nacionales tendrán voz, pero no voto; se determinarán conforme a la regla señalada en el párrafo 9 del artículo 36 de esta Ley.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 66.
 
 1\. Los Consejeros Electorales de los consejos locales, deberán satisfacer los siguientes requisitos:
 
-a) Tener nacionalidad mexicana y encontrarse en pleno goce y ejercicio de derechos políticos; estar inscrito en el Registro Federal de Electores, y contar con credencial para votar;
+a) [Ser mexicano por nacimiento que no adquiera otra nacionalidad y estar en pleno goce y ejercicio de sus derechos políticos y civiles, estar inscrito en el Registro Federal de Electores y contar con credencial para votar;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) Tener residencia de dos años en la entidad federativa correspondiente;
 
@@ -1971,25 +2289,33 @@ f) Gozar de buena reputación y no haber sido condenado por delito alguno, salvo
 
 3\. Para el desempeño de sus funciones tendrán derecho a disfrutar de las facilidades necesarias en sus trabajos o empleos habituales.
 
-4\. Las personas Consejeras Electorales recibirán la dieta de asistencia que para cada proceso electoral se determine, conforme a la disponibilidad presupuestaria con que cuente el Instituto. Estarán sujetas en lo conducente al régimen de responsabilidades administrativas previsto en el Libro Octavo de esta Ley y serán sancionadas por el Consejo General por la violación en que incurran a los principios rectores de la función electoral que establece la Constitución.
+4\. [Los Consejeros Electorales recibirán la dieta de asistencia que para cada proceso electoral se determine. Estarán sujetos en lo conducente al régimen de responsabilidades administrativas previsto en el Libro Octavo de esta Ley y podrán ser sancionados por el Consejo General por la violación en que incurran a los principios rectores de la función electoral que establece la Constitución.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 67.
 
-1\. Los Consejos Locales iniciarán sus sesiones a más tardar el día 30 de noviembre del año anterior al de la elección ordinaria.
+1\. [Los consejos locales iniciarán sus sesiones a más tardar el día 30 de septiembre del año anterior al de la elección ordinaria.]
 
 *Numeral reformado DOF 02-03-2023*
 
-2\. Durante los procesos electorales, los Consejos Locales sesionarán por lo menos una vez al mes.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+2\. [A partir de su instalación y hasta la conclusión del proceso, los consejos locales sesionarán por lo menos una vez al mes.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. Para que los consejos locales sesionen válidamente, es necesaria la presencia de la mayoría de sus integrantes, entre los que deberá estar el presidente, quien será suplido en sus ausencias momentáneas por el consejero electoral que él mismo designe.
 
-4\. En caso de ausencia de la o el secretario a la sesión, sus funciones serán realizadas por una persona integrante del sistema correspondiente al Instituto del Servicio Profesional Electoral Nacional designada por el órgano local para esa sesión.
+4\. [En caso de ausencia del secretario a la sesión, sus funciones serán realizadas por un miembro del sistema correspondiente al Instituto del Servicio Profesional Electoral Nacional designado por el propio consejo local para esa sesión.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 5\. En caso de que no se reúna la mayoría a que se refiere el párrafo 3 de este artículo, la sesión tendrá lugar dentro de las veinticuatro horas siguientes con los consejeros y representantes que asistan, entre los que deberá estar el presidente o el secretario.
 
@@ -1997,17 +2323,21 @@ f) Gozar de buena reputación y no haber sido condenado por delito alguno, salvo
 
 ###### Artículo 68.
 
-1\. Durante los procesos electorales los Consejos Locales tienen las siguientes atribuciones:
+1\. [Los consejos locales dentro del ámbito de su competencia, tienen las siguientes atribuciones:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Vigilar la observancia de esta Ley, los acuerdos y resoluciones de las autoridades electorales;
 
 b) Vigilar que los consejos distritales se instalen en la entidad en los términos de esta Ley;
 
-c) Designar conforme a los términos que dispone esta Ley, a las y los Consejeros Electorales que integren los consejos distritales;
+c) [Designar en noviembre del año anterior al de la elección, por mayoría absoluta, a los Consejeros Electorales que integren los consejos distritales a que se refiere el párrafo 3 del artículo 76 de esta Ley, con base en las propuestas que al efecto hagan el consejero presidente y los propios Consejeros Electorales locales;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 d) Resolver los medios de impugnación que les competan en los términos de la ley de la materia;
 
@@ -2015,9 +2345,11 @@ e) Acreditar a los ciudadanos mexicanos, o a la agrupación a la que pertenezcan
 
 f) Publicar la integración de los consejos distritales por lo menos en uno de los diarios de mayor circulación en la localidad;
 
-g) Registrar supletoriamente los nombramientos de las y los representantes generales o representantes ante las mesas directivas de casilla que los partidos políticos acrediten para la jornada electoral;
+g) [Registrar supletoriamente los nombramientos de los representantes generales o representantes ante las mesas directivas de casilla en el caso previsto en el párrafo 3 del artículo 264 de esta Ley;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 h) Registrar las fórmulas de candidatos a senadores, por el principio de mayoría relativa;
 
@@ -2027,9 +2359,11 @@ j) Efectuar el cómputo de entidad federativa de la elección de senadores por e
 
 k) Designar, en caso de ausencia del secretario, de entre los miembros del sistema correspondiente al Instituto del Servicio Profesional Electoral Nacional, a la persona que fungirá como secretario en la sesión;
 
-l) Supervisar las actividades que realicen las oficinas auxiliares durante el proceso electoral;
+l) [Supervisar las actividades que realicen las juntas locales ejecutivas durante el proceso electoral;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 m) Nombrar las comisiones de consejeros que sean necesarias para vigilar y organizar el adecuado ejercicio de sus atribuciones, con el número de miembros que para cada caso acuerde, y
 
@@ -2049,9 +2383,11 @@ c) Turnar el original y las copias del expediente del cómputo de circunscripci�
 
 ###### Artículo 70.
 
-1\. Las personas titulares de la presidencia de los Consejos Locales tienen las siguientes atribuciones:
+1\. [Los presidentes de los consejos locales tienen las siguientes atribuciones:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Convocar y conducir las sesiones del consejo local;
 
@@ -2075,59 +2411,81 @@ i) Las demás que les sean conferidas por esta Ley.
 
 3\. El presidente del consejo local convocará a sesiones cuando lo estime necesario o lo soliciten la mayoría de los representantes de los partidos políticos nacionales. Las convocatorias se harán por escrito.
 
-#### CAPÍTULO IV · De los Órganos Auxiliares del Instituto
+#### CAPÍTULO IV · [De los Órganos del Instituto en los Distritos Electorales Uninominales]
 
 *Denominación del Capítulo reformada DOF 02-03-2023*
+
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 71.
 
 1\. En cada uno de los 300 distritos electorales el Instituto contará con los siguientes órganos:
 
-a) Derogado.
+a) [La junta distrital ejecutiva;]
 
 *Inciso derogado DOF 02-03-2023*
 
-b) Vocal operativo, y
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+b) [El vocal ejecutivo, y]
 
 *Inciso reformado DOF 02-03-2023*
 
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 c) El consejo distrital.
 
-2\. Las oficinas auxiliares tendrán su sede en la cabecera de cada uno de los distritos electorales, en los términos señalados en esta Ley.
+2\. [Los órganos distritales tendrán su sede en la cabecera de cada uno de los distritos electorales.]
 
 *Numeral reformado DOF 02-03-2023*
 
-##### Sección Primera · De las Oficinas Auxiliares
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+##### Sección Primera · [De las Juntas Distritales Ejecutivas]
 
 *Denominación de la Sección reformada DOF 02-03-2023*
 
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 72.
 
-1\. Las oficinas auxiliares apoyan a los órganos locales en el cumplimiento de sus atribuciones.
+1\. [Las juntas distritales ejecutivas son los órganos permanentes que se integran por: el vocal ejecutivo, los vocales de Organización Electoral, del Registro Federal de Electores, de Capacitación Electoral y Educación Cívica y un vocal secretario.]
 
 *Numeral reformado DOF 02-03-2023*
 
-2\. Derogado.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+2\. [El vocal ejecutivo presidirá la junta.]
 
 *Numeral derogado DOF 02-03-2023*
 
-3\. Derogado.
+Derogación del numeral declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+3\. [El vocal secretario auxiliará al vocal ejecutivo en las tareas administrativas de la junta, y ejercerá las funciones de la oficialía electoral.]
 
 *Numeral derogado DOF 02-03-2023*
 
-4\. Derogado.
+Derogación del numeral declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+4\. [Las juntas distritales ejecutivas estarán integradas invariablemente por funcionarios del Servicio Profesional Electoral Nacional.]
 
 *Numeral derogado DOF 02-03-2023*
 
-5\. En apoyo a los órganos locales, los vocales operativos de las oficinas auxiliares se instalarán atendiendo al criterio municipal o de zona conurbada de las entidades federativas y previa aprobación del Consejo General a Propuesta de la Comisión de Administración y del Servicio Profesional Electoral Nacional.
+Derogación del numeral declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+[5. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
 
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 73.
 
-1\. Las oficinas auxiliares, dentro del ámbito de su competencia y en lo que corresponda durante los procesos electorales, tendrán las siguientes funciones:
+1\. [Las juntas distritales ejecutivas sesionarán por lo menos una vez al mes y tendrán, en su ámbito territorial, las siguientes atribuciones:]
 
-*Numeral reformado DOF 02-03-2023*
+*Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Evaluar el cumplimiento de los programas relativos al Registro Federal de Electores, Organización Electoral, Capacitación Electoral y Educación Cívica;
 
@@ -2139,33 +2497,19 @@ d) Presentar al consejo distrital para su aprobación, las propuestas de quienes
 
 e) Las demás que les confiera esta Ley.
 
-##### Sección Segunda · De los Vocales Operativos de las Oficinas Auxiliares
+##### Sección Segunda · [De los Vocales Ejecutivos de las Juntas Distritales]
 
 *Denominación de la Sección reformada DOF 02-03-2023*
 
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 74.
 
-1\. Los vocales operativos tendrán a su cargo las actividades siguientes:
+[1. Son atribuciones de las vocalías ejecutivas de las juntas distritales, en sus respectivos ámbitos de competencia, las siguientes:
 
-a) Apoyar en el ámbito que corresponda a la Oficina Auxiliar en el ejercicio de las atribuciones que tengan a su cargo los órganos locales;
+a) Presidir la junta distrital ejecutiva y durante el proceso electoral el consejo distrital;
 
-b) Apoyar al Instituto en sus tareas en materia de fiscalización, conforme al ámbito de actuación de las oficinas auxiliares;
-
-c) Colaborar con el Instituto con el monitoreo de la radio y televisión, conforme al ámbito de actuación de las oficinas auxiliares;
-
-d) Coadyuvar con los órganos locales en la operación y supervisión de los módulos de atención ciudadana donde se tramite la credencial para votar, dentro del ámbito que corresponda;
-
-e) Acordar con los órganos locales los asuntos de su competencia;
-
-f) Preparar, dentro del ámbito distrital, municipal o conurbado estatal que corresponda, las actividades previas al inicio del proceso electoral de que se trate, y
-
-g) Las demás que determine esta Ley.
-
-2\. Son atribuciones de las y los Vocales Operativos de las oficinas auxiliares, en sus respectivos ámbitos de competencia, las siguientes:
-
-a) Presidir el Consejo Distrital;
-
-b) Coordinar el personal administrativo a su cargo y distribuir entre éste los asuntos de su competencia;
+b) Coordinar las vocalías a su cargo y distribuir entre ellas los asuntos de su competencia;
 
 c) Someter a la aprobación del consejo distrital los asuntos de su competencia;
 
@@ -2173,83 +2517,75 @@ d) Cumplir los programas relativos al Registro Federal de Electores;
 
 e) Expedir las certificaciones que le soliciten los partidos políticos;
 
-f) Proveer al personal administrativo y, en su caso, a las oficinas municipales los elementos necesarios para el cumplimiento de sus tareas;
+f) Proveer a las vocalías y, en su caso, a las oficinas municipales los elementos necesarios para el cumplimiento de sus tareas;
 
 g) Ejecutar los programas de capacitación electoral, educación cívica, paridad de género y cultura de respeto de los derechos humanos de las mujeres en el ámbito político y electoral;
 
 h) Proveer lo necesario para que se publiquen las listas de integración de las mesas directivas de casilla y su ubicación, en los términos de esta Ley;
 
-i) Informar a la persona Vocal Ejecutiva del Órgano Local correspondiente sobre el desarrollo de sus actividades, y
+i) Informar al vocal ejecutivo de la Junta Local Ejecutiva correspondiente sobre el desarrollo de sus actividades, y
 
 j) Las demás que le señale esta Ley.
 
-3\. En cada distrito electoral se integrará un Órgano Distrital de Vigilancia, para coadyuvar en los trabajos relativos al Padrón Electoral.
-
-4\. Las mismas funciones realizarán las vocalías operativas cuyo ámbito territorial corresponda a más de un distrito o zona conurbada.
+2\. Para coadyuvar en los trabajos relativos al Padrón Electoral en cada distrito electoral, se integrará una Comisión Distrital de Vigilancia.]
 
 *Artículo reformado DOF 13-04-2020, 02-03-2023*
 
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 75.
 
-1\. El Instituto podrá contar con oficinas municipales. En el acuerdo de creación de las oficinas, el Consejo General a propuesta de la Comisión de Administración determinará su estructura, funciones y ámbito territorial de competencia, conforme a la disponibilidad presupuestaria.
+[1. El Instituto podrá contar con oficinas municipales. En los acuerdos de creación de las oficinas, la Junta General Ejecutiva determinará su estructura, funciones y ámbito territorial de competencia.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ##### Sección Tercera · De los Consejos Distritales
 
 ###### Artículo 76.
 
-1\. Los consejos distritales funcionarán durante el proceso electoral federal y se integrarán por:
+[1. Los consejos distritales funcionarán durante el proceso electoral federal y se integrarán con un consejero presidente designado por el Consejo General en los términos del artículo 44, párrafo 1, inciso f), quien, en todo tiempo, fungirá a la vez como Vocal Ejecutivo distrital; seis Consejeros Electorales, y representantes de los partidos políticos nacionales. Los vocales de Organización Electoral, del Registro Federal de Electores y de Capacitación Electoral y Educación Cívica de la junta distrital concurrirán a sus sesiones con voz pero sin voto.
 
-a) Una persona titular de la presidencia del consejo, designada por el Consejo General en los términos del artículo 44, párrafo 1, inciso f), quien, en todo tiempo, fungirá a la vez como Vocal Operativo distrital;
+2\. El vocal secretario de la junta, será secretario del consejo distrital y tendrá voz pero no voto.
 
-b) Una persona titular de la Secretaría del Consejo y otra persona Vocal de Organización y Capacitación, designadas por el Consejo Local mediante el procedimiento que determine el Consejo General;
+3\. Los seis Consejeros Electorales serán designados por el consejo local correspondiente conforme a lo dispuesto en el inciso c) del párrafo 1 del artículo 68 de esta Ley. Por cada consejero electoral habrá un suplente. De producirse una ausencia definitiva o, en su caso, de incurrir el consejero propietario en dos inasistencias de manera consecutiva sin causa justificada, el suplente será llamado para que concurra a la siguiente sesión a rendir la protesta de ley. Las designaciones podrán ser impugnadas en los términos previstos en la ley de la materia, cuando no se reúna alguno de los requisitos señalados en el artículo siguiente.
 
-c) Representantes de los partidos políticos nacionales, que tendrán derecho a voz pero sin voto, y
-
-d) Cuatro personas Consejeras Electorales.
-
-2\. Las funciones de Organización y Capacitación serán supervisadas por la o el Vocal Operativo con apoyo del personal de la Oficina Auxiliar y el que se determine para el proceso electoral. El personal nombrado en forma temporal podrá provenir del sistema del Servicio Profesional Electoral Nacional del Instituto.
-
-3\. Por cada persona consejera electoral propietaria habrá una suplente. Las designaciones podrán ser impugnadas en los términos previstos en la ley de la materia, cuando no se reúna alguno de los requisitos señalados en el artículo siguiente.
-
-4\. En caso de ausencia definitiva de algún o alguna de los consejeros o, en caso de incurrir en dos inasistencias de manera consecutiva sin causa justificada, se llamará a su suplente para que acuda a la siguiente sesión a rendir la protesta de ley.
+4\. Los representantes de los partidos políticos nacionales tendrán voz, pero no voto; se determinarán conforme a la regla señalada en el párrafo 9 del artículo 36 de esta Ley.]
 
 *Artículo reformado DOF 02-03-2023*
 
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 77.
 
-1\. Las personas Consejeras Electorales de los consejos distritales deberán satisfacer los siguientes requisitos:
-
-a) Tener nacionalidad mexicana y encontrarse en pleno goce y ejercicio de derechos políticos; estar inscrito en el Registro Federal de Electores, y contar con credencial para votar;
-
-b) Tener residencia de dos años en la entidad federativa correspondiente;
-
-c) Contar con conocimientos para el desempeño adecuado de sus funciones;
-
-d) No haber sido registrado como candidato o candidata a cargo alguno de elección popular en los tres años inmediatos anteriores a la designación;
-
-e) No ser o haber sido dirigente nacional, estatal o municipal de algún partido político en los tres años inmediatos anteriores a la designación, y
-
-f) Gozar de buena reputación y no haber sido condenado por delito alguno, salvo que hubiese sido de carácter no intencional o imprudencial.
+1\. [Los Consejeros Electorales de los consejos distritales deberán satisfacer los mismos requisitos establecidos por el artículo 66 de esta Ley para los consejeros locales.]
 
 *Numeral con incisos reformado DOF 02-03-2023*
 
-2\. Las personas Consejeras Electorales serán designadas para dos procesos electorales ordinarios, y pueden ser elegidas para un proceso más.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+2\. [Los Consejeros Electorales serán designados para dos procesos electorales ordinarios pudiendo ser reelectos para uno más.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. Para el desempeño de sus funciones tendrán derecho a disfrutar de las facilidades necesarias en sus trabajos o empleos habituales.
 
-4\. Las personas Consejeras Electorales recibirán la dieta de asistencia que para cada proceso se determine, conforme a la disponibilidad presupuestaria con la que cuente el Instituto. Estarán sujetas en lo conducente al régimen de responsabilidades electorales y administrativas previsto en el Libro Octavo de esta Ley y podrán ser sancionados por el Consejo General por la violación en que incurran a los principios rectores de la función electoral que establece la Constitución.
+4\. [Los Consejeros Electorales recibirán la dieta de asistencia que para cada proceso electoral se determine. Estarán sujetos en lo conducente al régimen de responsabilidades administrativas previsto en el Libro Octavo de esta Ley y podrán ser sancionados por el Consejo General por la violación en que incurran a los principios rectores de la función electoral que establece la Constitución.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 78.
 
-1\. Los consejos distritales se instalarán en la última semana del mes de diciembre del año de la elección correspondiente.
+1\. [Los consejos distritales iniciarán sus sesiones a más tardar el día 30 de noviembre del año anterior al de la elección ordinaria.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. A partir de su instalación y hasta la conclusión del proceso, los consejos distritales sesionarán por lo menos una vez al mes.
 
@@ -2257,9 +2593,11 @@ f) Gozar de buena reputación y no haber sido condenado por delito alguno, salvo
 
 4\. En caso de ausencia del secretario a la sesión, sus funciones serán cubiertas por un integrante del sistema correspondiente al Instituto del Servicio Profesional Electoral Nacional, designado por el propio consejo distrital para esa sesión.
 
-5\. En caso de que no se reúna la mayoría a que se refiere el párrafo 3 de este artículo, la sesión tendrá lugar dentro de las veinticuatro horas siguientes con las y los Consejeros y representantes que asistan, entre las que deben estar las personas titulares de la presidencia o de la secretaría.
+5\. [En caso de que no se reúna la mayoría a que se refiere el párrafo 3 de este artículo, la sesión tendrá lugar dentro de las veinticuatro horas siguientes con los consejeros y representantes que asistan, entre los que deberá estar el presidente o el secretario.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 6\. Tomarán sus resoluciones por mayoría de votos.
 
@@ -2277,15 +2615,19 @@ d) Insacular a los funcionarios de casilla conforme al procedimiento previsto en
 
 e) Registrar las fórmulas de candidatos a diputados por el principio de mayoría relativa;
 
-f) Apoyar el registro de representantes que los partidos políticos acrediten para la jornada electoral;
+f) [Registrar los nombramientos de los representantes que los partidos políticos acrediten para la jornada electoral;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 g) Acreditar a los ciudadanos mexicanos, o a la organización a la que pertenezcan, que hayan presentado su solicitud ante el presidente del propio consejo distrital para participar como observadores durante el proceso electoral, conforme al inciso c) del párrafo 1 del artículo 217 de esta Ley;
 
-h) Expedir, en su caso, identificación a representantes de los partidos ante el Consejo Distrital en un plazo máximo de cuarenta y ocho horas a partir de su registro;
+h) [Expedir, en su caso, la identificación de los representantes de los partidos en un plazo máximo de cuarenta y ocho horas a partir de su registro, y en todo caso, diez días antes de la jornada electoral;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 i) Efectuar los cómputos distritales y la declaración de validez de las elecciones de diputados por el principio de mayoría relativa y el cómputo distrital de la elección de diputados de representación proporcional;
 
@@ -2293,31 +2635,41 @@ j) Realizar los cómputos distritales de la elección de senadores por los princ
 
 k) Realizar el cómputo distrital de la votación para Presidente de los Estados Unidos Mexicanos;
 
-l) Supervisar las actividades de las oficinas auxiliares durante el proceso electoral, y
+l) [Supervisar las actividades de las juntas distritales ejecutivas durante el proceso electoral, y]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 m) Las demás que les confiera esta Ley.
 
-##### Sección Cuarta · De las Atribuciones de la Presidencia de los Consejos Distritales
+##### Sección Cuarta · [De las Atribuciones de los Presidentes de los Consejos Distritales]
 
 *Denominación de la Sección reformada DOF 02-03-2023*
 
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 80.
 
-1\. Las presidencias de los consejos distritales tienen las siguientes atribuciones:
+1\. [Corresponde a los presidentes de los consejos distritales:]
 
-*Numeral reformado DOF 02-03-2023*
+*Párrafo reformado DOF 02-03-2023*
 
-a) Convocar y conducir las sesiones del consejo;
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+a) [Convocar y conducir las sesiones del Consejo General;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) Recibir las solicitudes de registro de candidaturas de diputados por el principio de mayoría relativa;
 
-c) Dentro de los seis días siguientes a la sesión de cómputo, dar cuenta a la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral y Secretario Ejecutivo del Instituto, de los cómputos correspondientes, del desarrollo de las elecciones y de los medios de impugnación interpuestos;
+c) [Dentro de los seis días siguientes a la sesión de cómputo, dar cuenta al Secretario Ejecutivo del Instituto, de los cómputos correspondientes, del desarrollo de las elecciones y de los medios de impugnación interpuestos;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 d) Entregar a los presidentes de las mesas directivas de casilla la documentación y útiles necesarios, así como apoyarlos, para el debido cumplimiento de sus funciones;
 
@@ -2325,9 +2677,11 @@ e) Expedir la Constancia de Mayoría y Validez de la elección a la fórmula de 
 
 f) Dar a conocer mediante avisos colocados en el exterior de sus oficinas, los resultados de los cómputos distritales;
 
-g) Turnar el original y las copias certificadas del expediente de los cómputos distritales relativo a las elecciones de diputadas y diputados, senadoras y senadores y titular de la Presidencia de los Estados Unidos Mexicanos en los términos que determina el Libro Quinto de esta Ley;
+g) [Turnar el original y las copias certificadas del expediente de los cómputos distritales relativo a las elecciones de diputados, senadores y Presidente de los Estados Unidos Mexicanos en los términos que fija el Capítulo Tercero del Título Cuarto del Libro Quinto;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 h) Custodiar la documentación de las elecciones de diputados por mayoría relativa y representación proporcional, de senadores por mayoría relativa y representación proporcional y de Presidente de los Estados Unidos Mexicanos, hasta que concluya el proceso electoral correspondiente;
 
@@ -2341,69 +2695,37 @@ l) Las demás que les confiera esta Ley.
 
 2\. Los presidentes serán auxiliados en sus funciones por los secretarios de los consejos distritales.
 
-3\. La presidencia del consejo distrital convocará a sesiones cuando lo estime necesario o lo soliciten la mayoría de representantes de los partidos políticos nacionales y candidaturas independientes. Las convocatorias se harán por escrito.
+3\. [El presidente del consejo distrital convocará a sesiones cuando lo estime necesario o lo soliciten la mayoría de los representantes de los partidos políticos nacionales. Las convocatorias se harán por escrito.]
 
 *Numeral reformado DOF 02-03-2023*
 
-##### Sección Quinta · De las Oficinas Municipales
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-*Sección adicionada DOF 02-03-2023*
+> Nota: Por declaratoria de invalidez notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023, y conforme al texto de la ley “que tenía al 2 de marzo de 2023”, se suprimió la Sección Quinta "De las Oficinas Municipales", la cual había sido adicionada mediante el Decreto DOF 02-03-2023 declarado inválido.
 
-###### Artículo 80 Bis.
-
-1\. Las oficinas municipales son órganos auxiliares que sirven como centro de apoyo y coordinación para la realización de actividades operativas previas, durante y posteriores a la jornada electoral, en zonas o regiones que se encuentren más alejadas de la sede distrital y con una vasta extensión territorial, con el objeto de hacer más eficientes las tareas que deban desarrollarse durante un proceso electoral.
-
-2\. Las oficinas municipales se podrán instalar durante cualquier proceso electoral federal y local, conforme al resultado de los estudios técnicos que al efecto se realicen y la disponibilidad presupuestal.
-
-3\. En los procesos electorales federales extraordinarios, así como en los procesos locales ordinarios y extraordinarios no concurrentes con una elección federal, se podrán reinstalar las oficinas municipales aprobadas en el proceso federal inmediato anterior.
+[Artículo 80 Bis. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
 
-###### Artículo 80 Ter.
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-1\. En cualquier proceso electoral ordinario, la operación de las oficinas municipales iniciará a partir del mes de febrero del año de la elección y concluirá el último día del mes en que se celebre la jornada electoral.
-
-2\. En los procesos electorales extraordinarios, iniciarán operaciones en el mes que comience el proceso electoral extraordinario respectivo, y concluirán el último día del mes en que se celebre la jornada electoral.
+[Artículo 80 Ter. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
 
-###### Artículo 80 Quater.
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-1\. La Dirección Ejecutiva de Organización y Capacitación Electoral elaborará estudios técnicos para el establecimiento de oficinas municipales, y los pondrá a la consideración de la Comisión de Administración para su revisión y posterior aprobación por el Consejo General del Instituto.
-
-2\. Los estudios técnicos deberán hacerse en el año previo a la elección de que se trate.
-
-3\. Los órganos locales del Instituto, considerando la opinión de sus oficinas auxiliares, podrán proponer la instalación de oficinas municipales a la Dirección Ejecutiva de Organización y Capacitación Electoral, para que esas propuestas sean evaluadas mediante los estudios técnicos que se lleven a cabo.
-
-4\. Para la instalación de una Oficina Municipal se deberá:
-
-a) Ubicar fuera del municipio que comprenda la cabecera distrital, salvo casos excepcionales y debidamente justificados;
-
-b) Ubicar, de ser el caso, a una distancia de por lo menos cincuenta metros del lugar en que existan oficinas de partidos políticos;
-
-c) Identificar la sección electoral en donde se proponga instalar la sede de la oficina municipal, describiendo su ubicación y municipio;
-
-d) Definir el área que atenderá la oficina municipal, tomando en cuenta, entre otras cuestiones, el número total de secciones electorales a las que se dará cobertura, la superficie territorial de éstas, los tiempos de traslado de la sede distrital a cada sección que atenderá, la sección donde se instalará la oficina municipal, el tipo de sección de acuerdo con su clasificación, así como el número y tipo de casillas que se instalarán en la zona de cobertura;
-
-e) Informar como antecedente, si en los procesos electorales previos, se aprobó la instalación de una oficina municipal en el distrito electoral;
-
-f) Considerar la disponibilidad de algún inmueble con las características previstas en la metodología que al efecto se determine, e incluir la posibilidad de acondicionar algún módulo de atención ciudadana para albergar la oficina municipal;
-
-g) Considerar la disponibilidad presupuestal del Instituto;
-
-h) Analizar la necesidad de la instalación en virtud de accidentes geográficos, e
-
-i) Precisar, en su caso, la existencia de problemas de inseguridad pública, conflictos políticos y de grupos étnicos, u otros contextos que pudieran incidir en las funciones de organización de la elección.
+[Artículo 80 Quater. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
 
-###### Artículo 80 Quinquies.
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-1\. Las oficinas municipales tendrán una estructura mínima indispensable aprobada por la Comisión de Administración, atendiendo a los criterios de austeridad, racionalidad y eficiencia en el gasto, que en ningún caso podrá ser superior al de una Oficina Auxiliar.
-
-2\. Los responsables de las oficinas municipales serán nombrados por el vocal ejecutivo del órgano local respectivo.
+[Artículo 80 Quinquies. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
+
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### CAPÍTULO V · De las Mesas Directivas de Casilla
 
@@ -2421,25 +2743,33 @@ i) Precisar, en su caso, la existencia de problemas de inseguridad pública, con
 
 2\. En los procesos en que se realicen elecciones federales y locales concurrentes en una entidad, el Consejo General del Instituto deberá instalar una mesa directiva de casilla única para ambos tipos de elección. Para estos efectos, la mesa directiva se integrará, además de lo señalado en el párrafo anterior, con un secretario y un escrutador adicionales, quienes en el ámbito local tendrán a su cargo las actividades señaladas en el párrafo 2 del artículo anterior.
 
-3\. Las oficinas auxiliares llevarán a cabo permanentemente cursos de educación cívica y capacitación electoral, dirigidos a las y los ciudadanos residentes en sus distritos.
+3\. [Las juntas distritales ejecutivas llevarán a cabo permanentemente cursos de educación cívica y capacitación electoral, dirigidos a los ciudadanos residentes en sus distritos.]
 
 *Numeral reformado DOF 02-03-2023*
 
-4\. Las oficinas auxiliares integrarán las mesas directivas de casilla conforme al procedimiento señalado en el artículo 254 de esta Ley.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+4\. [Las juntas distritales ejecutivas integrarán las mesas directivas de casilla conforme al procedimiento señalado en el artículo 254 de esta Ley.]
 
 *Numeral reformado DOF 02-03-2023*
 
-5\. En el caso de que el Instituto ejerza de manera exclusiva las funciones de la capacitación electoral, así como la ubicación de casillas y la designación de funcionarias y funcionarios de la mesa directiva de casillas en los procesos electorales locales, las oficinas auxiliares del Instituto las realizarán de conformidad con los lineamientos que al efecto emita el Consejo General.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+5\. [En el caso de que el Instituto ejerza de manera exclusiva las funciones de la capacitación electoral, así como la ubicación de casillas y la designación de los funcionarios de la mesa directiva de casillas en los procesos electorales locales, las juntas distritales ejecutivas del Instituto las realizarán de conformidad con los lineamientos que al efecto emita el Consejo General.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 83.
 
 1\. Para ser integrante de mesa directiva de casilla se requiere:
 
-a) Ser persona ciudadana mexicana y residente en la sección electoral que comprenda a la casilla;
+a) [Ser ciudadano mexicano por nacimiento que no adquiera otra nacionalidad y ser residente en la sección electoral que comprenda a la casilla;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) Estar inscrito en el Registro Federal de Electores;
 
@@ -2449,15 +2779,19 @@ d) Estar en ejercicio de sus derechos políticos;
 
 e) Tener un modo honesto de vivir;
 
-f) Haber asistido al curso de capacitación electoral impartido por la oficina auxiliar correspondiente;
+f) [Haber participado en el curso de capacitación electoral impartido por la junta distrital ejecutiva correspondiente;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 g) No ser servidor público de confianza con mando superior, ni tener cargo de dirección partidista de cualquier jerarquía, y
 
-h) Saber leer y escribir.
+h) [Saber leer y escribir y no tener más de 70 años al día de la elección.]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ##### Sección Primera · De sus Atribuciones
 
@@ -2471,25 +2805,33 @@ b) Recibir la votación;
 
 c) Efectuar el escrutinio y cómputo de la votación;
 
-d) Permanecer en la casilla desde su instalación hasta su clausura;
+d) [Permanecer en la casilla desde su instalación hasta su clausura, y]
 
 *Inciso reformado DOF 02-03-2023*
 
-e) Recibir las acreditaciones y sustituciones de representantes de casilla, y
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+e) [Las demás que les confieran esta Ley y disposiciones relativas.]
 
 *Inciso reformado DOF 02-03-2023*
 
-f) Las demás que les confieran esta Ley y disposiciones relativas.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[f) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
+
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 85.
 
 1\. Son atribuciones de los presidentes de las mesas directivas de casilla:
 
-a) Presidir, como autoridad electoral, los trabajos de la mesa directiva y velar por el cumplimiento de las disposiciones contenidas en esta Ley, a lo largo del desarrollo de la jornada electoral;
+a) [Como autoridad electoral, presidir los trabajos de la mesa directiva y velar por el cumplimiento de las disposiciones contenidas en esta Ley, a lo largo del desarrollo de la jornada electoral;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) Recibir de los consejos distritales la documentación, útiles y elementos necesarios para el funcionamiento de la casilla, y conservarlos bajo su responsabilidad hasta la instalación de la misma;
 
@@ -2503,33 +2845,43 @@ f) Retirar de la casilla a cualquier persona que incurra en alteración grave de
 
 g) Practicar, con auxilio del secretario y de los escrutadores y ante los representantes de los partidos políticos presentes, el escrutinio y cómputo;
 
-h) Concluidas las labores de la casilla, turnar oportunamente al consejo distrital la documentación y los expedientes respectivos en los términos del artículo 299 de esta Ley;
+h) [Concluidas las labores de la casilla, turnar oportunamente al consejo distrital la documentación y los expedientes respectivos en los términos del artículo 299 de esta Ley, y]
 
 *Inciso reformado DOF 02-03-2023*
 
-i) Fijar en un lugar visible al exterior de la casilla los resultados del cómputo de cada una de las elecciones, y
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+i) [Fijar en un lugar visible al exterior de la casilla los resultados del cómputo de cada una de las elecciones.]
 
 *Inciso reformado DOF 02-03-2023*
 
-j) Permitir el acceso a los representantes de los partidos políticos debidamente acreditados.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[j) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
+
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 86.
 
 1\. Son atribuciones de los secretarios de las mesas directivas de casilla:
 
-a) Levantar el acta única, por elección, de jornada, escrutinio y remisión, y las que ordene esta Ley y distribuirlas en los términos que establece;
+a) [Levantar durante la jornada electoral las actas que ordena esta Ley y distribuirlas en los términos que el mismo establece;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) Contar, inmediatamente antes del inicio de la votación y ante los representantes de partidos políticos que se encuentren presentes, las boletas electorales recibidas y anotar el número de folios de las mismas en el acta de instalación;
 
 c) Comprobar que el nombre del elector figure en la lista nominal correspondiente;
 
-d) Recibir los escritos que presenten los representantes de los partidos políticos;
+d) [Recibir los escritos de protesta que presenten los representantes de los partidos políticos;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 e) Inutilizar las boletas sobrantes de conformidad con lo dispuesto en el inciso a) del párrafo 1 del artículo 290 de esta Ley, y
 
@@ -2563,9 +2915,11 @@ d) Las demás que les confiera esta Ley.
 
 ###### Artículo 90.
 
-1\. Cuando la persona representante propietaria de un partido y, en su caso suplente, se ausenten sin causa justificada por tres veces consecutivas a las sesiones del consejo del Instituto ante el cual se encuentren acreditadas, el partido político dejará de formar parte del mismo durante el proceso electoral de que se trate. A la primera falta se requerirá al representante para que concurra a la sesión y se dará aviso al partido político a fin de que compela a asistir a su representante.
+1\. [Cuando el representante propietario de un partido, y en su caso el suplente, no asistan sin causa justificada por tres veces consecutivas a las sesiones del Consejo General del Instituto ante el cual se encuentren acreditados, el partido político dejará de formar parte del mismo durante el proceso electoral de que se trate. A la primera falta se requerirá al representante para que concurra a la sesión y se dará aviso al partido político a fin de que compela a asistir a su representante.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. Los consejos distritales informarán por escrito a los consejos locales de cada ausencia, para que a su vez informen al Consejo General del Instituto con el propósito de que entere a los representantes de los partidos políticos.
 
@@ -2575,9 +2929,11 @@ d) Las demás que les confiera esta Ley.
 
 1\. Los órganos del Instituto expedirán, a solicitud de los representantes de los partidos políticos nacionales, copias certificadas de las actas de las sesiones que celebren.
 
-2\. La persona vocal o funcionaria del órgano correspondiente recabará el recibo de las copias certificadas que expida conforme a este artículo.
+2\. [El secretario del órgano correspondiente recabará el recibo de las copias certificadas que expida conforme a este artículo.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 92.
 
@@ -2603,9 +2959,11 @@ c) Solicitar el auxilio de la fuerza pública para restablecer el orden y expuls
 
 ###### Artículo 95.
 
-1\. Las personas funcionarias electorales y representantes de los partidos políticos nacionales debidamente acreditados ante los órganos del Instituto, gozarán de las franquicias postales y de los descuentos en las tarifas de los transportes otorgados a las dependencias oficiales, según lo acuerde el Secretario Ejecutivo del Instituto.
+[1. Los funcionarios electorales y los representantes de los partidos políticos nacionales debidamente acreditados ante los órganos del Instituto, gozarán de las franquicias postales y telegráficas y de los descuentos en las tarifas de los transportes otorgados a las dependencias oficiales, según lo acuerde el Secretario Ejecutivo del Instituto.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 96.
 
@@ -2633,9 +2991,11 @@ c) Solicitar el auxilio de la fuerza pública para restablecer el orden y expuls
 
 2\. Los Organismos Públicos Locales son autoridad en la materia electoral, en los términos que establece la Constitución, esta Ley y las leyes locales correspondientes.
 
-3\. La ley local establecerá los servidores públicos que estarán investidos de fe pública para actos o hechos de naturaleza electoral, así como su forma de órgano auxiliar, los que deberán ejercer esta función oportunamente y tendrán entre otras, las siguientes atribuciones:
+3\. [La ley local establecerá los servidores públicos que estarán investidos de fe pública para actos o hechos de naturaleza electoral, así como su forma de delegación, los que deberán ejercer esta función oportunamente y tendrán entre otras, las siguientes atribuciones:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) A petición de los partidos políticos, dar fe de la realización de actos y hechos en materia electoral que pudieran influir o afectar la equidad en las contiendas electorales locales;
 
@@ -2643,9 +3003,11 @@ b) Solicitar la colaboración de los notarios públicos para el auxilio de la fu
 
 c) Las demás que se establezcan en las leyes de las entidades federativas.
 
-4\. Las personas Consejeras Electorales de los organismos públicos locales recibirán una remuneración adecuada e irrenunciable por el desempeño de su función, misma que no podrá justificar la excepción de especialización o trabajo técnico calificado para rebasar el límite establecido en la fracción II del párrafo segundo del artículo 127 de la Constitución.
+[4. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 99.
 
@@ -2657,17 +3019,23 @@ En su conformación deberá garantizarse el principio de paridad de género.
 
 2\. El patrimonio de los Organismos Públicos Locales se integra con los bienes muebles e inmuebles que se destinen al cumplimiento de su objeto y las partidas que anualmente se les señalen en el presupuesto de egresos de cada entidad federativa, para la organización de los procesos electorales locales y para el financiamiento de los partidos políticos.
 
-3\. Las funciones de los Organismos Públicos Locales se realizarán a través del órgano de dirección superior señalado en el artículo 116, fracción IV, inciso c), numeral 1o., de la Constitución, al cual auxiliará, a nivel central, una estructura máxima dividida en dos áreas: Organización, Capacitación Electoral y Educación Cívica, y Administración, Prerrogativas y Asuntos Jurídicos, las cuales garantizarán el cumplimiento de las atribuciones conferidas en los artículos 41, base V, apartado C, y 116, fracción IV, constitucionales.
+[3. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
 
-4\. Los Organismos Públicos Locales no contarán con estructura municipal o distrital permanente. Durante los procesos electorales, podrán instalar órganos municipales o distritales integrados por un máximo de tres personas consejeras electorales. El órgano de dirección superior determinará en qué casos se justificará ampliar dicha integración, de manera excepcional, hasta cinco personas consejeras electorales.
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[4. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
 
-5\. Los Organismos Públicos Locales determinarán, con base en el número de casillas electorales a instalar en el proceso electoral, el número de cargos a elegir en la entidad federativa y la proporción poblacional de la entidad federativa, la plantilla de personal temporal que auxiliará en el desempeño de las labores que correspondan a sus consejos distritales o municipales, conforme a la norma que emita el Consejo General atendiendo a los principios de austeridad y disciplina presupuestal.
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[5. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### CAPÍTULO II · De los Requisitos de Elegibilidad
 
@@ -2677,9 +3045,11 @@ En su conformación deberá garantizarse el principio de paridad de género.
 
 2\. Los requisitos para ser consejero electoral local son los siguientes:
 
-a) Tener nacionalidad mexicana y encontrarse en pleno goce y ejercicio de derechos políticos;
+a) [Ser ciudadano mexicano por nacimiento, que no adquiera otra nacionalidad, además de estar en pleno goce de sus derechos civiles y políticos;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) Estar inscrito en el Registro Federal de Electores y contar con credencial para votar vigente;
 
@@ -2697,9 +3067,11 @@ h) No desempeñar ni haber desempeñado cargo de dirección nacional, estatal o 
 
 i) No estar inhabilitado para ejercer cargos públicos en cualquier institución pública federal o local;
 
-j) No haberse desempeñado durante los cuatro años previos a la designación como titular de secretaría o dependencia del gabinete legal o ampliado tanto del gobierno de la Federación o como de las entidades federativas, ni subsecretario u oficial mayor en la administración pública de cualquier nivel de gobierno. No ser titular del Poder Ejecutivo de una entidad federativa, ni Secretario de Gobierno o su equivalente a nivel local. No ser Presidente Municipal, Síndico o Regidor o titular de dependencia de los ayuntamientos, y
+j) [No haberse desempeñado durante los cuatro años previos a la designación como titular de secretaría o dependencia del gabinete legal o ampliado tanto del gobierno de la Federación o como de las entidades federativas, ni subsecretario u oficial mayor en la administración pública de cualquier nivel de gobierno. No ser Jefe de Gobierno del Distrito Federal, ni Gobernador, ni Secretario de Gobierno o su equivalente a nivel local. No ser Presidente Municipal, Síndico o Regidor o titular de dependencia de los ayuntamientos, y]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 k) No ser ni haber sido miembro del Servicio Profesional Electoral Nacional durante el último proceso electoral en la entidad.
 
@@ -2707,9 +3079,11 @@ k) No ser ni haber sido miembro del Servicio Profesional Electoral Nacional dura
 
 4\. Concluido su encargo, no podrán asumir un cargo público en los órganos emanados de las elecciones sobre las cuales en cuya organización y desarrollo hubieren participado, ni ser postulados para un cargo de elección popular o asumir un cargo de dirigencia partidista, durante los dos años posteriores al término de su encargo.
 
-#### CAPÍTULO III · Del Proceso de Elección de Consejeras y Consejeros
+#### CAPÍTULO III · [Del Proceso de Elección de los Consejeros]
 
 *Denominación del Capítulo reformada DOF 02-03-2023*
+
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 101.
 
@@ -2717,13 +3091,17 @@ k) No ser ni haber sido miembro del Servicio Profesional Electoral Nacional dura
 
 a) El Consejo General del Instituto emitirá convocatoria pública para cada entidad federativa que corresponda, en la que deberán considerar expresamente los cargos y periodos a designar, plazos del proceso de designación, órganos ante quienes se deberán inscribir los interesados, requisitos, documentación y el procedimiento a seguir;
 
-b) La Comisión de Organización y Capacitación Electoral tendrá a su cargo el desarrollo, vigilancia y la conducción del proceso de designación;
+b) [La Comisión de Vinculación con los Organismos Públicos Locales tendrá a su cargo el desarrollo, vigilancia y la conducción del proceso de designación;]
 
 *Inciso reformado DOF 02-03-2023*
 
-c) La inscripción y entrega de documentos para el proceso de designación se hará en cada entidad federativa o ante la persona Secretaria Ejecutiva. Para la difusión del proceso y recepción de documentación de los aspirantes, la Comisión se auxiliará de los órganos locales del Instituto en las treinta y dos entidades federativas;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+c) [La inscripción y entrega de documentos para el proceso de designación se hará en cada entidad federativa o ante la Secretaría del Consejo General. Para la difusión del proceso y recepción de documentación de los aspirantes, la Comisión se auxiliará de los órganos desconcentrados del Instituto en las treinta y dos entidades federativas;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 d) La Comisión podrá allegarse de información complementaria para el desarrollo del proceso de designación de las propuestas de integración de cada uno de los consejos locales de los Organismos Públicos Locales. En todos los casos, las personas contenidas en las propuestas deberán cumplir con los requisitos que establece la Constitución y esta Ley;
 
@@ -2761,33 +3139,45 @@ d) Realizar nombramientos, promociones o ratificaciones infringiendo las disposi
 
 e) Emitir opinión pública que implique prejuzgar sobre un asunto de su conocimiento y no haberse excusado del mismo;
 
-f) Dejar de desempeñar injustificadamente las funciones o las labores que tenga a su cargo;
+f) [Dejar de desempeñar injustificadamente las funciones o las labores que tenga a su cargo, y]
 
 *Inciso reformado DOF 02-03-2023*
 
-g) Por la comisión de actos de violencia de género, acreditados mediante resolución de autoridad competente, y
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+g) [Violar de manera grave o reiterada las reglas, lineamientos, criterios y formatos que emita el Instituto en términos de la Base V, Apartado B), inciso a), numeral 5 del artículo 41 de la Constitución. Para los efectos de este inciso se considera violación grave, aquélla que dañe los principios rectores de la elección de que se trate.]
 
 *Inciso reformado DOF 02-03-2023*
 
-h) Violar las reglas, lineamientos, criterios y formatos que emita el Instituto en términos de la Base V, Apartado B), inciso a), numeral 5 del artículo 41 de la Constitución. Cuando dicha falta dañe los principios rectores de la elección de que se trate se considera violación grave.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[h) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 103.
 
-1\. Cuando la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral del Instituto tenga conocimiento de hechos que actualicen alguna de las causas de procedencia de remoción, iniciará procedimiento a la persona consejera local electoral, y dará vista al Consejo General.
+1\. [El Secretario Ejecutivo del Instituto, a través de la Unidad Técnica de lo Contencioso Electoral, cuando tenga conocimiento de hechos que actualicen alguna de las causas de procedencia de la remoción y considere que existen elementos de prueba, notificará el consejero local electoral de que se trate.]
 
 *Numeral reformado DOF 02-03-2023*
 
-2\. En la notificación del inicio del procedimiento, se informará a la persona consejera local el lugar, día y hora en que tendrá verificativo la audiencia; los actos u omisiones que se le imputen, las consecuencias posibles y el derecho de éste a comparecer asistido de un defensor. La notificación a que se refiere este párrafo se practicará de manera personal. Entre la fecha de la citación y la de la audiencia deberá mediar un plazo no menor de cinco ni mayor de quince días.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+2\. [En la notificación deberá expresarse el lugar, día y hora en que tendrá verificativo la audiencia; los actos u omisiones que se le imputen, las consecuencias posibles y el derecho de éste a comparecer asistido de un defensor. La notificación a que se refiere este párrafo se practicará de manera personal. Entre la fecha de la citación y la de la audiencia deberá mediar un plazo no menor de cinco ni mayor de quince días.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. Concluida la audiencia, se concederá al Consejero Electoral un plazo de diez días para que ofrezca los elementos de prueba que estime pertinentes y que tengan relación con los hechos que se le atribuyen.
 
-4\. Desahogadas las pruebas que fueren admitidas, la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral del Instituto, dentro de los veinte días siguientes someterá el dictamen con proyecto de resolución al Consejo General.
+4\. [Desahogadas las pruebas que fueren admitidas, el Secretario Ejecutivo, dentro de los veinte días siguientes someterá el dictamen con proyecto de resolución al Consejo General del Instituto.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 5\. La remoción requerirá de ocho votos del Consejo General del Instituto, el cual deberá notificar la resolución correspondiente y ejecutar la remoción, sin perjuicio de cualquier otra sanción a que hubiere lugar de conformidad con las disposiciones jurídicas aplicables.
 
@@ -2825,9 +3215,11 @@ l) Verificar el cumplimiento de los criterios generales que emita el Instituto e
 
 m) Desarrollar las actividades que se requieran para garantizar el derecho de los ciudadanos a realizar labores de observación electoral en la entidad de que se trate, de acuerdo con los lineamientos y criterios que emita el Instituto;
 
-n) Ordenar la realización de conteos rápidos basados en las actas únicas por elección, en su apartado de escrutinio y cómputo de casilla, a fin de conocer las tendencias de los resultados el día de la jornada electoral, con excepción de los correspondientes a la elección de la persona titular de la gubernatura, de conformidad con los lineamientos emitidos por el Instituto;
+n) [Ordenar la realización de conteos rápidos basados en las actas de escrutinio y cómputo de casilla a fin de conocer las tendencias de los resultados el día de la jornada electoral, de conformidad con los lineamientos emitidos por el Instituto;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ñ) Organizar, desarrollar, y realizar el cómputo de votos y declarar los resultados de los mecanismos de participación ciudadana que se prevean en la legislación de la entidad federativa de que se trate;
 
@@ -2835,15 +3227,19 @@ o) Supervisar las actividades que realicen los órganos distritales locales y mu
 
 p) Ejercer la función de oficialía electoral respecto de actos o hechos exclusivamente de naturaleza electoral;
 
-q) Informar a la Dirección Ejecutiva de Organización y Capacitación Electoral del Instituto sobre el ejercicio de las funciones que se le hubieran delegado, conforme a lo previsto por esta Ley, y
+q) [Informar a la Unidad Técnica de Vinculación con los Organismos Públicos Locales, sobre el ejercicio de las funciones que le hubiera delegado el Instituto, conforme a lo previsto por esta Ley y demás disposiciones que emita el Consejo General, y]
 
 *Inciso reformado DOF 02-03-2023*
 
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 r) Las demás que determine esta Ley, y aquéllas no reservadas al Instituto, que se establezcan en la legislación local correspondiente.
 
-### TÍTULO TERCERO · De los Tribunales Locales
+### TÍTULO TERCERO · [De las Autoridades Electorales Jurisdiccionales Locales]
 
 *Denominación del Título reformada DOF 02-03-2023*
+
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### CAPÍTULO I · De las Disposiciones Generales
 
@@ -2985,9 +3381,11 @@ k) No desempeñar ni haber desempeñado cargo de dirección nacional, estatal, d
 
 ###### Artículo 116.
 
-1\. Los congresos locales determinarán en el presupuesto anual las remuneraciones de magistradas y magistrados electorales por el desempeño de sus funciones, cuyas características no acreditan la excepción de especialización o trabajo técnico calificado para rebasar el límite establecido en la fracción II, del párrafo segundo del artículo 127 de la Constitución.
+[1. Los congresos locales deberán fijar en el presupuesto anual las remuneraciones de magistrados electorales, en términos del artículo 127 de la Constitución, las cuales no podrán disminuirse durante el tiempo que dure su encargo.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### CAPÍTULO VIII · De la Remoción de los Magistrados
 
@@ -3009,17 +3407,23 @@ f) Dejar de desempeñar injustificadamente las funciones o las labores que tenga
 
 g) Utilizar en beneficio propio o de terceros la documentación e información confidencial en los términos de la presente Ley y de la demás legislación de la materia;
 
-h) Sustraer, destruir, ocultar o utilizar indebidamente la documentación e información que por razón de su cargo tenga a su cuidado o custodia, con motivo del ejercicio de sus atribuciones;
+h) [Sustraer, destruir, ocultar o utilizar indebidamente la documentación e información que por razón de su cargo tenga a su cuidado o custodia, con motivo del ejercicio de sus atribuciones, y]
 
 *Inciso reformado DOF 02-03-2023*
 
-i) Acosar u hostigar sexualmente, o bien, llevar a cabo una o más conductas de naturaleza sexual, valiéndose de su posición jerárquica o, aunque no exista dicha posición, sobre otra persona de su entorno laboral, sin el consentimiento de ésta, y
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+i) [Las demás que determinen las Constituciones Locales o las leyes que resulten aplicables.]
 
 *Inciso reformado DOF 02-03-2023*
 
-j) Las demás que determinen las Constituciones Locales o las leyes que resulten aplicables.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[j) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
+
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. Los magistrados electorales estatales gozarán de todas las garantías judiciales previstas en el artículo 17 de la Constitución a efecto de garantizar su independencia y autonomía, cuyo contenido mínimo se integra por la permanencia, la estabilidad en el ejercicio del cargo por el tiempo de su duración y la seguridad económica.
 
@@ -3033,13 +3437,17 @@ j) Las demás que determinen las Constituciones Locales o las leyes que resulten
 
 ###### Artículo 119.
 
-1\. La coordinación de actividades entre el Instituto y los Organismos Públicos Locales estará a cargo de la Comisión de Organización y Capacitación Electoral y de la persona Consejera Presidenta de cada Organismo Público Local, a través de la Dirección Ejecutiva de Organización y Capacitación Electoral, en los términos previstos en esta Ley.
+1\. [La coordinación de actividades entre el Instituto y los Organismos Públicos Locales estará a cargo de la Comisión de Vinculación con los Organismos Públicos Locales y del Consejero Presidente de cada Organismo Público Local, a través de la Unidad Técnica de Vinculación con los Organismos Públicos Locales, en los términos previstos en esta Ley.]
 
 *Numeral reformado DOF 02-03-2023*
 
-2\. Para la realización de las funciones electorales que directamente le corresponde ejercer al Instituto en los procesos electorales locales, de conformidad con las disposiciones establecidas en la Constitución y en esta Ley, y en concordancia con los criterios, lineamientos, acuerdos y normas que emita el Consejo General del Instituto, la Dirección Ejecutiva de Organización y Capacitación Electoral presentará a consideración del Consejo General, el proyecto de Plan Integral que contenga los mecanismos de coordinación para cada proceso electoral local.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+2\. [Para la realización de las funciones electorales que directamente le corresponde ejercer al Instituto en los procesos electorales locales, de conformidad con las disposiciones establecidas en la Constitución y en esta Ley, y en concordancia con los criterios, lineamientos, acuerdos y normas que emita el Consejo General del Instituto, la Secretaría Ejecutiva del Instituto presentará a consideración del Consejo General, el proyecto de Plan Integral que contenga los mecanismos de coordinación para cada proceso electoral local.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. A solicitud expresa de un Organismo Público Local, el Instituto asumirá la organización integral del proceso electoral correspondiente, con base en el convenio que celebren, en el que se establecerá de manera fehaciente las circunstancias de tiempo, modo y lugar que justifique la solicitud.
 
@@ -3059,9 +3467,11 @@ j) Las demás que determinen las Constituciones Locales o las leyes que resulten
 
 ###### Artículo 121.
 
-1\. Los casos de asunción de la elección se resolverán mediante procedimientos especiales que deberá instaurar la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral del Instituto.
+1\. [Los casos de asunción de la elección se resolverán mediante procedimientos especiales que deberá instaurar la Secretaría Ejecutiva del Instituto.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. La asunción de la competencia de una elección local solamente será procedente cuando se acredite fehacientemente en el procedimiento respectivo que se actualiza alguno de los siguientes supuestos:
 
@@ -3083,17 +3493,23 @@ d) Pruebas que acrediten su narración y la petición de atracción, y
 
 e) Fecha y firma.
 
-5\. Una vez recibida la petición, la persona titular de la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral la registrará y la hará pública en la página de internet del Instituto. En el término de dos días podrá prevenir al actor, en caso de que su escrito inicial carezca de algún elemento de los señalados en el párrafo anterior o exista falta de claridad en el escrito para que lo subsane en un término de cuarenta y ocho horas.
+5\. [Una vez recibida la petición, el Secretario Ejecutivo la registrará y la hará pública en la página de internet del Instituto. En el término de dos días podrá prevenir al actor, en caso de que su escrito inicial carezca de algún elemento de los señalados en el párrafo anterior o exista falta de claridad en el escrito para que lo subsane en un término de cuarenta y ocho horas.]
 
 *Numeral reformado DOF 02-03-2023*
 
-6\. La Dirección Ejecutiva Jurídica y de lo Contencioso Electoral, dentro de los cuatro días hábiles siguientes a la recepción, o a que se tenga por desahogada la prevención, emitirá un acuerdo de apertura del procedimiento en el que se determinará su admisión o su rechazo por notoriamente improcedente y emplazará al Organismo Público Local, para que comparezca en el procedimiento pudiendo presentar, en su caso, las pruebas o alegatos que considere convenientes. Lo anterior, sin perjuicio de ordenar las investigaciones y recabar las pruebas que estime pertinentes.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+6\. [La Secretaría Ejecutiva, dentro de los cuatro días hábiles siguientes a la recepción, o a que se tenga por desahogada la prevención, emitirá un acuerdo de apertura del procedimiento en el que se determinará su admisión o su rechazo por notoriamente improcedente y emplazará al Organismo Público Local, para que comparezca en el procedimiento pudiendo presentar, en su caso, las pruebas o alegatos que considere convenientes, lo anterior sin perjuicio de ordenar las investigaciones y recabar las pruebas que estime pertinentes.]
 
 *Numeral reformado DOF 02-03-2023*
 
-7\. La persona titular de la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral podrá desechar la petición de asunción por improcedente cuando:
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+7\. [El Secretario Ejecutivo podrá desechar la petición de asunción por improcedente cuando:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Se hubiere promovido por alguna persona que carezca de la legitimación para hacerlo;
 
@@ -3117,15 +3533,19 @@ c) Pruebas técnicas, y
 
 d) Presuncional legal y humana.
 
-10\. El Consejo General resolverá el proyecto de resolución que someta la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral, antes de que inicie el proceso local correspondiente, valorando los elementos que hayan sido denunciados que afecten a alguno o a varios de los principios constitucionales electorales que dieron motivo a la solicitud de la asunción.
+10\. [El Consejo General resolverá el proyecto de resolución que someta la Secretaría Ejecutiva, antes de que inicie el proceso local correspondiente, valorando los elementos que hayan sido denunciados que afecten a alguno o a varios de los principios constitucionales electorales que dieron motivo a la solicitud de la asunción.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 11\. En la etapa de investigación y desahogo de pruebas del procedimiento, se tomarán en cuenta además de las pruebas que obren dentro del procedimiento, las opiniones de todos los partidos políticos que participan en el proceso, de los poderes del Estado y otros actores políticos que puedan incidir en el proceso.
 
-12\. En la investigación, la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral se podrá allegar de elementos de información y apoyo de las autoridades competentes y de opinión pública para que se tomen en cuenta al momento de la resolución.
+12\. [En la investigación, la Secretaría Ejecutiva se podrá allegar de elementos de información y apoyo de las autoridades competentes y de opinión pública para que se tomen en cuenta al momento de la resolución.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 13\. La resolución de la asunción de la elección local se aprobará, en su caso, al menos por mayoría de ocho votos de los Consejeros Electorales con derecho a voto y podrá ser recurrida ante la Sala Superior del Tribunal Electoral.
 
@@ -3145,9 +3565,11 @@ d) Presuncional legal y humana.
 
 1\. En el caso de la facultad de atracción a que se refiere el inciso c) del Apartado C, de la Base V del artículo 41 de la Constitución, la petición sólo podrá formularse por al menos cuatro de los Consejeros Electorales del Instituto o la mayoría del Consejo General del Organismo Público Local. El Consejo General ejercerá la facultad de atracción siempre que exista la aprobación de una mayoría de cuando menos ocho votos.
 
-2\. La petición deberá contener los elementos señalados en el párrafo 4 del artículo 121 de la presente Ley, y podrá presentarse en cualquier momento.
+2\. [La petición deberá contener los elementos señalados en el párrafo 4 del artículo 121 y podrá presentarse en cualquier momento.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. Se considera que una cuestión es trascendente cuando la naturaleza intrínseca del asunto permita que éste revista un interés superlativo reflejado en la gravedad del tema, es decir, en la posible afectación o alteración del desarrollo del proceso electoral o de los principios de la función electoral local.
 
@@ -3159,157 +3581,59 @@ d) Presuncional legal y humana.
 
 ###### Artículo 125.
 
-1\. La delegación de funciones del Instituto en los Organismos Públicos Locales que señala el inciso b) del Apartado C, de la Base V del artículo 41 de la Constitución, tendrá carácter excepcional. La Dirección Ejecutiva Jurídica y de lo Contencioso Electoral someterá al Consejo General los Acuerdos de resolución en los que se deberá fundar y motivar el uso de esta facultad.
+1\. [La delegación de funciones del Instituto en los Organismos Públicos Locales que señala el inciso b) del Apartado C, de la Base V del artículo 41 de la Constitución, tendrá carácter excepcional. La Secretaría Ejecutiva someterá al Consejo General los Acuerdos de resolución en los que se deberá fundar y motivar el uso de esta facultad.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. Para el ejercicio de esta facultad, el acuerdo del Consejo General deberá valorar la evaluación positiva de las capacidades profesionales, técnicas, humanas y materiales del Organismo Público Local electoral, para cumplir con eficiencia la función.
 
 3\. La delegación se realizará antes del inicio del proceso electoral local correspondiente y requerirá del voto de al menos ocho Consejeros Electorales. Finalizado el proceso electoral de que se trate, cesarán los efectos de la delegación. El Instituto podrá reasumir la función que haya sido delegada antes de que finalice el proceso electoral respectivo, siempre y cuando se apruebe por la misma mayoría de ocho votos.
 
-4\. La delegación de facultades se realizará de forma específica en cada caso para un Organismo Público Local determinado. Los Organismos Públicos Locales deberán ejercitar las facultades delegadas sujetándose a lo previsto por esta Ley y la Ley General de Partidos Políticos.
+4\. [La delegación de facultades se realizará de forma específica en cada caso para un Organismo Público Local determinado. Los Organismos Públicos Locales deberán ejercitar las facultades delegadas sujetándose a lo previsto por esta Ley, la Ley General de Partidos Políticos, los lineamientos, acuerdos generales, normas técnicas y demás disposiciones que emita el Consejo General.]
 
 *Numeral reformado DOF 02-03-2023*
 
-### TÍTULO SEXTO · Del Servicio Profesional Electoral Nacional
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-*Título adicionado DOF 02-03-2023*
+> Nota: Por declaratoria de invalidez notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023, y conforme al texto de la ley “que tenía al 2 de marzo de 2023”, se suprimió el Título Sexto "Del Servicio Profesional Electoral Nacional" con su Capítulo I "De las Bases Generales del Servicio Profesional Electoral Nacional", Capítulo II "Del Servicio Profesional Electoral Nacional", Capítulo III "Del Estatuto del Servicio Profesional Electoral Nacional" y Capítulo IV "De las Disposiciones Complementarias", los cuales habían sido adicionados mediante el Decreto DOF 02-03-2023 declarado inválido.
 
-#### CAPÍTULO I · De las Bases Generales del Servicio Profesional Electoral Nacional
-
-*Capítulo adicionado DOF 02-03-2023*
-
-###### Artículo 125 Bis.
-
-1\. Con fundamento en el artículo 41 de la Constitución y para asegurar el desempeño profesional de las actividades del Instituto y de los Organismos Públicos Locales, por conducto de la Dirección Ejecutiva competente se regulará, la organización y funcionamiento del Servicio Profesional Electoral Nacional.
-
-2\. La objetividad y la imparcialidad que en los términos de la Constitución orientan la función estatal de organizar las elecciones serán los principios para la formación de integrantes del servicio.
-
-3\. La organización del servicio será regulada por las normas establecidas por esta Ley y por las del Estatuto que apruebe el Consejo General.
-
-4\. La rama administrativa del Instituto no formará parte del Servicio Profesional Electoral Nacional; se regirá por las reglas que al efecto emita el Consejo General.
-
-5\. La Dirección Ejecutiva de Administración y Servicio Profesional Electoral Nacional elaborará el proyecto de Estatuto, que será sometido al Consejo General por la Comisión de Administración, para su aprobación.
-
-6\. El Estatuto desarrollará, concretará y reglamentará las bases normativas contenidas en este Título.
+[Artículo 125 Bis. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
 
-#### CAPÍTULO II · Del Servicio Profesional Electoral Nacional
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-*Capítulo adicionado DOF 02-03-2023*
-
-###### Artículo 125 Ter.
-
-1\. El Servicio Profesional Electoral Nacional se integra por los servidores públicos de los órganos ejecutivos y técnicos del Instituto y de los Organismos Públicos Locales. Contará con dos sistemas uno para el Instituto y otro para los Organismos Públicos Locales.
-
-2\. Para su adecuado funcionamiento el Instituto regulará la organización y funcionamiento y aplicará los distintos mecanismos de este Servicio de conformidad con lo dispuesto en el Apartado D de la Base V del artículo 41 constitucional.
-
-3\. Los cuerpos de la función ejecutiva proveerán el personal para cubrir los cargos con atribuciones de dirección, de mando y de supervisión.
-
-4\. Los cuerpos de la función técnica proveerán el personal para cubrir los puestos y realizar las actividades especializadas.
-
-5\. Los cuerpos se estructurarán por niveles o rangos propios, diferenciados de los cargos y puestos de la estructura orgánica del Instituto y de los Organismos Públicos Locales. Los niveles o rangos permitirán la promoción de personas integrantes titulares de los cuerpos. En estos últimos, se desarrollará la carrera de personas integrantes permanentes del servicio, de manera que puedan colaborar en el Instituto o en el Organismo Público Local, según corresponda al sistema de que se trate, en su conjunto y no exclusivamente en un cargo o puesto.
-
-6\. El ingreso a los cuerpos y sistemas procederá cuando la persona aspirante acredite los requisitos personales, académicos y de experiencia profesional que para cada cargo o puesto señale el Estatuto. Será vía de ingreso el concurso público y el examen de incorporación temporal, conforme a las normas estatutarias.
-
-7\. La permanencia de personas servidoras públicas en el Instituto y en los Organismos Públicos Locales estará sujeta a la acreditación de los exámenes de los programas de formación y desarrollo profesional electoral, así como al resultado de la evaluación anual que se realicen en términos de lo que establezca el Estatuto.
-
-8\. Los cuerpos de la función ejecutiva proveerán de sus rangos o niveles a las personas funcionarias que cubrirán los cargos establecidos por esta Ley para las direcciones y órganos del Instituto en los siguientes términos:
-
-a) La Comisión de Administración, los cargos inmediatamente inferiores a Dirección Ejecutiva así como las plazas de otras áreas que determine el Estatuto;
-
-b) En los órganos locales y oficinas auxiliares, los cargos de las vocalías, así como las demás plazas que establezca el Estatuto;
-
-c) En los Organismos Públicos Locales, las plazas que expresamente determine el Estatuto, y
-
-d) Los demás cargos que se determinen en el Estatuto.
-
-9\. Las personas integrantes del Servicio Profesional Electoral Nacional estarán sujetos al régimen de responsabilidades administrativas de los servidores públicos previsto en el Título Cuarto de la Constitución, conforme a lo establecido en el Libro Octavo de esta Ley.
+[Artículo 125 Ter. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
 
-#### CAPÍTULO III · Del Estatuto del Servicio Profesional Electoral Nacional
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-*Capítulo adicionado DOF 02-03-2023*
-
-###### Artículo 125 Quater.
-
-1\. El Estatuto deberá establecer las normas para:
-
-a) Definir los niveles o rangos de cada cuerpo, los cargos o puestos a los que dan acceso y el tabulador salarial al que se sujetarán, conforme a los principios señalados en la presente Ley. En ningún caso, se justificará la excepción de especialización o trabajo técnico calificado para rebasar el límite establecido en la fracción II del párrafo segundo del artículo 127 de la Constitución;
-
-b) Formar el catálogo general de cargos y puestos del Instituto y de los Organismos Públicos Locales, así como sus requisitos;
-
-c) El reclutamiento y selección de personas interesadas en ingresar a una plaza del Servicio, que será primordialmente por la vía del concurso público;
-
-d) Otorgar la titularidad en un nivel o rango, según sea el caso;
-
-e) La formación y capacitación profesional y los métodos para la evaluación del rendimiento;
-
-f) Los sistemas de ascenso, movimientos y rotación a los cargos o puestos, cambios de adscripción y horarios, así como para la aplicación de sanciones administrativas o remociones. Los ascensos se otorgarán sobre las bases de mérito y rendimiento, de acuerdo con el inciso a) del presente párrafo;
-
-g) Contratación de personas prestadoras de servicios profesionales para programas específicos y la realización de actividades eventuales. Su pago se realizará también de acuerdo con lo establecido en el inciso a) de este párrafo, y
-
-h) Las demás necesarias para la organización y buen funcionamiento del Instituto.
-
-2\. Asimismo, el Estatuto deberá regular:
-
-a) Duración de la jornada de trabajo;
-
-b) Días de descanso;
-
-c) Periodos vacacionales, así como el monto y modalidad de la prima vacacional, conforme a la legislación laboral;
-
-d) Permisos y licencias;
-
-e) Régimen contractual de los servidores electorales;
-
-f) Medidas disciplinarias, y
-
-g) Causales de destitución.
-
-3\. La persona titular de la Dirección Ejecutiva de Administración y del Servicio Electoral Nacional podrá proponer a la Comisión de Administración del Instituto la celebración de convenios con instituciones académicas y de educación superior para impartir cursos de formación, capacitación y actualización para aspirantes e integrantes titulares del Servicio Profesional Electoral Nacional, y en general del personal del Instituto y de los Organismos Públicos Locales.
+[Artículo 125 Quater. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
 
-#### CAPÍTULO IV · De las Disposiciones Complementarias
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-*Capítulo adicionado DOF 02-03-2023*
-
-###### Artículo 125 Quinquies.
-
-1\. El Consejo General además del Estatuto en el que se establezcan las normas para la organización del Servicio Profesional Electoral Nacional, establecerá las normas relativas a los empleados administrativos y de trabajadores auxiliares del Instituto y de los Organismos Públicos Locales.
-
-2\. El Estatuto fijará las normas para su composición, ascensos, movimientos, procedimientos para la determinación de sanciones, medios ordinarios de defensa y demás condiciones de trabajo.
+[Artículo 125 Quinquies. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
 
-###### Artículo 125 Sexies.
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-1\. Por la naturaleza de la función estatal que tiene encomendada el Instituto, todo su personal hará prevalecer el respeto a la Constitución, las leyes y la lealtad a la Institución, por encima de cualquier interés particular.
-
-2\. El Instituto podrá determinar el cambio de adscripción o de horario de su personal, cuando por necesidades del servicio se requiera, en la forma y términos que establezcan esta Ley y el Estatuto.
-
-3\. El personal perteneciente al Servicio adscrito a los órganos públicos locales podrá ser readscrito y gozar de rotación en sus funciones conforme a los requerimientos institucionales, para ello el Estatuto definirá el procedimiento correspondiente, teniendo en cuenta la opinión del órgano público que corresponda.
-
-4\. Las personas integrantes del Servicio Profesional Electoral Nacional, con motivo de la carga laboral que representa el año electoral, al ser todos los días y horas hábiles, tendrán derecho a recibir una compensación derivada de las labores extraordinarias que realicen, de acuerdo con el presupuesto autorizado.
+[Artículo 125 Sexies. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
 
-###### Artículo 125 Septies.
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-1\. Todo el personal del Instituto será considerado de confianza y quedará sujeto al régimen establecido en la fracción XIV del apartado B del artículo 123 de la Constitución.
-
-2\. Los tabuladores salariales del personal del Instituto deberán ser razonables y proporcionales, conforme a los principios consignados en el artículo 127, párrafo segundo, fracción II de la Constitución. El personal del Instituto no podrá ganar mayor remuneración que las de un Director Ejecutivo.
-
-3\. El personal del Instituto será incorporado al régimen del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
-
-4\. Las diferencias o conflictos entre el Instituto y sus servidores serán resueltas por el Tribunal Electoral conforme al procedimiento previsto en la ley de la materia.
-
-5\. Las relaciones laborales entre los órganos públicos locales y las personas trabajadoras se regirán por la fracción XIV del apartado B del artículo 123 de la Constitución. Igualmente, su personal y estructura en ningún caso será considerado dentro de la excepción de especialización y trabajo técnico calificado que justifique que su remuneración rebase el límite establecido en la fracción II del párrafo segundo del artículo 127 de la Constitución.
+[Artículo 125 Septies. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
+
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ## LIBRO CUARTO · De los Procedimientos Especiales en las Direcciones Ejecutivas
 
@@ -3319,17 +3643,21 @@ Disposiciones Preliminares
 
 ###### Artículo 126.
 
-1\. El Instituto prestará por conducto de la dirección ejecutiva competente y de sus vocalías en los órganos locales y oficinas auxiliares, los servicios inherentes al Registro Federal de Electores.
+1\. [El Instituto prestará por conducto de la dirección ejecutiva competente y de sus vocalías en las juntas locales y distritales ejecutivas, los servicios inherentes al Registro Federal de Electores.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. El Registro Federal de Electores es de carácter permanente y de interés público. Tiene por objeto cumplir con lo previsto en el artículo 41 constitucional sobre el Padrón Electoral.
 
 3\. Los documentos, datos e informes que los ciudadanos proporcionen al Registro Federal de Electores, en cumplimiento de las obligaciones que les impone la Constitución y esta Ley, serán estrictamente confidenciales y no podrán comunicarse o darse a conocer, salvo cuando se trate de juicios, recursos o procedimientos en los que el Instituto fuese parte, para cumplir con las obligaciones previstas por esta Ley, en materia electoral y por la Ley General de Población en lo referente al Registro Nacional Ciudadano o por mandato de juez competente.
 
-4\. Las personas integrantes de los Consejos General, locales y distritales, así como de los órganos vigilancia, tendrán acceso a la información que conforma el Padrón Electoral, exclusivamente para el cumplimiento de sus funciones y no podrán darla o destinarla a finalidad u objeto distinto al de la revisión del Padrón Electoral y las listas nominales.
+4\. [Los miembros de los Consejos General, locales y distritales, así como de las comisiones de vigilancia, tendrán acceso a la información que conforma el Padrón Electoral, exclusivamente para el cumplimiento de sus funciones y no podrán darla o destinarla a finalidad u objeto distinto al de la revisión del Padrón Electoral y las listas nominales.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 127.
 
@@ -3359,9 +3687,11 @@ c) La incorporación de los datos que aporten las autoridades competentes relati
 
 1\. El Instituto debe incluir a los ciudadanos en las secciones del Registro Federal de Electores y expedirles la credencial para votar.
 
-2\. La credencial para votar es el documento indispensable para que los ciudadanos puedan ejercer su derecho de voto, con las excepciones previstas en esta Ley.
+2\. [La credencial para votar es el documento indispensable para que los ciudadanos puedan ejercer su derecho de voto.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### CAPÍTULO I · De la Formación del Padrón Electoral
 
@@ -3407,25 +3737,31 @@ f) En su caso, el número y fecha del certificado de naturalización.
 
 ###### Artículo 135.
 
-1\. Para la incorporación al Padrón Electoral se requerirá solicitud individual en que consten firma, huellas dactilares y fotografía del ciudadano, en los términos del artículo 140 de la presente Ley. Para la incorporación en el Padrón Electoral de personas ciudadanas mexicanas residentes en el extranjero, será suficiente la presentación del pasaporte y el registro de firma y huellas dactilares en las oficinas correspondientes o en la plataforma digital dispuesta para dicho efecto.
+[1. Para la incorporación al Padrón Electoral se requerirá solicitud individual en que consten firma, huellas dactilares y fotografía del ciudadano, en los términos del artículo 140 de la presente Ley. Cuando se trate de los ciudadanos mexicanos residentes en el extranjero, el Instituto y los Organismos Públicos Locales brindarán las facilidades para que la recepción de la firma y las huellas dactilares se haga desde el extranjero.
 
-2\. Para solicitar la credencial para votar, el o la ciudadana deberá identificarse, con su acta de nacimiento, además de los documentos que determine el Órgano Nacional de Vigilancia del Registro Federal de Electores. La Dirección Ejecutiva del Registro Federal de Electores conservará copia digitalizada de los documentos presentados.
+2\. Para solicitar la credencial para votar, el ciudadano deberá identificarse, con su acta de nacimiento, además de los documentos que determine la Comisión Nacional de Vigilancia del Registro Federal de Electores. La Dirección Ejecutiva del Registro Federal de Electores conservará copia digitalizada de los documentos presentados.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 136.
 
 1\. Los ciudadanos tendrán la obligación de acudir a las oficinas o módulos que determine el Instituto, a fin de solicitar y obtener su credencial para votar con fotografía.
 
-2\. Para solicitar la credencial para votar, la persona ciudadana deberá identificarse, preferentemente, con documento de identidad expedido por autoridad, o a través de los medios y procedimientos que determine el Órgano Nacional de Vigilancia del Registro Federal de Electores. La Dirección Ejecutiva del Registro Federal de Electores conservará copia digitalizada de los documentos presentados.
+2\. [Para solicitar la credencial para votar, el ciudadano deberá identificarse, preferentemente, con documento de identidad expedido por autoridad, o a través de los medios y procedimientos que determine la Comisión Nacional de Vigilancia del Registro Federal de Electores. La Dirección Ejecutiva del Registro Federal de Electores conservará copia digitalizada de los documentos presentados.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. En todos los casos, al solicitar un trámite registral, el interesado deberá asentar su firma y huellas dactilares en el formato respectivo.
 
-4\. Al recibir su credencial para votar, la persona ciudadana deberá identificarse, preferentemente, con documento de identidad expedido por autoridad, o a satisfacción del funcionario electoral que realice la entrega, de conformidad con los procedimientos acordados por el Órgano Nacional de Vigilancia. La Dirección Ejecutiva del Registro Federal de Electores conservará copia digitalizada de la constancia de entrega de la credencial.
+4\. [Al recibir su credencial para votar el ciudadano deberá identificarse, preferentemente, con documento de identidad expedido por autoridad, o a satisfacción del funcionario electoral que realice la entrega, de conformidad con los procedimientos acordados por la Comisión Nacional de Vigilancia. La Dirección Ejecutiva del Registro Federal de Electores conservará copia digitalizada de la constancia de entrega de la credencial.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 5\. En el caso de los ciudadanos que, dentro del plazo correspondiente, no acudan a recibir su credencial para votar, el Instituto, por los medios más expeditos de que disponga, les formulará hasta tres avisos para que procedan a recogerla. De persistir el incumplimiento, se estará a lo dispuesto en el artículo 155 de esta Ley.
 
@@ -3433,9 +3769,11 @@ f) En su caso, el número y fecha del certificado de naturalización.
 
 7\. Las oficinas del Registro Federal de Electores verificarán que los nombres de los ciudadanos que no hayan acudido a obtener su credencial para votar, no aparezcan en las listas nominales de electores.
 
-8\. Las personas ciudadanas residentes en el extranjero darán cumplimiento a lo dispuesto en este artículo a través de los medios que determine la Dirección Ejecutiva del Registro Federal de Electores con la aprobación del Órgano Nacional de Vigilancia del Registro Federal de Electores.
+8\. [Los ciudadanos residentes en el extranjero, darán cumplimiento a lo dispuesto en este artículo, a través de los medios que determine la Dirección Ejecutiva del Registro Federal de Electores con la aprobación de la Comisión Nacional de Vigilancia del Registro Federal de Electores.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 137.
 
@@ -3507,9 +3845,11 @@ c) Fecha de la solicitud de inscripción.
 
 1\. Los ciudadanos mexicanos residentes en el territorio nacional, que se encuentren incapacitados físicamente para acudir a inscribirse ante las oficinas de la Dirección Ejecutiva del Registro Federal de Electores correspondiente a su domicilio, deberán solicitar su inscripción por escrito, acompañando la documentación que acredite su incapacidad. En su caso, la Dirección Ejecutiva dictará las medidas pertinentes para la entrega de la credencial para votar del elector físicamente impedido.
 
-2\. Podrán ejercer el voto desde su domicilio única y exclusivamente las personas que se encuentren en estado de postración de forma permanente derivado de alguna discapacidad certificada médicamente. Para tal efecto, deberá garantizarse, conforme a los principios rectores de la materia electoral y bajo supervisión y vigilancia de los partidos políticos, un mecanismo previo a la jornada electoral que permita el ejercicio del voto de dichas personas ciudadanas. Los votos serán abiertos y computados hasta la etapa correspondiente, el domingo de la elección.
+[2. Suprimido]
 
-*Párrafo adicionado DOF 02-03-2023*
+*Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 142.
 
@@ -3519,19 +3859,25 @@ c) Fecha de la solicitud de inscripción.
 
 ###### Artículo 143.
 
-1\. Podrán solicitar la expedición de credencial para votar con fotografía o la rectificación ante la oficina del Instituto responsable de la inscripción, o en el caso de personas ciudadanas residentes en el extranjero, por el medio determinado por la Dirección Ejecutiva del Registro Federal de Electores, con la aprobación del Órgano Nacional de Vigilancia del Registro Federal de Electores para que se haga desde el extranjero, aquellas personas ciudadanas que:
+1\. [Podrán solicitar la expedición de credencial para votar con fotografía o la rectificación ante la oficina del Instituto responsable de la inscripción, o en el caso de ciudadanos residentes en el extranjero, por el medio determinado por la Dirección Ejecutiva del Registro Federal de Electores, con la aprobación de la Comisión Nacional de Vigilancia del Registro Federal de Electores para que se haga desde el extranjero, aquellos ciudadanos que:]
 
 *Párrafo reformado DOF 02-03-2023*
 
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 a) Habiendo cumplido con los requisitos y trámites correspondientes no hubieren obtenido oportunamente su credencial para votar;
 
-b) Habiendo obtenido oportunamente su credencial para votar, no aparezcan incluidas en la lista nominal de electores de la sección correspondiente a su domicilio, o
+b) [Habiendo obtenido oportunamente su credencial para votar, no aparezcan incluidos en la lista nominal de electores de la sección correspondiente a su domicilio, o]
 
 *Inciso reformado DOF 02-03-2023*
 
-c) Consideren haber sido indebidamente excluidas de la lista nominal de electores de la sección correspondiente a su domicilio.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+c) [Consideren haber sido indebidamente excluidos de la lista nominal de electores de la sección correspondiente a su domicilio.]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. En los casos a que se refiere el párrafo anterior, la solicitud de expedición o de rectificación se presentará en cualquier tiempo durante los dos años previos al del proceso electoral.
 
@@ -3547,17 +3893,21 @@ c) Consideren haber sido indebidamente excluidas de la lista nominal de electore
 
 ###### Artículo 144.
 
-1\. La Dirección Ejecutiva del Registro Federal de Electores podrá utilizar la técnica censal parcial en distritos o secciones, o partes de éstos, en aquellos casos en que así lo decida el Consejo General, a fin de mantener actualizado el Padrón Electoral.
+1\. [La Dirección Ejecutiva del Registro Federal de Electores podrá utilizar la técnica censal parcial en distritos o secciones, o partes de éstos, en aquellos casos en que así lo decida la Junta General Ejecutiva, a fin de mantener actualizado el Padrón Electoral.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. La técnica censal parcial tendrá por objeto recabar la información básica de los ciudadanos no incluidos en el Padrón Electoral o, en su caso, verificar los datos contenidos en el mismo, mediante visitas casa por casa.
 
 ###### Artículo 145.
 
-1\. Las comisiones de vigilancia podrán solicitar a la Dirección Ejecutiva del Registro Federal de Electores o a los órganos locales y oficinas auxiliares, según corresponda, sometan a consideración del Consejo General el acuerdo para que se aplique en una sección o distrito electoral la técnica censal parcial.
+1\. [Las comisiones de vigilancia podrán solicitar a la Dirección Ejecutiva del Registro Federal de Electores o a las juntas locales y distritales ejecutivas, según corresponda, sometan a consideración de la Junta General Ejecutiva el acuerdo para que se aplique en una sección o distrito electoral la técnica censal parcial.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 146.
 
@@ -3577,35 +3927,45 @@ c) Consideren haber sido indebidamente excluidas de la lista nominal de electore
 
 ###### Artículo 148.
 
-1\. En cada Oficina Auxiliar, de manera permanente, el Instituto pondrá a disposición de la ciudadanía los medios para consulta electrónica de su inscripción en el Padrón Electoral y en las correspondientes listas nominales, conforme a los procedimientos que determine la Dirección Ejecutiva del Registro Federal de Electores.
+1\. [En cada junta distrital, de manera permanente, el Instituto pondrá a disposición de los ciudadanos los medios para consulta electrónica de su inscripción en el Padrón Electoral y en las correspondientes listas nominales, conforme a los procedimientos que determine la Dirección Ejecutiva del Registro Federal de Electores.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. Los partidos políticos tendrán acceso en forma permanente a la base de datos del Padrón Electoral y las listas nominales, exclusivamente para su revisión, y no podrán usar dicha información para fines distintos.
 
 ###### Artículo 149.
 
-1\. Las observaciones pertinentes que la ciudadanía formule a las listas nominales de electores serán comunicadas por las oficinas auxiliares a la Dirección Ejecutiva del Registro Federal de Electores para los efectos conducentes.
+1\. [Las observaciones pertinentes que los ciudadanos formulen a las listas nominales de electores serán comunicadas por las juntas distritales a la Dirección Ejecutiva del Registro Federal de Electores para los efectos conducentes.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. El Instituto establecerá los medios para que los mexicanos residentes en el extranjero puedan realizar observaciones a la lista nominal de la que forman parte, desde el extranjero.
 
 ###### Artículo 150.
 
-1\. Los partidos políticos, conforme a lo establecido en el párrafo 2 del artículo 148 de esta Ley, podrán formular a la Dirección Ejecutiva del Registro Federal de Electores sus observaciones sobre las y los ciudadanos inscritos o excluidos indebidamente de las listas nominales, dentro del plazo de veinte días naturales a partir del 25 de febrero de cada uno de los dos años anteriores al de la celebración de las elecciones.
+1\. [Los partidos políticos, conforme a lo establecido en el párrafo 2 del artículo 148 de esta Ley, podrán formular a la Dirección Ejecutiva del Registro Federal de Electores sus observaciones sobre los ciudadanos inscritos o excluidos indebidamente de las listas nominales, dentro del plazo de veinte días naturales a partir del 25 de febrero de cada uno de los dos años anteriores al de la celebración de las elecciones.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. La Dirección Ejecutiva examinará las observaciones de los partidos políticos haciendo, en su caso, las modificaciones que conforme a derecho hubiere lugar.
 
-3\. De lo anterior informará al Órgano Nacional de Vigilancia y al Consejo General del Instituto a más tardar el 15 de abril.
+3\. [De lo anterior informará a la Comisión Nacional de Vigilancia y al Consejo General del Instituto a más tardar el 15 de abril.]
 
 *Numeral reformado DOF 02-03-2023*
 
-4\. Los partidos políticos podrán impugnar ante el Tribunal Electoral el informe a que se refiere el párrafo anterior. En el medio de impugnación que se interponga se deberá acreditar que se hicieron valer en tiempo y forma las observaciones a que se refiere el párrafo 1 de este artículo, señalándose hechos y casos concretos e individualizados, mismos que deben estar comprendidos en las observaciones originalmente formuladas. De no cumplirse con dichos requisitos, independientemente de los demás que señale la Ley de la materia, será desechado por notoriamente improcedente. El medio de impugnación se interpondrá ante el Consejo General dentro de los cuatro días siguientes a aquél en que se dé a conocer el informe a los partidos políticos.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+4\. [Los partidos políticos podrán impugnar ante el Tribunal Electoral el informe a que se refiere el párrafo anterior. En el medio de impugnación que se interponga se deberá acreditar que se hicieron valer en tiempo y forma las observaciones a que se refiere el párrafo 1 de este artículo, señalándose hechos y casos concretos e individualizados, mismos que deben estar comprendidos en las observaciones originalmente formuladas. De no cumplirse con dichos requisitos, independientemente de los demás que señale la Ley de la materia, será desechado por notoriamente improcedente. El medio de impugnación se interpondrá ante el Consejo General dentro de los tres días siguientes a aquél en que se dé a conocer el informe a los partidos políticos.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 151.
 
@@ -3613,9 +3973,11 @@ c) Consideren haber sido indebidamente excluidas de la lista nominal de electore
 
 2\. Los partidos políticos podrán formular observaciones a dichas listas, señalando hechos y casos concretos e individualizados, hasta el 14 de marzo inclusive.
 
-3\. De las observaciones formuladas por los partidos políticos se harán las modificaciones a que hubiere lugar y se informará al Consejo General y al Órgano Nacional de Vigilancia a más tardar el 15 de abril.
+3\. [De las observaciones formuladas por los partidos políticos se harán las modificaciones a que hubiere lugar y se informará al Consejo General y a la Comisión Nacional de Vigilancia a más tardar el 15 de abril.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 4\. Los partidos políticos podrán impugnar ante el Tribunal Electoral el informe a que se refiere el párrafo anterior. La impugnación se sujetará a lo establecido en el párrafo 4 del artículo anterior de esta ley.
 
@@ -3657,15 +4019,19 @@ c) Reciba renuncias a la nacionalidad.
 
 1\. Las solicitudes de trámite realizadas por los ciudadanos residentes en territorio nacional, que no cumplan con la obligación de acudir a la oficina o módulo del Instituto correspondiente a su domicilio a obtener su credencial para votar, a más tardar el último día de febrero del segundo año posterior a aquél en que se hayan presentado, serán canceladas.
 
-2\. En el supuesto a que se refiere el párrafo anterior, la Dirección Ejecutiva del Registro Federal de Electores elaborará relaciones con los nombres de las personas ciudadanas cuyas solicitudes hubiesen sido canceladas, ordenándolas por sección electoral y alfabéticamente, a fin de que sean entregadas a los representantes de los partidos políticos acreditados ante los órganos locales y auxiliares y Nacional de Vigilancia del Instituto, en lo que corresponde, a más tardar el día 30 de marzo de cada año, para su conocimiento y observaciones.
+2\. [En el supuesto a que se refiere el párrafo anterior, la Dirección Ejecutiva del Registro Federal de Electores elaborará relaciones con los nombres de los ciudadanos cuyas solicitudes hubiesen sido canceladas, ordenándolas por sección electoral y alfabéticamente, a fin de que sean entregadas a los representantes de los partidos políticos acreditados ante las comisiones distritales, locales y Nacional de Vigilancia, en lo que corresponde, a más tardar el día 30 de marzo de cada año, para su conocimiento y observaciones.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. Dichas relaciones serán exhibidas entre el 1o. y el 31 de mayo, en las oficinas del Instituto, a fin de que surtan efectos de notificación por estrados a los ciudadanos interesados y éstos tengan la posibilidad de solicitar nuevamente su inscripción en el padrón electoral durante el plazo para la campaña intensa a que se refiere el párrafo 1 del artículo 138 de esta Ley o, en su caso, de interponer el medio de impugnación previsto en el párrafo 6 del artículo 143 de este ordenamiento.
 
-4\. Los formatos de las credenciales de las y los ciudadanos cuya solicitud haya sido cancelada en los términos de los párrafos precedentes, serán destruidos ante los respectivos órganos de vigilancia en los términos que determine el Reglamento.
+4\. [Los formatos de las credenciales de los ciudadanos cuya solicitud haya sido cancelada en los términos de los párrafos precedentes, serán destruidos ante las respectivas comisiones de vigilancia en los términos que determine el Reglamento.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 5\. En todo caso, el ciudadano cuya solicitud de trámite registral en el padrón electoral hubiese sido cancelada por omisión en la obtención de su credencial para votar en los términos de los párrafos anteriores, podrá solicitar nuevamente su inscripción en los términos y plazos previstos en los artículos 135, 138 y 139 de esta Ley.
 
@@ -3675,13 +4041,17 @@ c) Reciba renuncias a la nacionalidad.
 
 8\. En aquellos casos en que los ciudadanos hayan sido suspendidos en el ejercicio de sus derechos políticos por resolución judicial, serán excluidos del Padrón Electoral y de la lista nominal de electores durante el periodo que dure la suspensión. La Dirección Ejecutiva del Registro Federal de Electores reincorporará al padrón electoral a los ciudadanos que sean rehabilitados en sus derechos políticos una vez que sea notificado por las autoridades competentes, o bien cuando el ciudadano acredite con la documentación correspondiente que ha cesado la causa de la suspensión o ha sido rehabilitado en sus derechos políticos.
 
-9\. Serán dados de baja del Padrón Electoral los ciudadanos que hayan fallecido, siempre y cuando quede acreditado con la documentación de las autoridades competentes o, en su defecto, mediante los procedimientos que determine el Órgano Nacional de Vigilancia.
+9\. [Serán dados de baja del Padrón Electoral los ciudadanos que hayan fallecido, siempre y cuando quede acreditado con la documentación de las autoridades competentes o, en su defecto, mediante los procedimientos que determine la Comisión Nacional de Vigilancia.]
 
 *Numeral reformado DOF 02-03-2023*
 
-10\. La documentación relativa a los movimientos realizados en el Padrón Electoral quedará bajo la custodia y responsabilidad de la Dirección Ejecutiva del Registro Federal de Electores y sus vocalías, por un periodo de diez años. Una vez transcurrido este periodo, el Órgano Nacional de Vigilancia determinará el procedimiento de destrucción de dichos documentos.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+10\. [La documentación relativa a los movimientos realizados en el Padrón Electoral quedará bajo la custodia y responsabilidad de la Dirección Ejecutiva del Registro Federal de Electores y sus vocalías, por un periodo de diez años. Una vez transcurrido este periodo, la Comisión Nacional de Vigilancia determinará el procedimiento de destrucción de dichos documentos.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 11\. La documentación referida en el párrafo anterior será conservada en medio digital por la Dirección Ejecutiva del Registro Federal de Electores y sus vocalías.
 
@@ -3727,33 +4097,37 @@ e) En el caso de la que se expida al ciudadano residente en el extranjero, la le
 
 5\. La credencial para votar tendrá una vigencia de 10 años, contados a partir del año de su emisión, a cuyo término el ciudadano deberá solicitar una nueva credencial.
 
-#### CAPÍTULO V · De los Órganos de Vigilancia
+#### CAPÍTULO V · [De las Comisiones de Vigilancia]
 
 *Denominación del Capítulo reformada DOF 02-03-2023*
 
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 157.
 
-1\. Los órganos de vigilancia son la Comisión Nacional de Vigilancia, las Comisiones Locales de Vigilancia y las Comisiones Distritales de Vigilancia, dentro de sus respectivos ámbitos de competencia. Las mismas funciones realizarán las vocalías operativas cuyo ámbito territorial corresponda a más de un distrito o zona conurbada.
+[1. Las comisiones de vigilancia se integrarán por:
 
-2\. Las comisiones de vigilancia se integrarán por:
+a) El Director Ejecutivo del Registro Federal de Electores o, en su caso, los vocales correspondientes de las juntas locales o distritales ejecutivas, quienes fungirán como presidentes de las respectivas comisiones, en caso de ausencia temporal, estos últimos podrán ser sustituidos por los vocales ejecutivos de dichas juntas. El presidente de la Comisión Nacional de Vigilancia será sustituido, en sus ausencias temporales, por el secretario de la misma.
 
-a) La Comisión Nacional, por la persona titular de la Dirección Ejecutiva del Registro Federal de Electores, que la presidirá; una persona que fungirá como secretaria, proveniente del Servicio Profesional Electoral Nacional con funciones en el área registral, designada por quien preside; una persona representante propietaria y una suplente por cada uno de los partidos políticos nacionales, y una persona representante del Instituto Nacional de Estadística y Geografía.
+b) Un representante propietario y un suplente por cada uno de los partidos políticos nacionales, y
 
-b) La Comisión Local, por la persona vocal del Registro Federal de Electores, que la presidirá, y una persona representante propietaria y una suplente por cada uno de los partidos políticos nacionales, y
+c) Un secretario designado por el respectivo presidente, entre los miembros del Servicio Profesional Electoral con funciones en el área registral.
 
-c) La Comisión Distrital, por la persona vocal operativa, que la presidirá, y una persona representante propietaria y una suplente por cada uno de los partidos políticos nacionales.
+2\. La Comisión Nacional de Vigilancia contará además, con la participación de un representante del Instituto Nacional de Estadística y Geografía.
 
-3\. Los partidos políticos deberán acreditar oportunamente a sus representantes ante las respectivas comisiones de vigilancia, los que podrán ser sustituidos en todo tiempo.
-
-4\. En aquellos municipios que en su ámbito territorial contengan dos o más distritos electorales, o que pertenezcan a una zona conurbada dentro de una misma entidad federativa conforme a los criterios que emita el Consejo General, se instalará una sola Comisión de Vigilancia Municipal o Conurbada que atenderá los distritos que la integran. En los demás casos, se instalará una Comisión Distrital de Vigilancia por distrito federal electoral.
+3\. Los partidos políticos deberán acreditar oportunamente a sus representantes ante las respectivas comisiones de vigilancia, los que podrán ser sustituidos en todo tiempo.]
 
 *Artículo reformado DOF 02-03-2023*
 
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 158.
 
-1\. Los órganos de vigilancia tienen las siguientes atribuciones:
+1\. [Las comisiones de vigilancia tienen las siguientes atribuciones:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Vigilar que la inscripción de los Ciudadanos en el Padrón Electoral y en las listas nominales de electores, así como su actualización, se lleven a cabo en los términos establecidos en esta Ley;
 
@@ -3773,9 +4147,11 @@ f) Las demás que les confiera la presente Ley.
 
 4\. De cada sesión se levantará el acta que deberá ser firmada por los asistentes a la misma. Las inconformidades que, en su caso hubiese, se consignarán en la propia acta, de la que se entregará copia a los asistentes.
 
-5\. El Consejo General, a propuesta de la Dirección Ejecutiva del Registro Federal de Electores, regulará las sesiones y funcionamiento de las Comisiones de Vigilancia a que se refiere este artículo en el reglamento respectivo.
+5\. [El Consejo General, a propuesta de la Junta General Ejecutiva, aprobará el Reglamento de Sesiones y Funcionamiento de las comisiones de vigilancia a que se refiere este artículo.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ### TÍTULO SEGUNDO · De las Prerrogativas de los Partidos Políticos
 
@@ -3801,13 +4177,11 @@ f) Las demás que les confiera la presente Ley.
 
 2\. El Instituto garantizará a los partidos políticos el uso de sus prerrogativas constitucionales en radio y televisión; establecerá las pautas para la asignación de los mensajes y programas que tengan derecho a difundir, tanto durante los periodos que comprendan los procesos electorales, como fuera de ellos; atenderá las quejas y denuncias por la violación a las normas aplicables y determinará, en su caso, las sanciones.
 
-3\. Previa consulta con las organizaciones que agrupen a los concesionarios de radio y televisión y a los profesionales de la comunicación, el Consejo General aprobará, a más tardar el 20 de agosto del año anterior al de la elección, los lineamientos generales que, sin afectar la libertad de expresión y la libre manifestación de las ideas ni pretender regular dichas libertades, se recomienden a los noticieros respecto de la información y difusión de las actividades de precampaña y campaña de los partidos políticos y de los candidatos independientes.
-
-En materia electoral será inviolable el ejercicio del periodismo, no será sujeto de limitación previa, inquisición ni medidas cautelares por autoridad electoral alguna, sino en el caso de que ataque a la moral, la vida privada o los derechos de terceros, provoque algún delito, perturbe el orden público o constituya violencia política de género; todo interacción periodística tendrá presunción de espontaneidad, salvo que se acredite lo contrario por medio de procedimiento en que se observen sus formalidades esenciales.
-
-Las autoridades electorales solo podrán realizar requerimientos a personas, entes o cualquier otra figura que ejerza el periodismo, libertad de expresión y derecho de información, en cualquier medio convencional o digital, por situaciones o hechos acontecidos durante los procesos electorales, fuera de esos plazos, no tendrán competencia alguna.
+3\. [Previa consulta con las organizaciones que agrupen a los concesionarios de radio y televisión y a los profesionales de la comunicación, el Consejo General aprobará, a más tardar el 20 de agosto del año anterior al de la elección, los lineamientos generales que, sin afectar la libertad de expresión y la libre manifestación de las ideas ni pretender regular dichas libertades, se recomienden a los noticieros respecto de la información y difusión de las actividades de precampaña y campaña de los partidos políticos y de los candidatos independientes.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 161.
 
@@ -3819,35 +4193,49 @@ Las autoridades electorales solo podrán realizar requerimientos a personas, ent
 
 a) El Consejo General;
 
-b) Derogado.
+b) [La Junta General Ejecutiva;]
 
 *Inciso derogado DOF 02-03-2023*
 
-c) La Dirección Ejecutiva de Partidos Políticos;
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+c) [La Dirección Ejecutiva de Prerrogativas y Partidos Políticos;]
 
 *Inciso reformado DOF 02-03-2023*
 
-d) La Comisión de Partidos Políticos;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+d) [El Comité de Radio y Televisión;]
 
 *Inciso reformado DOF 02-03-2023*
 
-e) La Comisión Jurídica y de lo Contencioso Electoral, y
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+e) [La Comisión de Quejas y Denuncias, y]
 
 *Inciso reformado DOF 02-03-2023*
 
-f) Los vocales ejecutivos de los órganos locales y los vocales operativos de las oficinas auxiliares, que tendrán funciones auxiliares en esta materia.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+f) [Los vocales ejecutivos y juntas ejecutivas en los órganos desconcentrados, locales y distritales, que tendrán funciones auxiliares en esta materia.]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 163.
 
-1\. La Comisión Jurídica y de lo Contencioso Electoral, de manera motivada y fundada, ordenará la suspensión inmediata de cualquier propaganda política o electoral, en radio o televisión que resulte violatoria de esta Ley, u otros ordenamientos en cuyos contenidos se identifique violencia contra las mujeres en razón de género. Lo anterior, sin perjuicio de las demás sanciones que deban aplicarse a las personas infractoras.
+1\. [El Consejo General, a propuesta motivada y fundada de la Comisión de Quejas y Denuncias, ordenará la suspensión inmediata de cualquier propaganda política o electoral, en radio o televisión que resulte violatoria de esta Ley, u otros ordenamientos en cuyos contenidos se identifique violencia contra las mujeres en razón de género. Lo anterior, sin perjuicio de las demás sanciones que deban aplicarse a las personas infractoras.]
 
 *Numeral reformado DOF 13-04-2020, 02-03-2023*
 
-2\. La Comisión de Partidos Políticos someterá a la aprobación del Consejo General el reglamento de radio y televisión. Serán supletorias de la presente Ley, en lo que no se opongan, las leyes federales de la materia.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+2\. [La Junta General Ejecutiva someterá a la aprobación del Consejo General el reglamento de radio y televisión. Serán supletorias de la presente Ley, en lo que no se opongan, las leyes federales de la materia.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. Cuando se acredite violencia política en razón de género en contra de una o varias mujeres, en uso de las prerrogativas señaladas en este capítulo, el Consejo General ordenará, que se utilice el tiempo correspondiente con cargo a las prerrogativas de radio y televisión del partido político de la persona infractora, quien deberá ofrecer disculpa pública, con la finalidad de reparar el daño.
 
@@ -3927,17 +4315,21 @@ b) Tratándose de coaliciones parciales o flexibles, cada partido coaligado acce
 
 1\. En las entidades federativas con procesos electorales locales con jornadas comiciales coincidentes con la federal, del tiempo total establecido en el párrafo 1 del artículo 169 de esta Ley, el Instituto, por conducto de los Organismos Públicos Locales, destinará para las campañas locales de los partidos políticos y los candidatos independientes quince minutos diarios en cada estación de radio y canal de televisión de cobertura en la entidad federativa de que se trate.
 
-2\. El tiempo a que se refiere el párrafo 1 anterior será utilizado para la difusión de mensajes de acuerdo a la pauta que apruebe, a propuesta del Organismo Público Local que corresponda, la Comisión de Partidos Políticos del Instituto.
+2\. [El tiempo a que se refiere el párrafo 1 anterior será utilizado para la difusión de mensajes de acuerdo a la pauta que apruebe, a propuesta del Organismo Público Local que corresponda, el Comité de Radio y Televisión del Instituto.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. Para la distribución entre los partidos políticos del tiempo establecido en el párrafo 1 de este artículo, convertido a número de mensajes, las autoridades electorales locales aplicarán, en lo conducente, las reglas establecidas en el artículo 167 de esta Ley.
 
 4\. Para los efectos de este capítulo se entiende por cobertura de los canales de televisión y estaciones de radio toda área geográfica en donde la señal de dichos medios sea escuchada o vista.
 
-5\. La Comisión de Partidos Políticos solicitará al Instituto Federal de Telecomunicaciones el mapa de cobertura de la totalidad de estaciones de radio y canales de televisión, así como su alcance efectivo. El Instituto elaborará el catálogo de dichas estaciones y canales, en el que incorporará la información relativa a la población total comprendida por la cobertura correspondiente en cada entidad.
+5\. [El Comité de Radio y Televisión, solicitará al Instituto Federal de Telecomunicaciones el mapa de coberturas de todas las estaciones de radio y canales de televisión, así como su alcance efectivo. El Instituto elaborará el catálogo de dichas estaciones y canales y deberá también incorporar la información relativa a la población total comprendida por la cobertura correspondiente en cada entidad.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 6\. Con base en dicho catálogo, el Consejo General hará del conocimiento público las estaciones de radio y canales de televisión que participarán en la cobertura de las elecciones locales y federales a que hace referencia el artículo 175 de esta Ley.
 
@@ -3955,9 +4347,11 @@ b) Tratándose de coaliciones parciales o flexibles, cada partido coaligado acce
 
 2\. Las autoridades antes señaladas asignarán entre los partidos políticos, el tiempo a que se refiere el párrafo anterior aplicando, en lo conducente, las reglas establecidas en el artículo 167 de esta Ley, conforme a los procedimientos que determine la legislación local aplicable.
 
-3\. Los mensajes de precampaña de los partidos políticos serán transmitidos de acuerdo con la pauta que apruebe, a propuesta del Organismo Público Local competente, la Comisión de Partidos Políticos.
+3\. [Los mensajes de precampaña de los partidos políticos serán transmitidos de acuerdo a la pauta que apruebe a propuesta del Organismo Público Local competente, el Comité de Radio y Televisión.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 177.
 
@@ -3991,9 +4385,11 @@ b) Tratándose de coaliciones parciales o flexibles, cada partido coaligado acce
 
 2\. Los programas y mensajes antes señalados, serán transmitidos en el horario comprendido entre las seis y las veinticuatro horas.
 
-3\. La Comisión de Partidos Políticos del Instituto aprobará, en forma semestral, las pautas respectivas.
+3\. [El Comité de Radio y Televisión del Instituto aprobará, en forma semestral, las pautas respectivas.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 4\. En situaciones especiales y a solicitud de parte, cuando así se justifique, el Instituto podrá acordar que los mensajes que en un mes correspondan a un mismo partido se transmitan en forma anticipada a la prevista en la pauta original. El reglamento establecerá los términos y condiciones en que se aplicarán estas normas.
 
@@ -4017,17 +4413,23 @@ f) Las autoridades electorales de las entidades federativas entregarán al Insti
 
 1\. Conforme a la Base III del artículo 41 de la Constitución, cuando a juicio del Instituto el tiempo total en radio y televisión de que dispone fuese insuficiente para sus propios fines o los de otras autoridades electorales, determinará lo conducente para cubrir el tiempo faltante.
 
-2\. El tiempo en radio y televisión que determinen las pautas respectivas no es acumulable; tampoco podrá transferirse tiempo entre estaciones de radio o canales de televisión, ni entre entidades federativas. La asignación de tiempo entre las campañas electorales se ajustará estrictamente a lo dispuesto en este capítulo, a lo que, conforme al mismo, establezca el reglamento en la materia, y a lo que determine la Comisión de Partidos Políticos del Instituto.
+2\. [El tiempo en radio y televisión que determinen las pautas respectivas no es acumulable; tampoco podrá transferirse tiempo entre estaciones de radio o canales de televisión, ni entre entidades federativas. La asignación de tiempo entre las campañas electorales se ajustará estrictamente a lo dispuesto en este capítulo, a lo que, conforme al mismo, establezca el reglamento en la materia, y a lo que determine el Comité de Radio y Televisión del Instituto.]
 
 *Numeral reformado DOF 02-03-2023*
 
-3\. Las pautas que determine la Comisión establecerán, para cada mensaje, la estación o canal, así como el día y hora en que deban trasmitirse.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+3\. [Las pautas que determine el Comité establecerán, para cada mensaje, la estación o canal, así como el día y hora en que deban trasmitirse.]
 
 *Numeral reformado DOF 02-03-2023*
 
-4\. Los concesionarios de radio y televisión no podrán alterar las pautas ni exigir requisitos técnicos adicionales a los aprobados por la Comisión; la violación a esta disposición será sancionada en los términos establecidos en esta Ley.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+4\. [Los concesionarios de radio y televisión no podrán alterar las pautas ni exigir requisitos técnicos adicionales a los aprobados por el Comité; la violación a esta disposición será sancionada en los términos establecidos en esta Ley.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 5\. En elecciones extraordinarias el Consejo General determinará la cobertura territorial y el tiempo que se destinará a los partidos políticos en radio y televisión atendiendo a los criterios establecidos en este capítulo.
 
@@ -4041,27 +4443,43 @@ f) Las autoridades electorales de las entidades federativas entregarán al Insti
 
 ###### Artículo 184.
 
-1\. Para asegurar a los partidos políticos y candidatos independientes la debida participación en la materia, se constituye la Comisión de Partidos Políticos, conforme a lo siguiente:
+1\. [Para asegurar a los partidos políticos y candidatos independientes la debida participación en la materia, se constituye el Comité de Radio y Televisión del Instituto, conforme a lo siguiente:
 
-a) La Comisión será responsable de conocer y aprobar las pautas de transmisión correspondientes a programas y mensajes de los partidos políticos, formuladas por la Dirección Ejecutiva competente, así como los demás asuntos que en la materia conciernan en forma directa a los propios partidos. El Consejo General podrá atraer a su competencia los asuntos en esta materia que por su importancia así lo requieran, y
+a) El Comité será responsable de conocer y aprobar las pautas de transmisión correspondientes a programas y mensajes de los partidos políticos, formuladas por la Dirección Ejecutiva competente, así como los demás asuntos que en la materia conciernan en forma directa a los propios partidos. El Consejo General podrá atraer a su competencia los asuntos en esta materia que por su importancia así lo requieran, y
 
-b) La Comisión se reunirá de manera ordinaria una vez al mes, y de manera extraordinaria cuando lo convoque la o el consejero electoral que lo presida, o a solicitud que a este último presenten, al menos, dos partidos políticos.
+b) El Comité se reunirá de manera ordinaria una vez al mes, y de manera extraordinaria cuando lo convoque el consejero electoral que lo presida, o a solicitud que a este último presenten, al menos, dos partidos políticos.]
 
 *Numeral con incisos reformado DOF 02-03-2023*
 
-2\. Derogado.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+2\. [El Comité se integra por:
+
+a) Un representante propietario y su suplente, designados por cada partido político nacional;
+
+b) Los consejeros electorales que a su vez, integran la Comisión de Prerrogativas y Partidos Políticos a que se refiere esta Ley;
+
+c) El director ejecutivo de Prerrogativas y Partidos Políticos, que actuará como su secretario técnico; en sus ausencias será suplido por quien designe, y
+
+d) Serán convocados y podrán acudir al Comité, únicamente con voz, los representantes del Poder Legislativo ante el Consejo General, o a quienes éstos designen.]
 
 *Numeral derogado DOF 02-03-2023*
 
+Derogación del numeral declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
 3\. El Comité será presidido por el consejero electoral que ejerza la misma función en la Comisión a que se refiere el inciso b) del párrafo anterior.
 
-4\. Las decisiones de la Comisión respecto a temas de radio y televisión se tomarán, preferentemente, por consenso de sus integrantes. En caso de votación solamente ejercerán el derecho a voto los tres consejeros electorales. Las personas representantes del Poder Legislativo ante el Consejo General o a quienes éstos designen podrán acudir solo con voz para temas de radio y televisión.
+4\. [Las decisiones del Comité se tomarán, preferentemente, por consenso de sus integrantes. En caso de votación solamente ejercerán el derecho a voto los tres consejeros electorales.]
 
 *Numeral reformado DOF 02-03-2023*
 
-5\. Los acuerdos adoptados por la Comisión solamente podrán ser impugnados por los representantes de los partidos políticos ante el Consejo General.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+5\. [Los acuerdos adoptados por el Comité solamente podrán ser impugnados por los representantes de los partidos políticos ante el Consejo General.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 6\. El Instituto contará con los recursos presupuestarios, técnicos, humanos y materiales que requiera para el ejercicio directo de sus facultades y atribuciones en materia de radio y televisión.
 
@@ -4083,15 +4501,19 @@ b) La Comisión se reunirá de manera ordinaria una vez al mes, y de manera extr
 
 5\. La entrega de los materiales de los partidos y autoridades electorales para su difusión en los tiempos del Estado en radio y televisión, con su correspondiente orden de transmisión y notificación a cada concesionario, se llevará a cabo de manera electrónica, personal o satelital, en los términos y bajo las modalidades que determine el Reglamento correspondiente.
 
-#### CAPÍTULO II · De las Franquicias Postales
+#### CAPÍTULO II · [De las Franquicias Postales y Telegráficas]
 
 *Denominación del Capítulo reformada DOF 02-03-2023*
 
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 187.
 
-1\. Los partidos políticos nacionales disfrutarán de las franquicias postales, dentro del territorio nacional, que sean necesarias para el desarrollo de sus actividades, en los términos previstos en la Ley General de Partidos Políticos.
+[1. Los partidos políticos nacionales disfrutarán de las franquicias postales y telegráficas, dentro del territorio nacional, que sean necesarias para el desarrollo de sus actividades, en los términos previstos en la Ley General de Partidos Políticos.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 188.
 
@@ -4105,9 +4527,11 @@ c) El Instituto informará al Servicio Postal Mexicano del presupuesto que corre
 
 d) Sólo podrán hacer uso de la franquicia postal los comités directivos de cada partido nacional. Los representantes de los partidos ante el Consejo General informarán oportunamente al Instituto sobre la asignación anual entre dichos comités de la prerrogativa que les corresponda;
 
-e) Los partidos políticos acreditarán ante la Dirección Ejecutiva de Partidos Políticos y ante los órganos locales y oficinas auxiliares, dos representantes autorizados por cada uno de sus comités para facturar el envío de su correspondencia ordinaria, su propaganda y sus publicaciones periódicas. La propia Dirección Ejecutiva comunicará al Servicio Postal Mexicano los nombres de los representantes autorizados y hará las gestiones necesarias para que se les tenga por acreditados;
+e) [Los partidos políticos acreditarán ante la Dirección Ejecutiva de Prerrogativas y Partidos Políticos y ante las juntas locales y distritales ejecutivas, dos representantes autorizados por cada uno de sus comités para facturar el envío de su correspondencia ordinaria, su propaganda y sus publicaciones periódicas. La propia Dirección Ejecutiva comunicará al Servicio Postal Mexicano los nombres de los representantes autorizados y hará las gestiones necesarias para que se les tenga por acreditados;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 f) Los comités nacionales podrán remitir a toda la República, además de su correspondencia, la propaganda y sus publicaciones periódicas; los comités estatales, distritales y municipales podrán remitirlas a su comité nacional y dentro de sus respectivas demarcaciones territoriales;
 
@@ -4121,9 +4545,23 @@ j) Los partidos informarán oportunamente a la Dirección Ejecutiva de la sustit
 
 ###### Artículo 189.
 
-Derogado.
+[1. Las franquicias telegráficas se otorgarán exclusivamente para su utilización dentro del territorio nacional y se sujetarán a las siguientes reglas:
+
+a) Sólo podrán hacer uso de las franquicias telegráficas los comités nacionales de cada partido político nacional;
+
+b) Los comités nacionales podrán usar las franquicias para sus comunicaciones a toda la República;
+
+c) Las franquicias serán utilizadas por dos representantes autorizados por cada uno de los comités nacionales. Los nombres y firmas de los representantes autorizados se registrarán ante la Dirección Ejecutiva de Prerrogativas y Partidos Políticos a fin de que ésta los comunique al organismo público correspondiente;
+
+d) La vía telegráfica sólo se utilizará en casos de apremio, y los textos de los telegramas se ajustarán a las disposiciones de la materia, y
+
+e) La franquicia telegráfica no surtirá efecto para fines de propaganda, asuntos de interés personal, ni para mensajes cuyos destinatarios se encuentren en la misma ciudad o zona urbana de giro.
+
+2\. El Instituto dispondrá lo necesario en su presupuesto anual a fin de cubrir al organismo público competente el costo en que éste incurra por la atención de las presentes disposiciones.]
 
 *Artículo derogado DOF 02-03-2023*
+
+Derogación del artículo declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 #### CAPÍTULO III · De la Fiscalización de Partidos Políticos
 
@@ -4133,9 +4571,11 @@ Derogado.
 
 2\. La fiscalización de las finanzas de los partidos políticos y de las campañas de los candidatos estará a cargo del Consejo General por conducto de su comisión de fiscalización.
 
-3\. En el cumplimiento de sus atribuciones, el Consejo General no estará limitado por los secretos bancario, fiduciario y fiscal, y para ello contará con la Dirección Ejecutiva de Fiscalización, que será el conducto para superar la limitación referida, incluso en el caso de que el Instituto delegue esta función.
+3\. [En el cumplimiento de sus atribuciones, el Consejo General no estará limitado por los secretos bancario, fiduciario y fiscal, y para ello contará con la unidad técnica de fiscalización, que será el conducto para superar la limitación referida, incluso en el caso de que el Instituto delegue esta función.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 191.
 
@@ -4151,9 +4591,11 @@ d) Vigilar que el origen y aplicación de los recursos de los partidos político
 
 e) Designar a los Consejeros Electorales que formarán parte de la Comisión de Fiscalización;
 
-f) Designar al titular de la Dirección Ejecutiva de Fiscalización;
+f) [Designar al titular de la Unidad Técnica de Fiscalización;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 g) En caso de incumplimiento de obligaciones en materia de fiscalización y contabilidad, imponer las sanciones que procedan conforme a la normatividad aplicable, y
 
@@ -4167,21 +4609,27 @@ h) Recibir y requerir para efectos de seguimiento los avisos de contratación, p
 
 1\. El Consejo General del Instituto ejercerá las facultades de supervisión, seguimiento y control técnico y, en general, todos aquellos actos preparatorios a través de la Comisión de Fiscalización, la cual estará integrada por cinco consejeros electorales y tendrá como facultades las siguientes:
 
-a) Revisar los proyectos de reglamentos en materia de fiscalización que elabore la Dirección Ejecutiva de Fiscalización y someterlos a la aprobación del Consejo General, así como los acuerdos generales y normas técnicas que se requieran para regular el registro contable de los partidos políticos;
+a) [Revisar los proyectos de reglamentos en materia de fiscalización que elabore la Unidad Técnica de Fiscalización y someterlos a la aprobación del Consejo General, así como los acuerdos generales y normas técnicas que se requieran para regular el registro contable de los partidos políticos;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) Revisar y someter a la aprobación del Consejo General los proyectos de resolución relativos a los procedimientos y quejas en materia de fiscalización, en los términos del reglamento que emita el propio Consejo General;
 
 c) Delimitar los alcances de revisión de los informes que están obligados a presentar los partidos políticos;
 
-d) Revisar las funciones y acciones realizadas por la Dirección Ejecutiva de Fiscalización, con la finalidad de garantizar la legalidad y certeza en los procesos de fiscalización;
+d) [Revisar las funciones y acciones realizadas por la Unidad Técnica de Fiscalización, con la finalidad de garantizar la legalidad y certeza en los procesos de fiscalización;]
 
 *Inciso reformado DOF 02-03-2023*
 
-e) Supervisar de manera permanente y continua las auditorías ordinarias, de precampaña y de campaña; así como los procedimientos oficiosos, quejas y verificaciones realizadas por la Dirección Ejecutiva de Fiscalización;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+e) [Supervisar de manera permanente y continua las auditorías ordinarias, de precampaña y de campaña; así como los procedimientos oficiosos, quejas y verificaciones realizadas por la Unidad Técnica de Fiscalización;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 f) Ordenar la práctica de auditorías a las finanzas de los partidos políticos de manera directa o bien a través de terceros especializados en la materia;
 
@@ -4189,15 +4637,19 @@ g) Ordenar visitas de verificación a los partidos políticos con el fin de corr
 
 h) Modificar, aprobar o rechazar los proyectos de dictamen consolidados y las resoluciones emitidas con relación a los informes que los partidos políticos están obligados a presentar, para ponerlos a consideración del Consejo General en los plazos que esta Ley establece;
 
-i) Elaborar, a propuesta de la Dirección Ejecutiva de Fiscalización, los lineamientos generales que regirán en todos los procedimientos de fiscalización en el ámbito nacional y local;
+i) [Elaborar, a propuesta de la Unidad Técnica de Fiscalización, los lineamientos generales que regirán en todos los procedimientos de fiscalización en el ámbito nacional y local;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 j) Resolver las consultas que realicen los partidos políticos;
 
-k) Aprobar las solicitudes de información a los órganos gubernamentales, hacendarios, bancarios y tributarios respecto de las investigaciones que realice la Dirección Ejecutiva de Fiscalización;
+k) [Aprobar las solicitudes de información a los órganos gubernamentales, hacendarios, bancarios y tributarios respecto de las investigaciones que realice la Unidad Técnica de Fiscalización;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 l) Recibir, a través de la Secretaría Técnica, los informes que deben presentar los partidos políticos para la fiscalización de sus ingresos y egresos;
 
@@ -4205,23 +4657,31 @@ m) Aprobar las solicitudes que se pretendan realizar a las autoridades competent
 
 n) Aprobar los convenios a suscribir por el Instituto con las instancias del Estado mexicano, necesarios para acreditar el origen lícito de los recursos utilizados por los partidos políticos;
 
-ñ) Con el apoyo de la Dirección Ejecutiva de Fiscalización, llevar a cabo la liquidación de los partidos políticos que pierdan su registro e informar al Consejo General los parámetros, acciones y resultados de los trabajos realizados con tal fin, y
+ñ) [Con el apoyo de la Unidad Técnica de Fiscalización, llevar a cabo la liquidación de los partidos políticos que pierdan su registro e informar al Consejo General los parámetros, acciones y resultados de los trabajos realizados con tal fin, y]
 
 *Inciso reformado DOF 02-03-2023*
 
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 o) Integrar la información relativa a los topes aplicables a los gastos de precampaña y campaña determinados por los Organismos Públicos Locales, que estarán vigentes en las elecciones locales, para conocimiento del Consejo General.
 
-2\. Para el cumplimiento de sus funciones, la Comisión de Fiscalización contará con una Dirección Ejecutiva de Fiscalización en la materia, misma que estará adscrita al Consejo General.
+2\. [Para el cumplimiento de sus funciones, la Comisión de Fiscalización contará con una Unidad Técnica de Fiscalización en la materia.]
 
 *Numeral reformado DOF 02-03-2023*
 
-3\. Las facultades de la Comisión de Fiscalización serán ejercidas respetando la plena independencia técnica de su Dirección Ejecutiva de Fiscalización.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+3\. [Las facultades de la Comisión de Fiscalización serán ejercidas respetando la plena independencia técnica de su Unidad Técnica de Fiscalización.]
 
 *Numeral reformado DOF 02-03-2023*
 
-4\. En el ejercicio de su encargo las personas Consejeras Electorales integrantes de esta Comisión no podrán intervenir en los trabajos de la Dirección Ejecutiva de Fiscalización de forma independiente, garantizando en todo momento el cumplimiento de los principios rectores en materia de fiscalización.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+4\. [En el ejercicio de su encargo los Consejeros Electorales integrantes de esta Comisión no podrán intervenir en los trabajos de la Unidad Técnica de Fiscalización de forma independiente, garantizando en todo momento el cumplimiento de los principios rectores en materia de fiscalización.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 5\. Las disposiciones en materia de fiscalización de partidos políticos serán aplicables, en lo conducente, a las agrupaciones políticas nacionales.
 
@@ -4251,53 +4711,69 @@ b) La presidencia de la Comisión será rotativa y será designada anualmente en
 
 c) Las determinaciones que sean emitidas por la Comisión de Fiscalización deberán ser resultado del voto mayoritario de sus integrantes, y
 
-d) El titular de la Dirección Ejecutiva de Fiscalización fungirá como Secretario Técnico de ésta y acordará con su presidente los temas que serán listados en el orden del día.
+d) [El titular de la Unidad Técnica de Fiscalización fungirá como Secretario Técnico de ésta y acordará con su presidente los temas que serán listados en el orden del día.]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 195.
 
 1\. Los Organismos Públicos Locales que ejerzan facultades de fiscalización por delegación del Instituto se sujetarán a los lineamientos, acuerdos generales, normas técnicas y demás disposiciones que emita el Consejo General.
 
-2\. En el ejercicio de dichas funciones, los Organismos Públicos Locales deberán coordinarse con la Dirección Ejecutiva de Fiscalización de la Comisión de Fiscalización.
+2\. [En el ejercicio de dichas funciones, los Organismos Públicos Locales deberán coordinarse con de la Unidad Técnica de Fiscalización de la Comisión de Fiscalización.]
 
 *Numeral reformado DOF 02-03-2023*
 
-3\. En estos casos, la Dirección Ejecutiva de Fiscalización de la Comisión de Fiscalización será el conducto para superar las limitaciones de los secretos bancario, fiduciario y fiscal.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+3\. [En estos casos, de la Unidad Técnica de Fiscalización de la Comisión de Fiscalización será el conducto para superar las limitaciones de los secretos bancario, fiduciario y fiscal.]
 
 *Numeral reformado DOF 02-03-2023*
 
-#### CAPÍTULO V · De la Dirección Ejecutiva de Fiscalización
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+#### CAPÍTULO V · [De la Unidad Técnica de Fiscalización de la Comisión de Fiscalización]
 
 *Denominación del Capítulo reformada DOF 02-03-2023*
 
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 196.
 
-1\. La Dirección Ejecutiva de Fiscalización de la Comisión de Fiscalización del Instituto es el órgano que tiene a su cargo la recepción y revisión integral de los informes que presenten los partidos políticos respecto del origen, monto, destino y aplicación de los recursos que reciban por cualquier tipo de financiamiento, así como investigar lo relacionado con las quejas y procedimientos oficiosos en materia de rendición de cuentas de los partidos políticos.
+[1. La Unidad Técnica de Fiscalización de la Comisión de Fiscalización del Instituto es el órgano que tiene a su cargo la recepción y revisión integral de los informes que presenten los partidos políticos respecto del origen, monto, destino y aplicación de los recursos que reciban por cualquier tipo de financiamiento, así como investigar lo relacionado con las quejas y procedimientos oficiosos en materia de rendición de cuentas de los partidos políticos.
 
-2\. En el ejercicio de sus atribuciones, la Dirección Ejecutiva de Fiscalización tendrá como nivel jerárquico el de una dirección ejecutiva del Instituto.
+2\. En el ejercicio de sus atribuciones, la Unidad Técnica de Fiscalización tendrá como nivel jerárquico el de una dirección ejecutiva del Instituto.
 
-3\. La persona titular de la Dirección Ejecutiva de Fiscalización de la Comisión de Fiscalización será la Secretaria Técnica de dicha Comisión, y podrá ser suplida en dichas funciones por la persona servidora pública de nivel jerárquico inmediato inferior.
+3\. El titular de la Unidad Técnica de Fiscalización de la Comisión de Fiscalización será el Secretario Técnico de dicha Comisión, y podrá ser suplido en dichas funciones por el servidor público de nivel jerárquico inmediato inferior.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 197.
 
-1\. La persona titular de la Dirección Ejecutiva de Fiscalización será designada por el Consejo General, de conformidad con lo previsto en el artículo 191, párrafo 1, inciso e). Deberá reunir los mismos requisitos que la Ley General establezca para los directores ejecutivos del Instituto. Asimismo, deberá comprobar una experiencia mínima de nivel directivo de cinco años en materia de fiscalización.
+[1. El titular de la Unidad Técnica de Fiscalización será designado por el Consejo General, de conformidad con lo previsto en el artículo 191 párrafo 1 inciso e), deberá reunir los mismos requisitos que la Ley General establezca para los directores ejecutivos del Instituto. Asimismo, deberá comprobar una experiencia mínima de nivel directivo de cinco años en materia de fiscalización.]
 
 *Artículo reformado DOF 02-03-2023*
 
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 198.
 
-1\. El personal de la Comisión de Fiscalización y la Dirección Ejecutiva de Fiscalización de la misma está obligado a guardar reserva sobre el curso de las revisiones y auditorías en las que tenga participación o sobre las que disponga de información. El Órgano Interno de Control del Instituto conocerá de las violaciones a esta norma y, en su caso, impondrá las sanciones que correspondan de acuerdo a esta Ley.
+[1. El personal de la Comisión de Fiscalización y la Unidad Técnica de Fiscalización de la misma está obligado a guardar reserva sobre el curso de las revisiones y auditorías en las que tenga participación o sobre las que disponga de información. El Órgano Interno de Control del Instituto conocerá de las violaciones a esta norma y en su caso impondrá las sanciones que correspondan de acuerdo a esta Ley.]
 
 *Artículo reformado DOF 27-01-2017, 02-03-2023*
 
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 199.
 
-1\. La Dirección Ejecutiva de Fiscalización tendrá las facultades siguientes:
+1\. [La Unidad Técnica de Fiscalización tendrá las facultades siguientes:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Auditar con plena independencia técnica la documentación soporte, así como la contabilidad que presenten los partidos políticos y en su caso, candidaturas independientes en cada uno de los informes que están obligados a presentar;
 
@@ -4333,11 +4809,13 @@ o) Proponer a la Comisión de Fiscalización las sanciones a imponer de acuerdo 
 
 ###### Artículo 200.
 
-1\. Las autoridades y las instituciones públicas y privadas están obligadas a responder a la Dirección Ejecutiva de Fiscalización, las solicitudes de información protegidas por el secreto bancario, fiduciario y fiscal, en un plazo máximo de cinco días después de realizada la solicitud.
+[1. Las autoridades y las instituciones públicas y privadas están obligadas a responder a la Unidad Técnica de Fiscalización, las solicitudes de información protegidas por el secreto bancario, fiduciario y fiscal, en un plazo máximo de cinco días después de realizada la solicitud.
 
-2\. De igual forma la Dirección Ejecutiva de Fiscalización podrá requerir a los particulares, personas físicas y morales, le proporcionen la información y documentación necesaria para el cumplimiento de sus atribuciones, quienes deberán atender el requerimiento en los plazos señalados en el párrafo inmediato anterior.
+2\. De igual forma la Unidad Técnica de Fiscalización podrá requerir a los particulares, personas físicas y morales, le proporcionen la información y documentación necesaria para el cumplimiento de sus atribuciones, quienes deberán atender el requerimiento en los plazos señalados en el párrafo inmediato anterior.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ### TÍTULO TERCERO · De las Bases para la Organización del Servicio Profesional Electoral Nacional
 
@@ -4345,45 +4823,139 @@ o) Proponer a la Comisión de Fiscalización las sanciones a imponer de acuerdo 
 
 ###### Artículo 201.
 
-Se deroga.
+[1. Con fundamento en el artículo 41 de la Constitución y para asegurar el desempeño profesional de las actividades del Instituto y de los Organismos Públicos Locales, por conducto de la Dirección Ejecutiva competente se regulará, la organización y funcionamiento del Servicio Profesional Electoral Nacional.
+
+2\. La objetividad y la imparcialidad que en los términos de la Constitución orientan la función estatal de organizar las elecciones serán los principios para la formación de los miembros del servicio.
+
+3\. La organización del servicio será regulada por las normas establecidas por esta Ley y por las del Estatuto que apruebe el Consejo General.
+
+4\. La Junta General Ejecutiva elaborará el proyecto de Estatuto, que será sometido al Consejo General por el Secretario Ejecutivo, para su aprobación.
+
+5\. El Estatuto desarrollará, concretará y reglamentará las bases normativas contenidas en este Título.]
 
 *Artículo derogado DOF 02-03-2023*
+
+Derogación del artículo declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 #### CAPÍTULO II · Del Servicio Profesional Electoral Nacional
 
 ###### Artículo 202.
 
-Se deroga.
+[1. El Servicio Profesional Electoral Nacional se integra por los servidores públicos de los órganos ejecutivos y técnicos del Instituto y de los Organismos Públicos Locales. Contará con dos sistemas uno para el Instituto y otro para los Organismos Públicos Locales.
+
+2\. Para su adecuado funcionamiento el Instituto regulará la organización y funcionamiento y aplicará los distintos mecanismos de este Servicio de conformidad con lo dispuesto en el Apartado D de la Base V del artículo 41 constitucional.
+
+3\. Los cuerpos de la función ejecutiva proveerán el personal para cubrir los cargos con atribuciones de dirección, de mando y de supervisión.
+
+4\. Los cuerpos de la función técnica proveerán el personal para cubrir los puestos y realizar las actividades especializadas.
+
+5\. Los cuerpos se estructurarán por niveles o rangos propios, diferenciados de los cargos y puestos de la estructura orgánica del Instituto y de los Organismos Públicos Locales. Los niveles o rangos permitirán la promoción de los miembros titulares de los cuerpos. En estos últimos, se desarrollará la carrera de los miembros permanentes del servicio, de manera que puedan colaborar en el Instituto o en el organismo público local, según corresponda al sistema de que se trate, en su conjunto y no exclusivamente en un cargo o puesto.
+
+6\. El ingreso a los cuerpos y sistemas procederá cuando el aspirante acredite los requisitos personales, académicos y de experiencia profesional que para cada cargo o puesto señale el Estatuto. Serán vías de ingreso el concurso público, el examen de incorporación temporal y los cursos y prácticas, según lo señalen las normas estatutarias. La vía de cursos y prácticas queda reservada para la incorporación del personal del Instituto que se desempeñe en cargos administrativos.
+
+7\. La permanencia de los servidores públicos en el Instituto y en los Organismos Públicos Locales estará sujeta a la acreditación de los exámenes de los programas de formación y desarrollo profesional electoral, así como al resultado de la evaluación anual que se realicen en términos de lo que establezca el Estatuto.
+
+8\. Los cuerpos de la función ejecutiva proveerán de sus rangos o niveles a los funcionarios que cubrirán los cargos establecidos por esta Ley para las direcciones y Juntas Ejecutivas en los siguientes términos:
+
+a) En la Junta General Ejecutiva, los cargos inmediatamente inferiores al de Director Ejecutivo así como las plazas de otras áreas que determine el Estatuto;
+
+b) En las juntas locales y distritales ejecutivas, los cargos de las vocalías ejecutivas y vocalías, así como las demás plazas que establezca el Estatuto;
+
+c) En los Organismos Públicos Locales las plazas que expresamente determine el Estatuto, y
+
+d) Los demás cargos que se determinen en el Estatuto.
+
+9\. Los miembros del Servicio Profesional Electoral Nacional estarán sujetos al régimen de responsabilidades administrativas de los servidores públicos previsto en el Título Cuarto de la Constitución, conforme a lo establecido en el Libro Octavo de esta Ley.]
 
 *Artículo derogado DOF 02-03-2023*
+
+Derogación del artículo declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 #### CAPÍTULO III · Del Estatuto del Servicio Profesional Electoral Nacional
 
 ###### Artículo 203.
 
-Se deroga.
+[1. El Estatuto deberá establecer las normas para:
+
+a) Definir los niveles o rangos de cada cuerpo y los cargos o puestos a los que dan acceso;
+
+b) Formar el catálogo general de cargos y puestos del Instituto y de los Organismos Públicos Locales, así como sus requisitos;
+
+c) El reclutamiento y selección de los interesados en ingresar a una plaza del Servicio, que será primordialmente por la vía del concurso público;
+
+d) Otorgar la titularidad en un nivel o rango, según sea el caso;
+
+e) La formación y capacitación profesional y los métodos para la evaluación del rendimiento;
+
+f) Los sistemas de ascenso, movimientos y rotación a los cargos o puestos, cambios de adscripción y horarios, así como para la aplicación de sanciones administrativas o remociones. Los ascensos se otorgarán sobre las bases de mérito y rendimiento;
+
+g) Contratación de prestadores de servicios profesionales para programas específicos y la realización de actividades eventuales, y
+
+h) Las demás necesarias para la organización y buen funcionamiento del Instituto.
+
+2\. Asimismo el Estatuto deberá contener las siguientes normas:
+
+a) Duración de la jornada de trabajo;
+
+b) Días de descanso;
+
+c) Períodos vacacionales, así como el monto y modalidad de la prima vacacional;
+
+d) Permisos y licencias;
+
+e) Régimen contractual de los servidores electorales;
+
+f) Ayuda para gastos de defunción;
+
+g) Medidas disciplinarias, y
+
+h) Causales de destitución.
+
+3\. El Secretario Ejecutivo del Instituto podrá celebrar convenios con instituciones académicas y de educación superior para impartir cursos de formación, capacitación y actualización para aspirantes y miembros titulares del Servicio Profesional Electoral Nacional, y en general del personal del Instituto y de los Organismos Públicos Locales.]
 
 *Artículo derogado DOF 02-03-2023*
+
+Derogación del artículo declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 #### CAPÍTULO IV · De las Disposiciones Complementarias
 
 ###### Artículo 204.
 
-Se deroga.
+[1. En el Estatuto se establecerán, además de las normas para la organización del Servicio Profesional Electoral Nacional, las relativas a los empleados administrativos y de trabajadores auxiliares del Instituto y de los Organismos Públicos Locales.
+
+2\. El Estatuto fijará las normas para su composición, ascensos, movimientos, procedimientos para la determinación de sanciones, medios ordinarios de defensa y demás condiciones de trabajo.]
 
 *Artículo derogado DOF 02-03-2023*
+
+Derogación del artículo declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 ###### Artículo 205.
 
-Se deroga.
+[1. Por la naturaleza de la función estatal que tiene encomendada el Instituto, todo su personal hará prevalecer el respeto a la Constitución, las leyes y la lealtad a la Institución, por encima de cualquier interés particular.
+
+2\. El Instituto podrá determinar el cambio de adscripción o de horario de su personal, cuando por necesidades del servicio se requiera, en la forma y términos que establezcan esta Ley y el Estatuto.
+
+3\. El personal perteneciente al Servicio adscrito a los órganos públicos locales podrá ser readscrito y gozar de rotación en sus funciones conforme a los requerimientos institucionales, para ello el Estatuto definirá el procedimiento correspondiente, debiendo considerar la opinión del órgano público que corresponda.
+
+4\. Los miembros del Servicio Profesional Electoral Nacional, con motivo de la carga laboral que representa el año electoral, al ser todos los días y horas hábiles, tendrán derecho a recibir una compensación derivada de las labores extraordinarias que realicen, de acuerdo con el presupuesto autorizado.]
 
 *Artículo derogado DOF 02-03-2023*
+
+Derogación del artículo declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 ###### Artículo 206.
 
-Se deroga.
+[1. Todo el personal del Instituto será considerado de confianza y quedará sujeto al régimen establecido en la fracción XIV del apartado "B" del artículo 123 de la Constitución.
+
+2\. El personal del Instituto será incorporado al régimen del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+3\. Las diferencias o conflictos entre el Instituto y sus servidores serán resueltas por el Tribunal Electoral conforme al procedimiento previsto en la ley de la materia.
+
+4\. Las relaciones de trabajo entre los órganos públicos locales y sus trabajadores se regirán por las leyes locales, de conformidad con lo dispuesto por el artículo 123 de la Constitución.]
 
 *Artículo derogado DOF 02-03-2023*
+
+Derogación del artículo declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 ## LIBRO QUINTO · De los Procesos Electorales
 
@@ -4415,9 +4987,11 @@ d) Dictamen y declaraciones de validez de la elección.
 
 ###### Artículo 209.
 
-1\. Durante el tiempo que comprendan las campañas electorales federales y locales, así como los procesos de consulta ciudadana y hasta la conclusión de las jornadas comiciales, los poderes federales, estatales y de la Ciudad de México, los municipios, Alcaldías y cualquier otro ente público deberán suspender las campañas de difusión de la propaganda que difundan como tales bajo cualquier modalidad de comunicación social, entendida la propaganda gubernamental como las campañas contratadas con recursos públicos definidas por la Ley General de Comunicación Social, reglamentaria del párrafo octavo del artículo 134 de la Constitución. Las únicas excepciones a lo anterior serán las campañas de información de las autoridades electorales, las relativas a servicios educativos y de salud, o las necesarias relativas a servicios públicos y para la protección civil en casos de emergencia.
+1\. [Durante el tiempo que comprendan las campañas electorales federales y locales, y hasta la conclusión de las jornadas comiciales, deberá suspenderse la difusión en los medios de comunicación social de toda propaganda gubernamental, tanto de los poderes federales y estatales, como de los municipios, órganos de gobierno del Distrito Federal, sus delegaciones y cualquier otro ente público. Las únicas excepciones a lo anterior serán las campañas de información de las autoridades electorales, las relativas a servicios educativos y de salud, o las necesarias para la protección civil en casos de emergencia.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. Toda la propaganda electoral impresa deberá ser reciclable, fabricada con materiales biodegradables que no contengan sustancias tóxicas o nocivas para la salud o el medio ambiente. Los partidos políticos y candidatos independientes deberán presentar un plan de reciclaje de la propaganda que utilizarán durante su campaña.
 
@@ -4469,9 +5043,11 @@ d) Dictamen y declaraciones de validez de la elección.
 
 1\. La demarcación de los distritos electorales federales y locales será realizada por el Instituto con base en el último censo general de población y los criterios generales determinados por el Consejo General.
 
-2\. El Consejo General ordenará a la Dirección Ejecutiva del Registro Federal de Electores los estudios conducentes y aprobará los criterios generales. La distritación deberá, en su caso, aprobarse antes de que inicie el proceso electoral en que vaya a aplicarse.
+2\. [El Consejo General del Instituto ordenará a la Junta General Ejecutiva los estudios conducentes y aprobará los criterios generales. La distritación deberá, en su caso, aprobarse antes de que inicie el proceso electoral en que vaya a aplicarse.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. Según lo dispuesto por el artículo 53 de la Constitución, una vez establecida la demarcación territorial de los 300 distritos electorales uninominales, basada en el último censo general de población, el Consejo General, aprobará, en su caso, la distribución de los distritos electorales entre las entidades federativas, asegurando que la representación de un estado sea al menos de dos diputados de mayoría.
 
@@ -4485,15 +5061,19 @@ d) Dictamen y declaraciones de validez de la elección.
 
 2\. El Instituto, y en su auxilio los Organismos Públicos Locales, serán los responsables de llevar a cabo la capacitación de los funcionarios que integrarán las mesas directivas de casilla conforme a los programas referidos.
 
-#### CAPÍTULO VI · De la Documentación y Materiales Electorales
+#### CAPÍTULO VI · [De la Impresión de Documentos y Producción de Materiales]
 
 *Denominación del Capítulo reformada DOF 02-03-2023*
 
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 216.
 
-1\. El Consejo General emitirá las características de la documentación y materiales electorales para los procesos electorales federales y locales, para lo cual establecerá que:
+1\. [Esta Ley y las leyes electorales locales determinarán las características de la documentación y materiales electorales, debiendo establecer que:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Los documentos y materiales electorales deberán elaborarse utilizando materias primas que permitan ser recicladas, una vez que se proceda a su destrucción;
 
@@ -4503,17 +5083,23 @@ c) La destrucción deberá llevarse a cabo empleando métodos que protejan el me
 
 d) La salvaguarda y cuidado de las boletas electorales son considerados como un asunto de seguridad nacional.
 
-2\. De igual forma, el Consejo General será el responsable de la revisión y supervisión de los diseños de la documentación y producción de los materiales electorales para las elecciones federales y locales.
+[2. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
 
-3\. Las boletas electorales, las actas electorales y el líquido indeleble deberán contener las medidas y característica de certeza que se estimen pertinentes, sin incrementar los costos de producción ordinaria. Tanto para las elecciones federales como para las locales, se deberá realizar la verificación de las medidas de certeza incorporadas en las boletas y actas electorales, así como el correcto funcionamiento del líquido indeleble y los elementos de identificación del aplicador.
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[3. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
 
-4\. El Consejo General tomando en cuenta las medidas de certeza que estime pertinentes sin que esto incrementen los costos de producción ordinaria, aprobará y estará a cargo del diseño de un acta única por elección que contendrá un apartado relativo a la información de la instalación y cierre de la casilla, un apartado relativo al escrutinio y cómputo y un apartado relativo a la remisión de paquetes electorales.
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[4. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### CAPÍTULO VII · De la Observación Electoral
 
@@ -4549,9 +5135,11 @@ IV. Declarar el triunfo de partido político o candidato alguno;
 
 f) La observación podrá realizarse en cualquier ámbito territorial de la República Mexicana;
 
-g) Las y los ciudadanos acreditados como observadores electorales podrán solicitar, ante el Órgano Local y Organismos Públicos Locales que correspondan, la información electoral que requieran para el mejor desarrollo de sus actividades. Dicha información será proporcionada siempre que no sea reservada o confidencial en los términos fijados por la ley y que existan las posibilidades materiales y técnicas para su entrega;
+g) [Los ciudadanos acreditados como observadores electorales podrán solicitar, ante la junta local y Organismos Públicos Locales que correspondan, la información electoral que requieran para el mejor desarrollo de sus actividades. Dicha información será proporcionada siempre que no sea reservada o confidencial en los términos fijados por la ley y que existan las posibilidades materiales y técnicas para su entrega;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 h) En los contenidos de la capacitación que el Instituto imparta a los funcionarios de las mesas directivas de casilla, debe preverse la explicación relativa a la presencia de los observadores electorales, así como los derechos y obligaciones inherentes a su actuación;
 
@@ -4585,13 +5173,17 @@ j) Los observadores podrán presentar, ante la autoridad electoral, informe de s
 
 3\. Los debates obligatorios de los candidatos al cargo de Presidente de los Estados Unidos Mexicanos, serán transmitidos por las estaciones de radio y televisión de las concesionarias de uso público. Los concesionarios de uso comercial deberán transmitir dichos debates en por lo menos una de sus señales radiodifundidas cuando tengan una cobertura de cincuenta por ciento o más del territorio nacional. Las señales de radio y televisión que el Instituto genere para este fin podrán ser utilizadas, en vivo y en forma gratuita, por los demás concesionarios de radio y televisión, así como por otros concesionarios de telecomunicaciones. El Instituto realizará las gestiones necesarias a fin de propiciar la transmisión de los debates en el mayor número posible de estaciones y canales.
 
-4\. En los términos que dispongan las leyes de las entidades federativas, los consejos generales de los Organismos Públicos Locales, organizarán debates entre las personas candidatas a gubernaturas o a la Jefatura de Gobierno de la Ciudad de México; y promoverán la celebración de debates entre los candidatos y candidatas a diputaciones locales, presidencias municipales, alcaldías y otros cargos de elección popular, para lo cual las señales radiodifundidas que los Organismos Públicos Locales generen para este fin podrán ser utilizadas, en vivo y en forma gratuita, por los demás concesionarios de radio y televisión, así como por otros concesionarios de telecomunicaciones.
+4\. [En los términos que dispongan las leyes de las entidades federativas, los consejos generales de los Organismos Públicos Locales, organizarán debates entre todos los candidatos a Gobernador o Jefe de Gobierno del Distrito Federal; y promoverán la celebración de debates entre candidatos a diputados locales, presidentes municipales, Jefes Delegacionales y otros cargos de elección popular, para lo cual las señales radiodifundidas que los Organismos Públicos Locales generen para este fin podrán ser utilizadas, en vivo y en forma gratuita, por los demás concesionarios de radio y televisión, así como por otros concesionarios de telecomunicaciones.]
 
 *Numeral reformado DOF 02-03-2023*
 
-5\. En el supuesto del párrafo anterior, los debates de las personas candidatas a gubernaturas y Jefatura de Gobierno de la Ciudad de México, deberán ser transmitidos por las estaciones de radio y televisión de las concesionarias locales de uso público, en la entidad federativa de que se trate. El Instituto promoverá la transmisión de los debates por parte de otros concesionarios de radiodifusión con cobertura en la entidad federativa que corresponda y de telecomunicaciones.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+5\. [En el supuesto del párrafo anterior, los debates de los candidatos a Gobernador y Jefe de Gobierno del Distrito Federal, deberán ser transmitidos por las estaciones de radio y televisión de las concesionarias locales de uso público, en la entidad federativa de que se trate. El Instituto promoverá la transmisión de los debates por parte de otros concesionarios de radiodifusión con cobertura en la entidad federativa que corresponda y de telecomunicaciones.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 6\. Los medios de comunicación nacional y local podrán organizar libremente debates entre candidatos, siempre y cuando cumplan con lo siguiente:
 
@@ -4617,13 +5209,13 @@ c) Se establezcan condiciones de equidad en el formato.
 
 ###### Artículo 220.
 
-1\. Corresponderá al Instituto realizar y asumir los conteos rápidos de los resultados de las elecciones de las gubernaturas de las entidades federativas.
+[1. El Instituto y los Organismos Públicos Locales determinarán la viabilidad en la realización de los conteos rápidos.
 
-2\. El Instituto y los Organismos Públicos Locales determinarán la viabilidad en la realización de los conteos rápidos.
-
-3\. De igual manera, las personas físicas o morales que realicen estos conteos pondrán a su consideración, las metodologías y financiamiento para su elaboración y términos para dar a conocer los resultados de conformidad con los criterios que para cada caso se determinen.
+2\. De igual manera, las personas físicas o morales que realicen estos conteos pondrán a su consideración, las metodologías y financiamiento para su elaboración y términos para dar a conocer los resultados de conformidad con los criterios que para cada caso se determinen.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### CAPÍTULO XI · De la Coordinación en Materia de Inteligencia Financiera
 
@@ -4657,15 +5249,19 @@ c) Se establezcan condiciones de equidad en el formato.
 
 3\. Previo a que se inicie el proceso electoral el Consejo General determinará el ámbito territorial de cada una de las cinco circunscripciones plurinominales, así como, en su caso, la demarcación territorial a que se refiere el artículo 53 de la Constitución.
 
-4\. La Autoridad Administrativa Electoral y la Autoridad Jurisdiccional en ningún caso podrán emitir nuevos criterios, lineamientos o acuerdos que modifiquen las reglas del proceso electoral una vez que haya iniciado.
+[4. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
 
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 225.
 
-1\. El proceso electoral ordinario se inicia en la tercera semana del mes de noviembre del año previo al de la elección y concluye con el dictamen y declaración de validez de la elección de la persona titular del Ejecutivo Federal. En todo caso, la conclusión será una vez que el Tribunal Electoral haya resuelto el último de los medios de impugnación que se hubieren interpuesto o cuando se tenga constancia de que no se presentó ninguno.
+1\. [El proceso electoral ordinario se inicia en septiembre del año previo al de la elección y concluye con el dictamen y declaración de validez de la elección de Presidente de los Estados Unidos Mexicanos. En todo caso, la conclusión será una vez que el Tribunal Electoral haya resuelto el último de los medios de impugnación que se hubieren interpuesto o cuando se tenga constancia de que no se presentó ninguno.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. Para los efectos de esta Ley, el proceso electoral ordinario comprende las etapas siguientes:
 
@@ -4677,9 +5273,11 @@ c) Resultados y declaraciones de validez de las elecciones, y
 
 d) Dictamen y declaraciones de validez de la elección y de Presidente electo.
 
-3\. La etapa de preparación de la elección se inicia con la primera sesión que el Consejo General celebre durante la tercera semana de noviembre del año previo en que deban realizarse las elecciones federales ordinarias y concluye al iniciarse la jornada electoral.
+3\. [La etapa de preparación de la elección se inicia con la primera sesión que el Consejo General celebre durante la primera semana de septiembre del año previo en que deban realizarse las elecciones federales ordinarias y concluye al iniciarse la jornada electoral.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 4\. La etapa de la jornada electoral se inicia a las 8:00 horas del primer domingo de junio y concluye con la clausura de casilla.
 
@@ -4687,9 +5285,11 @@ d) Dictamen y declaraciones de validez de la elección y de Presidente electo.
 
 6\. La etapa de dictamen y declaraciones de validez de la elección y de Presidente electo de los Estados Unidos Mexicanos, se inicia al resolverse el último de los medios de impugnación que se hubiesen interpuesto en contra de esta elección o cuando se tenga constancia de que no se presentó ninguno y concluye al aprobar la Sala Superior del Tribunal Electoral, el dictamen que contenga el cómputo final y las declaraciones de validez de la elección y de Presidente electo.
 
-7\. Atendiendo al principio de definitividad que rige en los procesos electorales, a la conclusión de cualquiera de sus etapas o de alguno de los actos o actividades trascendentes de los órganos electorales, las personas titulares de la Secretaría Ejecutiva o Vocalía Ejecutiva del órgano local o Vocalía Operativa de la Oficina Auxiliar del Instituto, según corresponda, podrá difundir su realización y conclusión por los medios que estime pertinentes.
+7\. [Atendiendo al principio de definitividad que rige en los procesos electorales, a la conclusión de cualquiera de sus etapas o de alguno de los actos o actividades trascendentes de los órganos electorales, el Secretario Ejecutivo o el vocal ejecutivo de la junta local o distrital del Instituto, según corresponda, podrá difundir su realización y conclusión por los medios que estime pertinentes.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 #### CAPÍTULO II · De los Procesos de Selección de Candidatos a Cargos de Elección Popular y las Precampañas Electorales
 
@@ -4699,9 +5299,11 @@ d) Dictamen y declaraciones de validez de la elección y de Presidente electo.
 
 2\. Al menos treinta días antes del inicio formal de los procesos a que se refiere el párrafo inmediato anterior, cada partido determinará, conforme a sus Estatutos, el procedimiento aplicable para la selección de sus candidatos a cargos de elección popular, según la elección de que se trate. La determinación deberá ser comunicada al Consejo General dentro de las setenta y dos horas siguientes a su aprobación, señalando la fecha de inicio del proceso interno; el método o métodos que serán utilizados; la fecha para la expedición de la convocatoria correspondiente; los plazos que comprenderá cada fase del proceso interno; los órganos de dirección responsables de su conducción y vigilancia; la fecha de celebración de la asamblea electoral nacional, estatal, distrital o, en su caso, de realización de la jornada comicial interna, conforme a lo siguiente:
 
-a) Durante los procesos electorales federales en que se renueve a la persona titular del Poder Ejecutivo Federal y las personas integrantes de las dos Cámaras del Congreso de la Unión, las precampañas darán inicio en la tercera semana de diciembre del año previo al de la elección. No podrán durar más de sesenta días;
+a) [Durante los procesos electorales federales en que se renueven el titular del Poder Ejecutivo Federal y las dos Cámaras del Congreso de la Unión, las precampañas darán inicio en la tercera semana de noviembre del año previo al de la elección. No podrán durar más de sesenta días;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) Durante los procesos electorales federales en que se renueve solamente la Cámara de Diputados, las precampañas darán inicio en la primera semana de enero del año de la elección. No podrán durar más de cuarenta días, y
 
@@ -4741,15 +5343,17 @@ c) Tratándose de precampañas, darán inicio al día siguiente de que se aprueb
 
 ###### Artículo 229.
 
-1\. A más tardar en el mes de noviembre del año previo al de la elección, el Consejo General determinará los topes de gasto de precampaña por precandidato y tipo de elección para la que pretenda ser postulado. El tope será equivalente al veinte por ciento del establecido para las campañas inmediatas anteriores, según la elección de que se trate.
+[1. A más tardar en el mes de octubre del año previo al de la elección, el Consejo General determinará los topes de gasto de precampaña por precandidato y tipo de elección para la que pretenda ser postulado. El tope será equivalente al veinte por ciento del establecido para las campañas inmediatas anteriores, según la elección de que se trate.
 
-2\. El Consejo General, a propuesta de la Dirección Ejecutiva de Fiscalización, determinará los requisitos que cada persona precandidata debe cubrir al presentar su informe de ingresos y gastos de precampaña. En todo caso, el informe respectivo deberá ser entregado al órgano interno del partido competente a más tardar dentro de los siete días siguientes al de la jornada comicial interna o celebración de la asamblea respectiva.
+2\. El Consejo General, a propuesta de la Unidad de Fiscalización de los Recursos de los Partidos Políticos, determinará los requisitos que cada precandidato debe cubrir al presentar su informe de ingresos y gastos de precampaña. En todo caso, el informe respectivo deberá ser entregado al órgano interno del partido competente a más tardar dentro de los siete días siguientes al de la jornada comicial interna o celebración de la asamblea respectiva.
 
-3\. Si una persona precandidata incumple la obligación de entregar su informe de ingresos y gastos de precampaña dentro del plazo antes establecido y hubiese obtenido la mayoría de votos en la consulta interna o en la asamblea respectiva, será sancionada conforme a lo establecido en esta Ley. Las personas precandidatas que sin haber obtenido la postulación a la candidatura no entreguen el informe antes señalado serán sancionadas en los términos de lo establecido por el Libro Octavo de esta Ley.
+3\. Si un precandidato incumple la obligación de entregar su informe de ingresos y gastos de precampaña dentro del plazo antes establecido y hubiese obtenido la mayoría de votos en la consulta interna o en la asamblea respectiva, no podrá ser registrado legalmente como candidato. Los precandidatos que sin haber obtenido la postulación a la candidatura no entreguen el informe antes señalado serán sancionados en los términos de lo establecido por el Libro Octavo de esta Ley.
 
-4\. Las personas precandidatas que rebasen el tope de gastos de precampaña establecido por el Consejo General serán sancionadas en términos de esta Ley.
+4\. Los precandidatos que rebasen el tope de gastos de precampaña establecido por el Consejo General serán sancionados con la cancelación de su registro o, en su caso, con la pérdida de la candidatura que hayan obtenido. En el último supuesto, los partidos conservan el derecho de realizar las sustituciones que procedan.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 230.
 
@@ -4881,9 +5485,11 @@ g) Los candidatos a las Cámaras del Congreso de la Unión y de los Congresos de
 
 7\. De igual manera, el Consejo General comunicará de inmediato a los consejos locales y distritales, las determinaciones que haya tomado sobre el registro de las listas de candidatos por el principio de representación proporcional.
 
-8\. Al concluir la sesión a la que se refiere el párrafo 5 de este artículo, la persona titular de la Secretaría Ejecutiva del Instituto o las personas vocales ejecutivas de los órganos locales o vocales operativos de las oficinas auxiliares, según corresponda, tomarán las medidas necesarias para hacer pública la conclusión del registro de candidaturas, dando a conocer los nombres del candidato o fórmulas registradas y de aquéllos que no cumplieron con los requisitos.
+8\. [Al concluir la sesión a la que se refiere el párrafo 5 de este artículo, el Secretario Ejecutivo del Instituto o los vocales ejecutivos, locales o distritales, según corresponda, tomarán las medidas necesarias para hacer pública la conclusión del registro de candidaturas, dando a conocer los nombres del candidato o fórmulas registradas y de aquéllos que no cumplieron con los requisitos.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 240.
 
@@ -4941,19 +5547,25 @@ I. Comprenden los realizados para el pago de servicios profesionales; uso de equ
 
 4\. El Consejo General, en la determinación de los topes de gastos de campaña, aplicará las siguientes reglas:
 
-a) Para la elección de Presidente de los Estados Unidos Mexicanos, a más tardar el día último de noviembre del año anterior al de la elección, procederá en los siguientes términos:
+a) [Para la elección de Presidente de los Estados Unidos Mexicanos, a más tardar el día último de octubre del año anterior al de la elección, procederá en los siguientes términos:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 I. El tope máximo de gastos de campaña será equivalente al veinte por ciento del financiamiento público de campaña establecido para todos los partidos en el año de la elección presidencial, y
 
-b) Para la elección de diputaciones y senadurías, a más tardar el día último de diciembre del año previo al de la elección, procederá en los siguientes términos:
+b) [Para la elección de diputados y senadores, a más tardar el día último de diciembre del año de la elección, procederá en los siguientes términos:]
 
 *Párrafo reformado DOF 02-03-2023*
 
-I. El tope máximo de gastos de campaña para la elección de diputados por el principio de mayoría relativa será la cantidad que resulte de dividir el tope de gasto de campaña establecido para la elección presidencial entre trescientos. Para el año en que solamente se renueve la Cámara de Diputados, la cantidad a que se refiere esta fracción será actualizada con el índice de unidad de medida y actualización diaria, y
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+I. [El tope máximo de gastos de campaña para la elección de diputados por el principio de mayoría relativa será la cantidad que resulte de dividir el tope de gasto de campaña establecido para la elección presidencial entre trescientos. Para el año en que solamente se renueve la Cámara de Diputados, la cantidad a que se refiere esta fracción será actualizada con el valor de la Unidad de Medida y Actualización, y]
 
 *Fracción reformada DOF 20-12-2022, 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 II. Para cada fórmula en la elección de senadores por el principio de mayoría relativa, el tope máximo para gastos de campaña será la cantidad que resulte de multiplicar la suma del tope de gasto de campaña para la elección de diputados por el número de distritos que comprenda la entidad de que se trate. En ningún caso el número de distritos que se considerará será mayor de veinte.
 
@@ -4983,9 +5595,11 @@ b) Los partidos políticos deberán solicitar el uso de los locales con suficien
 
 1\. La propaganda y mensajes que en el curso de las precampañas y campañas electorales difundan los partidos políticos se ajustarán a lo dispuesto por el primer párrafo del artículo 6o. de la Constitución.
 
-2\. En la propaganda política o electoral que realicen los partidos políticos, las coaliciones, las personas candidatas y precandidatas, deberán abstenerse de expresiones que calumnien a las personas, discriminen o constituyan actos de violencia política contra las mujeres en razón de género en términos de esta Ley. El Consejo General y la Comisión Jurídica y de lo Contencioso Electoral están facultadas para ordenar, una vez satisfechos los procedimientos establecidos en esta Ley, la suspensión inmediata de los mensajes en radio o televisión contrarios a esta norma, así como el retiro de cualquier otra propaganda.
+2\. [En la propaganda política o electoral que realicen los partidos políticos, las coaliciones, las personas candidatas y precandidatas, deberán abstenerse de expresiones que calumnien a las personas, discriminen o constituyan actos de violencia política contra las mujeres en razón de género en términos de esta Ley. El Consejo General y la Comisión de Quejas y Denuncias están facultadas para ordenar, una vez satisfechos los procedimientos establecidos en esta Ley, la suspensión inmediata de los mensajes en radio o televisión contrarios a esta norma, así como el retiro de cualquier otra propaganda.]
 
 *Numeral reformado DOF 13-04-2020, 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. Los partidos políticos, los precandidatos y candidatos podrán ejercer el derecho de réplica que establece el primer párrafo del artículo 6o. de la Constitución respecto de la información que presenten los medios de comunicación, cuando consideren que la misma ha deformado hechos o situaciones referentes a sus actividades. Este derecho se ejercitará sin perjuicio de aquéllos correspondientes a las responsabilidades o al daño moral que se ocasionen en términos de la ley que regule la materia de imprenta y de las disposiciones civiles y penales aplicables.
 
@@ -5007,9 +5621,11 @@ a) No podrá colgarse en elementos del equipamiento urbano, ni obstaculizar en f
 
 b) Podrá colgarse o fijarse en inmuebles de propiedad privada, siempre que medie permiso escrito del propietario;
 
-c) Podrá colgarse o fijarse en los bastidores y mamparas de uso común que determinen los órganos locales y oficinas auxiliares del Instituto, previo acuerdo con las autoridades correspondientes;
+c) [Podrá colgarse o fijarse en los bastidores y mamparas de uso común que determinen las juntas locales y distritales ejecutivas del Instituto, previo acuerdo con las autoridades correspondientes;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 d) No podrá fijarse o pintarse en elementos del equipamiento urbano, carretero o ferroviario, ni en accidentes geográficos cualquiera que sea su régimen jurídico, y
 
@@ -5019,17 +5635,17 @@ e) No podrá colgarse, fijarse o pintarse en monumentos ni en edificios público
 
 3\. Los consejos locales y distritales, dentro del ámbito de su competencia, harán cumplir estas disposiciones y adoptarán las medidas a que hubiere lugar con el fin de asegurar a partidos y candidatos el pleno ejercicio de sus derechos y garantizar el cumplimiento de sus obligaciones en la materia.
 
-4\. Las quejas motivadas por la propaganda impresa de los partidos políticos y candidatos serán presentadas al Vocal Operativo de la Oficina Auxiliar que corresponda al ámbito territorial en que se presente el hecho que motiva la queja. El mencionado vocal ordenará la verificación de los hechos, integrará el expediente y someterá a la aprobación del consejo distrital el proyecto de resolución. Contra la resolución del consejo distrital procede el recurso de revisión que resolverá el consejo local que corresponda.
+4\. [Las quejas motivadas por la propaganda impresa de los partidos políticos y candidatos serán presentadas al vocal secretario de la Junta Distrital que corresponda al ámbito territorial en que se presente el hecho que motiva la queja. El mencionado vocal ordenará la verificación de los hechos, integrará el expediente y someterá a la aprobación del consejo distrital el proyecto de resolución. Contra la resolución del consejo distrital procede el recurso de revisión que resolverá el consejo local que corresponda.]
 
 *Numeral reformado DOF 02-03-2023*
 
-###### Artículo 250 Bis.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-1\. Los proveedores de servicios publicitarios, durante las campañas electorales, están obligados a cumplir con las normativas locales en materia de uso de suelo, publicidad exterior, protección civil, seguridad de las construcciones y cualquier otra que definan las autoridades de las entidades federativas.
-
-2\. El Instituto notificará y vigilará el cumplimiento de esta disposición a través del Sistema Nacional de Proveedores. Igualmente, informará a solicitud de las autoridades locales, los datos de las empresas, representantes legales y domicilios que les requieran para el cumplimiento de la normativa local.
+[Artículo 250 Bis. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
+
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 251.
 
@@ -5069,67 +5685,95 @@ b) No existiendo un local que permita la instalación en un mismo sitio de las c
 
 5\. Cuando las condiciones geográficas de infraestructura o socioculturales de una sección hagan difícil el acceso de todos los electores residentes en ella a un mismo sitio, podrá acordarse la instalación de varias casillas extraordinarias en lugares que ofrezcan un fácil acceso a los electores. Para lo cual, si técnicamente fuese posible, se deberá elaborar el listado nominal conteniendo únicamente los nombres de los ciudadanos que habitan en la zona geográfica donde se instalen dichas casillas.
 
-6\. En las secciones que la Oficina Auxiliar correspondiente acuerde se instalarán las casillas especiales a que se refiere el artículo 258 de esta Ley.
+6\. [En las secciones que la Junta Distrital correspondiente acuerde se instalarán las casillas especiales a que se refiere el artículo 258 de esta Ley.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 7\. En cada casilla se garantizará la instalación de mamparas donde los votantes puedan decidir el sentido de su sufragio. El diseño y ubicación de estas mamparas en las casillas se hará de manera que garanticen plenamente el secreto del voto. En el exterior las mamparas y para cualquier tipo de elección deberán contener con visibilidad la leyenda “El voto es libre y secreto”.
 
 ###### Artículo 254.
 
-1\. El procedimiento para integrar las mesas directivas de casilla, se llevará a cabo mediante dos etapas de capacitación, al tenor de lo siguiente:
+1\. [El procedimiento para integrar las mesas directivas de casilla será el siguiente:]
 
 *Párrafo reformado DOF 02-03-2023*
 
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 a) El Consejo General, en el mes de diciembre del año previo a la elección, sorteará un mes del calendario que, junto con el que siga en su orden, serán tomados como base para la insaculación de los ciudadanos que integrarán las mesas directivas de casilla, este procedimiento se realizará con el corte del listado nominal al 15 de diciembre previo al de la elección;
 
-b) En febrero del año de la elección, el Consejo General sorteará las 26 letras que comprende el alfabeto, a fin de obtener la letra a partir de la cual, con base en el apellido paterno, se seleccionará a las personas ciudadanas que integrarán las mesas directivas de casilla;
+b) [Conforme al resultado obtenido en el sorteo a que se refiere el inciso anterior, del 1o al 7 de febrero del año en que deban celebrarse las elecciones, las juntas distritales ejecutivas procederán a insacular, de las listas nominales de electores integradas con los ciudadanos que obtuvieron su credencial para votar al 15 de diciembre del año previo a la elección, a un 13% de ciudadanos de cada sección electoral, sin que en ningún caso el número de ciudadanos insaculados sea menor a cincuenta; para ello, las juntas podrán apoyarse en los centros de cómputo del Instituto. En este último supuesto, podrán estar presentes en el procedimiento de insaculación, los miembros del consejo local y los de la comisión local de vigilancia del Registro Federal de Electores de la entidad de que se trate, según la programación que previamente se determine;]
 
 *Inciso reformado DOF 02-03-2023*
 
-c) Conforme al resultado obtenido en el sorteo del mes y la letra, del 27 de febrero al 5 de marzo del año en que deban celebrarse las elecciones, las oficinas auxiliares distritales procederán a insacular, de las listas nominales de electores integradas con las y los ciudadanos que obtuvieron su credencial para votar al 15 de enero del año previo a la elección, a un 10% de las y los ciudadanos de cada sección electoral, sin que en ningún caso el número de personas insaculadas sea menor a cincuenta. Para ello, las oficinas auxiliares distritales podrán apoyarse en los centros de cómputo del Instituto. En este último supuesto, podrán estar presentes en el procedimiento de insaculación las personas integrantes del consejo local y de la comisión local de vigilancia del Registro Federal de Electores de la entidad de que se trate, según la programación que previamente se determine;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+c) [A los ciudadanos que resulten seleccionados, se les convocará para que asistan a un curso de capacitación que se impartirá del 9 de febrero al 31 de marzo del año de la elección;]
 
 *Inciso reformado DOF 02-03-2023*
 
-d) En la primera etapa de capacitación se visitará y notificará a las personas que resulten insaculadas conforme al procedimiento descrito en el inciso anterior, hasta el número óptimo necesario para cubrir la casilla y su respectiva lista de reserva, a quienes también se convocarán para que asistan a un curso de capacitación que se impartirá del 6 de marzo al 9 de abril del año de la elección. Una vez que se alcance el número óptimo, no será necesario continuar visitando y notificando al resto de personas que resultaron insaculadas;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+d) [Las juntas harán una evaluación imparcial y objetiva para seleccionar, en igualdad de oportunidades, con base en los datos que los ciudadanos aporten durante los cursos de capacitación, a los que resulten aptos en términos de esta Ley, prefiriendo a los de mayor escolaridad e informará a los integrantes de los consejos distritales sobre todo este procedimiento, por escrito y en sesión plenaria;]
 
 *Inciso reformado DOF 02-03-2023*
 
-e) Las oficinas auxiliares harán una evaluación imparcial y objetiva para seleccionar, en igualdad de oportunidades, con base en los datos que la ciudadanía aporte durante los cursos de capacitación de la primera etapa de capacitación, a los que resulten aptos en términos de esta Ley, prefiriendo a los de mayor escolaridad y edad e informará a los integrantes de los consejos distritales sobre todo este procedimiento, por escrito y en sesión plenaria;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+e) [El Consejo General, en febrero del año de la elección sorteará las 26 letras que comprende el alfabeto, a fin de obtener la letra a partir de la cual, con base en el apellido paterno, se seleccionará a los ciudadanos que integrarán las mesas directivas de casilla;]
 
 *Inciso reformado DOF 02-03-2023*
 
-f) Las oficinas auxiliares harán entre el 6 de marzo y el 13 de abril siguiente una relación de las y los ciudadanos que, habiendo asistido a la capacitación correspondiente, no tengan impedimento alguno para desempeñar el cargo, en los términos de esta Ley. De esta relación, los consejos distritales insacularán a las y los ciudadanos que integrarán las mesas directivas de casilla, a más tardar el 15 de abril;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+f) [De acuerdo a los resultados obtenidos en el sorteo a que se refiere el inciso anterior, las juntas distritales harán entre el 9 de febrero y el 4 de abril siguiente una relación de aquellos ciudadanos que, habiendo asistido a la capacitación correspondiente, no tengan impedimento alguno para desempeñar el cargo, en los términos de esta Ley. De esta relación, los consejos distritales insacularán a los ciudadanos que integrarán las mesas directivas de casilla, a más tardar el 6 de abril;]
 
 *Inciso reformado DOF 02-03-2023*
 
-g) A más tardar el 17 de abril las oficinas auxiliares integrarán las mesas directivas de casilla con las y los ciudadanos seleccionados, conforme al procedimiento descrito en el inciso anterior, y determinarán según su escolaridad y edad las funciones que cada quien desempeñará en la casilla. Realizada la integración de las mesas directivas, las oficinas auxiliares, a más tardar el 19 de abril del año en que se celebre la elección, ordenarán la publicación de las listas de sus integrantes para todas las secciones electorales en cada distrito, lo que comunicarán a los consejos distritales respectivos;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+g) [A más tardar el 8 de abril las juntas distritales integrarán las mesas directivas de casilla con los ciudadanos seleccionados, conforme al procedimiento descrito en el inciso anterior, y determinarán según su escolaridad las funciones que cada uno desempeñará en la casilla. Realizada la integración de las mesas directivas, las juntas distritales, a más tardar el 10 de abril del año en que se celebre la elección, ordenarán la publicación de las listas de sus miembros para todas las secciones electorales en cada distrito, lo que comunicarán a los consejos distritales respectivos, y]
 
 *Inciso reformado DOF 02-03-2023*
 
-h) Desahogado el procedimiento descrito en este artículo, se llevará a cabo la segunda etapa de la estrategia de capacitación, en la cual las y los ciudadanos que integren las mesas directivas de casilla serán capacitados para el desempeño de sus encargos;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+h) [Los consejos distritales notificarán personalmente a los integrantes de las mesas directivas de casilla su respectivo nombramiento y les tomarán la protesta exigida por la Ley.]
 
 *Inciso reformado DOF 02-03-2023*
 
-i) Las personas designadas como funcionarios de mesas directivas de casilla deberán recibir una capacitación, conforme lo defina el Instituto, que culminará a más tardar un día antes del día de la elección, sin que este periodo pueda exceder de 40 días naturales, y
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[i) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
-j) Los consejos distritales notificarán personalmente a las y los integrantes de las mesas directivas de casilla su respectivo nombramiento y les tomarán la protesta exigida por la Ley.
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[j) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
-2\. El Instituto podrá optar por desarrollar las capacitaciones a que se refiere este artículo, de manera virtual.
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+2\. [Los representantes de los partidos políticos en los consejos distritales, podrán vigilar el desarrollo del procedimiento previsto en este artículo.]
 
 *Numeral reformado DOF 02-03-2023*
 
-3\. Los representantes de los partidos políticos en los consejos distritales, podrán vigilar el desarrollo del procedimiento previsto en este artículo.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+3\. [En caso de sustituciones, las juntas distritales deberán informar de las mismas a los representantes de los partidos políticos en forma detallada y oportuna. El periodo para realizar dichas sustituciones será a partir del 9 de abril y hasta un día antes de la jornada electoral. El procedimiento para las sustituciones se deberá apegar a lo establecido para tal efecto en la normatividad emitida por el Instituto.]
 
 *Numeral reformado DOF 02-03-2023*
 
-4\. En caso de sustituciones, las oficinas auxiliares deberán informar de las mismas a las representaciones de los partidos políticos en forma detallada y oportuna. El periodo para realizar dichas sustituciones será a partir del 18 de abril y hasta un día antes de la jornada electoral. El procedimiento para las sustituciones se deberá apegar a lo establecido para tal efecto en la normatividad emitida por el Instituto.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[4. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 255.
 
@@ -5155,13 +5799,17 @@ f) No ser locales ocupados por cantinas, centros de vicio o similares.
 
 1\. El procedimiento para determinar la ubicación de las casillas será el siguiente:
 
-a) Entre el 15 de enero y el 15 de febrero del año de la elección las oficinas auxiliares recorrerán las secciones de los correspondientes distritos con el propósito de localizar lugares que cumplan con los requisitos fijados y no incurran en las prohibiciones establecidas por el artículo anterior;
+a) [Entre el 15 de enero y el 15 de febrero del año de la elección las juntas distritales ejecutivas recorrerán las secciones de los correspondientes distritos con el propósito de localizar lugares que cumplan con los requisitos fijados y no incurran en las prohibiciones establecidas por el artículo anterior;]
 
 *Inciso reformado DOF 02-03-2023*
 
-b) Entre el 16 y el 26 de febrero, las oficinas auxiliares presentarán a los consejos distritales correspondientes una lista proponiendo los lugares en que habrán de ubicarse las casillas;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+b) [Entre el 16 y el 26 de febrero, las juntas distritales ejecutivas presentarán a los consejos distritales correspondientes una lista proponiendo los lugares en que habrán de ubicarse las casillas;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 c) Recibidas las listas, los consejos examinarán que los lugares propuestos cumplan con los requisitos fijados por el artículo anterior y, en su caso, harán los cambios necesarios;
 
@@ -5179,9 +5827,11 @@ f) En su caso, el presidente del consejo distrital ordenará una segunda publica
 
 ###### Artículo 258.
 
-1\. Los consejos distritales, a propuesta de las oficinas auxiliares, determinarán la instalación de casillas especiales para la recepción del voto de los electores que se encuentren transitoriamente fuera de la sección correspondiente a su domicilio.
+1\. [Los consejos distritales, a propuesta de las juntas distritales ejecutivas, determinarán la instalación de casillas especiales para la recepción del voto de los electores que se encuentren transitoriamente fuera de la sección correspondiente a su domicilio.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. Para la integración de la mesa directiva y ubicación de las casillas especiales, se aplicarán las reglas establecidas en el presente Capítulo.
 
@@ -5191,9 +5841,11 @@ f) En su caso, el presidente del consejo distrital ordenará una segunda publica
 
 ###### Artículo 259.
 
-1\. Los partidos políticos, una vez registrados sus candidatos, fórmulas y listas, y hasta cuarenta y ocho horas antes del día de la elección, tendrán derecho a nombrar dos representantes propietarios y un suplente, ante cada mesa directiva de casilla, y representantes generales propietarios, tomando en consideración lo siguiente:
+1\. [Los partidos políticos, una vez registrados sus candidatos, fórmulas y listas, y hasta trece días antes del día de la elección, tendrán derecho a nombrar dos representantes propietarios y un suplente, ante cada mesa directiva de casilla, y representantes generales propietarios, tomando en consideración lo siguiente:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) En elección federal cada partido político o Candidato Independiente, según sea el caso, podrá acreditar un representante propietario y un suplente, y
 
@@ -5223,9 +5875,11 @@ e) En ningún caso ejercerán o asumirán las funciones de los integrantes de la
 
 f) No obstaculizarán el desarrollo normal de la votación en las casillas en las que se presenten;
 
-g) En todo tiempo podrán presentar escritos de incidentes que se susciten durante el desarrollo de la jornada electoral, y
+g) [En todo tiempo podrán presentar escritos de incidentes que se susciten durante el desarrollo de la jornada electoral, pero sólo podrán presentar escritos de protesta al término del escrutinio y cómputo cuando el representante de su partido político ante la mesa directiva de casilla no estuviere presente, y]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 h) Podrán comprobar la presencia de los representantes de su partido político en las mesas directivas de casilla y recibir de ellos los informes relativos a su desempeño.
 
@@ -5235,15 +5889,19 @@ h) Podrán comprobar la presencia de los representantes de su partido político 
 
 a) Participar en la instalación de la casilla y contribuir al buen desarrollo de sus actividades hasta su clausura. Tendrán el derecho de observar y vigilar el desarrollo de la elección;
 
-b) Recibir copia legible del acta única por elección elaboradas en la casilla;
+b) [Recibir copia legible de las actas de instalación, cierre de votación y final de escrutinio elaboradas en la casilla;]
 
 *Inciso reformado DOF 02-03-2023*
 
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 c) Presentar escritos relacionados con incidentes ocurridos durante la votación;
 
-d) Derogada.
+d) [Presentar al término del escrutinio y del cómputo escritos de protesta;]
 
 *Inciso derogado DOF 02-03-2023*
+
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 e) Acompañar al presidente de la mesa directiva de casilla, al consejo distrital correspondiente, para hacer entrega de la documentación y el expediente electoral, y
 
@@ -5253,25 +5911,33 @@ f) Los demás que establezca esta Ley.
 
 ###### Artículo 262.
 
-1\. Los Consejos Distritales serán auxiliados por el personal de los Consejos Locales en las etapas de verificación y validación de los registros de las y los representantes, así como por la Dirección Ejecutiva de Organización y Capacitación Electoral en el apoyo y supervisión de las actividades inherentes.
+[1. El registro de los nombramientos de los representantes ante las mesas directivas de casilla y de los representantes generales se hará ante el consejo distrital correspondiente, y se sujetará a las reglas siguientes:
 
-2\. El registro de solicitudes, sustituciones y acreditación de los representantes ante las mesas directivas de casilla y de los representantes generales se hará a través de la herramienta informática que implemente el Instituto para los procesos electorales y los mecanismos de participación ciudadana, con la finalidad de que automatice y facilite el llenado y generación de las solicitudes de acreditación, a fin de llevar a cabo el registro de las representaciones y se sujetará a las reglas siguientes:
+a) A partir del día siguiente al de la publicación de las listas de casilla y hasta trece días antes del día de la elección, los partidos políticos y los Candidatos Independientes deberán registrar en su propia documentación y ante el consejo distrital correspondiente, a sus representantes generales y de casilla. La documentación de que se trata deberá reunir los requisitos que establezca el Consejo General;
 
-a) A partir del día siguiente al de la publicación de las listas de casilla y hasta cuarenta y ocho horas antes del día de la elección, los partidos políticos y los Candidatos Independientes deberán registrar a sus representantes generales y de casilla en el sistema informático que se implemente para tal fin. La documentación de que se trata deberá reunir los requisitos que establezca el Consejo General;
+b) Los consejos distritales devolverán a los partidos políticos el original de los nombramientos respectivos, debidamente sellados y firmados por el presidente y el secretario del mismo, conservando un ejemplar, y
 
-b) El Instituto, a través del sistema que al efecto instrumente, pondrá a disposición de los Partidos Políticos y Candidatos Independientes los modelos de solicitud para el registro de los representantes ante mesa directivas de casillas y generales;
-
-c) Los partidos políticos y los Candidatos Independientes podrán sustituir a sus representantes hasta el día de la elección, y
-
-d) Los Consejos Distritales pondrán a disposición de los Partidos Políticos y los Candidatos Independientes, a través del sistema que para el efecto instrumente, los nombramientos debidamente firmados y sellados digitalmente por la presidencia y secretaría respectivas.
+c) Los partidos políticos y los Candidatos Independientes podrán sustituir a sus representantes hasta con diez días de anterioridad a la fecha de la elección, devolviendo con el nuevo nombramiento, el original del anterior.]
 
 *Artículo reformado DOF 02-03-2023*
 
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 263.
 
-Derogado.
+[1. La devolución a que refiere el inciso b) del artículo anterior se sujetará a las reglas siguientes:
+
+a) Se hará mediante escrito firmado por el dirigente o representante del partido político que haga el nombramiento;
+
+b) El oficio deberá acompañarse con una relación, en orden numérico de casillas, de los nombres de los representantes, propietarios y suplentes, señalando la clave de la credencial para votar de cada uno de ellos;
+
+c) Las solicitudes de registro que carezcan de alguno o algunos de los datos del representante ante las mesas directivas de casilla se regresarán al partido político o Candidato Independiente solicitante; para que dentro de los tres días siguientes subsane las omisiones, y
+
+d) Vencido el término a que se refiere el inciso anterior sin corregirse las omisiones, no se registrará el nombramiento.]
 
 *Artículo derogado DOF 02-03-2023*
+
+Derogación del artículo declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 ###### Artículo 264.
 
@@ -5287,35 +5953,47 @@ d) Número del distrito electoral, sección y casilla en que actuarán;
 
 e) Clave de la credencial para votar;
 
-f) Código QR de identificación o validación;
+f) [Lugar y fecha de expedición, y]
 
 *Inciso reformado DOF 02-03-2023*
 
-g) Lugar y fecha de expedición, y
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+g) [Firma del representante o del dirigente que haga el nombramiento.]
 
 *Inciso reformado DOF 02-03-2023*
 
-h) Clave alfanumérica del representante o dirigente que realice el nombramiento.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[h) Suprimido]
 
 *Inciso adicionado DOF 02-03-2023*
 
+*Inciso declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 2\. Para garantizar a los representantes ante la mesa directiva de casilla el ejercicio de los derechos que les otorga esta Ley, se imprimirá al reverso del nombramiento el texto de los artículos que correspondan.
 
-3\. El nombramiento debe contener un Código QR que lo remita para consulta y validación de la persona titular de la presidencia de casilla en la página del Instituto dispuesta para tal efecto.
+3\. [En caso de que el presidente del consejo distrital no resuelva dentro de las 48 horas siguientes a la solicitud o niegue el registro, el partido político o el Candidato Independiente interesado podrá solicitar al presidente del consejo local correspondiente registre a los representantes de manera supletoria.]
 
 *Numeral reformado DOF 02-03-2023*
 
-4\. Para garantizar a los representantes de partido político y de Candidatos Independientes su debida acreditación ante la mesa directiva de casilla, el presidente del consejo distrital entregará al presidente de cada mesa, una relación de los representantes que tengan derecho de actuar en la casilla de que se trate. Podrá consultar la lista conforme a lo establecido en el párrafo anterior.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+4\. [Para garantizar a los representantes de partido político y de Candidatos Independientes su debida acreditación ante la mesa directiva de casilla, el presidente del consejo distrital entregará al presidente de cada mesa, una relación de los representantes que tengan derecho de actuar en la casilla de que se trate.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 265.
 
 1\. Los nombramientos de los representantes generales deberán contener los mismos datos que los nombramientos de los representantes ante las mesas directivas de casilla, con excepción del número de casilla.
 
-2\. De estos nombramientos se formará una lista que deberá entregarse a los presidentes de las mesas directivas de casilla, misma que estará disponible en los mismos términos que en lo dispuesto en los párrafos 3 y 4 del artículo anterior.
+2\. [De estos nombramientos se formará una lista que deberá entregarse a los presidentes de las mesas directivas de casilla.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. Para garantizar a los representantes generales el ejercicio de los derechos que les otorga esta Ley, se imprimirá al reverso del nombramiento el texto de los artículos que correspondan.
 
@@ -5367,9 +6045,11 @@ k) Espacio para Candidatos Independientes.
 
 2\. Para su control se tomarán las medidas siguientes:
 
-a) Las oficinas auxiliares del Instituto deberán designar con la oportunidad debida, el lugar que ocupará la bodega electoral para el resguardo de la documentación electoral de las elecciones;
+a) [Las juntas distritales del Instituto deberán designar con la oportunidad debida, el lugar que ocupará la bodega electoral para el resguardo de la documentación electoral de las elecciones;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) El personal autorizado del Instituto entregará las boletas en el día, hora y lugar preestablecidos al presidente del consejo distrital, quien estará acompañado de los demás integrantes del propio consejo;
 
@@ -5391,13 +6071,17 @@ f) Estas operaciones se realizarán con la presencia de los representantes de lo
 
 a) La lista nominal de electores con fotografía de cada sección, según corresponda, en los términos de los artículos 147 y 153 de esta Ley;
 
-b) Derogado.
+b) [La relación de los representantes de los partidos y de Candidatos Independientes registrados para la casilla en el consejo distrital electoral;]
 
 *Inciso derogado DOF 02-03-2023*
 
-c) Derogado.
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+c) [La relación de los representantes generales acreditados por cada partido político en el distrito en que se ubique la casilla en cuestión;]
 
 *Inciso derogado DOF 02-03-2023*
+
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 d) Las boletas para cada elección, en número igual al de los electores que figuren en la lista nominal de electores con fotografía para cada casilla de la sección;
 
@@ -5411,21 +6095,29 @@ h) Los instructivos que indiquen las atribuciones y responsabilidades de los fun
 
 i) Los canceles o elementos modulares que garanticen que el elector pueda emitir su voto en secreto.
 
-2\. La relación de representantes de los partidos y de Candidaturas Independientes registradas para la casilla en el consejo distrital electoral y la relación de las y los representantes generales acreditados por cada partido político en el distrito en que se ubique la casilla en cuestión, se hará llegar a las y los presidentes de las mesas directivas de casilla un día antes del día de la elección. De igual forma, el Instituto pondrá a disposición de las y los presidentes de mesa directiva de casilla los nombramientos y, en su caso, sustituciones de representantes generales y de casilla de partidos políticos y de candidaturas independientes, en la página que para ello disponga.
+2\. [A los presidentes de mesas directivas de las casillas especiales les será entregada la documentación y materiales a que se refiere el párrafo anterior, con excepción de la lista nominal de electores con fotografía, en lugar de la cual recibirán los medios informáticos necesarios para verificar que los electores que acudan a votar se encuentren inscritos en la lista nominal de electores que corresponde al domicilio consignado en su credencial para votar. El número de boletas que reciban no será superior a 1,500.]
 
 *Numeral reformado DOF 02-03-2023*
 
-3\. A los presidentes de mesas directivas de las casillas especiales les será entregada la documentación y materiales a que se refiere el párrafo anterior, con excepción de la lista nominal de electores con fotografía, en lugar de la cual recibirán los medios informáticos necesarios para verificar que los electores que acudan a votar se encuentren inscritos en la lista nominal de electores que corresponde al domicilio consignado en su credencial para votar. El número de boletas que reciban no será superior a 1,500.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+3\. [El líquido indeleble seleccionado deberá garantizar plenamente su eficacia. Los envases que lo contengan deberán contar con elementos que identifiquen el producto.]
 
 *Numeral reformado DOF 02-03-2023*
 
-4\. El líquido indeleble seleccionado deberá garantizar plenamente su eficacia. Los envases que lo contengan deberán contar con elementos que identifiquen el producto.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+4\. [La entrega y recepción del material a que se refieren los párrafos 1 y 2 anteriores se hará con la participación de los integrantes de los consejos distritales que decidan asistir.]
 
 *Numeral reformado DOF 02-03-2023*
 
-5\. La entrega y recepción del material a que se refieren los párrafos 1 y 2 anteriores se hará con la participación de los integrantes de los consejos distritales que decidan asistir.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[5. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 270.
 
@@ -5441,57 +6133,37 @@ i) Los canceles o elementos modulares que garanticen que el elector pueda emitir
 
 1\. Los consejos distritales darán publicidad a la lista de los lugares en que habrán de instalarse las casillas y un instructivo para los votantes.
 
-#### CAPÍTULO VIII · De la Elección Consecutiva
+> Nota: Por declaratoria de invalidez notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023, y conforme al texto de la ley “que tenía al 2 de marzo de 2023”, se suprimió el Capítulo VIII "De la Elección Consecutiva", el cual había sido adicionado mediante el Decreto DOF 02-03-2023 declarado inválido.
 
-*Capítulo adicionado DOF 02-03-2023*
-
-###### Artículo 272 Bis.
-
-1\. Es derecho de las personas Senadoras y Diputadas Federales optar por la elección consecutiva del cargo, en los términos que establece la Constitución y esta Ley. Las personas Senadoras podrán ser electas hasta por dos periodos consecutivos y las personas diputadas hasta por cuatro periodos consecutivos.
-
-2\. Las y los legisladores que pretendan elegirse de manera consecutiva deberán notificar su decisión a la Presidencia de la Cámara del Congreso de la Unión de la que sean parte, para que se lo comunique al Instituto. Para ello, deberán presentar ante dicha instancia una carta de intención previo inicio de precampañas electorales.
+[Artículo 272 Bis. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
 
-###### Artículo 272 Ter.
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-1\. La postulación para elección consecutiva sólo podrá ser realizada por el mismo partido o, en su caso, por cualquiera de los partidos políticos integrantes de la coalición que los hubiere postulado en la ocasión anterior, salvo que hubiesen renunciado o perdido su militancia antes de la mitad de su mandato.
-
-2\. En caso de que el partido político nacional que postuló la candidatura de una persona que pretenda su elección consecutiva haya perdido su registro, la o el legislador podrá ser postulado por cualquier partido político.
-
-3\. Las y los legisladores que hayan sido postulados originalmente por un partido político, sin haber sido militantes de éste o, en su caso, de alguno de los partidos políticos coaligados, deberán ser postulados por el mismo partido o, en su caso, por alguno de los integrantes de la coalición.
-
-4\. Los partidos políticos de reciente creación podrán postular candidaturas para elección consecutiva, siempre que la o el legislador a postular hubiese renunciado o perdido su militancia antes de la mitad de su mandato, o bien, se trate de legisladores que provengan de partidos políticos que hubiesen perdido el registro.
+[Artículo 272 Ter. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
 
-###### Artículo 272 Quater.
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-1\. Las y los legisladores podrán elegirse de manera consecutiva a través de una fórmula electoral distinta a la de origen, es decir, cambiando la persona que funja como propietaria o como suplente, según corresponda.
-
-2\. Las personas legisladoras o las suplentes que hayan ejercido su derecho a ser reelectas podrán optar por su elección consecutiva mediante una fórmula electoral distinta.
+[Artículo 272 Quater. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
 
-###### Artículo 272 Quinquies.
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-1\. Podrán optar por la elección consecutiva las personas legisladoras federales electas por los principios de mayoría relativa y de representación proporcional.
-
-2\. Quienes fueran electos por el principio de representación proporcional sólo podrán hacerlo a través del partido político nacional que los postuló en el proceso electoral federal inmediato anterior, según sea el caso, salvo que hubiesen renunciado o perdido su militancia antes de la mitad de su mandato.
-
-3\. Quienes decidan contender por la elección consecutiva por el mismo principio, podrán hacerlo por un distrito o circunscripción diverso, cumpliendo el requisito de residencia.
-
-4\. Cumplir con el requisito de residencia previsto en el artículo 55, fracción III de la Constitución.
-
-5\. En caso de que el partido político nacional que postuló la candidatura de una persona que pretenda su elección consecutiva haya perdido su registro, la diputada o diputado podrá ser postulada por cualquier partido político.
+[Artículo 272 Quinquies. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
 
-###### Artículo 272 Sexies.
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-1\. Los partidos políticos de reciente creación podrán postular candidaturas para elección consecutiva, siempre que la persona a postular hubiese renunciado o perdido su militancia antes de la mitad de su mandato, o bien, se trate de legisladores que provengan de partidos políticos que hubiesen perdido el registro.
+[Artículo 272 Sexies. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
+
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ### TÍTULO TERCERO · De la Jornada Electoral
 
@@ -5499,23 +6171,25 @@ i) Los canceles o elementos modulares que garanticen que el elector pueda emitir
 
 ###### Artículo 273.
 
-1\. El día de la jornada electoral, se levantará acta única por elección, por cada cargo a elegir a nivel federal y local, que contendrá los datos comunes a todas las elecciones, lo relativo a la jornada y al escrutinio y cómputo.
+1\. [Durante el día de la elección se levantará el acta de la jornada electoral, que contendrá los datos comunes a todas las elecciones y las actas relativas al escrutinio y cómputo de cada una de las elecciones.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. El primer domingo de junio del año de la elección ordinaria, a las 7:30 horas, los ciudadanos presidente, secretario y escrutadores de las mesas directivas de las casillas nombrados como propietarios deberán presentarse para iniciar con los preparativos para la instalación de la casilla en presencia de los representantes de partidos políticos y de Candidatos Independientes que concurran.
 
 3\. A solicitud de un partido político, las boletas electorales podrán ser rubricadas o selladas por uno de los representantes partidistas o de candidatos ante la casilla designado por sorteo, quien podrá hacerlo por partes para no obstaculizar el desarrollo de la votación. En el supuesto de que el representante que resultó facultado en el sorteo se negare a firmar o sellar las boletas, el representante que en un principio lo haya solicitado tendrá ese derecho. La falta de rúbrica o sello en las boletas no será motivo para anular los sufragios recibidos. Acto continuo, se iniciará el levantamiento del acta de la jornada electoral, llenándose y firmándose el apartado correspondiente a la instalación de la casilla.
 
-4\. El acta única por elección constará de los siguientes apartados:
+4\. [El acta de la jornada electoral constará de los siguientes apartados:
 
-a) De instalación;
+a) El de instalación, y
 
-b) De cierre de votación, y
-
-c) De Escrutinio y Cómputo.
+b) El de cierre de votación.]
 
 *Numeral con incisos reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 5\. En el apartado correspondiente a la instalación, se hará constar:
 
@@ -5531,17 +6205,23 @@ e) Una relación de los incidentes suscitados, si los hubiere, y
 
 f) En su caso, la causa por la que se cambió de ubicación la casilla.
 
-6\. En el apartado correspondiente al escrutinio y cómputo, se contendrán todas las operaciones aritméticas y resultados de la votación desagregado por partido político y coaliciones.
+6\. [En ningún caso se podrán recibir votos antes de las 8:00 horas.]
 
 *Numeral reformado DOF 02-03-2023*
 
-7\. En ningún caso se podrán recibir votos antes de las 8:00 horas.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+7\. [Los miembros de la mesa directiva de la casilla no podrán retirarse sino hasta que ésta sea clausurada.]
 
 *Numeral reformado DOF 02-03-2023*
 
-8\. Las personas integrantes de la mesa directiva de la casilla no podrán retirarse sino hasta que ésta sea clausurada.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[8. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 274.
 
@@ -5593,9 +6273,11 @@ e) El consejo distrital así lo disponga por causa de fuerza mayor o caso fortui
 
 ###### Artículo 277.
 
-1\. Una vez llenada y firmada el acta única por elección en el apartado correspondiente a la instalación, el presidente de la mesa anunciará el inicio de la votación.
+1\. [Una vez llenada y firmada el acta de la jornada electoral en el apartado correspondiente a la instalación, el presidente de la mesa anunciará el inicio de la votación.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. Iniciada la votación no podrá suspenderse sino por causa de fuerza mayor. En este caso, corresponde al presidente dar aviso de inmediato al consejo distrital a través del medio de comunicación a su alcance para dar cuenta de la causa de suspensión, la hora en que ocurrió y la indicación de los votantes que al momento habían ejercido su derecho de voto, lo que será consignado en el acta.
 
@@ -5647,9 +6329,11 @@ b) Los representantes de los partidos políticos y de Candidatos Independientes 
 
 c) Los notarios públicos y los jueces que deban dar fe de cualquier acto relacionado con la integración de la mesa directiva, la instalación de la casilla y, en general, con el desarrollo de la votación siempre y cuando se hayan identificado ante el presidente de la mesa directiva y precisada la índole de la diligencia a realizar, misma que en ningún caso podrá oponerse al secreto de la votación, y
 
-d) Los funcionarios del Instituto que fueren enviados por el Consejo General o la Oficina Auxiliar respectiva, o llamados por el presidente de la mesa directiva.
+d) [Los funcionarios del Instituto que fueren enviados por el Consejo General o la junta distrital respectiva, o llamados por el presidente de la mesa directiva.]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 4\. Los representantes generales permanecerán en las casillas el tiempo necesario para cumplir con las funciones que les fija el artículo 260 de esta Ley; no podrán interferir el libre desarrollo de la votación ni pretender asumir las funciones propias de los integrantes de la mesa directiva. El presidente de la mesa directiva podrá conminarlos a cumplir con sus funciones y, en su caso, podrá ordenar su retiro cuando el representante deje de cumplir su función, coaccione a los electores, o en cualquier forma afecte el desarrollo normal de la votación.
 
@@ -5695,21 +6379,17 @@ d) Si el elector se encuentra fuera de su distrito, de su entidad y de su circun
 
 4\. El secretario asentará a continuación del nombre del ciudadano la elección o elecciones por las que votó.
 
-###### Artículo 284 Bis.
-
-1\. El voto de personas en prisión preventiva oficiosa se realizará en los centros penitenciarios en los que, conforme a las medidas de seguridad, existan condiciones para tal efecto. El Instituto proveerá lo necesario para garantizarlo como un acto universal, libre, secreto, directo, personal e intransferible, así como su ejercicio sin presión o coacción electoral.
-
-2\. El voto a que se refiere el párrafo anterior se emitirá por boleta y sobre, dentro de los 15 días previos al día de la jornada electoral.
+[Artículo 284 Bis. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
 
-###### Artículo 284 Ter.
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-1\. El voto que ejerzan las personas con discapacidad permanente o en estado de postración en territorio nacional se emitirá en su propio domicilio. El Instituto proveerá lo necesario para garantizarlo como un acto universal, libre, secreto, directo, personal e intransferible, así como su ejercicio sin presión o coacción electoral.
-
-2\. El voto a que se refiere el párrafo anterior se emitirá dentro de los 15 días previos a la fecha de la jornada electoral.
+[Artículo 284 Ter. Suprimido]
 
 *Artículo adicionado DOF 02-03-2023*
+
+*Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 285.
 
@@ -5723,9 +6403,11 @@ d) Si el elector se encuentra fuera de su distrito, de su entidad y de su circun
 
 1\. El presidente declarará cerrada la votación al cumplirse con los extremos previstos en el artículo anterior.
 
-2\. Acto seguido, el secretario llenará el apartado correspondiente al cierre de votación del acta única por elección, el cual deberá ser firmado por las y los funcionarios y representantes.
+2\. [Acto seguido, el secretario llenará el apartado correspondiente al cierre de votación del acta de la jornada electoral, el cual deberá ser firmado por los funcionarios y representantes.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. En todo caso, el apartado correspondiente al cierre de votación contendrá:
 
@@ -5737,9 +6419,11 @@ b) Causa por la que se cerró antes o después de las 18:00 horas.
 
 ###### Artículo 287.
 
-1\. Una vez cerrada la votación y llenado y firmado el apartado correspondiente del acta única por elección, los integrantes de la mesa directiva procederán al escrutinio y cómputo de los votos sufragados en la casilla.
+[1. Una vez cerrada la votación y llenado y firmado el apartado correspondiente del acta de la jornada electoral, los integrantes de la mesa directiva procederán al escrutinio y cómputo de los votos sufragados en la casilla.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 288.
 
@@ -5759,15 +6443,19 @@ a) Aquél expresado por un elector en una boleta que depositó en la urna, sin h
 
 b) Cuando el elector marque dos o más cuadros sin existir coalición entre los partidos cuyos emblemas hayan sido marcados.
 
-3\. Cuando el elector marque en la boleta dos o más cuadros y exista coalición entre los partidos cuyos emblemas hayan sido marcados, el voto contará para el candidato de la coalición y se registrará por separado en el acta única por elección en el espacio correspondiente al escrutinio y cómputo de casilla.
+3\. [Cuando el elector marque en la boleta dos o más cuadros y exista coalición entre los partidos cuyos emblemas hayan sido marcados, el voto contará para el candidato de la coalición y se registrará por separado en el espacio correspondiente del acta de escrutinio y cómputo de casilla.]
 
 *Numeral reformado DOF 02-03-2023*
 
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 4\. Se entiende por boletas sobrantes aquéllas que habiendo sido entregadas a la mesa directiva de casilla no fueron utilizadas por los electores.
 
-5\. Los resultados del escrutinio y cómputo, conforme a lo establecido en este artículo, deberán consignarse en el apartado correspondiente dentro del acta única por elección.
+[5. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 289.
 
@@ -5785,13 +6473,17 @@ d) De consulta popular
 
 a) De Gobernador o Jefe de Gobierno;
 
-b) De diputados locales o diputados al Congreso de la Ciudad de México, y
+b) [De diputados locales o diputados a la Asamblea Legislativa, y]
 
 *Inciso reformado DOF 02-03-2023*
 
-c) De ayuntamientos o de titulares de las demarcaciones territoriales de la Ciudad de México.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+c) [De ayuntamientos o de titulares de los órganos político administrativos del Distrito Federal.]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 290.
 
@@ -5811,13 +6503,17 @@ I. El número de votos emitidos a favor de cada uno de los partidos políticos o
 
 II. El número de votos que sean nulos, y
 
-f) La persona secretaria anotará en hojas dispuestas al efecto los resultados de cada una de las operaciones señaladas en las fracciones anteriores, los que, una vez verificados por los demás integrantes de la mesa, transcribirá en el acta única por elección en su apartado respectivo de escrutinio y cómputo de cada elección.
+f) [El secretario anotará en hojas dispuestas al efecto los resultados de cada una de las operaciones señaladas en las fracciones anteriores, los que, una vez verificados por los demás integrantes de la mesa, transcribirá en las respectivas actas de escrutinio y cómputo de cada elección.]
 
 *Inciso reformado DOF 02-03-2023*
 
-2\. Tratándose de partidos coaligados, si apareciera cruzado más de uno de sus respectivos emblemas, se asignará el voto al candidato de la coalición, lo que deberá consignarse el acta única por elección en su apartado respectivo de escrutinio y cómputo correspondiente.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+2\. [Tratándose de partidos coaligados, si apareciera cruzado más de uno de sus respectivos emblemas, se asignará el voto al candidato de la coalición, lo que deberá consignarse en el apartado respectivo del acta de escrutinio y cómputo correspondiente.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 291.
 
@@ -5835,9 +6531,11 @@ c) Los votos emitidos a favor de candidatos no registrados se asentarán en el a
 
 ###### Artículo 293.
 
-1\. Se debe consignar en el acta única por elección, en el apartado respectivo al escrutinio y cómputo para cada elección, por lo menos:
+1\. [Se levantará un acta de escrutinio y cómputo para cada elección. Cada acta contendrá, por lo menos:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) El número de votos emitidos a favor de cada partido político o candidato;
 
@@ -5855,33 +6553,43 @@ f) La relación de escritos de protesta presentados por los representantes de lo
 
 3\. En ningún caso se sumarán a los votos nulos las boletas sobrantes que fueron inutilizadas.
 
-4\. Los funcionarios de las mesas directivas de casilla, con el auxilio de los representantes de los partidos políticos y de Candidatos Independientes, deben verificar la exactitud de los datos que consignen en acta única por elección en su apartado de escrutinio y cómputo.
+4\. [Los funcionarios de las mesas directivas de casilla, con el auxilio de los representantes de los partidos políticos y de Candidatos Independientes, verificarán la exactitud de los datos que consignen en el acta de escrutinio y cómputo.]
 
 *Numeral reformado DOF 02-03-2023*
 
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 294.
 
-1\. Concluido el escrutinio y el cómputo de todas las votaciones se deben consignar los resultados en el apartado correspondiente del acta única por cada elección, las deben firmar, sin excepción, todos los funcionarios, funcionarias y los representantes que actuaron en la casilla.
+[1. Concluido el escrutinio y el cómputo de todas las votaciones se levantarán las actas correspondientes de cada elección, las que deberán firmar, sin excepción, todos los funcionarios y los representantes que actuaron en la casilla.
 
-2\. Los representantes de los partidos políticos y de Candidatos Independientes ante las casillas tienen derecho a firmar el acta bajo protesta, señalando los motivos de la misma. Si se negaran a firmar, el hecho debe consignarse en el acta única por elección respectiva.
+2\. Los representantes de los partidos políticos y de Candidatos Independientes ante las casillas tendrán derecho a firmar el acta bajo protesta, señalando los motivos de la misma. Si se negaran a firmar, el hecho deberá consignarse en el acta.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 295.
 
 1\. Al término del escrutinio y cómputo de cada una de las elecciones, se formará un expediente de casilla con la documentación siguiente:
 
-a) Un ejemplar del acta única por elección;
+a) [Un ejemplar del acta de la jornada electoral;]
 
 *Inciso reformado DOF 02-03-2023*
 
-b) Derogado.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+b) [Un ejemplar del acta final de escrutinio y cómputo, y]
 
 *Inciso derogado DOF 02-03-2023*
 
-c) Los escritos que se hubieren recibido.
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+c) [Los escritos de protesta que se hubieren recibido.]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. Se remitirán también, en sobres por separado, las boletas sobrantes inutilizadas y las que contengan los votos válidos y los votos nulos para cada elección.
 
@@ -5893,9 +6601,11 @@ c) Los escritos que se hubieren recibido.
 
 ###### Artículo 296.
 
-1\. De las actas de las casillas asentadas en la forma o formas que al efecto apruebe el Consejo General, se entregará una copia legible a los representantes de los partidos políticos y de Candidatos Independientes, recabándose el acuse de recibo correspondiente.
+1\. [De las actas de las casillas asentadas en la forma o formas que al efecto apruebe el Consejo General, se entregará una copia legible a los representantes de los partidos políticos y de Candidatos Independientes, recabándose el acuse de recibo correspondiente. La primera copia de cada acta de escrutinio y cómputo será destinada al programa de resultados electorales preliminares.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. Por fuera del paquete a que se refiere el párrafo 4 del artículo anterior, se adherirá un sobre que contenga un ejemplar del acta en que se contengan los resultados del escrutinio y cómputo de cada una de las elecciones, para su entrega al presidente del consejo distrital correspondiente.
 
@@ -5961,13 +6671,17 @@ d) La información de los hechos que puedan influir o alterar el resultado de la
 
 ###### Artículo 303.
 
-1\. Los y las consejeras electorales, con la vigilancia de los representantes de los partidos políticos, deben designar en el mes de febrero del año de la elección, a un número suficiente de supervisores y capacitadores asistentes electorales, de entre los ciudadanos que hubieren atendido la convocatoria pública expedida al efecto y cumplan los requisitos a que se refiere el párrafo 3 de este artículo.
+1\. [Los consejos distritales, con la vigilancia de los representantes de los partidos políticos, designarán en el mes de enero del año de la elección, a un número suficiente de supervisores y capacitadores asistentes electorales, de entre los ciudadanos que hubieren atendido la convocatoria pública expedida al efecto y cumplan los requisitos a que se refiere el párrafo 3 de este artículo.]
 
 *Numeral reformado DOF 02-03-2023*
 
-2\. Los supervisores y capacitadores asistentes electorales auxiliarán a las oficinas auxiliares y consejos distritales en los trabajos de:
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+2\. [Los supervisores y capacitadores asistentes electorales auxiliarán a las juntas y consejos distritales en los trabajos de:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Visita, notificación y capacitación de los ciudadanos para integrar las mesas directivas de casillas;
 
@@ -5997,9 +6711,11 @@ d) Contar con los conocimientos, experiencia y habilidades necesarios para reali
 
 e) Ser residente en el distrito electoral uninominal en el que deba prestar sus servicios;
 
-f) Derogado.
+f) [No tener más de 60 años de edad al día de la jornada electoral;]
 
 *Inciso derogado DOF 02-03-2023*
+
+Derogación del inciso declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 g) No militar en ningún partido político, ni haber participado activamente en alguna campaña electoral;
 
@@ -6009,23 +6725,29 @@ i) Presentar solicitud conforme a la convocatoria que se expida, acompañando lo
 
 ### TÍTULO CUARTO · De los Actos Posteriores a la Elección y los Resultados Electorales
 
-#### CAPÍTULO I · De los Cómputos Distritales de la Declaración de Validez
+#### CAPÍTULO I · [De la Disposición Preliminar]
 
 *Denominación del Capítulo reformada DOF 02-03-2023*
 
+*Denominación declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 304.
 
-1\. Para la recepción de los paquetes electorales, lectura y captura de los resultados de las casillas, por parte de los consejos distritales autorizarán al personal necesario para la recepción continua y simultánea de los paquetes, que se hará conforme al procedimiento siguiente:
+1\. [La recepción, depósito y salvaguarda de los paquetes en que se contengan los expedientes de casilla por parte de los consejos distritales, se hará conforme al procedimiento siguiente:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Se recibirán en el orden en que sean entregados por las personas facultadas para ello;
 
 b) El presidente o funcionario autorizado del consejo distrital extenderá el recibo señalando la hora en que fueron entregados;
 
-c) El presidente del consejo distrital una vez que se haya dado lectura a los resultados de la casilla y, en su caso, realizado el recuento de votos por las causas previstas en este capítulo, dispondrá su depósito, en orden numérico de las casillas, colocando por separado los de las especiales, en un lugar dentro del local del consejo que reúna las condiciones de seguridad, desde el momento de su recepción hasta el día en que se practique el cómputo distrital, y
+c) [El presidente del consejo distrital dispondrá su depósito, en orden numérico de las casillas, colocando por separado los de las especiales, en un lugar dentro del local del consejo que reúna las condiciones de seguridad, desde el momento de su recepción hasta el día en que se practique el cómputo distrital, y]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 d) El presidente del consejo distrital, bajo su responsabilidad, los salvaguardará y al efecto dispondrá que sean selladas las puertas de acceso del lugar en que fueron depositados, en presencia de los representantes de los partidos.
 
@@ -6035,9 +6757,11 @@ d) El presidente del consejo distrital, bajo su responsabilidad, los salvaguarda
 
 ###### Artículo 305.
 
-1\. El Programa de Resultados Electorales Preliminares es el mecanismo de información electoral previsto en la ley encargado de proveer los resultados preliminares y no definitivos, de carácter estrictamente informativo a través de la captura, digitalización y publicación de los datos plasmados en las actas únicas por la elección en su apartado de escrutinio y cómputo de las casillas que se reciben en los centros de acopio y transmisión de datos autorizados por el Instituto.
+1\. [El Programa de Resultados Electorales Preliminares es el mecanismo de información electoral previsto en la ley encargado de proveer los resultados preliminares y no definitivos, de carácter estrictamente informativo a través de la captura, digitalización y publicación de los datos plasmados en las actas de escrutinio y cómputo de las casillas que se reciben en los centros de acopio y transmisión de datos autorizados por el Instituto.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. Su objetivo será el de informar oportunamente garantizando la seguridad, transparencia, confiabilidad, credibilidad e integridad de los resultados y la información en todas sus fases al Consejo General, los partidos políticos, coaliciones, candidatos, medios de comunicación y a la ciudadanía.
 
@@ -6051,15 +6775,19 @@ d) El presidente del consejo distrital, bajo su responsabilidad, los salvaguarda
 
 ###### Artículo 307.
 
-1\. Conforme los paquetes electorales sean entregados al consejo distrital, se deberán capturar los resultados que obren en el acta única por elección aprobada para tal efecto, conforme los paquetes electorales sean entregados, hasta el vencimiento del plazo legal, conforme a las siguientes reglas:
+1\. [Conforme los paquetes electorales sean entregados al consejo distrital, se deberán capturar los resultados que obren en el acta aprobada para tal efecto, misma que deberá encontrarse de manera visible al exterior de la caja del paquete electoral, conforme los paquetes electorales sean entregados, hasta el vencimiento del plazo legal, conforme a las siguientes reglas:]
 
 *Párrafo reformado DOF 02-03-2023*
 
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 a) El consejo distrital autorizará al personal necesario para la recepción continua y simultánea de los paquetes electorales. Los partidos políticos podrán acreditar a sus representantes suplentes para que estén presentes durante dicha recepción;
 
-b) Los funcionarios electorales designados recibirán las actas únicas por elección en su apartado de escrutinio y cómputo y de inmediato darán lectura en voz alta del resultado de las votaciones que aparezcan en ellas, procediendo a realizar la suma correspondiente para informar inmediatamente a la Secretaría Ejecutiva del Instituto;
+b) [Los funcionarios electorales designados recibirán las actas de escrutinio y cómputo y de inmediato darán lectura en voz alta del resultado de las votaciones que aparezcan en ellas, procediendo a realizar la suma correspondiente para informar inmediatamente a la Secretaría Ejecutiva del Instituto;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 c) El secretario, o el funcionario autorizado para ello, anotará esos resultados en el lugar que les corresponda en la forma destinada para ello, conforme al orden numérico de las casillas, y
 
@@ -6073,17 +6801,21 @@ d) Los representantes de los partidos políticos acreditados ante el Consejo Gen
 
 ###### Artículo 309.
 
-1\. El cómputo distrital de una elección es la suma que realiza el consejo distrital, de los resultados anotados en las actas únicas por elección en su apartado de escrutinio y cómputo de las casillas en un distrito electoral.
+1\. [El cómputo distrital de una elección es la suma que realiza el consejo distrital, de los resultados anotados en las actas de escrutinio y cómputo de las casillas en un distrito electoral.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. El Consejo General del Instituto determinará para cada proceso electoral el personal que podrá auxiliar a los consejos distritales en el recuento de votos en los casos establecidos en esta Ley.
 
 ###### Artículo 310.
 
-1\. Los consejos distritales celebrarán sesión a partir de las 18:00 horas del día de la jornada electoral, para hacer el cómputo de cada una de las elecciones, en el orden siguiente:
+1\. [Los consejos distritales celebrarán sesión a partir de las 8:00 horas del miércoles siguiente al día de la jornada electoral, para hacer el cómputo de cada una de las elecciones, en el orden siguiente:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) El de la votación para Presidente de los Estados Unidos Mexicanos;
 
@@ -6093,9 +6825,11 @@ c) El de la votación para senadores.
 
 2\. Cada uno de los cómputos a los que se refiere el párrafo anterior se realizará sucesiva e ininterrumpidamente hasta su conclusión.
 
-3\. Los consejos distritales, en sesión previa a la jornada electoral, podrán acordar que las personas integrantes del Servicio Profesional Electoral Nacional pertenecientes al Sistema Nacional Electoral del Instituto puedan sustituirse o alternarse entre sí en las sesiones o que puedan ser sustituidas por otras integrantes del Sistema Nacional Electoral de las que apoyan a la Oficina Auxiliar respectiva y asimismo, que las personas Consejeras Electorales y representantes de partidos políticos acrediten en sus ausencias a sus suplentes para que participen en ellas, de manera que se pueda sesionar permanentemente.
+3\. [Los consejos distritales, en sesión previa a la jornada electoral, podrán acordar que los miembros del Servicio Profesional Electoral Nacional pertenecientes al sistema del Instituto puedan sustituirse o alternarse entre sí en las sesiones o que puedan ser sustituidos por otros miembros del sistema de los que apoyen a la junta distrital respectiva y asimismo, que los Consejeros Electorales y representantes de partidos políticos acrediten en sus ausencias a sus suplentes para que participen en ellas, de manera que se pueda sesionar permanentemente.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 4\. Los consejos distritales deberán contar con los elementos humanos, materiales, técnicos y financieros, necesarios para la realización de los cómputos en forma permanente.
 
@@ -6103,17 +6837,23 @@ c) El de la votación para senadores.
 
 1\. El cómputo distrital de la votación para diputados se sujetará al procedimiento siguiente:
 
-a) Se abrirán los paquetes que contengan los expedientes de la elección que no tengan muestras de alteración y siguiendo el orden numérico de las casillas; se cotejará el resultado del acta de la jornada en su apartado de escrutinio y cómputo contenida en el expediente de casilla con los resultados que de la misma obre en poder del presidente del consejo distrital. Si los resultados de ambas actas coinciden, se asentará en las formas establecidas para ello;
+a) [Se abrirán los paquetes que contengan los expedientes de la elección que no tengan muestras de alteración y siguiendo el orden numérico de las casillas; se cotejará el resultado del acta de escrutinio y cómputo contenida en el expediente de casilla con los resultados que de la misma obre en poder del presidente del consejo distrital. Si los resultados de ambas actas coinciden, se asentará en las formas establecidas para ello;]
 
 *Inciso reformado DOF 02-03-2023*
 
-b) Si los resultados de las actas no coinciden, o se detectaren alteraciones evidentes en las actas que generen duda fundada sobre el resultado de la elección en la casilla, o no existiere el acta única por elección en el expediente de la casilla ni obrare en poder del presidente del consejo, se procederá a realizar nuevamente el escrutinio y cómputo de la casilla, levantándose el acta correspondiente. Para llevar a cabo lo anterior, la persona secretaria del consejo, abrirá el paquete en cuestión y cerciorado de su contenido, contabilizará en voz alta, las boletas no utilizadas, los votos nulos y los votos válidos, asentando la cantidad que resulte en el espacio del acta correspondiente. Al momento de contabilizar la votación nula y válida, los representantes de los partidos políticos que así lo deseen y un consejero electoral, verificarán que se haya determinado correctamente la validez o nulidad del voto emitido, de acuerdo a lo dispuesto por el artículo 291 de esta Ley. Los resultados se anotarán en la forma establecida para ello dejándose constancia en el acta circunstanciada correspondiente; de igual manera, se harán constar en dicha acta las objeciones que hubiese manifestado cualquiera de los representantes ante el consejo, quedando a salvo sus derechos para impugnar ante el Tribunal Electoral el cómputo de que se trate. En ningún caso se podrá interrumpir u obstaculizar la realización de los cómputos;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+b) [Si los resultados de las actas no coinciden, o se detectaren alteraciones evidentes en las actas que generen duda fundada sobre el resultado de la elección en la casilla, o no existiere el acta de escrutinio y cómputo en el expediente de la casilla ni obrare en poder del presidente del consejo, se procederá a realizar nuevamente el escrutinio y cómputo de la casilla, levantándose el acta correspondiente. Para llevar a cabo lo anterior, el secretario del consejo, abrirá el paquete en cuestión y cerciorado de su contenido, contabilizará en voz alta, las boletas no utilizadas, los votos nulos y los votos válidos, asentando la cantidad que resulte en el espacio del acta correspondiente. Al momento de contabilizar la votación nula y válida, los representantes de los partidos políticos que así lo deseen y un consejero electoral, verificarán que se haya determinado correctamente la validez o nulidad del voto emitido, de acuerdo a lo dispuesto por el artículo 291 de esta Ley. Los resultados se anotarán en la forma establecida para ello dejándose constancia en el acta circunstanciada correspondiente; de igual manera, se harán constar en dicha acta las objeciones que hubiese manifestado cualquiera de los representantes ante el consejo, quedando a salvo sus derechos para impugnar ante el Tribunal Electoral el cómputo de que se trate. En ningún caso se podrá interrumpir u obstaculizar la realización de los cómputos;]
 
 *Inciso reformado DOF 02-03-2023*
 
-c) En su caso, se sumarán los votos que hayan sido emitidos a favor de dos o más partidos coaligados y que por esa causa hayan sido consignados por separado en el apartado correspondiente del acta única por elección en su sección de escrutinio y cómputo de casilla. La suma distrital de tales votos se distribuirá igualitariamente entre los partidos que integran la coalición; de existir fracción, los votos correspondientes se asignarán a los partidos de más alta votación;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+c) [En su caso, se sumarán los votos que hayan sido emitidos a favor de dos o más partidos coaligados y que por esa causa hayan sido consignados por separado en el apartado correspondiente del acta de escrutinio y cómputo de casilla. La suma distrital de tales votos se distribuirá igualitariamente entre los partidos que integran la coalición; de existir fracción, los votos correspondientes se asignarán a los partidos de más alta votación;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 d) El Consejo Distrital deberá realizar nuevamente el escrutinio y cómputo cuando:
 
@@ -6137,23 +6877,31 @@ j) El consejo distrital verificará el cumplimiento de los requisitos formales d
 
 k) Se harán constar en el acta circunstanciada de la sesión los resultados del cómputo, los incidentes que ocurrieren durante la misma y la declaración de validez de la elección y de elegibilidad de los candidatos de la fórmula que hubiese obtenido la mayoría de los votos.
 
-2\. Derogado.
+2\. [Cuando exista indicio de que la diferencia entre el candidato presunto ganador de la elección en el distrito y el que haya obtenido el segundo lugar en votación es igual o menor a un punto porcentual, y al inicio de la sesión exista petición expresa del representante del partido que postuló al segundo de los candidatos antes señalados, el consejo distrital deberá realizar el recuento de votos en la totalidad de las casillas. Para estos efectos se considerará indicio suficiente la presentación ante el Consejo de la sumatoria de resultados por partido consignados en la copia de las actas de escrutinio y cómputo de casilla de todo el distrito.]
 
 *Numeral derogado DOF 02-03-2023*
 
-3\. Si al término del cómputo se establece que la diferencia entre el candidato presuntamente ganador y el ubicado en segundo lugar es igual o menor a un punto porcentual, y existe la petición expresa, el consejo distrital deberá proceder a realizar el recuento de votos en la totalidad de las casillas. En todo caso, se excluirán del procedimiento anterior las casillas que ya hubiesen sido objeto de recuento.
+Derogación del numeral declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+3\. [Si al término del cómputo se establece que la diferencia entre el candidato presuntamente ganador y el ubicado en segundo lugar es igual o menor a un punto porcentual, y existe la petición expresa a que se refiere el párrafo anterior, el consejo distrital deberá proceder a realizar el recuento de votos en la totalidad de las casillas. En todo caso, se excluirán del procedimiento anterior las casillas que ya hubiesen sido objeto de recuento.]
 
 *Numeral reformado DOF 02-03-2023*
 
-4\. Conforme a lo establecido en los dos párrafos inmediatos anteriores, para realizar el recuento total de votos respecto de una elección determinada, el consejo distrital dispondrá lo necesario para que sea realizado sin obstaculizar el escrutinio y cómputo de las demás elecciones y concluya antes del viernes siguiente al de la jornada electoral. Para tales efectos, el presidente del consejo distrital dará aviso inmediato al Secretario Ejecutivo del Instituto; ordenará la creación de grupos de trabajo integrados por las personas Consejeras Electorales, los representantes de los partidos y el personal del Instituto a cargo de las oficinas auxiliares distritales o el que disponga el Instituto para tal efecto, que los presidirán. Los grupos realizarán su tarea en forma simultánea dividiendo entre ellos en forma proporcional los paquetes que cada uno tendrá bajo su responsabilidad. Los partidos políticos tendrán derecho a nombrar a un representante en cada grupo, con su respectivo suplente.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+4\. [Conforme a lo establecido en los dos párrafos inmediatos anteriores, para realizar el recuento total de votos respecto de una elección determinada, el consejo distrital dispondrá lo necesario para que sea realizado sin obstaculizar el escrutinio y cómputo de las demás elecciones y concluya antes del domingo siguiente al de la jornada electoral. Para tales efectos, el presidente del consejo distrital dará aviso inmediato al Secretario Ejecutivo del Instituto; ordenará la creación de grupos de trabajo integrados por los consejeros electorales, los representantes de los partidos y los vocales, que los presidirán. Los grupos realizarán su tarea en forma simultánea dividiendo entre ellos en forma proporcional los paquetes que cada uno tendrá bajo su responsabilidad. Los partidos políticos tendrán derecho a nombrar a un representante en cada grupo, con su respectivo suplente.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 5\. Si durante el recuento de votos se encuentran en el paquete votos de una elección distinta, se contabilizarán para la elección de que se trate.
 
-6\. El personal del Instituto a cargo de las oficinas auxiliares que presida cada grupo levantará un acta circunstanciada en la que consignará el resultado del recuento de cada casilla y el resultado final que arroje la suma de votos por cada partido y candidato.
+6\. [El vocal ejecutivo que presida cada grupo levantará un acta circunstanciada en la que consignará el resultado del recuento de cada casilla y el resultado final que arroje la suma de votos por cada partido y candidato.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 7\. El presidente del consejo realizará en sesión plenaria la suma de los resultados consignados en el acta de cada grupo de trabajo y asentará el resultado en el acta final de escrutinio y cómputo de la elección de que se trate.
 
@@ -6327,9 +7075,11 @@ c) Remitir al Secretario Ejecutivo del Instituto, una copia certificada del acta
 
 1\. En los términos de los artículos 54 y 56 de la Constitución, el Consejo General procederá a la asignación de diputados y senadores electos por el principio de representación proporcional conforme a los artículos 15 al 21 de esta Ley.
 
-2\. El Consejo General hará la asignación a que se refiere el párrafo anterior, una vez resueltas por el Tribunal Electoral las impugnaciones que se hayan interpuesto en los términos previstos en la ley de la materia y a más tardar el 21 de julio del año de la elección.
+2\. [El Consejo General hará la asignación a que se refiere el párrafo anterior, una vez resueltas por el Tribunal Electoral las impugnaciones que se hayan interpuesto en los términos previstos en la ley de la materia y a más tardar el 23 de julio del año de la elección.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 328.
 
@@ -6341,23 +7091,29 @@ c) Remitir al Secretario Ejecutivo del Instituto, una copia certificada del acta
 
 ###### Artículo 329.
 
-1\. Las y los ciudadanos mexicanos que residan en el extranjero podrán ejercer su derecho al voto para la elección de la persona titular del Ejecutivo Federal de los Estados Unidos Mexicanos y senadurías, así como de las gubernaturas de las entidades federativas y de la Jefatura de Gobierno de la Ciudad de México, siempre que así lo determinen las Constituciones de las entidades federativas.
+[1. Los ciudadanos que residan en el extranjero podrán ejercer su derecho al voto para la elección de Presidente de los Estados Unidos Mexicanos y senadores, así como de Gobernadores de las entidades federativas y del Jefe de Gobierno del Distrito Federal, siempre que así lo determinen las Constituciones de los Estados o el Estatuto de Gobierno del Distrito Federal.
 
 2\. El ejercicio del voto de los mexicanos residentes en el extranjero podrá realizarse por correo, mediante entrega de la boleta en forma personal en los módulos que se instalen en las embajadas o consulados o, en su caso, por vía electrónica, de conformidad con esta Ley y en los términos que determine el Instituto.
 
-3\. El voto por vía electrónica sólo podrá realizarse conforme a los lineamientos que emita el Instituto en términos de esta Ley, mismos que deberán asegurar total certidumbre y seguridad comprobada de los y las ciudadanas mexicanas residentes en el extranjero, para el efectivo ejercicio de su derecho de votar en las elecciones populares.
+3\. El voto por vía electrónica sólo podrá realizarse conforme a los lineamientos que emita el Instituto en términos de esta Ley, mismos que deberán asegurar total certidumbre y seguridad comprobada a los mexicanos residentes en el extranjero, para el efectivo ejercicio de su derecho de votar en las elecciones populares.]
 
 *Artículo reformado DOF 02-03-2023*
 
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 330.
 
-1\. Para el ejercicio del voto las y los ciudadanos que residan en el extranjero, además de los que fija el artículo 34 de la Constitución y los señalados en el párrafo 1 del artículo 9 de esta Ley, deberán cumplir los siguientes requisitos:
+1\. [Para el ejercicio del voto los ciudadanos que residan en el extranjero, además de los que fija el artículo 34 de la Constitución y los señalados en el párrafo 1 del artículo 9 de esta Ley, deberán cumplir los siguientes requisitos:]
 
 *Párrafo reformado DOF 02-03-2023*
 
-a) Solicitar a la Dirección Ejecutiva del Registro Federal de Electores, cumpliendo los requisitos a través de los medios que apruebe el Consejo General, su inscripción en el padrón electoral y en el listado nominal de los ciudadanos residentes en el extranjero;
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+a) [Solicitar a la Dirección Ejecutiva del Registro Nacional de Electores, cumpliendo los requisitos a través de los medios que apruebe el Consejo General, su inscripción en el padrón electoral y en el listado nominal de los ciudadanos residentes en el extranjero;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) Manifestar, bajo su más estricta responsabilidad y bajo protesta de decir verdad, el domicilio en el extranjero al que se le harán llegar la o las boletas electorales o, en su caso, el medio electrónico que determine el Instituto, en el que podrá recibir información en relación al proceso electoral, y
 
@@ -6365,69 +7121,95 @@ c) Los demás establecidos en el presente Libro.
 
 ###### Artículo 331.
 
-1\. Las y los ciudadanos mexicanos que cumplan los requisitos señalados en el artículo anterior enviarán la solicitud de Inscripción al Listado Nominal de personas mexicanas residentes en el extranjero entre el 1o. de septiembre y el 15 de diciembre del año previo a la elección de que se trate.
+1\. [Los ciudadanos mexicanos que cumplan los requisitos señalados enviarán la solicitud a que se refiere el inciso a) del párrafo 1 del artículo anterior entre el 1o. de septiembre y el 15 de diciembre del año previo a la elección de que se trate.]
 
 *Numeral reformado DOF 02-03-2023*
 
-2\. La solicitud será enviada a la Dirección Ejecutiva del Registro Federal de Electores, por vía postal, electrónica, o en forma presencial en los módulos que para tal efecto se instalen en las embajadas o consulados y dentro de los plazos que determine el Instituto.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+2\. [La solicitud será enviada a la Dirección Ejecutiva del Registro Nacional de Electores, por vía postal, electrónica, o en forma presencial en los módulos que para tal efecto se instalen en las embajadas o consulados y dentro de los plazos que determine el Instituto.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. La solicitud será enviada a la Dirección Ejecutiva del Registro Federal de Electores, por correo certificado, acompañada de los siguientes documentos:
 
-a) Fotocopia legible del anverso y reverso de su credencial para votar, matrícula consultar o pasaporte emitidos por la Secretaría de Relaciones Exteriores; el elector deberá firmar la fotocopia o, en su caso, colocar su huella digital, y
+a) [Fotocopia legible del anverso y reverso de su credencial para votar; el elector deberá firmar la fotocopia o, en su caso, colocar su huella digital, y]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) Documento en el que conste el domicilio que manifiesta tener en el extranjero.
 
-4\. La Secretaría de Relaciones Exteriores validará la información que el Instituto le envíe sobre los mexicanos en el extranjero que hubieren solicitado su inscripción en el Listado Nominal de Electores Residentes en el Extranjero.
+4\. [Para efectos de verificación del cumplimiento del plazo de envío señalado en el párrafo 1 de este artículo, se tomará como elemento de prueba la fecha de expedición de la solicitud de inscripción que el servicio postal de que se trate estampe en el sobre de envío, y para el caso de la solicitud electrónica, se considerará la fecha de recepción la notificación en la que se encuentren adjuntos los documentos correspondientes.]
 
 *Numeral reformado DOF 02-03-2023*
 
-5\. La Dirección Ejecutiva del Registro Federal de Electores, previa aprobación del Consejo General, establecerá mecanismos de seguridad que permitan detectar irregularidades en la presentación de solicitudes para la inscripción de mexicanos en el Listado Nominal de Electores Residentes en el Extranjero.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+5\. [A ninguna solicitud enviada por el ciudadano después del 15 de diciembre del año previo al de la elección, o que sea recibida por el Instituto después del 15 de enero del año de la elección, se le dará trámite. En estos casos, la Dirección Ejecutiva del Registro Nacional de Electores enviará al interesado, por correo certificado, aviso de no inscripción por extemporaneidad.]
 
 *Numeral reformado DOF 02-03-2023*
 
-6\. Para la inscripción de una persona en el Listado Nominal de Electores, por vía electrónica, es necesario que los medios electrónicos implementados para esos efectos soliciten un dato verificador, que será el nombre completo de alguna de las personas progenitoras de la o el ciudadano que solicita su inscripción en la Listado Nominal de Electores Residentes en el Extranjero o el que al efecto determine el Consejo General.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+6\. [El ciudadano interesado podrá consultar al Instituto, por vía telefónica o electrónica, su inscripción.]
 
 *Numeral reformado DOF 02-03-2023*
 
-7\. Para efectos de verificación del cumplimiento del plazo de envío señalado en el párrafo 1 de este artículo, se tomará como elemento de prueba la fecha de expedición de la solicitud de inscripción que el servicio postal de que se trate estampe en el sobre de envío, y para el caso de la solicitud electrónica, se considerará la fecha de recepción la notificación en la que se encuentren adjuntos los documentos correspondientes.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[7. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
 
-8\. A ninguna solicitud enviada por el ciudadano después del 15 de diciembre del año previo al de la elección, o que sea recibida por el Instituto después del 15 de enero del año de la elección, se dará trámite. En estos casos, la Dirección Ejecutiva del Registro Federal de Electores enviará al interesado, por correo certificado, aviso de no inscripción por extemporaneidad.
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[8. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
 
-9\. El o la ciudadana interesada podrá consultar al Instituto, por vía telefónica o electrónica, su inscripción.
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[9. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 332.
 
-1\. La solicitud de inscripción en la sección del padrón electoral de las y los ciudadanos residentes en el extranjero, tendrá efectos legales de notificación al Instituto de la decisión de votar desde el extranjero en la elección para persona titular del Ejecutivo Federal de los Estados Unidos Mexicanos, senadurías, gubernaturas de las entidades federativas y de la Jefatura de Gobierno de la Ciudad de México, siempre que así lo determinen las Constituciones de las entidades federativas. Para tal efecto el respectivo formato contendrá la siguiente leyenda: "Manifiesto, bajo protesta de decir verdad, que por residir en el extranjero”:
+1\. [La solicitud de inscripción en la sección del padrón electoral de los ciudadanos residentes en el extranjero, tendrá efectos legales de notificación al Instituto de la decisión del ciudadano de votar desde el extranjero en la elección para Presidente de los Estados Unidos Mexicanos, senadores, y de Gobernadores de las entidades federativas y del Jefe de Gobierno del Distrito Federal, siempre que así lo determinen las Constituciones de los Estados o el Estatuto de Gobierno del Distrito Federal. Para tal efecto el respectivo formato contendrá la siguiente leyenda: "Manifiesto, bajo protesta de decir verdad, que por residir en el extranjero:]
 
 *Párrafo reformado DOF 02-03-2023*
 
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 a) Expreso mi decisión de votar en el país en que resido y no en territorio mexicano;
 
-b) Solicito votar por alguno de los siguientes medios: i) correo, ii) mediante entrega de la boleta en forma personal en los módulos que se instalen en las embajadas o consulados, o iii) por vía electrónica, en la próxima elección, para la persona titular del Ejecutivo Federal de los Estados Unidos Mexicanos, senadurías, gubernaturas de las entidades federativas y de la Jefatura de Gobierno de la Ciudad de México, según sea el caso;
+b) [Solicito votar por alguno de los siguientes medios: i) correo, ii) mediante entrega de la boleta en forma personal en los módulos que se instalen en las embajadas o consulados, o iii) por vía electrónica, en la próxima elección para Presidente de los Estados Unidos Mexicanos, Senador, Gobernador o Jefe de Gobierno, según sea el caso;]
 
 *Inciso reformado DOF 02-03-2023*
 
-c) Tengo conocimiento que el Instituto verificará los datos que otorgo para el cumplimiento de los requisitos previstos en esta Ley, para ser inscrito o inscrita en el Listado Nominal de Electores Residentes en el Extranjero, y que para ello se me dará de baja temporalmente del Padrón Electoral de las personas ciudadanas residentes en México, y
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+c) [Autorizo al Instituto a que verifique el cumplimiento de los requisitos legales, para ser inscrito en el padrón electoral de los ciudadanos residentes en el extranjero, y darme de baja temporalmente, del padrón electoral de los ciudadanos residentes en México, y]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 d) Solicito que me sean enviados los instructivos, formatos, documentos y materiales electorales que correspondan para ejercer mi derecho al voto en el extranjero.”
 
 ###### Artículo 333.
 
-1\. Las listas nominales de electores residentes en el extranjero son las relaciones elaboradas por la Dirección Ejecutiva del Registro Federal de Electores que contienen el nombre de las personas incluidas en el padrón electoral que cuentan con su matrícula consultar o pasaporte emitidos por la Secretaría de Relaciones Exteriores, o su credencial para votar, que residen en el extranjero y que solicitan su inscripción en dichas listas.
+1\. [Las listas nominales de electores residentes en el extranjero son las relaciones elaboradas por la Dirección Ejecutiva del Registro Federal de Electores que contienen el nombre de las personas incluidas en el padrón electoral que cuentan con su credencial para votar, que residen en el extranjero y que solicitan su inscripción en dichas listas.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. Las listas nominales de electores residentes en el extranjero serán de carácter temporal y se utilizarán, exclusivamente, para los fines establecidos en este Libro.
 
@@ -6439,13 +7221,17 @@ d) Solicito que me sean enviados los instructivos, formatos, documentos y materi
 
 ###### Artículo 334.
 
-1\. A partir del 1 de septiembre y hasta al 15 de diciembre del año previo al de la elección de la persona titular del Ejecutivo Federal, la Dirección Ejecutiva del Registro Federal de Electores pondrá a disposición de las personas interesadas los formatos de solicitud de inscripción en el Padrón Electoral y en el Listado Nominal de Electores Residentes en el Extranjero, en los sitios que acuerde el Consejo General, por vía electrónica o a través de los medios que determine el propio Consejo.
+1\. [A partir del 1 de septiembre y hasta al 15 de diciembre del año previo al de la elección presidencial, la Dirección Ejecutiva del Registro Nacional de Electores pondrá a disposición de los interesados los formatos de solicitud de inscripción en el padrón electoral y en la lista nominal de electores residentes en el extranjero, en los sitios que acuerde la Junta General Ejecutiva, por vía electrónica o a través de los medios que determine la propia Junta.]
 
 *Numeral reformado DOF 02-03-2023*
 
-2\. El Instituto convendrá con la Secretaría de Relaciones Exteriores, en su caso, los mecanismos para la inscripción a la lista nominal de los ciudadanos residentes en el extranjero a través de las sedes diplomáticas, en los términos de los convenios de colaboración establecidos entre ambas instituciones.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+2\. [El Instituto convendrá con la Secretaría de Relaciones Exteriores, en su caso, los mecanismos para la inscripción a la lista nominal de los ciudadanos residentes en el extranjero a través de las sedes diplomáticas, en los términos de los convenios de colaboración establecidos entre ambas Instituciones.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. El Instituto firmará los convenios necesarios con las instancias correspondientes de la administración pública federal y local, para impulsar el voto de los mexicanos residentes en el extranjero.
 
@@ -6461,9 +7247,11 @@ d) Solicito que me sean enviados los instructivos, formatos, documentos y materi
 
 2\. Una vez verificado el cumplimiento de los requisitos establecidos por el Consejo General, la Dirección Ejecutiva del Registro Federal de Electores procederá a la inscripción del solicitante en la Lista Nominal de Electores Residentes en el Extranjero. En caso de que el solicitante tenga una inscripción previa en el padrón electoral, se le dará de baja en la sección correspondiente a los ciudadanos residentes en México.
 
-3\. La Dirección Ejecutiva del Registro Federal de Electores conservará los documentos enviados y, en su caso, el sobre que los contiene hasta la conclusión del proceso electoral.
+3\. [La Dirección Ejecutiva del Registro Nacional de Electores conservará los documentos enviados y, en su caso, el sobre que los contiene hasta la conclusión del proceso electoral.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 4\. Concluido el proceso electoral, cesará la vigencia de las listas nominales de electores residentes en el extranjero. La Dirección Ejecutiva del Registro Federal de Electores procederá a reinscribir a los ciudadanos en ellas registrados, en la lista nominal de electores de la sección electoral que les corresponda por su domicilio en México.
 
@@ -6475,19 +7263,25 @@ d) Solicito que me sean enviados los instructivos, formatos, documentos y materi
 
 2\. Las listas se elaborarán en dos modalidades:
 
-a) En el caso de las personas ciudadanas mexicanas residentes en el extranjero, el listado se formulará por país de residencia y por entidad federativa de referencia, si la credencial para votar con fotografía se expidió o renovó desde el extranjero, o por el distrito electoral que aparece en su credencial para votar con fotografía, si fue expedida en territorio nacional. En caso de que se presente pasaporte o matrícula consular para su inscripción en la lista, se anotará en la entidad federativa de nacimiento en que aparezca, y sólo podrá votar en elecciones de personas titulares del Ejecutivo Federal y de la entidad federativa de origen, así como en la elección de senaduría que corresponda, y
+a) [En el caso de los ciudadanos mexicanos residentes en el extranjero, el listado se formulará por país de residencia y por entidad federativa de referencia, si la credencial para votar con fotografía se expidió o renovó desde el extranjero, o por el distrito electoral que aparece en su credencial para votar con fotografía, si fue expedida en territorio nacional, y]
 
 *Inciso reformado DOF 02-03-2023*
 
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 b) Conforme al criterio de domicilio en México de los ciudadanos residentes en el extranjero, por entidad federativa y distrito electoral, ordenados alfabéticamente. Estas listas serán utilizadas por el Instituto para efectos del escrutinio y cómputo de la votación.
 
-3\. En todo caso, el personal del Instituto, los partidos políticos, y las y los Candidatos Independientes están obligados a salvaguardar la confidencialidad de los datos personales contenidos en las listas nominales de electores residentes en el extranjero. La Dirección Ejecutiva del Registro Federal de Electores propondrá al Consejo General la aprobación de los acuerdos y medidas necesarias para tal efecto.
+3\. [En todo caso, el personal del Instituto y los partidos políticos, y los Candidatos Independientes, están obligados a salvaguardar la confidencialidad de los datos personales contenidos en las listas nominales de electores residentes en el extranjero. La Junta General Ejecutiva dictará los acuerdos e instrumentará las medidas necesarias para tal efecto.]
 
 *Numeral reformado DOF 02-03-2023*
 
-4\. La Dirección Ejecutiva del Registro Federal de Electores presentará al Consejo General un informe del número de electores en el extranjero, agrupados por país, estado o equivalente, y municipio o equivalente.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+4\. [La Junta General Ejecutiva presentará al Consejo General un informe del número de electores en el extranjero, agrupados por país, estado o equivalente, y municipio o equivalente.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 337.
 
@@ -6509,39 +7303,47 @@ b) Conforme al criterio de domicilio en México de los ciudadanos residentes en 
 
 ###### Artículo 339.
 
-1\. A más tardar el 31 de diciembre del año anterior al de la elección, el Consejo General del Instituto, o en su caso, en coordinación con el Organismo Público Local que corresponda, aprobarán el formato de boleta electoral impresa y/o boleta electoral electrónica, que será utilizada por los ciudadanos residentes en el extranjero para la elección de que se trate, así como el instructivo para su uso, las herramientas y materiales que se requieran para el ejercicio del voto electrónico, el formato del acta única por elección y los demás documentos y materiales electorales.
+[1. A más tardar el 31 de diciembre del año anterior al de la elección, el Consejo General del Instituto, o en su caso, en coordinación con el Organismo Público Local que corresponda, aprobarán el formato de boleta electoral impresa, boleta electoral electrónica, que será utilizada por los ciudadanos residentes en el extranjero para la elección de que se trate, así como el instructivo para su uso, las herramientas y materiales que se requieran para el ejercicio del voto electrónico, los formatos de las actas para escrutinio y cómputo y los demás documentos y materiales electorales.
 
-2\. Una vez aprobado lo citado en el párrafo anterior, la Dirección Ejecutiva del Registro Federal de Electores, con la aprobación del Consejo General del Instituto, deberá ordenar la impresión de las boletas electorales postales y de los materiales electorales para el voto de los mexicanos residentes en el extranjero.
+2\. Una vez aprobado lo citado en el párrafo anterior, la Junta General Ejecutiva deberá ordenar la impresión de las boletas electorales postales y de los materiales electorales para el voto de los mexicanos residentes en el extranjero.
 
-3\. Serán aplicables, en lo conducente, respecto a las boletas electorales, las disposiciones del artículo 266 de esta Ley. Las boletas electorales que serán utilizadas en el extranjero contendrán la leyenda "Persona mexicana residente en el extranjero".
+3\. Serán aplicables, en lo conducente, respecto a las boletas electorales, las disposiciones del Artículo 266 de esta Ley. Las boletas electorales que serán utilizadas en el extranjero contendrán la leyenda "Mexicano residente en el extranjero".
 
 4\. El número de boletas electorales que serán impresas para el voto en el extranjero, será igual al número de electores inscritos en las listas nominales correspondientes. El Consejo General determinará un número adicional de boletas electorales. Las boletas adicionales no utilizadas serán destruidas antes del día de la jornada electoral, en presencia de representantes de los partidos políticos y los candidatos independientes.
 
-5\. La Comisión del Registro Federal de Electores presentará al Consejo General para su aprobación, los mecanismos y procedimientos del voto electrónico antes de que inicie el proceso electoral.
+5\. La Junta General Ejecutiva presentará al Consejo General para su aprobación, los mecanismos y procedimientos del voto electrónico antes de que inicie el proceso electoral.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 340.
 
-1\. La documentación y el material electoral a que se refiere el artículo anterior estará a disposición de la Dirección Ejecutiva del Registro Federal de Electores o, en su caso, el órgano que corresponda en las entidades federativas a más tardar el 15 de marzo del año de la elección.
+[1. La documentación y el material electoral a que se refiere el artículo anterior estará a disposición de la Junta General Ejecutiva o, en su caso, el órgano que corresponda en las entidades federativas a más tardar el 15 de marzo del año de la elección.
 
-2\. La Dirección Ejecutiva del Registro Federal de Electores pondrá a disposición de la Comisión del Registro Federal de Electores los sobres con el nombre y domicilio en el extranjero de cada uno de los ciudadanos que hayan optado por la modalidad de voto postal, inscritos en las listas nominales correspondientes, ordenados conforme a la modalidad establecida en el inciso a) del párrafo 2 del artículo 336 de esta Ley.
+2\. La Dirección Ejecutiva del Registro Nacional de Electores pondrá a disposición de la Junta General Ejecutiva los sobres con el nombre y domicilio en el extranjero de cada uno de los ciudadanos que hayan optado por la modalidad de voto postal, inscritos en las listas nominales correspondientes, ordenados conforme a la modalidad establecida en el inciso a) del párrafo 2 del artículo 336 de esta Ley.
 
-3\. La Dirección Ejecutiva del Registro Federal de Electores, bajo la supervisión del Consejo General o el órgano que corresponda en las entidades federativas realizarán los actos necesarios para enviar, a cada persona ciudadana, a través del medio postal, con acuse de recibo, la boleta electoral, la documentación y demás material necesarios para el ejercicio del voto. En el caso de los ciudadanos que hayan optado por la modalidad de voto electrónico, remitirán las instrucciones precisas de los pasos a seguir para que puedan emitir su voto.
+3\. La Junta General Ejecutiva o el órgano que corresponda en las entidades federativas realizarán los actos necesarios para enviar, a cada ciudadano, a través del medio postal, con acuse de recibo, la boleta electoral, la documentación y demás material necesarios para el ejercicio del voto. En el caso de los ciudadanos que hayan optado por la modalidad de voto electrónico, remitirán las instrucciones precisas de los pasos a seguir para que puedan emitir su voto.
 
-4\. El envío de la boleta electoral, número de identificación, mecanismos de seguridad, instructivos y demás documentación electoral concluirá, a más tardar, el 20 de abril del año de la elección.
+4\. El envío de la boleta electoral, número de identificación, mecanismos de seguridad, instructivos y demás documentación electoral concluirá, a más tardar, el 20 de abril del año de la elección.]
 
 *Artículo reformado DOF 02-03-2023*
 
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 341.
 
-1\. Recibida la boleta electoral por los ciudadanos que eligieron votar por vía postal, o en forma presencial en los módulos que se instalen en las embajadas o consulados, o recibidos los números de identificación y demás mecanismos de seguridad para votar por vía electrónica, la ciudadanía deberá ejercer su derecho al voto, de manera libre, secreta y directa, marcando el candidato o candidata de su preferencia.
+1\. [Recibida la boleta electoral por los ciudadanos que eligieron votar por vía postal, o en forma presencial en los módulos que se instalen en las embajadas o consulados, o recibidos los números de identificación y demás mecanismos de seguridad para votar por vía electrónica, el ciudadano deberá ejercer su derecho al voto, de manera libre, secreta y directa, marcando el candidato o candidata de su preferencia.]
 
 *Numeral reformado DOF 02-03-2023*
 
-2\. Cada modalidad de voto deberá de tener un instructivo aprobado por el Consejo General del instituto.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+2\. [Cada modalidad de voto deberá de tener un instructivo aprobado por el Consejo General del Instituto.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. El Instituto deberá asegurar que el voto por vía electrónica cuente con al menos los elementos de seguridad que garanticen:
 
@@ -6555,19 +7357,21 @@ d) La efectiva emisión, transmisión, recepción y cómputo del voto emitido.
 
 ###### Artículo 342.
 
-1\. Una vez que el ciudadano haya votado, deberá doblar e introducir la boleta electoral en el sobre que le haya sido remitido, cerrándolo de forma que asegure el secreto del voto.
+[1. Una vez que el ciudadano haya votado, deberá doblar e introducir la boleta electoral en el sobre que le haya sido remitido, cerrándolo de forma que asegure el secreto del voto.
 
 2\. En el más breve plazo, el ciudadano deberá enviar el sobre que contiene la boleta electoral por correo certificado al Instituto.
 
-3\. Para los efectos del párrafo anterior, los sobres para envío a México de la boleta electoral, tendrán impresa la clave de elector del ciudadano remitente, así como el domicilio del Instituto que determine la Comisión del Registro Federal de Electores.
+3\. Para los efectos del párrafo anterior, los sobres para envío a México de la boleta electoral, tendrán impresa la clave de elector del ciudadano remitente, así como el domicilio del Instituto que determine la Junta General Ejecutiva.
 
 4\. Los ciudadanos podrán enviar el sobre al que se refiere el párrafo 1 de este artículo, a través de los módulos que para tal efecto se instalen en las embajadas o consulados de México en el extranjero. El Instituto celebrará con la Secretaría de Relaciones Exteriores los acuerdos correspondientes.
 
 5\. Para los efectos del párrafo anterior, los sobres para envío a México de la boleta electoral, deberán ser entregados en los módulos que se instalen en las embajadas o consulados de México en el extranjero a más tardar el domingo anterior al de la jornada electoral y tendrán además los requisitos que señala el párrafo 3 de este artículo.
 
-6\. Una vez que el ciudadano haya entregado el sobre en los módulos que se instalen en las embajadas o consulados de México en el extranjero, de acuerdo con el procedimiento que a tal efecto acuerde el Consejo General, tomará las medidas para el control y salvaguarda de los sobres, a efecto de que los mismos sean enviados por correo certificado al Instituto.
+6\. Una vez que el ciudadano haya entregado el sobre en los módulos que se instalen en las embajadas o consulados de México en el extranjero, de acuerdo con el procedimiento que a tal efecto acuerde el Consejo General, tomará las medidas para el control y salvaguarda de los sobres, a efecto de que los mismos sean enviados por correo certificado al Instituto.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 343.
 
@@ -6589,63 +7393,79 @@ f) Contar con un programa de resultados electorales en tiempo real, público y c
 
 3\. El Instituto emitirá los lineamientos tendientes a resguardar la seguridad del voto.
 
-4\. Cada vez que la estructura del sistema de voto por internet se modifique, éste deberá ser auditado para efectos de certeza y confiabilidad.
+[4. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
 
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 344.
 
-1\. La Dirección Ejecutiva del Registro Federal de Electores o, en su caso, los Organismos Públicos Locales dispondrán lo necesario en relación al voto postal para:
+[1. La Junta General Ejecutiva o, en su caso, los Organismos Públicos Locales dispondrán lo necesario en relación al voto postal para:
 
 a) Recibir y registrar, señalando el día, los sobres que contienen la boleta electoral, clasificándolos conforme a las listas nominales de electores que serán utilizadas para efectos del escrutinio y cómputo;
 
 b) Colocar la leyenda "votó" al lado del nombre del elector en la lista nominal correspondiente; lo anterior podrá hacerse utilizando medios electrónicos, y
 
-c) Resguardar los sobres recibidos y salvaguardar el secreto del voto.
+c) Resguardar los sobres recibidos y salvaguardar el secreto del voto.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 345.
 
-1\. Serán considerados votos emitidos en el extranjero los que se reciban por el Instituto hasta veinticuatro horas antes del inicio de la jornada electoral, si el envío se realiza por vía postal o en forma presencial en los módulos que se instalen en las embajadas o consulados; o hasta las 18:00 horas del día de la jornada electoral, tiempo del Centro de México, si el envío se realiza por medios electrónicos.
+[1. Serán considerados votos emitidos en el extranjero los que se reciban por el Instituto hasta veinticuatro horas antes del inicio de la jornada electoral, si el envío se realiza por vía postal o en forma presencial en los módulos que se instalen en las embajadas o consulados; o hasta las 18:00 horas del día de la jornada electoral, tiempo del Centro de México, si el envío se realiza por medios electrónicos.
 
 2\. Respecto de los sobres o votos electrónicos recibidos después del plazo antes señalado, se elaborará una relación de sus remitentes y acto seguido, sin abrir la boleta electoral se procederá, en presencia de los representantes de los partidos políticos, a su destrucción o eliminación, sin que se revele su contenido.
 
-3\. El día de la jornada electoral la persona Secretaria Ejecutiva rendirá al Consejo General del Instituto un informe sobre el número de votos emitidos por los y las ciudadanas residentes en el extranjero, clasificado por país de residencia de los electores, tipo de cargo a elegir, modalidad de voto utilizada, así como de los votos recibidos fuera de plazo a que se refiere el párrafo anterior. Los votos por vía electrónica deberán obtenerse del sistema implementado para tal efecto, mismo que deberá ser auditable.
+3\. El día de la jornada electoral el secretario ejecutivo rendirá al Consejo General del Instituto un informe sobre el número de votos emitidos por ciudadanos residentes en el extranjero, clasificado por país de residencia de los electores, tipo de cargo a elegir, modalidad de voto utilizada, así como de los votos recibidos fuera de plazo a que se refiere el párrafo anterior. Los votos por vía electrónica deberán obtenerse del sistema implementado para tal efecto, mismo que deberá ser auditable.]
 
 *Artículo reformado DOF 02-03-2023*
 
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 346.
 
-1\. Con base en las listas nominales de electores residentes en el extranjero, conforme al criterio de su domicilio en territorio nacional, el Consejo General:
+[1. Con base en las listas nominales de electores residentes en el extranjero, conforme al criterio de su domicilio en territorio nacional, el Consejo General:
 
 a) Determinará el número de mesas de escrutinio y cómputo que correspondan a cada distrito electoral uninominal. El número máximo de votos por mesa será de 1,500, y
 
 b) Aprobará el método y los plazos para seleccionar y capacitar a los ciudadanos que actuarán como integrantes de las mesas de escrutinio y cómputo, aplicando en lo conducente lo establecido en el artículo 254 de esta Ley.
 
-2\. La mesa de escrutinio y cómputo electrónica de la votación de las y los electores residentes en el extranjero se integrarán con una persona presidente, una secretaria y dos escrutadoras; habrá dos suplentes por mesa.
+2\. Las mesas de escrutinio y cómputo de la votación de los electores residentes en el extranjero se integrarán con un presidente, un secretario y dos escrutadores; habrá dos suplentes por mesa.
 
-3\. La mesa antes señalada tendrá como sede el local único, en la Ciudad de México, que determine la Dirección Ejecutiva del Registro Federal de Electores bajo la supervisión del Consejo General.
+3\. Las mesas antes señaladas tendrán como sede el local único, en el Distrito Federal, que determine la Junta General Ejecutiva.
 
-4\. Los partidos políticos y las personas candidatas independientes designarán dos representantes por cada mesa y un representante general por cada veinte mesas, así como un representante general para el cómputo distrital de la votación emitida en el extranjero.
+4\. Los partidos políticos y candidatos independientes designarán dos representantes por cada mesa y un representante general por cada veinte mesas, así como un representante general para el cómputo distrital de la votación emitida en el extranjero.
 
-5\. La Dirección Ejecutiva del Registro Federal de Electores, bajo la supervisión del Consejo General adoptará las medidas necesarias para asegurar la integración y funcionamiento de la mesa de escrutinio y cómputo.
+5\. En caso de ausencia de los funcionarios titulares y suplentes de las mesas, la Junta General Ejecutiva determinará el procedimiento para la designación del personal del Instituto que los supla.
+
+6\. La Junta General Ejecutiva adoptará las medidas necesarias para asegurar la integración y funcionamiento de las mesas de escrutinio y cómputo.]
 
 *Artículo reformado DOF 02-03-2023*
 
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 347.
 
-1\. La mesa de escrutinio y cómputo electrónica se instalará a las 17:00 horas del día de la jornada electoral. A las 18:00 horas, iniciará el escrutinio y cómputo de la votación emitida en el extranjero.
+1\. [Las mesas de escrutinio y cómputo se instalarán a las 17 horas del día de la jornada electoral. A las 18 horas, iniciará el escrutinio y cómputo de la votación emitida en el extranjero.]
 
 *Numeral reformado DOF 02-03-2023*
 
-2\. Para el escrutinio y cómputo de la elección de la persona titular del Ejecutivo Federal, senadurías, gubernaturas y de la Jefatura de Gobierno de la Ciudad de México, el Instituto y los Organismos Públicos Locales, utilizarán el sistema electrónico habilitado por el Instituto, haciendo constar los resultados en las actas únicas por elección y aplicando, en lo que resulte conducente, las disposiciones de esta Ley:
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+2\. [Para el escrutinio y cómputo de Gobernador y Jefe de Gobierno, los Organismos Públicos Locales, utilizarán el sistema electrónico habilitado por el Instituto, haciendo constar los resultados en las actas y aplicando, en lo que resulte conducente, las disposiciones de esta Ley:]
 
 *Párrafo reformado DOF 02-03-2023*
 
-a) Se instalará una mesa integrada por tres personas ciudadanas que serán insaculados, así como por las personas Consejeras y los representantes de los partidos políticos;
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+a) [Se instalará una mesa integrada por tres ciudadanos que serán insaculados, así como por los Consejeros y los representantes de los partidos políticos;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) Acto seguido los ciudadanos de la mesa solicitarán a los Consejeros Electorales introducir sus contraseñas o llaves que permitan tener acceso al sistema electrónico para realizar el cómputo de los votos;
 
@@ -6653,9 +7473,11 @@ c) El sistema electrónico realizará el cómputo ordenándolo por la entidad fe
 
 d) Los resultados deberán proyectarse durante la sesión del Consejo General. Posteriormente deberá imprimirse el acta que contenga los resultados recabados;
 
-e) El acta única por elección con los resultados de la votación deberá estar firmada por los integrantes de la mesa y será entregada a la persona secretaria del Consejo General, procediendo a realizar el cierre de la mesa, y
+e) [El acta con los resultados de la votación deberá estar firmada por los integrantes de la mesa y será entregada al secretario del Consejo General, procediendo a realizar el cierre de la mesa, y]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 f) Una vez realizado lo anterior, los resultados deberán ser publicados por el sistema de resultados electorales parciales.
 
@@ -6663,57 +7485,67 @@ f) Una vez realizado lo anterior, los resultados deberán ser publicados por el 
 
 ###### Artículo 348.
 
-1\. Para el escrutinio y cómputo de los votos emitidos en el extranjero para la elección de Presidente de los Estados Unidos Mexicanos, se estará a lo siguiente:
+[1. Para el escrutinio y cómputo de los votos emitidos en el extranjero para la elección de Presidente de los Estados Unidos Mexicanos, se estará a lo siguiente:
 
 a) El presidente de la mesa verificará que cuenta con el listado nominal de electores residentes en el extranjero que le corresponde, y sumará los que en dicho listado tienen marcada la palabra "votó";
 
 b) Acto seguido, los escrutadores procederán a contar los sobres que contienen las boletas electorales y verificarán que el resultado sea igual a la suma de electores marcados con la palabra "votó" que señala el inciso anterior;
 
-c) Verificado lo anterior, el presidente de la mesa procederá a abrir el sobre y extraerá la boleta electoral, para, sin mayor trámite, depositarla en la urna; si abierto un sobre se constata que no contiene la boleta electoral, o contiene más de una boleta electoral, se considerará que el voto o votos, son nulos y el hecho se consignará en el acta única por elección correspondiente;
+c) Verificado lo anterior, el presidente de la mesa procederá a abrir el sobre y extraerá la boleta electoral, para, sin mayor trámite, depositarla en la urna; si abierto un sobre se constata que no contiene la boleta electoral, o contiene más de una boleta electoral, se considerará que el voto o votos, son nulos y el hecho se consignará en el acta;
 
 d) Los sobres que contengan las boletas serán depositados en un recipiente por separado para su posterior destrucción;
 
 e) Una vez terminado lo anterior, dará inicio el escrutinio y cómputo, aplicándose, en lo conducente, las reglas establecidas en los incisos c) al f) del párrafo 1 del artículo 290 y 294 de esta Ley, y
 
-f) Para determinar la validez o nulidad del voto, será aplicable lo establecido en el artículo 291 de esta Ley y en el inciso c) de este párrafo.
+f) Para determinar la validez o nulidad del voto, será aplicable lo establecido en el artículo 291 de esta Ley y en el inciso c) de este párrafo.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 349.
 
-1\. Las actas únicas por elección de cada mesa serán agrupadas conforme a la entidad federativa que corresponda.
+[1. Las actas de escrutinio y cómputo de cada mesa serán agrupadas conforme a la entidad federativa que corresponda.
 
-2\. El personal del Instituto designado previamente por la Dirección Ejecutiva del Registro Federal de Electores, previa aprobación del Consejo General, procederá, en presencia de los representantes generales de los partidos políticos, a realizar la suma de los resultados consignados en las actas únicas por elección en sus apartados de escrutinio y cómputo de las respectivas mesas, para obtener el resultado de la votación emitida en el extranjero para la elección de Presidente de los Estados Unidos Mexicanos y senadores, por entidad federativa, que será asentado en el acta única por elección correspondiente.
+2\. El personal del Instituto designado previamente por la Junta General Ejecutiva, procederá, en presencia de los representantes generales de los partidos políticos, a realizar la suma de los resultados consignados en las actas de escrutinio y cómputo de las respectivas mesas, para obtener el resultado de la votación emitida en el extranjero para la elección de Presidente de los Estados Unidos Mexicanos y senadores, por entidad federativa, que será asentado en el acta de cómputo correspondiente.
 
 3\. Las actas de cómputo distrital serán firmadas por el funcionario responsable y por el representante general de cada partido político designado para el efecto.
 
-4\. Los actos señalados en los párrafos anteriores de este artículo serán realizados en presencia de los representantes generales de los partidos políticos y los candidatos independientes para el cómputo de la votación emitida en el extranjero.
+4\. Los actos señalados en los párrafos anteriores de este artículo serán realizados en presencia de los representantes generales de los partidos políticos y los candidatos independientes para el cómputo de la votación emitida en el extranjero.]
 
 *Artículo reformado DOF 02-03-2023*
 
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 350.
 
-1\. Concluido en su totalidad el escrutinio y cómputo de los votos emitidos en el extranjero, y después de que la persona presidenta del Consejo General haya dado a conocer los resultados de los estudios a que se refiere el inciso l) del párrafo 1 del artículo 45 de esta Ley, la persona titular de la Secretaria Ejecutiva informará al Consejo General los resultados, por partido, de la votación emitida en el extranjero para persona titular del Ejecutivo Federal de los Estados Unidos Mexicanos y senadurías.
+1\. [Concluido en su totalidad el escrutinio y cómputo de los votos emitidos en el extranjero, y después de que el presidente del Consejo General haya dado a conocer los resultados de los estudios a que se refiere el inciso l) del párrafo 1 del artículo 45 de esta Ley, el Secretario Ejecutivo informará al Consejo General los resultados, por partido, de la votación emitida en el extranjero para Presidente de los Estados Unidos Mexicanos y senadores.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. El Secretario Ejecutivo hará entrega a los integrantes del Consejo General del informe que contenga los resultados, por entidad federativa, de la votación recibida del extranjero y ordenará su inclusión en el sistema de resultados electorales preliminares.
 
 ###### Artículo 351.
 
-1\. El Consejo General, a través de la Dirección Ejecutiva de Organización y Capacitación Electoral, por los medios que resulten idóneos, inmediatamente el día de la jornada electoral, entregará, a cada uno de los consejos distritales, copia del acta de cómputo distrital a que se refiere el artículo 349 de esta Ley.
+[1. La Junta General Ejecutiva, por los medios que resulten idóneos, antes del miércoles siguiente al día de la jornada electoral, entregará, a cada uno de los consejos distritales, copia del acta de cómputo distrital a que se refiere el artículo 349 de esta Ley.
 
-2\. Los partidos políticos y los candidatos independientes recibirán copia legible de todas las actas únicas y documentación electoral.
+2\. Los partidos políticos y los candidatos independientes recibirán copia legible de todas las actas.
 
-3\. Las boletas electorales, los originales de las actas únicas por elección y del cómputo por distrito electoral uninominal, así como el informe circunstanciado que elabore la Dirección Ejecutiva de Organización y Capacitación Electoral, respecto de la votación emitida en el extranjero para la elección de la persona titular del Ejecutivo Federal de los Estados Unidos Mexicanos, serán integrados en un paquete electoral que será remitido antes del domingo siguiente al de la jornada electoral a la Sala Superior del Tribunal Electoral, para los efectos legales conducentes. Para la elección de senadurías, dicha información deberá remitirse a la Sala Regional competente del Tribunal Electoral.
+3\. Las boletas electorales, los originales de las actas de escrutinio y cómputo de las mesas y del cómputo por distrito electoral uninominal, así como el informe circunstanciado que elabore la Junta General Ejecutiva, respecto de la votación emitida en el extranjero para la elección de Presidente de los Estados Unidos Mexicanos, serán integrados en un paquete electoral que será remitido antes del domingo siguiente al de la jornada electoral a la Sala Superior del Tribunal Electoral, para los efectos legales conducentes. Para la elección de senadores, dicha información deberá remitirse a la Sala Regional competente del Tribunal Electoral.]
 
 *Artículo reformado DOF 02-03-2023*
 
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 352.
 
-1\. El resultado de la votación emitida desde el extranjero se asentará en el acta única por elección.
+1\. [El resultado de la votación emitida desde el extranjero se asentará en las actas.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. El resultado de la suma señalada en el párrafo anterior se asentará en el acta a que se refiere el inciso d) del párrafo 1 del artículo 314 de esta Ley.
 
@@ -6731,19 +7563,23 @@ f) Para determinar la validez o nulidad del voto, será aplicable lo establecido
 
 ###### Artículo 354.
 
-1\. Para el cumplimiento de las atribuciones y tareas que este Libro otorga al Instituto, la Dirección Ejecutiva del Registro Federal de Electores propondrá al Consejo General, en el año anterior al de la elección presidencial, la creación de las unidades administrativas que se requieran, indicando los recursos necesarios para cubrir sus tareas durante el proceso electoral.
+[1. Para el cumplimiento de las atribuciones y tareas que este Libro otorga al Instituto, la Junta General Ejecutiva propondrá al Consejo General, en el año anterior al de la elección presidencial, la creación de las unidades administrativas que se requieran, indicando los recursos necesarios para cubrir sus tareas durante el proceso electoral.
 
-2\. El Instituto establecerá los lineamientos que deberán seguir los Organismos Públicos Locales para garantizar el voto de los mexicanos residentes en el extranjero en las entidades federativas que correspondan.
+2\. El Instituto establecerá los lineamientos que deberán seguir los Organismos Públicos Locales para garantizar el voto de los mexicanos residentes en el extranjero en las entidades federativas que correspondan.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 355.
 
-1\. El costo de los servicios postales derivado de los envíos que por correo realicen el Instituto y los Organismos Públicos Locales en las entidades federativas a los ciudadanos residentes en el extranjero, así como el costo derivado de los servicios digitales, tecnológicos, operativos y de promoción, será previsto en el presupuesto de cada institución.
+[1. El costo de los servicios postales derivado de los envíos que por correo realicen el Instituto y los Organismos Públicos Locales en las entidades federativas a los ciudadanos residentes en el extranjero, así como el costo derivado de los servicios digitales, tecnológicos, operativos y de promoción, será previsto en el presupuesto de cada institución.
 
-2\. El Instituto en coordinación con otros organismos públicos y la Secretaría de Relaciones Exteriores, deberá promover e instrumentar la instalación de dispositivos con acceso electrónico en las sedes diplomáticas del Estado Mexicano que se ubiquen en localidades donde exista una amplia concentración de ciudadanos mexicanos en el extranjero.
+2\. El Instituto en coordinación con otros organismos públicos y la Secretaría de Relaciones Exteriores, deberá promover e instrumentar la instalación de dispositivos con acceso electrónico en las sedes diplomáticas del Estado Mexicano que se ubiquen en localidades donde exista una amplia concentración de ciudadanos mexicanos en el extranjero.]
 
-*Artículo reformado DOF 02-03-2023*
+*Artículo publicado íntegro sin cambios DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 356.
 
@@ -6773,9 +7609,11 @@ f) Para determinar la validez o nulidad del voto, será aplicable lo establecido
 
 ###### Artículo 360.
 
-1\. La organización y desarrollo de la elección de candidaturas independientes es responsabilidad de las direcciones ejecutivas, los consejos y órganos locales, los consejos distritales, y las oficinas y órganos auxiliares que correspondan.
+1\. [La organización y desarrollo de la elección de candidaturas independientes será responsabilidad de las direcciones ejecutivas y unidades técnicas del Instituto en el ámbito central; en lo concerniente a los órganos desconcentrados, serán competentes los consejos y juntas ejecutivas locales y distritales que correspondan.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. El Consejo General emitirá las reglas de operación respectivas, utilizando racionalmente las unidades administrativas del mismo, conforme a la definición de sus atribuciones, observando para ello las disposiciones de esta Ley y demás normatividad aplicable.
 
@@ -6835,13 +7673,17 @@ d) Del registro de Candidatos Independientes.
 
 a) Los aspirantes al cargo de Presidente de los Estados Unidos Mexicanos, ante el Secretario Ejecutivo del Instituto;
 
-b) Las personas aspirantes al cargo de senador o senadora por el principio de mayoría relativa, ante la o el Vocal Ejecutivo del Órgano Local correspondiente, y
+b) [Los aspirantes al cargo de Senador por el principio de mayoría relativa, ante el Vocal Ejecutivo de la Junta Local correspondiente, y]
 
 *Inciso reformado DOF 02-03-2023*
 
-c) Los aspirantes al cargo de Diputado por el principio de mayoría relativa, ante la o el Vocal Operativo de la Oficina Auxiliar correspondiente.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+c) [Los aspirantes al cargo de Diputado por el principio de mayoría relativa, ante el vocal ejecutivo de la junta distrital correspondiente.]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. Una vez hecha la comunicación a que se refiere el párrafo 1 de este artículo y recibida la constancia respectiva, los ciudadanos adquirirán la calidad de aspirantes.
 
@@ -6871,13 +7713,15 @@ c) Los aspirantes a Candidato Independiente para el cargo de Diputado, contarán
 
 ###### Artículo 371.
 
-1\. Para la candidatura de la persona titular del Ejecutivo de los Estados Unidos Mexicanos, la cédula de respaldo deberá contener cuando menos la firma de una cantidad de ciudadanas y ciudadanos equivalente al 1% de la lista nominal de electores con corte al 31 de octubre del año previo al de la elección y estar integrada por electores de por lo menos diecisiete entidades federativas, que sumen cuando menos el 1% de ciudadanos que figuren en la lista nominal de electores en cada una de ellas.
+[1. Para la candidatura de Presidente de los Estados Unidos Mexicanos, la cédula de respaldo deberá contener cuando menos la firma de una cantidad de ciudadanos equivalente al 1% de la lista nominal de electores con corte al 31 de agosto del año previo al de la elección y estar integrada por electores de por lo menos diecisiete entidades federativas, que sumen cuando menos el 1% de ciudadanos que figuren en la lista nominal de electores en cada una de ellas.
 
-2\. Para fórmulas de senadurías de mayoría relativa, la cédula de respaldo deberá contener cuando menos la firma de una cantidad de ciudadanas y ciudadanos equivalente al 2% de la lista nominal de electores correspondiente a la entidad federativa en cuestión, con corte al 31 de octubre del año previo al de la elección, y estar integrada por ciudadanas y ciudadanos de, por lo menos, la mitad de los distritos electorales que sumen como mínimo el 1% de ciudadanos que figuren en la lista nominal de electores en cada uno de ellos.
+2\. Para fórmulas de senadores de mayoría relativa, la cédula de respaldo deberá contener cuando menos la firma de una cantidad de ciudadanos equivalente al 2% de la lista nominal de electores correspondiente a la entidad federativa en cuestión, con corte al 31 de agosto del año previo al de la elección, y estar integrada por ciudadanos de por lo menos la mitad de los distritos electorales que sumen como mínimo el 1% de ciudadanos que figuren en la lista nominal de electores en cada uno de ellos.
 
-3\. Para fórmula de diputaciones de mayoría relativa, la cédula de respaldo deberá contener cuando menos la firma de una cantidad de ciudadanos equivalente al 2% de la lista nominal de electores correspondiente al distrito electoral en cuestión, con corte al 31 de octubre del año previo al de la elección y estar integrada por ciudadanos de por lo menos la mitad de las secciones electorales que sumen cuando menos el 1% de ciudadanos que figuren en la lista nominal de electores en cada una de ellas.
+3\. Para fórmula de diputados de mayoría relativa, la cédula de respaldo deberá contener cuando menos la firma de una cantidad de ciudadanos equivalente al 2% de la lista nominal de electores correspondiente al distrito electoral en cuestión, con corte al 31 de agosto del año previo al de la elección y estar integrada por ciudadanos de por lo menos la mitad de las secciones electorales que sumen cuando menos el 1% de ciudadanos que figuren en la lista nominal de electores en cada una de ellas.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 372.
 
@@ -6889,9 +7733,11 @@ c) Los aspirantes a Candidato Independiente para el cargo de Diputado, contarán
 
 1\. La cuenta a la que se refiere el artículo 368, párrafo 5 de esta ley servirá para el manejo de los recursos para obtener el apoyo ciudadano y para, en su caso, la campaña electoral.
 
-2\. La utilización de la cuenta será a partir del inicio de los actos tendentes a obtener el apoyo de la ciudadanía y hasta la conclusión de las campañas electorales y con posterioridad, exclusivamente para cubrir los pasivos contraídos y demás erogaciones. Su cancelación deberá realizarse una vez que se concluyan los procedimientos que correspondan a la Dirección Ejecutiva de fiscalización del Instituto.
+2\. [La utilización de la cuenta será a partir del inicio de los actos tendentes a obtener el apoyo ciudadano y hasta la conclusión de las campañas electorales y con posterioridad, exclusivamente para cubrir los pasivos contraídos y demás erogaciones. Su cancelación deberá realizarse una vez que se concluyan los procedimientos que correspondan a la unidad de fiscalización del Instituto.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 374.
 
@@ -6913,9 +7759,11 @@ c) Los aspirantes a Candidato Independiente para el cargo de Diputado, contarán
 
 ###### Artículo 377.
 
-1\. El Consejo General, a propuesta de la Dirección Ejecutiva de Fiscalización del Instituto, determinará los requisitos que las personas aspirantes deben cubrir al presentar su informe de ingresos y egresos de actos tendentes a recabar el apoyo de la ciudadanía.
+[1. El Consejo General, a propuesta de la unidad de fiscalización del Instituto, determinará los requisitos que los aspirantes deben cubrir al presentar su informe de ingresos y egresos de actos tendentes a recabar el apoyo ciudadano.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 378.
 
@@ -6957,13 +7805,17 @@ d) Rechazar toda clase de apoyo económico, político o propagandístico proveni
 
 i) Los poderes Ejecutivo, Legislativo y Judicial de la Federación y de las entidades federativas, y los ayuntamientos, salvo en el caso del financiamiento público establecido en la Constitución y esta Ley;
 
-ii) Las dependencias, entidades u organismos de la Administración Pública Federal, estatal o municipal, centralizada o paraestatal, y los órganos de gobierno de la Ciudad de México;
+ii) [Las dependencias, entidades u organismos de la Administración Pública Federal, estatal o municipal, centralizada o paraestatal, y los órganos de gobierno del Distrito Federal;]
 
 *Subinciso reformado DOF 02-03-2023*
 
-iii) Los organismos autónomos federales, estatales y de la Ciudad de México;
+*Subinciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+iii) [Los organismos autónomos federales, estatales y del Distrito Federal;]
 
 *Subinciso reformado DOF 02-03-2023*
+
+*Subinciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 iv) Los partidos políticos, personas físicas o morales extranjeras;
 
@@ -7083,9 +7935,11 @@ g) En el caso que una misma persona haya presentado manifestación en favor de m
 
 ###### Artículo 387.
 
-1\. Ninguna persona podrá registrarse como candidato a distintos cargos de elección popular en el mismo proceso electoral; tampoco podrá ser candidato para un cargo federal de elección popular y simultáneamente para otro de los estados, los municipios, las demarcaciones territoriales o de la Ciudad de México. En este supuesto, si el registro para el cargo de la elección federal ya estuviere hecho, se procederá a la cancelación automática del registro federal.
+1\. [Ninguna persona podrá registrarse como candidato a distintos cargos de elección popular en el mismo proceso electoral; tampoco podrá ser candidato para un cargo federal de elección popular y simultáneamente para otro de los estados, los municipios o del Distrito Federal. En este supuesto, si el registro para el cargo de la elección federal ya estuviere hecho, se procederá a la cancelación automática del registro federal.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. Los Candidatos Independientes que hayan sido registrados no podrán ser postulados como candidatos por un partido político o coalición en el mismo proceso electoral federal.
 
@@ -7157,13 +8011,17 @@ f) Rechazar toda clase de apoyo económico, político o propagandístico proveni
 
 i) Los poderes Ejecutivo, Legislativo y Judicial de la Federación y de las entidades federativas, y los ayuntamientos, salvo en el caso del financiamiento público establecido en la Constitución y esta Ley;
 
-ii) Las dependencias, entidades u organismos de la Administración Pública Federal, estatal o municipal, centralizada o paraestatal, y los órganos de gobierno de la Ciudad de México;
+ii) [Las dependencias, entidades u organismos de la Administración Pública Federal, estatal o municipal, centralizada o paraestatal, y los órganos de gobierno del Distrito Federal;]
 
 *Subinciso reformado DOF 02-03-2023*
 
-iii) Los organismos autónomos federales, estatales y de la Ciudad de México;
+*Subinciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+iii) [Los organismos autónomos federales, estatales y del Distrito Federal;]
 
 *Subinciso reformado DOF 02-03-2023*
+
+*Subinciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 iv) Los partidos políticos, personas físicas o morales extranjeras;
 
@@ -7247,13 +8105,17 @@ b) Financiamiento público.
 
 a) Los Poderes Ejecutivo, Legislativo y Judicial de la Federación y de las entidades, así como los ayuntamientos;
 
-b) Las dependencias, entidades u organismos de la Administración Pública Federal, estatal o municipal, así como los de la Ciudad de México;
+b) [Las dependencias, entidades u organismos de la Administración Pública Federal, estatal o municipal, así como los del Distrito Federal;]
 
 *Inciso reformado DOF 02-03-2023*
 
-c) Los organismos autónomos federales, estatales y de la Ciudad de México;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+c) [Los organismos autónomos federales, estatales y del Distrito Federal;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 d) Los partidos políticos, personas físicas o morales extranjeras;
 
@@ -7279,9 +8141,11 @@ i) Las empresas mexicanas de carácter mercantil.
 
 1\. Todo egreso deberá cubrirse con cheque nominativo o transferencia electrónica. En el caso de los pagos por la prestación de bienes o servicios, adicionalmente el cheque deberá contener la leyenda “para abono en cuenta del beneficiario”. Las pólizas de los cheques deberán conservarse anexas a la documentación comprobatoria junto con la copia del cheque a que se hace referencia.
 
-2\. Los comprobantes que amparen los egresos que realicen los Candidatos Independientes, deberán ser expedidos a su nombre y constar en original como soporte a los informes financieros de las campañas electorales, los cuales estarán a disposición de la Dirección Ejecutiva de Fiscalización del Instituto para su revisión de conformidad con lo dispuesto en esta Ley. Dicha documentación deberá cumplir con los requisitos que exigen las disposiciones fiscales aplicables, así como las establecidas por el Reglamento de Fiscalización de la Dirección referida.
+2\. [Los comprobantes que amparen los egresos que realicen los Candidatos Independientes, deberán ser expedidos a su nombre y constar en original como soporte a los informes financieros de las campañas electorales, los cuales estarán a disposición de la unidad de fiscalización del Instituto para su revisión de conformidad con lo dispuesto en esta Ley. Dicha documentación deberá cumplir con los requisitos que exigen las disposiciones fiscales aplicables, así como las establecidas por el Reglamento de Fiscalización de la Unidad referida.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 405.
 
@@ -7345,9 +8209,11 @@ c) Un 33.3% que se distribuirá de manera igualitaria entre todas las fórmulas 
 
 ###### Artículo 416.
 
-1\. Para la transmisión de mensajes de los Candidatos Independientes en cada estación de radio y canal de televisión, se estará a lo establecido en esta Ley y demás ordenamientos aplicables, así como los acuerdos de la Comisión de Partidos Políticos del Instituto.
+1\. [Para la transmisión de mensajes de los Candidatos Independientes en cada estación de radio y canal de televisión, se estará a lo establecido en esta Ley y demás ordenamientos aplicables, así como los acuerdos del Comité de Radio y Televisión del Instituto.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 417.
 
@@ -7355,9 +8221,11 @@ c) Un 33.3% que se distribuirá de manera igualitaria entre todas las fórmulas 
 
 ###### Artículo 418.
 
-1\. La Comisión de Partidos Políticos del Instituto será la responsable de asegurar a los Candidatos Independientes la debida participación en la materia.
+1\. [El Comité de Radio y Televisión del Instituto será el responsable de asegurar a los Candidatos Independientes la debida participación en la materia.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 419.
 
@@ -7377,9 +8245,11 @@ a) Cada uno de los Candidatos Independientes, será considerado como un partido 
 
 b) Los Candidatos Independientes sólo tendrán acceso a las franquicias postales durante la campaña electoral y en el ámbito territorial del cargo por el que están compitiendo;
 
-c) Los nombres y firmas de los representantes autorizados para realizar las gestiones para el uso de las franquicias, se registrarán ante la Dirección Ejecutiva de Partidos Políticos a fin de que ésta los comunique al organismo público correspondiente, y
+c) [Los nombres y firmas de los representantes autorizados para realizar las gestiones para el uso de las franquicias, se registrarán ante la Dirección Ejecutiva de Prerrogativas y Partidos Políticos a fin de que ésta los comunique al organismo público correspondiente, y]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 d) El envío de la propaganda electoral, se realizará conforme a lo siguiente:
 
@@ -7391,9 +8261,11 @@ III. Los Candidatos Independientes al cargo de Diputado, podrán remitir propaga
 
 ###### Artículo 422.
 
-Derogado.
+[1. Los Candidatos Independientes no tendrán derecho al uso de franquicias telegráficas.]
 
 *Artículo derogado DOF 02-03-2023*
+
+Derogación del artículo declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 ### TÍTULO CUARTO · De la Propaganda Electoral de los Candidatos Independientes
 
@@ -7409,17 +8281,21 @@ Derogado.
 
 ###### Artículo 425.
 
-1\. La revisión de los informes que los aspirantes presenten sobre el origen y destino de sus recursos y de actos para el apoyo de la ciudadanía según corresponda, así como la práctica de auditorías sobre el manejo de sus recursos y su situación contable y financiera estará a cargo de la Dirección Ejecutiva de Fiscalización de la Comisión de Fiscalización del Instituto.
+[1. La revisión de los informes que los aspirantes presenten sobre el origen y destino de sus recursos y de actos para el apoyo ciudadano según corresponda, así como la práctica de auditorías sobre el manejo de sus recursos y su situación contable y financiera estará a cargo de la Unidad Técnica de Fiscalización de la Comisión de Fiscalización del Instituto.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 426.
 
-1\. La Dirección Ejecutiva de Fiscalización de la Comisión de Fiscalización del Instituto tiene a su cargo la recepción y revisión integral de los informes de ingresos y egresos que presenten los Candidatos Independientes respecto del origen y monto de los recursos por cualquier modalidad de financiamiento, así como sobre su destino y aplicación.
+[1. La Unidad Técnica de Fiscalización de la Comisión de Fiscalización del Instituto tiene a su cargo la recepción y revisión integral de los informes de ingresos y egresos que presenten los Candidatos Independientes respecto del origen y monto de los recursos por cualquier modalidad de financiamiento, así como sobre su destino y aplicación.
 
-2\. Las autoridades competentes están obligadas a atender y resolver, en un plazo máximo de cinco días hábiles, los requerimientos de información que respecto a las materias bancaria, fiduciaria y fiscal les formule la Dirección Ejecutiva de Fiscalización del Instituto.
+2\. Las autoridades competentes están obligadas a atender y resolver, en un plazo máximo de cinco días hábiles, los requerimientos de información que respecto a las materias bancaria, fiduciaria y fiscal les formule la unidad técnica de fiscalización del Instituto.]
 
 *Artículo reformado DOF 02-03-2023*
+
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 427.
 
@@ -7435,9 +8311,11 @@ d) Las demás que le confiera esta Ley o el Consejo General.
 
 ###### Artículo 428.
 
-1\. La Dirección Ejecutiva de Fiscalización de la Comisión de Fiscalización del Instituto tendrá como facultades, además de las señaladas en la Ley General de Partidos Políticos, las siguientes:
+1\. [La Unidad Técnica de Fiscalización de la Comisión de Fiscalización del Instituto tendrá como facultades, además de las señaladas en la Ley General de Partidos Políticos, las siguientes:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Regular el registro contable de los ingresos y egresos de los aspirantes y Candidatos Independientes, las características de la documentación comprobatoria sobre el manejo de sus recursos y establecer los requisitos que deberán satisfacer los informes de ingresos y egresos que le presenten, de conformidad a lo establecido en esta Ley;
 
@@ -7459,17 +8337,21 @@ i) Las demás que le confiera esta Ley, la Comisión de Fiscalización o el Cons
 
 ###### Artículo 429.
 
-1\. En el ejercicio de sus facultades, la Dirección Ejecutiva de Fiscalización de la Comisión de Fiscalización del Instituto deberá garantizar el derecho de audiencia de los aspirantes y Candidatos Independientes con motivo de los procesos de fiscalización a que se refiere el presente Título.
+[1. En el ejercicio de sus facultades, la Unidad Técnica de Fiscalización de la Comisión de Fiscalización del Instituto deberá garantizar el derecho de audiencia de los aspirantes y Candidatos Independientes con motivo de los procesos de fiscalización a que se refiere el presente Título.
 
-2\. Los aspirantes y Candidatos Independientes tendrán derecho a la confronta de los documentos comprobatorios de sus ingresos y egresos, o de sus estados contables, contra los obtenidos o elaborados por la Dirección Ejecutiva de Fiscalización de la Comisión de Fiscalización del Instituto sobre las mismas operaciones, a fin de aclarar las discrepancias entre unos y otros.
+2\. Los aspirantes y Candidatos Independientes tendrán derecho a la confronta de los documentos comprobatorios de sus ingresos y egresos, o de sus estados contables, contra los obtenidos o elaborados por la Unidad Técnica de Fiscalización de la Comisión de Fiscalización del Instituto sobre las mismas operaciones, a fin de aclarar las discrepancias entre unos y otros.]
 
 *Artículo reformado DOF 02-03-2023*
 
+*Artículo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 ###### Artículo 430.
 
-1\. Los aspirantes deberán presentar ante la Dirección Ejecutiva de Fiscalización de la Comisión de Fiscalización del Instituto los informes del origen y monto de los ingresos y egresos de los gastos de los actos tendentes a obtener el apoyo de la ciudadanía del financiamiento privado, así como su empleo y aplicación, atendiendo a las siguientes reglas:
+1\. [Los aspirantes deberán presentar ante la Unidad Técnica de Fiscalización de la Comisión de Fiscalización del Instituto los informes del origen y monto de los ingresos y egresos de los gastos de los actos tendentes a obtener el apoyo ciudadano del financiamiento privado, así como su empleo y aplicación, atendiendo a las siguientes reglas:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Origen y monto de los ingresos, así como los egresos realizados de la cuenta bancaria aperturada;
 
@@ -7479,9 +8361,11 @@ c) Entregarlos junto con la solicitud de registro a que se refiere esta Ley.
 
 ###### Artículo 431.
 
-1\. Los candidatos deberán presentar ante la Dirección Ejecutiva de Fiscalización de la Comisión de Fiscalización del Instituto los informes de campaña, respecto al origen y monto de los ingresos y egresos por cualquier modalidad de financiamiento, así como su empleo y aplicación, atendiendo a las reglas establecidas en la Ley General de Partidos Políticos.
+1\. [Los candidatos deberán presentar ante la Unidad Técnica de Fiscalización de la Comisión de Fiscalización del Instituto los informes de campaña, respecto al origen y monto de los ingresos y egresos por cualquier modalidad de financiamiento, así como su empleo y aplicación, atendiendo a las reglas establecidas en la Ley General de Partidos Políticos.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. En cada informe será reportado el origen de los recursos que se hayan utilizado para financiar los gastos correspondientes a los rubros señalados en esta Ley y demás disposiciones aplicables, así como el monto y destino de dichas erogaciones.
 
@@ -7583,9 +8467,11 @@ d) Los ciudadanos, o cualquier persona física o moral;
 
 e) Los observadores electorales o las organizaciones de observadores electorales;
 
-f) Las autoridades o las personas servidoras públicas de cualquiera de los Poderes de la Unión; de los poderes locales; órganos de gobierno municipales; demarcaciones territoriales de la Ciudad de México; órganos autónomos, y cualquier otro ente público;
+f) [Las autoridades o los servidores públicos de cualquiera de los Poderes de la Unión; de los poderes locales; órganos de gobierno municipales; órganos de gobierno del Distrito Federal; órganos autónomos, y cualquier otro ente público;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 g) Los notarios públicos;
 
@@ -7603,9 +8489,11 @@ l) Las y los ministros de culto, asociaciones, iglesias o agrupaciones de cualqu
 
 m) Los demás sujetos obligados en los términos de la presente Ley.
 
-2\. Cuando alguno de los sujetos señalados en este artículo sea responsable de las conductas relacionadas por violencia política contra las mujeres en razón de género, contenidas en el artículo 442 Bis de esta Ley, así como en la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, será sancionado en términos de lo dispuesto en este capítulo según corresponda de acuerdo con lo dispuesto en los artículos 443 al 458 del presente ordenamiento.
+2\. [Cuando alguno de los sujetos señalados en este artículo sea responsable de las conductas relacionadas por violencia política contra las mujeres en razón de género, contenidas en el artículo 442 Bis así como en la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, será sancionado en términos de lo dispuesto en este capítulo según corresponda de acuerdo con lo dispuesto en los artículos 443 al 458.]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 Las quejas o denuncias por violencia política contra las mujeres en razón de género, se sustanciarán a través del Procedimiento Especial Sancionador.
 
@@ -7639,9 +8527,11 @@ b) El incumplimiento de las resoluciones o acuerdos del Instituto o de los Organ
 
 c) El incumplimiento de las obligaciones o la infracción de las prohibiciones y topes que en materia de financiamiento y fiscalización les impone la presente Ley;
 
-d) No presentar los informes trimestrales, anuales, de precampaña o de campaña, o no atender los requerimientos de información de la Dirección Ejecutiva de Fiscalización del Instituto, en los términos y plazos previstos en esta Ley y sus reglamentos;
+d) [No presentar los informes trimestrales, anuales, de precampaña o de campaña, o no atender los requerimientos de información de la unidad de fiscalización del Instituto, en los términos y plazos previstos en esta Ley y sus reglamentos;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 e) La realización anticipada de actos de precampaña o campaña atribuible a los propios partidos;
 
@@ -7759,17 +8649,23 @@ b) Menoscabar, limitar o impedir el ejercicio de derechos políticos electorales
 
 *Inciso adicionado DOF 13-04-2020*
 
-c) Difundir propaganda gubernamental, a través de campañas de comunicación social contratadas con recursos presupuestales de los poderes públicos, los órganos autónomos, las dependencias y entidades de la administración pública y cualquier otro ente de los tres órdenes de gobierno, durante los procesos electorales o consultas ciudadanas, con excepción de la información relativa a servicios educativos y de salud, o la necesaria para la protección civil en casos de emergencia;
+c) [La difusión, por cualquier medio, de propaganda gubernamental dentro del periodo que comprende desde el inicio de las campañas electorales hasta el día de la jornada electoral inclusive, con excepción de la información relativa a servicios educativos y de salud, o la necesaria para la protección civil en casos de emergencia;]
 
 *Inciso recorrido DOF 13-04-2020. Reformado DOF 02-03-2023*
 
-d) Haber aplicado recursos públicos que estuvieron bajo su responsabilidad, durante el proceso electoral, cuya consecuencia hubiere sido la alteración de la equidad de la competencia de los partidos políticos;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+d) [El incumplimiento del principio de imparcialidad establecido por el artículo 134 de la Constitución, cuando tal conducta afecte la equidad de la competencia entre los partidos políticos, entre las personas aspirantes, precandidatas y candidatas durante los procesos electorales;]
 
 *Inciso reformado y recorrido DOF 13-04-2020. Reformado DOF 02-03-2023*
 
-e) Difundir propaganda gubernamental, a través de campañas de comunicación social contratadas con recursos presupuestales de los poderes públicos, los órganos autónomos, las dependencias y entidades de la administración pública y cualquier otro ente de los tres órdenes de gobierno, durante los procesos electorales o consultas ciudadanas, que incluya nombres, imágenes, voces o símbolos que impliquen promoción personalizada de alguna persona servidora pública;
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+e) [Durante los procesos electorales, la difusión de propaganda, en cualquier medio de comunicación social, que contravenga lo dispuesto por el párrafo octavo del artículo 134 de la Constitución;]
 
 *Inciso recorrido DOF 13-04-2020. Reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 f) La utilización de programas sociales y de sus recursos, del ámbito federal, estatal, municipal, o de la Ciudad de México, con la finalidad de inducir o coaccionar a las Ciudadanas y Ciudadanos para votar a favor o en contra de cualquier partido político o persona candidata, y
 
@@ -7779,9 +8675,11 @@ g) El incumplimiento de cualquiera de las disposiciones contenidas en esta Ley.
 
 *Inciso recorrido DOF 13-04-2020*
 
-2\. Las infracciones referidas en el párrafo anterior de este artículo, se sancionan conforme a las leyes de responsabilidades administrativas, de responsabilidades de servidores públicos o de la Ley General de Comunicación Social, según resulte aplicable.
+[2. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 450.
 
@@ -7835,17 +8733,21 @@ c) El incumplimiento, en lo conducente, de cualquiera de las disposiciones conte
 
 ###### Artículo 456.
 
-1\. Las infracciones señaladas en los artículos 443 a 455 de esta Ley serán sancionadas en todo momento en proporción al financiamiento público que reciba cada partido político y conforme a lo siguiente:
+1\. [Las infracciones señaladas en los artículos anteriores serán sancionadas conforme a lo siguiente:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Respecto de los partidos políticos:
 
 I. Con amonestación pública;
 
-II. Con multa de hasta diez mil unidades de medida y actualización, según la gravedad de la falta. En los casos de infracción lo dispuesto en materia de topes a los gastos de campaña, o a los límites aplicables en materia de donativos o aportaciones de simpatizantes, o de los candidatos para sus propias campañas, con un tanto igual al del monto ejercido en exceso. En caso de reincidencia, la sanción será de hasta el doble de lo anterior;
+II. [Con multa de hasta diez mil veces la Unidad de Medida y Actualización, según la gravedad de la falta. En los casos de infracción a lo dispuesto en materia de topes a los gastos de campaña, o a los límites aplicables en materia de donativos o aportaciones de simpatizantes, o de los candidatos para sus propias campañas, con un tanto igual al del monto ejercido en exceso. En caso de reincidencia, la sanción será de hasta el doble de lo anterior;]
 
 *Fracción reformada DOF 20-12-2022, 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 III. Según la gravedad de la falta, con la reducción de hasta el cincuenta por ciento de las ministraciones del financiamiento público que les corresponda, por el periodo que señale la resolución;
 
@@ -7863,9 +8765,11 @@ b) Respecto de las agrupaciones políticas:
 
 I. Con amonestación pública;
 
-II. Con multa de hasta diez mil unidades de medida y actualización, según la gravedad de la falta, y
+II. [Con multa de hasta diez mil veces la Unidad de Medida y Actualización, según la gravedad de la falta, y]
 
 *Fracción reformada DOF 20-12-2022, 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 III. Con la suspensión o cancelación de su registro, que en el primer caso no podrá ser menor a seis meses.
 
@@ -7877,57 +8781,79 @@ c) Respecto de las personas aspirantes, precandidatas o candidatas a cargos de e
 
 *Párrafo reformado DOF 13-04-2020*
 
-I. Con amonestación pública, y
+I. [Con amonestación pública;]
 
 *Fracción reformada DOF 02-03-2023*
 
-II. Con multa de hasta cinco mil unidades de medida y actualización.
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+II. [Con multa de hasta cinco mil veces la Unidad de Medida y Actualización, y]
 
 *Fracción reformada DOF 20-12-2022, 02-03-2023*
 
-III. Derogada.
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+III. [Con la pérdida del derecho del precandidato infractor a ser registrado como candidato o, en su caso, si ya está hecho el registro, con la cancelación del mismo. Cuando las infracciones cometidas por aspirantes o precandidatos a cargos de elección popular, cuando sean imputables exclusivamente a aquéllos, no procederá sanción alguna en contra del partido político de que se trate. Cuando el precandidato resulte electo en el proceso interno, el partido político no podrá registrarlo como candidato.]
 
 *Fracción derogada DOF 02-03-2023*
+
+Derogación de la fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 d) Respecto de las Candidatas y los Candidatos Independientes:
 
 *Párrafo reformado DOF 13-04-2020*
 
-I. Con amonestación pública, y
+I. [Con amonestación pública;]
 
 *Fracción reformada DOF 02-03-2023*
 
-II. Con multa de hasta cinco mil unidades de medida y actualización;
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+II. [Con multa de hasta cinco mil veces la Unidad de Medida y Actualización;]
 
 *Fracción reformada DOF 20-12-2022, 02-03-2023*
 
-III. Derogada.
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+III. [Con la pérdida del derecho del aspirante infractor a ser registrado como Candidato Independiente o, en su caso, si ya hubiera sido registrado, con la cancelación del mismo;]
 
 *Fracción derogada DOF 02-03-2023*
 
-IV. Derogada.
+Derogación de la fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+IV. [En caso de que el aspirante omita informar y comprobar a la unidad de fiscalización del Instituto los gastos tendentes a recabar el apoyo ciudadano, no podrá ser registrado en las dos elecciones subsecuentes, independientemente de las responsabilidades que, en su caso, le resulten en términos de la legislación aplicable, y]
 
 *Fracción derogada DOF 02-03-2023*
 
-V. Derogada.
+Derogación de la fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
+
+V. [En caso de que el Candidato Independiente omita informar y comprobar a la unidad de fiscalización del Instituto los gastos de campaña y no los reembolse, no podrá ser registrado como candidato en las dos elecciones subsecuentes, independientemente de las responsabilidades que, en su caso, le resulten en términos de la legislación aplicable.]
 
 *Fracción derogada DOF 02-03-2023*
+
+Derogación de la fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 e) Respecto de los ciudadanos, de los dirigentes y afiliados a los partidos políticos, o de cualquier persona física o moral:
 
 I. Con amonestación pública;
 
-II. Respecto de las y los ciudadanos, o de los dirigentes y afiliados a los partidos políticos: con multa de hasta quinientas unidades de medida y actualización; en el caso de aportaciones que violen lo dispuesto en esta Ley, o tratándose de la compra de tiempo en radio y televisión para la difusión de propaganda política o electoral, con multa de hasta el doble del precio comercial de dicho tiempo;
+II. [Respecto de los ciudadanos, o de los dirigentes y afiliados a los partidos políticos: con multa de hasta quinientas veces la Unidad de Medida y Actualización; en el caso de aportaciones que violen lo dispuesto en esta Ley, o tratándose de la compra de tiempo en radio y televisión para la difusión de propaganda política o electoral, con multa de hasta el doble del precio comercial de dicho tiempo;]
 
 *Fracción reformada DOF 20-12-2022, 02-03-2023*
 
-III. Respecto de las personas morales por las conductas señaladas en la fracción anterior: con multa de hasta cien mil unidades de medida y actualización; en el caso de aportaciones que violen lo dispuesto en esta Ley, o tratándose de la compra de tiempo en radio y televisión para la difusión de propaganda política o electoral, con multa de hasta el doble del precio comercial de dicho tiempo, y
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+III. [Respecto de las personas morales por las conductas señaladas en la fracción anterior: con multa de hasta cien mil veces la Unidad de Medida y Actualización, en el caso de aportaciones que violen lo dispuesto en esta Ley, o tratándose de la compra de tiempo en radio y televisión para la difusión de propaganda política o electoral, con multa de hasta el doble del precio comercial de dicho tiempo, y]
 
 *Fracción reformada DOF 20-12-2022, 02-03-2023*
 
-IV. Respecto de las y los ciudadanos, de los dirigentes y afiliados a los partidos políticos, o cualquier persona física o moral, con amonestación pública y, en caso de reincidencia, con multa de hasta dos mil unidades de medida y actualización, en el caso de que promuevan una denuncia frívola. Para la individualización de las sanciones a que se refiere esta fracción, la autoridad electoral deberá tomar en cuenta la gravedad de la responsabilidad en que se incurra y la conveniencia de suprimir la práctica en atención al bien jurídico tutelado, o las que se dicten con base en él; las circunstancias de modo, tiempo y lugar de la infracción; las condiciones socioeconómicas del infractor; las condiciones externas y los medios de ejecución; la reincidencia en el incumplimiento de obligaciones y, en su caso, el monto del beneficio, lucro, daño o perjuicio derivado del incumplimiento de obligaciones.
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+IV. [Respecto de los ciudadanos, de los dirigentes y afiliados a los partidos políticos, o cualquier persona física o moral, con amonestación pública y, en caso de reincidencia, con multa de hasta dos mil veces la Unidad de Medida y Actualización, en el caso de que promuevan una denuncia frívola. Para la individualización de las sanciones a que se refiere esta fracción, la autoridad electoral deberá tomar en cuenta la gravedad de la responsabilidad en que se incurra y la conveniencia de suprimir la práctica en atención al bien jurídico tutelado, o las que se dicten con base en él; las circunstancias de modo, tiempo y lugar de la infracción; las condiciones socioeconómicas del infractor; las condiciones externas y los medios de ejecución; la reincidencia en el incumplimiento de obligaciones y, en su caso, el monto del beneficio, lucro, daño o perjuicio derivado del incumplimiento de obligaciones.]
 
 *Fracción reformada DOF 20-12-2022, 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 f) Respecto de observadores electorales u organizaciones de observadores electorales:
 
@@ -7935,23 +8861,29 @@ I. Con amonestación pública;
 
 II. Con la cancelación inmediata de la acreditación como observadores electorales y la inhabilitación para acreditarlos como tales en al menos dos procesos electorales federales o locales, según sea el caso, y
 
-III. Con multa de hasta doscientas unidades de medida y actualización; tratándose de las organizaciones a las que pertenezcan los observadores electorales;
+III. [Con multa de hasta doscientas veces la Unidad de Medida y Actualización, tratándose de las organizaciones a las que pertenezcan los observadores electorales.]
 
 *Fracción reformada DOF 20-12-2022, 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 g) Respecto de los concesionarios de radio y televisión:
 
 I. Con amonestación pública;
 
-II. Con multa de hasta cien mil unidades de medida y actualización; que en el caso de concesionarios de radio será de hasta cincuenta mil unidades de medida y actualización; en caso de reincidencia hasta con el doble de los montos antes señalados, según corresponda;
+II. [Con multa de hasta cien mil veces la Unidad de Medida y Actualización, que en el caso de concesionarios de radio será de hasta cincuenta mil veces la Unidad de Medida y Actualización; en caso de reincidencia hasta con el doble de los montos antes señalados, según corresponda;]
 
 *Fracción reformada DOF 20-12-2022, 02-03-2023*
 
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 III. Cuando no transmitan, conforme a las pautas aprobadas por el Instituto, los mensajes a que se refiere este Capítulo, además de la multa que, en su caso se imponga, deberán subsanar de inmediato la omisión, utilizando para tal efecto el tiempo comercializable o para fines propios que la ley les autoriza;
 
-IV. En caso de infracciones graves, como las establecidas en el artículo 452, párrafo 1, incisos a) y b) de esta Ley, y cuando además sean reiteradas, con la suspensión por parte de la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral, previo acuerdo del Consejo General, de la transmisión del tiempo comercializable correspondiente a una hora y hasta el que corresponda por treinta y seis horas. En todo caso, cuando esta sanción sea impuesta, el tiempo de la publicidad suspendida será ocupado por la transmisión de un mensaje de la autoridad en el que se informe al público de la misma. Tratándose de concesionarios de uso público y privado, la sanción será aplicable respecto del tiempo destinado a patrocinios;
+IV. [En caso de infracciones graves, como las establecidas en el artículo 452, párrafo 1, incisos a) y b), y cuando además sean reiteradas, con la suspensión por parte de la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva, previo acuerdo del Consejo General, de la transmisión del tiempo comercializable correspondiente a una hora y hasta el que corresponda por treinta y seis horas. En todo caso, cuando esta sanción sea impuesta, el tiempo de la publicidad suspendida será ocupado por la transmisión de un mensaje de la autoridad en el que se informe al público de la misma. Tratándose de concesionarios de uso público y privado, la sanción será aplicable respecto del tiempo destinado a patrocinios;]
 
 *Fracción reformada DOF 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 V. Cuando la sanción anterior haya sido aplicada y el infractor reincida en forma sistemática en la misma conducta, el Consejo General dará aviso a la autoridad competente a fin de que aplique la sanción que proceda conforme a la ley de la materia, debiendo informar al Consejo General;
 
@@ -7959,9 +8891,11 @@ h) Respecto de las organizaciones de ciudadanos que pretendan constituir partido
 
 I. Con amonestación pública;
 
-II. Con multa de hasta cinco mil unidades de medida y actualización; según la gravedad de la falta, y
+II. [Con multa de hasta cinco mil veces la Unidad de Medida y Actualización, según la gravedad de la falta, y]
 
 *Fracción reformada DOF 20-12-2022, 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 III. Con la cancelación del procedimiento tendente a obtener el registro como partido político nacional, y
 
@@ -7969,9 +8903,11 @@ i) Respecto de las organizaciones sindicales, laborales o patronales, o de cualq
 
 I. Con amonestación pública, y
 
-II. Con multa de hasta cinco mil unidades de medida y actualización, según la gravedad de la falta.
+II. [Con multa de hasta cinco mil veces la Unidad de Medida y Actualización, según la gravedad de la falta.]
 
 *Fracción reformada DOF 20-12-2022, 02-03-2023*
+
+*Fracción declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 457.
 
@@ -7981,17 +8917,21 @@ II. Con multa de hasta cinco mil unidades de medida y actualización, según la 
 
 1\. Cuando las autoridades federales, estatales o municipales incumplan los mandatos de la autoridad electoral, no proporcionen en tiempo y forma la información que les sea solicitada, o no presten el auxilio y colaboración que les sea requerida por los órganos del Instituto, se estará a lo siguiente:
 
-a) Conocida la infracción, la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral integrará un expediente que será remitido al superior jerárquico de la autoridad infractora, para que éste proceda en los términos de ley;
+a) [Conocida la infracción, la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva integrará un expediente que será remitido al superior jerárquico de la autoridad infractora, para que éste proceda en los términos de ley;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) El superior jerárquico a que se refiere el párrafo anterior deberá comunicar al Instituto las medidas que haya adoptado en el caso, y
 
 c) Si la autoridad infractora no tuviese superior jerárquico, el requerimiento será turnado a la Auditoría Superior de la Federación, o su equivalente en la entidad federativa de que se trate, a fin de que se proceda en los términos de las leyes aplicables.
 
-2\. Cuando el Instituto conozca del incumplimiento por parte de los notarios públicos a las obligaciones que la presente Ley les impone, la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral integrará un expediente que se remitirá a la autoridad competente para que proceda en los términos de la legislación aplicable; estos últimos deberán comunicar al Instituto, dentro del plazo de un mes, las medidas que haya adoptado y las sanciones impuestas. En todo caso, la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral ordenará las medidas cautelares a fin de que la conducta infractora cese de inmediato.
+2\. [Cuando el Instituto conozca del incumplimiento por parte de los notarios públicos a las obligaciones que la presente Ley les impone, la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva integrará un expediente que se remitirá a la autoridad competente para que proceda en los términos de la legislación aplicable; estos últimos deberán comunicar al Instituto, dentro del plazo de un mes, las medidas que haya adoptado y las sanciones impuestas. En todo caso, la autoridad competente ordenará las medidas cautelares a fin de que la conducta infractora cese de inmediato.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. Cuando el Instituto o los Organismos Públicos Locales tengan conocimiento de que un extranjero, por cualquier forma, pretenda inmiscuirse o se inmiscuya en asuntos políticos, tomará las medidas conducentes y procederá a informar de inmediato a la Secretaría de Gobernación, para los efectos previstos por la ley. Si el infractor se encuentra fuera del territorio nacional, el Instituto o los Organismos Públicos Locales procederán a informar a la Secretaría de Relaciones Exteriores para los efectos a que haya lugar.
 
@@ -8013,9 +8953,11 @@ f) En su caso, el monto del beneficio, lucro, daño o perjuicio derivado del inc
 
 6\. Se considerará reincidente al infractor que habiendo sido declarado responsable del incumplimiento de alguna de las obligaciones a que se refiere la presente Ley, incurra nuevamente en la misma conducta infractora al presente ordenamiento legal.
 
-7\. Las multas deberán ser pagadas en la Dirección Ejecutiva de Administración y del Servicio Profesional Electoral Nacional del Instituto; si el infractor no cumple con su obligación, el Instituto dará vista a las autoridades hacendarias a efecto de que procedan a su cobro conforme a la legislación aplicable. En el caso de los partidos políticos, el monto de las mismas se restará de sus ministraciones de gasto ordinario conforme a lo que se determine en la resolución.
+7\. [Las multas deberán ser pagadas en la Dirección Ejecutiva de Administración del Instituto; si el infractor no cumple con su obligación, el Instituto dará vista a las autoridades hacendarias a efecto de que procedan a su cobro conforme a la legislación aplicable. En el caso de los partidos políticos, el monto de las mismas se restará de sus ministraciones de gasto ordinario conforme a lo que se determine en la resolución.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 8\. Los recursos obtenidos por la aplicación de sanciones económicas derivadas de infracciones cometidas por los sujetos del régimen sancionador electoral considerados en este Libro Octavo, serán destinados al Consejo Nacional de Ciencia y Tecnología en los términos de las disposiciones aplicables, cuando sean impuestas por las autoridades federales, y a los organismos estatales encargados de la promoción, fomento y desarrollo de la ciencia, tecnología e innovación cuando sean impuestas por las autoridades locales.
 
@@ -8023,49 +8965,55 @@ f) En su caso, el monto del beneficio, lucro, daño o perjuicio derivado del inc
 
 ###### Artículo 459.
 
-1\. Son autoridades competentes para la sustanciación y resolución de los procedimientos ordinarios sancionadores:
+1\. [Son órganos competentes para la tramitación y resolución del procedimiento sancionador:]
 
 *Párrafo reformado DOF 02-03-2023*
 
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
 a) El Consejo General;
 
-b) La Comisión de Jurídica y de lo Contencioso Electoral o, en su caso, la Comisión de Fiscalización, y
+b) [La Comisión de Denuncias y Quejas, y]
 
 *Inciso reformado DOF 02-03-2023*
 
-c) La Dirección Ejecutiva Jurídica y de lo Contencioso Electoral.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+c) [La Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva del Consejo General.]
 
 *Inciso reformado DOF 02-03-2023*
 
-2\. Son autoridades competentes para sustanciar y resolver los procedimientos especiales sancionadores:
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-a) El Tribunal Electoral, y
-
-b) La Comisión Jurídica y de lo Contencioso Electoral.
+2\. [Los consejos y las juntas ejecutivas, locales y distritales, en sus respectivos ámbitos de competencia, fungirán como órganos auxiliares para la tramitación de los procedimientos sancionadores, salvo lo establecido en el artículo 474 de esta Ley.]
 
 *Numeral con incisos reformado DOF 02-03-2023*
 
-3\. Es autoridad competente para sustanciar los procedimientos especiales sancionadores:
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-a) La Dirección Ejecutiva Jurídica y de lo Contencioso Electoral.
+3\. [La Comisión mencionada en el inciso b) del párrafo 1 anterior se integrará por tres Consejeros Electorales, quienes serán designados, para un periodo de tres años, por el Consejo General. Sus sesiones y procedimientos serán determinados en el reglamento que al efecto apruebe el propio Consejo General.]
 
 *Numeral con inciso reformado DOF 02-03-2023*
 
-4\. Los consejos locales y distritales, y las oficinas auxiliares y órganos locales en sus respectivos ámbitos de competencia, fungirán como órganos auxiliares para la tramitación de los procedimientos sancionadores, salvo lo establecido en el artículo 474 de esta Ley.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[4. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
 
-5\. La Comisión mencionada en el inciso b) del párrafo 1 anterior se integrará por siete personas Consejeras Electorales, quienes serán designados, para un periodo de tres años, por el Consejo General. Sus sesiones y procedimientos serán determinados en el reglamento que al efecto apruebe el propio Consejo General.
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+[5. Suprimido]
 
 *Numeral adicionado DOF 02-03-2023*
 
-6\. Derivado de la relevancia de los asuntos para resolver sobre la procedencia o improcedencia de medidas cautelares:
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-a) La Comisión Jurídica puede solicitar que conozca el Consejo General cualquier asunto que considere, y
-
-b) El Consejo General puede atraer cualquier asunto para conocerlo de manera directa.
+[6. Suprimido]
 
 *Numeral con incisos adicionado DOF 02-03-2023*
+
+*Numeral declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 460.
 
@@ -8103,9 +9051,11 @@ e) El señalamiento de la hora a la que, al día siguiente, deberá esperar la n
 
 ###### Artículo 461.
 
-1\. Son objeto de prueba los hechos controvertidos. No lo será el derecho, los hechos notorios o imposibles, ni aquéllos que hayan sido reconocidos. Tanto la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral como el Consejo General podrán invocar los hechos notorios, aunque no hayan sido alegados por el denunciado o por el quejoso. En todo caso, una vez que se haya apersonado el denunciado al procedimiento de investigación, en el desahogo de las pruebas se respetará el principio contradictorio de la prueba, siempre que ello no signifique la posibilidad de demorar el proceso, o el riesgo de que se oculte o destruya el material probatorio.
+1\. [Son objeto de prueba los hechos controvertidos. No lo será el derecho, los hechos notorios o imposibles, ni aquéllos que hayan sido reconocidos. Tanto la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva como el Consejo General podrán invocar los hechos notorios aunque no hayan sido alegados por el denunciado o por el quejoso. En todo caso, una vez que se haya apersonado el denunciado al procedimiento de investigación, en el desahogo de las pruebas se respetará el principio contradictorio de la prueba, siempre que ello no signifique la posibilidad de demorar el proceso, o el riesgo de que se oculte o destruya el material probatorio.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. Las pruebas deberán ofrecerse en el primer escrito que presenten las partes en el procedimiento, expresando con toda claridad cuál es el hecho o hechos que se tratan de acreditar con las mismas, así como las razones por las que se estima que demostrarán las afirmaciones vertidas.
 
@@ -8131,13 +9081,17 @@ f) Instrumental de actuaciones.
 
 7\. Admitida una prueba superveniente, se dará vista al quejoso o denunciado, según corresponda, para que en el plazo de cinco días manifieste lo que a su derecho convenga.
 
-8\. La Dirección Ejecutiva Jurídica y de lo Contencioso Electoral o el Consejo General podrán admitir aquellas pruebas que habiendo sido ofrecidas en el escrito por el que se comparezca al procedimiento y que hayan sido solicitadas a las instancias correspondientes, no se hubiesen aportado antes de la aprobación del proyecto de resolución y se aporten hasta veinticuatro horas antes del inicio de la sesión respectiva. El Consejo General apercibirá a las autoridades, en caso de que éstas no atiendan en tiempo y forma el requerimiento de las pruebas.
+8\. [La Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva o el Consejo General podrán admitir aquellas pruebas que habiendo sido ofrecidas en el escrito por el que se comparezca al procedimiento y que hayan sido solicitadas a las instancias correspondientes, no se hubiesen aportado antes de la aprobación del proyecto de resolución y se aporten hasta veinticuatro horas antes del inicio de la sesión respectiva. El Consejo General apercibirá a las autoridades, en caso de que éstas no atiendan en tiempo y forma el requerimiento de las pruebas.]
 
 *Numeral reformado DOF 02-03-2023*
 
-9\. Asimismo, el Consejo General podrá admitir aquellos elementos probatorios que, habiendo sido solicitados por los órganos del Instituto dentro de la investigación correspondiente, no se hubiesen recibido sino hasta veinticuatro horas antes de la sesión respectiva. En estos casos el Consejo General ordenará la devolución del expediente a la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral para los efectos del párrafo 1 del artículo 468 de la presente Ley.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+9\. [Asimismo, el Consejo General podrá admitir aquellos elementos probatorios que, habiendo sido solicitados por los órganos del Instituto dentro de la investigación correspondiente, no se hubiesen recibido sino hasta veinticuatro horas antes de la sesión respectiva. En estos casos el Consejo General ordenará la devolución del expediente a la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva del Instituto para los efectos del párrafo 1 del artículo 468 de la presente Ley.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 10\. Los órganos que sustancien el procedimiento podrán hacer uso de los medios de apremio para hacer cumplir sus resoluciones.
 
@@ -8199,9 +9153,11 @@ d) Medidas de no repetición.
 
 ###### Artículo 465.
 
-1\. Cualquier persona podrá presentar quejas o denuncias por presuntas violaciones a la normatividad electoral ante los órganos centrales o locales del Instituto o ante el Organismo Público Local; las personas morales lo harán por medio de sus legítimos representantes, en términos de la legislación aplicable, y las personas físicas lo harán por su propio derecho.
+1\. [Cualquier persona podrá presentar quejas o denuncias por presuntas violaciones a la normatividad electoral ante los órganos centrales o desconcentrados del Instituto o ante el Organismo Público Local; las personas morales lo harán por medio de sus legítimos representantes, en términos de la legislación aplicable, y las personas físicas lo harán por su propio derecho.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. La queja o denuncia podrá ser presentada por escrito, en forma oral o por medios de comunicación electrónicos y deberá cumplir con los siguientes requisitos:
 
@@ -8215,31 +9171,43 @@ d) Narración expresa y clara de los hechos en que se basa la queja o denuncia y
 
 e) Ofrecer y aportar las pruebas con que cuente o, en su caso, mencionar las que habrán de requerirse, cuando el promovente acredite que oportunamente las solicitó por escrito al órgano competente, y no le hubieren sido entregadas. El denunciante deberá relacionar las pruebas con cada uno de los hechos, y
 
-f) Los partidos políticos deberán presentar las quejas o denuncias por escrito. En caso de que las presenten los representantes se tendrá por acreditada la personería cuando conste en los archivos del Instituto, de no ser el caso se les requerirá para que la acrediten y cuando no se acredite se tendrá por no presentada.
+f) [Los partidos políticos deberán presentar las quejas o denuncias por escrito. En caso de que los representantes no acrediten su personería, la queja o denuncia se tendrá por no presentada.]
 
 *Inciso reformado DOF 02-03-2023*
 
-3\. Salvo la hipótesis contenida en la última parte del párrafo siguiente, ante la omisión de cualquiera de los requisitos antes señalados, la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral prevendrá al denunciante para que la subsane dentro del plazo improrrogable de tres días. De la misma forma lo prevendrá para que aclare su denuncia, cuando ésta sea imprecisa, vaga o genérica. En caso de no enmendar la omisión que se le requiera, se tendrá por no presentada la denuncia.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+3\. [Salvo la hipótesis contenida en la última parte del párrafo siguiente, ante la omisión de cualquiera de los requisitos antes señalados, la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva prevendrá al denunciante para que la subsane dentro del plazo improrrogable de tres días. De la misma forma lo prevendrá para que aclare su denuncia, cuando ésta sea imprecisa, vaga o genérica. En caso de no enmendar la omisión que se le requiera, se tendrá por no presentada la denuncia.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 4\. La autoridad que tome conocimiento de la interposición de una queja o denuncia en forma oral, por medios de comunicación eléctricos o electrónicos, deberá hacerla constar en acta, requiriendo la ratificación por parte del denunciante. En caso de no acudir a ratificar la denuncia o queja dentro del término de tres días contados a partir de que se le notifique la citación, se tendrá por no formulada la denuncia.
 
-5\. La queja o denuncia podrá ser formulada ante cualquier órgano del Instituto, debiendo ser remitida dentro del término de cuarenta y ocho horas a la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral para su trámite, salvo que se requiera de la ratificación de la misma por parte del quejoso; supuesto en el que será remitida una vez ratificada o, en su caso, cuando haya concluido el plazo para ello.
+5\. [La queja o denuncia podrá ser formulada ante cualquier órgano del Instituto, debiendo ser remitida dentro del término de cuarenta y ocho horas a la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva para su trámite, salvo que se requiera de la ratificación de la misma por parte del quejoso; supuesto en el que será remitida una vez ratificada o, en su caso, cuando haya concluido el plazo para ello.]
 
 *Numeral reformado DOF 02-03-2023*
 
-6\. Los órganos locales que reciban una queja o denuncia sobre cualquier materia, procederán a enviar el escrito a la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral, dentro del plazo señalado en el párrafo anterior, una vez que realicen las acciones necesarias para impedir el ocultamiento, menoscabo o destrucción de pruebas, así como para allegarse de elementos probatorios adicionales que estime pudieran aportar elementos para la investigación, sin que dichas medidas impliquen el inicio anticipado de la misma.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+6\. [Los órganos desconcentrados que reciban una queja o denuncia sobre cualquier materia, procederán a enviar el escrito a la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva, dentro del plazo señalado en el párrafo anterior, una vez que realicen las acciones necesarias para impedir el ocultamiento, menoscabo o destrucción de pruebas, así como para allegarse de elementos probatorios adicionales que estime pudieran aportar elementos para la investigación, sin que dichas medidas impliquen el inicio anticipado de la misma.]
 
 *Numeral reformado DOF 02-03-2023*
 
-7\. El órgano del Instituto que promueva la denuncia la remitirá inmediatamente a la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral de la Secretaría Ejecutiva, para que ésta la examine junto con las pruebas aportadas.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+7\. [El órgano del Instituto que promueva la denuncia la remitirá inmediatamente a la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva, para que ésta la examine junto con las pruebas aportadas.]
 
 *Numeral reformado DOF 02-03-2023*
 
-8\. Recibida la queja o denuncia, la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral de la Secretaría Ejecutiva procederá a:
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+8\. [Recibida la queja o denuncia, la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva procederá a:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Su registro, debiendo informar de su presentación al Consejo General;
 
@@ -8249,9 +9217,11 @@ c) Su análisis para determinar la admisión o desechamiento de la misma, y
 
 d) En su caso, determinar y solicitar las diligencias necesarias para el desarrollo de la investigación.
 
-9\. La Dirección Ejecutiva Jurídica y de lo Contencioso Electoral contará con un plazo de cinco días para emitir el acuerdo de admisión o propuesta de desechamiento, contado a partir del día en que reciba la queja o denuncia. En caso de que se hubiese prevenido al quejoso, a partir de la recepción del desahogo de la prevención o de la fecha en la que termine el plazo sin que se hubiese desahogado la misma.
+9\. [La Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva contará con un plazo de cinco días para emitir el acuerdo de admisión o propuesta de desechamiento, contado a partir del día en que reciba la queja o denuncia. En caso de que se hubiese prevenido al quejoso, a partir de la recepción del desahogo de la prevención o de la fecha en la que termine el plazo sin que se hubiese desahogado la misma.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 466.
 
@@ -8271,27 +9241,37 @@ a) Habiendo sido admitida, sobrevenga alguna de las causales de improcedencia;
 
 b) El denunciado sea un partido político que, con posterioridad a la admisión de la queja o denuncia, haya perdido su registro, y
 
-c) El denunciante presente escrito de desistimiento, siempre y cuando lo exhiba antes de la aprobación del proyecto de resolución por parte de la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral y que, a juicio de la misma, o por el avance de la investigación, no se trate de la imputación de hechos graves, ni se vulneren los principios rectores de la función electoral.
+c) [El denunciante presente escrito de desistimiento, siempre y cuando lo exhiba antes de la aprobación del proyecto de resolución por parte de la Secretaría y que a juicio de la misma, o por el avance de la investigación, no se trate de la imputación de hechos graves, ni se vulneren los principios rectores de la función electoral.]
 
 *Inciso reformado DOF 02-03-2023*
 
-3\. El estudio de las causas de improcedencia o sobreseimiento de la queja o denuncia se realizará de oficio. En caso de advertir que se actualiza una de ellas, la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral elaborará un proyecto de resolución por el que se proponga el desechamiento o sobreseimiento, según corresponda.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+3\. [El estudio de las causas de improcedencia o sobreseimiento de la queja o denuncia se realizará de oficio. En caso de advertir que se actualiza una de ellas, la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva elaborará un proyecto de resolución por el que se proponga el desechamiento o sobreseimiento, según corresponda.]
 
 *Numeral reformado DOF 02-03-2023*
 
-4\. Cuando durante la sustanciación de una investigación la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral advierta hechos distintos al objeto de ese procedimiento que puedan constituir distintas violaciones electorales, o la responsabilidad de actores diversos a los denunciados, podrá ordenar el inicio, de oficio, de un nuevo procedimiento de investigación.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+4\. [Cuando durante la sustanciación de una investigación la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva advierta hechos distintos al objeto de ese procedimiento que puedan constituir distintas violaciones electorales, o la responsabilidad de actores diversos a los denunciados, podrá ordenar el inicio, de oficio, de un nuevo procedimiento de investigación.]
 
 *Numeral reformado DOF 02-03-2023*
 
-5\. La Dirección Ejecutiva Jurídica y de lo Contencioso Electoral llevará un registro de las quejas desechadas e informará de ello al Consejo General.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+5\. [La Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva llevará un registro de las quejas desechadas e informará de ello al Consejo General.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 467.
 
-1\. Admitida la queja o denuncia, la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral emplazará al denunciado, sin perjuicio de ordenar las diligencias de investigación que estime necesarias. Con la primera notificación al denunciado se le correrá traslado con una copia de la queja o denuncia, así como de las pruebas que, en su caso, haya aportado el denunciante o hubiera obtenido a prevención la autoridad que la recibió, concediéndole un plazo de cinco días para que conteste respecto a las imputaciones que se le formulan. La omisión de contestar sobre dichas imputaciones únicamente tiene como efecto la preclusión de su derecho a ofrecer pruebas, sin generar presunción respecto a la veracidad de los hechos denunciados.
+1\. [Admitida la queja o denuncia, la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva emplazará al denunciado, sin perjuicio de ordenar las diligencias de investigación que estime necesarias. Con la primera notificación al denunciado se le correrá traslado con una copia de la queja o denuncia, así como de las pruebas que, en su caso, haya aportado el denunciante o hubiera obtenido a prevención la autoridad que la recibió, concediéndole un plazo de cinco días para que conteste respecto a las imputaciones que se le formulan. La omisión de contestar sobre dichas imputaciones únicamente tiene como efecto la preclusión de su derecho a ofrecer pruebas, sin generar presunción respecto a la veracidad de los hechos denunciados.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. El escrito de contestación deberá cumplir con los siguientes requisitos:
 
@@ -8309,49 +9289,69 @@ e) Ofrecer y aportar las pruebas con que cuente debiendo relacionar éstas con l
 
 1\. La investigación para el conocimiento cierto de los hechos se realizará por el Instituto de forma seria, congruente, idónea, eficaz, expedita, completa y exhaustiva.
 
-2\. Una vez que la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral tenga conocimiento de los hechos denunciados, en su caso, dictará de inmediato las medidas necesarias para dar fe de los mismos; para impedir que se pierdan, destruyan o alteren las huellas o vestigios, y en general para evitar que se dificulte la investigación.
+2\. [Una vez que la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva tenga conocimiento de los hechos denunciados, en su caso, dictará de inmediato las medidas necesarias para dar fe de los mismos; para impedir que se pierdan, destruyan o alteren las huellas o vestigios, y en general para evitar que se dificulte la investigación.]
 
 *Numeral reformado DOF 02-03-2023*
 
-3\. Admitida la queja o denuncia por la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral, se allegará de los elementos de convicción que estime pertinentes para integrar el expediente respectivo. Para tal efecto, solicitará mediante oficio a los órganos del Instituto que lleven a cabo las investigaciones o recaben las pruebas necesarias. El plazo para llevar a cabo la investigación no podrá exceder de cuarenta días, contados a partir de la recepción del escrito de queja o denuncia en la Secretaría o del inicio de oficio del procedimiento por parte de la persona titular de la Secretaría. Dicho plazo podrá ser ampliado de manera excepcional por una sola vez, hasta por un periodo igual al antes señalado, mediante acuerdo debidamente motivado que emita la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+3\. [Admitida la queja o denuncia por la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva, se allegará de los elementos de convicción que estime pertinentes para integrar el expediente respectivo. Para tal efecto, solicitará mediante oficio a los órganos centrales o desconcentrados del Instituto que lleven a cabo las investigaciones o recaben las pruebas necesarias. El plazo para llevar a cabo la investigación no podrá exceder de cuarenta días, contados a partir de la recepción del escrito de queja o denuncia en la Secretaría o del inicio de oficio del procedimiento por parte del Secretario. Dicho plazo podrá ser ampliado de manera excepcional por una sola vez, hasta por un periodo igual al antes señalado, mediante acuerdo debidamente motivado que emita la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva.]
 
 *Numeral reformado DOF 02-03-2023*
 
-4\. Si dentro del plazo fijado para la admisión de la queja o denuncia, la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral valora que deben dictarse medidas cautelares lo propondrá a la Comisión de Jurídica y de lo Contencioso Electoral para que ésta resuelva en un plazo de veinticuatro horas lo conducente, a fin de lograr la cesación de los actos o hechos que constituyan la infracción, evitar la producción de daños irreparables, la afectación de los principios que rigen los procesos electorales, o la vulneración de los bienes jurídicos tutelados por las disposiciones contenidas en esta Ley.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+4\. [Si dentro del plazo fijado para la admisión de la queja o denuncia, la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva valora que deben dictarse medidas cautelares lo propondrá a la Comisión de Quejas y Denuncias para que ésta resuelva en un plazo de veinticuatro horas lo conducente, a fin lograr la cesación de los actos o hechos que constituyan la infracción, evitar la producción de daños irreparables, la afectación de los principios que rigen los procesos electorales, o la vulneración de los bienes jurídicos tutelados por las disposiciones contenidas en esta Ley.]
 
 *Numeral reformado DOF 02-03-2023*
 
-5\. La persona titular de la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral podrá solicitar a las autoridades federales, estatales o municipales, según corresponda, los informes, certificaciones o el apoyo necesario para la realización de diligencias que coadyuven para indagar y verificar la certeza de los hechos denunciados. Con la misma finalidad podrá requerir a las personas físicas y morales la entrega de informaciones y pruebas que sean necesarias.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+5\. [El Secretario del Consejo General podrá solicitar a las autoridades federales, estatales o municipales, según corresponda, los informes, certificaciones o el apoyo necesario para la realización de diligencias que coadyuven para indagar y verificar la certeza de los hechos denunciados. Con la misma finalidad podrá requerir a las personas físicas y morales la entrega de informaciones y pruebas que sean necesarias.]
 
 *Numeral reformado DOF 02-03-2023*
 
-6\. Las diligencias que se realicen en el curso de la investigación deberán ser efectuadas por la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral, a través del servidor público o por el apoderado legal que éste designe a petición, por escrito de cualquiera de los antes señalados, por los vocales ejecutivos de los órganos locales o vocales operativos de las oficinas auxiliares del Instituto; excepcionalmente, los vocales antes señalados podrán designar a alguno de los vocales de los órganos locales para que lleven a cabo dichas diligencias. En todo caso, los vocales ejecutivos u operativos serán responsables del debido ejercicio de la función indagatoria.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+6\. [Las diligencias que se realicen en el curso de la investigación deberán ser efectuadas por la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva, a través del servidor público o por el apoderado legal que éste designe a petición, por escrito de cualquiera de los antes señalados, por los vocales ejecutivos de los órganos desconcentrados del Instituto; excepcionalmente, los vocales antes señalados podrán designar a alguno de los vocales de las juntas para que lleven a cabo dichas diligencias. En todo caso, los vocales ejecutivos serán responsables del debido ejercicio de la función indagatoria.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 469.
 
-1\. Concluido el desahogo de las pruebas y, en su caso, agotada la investigación, la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral pondrá el expediente a la vista del quejoso y del denunciado para que, en un plazo de cinco días, manifiesten lo que a su derecho convenga. Transcurrido este plazo, procederá a elaborar el proyecto de resolución correspondiente, en un término no mayor a diez días contados a partir del desahogo de la última vista. Vencido el plazo antes mencionado, la persona titular de la Dirección Jurídica y de lo Contencioso Electoral podrá ampliarlo mediante acuerdo en el que se señalen las causas que lo motiven; la ampliación no podrá exceder de diez días.
+1\. [Concluido el desahogo de las pruebas y, en su caso, agotada la investigación, la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva pondrá el expediente a la vista del quejoso y del denunciado para que, en un plazo de cinco días, manifiesten lo que a su derecho convenga. Transcurrido este plazo, procederá a elaborar el proyecto de resolución correspondiente, en un término no mayor a diez días contados a partir del desahogo de la última vista. Vencido el plazo antes mencionado el Secretario podrá ampliarlo mediante acuerdo en el que se señalen las causas que lo motiven; la ampliación no podrá exceder de diez días.]
 
 *Numeral reformado DOF 02-03-2023*
 
-2\. El proyecto de resolución que formule la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral será enviado a la Comisión de Jurídica y de lo Contencioso Electoral, dentro del término de cinco días, para su conocimiento y estudio.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+2\. [El proyecto de resolución que formule la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva será enviado a la Comisión de Quejas y Denuncias, dentro del término de cinco días, para su conocimiento y estudio.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 3\. El presidente de la citada Comisión, a más tardar al día siguiente de la recepción del dictamen, convocará a los demás integrantes de la misma a sesión, la que deberá tener lugar no antes de veinticuatro horas de la fecha de la convocatoria, con la finalidad de que dicho órgano colegiado analice y valore el proyecto de resolución, atendiendo a lo siguiente:
 
-a) Si el primer proyecto de la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral propone el desechamiento o sobreseimiento de la investigación, o la imposición de una sanción y la Comisión Jurídica y de lo Contencioso Electoral está de acuerdo con el sentido del mismo, será turnado al Consejo General para su estudio y votación;
+a) [Si el primer proyecto de la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva propone el desechamiento o sobreseimiento de la investigación, o la imposición de una sanción y la Comisión de Quejas y Denuncias está de acuerdo con el sentido del mismo, será turnado al Consejo General para su estudio y votación;]
 
 *Inciso reformado DOF 02-03-2023*
 
-b) En caso de no aprobarse el desechamiento o sobreseimiento, o la imposición de la sanción, la Comisión Jurídica y de lo Contencioso Electoral devolverá el proyecto a la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral, exponiendo las razones de su devolución, o sugiriendo, en su caso, las diligencias que estime pertinentes para el perfeccionamiento de la investigación, y
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+b) [En caso de no aprobarse el desechamiento o sobreseimiento, o la imposición de la sanción, la Comisión de Quejas y Denuncias devolverá el proyecto al Secretario, exponiendo las razones de su devolución, o sugiriendo, en su caso, las diligencias que estime pertinentes para el perfeccionamiento de la investigación, y]
 
 *Inciso reformado DOF 02-03-2023*
 
-c) En un plazo no mayor a quince días después de la devolución del proyecto y las consideraciones al respecto, la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral emitirá un nuevo proyecto de resolución, debiendo considerar los razonamientos y argumentos que formule la Comisión Jurídica y de lo Contencioso Electoral.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+c) [En un plazo no mayor a quince días después de la devolución del proyecto y las consideraciones al respecto, la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva emitirá un nuevo proyecto de resolución, debiendo considerar los razonamientos y argumentos que formule la Comisión de Quejas y Denuncias.]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 4\. Una vez que el presidente del Consejo General reciba el proyecto correspondiente, convocará a sesión, remitiendo copias del mismo a los integrantes de dicho órgano por lo menos tres días antes de la fecha de la sesión.
 
@@ -8363,9 +9363,11 @@ b) Aprobarlo, ordenando al Secretario del Consejo General realizar el engrose de
 
 c) Modificarlo, procediendo a aprobarlo dentro de la misma sesión, siempre y cuando se considere que puede hacerse y que no contradice lo establecido en el cuerpo del dictamen;
 
-d) Rechazarlo y ordenar a la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral elaborar un nuevo proyecto en el sentido de los argumentos, consideraciones y razonamientos expresados por la mayoría, y
+d) [Rechazarlo y ordenar a la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva elaborar un nuevo proyecto en el sentido de los argumentos, consideraciones y razonamientos expresados por la mayoría, y]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 e) Rechazado un proyecto de resolución se entiende que se aprueba un acuerdo de devolución.
 
@@ -8379,9 +9381,11 @@ e) Rechazado un proyecto de resolución se entiende que se aprueba un acuerdo de
 
 ###### Artículo 470.
 
-1\. Dentro de los procesos electorales, la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral, instruirá el procedimiento especial establecido por el presente Capítulo, cuando se denuncie la comisión de conductas que:
+1\. [Dentro de los procesos electorales, la Secretaría Ejecutiva del Instituto, por conducto de la Unidad Técnica de lo Contencioso Electoral, instruirá el procedimiento especial establecido por el presente Capítulo, cuando se denuncie la comisión de conductas que:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Violen lo establecido en la Base III del artículo 41 o en el octavo párrafo del artículo 134 de la Constitución;
 
@@ -8389,9 +9393,11 @@ b) Contravengan las normas sobre propaganda política o electoral, o
 
 c) Constituyan actos anticipados de precampaña o campaña.
 
-2\. La Dirección Ejecutiva Jurídica y de lo Contencioso Electoral instruirá el procedimiento especial establecido en este capítulo en cualquier momento, cuando se presenten denuncias, o de oficio por hechos relacionados con violencia política contra las mujeres en razón de género.
+2\. [La Secretaría Ejecutiva por conducto de la Unidad Técnica de lo Contencioso Electoral, instruirá el procedimiento especial establecido en este capítulo, en cualquier momento, cuando se presenten denuncias, o de oficio por hechos relacionados con violencia política contra las mujeres en razón de género.]
 
 *Numeral adicionado DOF 13-04-2020. Reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 471.
 
@@ -8413,13 +9419,17 @@ e) Ofrecer y exhibir las pruebas con que se cuente; o en su caso, mencionar las 
 
 f) En su caso, las medidas cautelares que se soliciten.
 
-4\. El órgano del Instituto que reciba o promueva la denuncia la remitirá inmediatamente a la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral, para que ésta la examine junto con las pruebas aportadas.
+4\. [El órgano del Instituto que reciba o promueva la denuncia la remitirá inmediatamente a la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva, para que ésta la examine junto con las pruebas aportadas.]
 
 *Numeral reformado DOF 02-03-2023*
 
-5\. La denuncia será desechada de plano por la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral, sin prevención alguna, cuando:
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+5\. [La denuncia será desechada de plano por la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva, sin prevención alguna, cuando:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) No reúna los requisitos indicados en el párrafo 3 del presente artículo;
 
@@ -8429,47 +9439,63 @@ c) El denunciante no aporte ni ofrezca prueba alguna de sus dichos, o
 
 d) La denuncia sea evidentemente frívola.
 
-6\. La Dirección Ejecutiva Jurídica y de lo Contencioso Electoral deberá admitir o desechar la denuncia en un plazo no mayor a 24 horas posteriores a su recepción. En caso de desechamiento, notificará al denunciante su resolución, por el medio más expedito a su alcance dentro del plazo de doce horas; tal resolución deberá ser confirmada por escrito y se informará a la Sala Regional Especializada del Tribunal Electoral, para su conocimiento.
+6\. [La Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva deberá admitir o desechar la denuncia en un plazo no mayor a 24 horas posteriores a su recepción. En caso de desechamiento, notificará al denunciante su resolución, por el medio más expedito a su alcance dentro del plazo de doce horas; tal resolución deberá ser confirmada por escrito y se informará a la Sala Especializada del Tribunal Electoral, para su conocimiento.]
 
 *Numeral reformado DOF 02-03-2023*
 
-7\. Cuando la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral admita la denuncia, emplazará al denunciante y al denunciado para que comparezcan a una audiencia de pruebas y alegatos, que tendrá lugar dentro del plazo de cuarenta y ocho horas posteriores a la admisión. En el escrito respectivo se le informará al denunciado de la infracción que se le imputa y se le correrá traslado de la denuncia con sus anexos.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+7\. [Cuando la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva admita la denuncia, emplazará al denunciante y al denunciado para que comparezcan a una audiencia de pruebas y alegatos, que tendrá lugar dentro del plazo de cuarenta y ocho horas posteriores a la admisión. En el escrito respectivo se le informará al denunciado de la infracción que se le imputa y se le correrá traslado de la denuncia con sus anexos.]
 
 *Numeral reformado DOF 02-03-2023*
 
-8\. Si la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral considera necesaria la adopción de medidas cautelares, las propondrá a la Comisión Jurídica y Contenciosa Electoral dentro del mismo plazo de cuarenta y ocho horas, en los términos establecidos en esta Ley. Esta decisión podrá ser impugnada ante la Sala Superior del Tribunal Electoral.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+8\. [Si la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva considera necesaria la adopción de medidas cautelares, las propondrá a la Comisión de Quejas y Denuncias dentro del mismo plazo de cuarenta y ocho horas, en los términos establecidos en el artículo 467 de esta Ley. Esta decisión podrá ser impugnada ante la Sala Superior del Tribunal Electoral.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 472.
 
-1\. La audiencia de pruebas y alegatos se llevará a cabo de manera ininterrumpida, en forma oral y será conducida por la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral, debiéndose levantar constancia de su desarrollo.
+1\. [La audiencia de pruebas y alegatos se llevará a cabo de manera ininterrumpida, en forma oral y será conducida por la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva, debiéndose levantar constancia de su desarrollo.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. En el procedimiento especial no serán admitidas más pruebas que la documental y la técnica, esta última será desahogada siempre y cuando el oferente aporte los medios para tal efecto en el curso de la audiencia.
 
 3\. La falta de asistencia de las partes no impedirá la celebración de la audiencia en el día y hora señalados. La audiencia se desarrollará en los siguientes términos:
 
-a) Abierta la audiencia, se dará el uso de la voz a la persona denunciante a fin de que, en una intervención no mayor a treinta minutos, resuma el hecho que motivó la denuncia y haga una relación de las pruebas que a su juicio la corroboran. En caso de que el procedimiento se haya iniciado en forma oficiosa la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral actuará como denunciante;
+a) [Abierta la audiencia, se dará el uso de la voz al denunciante a fin de que, en una intervención no mayor a treinta minutos, resuma el hecho que motivó la denuncia y haga una relación de las pruebas que a su juicio la corroboran. En caso de que el procedimiento se haya iniciado en forma oficiosa la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva actuará como denunciante;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 b) Acto seguido, se dará el uso de la voz al denunciado, a fin de que en un tiempo no mayor a treinta minutos, responda a la denuncia, ofreciendo las pruebas que a su juicio desvirtúen la imputación que se realiza;
 
-c) La Dirección Ejecutiva Jurídica y de lo Contencioso Electoral resolverá sobre la admisión de pruebas y acto seguido procederá a su desahogo, y
+c) [La Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva resolverá sobre la admisión de pruebas y acto seguido procederá a su desahogo, y]
 
 *Inciso reformado DOF 02-03-2023*
 
-d) Concluido el desahogo de las pruebas, la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral concederá en forma sucesiva el uso de la voz a la persona denunciante y la denunciada, o a sus representantes, quienes podrán alegar en forma escrita, o verbal por una sola vez y en tiempo no mayor a quince minutos cada uno.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+d) [Concluido el desahogo de las pruebas, la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva concederá en forma sucesiva el uso de la voz al denunciante y al denunciado, o a sus representantes, quienes podrán alegar en forma escrita, o verbal por una sola vez y en tiempo no mayor a quince minutos cada uno.]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 473.
 
-1\. Celebrada la audiencia, la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral deberá turnar de forma inmediata el expediente completo, exponiendo en su caso, las medidas cautelares y demás diligencias que se hayan llevado a cabo, a la Sala Regional Especializada del Tribunal Electoral, así como un informe circunstanciado.
+1\. [Celebrada la audiencia, la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva deberá turnar de forma inmediata el expediente completo, exponiendo en su caso, las medidas cautelares y demás diligencias que se hayan llevado a cabo, a la Sala Regional Especializada del Tribunal Electoral, así como un informe circunstanciado.]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 El informe circunstanciado deberá contener por lo menos, lo siguiente:
 
@@ -8483,9 +9509,11 @@ d) Las demás actuaciones realizadas, y
 
 e) Las conclusiones sobre la queja o denuncia.
 
-Del informe circunstanciado se enviará una copia a la Comisión Jurídica y de lo Contencioso Electoral del Instituto para su conocimiento.
+[Del informe circunstanciado se enviará una copia a la Comisión de Quejas y Denuncias del Instituto para su conocimiento.]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. Recibido el expediente, la Sala Regional Especializada del Tribunal Electoral actuará conforme lo dispone la legislación aplicable.
 
@@ -8493,39 +9521,55 @@ Del informe circunstanciado se enviará una copia a la Comisión Jurídica y de 
 
 1\. Cuando las denuncias a que se refiere este Capítulo tengan como motivo la comisión de conductas referidas a la ubicación física o al contenido de propaganda política o electoral impresa, de aquélla pintada en bardas, o de cualquier otra diferente a la transmitida por radio o televisión, así como cuando se refieran a actos anticipados de precampaña o campaña en que la conducta infractora esté relacionada con ese tipo de propaganda se estará a lo siguiente:
 
-a) La denuncia será presentada ante la persona Vocal Operativa de la oficina auxiliar o Vocal Ejecutiva del Órgano Local que corresponda a la demarcación territorial en donde haya ocurrido la conducta denunciada o del cargo que se elija;
+a) [La denuncia será presentada ante el vocal ejecutivo de la junta distrital o local del Instituto que corresponda a la demarcación territorial en donde haya ocurrido la conducta denunciada o del cargo que se elija;]
 
 *Inciso reformado DOF 02-03-2023*
 
-b) La persona Vocal Operativa o Ejecutiva ejercerá, en lo conducente, las facultades señaladas en el artículo anterior para la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral, conforme al procedimiento y dentro de los plazos señalados por el mismo artículo, y
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+b) [El vocal ejecutivo ejercerá, en lo conducente, las facultades señaladas en el artículo anterior para la Secretaría Ejecutiva del Instituto, conforme al procedimiento y dentro de los plazos señalados por el mismo artículo, y]
 
 *Inciso reformado DOF 02-03-2023*
 
-c) Celebrada la audiencia, la persona Vocal Operativa o la Vocal Ejecutiva deberá turnar a la Sala Regional Especializada del Tribunal Electoral de forma inmediata el expediente completo, exponiendo las diligencias que se hayan llevado a cabo, así como un informe circunstanciado en términos de lo dispuesto en esta Ley.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+c) [Celebrada la audiencia, el vocal ejecutivo de la junta correspondiente deberá turnar a la Sala Especializada del Tribunal Electoral de forma inmediata el expediente completo, exponiendo las diligencias que se hayan llevado a cabo así como un informe circunstanciado en términos de lo dispuesto en esta Ley.]
 
 *Inciso reformado DOF 02-03-2023*
 
-2\. Los Consejos Distritales o las Oficinas Auxiliares conocerán y resolverán aquellos asuntos diferentes a los enunciados en el párrafo anterior y sus determinaciones podrán ser impugnadas ante los consejos locales u órganos locales o, en su caso, ante el Consejo General, según corresponda y sus resoluciones serán definitivas.
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+2\. [Los consejos o juntas distritales conocerán y resolverán aquellos asuntos diferentes a los enunciados en el párrafo anterior y sus determinaciones podrán ser impugnadas ante los consejos o juntas locales o, en su caso, ante el Consejo General del Instituto, según corresponda y sus resoluciones serán definitivas.]
 
 *Numeral reformado DOF 02-03-2023*
 
-3\. En los supuestos establecidos en el párrafo 1 del presente artículo, si la conducta denunciada constituye una infracción generalizada o reviste gravedad, la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral del Instituto podrán atraer el asunto.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+3\. [En los supuestos establecidos en el párrafo 1 del presente artículo, si la conducta denunciada constituye una infracción generalizada o reviste gravedad, la Secretaría Ejecutiva del Instituto podrán atraer el asunto.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 ###### Artículo 474 Bis.
 
-1\. En los procedimientos relacionados con violencia política contra las mujeres en razón de género, la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral, ordenará en forma sucesiva iniciar el procedimiento, así como resolver sobre las medidas cautelares y de protección que fueren necesarias. Cuando las medidas de protección sean competencia de otra autoridad, la persona titular de la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral dará vista de inmediato para que proceda a otorgarlas conforme a sus facultades y competencias.
+1\. [En los procedimientos relacionadas con violencia política contra las mujeres en razón de género, la Unidad Técnica de lo Contencioso Electoral, ordenará en forma sucesiva iniciar el procedimiento, así como resolver sobre las medidas cautelares y de protección que fueren necesarias. Cuando las medidas de protección sean competencia de otra autoridad, la Secretaría Ejecutiva dará vista de inmediato para que proceda a otorgarlas conforme a sus facultades y competencias.]
 
 *Numeral reformado DOF 02-03-2023*
 
-2\. Cuando la conducta infractora sea del conocimiento de las autoridades electorales administrativas locales o distritales, de inmediato la remitirán a la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral del Instituto para que ordene iniciar el procedimiento correspondiente.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+2\. [Cuando la conducta infractora sea del conocimiento de las autoridades electorales administrativas distritales o locales, de inmediato la remitirán, a la Secretaría Ejecutiva del Instituto para que ordene iniciar el procedimiento correspondiente.]
 
 *Numeral reformado DOF 02-03-2023*
 
-3\. Cuando las denuncias presentadas sean en contra de algún servidor o servidora pública, la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral dará vista de las actuaciones, así como de su resolución, a las autoridades competentes en materia de responsabilidades administrativas, para que, en su caso, apliquen las sanciones que correspondan en términos de la Ley General de Responsabilidades Administrativas.
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+3\. [Cuando las denuncias presentadas sean en contra de algún servidor o servidora pública, la Secretaría Ejecutiva dará vista de las actuaciones, así como de su resolución, a las autoridades competentes en materia de responsabilidades administrativas, para que en su caso apliquen las sanciones que correspondan en términos de la Ley General de Responsabilidades Administrativas.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 4\. La denuncia deberá contener lo siguiente:
 
@@ -8539,27 +9583,35 @@ d) Ofrecer y exhibir las pruebas con que se cuente; o en su caso, mencionar las 
 
 e) En su caso, las medidas cautelares y de protección que se soliciten.
 
-5\. La Dirección Ejecutiva Jurídica y de lo Contencioso Electoral, deberá admitir o desechar la denuncia en un plazo no mayor a 24 horas posteriores a su recepción; tal resolución deberá ser confirmada por escrito y se informará a la Sala Regional Especializada del Tribunal Electoral, para su conocimiento.
+5\. [La Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva, deberá admitir o desechar la denuncia en un plazo no mayor a 24 horas posteriores a su recepción; tal resolución deberá ser confirmada por escrito y se informará a la Sala Especializada del Tribunal Electoral, para su conocimiento.]
 
 *Numeral reformado DOF 02-03-2023*
 
-6\. La Dirección Ejecutiva Jurídica y de lo Contencioso Electoral desechará la denuncia cuando:
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+6\. [La Unidad Técnica de lo Contencioso Electoral desechará la denuncia cuando:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) No se aporten u ofrezcan pruebas.
 
 b) Sea notoriamente frívola o improcedente.
 
-7\. Cuando la Dirección Ejecutiva Jurídica y de lo Contencioso Electoral admita la denuncia, emplazará a las partes, para que comparezcan a una audiencia de pruebas y alegatos, que tendrá lugar dentro del plazo de cuarenta y ocho horas posteriores a la admisión. En el escrito respectivo se le informará a la persona denunciada de la infracción que se le imputa y se le correrá traslado de la denuncia con sus anexos.
+7\. [Cuando la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva admita la denuncia, emplazará a las partes, para que comparezcan a una audiencia de pruebas y alegatos, que tendrá lugar dentro del plazo de cuarenta y ocho horas posteriores a la admisión. En el escrito respectivo se le informará a la persona denunciada de la infracción que se le imputa y se le correrá traslado de la denuncia con sus anexos.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 8\. En lo procedente, el desarrollo de la audiencia de pruebas y alegatos y su traslado a la Sala Regional Especializada, se desarrollarán conforme lo dispuesto en el artículo 473.
 
-9\. Las denuncias presentadas ante los Organismos Públicos Locales, así como procedimientos iniciados de oficio, deberán ser sustanciados en lo conducente, de acuerdo al procedimiento establecido en este artículo.
+9\. [Las denuncias presentadas ante los Organismos Públicos Locales Electorales, así como procedimientos iniciados de oficio, deberán ser sustanciados en lo conducente, de acuerdo al procedimiento establecido en este artículo.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 *Artículo adicionado DOF 13-04-2020*
 
@@ -8569,13 +9621,17 @@ b) Sea notoriamente frívola o improcedente.
 
 ###### Artículo 476.
 
-1\. La Sala Regional Especializada del Tribunal Electoral recibirá del Instituto el expediente original formado con motivo de la denuncia y el informe circunstanciado respectivo.
+1\. [La Sala Regional Especializada del Tribunal Electoral, recibirá del Instituto el expediente original formado con motivo de la denuncia y el informe circunstanciado respectivo.]
 
 *Numeral reformado DOF 02-03-2023*
 
-2\. Recibido el expediente en la Sala Regional Especializada del Tribunal Electoral, la persona titular de la presidencia de dicha Sección lo turnará a la persona Magistrada Ponente que corresponda, quien deberá:
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
+
+2\. [Recibido el expediente en la Sala Regional Especializada del Tribunal Electoral, el Presidente de dicha Sala lo turnará al Magistrado Ponente que corresponda, quién deberá:]
 
 *Párrafo reformado DOF 02-03-2023*
+
+*Párrafo declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 a) Radicar la denuncia, procediendo a verificar el cumplimiento, por parte del Instituto, de los requisitos previstos en esta Ley;
 
@@ -8583,9 +9639,11 @@ b) Cuando advierta omisiones o deficiencias en la integración del expediente o 
 
 c) De persistir la violación procesal, el Magistrado Ponente podrá imponer las medidas de apremio necesarias para garantizar los principios de inmediatez y de exhaustividad en la tramitación del procedimiento. Lo anterior con independencia de la responsabilidad administrativa que en su caso pudiera exigirse a los funcionarios electorales;
 
-d) Una vez que se encuentre debidamente integrado el expediente, la persona Magistrada Ponente dentro de las cuarenta y ocho horas siguientes contadas a partir de su turno, deberá poner a consideración del pleno de la Sala Regional Especializada del Tribunal Electoral, el proyecto de sentencia que resuelva el procedimiento sancionador, y
+d) [Una vez que se encuentre debidamente integrado el expediente, el Magistrado Ponente dentro de las cuarenta y ocho horas siguientes contadas a partir de su turno, deberá poner a consideración del pleno de la Sala Regional Especializada del Tribunal Electoral, el proyecto de sentencia que resuelva el procedimiento sancionador, y]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 e) El Pleno de esta Sala en sesión pública, resolverá el asunto en un plazo de veinticuatro horas contadas a partir de que se haya distribuido el proyecto de resolución.
 
@@ -8603,9 +9661,11 @@ b) Imponer las sanciones que resulten procedentes en términos de lo dispuesto e
 
 ###### Artículo 478.
 
-1\. Para los efectos del presente Capítulo, son consideradas como personas servidoras públicas del Instituto: la o el Consejero Presidente, las personas Consejeras Electorales del Consejo General y de los consejos locales y distritales, la o el Secretario Ejecutivo, la persona titular del Órgano Interno de Control, las y los directores ejecutivos, las o los jefes de unidades administrativas, las o los vocales ejecutivos de los órganos locales y auxiliares, las o los funcionarios y empleados de los órganos locales y auxiliares y, en general, toda persona que desempeñe un empleo, cargo o comisión de cualquier naturaleza en el Instituto, quienes serán responsables por los actos u omisiones en que incurran en el desempeño de sus respectivas funciones.
+1\. [Para los efectos del presente Capítulo, serán considerados como servidores públicos del Instituto: el Consejero Presidente, los Consejeros Electorales del Consejo General y de los consejos locales y distritales, el Secretario Ejecutivo, el titular del Órgano Interno de Control, los directores ejecutivos, el titular del Unidad Técnica de Fiscalización de la Comisión de Fiscalización, los jefes de unidades administrativas, los vocales ejecutivos de los órganos desconcentrados, los funcionarios y empleados y, en general, toda persona que desempeñe un empleo, cargo o comisión de cualquier naturaleza en el Instituto, quienes serán responsables por los actos u omisiones en que incurran en el desempeño de sus respectivas funciones.]
 
 *Numeral reformado DOF 02-03-2023*
+
+*Numeral declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 2\. El Órgano Interno de Control del Instituto, su titular y el personal adscrito a la misma, cualquiera que sea su nivel, están impedidos de intervenir o interferir en forma alguna en el desempeño de las facultades y ejercicio de atribuciones de naturaleza electoral que la Constitución y esta Ley confieren a los funcionarios del Instituto.
 
@@ -8793,15 +9853,19 @@ p) Se deroga.
 
 *Inciso derogado DOF 27-01-2017*
 
-q) Informar al Consejo General de sus programas anuales de trabajo;
+q) [Presentar a la aprobación del Consejo General sus programas anuales de trabajo;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 r) Presentar al Consejo General los informes previo y anual de resultados de su gestión, y acudir ante el mismo Consejo cuando así lo requiera el Consejero Presidente;
 
-s) Participar, a través de su titular, con voz pero sin voto, en las reuniones de la Comisión de Administración y de coordinación con la persona titular de la Secretaría Ejecutiva en el ejercicio de sus facultades;
+s) [Participar, a través de su titular, con voz pero sin voto, en las reuniones de la Junta General Ejecutiva cuando por motivo del ejercicio de sus facultades, así lo considere necesario el Consejero Presidente;]
 
 *Inciso reformado DOF 02-03-2023*
+
+*Inciso declarado inválido y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
 t) Se deroga.
 
@@ -9083,90 +10147,222 @@ Ciudad de México, a 9 de noviembre de 2022.- Dip. Santiago Creel Miranda, Presi
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 19 de diciembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
 
-### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación y se expide la Ley General de los Medios de Impugnación en Materia Electoral.
+[DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación y se expide la Ley General de los Medios de Impugnación en Materia Electoral.]
+
+### Decreto declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 *Publicado en el Diario Oficial de la Federación el 2 de marzo de 2023*
 
-**Artículo Primero.** Se reforman numeral 4 del artículo 1; incisos b) y d), numeral 1 del artículo 2; incisos a), b), d bis) y j), numeral 1 del artículo 3; numeral 4 del artículo 7; inciso b), numeral 1 del artículo 9; incisos e) y f), numeral 1 del artículo 10; numeral 1 del artículo 11; numeral 2 del artículo 14; numeral 3 del artículo 15; numeral 1 del artículo 25; numeral 1 del artículo 27; inciso c), numeral 2 del artículo 28; numeral 3 del artículo 30; numerales 2, 4 y 5 del artículo 31; numeral 1 del artículo 32; numeral 1 el artículo 33; incisos a) y b), numeral 1 del artículo 33; numeral 4 del artículo 36; inciso i), párrafo primero del numeral 1 y numeral 3 del artículo 38; numeral 6 del artículo 39; numeral 2 del artículo 40; numeral 2 del artículo 41; numerales 2, 4, 6, 7, 8, 9 y 10 del artículo 42; numeral 2 del artículo 43; incisos a), d), e), f), h), k), l), ñ), p) r), s), u), w), x) z), bb), dd), gg) y jj), numeral 1 del artículo 44; incisos e), l) y ñ), numeral 1 del artículo 45; incisos d) y n), párrafo primero del numeral 1 del artículo 46; numerales 1 y 2 del artículo 47; incisos a), b), e), g) y o), párrafo primero del numeral 1 del artículo 48; numeral 1 del artículo 49; numeral 1 del artículo 50; incisos f), m), ñ), r), v) y w), párrafo primero del numeral 1 del artículo 51; numerales 1 y 2 del artículo 52; incisos a), i), j), k), m) y ñ), numeral 1 del artículo 54; incisos c), e), h), m), ñ) y o), numeral 1 del artículo 55; incisos a), b), d), g), h) e i), párrafo primero del numeral 1 del artículo 56; inciso c), párrafo primero del numeral 1 del artículo 57; incisos a) y n), párrafo primero del numeral 1 del artículo 58; incisos a), c) e i), párrafo primero, numeral 1 del artículo 59; numerales 1 y 2 del artículo 61; numerales 1, 2, 3 y 4 del artículo 62; incisos a) y e), párrafo primero del numeral 1 del artículo 63; incisos a), e) y f), párrafo primero del numeral 1 y numeral 2 del artículo 64; numerales 1, 2, 3 y 4 del artículo 65; inciso a) del numeral 1 y numeral 4 del artículo 66; numerales 1, 2 y 4 del artículo 67; incisos c), g) y l), párrafo primero del numeral 1 del artículo 68; párrafo primero del numeral 1 del artículo 70; inciso b) del numeral 1 e inciso 2 del artículo 71; párrafo primero del numeral 1 del artículo 72; párrafo primero del numeral 1 del artículo 73; artículo 74; numeral 1 del artículo 75; numerales 1, 2, 3 y 4 del artículo 76; numerales 1, 2 y 4 del artículo 77; numerales 1 y 4 del artículo 78; incisos f), h) y l), numeral 1 del artículo 79; incisos a), c) y g), párrafo primero del numeral 1, numeral 3 del artículo 80; numerales 3, 4 y 5 del artículo 82; incisos a), f) y h), numeral 1 del artículo 83; incisos d) y e), numeral 1 del artículo 84; incisos a), h) e i), numeral 1 del artículo 85; incisos a) y d), numeral 1 del artículo 86; numeral 1 del artículo 90; numeral 2 del artículo 91; numeral 1 del artículo 95; numeral 3 del artículo 98; incisos a) y j), numeral 2 del artículo 100; incisos b) y c), numeral 1 del artículo 101; incisos f) y g), numeral 2 del artículo 102; numerales 1, 2 y 4 del artículo 103; incisos n) y q), numeral 1 del artículo 104; numeral 1 del artículo 116; incisos h), i) y j), numeral 1 del artículo 117; numerales 1 y 2 del artículo 119; numerales 5, 6, 7, 10 y 12 del artículo 121; numeral 2 del artículo 124; numerales 1 y 4 del artículo 125; numerales 1 y 4 del artículo 126; numeral 2 del artículo 131; numerales 1 y 2 del artículo 135; numerales 2, 4 y 8 del artículo 136; incisos b) y c), párrafo primero del numeral 1 del artículo 143; numeral 1 del artículo 144; numeral 1 del artículo 145; numeral 1 del artículo 148; numeral del artículo 149; numerales 1, 3 y 4 del artículo 150; numeral 3 del artículo 151; numerales 2, 4, 9 y 10 del artículo 155; numerales 1, 2 y 3 del artículo 157; numerales 1 y 5 del artículo 158; incisos c), d), e) y f), numeral 1 del artículo 162; numerales 1 y 2 del artículo 163; numerales 2 y 5 del artículo 173; numeral 3 del artículo 176; numeral 3 del artículo 181; numerales 2, 3 y 4 del artículo 183; incisos a) y b), párrafo primero del numeral 1 y numerales 4 y 5 del artículo 184; numeral 1 del artículo 187; inciso e), numeral 1 del artículo 188; numeral 3 del artículo 190; inciso f), numeral 1 del artículo 191; incisos a), d), e), i), k) y ñ), numeral 1 y los numerales 2, 3 y 4 del artículo 192; inciso d), numeral 1 del artículo 194; numerales 2 y 3 del artículo 195; numerales 1, 2 y 3 del artículo 196; numeral 1 del artículo 197; numeral 1 del artículo 198; numeral 1 del artículo 199; numerales 1 y 2 del artículo 200; numeral 1 del artículo 209; numeral 2 del artículo 214; numeral 1 del artículo 216; inciso g), numeral 1 del artículo 217; numerales 4 y 5 del artículo 218; numerales 1 y 2 del artículo 220; numerales 1, 3 y 7 del artículo 225; inciso a), numeral 2 del artículo 226; numerales 1, 2, 3 y 4 del artículo 229; numeral 8 del artículo 239; fracción I, incisos a) y b) del numeral 4 del artículo 243; numeral 2 del artículo 247; inciso c), numeral 1 y numeral 4 del artículo 250; numeral 6 del artículo 253; incisos b), c), d), e), f), g) y h) del numeral 1 y numerales 2 y 3 del artículo 254; incisos a) y b), numeral 1 del artículo 256; numeral 1 del artículo 258; numeral 1 del artículo 259; inciso g), numeral 1 del artículo 260; inciso b), numeral 1 del artículo 261; numeral 1 del artículo 262; incisos f), g) y h) del numeral 1 y numerales 3 y 4 del artículo 264; numeral 2 del artículo 265; inciso a), numeral 2 del artículo 268; numerales 2, 3 y 4 del artículo 269; incisos a) y b) del numeral 4, numerales 1, 6 y 7 del artículo 273; numeral 1 del artículo 277; inciso d), numeral 3, del artículo 280; numeral 2 del artículo 286; numeral 1 del artículo 287; numeral 3 del artículo 288; inciso b) y c) del numeral 2 del artículo 289; inciso f) del numeral 1, numeral 2 del artículo 290; numerales 1 y 4 del artículo 293; numerales 1 y 2 del artículo 294; incisos a), b) y c), numeral 1 del artículo 295; numeral 1 del artículo 296; numerales 1 y 2 del artículo 303; inciso c), numeral 1 del artículo 304; numeral 1 del artículo 305; inciso b), numeral 1 del artículo 307; numeral 1 del artículo 309; numeral 1 y 3 del artículo 310; incisos a), b) y c) del numeral 1, numerales 3, 4 y 6 del artículo 311; numeral 2 del artículo 327; numerales 1, 2 y 3 del artículo 329; incisos a) y b) del numeral 1 del artículo 330; numerales 1, 2, 3 inciso a), 4, 5 y 6 del artículo 331; incisos b) y c) del numeral 1 del artículo 332; numeral 1 del artículo 333; numeral 1 del artículo 334; numeral 3 del artículo 335; numerales 2, inciso a), 3 y 4 del artículo 336; numerales 1, 2, 3, 4 y 5 del artículo 339; numerales 3 y 4 del artículo 340; numerales 1 y 2 del artículo 341; 342; numeral 1 del artículo 344; numerales 1, 2 y 3 del artículo 345; numerales 1, 2, 3, 4 y 5 del artículo 346; incisos a) y e), numerales 1 y 2 del artículo 347; artículo 348; 349; numeral 1 del artículo 350; numerales 1, 2 y 3 del artículo 351; numeral 1 del artículo 352; numerales 1 y 2 del artículo 354; numerales 1 y 2 del artículo 355; numeral 1 del artículo 360; incisos b) y c), numeral 2 del artículo 368; numerales 1, 2 y 3 del artículo 371; numeral 2 del artículo 373; numeral 1 del artículo 377; subincisos ii) y iii), inciso d), numeral 1 del artículo 380; numeral 1 del artículo 387; subincisos ii) y iii), inciso f), numeral 1 del artículo 394; inciso b) y c), numeral 1 del artículo 401; numeral 2 del artículo 404; numeral 1 del artículo 416; numeral 1 del artículo 416; inciso c), numeral 1 del artículo 421; numeral 1 del artículo 425; numerales 1 y 2 del artículo 426; numeral 1 del artículo 428; numerales 1y 2 del artículo 429; numeral 1 del artículo 430; numeral 1 del artículo 431; numerales 1, inciso f) y 2 del artículo 442; numeral 1 inciso d) del artículo 443; incisos c), d) y e), numeral 1 del artículo 449; numeral 1, incisos a), fracción II, b), fracción II, c), fracciones I y II, d), fracciones I y II, e), fracciones II, III y IV; f), fracción III, g), fracciones II y IV; h), fracción II, e i), fracción II del artículo 456; inciso a), numeral 1, 2 y 7 del artículo 458; incisos b) y c) numerales 1, 2, y 3 del artículo 459; numerales 1, 8 y 9 del artículo 461; numerales 1, 2, inciso f), 3, 5, 6, 7, 8 y 9 del artículo 465; numerales 2, inciso c), 3, 4 y 5 del artículo 466; numeral 1 del artículo 467; numerales 2, 3, 4, 5 y 6 del artículo 468; numerales 1, 2, 3, incisos a), b) y c) y 5, inciso d) del artículo 469; numerales 1 y 2 del artículo 470; numerales 4, 5, 6, 7 y 8 del artículo 471; numerales 1 y 3, incisos a), c) y d) del artículo 472; párrafos primero y tercero del numeral 1 del artículo 473; incisos a), b) y c) del numeral 1 y numerales 2 y 3 del artículo 474; numerales 1, 2, 3, 5, 6, 7, 8 y 9 del artículo 474 Bis; incisos d) y e), numeral 2 del artículo 476; numeral 1 del artículo 478; incisos q) y s) del numeral 1 del artículo 490, así como las denominaciones del Libro Primero y de su Título Único; del Libro Segundo y de sus títulos Primero, Segundo y Tercero; del Libro Tercero; de las secciones Cuarta y Sexta del Capítulo II del actual Título Primero del Libro Tercero; de los capítulos III y IV del actual Título Primero del Libro Tercero; de las secciones primera, segunda y tercera del actual Capítulo III del actual Título Primero del Libro Tercero; de las secciones primera, segunda, tercera y cuarta del Capítulo IV del actual Título Primero del Libro Tercero; del Capítulo III del Título Segundo del Libro Tercero; del Título Tercero del Libro Tercero; del Capítulo V del Título Primero del Libro Cuarto; de los capítulos II y V del Título Segundo del Libro Cuarto; del Capítulo VI del Título Primero del Libro Quinto; del Capítulo I del Título Cuarto del Libro Quinto; se adicionan incisos d ter), numeral 1 del artículo 3; numerales 3 y 4 del artículo 5; párrafo segundo, numeral 1 del artículo 6; numeral 6 del artículo 7; numeral 4 del artículo 11; 11 Bis; numeral 5 del artículo 31; numerales 2 y 3 y se recorre el numeral 2 para ser 4 del artículo 32; numeral 2 del artículo 35; párrafo segundo, numeral 4 del artículo 36; numerales 11, 12 y 13 del artículo 42; numeral 3 del artículo 43; incisos kk), ll), mm), nn), ññ) y oo) del numeral 1, del artículo 44; incisos p) y q), numeral 1 del artículo 48; numeral 2 del artículo 49; numerales 3 y 4 del artículo 52; inciso o), numeral 1 del artículo 54; incisos p), q), r), s) y t) al numeral 1 y el numeral 2 del artículo 55; incisos j), k), l), m), n) y ñ), numeral 1 del artículo 56; numeral 2 del artículo 57; inciso ñ) y o) del numeral 1 y el numeral 2 del artículo 58; 60 Bis; numerales 3, 4, 5, 6, 7, 8, 9 y 10 del artículo 61; numerales 5 y 6 del artículo 62; numeral 5 del artículo 72; 80 Bis; 80 Ter; 80 Quater; 80 Quinquies; inciso f), numeral 1 del artículo 84; inciso j), numeral 1 del artículo 85; numeral 4 del artículo 98; numerales 3, 4 y 5 del artículo 99; inciso h), numeral 2, del artículo 102; numeral 2 del artículo 141; numeral 4 del artículo 157; numerales 2, 3 y 4 del artículo 216; numeral 3 del artículo 220; numeral 4 del artículo 224; 250 Bis; numerales i) y j), numeral 1 del artículo 254; incisos a) y b), numeral 2 del artículo 262; numeral 5 del artículo 269; inciso c) numeral 4 y 8 del artículo 273; 284 Bis; 284 Ter; numeral 5 del artículo 288; numerales 7, 8 y 9 del artículo 331; numeral 4 del artículo 343; numeral 7 del artículo 346; numeral 2 del artículo 449; numerales 2, incisos a) y b), 3, numeral a), 4, 5 y 6 del artículo 459, así como el Título Primero con un Capítulo Único al Libro Tercero, con los artículos 28 Bis y 28 Ter y el actual Título Primero se recorre para ser Título Primero Bis; el Capítulo III Bis al actual Título Primero del Libro Tercero; la Sección Quinta al Capítulo IV del actual Título Primero del Libro Tercero; el Título Sexto con cuatro capítulos y los artículos 125 ter a 125 Septies; el Capítulo VIII al Título Segundo del Libro Quinto, con sus artículos 272 Bis al 272 Sexies, y se derogan incisos a) y b), numeral 2 del artículo 28; numerales 2 y 4 del artículo 30; el inciso i) del actual numeral 2 del artículo 32; incisos a) y b), numeral 1 del artículo 33; incisos c) y d), numeral 1 del artículo 34; numerales 3 y 5 del artículo 42; incisos f), h) y k) numeral 1 del artículo 45; inciso e), numeral 1 del artículo 46; incisos c), d), f), h), i), j), k), l), m), n) y ñ) numeral 1 del artículo 48; incisos e), j), k), l), n), o), q) y t) numeral 1 y numerales 2 y 3 del artículo 51; 53, inciso f), numeral 1 artículo 57; inciso i), numeral 1 del artículo 58; incisos e), f) y g) numeral 1, del artículo 59; 60, inciso a), numeral 1 del artículo 71; numerales 2, 3 y 4 del artículo 72; inciso b), numeral 1 del artículo 162; numeral 2 del artículo 184; 189; 201; 202; 203; 204; 205; 206; inciso d), numeral 1 del artículo 261; 263; incisos b) y c), numeral 1 del artículo 269; inciso f), numeral 3 del artículo 303; numeral 2 del artículo 311; numeral 2 del artículo 334; numerales 1 y 2 del artículo 340; 422; numeral 1, incisos c), fracción III, d), fracciones III, IV y V del artículo 456, de la Ley General de Instituciones y Procedimientos Electorales, para quedar como sigue:
+[Artículo Primero. Se reforman numeral 4 del artículo 1; incisos b) y d), numeral 1 del artículo 2; incisos a), b), d bis) y j), numeral 1 del artículo 3; numeral 4 del artículo 7; inciso b), numeral 1 del artículo 9; incisos e) y f), numeral 1 del artículo 10; numeral 1 del artículo 11; numeral 2 del artículo 14; numeral 3 del artículo 15; numeral 1 del artículo 25; numeral 1 del artículo 27; inciso c), numeral 2 del artículo 28; numeral 3 del artículo 30; numerales 2, 4 y 5 del artículo 31; numeral 1 del artículo 32; numeral 1 el artículo 33; incisos a) y b), numeral 1 del artículo 33; numeral 4 del artículo 36; inciso i), párrafo primero del numeral 1 y numeral 3 del artículo 38; numeral 6 del artículo 39; numeral 2 del artículo 40; numeral 2 del artículo 41; numerales 2, 4, 6, 7, 8, 9 y 10 del artículo 42; numeral 2 del artículo 43; incisos a), d), e), f), h), k), l), ñ), p) r), s), u), w), x) z), bb), dd), gg) y jj), numeral 1 del artículo 44; incisos e), l) y ñ), numeral 1 del artículo 45; incisos d) y n), párrafo primero del numeral 1 del artículo 46; numerales 1 y 2 del artículo 47; incisos a), b), e), g) y o), párrafo primero del numeral 1 del artículo 48; numeral 1 del artículo 49; numeral 1 del artículo 50; incisos f), m), ñ), r), v) y w), párrafo primero del numeral 1 del artículo 51; numerales 1 y 2 del artículo 52; incisos a), i), j), k), m) y ñ), numeral 1 del artículo 54; incisos c), e), h), m), ñ) y o), numeral 1 del artículo 55; incisos a), b), d), g), h) e i), párrafo primero del numeral 1 del artículo 56; inciso c), párrafo primero del numeral 1 del artículo 57; incisos a) y n), párrafo primero del numeral 1 del artículo 58; incisos a), c) e i), párrafo primero, numeral 1 del artículo 59; numerales 1 y 2 del artículo 61; numerales 1, 2, 3 y 4 del artículo 62; incisos a) y e), párrafo primero del numeral 1 del artículo 63; incisos a), e) y f), párrafo primero del numeral 1 y numeral 2 del artículo 64; numerales 1, 2, 3 y 4 del artículo 65; inciso a) del numeral 1 y numeral 4 del artículo 66; numerales 1, 2 y 4 del artículo 67; incisos c), g) y l), párrafo primero del numeral 1 del artículo 68; párrafo primero del numeral 1 del artículo 70; inciso b) del numeral 1 e inciso 2 del artículo 71; párrafo primero del numeral 1 del artículo 72; párrafo primero del numeral 1 del artículo 73; artículo 74; numeral 1 del artículo 75; numerales 1, 2, 3 y 4 del artículo 76; numerales 1, 2 y 4 del artículo 77; numerales 1 y 4 del artículo 78; incisos f), h) y l), numeral 1 del artículo 79; incisos a), c) y g), párrafo primero del numeral 1, numeral 3 del artículo 80; numerales 3, 4 y 5 del artículo 82; incisos a), f) y h), numeral 1 del artículo 83; incisos d) y e), numeral 1 del artículo 84; incisos a), h) e i), numeral 1 del artículo 85; incisos a) y d), numeral 1 del artículo 86; numeral 1 del artículo 90; numeral 2 del artículo 91; numeral 1 del artículo 95; numeral 3 del artículo 98; incisos a) y j), numeral 2 del artículo 100; incisos b) y c), numeral 1 del artículo 101; incisos f) y g), numeral 2 del artículo 102; numerales 1, 2 y 4 del artículo 103; incisos n) y q), numeral 1 del artículo 104; numeral 1 del artículo 116; incisos h), i) y j), numeral 1 del artículo 117; numerales 1 y 2 del artículo 119; numerales 5, 6, 7, 10 y 12 del artículo 121; numeral 2 del artículo 124; numerales 1 y 4 del artículo 125; numerales 1 y 4 del artículo 126; numeral 2 del artículo 131; numerales 1 y 2 del artículo 135; numerales 2, 4 y 8 del artículo 136; incisos b) y c), párrafo primero del numeral 1 del artículo 143; numeral 1 del artículo 144; numeral 1 del artículo 145; numeral 1 del artículo 148; numeral del artículo 149; numerales 1, 3 y 4 del artículo 150; numeral 3 del artículo 151; numerales 2, 4, 9 y 10 del artículo 155; numerales 1, 2 y 3 del artículo 157; numerales 1 y 5 del artículo 158; incisos c), d), e) y f), numeral 1 del artículo 162; numerales 1 y 2 del artículo 163; numerales 2 y 5 del artículo 173; numeral 3 del artículo 176; numeral 3 del artículo 181; numerales 2, 3 y 4 del artículo 183; incisos a) y b), párrafo primero del numeral 1 y numerales 4 y 5 del artículo 184; numeral 1 del artículo 187; inciso e), numeral 1 del artículo 188; numeral 3 del artículo 190; inciso f), numeral 1 del artículo 191; incisos a), d), e), i), k) y ñ), numeral 1 y los numerales 2, 3 y 4 del artículo 192; inciso d), numeral 1 del artículo 194; numerales 2 y 3 del artículo 195; numerales 1, 2 y 3 del artículo 196; numeral 1 del artículo 197; numeral 1 del artículo 198; numeral 1 del artículo 199; numerales 1 y 2 del artículo 200; numeral 1 del artículo 209; numeral 2 del artículo 214; numeral 1 del artículo 216; inciso g), numeral 1 del artículo 217; numerales 4 y 5 del artículo 218; numerales 1 y 2 del artículo 220; numerales 1, 3 y 7 del artículo 225; inciso a), numeral 2 del artículo 226; numerales 1, 2, 3 y 4 del artículo 229; numeral 8 del artículo 239; fracción I, incisos a) y b) del numeral 4 del artículo 243; numeral 2 del artículo 247; inciso c), numeral 1 y numeral 4 del artículo 250; numeral 6 del artículo 253; incisos b), c), d), e), f), g) y h) del numeral 1 y numerales 2 y 3 del artículo 254; incisos a) y b), numeral 1 del artículo 256; numeral 1 del artículo 258; numeral 1 del artículo 259; inciso g), numeral 1 del artículo 260; inciso b), numeral 1 del artículo 261; numeral 1 del artículo 262; incisos f), g) y h) del numeral 1 y numerales 3 y 4 del artículo 264; numeral 2 del artículo 265; inciso a), numeral 2 del artículo 268; numerales 2, 3 y 4 del artículo 269; incisos a) y b) del numeral 4, numerales 1, 6 y 7 del artículo 273; numeral 1 del artículo 277; inciso d), numeral 3, del artículo 280; numeral 2 del artículo 286; numeral 1 del artículo 287; numeral 3 del artículo 288; inciso b) y c) del numeral 2 del artículo 289; inciso f) del numeral 1, numeral 2 del artículo 290; numerales 1 y 4 del artículo 293; numerales 1 y 2 del artículo 294; incisos a), b) y c), numeral 1 del artículo 295; numeral 1 del artículo 296; numerales 1 y 2 del artículo 303; inciso c), numeral 1 del artículo 304; numeral 1 del artículo 305; inciso b), numeral 1 del artículo 307; numeral 1 del artículo 309; numeral 1 y 3 del artículo 310; incisos a), b) y c) del numeral 1, numerales 3, 4 y 6 del artículo 311; numeral 2 del artículo 327; numerales 1, 2 y 3 del artículo 329; incisos a) y b) del numeral 1 del artículo 330; numerales 1, 2, 3 inciso a), 4, 5 y 6 del artículo 331; incisos b) y c) del numeral 1 del artículo 332; numeral 1 del artículo 333; numeral 1 del artículo 334; numeral 3 del artículo 335; numerales 2, inciso a), 3 y 4 del artículo 336; numerales 1, 2, 3, 4 y 5 del artículo 339; numerales 3 y 4 del artículo 340; numerales 1 y 2 del artículo 341; 342; numeral 1 del artículo 344; numerales 1, 2 y 3 del artículo 345; numerales 1, 2, 3, 4 y 5 del artículo 346; incisos a) y e), numerales 1 y 2 del artículo 347; artículo 348; 349; numeral 1 del artículo 350; numerales 1, 2 y 3 del artículo 351; numeral 1 del artículo 352; numerales 1 y 2 del artículo 354; numerales 1 y 2 del artículo 355; numeral 1 del artículo 360; incisos b) y c), numeral 2 del artículo 368; numerales 1, 2 y 3 del artículo 371; numeral 2 del artículo 373; numeral 1 del artículo 377; subincisos ii) y iii), inciso d), numeral 1 del artículo 380; numeral 1 del artículo 387; subincisos ii) y iii), inciso f), numeral 1 del artículo 394; inciso b) y c), numeral 1 del artículo 401; numeral 2 del artículo 404; numeral 1 del artículo 416; numeral 1 del artículo 416; inciso c), numeral 1 del artículo 421; numeral 1 del artículo 425; numerales 1 y 2 del artículo 426; numeral 1 del artículo 428; numerales 1y 2 del artículo 429; numeral 1 del artículo 430; numeral 1 del artículo 431; numerales 1, inciso f) y 2 del artículo 442; numeral 1 inciso d) del artículo 443; incisos c), d) y e), numeral 1 del artículo 449; numeral 1, incisos a), fracción II, b), fracción II, c), fracciones I y II, d), fracciones I y II, e), fracciones II, III y IV; f), fracción III, g), fracciones II y IV; h), fracción II, e i), fracción II del artículo 456; inciso a), numeral 1, 2 y 7 del artículo 458; incisos b) y c) numerales 1, 2, y 3 del artículo 459; numerales 1, 8 y 9 del artículo 461; numerales 1, 2, inciso f), 3, 5, 6, 7, 8 y 9 del artículo 465; numerales 2, inciso c), 3, 4 y 5 del artículo 466; numeral 1 del artículo 467; numerales 2, 3, 4, 5 y 6 del artículo 468; numerales 1, 2, 3, incisos a), b) y c) y 5, inciso d) del artículo 469; numerales 1 y 2 del artículo 470; numerales 4, 5, 6, 7 y 8 del artículo 471; numerales 1 y 3, incisos a), c) y d) del artículo 472; párrafos primero y tercero del numeral 1 del artículo 473; incisos a), b) y c) del numeral 1 y numerales 2 y 3 del artículo 474; numerales 1, 2, 3, 5, 6, 7, 8 y 9 del artículo 474 Bis; incisos d) y e), numeral 2 del artículo 476; numeral 1 del artículo 478; incisos q) y s) del numeral 1 del artículo 490, así como las denominaciones del Libro Primero y de su Título Único; del Libro Segundo y de sus títulos Primero, Segundo y Tercero; del Libro Tercero; de las secciones Cuarta y Sexta del Capítulo II del actual Título Primero del Libro Tercero; de los capítulos III y IV del actual Título Primero del Libro Tercero; de las secciones primera, segunda y tercera del actual Capítulo III del actual Título Primero del Libro Tercero; de las secciones primera, segunda, tercera y cuarta del Capítulo IV del actual Título Primero del Libro Tercero; del Capítulo III del Título Segundo del Libro Tercero; del Título Tercero del Libro Tercero; del Capítulo V del Título Primero del Libro Cuarto; de los capítulos II y V del Título Segundo del Libro Cuarto; del Capítulo VI del Título Primero del Libro Quinto; del Capítulo I del Título Cuarto del Libro Quinto; se adicionan incisos d ter), numeral 1 del artículo 3; numerales 3 y 4 del artículo 5; párrafo segundo, numeral 1 del artículo 6; numeral 6 del artículo 7; numeral 4 del artículo 11; 11 Bis; numeral 5 del artículo 31; numerales 2 y 3 y se recorre el numeral 2 para ser 4 del artículo 32; numeral 2 del artículo 35; párrafo segundo, numeral 4 del artículo 36; numerales 11, 12 y 13 del artículo 42; numeral 3 del artículo 43; incisos kk), ll), mm), nn), ññ) y oo) del numeral 1, del artículo 44; incisos p) y q), numeral 1 del artículo 48; numeral 2 del artículo 49; numerales 3 y 4 del artículo 52; inciso o), numeral 1 del artículo 54; incisos p), q), r), s) y t) al numeral 1 y el numeral 2 del artículo 55; incisos j), k), l), m), n) y ñ), numeral 1 del artículo 56; numeral 2 del artículo 57; inciso ñ) y o) del numeral 1 y el numeral 2 del artículo 58; 60 Bis; numerales 3, 4, 5, 6, 7, 8, 9 y 10 del artículo 61; numerales 5 y 6 del artículo 62; numeral 5 del artículo 72; 80 Bis; 80 Ter; 80 Quater; 80 Quinquies; inciso f), numeral 1 del artículo 84; inciso j), numeral 1 del artículo 85; numeral 4 del artículo 98; numerales 3, 4 y 5 del artículo 99; inciso h), numeral 2, del artículo 102; numeral 2 del artículo 141; numeral 4 del artículo 157; numerales 2, 3 y 4 del artículo 216; numeral 3 del artículo 220; numeral 4 del artículo 224; 250 Bis; numerales i) y j), numeral 1 del artículo 254; incisos a) y b), numeral 2 del artículo 262; numeral 5 del artículo 269; inciso c) numeral 4 y 8 del artículo 273; 284 Bis; 284 Ter; numeral 5 del artículo 288; numerales 7, 8 y 9 del artículo 331; numeral 4 del artículo 343; numeral 7 del artículo 346; numeral 2 del artículo 449; numerales 2, incisos a) y b), 3, numeral a), 4, 5 y 6 del artículo 459, así como el Título Primero con un Capítulo Único al Libro Tercero, con los artículos 28 Bis y 28 Ter y el actual Título Primero se recorre para ser Título Primero Bis; el Capítulo III Bis al actual Título Primero del Libro Tercero; la Sección Quinta al Capítulo IV del actual Título Primero del Libro Tercero; el Título Sexto con cuatro capítulos y los artículos 125 ter a 125 Septies; el Capítulo VIII al Título Segundo del Libro Quinto, con sus artículos 272 Bis al 272 Sexies, y se derogan incisos a) y b), numeral 2 del artículo 28; numerales 2 y 4 del artículo 30; el inciso i) del actual numeral 2 del artículo 32; incisos a) y b), numeral 1 del artículo 33; incisos c) y d), numeral 1 del artículo 34; numerales 3 y 5 del artículo 42; incisos f), h) y k) numeral 1 del artículo 45; inciso e), numeral 1 del artículo 46; incisos c), d), f), h), i), j), k), l), m), n) y ñ) numeral 1 del artículo 48; incisos e), j), k), l), n), o), q) y t) numeral 1 y numerales 2 y 3 del artículo 51; 53, inciso f), numeral 1 artículo 57; inciso i), numeral 1 del artículo 58; incisos e), f) y g) numeral 1, del artículo 59; 60, inciso a), numeral 1 del artículo 71; numerales 2, 3 y 4 del artículo 72; inciso b), numeral 1 del artículo 162; numeral 2 del artículo 184; 189; 201; 202; 203; 204; 205; 206; inciso d), numeral 1 del artículo 261; 263; incisos b) y c), numeral 1 del artículo 269; inciso f), numeral 3 del artículo 303; numeral 2 del artículo 311; numeral 2 del artículo 334; numerales 1 y 2 del artículo 340; 422; numeral 1, incisos c), fracción III, d), fracciones III, IV y V del artículo 456, de la Ley General de Instituciones y Procedimientos Electorales, para quedar como sigue:]
 
 ………
 
-**Transitorios**
+[Transitorios]
 
-**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+[Primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.]
 
-**Segundo.** Se abroga la Ley General del Sistema de Medios de Impugnación en Materia Electoral, publicada el 22 de noviembre de 1996 en el Diario Oficial de la Federación.
+[Segundo. Se abroga la Ley General del Sistema de Medios de Impugnación en Materia Electoral, publicada el 22 de noviembre de 1996 en el Diario Oficial de la Federación.]
 
-**Tercero.** Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
+[Tercero. Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
 
-Las disposiciones generales emitidas por el Instituto Nacional Electoral con antelación a la entrada en vigor del presente Decreto seguirán vigentes, en lo que no se opongan a la Constitución y el presente Decreto, hasta en tanto el Consejo General del Instituto Nacional Electoral emita aquéllas que deban sustituirlas.
+Las disposiciones generales emitidas por el Instituto Nacional Electoral con antelación a la entrada en vigor del presente Decreto seguirán vigentes, en lo que no se opongan a la Constitución y el presente Decreto, hasta en tanto el Consejo General del Instituto Nacional Electoral emita aquéllas que deban sustituirlas.]
 
-**Cuarto.** El presente Decreto no será aplicable en los procesos electorales del Estado de México y de Coahuila en 2023.
+[Cuarto. El presente Decreto no será aplicable en los procesos electorales del Estado de México y de Coahuila en 2023.]
 
-**Quinto.** Los módulos de atención ciudadana del Registro Federal de Electores con que cuente el Instituto Nacional Electoral seguirán operando de forma normal. No deberá alterarse su cantidad con motivo de la restructuración administrativa.
+[Quinto. Los módulos de atención ciudadana del Registro Federal de Electores con que cuente el Instituto Nacional Electoral seguirán operando de forma normal. No deberá alterarse su cantidad con motivo de la restructuración administrativa.]
 
-**Sexto.** Los procedimientos, medios de impugnación y actos jurídicos en general que se encuentren en trámite a la entrada en vigor del presente Decreto, se resolverán conforme a las disposiciones jurídicas vigentes al momento de su inicio.
+[Sexto. Los procedimientos, medios de impugnación y actos jurídicos en general que se encuentren en trámite a la entrada en vigor del presente Decreto, se resolverán conforme a las disposiciones jurídicas vigentes al momento de su inicio.]
 
-**Séptimo.** Entre enero y abril de 2023, el Consejo General del Instituto Nacional Electoral identificará la normativa que se deberá adecuar conforme al presente Decreto, para garantizar que, antes del inicio del proceso electoral 2023-2024, haya emitido la necesaria para proveer el cumplimiento de lo dispuesto en las reformas contenidas.
+[Séptimo. Entre enero y abril de 2023, el Consejo General del Instituto Nacional Electoral identificará la normativa que se deberá adecuar conforme al presente Decreto, para garantizar que, antes del inicio del proceso electoral 2023-2024, haya emitido la necesaria para proveer el cumplimiento de lo dispuesto en las reformas contenidas.]
 
-**Octavo.** Los acuerdos mediante los cuales el Instituto Nacional Electoral haya ejercido la facultad de atracción a la entrada en vigor del presente Decreto, conservarán su vigencia y objeto en sus términos y, en lo aplicable, se ejecutarán en la organización de los procesos electorales federal y locales de 2023-2024.
+[Octavo. Los acuerdos mediante los cuales el Instituto Nacional Electoral haya ejercido la facultad de atracción a la entrada en vigor del presente Decreto, conservarán su vigencia y objeto en sus términos y, en lo aplicable, se ejecutarán en la organización de los procesos electorales federal y locales de 2023-2024.]
 
-**Noveno.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto aprobado al Instituto Nacional Electoral, por lo que no se autorizarán recursos adicionales para tales efectos ni en los ejercicios fiscales subsecuentes.
+[Noveno. Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto aprobado al Instituto Nacional Electoral, por lo que no se autorizarán recursos adicionales para tales efectos ni en los ejercicios fiscales subsecuentes.]
 
-**Décimo.** A más tardar en abril de 2023, el Consejo General identificará las medidas, adecuaciones administrativas y el costo que implicará la reestructuración orgánica del Instituto para el cumplimiento de las disposiciones establecidas en el presente Decreto, y planificará su ejecución para que, a más tardar el 1 de agosto de 2023, se haya concluido. Los remanentes presupuestales que se generen con motivo de la presente disposición, deben ser reintegrados a la Tesorería de la Federación.
+[Décimo. A más tardar en abril de 2023, el Consejo General identificará las medidas, adecuaciones administrativas y el costo que implicará la reestructuración orgánica del Instituto para el cumplimiento de las disposiciones establecidas en el presente Decreto, y planificará su ejecución para que, a más tardar el 1 de agosto de 2023, se haya concluido. Los remanentes presupuestales que se generen con motivo de la presente disposición, deben ser reintegrados a la Tesorería de la Federación.]
 
-**Décimo Primero.** El Instituto garantizará que la reestructuración orgánica que derive del presente Decreto se realice con pleno respeto a los derechos laborales de las personas trabajadoras que se encuentren adscritas bajo cualquier régimen laboral.
+[Décimo Primero. El Instituto garantizará que la reestructuración orgánica que derive del presente Decreto se realice con pleno respeto a los derechos laborales de las personas trabajadoras que se encuentren adscritas bajo cualquier régimen laboral.
 
-Para cubrir el pago de posibles indemnizaciones, se destinarán los recursos que integran los fideicomisos de pasivo laboral y de infraestructura inmobiliaria del Instituto Nacional Electoral. Una vez ejecutada la totalidad de los pagos correspondientes, se extinguirán y liquidarán dichos fideicomisos; sus remanentes se entregarán a la Tesorería Federación.
+Para cubrir el pago de posibles indemnizaciones, se destinarán los recursos que integran los fideicomisos de pasivo laboral y de infraestructura inmobiliaria del Instituto Nacional Electoral. Una vez ejecutada la totalidad de los pagos correspondientes, se extinguirán y liquidarán dichos fideicomisos; sus remanentes se entregarán a la Tesorería Federación.]
 
-**Décimo Segundo.** Entre enero y mayo de 2023, el Consejo General tomará opinión de los órganos desconcentrados con relación al perfil y competencias idóneas de los vocales operativos, con el fin de que, a más tardar el 1o. de junio siguiente, se tenga concluido el diseño del proceso de evaluación de los actuales vocales de las Juntas Distritales para determinar de entre ellos, quiénes ocuparán el cargo de vocal operativo en las oficinas auxiliares que se instalarán con motivo de la entrada en vigor del presente Decreto.
+[Décimo Segundo. Entre enero y mayo de 2023, el Consejo General tomará opinión de los órganos desconcentrados con relación al perfil y competencias idóneas de los vocales operativos, con el fin de que, a más tardar el 1o. de junio siguiente, se tenga concluido el diseño del proceso de evaluación de los actuales vocales de las Juntas Distritales para determinar de entre ellos, quiénes ocuparán el cargo de vocal operativo en las oficinas auxiliares que se instalarán con motivo de la entrada en vigor del presente Decreto.
 
 El mismo mecanismo se seguirá respecto de las actuales Juntas Locales para diseñar el proceso de evaluación y determinar la integración de los órganos locales.
 
-A más tardar el 15 de agosto de 2023, deberán quedar instalados los órganos locales y las oficinas auxiliares de conformidad con el presente Decreto, para operar en los siguientes procesos electorales.
+A más tardar el 15 de agosto de 2023, deberán quedar instalados los órganos locales y las oficinas auxiliares de conformidad con el presente Decreto, para operar en los siguientes procesos electorales.]
 
-**Décimo Tercero.** La Secretaría Ejecutiva revisará con las unidades administrativas, órganos delegacionales y subdelegacionales del Instituto las estructuras orgánicas no incluidas en la reestructuración prevista en el presente Decreto, con el fin de compactarlas al mínimo indispensable para su operación.
+[Décimo Tercero. La Secretaría Ejecutiva revisará con las unidades administrativas, órganos delegacionales y subdelegacionales del Instituto las estructuras orgánicas no incluidas en la reestructuración prevista en el presente Decreto, con el fin de compactarlas al mínimo indispensable para su operación.]
 
-**Décimo Cuarto.** A más tardar el 1o. de mayo de 2023, el Consejo General emitirá los lineamientos para la revisión, redimensionamiento y compactación de la estructura orgánica de las unidades administrativas del Instituto ordenada en el presente Decreto, así como de la Coordinación Nacional de Comunicación Social, la Coordinación de Asuntos Internacionales, la Dirección del Secretariado y la Unidad Técnica de Servicios de Informática.
+[Décimo Cuarto. A más tardar el 1o. de mayo de 2023, el Consejo General emitirá los lineamientos para la revisión, redimensionamiento y compactación de la estructura orgánica de las unidades administrativas del Instituto ordenada en el presente Decreto, así como de la Coordinación Nacional de Comunicación Social, la Coordinación de Asuntos Internacionales, la Dirección del Secretariado y la Unidad Técnica de Servicios de Informática.
 
 Los lineamientos deberán establecer la metodología y políticas para cumplir tal fin, así como criterios técnicos para garantizar la debida alineación de las estructuras orgánicas y ocupacionales con las atribuciones conferidas en los ordenamientos jurídicos aplicables; evitar la duplicidad de funciones con otras unidades administrativas; establecer y justificar la descripción y perfiles de puestos; ejecutar una efectiva valuación de puestos; propiciar el equilibrio en los tramos de control, y evitar saltos jerárquicos en la línea de mando.
 
-Las propuestas que se realicen para cada una de las unidades administrativas serán validadas técnicamente por el Órgano Interno de Control.
+Las propuestas que se realicen para cada una de las unidades administrativas serán validadas técnicamente por el Órgano Interno de Control.]
 
-**Décimo Quinto.** La Dirección Ejecutiva de Administración auxiliará a la Comisión de Administración para definir y realizar, a más tardar el 1o. de agosto de 2023, los cambios en las asignaciones presupuestales, adscripción de personal, mobiliario, vehículos, instrumentos, aparatos, maquinaria, archivos y demás bienes utilizados por las unidades administrativas sujetas a la reestructuración señalada en el presente Decreto.
+[Décimo Quinto. La Dirección Ejecutiva de Administración auxiliará a la Comisión de Administración para definir y realizar, a más tardar el 1o. de agosto de 2023, los cambios en las asignaciones presupuestales, adscripción de personal, mobiliario, vehículos, instrumentos, aparatos, maquinaria, archivos y demás bienes utilizados por las unidades administrativas sujetas a la reestructuración señalada en el presente Decreto.]
 
-**Décimo Sexto.** En la sesión ordinaria del mes de mayo de 2023, el Consejo General del Instituto emitirá los nombramientos de titulares de Direcciones Ejecutivas conforme a la reestructuración ordenada en el presente Decreto.
+[Décimo Sexto. En la sesión ordinaria del mes de mayo de 2023, el Consejo General del Instituto emitirá los nombramientos de titulares de Direcciones Ejecutivas conforme a la reestructuración ordenada en el presente Decreto.]
 
-**Décimo Séptimo.** Dada la modificación de las facultades de Secretaría Ejecutiva con la entrada en vigor del presente Decreto, la persona titular de dicho cargo cesará en sus funciones a partir de su publicación.
+[Décimo Séptimo. Dada la modificación de las facultades de Secretaría Ejecutiva con la entrada en vigor del presente Decreto, la persona titular de dicho cargo cesará en sus funciones a partir de su publicación.
 
-De inmediato, el Consejo General nombrará de entre los directores ejecutivos, a un encargado de despacho. En la sesión ordinaria del mes de mayo de 2023, designará a la persona titular de la Secretaría Ejecutiva para el periodo 2023-2029 que cumpla los requisitos correspondientes.
+De inmediato, el Consejo General nombrará de entre los directores ejecutivos, a un encargado de despacho. En la sesión ordinaria del mes de mayo de 2023, designará a la persona titular de la Secretaría Ejecutiva para el periodo 2023-2029 que cumpla los requisitos correspondientes.]
 
-**Décimo Octavo.** El Instituto expedirá un nuevo Estatuto del Servicio Profesional Electoral Nacional a más tardar el 30 de julio de 2023, con el fin de unificar sus dos sistemas: del Instituto y de los organismos públicos locales.
+[Décimo Octavo. El Instituto expedirá un nuevo Estatuto del Servicio Profesional Electoral Nacional a más tardar el 30 de julio de 2023, con el fin de unificar sus dos sistemas: del Instituto y de los organismos públicos locales.]
 
-**Décimo Noveno.** Los Congresos de los Estados realizarán las adecuaciones necesarias a su legislación secundaria conforme al presente Decreto antes de noventa días del inicio del proceso electoral de 2023-2024.
+[Décimo Noveno. Los Congresos de los Estados realizarán las adecuaciones necesarias a su legislación secundaria conforme al presente Decreto antes de noventa días del inicio del proceso electoral de 2023-2024.]
 
-**Vigésimo.** Los Organismos Públicos Locales realizarán las adecuaciones de sus estructuras orgánicas para establecer la estructura ocupacional mínima señalada en el artículo 99, párrafos 3 y 4 de la reforma a la Ley General de Instituciones y Procedimientos Electorales contenida en el presente Decreto, antes de noventa días del inicio del proceso electoral local de 2023-2024.
+[Vigésimo. Los Organismos Públicos Locales realizarán las adecuaciones de sus estructuras orgánicas para establecer la estructura ocupacional mínima señalada en el artículo 99, párrafos 3 y 4 de la reforma a la Ley General de Instituciones y Procedimientos Electorales contenida en el presente Decreto, antes de noventa días del inicio del proceso electoral local de 2023-2024.]
 
-**Vigésimo Primero.** Se ratifica a los actuales Consejeros Electorales del Consejo Generales y al titular del Órgano Interno de Control del Instituto Nacional Electoral para seguir en funciones hasta en tanto concluyan su encargo para el periodo en que fueron designados por la Cámara de Diputados.
+[Vigésimo Primero. Se ratifica a los actuales Consejeros Electorales del Consejo Generales y al titular del Órgano Interno de Control del Instituto Nacional Electoral para seguir en funciones hasta en tanto concluyan su encargo para el periodo en que fueron designados por la Cámara de Diputados.]
 
-**Vigésimo Segundo.** El Congreso de la Unión creará una comisión de estudio para la implementación del voto electrónico, con la participación del Instituto Nacional Electoral y el Consejo Nacional de Ciencia y Tecnología para diseñar de manera gradual, cierta, segura y austera, un sistema de votación que utilice las tecnologías de la información y telecomunicaciones para facilitar la emisión del voto, con certeza absoluta y seguridad comprobada, en resguardo del ejercicio del voto libre y secreto. En un lapso máximo de cinco años deberá presentar al Congreso sus resultados. Mientras tanto, el Instituto Nacional Electoral y los Organismos Públicos Locales se abstendrán de destinar recursos para el diseño e implementación de sistemas de votación que ajenos a los resultados de la Comisión señalada en el presente transitorio.
+[Vigésimo Segundo. El Congreso de la Unión creará una comisión de estudio para la implementación del voto electrónico, con la participación del Instituto Nacional Electoral y el Consejo Nacional de Ciencia y Tecnología para diseñar de manera gradual, cierta, segura y austera, un sistema de votación que utilice las tecnologías de la información y telecomunicaciones para facilitar la emisión del voto, con certeza absoluta y seguridad comprobada, en resguardo del ejercicio del voto libre y secreto. En un lapso máximo de cinco años deberá presentar al Congreso sus resultados. Mientras tanto, el Instituto Nacional Electoral y los Organismos Públicos Locales se abstendrán de destinar recursos para el diseño e implementación de sistemas de votación que ajenos a los resultados de la Comisión señalada en el presente transitorio.]
 
-**Vigésimo Tercero.** A más tardar en la sesión ordinaria de mayo de 2023, el Consejo General del Instituto Nacional Electoral emitirá un reglamento único que regule el funcionamiento de su estructura orgánica, así como la organización y el funcionamiento de las comisiones del Consejo General y los órganos del Instituto.
+[Vigésimo Tercero. A más tardar en la sesión ordinaria de mayo de 2023, el Consejo General del Instituto Nacional Electoral emitirá un reglamento único que regule el funcionamiento de su estructura orgánica, así como la organización y el funcionamiento de las comisiones del Consejo General y los órganos del Instituto.]
 
-**Vigésimo Cuarto.** Los “libros de registro” a que se refieren la Ley General de Instituciones y Procedimientos Electorales y la Ley General de Partidos Políticos podrán convertirse en sistemas informáticos que permitan garantizar la generación de bases de datos oficiales sobre los asuntos mandatados por dichos ordenamientos.
+[Vigésimo Cuarto. Los “libros de registro” a que se refieren la Ley General de Instituciones y Procedimientos Electorales y la Ley General de Partidos Políticos podrán convertirse en sistemas informáticos que permitan garantizar la generación de bases de datos oficiales sobre los asuntos mandatados por dichos ordenamientos.]
 
-**Vigésimo Quinto.** El Instituto Nacional Electoral, a partir de la entrada en vigor del presente Decreto, realizará un nuevo cálculo y revisión integral de los tabuladores salariales de su personal y de los organismos públicos locales, para ser aplicados dentro de los 180 días siguientes a la fecha referida, con el fin de adecuar las remuneraciones a los topes establecidos en el artículo 127 constitucional. En ningún caso, se considerará que el personal de Instituto Nacional Electoral y organismos públicos locales realizan un trabajo especializado o técnico calificado que justifique una excepción al límite establecido en la fracción II del párrafo segundo de la disposición constitucional señalada.
+[Vigésimo Quinto. El Instituto Nacional Electoral, a partir de la entrada en vigor del presente Decreto, realizará un nuevo cálculo y revisión integral de los tabuladores salariales de su personal y de los organismos públicos locales, para ser aplicados dentro de los 180 días siguientes a la fecha referida, con el fin de adecuar las remuneraciones a los topes establecidos en el artículo 127 constitucional. En ningún caso, se considerará que el personal de Instituto Nacional Electoral y organismos públicos locales realizan un trabajo especializado o técnico calificado que justifique una excepción al límite establecido en la fracción II del párrafo segundo de la disposición constitucional señalada.]
 
-**Vigésimo Sexto.** El Consejo General del Instituto Nacional Electoral, a propuesta de la Dirección Ejecutiva de Administración, deberá emitir lineamientos que regulen las funciones de su personal de la rama administrativa, conforme a las disposiciones contenidas en el presente Decreto.
+[Vigésimo Sexto. El Consejo General del Instituto Nacional Electoral, a propuesta de la Dirección Ejecutiva de Administración, deberá emitir lineamientos que regulen las funciones de su personal de la rama administrativa, conforme a las disposiciones contenidas en el presente Decreto.]
 
-**Vigésimo Séptimo.** La Comisión de Administración y el Pleno de la Sala Superior emitirán los acuerdos necesarios para garantizar que la entrada en vigor del presente Decreto se realice con pleno respeto a los derechos laborales de las personas trabajadoras que se encuentren adscritas bajo cualquier régimen laboral.
+[Vigésimo Séptimo. La Comisión de Administración y el Pleno de la Sala Superior emitirán los acuerdos necesarios para garantizar que la entrada en vigor del presente Decreto se realice con pleno respeto a los derechos laborales de las personas trabajadoras que se encuentren adscritas bajo cualquier régimen laboral.]
 
-**Vigésimo Octavo.** Las normas establecidas en los artículos 11 bis, párrafo 1, de la Ley General de instituciones y Procedimientos Electorales y 44, párrafo 2, de la Ley General de Partidos Políticos serán vigentes, en tanto no se homogenicen las fechas de elección de las personas titulares de los poderes ejecutivos de las entidades federativas para garantizar que la elección paritaria de dichos ejecutivos en una sola circunscripción.
+[Vigésimo Octavo. Las normas establecidas en los artículos 11 bis, párrafo 1, de la Ley General de instituciones y Procedimientos Electorales y 44, párrafo 2, de la Ley General de Partidos Políticos serán vigentes, en tanto no se homogenicen las fechas de elección de las personas titulares de los poderes ejecutivos de las entidades federativas para garantizar que la elección paritaria de dichos ejecutivos en una sola circunscripción.]
 
-**Vigésimo Noveno.** Se abrogan todos los acuerdos o resoluciones emitidos por la autoridad electoral que vulneren el derecho a la libertad de expresión o al libre ejercicio periodístico.
+[Vigésimo Noveno. Se abrogan todos los acuerdos o resoluciones emitidos por la autoridad electoral que vulneren el derecho a la libertad de expresión o al libre ejercicio periodístico.]
 
-**Trigésimo.** Para efectos de lo dispuesto en el numeral 1 del artículo 11 Bis de la Ley General de Instituciones y Procedimientos Electorales, se computará el inicio del ciclo de las postulaciones a las gubernaturas y jefatura de gobierno de las entidades federativas a partir de la elección de 2024.
+[Trigésimo. Para efectos de lo dispuesto en el numeral 1 del artículo 11 Bis de la Ley General de Instituciones y Procedimientos Electorales, se computará el inicio del ciclo de las postulaciones a las gubernaturas y jefatura de gobierno de las entidades federativas a partir de la elección de 2024.]
 
-Ciudad de México, a 22 de febrero de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+[Ciudad de México, a 22 de febrero de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."]
 
-En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 1 de marzo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+[En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 1 de marzo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.]
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 71/2023 y sus acumuladas 75/2023, 89/2023, 90/2023, 91/2023, 92/2023 y 93/2023, promovidas por los Partidos Políticos Movimiento Ciudadano, de la Revolución Democrática y Acción Nacional, diversos diputados y senadores del Congreso de la Unión, el Partido Político Revolucionario Institucional y el Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales.
+
+Notificados al Congreso de la Unión para efectos legales el 23 de junio de 2023
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/MOKM/252/2023
+
+SEÑOR LICENCIADO EDUARDO ARANDA MARTÍNEZ
+
+SECRETARIO DE LA SECCIÓN DE TRÁMITE DE
+
+CONTROVERSIAS CONSTITUCIONALES Y DE
+
+ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el veintidós de junio de dos mil veintitrés, resolvió la acción de inconstitucionalidad 71/2023 y sus acumuladas 75/2023, 89/2023, 90/2023, 91/2023, 92/2023 y 93/2023, promovidas por los Partidos Políticos Movimiento Ciudadano, de la Revolución Democrática y Acción Nacional, diversos diputados y senadores del Congreso de la Unión, el Partido Político Revolucionario Institucional y el Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales, en los términos siguientes:
+
+“PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad y sus acumuladas.
+
+**SEGUNDO.** Se declara la invalidez del DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación y se expide la Ley General de los Medios de Impugnación en Materia Electoral, publicado en el Diario Oficial de la Federación el dos de marzo de dos mil veintitrés, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, de conformidad con los apartados VI y VII de esta decisión.
+
+**TERCERO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Cabe señalar que el Tribunal Pleno determinó que la declaratoria de invalidez surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación, inclusive al titular del Poder Ejecutivo Federal, al Instituto Nacional Electoral, al Tribunal Electoral del Poder Judicial de la Federación y a la Fiscalía General de la República.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso de la Unión.
+
+Atentamente
+
+Ciudad de México; 22 de junio de 2023
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el viernes 23 de junio de 2023 a las 13:00 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 71/2023 y sus acumuladas 75/2023, 89/2023, 90/2023, 91/2023, 92/2023 y 93/2023, así como los Votos Particular de la señora Ministra Loretta Ortiz Ahlf, Concurrentes de las señoras Ministras Ana Margarita Ríos Farjat y Presidenta Norma Lucía Piña Hernández, y Concurrente y Particular del señor Ministro Arturo Zaldívar Lelo de Larrea.
+
+*Publicada en el Diario Oficial de la Federación el 24 de noviembre de 2023*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 71/2023 Y SUS ACUMULADAS 75/2023, 89/2023, 90/2023, 91/2023, 92/2023 y 93/2023
+
+PROMOVENTES: PARTIDO MOVIMIENTO CIUDADANO, PARTIDO DE LA REVOLUCIÓN DEMOCRÁTICA, PARTIDO ACCIÓN NACIONAL, DIPUTADOS Y SENADORES DEL CONGRESO DE LA UNIÓN, PARTIDO REVOLUCIONARIO INSTITUCIONAL E INSTITUTO NACIONAL DE TRANSPARENCIA, ACCESO A LA INFORMACIÓN Y PROTECCIÓN DE DATOS PERSONALES
+
+VISTO BUENO
+
+SR. MINISTRO
+
+MINISTRO PONENTE: JAVIER LAYNEZ POTISEK
+
+COTEJÓ
+
+SECRETARIO: ALFREDO NARVÁEZ MEDÉCIGO
+
+COLABORARON: HÉCTOR ARMANDO SALINAS OLIVARES Y RAFAEL DE LEÓN DEL ÁNGEL
+
+Ciudad de México. El Tribunal Pleno de la Suprema Corte de Justicia de la Nación, en sesión correspondiente al veintidós de junio de dos mil veintitrés, emite la siguiente:
+
+SENTENCIA
+
+………
+
+VII. EFECTOS.
+
+200\. En términos de los artículos 41, fracción IV, y 73 de la Ley Reglamentaria, en las sentencias dictadas en acciones de inconstitucionalidad la Suprema Corte de Justicia de la Nación debe fijar los alcances y efectos, así como cualquier otro elemento que resulte indispensable para la plena eficacia del fallo.
+
+201\. Declaratoria de invalidez. En el apartado relativo al estudio de fondo se determinó que resultaban fundados algunos de los conceptos de invalidez relacionados con el procedimiento legislativo.
+
+202\. Toda vez que estos motivos de inconstitucionalidad afectan a todas las disposiciones del decreto impugnado, se declara la invalidez del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación, y se expide la Ley General de los Medios de Impugnación en Materia Electoral, publicado en el Diario Oficial de la Federación el dos de marzo de dos mil veintitrés, en su totalidad.
+
+203\. Vigencia de las normas anteriores al decreto. Tal como se resolvió en la acción de inconstitucionalidad 29/2023 y sus acumuladas 30/2023, 31/2023, 37/2023, 38/2023, 43/2023 y 47/2023, a fin de preservar el principio de certeza que rige en materia electoral, este Tribunal Pleno estima conveniente precisar que, toda vez que se determinó la invalidez del decreto impugnado en su totalidad, éste deja de tener eficacia por completo. En consecuencia, las normas vinculadas por él recuperan su vigencia con el texto que tenían al dos de marzo de dos mil veintitrés. Esto abarca, desde luego, las disposiciones reformadas, adicionadas y derogadas de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación, así como la totalidad de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, que se encontraban vigentes hasta antes de la entrada en vigor del decreto impugnado.
+
+204\. Adicionalmente, tal como se hizo en la acción de inconstitucionalidad 142/2022 y sus acumuladas 145/2022, 146/2022, 148/2022, 150/2022 y 151/2022, resulta pertinente aclarar que, de conformidad con el artículo 105, fracción II, penúltimo párrafo, de la Constitución Federal, la legislación electoral que recupera su vigencia por virtud de esta ejecutoria ya no puede ser objeto de modificaciones legales fundamentales para su aplicación en el proceso electoral a nivel federal que, en términos del artículo 225, numeral 1, de la Ley General de Instituciones y Procedimientos Electorales, iniciará partir de la primera semana de septiembre de dos mil veintitrés.
+
+205\. Asimismo, si con posterioridad a la conclusión de dicho proceso electoral el Congreso de la Unión decide en ejercicio de sus facultades legislar nuevamente sobre la materia del decreto invalidado, no deberá incurrir en el vicio de inconstitucionalidad relativo a la ausencia de consulta previa a los pueblos y comunidades indígenas y afromexicanas, así como a las personas con discapacidad. Aunque en el presente caso esta Suprema Corte estimó innecesario pronunciarse sobre el tema porque ya había determinado declarar la invalidez del decreto impugnado, los accionantes expusieron múltiples conceptos de invalidez en ese sentido sobre todo en relación con las reformas a la regulación de acciones afirmativas.
+
+206\. Fecha a partir de la cual surtirá efectos la declaratoria general de invalidez. De conformidad con el artículo 45 de la Ley Reglamentaria, esta declaratoria de inconstitucionalidad surtirá sus efectos a partir de la notificación de los puntos resolutivos de la presente sentencia al Congreso de la Unión.
+
+207\. Notificaciones. Por último, esta resolución deberá ser notificada, además de a las partes, al Instituto Nacional Electoral, al Tribunal Electoral del Poder Judicial de la Federación y a la Fiscalía General de la República.
+
+208\. Estas consideraciones son obligatorias al haberse aprobado por mayoría de ocho votos.
+
+VIII. DECISIÓN.
+
+209\. Por lo antes expuesto, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación resuelve:
+
+**PRIMERO.** Es procedente y fundada la presente acción de inconstitucionalidad y sus acumuladas.
+
+**SEGUNDO.** Se declara la invalidez del DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación, y se expide la Ley General de los Medios de Impugnación en Materia Electoral, publicado en el Diario Oficial de la Federación el dos de marzo de dos mil veintitrés, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, de conformidad con los apartados VI y VII de esta decisión.
+
+**TERCERO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese; mediante oficio a las partes y, en su oportunidad, archívese el expediente como asunto concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+En relación con el punto resolutivo primero:
+
+Se aprobó por unanimidad de once votos de las señoras ministras y de los señores ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá en contra de la nota al pie 58, Esquivel Mossa, Ortiz Ahlf, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández, respecto de los apartados del I al V relativos, respectivamente, a la competencia, a la precisión de las normas reclamadas, a la oportunidad, a la legitimación y a las causas de improcedencia.
+
+En relación con el punto resolutivo segundo:
+
+Se aprobó por mayoría de diez votos de las señoras ministras y de los señores ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá, Esquivel Mossa, Ortiz Ahlf, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández, respecto del apartado VI, relativo al estudio de fondo, en su subapartado VI.1, denominado “Violación a la veda electoral”, consistente en declarar infundado el argumento respectivo. El señor ministro Aguilar Morales votó en contra. El señor ministro Gutiérrez Ortiz Mena anunció voto aclaratorio.
+
+Se aprobó por mayoría de nueve votos de las señoras ministras y de los señores ministros Gutiérrez Ortiz Mena apartándose de las consideraciones, González Alcántara Carrancá, Aguilar Morales, Pardo Rebolledo en contra de algunas consideraciones, Zaldívar Lelo de Larrea en contra de las consideraciones, Ríos Farjat apartándose de algunas consideraciones, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández apartándose de algunas consideraciones, respecto del apartado VI, relativo al estudio de fondo, en su subapartado VI.2, denominado “Violaciones al procedimiento legislativo”, consistente en declarar la invalidez del DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación y se expide la Ley General de los Medios de Impugnación en Materia Electoral, publicado en el Diario Oficial de la Federación el dos de marzo de dos mil veintitrés. Las señoras ministras Esquivel Mossa y Ortiz Ahlf votaron en contra y anunciaron sendos votos particulares. El señor ministro Zaldívar Lelo de Larrea y la señora ministra Presidenta Piña Hernández anunciaron sendos votos concurrentes.
+
+Se aprobó por mayoría de nueve votos de las señoras ministras y de los señores ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández, respecto del apartado VII, relativo a los efectos, consistente en: 1) determinar que la declaratoria de invalidez surta sus efectos a partir de la notificación de los puntos resolutivos de esta sentencia al Congreso de la Unión, 2) precisar que las normas vinculadas por el decreto impugnado recuperan su vigencia con el texto que tenían al dos de marzo de dos mil veintitrés y 4) determinar que esta resolución deberá ser notificada al Instituto Nacional Electoral, al Tribunal Electoral del Poder Judicial de la Federación y a la Fiscalía General de la República. Las señoras ministras Esquivel Mossa y Ortiz Ahlf votaron en contra y anunciaron sendos votos particulares.
+
+Se aprobó por mayoría de ocho votos de las señoras ministras y de los señores ministros Gutiérrez Ortiz Mena, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández, respecto del apartado VII, relativo a los efectos, consistente en: 3) determinar que, si el Congreso de la Unión decide, en ejercicio de sus facultades, legislar nuevamente sobre la materia del decreto invalidado, no deberá incurrir en el vicio de inconstitucionalidad relativo a la ausencia de consulta previa a los pueblos y comunidades indígenas y afromexicanas, así como a las personas con discapacidad. Las señoras ministras y el señor ministro González Alcántara Carrancá, Esquivel Mossa y Ortiz Ahlf votaron en contra. Las señoras ministras Esquivel Mossa y Ortiz Ahlf anunciaron sendos votos particulares.
+
+En relación con el punto resolutivo tercero:
+
+Se aprobó por unanimidad de once votos de las señoras ministras y de los señores ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá, Esquivel Mossa, Ortiz Ahlf, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández.
+
+La señora Ministra Presidenta Piña Hernández declaró que el asunto se resolvió en los términos precisados.
+
+Firman la señora Ministra Presidenta y el señor Ministro Ponente con el Secretario General de Acuerdos, quien da fe.
+
+Presidenta, Ministra Norma Lucía Piña Hernández.- Firmado electrónicamente.- Ponente, Ministro Javier Laynez Potisek.- Firmado electrónicamente.- Secretario General de Acuerdos, Lic. Rafael Coello Cetina.- Firmado electrónicamente.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de setenta y tres fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 71/2023 y sus acumuladas 75/2023, 89/2023, 90/2023, 91/2023, 92/2023 y 93/2023, promovidas por el Partido Movimiento Ciudadano, el Partido de la Revolución Democrática, el Partido Acción Nacional, por Diputados y Senadores del Congreso de la Unión, por el Partido Revolucionario Institucional y el Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veintidós de junio de dos mil veintitrés. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a veintitrés de octubre de dos mil veintitrés.- Rúbrica.
