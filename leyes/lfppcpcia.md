@@ -3,21 +3,23 @@ title: Ley Federal de Protección del Patrimonio Cultural de los Pueblos y Comun
 abbreviation: LFPPCPCIA
 slug: lfppcpcia
 published_dof: 2022-01-17
-last_reform_dof: null
+last_reform_dof: 2023-11-29
 articles: 75
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPCPCIA.doc
-archived: https://web.archive.org/web/20220404202121/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPPCPCIA.doc
-source_sha256: ee72f5c23ce961f68b990db8a470dd100eeee37548e18e5f53c104132c6d4e28
-retrieved: 2022-04-04
+archived: https://web.archive.org/web/20240405093428/https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPCPCIA.doc
+source_sha256: 978735f1f30e6f42c91d3570734528fbd3f1c636360e574a5e54a6bfde91d95d
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfppcpcia.htm
 history_since: 2022-01-17
 ---
 
 # LEY FEDERAL DE PROTECCIÓN DEL PATRIMONIO CULTURAL DE LOS PUEBLOS Y COMUNIDADES INDÍGENAS Y AFROMEXICANAS
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 17 de enero de 2022
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 17 de enero de 2022
+Última reforma publicada DOF 29-11-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -383,9 +385,17 @@ VII. El Instituto Nacional de los Pueblos Indígenas;
 
 VIII. La Fiscalía General de la República;
 
-IX. La Comisión Nacional de los Derechos Humanos, y
+IX. La Comisión Nacional de los Derechos Humanos;
 
-X. La representación de los pueblos y comunidades de conformidad con lo que establezca el estatuto del Sistema de Protección.
+*Fracción reformada DOF 29-11-2023*
+
+X. La representación de los pueblos y comunidades de conformidad con lo que establezca el estatuto del Sistema de Protección, y
+
+*Fracción reformada DOF 29-11-2023*
+
+XI. El Instituto Nacional del Derecho de Autor.
+
+*Fracción adicionada DOF 29-11-2023*
 
 Los integrantes de la Comisión Intersecretarial de las entidades y dependencias públicas podrán designar a un suplente, quien deberá tener nivel de subsecretario o equivalente.
 
@@ -694,3 +704,21 @@ Los delitos previstos en la presente Ley se perseguirán de oficio.
 Ciudad de México, a 30 de noviembre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se adiciona una fracción XI al artículo 46 de la Ley Federal de Protección del Patrimonio Cultural de los Pueblos y Comunidades Indígenas y Afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 29 de noviembre de 2023*
+
+**Artículo Único.-** Se adiciona una fracción XI al artículo 46 de la Ley Federal de Protección del Patrimonio Cultural de los Pueblos y Comunidades Indígenas y Afromexicanas, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 17 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez Gonzalez, Secretario.- Sen. Claudia Esther Balderas Espinoza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 22 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
