@@ -3,12 +3,12 @@ title: Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores
 abbreviation: LIFNVT
 slug: lifnvt
 published_dof: 1972-04-24
-last_reform_dof: 2022-05-18
-articles: 89
+last_reform_dof: 2023-11-29
+articles: 90
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIFNVT.doc
-archived: https://web.archive.org/web/20220716001402/https://www.diputados.gob.mx/LeyesBiblio/doc/LIFNVT.doc
-source_sha256: 4e048c796ff6437510cb660606f9ab8f50bfcadcce3a9b2ce658f6e618ee3e16
-retrieved: 2022-07-16
+archived: https://web.archive.org/web/20240405093521/https://www.diputados.gob.mx/LeyesBiblio/doc/LIFNVT.doc
+source_sha256: b70646d4d36b0930fcc9199d8ac1dd67f67d536dd403c71795a10c339f57239d
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt.htm
 history_since: 2005-06-01
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de abril de 197
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 18-05-2022
+Última reforma publicada DOF 29-11-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1327,6 +1327,12 @@ Por otra parte, los trabajadores por sí mismos o por conducto de sus patrones, 
 
 *Artículo reformado DOF 07-01-1982, 24-02-1992, 06-01-1997*
 
+## Artículo 59 Bis.
+
+Tratándose de las personas que se hayan inscrito voluntariamente al régimen obligatorio de la Ley del Seguro Social, podrán realizar aportaciones para su abono a la subcuenta de vivienda, de la cuenta individual prevista en los sistemas de ahorro para el retiro, en términos de la presente Ley, y en lo que corresponda en la Ley del Seguro Social y en la Ley de los Sistemas de Ahorro para el Retiro.
+
+*Artículo adicionado DOF 29-11-2023*
+
 ## Artículo 60.
 
 (Se deroga).
@@ -2340,3 +2346,19 @@ La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dáv
 Ciudad de México, a 26 de abril de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 251 de la Ley del Seguro Social y 146 de la Ley Federal del Trabajo, y se adiciona un artículo 59 Bis a la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.
+
+*Publicado en el Diario Oficial de la Federación el 29 de noviembre de 2023*
+
+**Artículo Tercero.-** Se adiciona un artículo 59 Bis a la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el primero de enero del año posterior a su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 17 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Claudia Esther Balderas Espinoza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 22 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
