@@ -3,21 +3,22 @@ title: Ley General de Bibliotecas
 abbreviation: LGB
 slug: lgb
 published_dof: 2021-06-01
-last_reform_dof: null
-articles: 44
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGB_010621.doc
-archived: https://web.archive.org/web/20210824032709/http://www.diputados.gob.mx/LeyesBiblio/doc/LGB_010621.doc
-source_sha256: 1850db410001fe90b3025cb8c545155fce2fb744b88185a7356eabb381199c61
-retrieved: 2021-08-24
+last_reform_dof: 2023-11-29
+articles: 45
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGB.doc
+source_sha256: 48cc46e942f4611038d7bdffd6e843a516d9fae10ed01eda7fc17d2de812eb3e
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgb.htm
 history_since: 2021-06-01
 ---
 
 # LEY GENERAL DE BIBLIOTECAS
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 1 de junio de 2021
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 1 de junio de 2021
+Última reforma publicada DOF 29-11-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -371,7 +372,9 @@ Para garantizar la pertinencia y la actualidad del acervo bibliográfico, el per
 
 ### Artículo 33.
 
-Se declara de interés público la recopilación, integración, almacenamiento, custodia y conservación de toda obra de contenido educativo, cultural, científico, técnico o de esparcimiento, distribuida para su comercialización o de manera gratuita, en formatos impreso o electrónico, analógico o digital, en el territorio nacional. El conjunto de obras recopiladas constituye el Depósito Legal.
+Se declara de interés público la recopilación, integración, almacenamiento, custodia y conservación de toda obra editada o producida en el territorio nacional, de contenido educativo, cultural, científico o técnico, distribuida para su comercialización o de manera gratuita, en formatos impreso o electrónico, analógico o digital. El conjunto de obras recopiladas constituye el Depósito Legal.
+
+*Artículo reformado DOF 29-11-2023*
 
 ### Artículo 34.
 
@@ -392,6 +395,24 @@ VI. Obras audiovisuales, micropelículas, diapositivas y fotografías;
 VII. Material gráfico, carteles y diagramas, y
 
 VIII. Cualquier otra que se considere relevante para documentar la memoria del conocimiento en el territorio nacional.
+
+### Artículo 34 Bis.
+
+Las obras señaladas en el artículo anterior se integrarán al Depósito Legal con base en lo que señale el reglamento de la Ley y tomando en cuenta los siguientes criterios:
+
+I. Respeto a los derechos de autor y conexos;
+
+II. Implementación de medidas tecnológicas de protección por parte de las Instituciones Depositarias;
+
+III. Obras de contenido educativo, cultural, científico o técnico;
+
+IV. Disponibilidad de los materiales para la consulta pública conforme al número de ejemplares entregados a cada institución depositaria o, en su caso, con base en los acuerdos que se establezcan con los editores o productores de las obras;
+
+V. Características de entrega de las obras con base en sus formatos de edición, distribución o difusión, y
+
+VI. Fomento del trabajo colegiado entre las Instituciones receptoras del Depósito Legal.
+
+*Artículo adicionado DOF 29-11-2023*
 
 ### Artículo 35.
 
@@ -425,7 +446,9 @@ Cada uno de los repositorios del Depósito Legal, establecerá sus políticas de
 
 ### Artículo 39.
 
-Los materiales a que se refiere el artículo 37, se entregarán dentro de los sesenta días naturales siguientes a la fecha de su edición o producción, con excepción de las publicaciones periódicas que deberán ser entregadas, tan pronto sean puestas en circulación.
+Las obras a que se refieren los artículos 33, 34 y 34 Bis, se entregarán dentro de los noventa días naturales siguientes a la fecha de su publicación, distribución comercial, difusión o puesta a disposición, salvo aquellas que por la naturaleza de su formato, producción o comercialización, requieran de un plazo mayor y cuyas prevenciones se establezcan en el reglamento.
+
+*Artículo reformado DOF 29-11-2023*
 
 ### Artículo 40.
 
@@ -451,7 +474,9 @@ El Instituto Nacional del Derecho de Autor de la Secretaría de Cultura enviará
 
 ### Artículo 43.
 
-Los editores y productores del país que no cumplan con la obligación consignada en el artículo 39 de esta Ley, se harán acreedores a una multa equivalente a cincuenta veces el precio de venta al público de los materiales no entregados. La aplicación de la sanción no excusa al infractor de cumplir con la entrega de los materiales.
+Los editores y productores que no cumplan con la obligación consignada en el artículo 39 de esta Ley, se harán acreedores a una multa equivalente a veinte veces el precio de venta al público de los materiales no entregados. La aplicación de la sanción no excusa al infractor de cumplir con la entrega de los materiales. Se exceptúa de lo anterior a los editores de obras impresas en cualquier formato cuyo tiraje sea inferior a 25 ejemplares.
+
+*Artículo reformado DOF 29-11-2023*
 
 ### Artículo 44.
 
@@ -470,3 +495,23 @@ La Secretaría de Hacienda y Crédito Público hará efectivas las sanciones adm
 Ciudad de México, a 30 de abril de 2021.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Dip. Martha Hortencia Garay Cadena, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman los artículos 33, 39 y 43 y se adiciona un artículo 34 Bis de la Ley General de Bibliotecas.
+
+*Publicado en el Diario Oficial de la Federación el 29 de noviembre de 2023*
+
+**Artículo Único.-** Se reforman los artículos 33, 39 y 43 y se adiciona un artículo 34 Bis de la Ley General de Bibliotecas, para quedar como sigue:
+
+........
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Poder Ejecutivo tendrá hasta 120 días para la expedición del reglamento de la Ley.
+
+Ciudad de México, a 17 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Claudia Esther Balderas Espinoza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 22 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
