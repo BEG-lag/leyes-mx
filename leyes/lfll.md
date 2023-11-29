@@ -3,12 +3,11 @@ title: Ley de Fomento para la Lectura y el Libro
 abbreviation: LFLL
 slug: lfll
 published_dof: 2008-07-24
-last_reform_dof: 2018-01-19
-articles: 27
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFLL_190118.doc
-archived: https://web.archive.org/web/20181105065511/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFLL_190118.doc
-source_sha256: 13c0229af4959c3715f55e8629c36859b1c631da32d6c9da1c3578b32fd78357
-retrieved: 2018-11-05
+last_reform_dof: 2023-11-29
+articles: 28
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFLL.doc
+source_sha256: a087952e0ffb813e50f0b9bb5a23292a921af4f853fd6ff52feecc1006079343
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfll.htm
 history_since: 2008-07-24
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de julio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-01-2018
+Última reforma publicada DOF 29-11-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -61,7 +60,9 @@ Cadena productiva del libro: Conjunto de industrias que participan en los divers
 
 Cadena del libro: Conjunto de personas físicas o morales que inciden en la creación, producción, distribución, promoción, venta y lectura del libro.
 
-Libro: Toda publicación unitaria, no periódica, de carácter literario, artístico, científico, técnico, educativo, informativo o recreativo, impresa en cualquier soporte, cuya edición se haga en su totalidad de una sola vez en un volumen o a intervalos en varios volúmenes o fascículos. Comprenderá también los materiales complementarios en cualquier tipo de soporte, incluido el electrónico, que conformen, conjuntamente con el libro, un todo unitario que no pueda comercializarse separadamente.
+Libro: Toda publicación unitaria, no periódica, de carácter literario, artístico, científico, técnico, educativo, informativo o recreativo, impresa o editada en cualquier soporte, lenguaje o código, cuya edición se haga en su totalidad de una sola vez en un volumen o a intervalos en varios volúmenes o fascículos. Comprenderá también los materiales complementarios en cualquier tipo de soporte, incluido el electrónico, que conformen, conjuntamente con el libro, un todo unitario que no pueda comercializarse separadamente.
+
+*Párrafo reformado DOF 29-11-2023*
 
 Revista: Publicación de periodicidad no diaria, generalmente ilustrada, encuadernada, con escritos sobre varias materias o especializada. Para el objeto de esta Ley, las revistas gozarán de las mismas prerrogativas que se señalen para el libro.
 
@@ -127,11 +128,17 @@ B. La Secretaría de Educación Pública;
 
 *Inciso reformado DOF 17-12-2015*
 
-C. El Consejo Nacional de Fomento para el Libro y la Lectura, y
+C. El Consejo Nacional de Fomento para el Libro y la Lectura;
 
-D. Los Gobiernos de las entidades federativas, municipales y demarcaciones territoriales de la Ciudad de México.
+*Inciso reformado DOF 29-11-2023*
 
-*Inciso reformado DOF 19-01-2018*
+D. Los Gobiernos de las entidades federativas, municipales y demarcaciones territoriales de la Ciudad de México, y
+
+*Inciso reformado DOF 19-01-2018, 29-11-2023*
+
+E. La Procuraduría Federal del Consumidor.
+
+*Inciso adicionado DOF 29-11-2023*
 
 ### Artículo 6.
 
@@ -198,6 +205,14 @@ V. Coadyuvar con instancias a nivel federal, de las entidades federativas, munic
 *Fracción reformada DOF 19-01-2018*
 
 VI. Generar programas de desarrollo profesional de fomento a la lectura para la población abierta y para los bibliotecarios de la red nacional de bibliotecas públicas.
+
+VII. Llevar el registro del precio único de libros a partir de la información que le proporcionen los editores e importadores de libros, y
+
+*Fracción adicionada DOF 29-11-2023*
+
+VIII. Promover y facilitar el acceso a libros digitales.
+
+*Fracción adicionada DOF 29-11-2023*
 
 ## CAPÍTULO III · DEL CONSEJO NACIONAL DE FOMENTO PARA EL LIBRO Y LA LECTURA
 
@@ -293,7 +308,9 @@ VII. Integrar las comisiones y grupos de trabajo que sean necesarios para el cum
 
 VIII. Asesorar, a petición de parte, a los tres niveles de gobierno, poderes, órganos autónomos e instituciones sociales y privadas en el fomento a la lectura y el libro;
 
-IX. Crear y mantener permanentemente actualizada una base de datos, con acceso libre al público, que contenga el registro del precio único de los libros;
+IX. Se deroga.
+
+*Fracción derogada DOF 29-11-2023*
 
 X. Promover la formación, actualización y capacitación de profesionales en los diferentes eslabones de la cadena del libro;
 
@@ -351,7 +368,19 @@ Toda persona física o moral que edite o importe libros estará obligada a fijar
 
 ### Artículo 23.
 
-El precio se registrará en una base de datos a cargo del Consejo Nacional de Fomento para el Libro y la Lectura y estará disponible para consulta pública.
+Previo a su venta a los consumidores, los editores o importadores de libros deberán registrar el precio único de los libros en la base de datos a cargo de la Secretaría de Cultura, la cual estará disponible a la consulta pública. En dicha base se registrará al menos:
+
+I. Nombre, denominación o razón social y domicilio del editor;
+
+II. Datos que identifiquen al libro y su autor;
+
+III. Número Internacional Normalizado del Libro (ISBN);
+
+IV. Fecha de impresión o importación, y
+
+V. Precio único de venta al público.
+
+*Artículo reformado DOF 29-11-2023*
 
 ### Artículo 24.
 
@@ -363,13 +392,21 @@ El precio único establecido en el artículo 22 de la presente Ley, no se aplica
 
 ### Artículo 26.
 
-Los vendedores de libros podrán aplicar precios inferiores al precio de venta al público mencionado en el artículo 22 de la presente Ley, cuando se trate de libros editados o importados con más de dieciocho meses de anterioridad, así como los libros antiguos, los usados, los descatalogados, los agotados y los artesanales.
+El precio único de venta al público tendrá una vigencia de treinta y seis meses contados a partir de la fecha de impresión o reimpresión consignada en el colofón o en el pedimento de importación. Se exceptúa de lo anterior a los libros impresos antiguos, usados, descatalogados, agotados o artesanales. En tanto un libro impreso en papel esté sujeto al régimen de precio único, su versión electrónica equivalente estará sujeta a las mismas disposiciones.
+
+*Artículo reformado DOF 29-11-2023*
 
 ### Artículo 27.
 
-Las acciones para detener y reparar las violaciones al precio único establecido en esta Ley pueden ser emprendidas por cualquier competidor, por profesionales de la edición y difusión del libro, así como por autores o por cualquier organización de defensa de autores.
+Las acciones para detener y reparar las violaciones al precio único establecido en esta Ley pueden ser emprendidas por cualquier consumidor, competidor, profesionales de la edición y difusión del libro, autores, sociedades de gestión colectiva o cualquier organización de defensa de consumidores.
 
-Dicha defensa se llevará a cabo por vía jurisdiccional y en su caso por medio de arbitraje para lo cual el consejo podrá actuar como perito.
+*Artículo reformado DOF 29-11-2023*
+
+### Artículo 28.
+
+Corresponde a la Procuraduría Federal del Consumidor proteger y vigilar la distribución y comercialización de libros en los términos de la presente Ley o, en su caso, aplicar las medidas necesarias y las sanciones correspondientes que garanticen su cumplimiento conforme a las disposiciones aplicables.
+
+*Artículo adicionado DOF 29-11-2023*
 
 ## TRANSITORIOS
 
@@ -462,3 +499,25 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Fomento para la Lectura y el Libro.
+
+*Publicado en el Diario Oficial de la Federación el 29 de noviembre de 2023*
+
+**Artículo Único.-** Se reforman los artículos 2, párrafo octavo; 23; 26; y 27, párrafo primero; se adicionan los artículos 5, apartado E; 11, fracciones VII y VIII; 23, fracciones I, II, III, IV y V; 28; y se derogan la fracción IX del artículo 15; y el párrafo segundo del artículo 27, de la Ley de Fomento para la Lectura y el Libro, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** La Secretaría de Cultura llevará a cabo las adecuaciones necesarias al Reglamento de la Ley y demás disposiciones aplicables en un término de 60 días hábiles a la publicación del presente Decreto.
+
+**Tercero.-** La Secretaría de Cultura habilitará la base de datos para el registro del precio único de los libros editados en el país o importados al territorio nacional, en un plazo máximo de 90 días a partir de la entrada en vigor del presente Decreto, sin detrimento del cumplimiento de las obligaciones vigentes de la presente Ley y demás disposiciones aplicables dispuestas para los editores e importadores de libros.
+
+**Cuarto.-** Las obligaciones que se generen con motivo de la entrada en vigor del presente Decreto se sujetarán al marco normativo aplicable a las dependencias y entidades competentes, así como a la disponibilidad presupuestaria de cada una de ellas para el presente ejercicio fiscal y los subsecuentes, por lo que bajo ningún supuesto se autorizarán recursos adicionales para tales efectos.
+
+Ciudad de México, a 17 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Claudia Esther Balderas Espinoza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 22 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
