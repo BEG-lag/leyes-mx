@@ -3,12 +3,12 @@ title: Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores d
 abbreviation: LISSSTE
 slug: lissste
 published_dof: 2007-03-31
-last_reform_dof: 2023-01-20
-articles: 258
+last_reform_dof: 2023-11-29
+articles: 259
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc
-archived: https://web.archive.org/web/20230129184439/https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc
-source_sha256: 430c39d3a8e02bb7a473de4229ca6dcda49a5edcac5ff310201aa6dbbf00f423
-retrieved: 2023-01-29
+archived: https://web.archive.org/web/20240405093433/https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc
+source_sha256: d30cf5e4d5534129d9058ad7b4daffa964f4afba30d20801657cf3f3e03004a8
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissste.htm
 history_since: 2007-03-31
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-01-2023
-
-> Nota de vigencia: Las reformas a los artículos 6, fracciones XII, inciso a), XXVIII y XXIX; 39, párrafo primero; 40 párrafo primero; 41, párrafo primero y fracción I; 70; 129, párrafo primero; 131, fracciones I, II, párrafo primero y III; 133, párrafos segundo y tercero; 135, párrafo primero y fracción II; 136; y las adiciones de los artículos 6, con una fracción XXX; y un último párrafo, y 129, con un segundo párrafo, de esta Ley, publicadas en el DOF 20-01-2023, entrarán en vigor el 20 de julio de 2023.
+Últimas reformas publicadas DOF 29-11-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -111,9 +109,17 @@ a) Programas y servicios de apoyo para la adquisición de productos básicos y d
 
 b) Servicios turísticos;
 
-c) Servicios funerarios, y
+c) Servicios funerarios;
 
-d) Servicios de atención para el bienestar y desarrollo infantil;
+*Inciso reformado DOF 24-03-2023*
+
+d) Servicios de atención para el bienestar y desarrollo infantil, y
+
+*Inciso reformado DOF 24-03-2023*
+
+e) Casas de día para adultos mayores jubilados y pensionados derechohabientes del Instituto;
+
+*Inciso adicionado DOF 24-03-2023*
 
 IV. Servicios culturales, consistentes en:
 
@@ -177,7 +183,9 @@ Los familiares que se mencionan en esta fracción tendrán el derecho que esta L
 
 1\) Que el Trabajador o el Pensionado tenga derecho a los seguros, prestaciones y servicios señalados en esta Ley, y
 
-2\) Que dichos familiares no tengan por sí mismos derechos propios a los seguros, prestaciones y servicios previstos en esta Ley, o a otros similares en materia de servicios de salud, otorgados por cualquier otro instituto de seguridad social;
+2\) Se deroga.
+
+*Numeral derogado DOF 24-03-2023*
 
 XIII. Fondo, los recursos en efectivo o en especie que se integran, invierten y administran para garantizar los seguros, prestaciones y servicios a cargo del Instituto y respaldar sus Reservas;
 
@@ -213,13 +221,17 @@ XXVIII. Sueldo Básico, el definido en el artículo 17 de esta Ley;
 
 *Fracción reformada DOF 20-01-2023*
 
-XXIX. Trabajador, las personas a las que se refiere el artículo 1o. de esta Ley que presten sus servicios en las Dependencias o Entidades, mediante designación legal o nombramiento, o por estar incluidas en las listas de raya de los Trabajadores temporales, incluidas las que presten sus servicios mediante contrato personal sujeto a la legislación común, que perciban sus emolumentos exclusivamente con cargo a la partida de honorarios por contrato, o que estén incluidos en las listas de raya, siempre y cuando hayan laborado una jornada completa de acuerdo con las condiciones generales de trabajo y el contrato sea por un periodo mínimo de un año, y
+XXIX. Trabajador o persona trabajadora, aquella a la que se refiere el artículo 1o. de esta Ley que preste sus servicios en las Dependencias o Entidades, mediante designación legal o nombramiento, o por estar incluida en las listas de raya de las personas trabajadoras temporales, incluidas aquéllas que presten sus servicios mediante contrato personal sujeto a la legislación común, que perciban sus emolumentos exclusivamente con cargo a la partida de honorarios por contrato, o que estén incluidas en las listas de raya, siempre y cuando hayan laborado una jornada completa de acuerdo con las condiciones generales de trabajo y el contrato sea por un periodo mínimo de un año;
 
-*Fracción reformada DOF 20-01-2023*
+*Fracción reformada DOF 20-01-2023, 08-05-2023*
 
 XXX. Unión civil, es el acto jurídico bilateral que se constituye cuando las personas físicas de diferente o del mismo sexo, mayores de edad y con capacidad jurídica plena, establecen un hogar común con voluntad de permanencia y ayuda mutua, por el que se deriven obligaciones alimentarias, de sucesión o semejantes y que esté reconocido en la legislación de las entidades federativas, como los pactos civiles de solidaridad y las sociedades de convivencia.
 
 *Fracción adicionada DOF 20-01-2023*
+
+XXXI. UMA, Unidad de Medida y Actualización que se utiliza como unidad de cuenta, índice, base, medida o referencia para determinar la cuantía del pago de las obligaciones y supuestos previstos en las leyes federales, de las entidades federativas, así como en las disposiciones jurídicas que emanen de dichas leyes.
+
+*Fracción adicionada DOF 08-05-2023*
 
 Por lo que respecta a los matrimonios celebrados entre personas del mismo sexo, esta Ley reconoce tales uniones con los mismos derechos y obligaciones que los celebrados entre hombre y mujer.
 
@@ -343,6 +355,40 @@ Las Aportaciones y Cuotas a que se refiere el párrafo anterior son las señalad
 
 Cuando no se hubieren hecho a los Trabajadores o Pensionados los Descuentos procedentes conforme a esta Ley, el Instituto mandará descontar hasta un treinta por ciento del sueldo o Pensión mientras el adeudo no esté cubierto. En caso de que la omisión sea atribuible al Trabajador o Pensionado, se le mandará descontar hasta un cincuenta por ciento del sueldo.
 
+Para el caso específico de los créditos para vivienda otorgados por el Fondo de la Vivienda, mientras el adeudo no esté cubierto y de conformidad al esquema elegido por la persona trabajadora al momento de formalizar el contrato respectivo, el Instituto podrá solicitar a la dependencia o entidad para la cual labore la persona acreditada, descontar hasta un treinta por ciento de la pensión, del Sueldo Básico o de la cantidad que resulte de sumar el Sueldo Básico y las compensaciones que en términos de las disposiciones aplicables correspondan, o bien el veinte por ciento de la pensión correspondiente cuando el crédito se haya originado como pensionado.
+
+*Párrafo adicionado DOF 08-05-2023*
+
+La solicitud del Instituto será suficiente para que la dependencia, entidad o institución pensionaria quede obligada a realizar el descuento.
+
+*Párrafo adicionado DOF 08-05-2023*
+
+En caso de que la omisión sea atribuible a la persona trabajadora o pensionada, se realizará el cálculo de los intereses generados, actualizaciones y capital adeudado y se reestructurará de conformidad con lo establecido en el contrato.
+
+*Párrafo adicionado DOF 08-05-2023*
+
+Para tal efecto, el Instituto solicitará que se descuente dicho monto del sueldo básico o, de la cantidad que resulte de sumar el sueldo básico y las compensaciones, que en términos de las disposiciones aplicables correspondan, o de la pensión, de conformidad al esquema elegido por la persona trabajadora al momento de formalizar el contrato respectivo.
+
+*Párrafo adicionado DOF 08-05-2023*
+
+Cuando el error en el cálculo de las obligaciones de pago o en el descuento correspondiente no sea atribuible a la persona trabajadora o pensionada, no le serán reclamables intereses, cargos o adeudos extraordinarios.
+
+*Párrafo adicionado DOF 08-05-2023*
+
+##### Artículo 20 Bis.
+
+En los créditos de vivienda la persona trabajadora podrá reestructurar en UMA o en pesos el adeudo a que se refiere el artículo anterior, en los siguientes casos:
+
+I. Cuando haya dejado de prestar sus servicios en el sector público y le haya sido aplicado el plazo de doce meses de prórroga contemplado en el artículo 183 de este ordenamiento;
+
+II. Cuando la obligación de pago pactada en el contrato respectivo sea superior al descuento convenido, o
+
+III. Cuando la persona acreditada cumpla con los requisitos de otros programas específicos de reestructura que emita el Instituto por acuerdo de su Junta Directiva, incluyendo los destinados a las personas trabajadoras que pudieran haber caído en mora.
+
+En todos los casos las reestructuraciones procederán siempre y cuando se reúnan los requisitos y se sujeten a los esquemas que, para tal efecto, emita la Junta Directiva, atendiendo lo dispuesto en el artículo 177, último párrafo, de la presente Ley.
+
+*Artículo adicionado DOF 08-05-2023*
+
 ##### Artículo 21.
 
 Las Dependencias y Entidades sujetas al régimen de esta Ley tienen la obligación de retener de los sueldos del Trabajador el equivalente a las Cuotas y Descuentos que éste debe cubrir al Instituto, de conformidad con las disposiciones administrativas que al efecto se emitan. Si las Cuotas y Descuentos no fueren retenidas al efectuarse el pago del sueldo, los obligados a hacerlo sólo podrán retener de éste el monto acumulado equivalente a dos cotizaciones; el resto de los no retenidos será a su cargo.
@@ -416,6 +462,10 @@ Para el efecto, la Junta Directiva aprobará los reglamentos en materia de servi
 El Instituto desarrollará una función prestadora de servicios de salud, mediante la cual se llevarán a cabo las acciones amparadas por este seguro, a través de las unidades prestadoras de servicios de salud, de acuerdo con las modalidades de servicio previstas en las Secciones III y IV del presente Capítulo. Esta función procurará que el Instituto brinde al Derechohabiente servicios de salud suficientes, oportunos y de calidad que contribuyan a prevenir o mejorar su salud y bienestar.
 
 El Instituto desarrollará también una función financiera de servicios de salud, que administrará este seguro, con base en un sistema de evaluación y seguimiento que calificará lo mencionado en el párrafo anterior, propondrá asignaciones presupuestarias por resultados y procurará su equilibrio financiero.
+
+Por lo que para lograr lo descrito en el primer párrafo de este artículo el Instituto, implementará de forma periódica y programada las estrategias de capacitación y actualización entre otras: en materia de ética y protocolos que aseguren una atención digna y eficiente a los derechohabientes, con observancia del respeto a los derechos humanos, no discriminación e igualdad de género.
+
+*Párrafo adicionado DOF 29-11-2023*
 
 ##### Artículo 30.
 
@@ -1485,7 +1535,9 @@ III. A falta de cónyuge, o de hijos, o en su caso de concubina o concubinario, 
 
 IV. La cantidad total a que tengan derecho los deudos señalados en cada una de las fracciones, se dividirá por partes iguales entre ellos. Cuando fuesen varios los beneficiarios de una Pensión y alguno de ellos perdiese el derecho, la parte que le corresponda será repartida proporcionalmente entre los restantes, y
 
-V. Los hijos adoptivos sólo tendrán derecho a la Pensión por orfandad, cuando la adopción se haya hecho por el Trabajador o Pensionado antes de haber cumplido cincuenta y cinco años de edad.
+V. Se deroga
+
+*Fracción derogada DOF 29-11-2023*
 
 ##### Artículo 132.
 
@@ -1531,9 +1583,13 @@ No tendrá derecho a Pensión la o el cónyuge, o quienes hayan suscrito unión 
 
 I. Cuando la muerte de la o el Trabajador o de la o el Pensionado acaeciera antes de cumplir seis meses de matrimonio o de haber suscrito una unión civil;
 
-II. Cuando hubiese contraído matrimonio o suscrito una unión civil con la o el Trabajador después de haber cumplido éstos los cincuenta y cinco años de edad, a menos que a la fecha de la muerte haya transcurrido un año desde la celebración del matrimonio o unión civil, y
+II. Se deroga.
 
-III. Cuando al contraer matrimonio o suscribir una unión civil, la o el Pensionado recibía una Pensión de riesgos del trabajo o invalidez, a menos de que a la fecha de la muerte haya transcurrido un año desde la celebración del matrimonio o la unión civil.
+*Fracción derogada DOF 24-03-2023*
+
+III. Se deroga.
+
+*Fracción derogada DOF 24-03-2023*
 
 Las limitaciones que establece este artículo no regirán cuando al morir la o el Trabajador o la o el Pensionado, la o el cónyuge o quien haya suscrito una unión civil y le sobreviva compruebe tener hijos con ella o él.
 
@@ -1865,21 +1921,19 @@ IX. Las demás que señalen esta Ley y sus disposiciones reglamentarias.
 
 ##### Artículo 176.
 
-Al momento en que el Trabajador reciba crédito para vivienda, el saldo de la Subcuenta del Fondo de la Vivienda de su Cuenta Individual se aplicará como pago inicial de alguno de los conceptos a que se refiere la fracción I del artículo 169 de esta Ley.
+Al momento en que la persona trabajadora reciba crédito para vivienda, el saldo de la Subcuenta del Fondo de la Vivienda de su Cuenta Individual se aplicará como pago inicial de alguno de los conceptos a que se refiere la fracción I del artículo 169 de esta Ley.
 
-Durante la vigencia del crédito concedido al Trabajador, las Aportaciones a que se refiere esta Sección a su favor se aplicarán a reducir el saldo insoluto a cargo del propio Trabajador.
+Durante la vigencia del crédito concedido a la persona trabajadora, las Aportaciones a que se refiere esta Sección a su favor se aplicarán a reducir el saldo insoluto a cargo de la propia persona trabajadora.
 
-El Trabajador que obtenga un crédito de alguna entidad financiera para aplicarlo al pago de la construcción o adquisición de su habitación o de suelo destinado para vivienda, podrá utilizar como pago inicial para la construcción o adquisición, el saldo de su Subcuenta del Fondo de la Vivienda. Asimismo, las Aportaciones que se efectúen a la Subcuenta citada con posterioridad al otorgamiento del crédito se aplicarán a cubrir el saldo insoluto.
+La persona trabajadora que obtenga un crédito de alguna entidad financiera para aplicarlo al pago de la construcción o adquisición de su habitación o de suelo destinado para vivienda, podrá utilizar como pago inicial para la construcción o adquisición, el saldo de su Subcuenta del Fondo de la Vivienda. Asimismo, las aportaciones que se efectúen a la Subcuenta citada con posterioridad al otorgamiento del crédito se aplicarán a cubrir el saldo insoluto.
 
-*Párrafo reformado DOF 16-12-2020*
+El Fondo de la Vivienda podrá otorgar créditos a las personas trabajadoras en cofinanciamiento con entidades financieras o con el Instituto del Fondo Nacional de la Vivienda para los Trabajadores, en cuyo caso, la persona trabajadora también podrá utilizar los recursos de la Subcuenta del Fondo de la Vivienda como pago inicial. Las Aportaciones que se efectúen a la Subcuenta citada con posterioridad al otorgamiento del crédito se aplicarán a cubrir el saldo insoluto del crédito que haya otorgado el Fondo de la Vivienda.
 
-El Fondo de la Vivienda podrá otorgar créditos a los Trabajadores en cofinanciamiento con entidades financieras o con el Instituto del Fondo Nacional de la Vivienda para los Trabajadores, en cuyo caso, el Trabajador también podrá utilizar los recursos de la Subcuenta del Fondo de la Vivienda como pago inicial. Las Aportaciones que se efectúen a la Subcuenta citada con posterioridad al otorgamiento del crédito se aplicarán a cubrir el saldo insoluto del crédito que haya otorgado el Fondo de la Vivienda.
+En el supuesto de cofinanciamiento a que se refiere el párrafo inmediato anterior, el Fondo de la Vivienda deberá otorgar crédito a la persona trabajadora cuando el crédito que reciba de la entidad financiera de que se trate, se otorgue en base a fondos de ahorro establecidos en planes de previsión social que reúnan los requisitos de deducibilidad que se establezcan en las disposiciones fiscales correspondientes.
 
-En el supuesto de cofinanciamiento a que se refiere el párrafo inmediato anterior, el Fondo de la Vivienda deberá otorgar crédito al Trabajador cuando el crédito que reciba de la entidad financiera de que se trate, se otorgue en base a fondos de ahorro establecidos en planes de previsión social que reúnan los requisitos de deducibilidad que se establezcan en las disposiciones fiscales correspondientes.
+En el caso de que la persona trabajadora obtenga crédito de alguna entidad financiera en términos de lo dispuesto en el párrafo inmediato anterior o de que la persona trabajadora obtenga crédito del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, y el Fondo de la Vivienda no pueda otorgar crédito, la persona trabajadora tendrá derecho a que durante la vigencia de dicho crédito, las subsecuentes aportaciones a su favor se apliquen a reducir el saldo insoluto a cargo de la propia persona trabajadora y a favor de la entidad financiera de que se trate o del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.
 
-En el caso de que el Trabajador obtenga crédito de alguna entidad financiera en términos de lo dispuesto en el párrafo inmediato anterior o de que el Trabajador obtenga crédito del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, y el Fondo de la Vivienda no pueda otorgar crédito, el Trabajador tendrá derecho a que durante la vigencia de dicho crédito, las subsecuentes Aportaciones a su favor se apliquen a reducir el saldo insoluto a cargo del propio Trabajador y a favor de la entidad financiera de que se trate o del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.
-
-Previo convenio con la entidad financiera participante o el Instituto del Fondo Nacional de la Vivienda para los Trabajadores, el Fondo de la Vivienda podrá incluir en el porcentaje de Descuento que la Dependencia o Entidad efectúe al sueldo del Trabajador acreditado, el importe que corresponda a los créditos otorgados en los términos del presente artículo.
+*Artículo reformado DOF 16-12-2020, 08-05-2023*
 
 ##### Artículo 177.
 
@@ -1897,31 +1951,41 @@ La Comisión Ejecutiva deberá observar en todo momento una política financiera
 
 ##### Artículo 178.
 
-El Trabajador tendrá el derecho de elegir la vivienda nueva o usada, a la que se aplique el importe del crédito que reciba con cargo al Fondo de la Vivienda.
+La persona trabajadora tendrá el derecho de elegir la vivienda nueva o usada a la que se aplique el importe del crédito que reciba con cargo al Fondo de la Vivienda, así como si el importe se define en UMA o en pesos en el contrato respectivo, conforme al esquema aprobado por la Junta Directiva.
 
-En el caso de que el trabajador aplique su crédito para la adquisición de suelo destinado para la construcción de su vivienda, estará sujeto a las condiciones que determine la Comisión Ejecutiva, en apego a las disposiciones establecidas en la presente Ley y su Reglamento.
+En el caso de que la persona trabajadora o pensionada aplique su crédito para la adquisición de suelo destinado para la construcción de su vivienda, estará sujeto a las condiciones que determine la Comisión Ejecutiva, en apego a las disposiciones establecidas en la presente Ley y su Reglamento.
 
-*Párrafo adicionado DOF 16-12-2020*
+*Artículo reformado DOF 16-12-2020, 08-05-2023*
 
 ##### Artículo 179.
 
-Los créditos a que se refiere esta Sección se otorgarán y adjudicarán tomando en cuenta, entre otros factores, la oferta y demanda regional de vivienda, así como las relativas a las características físicas de los suelos destinados para vivienda, el número de miembros de la familia de los Trabajadores, los saldos de la Subcuenta del Fondo de la Vivienda del Trabajador de que se trate y el tiempo durante el cual se han efectuado Aportaciones a la misma, si el Trabajador es propietario o no de su vivienda, así como su sueldo o el ingreso conyugal si hay acuerdo de los interesados.
+Los créditos a que se refiere esta Sección se otorgarán y adjudicarán conforme a los criterios que para el efecto señale la Comisión Ejecutiva del Fondo de la Vivienda, con la aprobación de la Junta Directiva del Instituto tomando en cuenta el derecho humano a la vivienda adecuada, la oferta y demanda regional de vivienda; el costo y seguridad del suelo destinado a vivienda evitando actos de especulación; la infraestructura y equipamiento existente en la zona en que se ubica la vivienda; los saldos de la subcuenta del Fondo de la Vivienda de las personas trabajadoras de que se trate y el tiempo durante el cual se han efectuado aportaciones a la misma; si la persona trabajadora es propietaria o no de su vivienda, así como su sueldo o el ingreso conyugal si hay acuerdo de las personas interesadas.
 
-*Párrafo reformado DOF 16-12-2020*
+*Párrafo reformado DOF 16-12-2020, 08-05-2023*
 
 La Junta Directiva expedirá las reglas operativas conforme a las cuales se otorgarán los créditos a que se refiere el párrafo anterior.
 
-Los Trabajadores podrán recibir crédito del Fondo de la Vivienda hasta por dos ocasiones. Para el caso del otorgamiento del segundo crédito, los Trabajadores deberán cubrir los mismos requisitos previstos por la Ley para el otorgamiento del primer crédito, relativos a contar con más de dieciocho meses de depósitos constituidos a su favor en las Subcuentas del Fondo de la Vivienda, además deberán demostrar que el primer crédito se encuentra totalmente liquidado y que fue pagado de manera regular. El importe de estos créditos se aplicará para los fines previstos por el artículo 169 de este ordenamiento.
+Las personas trabajadoras podrán recibir crédito del Fondo de la Vivienda hasta por dos ocasiones. Para el caso del otorgamiento del segundo crédito, las personas trabajadoras deberán cubrir los mismos requisitos previstos por la Ley para el otorgamiento del primer crédito, relativos a contar con más de dieciocho meses de depósitos constituidos a su favor en las Subcuentas del Fondo de la Vivienda, además deberán demostrar que el primer crédito se encuentra totalmente liquidado y que fue pagado de manera regular. El importe de estos créditos se aplicará para los fines previstos por el artículo 169 de este ordenamiento.
 
-*Párrafo reformado DOF 24-03-2016*
+*Párrafo reformado DOF 24-03-2016, 08-05-2023*
 
 ##### Artículo 180.
 
 La Junta Directiva del Instituto, mediante disposiciones de carácter general que al efecto expida, determinará:
 
-I. Los montos máximos de los créditos que otorgue el Fondo de la Vivienda, en función de, entre otros factores, la capacidad de pago de los Trabajadores, y
+I. Los montos máximos de los créditos que otorgue el Fondo de la Vivienda, en función de, entre otros factores, la capacidad de pago de las personas trabajadoras;
 
-II. Los métodos para la asignación aleatoria en grupos de Trabajadores que reúnan iguales condiciones de elegibilidad, con objeto de dar transparencia, equidad y suficiencia, al otorgamiento de créditos.
+II. Los métodos para el registro de las solicitudes de crédito de las personas trabajadoras o pensionadas que reúnan iguales condiciones de elegibilidad, con objeto de dar transparencia, equidad y suficiencia, a su otorgamiento, y
+
+III. Los lineamientos y mecanismos para otorgar:
+
+a) Créditos en UMA, y
+
+b) Créditos en pesos.
+
+Lo anterior con base en las previsiones presupuestales del Fondo para la Vivienda, garantizando su viabilidad financiera a largo plazo, sin que ello implique ampliaciones líquidas o recursos adicionales.
+
+*Artículo reformado DOF 08-05-2023*
 
 ##### Artículo 181.
 
@@ -1955,13 +2019,23 @@ En los casos de Trabajadores que a la fecha de pensionarse presenten saldo insol
 
 ##### Artículo 185.
 
-El saldo de los créditos otorgados a los Trabajadores a que se refiere la fracción I del artículo 169 de esta Ley se revisará cada vez que se modifiquen los Salarios Mínimos, incrementándose en la misma proporción en que aumente el Salario Mínimo.
+El monto, los intereses, la forma, el lugar y las obligaciones de pago respectivas de los créditos otorgados a las personas trabajadoras a que se refiere la fracción I del artículo 169 de esta Ley se determinarán en el contrato que al efecto se celebre.
 
-Asimismo, los créditos citados devengarán intereses sobre el saldo ajustado de los mismos a la tasa que determine la Junta Directiva. Dicha tasa no será menor del cuatro por ciento anual sobre saldos insolutos.
+Asimismo, los créditos citados devengarán intereses únicamente sobre el saldo insoluto de los mismos a la tasa de interés que determine la Junta Directiva.
 
-Las cantidades que se descuenten a los Trabajadores con motivo de los créditos a que alude el presente artículo, no podrán exceder del treinta por ciento de su Sueldo Básico, sin perjuicio de lo previsto en el artículo 20 de esta Ley.
+Dicha tasa deberá ser menor al promedio cobrado por la banca comercial para créditos hipotecarios.
 
-Los créditos se otorgarán a un plazo no mayor de treinta años.
+Las cantidades que se descuenten a las personas trabajadoras con motivo de los créditos a que alude el presente artículo, se pactarán en el contrato que se celebre al respecto, conforme a lo previsto en el artículo 20 de esta Ley.
+
+En todo caso el descuento será correlativo a la referencia sobre la cual se otorgó: salario básico, pensión y, en su caso, la suma de las compensaciones correspondientes.
+
+La aplicación de las aportaciones subsecuentes al otorgamiento del crédito, así como los pagos anticipados que realice la persona trabajadora o pensionada al crédito, será pactada en el mismo instrumento.
+
+Cada crédito se otorgará con el plazo establecido en el contrato, mismo que no podrá exceder de treinta años.
+
+Transcurridos treinta años a partir de la fecha del otorgamiento del crédito, el Instituto, a través del Fondo de la Vivienda, liberará el saldo pendiente, excepto en caso de pagos omisos o cuando se haya pactado la reestructura del crédito.
+
+*Artículo reformado DOF 08-05-2023*
 
 ##### Artículo 186.
 
@@ -3542,3 +3616,119 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 6 de diciembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de enero de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se derogan las fracciones II y III del artículo 132 de la Ley del Seguro Social, y las fracciones II y III del artículo 136 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 24 de marzo de 2023*
+
+**Artículo Segundo.-** Se derogan las fracciones II y III del artículo 136 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Instituto Mexicano del Seguro Social y el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado deberán tomar en cuenta el presente Decreto, para que sea considerado en el presupuesto de egresos del año próximo inmediato.
+
+Ciudad de México, a 02 de febrero de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Delgadillo García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 14 de marzo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se adiciona el inciso e) a la fracción III del artículo 4 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 24 de marzo de 2023*
+
+**Artículo Único.-** Se adiciona el inciso e) a la fracción III del artículo 4 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las obligaciones que se generen con motivo de la entrada en vigor del presente Decreto se sujetarán a la disponibilidad presupuestaria de los ejecutores de gasto responsables para el presente ejercicio fiscal y los subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos.
+
+**Tercero.-** El Instituto, en un plazo de ciento veinte días, a partir de la entrada en vigor del presente Decreto, deberá emitir las disposiciones necesarias para el otorgamiento del servicio Casas de día para adultos mayores jubilados y pensionados derechohabientes.
+
+Ciudad de México, a 02 de febrero de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Delgadillo García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 14 de marzo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se deroga el numeral 2, del inciso d), de la fracción XII, del artículo 6 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 24 de marzo de 2023*
+
+**Artículo Único.-** Se deroga el numeral 2, del inciso d), de la fracción XII, del artículo 6 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 02 de febrero de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Delgadillo García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 14 de marzo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 8 de mayo de 2023*
+
+**Artículo Único.-** Se reforman los artículos 6, fracción XXIX; 176, párrafos primero, segundo, tercero, cuarto, quinto y sexto; 178; 179, párrafos primero y tercero; 180, fracciones I y II, y 185, párrafos primero, segundo, tercero y actual cuarto, que pasa a ser séptimo, y se adicionan los artículos 6, con una fracción XXXI; 20, con los párrafos segundo, tercero, cuarto y quinto; 20 Bis; 180, con una fracción III y un último párrafo; 185, con los párrafo tercero, recorriéndose los subsecuentes en su orden y los párrafos quinto, sexto y octavo y, se deroga el párrafo séptimo del artículo 176 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** La Junta Directiva del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado determinará los segmentos de personas acreditadas a las que aplique la reestructuración en pesos originalmente pactados en UMA, incluyendo créditos en mora o demasía, conforme a lo previsto en el artículo 20 Bis y de acuerdo a la capacidad financiera del Fondo, en un término de 180 días contados a partir de la entrada en vigor del presente Decreto.
+
+**Tercero.-** Las erogaciones y costos que se generen con motivo de los esquemas y casos a que se refiere el artículo 20 Bis que la Comisión Ejecutiva del Fondo de Vivienda presente para aprobación de la Junta Directiva, así como las que deriven de la aplicación del presente Decreto, se cubrirán con cargo al patrimonio del Fondo de la Vivienda, por lo que se deberá considerar que se mantenga la viabilidad financiera de dicho Fondo en el largo plazo, conforme a las disposiciones jurídicas aplicables. No se autorizarán ampliaciones líquidas o recursos adicionales con cargo al Presupuesto de Egresos de la Federación. Cada dos años, la Junta Directiva deberá emitir un informe referente a las erogaciones, costos y el patrimonio del Fondo de Vivienda, a los que se refiere el presente artículo, dicho informe deberá ser entregado a la Cámara de Diputados en el mes de abril.
+
+**Cuarto.-** El saldo de los créditos originados en salarios mínimos se actualizará conforme a lo dispuesto en la normatividad correspondiente, a efecto de que aplique la actualización que resulte menor entre salarios mínimos y UMA en cada periodo.
+
+**Quinto.-** A efecto de cumplir con la reforma establecida en este Decreto, el Fondo de la Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado tendrá 180 días a partir de la entrada en vigor del presente Decreto para realizar las adecuaciones administrativas conducentes.
+
+**Sexto.-** Para el caso de las personas acreditadas que han pagado dos veces o más el monto del crédito otorgado, el Instituto establecerá los programas necesarios para la liberación del crédito hipotecario debidamente autorizados por la Junta Directiva, con base en el estudio de las finanzas del Instituto, en un plazo de 180 días a partir de la entrada en vigor del presente Decreto.
+
+Ciudad de México, a 28 de abril de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María del Carmen Pinete Vargas, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 8 de mayo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se deroga la fracción V del artículo 131 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 29 de noviembre de 2023*
+
+**Artículo Único.-** Se deroga la fracción V del artículo 131 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se derogan las disposiciones que se opongan al presente Decreto.
+
+Ciudad de México, a 17 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Olga Luz Espinosa Morales, Secretaria.- Sen. Claudia Esther Balderas Espinoza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 22 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan el artículo 303 de la Ley del Seguro Social y el artículo 29 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 29 de noviembre de 2023*
+
+**Artículo Segundo.-** Se adiciona un tercer párrafo al artículo 29 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las autoridades del Instituto Mexicano del Seguro Social y del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, deberán realizar las adecuaciones correspondientes a su normatividad interna durante los siguientes seis meses, contados a partir de la publicación del presente Decreto.
+
+Ciudad de México, a 17 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Claudia Esther Balderas Espinoza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 29 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
