@@ -3,12 +3,12 @@ title: Ley del Sistema Nacional de Información Estadística y Geográfica
 abbreviation: LSNIEG
 slug: lsnieg
 published_dof: 2008-04-16
-last_reform_dof: 2021-05-20
+last_reform_dof: 2023-12-01
 articles: 134
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG_200521.doc
-archived: https://web.archive.org/web/20210822091445/http://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG_200521.doc
-source_sha256: e0456bcbf664c24785f015e69fb62259ae7d94d9b60c88c4797863a64041ca55
-retrieved: 2021-08-22
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG.doc
+archived: https://web.archive.org/web/20240405093803/https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG.doc
+source_sha256: c36b52fee0affad50b3faff281cfab937c49a3aa8bc92537a6996053beb8194f
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsnieg.htm
 history_since: 2008-04-16
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 16 de abril de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 01-12-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -362,6 +362,14 @@ III. Los registros administrativos que permitan obtener Información en la mater
 ##### ARTÍCULO 26.
 
 El Subsistema Nacional de Información Geográfica y del Medio Ambiente, en su componente geográfico, generará como mínimo los siguientes grupos de datos: marco de referencia geodésico; límites costeros, internacionales, de las entidades federativas, municipales y las demarcaciones territoriales de la Ciudad de México; datos de relieve continental, insular y submarino; datos catastrales, topográficos, de recursos naturales y clima, así como nombres geográficos. A este componente también se le denominará Infraestructura de Datos Espaciales de México.
+
+Asimismo, emitirá un mapa oficial de la República Mexicana, que incluya las zonas marinas mexicanas, conforme a lo establecido por la Constitución Política de los Estados Unidos Mexicanos y la Ley Federal del Mar, el cual será difundido por el Instituto Nacional de Estadística y Geografía.
+
+*Párrafo adicionado DOF 01-12-2023*
+
+Las autoridades competentes en materia de límites territoriales proporcionarán al Instituto la información necesaria para la elaboración del mapa. Los conflictos de límites se resolverán a través de las instancias competentes.
+
+*Párrafo adicionado DOF 01-12-2023*
 
 *Artículo reformado DOF 19-01-2018*
 
@@ -2046,3 +2054,21 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se adicionan dos párrafos al artículo 26 de la Ley del Sistema Nacional de Información Estadística y Geográfica.
+
+*Publicado en el Diario Oficial de la Federación el 1 de diciembre de 2023*
+
+**Artículo Único.-** Se adicionan un segundo y tercer párrafos al artículo 26 de la Ley del Sistema Nacional de Información Estadística y Geográfica, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El mapa oficial de la República Mexicana será publicado por el Instituto Nacional de Estadística y Geografía una vez que las autoridades competentes concluyan los procedimientos que en materia de límites deban realizarse ante las instancias nacionales e internacionales correspondientes. Lo anterior, sujeto a la disponibilidad presupuestaria establecida para el Instituto Nacional de Estadística y Geografía en el presente ejercicio fiscal y los subsecuentes.
+
+Ciudad de México, a 18 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 22 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
