@@ -3,12 +3,12 @@ title: Ley General de Pesca y Acuacultura Sustentables
 abbreviation: LGPAS
 slug: lgpas
 published_dof: 2007-07-24
-last_reform_dof: 2023-01-19
+last_reform_dof: 2023-12-04
 articles: 167
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS.doc
-archived: https://web.archive.org/web/20230219224659/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS.doc
-source_sha256: 913c428a552172819c62144971ee75b775d7b35f564ebbfdc849d25cede2c6d9
-retrieved: 2023-02-19
+archived: https://web.archive.org/web/20240405093448/https://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS.doc
+source_sha256: 2e32b6cbdecda96fc64b04be7451d6f101f572f7d4145c8983260d2045bef9ae
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpas.htm
 history_since: 2007-07-24
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de julio de 200
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 19-01-2023
+Última reforma publicada DOF 04-12-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -143,9 +143,9 @@ XIX. Esfuerzo pesquero: El número de individuos, embarcaciones o artes de pesca
 
 XX. Guía de pesca: Es el documento que ampara el transporte por vía terrestre, marítima o aérea de productos pesqueros vivos, frescos, enhielados o congelados, provenientes de la acuacultura o de la pesca;
 
-XXI. Inapesca.- Instituto Nacional de Pesca y Acuacultura, órgano público descentralizado sectorizado con la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación.
+XXI. IMIPAS: Instituto Mexicano de Investigación en Pesca y Acuacultura Sustentables, órgano público descentralizado sectorizado con la Secretaría de Agricultura y Desarrollo Rural;
 
-*Fracción reformada DOF 07-06-2012, 19-06-2017*
+*Fracción reformada DOF 07-06-2012, 19-06-2017, 04-12-2023*
 
 XXII. Inocuidad: Es la garantía de que el consumo de los recursos pesqueros y acuícolas no cause daño en la salud de los consumidores;
 
@@ -189,7 +189,9 @@ XLI. Repoblación: Es el acto de introducir organismos acuáticos vivos nativos 
 
 XLII. Sanidad acuícola: Es el conjunto de prácticas y medidas establecidas en normas oficiales, encaminadas a la prevención, diagnóstico y control de las plagas, y enfermedades que afectan a dichas especies;
 
-XLIII. Secretaría: La Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación, a través de la Comisión Nacional de Acuacultura y Pesca, con excepción de aquellos casos en los que sea a través de SENASICA;
+XLIII. Secretaría: La Secretaría de Agricultura y Desarrollo Rural, a través de la Comisión Nacional de Acuacultura y Pesca, con excepción de aquellos casos en los que sea a través de SENASICA;
+
+*Fracción reformada DOF 04-12-2023*
 
 XLIV. SEMARNAT: La Secretaría de Medio Ambiente y Recursos Naturales;
 
@@ -283,9 +285,9 @@ XXVII. Promover la organización y capacitación para el trabajo pesquero y acu�
 
 XXVIII. Promover y apoyar la investigación, la innovación y el desarrollo tecnológico de la pesca y la acuacultura, así como el fortalecimiento de las capacidades tecnológicas de la planta productiva nacional;
 
-XXIX. La coordinación con INAPESCA, como organismo público descentralizado responsable de la investigación científica y tecnológica del sector pesquero y de acuacultura nacional;
+XXIX. La coordinación con IMIPAS, como organismo público descentralizado responsable de la investigación científica y tecnológica del sector pesquero y de acuacultura nacional;
 
-*Fracción reformada DOF 07-06-2012*
+*Fracción reformada DOF 07-06-2012, 04-12-2023*
 
 XXX. Establecer y operar el Sistema Nacional de Información Pesquera y Acuícola y el Registro Nacional de Pesca y Acuacultura, así como mantenerlos actualizados en forma permanente, de conformidad con las disposiciones legales aplicables;
 
@@ -745,11 +747,13 @@ VII. Brindar elementos para el establecimiento de medidas encaminadas a protecci
 
 ##### ARTÍCULO 29.
 
-El INAPESCA será el órgano administrativo con personalidad jurídica y patrimonio propio, encargado de dirigir, coordinar y orientar la investigación científica y tecnológica en materia de pesca y acuacultura, así como el desarrollo, innovación y transferencia tecnológica que requiera el sector pesquero y acuícola.
+El IMIPAS será el órgano administrativo con personalidad jurídica y patrimonio propio, encargado de dirigir, coordinar y orientar la investigación científica y tecnológica en materia de: pesca y acuacultura, así como el desarrollo, innovación y transferencia tecnológica que requiera el sector pesquero y acuícola.
 
-*Párrafo reformado DOF 07-06-2012*
+*Párrafo reformado DOF 07-06-2012, 04-12-2023*
 
-Para el cumplimiento de su objetivo el INAPESCA contará, entre otras, con las siguientes atribuciones:
+Para el cumplimiento de su objetivo el IMIPAS contará, entre otras, con las siguientes atribuciones:
+
+*Párrafo reformado DOF 04-12-2023*
 
 I. Realizar investigaciones científicas y tecnológicas de la flora y fauna acuáticas, en materia de pesca y acuacultura;
 
@@ -789,19 +793,27 @@ XVII. Designar observadores a bordo en las embarcaciones o en las instalaciones 
 
 XVIII. Las demás que expresamente le atribuya ésta Ley, sus disposiciones reglamentarias, las normas oficiales que de ella deriven, las leyes y reglamentos correspondientes vinculados al ámbito de la pesca y la acuacultura.
 
-El INAPESCA contará con centros regionales y estatales de investigación acuícola y pesquera.
+El IMIPAS contará con centros regionales y estatales de investigación acuícola y pesquera.
+
+*Párrafo reformado DOF 04-12-2023*
 
 ##### ARTÍCULO 30.
 
-El INAPESCA contará con un Comité Asesor Técnico y Científico, que se integrará por el Titular del Instituto, quien lo presidirá, un Coordinador General y por representantes de la Red Nacional de Información e Investigación en Pesca y Acuacultura. El Comité asesor técnico científico se integrará, organizará y funcionará en los términos que señale el reglamento que para tal efecto se dicte.
+El IMIPAS contará con un Comité Asesor Técnico y Científico, que se integrará por el Titular del Instituto, quien lo presidirá, un Coordinador General y por representantes de la Red Nacional de Información e Investigación en Pesca y Acuacultura. El Comité asesor técnico científico se integrará, organizará y funcionará en los términos que señale el reglamento que para tal efecto se dicte.
+
+*Artículo reformado DOF 04-12-2023*
 
 ##### ARTÍCULO 31.
 
-El INAPESCA promoverá y coordinará la integración de la Red Nacional de Información e Investigación en Pesca y Acuacultura, con el objeto de vincular y fortalecer la investigación científica y el desarrollo tecnológico, así como desarrollo, innovación y transferencia tecnológica para el manejo y administración de los recursos pesqueros y el desarrollo ordenado de la acuacultura.
+El IMIPAS promoverá y coordinará la integración de la Red Nacional e Información e Investigación en Pesca y Acuacultura, con el objeto de vincular y fortalecer la investigación científica y el desarrollo tecnológico, así como desarrollo, innovación y transferencia tecnológica para el manejo y administración de los recursos pesqueros y el desarrollo ordenado de la acuacultura.
+
+*Párrafo reformado DOF 04-12-2023*
 
 La Red Nacional de Información e Investigación en Pesca y Acuacultura estará integrada por los centros de investigación, universidades, escuelas o cualquier institución académica con reconocimiento en el ámbito de las ciencias marinas, pesqueras y de acuacultura, que sea aceptado para su incorporación a la Red.
 
-El INAPESCA evaluará los resultados de las investigaciones realizadas por las instituciones integrantes de la Red y, en su caso, les otorgará la validez para que puedan ser tomadas en cuenta por las unidades administrativas de la Secretaría, para establecer las medidas de regulación, manejo y conservación de los recursos pesqueros y acuícolas.
+El IMIPAS evaluará los resultados de las investigaciones realizadas por las instituciones integrantes de la Red y, en su caso, les otorgará la validez para que puedan ser tomadas en cuenta por las unidades administrativas de la Secretaría, para establecer las medidas de regulación, manejo y conservación de los recursos pesqueros y acuícolas.
+
+*Párrafo reformado DOF 04-12-2023*
 
 ### CAPÍTULO II · DE LA CARTA NACIONAL PESQUERA
 
@@ -809,9 +821,9 @@ El INAPESCA evaluará los resultados de las investigaciones realizadas por las i
 
 La Carta Nacional Pesquera es la presentación cartográfica y escrita que contiene el resumen de la información necesaria del diagnóstico y evaluación integral de la actividad pesquera y acuícola, así como de los indicadores sobre la disponibilidad y conservación de los recursos pesqueros y acuícolas, en aguas de jurisdicción federal. Su contenido tendrá carácter informativo para los sectores productivos y será vinculante en la toma de decisiones de la autoridad pesquera en la adopción e implementación de instrumentos y medidas para el control del esfuerzo pesquero, en la resolución de solicitudes de concesiones y permisos para la realización de actividades pesqueras y acuícolas, y en la implementación y ejecución de acciones y medidas relacionadas con dichos actos administrativos.
 
-La elaboración y actualización de la Carta Nacional Pesquera estará a cargo de la INAPESCA, con la participación que le corresponda a las demás unidades administrativas de la Secretaría y las contribuciones del sector académico y productivo, que deberán hacerse del conocimiento del Comité Asesor Técnico Científico del INAPESCA y deberá publicarse en el Diario Oficial de la Federación cada dos años y podrán publicarse actualizaciones de las fichas individuales, sin que el total de la Carta pierda su validez.
+La elaboración y actualización de la Carta Nacional Pesquera estará a cargo del IMIPAS, con la participación que le corresponda a las demás unidades administrativas de la Secretaría y las contribuciones del sector académico y productivo, que deberán hacerse del conocimiento del Comité Asesor Técnico Científico del IMIPAS y deberá publicarse en el Diario Oficial de la Federación cada dos años y podrán publicarse actualizaciones de las fichas individuales, sin que el total de la Carta pierda su validez.
 
-*Párrafo reformado DOF 07-12-2022*
+*Párrafo reformado DOF 07-12-2022, 04-12-2023*
 
 ##### ARTÍCULO 33.
 
@@ -829,9 +841,11 @@ V. La demás información que se determine en el Reglamento de la presente Ley.
 
 ##### ARTÍCULO 34.
 
-La SEMARNAT participará en la revisión del proyecto de Carta Nacional Pesquera y sus actualizaciones. Para tales efectos, contará con un plazo de cuarenta y cinco días contados a partir de que reciba el proyecto, enviado por el INAPESCA, pudiendo solicitar información adicional si así lo requiere y emitir, en su caso, las observaciones y recomendaciones que considere pertinentes, debidamente motivadas y fundamentadas, las cuales serán tomadas en cuenta por el INAPESCA en la formulación del documento definitivo.
+La SEMARNAT participará en la revisión del proyecto de Carta Nacional Pesquera y sus actualizaciones. Para tales efectos, contará con un plazo de cuarenta y cinco días contados a partir de que reciba el proyecto, enviado por el IMIPAS, pudiendo solicitar información adicional si así lo requiere y emitir, en su caso, las observaciones y recomendaciones que considere pertinentes, debidamente motivadas y fundamentadas, las cuales serán tomadas en cuenta por el IMIPAS en la formulación del documento definitivo.
 
-Si en el plazo señalado la SEMARNAT no realiza observaciones o recomendaciones al proyecto de Carta Nacional Pesquera o a sus actualizaciones, se entenderá que no existe objeción de su parte al contenido de dicho proyecto y el INAPESCA lo turnará a la Secretaría para su expedición.
+Si en el plazo señalado la SEMARNAT no realiza observaciones o recomendaciones al proyecto de Carta Nacional Pesquera o a sus actualizaciones, se entenderá que no existe objeción de su parte al contenido de dicho proyecto y el IMIPAS lo turnará a la Secretaría para su expedición.
+
+*Artículo reformado DOF 04-12-2023*
 
 ##### ARTÍCULO 35.
 
@@ -1015,9 +1029,13 @@ VII. Los demás lineamientos que se establezcan en el Reglamento de la presente 
 
 Las concesiones a que se refiere esta Ley podrán tener una duración de cinco hasta veinte años para la pesca comercial, y de cincuenta para la acuacultura comercial. Con base en los planes de manejo pesqueros y de acuacultura sancionados y publicados, las concesiones podrán ser prorrogadas hasta por los plazos equivalentes a los concedidos originalmente.
 
-Para la pesca comercial el concesionario deberá entregar un informe al INAPESCA cada dos años, y con base en el dictamen emitido por el Instituto se podrá prorrogar la concesión.
+Para la pesca comercial el concesionario deberá entregar un informe al IMIPAS cada dos años, y con base en el dictamen emitido por el Instituto se podrá prorrogar la concesión.
 
-Para la acuacultura comercial el concesionario deberá entregar un informe al INAPESCA cada cinco años, y con base en el dictamen emitido por el Instituto se podrá prorrogar la concesión.
+*Párrafo reformado DOF 04-12-2023*
+
+Para la acuacultura comercial el concesionario deberá entregar un informe al IMIPAS cada cinco años, y con base en el dictamen emitido por el Instituto se podrá prorrogar la concesión.
+
+*Párrafo reformado DOF 04-12-2023*
 
 ##### ARTÍCULO 50.
 
@@ -1029,7 +1047,9 @@ Los permisos de pesca comercial tendrán una duración de dos hasta cinco años,
 
 Los permisos a que se refieren las fracciones V a la XV del artículo 41 de esta Ley, tendrán la duración que determine su reglamento, de acuerdo a las características y naturaleza de la actividad, y en su caso, se sujetarán a los planes de manejo.
 
-Podrán ser prorrogados si la evaluación realizada por el INAPESCA resulta positiva en cuanto al manejo de la pesquería, acorde con las condiciones que se establezcan en el reglamento de la presente Ley y no podrán ser transferidos a terceros.
+Podrán ser prorrogados si la evaluación realizada por el IMIPAS resulta positiva en cuanto al manejo de la pesquería, acorde con las condiciones que se establezcan en el reglamento de la presente Ley y no podrán ser transferidos a terceros.
+
+*Párrafo reformado DOF 04-12-2023*
 
 En caso de fallecimiento del permisionario, la Secretaría dará preferencia para la sustitución, a los designados por el derecho sucesorio aplicable al caso, de conformidad con las disposiciones legales aplicables.
 
@@ -1107,7 +1127,9 @@ Las concesiones para la pesca y acuacultura comerciales, podrán rescatarse por 
 
 I. La pesquería tenga el estatus de sobreexplotación, y
 
-II. El particular no garantice el mantenimiento de la misma en un plazo basado en un dictamen emitido por el INAPESCA.
+II. El particular no garantice el mantenimiento de la misma en un plazo basado en un dictamen emitido por el IMIPAS.
+
+*Fracción reformada DOF 04-12-2023*
 
 Los titulares de los permisos o concesiones que hubiesen sido rescatados tendrán prelación para el acceso a otras pesquerías.
 
@@ -1127,7 +1149,9 @@ El establecimiento y operación de artes de pesca fijas o cimentadas en aguas de
 
 La Secretaría, de conformidad con el interés nacional y de acuerdo con los Tratados y Acuerdos Internacionales de los que México sea parte, determinará y en su caso, declarará si existen excedentes por especie; en tal circunstancia permitirá, con carácter de excepción, que embarcaciones extranjeras participen de dichos excedentes, en la zona económica exclusiva y mediante el cumplimiento de los requisitos y condiciones que para cada caso establezca la propia dependencia. En todo caso, se estará siempre a la más rigurosa reciprocidad.
 
-La declaración de excedentes a que se refiere el párrafo anterior, se establecerá exclusivamente mediante Acuerdo del Titular de la Secretaría, basado en un dictamen elaborado por el INAPESCA y con la opinión del Consejo Nacional de Pesca y Acuacultura, el cual se publicará en el Diario Oficial de la Federación. Los permisos respectivos los expedirá la Secretaría, serán intransferibles y se sujetarán a la suscripción de convenios con los Estados que lo soliciten y, en el caso de personas físicas y morales de nacionalidad extranjera, previa solicitud y cumplimiento de los requisitos establecidos en el reglamento de esta Ley.
+La declaración de excedentes a que se refiere el párrafo anterior, se establecerá exclusivamente mediante Acuerdo del Titular de la Secretaría, basado en un dictamen elaborado por el IMIPAS y con la opinión del Consejo Nacional de Pesca y Acuacultura, el cual se publicará en el Diario Oficial de la Federación. Los permisos respectivos los expedirá la Secretaría, serán intransferibles y se sujetarán a la suscripción de convenios con los Estados que lo soliciten y, en el caso de personas físicas y morales de nacionalidad extranjera, previa solicitud y cumplimiento de los requisitos establecidos en el reglamento de esta Ley.
+
+*Párrafo reformado DOF 04-12-2023*
 
 Los permisos se expedirán por embarcación, por temporada de pesca o por el tiempo que determine la Secretaría, que consignará en cada uno de ellos la vigencia, zona de captura, artes y equipos de pesca, recurso o recursos pesqueros permitidos y las condiciones de operación.
 
@@ -1147,9 +1171,9 @@ Los titulares de los permisos para pescar en altamar o en aguas de jurisdicción
 
 La Secretaría podrá otorgar permisos para realizar pesca de fomento a las personas que acrediten capacidad técnica y científica para tal fin, en los términos de la presente Ley, de su reglamento y de las normas oficiales que al efecto se expidan.
 
-La Secretaría deberá coordinarse con el INAPESCA para que éste emita las opiniones de carácter técnico y científicas para permitir la pesca de fomento, en el caso de científicos, técnicos e instituciones de investigación extranjeros, para lo cual hará del conocimiento de las Secretarías de Relaciones Exteriores y de Marina, las peticiones que reciba de extranjeros o de organismos internacionales, sin perjuicio de los demás requisitos que deban cumplirse en términos de la legislación aplicable.
+La Secretaría deberá coordinarse con el IMIPAS para que éste emita las opiniones de carácter técnico y científicas para permitir la pesca de fomento, en el caso de científicos, técnicos e instituciones de investigación extranjeros, para lo cual hará del conocimiento de las Secretarías de Relaciones Exteriores y de Marina, las peticiones que reciba de extranjeros o de organismos internacionales, sin perjuicio de los demás requisitos que deban cumplirse en términos de la legislación aplicable.
 
-*Párrafo reformado DOF 04-06-2015*
+*Párrafo reformado DOF 04-06-2015, 04-12-2023*
 
 ##### ARTÍCULO 65.
 
@@ -1181,7 +1205,9 @@ Las personas que practiquen la pesca deportivo-recreativa desde tierra no requer
 
 ##### ARTÍCULO 70.
 
-La Secretaría, con base en el dictamen emitido por el INAPESCA y acorde a los planes de manejo pesquero sancionados, establecerá las épocas, zonas y tallas mínimas de pesca, el número máximo de ejemplares susceptibles de captura por pescador deportivo y por día, así como las características particulares de las artes y métodos de pesca permitidos, en las disposiciones reglamentarias que deriven de esta Ley. Lo anterior considerando, entre otros aspectos, las condiciones del recurso de que se trate y las características del lugar donde se pretenda desarrollar dicha actividad.
+La Secretaría, con base en el dictamen emitido por el IMIPAS y acorde a los planes de manejo pesquero sancionados, establecerá las épocas, zonas y tallas mínimas de pesca, el número máximo de ejemplares susceptibles de captura por pescador deportivo y por día, así como las características particulares de las artes y métodos de pesca permitidos, en las disposiciones reglamentarias que deriven de esta Ley. Lo anterior considerando, entre otros aspectos, las condiciones del recurso de que se trate y las características del lugar donde se pretenda desarrollar dicha actividad.
+
+*Artículo reformado DOF 04-12-2023*
 
 ##### ARTÍCULO 71.
 
@@ -1439,7 +1465,9 @@ Para la importación de semillas, ovas, alevines, larvas, postlarvas, cepas alga
 
 ##### ARTÍCULO 96.
 
-Respecto de la introducción de especies vivas que no existan de forma natural en el cuerpo de agua de jurisdicción federal receptor, la Secretaría, considerando la opinión del INAPESCA, y de acuerdo a los resultados del periodo de cuarentena previo, resolverá sobre la procedencia de la misma, observando lo que dispongan las disposiciones reglamentarias que deriven de esta Ley.
+Respecto de la introducción de especies vivas que no existan de forma natural en el cuerpo de agua de jurisdicción federal receptor, la Secretaría, considerando la opinión del IMIPAS, y de acuerdo a los resultados del periodo de cuarentena previo, resolverá sobre la procedencia de la misma, observando lo que dispongan las disposiciones reglamentarias que deriven de esta Ley.
+
+*Párrafo reformado DOF 04-12-2023*
 
 Será requisito para obtener el permiso de introducción de especies vivas en cuerpos de agua de jurisdicción federal, que el solicitante cuente con el certificado de sanidad acuícola que otorgue el SENASICA, en los términos de esta Ley. El interesado podrá iniciar el trámite para obtener dicho permiso ante la Secretaría, pero no le será otorgado hasta que acredite en el expediente respectivo haber obtenido el certificado del SENASICA.
 
@@ -1455,7 +1483,9 @@ II. Concesionarios de la pesca comercial de la especie de que se trate, que cump
 
 Aquellas personas que recolecten organismos del medio natural y los acuacultores que se abastezcan de ellos, quedan obligados a realizar acciones de repoblación en los términos y condiciones que en cada caso determine la Secretaría en normas oficiales y en los propios permisos.
 
-Para otorgar los permisos para la recolección de especies en cualquier estadio, la Secretaría considerará el dictamen emitido por el INAPESCA, en el que se determinará el número de ejemplares, zonas y épocas para su recolección. No se otorgará permiso cuando se determine que se pone en riesgo la conservación de la especie de que se trate.
+Para otorgar los permisos para la recolección de especies en cualquier estadio, la Secretaría considerará el dictamen emitido por el IMIPAS, en el que se determinará el número de ejemplares, zonas y épocas para su recolección. No se otorgará permiso cuando se determine que se pone en riesgo la conservación de la especie de que se trate.
+
+*Párrafo reformado DOF 04-12-2023*
 
 Los permisionarios deberán presentar a la Secretaría el aviso de recolección correspondiente, con la información y requisitos que se establezcan en el reglamento.
 
@@ -1469,7 +1499,9 @@ Los permisos de acuacultura tendrán una vigencia de hasta cinco años de acuerd
 
 Podrán ser prorrogados en los casos y condiciones que se determinen en el propio reglamento, y serán intransferibles.
 
-Para la acuacultura comercial el titular deberá entregar un informe al INAPESCA a la mitad del plazo estipulado en el permiso, y con base en el dictamen emitido por el Instituto se podrá prorrogar la concesión.
+Para la acuacultura comercial el titular deberá entregar un informe al IMIPAS a la mitad del plazo estipulado en el permiso, y con base en el dictamen emitido por el Instituto se podrá prorrogar la concesión.
+
+*Párrafo reformado DOF 04-12-2023*
 
 ##### ARTÍCULO 101.
 
@@ -1841,7 +1873,9 @@ VI. Las escuelas pesqueras y los centros dedicados a la investigación o enseña
 
 La Secretaría expedirá el certificado de registro correspondiente.
 
-La organización y funcionamiento del Registro se determinarán en las disposiciones reglamentarias que deriven de esta Ley. El INAPESCA, el SENASICA y los gobiernos de las entidades federativas contribuirán a la integración, actualización y funcionamiento del Registro, en la forma y términos que establezcan las disposiciones aplicables.
+La organización y funcionamiento del Registro se determinarán en las disposiciones reglamentarias que deriven de esta Ley. El IMIPAS, el SENASICA y los gobiernos de las entidades federativas contribuirán a la integración, actualización y funcionamiento del Registro, en la forma y términos que establezcan las disposiciones aplicables.
+
+*Párrafo reformado DOF 04-12-2023*
 
 ##### ARTÍCULO 123.
 
@@ -1951,7 +1985,9 @@ XIII. Practicar la pesca en alta mar o en aguas de jurisdicción extranjera, con
 
 XIV. No acatar las condiciones y requisitos establecidos en las autorizaciones otorgadas por gobiernos extranjeros al gobierno mexicano, para la captura de especies;
 
-XV. Hacer uso indebido de la información técnica o científica de la Secretaría o del INAPESCA;
+XV. Hacer uso indebido de la información técnica o científica de la Secretaría o del IMIPAS;
+
+*Fracción reformada DOF 04-12-2023*
 
 XVI. Transportar o utilizar en embarcaciones destinadas a la pesca, instrumentos explosivos, sustancias contaminantes;
 
@@ -2161,7 +2197,9 @@ Por lo que se refiere a los demás trámites relativos a la tramitación, sustan
 
 Se instituye el Premio a la Pesca y Acuacultura Sustentables, con objeto de reconocer y premiar anualmente a personas físicas y morales que se dediquen a estas actividades conforme a lo establecido en la presente Ley, y cuyo esfuerzo destaque en la realización de acciones trascendentes, de innovación, impacto, mejora o buenas prácticas desarrolladas en la pesca o acuacultura sustentables, incluyendo el ordenamiento, conservación, protección, aprovechamiento y restauración de la diversidad de los ecosistemas acuáticos pesqueros y acuícolas, así como la generación e intercambio de conocimiento y comercialización de productos sustentables.
 
-La Secretaría, por conducto de la Comisión Nacional de Acuacultura y Pesca, organizará el premio, en coordinación y colaboración con el Instituto Nacional de Pesca y Acuacultura, con las comisiones en esta materia de ambas Cámaras del H. Congreso de la Unión, así como con las demás instancias públicas y privadas que estime pertinente.
+La Secretaría, por conducto de la Comisión Nacional de Acuacultura y Pesca, organizará el premio, en coordinación y colaboración con el Instituto Mexicano de Investigación en Pesca y Acuacultura Sustentables, con las comisiones en esta materia de ambas Cámaras del H. Congreso de la Unión, así como con las demás instancias públicas y privadas que estime pertinente.
+
+*Párrafo reformado DOF 04-12-2023*
 
 *Artículo adicionado DOF 24-04-2018*
 
@@ -2468,3 +2506,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 7 de diciembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de enero de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley General de Pesca y Acuacultura Sustentables.
+
+*Publicado en el Diario Oficial de la Federación el 4 de diciembre de 2023*
+
+**Artículo Único.** Se reforman los artículos 4o., fracciones XXI y XLIII; 8o., fracción XXIX; 29, primero, segundo y último párrafos; 30; 31, primero y último párrafos; 32, último párrafo; 34; 49, segundo y tercer párrafos; 51, tercer párrafo; 59, fracción II; 62, segundo párrafo; 64, segundo párrafo; 70; 96, primer párrafo; 98, segundo párrafo; 100, último párrafo; 122, último párrafo; 132, fracción XV; y 151, segundo párrafo, de la Ley General de Pesca y Acuacultura Sustentables, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Las menciones contenidas en otras leyes, reglamentos y, en general en cualquier disposición respecto al Instituto Nacional de Pesca y Acuacultura, cuyo nombre se modifica por virtud de este Decreto, se entenderán referidas al Instituto Mexicano de Investigación en Pesca y Acuacultura Sustentables.
+
+Por lo anterior, la entrada en vigor del presente Decreto no implicará erogaciones adicionales a las autorizadas para el ejercicio fiscal en curso y los subsecuentes, y en caso de que se realice alguna modificación a la estructura orgánica de la citada entidad paraestatal, deberá realizarse mediante movimientos compensados conforme a las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 25 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Olga Luz Espinosa Morales, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 22 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
