@@ -3,12 +3,12 @@ title: Reglamento del Senado de la República
 abbreviation: REG SENADO
 slug: reg_senado
 published_dof: 2010-06-04
-last_reform_dof: 2021-03-30
-articles: 316
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_300321.doc
-archived: https://web.archive.org/web/20210422193021/http://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_300321.doc
-source_sha256: 3a17ce7e997a1dc1f23400571277df6fc0875f1a0a3c5fafe7ac52b234298397
-retrieved: 2021-04-22
+last_reform_dof: 2023-12-05
+articles: 317
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado.doc
+archived: https://web.archive.org/web/20240405093805/https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado.doc
+source_sha256: d1eae86af9f013f6981c487528b3d356502309c259c1ae61faf87c8905799af7
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado.htm
 history_since: 2014-12-22
 ---
@@ -19,7 +19,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 4 de junio 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-03-2021
+Última reforma publicada DOF 05-12-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Senadores.- México D.F.
 
@@ -39,9 +39,21 @@ REGLAMENTO DEL SENADO DE LA REPUBLICA
 
 2\. Lo no previsto en el presente Reglamento se ajusta a las disposiciones complementarias aprobadas por el Pleno del Senado, a propuesta de los órganos competentes.
 
+3\. Los documentos y comunicaciones internas del Pleno, los órganos de gobierno, Comisiones, Comités, unidades administrativas y técnicas serán preferentemente de manera digital, con firmas digitalizadas, y con los dispositivos electrónicos que mediante acuerdos determine la Mesa, para garantizar la certeza y autenticidad de los mismos. Únicamente se imprimirán aquellas comunicaciones, documentos o acuerdos que algún ordenamiento ajeno a este reglamento así lo exija, en cuyo caso se imprimirán en el mismo número necesario de ejemplares.
+
+*Numeral adicionado DOF 11-11-2022*
+
+4\. La Mesa podrá proponer al Pleno, acuerdos que establezcan medios y mecanismos electrónicos para remitir documentos, acuerdos, resoluciones o cualquier comunicación oficial relacionada con el ejercicio de sus funciones, mediante el uso de tecnologías de la información y plataformas digitales, que incluyan dispositivos que garanticen certeza y seguridad de los mismos, con validez jurídica para cualquier autoridad, entidad, órgano de los poderes Ejecutivo, Legislativo y Judicial, órganos autónomos, de la Federación, de las entidades federativas, municipios y alcaldías de la Ciudad de México, así como con particulares.
+
+*Numeral adicionado DOF 11-11-2022*
+
 ##### Artículo 2.
 
 1\. Para los efectos del presente Reglamento se entiende por:
+
+Comisiones unidas: es la modalidad de trabajo que se puede establecer para que dos o más comisiones participen en el análisis y dictamen de los asuntos que se presenten en el Senado de la República. Las comisiones que trabajen bajo esta modalidad podrán acordar, a través de sus respectivas Juntas Directivas, el método a aplicar para cumplir con el encargo que se les haga, sin que deba entenderse como una forma que obligue a coincidir de manera simultánea en un mismo lugar para realizar su trabajo, pudiendo concurrir de manera conjunta o en actos separados.
+
+*Párrafo adicionado DOF 05-12-2023*
 
 Constitución: La Constitución Política de los Estados Unidos Mexicanos;
 
@@ -171,9 +183,9 @@ IX. Abstenerse de revelar cualquier información reservada o confidencial a la q
 
 *Fracción reformada DOF 18-12-2014*
 
-X. Informar a la ciudadanía al término de cada año de la legislatura, sobre las actividades realizadas durante el mismo, y
+X. Informar a la ciudadanía al término de cada año de la legislatura, sobre las actividades realizadas durante el mismo. Además, el informe también podrá contener una relación del trabajo legislativo realizado para dar cumplimiento a los compromisos electorales, ya sean del legislador en lo individual o del Grupo Parlamentario, y
 
-*Fracción adicionada DOF 18-12-2014*
+*Fracción adicionada DOF 18-12-2014. Reformada DOF 22-09-2023*
 
 XI. Las demás que establecen la Constitución y las leyes.
 
@@ -267,9 +279,13 @@ VI. Cualquier otra situación jurídica que implique la pérdida del cargo.
 
 ##### Artículo 19.
 
-1\. Conforme a lo dispuesto por la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos, los senadores se excusan de intervenir en asuntos en los que tienen interés directo.
+1\. Conforme a lo dispuesto por la Ley General de Responsabilidades Administrativas, las senadoras y los senadores se excusan de intervenir en asuntos en los que tienen interés directo.
 
-2\. De igual forma, los senadores están obligados a cumplir con lo dispuesto en la Ley citada, en lo relativo a conflictos de interés.
+*Numeral reformado DOF 25-10-2022*
+
+2\. De igual forma, las senadoras y los senadores están obligados a cumplir con lo dispuesto en la Ley citada, en lo relativo a conflictos de interés.
+
+*Numeral reformado DOF 25-10-2022*
 
 3\. En caso procedente, los integrantes de la Mesa realizan las acciones que corresponden conforme a la legislación aplicable relativas a las conductas referidas en este artículo.
 
@@ -281,19 +297,23 @@ VI. Cualquier otra situación jurídica que implique la pérdida del cargo.
 
 ##### Artículo 21.
 
-1\. En el desempeño de su cargo los senadores son sujetos de las responsabilidades de orden político y penal que establecen la Constitución, la Ley Federal de Responsabilidades de los Servidores Públicos, el Código Penal Federal y los demás ordenamientos aplicables.
+1\. En el desempeño de su cargo las senadoras y los senadores son sujetos de las responsabilidades de orden político y penal que establecen la Constitución, la Ley Federal de Responsabilidades de los Servidores Públicos, el Código Penal Federal y los demás ordenamientos aplicables.
 
-2\. Asimismo son responsables por faltas administrativas y a la disciplina parlamentaria en los términos de la Constitución, la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos, la Ley y este Reglamento.
+2\. Asimismo, son responsables por faltas administrativas y a la disciplina parlamentaria en los términos de la Constitución, la Ley General de Responsabilidades Administrativas, la Ley y este Reglamento.
+
+*Artículo reformado DOF 25-10-2022*
 
 ##### Artículo 22.
 
-1\. Las sanciones consistentes en la destitución o inhabilitación de un senador, o la separación de su cargo, se determinan y aplican conforme a los procedimientos señalados en los artículos constitucionales 110, relativo al juicio político; y 111, referido a la declaración de procedencia.
+1\. Las sanciones consistentes en la destitución o inhabilitación de un senador, o la separación de su cargo, se determinan y aplican conforme a los procedimientos señalados en los artículos constitucionales 110, relativo al juicio político; y 111, referido a la declaración de procedencia, así como lo dispuesto en Ley Federal de Responsabilidades de los Servidores Públicos y demás legislación aplicable.
+
+*Artículo reformado DOF 25-10-2022*
 
 ##### Artículo 23.
 
-1\. En términos del artículo 11 de la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos, y de lo dispuesto por la Ley, los grupos parlamentarios, la Mesa y el Pleno, con la participación que corresponda, en sus respectivos ámbitos de competencia, tienen a su cargo los procedimientos relativos para la aplicación de sanciones administrativas a los senadores.
+1\. Las faltas administrativas en que incurran los servidores públicos del Senado, serán sancionadas por el órgano interno de control, conforme a los procedimientos establecidos al efecto.
 
-2\. Las faltas administrativas en que incurran los demás servidores públicos del Senado, serán sancionadas por la Contraloría Interna, conforme a los procedimientos establecidos al efecto.
+*Artículo reformado DOF 25-10-2022*
 
 ##### Artículo 24.
 
@@ -423,6 +443,10 @@ III. Autorizar el uso del salón de sesiones del Pleno y de las demás instalaci
 
 IV. Conocer de las faltas administrativas y a la disciplina parlamentaria en que incurran los senadores y participar, en su caso, con los grupos parlamentarios y en lo procedente con el Pleno, en la aplicación de las sanciones correspondientes.
 
+2\. La Mesa podrá implementar mecanismos para facilitar trámites relacionados con las funciones de la Cámara, mediante el uso de las tecnologías de la información, medios digitales, el uso de firma digitalizada y digitalización de documentos, con características de identificación, seguridad de la información y certidumbre jurídica.
+
+*Numeral adicionado DOF 11-11-2022*
+
 ##### Artículo 38.
 
 1\. La Mesa puede reunirse con la Junta de Coordinación Política, siempre que así lo acuerden los presidentes de ambos órganos directivos.
@@ -473,9 +497,13 @@ II. Supervisar los servicios relacionados con la celebración de las sesiones de
 
 III. Levantar las actas de las reuniones de la Mesa, con el auxilio del Secretario General de Servicios Parlamentarios;
 
-IV. Vigilar la impresión y difusión de la Gaceta y del Diario de los Debates;
+IV. Vigilar la publicación impresa y digital de la Gaceta y del Diario de los Debates;
 
-V. Integrar los libros que contengan los registros cronológicos y textuales de las leyes y decretos que expida el Congreso General y de los decretos que emita la propia Cámara; y
+*Fracción reformada DOF 11-11-2022*
+
+V. Integrar y digitalizar los libros que contengan los registros cronológicos y textuales de las leyes y decretos que expida el Congreso General y de los decretos que emita la propia Cámara; y
+
+*Fracción reformada DOF 11-11-2022*
 
 VI. Las demás que les asigna este Reglamento.
 
@@ -653,6 +681,10 @@ VII. Otorgar el Premio al Mérito Literario "Rosario Castellanos".
 
 *Fracción adicionada DOF 30-03-2021*
 
+VIII. Imponer la Medalla de Honor Armada de México.
+
+*Fracción adicionada DOF 22-09-2023*
+
 2\. El formato y realización de las sesiones solemnes se ajusta a lo que disponen este Reglamento y las disposiciones en materia de ceremonial y protocolo.
 
 ##### Artículo 56 Bis.
@@ -678,6 +710,12 @@ La persona acreedora al Premio al Mérito Literario "Rosario Castellanos", será
 La Comisión de Cultura, previa auscultación de las instituciones públicas, los sectores académicos y culturales, propondrá la terna con las personas consideradas como merecedoras del premio al Pleno, conforme al Decreto por el que se crea el Premio al Mérito Literario “Rosario Castellanos".
 
 *Artículo adicionado DOF 30-03-2021*
+
+##### Artículo 56 Quinquies.
+
+La Comisión de Marina, a través de la mayoría simple de sus integrantes, emitirá la convocatoria pública para la postulación de candidaturas para ser acreedora o acreedor a la "Medalla de Honor Armada de México". Todo aquello alusivo al procedimiento de recepción de propuestas, la evaluación de éstas, la conformación del jurado calificador, así como los criterios para la elección de la galardonada o el galardonado, se darán a conocer en la convocatoria que al respecto se emita, conforme al Decreto por el que se crea la "Medalla de Honor Armada de México" con motivo del Bicentenario de la creación de la Armada de México.
+
+*Artículo adicionado DOF 22-09-2023*
 
 ##### Artículo 57.
 
@@ -757,7 +795,9 @@ III. Los nombres de quienes previamente justificaron su inasistencia u obtuviero
 
 1\. El titular de la Secretaría a cargo firma el registro referido en el artículo anterior. Dicho registro se incorpora al acta de la sesión, con la mención de que los senadores que no asistieron cuentan, en su caso, con el plazo establecido en el artículo 62 de este Reglamento para remitir su solicitud de justificación.
 
-2\. La Secretaría entrega al Presidente copia del registro para su remisión a los coordinadores de los grupos parlamentarios.
+2\. La Secretaría envía digitalmente al Presidente copia del registro para su remisión a los coordinadores de los grupos parlamentarios.
+
+*Fracción reformada DOF 11-11-2022*
 
 3\. El registro se anexa al Diario de los Debates y se publica en la Gaceta y en la página de Internet del Senado.
 
@@ -857,15 +897,21 @@ XVI. Efemérides.
 
 ##### Artículo 73.
 
-1\. La solicitud para incluir un asunto en el Orden del Día se remite al Presidente, con la indicación del grupo parlamentario, senador o senadores que lo promueven, observando los siguientes requisitos:
+1\. La solicitud para incluir un asunto en el Orden del Día se remite por escrito al Presidente, a través de los medios electrónicos y digitales acordados por la Mesa, con la indicación del grupo parlamentario, senador o senadores que lo promueven, observando los siguientes requisitos:
 
-I. Se presenta por escrito a más tardar a las 18:00 horas del día anterior a la sesión, y
+*Párrafo reformado DOF 11-11-2022*
 
-*Fracción reformada DOF 06-04-2018*
+I. Se presenta por escrito en versión digital, a más tardar a las 18:00 horas del día anterior a la sesión, y
+
+*Fracción reformada DOF 06-04-2018, 11-11-2022*
 
 II. Se acompaña con el correspondiente archivo electrónico y una versión impresa firmada por el autor o autores.
 
-2\. El Presidente, a más tardar a las 21:00 horas del día previo a la sesión, envía el Orden del Día a los demás integrantes de la Mesa y a los coordinadores de los grupos parlamentarios.
+2\. El Presidente, a más tardar a las 21:00 horas del día previo a la sesión, envía digitalmente por los medios electrónicos el Orden del Día a los demás integrantes de la Mesa y a los coordinadores de los grupos parlamentarios.
+
+Todos los documentos referidos en este artículo deberán contener firma digitalizada autorizada por la Mesa.
+
+*Numeral reformado DOF 11-11-2022*
 
 ##### Artículo 74.
 
@@ -1627,7 +1673,9 @@ V. Rúbrica del Presidente de la Junta Directiva o, en su caso, de quien convoca
 
 1\. Para que una reunión de comisión sea válida se requiere la asistencia de la mayoría absoluta de sus integrantes.
 
-2\. En los casos de reuniones de comisiones unidas, el quórum se forma con la asistencia de la mayoría absoluta de los integrantes de cada una de ellas.
+2\. En los casos de reuniones de comisiones unidas, el quórum se forma con la asistencia de la mayoría absoluta de los integrantes de cada una de ellas. La reunión puede celebrarse en un acto conjunto con la concurrencia de las comisiones en la fecha, hora y sitio al que se les convoque o bien a través de actos separados, según el número de comisiones a las que se haya turnado el asunto.
+
+*Numeral reformado DOF 05-12-2023*
 
 3\. Cuando no se forma quórum después de dos convocatorias sucesivas a reunión, sus presidentes lo hacen del conocimiento de la Junta para que coadyuve a la solución correspondiente.
 
@@ -1673,9 +1721,13 @@ V. Concluida la discusión de un proyecto de dictamen o resolución, se procede 
 
 1\. Las decisiones en las comisiones se adoptan con el voto de la mayoría absoluta de sus integrantes presentes.
 
-2\. Las votaciones sobre dictámenes o resoluciones requieren de la mayoría absoluta de los integrantes de la respectiva comisión.
+2\. Las votaciones sobre dictámenes o resoluciones requieren la mayoría absoluta de las y los integrantes presentes de la respectiva comisión.
 
-3\. Los dictámenes y resoluciones que se producen bajo la modalidad de trabajo en comisiones unidas, son aprobados por la mayoría absoluta de los integrantes de cada una de las comisiones que participan.
+*Numeral reformado DOF 05-12-2023*
+
+3\. Los dictámenes y resoluciones que se producen bajo la modalidad de trabajo en comisiones unidas son aprobados por la mayoría absoluta de las y los integrantes presentes de cada una de las comisiones que participan.
+
+*Numeral reformado DOF 05-12-2023*
 
 4\. Las votaciones nominales se realizan a través del sistema electrónico.
 
@@ -1865,9 +1917,9 @@ I. Encabezado o título, con el señalamiento preciso del o de los ordenamientos
 
 II. Fundamento legal;
 
-III. Exposición de motivos, con las razones que la sustentan, el alcance y competencia constitucional para legislar sobre la materia, así como la descripción del proyecto;
+III. Exposición de motivos, con las razones que la sustentan, el alcance y competencia constitucional para legislar sobre la materia, así como la descripción del proyecto y, en su caso, la relación directa o indirecta con alguno de los objetivos de desarrollo sostenible de la Agenda 2030 para el Desarrollo Sostenible de la Organización de las Naciones Unidas;
 
-*Fracción reformada DOF 19-12-2017*
+*Fracción reformada DOF 19-12-2017, 08-04-2022*
 
 IV. Texto normativo que se propone de nuevos ordenamientos o de adiciones o reformas a los ya existentes; señalando su denominación, naturaleza y ámbito de aplicación;
 
@@ -1887,9 +1939,13 @@ Conforme a lo anterior, los senadores harán coincidir la denominación, con la 
 
 3\. En el caso de solicitud de permiso del Presidente de la República para salir del territorio nacional por más de siete días, la iniciativa correspondiente debe contener objeto, duración e itinerario del viaje, además de los elementos aplicables referidos en el párrafo 1 de este artículo.
 
-4\. La iniciativa se presenta en medio impreso y también en archivo electrónico, para su inclusión en el Orden del Día y correspondiente publicación en la Gaceta.
+4\. La iniciativa se presenta en forma escrita a través de los medios electrónicos y digitales aprobados por la Mesa, para su inclusión en el Orden del Día y correspondiente publicación en la Gaceta.
 
-5\. Cuando se considera conveniente, pueden anexarse a la iniciativa los documentos que facilitan su comprensión y análisis.
+*Numeral reformado DOF 11-11-2022*
+
+5\. Cuando se considera conveniente, pueden anexarse a la iniciativa los documentos digitales y archivos electrónicos que faciliten su comprensión y análisis.
+
+*Numeral reformado DOF 11-11-2022*
 
 ##### Artículo 170.
 
@@ -1926,6 +1982,10 @@ Conforme a lo anterior, los senadores harán coincidir la denominación, con la 
 ##### Artículo 174.
 
 1\. El turno es la resolución de trámite que dicta la Presidencia durante las sesiones, para enviar a la comisión o comisiones que correspondan los asuntos de los que se da cuenta al Pleno.
+
+2\. Los documentos y turnos que se envían en cumplimiento a lo dispuesto en el párrafo anterior se harán en forma escrita a través de los medios electrónicos y digitales aprobados por la Mesa.
+
+*Numeral adicionado DOF 11-11-2022*
 
 ##### Artículo 175.
 
@@ -2007,7 +2067,9 @@ II. La Secretaría hace constar por escrito el trámite y lo cumple a más tarda
 
 1\. Inmediatamente después de que se recibe una iniciativa o proyecto, los presidentes de las comisiones respectivas lo hacen del conocimiento de sus integrantes para recabar sus comentarios y propuestas, con la finalidad de proceder a dictaminar.
 
-2\. La Junta Directiva de la comisión coordinadora, en consulta con las de las otras comisiones dictaminadoras, acuerda la organización y el método de trabajo para el estudio de los asuntos y la elaboración de los proyectos de dictamen correspondientes.
+2\. La Junta Directiva de la comisión coordinadora, en consulta con las de las otras comisiones dictaminadoras, acuerda la organización y el método de trabajo para el estudio de los asuntos y la elaboración de los proyectos de dictamen correspondientes. Asimismo, acuerdan si realizan reuniones conjuntas de las comisiones unidas o cada comisión se reúne por separado.
+
+*Numeral reformado DOF 05-12-2023*
 
 3\. Cuando es procedente se consideran otras iniciativas y proyectos relacionados que están pendientes de dictaminar, siempre que traten los mismos tema y materia.
 
@@ -2071,15 +2133,17 @@ V. Objeto y descripción de la iniciativa o proyecto;
 
 VI. Método de trabajo, análisis, discusión y valoración de las propuestas;
 
-VII. Consideraciones de orden general y específico que motivan el sentido del dictamen, comprendiendo su denominación, naturaleza y ámbito de aplicación y, de ser procedentes, las modificaciones realizadas;
+VII. Consideraciones de orden general y específico que motivan el sentido del dictamen, comprendiendo su denominación, naturaleza, ámbito de aplicación, así como, en su caso, la relación directa o indirecta con alguno de los objetivos de desarrollo sostenible de la Agenda 2030 para el Desarrollo Sostenible de la Organización de las Naciones Unidas y, de ser procedentes, las modificaciones realizadas;
 
-*Fracción reformada DOF 19-12-2017*
+*Fracción reformada DOF 19-12-2017, 08-04-2022*
 
 VIII. En su caso, texto normativo y régimen transitorio del ordenamiento de que se trata;
 
 IX. Firmas autógrafas, por lo menos de la mayoría absoluta de los integrantes de cada una de las comisiones dictaminadoras; y
 
-X. Lugar y fecha de la reunión de las comisiones unidas para emitirlo.
+X. Lugar y fecha de la reunión de las comisiones unidas o de cada una de las comisiones, en caso de que hubiesen realizado reuniones separadas para emitirlo.
+
+*Fracción reformada DOF 05-12-2023*
 
 ##### Artículo 191.
 
@@ -2943,6 +3007,10 @@ IV. De Convocatoria.- Cuando se pida a la Comisión Permanente, convocar a perio
 
 *Numeral adicionado DOF 22-12-2014*
 
+5\. Las proposiciones con punto de acuerdo que no sean dictaminadas dentro del periodo ordinario de sesiones en el que fueron presentadas, se tendrán por concluidas, cumpliéndose con los trámites de su proceso legislativo y se descargarán de los turnos correspondientes, y sus expedientes serán remitidos al Archivo Histórico y Memoria Legislativa para su resguardo.
+
+*Numeral adicionado DOF 25-10-2022*
+
 ### CAPITULO QUINTO · DE LAS COMUNICACIONES Y PETICIONES
 
 ##### Artículo 278.
@@ -3205,7 +3273,9 @@ VI. Elaborar el informe de actividades de la representación o delegación para 
 
 ##### Artículo 303.
 
-1\. El área de comunicación social es responsable de difundir la información oficial sobre las actividades desarrolladas por el Pleno, los órganos directivos, las comisiones y los comités del Senado, así como por los senadores, en los términos de este Reglamento y demás disposiciones aplicables.
+1\. El área de comunicación social es responsable de difundir la información oficial sobre las actividades desarrolladas por el Pleno, los órganos directivos, las comisiones y los comités del Senado, así como por los senadores, en los términos de este Reglamento y demás disposiciones aplicables. En cumplimiento de ésta, deberá hacerlo preferentemente mediante el uso de tecnologías de la información, medios digitales y plataformas electrónicas.
+
+*Numeral reformado DOF 11-11-2022*
 
 2\. Los órganos directivos del Senado, el área responsable de la comunicación social y las demás unidades administrativas competentes atienden en igualdad de condiciones a los representantes de los medios de información y les brindan las facilidades necesarias para el desempeño de sus tareas.
 
@@ -3275,11 +3345,17 @@ XIX. Los demás documentos oficiales que dispongan la Mesa y la Junta.
 
 ##### Artículo 307.
 
-1\. La Gaceta se distribuye a partir de las ocho horas y se entrega a los senadores en sus oficinas.
+1\. La Gaceta se publica y distribuye por medios electrónicos a los senadores y senadoras a partir de las ocho horas. La Secretaría General entregará versión impresa cuando algún senador o senadora lo solicite.
 
-2\. Los días de sesión los senadores disponen de ejemplares suficientes de la Gaceta en el salón de sesiones.
+*Numeral reformado DOF 11-11-2022*
 
-3\. La Gaceta está también a disposición de los representantes acreditados de los medios de información.
+2\. Los días de sesión los senadores y senadoras disponen de la versión digital de la Gaceta en las pantallas de sus escaños en el salón de sesiones.
+
+*Numeral reformado DOF 11-11-2022*
+
+3\. La Gaceta está también a disposición electrónica y digital de los representantes acreditados de los medios de información.
+
+*Numeral reformado DOF 11-11-2022*
 
 4\. La publicación impresa de la Gaceta y la que aparece en medios electrónicos sólo tienen propósitos informativos y no producen efectos jurídicos.
 
@@ -3329,7 +3405,9 @@ XV. Resultado de las votaciones.
 
 *Numeral reformado DOF 23-05-2018*
 
-2\. El Diario de los Debates se publica dentro de los cinco días hábiles posteriores al término de la sesión, en medio impreso y en la página electrónica del Senado en Internet.
+2\. El Diario de los Debates se publica dentro de los cinco días hábiles posteriores al término de la sesión en la página electrónica en Internet del Senado y de forma impresa en el mínimo necesario de ejemplares.
+
+*Numeral reformado DOF 11-11-2022*
 
 ### CAPITULO TERCERO · DEL RESGUARDO DEL RECINTO Y DEL ORDEN EN LAS SESIONES DEL SENADO
 
@@ -3706,3 +3784,105 @@ Ciudad de México, a 12 de marzo de 2020.- Sen. Mónica Fernández Balboa, Presi
 **Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
 
 SALÓN DE SESIONES DE LA HONORABLE CÁMARA DE SENADORES.- Ciudad de México, a 23 de marzo de 2021.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Rúbrica.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 169 y 190 del Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 8 de abril de 2022*
+
+**Artículo Único.-** Se reforman los artículos 169, numeral 1, fracción III y 190, numeral 1, fracción VII del Reglamento del Senado de la República, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA HONORABLE CÁMARA DE SENADORES.- Ciudad de México, a 29 de marzo de 2022.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Rúbrica.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 19, numerales 1 y 2; 21; 22; y 23 del Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 25 de octubre de 2022*
+
+**Artículo Único.-** Se Reforman los artículos 19, numerales 1 y 2; 21; 22; y 23 del Reglamento del Senado de la República, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA HONORABLE CÁMARA DE SENADORES.- Ciudad de México, a 18 de octubre de 2022.- Sen. Alejandro Armenta Mier, Presidente.- Rúbrica.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbrica.
+
+### DECRETO por el que se adiciona un numeral 5 al artículo 277 del Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 25 de octubre de 2022*
+
+**Artículo Único.** Se adiciona un numeral 5 al artículo 277 del Reglamento del Senado de la República, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA HONORABLE CÁMARA DE SENADORES.- Ciudad de México, a 18 de octubre de 2022.- Sen. Alejandro Armenta Mier, Presidente.- Rúbrica.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 11 de noviembre de 2022*
+
+**Artículo Único.-** Se reforman las fracciones IV y V del numeral 1 del artículo 41; numeral 2 del artículo 65; numeral 1 y fracción I y numeral 2 del artículo 73; numerales 4 y 5 del artículo 169; el numeral 1 del artículo 303; numerales 1, 2 y 3 del artículo 307; numeral 2 del artículo 309; y se adicionan los numerales 3 y 4 al artículo 1; un numeral 2 al artículo 37; un párrafo segundo al numeral 2 del artículo 73; un numeral 2 al artículo 174 del Reglamento del Senado de la República, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** La Mesa, a través de la Secretaría General de Servicios Administrativos, dictará las medidas administrativas correspondientes y realizará las previsiones presupuestales necesarias en el presupuesto de egresos del Senado para el ejercicio fiscal de 2023, para garantizar la implementación del uso de los medios digitales.
+
+**Tercero.-** Una vez que el presente Decreto entre en vigor, el Senado de la República tendrá 365 días naturales para realizar las adecuaciones tecnológicas necesarias a fin de permitir la implementación del presente Decreto.
+
+SALÓN DE SESIONES DE LA HONORABLE CÁMARA DE SENADORES.- Ciudad de México, a 4 de noviembre de 2022.- Sen. Alejandro Armenta Mier, Presidente.- Rúbrica.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 10 del Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 22 de septiembre de 2023*
+
+**Artículo Único.-** Se reforma la fracción X del artículo 10 del Reglamento del Senado de la República, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA HONORABLE CÁMARA DE SENADORES.- Ciudad de México, a 12 de septiembre de 2023.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Rúbrica.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción VIII al numeral 1 del artículo 56 y un artículo 56 Quinquies al Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 22 de septiembre de 2023*
+
+**Artículo Único.-** Se adiciona una fracción VIII al numeral 1 del artículo 56 y un artículo 56 Quinquies al Reglamento del Senado de la República, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA HONORABLE CÁMARA DE SENADORES.- Ciudad de México, a 12 de septiembre de 2023.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Rúbrica.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 2, numeral 1; 147, numeral 2; 150, numerales 2 y 3; 183, numeral 2; y 190, numeral 1, fracción X, del Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 5 de diciembre de 2023*
+
+**Artículo Único.-** Se reforman los artículos 2, numeral 1; 147, numeral 2; 150, numerales 2 y 3; 183, numeral 2; y 190, numeral 1, fracción X, del Reglamento del Senado de la República, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA HONORABLE CÁMARA DE SENADORES.- Ciudad de México, a 5 de diciembre de 2023.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Rúbrica.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbrica.
