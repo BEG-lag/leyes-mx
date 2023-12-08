@@ -3,12 +3,12 @@ title: Ley Federal para Prevenir y Eliminar la Discriminación
 abbreviation: LFPED
 slug: lfped
 published_dof: 2003-06-11
-last_reform_dof: 2023-01-19
+last_reform_dof: 2023-12-08
 articles: 112
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPED.doc
-archived: https://web.archive.org/web/20230219223547/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPED.doc
-source_sha256: 1e6460f578734706371af603994cd99247c701ff67e6746156b87ff2b4d5f3fa
-retrieved: 2023-02-19
+archived: https://web.archive.org/web/20240405093729/https://www.diputados.gob.mx/LeyesBiblio/doc/LFPED.doc
+source_sha256: fcbe61b722d1a57212c23e8604cd74943caacfc92b451eaf97d34da4292a957d
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfped.htm
 history_since: 2003-06-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-01-2023
+Última reforma publicada DOF 08-12-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -52,6 +52,18 @@ III. Discriminación: Para los efectos de esta ley se entenderá por discriminac
 *Párrafo reformado DOF 17-05-2022*
 
 También se entenderá como discriminación la homofobia, misoginia, cualquier manifestación de xenofobia, segregación racial, antisemitismo, así como la discriminación racial y otras formas conexas de intolerancia;
+
+III Bis. Discriminación interseccional, se presenta cuando dos o más motivos prohibidos de discriminación, de forma concomitante, producen un efecto mayor al de la suma simple de cada uno de aquellos motivos:
+
+a) Discriminación directa: Cuando una persona recibe un trato menos favorable que otra en una situación similar, por alguna causa relacionada con uno o varios de los motivos prohibidos de discriminación previstos en la presente Ley.
+
+b) Discriminación indirecta: Es aquella que se produce en la esfera pública o privada, cuando una disposición, un criterio o una práctica, aparentemente neutro, es susceptible de implicar una desventaja particular para las personas que pertenecen a un grupo específico, o los pone en desventaja, a menos que dicha disposición, criterio o práctica tenga un objetivo o justificación razonable y legítimo.
+
+c) Discriminación estructural o sistémica: Se refiere al conjunto de normas, reglas, rutinas, patrones, actitudes y pautas de comportamiento que dan paso a una situación de inferioridad y exclusión contra un grupo de personas de forma generalizada, las cuales son perpetuadas a lo largo del tiempo.
+
+d) Discriminación por asociación: Es aquella que ocurre en razón de la relación y/o asociación a una persona o grupo de personas que tengan o les sean atribuidos los motivos previstos en la fracción III del artículo 1;
+
+*Fracción adicionada DOF 04-12-2023*
 
 IV. Diseño universal: Se entenderá el diseño de productos, entornos, programas y servicios que puedan utilizar todas las personas, en la mayor medida posible, sin necesidad de adaptación ni diseño especializado;
 
@@ -188,6 +200,14 @@ XXII. Bis. La falta de accesibilidad en el entorno físico, el transporte, la in
 XXII. Ter. La denegación de ajustes razonables que garanticen, en igualdad de condiciones, el goce o ejercicio de los derechos de las personas con discapacidad;
 
 *Fracción adicionada DOF 20-03-2014*
+
+XXII Quáter. Impedir, negar, restringir o condicionar el acceso de las personas con discapacidad a establecimientos públicos con personas o animales de apoyo o asistencia, de conformidad con lo establecido en la Ley General para la Inclusión de las Personas con Discapacidad;
+
+*Fracción adicionada DOF 04-12-2023*
+
+XXII Quintus. Obstruir cualquier medida de accesibilidad en el entorno físico, el transporte, la información, tecnología y comunicaciones, en servicios e instalaciones abiertos al público o de uso público y demás elementos destinados a la accesibilidad y movilidad de las personas con discapacidad;
+
+*Fracción adicionada DOF 04-12-2023*
 
 XXIII. Explotar o dar un trato abusivo o degradante;
 
@@ -345,7 +365,9 @@ Las acciones afirmativas son las medidas especiales, específicas y de carácter
 
 Las acciones afirmativas podrán incluir, entre otras, las medidas para favorecer el acceso, permanencia y promoción de personas pertenecientes a grupos en situación de discriminación y subrepresentados, en espacios educativos, laborales y cargos de elección popular a través del establecimiento de porcentajes o cuotas.
 
-Las acciones afirmativas serán prioritariamente aplicables hacia personas pertenecientes a los pueblos indígenas, afro descendientes, mujeres, niñas, niños y adolescentes, personas con discapacidad y personas adultas mayores.
+Las acciones afirmativas serán prioritariamente aplicables hacia personas pertenecientes a los pueblos indígenas, afro descendientes, mujeres, niñas, niños y adolescentes, personas jóvenes, personas con discapacidad y personas adultas mayores.
+
+*Párrafo reformado DOF 08-12-2023*
 
 *Artículo adicionado DOF 20-03-2014*
 
@@ -1832,3 +1854,51 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 13 de diciembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de enero de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción III Bis al artículo 1 de la Ley Federal para Prevenir y Eliminar la Discriminación.
+
+*Publicado en el Diario Oficial de la Federación el 4 de diciembre de 2023*
+
+**Artículo Único.-** Se adiciona una fracción III Bis al artículo 1 de la Ley Federal para Prevenir y Eliminar la Discriminación, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 25 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Jessica María Guadalupe Ortega de la Cruz, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 22 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se adiciona el artículo 9 de la Ley Federal para Prevenir y Eliminar la Discriminación.
+
+*Publicado en el Diario Oficial de la Federación el 4 de diciembre de 2023*
+
+**Artículo Único.-** Se adicionan las fracciones XXII Quáter y XXII Quintus al artículo 9 de la Ley Federal para Prevenir y Eliminar la Discriminación, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 25 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Olga Luz Espinosa Morales, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 22 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforma el segundo párrafo del artículo 15 Octavus de la Ley Federal para Prevenir y Eliminar la Discriminación.
+
+*Publicado en el Diario Oficial de la Federación el 8 de diciembre de 2023*
+
+**Artículo Único.** Se reforma el segundo párrafo del artículo 15 Octavus de la Ley Federal para Prevenir y Eliminar la Discriminación, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 25 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Jessica María Guadalupe Ortega de la Cruz, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 5 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
