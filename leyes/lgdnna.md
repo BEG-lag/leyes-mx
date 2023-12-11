@@ -3,12 +3,12 @@ title: Ley General de los Derechos de Niñas, Niños y Adolescentes
 abbreviation: LGDNNA
 slug: lgdnna
 published_dof: 2014-12-04
-last_reform_dof: 2022-04-28
-articles: 174
+last_reform_dof: 2023-12-11
+articles: 181
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA.doc
-archived: https://web.archive.org/web/20230219224226/http://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA.doc
-source_sha256: 0e849521338948e446429cbe56efdee1734152a10211cabac5a6707c73a0aedf
-retrieved: 2023-02-19
+archived: https://web.archive.org/web/20240405093558/https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA.doc
+source_sha256: e4dbd2823cb7deaa9a5a5d0d4e9d227f7061a336fe4360bcbadb04a47c5abb6c
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdnna.htm
 history_since: 2014-12-04
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de diciembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 28-04-2022
+Última reforma publicada DOF 11-12-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -107,59 +107,101 @@ VI. Certificado de Idoneidad: El documento expedido por el Sistema Nacional DIF 
 
 VII. CONEVAL: Consejo Nacional de Evaluación de la Política de Desarrollo Social;
 
-VIII. Diseño Universal: El diseño de productos, entornos, programas y servicios que puedan utilizar niñas, niños y adolescentes, en la mayor medida posible, sin necesidad de adaptación ni diseño especializado. El diseño universal no excluirá las ayudas técnicas para niñas, niños y adolescentes con discapacidad cuando se necesiten;
+VIII. Cultura de la Paz: Conjunto de valores, actitudes, tradiciones, comportamientos y estilos de vida que rechazan la violencia y previenen los conflictos a través del diálogo y la negociación entre las personas, los grupos y las naciones;
 
-IX. Discriminación Múltiple: La situación de vulnerabilidad específica en la que se encuentran niñas, niños y adolescentes que al ser discriminados por tener simultáneamente diversas condiciones, ven anulados o menoscabados sus derechos;
+*Fracción adicionada DOF 11-12-2023*
 
-X. Familia de Origen: Aquélla compuesta por titulares de la patria potestad, tutela, guarda o custodia, respecto de quienes niñas, niños y adolescentes tienen parentesco ascendente hasta segundo grado;
+IX. Diseño Universal: El diseño de productos, entornos, programas y servicios que puedan utilizar niñas, niños y adolescentes, en la mayor medida posible, sin necesidad de adaptación ni diseño especializado. El diseño universal no excluirá las ayudas técnicas para niñas, niños y adolescentes con discapacidad cuando se necesiten;
 
-XI. Familia Extensa o Ampliada: Aquélla compuesta por los ascendientes de niñas, niños y adolescentes en línea recta sin limitación de grado, y los colaterales hasta el cuarto grado;
+*Fracción recorrida DOF 11-12-2023*
 
-XII. Familia de Acogida: Aquélla que cuente con la certificación de la autoridad competente y que brinde cuidado, protección, crianza positiva y la promoción del bienestar social de niñas, niños y adolescentes por un tiempo limitado hasta que se pueda asegurar una opción permanente con la familia de origen, extensa o adoptiva;
+X. Discriminación Múltiple: La situación de vulnerabilidad específica en la que se encuentran niñas, niños y adolescentes que al ser discriminados por tener simultáneamente diversas condiciones, ven anulados o menoscabados sus derechos;
 
-XIII. Familia de Acogimiento pre-adoptivo: Aquélla distinta de la familia de origen y de la extensa que acoge provisionalmente en su seno niñas, niños y adolescentes con fines de adopción, y que asume todas las obligaciones en cuanto a su cuidado y protección, de conformidad con el principio de interés superior de la niñez;
+*Fracción recorrida DOF 11-12-2023*
 
-XIV. Igualdad Sustantiva: El acceso al mismo trato y oportunidades para el reconocimiento, goce o ejercicio de los derechos humanos y las libertades fundamentales;
+XI. Familia de Origen: Aquélla compuesta por titulares de la patria potestad, tutela, guarda o custodia, respecto de quienes niñas, niños y adolescentes tienen parentesco ascendente hasta segundo grado;
 
-XV. Informe de Adoptabilidad: El documento expedido por el Sistema Nacional DIF y los Sistemas de las Entidades, que contiene la información sobre la identidad, medio social, evolución personal y familiar que determina la adoptabilidad de niñas, niños y adolescentes;
+*Fracción recorrida DOF 11-12-2023*
 
-XVI. Órgano Jurisdiccional: Los juzgados o tribunales federales o de las entidades federativas;
+XII. Familia Extensa o Ampliada: Aquélla compuesta por los ascendientes de niñas, niños y adolescentes en línea recta sin limitación de grado, y los colaterales hasta el cuarto grado;
 
-XVII. Procuradurías de Protección: La Procuraduría Federal de Protección de Niñas, Niños y Adolescentes y las procuradurías de protección de niñas, niños y adolescentes de cada entidad federativa;
+*Fracción recorrida DOF 11-12-2023*
 
-XVIII. Programa Local: El Programa de Protección de Niñas, Niños y Adolescentes de cada entidad federativa;
+XIII. Familia de Acogida: Aquélla que cuente con la certificación de la autoridad competente y que brinde cuidado, protección, crianza positiva y la promoción del bienestar social de niñas, niños y adolescentes por un tiempo limitado hasta que se pueda asegurar una opción permanente con la familia de origen, extensa o adoptiva;
 
-XIX. Programa Nacional: El Programa Nacional de Protección de Niñas, Niños y Adolescentes;
+*Fracción recorrida DOF 11-12-2023*
 
-XX. Protección Integral: Conjunto de mecanismos que se ejecuten en los tres órdenes de gobierno con el fin de garantizar de manera universal y especializada en cada una de las materias relacionadas con los derechos humanos de niñas, niños y adolescentes de conformidad con los principios rectores de esta Ley, la Constitución Política de los Estados Unidos Mexicanos y los tratados internacionales de los que el Estado mexicano forma parte;
+XIV. Familia de Acogimiento pre-adoptivo: Aquélla distinta de la familia de origen y de la extensa que acoge provisionalmente en su seno niñas, niños y adolescentes con fines de adopción, y que asume todas las obligaciones en cuanto a su cuidado y protección, de conformidad con el principio de interés superior de la niñez;
 
-XXI. Representación Coadyuvante: El acompañamiento de niñas, niños y adolescentes en los procedimientos jurisdiccionales y administrativos, que de manera oficiosa, quedará a cargo de las Procuradurías de Protección, conforme a sus respectivos ámbitos de competencia, sin perjuicio de la intervención que corresponda al Ministerio Público;
+*Fracción recorrida DOF 11-12-2023*
 
-XXII. Representación Originaria: La representación de niñas, niños y adolescentes a cargo de quienes ejerzan la patria potestad o tutela, de conformidad con lo dispuesto en esta Ley y demás disposiciones aplicables;
+XV. Igualdad Sustantiva: El acceso al mismo trato y oportunidades para el reconocimiento, goce o ejercicio de los derechos humanos y las libertades fundamentales;
 
-XXIII. Representación en Suplencia: La representación de niñas, niños y adolescentes a cargo de las Procuradurías de Protección, conforme a sus respectivos ámbitos de competencia, sin perjuicio de la intervención que corresponda al Ministerio Público;
+*Fracción recorrida DOF 11-12-2023*
 
-XXIV. Sistemas de las Entidades: Los Sistemas para el Desarrollo Integral de la Familia de cada entidad federativa;
+XVI. Informe de Adoptabilidad: El documento expedido por el Sistema Nacional DIF y los Sistemas de las Entidades, que contiene la información sobre la identidad, medio social, evolución personal y familiar que determina la adoptabilidad de niñas, niños y adolescentes;
 
-XXV. Sistema Local de Protección: El Sistema de Protección de Niñas, Niños y Adolescentes de cada entidad federativa;
+*Fracción recorrida DOF 11-12-2023*
 
-XXVI. Sistemas Municipales: Los Sistemas Municipales para el Desarrollo Integral de la Familia;
+XVII. Órgano Jurisdiccional: Los juzgados o tribunales federales o de las entidades federativas;
 
-XXVII. Sistema Municipal de Protección: El Sistema de Protección de niñas, niños y adolescentes de cada municipio;
+*Fracción recorrida DOF 11-12-2023*
 
-*Fracción adicionada DOF 17-10-2019*
+XVIII. Procuradurías de Protección: La Procuraduría Federal de Protección de Niñas, Niños y Adolescentes y las procuradurías de protección de niñas, niños y adolescentes de cada entidad federativa;
 
-XXVIII. Sistema Nacional DIF: El Sistema Nacional para el Desarrollo Integral de la Familia;
+*Fracción recorrida DOF 11-12-2023*
 
-*Fracción recorrida DOF 17-10-2019*
+XIX. Programa Local: El Programa de Protección de Niñas, Niños y Adolescentes de cada entidad federativa;
 
-XXIX. Sistema Nacional de Protección Integral: El Sistema Nacional de Protección Integral de Niñas, Niños y Adolescentes, y
+*Fracción recorrida DOF 11-12-2023*
 
-*Fracción recorrida DOF 17-10-2019*
+XX. Programa Nacional: El Programa Nacional de Protección de Niñas, Niños y Adolescentes;
 
-XXX. Tratados Internacionales: Los tratados internacionales vigentes en materia de derechos de niñas, niños y adolescentes de los que el Estado mexicano sea parte.
+*Fracción recorrida DOF 11-12-2023*
 
-*Fracción recorrida DOF 17-10-2019*
+XXI. Protección Integral: Conjunto de mecanismos que se ejecuten en los tres órdenes de gobierno con el fin de garantizar de manera universal y especializada en cada una de las materias relacionadas con los derechos humanos de niñas, niños y adolescentes de conformidad con los principios rectores de esta Ley, la Constitución Política de los Estados Unidos Mexicanos y los tratados internacionales de los que el Estado mexicano forma parte;
+
+*Fracción recorrida DOF 11-12-2023*
+
+XXII. Representación Coadyuvante: El acompañamiento de niñas, niños y adolescentes en los procedimientos jurisdiccionales y administrativos, que de manera oficiosa, quedará a cargo de las Procuradurías de Protección, conforme a sus respectivos ámbitos de competencia, sin perjuicio de la intervención que corresponda al Ministerio Público;
+
+*Fracción recorrida DOF 11-12-2023*
+
+XXIII. Representación Originaria: La representación de niñas, niños y adolescentes a cargo de quienes ejerzan la patria potestad o tutela, de conformidad con lo dispuesto en esta Ley y demás disposiciones aplicables;
+
+*Fracción recorrida DOF 11-12-2023*
+
+XXIV. Representación en Suplencia: La representación de niñas, niños y adolescentes a cargo de las Procuradurías de Protección, conforme a sus respectivos ámbitos de competencia, sin perjuicio de la intervención que corresponda al Ministerio Público;
+
+*Fracción recorrida DOF 11-12-2023*
+
+XXV. Sistemas de las Entidades: Los Sistemas para el Desarrollo Integral de la Familia de cada entidad federativa;
+
+*Fracción recorrida DOF 11-12-2023*
+
+XXVI. Sistema Local de Protección: El Sistema de Protección de Niñas, Niños y Adolescentes de cada entidad federativa;
+
+*Fracción recorrida DOF 11-12-2023*
+
+XXVII. Sistemas Municipales: Los Sistemas Municipales para el Desarrollo Integral de la Familia;
+
+*Fracción recorrida DOF 11-12-2023*
+
+XXVIII. Sistema Municipal de Protección: El Sistema de Protección de niñas, niños y adolescentes de cada municipio;
+
+*Fracción adicionada DOF 17-10-2019. Recorrida DOF 11-12-2023*
+
+XXIX. Sistema Nacional DIF: El Sistema Nacional para el Desarrollo Integral de la Familia;
+
+*Fracción recorrida DOF 17-10-2019, 11-12-2023*
+
+XXX. Sistema Nacional de Protección Integral: El Sistema Nacional de Protección Integral de Niñas, Niños y Adolescentes, y
+
+*Fracción recorrida DOF 17-10-2019, 11-12-2023*
+
+XXXI. Tratados Internacionales: Los tratados internacionales vigentes en materia de derechos de niñas, niños y adolescentes de los que el Estado mexicano sea parte.
+
+*Fracción recorrida DOF 17-10-2019, 11-12-2023*
 
 ##### Artículo 5.
 
@@ -813,6 +855,12 @@ Corresponde a quienes ejerzan la patria potestad, tutela o guarda y custodia de 
 
 Las leyes federales y de las entidades federativas, en el ámbito de sus respectivas competencias, establecerán como edad mínima para contraer matrimonio los 18 años.
 
+Las autoridades federales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias deberán adoptar medidas integrales para la protección de niñas, niños y adolescentes contra las prácticas nocivas de cesión a título oneroso o gratuito con fines de unión formal e informal o consuetudinaria.
+
+Estas medidas deberán establecer acciones afirmativas respecto a niñas, niños y adolescentes que formen parte de comunidades indígenas, afromexicanas, con discapacidad, en situación de migración o desplazamiento o en exclusión social.
+
+*Artículo reformado DOF 01-12-2023*
+
 ### Capítulo Octavo · Derecho de Acceso a una Vida Libre de Violencia y a la Integridad Personal
 
 ##### Artículo 46.
@@ -949,9 +997,9 @@ Las niñas, niños y adolescentes con discapacidad tienen derecho a vivir inclui
 
 ##### Artículo 54.
 
-Las autoridades federales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, están obligadas a implementar medidas de nivelación, de inclusión y Acciones afirmativas en términos de las disposiciones aplicables considerando los principios de participación e inclusión plenas y efectivas en la sociedad, respeto por la diferencia y la aceptación de las personas con discapacidad como parte de la diversidad y la condición humanas, respeto a la evolución de las facultades de niñas, niños y adolescentes con discapacidad y de su derecho a preservar su identidad.
+Las autoridades federales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, están obligadas a implementar medidas de nivelación, de inclusión y Acciones afirmativas en términos de las disposiciones aplicables considerando la perspectiva de género y los principios de participación e inclusión plenas y efectivas en la sociedad, respeto por la diferencia y la aceptación de las personas con discapacidad como parte de la diversidad y la condición humanas, respeto a la evolución de las facultades de niñas, niños y adolescentes con discapacidad y de su derecho a preservar su identidad.
 
-*Párrafo reformado DOF 23-06-2017*
+*Párrafo reformado DOF 23-06-2017, 04-12-2023*
 
 La discriminación por motivos de discapacidad también comprende la negación de ajustes razonables.
 
@@ -1047,21 +1095,25 @@ XIX. Educar a niñas, niños y adolescentes en el respeto al medio ambiente, inc
 
 *Fracción reformada DOF 15-03-2022*
 
-XX. Establecer mecanismos para fomentar el uso responsable y seguro de las tecnologías de información y comunicación;
+XX. Inculcar en niñas, niños y adolescentes la cultura de la paz y la educación cívica;
 
-*Fracción reformada DOF 26-01-2018*
+*Fracción adicionada DOF 11-12-2023*
 
-XXI. Establecer acciones afirmativas que garanticen el acceso y permanencia de niñas y adolescentes embarazadas, faciliten su reingreso y promuevan su egreso del sistema educativo nacional, y
+XXI. Establecer mecanismos para fomentar el uso responsable y seguro de las tecnologías de información y comunicación;
 
-*Fracción reformada DOF 26-01-2018*
+*Fracción reformada DOF 26-01-2018. Recorrida DOF 11-12-2023*
 
-XXII. Establecer mecanismos para que las autoridades educativas, escolares y los particulares con autorización o reconocimiento de validez oficial de estudios, notifiquen a la Procuraduría de Protección correspondiente, los casos de asistencia irregular, abandono o deserción escolar que se identifiquen respecto de los alumnos que cursen educación básica y media superior en los centros educativos.
+XXII. Establecer acciones afirmativas que garanticen el acceso y permanencia de niñas y adolescentes embarazadas, faciliten su reingreso y promuevan su egreso del sistema educativo nacional, y
+
+*Fracción reformada DOF 26-01-2018. Recorrida DOF 11-12-2023*
+
+XXIII. Establecer mecanismos para que las autoridades educativas, escolares y los particulares con autorización o reconocimiento de validez oficial de estudios, notifiquen a la Procuraduría de Protección correspondiente, los casos de asistencia irregular, abandono o deserción escolar que se identifiquen respecto de los alumnos que cursen educación básica y media superior en los centros educativos.
 
 Ante dicha notificación será aplicable el procedimiento establecido en el artículo 123 de la presente Ley, y en su caso, la activación de las instancias jurisdiccionales necesarias a fin de garantizar los derechos de las niñas, niños y adolescentes.
 
 En caso contrario, se estará a lo dispuesto en el Capítulo Único del Título Sexto de la Ley, con independencia de aquellas conductas que pudieran ser consideradas como delitos conforme a la normatividad en la materia.
 
-*Fracción adicionada DOF 26-01-2018*
+*Fracción adicionada DOF 26-01-2018. Recorrida DOF 11-12-2023*
 
 Las autoridades escolares, en el ámbito de su competencia, deberán adoptar medidas necesarias para garantizar la protección de los derechos de niñas, niños y adolescentes.
 
@@ -1069,7 +1121,9 @@ Las autoridades escolares, en el ámbito de su competencia, deberán adoptar med
 
 La educación, además de lo dispuesto en las disposiciones aplicables, tendrá los siguientes fines:
 
-I. Fomentar en niñas, niños y adolescentes los valores fundamentales y el respeto de la identidad propia, así como a las diferencias culturales y opiniones diversas;
+I. Fomentar en niñas, niños y adolescentes los valores fundamentales, la cultura de la paz, la educación cívica y el respeto de la identidad propia, así como a las diferencias culturales y opiniones diversas;
+
+*Fracción reformada DOF 11-12-2023*
 
 II. Desarrollar la personalidad, las aptitudes y las potencialidades de niñas, niños y adolescentes;
 
@@ -1085,7 +1139,9 @@ VII. Emprender, en cooperación con quienes ejerzan la patria potestad, tutela o
 
 VIII. Promover la educación sexual integral conforme a su edad, el desarrollo evolutivo, cognoscitivo y madurez, de las niñas, niños y adolescentes que le permitan a niñas, niños y adolescentes ejercer de manera informada y responsable sus derechos consagrados en la Constitución Política de los Estados Unidos Mexicanos, en las leyes y los Tratados Internacionales de los que el Estado mexicano sea parte;
 
-IX. Promover el valor de la justicia, de la observancia de la ley y de la igualdad de las personas ante ésta, propiciar la cultura de la legalidad, de la paz y la no violencia en cualquier tipo de sus manifestaciones, así como el conocimiento de los derechos humanos y el respeto a los mismos, y
+IX. Promover el valor de la justicia, de la observancia de la ley y de la igualdad de las personas ante ésta, propiciar la cultura de la legalidad, de la paz, la educación cívica y la no violencia en cualquier tipo de sus manifestaciones, así como el conocimiento de los derechos humanos y el respeto a los mismos, y
+
+*Fracción reformada DOF 11-12-2023*
 
 X. Difundir los derechos humanos de niñas, niños y adolescentes y las formas de protección con que cuentan para ejercerlos.
 
@@ -1137,11 +1193,17 @@ Niñas, niños y adolescentes no podrán ser discriminados de forma alguna por e
 
 Niñas, niños y adolescentes tienen derecho a disfrutar libremente de su lengua, cultura, usos, costumbres, prácticas culturales, religión, recursos y formas específicas de organización social y todos los elementos que constituyan su identidad cultural.
 
-Las autoridades federales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, estarán obligados a establecer políticas tendentes a garantizar la promoción, difusión y protección de la diversidad de las expresiones culturales, regionales y universales, entre niñas, niños y adolescentes.
+Las autoridades federales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, podrán aprovechar su infraestructura y recursos; promover el uso y desarrollo de los medios de comunicación oficiales y de las nuevas tecnologías a su alcance, a fin de establecer políticas tendentes a garantizar la promoción, difusión y protección de la diversidad de las expresiones culturales, regionales y universales, entre niñas, niños y adolescentes.
 
-*Párrafo reformado DOF 23-06-2017*
+*Párrafo reformado DOF 23-06-2017, 26-05-2023*
 
 Lo dispuesto en este artículo no será limitativo del ejercicio del derecho a la educación, según lo dispuesto en el artículo 3o. de la Constitución Política de los Estados Unidos Mexicanos, ni de los principios rectores de esta Ley.
+
+##### Artículo 63 Bis.
+
+Las autoridades federales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, promoverán la recreación y participación de las niñas, niños y adolescentes en las actividades culturales de su interés. Así como a fomentar la participación en la vida cultural y en las artes, la creatividad y producción artística, de niñas, niños y adolescentes.
+
+*Artículo adicionado DOF 26-05-2023*
 
 ### Capítulo Décimo Cuarto · De los Derechos a la Libertad de Expresión y de Acceso a la Información
 
@@ -1507,7 +1569,15 @@ Son obligaciones de quienes ejercen la patria potestad, tutela o guarda y custod
 
 I. Garantizar sus derechos alimentarios, el libre desarrollo de su personalidad y el ejercicio de sus derechos, de conformidad con lo dispuesto en la presente Ley y demás disposiciones aplicables.
 
-Para los efectos de esta fracción, los derechos alimentarios comprenden esencialmente la satisfacción de las necesidades de alimentación y nutrición, habitación, educación, vestido, atención médica y psicológica preventiva integrada a la salud, asistencia médica y recreación. Las leyes federales y de las entidades federativas deberán prever los procedimientos y la orientación jurídica necesaria así como las medidas de apoyo para asegurar el cumplimiento del deber de garantizar los derechos alimentarios;
+Para los efectos de esta fracción, los derechos alimentarios comprenden esencialmente la satisfacción de las necesidades de sustento y supervivencia y, en la especie:
+
+a) La alimentación y nutrición, vestido, habitación, recreación, atención médica y psicológica preventiva integrada a la salud, asistencia médico-hospitalaria y, en su caso, los gastos de embarazo y parto;
+
+b) Los gastos derivados de la educación y la formación para proporcionar a los menores un oficio, arte o profesión, adecuados a sus circunstancias personales, y
+
+c) Con relación a los menores con algún tipo de discapacidad o declarados en estado de interdicción, lo necesario para lograr, en lo posible, su habilitación o rehabilitación y su desarrollo;
+
+*Párrafo con fracciones reformado DOF 08-05-2023*
 
 II. Registrarlos dentro de los primeros sesenta días de vida;
 
@@ -1517,7 +1587,9 @@ IV. Impartir en consonancia con la evolución de sus facultades, dirección y or
 
 V. Asegurar un entorno afectivo, comprensivo y sin violencia para el pleno, armonioso y libre desarrollo de su personalidad;
 
-VI. Fomentar en niñas, niños y adolescentes el respeto a todas las personas, así como el cuidado de los bienes propios, de la familia y de la comunidad, y el aprovechamiento de los recursos que se dispongan para su desarrollo integral;
+VI. Fomentar en niñas, niños y adolescentes la cultura de la paz, la educación cívica, el respeto a todas las personas, así como el cuidado de los bienes propios, de la familia y de la comunidad, y el aprovechamiento de los recursos que se dispongan para su desarrollo integral;
+
+*Fracción reformada DOF 11-12-2023*
 
 VII. Protegerles contra toda forma de violencia, maltrato, perjuicio, daño, agresión, abuso, venta, trata de personas y explotación;
 
@@ -1729,7 +1801,9 @@ Corresponden a las autoridades federales y locales de manera concurrente, las at
 
 I. Coordinar la implementación y ejecución de las acciones y políticas públicas que deriven de la presente Ley;
 
-II. Impulsar el conocimiento de los derechos de niñas, niños y adolescentes, así como la cultura de respeto, promoción y protección de los mismos, de conformidad con los principios rectores de esta Ley;
+II. Impulsar el conocimiento de los derechos de niñas, niños y adolescentes, así como la cultura de respeto, de la paz y la educación cívica, promoción y protección de los mismos, de conformidad con los principios rectores de esta Ley;
+
+*Fracción reformada DOF 11-12-2023*
 
 III. Garantizar el cabal cumplimiento de la presente Ley y de los instrumentos internacionales aplicables;
 
@@ -1879,11 +1953,17 @@ III. Celebrar los convenios de colaboración con los Sistemas de las Entidades y
 
 IV. Promover la formación, capacitación y profesionalización del personal de instituciones vinculadas con la protección y restitución de los derechos de niñas, niños y adolescentes, así como para realizar y apoyar estudios e investigaciones en la materia;
 
-V. Prestar apoyo y colaboración técnica y administrativa en las materias reguladas en esta Ley, a las entidades federativas, municipios y demarcaciones territoriales de la Ciudad de México, y
+V. Prestar apoyo y colaboración técnica y administrativa en las materias reguladas en esta Ley, a las entidades federativas, municipios y demarcaciones territoriales de la Ciudad de México;
 
-*Fracción reformada DOF 23-06-2017*
+*Fracción reformada DOF 23-06-2017, 08-05-2023*
 
-VI. Las demás que establezcan otras disposiciones en relación con la protección de niñas, niños y adolescentes que sean del ámbito de su competencia.
+VI. Tendrá a su cargo el Registro Nacional de Obligaciones Alimentarias en los términos que establece esta Ley, y
+
+*Fracción adicionada DOF 08-05-2023*
+
+VII. Las demás que establezcan otras disposiciones en relación con la protección de niñas, niños y adolescentes que sean del ámbito de su competencia.
+
+*Fracción recorrida DOF 08-05-2023*
 
 ### Capítulo Segundo · De las Procuradurías de Protección
 
@@ -2222,6 +2302,88 @@ De acuerdo con los resultados de las evaluaciones, el CONEVAL emitirá, en su ca
 ##### Artículo 135.
 
 Los resultados de las evaluaciones serán entregados a las Cámaras de Diputados y de Senadores del Congreso de la Unión.
+
+#### Sección Cuarta · Del Registro Nacional de Obligaciones Alimentarias
+
+*Sección adicionada DOF 08-05-2023*
+
+##### Artículo 135 Bis.
+
+Se crea el Registro Nacional de Obligaciones Alimentarias cuyo objeto es concentrar la información de deudores y acreedores de obligaciones alimentarias, a fin de dar efectiva protección y restitución de los derechos de niñas, niños y adolescentes.
+
+Los Tribunales Superiores de las entidades federativas y de la Ciudad de México suministrarán, intercambiarán, sistematizarán, consultarán, analizarán y actualizarán, la información que se genere sobre el incumplimiento de las obligaciones alimentarias en el ámbito de sus competencias utilizando los sistemas e instrumentos tecnológicos del Sistema Nacional DIF para que con ella integre al Registro Nacional de Obligaciones.
+
+La calidad de deudor moroso se difundirá en el Registro Nacional de Obligaciones Alimentarias, el cual, será público con base en lo dispuesto en la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados.
+
+Las Procuradurías de Protección de las entidades federativas y de la Ciudad de México tendrán acceso total a las bases de datos del Registro Nacional de Obligaciones.
+
+Los datos recabados en este registro podrán ser utilizados para los fines estadísticos o de análisis que se consideren necesarios.
+
+La actualización del registro deberá realizarse de forma mensual.
+
+*Artículo adicionado DOF 08-05-2023*
+
+##### Artículo 135 Ter.
+
+Toda persona a quien, por su cargo, corresponda proporcionar informes sobre la capacidad económica de los deudores alimentarios, está obligada a suministrar los datos exactos que le solicite el Juez o la autoridad responsable del fuero local; de no hacerlo, será sancionada en los términos establecidos por el artículo 157 de esta Ley y responderá solidariamente para el pago de daños y perjuicios que cause al acreedor alimentario por las omisiones o informes falsos, sin perjuicio de lo dispuesto por otros ordenamientos legales.
+
+El deudor alimentario deberá informar, en un máximo de quince días hábiles al acreedor alimentario, al Juez o la autoridad responsable del fuero local cualquier cambio en su empleo, la ubicación de ésta y el puesto o cargo que desempeñará, a efecto de que se actualice la pensión alimenticia decretada.
+
+*Artículo adicionado DOF 08-05-2023*
+
+##### Artículo 135 Quáter.
+
+La inscripción al Registro Nacional de Obligaciones Alimentarias deberá especificar cuando menos:
+
+I. Nombre o nombres, apellidos, Clave Única de Registro de Población y clave y homoclave del Registro Federal de Contribuyentes del deudor alimentario;
+
+II. Órgano jurisdiccional que ordenó la inscripción, cuantía del cumplimiento de la obligación alimentaria y plazo de pago de los alimentos definitivos, y
+
+III. Datos del expediente o causa jurisdiccional de la cual deriva la inscripción.
+
+*Artículo adicionado DOF 08-05-2023*
+
+##### Artículo 135 Quinquies.
+
+El Registro Nacional de Obligaciones Alimentarias emitirá certificados de no inscripción, a petición de la parte interesada. Para efecto de lo anterior, se dispondrá de un sitio web en el cual se genere automáticamente el certificado de forma gratuita, mismo que contendrá como mínimo la siguiente información:
+
+I. Nombre o nombres, apellidos y Clave Única de Registro de Población del deudor alimentario;
+
+II. Órgano jurisdiccional que ordenó el registro, cuantía de la pensión y estado de cumplimiento.
+
+*Artículo adicionado DOF 08-05-2023*
+
+##### Artículo 135 Sexties.
+
+Las autoridades de los tres órdenes de gobierno, en el ámbito de sus competencias, dispondrán lo necesario a fin de establecer como requisito la presentación del certificado de no inscripción en el Registro Nacional de Obligaciones Alimentarias. Entre los trámites y procedimientos que podrán requerir la expedición de ese certificado, se encuentran los siguientes:
+
+I. Obtención de licencias y permisos para conducir;
+
+II. Obtención de pasaporte o documento de identidad y viaje;
+
+III. Para participar como candidato a cargos concejiles y de elección popular;
+
+IV. Para participar como aspirante a cargos de jueces, magistrados en el ámbito local o federal;
+
+V. Los que se realicen ante notario público relativos a la compraventa de bienes inmuebles y la constitución o transmisión de derechos reales, y
+
+VI. En las solicitudes de matrimonio, el juez del Registro Civil hará del conocimiento si alguno de los contrayentes se encuentra inscrito en el Registro, mencionando la situación que guardan respecto de las obligaciones que tiene.
+
+*Artículo adicionado DOF 08-05-2023*
+
+##### Artículo 135 Septies.
+
+Las autoridades federales competentes, instrumentarán las medidas de restricción migratoria que establezcan que ninguna persona inscrita en el Registro Nacional de Obligaciones Alimentarias pueda salir del país, cuando:
+
+I. Sea deudor alimentario moroso.
+
+II. Existan medios de prueba que permitan al Juez determinar la existencia de un riesgo importante de que la salida del país sea utilizada como un medio de evasión de pago.
+
+El impedimento para salir del país deberá ser solicitado por el acreedor o por quienes tengan su guardia y custodia ante el Juez correspondiente, quien, en su caso, deberá notificar a las autoridades migratorias respectivas para los efectos conducentes.
+
+En el caso de la fracción I de este artículo; el Juez podrá autorizar la salida del país si se garantiza el pago de por lo menos la mitad del adeudo que se tenga por el pago de alimentos y un depósito que corresponda al pago adelantado desde noventa hasta trescientos sesenta y cinco días de la pensión, según las circunstancias, o bien proporcione cualquier otra garantía, que a criterio del Juez garantice el cumplimiento de la obligación.
+
+*Artículo adicionado DOF 08-05-2023*
 
 ### Capítulo Cuarto · De los Sistemas de Protección en las Entidades Federativas
 
@@ -2702,3 +2864,91 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de abril de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de pensiones alimenticias.
+
+*Publicado en el Diario Oficial de la Federación 8 de mayo de 2023*
+
+**Artículo Único.** Se reforma el párrafo segundo de la fracción I del artículo 103; se adiciona una fracción VI al artículo 120, recorriéndose la subsecuente; y se adiciona una Sección Cuarta al Capítulo Tercero, denominada "Del Registro Nacional de Obligaciones Alimentarias", que comprende los artículos 135 Bis a 135 Septies de la Ley General de los Derechos de Niñas, Niños y Adolescentes, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la entrada en vigor del presente Decreto, el Sistema Nacional DIF contará con un plazo de trescientos días hábiles para la implementación del Registro Nacional de Obligaciones Alimentarias.
+
+**Tercero.** Los Congresos Locales y los Tribunales Superiores de Justicia de las Entidades Federativas y de la Ciudad de México, contarán con un plazo no mayor a ciento veinte días hábiles a partir del inicio de la creación del Registro Nacional de Obligaciones Alimentarias, para armonizar el marco normativo correspondiente, en armonía con los lineamientos que establezca el Sistema Nacional DIF, conforme a lo establecido por el presente Decreto.
+
+**Cuarto.** La autoridad encargada del Registro Nacional, en el término de noventa días naturales, emitirá la normativa a través de la cual se establezca el formato, tiempo, modo y lugar para que las autoridades locales obligadas en el presente decreto cumplan con las obligaciones establecidas a través del presente Decreto.
+
+Ciudad de México, a 22 de marzo de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Sarai Núñez Cerón, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 63 y se adiciona un artículo 63 Bis a la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+*Publicado en el Diario Oficial de la Federación 26 de mayo de 2023*
+
+**Artículo Único.-** Se reforma el segundo párrafo del artículo 63 y se adiciona un artículo 63 Bis a la Ley General de los Derechos de Niñas, Niños y Adolescentes, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Las obligaciones que en su caso se generen con motivo de la entrada en vigor del presente Decreto se sujetarán al marco normativo aplicable a las dependencias y entidades competentes, así como la disponibilidad presupuestaria de cada una de ellas para el presente ejercicio fiscal y los subsecuentes, por lo que bajo ningún supuesto se autorizarán recursos adicionales para tales efectos.
+
+Ciudad de México, a 12 de abril de 2023.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Santiago Creel Miranda, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Olga Luz Espinosa Morales, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de mayo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se adicionan un segundo y tercer párrafos al artículo 45 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+*Publicado en el Diario Oficial de la Federación 1 de diciembre de 2023*
+
+**Artículo Único.-** Se adiciona un segundo y tercer párrafos al artículo 45 de la Ley General de los Derechos de Niñas, Niños y Adolescentes, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 18 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 22 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforma el primer párrafo del artículo 54 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+*Publicado en el Diario Oficial de la Federación 4 de diciembre de 2023*
+
+**Artículo Único.-** Se reforma el primer párrafo del artículo 54 de la Ley General de los Derechos de Niñas, Niños y Adolescentes, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 18 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 4 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de cultura de la paz.
+
+*Publicado en el Diario Oficial de la Federación 11 de diciembre de 2023*
+
+**Artículo Único.-** Se reforman los artículos 58, fracciones I y IX; 103, fracción VI; 116, fracción II; y se adicionan una fracción VIII, recorriéndose en su orden las siguientes, al artículo 4; y una fracción XX, recorriéndose en su orden las siguientes, al artículo 57 de la Ley General de los Derechos de Niñas, Niños y Adolescentes, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 30 de octubre de 2023.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Pedro Vázquez González, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 5 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
