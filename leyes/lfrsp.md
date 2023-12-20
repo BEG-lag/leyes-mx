@@ -3,12 +3,12 @@ title: Ley Federal de Responsabilidades de los Servidores Públicos
 abbreviation: LFRSP
 slug: lfrsp
 published_dof: 1982-12-31
-last_reform_dof: 2016-07-18
+last_reform_dof: 2023-12-20
 articles: 94
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/115_180716.doc
-archived: https://web.archive.org/web/20181105062822/http://www.diputados.gob.mx:80/LeyesBiblio/doc/115_180716.doc
-source_sha256: 5407782fed671aed6a418dbbf734f139b83608a3788f0291d7f6ed3c18474459
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFRSP.doc
+archived: https://web.archive.org/web/20240405093656/https://www.diputados.gob.mx/LeyesBiblio/doc/LFRSP.doc
+source_sha256: b8903bcde6fd970372a35a109d1b06ec33970033eec91df02d7a4c0d0e4b41db
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfrsp.htm
 history_since: 2003-06-13
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 18-07-2016
+Última reforma publicada DOF 20-12-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -103,7 +103,9 @@ VI.- Cualquier infracción a la Constitución o a las leyes federales cuando cau
 
 VII.- Las omisiones de carácter grave, en los términos de la fracción anterior; y
 
-VIII.- Las violaciones sistemáticas o graves a los planes, programas y presupuestos de la Administración Pública Federal o del Distrito Federal y a las leyes que determinan el manejo de los recursos económicos federales y del Distrito Federal.
+VIII.- Las violaciones sistemáticas o graves a los planes, programas y presupuestos de la Administración Pública Federal o de la Ciudad de México y a las leyes que determinan el manejo de los recursos económicos federales y de la Ciudad de México.
+
+*Fracción reformada DOF 20-12-2023*
 
 No procede el juicio político por la mera expresión de ideas.
 
@@ -695,9 +697,9 @@ Disposición de vigencia DOF 13-03-2002. Título derogado DOF 18-07-2016
 
 *Artículo reformado DOF 04-12-1997, 09-04-2012. Derogado DOF 18-07-2016*
 
-## TÍTULO QUINTO · DE LAS DISPOSICIONES APLICABLES A LOS SERVIDORES PÚBLICOS DEL ÓRGANO EJECUTIVO DEL DISTRITO FEDERAL
+## TÍTULO QUINTO · DE LAS DISPOSICIONES APLICABLES A LOS SERVIDORES PÚBLICOS DEL ÓRGANO EJECUTIVO DE LA CIUDAD DE MÉXICO
 
-*Título adicionado DOF 04-12-1997*
+*Título adicionado DOF 04-12-1997. Denominación reformada DOF 20-12-2023*
 
 ### CAPÍTULO ÚNICO
 
@@ -705,25 +707,25 @@ Disposición de vigencia DOF 13-03-2002. Título derogado DOF 18-07-2016
 
 #### ARTÍCULO 91.
 
-Al frente de la Contraloría General de la Administración Pública del Distrito Federal habrá un Contralor General, quien será nombrado y removido libremente por el Jefe de Gobierno.
+Al frente de la Secretaría de la Contraloría General de la Ciudad de México habrá una persona titular, quien será nombrada y removida en términos de la Constitución Política de la Ciudad de México.
 
-Las facultades y obligaciones que esta Ley otorga a la Secretaría y a su titular se entenderán conferidas en el Distrito Federal a la Contraloría General de la Administración Pública del Distrito Federal y a su titular.
+Las facultades y obligaciones que esta Ley otorga a la Secretaría y a la persona titular se entenderán conferidas en la Ciudad de México a la Secretaría de la Contraloría General de la Ciudad de México y a la persona titular.
 
-*Artículo adicionado DOF 04-12-1997*
+*Artículo adicionado DOF 04-12-1997. Reformado DOF 20-12-2023*
 
 #### ARTÍCULO 92.
 
-El Contralor General designará y removerá libremente a los titulares de los órganos de control interno de las dependencias, entidades paraestatales y órganos desconcentrados de la Administración Pública del Distrito Federal.
+Las personas titulares de los órganos de control interno de las dependencias, entidades paraestatales y órganos desconcentrados de la Administración Pública de la Ciudad de México, serán designadas y removidas conforme a lo establecido en la legislación de la Ciudad de México aplicable.
 
-Los órganos de control interno tendrán las mismas facultades que esta Ley les confiere a las contralorías internas de las dependencias y entidades de la Administración Pública Federal, las que serán ejercidas en las dependencias, entidades y órganos desconcentrados de la Administración Pública del Distrito Federal.
+Los órganos de control interno tendrán las mismas facultades que esta Ley les confiere a las contralorías internas de las dependencias y entidades de la Administración Pública Federal las que serán ejercidas en las dependencias, entidades y órganos desconcentrados de la Administración Pública de la Ciudad de México.
 
-*Artículo adicionado DOF 04-12-1997*
+*Artículo adicionado DOF 04-12-1997. Reformado DOF 20-12-2023*
 
 #### ARTÍCULO 93.
 
-El servidor público afectado por los actos o resoluciones de la Contraloría General de la Administración Pública del Distrito Federal o de los órganos de control interno, podrá, a su elección, interponer el recurso de revocación, previsto en esta Ley, o impugnar dichos actos o resoluciones ante el Tribunal de lo Contencioso Administrativo del Distrito Federal, el que se sujetará a lo dispuesto por los artículos 73 y 74 de esta ley.
+La persona servidora pública afectada por los actos o resoluciones de la Secretaría de la Contraloría General de la Ciudad de México o de los órganos de control interno, podrá, a su elección, interponer el recurso de revocación, previsto en esta Ley, o impugnar dichos actos o resoluciones ante el Tribunal de Justicia Administrativa de la Ciudad de México, el que se sujetará a lo dispuesto por los artículos 73 y 74 de esta Ley.
 
-*Artículo adicionado DOF 04-12-1997*
+*Artículo adicionado DOF 04-12-1997. Reformado DOF 20-12-2023*
 
 ## TRANSITORIOS
 
@@ -1250,3 +1252,19 @@ Todas las referencias que en las leyes se haga al Tribunal Federal de Justicia F
 Ciudad de México, a 6 de julio de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Dip. Juan Manuel Celis Aguirre, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciocho de julio de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Federal de Responsabilidades de los Servidores Públicos.
+
+*Publicado en el Diario Oficial de la Federación el 20 de diciembre de 2023*
+
+**Artículo Único.-** Se reforma la fracción VIII del artículo 7o., y los artículos 91, 92 y 93, así como la denominación del Título Quinto de la Ley Federal de Responsabilidades de los Servidores Públicos, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 25 de octubre de 2023.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Olga Luz Espinosa Morales, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México,, a 13 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
