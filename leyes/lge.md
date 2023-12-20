@@ -3,23 +3,23 @@ title: Ley General de Educación
 abbreviation: LGE
 slug: lge
 published_dof: 2019-09-30
-last_reform_dof: 2023-03-13
-articles: 181
+last_reform_dof: 2023-12-20
+articles: 182
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGE.doc
-archived: https://web.archive.org/web/20230602031730/https://www.diputados.gob.mx/LeyesBiblio/doc/LGE.doc
-source_sha256: a4e8e5d76718fa3218155859345f8624cc68852b37daeca8dda2438db667c7b5
-retrieved: 2023-06-02
+archived: https://web.archive.org/web/20240306200315/https://www.diputados.gob.mx/LeyesBiblio/doc/LGE.doc
+source_sha256: 2b4630ad2ec486466a9f9787eeafb30896fec7e2e70b6386fd52f4b54ac5b1bd
+retrieved: 2024-03-06
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lge.htm
 history_since: 2019-09-30
 ---
 
 # LEY GENERAL DE EDUCACIÓN
 
-TEXTO VIGENTE
-
 Nueva Ley publicada en el Diario Oficial de la Federación el 30 de septiembre de 2019
 
-Declaratoria de invalidez de artículos por Sentencia de la SCJN DOF 13-03-2023 y notificados los puntos resolutivos previamente al Congreso de la Unión para efectos legales el 30-06-2021
+TEXTO VIGENTE
+
+Última reforma publicada DOF 20-12-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -935,15 +935,37 @@ Las autoridades educativas, en el ámbito de sus respectivas competencias, emiti
 
 #### Artículo 75.
 
-La Secretaría, mediante disposiciones de carácter general que se publiquen en el Diario Oficial de la Federación y sin perjuicio del cumplimiento de otras disposiciones que resulten aplicables, establecerá los lineamientos a que deberán sujetarse la distribución de los alimentos y bebidas preparados y procesados, dentro de toda escuela, en cuya elaboración se cumplirán los criterios nutrimentales que para tal efecto determine la Secretaría de Salud.
+La Secretaría, mediante disposiciones de carácter general que se publiquen en el Diario Oficial de la Federación y sin perjuicio del cumplimiento de otras disposiciones que resulten aplicables, establecerá los lineamientos a que deberán sujetarse la preparación, distribución y expendio de los alimentos y bebidas preparados, procesados y a granel, dentro de toda escuela, en cuya elaboración se cumplirán los criterios nutrimentales que para tal efecto determine la Secretaría de Salud, mismos que se deberán evaluar y actualizar al menos cada cinco años.
 
-Estas disposiciones de carácter general comprenderán las regulaciones que prohíban los alimentos que no favorezcan la salud de los educandos y fomenten aquellos alimentos con mayor valor nutritivo.
+*Párrafo reformado DOF 20-12-2023*
 
-Las autoridades educativas promoverán ante las autoridades correspondientes, la prohibición de la venta de alimentos con bajo valor nutritivo y alto contenido calórico en las inmediaciones de los planteles escolares.
+Las autoridades educativas promoverán ante las autoridades correspondientes, la prohibición de la venta y publicidad de alimentos y bebidas con bajo valor nutricional de acuerdo con los criterios nutrimentales incluidos en el artículo 212 de la Ley General de Salud y las demás disposiciones en la materia de los planteles escolares y sus inmediaciones.
+
+*Párrafo reformado DOF 20-12-2023*
 
 La Secretaría establecerá las bases para fomentar estilos de vida saludables que prevengan, atiendan y contrarresten, en su caso, el sobrepeso y la obesidad entre los educandos, como la activación física, el deporte escolar, la educación física, los buenos hábitos nutricionales, entre otros. En materia de la promoción de la salud escolar, la Secretaría considerará las Normas Oficiales Mexicanas que al efecto emita la Secretaría de Salud.
 
-Las cooperativas que funcionen con la participación de la comunidad educativa tendrán un compromiso para fomentar estilos de vida saludables en la alimentación de los educandos y su operación será con apego a los lineamientos que establezca la Secretaría y a las demás disposiciones aplicables.
+Las personas responsables de la aplicación y vigilancia de las disposiciones señaladas en el presente artículo al interior de las escuelas, serán las que ejerzan los cargos directivos y las autoridades escolares. Las autoridades educativas y sanitarias vigilarán y sancionarán en el ámbito de sus competencias el incumplimiento de estas disposiciones.
+
+*Párrafo adicionado DOF 20-12-2023*
+
+Las cooperativas, establecimientos de consumo escolar, comedores y máquinas expendedoras o sus equivalentes, que funcionen con la participación de la comunidad educativa o sin ella, tendrán un compromiso para fomentar estilos de vida saludables en la alimentación de los educandos y su operación será con apego a los lineamientos que establezca la Secretaría y a las demás disposiciones aplicables.
+
+*Párrafo reformado DOF 20-12-2023*
+
+*Reforma DOF 20-12-2023: Derogó del artículo el entonces párrafo segundo*
+
+#### Artículo 75 Bis.
+
+Estas disposiciones de carácter general a que se refiere el artículo anterior comprenderán en su contenido y proceso de elaboración, de manera enunciativa más no limitativa, lo siguiente:
+
+I. Los criterios de sostenibilidad, progresividad, la ausencia de conflicto de interés y la garantía del interés superior de la niñez.
+
+II. La regulación de la venta de alimentos y bebidas naturales y preparados, saludables, sostenibles, y de la región; así como el consumo de agua simple potable.
+
+III. La prohibición de la venta y publicidad de los alimentos y bebidas procesados y a granel que no favorezcan la salud de los educandos o la pongan en riesgo por su bajo valor nutricional de acuerdo con los criterios nutrimentales incluidos en el artículo 212 de la Ley General de Salud y las demás disposiciones en la materia.
+
+*Artículo adicionado DOF 20-12-2023*
 
 #### Artículo 76.
 
@@ -1393,7 +1415,9 @@ XIV. Participar en la realización, en forma periódica y sistemática, de exám
 
 XV. Promover entornos escolares saludables, a través de acciones que permitan a los educandos disponibilidad y acceso a una alimentación nutritiva, hidratación adecuada, así como a la actividad física, educación física y la práctica del deporte;
 
-XVI. Promover en la educación obligatoria prácticas cooperativas de ahorro, producción y promoción de estilos de vida saludables en alimentación, de acuerdo con lo establecido en la ley de la materia y el Reglamento de Cooperativas Escolares;
+XVI. Promover en la educación obligatoria prácticas cooperativas de ahorro, producción y promoción de estilos de vida saludables en alimentación, de acuerdo con lo establecido en la ley y las Normas Oficiales Mexicanas de la materia y el Reglamento de Cooperativas Escolares;
+
+*Fracción reformada DOF 20-12-2023*
 
 XVII. Promover, ante las autoridades correspondientes, los permisos necesarios de acuerdo con la legislación laboral aplicable, con la finalidad de facilitar la participación de madres y padres de familia o tutores en las actividades de educación y desarrollo de sus hijas, hijos o pupilos menores de dieciocho años;
 
@@ -2019,7 +2043,9 @@ X. Ocultar a las madres y padres de familia o tutores, las conductas de los educ
 
 XI. Oponerse a las actividades de vigilancia, así como no proporcionar información veraz y oportuna;
 
-XII. Contravenir las disposiciones contempladas en los artículos 7o., 15, 16, 73, párrafo tercero, por lo que corresponde a las autoridades educativas y 148, segundo párrafo;
+XII. Contravenir las disposiciones contempladas en los artículos 7o., 15, 16, 73, párrafo tercero, 75 y 75 Bis, por lo que corresponde a las autoridades educativas y 148, segundo párrafo;
+
+*Fracción reformada DOF 20-12-2023*
 
 XIII. Administrar a los educandos, sin previa prescripción médica y consentimiento informado de sus madres y padres o tutores, medicamentos;
 
@@ -2203,7 +2229,7 @@ Ciudad de México, a 25 de septiembre de 2019.- Dip. Laura Angélica Rojas Hern�
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 27 de septiembre de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
 
-PUNTOS RESOLUTIVOS DE SENTENCIA DE LA SCJN
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
 
 PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 121/2019, promovida por la Comisión Nacional de los Derechos Humanos.
 
@@ -2320,3 +2346,25 @@ Firman el señor Ministro Presidente y el Ministro Ponente con el Secretario Gen
 Presidente, Ministro Arturo Zaldívar Lelo de Larrea.- Firmado electrónicamente.- Ponente, Ministro Alberto Pérez Dayán.- Firmado electrónicamente.- Secretario General de Acuerdos, Licenciado Rafael Coello Cetina.- Firmado electrónicamente.
 
 EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de setenta y un fojas útiles en las que se cuenta esta certificación, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 121/2019, promovida por la Comisión Nacional de los Derechos Humanos, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veintinueve de junio de dos mil veintiuno. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a diez de enero de dos mil veintitrés.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Educación, en materia de Salud Alimentaria en las escuelas.
+
+*Publicado en el Diario Oficial de la Federación el 20 de diciembre de 2023*
+
+**Artículo Único.-** Se reforman los párrafos primero, tercero y actual quinto del artículo 75; la fracción XVI del artículo 115, y la fracción XII del artículo 170; se adicionan un párrafo quinto, recorriéndose el subsecuente, al artículo 75, y un artículo 75 Bis; y se deroga el párrafo segundo del artículo 75 de la Ley General de Educación, para quedar como sigue:
+
+…………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** La Secretaría de Educación Pública contará con un plazo no mayor de 180 días, contado a partir del día siguiente a la publicación del presente Decreto, para actualizar los lineamientos generales para el expendio y distribución de alimentos y bebidas preparados y procesados en las escuelas del sistema educativo nacional en términos de los artículos 75 y 75 Bis de esta Ley, así como las demás disposiciones en la materia para garantizar el cumplimiento de lo establecido en el presente Decreto.
+
+**Tercero.-** Los Gobiernos de las Entidades Federativas y de los Municipios, deberán adecuar sus leyes, reglamentos y demás disposiciones jurídicas, en un plazo no mayor de dos años, de acuerdo con las competencias que a cada uno corresponda, para cumplir lo dispuesto en el presente Decreto.
+
+**Cuarto.-** Las obligaciones que se generen con motivo de la entrada en vigor del presente Decreto se sujetarán a la disponibilidad presupuestaria de los ejecutores de gasto responsables para el presente ejercicio fiscal y los subsecuentes, por lo que de manera progresiva se otorgarán los recursos.
+
+Ciudad de México, a 8 de noviembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Jessica María Guadalupe Ortega de la Cruz, Secretaria.- Sen. Claudia Esther Balderas Espinoza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
