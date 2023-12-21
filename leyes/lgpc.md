@@ -3,12 +3,11 @@ title: Ley General de Protección Civil
 abbreviation: LGPC
 slug: lgpc
 published_dof: 2012-06-06
-last_reform_dof: 2021-05-20
+last_reform_dof: 2023-12-21
 articles: 94
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPC_200521.doc
-archived: https://web.archive.org/web/20210819234840/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPC_200521.doc
-source_sha256: c4571cd5408fd32c64b1aa5a9ec5c797cfba1273f6c200878852f6d0f8597035
-retrieved: 2021-08-19
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPC.doc
+source_sha256: eb7d98ddcaefea003f8bbb8af91cd3f2544f81fbbac4cf4c0d38bde0ab3c53b0
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpc.htm
 history_since: 2012-06-06
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 6 de junio de 2012
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 21-12-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -73,7 +72,9 @@ XI. Consejo Nacional: Al Consejo Nacional de Protección Civil;
 
 XII. Continuidad de operaciones: Al proceso de planeación, documentación y actuación que garantiza que las actividades sustantivas de las instituciones públicas, privadas y sociales, afectadas por un agente perturbador, puedan recuperarse y regresar a la normalidad en un tiempo mínimo. Esta planeación deberá estar contenida en un documento o serie de documentos cuyo contenido se dirija hacia la prevención, respuesta inmediata, recuperación y restauración, todas ellas avaladas por sesiones de capacitación continua y realización de simulacros;
 
-XIII. Coordinación Nacional: A la Coordinación Nacional de Protección Civil de la Secretaría de Gobernación;
+XIII. Coordinación Nacional: A la Coordinación Nacional de Protección Civil de la Secretaría de Seguridad y Protección Ciudadana;
+
+*Fracción reformada DOF 21-12-2023*
 
 XIV. Damnificado: Persona afectada por un agente perturbador, ya sea que haya sufrido daños en su integridad física o un perjuicio en sus bienes de tal manera que requiere asistencia externa para su subsistencia; considerándose con esa condición en tanto no se concluya la emergencia o se restablezca la situación de normalidad previa al desastre;
 
@@ -213,9 +214,9 @@ L. Riesgo Inminente: Aquel riesgo que según la opinión de una instancia técni
 
 *Fracción recorrida DOF 03-06-2014*
 
-LI. Secretaría: La Secretaría de Gobernación del Gobierno Federal;
+LI. Secretaría: La Secretaría de Seguridad y Protección Ciudadana;
 
-*Fracción recorrida DOF 03-06-2014*
+*Fracción recorrida DOF 03-06-2014. Reformada DOF 21-12-2023*
 
 LII. Seguro: Instrumento de Administración y Transferencia de Riesgos;
 
@@ -613,9 +614,9 @@ XIV. Las demás que se establezcan en otras disposiciones normativas y las que s
 
 ### Artículo 27.
 
-El Consejo Nacional estará integrado por el Presidente de la República, quien lo presidirá y por los titulares de las Secretarías de Estado, los Gobernadores de los Estados, el Jefe de Gobierno de la Ciudad de México, quienes podrán ser suplidos por servidores públicos que ostenten cargos con nivel inmediato inferior, y la Mesa Directiva de la Comisión de Protección Civil de la Cámara de Senadores y la de Diputados. En el caso del Presidente de la República, lo suplirá el Secretario de Gobernación, quien a su vez será suplido por el Coordinador Nacional de Protección Civil.
+El Consejo Nacional estará integrado por el Presidente de la República, quien lo presidirá y por los titulares de las Secretarías de Estado, los Gobernadores de los Estados, el Jefe de Gobierno de la Ciudad de México, quienes podrán ser suplidos por servidores públicos que ostenten cargos con nivel inmediato inferior, y la Mesa Directiva de la Comisión de Protección Civil de la Cámara de Senadores y la de Diputados. En el caso del Presidente de la República, lo suplirá el Secretario de Seguridad y Protección Ciudadana, quien a su vez será suplido por el Coordinador Nacional de Protección Civil.
 
-*Párrafo reformado DOF 19-01-2018*
+*Párrafo reformado DOF 19-01-2018, 21-12-2023*
 
 El Consejo Nacional podrá asesorarse en la toma de decisiones en materia de protección civil del Consejo Consultivo, en los términos que se establezca en el Reglamento.
 
@@ -623,7 +624,9 @@ Los integrantes del Consejo Consultivo podrán ser convocados a las sesiones del
 
 ### Artículo 28.
 
-El Secretario de Gobernación será el Secretario Ejecutivo del Consejo Nacional. El Secretario Técnico será el Coordinador Nacional de Protección Civil.
+El Secretario de Seguridad y Protección Ciudadana será el Secretario Ejecutivo del Consejo Nacional. El Secretario Técnico será el Coordinador Nacional de Protección Civil.
+
+*Artículo reformado DOF 21-12-2023*
 
 ### Artículo 29.
 
@@ -679,7 +682,9 @@ VII. Las demás funciones que se señalen en el Reglamento de esta Ley o que le 
 
 ### Artículo 31.
 
-La Coordinación Nacional de Protección Civil, para efectos presupuestarios dependerá del presupuesto de la Secretaría de Gobernación, la cual contemplará en cada ejercicio presupuestario los recursos necesarios para que la Coordinación realice sus tareas y objetivos.
+La Coordinación Nacional de Protección Civil, para efectos presupuestarios dependerá del presupuesto de la Secretaría de Seguridad y Protección Ciudadana, la cual contemplará en cada ejercicio presupuestario los recursos necesarios para que la Coordinación realice sus tareas y objetivos.
+
+*Artículo reformado DOF 21-12-2023*
 
 ## Capítulo V · Del Comité Nacional de Emergencias
 
@@ -693,7 +698,9 @@ El Comité Nacional estará constituido por los titulares o por un representante
 
 *Párrafo reformado DOF 19-01-2018*
 
-El Comité Nacional estará presidido por el Secretario de Gobernación, o en su ausencia por el titular de la Coordinación Nacional, quienes podrán convocar para sesionar en forma extraordinaria cuando se presenten situaciones extremas de emergencia o desastre, o cuando la probabilidad de afectación por un agente perturbador sea muy alta, poniendo en inminente riesgo a grandes núcleos de población e infraestructura del país.
+El Comité Nacional estará presidido por el Secretario de Seguridad y Protección Ciudadana, o en su ausencia por el titular de la Coordinación Nacional, quienes podrán convocar para sesionar en forma extraordinaria cuando se presenten situaciones extremas de emergencia o desastre, o cuando la probabilidad de afectación por un agente perturbador sea muy alta, poniendo en inminente riesgo a grandes núcleos de población e infraestructura del país.
+
+*Párrafo reformado DOF 21-12-2023*
 
 El Secretariado Técnico del Comité Nacional recaerá en el Titular de la Coordinación Nacional o el servidor público que éste designe para el efecto, debiendo tener un nivel jerárquico de Director General o su equivalente.
 
@@ -1462,3 +1469,19 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 2; 27; 28; 31 y 33 de la Ley General de Protección Civil.
+
+*Publicado en el Diario Oficial de la Federación el 21 de diciembre de 2023*
+
+**Artículo Único.** Se reforman los artículos 2, fracciones XIII y LI; 27, primer párrafo; 28; 31 y 33, segundo párrafo, de la Ley General de Protección Civil, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 8 de noviembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Olga Luz Espinosa Morales, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
