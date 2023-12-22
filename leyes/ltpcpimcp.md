@@ -3,12 +3,17 @@ title: Ley para la Transparencia, Prevención y Combate de Prácticas Indebidas 
 abbreviation: LTPCPIMCP
 slug: ltpcpimcp
 published_dof: 2021-06-03
-last_reform_dof: 2021-06-03
+last_reform_dof: 2023-12-22
+last_decree_dof: null
+status: invalidada
+status_since: 2023-06-12
+status_note: Declaratoria de invalidez del Decreto DOF 03-06-2021 que expidió esta Ley, por Sentencia de la SCJN notificada el 12-06-2023 y publicada en el Diario Oficial de la Federación el 22 de diciembre de 2023
 articles: 13
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LTPCPIMCP.doc
 source_sha256: 62fdba084a1e47f53e2fdd12b818d3c913c1b60b6c8202c15f663fb81c27329f
-retrieved: 2026-12-18
+retrieved: 2026-12-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ltpcpimcp.htm
+history_since: 2021-06-03
 ---
 
 # LEY PARA LA TRANSPARENCIA, PREVENCIÓN Y COMBATE DE PRÁCTICAS INDEBIDAS EN MATERIA DE CONTRATACIÓN DE PUBLICIDAD
