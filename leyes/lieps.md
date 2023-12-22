@@ -3,12 +3,12 @@ title: Ley del Impuesto Especial sobre Producción y Servicios
 abbreviation: LIEPS
 slug: lieps
 published_dof: 1980-12-30
-last_reform_dof: 2021-12-23
+last_reform_dof: 2023-12-22
 articles: 67
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIEPS.doc
-archived: https://web.archive.org/web/20220404202120/http://www.diputados.gob.mx/LeyesBiblio/doc/LIEPS.doc
-source_sha256: 9d81084db74ae7772c694f99c5ea911e725765508d9c01f03be52fa43ef83933
-retrieved: 2022-04-04
+archived: https://web.archive.org/web/20240405093802/https://www.diputados.gob.mx/LeyesBiblio/doc/LIEPS.doc
+source_sha256: 0979ff50f960ec78b50b074fd94f59405ffbf195924903c257f10166b4fdca58
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lieps.htm
 history_since: 2005-12-23
 ---
@@ -21,7 +21,7 @@ TEXTO VIGENTE
 
 Última reforma publicada DOF 12-11-2021
 
-Cuotas actualizadas por Acuerdo DOF 23-12-2021
+Cuotas actualizadas por Acuerdo DOF 22-12-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -103,11 +103,11 @@ C) Tabacos labrados:
 
 *Numeral adicionado DOF 27-12-2006*
 
-Adicionalmente a las tasas establecidas en este numeral, se pagará una cuota de \$0.5484 por cigarro enajenado o importado. Para los efectos de esta Ley se considera que el peso de un cigarro equivale a 0.75 gramos de tabaco, incluyendo el peso de otras sustancias con que esté mezclado el tabaco.
+Adicionalmente a las tasas establecidas en este numeral, se pagará una cuota de \$0.6166 por cigarro enajenado o importado. Para los efectos de esta Ley se considera que el peso de un cigarro equivale a 0.75 gramos de tabaco, incluyendo el peso de otras sustancias con que esté mezclado el tabaco.
 
 *Párrafo adicionado DOF 27-11-2009. Reformado DOF 19-11-2010*
 
-Cuota del párrafo actualizada por acuerdo DOF 24-12-2019, 24-12-2020, 23-12-2021
+Cuota del párrafo actualizada por acuerdo DOF 24-12-2019, 24-12-2020, 23-12-2021, 28-12-2022, 22-12-2023
 
 Tratándose de los tabacos labrados no considerados en el párrafo anterior, con excepción de puros y otros tabacos labrados hechos enteramente a mano, se aplicará la cuota mencionada en dicho párrafo al resultado de dividir el peso total de los tabacos labrados enajenados o importados, entre 0.75. Para tal efecto se deberá incluir el peso de otras sustancias con que esté mezclado el tabaco. No se deberá considerar el filtro ni el papel o cualquier otra sustancia que no contenga tabaco, con el que estén envueltos los referidos tabacos labrados.
 
@@ -121,25 +121,33 @@ D) Combustibles automotrices:
 
 1\. Combustibles fósiles Cuota Unidad de medida
 
-a. Gasolina menor a 91 octanos 5.4917 pesos por litro.
+a. Gasolina menor a 91 octanos 6.1752 pesos por litro.
 
 *Inciso reformado DOF 09-12-2019*
 
-Cuota del inciso actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021
+Cuota del inciso actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021,
 
-b. Gasolina mayor o igual a 91 octanos 4.6375 pesos por litro.
+28-12-2022, 22-12-2023
+
+b. Gasolina mayor o igual a 91 octanos 5.2146 pesos por litro.
 
 *Inciso reformado DOF 09-12-2019*
 
-Cuota del inciso actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021
+Cuota del inciso actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021,
 
-c. Diésel 6.0354 pesos por litro.
+28-12-2022, 22-12-2023
 
-Cuota del inciso actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021
+c. Diésel 6.7865 pesos por litro.
 
-2\. Combustibles no fósiles 4.6375 pesos por litro.
+Cuota del inciso actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021,
 
-Cuota del numeral actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2020, 23-12-2021
+28-12-2022, 22-12-2023
+
+2\. Combustibles no fósiles 5.2146 pesos por litro.
+
+Cuota del numeral actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2020, 23-12-2021, 28-12-2022,
+
+22-12-2023
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción en que corresponda a dichas fracciones respecto de la unidad de medida.
 
@@ -167,9 +175,9 @@ F) Bebidas energetizantes, así como concentrados, polvos y jarabes para prepara
 
 G) Bebidas saborizadas; concentrados, polvos, jarabes, esencias o extractos de sabores, que al diluirse permitan obtener bebidas saborizadas; y jarabes o concentrados para preparar bebidas saborizadas que se expendan en envases abiertos utilizando aparatos automáticos, eléctricos o mecánicos, siempre que los bienes a que se refiere este inciso contengan cualquier tipo de azúcares añadidos.
 
-La cuota aplicable será de \$1.3996 por litro. Tratándose de concentrados, polvos, jarabes, esencias o extractos de sabores, el impuesto se calculará tomando en cuenta el número de litros de bebidas saborizadas que, de conformidad con las especificaciones del fabricante, se puedan obtener.
+La cuota aplicable será de \$1.5737 por litro. Tratándose de concentrados, polvos, jarabes, esencias o extractos de sabores, el impuesto se calculará tomando en cuenta el número de litros de bebidas saborizadas que, de conformidad con las especificaciones del fabricante, se puedan obtener.
 
-Cuota del párrafo actualizada por Resolución Miscelánea Fiscal DOF 29-12-2017. Cuota actualizada por acuerdo DOF 24-12-2019, 24-12-2020, 23-12-2021
+Cuota del párrafo actualizada por Resolución Miscelánea Fiscal DOF 29-12-2017. Cuota actualizada por acuerdo DOF 24-12-2019, 24-12-2020, 23-12-2021, 28-12-2022, 22-12-2023
 
 Lo dispuesto en este inciso también será aplicable a los bienes mencionados en el inciso F) de esta fracción, cuando contengan azúcares añadidos, en adición al impuesto establecido en dicho inciso F).
 
@@ -183,18 +191,18 @@ H) Combustibles Fósiles Cuota Unidad de medida
 
 |   |   |   |
 |---|---|---|
-| 1\. Propano | 8.2987 | centavos por litro. |
-| 2\. Butano | 10.7394 | centavos por litro. |
-| 3\. Gasolinas y gasavión | 14.5560 | centavos por litro. |
-| 4\. Turbosina y otros kerosenos | 17.3851 | centavos por litro. |
-| 5\. Diesel | 17.6624 | centavos por litro. |
-| 6\. Combustóleo | 18.8496 | centavos por litro. |
-| 7\. Coque de petróleo | 21.8784 | pesos por tonelada. |
-| 8\. Coque de carbón | 51.2901 | pesos por tonelada. |
-| 9\. Carbón mineral | 38.6201 | pesos por tonelada. |
-| 10\. Otros combustibles fósiles | 55.8277 | pesos por tonelada de carbono que contenga el combustible. |
+| 1\. Propano | 9.3315 | centavos por litro. |
+| 2\. Butano | 12.0759 | centavos por litro. |
+| 3\. Gasolinas y gasavión | 16.3677 | centavos por litro. |
+| 4\. Turbosina y otros kerosenos | 19.5488 | centavos por litro. |
+| 5\. Diesel | 19.8607 | centavos por litro. |
+| 6\. Combustóleo | 21.1956 | centavos por litro. |
+| 7\. Coque de petróleo | 24.6014 | pesos por tonelada. |
+| 8\. Coque de carbón | 57.6738 | pesos por tonelada. |
+| 9\. Carbón mineral | 43.4269 | pesos por tonelada. |
+| 10\. Otros combustibles fósiles | 62.7762 | pesos por tonelada de carbono que contenga el combustible. |
 
-Cuotas del inciso H) actualizadas por acuerdo DOF 22-12-2014, 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021
+Cuotas del inciso H) actualizadas por acuerdo DOF 22-12-2014, 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021, 28-12-2022, 22-12-2023
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción que corresponda a dichas fracciones respecto de la unidad de medida de que se trate.
 
@@ -287,21 +295,27 @@ Las exportaciones a las que se les aplica la tasa del 0%, producirán los mismos
 
 Sin perjuicio de lo dispuesto en el artículo 2o., fracción I, incisos D), y H), en la enajenación de gasolinas y diésel en el territorio nacional, se aplicarán las cuotas siguientes:
 
-I. Gasolina menor a 91 octanos 48.4720 centavos por litro.
+I. Gasolina menor a 91 octanos 54.5050 centavos por litro.
 
 *Fracción reformada DOF 09-12-2019*
 
-Cuota de la fracción actualizada por acuerdo DOF 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021
+Cuota de la fracción actualizada por acuerdo DOF 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021,
 
-II. Gasolina mayor o igual a 91 octanos 59.1449 centavos por litro.
+28-12-2022, 22-12-2023
+
+II. Gasolina mayor o igual a 91 octanos 66.5062 centavos por litro.
 
 *Fracción reformada DOF 09-12-2019*
 
-Cuota de la fracción actualizada por acuerdo DOF 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021
+Cuota de la fracción actualizada por acuerdo DOF 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021,
 
-III. Diésel 40.2288 centavos por litro.
+28-12-2022, 22-12-2023
 
-Cuota de la fracción actualizada por acuerdo DOF 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021
+III. Diésel 45.2358 centavos por litro.
+
+Cuota de la fracción actualizada por acuerdo DOF 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021,
+
+28-12-2022, 22-12-2023
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción en que corresponda a dichas fracciones respecto de la unidad de medida.
 
@@ -4071,3 +4085,123 @@ Diésel 40.2288 centavos por litro.
 Atentamente.
 
 Ciudad de México, a 16 de diciembre de 2021.- En ausencia del Secretario de Hacienda y Crédito Público y con fundamento en el artículo 105 del Reglamento Interior de esta Secretaría, el Subsecretario de Hacienda y Crédito Público, Gabriel Yorio González.- Rúbrica.
+
+### ACUERDO por el que se actualizan las cuotas que se especifican en materia del impuesto especial sobre producción y servicios para 2023.
+
+*Publicado en el Diario Oficial de la Federación el 28 de diciembre de 2022*
+
+**ARTÍCULO PRIMERO.-** El factor de actualización aplicable para el año de 2023 a las cuotas a las que se refieren los artículos 2o., fracción I, incisos C), segundo párrafo; D), G), segundo párrafo y H), y 2o.-A, fracciones I, II y III de la Ley del Impuesto Especial sobre Producción y Servicios, es de 1.0779, resultado de dividir el Índice Nacional de Precios al Consumidor del mes de noviembre de 2022, publicado en el Diario Oficial de la Federación el 9 de diciembre de 2022 que fue de 125.997 puntos, y el Índice Nacional de Precios al Consumidor correspondiente al mes de noviembre de 2021, publicado en el Diario Oficial de la Federación el 10 de diciembre de 2021 que fue de 116.884 puntos, procedimiento establecido conforme a lo dispuesto por el artículo 17-A del Código Fiscal de la Federación.
+
+**ARTÍCULO SEGUNDO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, la cuota por cigarro aplicable a tabacos labrados a que se refiere el artículo 2o., fracción I, inciso C), segundo párrafo de la Ley del Impuesto Especial sobre Producción y Servicios, que estará vigente a partir del 1 de enero de 2023, es de \$0.5911 por cigarro.
+
+**ARTÍCULO TERCERO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a los combustibles automotrices a que se refiere el artículo 2o., fracción I, inciso D) de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2023, son las siguientes:
+
+1\. Combustibles fósiles Cuota Unidad de medida
+
+a. Gasolina menor a 91 octanos 5.9195 pesos por litro.
+
+b. Gasolina mayor o igual a 91 octanos 4.9987 pesos por litro.
+
+c. Diésel 6.5055 pesos por litro.
+
+2\. Combustibles no fósiles 4.9987 pesos por litro.
+
+**ARTÍCULO CUARTO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, la cuota por litro aplicable a bebidas saborizadas a que se refiere el artículo 2o., fracción I, inciso G), segundo párrafo de la Ley del Impuesto Especial sobre Producción y Servicios, que estará vigente a partir del 1 de enero de 2023, es de \$1.5086 por litro.
+
+**ARTÍCULO QUINTO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a los combustibles fósiles a que se refiere el artículo 2o., fracción I, inciso H) de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2023, son las siguientes:
+
+|   |   |   |
+|---|---|---|
+| Combustibles Fósiles | Cuota | Unidad de medida |
+| 1\. Propano | 8.9451 | centavos por litro. |
+| 2\. Butano | 11.5759 | centavos por litro. |
+| 3\. Gasolinas y gasavión | 15.6899 | centavos por litro. |
+| 4.Turbosina y otros kerosenos . | 18.7393 | centavos por litro. |
+| 5\. Diésel | 19.0383 | centavos por litro. |
+| 6\. Combustóleo | 20.3179 | centavos por litro. |
+| 7\. Coque de petróleo | 23.5827 | pesos por tonelada. |
+| 8\. Coque de carbón | 55.2855 | pesos por tonelada. |
+| 9\. Carbón mineral | 41.6286 | pesos por tonelada. |
+| 10\. Otros combustibles fósiles .. | 60.1766 | pesos por tonelada de carbono que contenga el combustible. |
+
+**ARTÍCULO SEXTO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a las gasolinas y el diésel previstas en el artículo 2o.-A, fracciones I, II y III de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2023, son las siguientes:
+
+Combustibles Cuota Unidad de medida
+
+Gasolina menor a 91 octanos 52.2479 centavos por litro.
+
+Gasolina mayor o igual a 91 octanos 63.7522 centavos por litro.
+
+Diésel 43.3626 centavos por litro.
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Acuerdo entrará en vigor el 1 de enero de 2023.
+
+Atentamente.
+
+Ciudad de México, a 21 de diciembre de 2022.- En suplencia por ausencia del Secretario de Hacienda y Crédito Público y con fundamento en el artículo 105 del Reglamento Interior de la Secretaría de Hacienda y Crédito Público, el Subsecretario de Hacienda y Crédito Público, Gabriel Yorio González.- Rúbrica.
+
+### ACUERDO por el que se actualizan las cuotas que se especifican en materia del impuesto especial sobre producción y servicios para 2024.
+
+*Publicado en el Diario Oficial de la Federación el 22 de diciembre de 2023*
+
+**ARTÍCULO PRIMERO.-** El factor de actualización aplicable para el año de 2024 a las cuotas a las que se refieren los artículos 2o., fracción I, incisos C), segundo párrafo; D), G), segundo párrafo y H), y 2o.-A, fracciones I, II y III de la Ley del Impuesto Especial sobre Producción y Servicios, es de 1.0432, resultado de dividir el Índice Nacional de Precios al Consumidor del mes de noviembre de 2023, publicado en el Diario Oficial de la Federación el 8 de diciembre de 2023 que fue de 131.445 puntos, y el Índice Nacional de Precios al Consumidor correspondiente al mes de noviembre de 2022, publicado en el Diario Oficial de la Federación el 9 de diciembre de 2022 que fue de 125.997 puntos, procedimiento establecido conforme a lo dispuesto por el artículo 17-A del Código Fiscal de la Federación.
+
+**ARTÍCULO SEGUNDO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, la cuota por cigarro aplicable a tabacos labrados a que se refiere el artículo 2o., fracción I, inciso C), segundo párrafo de la Ley del Impuesto Especial sobre Producción y Servicios, que estará vigente a partir del 1 de enero de 2024, es de \$0.6166 por cigarro.
+
+**ARTÍCULO TERCERO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a los combustibles automotrices a que se refiere el artículo 2o., fracción I, inciso D) de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2024, son las siguientes:
+
+1\. Combustibles fósiles Cuota Unidad de medida
+
+a. Gasolina menor a 91 octanos ………………………..6.1752 pesos por litro.
+
+b. Gasolina mayor o igual a 91 octanos ………………..5.2146 pesos por litro.
+
+c. Diésel ……………………………………………………6.7865 pesos por litro.
+
+2\. Combustibles no fósiles ……………………………………..5.2146 pesos por litro.
+
+**ARTÍCULO CUARTO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, la cuota por litro aplicable a bebidas saborizadas a que se refiere el artículo 2o., fracción I, inciso G), segundo párrafo de la Ley del Impuesto Especial sobre Producción y Servicios, que estará vigente a partir del 1 de enero de 2024, es de \$1.5737 por litro.
+
+**ARTÍCULO QUINTO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a los combustibles fósiles a que se refiere el artículo 2o., fracción I, inciso H) de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2024, son las siguientes:
+
+Combustibles Fósiles Cuota Unidad de medida
+
+1\. Propano ………………………………………………………….. 9.3315 centavos por litro.
+
+2\. Butano …………………………………………………………… 12.0759 centavos por litro.
+
+3\. Gasolinas y gasavión ………………………………………….. 16.3677 centavos por litro.
+
+4\. Turbosina y otros kerosenos ………………………………….. 19.5488 centavos por litro.
+
+5\. Diésel ……………………………………………………………. 19.8607 centavos por litro.
+
+6\. Combustóleo ……………………………………………………. 21.1956 centavos por litro.
+
+7\. Coque de petróleo ……………………………………………… 24.6014 pesos por tonelada.
+
+8\. Coque de carbón ……………………………………………….. 57.6738 pesos por tonelada.
+
+9\. Carbón mineral …………………………………………………. 43.4269 pesos por tonelada.
+
+10\. Otros combustibles fósiles …………………………………… 62.7762 pesos por tonelada de carbono que contenga el combustible.
+
+**ARTÍCULO SEXTO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a las gasolinas y el diésel previstas en el artículo 2o.-A, fracciones I, II y III de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2024, son las siguientes:
+
+Combustibles Cuota Unidad de medida
+
+Gasolina menor a 91 octanos 54.5050 centavos por litro.
+
+Gasolina mayor o igual a 91 octanos 66.5062 centavos por litro.
+
+Diésel 45.2358 centavos por litro.
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Acuerdo entrará en vigor el 1 de enero de 2024.
+
+Atentamente.
+
+Ciudad de México, a 18 de diciembre de 2023.- En suplencia por ausencia del Secretario de Hacienda y Crédito Público y con fundamento en el artículo 50, párrafo primero del Reglamento Interior de la Secretaría de Hacienda y Crédito Público, el Subsecretario de Hacienda y Crédito Público, Gabriel Yorio González.- Rúbrica.
