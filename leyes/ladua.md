@@ -3,12 +3,12 @@ title: Ley Aduanera
 abbreviation: LAdua
 slug: ladua
 published_dof: 1995-12-15
-last_reform_dof: 2021-12-24
+last_reform_dof: 2023-12-28
 articles: 271
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LAdua.doc
-archived: https://web.archive.org/web/20220404202725/http://www.diputados.gob.mx/LeyesBiblio/doc/LAdua.doc
-source_sha256: ca6ffee8e5cd64ae96bef0f7fed6d1fcea47c0c056111e9fcbd72d45b58b18d7
-retrieved: 2022-04-04
+archived: https://web.archive.org/web/20240405093424/https://www.diputados.gob.mx/LeyesBiblio/doc/LAdua.doc
+source_sha256: 356781d7c92b2db8b2c63527f4839c102b085c324a30746abd83a574903b3943
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ladua.htm
 history_since: 2006-04-10
 ---
@@ -21,7 +21,7 @@ TEXTO VIGENTE
 
 Última reforma publicada DOF 12-11-2021
 
-Cantidades actualizadas por Reglas Generales de Comercio Exterior DOF 24-12-2021
+Cantidades actualizadas por Reglas Generales de Comercio Exterior DOF 28-12-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -481,9 +481,9 @@ El Servicio de Administración Tributaria podrá autorizar a los particulares pa
 
 I. Tener dos años de experiencia, prestando los servicios que se vayan a autorizar.
 
-II. Tener un capital social pagado de por lo menos \$2,772,590.00.
+II. Tener un capital social pagado de por lo menos \$3,209,000.00.
 
-Cantidad de la fracción actualizada DOF 24-12-2020, 24-12-2021
+Cantidad de la fracción actualizada DOF 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
 III. Cumplir con los requisitos de procedimiento que el Servicio de Administración Tributaria establezca en la convocatoria que para estos efectos se publique en el Diario Oficial de la Federación.
 
@@ -511,11 +511,11 @@ Para obtener la autorización prevista en el primer párrafo de este artículo, 
 
 Las autorizaciones se podrán otorgar hasta por un plazo de veinte años, mismo que podrá ser prorrogado por un plazo igual, previa solicitud del interesado presentada ante el Servicio de Administración Tributaria un año antes de su vencimiento, siempre que se sigan cumpliendo con los requisitos previstos para su otorgamiento y las obligaciones derivadas de la misma.
 
-Las personas que obtengan la autorización en los términos de este artículo, estarán obligadas a pagar en las oficinas autorizadas, mensualmente, en los primeros doce días del mes siguiente a aquél al que corresponda el pago, un aprovechamiento de \$240.00 por cada pedimento que prevaliden y que posteriormente sea presentado ante la autoridad aduanera para su despacho. Dicho aprovechamiento será destinado al Servicio de Administración Tributaria para mejorar la infraestructura aduanera del país.
+Las personas que obtengan la autorización en los términos de este artículo, estarán obligadas a pagar en las oficinas autorizadas, mensualmente, en los primeros doce días del mes siguiente a aquél al que corresponda el pago, un aprovechamiento de \$290.00 por cada pedimento que prevaliden y que posteriormente sea presentado ante la autoridad aduanera para su despacho. Dicho aprovechamiento será destinado al Servicio de Administración Tributaria para mejorar la infraestructura aduanera del país.
 
 *Párrafo reformado DOF 06-11-2020*
 
-Cantidad del párrafo actualizada DOF 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2021
+Cantidad del párrafo actualizada DOF 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2021, 27-12-2022, 28-12-2023
 
 Quienes introduzcan o extraigan del territorio nacional mercancías deberán, previo a la transmisión del pedimento en el sistema electrónico aduanero, al pago de las contribuciones y al despacho de las mercancías ante la autoridad aduanera, prevalidar dichos pedimentos, con las personas autorizadas conforme a este artículo.
 
@@ -537,11 +537,11 @@ II. Contar con los medios de cómputo y de transmisión de datos enlazado con el
 
 Las autorizaciones previstas en este artículo, se podrán otorgar hasta por un plazo de diez años, mismo que podrá ser prorrogado por un plazo igual, previa solicitud del interesado presentada ante el Servicio de Administración Tributaria un año antes de su vencimiento, siempre que se sigan cumpliendo los requisitos previstos para su otorgamiento y las obligaciones derivadas de la misma.
 
-Las personas que obtengan la autorización en los términos de este artículo, estarán obligadas a pagar en las oficinas autorizadas, mensualmente, en los primeros doce días del mes siguiente a aquél al que corresponda el pago, un aprovechamiento de \$190.00 por la prevalidación del pedimento para la importación temporal de cada remolque, semiremolque y portacontenedor, misma que amparará su legal estancia por el plazo que establece el artículo 106, fracción I de esta Ley. El aprovechamiento será destinado al Servicio de Administración Tributaria para mejorar la infraestructura aduanera del país.
+Las personas que obtengan la autorización en los términos de este artículo, estarán obligadas a pagar en las oficinas autorizadas, mensualmente, en los primeros doce días del mes siguiente a aquél al que corresponda el pago, un aprovechamiento de \$230.00 por la prevalidación del pedimento para la importación temporal de cada remolque, semiremolque y portacontenedor, misma que amparará su legal estancia por el plazo que establece el artículo 106, fracción I de esta Ley. El aprovechamiento será destinado al Servicio de Administración Tributaria para mejorar la infraestructura aduanera del país.
 
 *Párrafo reformado DOF 30-12-2002, 06-11-2020*
 
-Cantidad del párrafo actualizada DOF 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2021
+Cantidad del párrafo actualizada DOF 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2021, 27-12-2022, 28-12-2023
 
 *Artículo adicionado DOF 01-01-2002*
 
@@ -573,9 +573,11 @@ Las personas que presten sus servicios o que realicen actividades dentro de los 
 
 Sólo podrán ingresar a los recintos fiscales o fiscalizados las personas autorizadas por las autoridades aduaneras. En caso de inobservancia a lo dispuesto en este párrafo, dichas autoridades procederán a realizar los actos a que se refiere el artículo 40 del Código Fiscal de la Federación.
 
-El Servicio de Administración Tributaria podrá expedir un gafete electrónico de identificación a través del sistema electrónico aduanero, por el cual los interesados pagarán un aprovechamiento de \$200.00, mismo que será destinado al Servicio de Administración Tributaria para el mejoramiento de la infraestructura aduanera del país.
+El Servicio de Administración Tributaria podrá expedir un gafete electrónico de identificación a través del sistema electrónico aduanero, por el cual los interesados pagarán un aprovechamiento de \$240.00, mismo que será destinado al Servicio de Administración Tributaria para el mejoramiento de la infraestructura aduanera del país.
 
 *Párrafo adicionado DOF 25-06-2018. Reformado DOF 06-11-2020*
+
+Cantidad del párrafo actualizada DOF 27-12-2022, 28-12-2023
 
 ##### ARTICULO 18.
 
@@ -3907,11 +3909,13 @@ El Servicio de Administración Tributaria podrá cambiar la obligación a que se
 
 *Párrafo reformado DOF 25-06-2018*
 
-En los casos a que se refiere esta fracción, el agente aduanal tendrá derecho a una contraprestación de \$390.00 por cada operación.
+En los casos a que se refiere esta fracción, el agente aduanal tendrá derecho a una contraprestación de \$450.00 por cada operación.
 
 *Párrafo reformado DOF 25-06-2018*
 
-Cantidad del párrafo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Cantidad del párrafo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
+
+01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
 X. Utilizar los candados oficiales o electrónicos en los vehículos y contenedores que transporten las mercancías cuyo despacho promueva, de conformidad con lo que establezca el Servicio de Administración Tributaria mediante reglas, así como evitar que los candados fiscales que adquiera de los importadores o fabricantes autorizados, se utilicen en contenedores o vehículos que transporten mercancías cuyo despacho no hubiere promovido.
 
@@ -4057,11 +4061,11 @@ No procederá la suspensión a que se refiere esta fracción, cuando la omisión
 
 *Fracción reformada DOF 30-12-1996, 25-06-2018*
 
-VII. Tratándose de los regímenes aduaneros temporales, de depósito fiscal y de tránsito de mercancías, declarar con inexactitud algún dato, siempre que con los datos aportados, excluida la liquidación provisional a que se refieren los artículos 127, fracción II y 131, fracción II de esta Ley, de haberse destinado la mercancía de que se trate al régimen de importación definitiva, la omisión no exceda de \$200,110.00.
+VII. Tratándose de los regímenes aduaneros temporales, de depósito fiscal y de tránsito de mercancías, declarar con inexactitud algún dato, siempre que con los datos aportados, excluida la liquidación provisional a que se refieren los artículos 127, fracción II y 131, fracción II de esta Ley, de haberse destinado la mercancía de que se trate al régimen de importación definitiva, la omisión no exceda de \$231,610.00.
 
 *Fracción reformada DOF 31-12-1998, 25-06-2018*
 
-Cantidad de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Cantidad de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
 VIII. (Se deroga).
 
@@ -4081,11 +4085,13 @@ II. Cuando con motivo del reconocimiento aduanero, de la verificación de mercan
 
 *Párrafo reformado DOF 31-12-1998, 09-12-2013, 25-06-2018*
 
-a) La omisión en el pago de impuestos al comercio exterior, derechos y cuotas compensatorias, en su caso, exceda de \$285,900.00 y dicha omisión represente más del 10% del total de los que debieron pagarse.
+a) La omisión en el pago de impuestos al comercio exterior, derechos y cuotas compensatorias, en su caso, exceda de \$330,900.00 y dicha omisión represente más del 10% del total de los que debieron pagarse.
 
 *Inciso reformado DOF 31-12-1998, 25-06-2018*
 
-Cantidad del inciso actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Cantidad del inciso actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
+
+01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
 b) Efectuar los trámites del despacho aduanero sin el permiso de las autoridades competentes o sin contar con la asignación del cupo de las mismas, cuando se requiera, o sin realizar el descargo total o parcial sobre el permiso o cupo antes de activar el mecanismo de selección automatizado.
 
@@ -4123,11 +4129,13 @@ VII. Tratándose de los regímenes aduaneros temporales, de depósito fiscal y d
 
 *Párrafo reformado DOF 25-06-2018*
 
-a) La omisión exceda de \$285,900.00 y del 10% de los impuestos al comercio exterior, derechos y, en su caso, cuotas compensatorias causadas.
+a) La omisión exceda de \$330,900.00 y del 10% de los impuestos al comercio exterior, derechos y, en su caso, cuotas compensatorias causadas.
 
 *Inciso reformado DOF 31-12-1998, 25-06-2018*
 
-Cantidad del inciso actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Cantidad del inciso actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
+
+01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
 b) Efectuar los trámites del despacho sin el permiso o sin contar con la asignación del cupo de las autoridades competentes, cuando se requieran, o sin realizar el descargo total o parcial sobre el permiso o cupo antes de activar el mecanismo de selección automatizado.
 
@@ -4233,9 +4241,9 @@ La agencia aduanal es la persona moral autorizada por el Servicio de Administrac
 
 Para obtener la autorización a que se refiere el párrafo anterior, la persona moral deberá cumplir con los siguientes requisitos:
 
-I. Estar constituida como sociedad civil, conforme a las leyes mexicanas y con cláusula de exclusión de extranjeros, debiendo acreditar que el valor de su activo fijo registrado en su contabilidad sea permanentemente superior a \$598,200.00.
+I. Estar constituida como sociedad civil, conforme a las leyes mexicanas y con cláusula de exclusión de extranjeros, debiendo acreditar que el valor de su activo fijo registrado en su contabilidad sea permanentemente superior a \$672,680.00.
 
-Cantidad de la fracción actualizada DOF 24-12-2021
+Cantidad de la fracción actualizada DOF 24-12-2021, 27-12-2022, 28-12-2023
 
 II. Señalar en su acta constitutiva como objeto social la prestación de los servicios del despacho aduanero de mercancías en los diferentes regímenes aduaneros previstos en esta Ley.
 
@@ -4335,9 +4343,9 @@ III. Se omita el pago de impuestos al comercio exterior, derechos y cuotas compe
 
 No procederá la inhabilitación a que se refiere esta fracción, cuando la omisión de contribuciones y cuotas compensatorias, en su caso, se deba a la inexacta clasificación arancelaria derivada de alguna diferencia entre los criterios publicados, con motivo de la interpretación de la Ley de los Impuestos Generales de Importación y de Exportación, siempre que la descripción, naturaleza y demás características necesarias para la clasificación de las mercancías hayan sido correctamente manifestadas a la autoridad.
 
-IV. Tratándose de los regímenes aduaneros temporales, de depósito fiscal y de tránsito de mercancías, declarar con inexactitud algún dato, siempre que, con los datos aportados, excluida la liquidación provisional a que se refieren los artículos 127, fracción II y 131, fracción II de esta Ley, de haberse destinado la mercancía de que se trate al régimen de importación definitiva, la omisión no exceda de \$214,870.00.
+IV. Tratándose de los regímenes aduaneros temporales, de depósito fiscal y de tránsito de mercancías, declarar con inexactitud algún dato, siempre que, con los datos aportados, excluida la liquidación provisional a que se refieren los artículos 127, fracción II y 131, fracción II de esta Ley, de haberse destinado la mercancía de que se trate al régimen de importación definitiva, la omisión no exceda de \$241,620.00.
 
-Cantidad de la fracción actualizada DOF 24-12-2021
+Cantidad de la fracción actualizada DOF 24-12-2021, 27-12-2022, 28-12-2023
 
 Para efectos de las fracciones I, III y IV del presente artículo, se inhabilitará a la agencia aduanal para operar desde el inicio del procedimiento, hasta por un mes.
 
@@ -4687,11 +4695,11 @@ Cuando la infracción a que se refiere esta fracción sea cometida por pasajeros
 
 *Párrafo reformado DOF 31-12-1998, 09-12-2013*
 
-II. Multa de \$5,740.00 a \$14,320.00 cuando no se compruebe el cumplimiento de las regulaciones y restricciones no arancelarias, tratándose de vehículos.
+II. Multa de \$6,640.00 a \$16,570.00 cuando no se compruebe el cumplimiento de las regulaciones y restricciones no arancelarias, tratándose de vehículos.
 
 *Fracción reformada DOF 31-12-1998, 25-06-2018*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
 III. Multa del 70% al 100% del valor comercial de las mercancías, cuando su importación o exportación esté prohibida o cuando las maquiladoras y empresas con programa autorizado por la Secretaría de Economía realicen las importaciones temporales a que se refiere la fracción III.
 
@@ -4757,7 +4765,7 @@ Se impondrá una multa de \$1,000.00 a \$1,500.00, sin actualización, a quien c
 
 *Párrafo reformado DOF 30-12-2002*
 
-Multa del párrafo actualizada DOF 01-03-2002, 28-04-2003, 22-12-2017, 24-12-2021
+Multa del párrafo actualizada DOF 01-03-2002, 28-04-2003, 22-12-2017, 24-12-2021, 27-12-2022, 28-12-2023
 
 A los infractores que aporten a los fondos a que se refiere el artículo 202 de esta Ley, una cantidad equivalente a la multa que se les imponga en los términos de este artículo, se les tendrá por liberados de la obligación de pagar dicha multa.
 
@@ -4809,9 +4817,9 @@ Multa equivalente del 30% al 50% del impuesto general de importación que habrí
 
 *Párrafo reformado DOF 31-12-1998*
 
-II. Si la infracción consistió en exceder los plazos concedidos para el retorno de las mercancías de importación o internación, según el caso, multa de \$2,310.00 a \$3,480.00 si el retorno se verifica en forma espontánea, por cada periodo de quince días o fracción que transcurra desde la fecha de vencimiento del plazo hasta que se efectúe el retorno. El monto de la multa no excederá del valor de las mercancías.
+II. Si la infracción consistió en exceder los plazos concedidos para el retorno de las mercancías de importación o internación, según el caso, multa de \$2,670.00 a \$4,030.00 si el retorno se verifica en forma espontánea, por cada periodo de quince días o fracción que transcurra desde la fecha de vencimiento del plazo hasta que se efectúe el retorno. El monto de la multa no excederá del valor de las mercancías.
 
-Multa del párrafo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa del párrafo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
 No se aplicará la multa a que se refiere el párrafo anterior, a las personas que retornen en forma espontánea los vehículos importados o internados temporalmente.
 
@@ -4825,11 +4833,11 @@ IV. Multa equivalente del 30% al 50% del valor comercial de las mercancías corr
 
 *Fracción reformada DOF 31-12-1998*
 
-V. Multa de \$85,920.00 a \$114,550.00 en el supuesto a que se refiere la fracción IV.
+V. Multa de \$99,440.00 a \$132,580.00 en el supuesto a que se refiere la fracción IV.
 
 *Fracción reformada DOF 31-12-1998*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
 VI. Multa equivalente del 70% al 100% del valor en aduana de las mercancías en los supuestos a que se refieren las fracciones V, VI y VII.
 
@@ -4963,13 +4971,13 @@ III. Transmitir información relacionada con la transportación de la mercancía
 
 Con independencia de las demás sanciones que procedan, se aplicarán las siguientes multas a quienes cometan las infracciones relacionadas con la obligación de transmitir la información referente al valor de la mercancía y los demás datos relativos a su comercialización, así como los relativos a su transportación a que se refiere el artículo 184-A de la Ley:
 
-I. Multa de \$26,160.00 a \$43,620.00 a la señalada en las fracciones I y II.
+I. Multa de \$29,420.00 a \$49,050.00 a la señalada en las fracciones I y II.
 
-Multa de la fracción actualizada DOF 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021
+Multa de la fracción actualizada DOF 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021, 27-12-2022, 28-12-2023
 
-II. Multa de \$2,070.00 a \$2,950.00 a la señalada en la fracción III.
+II. Multa de \$2,330.00 a \$3,320.00 a la señalada en la fracción III.
 
-Multa de la fracción actualizada DOF 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021
+Multa de la fracción actualizada DOF 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021, 27-12-2022, 28-12-2023
 
 *Artículo adicionado DOF 09-12-2013*
 
@@ -4989,83 +4997,83 @@ Se aplicarán las siguientes multas a quienes cometan las infracciones relaciona
 
 *Párrafo reformado DOF 30-12-2002*
 
-I. Multa de \$4,260.00 a \$6,390.00, en caso de omisión a las mencionadas en las fracciones I y II. Las multas se reducirán al 50% cuando la presentación sea extemporánea.
+I. Multa de \$4,790.00 a \$7,190.00, en caso de omisión a las mencionadas en las fracciones I y II. Las multas se reducirán al 50% cuando la presentación sea extemporánea.
 
 *Fracción reformada DOF 30-12-2002, 09-12-2013*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021, 27-12-2022, 28-12-2023
 
-II. Multa de \$2,010.00 a \$2,860.00 a la señalada en la fracción III, por cada documento.
+II. Multa de \$2,330.00 a \$3,310.00 a la señalada en la fracción III, por cada documento.
 
 *Fracción reformada DOF 31-12-1998*
 
 *Reforma DOF 09-12-2013: Derogó de la fracción el entonces párrafo segundo (antes adicionado DOF 01-01-2002)*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
-III. Multa de \$3,450.00 a \$5,770.00 tratándose de la fracción IV.
+III. Multa de \$3,990.00 a \$6,680.00 tratándose de la fracción IV.
 
 *Fracción reformada DOF 31-12-1998, 31-12-2000*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
-IV. Multa de \$4,620.00 a \$6,920.00 a la señalada en la fracción V, por cada medio magnético que contenga información inexacta, incompleta o falsa.
+IV. Multa de \$5,350.00 a \$8,010.00 a la señalada en la fracción V, por cada medio magnético que contenga información inexacta, incompleta o falsa.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
-V. Multa de \$4,300.00 a \$7,160.00 a la señalada en la fracción VI.
+V. Multa de \$4,980.00 a \$8,290.00 a la señalada en la fracción VI.
 
 *Fracción reformada DOF 31-12-1998*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
-VI. Multa de \$4,290.00 a \$7,130.00, en el caso señalado en la fracción VII, por cada pedimento o por cada aviso consolidado o documento aduanero que corresponda.
+VI. Multa de \$4,970.00 a \$8,250.00, en el caso señalado en la fracción VII, por cada pedimento o por cada aviso consolidado o documento aduanero que corresponda.
 
 *Fracción reformada DOF 31-12-1998, 09-12-2013, 25-06-2018*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 27-01-2017, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 27-01-2017, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
 VII. Multa equivalente de 20% al 40% de la cantidad que exceda al equivalente en la moneda o monedas de que se trate a diez mil dólares de los Estados Unidos de América, a las infracciones establecidas en las fracciones VIII, XV y XVI.
 
 *Fracción reformada DOF 01-01-2002*
 
-VIII. Multa de \$82,560.00 a \$123,900.00, en el caso de la transmisión electrónica señalada en la fracción IX, por la omisión de cada pasajero, tripulante o medio de transporte que arribe a territorio nacional, a que se refiere el inciso a) y por la omisión relativa a la mercancía por cada medio de transporte a que se refiere el inciso b). La multa se reducirá en un 50%, en el caso de que la transmisión electrónica sea extemporánea, incompleta o contenga información incorrecta. En los casos en que se incurra en más de una infracción asociada al arribo de un mismo medio de transporte, la autoridad establecerá hasta un máximo de seis multas por evento.
+VIII. Multa de \$95,550.00 a \$143,400.00, en el caso de la transmisión electrónica señalada en la fracción IX, por la omisión de cada pasajero, tripulante o medio de transporte que arribe a territorio nacional, a que se refiere el inciso a) y por la omisión relativa a la mercancía por cada medio de transporte a que se refiere el inciso b). La multa se reducirá en un 50%, en el caso de que la transmisión electrónica sea extemporánea, incompleta o contenga información incorrecta. En los casos en que se incurra en más de una infracción asociada al arribo de un mismo medio de transporte, la autoridad establecerá hasta un máximo de seis multas por evento.
 
 *Fracción reformada DOF 30-12-2002, 25-06-2018*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
-IX. Multa de \$231,050.00 a \$346,570.00, en los casos señalados en la fracción X, por cada aeronave que arribe al territorio nacional.
+IX. Multa de \$267,420.00 a \$401,120.00, en los casos señalados en la fracción X, por cada aeronave que arribe al territorio nacional.
 
-Multa DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
-X. Multa de \$2,860.00 a \$4,300.00, en el caso señalado en la fracción XI, por cada pedimento.
-
-*Fracción adicionada DOF 31-12-1998*
-
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
-
-XI. Multa de \$8,590.00 a \$11,450.00 en caso de omisión y de \$4,300.00 a \$7,160.00 por la presentación extemporánea, en el caso señalado en la fracción XII.
+X. Multa de \$3,310.00 a \$4,980.00, en el caso señalado en la fracción XI, por cada pedimento.
 
 *Fracción adicionada DOF 31-12-1998*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
-XII. Multa de \$1,440.00 a \$2,860.00, en el caso señalado en la fracción XIII, por cada documento.
+XI. Multa de \$9,940.00 a \$13,250.00 en caso de omisión y de \$4,980.00 a \$8,290.00 por la presentación extemporánea, en el caso señalado en la fracción XII.
 
 *Fracción adicionada DOF 31-12-1998*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+
+XII. Multa de \$1,670.00 a \$3,310.00, en el caso señalado en la fracción XIII, por cada documento.
+
+*Fracción adicionada DOF 31-12-1998*
+
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
 XIII. Multa equivalente del 2% al 10% del valor comercial de las mercancías, a la señalada en la fracción XIV.
 
 *Fracción adicionada DOF 31-12-1998*
 
-XIV. Multa de \$21,310.00 a \$31,960.00, a la señalada en la fracción XVII, en caso de no presentar el aviso dentro del plazo establecido.
+XIV. Multa de \$23,960.00 a \$35,940.00, a la señalada en la fracción XVII, en caso de no presentar el aviso dentro del plazo establecido.
 
 *Fracción adicionada DOF 30-12-2002. Reformada DOF 09-12-2013*
 
-Multa de la fracción actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021
+Multa de la fracción actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021, 27-12-2022, 28-12-2023
 
 ##### ARTICULO 185-A.
 
@@ -5075,11 +5083,11 @@ Comete la infracción relacionada con la obligación de llevar los sistemas de c
 
 ##### ARTICULO 185-B.
 
-Se aplicará una multa de \$20,660.00 a \$41,350.00 a quienes cometan la infracción relacionada con la obligación de llevar los sistemas de control de inventarios prevista en el artículo 185-A de esta Ley.
+Se aplicará una multa de \$23,910.00 a \$47,860.00 a quienes cometan la infracción relacionada con la obligación de llevar los sistemas de control de inventarios prevista en el artículo 185-A de esta Ley.
 
 *Artículo adicionado DOF 31-12-2000. Reformado DOF 30-12-2002*
 
-Multa del artículo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa del artículo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
 ##### ARTICULO 186.
 
@@ -5165,79 +5173,79 @@ XXIII. Las personas que hubieran obtenido la autorización a que se refiere el a
 
 Se aplicarán las siguientes sanciones a quien cometa las infracciones relacionadas con el control, seguridad y manejo de las mercancías previstas en el artículo 186 de esta Ley:
 
-I. Multa de \$8,270.00 a \$11,360.00, a las señaladas en las fracciones I, II, IV, V, Xl, XXI y XXII.
+I. Multa de \$9,570.00 a \$13,150.00, a las señaladas en las fracciones I, II, IV, V, Xl, XXI y XXII.
 
 *Fracción reformada DOF 30-12-2002*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
-II. Multa de \$2,310.00 a \$3,480.00, a la señalada en la fracción III.
+II. Multa de \$2,670.00 a \$4,030.00, a la señalada en la fracción III.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
 III. Multa equivalente del 70% al 100% de las contribuciones y cuotas compensatorias omitidas, cuando no se haya cubierto lo que correspondía pagar o del 30% al 50% del valor comercial de las mercancías si están exentas o se trata de retorno al extranjero, a la señalada en la fracción VI.
 
 *Fracción reformada DOF 31-12-1998*
 
-IV. Multa de \$23,820.00 a \$35,710.00 a las señaladas en la fracción IX.
+IV. Multa de \$26,790.00 a \$40,160.00 a las señaladas en la fracción IX.
 
 *Fracción reformada DOF 09-12-2013*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021, 27-12-2022, 28-12-2023
 
-V. Multa de \$13,860.00 a \$18,470.00 a las señaladas en las fracciones Xll y Xlll.
+V. Multa de \$16,040.00 a \$21,380.00 a las señaladas en las fracciones Xll y Xlll.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
-VI. Multa de \$82,670.00 a \$124,020.00, a la señalada en la fracción VIII.
+VI. Multa de \$95,680.00 a \$143,540.00, a la señalada en la fracción VIII.
 
 *Fracción reformada DOF 31-12-1998, 30-12-2002*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
 VII. Clausura del establecimiento por una semana en la primera ocasión, por dos semanas en la segunda ocasión, por tres semanas en la tercera y siguientes ocasiones dentro de cada año de calendario, a la señalada en la fracción XV del artículo 186 de esta Ley.
 
-VIII. Multa de \$46,220.00 a \$92,420.00 a la señalada en la fracción XVl.
+VIII. Multa de \$53,500.00 a \$106,970.00 a la señalada en la fracción XVl.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
 IX. Multa del 3% al 5% del importe total que no se hubiera transferido, a la señalada en la fracción XVIII.
 
 *Fracción adicionada DOF 31-12-1998*
 
-X. Multa de \$114,550.00 a \$157,500.00, a la señalada en la fracción XIX.
+X. Multa de \$132,580.00 a \$182,290.00, a la señalada en la fracción XIX.
 
 *Fracción adicionada DOF 31-12-1998*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
-XI. Multa de \$1,440.00 a \$2,860.00, a la señalada en la fracción XVII.
+XI. Multa de \$1,670.00 a \$3,310.00, a la señalada en la fracción XVII.
 
 *Fracción adicionada DOF 31-12-1998*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
-XII. Multa de \$516,730.00 a \$826,780.00, a la señalada en la fracción XX, por cada periodo de 20 días o fracción que transcurra desde la fecha en que se debió dar cumplimiento a la obligación y hasta que la misma se cumpla.
+XII. Multa de \$598,060.00 a \$956,920.00, a la señalada en la fracción XX, por cada periodo de 20 días o fracción que transcurra desde la fecha en que se debió dar cumplimiento a la obligación y hasta que la misma se cumpla.
 
 *Fracción adicionada DOF 01-01-2002. Reformada DOF 30-12-2002*
 
-Multa de la fracción actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
 XIII. Multa equivalente del 80% al 100% de las contribuciones y cuotas compensatorias que se hubieran omitido, cuando no se haya cubierto lo que correspondía pagar o del 30% al 50% del valor comercial de las mercancías si están exentas o se trata de retorno al extranjero, a la señalada en la fracción VII. En el caso de reincidencia, la sanción consistirá en la suspensión provisional del recinto fiscalizado por un plazo de dos a treinta días.
 
 *Fracción adicionada DOF 30-12-2002*
 
-XIV. Multa de \$82,670.00 a \$124,020.00, a la señalada en la fracción XIV. En el caso de reincidencia, la sanción consistirá en la suspensión provisional del recinto fiscalizado por un plazo de dos a treinta días.
+XIV. Multa de \$95,680.00 a \$143,540.00, a la señalada en la fracción XIV. En el caso de reincidencia, la sanción consistirá en la suspensión provisional del recinto fiscalizado por un plazo de dos a treinta días.
 
 *Fracción adicionada DOF 30-12-2002*
 
-Multa de la fracción actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
-XV. Multa de \$1,033,450.00 a \$2,066,930.00 a la señalada en la fracción XXIII.
+XV. Multa de \$1,196,120.00 a \$2,392,260.00 a la señalada en la fracción XXIII.
 
 *Fracción adicionada DOF 30-12-2002*
 
-Multa de la fracción actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
 Tratándose de los plazos de suspensión provisional a que se refieren las fracciones XIII y XIV de este artículo, el titular del recinto fiscalizado únicamente podrá concluir las operaciones que tuviera iniciadas a la fecha en que le sea notificada la orden de suspensión, sin que durante dicho plazo pueda iniciar nuevas operaciones.
 
@@ -5255,13 +5263,13 @@ II. Utilice una clave confidencial que haya sido revocada o cancelada.
 
 Se aplicarán las siguientes sanciones a quien cometa las infracciones a que se refiere el artículo 188 de esta Ley:
 
-I. Multa de \$46,220.00 a \$69,310.00, a quien cometa la infracción señalada en la fracción I.
+I. Multa de \$53,500.00 a \$80,220.00, a quien cometa la infracción señalada en la fracción I.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
-II. Multa de \$92,420.00 a \$138,630.00, a quien cometa la infracción señalada en la fracción II.
+II. Multa de \$106,970.00 a \$160,450.00, a quien cometa la infracción señalada en la fracción II.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
 ##### ARTICULO 190.
 
@@ -5281,21 +5289,21 @@ V. Falsifique o altere el contenido de algún gafete de identificación.
 
 Se aplicarán las siguientes sanciones a quien cometa las infracciones establecidas en el artículo 190 de esta Ley:
 
-I. Multa de \$23,110.00 a \$34,660.00, tratándose de las señaladas en las fracciones l y Il.
+I. Multa de \$26,750.00 a \$40,120.00, tratándose de las señaladas en las fracciones l y Il.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
-II. Multa de \$46,220.00 a \$69,310.00, tratándose de la señalada en la fracción III.
+II. Multa de \$53,500.00 a \$80,220.00, tratándose de la señalada en la fracción III.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
-III. Multa de \$4,620.00 a \$6,920.00, tratándose de la señalada en la fracción IV.
+III. Multa de \$5,350.00 a \$8,010.00, tratándose de la señalada en la fracción IV.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
-IV. Multa de \$92,420.00 a \$138,630.00, tratándose de la señalada en la fracción V, independientemente de las sanciones a que haya lugar por la comisión de delitos.
+IV. Multa de \$106,970.00 a \$160,450.00, tratándose de la señalada en la fracción V, independientemente de las sanciones a que haya lugar por la comisión de delitos.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
 A los infractores que aporten a los fondos a que se refiere el artículo 202 de esta Ley, una cantidad equivalente a la multa que se les imponga en los términos de este artículo, se les tendrá por liberados de la obligación de pagar dicha multa.
 
@@ -5313,17 +5321,17 @@ III. Introduzca al recinto fiscal vehículos que transporten mercancías cuyo pe
 
 Se aplicarán las siguientes sanciones a quien cometa las infracciones relacionadas con la seguridad o integridad de las instalaciones aduaneras previstas en el artículo 192 de esta Ley:
 
-I. Multa de \$13,860.00 a \$18,470.00, a la señalada en la fracción I.
+I. Multa de \$16,040.00 a \$21,380.00, a la señalada en la fracción I.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
-II. Multa de \$18,470.00 a \$23,110.00, a la señalada en la fracción II, así como reparación del daño causado.
+II. Multa de \$21,380.00 a \$26,750.00, a la señalada en la fracción II, así como reparación del daño causado.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
-III. Multa de \$18,470.00 a \$23,110.00, si se trata de la señalada en la fracción III.
+III. Multa de \$21,380.00 a \$26,750.00, si se trata de la señalada en la fracción III.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
 A los infractores que aporten a los fondos a que se refiere el artículo 202 de esta Ley, una cantidad equivalente a la multa que se les imponga en los términos de este artículo, se les tendrá por liberados de la obligación de pagar dicha multa.
 
@@ -5397,9 +5405,9 @@ La disminución de las sanciones establecidas en este artículo no será acumula
 
 ##### ARTICULO 200.
 
-Cuando el monto de las multas que establece esta Ley esté relacionado con el de los impuestos al comercio exterior omitidos, con el valor en aduana de las mercancías y éstos no pueden determinarse, se aplicará a los infractores una multa de \$69,310.00 a \$92,420.00.
+Cuando el monto de las multas que establece esta Ley esté relacionado con el de los impuestos al comercio exterior omitidos, con el valor en aduana de las mercancías y éstos no pueden determinarse, se aplicará a los infractores una multa de \$80,220.00 a \$106,970.00.
 
-Multa del artículo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021
+Multa del artículo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
 
 ##### ARTICULO 201.
 
@@ -6342,3 +6350,41 @@ I. Conforme a la regla 1.1.6., se dan a conocer las cantidades actualizadas esta
 Atentamente,
 
 Ciudad de México, a 17 de diciembre de 2021.- Jefa del Servicio de Administración Tributaria, Raquel Buenrostro Sánchez.- Rúbrica.
+
+### REGLAS Generales de Comercio Exterior para 2023 y sus Anexos 2 y 13.
+
+*Publicadas en el Diario Oficial de la Federación el 27 de diciembre de 2022*
+
+ANEXO 13 DE LAS REGLAS GENERALES DE COMERCIO EXTERIOR PARA 2023
+
+Multas y cantidades actualizadas que establece la Ley Aduanera y su Reglamento
+
+I. Conforme a la regla 1.1.6., se dan a conocer las cantidades actualizadas establecidas en la Ley y el Reglamento:
+
+> Nota: Se actualizan las cantidades establecidas en los artículos 16 fracción II; 16-A; 16-B; 17; 160 fracción IX; 164 fracción VII; 165 fracciones II, inciso a) y VII, inciso a); 167-D, fracción I; 167-G, fracción IV; 178 fracción II; 181; 183 fracciones II y V; 184-B, fracciones I y II; 185 fracciones I a VI, VIII a XII y XIV; 185-B; 187 fracciones I, II, IV, V, VI, VIII, X, XI, XII, XIV y XV; 189 fracciones I y II; 191 fracciones I a IV; 193 fracciones I, II y III; y 200, de la Ley Aduanera.
+
+…….
+
+Atentamente,
+
+Ciudad de México, a 16 de diciembre de 2022.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria, con fundamento en el artículo 4, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria, firma el Administrador General Jurídico, Lic. Ricardo Carrasco Varona.- Rúbrica.
+
+### REGLAS Generales de Comercio Exterior para 2024 y su Anexo 13.
+
+*Publicadas en el Diario Oficial de la Federación el 28 de diciembre de 2023*
+
+ANEXO 13 DE LAS REGLAS GENERALES DE COMERCIO EXTERIOR PARA 2024
+
+Multas y cantidades actualizadas que establece la Ley y su Reglamento
+
+Para los efectos de los artículos 5o., primer párrafo de la Ley, 2 del Reglamento y 17-A, sexto párrafo y 70, sexto párrafo del CFF, en relación con la regla 1.1.6., se dan a conocer las multas y cantidades actualizadas establecidas en la Ley y su Reglamento, conforme a lo siguiente:
+
+I. Cantidades actualizadas establecidas en la Ley, conforme a la regla 1.1.6.:
+
+> Nota: Se actualizan las cantidades establecidas en los artículos 16 fracción II; 16-A; 16-B; 17; 160 fracción IX; 164 fracción VII; 165 fracciones II, inciso a) y VII, inciso a); 167-D, fracción I; 167-G, fracción IV; 178 fracción II; 181; 183 fracciones II y V; 184-B, fracciones I y II; 185 fracciones I a VI, VIII a XII y XIV; 185-B; 187 fracciones I, II, IV, V, VI, VIII, X, XI, XII, XIV y XV; 189 fracciones I y II; 191 fracciones I a IV; 193 fracciones I, II y III; y 200, de la Ley Aduanera.
+
+………
+
+Atentamente.
+
+Ciudad de México, a 15 de diciembre de 2023.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria, con fundamento en el artículo 4, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria, firma el Administrador General Jurídico, Lic. Ricardo Carrasco Varona.- Rúbrica.
