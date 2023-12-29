@@ -3,12 +3,12 @@ title: Ley General de Cultura y Derechos Culturales
 abbreviation: LGCDC
 slug: lgcdc
 published_dof: 2017-06-19
-last_reform_dof: 2021-05-04
+last_reform_dof: 2023-12-29
 articles: 42
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC_040521.doc
-archived: https://web.archive.org/web/20220404202121/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC_040521.doc
-source_sha256: 900aef916f08fdb3611d7b026a7be78027f7126e45f532edeb8b79f792390c29
-retrieved: 2022-04-04
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC.doc
+archived: https://web.archive.org/web/20240405093516/https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC.doc
+source_sha256: 42eea47a469e941a183ad4935996b8b6ce67f639e830b9dae582dc1902eed7e2
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcdc.htm
 history_since: 2017-06-19
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 19 de junio de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 04-05-2021
+Última reforma publicada DOF 29-12-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -73,7 +73,9 @@ Para el cumplimiento de esta Ley la Secretaría de Cultura conducirá la políti
 
 #### Artículo 5.
 
-La política cultural del Estado deberá contener acciones para promover la cooperación solidaria de todos aquellos que participen en las actividades culturales incluidos, el conocimiento, desarrollo y difusión de las culturas de los pueblos indígenas del país, mediante el establecimiento de acciones que permitan vincular al sector cultural con el sector educativo, turístico, de desarrollo social, del medio ambiente, económico y demás sectores de la sociedad.
+La política cultural del Estado deberá contener acciones para promover la cooperación solidaria de todos aquellos que participen en las actividades culturales incluidos, el conocimiento, desarrollo y difusión de las culturas de los pueblos indígenas del país, y la erradicación de estereotipos socioculturales de género que propician la violencia contra las mujeres y niñas; mediante el establecimiento de acciones que permitan vincular al sector cultural con el sector educativo, turístico, de desarrollo social, del medio ambiente, económico, las tecnologías de la información y las comunicaciones y demás sectores de la sociedad.
+
+*Artículo reformado DOF 29-11-2023*
 
 #### Artículo 6.
 
@@ -81,7 +83,9 @@ Corresponde a las instituciones del Estado establecer políticas públicas, crea
 
 #### Artículo 7.
 
-La política cultural del Estado mexicano, a través de sus órdenes de gobierno, atenderá a los siguientes principios:
+La política cultural del Estado mexicano, a través de sus órdenes de gobierno, atenderá los siguientes principios:
+
+*Párrafo reformado DOF 29-11-2023*
 
 I. Respeto a la libertad creativa y a las manifestaciones culturales;
 
@@ -91,9 +95,17 @@ III. Reconocimiento de la diversidad cultural del país;
 
 IV. Reconocimiento de la identidad y dignidad de las personas;
 
-V. Libre determinación y autonomía de los pueblos indígenas y sus comunidades; y
+V. Libre determinación y autonomía de los pueblos indígenas y sus comunidades;
 
-VI. Igualdad de género.
+*Fracción reformada DOF 29-11-2023*
+
+VI. Igualdad de género, y
+
+*Fracción reformada DOF 29-11-2023*
+
+VII. El goce efectivo de los derechos culturales de la persona adulta mayor.
+
+*Fracción adicionada DOF 29-11-2023*
 
 #### Artículo 8.
 
@@ -151,11 +163,15 @@ VI. El fomento de las expresiones y creaciones artísticas y culturales de Méxi
 
 VII. La promoción de la cultura nacional en el extranjero;
 
-VIII. La educación, la formación de audiencias y la investigación artística y cultural;
+VIII. La formación de audiencias, y programas de educación e investigación artística y cultural;
+
+*Fracción reformada DOF 29-11-2023*
 
 IX. El aprovechamiento de la infraestructura cultural, con espacios y servicios adecuados para hacer un uso intensivo de la misma;
 
-X. El acceso universal a la cultura para aprovechar los recursos de las tecnologías de la información y las comunicaciones, conforme a la Ley aplicable en la materia, y
+X. El acceso universal a la cultura en las diversas lenguas nacionales reconocidas para aprovechar los recursos de las tecnologías de la información y las comunicaciones, conforme a la Ley aplicable en la materia, y
+
+*Fracción reformada DOF 29-12-2023*
 
 XI. La inclusión de personas y grupos en situación de discapacidad, en condiciones de vulnerabilidad o violencia en cualquiera de sus manifestaciones.
 
@@ -219,9 +235,17 @@ V. Promover el establecimiento de un Sistema Nacional de Información en materia
 
 VI. Coadyuvar con las dependencias competentes de los tres órdenes de gobierno en la regulación y control de la transferencia de tecnología en materia de cultura;
 
-VII. Apoyar la coordinación entre las instituciones de cultura y las educativas para formar y capacitar recursos humanos en el mismo ramo, y
+VII. Apoyar la coordinación entre las instituciones de cultura y las educativas para formar y capacitar recursos humanos en el mismo ramo;
 
-VIII. Promover e impulsar la participación de la comunidad en la preservación de su cultura.
+*Fracción reformada DOF 29-11-2023*
+
+VIII. Promover e impulsar la participación de la comunidad en la preservación de su cultura, y
+
+*Fracción reformada DOF 29-11-2023*
+
+IX. Formular, impulsar y fortalecer programas de educación e investigación artística y cultural.
+
+*Fracción adicionada DOF 29-11-2023*
 
 #### Artículo 20.
 
@@ -416,3 +440,69 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 6 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lilia Villafuerte Zavala, Secretaria.- Sen. Nancy de la Sierra Arámburo, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 28 de abril de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 5 de la Ley General de Cultura y Derechos Culturales.
+
+*Publicado en el Diario Oficial de la Federación el 29 de noviembre de 2023*
+
+**Artículo Único.-** Se reforma el artículo 5 de la Ley General de Cultura y Derechos Culturales, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 17 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Claudia Esther Balderas Espinoza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 22 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 7 de la Ley General de Cultura y Derechos Culturales.
+
+*Publicado en el Diario Oficial de la Federación el 29 de noviembre de 2023*
+
+**Artículo Único.-** Se adiciona una fracción VII al artículo 7 de la Ley General de Cultura y Derechos Culturales, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las Legislaturas de las Entidades Federativas, en el ámbito de sus respectivas competencias, realizarán las armonizaciones normativas, conforme a lo dispuesto en el presente Decreto, dentro de los 180 días naturales siguientes a su entrada en vigor.
+
+Ciudad de México, a 17 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Olga Luz Espinosa Morales, Secretaria.- Sen. Claudia Esther Balderas Espinoza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 22 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan los artículos 12 y 19 de la Ley General de Cultura y Derechos Culturales.
+
+*Publicado en el Diario Oficial de la Federación el 29 de noviembre de 2023*
+
+**Artículo Único.-** Se reforma la fracción VIII del artículo 12 y se adiciona una fracción IX al artículo 19 de la Ley General de Cultura y Derechos Culturales, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 17 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Olga Luz Espinosa Morales, Secretaria.- Sen. Claudia Esther Balderas Espinoza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 22 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 12 de la Ley General de Cultura y Derechos Culturales.
+
+*Publicado en el Diario Oficial de la Federación el 29 de diciembre de 2023*
+
+**Artículo Único.-** Se reforma la fracción X del artículo 12 de la Ley General de Cultura y Derechos Culturales, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 22 de noviembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 27 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
