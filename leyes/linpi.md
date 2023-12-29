@@ -3,12 +3,11 @@ title: Ley del Instituto Nacional de los Pueblos Indígenas
 abbreviation: LINPI
 slug: linpi
 published_dof: 2018-12-04
-last_reform_dof: 2022-05-18
+last_reform_dof: 2023-12-29
 articles: 29
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LINPI.doc
-archived: https://web.archive.org/web/20220609015246/http://www.diputados.gob.mx/LeyesBiblio/doc/LINPI.doc
-source_sha256: 1967dc5584c1fad6a1582732b2b2c8828f60283a19bcb0ec140c1c8abccad2cf
-retrieved: 2022-06-09
+source_sha256: c71c0820e6297947ae17fdcefa718ba48e2b4585c5113aecd93dfa80ac690164
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/linpi.htm
 history_since: 2018-12-04
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de diciembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 18-05-2022
+Última reforma publicada DOF 29-12-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -119,7 +118,9 @@ XXV. Instrumentar, operar, ejecutar y evaluar planes, programas, proyectos y acc
 
 XXVI. Elaborar, gestionar, impulsar, dar seguimiento y evaluar, de manera conjunta y coordinada con los pueblos interesados, los Planes Integrales de Desarrollo Regional de los Pueblos Indígenas;
 
-XXVII. Apoyar, impulsar y fortalecer las economías locales y las actividades productivas de los pueblos y comunidades indígenas y afromexicanas, mediante acciones que permitan lograr la suficiencia de ingresos económicos, la creación de empleos, la incorporación de tecnologías para incrementar su capacidad productiva, así como asegurar el acceso justo y equitativo a los sistemas de abasto, comercialización y financiamiento;
+XXVII. Apoyar, impulsar y fortalecer las economías locales y las actividades productivas y el intercambio de experiencias y proyectos de los pueblos y comunidades indígenas y afromexicanas, mediante acciones que permitan lograr la suficiencia de ingresos económicos, la creación de empleos, la incorporación de tecnologías para incrementar su capacidad productiva, así como asegurar el acceso justo y equitativo a los sistemas de abasto, comercialización y financiamiento;
+
+*Fracción reformada DOF 29-12-2023*
 
 XXVIII. Apoyar e impulsar, en coordinación con las dependencias y entidades de la Administración Pública Federal competentes, los sistemas agrícolas tradicionales y los cultivos básicos, en especial, el sistema de la milpa, para lograr la seguridad, autosuficiencia y soberanía alimentaria;
 
@@ -618,3 +619,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción XXVII del artículo 4 de la Ley del Instituto Nacional de los Pueblos Indígenas.
+
+*Publicado en el Diario Oficial de la Federación el 29 de diciembre de 2023*
+
+**Artículo Único.-** Se reforma la fracción XXVII del artículo 4 de la Ley del Instituto Nacional de los Pueblos Indígenas, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 22 de noviembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 27 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
