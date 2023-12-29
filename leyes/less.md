@@ -3,23 +3,25 @@ title: Ley de la Economía Social y Solidaria
 abbreviation: LESS
 slug: less
 published_dof: 2012-05-23
-last_reform_dof: 2022-05-11
+last_reform_dof: 2023-12-29
 articles: 58
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc
-archived: https://web.archive.org/web/20221006172217/https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc
-source_sha256: 5876a0b2dbdef173972eed7c01f6d21f667dcf9f74b79a7a93d87b75b44593d5
-retrieved: 2022-10-06
+archived: https://web.archive.org/web/20240405093438/https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc
+source_sha256: 3a9c3c8cbf2752a1552059ade90e466f055a2dcba09350021cdb0140bcbdd156
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/less.htm
 history_since: 2012-05-23
 ---
 
-# LEY DE LA ECONOMÍA SOCIAL Y SOLIDARIA, REGLAMENTARIA DEL PÁRRAFO OCTAVO DEL ARTÍCULO 25 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN LO REFERENTE AL SECTOR SOCIAL DE LA ECONOMÍA
+# LEY DE LA ECONOMÍA SOCIAL Y SOLIDARIA
+
+(Antes “Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al sector social de la economía”)
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 23 de mayo de 2012
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 11-05-2022
+Última reforma publicada DOF 29-12-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -31,17 +33,17 @@ DECRETO
 
 "EL CONGRESO GENERAL DE LOS ESTADOS UNIDOS MEXICANOS, DECRETA:
 
-SE EXPIDE LA LEY DE LA ECONOMÍA SOCIAL Y SOLIDARIA, REGLAMENTARIA DEL PÁRRAFO OCTAVO DEL ARTÍCULO 25 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN LO REFERENTE AL SECTOR SOCIAL DE LA ECONOMÍA
+SE EXPIDE LA LEY DE LA ECONOMÍA SOCIAL Y SOLIDARIA
 
-*Denominación de la Ley reformada DOF 30-12-2015*
+*Denominación de la Ley reformada DOF 30-12-2015, 29-12-2023*
 
-Artículo Único. Se expide la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al sector social de la economía.
+Artículo Único. Se expide la Ley de la Economía Social y Solidaria.
 
-*Denominación de la Ley reformada DOF 30-12-2015*
+*Denominación de la Ley reformada DOF 30-12-2015, 29-12-2023*
 
-LEY DE LA ECONOMÍA SOCIAL Y SOLIDARIA, REGLAMENTARIA DEL PÁRRAFO OCTAVO DEL ARTÍCULO 25 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN LO REFERENTE AL SECTOR SOCIAL DE LA ECONOMÍA.
+LEY DE LA ECONOMÍA SOCIAL Y SOLIDARIA
 
-*Denominación de la Ley reformada DOF 30-12-2015*
+*Denominación de la Ley reformada DOF 30-12-2015, 29-12-2023*
 
 ## TÍTULO I · DISPOSICIONES GENERALES
 
@@ -97,9 +99,9 @@ I. Sector, el que se refiere en el artículo 3o. de la presente Ley;
 
 II. Organismos del Sector, a las organizaciones, empresas y sociedades del Sector Social de la Economía;
 
-III. Secretaría, a la Secretaría de Desarrollo Social;
+III. Secretaría, a la Secretaría de Bienestar;
 
-*Fracción reformada DOF 30-12-2015*
+*Fracción reformada DOF 30-12-2015, 29-12-2023*
 
 IV. Instituto, al Instituto Nacional de la Economía Social;
 
@@ -185,13 +187,17 @@ VII. Participar en la generación de fuentes de trabajo y de mejores formas de v
 
 *Fracción adicionada DOF 11-06-2013*
 
-VIII. Impulsar el pleno potencial creativo e innovador de los trabajadores, ciudadanos y la sociedad, y
+VIII. Impulsar el pleno potencial creativo e innovador de los trabajadores, ciudadanos y la sociedad;
 
-*Fracción adicionada DOF 11-06-2013*
+*Fracción adicionada DOF 11-06-2013. Reformada DOF 29-12-2023*
 
-IX. Promover la productividad como mecanismo de equidad social.
+IX. Promover la productividad como mecanismo de equidad social, y
 
-*Fracción adicionada DOF 11-06-2013*
+*Fracción adicionada DOF 11-06-2013. Reformada DOF 29-12-2023*
+
+X. Generar condiciones para la integración social y productiva de las mujeres libre de cualquier forma de discriminación.
+
+*Fracción adicionada DOF 29-12-2023*
 
 #### Artículo 9o.
 
@@ -269,7 +275,9 @@ VIII. Destino de excedentes a la prestación de servicios de carácter social, a
 
 IX. Educación, formación y capacitación técnico administrativa permanente y continua para los Asociados;
 
-X. Promoción de la cultura solidaria y de la protección del medio ambiente entre sus Asociados y la comunidad;
+X. Promoción de la cultura solidaria, basada en los derechos humanos y de la protección del medio ambiente entre sus Asociados y la comunidad;
+
+*Fracción reformada DOF 29-12-2023*
 
 XI. Información periódica de sus estados financieros y de resultados a todos y cada uno de sus Asociados, a través de los informes a sus órganos de dirección, administración y vigilancia, así como libre acceso a la información respectiva para los mismos;
 
@@ -996,3 +1004,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman la denominación y diversas disposiciones de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al sector social de la economía.
+
+*Publicado en el Diario Oficial de la Federación el 29 de diciembre de 2023*
+
+**Artículo Único.-** Se reforma la denominación y los artículos 5o., fracción III; y 11, fracción X; y se adiciona una fracción X al artículo 8o. de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al sector social de la economía, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor tres días después de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Todas las referencias que hagan mención a la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos en lo referente al sector social de la economía contenidas en las leyes y normatividad vigente, se entenderán realizadas a la Ley de la Economía Social y Solidaria.
+
+Ciudad de México, a 14 de noviembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 27 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
