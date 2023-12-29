@@ -3,21 +3,22 @@ title: Ley General de Movilidad y Seguridad Vial
 abbreviation: LGMSV
 slug: lgmsv
 published_dof: 2022-05-17
-last_reform_dof: null
+last_reform_dof: 2023-12-29
 articles: 82
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGMSV.doc
-archived: https://web.archive.org/web/20230219224257/http://www.diputados.gob.mx/LeyesBiblio/doc/LGMSV.doc
-source_sha256: 7596140345c2792add18da097bd707ab24ef792bd4197b61b715f16a87718dc1
-retrieved: 2023-02-19
+source_sha256: ae1da3b0c657e124e1036065f25c90ed1b186cfba736d5d7fe25c696f2655718
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgmsv.htm
 history_since: 2022-05-17
 ---
 
 # LEY GENERAL DE MOVILIDAD Y SEGURIDAD VIAL
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 17 de mayo de 2022
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 17 de mayo de 2022
+Última reforma publicada DOF 29-12-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -75,7 +76,9 @@ Glosario.
 
 Para efectos de esta Ley, se entenderá por:
 
-I. Accesibilidad: Las medidas pertinentes para asegurar el acceso de las personas con discapacidad, en igualdad de condiciones con los demás, al entorno físico, el transporte, la información y las comunicaciones, incluidos los sistemas y las tecnologías de la información, y otros servicios e instalaciones abiertos al público o de uso público, tanto en zonas urbanas como rurales e insulares;
+I. Accesibilidad: Las medidas pertinentes para asegurar el acceso de las personas con discapacidad, en igualdad de condiciones con los demás, al entorno físico, el transporte, la información y las comunicaciones, incluidos los sistemas y las tecnologías de la información, la accesibilidad cognitiva y otros servicios e instalaciones abiertos al público o de uso público, tanto en zonas urbanas como rurales e insulares;
+
+*Fracción reformada DOF 29-12-2023*
 
 II. Acciones afirmativas: Políticas, medidas o acciones dirigidas a favorecer a personas o grupos en situación de vulnerabilidad, con el fin de eliminar o reducir las desigualdades y barreras de tipo actitudinal, social, cultural o económico que los afectan;
 
@@ -453,9 +456,13 @@ Las autoridades competentes en el ámbito de sus atribuciones deberán garantiza
 
 Las leyes y reglamentos en la materia contendrán las previsiones necesarias para garantizar, al menos, lo siguiente:
 
-I. Que los servicios de transporte prevean vehículos y entornos con diseño universal y en su caso, con ayudas técnicas para la accesibilidad de personas con discapacidad y movilidad limitada, con las acciones afirmativas y los ajustes razonables que se requieran para ello;
+I. Que los servicios de transporte prevean vehículos y entornos con diseño universal, incluida la accesibilidad cognitiva y en su caso, con ayudas técnicas para la accesibilidad de personas con discapacidad y movilidad limitada, apoyos a la comunicación y a la información con las acciones afirmativas y los ajustes razonables que se requieran para ello;
 
-II. Que las vías y el espacio público se diseñen contemplando infraestructura que permita que las personas con discapacidad y movilidad limitada se desplacen de manera segura, tales como rutas accesibles, señales auditivas, visuales, táctiles, rampas, entre otras;
+*Fracción reformada DOF 29-12-2023*
+
+II. Que las vías y el espacio público se diseñen contemplando infraestructura que permita que las personas con discapacidad y movilidad limitada se desplacen de manera segura, tales como rutas accesibles, señales auditivas, visuales, táctiles, rampas, información en formatos accesibles, entre otras;
+
+*Fracción reformada DOF 29-12-2023*
 
 III. Que se contribuya a la accesibilidad de las personas con discapacidad y movilidad limitada, aportando especificaciones de diseño universal que permitan construir un entorno incluyente, y
 
@@ -511,7 +518,9 @@ II. Diseño universal: Todos los componentes de los sistemas de movilidad deben 
 
 III. Perspectiva de género: El sistema de movilidad debe tener las condiciones adecuadas y diseñarse considerando estrategias que mejoren y faciliten el acceso e inclusión de las mujeres en un marco de seguridad y conforme a sus necesidades, con el fin de garantizar la igualdad de género.
 
-IV. Pluriculturalidad y multilingüismo: El espacio público y el sistema de transporte deben garantizar el respeto por la pluriculturalidad y deben contemplar mecanismos que garanticen la accesibilidad de las personas indígenas, afromexicanas, con discapacidad en materia lingüística.
+IV. Pluriculturalidad y multilingüismo: El espacio público y el sistema de transporte deben garantizar el respeto por la pluriculturalidad y deben contemplar mecanismos que garanticen la accesibilidad de las personas indígenas, afromexicanas y sordas hablantes de lenguas de señas.
+
+*Fracción reformada DOF 29-12-2023*
 
 V. Prioridad en el uso de la vía: El sistema de movilidad debe garantizar el uso equitativo del espacio público por parte de todas las personas usuarias, de acuerdo con la jerarquía de la movilidad y las necesidades territoriales de los centros de población.
 
@@ -907,6 +916,10 @@ De la información del transporte.
 
 Las autoridades competentes de los tres órdenes de gobierno, establecerán unidades de información y quejas para que las personas usuarias denuncien cualquier irregularidad en la prestación del servicio de transporte público. Para ello, se observarán los principios de accesibilidad, prontitud, imparcialidad, integridad y gratuidad, otorgando de forma expedita atención a la persona quejosa y se le deberá informar sobre las resoluciones adoptadas.
 
+Cuando se trate de personas hablantes de lenguas indígenas o de Lengua de Señas Mexicana o regional, la atención deberá prestarse asegurando que la comunicación se lleve a cabo en su propia lengua.
+
+*Párrafo adicionado DOF 29-12-2023*
+
 ##### Artículo 47.
 
 Modernización del parque vehicular.
@@ -943,17 +956,37 @@ II. La preferencia del paso de personas peatonas en el cruce de vías públicas 
 
 III. El establecimiento de límites de velocidad con base en evidencia científica de carácter nacional o internacional, a fin de mantenerlas por debajo de un umbral de seguridad indispensable para salvaguardar la vida y la integridad de las personas usuarias; por lo que las velocidades máximas no deberán rebasar las siguientes:
 
-a) 30 km/h en calles secundarias y calles terciarias.
+a) 20 km/h en zonas de hospitales, asilos, albergues y casas hogar.
 
-b) 50 km/h en avenidas primarias sin acceso controlado.
+*Inciso adicionado DOF 08-05-2023*
 
-c) 80 km/h en carriles centrales de avenidas de acceso controlado.
+b) 20 km/h en zonas y entornos escolares en vías secundarias y calles terciarias; y hasta 30 km/h en zonas y entornos escolares en vías primarias y carreteras.
 
-d) 80 km/h en carreteras estatales fuera de zonas urbanas; 50 km/h dentro de zonas urbanas.
+*Inciso adicionado DOF 08-05-2023*
 
-e) 110 km/h para automóviles, 95 km/h para autobuses y 80 km/h para transporte de bienes y mercancías en carreteras y autopistas de jurisdicción federal.
+c) 30 km/h en calles secundarias y calles terciarias.
 
-f) Ninguna intersección, independientemente de la naturaleza de la vía, podrá tener velocidad de operación mayor a 50 km/h en cualquiera de sus accesos.
+*Inciso recorrido DOF 08-05-2023*
+
+d) 50 km/h en avenidas primarias sin acceso controlado.
+
+*Inciso recorrido DOF 08-05-2023*
+
+e) 80 km/h en carriles centrales de avenidas de acceso controlado.
+
+*Inciso recorrido DOF 08-05-2023*
+
+f) 80 km/h en carreteras estatales fuera de zonas urbanas; 50 km/h dentro de zonas urbanas.
+
+*Inciso recorrido DOF 08-05-2023*
+
+g) 110 km/h para automóviles, 95 km/h para autobuses y 80 km/h para transporte de bienes y mercancías en carreteras y autopistas de jurisdicción federal.
+
+*Inciso recorrido DOF 08-05-2023*
+
+h) Ninguna intersección, independientemente de la naturaleza de la vía, podrá tener velocidad de operación mayor a 50 km/h en cualquiera de sus accesos.
+
+*Inciso recorrido DOF 08-05-2023*
 
 IV. La utilización del cinturón de seguridad de forma obligatoria para todos los pasajeros de vehículos motorizados, de acuerdo con los requisitos establecidos en la Norma Oficial Mexicana aplicable;
 
@@ -1514,3 +1547,39 @@ Las entidades federativas establecerán las regulaciones específicas a que se s
 Ciudad de México, a 5 de abril de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se adiciona el artículo 49 de la Ley General de Movilidad y Seguridad Vial.
+
+*Publicado en el Diario Oficial de la Federación el 8 de mayo de 2023*
+
+**Artículo Único.-** Se adicionan los incisos a) y b), recorriéndose los subsecuentes en su orden, a la fracción III del párrafo tercero del artículo 49 de la Ley General de Movilidad y Seguridad Vial, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 28 de abril de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María del Carmen Pinete Vargas, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 8 de mayo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Movilidad y Seguridad Vial.
+
+*Publicado en el Diario Oficial de la Federación el 29 de diciembre de 2023*
+
+**Artículo Único.-** Se reforman los artículos 3, fracción I; 14, fracciones I y II; 22, fracción IV y se adiciona un segundo párrafo al artículo 46 de la Ley General de Movilidad y Seguridad Vial, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** A la entrada en vigor del presente Decreto, los Congresos de las Entidades Federativas contarán con un plazo de 90 días naturales para realizar las adecuaciones a su normatividad correspondiente.
+
+Ciudad de México, a 14 de noviembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 27 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
