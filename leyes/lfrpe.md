@@ -3,12 +3,11 @@ title: Ley Federal de Responsabilidad Patrimonial del Estado
 abbreviation: LFRPE
 slug: lfrpe
 published_dof: 2004-12-31
-last_reform_dof: 2021-05-20
+last_reform_dof: 2023-12-29
 articles: 35
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFRPE_200521.doc
-archived: https://web.archive.org/web/20210824032706/http://www.diputados.gob.mx/LeyesBiblio/doc/LFRPE_200521.doc
-source_sha256: f9eb3d5c82f22c415de490f6d8d3c25de952cefc792247f915176e59db7cc75b
-retrieved: 2021-08-24
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFRPE.doc
+source_sha256: d154e6c8d42ba2b0c6856dac7ef746aad559338fea37e5fdd47122238470ff1d
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfrpe.htm
 history_since: 2004-12-31
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 29-12-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -41,7 +40,9 @@ LEY FEDERAL DE RESPONSABILIDAD PATRIMONIAL DEL ESTADO.
 
 ### ARTÍCULO 1.
 
-La presente Ley es reglamentaria del segundo párrafo del artículo 113 de la Constitución Política de los Estados Unidos Mexicanos y sus disposiciones son de orden público e interés general; tiene por objeto fijar las bases y procedimientos para reconocer el derecho a la indemnización a quienes, sin obligación jurídica de soportarlo, sufran daños en cualquiera de sus bienes y derechos como consecuencia de la actividad administrativa irregular del Estado. La responsabilidad extracontractual a cargo del Estado es objetiva y directa, y la indemnización deberá ajustarse a los términos y condiciones señalados en esta Ley y en las demás disposiciones legales a que la misma hace referencia.
+La presente Ley es reglamentaria del sexto párrafo del artículo 109 de la Constitución Política de los Estados Unidos Mexicanos y sus disposiciones son de orden público e interés general; tiene por objeto fijar las bases y procedimientos para reconocer el derecho a la indemnización a quienes, sin obligación jurídica de soportarlo, sufran daños en cualquiera de sus bienes y derechos como consecuencia de la actividad administrativa irregular del Estado. La responsabilidad extracontractual a cargo del Estado es objetiva y directa, y la indemnización deberá ajustarse a los términos y condiciones señalados en esta Ley y en las demás disposiciones legales a que la misma hace referencia.
+
+*Párrafo reformado DOF 29-12-2023*
 
 Para los efectos de esta Ley, se entenderá por actividad administrativa irregular, aquella que cause daño a los bienes y derechos de los particulares que no tengan la obligación jurídica de soportar, en virtud de no existir fundamento legal o causa jurídica de justificación para legitimar el daño de que se trate.
 
@@ -406,3 +407,19 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforma el primer párrafo del artículo 1 de la Ley Federal de Responsabilidad Patrimonial del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 29 de diciembre de 2023*
+
+**Artículo Único.-** Se reforma el primer párrafo del artículo 1 de la Ley Federal de Responsabilidad Patrimonial del Estado, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 14 de noviembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 27 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
