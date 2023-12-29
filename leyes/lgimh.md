@@ -3,12 +3,12 @@ title: Ley General para la Igualdad Sustantiva entre Mujeres y Hombres
 abbreviation: LGIMH
 slug: lgimh
 published_dof: 2006-08-02
-last_reform_dof: 2022-10-31
+last_reform_dof: 2023-12-29
 articles: 49
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
-archived: https://web.archive.org/web/20230219225206/http://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
-source_sha256: cac7bde7eedf6c60b92ef3011d3a89d11b61e5509f20850569b42a7754c3522f
-retrieved: 2023-02-19
+archived: https://web.archive.org/web/20240405093752/https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
+source_sha256: 07c49338708159c1aeef014780bccf9f8e0902697f634cbe5ac1f0ca7e72633e
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgimh.htm
 history_since: 2006-08-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 2 de agosto de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 31-10-2022
+Última reforma publicada DOF 29-12-2023
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -49,11 +49,11 @@ Son principios rectores de la presente Ley: la igualdad, la no discriminación, 
 
 #### Artículo 3.
 
-Son sujetos de los derechos que establece esta Ley, las mujeres y los hombres que se encuentren en territorio nacional, que por razón de su sexo, independientemente de su edad, estado civil, profesión, cultura, origen étnico o nacional, condición social, salud, religión, opinión o discapacidad, se encuentren con algún tipo de desventaja ante la violación del principio de igualdad que esta Ley tutela.
+Son sujetos de los derechos que establece esta Ley, las mujeres y los hombres que se encuentren en territorio nacional, que por razón de su sexo, independientemente de su edad, género, color de la piel, embarazo, estado civil, profesión, cultura, origen étnico o nacional, lengua o idioma, situación migratoria, orientación sexual, condición social o económica, situación familiar, responsabilidad familiar, salud, religión, opinión o discapacidad, se encuentren con algún tipo de desventaja ante la violación del principio de igualdad que esta Ley tutela.
 
-*Párrafo reformado DOF 16-06-2011*
+La trasgresión a los principios y programas que la misma prevé será sancionada de acuerdo a lo dispuesto por la Ley General de Responsabilidades Administrativas, por la Ley Federal de Responsabilidades de los Servidores Públicos, la Ley Federal para Prevenir y Eliminar la Discriminación y demás aplicables en el ámbito federal, en su caso, por las Leyes aplicables de las Entidades Federativas, que regulen esta materia.
 
-La trasgresión a los principios y programas que la misma prevé será sancionada de acuerdo a lo dispuesto por la Ley Federal de Responsabilidades de los Servidores Públicos y, en su caso, por las Leyes aplicables de las Entidades Federativas, que regulen esta materia.
+*Artículo reformado DOF 16-06-2011, 29-12-2023*
 
 #### Artículo 4.
 
@@ -928,3 +928,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 13 de septiembre de 2022.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Santiago Creel Miranda, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. María del Carmen Pinete Vargas, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 25 de octubre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 3 de la Ley General para la Igualdad entre Mujeres y Hombres.
+
+*Publicado en el Diario Oficial de la Federación el 29 de diciembre de 2023*
+
+**Artículo Único.-** Se reforma el artículo 3 de la Ley General para la Igualdad entre Mujeres y Hombres, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 14 de noviembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 27 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
