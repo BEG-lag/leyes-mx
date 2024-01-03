@@ -1,0 +1,28 @@
+{
+  "slug": "lifnct",
+  "title": "Ley del Instituto del Fondo Nacional para el Consumo de los Trabajadores",
+  "abbreviation": "LIFNCT",
+  "published_dof": "2006-04-24",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lifnct.htm",
+  "original": {
+    "dof_date": "2006-04-24",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lifnct/LIFNCT_orig_24abr06.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones en materia financiera y se expide la Ley para Regular las Agrupaciones Financieras.",
+      "dof_date": "2014-01-10",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lifnct/LIFNCT_ref01_10ene14.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lifnct/LIFNCT_ref01_10ene14.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman las fracciones VIII del artículo 8 y VIII del artículo 18 de la Ley del Instituto del Fondo Nacional para el Consumo de los Trabajadores.",
+      "dof_date": "2024-01-03",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lifnct/LIFNCT_ref02_03ene24.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lifnct/LIFNCT_ref02_03ene24.doc"
+    }
+  ]
+}
