@@ -3,12 +3,11 @@ title: Ley del Instituto del Fondo Nacional para el Consumo de los Trabajadores
 abbreviation: LIFNCT
 slug: lifnct
 published_dof: 2006-04-24
-last_reform_dof: 2014-01-10
+last_reform_dof: 2024-01-03
 articles: 33
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIFNCT.doc
-archived: https://web.archive.org/web/20181105070151/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LIFNCT.doc
-source_sha256: f19d421540f69ab027a820e75e157b2ffcb88bb26a803106ba5bdd6b4c615df0
-retrieved: 2018-11-05
+source_sha256: 9528aff7f7cd8d71f582299acd22d3cef8bad92988f61e0597b91cdb8faaf18c
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lifnct.htm
 history_since: 2006-04-24
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de abril 2006
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 10-01-2014
+Última reforma publicada DOF 03-01-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -113,7 +112,9 @@ VI. Brindar apoyo y asesoría en el funcionamiento de las tiendas y almacenes a 
 
 VII. Celebrar los actos o contratos relacionados directa o indirectamente con su objeto;
 
-VIII. Celebrar convenios con las entidades federativas y gobiernos de los municipios, así como con las dependencias y entidades de la Administración Pública Federal, a fin de que el Instituto otorgue a los trabajadores respectivos los créditos a que se refiere la fracción II del artículo 9 de esta Ley;
+VIII. Celebrar convenios con los poderes legislativo y judicial de la Federación y de las entidades federativas, con los gobiernos de los municipios, así como con las dependencias y entidades de la Administración Pública Federal, de los estados y de la Ciudad de México, a fin de que el Instituto otorgue a los trabajadores respectivos los créditos a que se refiere la fracción II del artículo 9 de esta Ley;
+
+*Fracción reformada DOF 03-01-2024*
 
 IX. Constituir fideicomisos y otorgar mandatos, directamente relacionados con su objeto, y
 
@@ -233,7 +234,9 @@ VI. Aprobar los manuales de operación y funcionamiento, así como las reglas de
 
 VII. Autorizar la participación de profesionistas independientes en los comités de apoyo del Instituto, en términos de lo dispuesto por el Estatuto Orgánico;
 
-VIII. Autorizar las políticas generales para la celebración de convenios con los gobiernos de las entidades federativas y de los municipios, así como con dependencias y entidades de la Administración Pública Federal, a fin de que el Instituto otorgue a los trabajadores respectivos los créditos a que se refiere la fracción II del artículo 9 de esta Ley;
+VIII. Autorizar las políticas generales para la celebración de convenios con los poderes legislativo y judicial de la Federación y de las entidades federativas, con los gobiernos de los municipios, así como con las dependencias y entidades de la Administración Pública Federal, de los estados y de la Ciudad de México, a fin de que el Instituto otorgue a los trabajadores respectivos los créditos a que se refiere la fracción II del artículo 9 de esta Ley;
+
+*Fracción reformada DOF 03-01-2024*
 
 IX. Acordar los asuntos intersectoriales que se requieran en la administración integral del Instituto;
 
@@ -478,3 +481,19 @@ IX. La Cámara de Diputados procurará destinar recursos en el presupuesto de la
 México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman las fracciones VIII del artículo 8 y VIII del artículo 18 de la Ley del Instituto del Fondo Nacional para el Consumo de los Trabajadores.
+
+*Publicado en el Diario Oficial de la Federación el 3 de enero de 2024*
+
+**Artículo Único.-** Se reforman las fracciones VIII del artículo 8 y VIII del artículo 18 de la Ley del Instituto del Fondo Nacional para el Consumo de los Trabajadores, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 22 de noviembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Olga Luz Espinosa Morales, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 27 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
