@@ -3,12 +3,11 @@ title: Ley de Coordinación Fiscal
 abbreviation: LCF
 slug: lcf
 published_dof: 1978-12-27
-last_reform_dof: 2018-01-30
+last_reform_dof: 2024-01-03
 articles: 67
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/31_300118.doc
-archived: https://web.archive.org/web/20181105064607/http://www.diputados.gob.mx:80/LeyesBiblio/doc/31_300118.doc
-source_sha256: a26926a0dce6fe0035f9d05459002ce48e5919221695601ef8d544652c9d56e0
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCF.doc
+source_sha256: ee8e8aa1df19faa082409c4a06f636afafc7e8c549a2a71d9c9a006f8e88ae03
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcf.htm
 history_since: 2006-12-27
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 27 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-01-2018
+Última reforma publicada DOF 03-01-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1103,6 +1102,14 @@ El Fondo de Aportaciones para la Nómina Educativa y Gasto Operativo será admin
 
 *Párrafo adicionado DOF 09-12-2013*
 
+Las entidades federativas que no suscriban el convenio mencionado en el artículo 77 bis 16 A, de la Ley General de Salud, se sujetarán a lo previsto en la presente Ley, respecto del Fondo de Aportaciones para los Servicios de Salud.
+
+*Párrafo adicionado DOF 03-01-2024*
+
+En el caso de las entidades federativas que suscriban o hayan suscrito el convenio previsto en el artículo 77 bis 16 A de la Ley General de Salud con Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR) recibirán el monto de los recursos que correspondan del Fondo de Aportaciones para los Servicios de Salud, con objeto de destinarlo a las obligaciones que conserven en términos de la Ley General de Salud, de conformidad con lo que se señale en el convenio antes citado.
+
+*Párrafo adicionado DOF 03-01-2024*
+
 *Artículo adicionado DOF 29-12-1997*
 
 ### Artículo 26.
@@ -1227,9 +1234,9 @@ Para tal efecto, los gobiernos estatales y del Distrito Federal proporcionarán 
 
 ### Artículo 29.
 
-Con cargo a las aportaciones que del Fondo de Aportaciones para los Servicios de Salud les correspondan, los Estados y el Distrito Federal recibirán los recursos económicos que los apoyen para ejercer las atribuciones que en los términos de los artículos 3o., 13 y 18 de la Ley General de Salud les competan.
+Con cargo a las aportaciones que del Fondo de Aportaciones para los Servicios de Salud les correspondan a las entidades federativas que no suscriban el convenio previsto en el artículo 77 bis 16 A de la Ley General de Salud con Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR), ejercerán las atribuciones que en términos de la Ley General de Salud les competan. Asimismo, dicho Fondo será aplicable para las entidades federativas que suscriban o hayan suscrito el referido convenio de coordinación, en términos de lo señalado en el último párrafo del artículo 25 de esta Ley.
 
-*Artículo adicionado DOF 29-12-1997*
+*Artículo adicionado DOF 29-12-1997. Reformado DOF 03-01-2024*
 
 ### Artículo 30.
 
@@ -1242,6 +1249,14 @@ II. Por los recursos que con cargo a las Previsiones para Servicios Personales c
 III. Por los recursos que la Federación haya transferido a las entidades federativas, durante el ejercicio fiscal inmediato anterior a aquel que se presupueste, para cubrir el gasto de operación e inversión, excluyendo los gastos eventuales de inversión en infraestructura y equipamiento que la Federación y las entidades correspondientes convengan como no susceptibles de presupuestarse en el ejercicio siguiente y por los recursos que para iguales fines sean aprobados en el Presupuesto de Egresos de la Federación en adición a los primeros; y
 
 IV. Por otros recursos que, en su caso, se destinen expresamente en el Presupuesto de Egresos de la Federación a fin de promover la equidad en los servicios de salud, mismos que serán distribuidos conforme a lo dispuesto en el artículo siguiente.
+
+Para determinar cada año en el Presupuesto de Egresos de la Federación el monto del Fondo de Aportaciones para los Servicios de Salud, respecto de las entidades a que se refiere el artículo 25, último párrafo, de la presente Ley, no se deberán considerar como parte de los elementos a que se refiere el párrafo anterior, los recursos y, en su caso, las plazas que, durante los ejercicios fiscales anteriores a aquel que se presupueste, se hayan traspasado o transferido del Ramo General 33 a Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR) con motivo de los convenios de coordinación que celebre con las entidades federativas en términos del artículo 77 bis 16 A de la Ley General de Salud.
+
+*Párrafo adicionado DOF 03-01-2024*
+
+El monto que corresponda a Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR) en términos de los convenios de coordinación que éste suscriba con las entidades federativas conforme a lo previsto en el artículo 77 bis 16 A de la Ley General de Salud, se asignará de origen en el Presupuesto de Egresos de la Federación a dicho organismo, salvo los montos que correspondan a lo previsto en el último párrafo del artículo 25 de esta Ley.
+
+*Párrafo adicionado DOF 03-01-2024*
 
 *Artículo adicionado DOF 29-12-1997*
 
@@ -2685,3 +2700,39 @@ Para efectos del cuarto párrafo del artículo 14 de la Ley de Disciplina Financ
 Ciudad de México, a 13 de diciembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintinueve de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Coordinación Fiscal y de la Ley General de Salud, para consolidar la federalización del sistema de salud para el bienestar.
+
+*Publicado en el Diario Oficial de la Federación el 3 de enero de 2024*
+
+**Artículo Primero.-** Se reforma el artículo 29; y se adicionan dos últimos párrafos al artículo 25 y dos últimos párrafos al artículo 30 de la Ley de Coordinación Fiscal, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Para dar cumplimiento a lo previsto en el presente Decreto, quedarán sin efectos los Acuerdos de Coordinación para la Descentralización Integral de los Servicios de Salud en aquellas entidades federativas que hayan suscrito o que suscriban el Convenio de Coordinación con Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR) a que se refieren los artículos 77 bis 6 y 77 bis 16 A de la Ley General de Salud.
+
+**Tercero.** Por lo que respecta al ejercicio fiscal 2024, Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR) a más tardar el 31 de marzo de 2024 deberá realizar las conciliaciones respectivas, contar con la opinión de la Secretaría de Hacienda y Crédito Público, y modificar los convenios de coordinación que haya suscrito en el ejercicio fiscal 2023 con las entidades federativas en términos del artículo 77 bis 16 A de la Ley General de Salud, a efecto de adecuarlos a lo previsto en el presente Decreto. Una vez modificados dichos convenios, deberá gestionar en términos de las disposiciones aplicables ante la Secretaría de Salud y la Secretaría de Hacienda y Crédito Público las adecuaciones presupuestarias respectivas con objeto de llevar a cabo el traspaso de recursos que correspondan del Ramo General 33 a Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR), quedando la Secretaría de Hacienda y Crédito Público facultada para autorizar las adecuaciones correspondientes.
+
+En este caso, Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR), será responsable del ejercicio, administración, aplicación, comprobación, transparencia, y rendición de cuentas de estos recursos.
+
+**Cuarto.** Las entidades federativas que suscriban los convenios de coordinación a que se refiere el artículo 77 bis 16 A de la Ley General de Salud continuarán recibiendo los recursos del Fondo de Aportaciones para los Servicios de Salud vinculados a los trabajadores que cuenten con regímenes de seguridad social no compatibles con la Ley del Seguro Social y la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado. Las entidades federativas deberán transferir dichos recursos junto con los rendimientos financieros que se hayan generado, al fideicomiso público sin estructura orgánica a que hace mención el artículo 77 bis 29 de la Ley General de Salud dentro de los cinco días hábiles contados a partir del día hábil siguiente al que los reciban por parte de la Secretaría de Hacienda y Crédito Público, lo anterior para efectos de lo previsto en el artículo 49, segundo párrafo, de la Ley de Coordinación Fiscal. Dichos recursos deberán encontrarse identificados en el Fondo referido en subcuentas individuales correspondientes a cada entidad federativa.
+
+Las entidades federativas comprobarán el ejercicio de los recursos del Fondo de Aportaciones para los Servicios de Salud y de los intereses respectivos que sean entregados en términos del párrafo anterior, con la documentación que acredite la aportación de los mismos al fideicomiso antes referido, lo anterior, para efectos de lo establecido en la Ley de Coordinación Fiscal, en la Ley General de Contabilidad Gubernamental, y en las demás disposiciones aplicables.
+
+**Quinto.** En términos de los convenios de coordinación a que se refiere el artículo 77 bis 16 A de la Ley General de Salud, las entidades federativas continuarán entregando los recursos propios para la prestación de los servicios de salud al Fondo de Salud para el Bienestar.
+
+**Sexto.** Se faculta a la Secretaría de Hacienda y Crédito Público para realizar las modificaciones que resulten necesarias a los calendarios de gasto a que se refiere el artículo 44, último párrafo de la Ley Federal de Presupuesto y Responsabilidad Hacendaria para dar cumplimiento a lo establecido en el presente Decreto.
+
+**Séptimo.** Los derechos laborales individuales de los trabajadores que con motivo del presente Decreto se transfieran a Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR) serán respetados en términos de las disposiciones aplicables.
+
+**Octavo.** Se faculta a las Dependencias y Entidades de la Administración Pública Federal para que en los ejercicios fiscales subsecuentes realice las adecuaciones presupuestarias necesarias en términos de las disposiciones aplicables, para que los recursos que correspondan del Ramo General 33 se traspasen a Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR) en aquellos casos en que una entidad federativa suscriba el convenio de coordinación a que se refiere el artículo 77 bis 16 A de la Ley General de Salud con fecha posterior a la entrada en vigor del presente Decreto.
+
+**Noveno.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto autorizado de los ejecutores de gasto que correspondan.
+
+Ciudad de México, a 12 de diciembre de 2023.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Brenda Espinoza Lopez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 27 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
