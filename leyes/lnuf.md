@@ -3,23 +3,22 @@ title: Ley Nacional sobre el Uso de la Fuerza
 abbreviation: LNUF
 slug: lnuf
 published_dof: 2019-05-27
-last_reform_dof: 2022-04-08
+last_reform_dof: 2024-01-24
 articles: 44
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNUF.doc
-archived: https://web.archive.org/web/20230219225655/http://www.diputados.gob.mx/LeyesBiblio/doc/LNUF.doc
-source_sha256: e8291b069f5979769e70fdc695e201d7a58e66f9aa689dda834fd4cfe0f0ac6c
-retrieved: 2023-02-19
+source_sha256: 1d7007ff86bd14d25f7eeaa335301e8ce4d48dc3179ab8b5241224125405c1fd
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lnuf.htm
 history_since: 2019-05-27
 ---
 
 # LEY NACIONAL SOBRE EL USO DE LA FUERZA
 
-TEXTO VIGENTE
-
 Nueva Ley publicada en el Diario Oficial de la Federación el 27 de mayo de 2019
 
-Declaratoria de invalidez de artículos por Sentencia de la SCJN DOF 08-04-2022
+TEXTO VIGENTE
+
+Última reforma publicada DOF 24-01-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -91,7 +90,9 @@ XII. Ley: la Ley Nacional sobre el Uso de la Fuerza;
 
 XIII. Sujetos Obligados: las instituciones de seguridad pública, las auxiliares, y los agentes de ambas, y
 
-XIV. Uso de la Fuerza: la inhibición por medios mecánicos o biomecánicos, de forma momentánea o permanente, de una o más funciones corporales que lleva a cabo una persona autorizada por el Estado sobre otra, siguiendo los procedimientos y protocolos que establecen las normas jurídicas aplicables.
+XIV. Uso de la Fuerza: la inhibición por medios mecánicos o biomecánicos, de forma momentánea o permanente, de una o más funciones corporales que lleva a cabo una persona autorizada por el Estado sobre otra, siguiendo los procedimientos y protocolos que establecen las normas jurídicas aplicables; su finalidad es salvaguardar la vida, las libertades, la integridad y el patrimonio de las personas, así como contribuir a la generación, preservación o restablecimiento del orden público, seguridad y la paz social.
+
+*Fracción reformada DOF 24-01-2024*
 
 ## Capítulo II · Principios del Uso de la Fuerza
 
@@ -105,9 +106,21 @@ II. Legalidad: para que la acción de las instituciones de seguridad se realice 
 
 III. Prevención: para que los operativos para el cumplimiento de la ley sean planificados y se lleven a cabo, en la medida de lo posible, minimizando el uso de la fuerza y, cuando esto sea inevitable, reduciendo al mínimo los daños que de ello puedan resultar;
 
-IV. Proporcionalidad: para que el nivel de fuerza utilizado sea acorde con el nivel de resistencia ofrecido por el agresor y el nivel de riesgo exhibido, de tal forma que los agentes apliquen medios y métodos bajo un criterio de uso diferenciado y progresivo de la fuerza, y
+IV. Proporcionalidad: para que el nivel de fuerza utilizado sea acorde con el nivel de resistencia ofrecido por el agresor y el nivel de riesgo exhibido, de tal forma que los agentes apliquen medios y métodos bajo un criterio de uso diferenciado y progresivo de la fuerza;
 
-V. Rendición de cuentas y vigilancia: para que existan controles que permitan la evaluación de las acciones de uso de la fuerza y sea valorada su eficacia en términos del desempeño de las responsabilidades y funciones previstas por esta Ley.
+*Fracción reformada DOF 24-01-2024*
+
+V. Rendición de cuentas y vigilancia: para que existan controles que permitan la evaluación de las acciones de uso de la fuerza y sea valorada su eficacia en términos del desempeño de las responsabilidades y funciones previstas por esta Ley;
+
+*Fracción reformada DOF 24-01-2024*
+
+VI. Racionalidad: decisión en la que se valora el objetivo que se persigue, las circunstancias de la agresión, las características personales y las capacidades tanto del sujeto a controlar como del integrante de las fuerzas de seguridad; lo que implica que, dada la existencia del acto o intención hostil, es necesario la aplicación del uso de la fuerza, y
+
+*Fracción adicionada DOF 24-01-2024*
+
+VII. Oportunidad: cuando se requiera hacer uso de la fuerza, se debe evitar todo tipo de actuación innecesaria cuando exista evidente peligro o riesgo de la vida de las personas ajenas a los hechos. Esto significa que debe procurarse en el momento y en el lugar en que se reduzcan al máximo los daños y afectaciones tanto a la vida como a la integridad de las personas involucradas y sus bienes y en general, la afectación de los derechos de las personas.
+
+*Fracción adicionada DOF 24-01-2024*
 
 ### Artículo 5.
 
@@ -127,9 +140,11 @@ IV. Inmovilización: utilizar la fuerza física con intensidad, pudiendo emplear
 
 V. Incapacitación: utilizar la fuerza física con máxima intensidad, permitiendo el empleo de armas menos letales, así como sustancias químicas irritantes que perturben las funciones sensoriales, con la finalidad de neutralizar la resistencia y la violencia, teniendo alta probabilidad de causar lesiones que no pongan en riesgo la vida del agresor;
 
-VI. Lesión grave: utilizar la fuerza [epiletal], permitiendo el uso de armas menos letales o de fuego con la finalidad de neutralizar a los agresores y proteger la integridad de la autoridad o de personas ajenas, con alta probabilidad de dañar gravemente al agresor, y
+VI. Lesión grave: utilizar la fuerza, permitiendo el uso de armas menos letales o de fuego con la finalidad de neutralizar a los agresores y proteger la integridad de la autoridad o de personas ajenas, con alta probabilidad de dañar gravemente al agresor, y
 
-*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 29-10-2021 y publicada DOF 08-04-2022 (En la porción normativa “epiletal”)*
+*Fracción declarada parcialmente inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 29-10-2021 y publicada DOF 08-04-2022*
+
+*Fracción reformada DOF 24-01-2024*
 
 VII. Muerte: utilizar la fuerza letal como una acción excepcional, permitiendo el uso de armas menos letales o de fuego con la finalidad de repeler y neutralizar la agresión, no teniendo otra opción para proteger la vida de las personas ajenas o la propia, a sabiendas que existe un alto riesgo de causar la muerte del agresor.
 
@@ -505,7 +520,7 @@ Ciudad de México, a 23 de mayo de 2019.- Sen. Martí Batres Guadarrama, Preside
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 27 de mayo de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
 
-RESOLUTIVOS DE SENTENCIA DE LA SCJN
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
 
 PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 64/2019, promovida por la Comisión Nacional de los Derechos Humanos.
 
@@ -610,3 +625,21 @@ Firman el señor Ministro Presidente y la señora Ministra Ponente con el Secret
 Presidente, Ministro Arturo Zaldívar Lelo de Larrea.- Firmado electrónicamente.- Ponente, Ministra Norma Lucía Piña Hernández.- Firmado electrónicamente.- Secretario General de Acuerdos, Lic. Rafael Coello Cetina.- Firmado electrónicamente.
 
 EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de ochenta y un fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 64/2019, promovida por la Comisión Nacional de los Derechos Humanos, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veintiséis de octubre de dos mil veintiuno. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a primero de marzo de dos mil veintidós.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan los artículos 3, 4 y 6 de la Ley Nacional Sobre el Uso de la Fuerza.
+
+*Publicado en el Diario Oficial de la Federación el 24 de enero de 2024*
+
+**Artículo Único.-** Se reforman la fracción XIV del artículo 3; y la fracción VI del artículo 6, y se adicionan las fracciones VI y VII al artículo 4, de la Ley Nacional sobre el Uso de la Fuerza, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las instituciones de seguridad revisarán y, en su caso, actualizarán los protocolos de actuación, los manuales de técnicas para el uso de la fuerza, la descripción de las conductas a realizar por parte de los agentes y los cursos de capacitación para el efecto de incorporar la finalidad del uso de la fuerza y los principios de oportunidad y racionalidad, en sus contenidos, para lo que tendrán un plazo de 60 días hábiles contados a partir del día siguiente a la entrada en vigor del presente Decreto.
+
+Ciudad de México, a 13 de diciembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 17 de enero de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
