@@ -3,12 +3,12 @@ title: Ley del Mercado de Valores
 abbreviation: LMV
 slug: lmv
 published_dof: 2005-12-30
-last_reform_dof: 2019-01-09
-articles: 452
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMV_090119.doc
-archived: https://web.archive.org/web/20190711032814/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LMV_090119.doc
-source_sha256: 48c823ad8e834e57fb8dbcc7091d945c9679e5dfeadb1d15e34477add64accbb
-retrieved: 2019-07-11
+last_reform_dof: 2024-01-24
+articles: 463
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc
+archived: https://web.archive.org/web/20240405093834/https://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc
+source_sha256: 009aaae8a2d4d18655d02dcb3bc15c72f9c2e3711675352c8fc06ddb03861ebf
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmv.htm
 history_since: 2005-12-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-01-2019
+Última reforma publicada DOF 24-01-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -79,6 +79,10 @@ IV. Directivos relevantes, el director general de una sociedad sujeta a esta Ley
 
 V. Emisora, la persona moral que solicite y, en su caso, obtenga y mantenga la inscripción de sus valores en el Registro. Asimismo, quedarán comprendidas las instituciones fiduciarias cuando actúen con el referido carácter, únicamente respecto del patrimonio fideicomitido que corresponda.
 
+V Bis. Emisora simplificada, la persona moral distinta de aquella que tienen el carácter de emisoras en términos de la fracción anterior del presente artículo, que solicite y, en su caso, mantenga la inscripción simplificada de sus valores en el Registro, de conformidad con las disposiciones de carácter general que al efecto emita la Comisión. Asimismo, quedarán comprendidas aquellas instituciones fiduciarias cuando actúen con el referido carácter, siempre que el patrimonio fideicomitido no haya sido transferido directa o indirectamente por quien tenga el carácter de emisora en términos de la fracción V anterior.
+
+*Fracción adicionada DOF 28-12-2023*
+
 VI. Entidades financieras, las sociedades controladoras de grupos financieros, almacenes generales de depósito, arrendadoras financieras, empresas de factoraje financiero, casas de cambio, instituciones de fianzas, instituciones de seguros, sociedades financieras de objeto limitado, casas de bolsa, instituciones de crédito, sociedades de inversión, sociedades operadoras de sociedades de inversión, administradoras de fondos para el retiro y demás personas morales consideradas como entidades financieras por las leyes que regulan el sistema financiero mexicano.
 
 VII. Eventos relevantes, a los actos, hechos o acontecimientos, de cualquier naturaleza que influyan o puedan influir en los precios de los valores inscritos en el Registro. La Comisión Nacional Bancaria y de Valores deberá establecer en Disposiciones Generales, de forma enunciativa mas no limitativa, aquellos actos, hechos o acontecimientos que se consideraran eventos relevantes, así como los criterios a seguir por parte de las emisoras para determinar cuando un evento reviste tal carácter.
@@ -96,6 +100,10 @@ X. Grupo empresarial, el conjunto de personas morales organizadas bajo esquemas 
 XI. Influencia significativa, la titularidad de derechos que permitan, directa o indirectamente, ejercer el voto respecto de cuando menos el veinte por ciento del capital social de una persona moral.
 
 XII. Información relevante, toda información de una emisora necesaria para conocer su situación real y actual en materia financiera, administrativa, operacional, económica y jurídica, y sus riesgos, así como, en su caso, la información del grupo empresarial al que pertenezca, independientemente de su posición en el grupo, siempre que influya o afecte dicha situación, y que sea necesaria para la toma de decisiones razonadas de inversión y estimación del precio de los valores emitidos por la propia emisora, conforme a usos y prácticas de análisis del mercado de valores mexicano.
+
+XII Bis. Inscripción simplificada, aquella inscripción de valores en el Registro otorgada por la Comisión a una emisora simplificada en términos de los artículos 70 Bis y 90 Bis de esta Ley, así como de las disposiciones que al efecto emita la Comisión.
+
+*Fracción adicionada DOF 28-12-2023*
 
 XIII. Institución financiera del exterior, la entidad financiera constituida en un país con el que los Estados Unidos Mexicanos haya celebrado un tratado o acuerdo internacional en virtud del cual se permita el establecimiento en territorio nacional de filiales.
 
@@ -117,9 +125,9 @@ XVII. Inversionista institucional, la persona que conforme a las leyes federales
 
 XVIII. Oferta pública, el ofrecimiento, con o sin precio, que se haga en territorio nacional a través de medios masivos de comunicación y a persona indeterminada, para suscribir, adquirir, enajenar o transmitir valores, por cualquier título.
 
-También se considerará oferta pública al ofrecimiento que se realice en términos del párrafo anterior, dirigido a ciertas clases de inversionistas.
+También se considerará oferta pública al ofrecimiento que se realice en términos del párrafo anterior, dirigido a ciertas clases de inversionistas, de conformidad con las disposiciones contenidas en la presente Ley y en las de carácter general que al efecto emita la Comisión.
 
-*Párrafo adicionado DOF 10-01-2014*
+*Párrafo adicionado DOF 10-01-2014. Reformado DOF 28-12-2023*
 
 XIX. Personas relacionadas, las que respecto de una emisora se ubiquen en alguno de los supuestos siguientes:
 
@@ -181,6 +189,10 @@ No podrán difundirse con fines promocionales o de comercialización mensajes re
 
 La información que se divulgue con motivo de una oferta pública de valores deberá ser congruente y hacer referencia al prospecto, suplemento, folleto o documento informativo, en la forma que la Comisión determine mediante disposiciones de carácter general.
 
+La difusión de información relacionada con valores objeto de inscripción simplificada, con fines de promoción, comercialización o publicidad no requerirá de la aprobación de la Comisión, siempre que la misma cumpla con lo dispuesto en el párrafo anterior y se realice a través de alguna bolsa de valores, de conformidad con el reglamento interior de la misma.
+
+*Párrafo adicionado DOF 28-12-2023*
+
 La promoción, comercialización o publicidad relativa a los servicios u operaciones de intermediarios del mercado de valores, bolsas de valores, instituciones para el depósito de valores, contrapartes centrales de valores, proveedores de precios, instituciones calificadoras de valores y sociedades que administran sistemas para facilitar operaciones con valores, no requerirá la autorización prevista en el primer párrafo de este artículo, pero deberá sujetarse a los lineamientos y criterios que establezca la propia Comisión mediante disposiciones de carácter general.
 
 La Comisión podrá ordenar la rectificación, suspensión o cancelación de la información que a su juicio se difunda en contravención a lo señalado en este artículo.
@@ -223,6 +235,12 @@ Las actividades de intermediación con valores que se operen en el extranjero o 
 
 Salvo lo señalado en los párrafos anteriores, la compra y venta de valores podrá realizarse por cualquier persona siempre que esta Ley no establezca lo contrario.
 
+##### Artículo 9 Bis.
+
+La Secretaría, previa opinión de la Comisión y del Banco de México, deberá establecer disposiciones de carácter general en las materias de desarrollo sustentable y sostenible, así como para fortalecer la equidad de género, orientadas a promover, informar y evaluar la adopción de mejores prácticas en dichas materias por parte de las sociedades anónimas bursátiles, sociedades anónimas promotoras de inversión bursátil, emisoras, emisoras simplificadas, casas de bolsas, bolsas de valores, instituciones para el depósito de valores, contrapartes centrales de valores, proveedores de precios, sociedades que administran sistemas para facilitar operaciones con valores e instituciones calificadoras de valores.
+
+*Artículo adicionado DOF 28-12-2023*
+
 ## Título II · De las sociedades anónimas del mercado de valores
 
 ##### Artículo 10.
@@ -231,7 +249,9 @@ Las sociedades anónimas que se ubiquen en alguno de los supuestos siguientes, e
 
 I. Adopten o se constituyan con el carácter de sociedades anónimas promotoras de inversión.
 
-II. Obtengan la inscripción en el Registro de las acciones representativas de su capital social o títulos de crédito que representen dichas acciones, en cuyo caso tendrán el carácter de sociedades anónimas bursátiles.
+II. Obtengan la inscripción en el Registro de cualquier número o serie de las acciones representativas de su capital social o títulos de crédito que representen dichas acciones, en cuyo caso tendrán el carácter de sociedades anónimas bursátiles, excepto tratándose de valores objeto de inscripción simplificada.
+
+*Fracción reformada DOF 28-12-2023*
 
 Las sociedades anónimas promotoras de inversión no estarán sujetas a la supervisión de la Comisión, salvo que inscriban valores en el Registro.
 
@@ -359,13 +379,13 @@ I. La asamblea de accionistas acuerde, previo a la inscripción de los valores:
 
 a) La modificación de su denominación social agregando a su denominación social la expresión "Bursátil" o su abreviatura "B".
 
-b) La adopción de la modalidad de sociedad anónima bursátil en un plazo que no podrá exceder de diez años, contado a partir de que surta efectos la inscripción en el Registro, o bien con anterioridad a dicho plazo, si el capital contable de la sociedad anónima promotora de inversión bursátil de que se trate, al cierre del ejercicio de que se trate, supera el equivalente en moneda nacional de doscientos cincuenta millones de unidades de inversión de acuerdo con los estados financieros anuales, auditados o dictaminados respectivos.
+b) Se deroga
 
-La Comisión, mediante disposiciones de carácter general, establecerá los términos, plazos y condiciones en los cuales las sociedades anónimas promotoras de inversión bursátil adoptarán la modalidad de sociedad anónima bursátil una vez cumplidos los supuestos a que se refiere el párrafo anterior.
+*Inciso reformado DOF 10-01-2014. Derogado DOF 28-12-2023*
 
-*Inciso reformado DOF 10-01-2014*
+c) Se deroga
 
-c) Un programa en el que se prevea la adopción progresiva del régimen aplicable a las sociedades anónimas bursátiles en el plazo señalado en el inciso b) anterior. Dicho programa, deberá cumplir los requisitos que establezca el reglamento interior de la bolsa de valores en que pretendan listarse las acciones o títulos de crédito que las representen.
+*Inciso derogado DOF 28-12-2023*
 
 d) Las modificaciones estatutarias necesarias para adecuar la integración del capital social al régimen aplicable a las sociedades anónimas bursátiles, así como para prever las causas y efectos de la cancelación de la inscripción en el Registro, en los términos establecidos en el artículo 108, fracción I de esta Ley. En ningún caso dichos estatutos podrán contemplar alguna de las estipulaciones a que hace referencia el artículo 13, fracciones I a III del presente ordenamiento legal.
 
@@ -387,13 +407,17 @@ I. Prevean expresamente y de manera notoria en el prospecto de colocación o fol
 
 a) Las diferencias en el régimen de organización, funcionamiento, revelación de información y, en su caso, requisitos de listado y mantenimiento, en relación con las sociedades anónimas bursátiles.
 
-b) Los términos y condiciones del programa a que hace referencia el artículo 19, fracción I, inciso c) de esta Ley.
+b) Se deroga
+
+*Inciso derogado DOF 28-12-2023*
 
 c) Se deroga
 
 *Inciso derogado DOF 10-01-2014*
 
-II. Obtengan aprobación del programa referido en el citado artículo 19, fracción I, inciso c) del presente ordenamiento legal, por parte de la bolsa en que pretendan listar sus valores.
+II. Se deroga
+
+*Fracción derogada DOF 28-12-2023*
 
 *Reforma DOF 10-01-2014: Derogó del artículo el entonces último párrafo*
 
@@ -403,15 +427,15 @@ Las sociedades anónimas promotoras de inversión, para obtener y mantener la in
 
 La Comisión, mediante disposiciones de carácter general, podrá reducir los requisitos aplicables a la inscripción y mantenimiento en el Registro de las acciones representativas del capital social de las sociedades anónimas promotoras de inversión bursátil o títulos de crédito que representen dichas acciones, así como en materia de revelación de información, en relación con los requeridos conforme a esta Ley para las sociedades anónimas bursátiles.
 
-Las bolsas de valores estarán obligadas a verificar en forma periódica los grados de avance y cumplimiento por parte de las sociedades anónimas promotoras de inversión bursátil, a los programas referidos en el artículo 19, fracción I, inciso c) de esta Ley. Dichas bolsas de valores deberán informar a la Comisión los incumplimientos que detecten a los citados programas, dentro de los cinco días hábiles siguientes a que tengan conocimiento de los mismos.
-
-Será causa de cancelación de la inscripción en el Registro, de las acciones representativas del capital social de las sociedades anónimas promotoras de inversión bursátil o títulos de crédito que las representen, el incumplimiento grave a los programas a que hace referencia el párrafo anterior, supuesto en el cual la sociedad de que se trate, previo a la cancelación de la inscripción, estará obligada a realizar una oferta pública de adquisición, dentro de los ciento ochenta días naturales siguientes a la fecha en que sea requerida por la Comisión, o bien, cuando concluya el plazo de los tres años del citado programa, lo que acontezca primero, ajustándose, en lo conducente, a lo previsto en el artículo 108, fracción I de esta Ley. Hasta en tanto no se realice la oferta pública antes mencionada, la Comisión podrá decretar, como medida precautoria, la suspensión de la inscripción de los valores de que se trate en el Registro, a efecto de evitar que se produzcan condiciones desordenadas en el mercado.
+*Reforma DOF 28-12-2023: Derogó del artículo los entonces párrafos tercero y cuarto*
 
 ### Capítulo II · De las sociedades anónimas bursátiles
 
 ##### Artículo 22.
 
-Las sociedades anónimas cuyas acciones representativas del capital social o títulos de crédito que representen dichas acciones, se encuentren inscritas en el Registro, formarán su denominación social libremente conforme a lo previsto en el artículo 88 de la Ley General de Sociedades Mercantiles, debiendo adicionalmente agregar a su denominación social la expresión "Bursátil", o su abreviatura "B".
+Las sociedades anónimas que tengan acciones representativas del capital social o títulos de crédito que representen dichas acciones, inscritas en el Registro, formarán su denominación social libremente conforme a lo previsto en el artículo 88 de la Ley General de Sociedades Mercantiles, debiendo adicionalmente agregar a su denominación social la expresión "Bursátil", o su abreviatura "B".
+
+*Párrafo reformado DOF 28-12-2023*
 
 Las sociedades anónimas bursátiles estarán sujetas a las disposiciones especiales que se contienen en el presente ordenamiento legal y, en lo no previsto por éste, a lo señalado en la Ley General de Sociedades Mercantiles.
 
@@ -895,11 +919,17 @@ La asamblea general ordinaria de accionistas, en adición a lo previsto en la Le
 
 Las sociedades anónimas bursátiles podrán estipular en sus estatutos sociales cláusulas que establezcan medidas tendientes a prevenir la adquisición de acciones que otorguen el control de la sociedad, por parte de terceros o de los mismos accionistas, ya sea en forma directa o indirecta, siempre que dichas cláusulas:
 
-I. Sean aprobadas en asamblea general extraordinaria de accionistas en la cual no haya votado en contra el cinco por ciento o más del capital social representado por los accionistas presentes.
+I. Sean aprobadas en asamblea general extraordinaria de accionistas en la cual no haya votado en contra el veinte por ciento o más del capital social representado por los accionistas presentes.
 
-II. No excluyan a uno o más accionistas distintos de la persona que pretenda obtener el control, de los beneficios económicos que, en su caso, resulten de las referidas cláusulas.
+*Fracción reformada DOF 28-12-2023*
 
-III. No restrinjan en forma absoluta la toma de control de la sociedad. Tratándose de cláusulas que requieran de aprobación del consejo de administración para la adquisición de un determinado porcentaje del capital social, deberán establecerse criterios a considerar por parte del referido consejo para emitir su resolución, así como el plazo a que deberá sujetarse para ello sin que exceda de tres meses.
+II. Se deroga
+
+*Fracción derogada DOF 28-12-2023*
+
+III. Se deroga
+
+*Fracción derogada DOF 28-12-2023*
 
 IV. No contravengan lo previsto en esta Ley para las ofertas públicas forzosas de adquisición, ni hagan nugatorio el ejercicio de los derechos patrimoniales del adquirente.
 
@@ -971,19 +1001,29 @@ El derecho de suscripción preferente a que se refiere el artículo 132 de la Le
 
 ##### Artículo 54.
 
-Las sociedades anónimas bursátiles sólo podrán emitir acciones en las que los derechos y obligaciones de sus titulares no se encuentren limitados o restringidos, las cuales serán denominadas como ordinarias, salvo en los casos a que se refiere este artículo.
+Las sociedades anónimas bursátiles deberán dar a conocer a través de la bolsa de valores en la que se encuentren listados, las características de la integración de su capital social y los derechos o restricciones por serie o clase de sus acciones.
 
-La Comisión podrá autorizar la emisión de acciones distintas de las ordinarias, siempre que las acciones de voto limitado, restringido o sin derecho a voto, incluyendo las señaladas en los artículos 112 y 113 de la Ley General de Sociedades Mercantiles, no excedan del veinticinco por ciento del total del capital social pagado que la Comisión considere como colocado entre el público inversionista, en la fecha de la oferta pública, conforme a las disposiciones de carácter general que al efecto expida.
-
-La Comisión podrá ampliar el límite señalado en el párrafo anterior, siempre que se trate de esquemas que contemplen la emisión de cualquier tipo de acciones forzosamente convertibles en ordinarias en un plazo no mayor a cinco años, contado a partir de su colocación o se trate de acciones o esquemas de inversión que limiten los derechos de voto en función de la nacionalidad del titular.
+*Párrafo reformado DOF 28-12-2023*
 
 Las acciones sin derecho a voto no contarán para efectos de determinar el quórum de las asambleas de accionistas, en tanto que las acciones de voto limitado o restringido únicamente se computarán para sesionar legalmente en las asambleas de accionistas a las que deban ser convocados sus tenedores para ejercer su derecho de voto.
 
+*Reforma DOF 28-12-2023: Derogó del artículo los entonces párrafos segundo y tercero*
+
 ##### Artículo 55.
 
-Ninguna persona podrá instrumentar mecanismos a través de los cuales sean negociadas u ofrecidas de manera conjunta, acciones ordinarias con acciones de voto limitado, restringido o sin derecho a voto de una misma emisora, incluyendo las señaladas en los artículos 112 y 113 de la Ley General de Sociedades Mercantiles, salvo que sean convertibles en ordinarias en un plazo máximo de cinco años. Tampoco podrán afectar en fideicomiso acciones ordinarias que tengan por objeto la emisión de certificados de participación que representen dichas acciones e impidan a la totalidad de sus titulares ejercer libremente los derechos de voto que les correspondan.
+Se deroga
 
-Las prohibiciones antes señaladas no serán aplicables a los títulos de crédito que representen acciones del capital social de dos o más sociedades anónimas bursátiles, ni a esquemas de inversión que limiten los derechos de voto en función de la nacionalidad del titular de las acciones.
+*Artículo derogado DOF 28-12-2023*
+
+##### Artículo 55 Bis.
+
+La asamblea de accionistas de las sociedades anónimas bursátiles y de las sociedades anónimas promotoras de inversión bursátil, podrá delegar al consejo de administración, la facultad de aumentar el capital social y de determinar los términos de la suscripción de acciones, incluyendo la exclusión del derecho de suscripción preferente en relación a las emisiones de acciones que sean objeto de delegación.
+
+En caso de que las acciones emitidas conforme a este artículo se ofrezcan exclusivamente a inversionistas institucionales y calificados u accionistas en derecho de suscripción preferente, su colocación no requerirá de un prospecto de colocación, ni de la previa actualización en el Registro. La sociedad que lleve a cabo la oferta divulgará al público los términos del aumento de capital y de la suscripción de acciones emitidas, a través de la bolsa de valores en la que sus valores se encuentren listados. La divulgación de los términos del aumento de capital podrá realizarse el mismo día que se lleve a cabo la oferta.
+
+Una vez realizada la colocación de las acciones a que se refiere el presente artículo, la emisora solicitará la actualización de su inscripción en el Registro, dentro de los plazos que la Comisión determine mediante disposiciones de carácter general.
+
+*Artículo adicionado DOF 28-12-2023*
 
 #### Sección VI · De las operaciones que las sociedades anónimas bursátiles realizan con acciones de su capital social o títulos de crédito que las representen
 
@@ -1003,7 +1043,9 @@ IV. La asamblea general ordinaria de accionistas acuerde expresamente, para cada
 
 V. La sociedad se encuentre al corriente en el pago de las obligaciones derivadas de instrumentos de deuda inscritos en el Registro.
 
-VI. La adquisición y enajenación de las acciones o títulos de crédito que representen dichas acciones, en ningún caso podrán dar lugar a que se excedan los porcentajes referidos en el artículo 54 de esta Ley, ni a que se incumplan los requisitos de mantenimiento del listado de la bolsa de valores en que coticen los valores.
+VI. Se cumplan los requisitos de mantenimiento de la bolsa de valores en que se encuentren listados sus valores.
+
+*Fracción reformada DOF 28-12-2023*
 
 Las acciones propias y los títulos de crédito que representen dichas acciones que pertenezcan a la sociedad o, en su caso, las acciones emitidas no suscritas que se conserven en tesorería, podrán ser colocadas entre el público inversionista sin que para tal caso se requiera resolución de asamblea de accionistas o acuerdo del consejo de administración. Para efectos de lo previsto en este párrafo, no será aplicable lo dispuesto en el artículo 132 de la Ley General de Sociedades Mercantiles.
 
@@ -1303,11 +1345,29 @@ El Registro será público, estará a cargo de la Comisión y en él se inscribi
 
 *Artículo reformado DOF 10-01-2014*
 
+##### Artículo 70 Bis.
+
+Las personas morales podrán obtener y mantener la inscripción simplificada de sus valores en el Registro, siempre que se cumpla con los siguientes requisitos:
+
+I. Se lleve a cabo por las emisoras simplificadas que cumplan con las características que determine la Comisión en las disposiciones de carácter general.
+
+II. El monto de la emisión de dichos valores y el acumulado por emisor o fideicomitente, tratándose de títulos fiduciarios respaldados por activos, no exceda del máximo establecido en las disposiciones de carácter general que al efecto emita la Comisión.
+
+III. Se ofrezcan exclusivamente a inversionistas institucionales o calificados.
+
+Para que la Comisión realice la inscripción simplificada de valores, bastará con que la emisora simplificada, conjuntamente con la bolsa de valores correspondiente, lo solicite a la Comisión, siempre y cuando adjunten la previa opinión favorable de dicha bolsa de valores, informando que se ha cumplido con los requisitos de listado previstos en su reglamento.
+
+Asimismo, respecto de dichos valores, la Comisión se abstendrá de revisar la documentación integrada a la solicitud referida.
+
+*Artículo adicionado DOF 28-12-2023*
+
 ##### Artículo 71.
 
 El Registro contendrá los asientos y anotaciones registrales relativos a:
 
-I. Los valores inscritos conforme a los artículos 85 y 90 de esta Ley.
+I. Los valores inscritos conforme a los artículos 85, 90 y 90 Bis de esta Ley.
+
+*Fracción reformada DOF 28-12-2023*
 
 II. Los valores inscritos de forma preventiva conforme a los artículos 91 a 94 de esta Ley.
 
@@ -1327,23 +1387,29 @@ El Registro se llevará mediante la asignación de folios electrónicos por emis
 
 Los folios del Registro constarán de tres partes conforme a lo siguiente:
 
-I. Información general de las emisoras.
+I. Información general de las emisoras o emisoras simplificadas.
 
-II. Inscripciones de valores.
+*Fracción reformada DOF 28-12-2023*
+
+II. Inscripciones de valores o valores de objeto de inscripción simplificada.
+
+*Fracción reformada DOF 28-12-2023*
 
 III. Toma de notas.
 
 ##### Artículo 74.
 
-La parte del folio relativa a la información general de las emisoras contendrá:
+La parte del folio relativa a la información general de las emisoras o emisoras simplificadas contendrá:
 
-I. La matrícula de la emisora.
+I. La matrícula de la emisora o emisora simplificada.
 
-II. La denominación de la emisora.
+II. La denominación de la emisora o emisora simplificada.
 
-III. El tipo o naturaleza de la emisora.
+III. El tipo o naturaleza de la emisora o emisora simplificada.
 
-IV. Los datos generales de la emisora.
+IV. Los datos generales de la emisora o emisora simplificada.
+
+*Artículo reformado DOF 28-12-2023*
 
 ##### Artículo 75.
 
@@ -1367,9 +1433,13 @@ VIII. Los datos relativos al acto administrativo que contenga la resolución sob
 
 IX. Los demás asientos registrales relativos a la inscripción.
 
-Las modificaciones relativas al número, clase, serie, importe, plazo o tasa y demás características de los valores, darán lugar a la actualización de la inscripción.
+Las modificaciones relativas al número, clase, serie, importe, plazo o tasa y demás características de los valores, darán lugar a la actualización de la inscripción. Tratándose de valores objeto de inscripción simplificada, bastará con que la emisora simplificada, conjuntamente con la bolsa de valores correspondiente, lo solicite a la Comisión.
 
-*Párrafo reformado DOF 10-01-2014*
+*Párrafo reformado DOF 10-01-2014, 28-12-2023*
+
+Las modificaciones relativas al número, clase o serie de los valores, derivadas de llamadas de capital, no requerirán de la previa actualización de la inscripción en el Registro, bastando con dar aviso a la Comisión, una vez realizada la colocación de los valores y dentro del plazo establecido en las disposiciones de carácter general emitidas por la Comisión, para efectos de que ésta realice la actualización correspondiente.
+
+*Párrafo adicionado DOF 28-12-2023*
 
 ##### Artículo 76.
 
@@ -1391,6 +1461,10 @@ Los errores materiales deberán corregirse con un nuevo asiento registral, sin e
 
 Las inscripciones en el Registro tendrán efectos declarativos y no convalidan los actos jurídicos que sean nulos de conformidad con las leyes aplicables, ni implican certificación sobre la bondad de los valores inscritos en el mismo o sobre la solvencia, liquidez o calidad crediticia de la emisora.
 
+En virtud de lo anterior, el contenido, exactitud, veracidad y oportunidad de la información y documentación corresponden a la exclusiva responsabilidad de las personas que la suscriben, y no implica certificación ni opinión o recomendación alguna de la Comisión, del intermediario colocador o la bolsa de valores de que se trate, sobre la solvencia, liquidez o calidad crediticia de la emisora o la bondad de los valores.
+
+*Párrafo adicionado DOF 28-12-2023*
+
 ##### Artículo 80.
 
 La información estadística que conste en el Registro relativa a la oferta en el extranjero, de valores emitidos en los Estados Unidos Mexicanos o por personas morales mexicanas, directamente o a través de fideicomisos o figuras similares o equivalentes, contendrá la denominación de la persona moral que emita los valores de que se trate, el tipo de valores y sus características principales, la fecha y monto colocado y la denominación del intermediario colocador.
@@ -1401,13 +1475,17 @@ La información de que se trata deberá notificarse a la Comisión por parte del
 
 ##### Artículo 81.
 
-Las obligaciones que esta Ley impone a las emisoras serán exigibles mientras la inscripción de los valores inscritos en el Registro no haya sido cancelada por la Comisión, con apego a lo dispuesto en el presente ordenamiento legal.
+Las obligaciones que esta Ley impone a las emisoras y emisoras simplificadas de valores inscritos conforme al artículo 71, fracciones I, II y III serán exigibles mientras la inscripción de los valores inscritos en el Registro no haya sido cancelada por la Comisión, con apego a lo dispuesto en el presente ordenamiento legal.
+
+*Párrafo reformado DOF 28-12-2023*
 
 La inscripción en el Registro surtirá efectos legales en el momento en que los valores sean efectivamente colocados. Tratándose de inscripciones de valores sin oferta pública, éstas surtirán efectos en el mismo acto de su inscripción.
 
 Los valores inscritos en el Registro tendrán aparejada ejecución, siendo aplicable lo previsto en el artículo 1391 del Código de Comercio, aún en los casos en que la inscripción en el Registro haya sido suspendida o cancelada.
 
-Los valores inscritos en el Registro se tendrán por autorizados como objeto de inversión por parte de inversionistas institucionales, cuando las leyes financieras que les resulten aplicables establezcan como requisito, para tal efecto, la autorización por parte de la Comisión. Sin perjuicio de lo anterior, los inversionistas institucionales únicamente podrán adquirir dichos valores, cuando su régimen de inversión lo prevea expresamente.
+Los valores inscritos en el Registro se tendrán por autorizados como objeto de inversión por parte de inversionistas institucionales, cuando las leyes financieras que les resulten aplicables establezcan como requisito, para tal efecto, el registro otorgado por parte de la Comisión. Sin perjuicio de lo anterior, los inversionistas institucionales únicamente podrán adquirir dichos valores, cuando su régimen de inversión lo prevea expresamente.
+
+*Párrafo reformado DOF 28-12-2023*
 
 ##### Artículo 82.
 
@@ -1455,7 +1533,9 @@ I. De suscripción o de enajenación.
 
 II. De adquisición.
 
-Las ofertas públicas de valores a que se refiere esta Ley requerirán de la previa autorización de la Comisión.
+Las ofertas públicas de valores a que se refiere esta Ley requerirán de la previa autorización de la Comisión, salvo las que se realicen con valores objeto de inscripción simplificada.
+
+*Párrafo reformado DOF 28-12-2023*
 
 ##### Artículo 84.
 
@@ -1499,6 +1579,10 @@ Las entidades federativas; los municipios; los organismos públicos descentraliz
 
 Las personas morales extranjeras podrán solicitar la inscripción en el Registro de valores representativos de capital, adeudos a su cargo o garantizados por ellas, emitidos conforme a leyes nacionales o extranjeras.
 
+A los valores objeto de inscripción simplificada no les será aplicable lo previsto en los párrafos anteriores, así como los artículos 87, 88 y 89 de esta Ley y solamente quedarán sujetos a los supuestos de los artículos que indiquen expresamente su aplicación a dichos valores, así como de las disposiciones que al efecto emita la Comisión.
+
+*Párrafo adicionado DOF 28-12-2023*
+
 ##### Artículo 86.
 
 Las emisoras que pretendan obtener la inscripción de sus valores en el Registro, para realizar una oferta pública, deberán elaborar un prospecto de colocación o suplemento informativo, preliminares y definitivos, que acompañen a la solicitud de inscripción, incluyendo la información relevante e incorporando los derechos y obligaciones del oferente y de quienes, en su caso, acepten la oferta.
@@ -1532,6 +1616,14 @@ XII. Las declaraciones bajo protesta de decir verdad y la firma, por parte de la
 Las emisoras que obtengan la inscripción en el Registro de sus valores, deberán incorporar de manera notoria en el prospecto de colocación, suplemento o folleto informativo, una leyenda en la que expresamente indiquen que la referida inscripción no implica certificación sobre la bondad de los valores, solvencia de la emisora o sobre la exactitud o veracidad de la información contenida en el prospecto, ni convalida los actos que, en su caso, hubieren sido realizados en contravención de las leyes.
 
 La Comisión podrá solicitar se amplíe, detalle, modifique o complemente, la información que, a su juicio, deba incluirse o anexarse al prospecto, suplemento o folleto informativo, cuando ello favorezca la calidad, claridad y el grado de revelación de información al público. Asimismo, la propia Comisión, mediante disposiciones de carácter general, atendiendo a la naturaleza de la emisora y de la emisión, podrá establecer requisitos adicionales o equivalentes a los previstos en este artículo, así como excepciones al mismo.
+
+##### Artículo 86 Bis.
+
+Las personas morales que pretendan obtener la inscripción simplificada de sus valores en el Registro deberán elaborar, a través del intermediario colocador, en términos del artículo 177 Ter de esta Ley, un prospecto de colocación o suplemento informativo abreviado, preliminar y definitivo, de conformidad con las disposiciones de carácter general que al efecto emita la Comisión. En caso de inscripción simplificada sin que medie oferta pública, se deberán elaborar un folleto informativo preliminar y definitivo, por lo que no les será aplicable lo dispuesto por el artículo 90 de esta Ley.
+
+En los prospectos de colocación, suplementos informativos o folletos informativos abreviados, se deberá incluir de manera notoria una leyenda en la que expresamente se indique que su inscripción simplificada en el Registro, no implica certificación sobre la bondad de dichos títulos o sobre la solvencia, liquidez, calidad crediticia o desempeño futuro, por parte de la Comisión, así como que la emisora simplificada no será supervisada por la Comisión en virtud de la inscripción referida, aun cuando sea sujeta de supervisión por cualquier otra circunstancia.
+
+*Artículo adicionado DOF 28-12-2023*
 
 ##### Artículo 87.
 
@@ -1609,6 +1701,28 @@ Las emisoras que pretendan obtener la inscripción de sus valores en el Registro
 
 Las emisoras que pretendan obtener la inscripción al amparo del procedimiento previsto en este artículo, deberán cumplir con los requisitos de listado en la bolsa de valores correspondiente que les resulten aplicables.
 
+##### Artículo 90 Bis.
+
+Para efectos de la inscripción simplificada de valores será necesario que el intermediario colocador revise la información y documentación relativa a la emisora simplificada y la correspondiente a los valores objeto de inscripción.
+
+La información y documentación objeto de revisión a la que se refiere el párrafo anterior se establecerán en los manuales de los intermediarios colocadores, de conformidad con el principio de autorregulación, observando lo establecido en las disposiciones que para tal efecto emita la Comisión.
+
+Una vez realizada dicha revisión, la emisora simplificada, conjuntamente con el intermediario colocador, solicitará a la bolsa de valores correspondiente el listado y la opinión favorable para la inscripción en el Registro.
+
+La bolsa de valores correspondiente revisará que la información y documentación que integre la solicitud de inscripción simplificada cumpla con los requisitos establecidos en su reglamento interior y, en caso de que así lo determine, emitirá su opinión favorable para que, de manera conjunta con el emisor, solicite la inscripción simplificada a la Comisión.
+
+Bastará con que la Comisión cuente con la opinión favorable de la bolsa de valores correspondiente, para que otorgue la inscripción simplificada del valor en el Registro, surtiendo efectos de conformidad con el segundo párrafo del artículo 81 de esta Ley.
+
+Una vez otorgada la inscripción simplificada en el Registro por parte de la Comisión, la bolsa de valores de que se trate procederá a listar los valores correspondientes.
+
+La Comisión establecerá en las disposiciones de carácter general que emita respecto de las inscripciones simplificadas, regulación diferenciada respecto de los requisitos que deberán cumplir las emisoras simplificadas al momento de obtener la inscripción en el Registro en relación con su capital contable, activos, pasivos o ingresos, capacidad de financiamiento, características y transparencia de su gobierno corporativo y de la oferta de los valores objeto de inscripción simplificada e incluso, reconociendo diversos segmentos o nichos de mercado, de igual manera, promoverá la mayor participación posible de las pequeñas y medianas empresas, de conformidad con las disposiciones de carácter general que para tales efectos emita la Comisión.
+
+Las disposiciones de carácter general aplicables a las emisoras simplificadas y los valores objeto de inscripción simplificada, deberán ser aprobadas y, en su caso modificadas, por la Junta de Gobierno de la Comisión.
+
+La inscripción simplificada a la que se refiere este artículo tendrá efectos declarativos y no podrá considerarse como una validación, confirmación, opinión, recomendación, ni convalidación de actos jurídicos por parte del intermediario colocador, la bolsa de valores de que se trate o la Comisión, en relación con los valores objeto de inscripción o con la emisora simplificada de que se trate, su solvencia, liquidez o calidad crediticia, de conformidad con el segundo párrafo del artículo 79 de esta Ley.
+
+*Artículo adicionado DOF 28-12-2023*
+
 #### Sección III · De la inscripción preventiva
 
 ##### Artículo 91.
@@ -1618,6 +1732,10 @@ Las sociedades anónimas podrán solicitar a la Comisión la autorización de la
 La inscripción preventiva conforme a la modalidad de listado previo tendrá por efecto permitir a la sociedad realizar la oferta pública de las acciones objeto de dicho acto registral, dentro de un plazo que determinará la Comisión mediante disposiciones de carácter general, siempre y cuando se encuentre al corriente en sus obligaciones de entrega de información y al momento que pretenda efectuar la colocación respectiva, den cumplimiento a lo previsto en la Sección I de este Capítulo, así como a las demás disposiciones legales y administrativas que resulten aplicables en la fecha de la colocación.
 
 Las bolsas de valores deberán proveer las medidas que sean conducentes al establecimiento del correlativo listado a que se refiere este artículo.
+
+Las personas morales que pretendan obtener la inscripción simplificada de sus valores no podrán solicitar a la Comisión su inscripción preventiva, en ninguna de sus modalidades, por lo que no les resultará aplicable lo dispuesto en los artículos 92 a 94 de la presente Ley.
+
+*Párrafo adicionado DOF 28-12-2023*
 
 ##### Artículo 92.
 
@@ -1647,9 +1765,9 @@ IV. Los organismos financieros multilaterales de carácter internacional de los 
 
 V. Las instituciones de crédito, tratándose de títulos de deuda representativos de un pasivo a su cargo a plazos iguales o menores a un año.
 
-VI. Los fondos de inversión en instrumentos de deuda, de renta variable, de capitales y de objeto limitado, así como las sociedades de inversión especializadas en fondos para el retiro, en el caso de acciones representativas de su capital social.
+VI. Los fondos de inversión en instrumentos de deuda, de renta variable, de capitales y de cobertura, así como las sociedades de inversión especializadas en fondos para el retiro, en el caso de acciones representativas de su capital social.
 
-*Fracción reformada DOF 10-01-2014*
+*Fracción reformada DOF 10-01-2014, 28-12-2023*
 
 La Secretaría, mediante disposiciones de carácter general, podrá determinar otros valores como susceptibles de inscripción genérica en los términos de este artículo.
 
@@ -1670,6 +1788,10 @@ Los organismos financieros multilaterales de carácter internacional de los que 
 ##### Artículo 95.
 
 Las ofertas públicas de adquisición podrán ser voluntarias o forzosas y estarán sujetas a lo previsto en esta Ley y en las disposiciones de carácter general que al efecto expida la Comisión.
+
+Las ofertas públicas de adquisición de valores objeto de inscripción simplificada, se sujetarán a los mecanismos que las propias emisoras simplificadas establezcan en sus estatutos sociales, por lo que no les será aplicable lo previsto en los artículos 96 a 103 de la presente Ley.
+
+*Párrafo adicionado DOF 28-12-2023*
 
 ##### Artículo 96.
 
@@ -1817,6 +1939,14 @@ Las entidades federativas; los municipios; los organismos descentralizados de or
 
 La Comisión expedirá las disposiciones de carácter general que establezcan los requisitos, términos y condiciones con que deberá cumplir la información a que se refiere este artículo.
 
+Las bolsas de valores regularán en sus reglamentos interiores las obligaciones, requisitos, términos y condiciones que deberá cumplir la información a que se refiere este artículo respecto de las emisoras simplificadas, por lo que no les resultará aplicable lo señalado en los artículos 105 y 106 de esta Ley.
+
+*Párrafo adicionado DOF 28-12-2023*
+
+La Comisión establecerá en las disposiciones de carácter general aplicables, el contenido mínimo que los reglamentos de las bolsas de valores deberán establecer en relación con la información que en cumplimiento al párrafo anterior deben difundir las emisoras simplificadas, así como los supuestos en los que los inversionistas podrán solicitar, a través de la bolsa de valores de que se trate, se aclare la información revelada por la emisora simplificada de cuyos valores sean tenedores.
+
+*Párrafo adicionado DOF 28-12-2023*
+
 ##### Artículo 105.
 
 Las emisoras estarán obligadas a revelar a través de la bolsa en la que se listen sus valores, para su difusión inmediata al público y en los términos y condiciones que ésta establezca, los eventos relevantes en el momento en que tengan conocimiento de los mismos y únicamente podrán diferir su divulgación cuando se cumplan las condiciones siguientes:
@@ -1828,6 +1958,10 @@ II. No exista información en medios masivos de comunicación.
 III. No existan movimientos inusitados en el precio o volumen de operación de los valores, considerándose por dichos movimientos a cualquier cambio en la oferta o demanda de los valores o en su precio, que no sea consistente con su comportamiento histórico y no pueda explicarse con la información disponible en el público.
 
 Al revelar los eventos relevantes en términos de lo establecido en el primer párrafo de este artículo, las emisoras estarán obligadas a difundir al público toda la información relevante en relación con los citados eventos.
+
+La Comisión o la bolsa de valores en la que se listen los valores tendrán la facultad de requerir a las emisoras la publicación de un evento relevante cuando la información existente en el mercado a juicio de la Comisión o de la bolsa de valores de que se trate, sea insuficiente, imprecisa o confusa, o bien, para rectificar, ratificar, negar o ampliar algún evento que hubiere sido divulgado por terceros entre el público.
+
+*Párrafo adicionado DOF 28-12-2023*
 
 Las emisoras que tengan información que actualice la obligación de revelar algún evento relevante, desde el momento en que tengan conocimiento de tal información, estarán obligadas a adoptar las medidas necesarias para garantizar que la información relativa sea conocida exclusivamente por las personas que sea indispensable que accedan a ella, así como llevar un control por escrito o mediante medios electrónicos, con el nombre de las personas que hayan tenido acceso a la información de que se trate, los documentos que hubieren conocido, la fecha, forma, medio y hora en que tales circunstancias hayan acontecido. Dicho control deberá estar a disposición de la Comisión y mantenerse por un periodo de cinco años contados a partir de la publicación del evento relevante.
 
@@ -1865,7 +1999,15 @@ III. Lleven a cabo actos u operaciones contrarios a esta Ley o a los usos y sana
 
 IV. Inicie el procedimiento de cancelación a que se refiere el artículo 108 de esta Ley.
 
+Tratándose de emisoras simplificadas, la atribución de la Comisión indicada en el párrafo anterior será ejercida previo aviso que le realice la bolsa de valores en que se encuentre listado sus valores, en los términos y plazos que determine la propia Comisión, a través de las disposiciones de carácter general que al efecto expida.
+
+*Párrafo adicionado DOF 28-12-2023*
+
 Para que la suspensión antes mencionada continúe por un plazo mayor, la Comisión deberá otorgar derecho de audiencia a la emisora de que se trate.
+
+En el caso de emisoras simplificadas, la ampliación indicada en el párrafo anterior, podrá ser determinada por la Comisión, previa solicitud debidamente justificada que realice la bolsa de valores correspondiente, agotando el derecho de audiencia de la emisora simplificada de que se trate.
+
+*Párrafo adicionado DOF 28-12-2023*
 
 La suspensión de la inscripción en el Registro tendrá por efecto la suspensión de la cotización de los valores listados en bolsa y no libera a la emisora de dar cumplimiento a lo previsto en esta Ley.
 
@@ -1886,6 +2028,10 @@ El valor de cotización en bolsa será el precio promedio ponderado por volumen 
 En el evento de que la sociedad cuente con más de una serie accionaria listada, el promedio a que hace referencia el párrafo anterior deberá realizarse por cada una de las series que se pretenda cancelar, debiendo tomarse como valor de cotización para la oferta pública de todas las series, el promedio que resulte mayor.
 
 c) La sociedad obligada a realizar la oferta, deberá afectar en fideicomiso por un periodo mínimo de seis meses, contado a partir de la fecha de cancelación, los recursos necesarios para adquirir al mismo precio de la oferta los valores de los inversionistas que no hubieren acudido a la misma.
+
+La Comisión podrá exceptuar de la obligación de realizar la oferta pública de adquisición a que se refiere el párrafo anterior, cuando el listado de las acciones de la emisora se encuentre suspendido. La Comisión establecerá en disposiciones de carácter general los requisitos que deberán cumplir las emisoras para el caso previsto en el presente párrafo.
+
+*Párrafo adicionado DOF 28-12-2023*
 
 La persona o grupo de personas que tengan el control de la sociedad al momento en que la Comisión haga el requerimiento señalado en el primer párrafo de esta fracción, serán subsidiariamente responsables con la sociedad del cumplimiento de lo previsto en esta fracción.
 
@@ -1911,11 +2057,29 @@ III. Tratándose de instrumentos distintos de los señalados en las fracciones I
 
 *Fracción reformada DOF 10-01-2014*
 
+Asimismo, la Comisión podrá cancelar la inscripción de los valores a que se refiere el párrafo anterior, cuando la emisora no esté al corriente en sus obligaciones derivadas de los títulos y, adicionalmente, haya incumplido con la entrega de la información a que se refiere el artículo 104, fracciones II y III, de esta Ley, durante un ejercicio social.
+
+*Párrafo adicionado DOF 28-12-2023*
+
 El consejo de administración de las sociedades anónimas que realicen una oferta pública en los términos de este artículo, deberá dar a conocer su opinión al público sobre el precio de la oferta, ajustándose a lo previsto en el artículo 101 de esta Ley.
 
 Las sociedades anónimas a las que se les hubiere cancelado la inscripción de las acciones representativas de su capital social o títulos de crédito que las representen en el Registro, dejarán de tener el carácter de bursátiles, quedando sujetas por ministerio de ley al régimen previsto en la Ley General de Sociedades Mercantiles para las sociedades anónimas, o bien, a lo establecido en el presente ordenamiento legal en el supuesto de que adopten la modalidad de sociedad anónima promotora de inversión.
 
 La Comisión podrá autorizar el uso de una base distinta para la determinación del precio de la oferta, atendiendo a la situación financiera y perspectivas de la sociedad de que se trate, siempre que se cuente con la aprobación del consejo de administración de dicha sociedad, previa opinión del comité que desempeñe funciones en materia de prácticas societarias, en la que se contengan los motivos por los cuales se estima justificado establecer un precio distinto, respaldada del informe de un experto independiente.
+
+##### Artículo 108 Bis.
+
+La Comisión cancelará la inscripción simplificada de valores del Registro, cuando así se lo solicite la emisora simplificada o, en su caso, la bolsa de valores correspondiente en los siguientes casos:
+
+I. A solicitud de la bolsa de valores, cuando así lo determine la emisora simplificada, previo acuerdo de su asamblea general extraordinaria de accionistas y se encuentre al corriente en las obligaciones de los valores.
+
+II. A solicitud de la bolsa de valores, cuando la emisora simplificada no haya cumplido con alguna de las obligaciones a las que se refiere en el artículo 104 de esta Ley.
+
+III. A solicitud de la emisora simplificada, cuando ocurran eventos extraordinarios que impidan la continuidad del negocio de la emisora simplificada o el cumplimiento de sus obligaciones al amparo de sus valores, de conformidad con el reglamento de la bolsa de valores correspondiente, así como con las disposiciones que al efecto emita la Comisión.
+
+Las bolsas de valores, de conformidad con el principio de autorregulación, establecerán en sus reglamentos los supuestos, requisitos y mecanismos, para la cancelación de la inscripción simplificada de valores con o sin mediar oferta, pudiendo adicionar a los mencionados en este artículo, a fin de salvaguardar los intereses de los inversionistas.
+
+*Artículo adicionado DOF 28-12-2023*
 
 ## Título V · De las adquisiciones de valores objeto de revelación
 
@@ -1991,7 +2155,9 @@ III. Plan general de funcionamiento de la sociedad que comprenda, cuando menos, 
 
 a) Las actividades y servicios a realizar.
 
-b) Las medidas de seguridad para preservar la integridad de la información.
+b) Las características de la infraestructura tecnológica, así como las medidas de seguridad para preservar la integridad de la información.
+
+*Inciso reformado DOF 28-12-2023*
 
 c) Las previsiones de cobertura geográfica señalando las regiones y plazas en las que se pretenda operar.
 
@@ -2779,7 +2945,9 @@ La Comisión, respecto de las filiales, tendrá todas las facultades que le atri
 
 Las casas de bolsa podrán realizar las actividades y proporcionar los servicios siguientes, ajustándose a lo previsto en esta Ley y demás disposiciones de carácter general que al efecto expida la Comisión:
 
-I. Colocar valores mediante ofertas públicas, así como prestar sus servicios en ofertas públicas de adquisición. También podrán realizar operaciones de sobreasignación y estabilización con los valores objeto de la colocación.
+I. Colocar valores mediante ofertas públicas incluyendo los valores objeto de inscripción simplificada, así como prestar sus servicios en ofertas públicas de adquisición. También podrán realizar operaciones de sobreasignación y estabilización con los valores objeto de la colocación mediante oferta pública.
+
+*Fracción reformada DOF 28-12-2023*
 
 II. Celebrar operaciones de compra, venta, reporto y préstamo de valores, por cuenta propia o de terceros, así como operaciones internacionales y de arbitraje internacional.
 
@@ -2791,7 +2959,9 @@ V. Asumir el carácter de acreedor y deudor ante contrapartes centrales de valor
 
 VI. Efectuar operaciones con instrumentos financieros derivados, por cuenta propia o de terceros.
 
-VII. Promover o comercializar valores.
+VII. Promover o comercializar valores. Tratándose de valores objeto de inscripción simplificada, las características de los servicios de promoción o comercialización de los mismos serán realizadas, de conformidad con las disposiciones de carácter general que al efecto emita la Comisión.
+
+*Fracción reformada DOF 28-12-2023*
 
 VIII. Realizar los actos necesarios para obtener el reconocimiento de mercados y listado de valores en el sistema internacional de cotizaciones.
 
@@ -2913,9 +3083,27 @@ II. Actuar en cumplimiento con la Ley, las disposiciones de carácter general qu
 
 III. Realizar la evaluación de la emisora que pretenda llevar a cabo la oferta, utilizando métodos generalmente reconocidos y aceptados para tales efectos.
 
-Las casas de bolsa serán responsables por los daños y perjuicios que causen por el incumplimiento a lo previsto en este artículo.
+Las casas de bolsa serán responsables por los daños y perjuicios que causen por el incumplimiento a lo previsto en este artículo, en el entendido que la veracidad de la información y documentación utilizada para la estructura de la operación será responsabilidad exclusiva de la emisora y su incumplimiento dará lugar a las responsabilidades legales conducentes.
+
+*Párrafo reformado DOF 28-12-2023*
 
 *Artículo adicionado DOF 10-01-2014*
+
+##### Artículo 177 Ter.
+
+Las casas de bolsa que participen en colocaciones de valores objeto de inscripción simplificada, estarán obligadas a:
+
+I. Revisar que la información y documentación a la que se refiere el artículo 90 Bis, cumpla con lo establecido en los manuales que las propias casas de bolsa deben de expedir, de conformidad con las disposiciones que emita la Comisión, así como lo establecido en el reglamento de la bolsa de valores donde se pretenda realizar el listado.
+
+II. Estructurar las operaciones con valores objeto de inscripción simplificada, debiendo integrar, revisar y difundir la totalidad de la información necesaria para su emisión, así como para su listado ante la bolsa de valores nacional correspondiente, de conformidad con las disposiciones de carácter general que al efecto emita la Comisión y aquellas que incorporen en el manual correspondiente.
+
+III. Dar cumplimiento a lo dispuesto en las fracciones I, II y III del artículo 177 Bis de esta Ley.
+
+IV. El intermediario colocador, tendrá la obligación de informar a los inversionistas institucionales o calificados los riesgos inherentes a los valores objeto de inscripción simplificada, de conformidad con las disposiciones que a tal efecto emita la Comisión.
+
+Las casas de bolsa serán responsables por los daños y perjuicios que causen por el incumplimiento a lo previsto en este artículo, en el entendido de que la veracidad de la información y documentación utilizada para la estructura de la operación será responsabilidad exclusiva de la emisora simplificada y su incumplimiento dará lugar a las responsabilidades legales conducentes.
+
+*Artículo adicionado DOF 28-12-2023*
 
 ##### Artículo 178.
 
@@ -3161,7 +3349,9 @@ Las casas de bolsa responderán frente a sus clientes de los actos realizados po
 
 ##### Artículo 199.
 
-Las operaciones que las casas de bolsa celebren con su clientela inversionista y por cuenta de la misma, se regirán por las previsiones contenidas en los contratos de intermediación bursátil, que al efecto podrán ser celebrados por escrito, mediante firma autógrafa, o bien mediante firma electrónica avanzada de sus clientes, otorgada conforme al mecanismo de certificación previsto por el Código Fiscal de la Federación ante el Servicio de Administración Tributaria y conforme a lo establecido en el Código de Comercio, salvo que, como consecuencia de lo dispuesto en esta u otras leyes, se establezca una forma de contratación distinta.
+Las operaciones que las casas de bolsa celebren con su clientela inversionista y por cuenta de la misma, se regirán por las previsiones contenidas en los contratos de intermediación bursátil, que al efecto podrán ser celebrados por escrito, mediante firma autógrafa, o bien mediante Mensaje de Datos y firma electrónica de las partes, otorgada conforme al Código de Comercio, salvo que, como consecuencia de lo dispuesto en esta u otras leyes, se establezca una forma de contratación distinta.
+
+*Párrafo reformado DOF 28-12-2023*
 
 Por medio del contrato de intermediación bursátil, el cliente conferirá un mandato para que, por su cuenta, la casa de bolsa realice las operaciones autorizadas por esta Ley, a nombre de la misma casa de bolsa, salvo que, por la propia naturaleza de la operación, deba convenirse a nombre y representación del cliente, sin que en ambos casos sea necesario que el poder correspondiente se otorgue en escritura pública.
 
@@ -3267,7 +3457,9 @@ Las acciones que tengan por objeto exigir la responsabilidad de las casas de bol
 
 La prenda bursátil constituye un derecho real sobre valores que tiene por objeto garantizar el cumplimiento de una obligación y su preferencia en el pago.
 
-Para la constitución de la prenda bursátil bastará la celebración del contrato por escrito, así como solicitar a una institución para el depósito de valores, la apertura o incremento de una o más cuentas en las que deberán depositarse en garantía, sin que sea necesario realizar el endoso y entrega de los valores objeto de la prenda, ni la anotación en los registros del emisor de los valores. Las partes podrán garantizar una o más operaciones al amparo de un mismo contrato.
+Para la constitución de la prenda bursátil bastará la celebración del contrato por escrito, así como solicitar a una institución para el depósito de valores, la apertura o incremento de una o más cuentas en las que deberán depositarse en garantía, sin que sea necesario realizar el endoso y entrega de los valores objeto de la prenda, ni la anotación en los registros del emisor o emisor simplificado de los valores. Las partes podrán garantizar una o más operaciones al amparo de un mismo contrato.
+
+*Párrafo reformado DOF 28-12-2023*
 
 Las partes podrán pactar que la propiedad de los valores otorgados en prenda se transfiera al acreedor, en cuyo caso quedará obligado a restituir al deudor, en caso de que cumpla con la obligación respectiva, otros tantos de la misma especie, siendo aplicables las prevenciones establecidas, en relación con el reportador y el reportado, respectivamente, en los artículos 261 y 263, primera parte, de la Ley General de Títulos y Operaciones de Crédito. En este caso no serán aplicables las previsiones relativas a la apertura de cuentas establecidas en el párrafo anterior y la garantía se perfeccionará mediante la entrega jurídica de los títulos al acreedor, a través de los procedimientos que para los traspasos en cuenta le son aplicables a las instituciones para el depósito de valores.
 
@@ -3441,7 +3633,9 @@ Las casas de bolsa podrán invertir, directa o indirectamente, en títulos repre
 
 Las casas de bolsa que tengan el control de alguna entidad financiera del exterior, deberán proveer lo necesario para que dicha entidad realice sus actividades sujetándose a la legislación extranjera que le sea aplicable y, en su caso, a las disposiciones que al efecto determinen las autoridades financieras mexicanas.
 
-Las casas de bolsa, previa autorización de la Comisión, podrán invertir en el capital social de sociedades de inversión, sociedades operadoras de sociedades de inversión, administradoras de fondos para el retiro, así como en el de sociedades de inversión especializadas de fondos para el retiro, en los términos de la legislación aplicable y, cuando no formen parte de grupos financieros, en el de organizaciones auxiliares del crédito y casas de cambio. Dichas entidades podrán utilizar denominaciones iguales o semejantes, actuar de manera conjunta y ofrecer servicios complementarios.
+Las casas de bolsa, previa autorización de la Comisión, podrán invertir en el capital social de sociedades de inversión, sociedades operadoras de sociedades de inversión, instituciones de tecnología financiera, administradoras de fondos para el retiro, así como en el de sociedades de inversión especializadas de fondos para el retiro, en los términos de la legislación aplicable y, cuando no formen parte de grupos financieros, en el de organizaciones auxiliares del crédito y casas de cambio. Dichas entidades podrán utilizar denominaciones iguales o semejantes, actuar de manera conjunta y ofrecer servicios complementarios, según resulte aplicable para cada entidad.
+
+*Párrafo reformado DOF 28-12-2023*
 
 Las solicitudes respectivas deberán acompañarse del documento que precise las políticas para resolver el probable conflicto de interés que en la realización de sus operaciones con el público pudieren presentarse.
 
@@ -3537,7 +3731,9 @@ Para la prestación de servicios asesorados y no asesorados las casas de bolsa d
 
 Las personas que sin ser intermediarios del mercado de valores proporcionen de manera habitual y profesional servicios de administración de cartera de valores tomando decisiones de inversión a nombre y por cuenta de terceros, así como que otorguen de manera habitual y profesional asesoría de inversión en valores, análisis y emisión de recomendaciones de inversión de manera individualizada, tendrán el carácter de asesores en inversiones.
 
-Para ser asesores en inversiones se requiere registrarse ante la Comisión. Tratándose de personas físicas, deberán acreditar que cuentan con honorabilidad e historial crediticio satisfactorio, en términos de las disposiciones de carácter general que expida la Comisión, así como contar con la certificación ante un organismo autorregulatorio conforme al artículo 193 de esta Ley. Para el caso de personas morales, deberán ser sociedades civiles en términos de la legislación común, o bien sociedades anónimas o sociedades de responsabilidad limitada en términos de la Ley General de Sociedades Mercantiles y ajustarse a los siguientes requisitos:
+Para ser asesores en inversiones se requiere registrarse ante la Comisión. Tratándose de personas físicas, deberán acreditar que cuentan con honorabilidad e historial crediticio satisfactorio, así como con la certificación correspondiente otorgada ante alguna asociación gremial reconocida por la Comisión como organismo autorregulatorio, en términos de las disposiciones de carácter general que expida la Comisión. Para el caso de personas morales, deberán ser sociedades civiles en términos de la legislación común, o bien sociedades anónimas o sociedades de responsabilidad limitada en términos de la Ley General de Sociedades Mercantiles y ajustarse a los siguientes requisitos:
+
+*Párrafo reformado DOF 28-12-2023*
 
 I. Que en su objeto social se prevea la realización de las actividades señaladas en el párrafo anterior.
 
@@ -3545,15 +3741,43 @@ II. Que en sus estatutos sociales se prevea que en la realización de su objeto 
 
 III. Que cuenten con establecimientos físicos destinados exclusivamente a la realización de su objeto social.
 
-IV. Que acompañen a su solicitud la relación e información de las personas que directa o indirectamente mantengan una participación en el capital social del asesor en inversiones.
+IV. Que acompañen a su solicitud la relación e información de las personas que directa o indirectamente mantengan una participación en el capital social del asesor en inversiones, indicando el capital que suscribirán, la forma en que lo pagarán, así como el origen de los recursos con los que se realizará dicho pago.
+
+*Fracción reformada DOF 28-12-2023*
 
 V. Que presenten junto con su solicitud el manual de conducta que incluya las políticas para la solución de potenciales conflictos de interés en la realización de sus actividades. Los citados manuales deberán contener las normas que al efecto determine la Comisión mediante disposiciones de carácter general.
+
+VI. Que acompañen junto con la solicitud, la certificación de sus apoderados, otorgada ante alguna asociación gremial reconocida por la Comisión como organismo autorregulatorio, en términos de las disposiciones de carácter general que expida la Comisión, para proporcionar servicios de administración de cartera de valores tomando decisiones de inversión a nombre y por cuenta de terceros, así como asesoría de inversión en valores, análisis y emisión de recomendaciones de inversión de manera individualizada.
+
+Los asesores en inversiones personas morales, en la prestación de sus servicios deberán contratar los servicios de personas físicas que cuenten con la certificación referida en el párrafo anterior.
+
+La Comisión establecerá mediante disposiciones de carácter general los requisitos adicionales a los previstos en la presente Ley, que deberán cumplir los asesores en inversiones tanto personas físicas como morales, para la obtención del registro.
+
+*Fracción adicionada DOF 28-12-2023*
+
+VII. En su caso, los requisitos a que se refiere el artículo 225 Bis 1 de esta Ley.
+
+*Fracción adicionada DOF 28-12-2023*
 
 Los asesores en inversiones cuyos accionistas, socios, miembros del consejo de administración, así como los directivos, apoderados y empleados, no participen en el capital o en los órganos de administración, ni tengan relación de dependencia con instituciones de crédito, casas de bolsa, sociedades operadoras de sociedades de inversión, sociedades distribuidoras de acciones de sociedades de inversión, instituciones calificadoras de valores, deberán adicionar a su denominación la expresión “independiente”. En caso contrario, estarán obligados a revelar a sus clientes tal situación al momento de contratar con ellos.
 
 Las sociedades que se registren en términos del presente artículo, deberán presentar ante la Comisión los datos de su inscripción en el Registro Público de Comercio, en un plazo que no deberá exceder de quince días hábiles contados a partir del otorgamiento del mismo.
 
-Dentro de los tres días hábiles siguientes a que el asesor en inversiones haya inscrito en el registro señalado en el artículo 128 de la Ley General de Sociedades Mercantiles la transmisión de cualquiera de sus acciones o partes sociales, o bien cuando uno de los socios haya cedido sus derechos, por más del diez por ciento de su capital social pagado, deberán dar aviso a la Comisión de dicha transmisión.
+La transmisión de las acciones o partes sociales sólo podrá efectuarse a la persona que reúna los requisitos señalados en la fracción IV de este artículo, así como los previstos en las disposiciones de carácter general que expida la Comisión, para ser accionista de un asesor en inversiones.
+
+*Párrafo adicionado DOF 28-12-2023*
+
+Los asesores en inversiones deberán informar a la Comisión la transmisión de cualquiera de sus acciones o partes sociales, o bien cuando uno de los socios haya cedido sus derechos, siempre que sea menor al diez por ciento de su capital social, dentro de los tres días hábiles siguientes a que el asesor en inversiones haya inscrito en el registro señalado en el artículo 128 de la Ley General de Sociedades Mercantiles dicha transmisión. Para tal efecto, los asesores en inversiones deberán proporcionar la documentación que acredite lo establecido en el párrafo anterior.
+
+*Párrafo adicionado DOF 28-12-2023*
+
+Los asesores en inversiones deberán solicitar la autorización previa de la Comisión, cuando se pretenda adquirir el diez por ciento o más del capital social; para tal caso, deberán presentar a la Comisión la relación de personas que pretendan adquirir las acciones indicando el capital que suscribirán, la forma en que lo pagarán, así como el origen de los recursos con los que se realizará dicho pago, en términos de la fracción IV de este artículo.
+
+*Párrafo adicionado DOF 28-12-2023*
+
+La Comisión contará con un plazo de noventa días hábiles para resolver sobre la autorización de la transmisión de acciones.
+
+*Párrafo adicionado DOF 28-12-2023*
 
 El registro que lleve la Comisión de acuerdo con lo previsto en este artículo será público, por lo que dicha Comisión le dará difusión en su página electrónica de la red mundial denominada Internet y contendrá anotaciones respecto de cada asesor en inversiones, que podrán referirse entre otras, a la cancelación del registro. La Comisión podrá establecer mediante disposiciones de carácter general las bases de la organización y funcionamiento del registro, así como las anotaciones adicionales que deberá incorporar.
 
@@ -3561,15 +3785,87 @@ Las personas a que se refiere este artículo podrán formar parte de un organism
 
 Los asesores en inversiones no podrán llevar a cabo intermediación con valores y estarán sujetos a la supervisión de la Comisión en términos del primer párrafo del artículo 350 de esta Ley.
 
+*Reforma DOF 28-12-2023: Derogó del artículo el entonces párrafo quinto*
+
 *Artículo reformado DOF 10-01-2014*
+
+##### Artículo 225 Bis.
+
+Los asesores en inversiones que estén constituidos como sociedades anónimas de conformidad con la Ley General de Sociedades Mercantiles, podrán solicitar a la Comisión autorización para actuar como socio fundador de fondos de inversión a los que se refiere el artículo 30 de la Ley de Fondos de Inversión.
+
+Los asesores en inversiones que obtengan la autorización a que se refiere el párrafo anterior, podrán proporcionar a dichos fondos de inversión el servicio de administración de cartera de Activos Objeto de Inversión, tomando decisiones de inversión a nombre y por cuenta de éstos, pudiendo por ello cobrar comisiones de administración y desempeño, de conformidad con lo dispuesto en esta Ley, en la Ley de Fondos de Inversión y en las disposiciones de carácter general que al efecto emita la Comisión.
+
+La Comisión establecerá, mediante disposiciones de carácter general, el monto mínimo de capital que deberán conservar los asesores en inversiones que obtengan la autorización a que se refiere este artículo, el cual deberá estar íntegramente pagado.
+
+Los asesores en inversiones que obtengan la autorización a que se refiere este artículo, podrán realizar de manera exclusiva las actividades de socio fundador, en cuyo caso estarán exceptuados del requisito a que se refiere el artículo 225, segundo párrafo, fracción I, de esta Ley.
+
+La Comisión podrá revocar la autorización a que refiere el presente artículo de conformidad con las causales que establezca mediante disposiciones de carácter general, sin que ello implique la cancelación de su inscripción en el Registro a que se refiere el artículo 225 de esta Ley, salvo que el asesor en inversiones realice de manera exclusiva las actividades de socio fundador, en términos del párrafo anterior.
+
+La administración de los asesores en inversiones que obtengan la autorización a que se refiere este artículo estará a cargo de un consejo de administración, cuya forma de integración será determinada por la Comisión mediante disposiciones de carácter general.
+
+*Artículo adicionado DOF 28-12-2023*
+
+##### Artículo 225 Bis 1.
+
+La solicitud para obtener la autorización a que se refiere el artículo 225 Bis de esta Ley, deberá acompañarse de lo siguiente:
+
+I. Estatutos sociales que prevean, dentro de su objeto social, la realización de las actividades a que se refiere el artículo 225 Bis de esta Ley; así como que, en la realización de su objeto, el asesor en inversiones deberá ajustarse a lo previsto en la presente Ley, en la Ley de Fondos de Inversión y en las demás disposiciones aplicables.
+
+II. Plan general de funcionamiento que comprenda por lo menos:
+
+a) Las operaciones a realizar de conformidad con esta Ley y con la Ley de Fondos de Inversión, según corresponda.
+
+b) Las medidas de seguridad para preservar la integridad de la información.
+
+c) Las previsiones de cobertura geográfica, señalando las regiones y plazas en las que se pretenda operar.
+
+d) El estudio de viabilidad financiera de la sociedad.
+
+e) Las bases relativas a su organización y control interno.
+
+III. Manual de políticas y procedimientos que deberá contener las normas que al efecto determine la Comisión mediante disposiciones de carácter general.
+
+IV. Relación e información de las personas que directa o indirectamente pretendan mantener una participación en el capital social del asesor en inversiones, que deberá contener, de conformidad con las disposiciones de carácter general que al efecto expida la Comisión, lo siguiente:
+
+a) El monto del capital social que cada una de ellas suscribirá y el origen de los recursos que utilizarán para tal efecto.
+
+b) La situación patrimonial, tratándose de personas físicas, o los estados financieros, tratándose de personas morales, en ambos casos de los últimos tres años.
+
+c) Aquella que permita verificar que cuentan con honorabilidad e historial crediticio y de negocios satisfactorio.
+
+V. Relación de los probables consejeros, director general, principales directivos y comisario de la sociedad, acompañada de la información que acredite que cuentan con honorabilidad e historial crediticio y de negocios satisfactorio.
+
+VI. La demás documentación e información que para tal efecto requiera la Comisión mediante disposiciones de carácter general.
+
+*Artículo adicionado DOF 28-12-2023*
+
+##### Artículo 225 Bis 2.
+
+La Comisión, previo derecho de audiencia, podrá revocar la autorización a que se refiere el artículo 225 Bis en los casos siguientes:
+
+I. Incumplan reiteradamente lo señalado en el prospecto de información al público inversionista de los fondos de inversión a los que se refiere el artículo 30 de la Ley de Fondos de Inversión.
+
+II. Efectúen operaciones por cuenta de los fondos de inversión a los que se refiere el artículo 30 de la Ley de Fondos de Inversión, distintas a las permitidas por dicha Ley.
+
+III. Cuando por causas imputables a quienes presten a los fondos de inversión los servicios de valuación de las acciones representativas de su capital social, no se reflejen en la contabilidad o en la valuación de estas últimas las operaciones realizadas.
+
+IV. Entren en proceso de disolución y liquidación.
+
+V. Si el asesor en inversiones, por conducto de su representante legal, así lo solicita.
+
+VI. Si se cancela el registro del asesor en inversiones de conformidad con las causales establecidas en el artículo 227 Bis de esta Ley.
+
+VII. Las demás que para tal efecto establezca la Comisión mediante disposiciones de carácter general.
+
+*Artículo adicionado DOF 28-12-2023*
 
 ##### Artículo 226.
 
 Los asesores en inversiones, en la prestación de sus servicios deberán:
 
-I. Contar con mandato que les faculte girar instrucciones a los intermediarios del mercado de valores o instituciones financieras del exterior del mismo tipo para la celebración de operaciones con valores a nombre y por cuenta de sus clientes, o bien, estar autorizados al efecto en los contratos celebrados por el cliente con tales intermediarios o instituciones. En cualquier caso, deberán estipular las responsabilidades que deriven de sus servicios.
+I. Contar con mandato que les faculte girar instrucciones a los intermediarios del mercado de valores o instituciones financieras del exterior del mismo tipo para la celebración de operaciones con valores a nombre y por cuenta de sus clientes, o bien, estar autorizados al efecto en los contratos celebrados por el cliente con tales intermediarios o instituciones. En cualquier caso, deberán estipular, en el mandato o el contrato celebrado, las responsabilidades que deriven de sus servicios.
 
-*Fracción reformada DOF 10-01-2014*
+*Fracción reformada DOF 10-01-2014, 28-12-2023*
 
 II. Documentar a nombre del cliente respectivo las operaciones con valores que ordenen por cuenta de este. Asimismo, conservar las recomendaciones formuladas y la información proporcionada sobre las actividades, servicios y productos financieros que ofrezcan. Adicionalmente, llevar un registro electrónico o por escrito en el que conste la fecha y hora en que el cliente le hubiere requerido realizar una operación, así como los datos necesarios para identificar los valores materia de cada operación.
 
@@ -3593,17 +3889,17 @@ VIII. La propaganda o publicidad dirigida al público estará sujeta a las previ
 
 *Fracción adicionada DOF 10-01-2014*
 
-IX. Sujetarse a lo dispuesto por los artículos 188, fracción IV; 189, párrafos tercero, fracciones I a III, así como párrafos cuarto y quinto; 190, salvo por lo dispuesto en los párrafos penúltimo y último; 191, excepto último párrafo; 200, fracción VIII, segundo párrafo de esta Ley, así como a las disposiciones de carácter general que expida la Comisión en términos de tales artículos. En caso de ser asesores en inversiones que no sean independientes, en adición a lo anterior, les resultarán aplicables los límites máximos a que alude el artículo 178, respecto de las recomendaciones que formulen, e igualmente deberán ajustarse a lo previsto en el artículo 190, párrafos penúltimo y último del presente ordenamiento legal.
+IX. Sujetarse a lo dispuesto por los artículos 188, fracciones III y IV; 189, párrafos tercero, fracciones I a III, cuarto y quinto; 190, 191, excepto último párrafo; 193, 200, fracciones II y VIII, segundo párrafo de esta Ley, así como a las disposiciones de carácter general que expida la Comisión en términos de tales artículos. En caso de ser asesores en inversiones que no sean independientes, en adición a lo anterior, les resultarán aplicables los límites máximos a que alude el artículo 178, respecto de las recomendaciones que formulen.
 
-*Fracción adicionada DOF 10-01-2014*
+*Fracción adicionada DOF 10-01-2014. Reformada DOF 28-12-2023*
 
 Los intermediarios del mercado de valores estarán exentos de responsabilidad frente a sus clientes, cuando la celebración de las operaciones se realice en cumplimiento de las instrucciones giradas por parte de asesores en inversiones, en términos de lo previsto en la fracción I de este artículo. En estos supuestos, a los intermediarios del mercado de valores no les resultará aplicable lo previsto por el artículo 190 de esta Ley. Lo anterior, sin perjuicio de lo establecido en el artículo 189, segundo párrafo del presente ordenamiento legal.
 
 *Párrafo reformado DOF 10-01-2014*
 
-La Comisión podrá emitir disposiciones de carácter general relativas a la información financiera, administrativa y operativa que los asesores en inversiones deban presentarle de manera periódica y continua.
+La Comisión podrá emitir disposiciones de carácter general relativas a la información financiera, administrativa y operativa, así como la relativa a la prestación de sus servicios que los asesores en inversiones deban presentarle de manera periódica y continua, así como la información mínima que deberá divulgarse respecto a las inversiones administradas.
 
-*Párrafo adicionado DOF 10-01-2014*
+*Párrafo adicionado DOF 10-01-2014. Reformado DOF 28-12-2023*
 
 *Reforma DOF 10-01-2014: Derogó del artículo el entonces párrafo segundo*
 
@@ -3647,9 +3943,9 @@ Los servidores públicos de la Secretaría y de la Comisión, los asesores en in
 
 Los asesores en inversiones tendrán prohibido:
 
-I. Percibir cualquier tipo de remuneración proveniente de emisoras por la promoción de los valores que emiten o de personas relacionadas con tales emisoras.
+I. Percibir cualquier tipo de remuneración proveniente de emisoras o emisoras simplificadas por la promoción de los valores que emiten o de personas relacionadas con tales emisoras.
 
-*Fracción reformada DOF 10-01-2014*
+*Fracción reformada DOF 10-01-2014, 28-12-2023*
 
 II. Percibir cualquier tipo de remuneración proveniente de intermediarios del mercado de valores, nacionales o del extranjero. La presente prohibición no será aplicable cuando los asesores en inversiones presten servicios de asesoría a intermediarios financieros en carácter de sus clientes.
 
@@ -3673,15 +3969,33 @@ La Comisión, previa audiencia del asesor en inversiones interesado, podrá decl
 
 I. Si el asesor en inversiones efectúa operaciones en contravención a lo dispuesto por esta Ley o a las disposiciones que emanen de ella.
 
-II. Si el asesor en inversiones no realiza las operaciones para las cuales le fue otorgado el registro a que se refiere el artículo 225 de la presente Ley.
+II. Si el asesor en inversiones no realiza las operaciones para las cuales le fue otorgado el registro a que se refiere el artículo 225 de la presente Ley, en un periodo de seis meses de manera continua. Igual plazo aplicará para los asesores en inversiones que realicen de manera exclusiva las actividades de socio fundador, en términos del artículo 225 Bis de esta Ley.
 
-III. Si sus administradores han intervenido en operaciones que infrinjan las disposiciones de esta Ley o las normas que de ella deriven.
+*Fracción reformada DOF 28-12-2023*
+
+III. Si sus administradores o socios han intervenido en operaciones que infrinjan las disposiciones de esta Ley o demás normas que de ella deriven.
+
+*Fracción reformada DOF 28-12-2023*
 
 IV. Si el asesor en inversiones, por conducto de su representante legal, así lo solicita.
 
 V. Tratándose de personas físicas, dejen de cumplir con los requisitos de honorabilidad e historial crediticio satisfactorio o no cuenten con la certificación correspondiente.
 
-La cancelación del registro incapacitará a la sociedad para realizar las operaciones a que se refieren los artículos 225, a partir de la fecha en que se notifique la misma.
+VI. Tratándose de asesores en inversiones que realicen de manera exclusiva las actividades de socio fundador a que se refiere el artículo 225 Bis de esta Ley, cuando operen con un capital mínimo inferior al establecido por la Comisión en disposiciones de carácter general y no lo reconstituyan dentro del plazo que fije la Comisión.
+
+*Fracción adicionada DOF 28-12-2023*
+
+VII. Tratándose de las personas a que se refiere la fracción anterior, cuando la Comisión les haya revocado la autorización para operar como socio fundador, en términos del artículo 225 Bis de esta Ley.
+
+*Fracción adicionada DOF 28-12-2023*
+
+VIII. En cumplimiento a lo ordenado por autoridad competente.
+
+*Fracción adicionada DOF 28-12-2023*
+
+La cancelación del registro incapacitará a la sociedad para realizar las operaciones a que se refieren los artículos 225 y 225 Bis, a partir de la fecha en que se notifique la misma. La cancelación de la inscripción en el Registro pondrá en estado de disolución y liquidación a la sociedad sin necesidad del acuerdo de la asamblea de accionistas.
+
+*Párrafo reformado DOF 28-12-2023*
 
 La Comisión promoverá ante la autoridad judicial para que designe al liquidador, si en el plazo de sesenta días hábiles de haber notificado la cancelación del registro, éste no hubiere sido designado. Cuando la propia Comisión encuentre que existe imposibilidad de llevar a cabo la liquidación del asesor en inversiones, lo hará del conocimiento del juez competente para que ordene la cancelación de su inscripción en el Registro Público de Comercio, la que surtirá sus efectos transcurridos trescientos sesenta días naturales a partir del mandamiento judicial.
 
@@ -3729,7 +4043,9 @@ VIII. El proceso para la adopción de normas y la verificación de su cumplimien
 
 IX. Las medidas disciplinarias y correctivas que se aplicarán en caso de incumplimiento, así como el procedimiento para hacerlas efectivas.
 
-Adicionalmente, las asociaciones gremiales de intermediarios del mercado de valores o de asesores en inversiones que obtengan el reconocimiento de organismo autorregulatorio por parte de la Comisión, podrán llevar a cabo certificaciones en términos de lo dispuesto en los artículos 141, 193 ó 226, fracción VI, de esta Ley, siempre que para tal efecto se ajusten a las disposiciones de carácter general que al efecto establezca la propia Comisión. Cuando no existan organismos autorregulatorios reconocidos por la Comisión que cumplan con las disposiciones mencionadas, la Comisión podrá hacer las designaciones u otorgar las autorizaciones a que hacen referencia dichos preceptos legales, sin necesidad de dicha certificación.
+Adicionalmente, las asociaciones gremiales de intermediarios del mercado de valores o de asesores en inversiones que obtengan el reconocimiento de organismo autorregulatorio por parte de la Comisión, podrán llevar a cabo, entre otras, certificaciones en términos de lo dispuesto en los artículos 141, 193 ó 226, fracción VI, de esta Ley, siempre que para tal efecto se ajusten a las disposiciones de carácter general que al efecto establezca la propia Comisión. Cuando no existan organismos autorregulatorios reconocidos por la Comisión que cumplan con las disposiciones mencionadas, la Comisión podrá hacer las designaciones u otorgar las autorizaciones a que hacen referencia dichos preceptos legales, sin necesidad de dicha certificación.
+
+*Párrafo reformado DOF 28-12-2023*
 
 Los organismos autorregulatorios llevarán a cabo evaluaciones periódicas sobre el cumplimiento de las normas que expidan. Los resultados de dichas evaluaciones deberán informarse a la Comisión, dentro de los cinco días hábiles siguientes a la fecha en que sean concluidas, cuando puedan derivar en infracciones administrativas o delitos, sin perjuicio de las facultades de supervisión que corresponda ejercer a la propia Comisión. Asimismo, dichos organismos deberán llevar un registro de las medidas correctivas y disciplinarias que apliquen, el cual estará a disposición de la propia Comisión.
 
@@ -3911,17 +4227,19 @@ Los accionistas podrán designar en asamblea general de accionistas un consejero
 
 ##### Artículo 242.
 
-El consejo de administración podrá establecer los comités que estime necesarios para el mejor desempeño de las funciones de la sociedad, pero en todo caso deberá contar con comités encargados de la admisión de miembros, del listado de emisoras, de auditoría, de normativa, de vigilancia y de sanciones. El comité de auditoría deberá ser presidido por un consejero independiente.
+El consejo de administración podrá establecer los comités que estime necesarios para el mejor desempeño de las funciones de la sociedad, pero en todo caso deberá contar con comités encargados de la admisión de miembros, del listado de emisoras y emisoras simplificadas, de auditoría, de normativa, de vigilancia y de sanciones. El comité de auditoría deberá ser presidido por un consejero independiente.
 
-*Párrafo reformado DOF 10-01-2014*
+Dichos comités se organizarán y funcionarán conforme a las normas de autorregulación que establezca la bolsa de valores correspondiente.
 
-Dichos comités se organizarán y funcionarán conforme a las normas de autorregulación que establezca la bolsa.
+*Artículo reformado DOF 10-01-2014, 28-12-2023*
 
 ##### Artículo 243.
 
 Las bolsas de valores estarán sujetas, en lo conducente, a lo previsto en los artículos 26, penúltimo y último párrafos, 121, 123, segundo párrafo, 124, primero, segundo y penúltimo párrafos, 127 a 129, 131, segundo párrafo, 132 a 134, 205, 209 a 211 y 218 de esta Ley. Las facultades previstas en los artículos 132 y 134 competerán a la Secretaría.
 
-La documentación y los registros relativos a las operaciones celebradas en bolsa, así como la información que les proporcionen sus miembros o las emisoras, deberán conservarse durante un plazo de cuando menos cinco años.
+La documentación y los registros relativos a las operaciones celebradas en bolsa, así como la información que les proporcionen sus miembros, las emisoras o emisoras simplificadas, deberán conservarse durante un plazo de cuando menos cinco años.
+
+*Párrafo reformado DOF 28-12-2023*
 
 La Comisión podrá establecer mediante disposiciones de carácter general las reglas a las que deberán sujetarse las bolsas de valores en la aplicación de su capital contable.
 
@@ -3943,7 +4261,15 @@ II. Establecer locales, instalaciones y mecanismos automatizados que faciliten l
 
 III. Listar valores para su negociación en los sistemas que establezcan, a solicitud de sus emisoras, siempre que se satisfagan los requisitos que determine su reglamento interior.
 
-IV. Establecer un listado especial de valores denominado sistema internacional de cotizaciones conforme a lo establecido en esta Ley.
+IV. Establecer listados especiales de valores denominados:
+
+a) Sistema internacional de cotizaciones, y
+
+b) Valores objeto de inscripción simplificada.
+
+Lo anterior, conforme a las disposiciones de carácter general que al efecto emita la Comisión y el reglamento interior de las bolsas de valores.
+
+*Fracción reformada DOF 28-12-2023*
 
 V. Proporcionar y mantener a disposición del público información sobre los valores listados en las mismas y sus emisoras, incluyendo la revelada por éstos, así como de las operaciones que en ella y en el sistema internacional de cotizaciones se realicen.
 
@@ -3953,7 +4279,9 @@ VII. Fijar las medidas necesarias para que las operaciones que se realicen en el
 
 VIII. Expedir normas de autorregulación que reglamenten sus actividades y las de sus miembros y vigilar su cumplimiento para lo cual podrán imponer medidas disciplinarias y correctivas, así como establecer medidas para que las operaciones que se realicen en ellas se ajusten a las disposiciones aplicables.
 
-IX. Proponer a las autoridades la introducción de nuevos productos y facilidades para la negociación de valores.
+IX. Proponer a las autoridades la introducción de nuevos productos y facilidades para la negociación de valores, incluyendo los necesarios para las operaciones vinculadas con valores objeto de inscripción simplificada.
+
+*Fracción reformada DOF 28-12-2023*
 
 X. Celebrar acuerdos con otras bolsas de valores nacionales o extranjeras, que tengan por objeto facilitar el acceso a sus sistemas de negociación.
 
@@ -4005,6 +4333,10 @@ III. Los requisitos que además de los establecidos en el artículo 193 de esta 
 
 IV. Los requisitos de listado, mantenimiento y cancelación de los valores listados en la bolsa y dependiendo del tipo de valor de que se trate, se deberán contemplar aquellos relacionados con la situación financiera del emisor y sus accionistas, gobierno societario, diversificación de la tenencia accionaria y demás necesarios para que los valores cuenten con una circulación amplia.
 
+Lo anterior, considerando entre otros, el tipo de emisor, las características de la oferta de valores, o bien, el tipo o clase de valores, contemplando en forma diferenciada aquellos requisitos relacionados con la situación financiera del emisor, el gobierno societario, la diversificación de los valores y demás elementos necesarios para adecuarlos al tipo de mercado vinculado al régimen de la sección de listado en bolsa que corresponda y demás necesarios para que los valores cuenten con una circulación amplia.
+
+*Párrafo adicionado DOF 28-12-2023*
+
 Asimismo, deberán preverse las modalidades especiales de negociación que, en su caso, las bolsas de valores determinen para aquellas emisoras que no cumplan con los requisitos de mantenimiento señalados, incluyendo parámetros que eviten condiciones desordenadas de mercado o manipulación de precios.
 
 V. Los requisitos que deberán contener los programas de adopción progresiva a que hace referencia el artículo 19, fracción I, inciso c) del presente ordenamiento legal, así como los procedimientos a seguir para verificar en forma periódica los grados de avance y cumplimiento a dichos programas, por parte de las sociedades anónimas promotoras de inversión bursátil.
@@ -4045,11 +4377,17 @@ Las bolsas de valores también podrán, previa autorización de la Comisión, ca
 
 Sin perjuicio de lo anterior, la Comisión podrá ordenar a las bolsas de valores, por escrito o a través de cualquier medio de comunicación que deje constancia fehaciente, la suspensión de la cotización de valores, como medida precautoria, por un plazo no mayor a sesenta días hábiles, a efecto de evitar que se produzcan o cuando existan condiciones desordenadas u operaciones no conformes a sanos usos o prácticas de mercado o en aquellos casos en que las emisoras incumplan con las obligaciones que les impone la presente Ley, las disposiciones de carácter general que de ella emanen o los requisitos de mantenimiento de listado establecidos en los reglamentos interiores de las bolsas. Para que la suspensión antes mencionada continúe por un plazo mayor, la Comisión deberá otorgar derecho de audiencia a la emisora de que se trate, siendo aplicable lo establecido en el último párrafo del artículo 107 de esta Ley.
 
+Las bolsas de valores podrán suspender la cotización o cancelar el listado de valores objeto de inscripción simplificada, en los supuestos previstos en las fracciones I a III del primer párrafo del presente artículo, debiendo dar aviso el mismo día a la emisora simplificada y sujetándose, en su caso, a lo señalado en los artículos 107 y 108 Bis de la presente Ley.
+
+*Párrafo adicionado DOF 28-12-2023*
+
 ##### Artículo 249.
 
 Los aranceles que las bolsas de valores cobren por los servicios relacionados con el listado y mantenimiento de valores y operaciones en el mercado, deberán ser autorizados por la Comisión, la cual tendrá la facultad de formular observaciones y ordenar modificaciones durante el procedimiento de autorización.
 
-Las bolsas de valores deberán poner a disposición del público para su consulta, en forma gratuita y de manera inmediata, la información que las emisoras les proporcionen en cumplimiento de lo establecido en esta Ley y demás disposiciones de carácter general que emanen de ella.
+Las bolsas de valores deberán poner a disposición del público para su consulta, en forma gratuita y de manera inmediata, la información que las emisoras o emisoras simplificadas les proporcionen en cumplimiento de lo establecido en esta Ley y demás disposiciones de carácter general que emanen de ella.
+
+*Párrafo reformado DOF 28-12-2023*
 
 ##### Artículo 250.
 
@@ -4073,7 +4411,9 @@ Las bolsas de valores requerirán de la previa autorización de la Comisión par
 
 En el marco de los acuerdos a que se refiere la fracción X del artículo 244 de esta Ley, la Comisión, de conformidad con las disposiciones de carácter general que dicte al efecto, podrá autorizar que una oferta pública de valores emitidos en mercados con los que las bolsas de valores hayan celebrado los referidos acuerdos, sea reconocida como tal en territorio nacional, y por lo tanto, inscrita en el Registro Nacional de Valores.
 
-Las disposiciones de carácter general a que se refiere el párrafo anterior, tendrán por objeto generar un marco de certeza jurídica en la emisión de las autorizaciones a que se refiere el párrafo anterior, establecer el marco de derechos y obligaciones aplicables tanto a las emisoras cuyas ofertas públicas se listen, como a las bolsas de valores mexicanas que soliciten la autorización respectiva, así como asegurar el adecuado cumplimiento de los principios rectores del Registro Nacional de Valores, entre otros.
+Las disposiciones de carácter general a que se refiere el párrafo anterior, tendrán por objeto generar un marco de certeza jurídica en la emisión de las autorizaciones a que se refiere el párrafo anterior, establecer el marco de derechos y obligaciones aplicables tanto a las emisoras, como a las emisoras simplificadas cuyas ofertas públicas se listen, como a las bolsas de valores mexicanas que soliciten la autorización respectiva, así como asegurar el adecuado cumplimiento de los principios rectores del Registro Nacional de Valores, entre otros.
+
+*Párrafo reformado DOF 28-12-2023*
 
 *Artículo adicionado DOF 10-01-2014*
 
@@ -4403,11 +4743,17 @@ Los valores objeto de depósito en instituciones para el depósito de valores, p
 
 Tratándose de valores nominativos, los títulos que los representen serán emitidos con la mención de estar depositados en la institución para el depósito de valores de que se trate, sin que se requiera expresar en el documento el nombre, domicilio, ni la nacionalidad de los titulares. La mención anteriormente prevista producirá los mismos efectos del endoso en administración a que se refiere el artículo 283 de esta Ley.
 
-Asimismo, cuando lo estipule la emisora podrán emitirse títulos que no lleven cupones adheridos. En este caso, las constancias que expida la citada institución harán las veces de dichos cupones para todos los efectos legales.
+Asimismo, cuando lo estipule la emisora o emisora simplificada podrán emitirse títulos que no lleven cupones adheridos. En este caso, las constancias que expida la citada institución harán las veces de dichos cupones para todos los efectos legales.
 
-Las emisoras tendrán la obligación de expedir y canjear los títulos necesarios, en su caso, con los cupones respectivos, cuando así lo requiera la institución para el depósito de valores para atender las solicitudes de retiro de valores en ella depositados.
+*Párrafo reformado DOF 28-12-2023*
 
-Las instituciones para el depósito de valores podrán actuar como apoderadas de las emisoras a efecto de realizar los actos a que se refiere el párrafo anterior.
+Las emisoras o emisoras simplificadas tendrán la obligación de expedir y canjear los títulos necesarios, en su caso, con los cupones respectivos, cuando así lo requiera la institución para el depósito de valores para atender las solicitudes de retiro de valores en ella depositados.
+
+*Párrafo reformado DOF 28-12-2023*
+
+Las instituciones para el depósito de valores podrán actuar como apoderadas de las emisoras o emisoras simplificadas a efecto de realizar los actos a que se refiere el párrafo anterior.
+
+*Párrafo reformado DOF 28-12-2023*
 
 ##### Artículo 283.
 
@@ -4445,11 +4791,15 @@ Con el objeto de que las instituciones para el depósito de valores puedan hacer
 
 I. Cuando una emisora decrete el pago de dividendos, intereses u otras prestaciones o la amortización de los valores, deberá informar por escrito a las instituciones para el depósito de valores, al día hábil siguiente de celebrada la asamblea respectiva o adoptada la resolución correspondiente, los derechos que podrán ejercer los tenedores de sus valores, indicando los títulos o cupones contra los cuales se harán efectivos esos derechos, así como los términos para su ejercicio, informando, igualmente, cuando menos con cinco días hábiles de anticipación a la fecha en que se inicie el plazo fijado para el ejercicio de tales derechos.
 
-La emisora deberá cumplir frente a las instituciones para el depósito de valores con las obligaciones a su cargo provenientes del ejercicio de los derechos patrimoniales señalados con anterioridad, el día que tales obligaciones sean exigibles. Las instituciones para el depósito de valores acreditarán a sus depositantes tales derechos, el día hábil siguiente al que los hayan hecho efectivos.
+La emisora o emisora simplificada deberá cumplir frente a las instituciones para el depósito de valores con las obligaciones a su cargo provenientes del ejercicio de los derechos patrimoniales señalados con anterioridad, el día que tales obligaciones sean exigibles. Las instituciones para el depósito de valores acreditarán a sus depositantes tales derechos, el día hábil siguiente al que los hayan hecho efectivos.
+
+*Párrafo reformado DOF 28-12-2023*
 
 Cuando se incumpla con la entrega de los valores o, tratándose de acciones, no se sustituyan los certificados provisionales con los títulos definitivos al haber transcurrido el plazo legal establecido al efecto, las instituciones para el depósito de valores informarán de tales circunstancias a la Comisión.
 
-II. Cuando para el ejercicio de los derechos a que se refiere la fracción anterior se requiera que los titulares de los valores custodiados por las instituciones para el depósito de valores aporten recursos en efectivo, éstos les deberán ser entregados con una anticipación no menor de dos días hábiles al vencimiento del plazo decretado por el emisor para dicho ejercicio. En caso de que no se hagan las ministraciones respectivas dentro del plazo mencionado, las instituciones para el depósito de valores no estarán obligadas a ejercer los derechos correspondientes, por lo que no tendrán responsabilidad si no realizan los actos de administración referidos.
+II. Cuando para el ejercicio de los derechos a que se refiere la fracción anterior se requiera que los titulares de los valores custodiados por las instituciones para el depósito de valores aporten recursos en efectivo, éstos les deberán ser entregados con una anticipación no menor de dos días hábiles al vencimiento del plazo decretado por el emisor o emisor simplificado para dicho ejercicio. En caso de que no se hagan las ministraciones respectivas dentro del plazo mencionado, las instituciones para el depósito de valores no estarán obligadas a ejercer los derechos correspondientes, por lo que no tendrán responsabilidad si no realizan los actos de administración referidos.
+
+*Fracción reformada DOF 28-12-2023*
 
 ##### Artículo 289.
 
@@ -4469,7 +4819,9 @@ II. Legitimar el ejercicio de derechos que otorgan los valores, inclusive de car
 
 Las personas que pretendan convocar a una asamblea de accionistas o de tenedores de valores en términos de esta Ley, de los estatutos sociales, del acta de emisión o del título correspondiente, deberán proporcionar a las instituciones para el depósito de valores un ejemplar de la convocatoria a más tardar el día hábil anterior al de su publicación. Además, deberán informarle con una anticipación no menor de cinco días hábiles la fecha de cierre de sus registros de asistencia. Previamente a la celebración de cualquier asamblea y a fin de actualizar las inscripciones correspondientes, los depositantes estarán obligados a proporcionar a la persona que convocó a asamblea, los listados de titulares de los valores correspondientes.
 
-Las constancias deberán referirse expresamente al tipo y cantidad de valores que éstas representan de la emisora.
+Las constancias deberán referirse expresamente al tipo y cantidad de valores que éstas representan de la emisora o emisora simplificada.
+
+*Párrafo reformado DOF 28-12-2023*
 
 ##### Artículo 291.
 
@@ -4857,7 +5209,9 @@ II. Publicar y difundir calificaciones emitidas por instituciones calificadoras 
 
 III. Medir riesgos financieros de inversiones realizadas por entidades financieras, así como publicarlos y difundirlos cuando cuenten con autorización de éstas.
 
-IV. Determinar y difundir índices de tasas de interés e instrumentos representativos de deuda a cargo de emisoras.
+IV. Determinar y difundir índices de tasas de interés e instrumentos representativos de deuda a cargo de emisoras o emisoras simplificadas.
+
+*Fracción reformada DOF 28-12-2023*
 
 V. Las demás contempladas en sus estatutos sociales.
 
@@ -4959,11 +5313,17 @@ Los socios, miembros del consejo de administración, director general, comisario
 
 ##### Artículo 338.
 
-Las instituciones calificadoras de valores, en ningún caso podrán celebrar contratos respecto de valores emitidos por emisoras con las cuales sus accionistas, consejeros o directivos involucrados en el proceso de dictaminación de la calidad crediticia de dichos valores, tengan conflictos de interés.
+Las instituciones calificadoras de valores, en ningún caso podrán celebrar contratos respecto de valores emitidos por emisoras o emisoras simplificadas con las cuales sus accionistas, consejeros o directivos involucrados en el proceso de dictaminación de la calidad crediticia de dichos valores, tengan conflictos de interés.
+
+*Artículo reformado DOF 28-12-2023*
 
 ##### Artículo 339.
 
 Las instituciones calificadoras de valores deberán revelar al público las calificaciones que realicen sobre valores inscritos en el Registro o a ser inscritos en el mismo, así como sus modificaciones y cancelaciones, a través de los medios que establezca la Comisión mediante disposiciones de carácter general. Dichas calificaciones deberán realizarse conforme al proceso de calificación a que se refiere la fracción IV del artículo 335 de esta Ley.
+
+Las instituciones calificadoras deberán establecer procesos específicos para la calificación de los valores objeto de inscripción simplificada, de conformidad con las disposiciones de carácter general que emita la Comisión.
+
+*Párrafo adicionado DOF 28-12-2023*
 
 Asimismo, la Comisión establecerá en las citadas disposiciones, la información financiera, administrativa y operativa que deberán presentarle las instituciones calificadoras de valores.
 
@@ -4989,21 +5349,25 @@ La Comisión autorizará, previo acuerdo de su Junta de Gobierno, la fusión o l
 
 ##### Artículo 342.
 
-Las personas morales que soliciten la inscripción de valores en el Registro, las emisoras, las casas de bolsa, las bolsas de valores, las instituciones para el depósito de valores y las contrapartes centrales de valores, deberán observar lo dispuesto en este Título respecto a los requisitos que debe cumplir la persona moral que les proporcione los servicios de auditoría externa, así como el auditor externo que suscriba el dictamen correspondiente a los estados financieros.
+Las personas morales que soliciten la inscripción de valores en el Registro, las emisoras, las emisoras simplificadas, las casas de bolsa, las bolsas de valores, las instituciones para el depósito de valores y las contrapartes centrales de valores, deberán observar lo dispuesto en este Título respecto a los requisitos que debe cumplir la persona moral que les proporcione los servicios de auditoría externa, así como el auditor externo que suscriba el dictamen correspondiente a los estados financieros.
+
+*Artículo reformado DOF 28-12-2023*
 
 ##### Artículo 343.
 
 Los auditores externos que suscriban el dictamen a los estados financieros en representación de las personas morales que proporcionen los servicios de auditoría externa, deberán contar con honorabilidad; reunir los requisitos personales y profesionales que establezca la Comisión mediante disposiciones de carácter general, y ser socios de una persona moral que preste servicios profesionales de auditoría de estados financieros, y que cumpla con los requisitos de control de calidad que al efecto establezca la propia Comisión en las citadas disposiciones.
 
-Adicionalmente, los citados auditores externos, la persona moral de la cual sean socios y los socios o personas que formen parte del equipo de auditoría, no deberán ubicarse en ninguno de los supuestos de falta de independencia que al efecto establezca la Comisión, mediante disposiciones de carácter general, en las que se consideren, entre otros aspectos, vínculos financieros o de dependencia económica, prestación de servicios adicionales al de auditoría y plazos máximos durante los cuales los auditores externos puedan prestar los servicios de auditoría externa a las personas morales que soliciten la inscripción de valores en el Registro, las emisoras, casas de bolsa, bolsas de valores, instituciones para el depósito de valores y contrapartes centrales de valores.
+Adicionalmente, los citados auditores externos, la persona moral de la cual sean socios y los socios o personas que formen parte del equipo de auditoría, no deberán ubicarse en ninguno de los supuestos de falta de independencia que al efecto establezca la Comisión, mediante disposiciones de carácter general, en las que se consideren, entre otros aspectos, vínculos financieros o de dependencia económica, prestación de servicios adicionales al de auditoría y plazos máximos durante los cuales los auditores externos puedan prestar los servicios de auditoría externa a las personas morales que soliciten la inscripción de valores en el Registro, las emisoras, emisoras simplificadas, casas de bolsa, bolsas de valores, instituciones para el depósito de valores y contrapartes centrales de valores.
+
+*Párrafo reformado DOF 28-12-2023*
 
 ##### Artículo 344.
 
-Los licenciados en derecho y los expertos independientes que elaboren opiniones en términos de esta Ley, deberán reunir los requisitos previstos en las disposiciones a que hace referencia el artículo 343 de esta Ley, salvo por lo que se refiere a ser socio de una persona moral donde preste servicios profesionales. Dichos requisitos serán igualmente aplicables, en lo conducente, a la persona moral que preste los servicios profesionales a la emisora de que se trate de la que, en su caso, sean socios o para la cual laboren.
+Los licenciados en derecho y los expertos independientes que elaboren opiniones en términos de esta Ley, deberán reunir los requisitos previstos en las disposiciones a que hace referencia el artículo 343 de esta Ley, salvo por lo que se refiere a ser socio de una persona moral donde preste servicios profesionales. Dichos requisitos serán igualmente aplicables, en lo conducente, a la persona moral que preste los servicios profesionales a la emisora o emisora simplificada de que se trate de la que, en su caso, sean socios o para la cual laboren.
 
-*Párrafo reformado DOF 10-01-2014*
+Adicionalmente, los licenciados en derecho a que se refiere este precepto, no podrán mantener acuerdos de reciprocidad con los auditores externos que contrate la emisora o la emisora simplificada, cuando impliquen la existencia de relaciones de negocio para la prestación de sus servicios profesionales que puedan derivar en conflictos de interés.
 
-Adicionalmente, los licenciados en derecho a que se refiere este precepto, no podrán mantener acuerdos de reciprocidad con los auditores externos que contrate la emisora, cuando impliquen la existencia de relaciones de negocio para la prestación de sus servicios profesionales que puedan derivar en conflictos de interés.
+*Artículo reformado DOF 10-01-2014, 28-12-2023*
 
 ##### Artículo 345.
 
@@ -5011,15 +5375,27 @@ El auditor y el licenciado en derecho, externos, así como las personas morales 
 
 Asimismo, los auditores externos deberán suministrar a la Comisión los informes y demás elementos de juicio en los que sustenten sus dictámenes y conclusiones. Si durante la práctica o como resultado de la auditoría encuentran irregularidades que afecten la liquidez, estabilidad o solvencia de alguna de las entidades financieras o emisoras a las que presten sus servicios de auditoría, deberán presentar al comité que desempeñe funciones en materia de auditoría, tratándose de sociedades anónimas bursátiles o promotoras de inversión bursátil, o al órgano de vigilancia de la entidad financiera o emisora de que se trate, y en todo caso a la Comisión, un informe detallado sobre la situación observada.
 
+Para el caso de emisoras simplificadas, los auditores externos proporcionarán a la bolsa de valores en que se encuentren listados sus valores, los informes y demás elementos de juicio en los que sustenten sus dictámenes y conclusiones. Asimismo, si durante la práctica o como resultado de la auditoría encuentran irregularidades que afecten la liquidez, estabilidad o solvencia de la emisora simplificada, deberán dar aviso al órgano de vigilancia al interior de dicha emisora.
+
+*Párrafo adicionado DOF 28-12-2023*
+
 ##### Artículo 346.
 
 Los dictámenes de auditoría externa y las opiniones de los licenciados en derecho o expertos externos independientes que se entreguen a las emisoras para los efectos de las solicitudes de inscripción de valores, autorización de oferta pública y cumplimiento de las obligaciones de entrega y difusión de información que a dichas emisoras les impone esta Ley, constituirán información divulgada al público directamente por dichas personas, con independencia de que la propia emisora sea quien realice la referida entrega y difusión al público.
 
-Lo dispuesto en este artículo resultará igualmente aplicable a los dictámenes, opiniones, informes, estudios y calificación crediticia que elaboren expertos, peritos, instituciones calificadoras y demás personas que presten sus servicios a las emisoras.
+Los dictámenes de auditoría externa y las opiniones de los licenciados en derecho o expertos externos independientes que se entreguen a las emisoras simplificadas para que éstas, a su vez, la proporcionen a las casas de bolsa y bolsas de valores, tendrán los mismos efectos de divulgación al público señalados en el párrafo anterior.
+
+*Párrafo adicionado DOF 28-12-2023*
+
+Lo dispuesto en este artículo resultará igualmente aplicable a los dictámenes, opiniones, informes, estudios y calificación crediticia que elaboren expertos, peritos, instituciones calificadoras y demás personas que presten sus servicios a las emisoras o emisoras simplificadas.
+
+*Párrafo reformado DOF 28-12-2023*
 
 ##### Artículo 347.
 
-Las personas que proporcionen servicios de auditoría externa, así como dictámenes, informes u opiniones previstas en esta Ley, responderán por los daños y perjuicios que ocasionen a la emisora que los contrate, cuando:
+Las personas que proporcionen servicios de auditoría externa, así como dictámenes, informes u opiniones previstas en esta Ley, responderán por los daños y perjuicios que ocasionen a la emisora o emisora simplificada que los contrate, cuando:
+
+*Párrafo reformado DOF 28-12-2023*
 
 I. Por negligencia inexcusable, el dictamen u opinión que proporcionen contenga vicios u omisiones que en razón de su profesión u oficio debieran formar parte del análisis, evaluación o estudio que dio origen al dictamen u opinión.
 
@@ -5069,11 +5445,17 @@ La Comisión, como resultado de sus facultades de supervisión, podrá formular 
 
 ##### Artículo 351.
 
-La Comisión contará con facultades de supervisión respecto de las emisoras, pudiendo al efecto y a fin de verificar el cumplimiento de esta Ley y la observancia de las disposiciones de carácter general que de ella emanen, practicar visitas de inspección y requerir toda clase de información y documentación relacionadas con las actividades que realizan las emisoras, dentro de los plazos y en la forma que la propia Comisión establezca.
+La Comisión contará con facultades de supervisión respecto de las emisoras, pudiendo al efecto y a fin de verificar el cumplimiento de esta Ley y la observancia de las disposiciones de carácter general que de ella emanen, practicar visitas de inspección y requerir toda clase de información y documentación relacionadas con las actividades que realizan las emisoras, dentro de los plazos y en la forma que la propia Comisión establezca. Lo dispuesto en el presente párrafo, así como las disposiciones contenidas en los artículos 354, 355, 356, 357 y 358 Bis de la presente Ley, no serán aplicables a las emisoras simplificadas.
 
-La Comisión estará facultada para reconocer las normas de carácter contable a que deberán sujetarse las referidas emisoras en la elaboración y formulación de sus estados financieros o equivalentes, pudiendo hacer distinciones por tipo de emisora. Asimismo, la Comisión podrá expedir normas de carácter contable en caso de que las normas reconocidas en los términos de este párrafo sean insuficientes, existan distintas alternativas respecto de un tratamiento contable o no reflejen en forma real y actualizada la situación financiera de las emisoras.
+*Párrafo reformado DOF 28-12-2023*
 
-Adicionalmente, la Comisión podrá, en protección de los intereses del público inversionista:
+La Comisión estará facultada para reconocer las normas de carácter contable a que deberán sujetarse las referidas emisoras en la elaboración y formulación de sus estados financieros o equivalentes, pudiendo hacer distinciones por tipo de emisora, incluyendo a las emisoras simplificadas. Asimismo, la Comisión podrá expedir normas de carácter contable en caso de que las normas reconocidas en los términos de este párrafo sean insuficientes, existan distintas alternativas respecto de un tratamiento contable o no reflejen en forma real y actualizada la situación financiera de las emisoras.
+
+*Párrafo reformado DOF 28-12-2023*
+
+Adicionalmente, la Comisión, podrá, con excepción de las emisoras simplificadas y en protección de los intereses del público inversionista:
+
+*Párrafo reformado DOF 28-12-2023*
 
 I. Ordenar que se convoque a asambleas de accionistas o de tenedores de valores, en casos de notoria urgencia y sin que medie instancia judicial al respecto.
 
@@ -5111,6 +5493,10 @@ IV. Reconocer normas y procedimientos de auditoría que deberán observar las pe
 
 El ejercicio de las facultades a que se refiere este artículo estará circunscrito a los dictámenes, opiniones y prácticas de auditoría que en términos de esta Ley practiquen las personas morales que presten servicios de auditoría externa.
 
+Las personas morales que presten el servicio de auditoría externa a las emisoras simplificadas, incluyendo los socios o empleados de aquéllas que formen parte del equipo de auditoría, no estarán sujetas a lo previsto en el presente artículo.
+
+*Párrafo adicionado DOF 28-12-2023*
+
 ##### Artículo 353.
 
 La Comisión contará con facultades de inspección y vigilancia respecto de licenciados en derecho que emitan opiniones exigidas por el presente ordenamiento legal pudiendo al efecto y a fin de verificar el cumplimiento de esta Ley y la observancia de las disposiciones de carácter general que de ella emanen:
@@ -5122,6 +5508,10 @@ II. Practicar visitas de inspección.
 III. Requerir la comparecencia del licenciado en derecho y demás empleados de éste que participen en la elaboración de las opiniones legales emitidas en cumplimiento de lo establecido en esta Ley.
 
 El ejercicio de las facultades a que se refiere este artículo estará circunscrito a las opiniones que en términos de esta Ley emitan los licenciados en derecho.
+
+A los licenciados en derecho que emitan opiniones exigidas a las emisoras simplificadas, no estarán sujetas a lo previsto en el presente artículo.
+
+*Párrafo adicionado DOF 28-12-2023*
 
 ##### Artículo 354.
 
@@ -5219,7 +5609,9 @@ La entrega de información que se efectúe en términos del presente artículo n
 
 ##### Artículo 360.
 
-La Comisión, en el ejercicio de las facultades a que se refiere esta Ley, podrá señalar la forma y términos en que las entidades financieras, emisoras y demás personas físicas o morales a las cuales les solicite información, deberán dar cumplimiento a sus requerimientos.
+La Comisión, en el ejercicio de las facultades a que se refiere esta Ley, podrá señalar la forma y términos en que las entidades financieras, emisoras, emisoras simplificadas y demás personas físicas o morales a las cuales les solicite información, deberán dar cumplimiento a sus requerimientos.
+
+*Párrafo reformado DOF 28-12-2023*
 
 Asimismo, la Comisión, para hacer cumplir sus determinaciones, podrá emplear, indistintamente, los siguientes medios de apremio:
 
@@ -5247,33 +5639,51 @@ En los casos de cuerpos de seguridad pública de las entidades federativas o de 
 
 ##### Artículo 362.
 
-El conocimiento de eventos relevantes que no hayan sido revelados al público por la emisora a través de la bolsa en la que coticen sus valores, constituye información privilegiada para los efectos de esta Ley.
+El conocimiento de eventos relevantes que no hayan sido revelados al público por la emisora o emisora simplificada a través de la bolsa en la que coticen sus valores, constituye información privilegiada para los efectos de esta Ley.
+
+*Párrafo reformado DOF 28-12-2023*
 
 No será necesario que la persona conozca todas las características del evento relevante para que cuente con información privilegiada, siempre que la parte a la que tenga acceso pueda incidir en la cotización o precio de los valores de una emisora.
 
 ##### Artículo 363.
 
-Para efectos de esta Ley, se considera que tienen información privilegiada relativa a una emisora, salvo prueba en contrario:
+Para efectos de esta Ley, se considera que tienen información privilegiada relativa a una emisora o emisora simplificada, salvo prueba en contrario:
 
-I. Los miembros y secretario del consejo de administración, los comisarios, el director general y demás directivos relevantes, así como los factores y los auditores externos de la emisora o personas morales que ésta controle.
+*Párrafo reformado DOF 28-12-2023*
 
-II. Las personas que, directa o indirectamente, tengan el diez por ciento o más de las acciones representativas del capital social de una emisora o títulos de crédito que representen dichas acciones.
+I. Los miembros y secretario del consejo de administración, los comisarios, el director general y demás directivos relevantes, así como los factores y los auditores externos de la emisora, emisora simplificada o personas morales que ésta controle.
 
-III. Los miembros y secretario del consejo de administración, los comisarios, el director general y demás directivos relevantes, los factores y los auditores externos o los equivalentes de los anteriores, de personas morales que, directa o indirectamente, tengan el diez por ciento o más del capital social de la emisora.
+*Fracción reformada DOF 28-12-2023*
 
-IV. Los miembros y secretario del consejo de administración, los comisarios, el director general y los directivos que ocupen el nivel jerárquico inmediato inferior al de éste, el contralor normativo, los factores y dependientes, o los equivalentes de los anteriores, de intermediarios del mercado de valores o personas que proporcionen servicios independientes o personales subordinados a una emisora, en cualquier evento relevante que constituya información privilegiada, así como de la persona moral, tenga o no el carácter de emisora, que tuviera alguna relación o vinculación financiera, administrativa, operacional, económica o jurídica con la emisora a quien se atribuya el evento relevante de que se trate, o que hubiere participado con cualquier carácter en el acto, hecho o acontecimiento relativo a dicho evento.
+II. Las personas que, directa o indirectamente, tengan el diez por ciento o más de las acciones representativas del capital social de una emisora, emisora simplificada o títulos de crédito que representen dichas acciones.
 
-*Fracción reformada DOF 10-01-2014*
+*Fracción reformada DOF 28-12-2023*
 
-V. Los accionistas que, directa o indirectamente, tengan el cinco por ciento o más del capital social de entidades financieras, cuando éstas tengan el carácter de emisoras.
+III. Los miembros y secretario del consejo de administración, los comisarios, el director general y demás directivos relevantes, los factores y los auditores externos o los equivalentes de los anteriores, de personas morales que, directa o indirectamente, tengan el diez por ciento o más del capital social de la emisora o de la emisora simplificada.
 
-VI. Los accionistas que, directa o indirectamente, tengan el cinco por ciento o más del capital social de las sociedades controladoras de grupos financieros, así como quienes directa o indirectamente tengan el diez por ciento o más del capital social de otras entidades financieras, cuando todas ellas formen parte de un mismo grupo financiero y al menos uno de los integrantes del grupo sea la emisora.
+*Fracción reformada DOF 28-12-2023*
+
+IV. Los miembros y secretario del consejo de administración, los comisarios, el director general y los directivos que ocupen el nivel jerárquico inmediato inferior al de éste, el contralor normativo, los factores y dependientes, o los equivalentes de los anteriores, de intermediarios del mercado de valores o personas que proporcionen servicios independientes o personales subordinados a una emisora o emisora simplificada, en cualquier evento relevante que constituya información privilegiada, así como de la persona moral, tenga o no el carácter de emisora o emisora simplificada, que tuviera alguna relación o vinculación financiera, administrativa, operacional, económica o jurídica con la emisora o emisora simplificada a quien se atribuya el evento relevante de que se trate, o que hubiere participado con cualquier carácter en el acto, hecho o acontecimiento relativo a dicho evento.
+
+*Fracción reformada DOF 10-01-2014, 28-12-2023*
+
+V. Los accionistas que, directa o indirectamente, tengan el cinco por ciento o más del capital social de entidades financieras, cuando éstas tengan el carácter de emisoras o emisoras simplificadas.
+
+*Fracción reformada DOF 28-12-2023*
+
+VI. Los accionistas que, directa o indirectamente, tengan el cinco por ciento o más del capital social de las sociedades controladoras de grupos financieros, así como quienes directa o indirectamente tengan el diez por ciento o más del capital social de otras entidades financieras, cuando todas ellas formen parte de un mismo grupo financiero y al menos uno de los integrantes del grupo sea la emisora o la emisora simplificada.
+
+*Fracción reformada DOF 28-12-2023*
 
 VII. Los miembros y secretario del consejo de administración, el director general y los directivos que ocupen el nivel jerárquico inmediato inferior al de éste, el contralor normativo y los factores de las sociedades controladoras y entidades financieras a que se refiere la fracción anterior.
 
-VIII. La persona o grupo de personas que tengan una influencia significativa en la emisora y, en su caso, en las sociedades que integran el grupo empresarial o consorcio al que la emisora pertenezca.
+VIII. La persona o grupo de personas que tengan una influencia significativa en la emisora o emisora simplificada y, en su caso, en las sociedades que integran el grupo empresarial o consorcio al que la emisora o emisora simplificada pertenezca.
 
-IX. Las personas que ejerzan poder de mando en la emisora.
+*Fracción reformada DOF 28-12-2023*
+
+IX. Las personas que ejerzan poder de mando en la emisora o emisora simplificada.
+
+*Fracción reformada DOF 28-12-2023*
 
 X. Aquellas personas que realicen operaciones con valores apartándose de sus patrones históricos de inversión en el mercado y que razonablemente puedan haber tenido acceso a la información privilegiada a través de las personas a que se refieren las fracciones I a IX anteriores. Se entenderá que razonablemente pudieron haber tenido acceso a la información privilegiada, las personas siguientes:
 
@@ -5297,23 +5707,31 @@ Para los efectos de calcular los porcentajes a que se refieren las fracciones II
 
 Las personas que dispongan de información privilegiada, en ningún caso podrán:
 
-I. Efectuar o instruir la celebración de operaciones, directa o indirectamente, sobre cualquier clase de valores emitidos por una emisora o títulos de crédito que los representen, cuya cotización o precio puedan ser influidos por dicha información en tanto ésta tenga el carácter de privilegiada. Dicha restricción será igualmente aplicable a los títulos opcionales o instrumentos financieros derivados que tengan como subyacente dichos valores o títulos.
+I. Efectuar o instruir la celebración de operaciones, directa o indirectamente, sobre cualquier clase de valores emitidos por una emisora o emisora simplificada, o títulos de crédito que los representen, cuya cotización o precio puedan ser influidos por dicha información en tanto ésta tenga el carácter de privilegiada. Dicha restricción será igualmente aplicable a los títulos opcionales o instrumentos financieros derivados que tengan como subyacente dichos valores o títulos.
+
+*Fracción reformada DOF 28-12-2023*
 
 II. Proporcionar o transmitir la información a otra u otras personas, salvo que por motivo de su empleo, cargo o comisión, la persona a la que se le transmita o proporcione deba conocerla.
 
-III. Emitir recomendaciones sobre cualquier clase de valores emitidos por una emisora o títulos de crédito que los representen, cuya cotización o precio puedan ser influidos por dicha información en tanto ésta tenga el carácter de privilegiada. Dicha restricción será igualmente aplicable a los títulos opcionales o instrumentos financieros derivados que tengan como subyacente dichos valores o títulos.
+III. Emitir recomendaciones sobre cualquier clase de valores emitidos por una emisora o emisora simplificada, o títulos de crédito que los representen, cuya cotización o precio puedan ser influidos por dicha información en tanto ésta tenga el carácter de privilegiada. Dicha restricción será igualmente aplicable a los títulos opcionales o instrumentos financieros derivados que tengan como subyacente dichos valores o títulos.
+
+*Fracción reformada DOF 28-12-2023*
 
 Los intermediarios del mercado de valores que tengan información privilegiada podrán realizar operaciones respecto de los valores a que dicha información se refiera, por cuenta de terceros no relacionados a ellos, siempre que la orden y condiciones específicas de la operación provengan del cliente, sin que al efecto medie asesoría o recomendación del propio intermediario y con independencia de las infracciones a esta Ley en las que el cliente, en su caso, pueda incurrir.
 
 Aquellos que hubieren celebrado una operación teniendo como contraparte personas que hubieren operado con información privilegiada, podrán demandar ante los tribunales competentes la indemnización correspondiente.
 
-La acción prevista en el párrafo anterior, prescribirá en cinco años contados a partir de la celebración de la operación. Para tal efecto, la Comisión deberá proporcionar a la autoridad judicial que conozca del proceso correspondiente toda aquélla documentación necesaria para la instrucción del mismo.
+La acción prevista en el párrafo anterior, prescribirá en cinco años contados a partir de la celebración de la operación. Para tal efecto, la Comisión deberá proporcionar a la autoridad judicial que conozca del proceso correspondiente toda aquella documentación necesaria para la instrucción del mismo. En caso de que la operación tenga por objeto valores de inscripción simplificada, será la bolsa de valores en que los mismos hayan sido listados, quien deberá proporcionar a la autoridad judicial competente la información requerida para la instrucción del procedimiento.
+
+*Párrafo reformado DOF 28-12-2023*
 
 Las operaciones que realicen las personas que dispongan de información privilegiada, en contravención de lo previsto en esta Ley, incluso aquéllas concertadas fuera del territorio nacional que tengan algún efecto dentro de éste, serán objeto de las sanciones que el presente ordenamiento legal establece.
 
 ##### Artículo 365.
 
-Las personas a que se refieren las fracciones I a IX del artículo 363 de esta Ley, tendrán prohibido adquirir, directa o indirectamente, valores emitidos por una emisora a la que se encuentren vinculados o títulos de crédito que los representen, durante un plazo de tres meses contado a partir de la última enajenación que hubieren realizado sobre los valores o títulos de crédito señalados. Esta prohibición también será aplicable a las enajenaciones, pero con relación a la última adquisición que hubieren efectuado.
+Las personas a que se refieren las fracciones I a IX del artículo 363 de esta Ley, tendrán prohibido adquirir, directa o indirectamente, valores emitidos por una emisora o emisora simplificada a la que se encuentren vinculados o títulos de crédito que los representen, durante un plazo de tres meses contado a partir de la última enajenación que hubieren realizado sobre los valores o títulos de crédito señalados. Esta prohibición también será aplicable a las enajenaciones, pero con relación a la última adquisición que hubieren efectuado.
+
+*Párrafo reformado DOF 28-12-2023*
 
 El plazo a que se refiere este artículo no será aplicable a las operaciones que:
 
@@ -5321,75 +5739,97 @@ I. Realicen por cuenta propia los intermediarios del mercado de valores, las soc
 
 II. Tengan por objeto títulos emitidos por instituciones de crédito, representativos de un pasivo a su cargo.
 
-III. Representen adquisiciones o enajenaciones de valores realizadas por directivos o empleados de una emisora o personas morales que ésta controle, adquiridos con motivo del ejercicio de opciones derivadas de prestaciones o planes otorgados para empleados, previamente aprobados por la asamblea de accionistas de la emisora de que se trate y que prevean un trato general y equivalente para directivos o empleados que mantengan condiciones similares de trabajo.
+III. Representen adquisiciones o enajenaciones de valores realizadas por directivos o empleados de una emisora, emisora simplificada o personas morales que ésta controle, adquiridos con motivo del ejercicio de opciones derivadas de prestaciones o planes otorgados para empleados, previamente aprobados por la asamblea de accionistas de la emisora o emisora simplificada de que se trate y que prevean un trato general y equivalente para directivos o empleados que mantengan condiciones similares de trabajo.
+
+*Fracción reformada DOF 28-12-2023*
 
 IV. Realicen los accionistas, consejeros, directivos, gerentes, factores, auditores externos, comisarios y secretarios de órganos colegiados, prestadores de servicios independientes y asesores en general de las sociedades de inversión de renta variable y en instrumentos de deuda a las que les resulte aplicable este artículo, respecto de las acciones representativas del capital social de dichas sociedades de inversión.
 
 V. Autorice expresamente la Comisión, cuando se trate de:
 
-a) Reestructuraciones corporativas tales como fusiones, escisiones, adquisiciones o ventas de activos que representen cuando menos el diez por ciento de los activos y ventas del ejercicio social anterior de la emisora.
+a) Reestructuraciones corporativas tales como fusiones, escisiones, adquisiciones o ventas de activos que representen cuando menos el diez por ciento de los activos y ventas del ejercicio social anterior de la emisora o emisora simplificada.
 
-b) Recomposiciones en la tenencia accionaria de la emisora, cuando se trate de volúmenes superiores al uno por ciento de su capital social.
+*Inciso reformado DOF 28-12-2023*
+
+b) Recomposiciones en la tenencia accionaria de la emisora o emisora simplificada, cuando se trate de volúmenes superiores al uno por ciento de su capital social.
+
+*Inciso reformado DOF 28-12-2023*
 
 c) Ofertas públicas.
 
 d) Derechos de preferencia en el caso de suscripción de acciones.
 
-e) Enajenaciones de valores de una serie para que con los recursos obtenidos se adquieran valores de otra serie de la misma emisora.
+e) Enajenaciones de valores de una serie para que con los recursos obtenidos se adquieran valores de otra serie de la misma emisora o emisora simplificada.
+
+*Inciso reformado DOF 28-12-2023*
 
 f) Obtener liquidez para hacer frente a casos de urgencia, fortuitos o de fuerza mayor.
 
-Lo previsto en el primer párrafo de este artículo será aplicable a las operaciones con títulos opcionales o instrumentos financieros derivados que tengan como subyacente los valores emitidos por la emisora o títulos de crédito que los representen.
+Lo previsto en el primer párrafo de este artículo será aplicable a las operaciones con títulos opcionales o instrumentos financieros derivados que tengan como subyacente los valores emitidos por la emisora, emisora simplificada o títulos de crédito que los representen.
+
+*Párrafo reformado DOF 28-12-2023*
 
 Las operaciones que se realicen en contravención de lo previsto en este artículo, incluso aquéllas concertadas fuera del territorio nacional que tengan algún efecto patrimonial o jurídico dentro de éste, serán objeto de las sanciones que el presente ordenamiento legal establece.
 
 ##### Artículo 366.
 
-Las personas a que se refieren las fracciones I a IV del artículo 363 de esta Ley y las fiduciarias de fideicomisos que se constituyan con el fin de establecer planes de opción de compra de acciones para empleados y de los fondos de pensiones, jubilaciones o primas de antigüedad del personal de una emisora o personas morales que ésta controle y cualquier otro fondo con fines semejantes, constituido directa o indirectamente por dicha emisora, sólo podrán enajenar o adquirir de la emisora con la cual se encuentren vinculados, las acciones representativas de su capital social o los títulos de crédito que las representen, mediante oferta pública o subastas autorizadas por la Comisión.
+Las personas a que se refieren las fracciones I a IV del artículo 363 de esta Ley y las fiduciarias de fideicomisos que se constituyan con el fin de establecer planes de opción de compra de acciones para empleados y de los fondos de pensiones, jubilaciones o primas de antigüedad del personal de una emisora, emisora simplificada o personas morales que ésta controle y cualquier otro fondo con fines semejantes, constituido directa o indirectamente por dicha emisora o emisora simplificada, sólo podrán enajenar o adquirir de la emisora o emisora simplificada con la cual se encuentren vinculados, las acciones representativas de su capital social o los títulos de crédito que las representen, mediante oferta pública o subastas autorizadas por la Comisión o aquellas que realicen directamente las emisoras simplificadas.
 
-Las personas e instituciones fiduciarias a que se refiere este artículo, previo a la concertación de operaciones, deberán consultar a la emisora con la cual se encuentran vinculadas, de conformidad con las políticas, lineamientos o mecanismos que al efecto haya establecido, si ha transmitido o pretende transmitir órdenes para adquirir o colocar acciones representativas de su capital social o títulos de crédito que las representen, en cuyo caso, tales personas e instituciones fiduciarias se abstendrán de enviar órdenes de compra o venta, según corresponda, salvo que se trate de ofertas públicas.
+Las personas e instituciones fiduciarias a que se refiere este artículo, previo a la concertación de operaciones, deberán consultar a la emisora o emisora simplificada con la cual se encuentran vinculadas, de conformidad con las políticas, lineamientos o mecanismos que al efecto haya establecido, si ha transmitido o pretende transmitir órdenes para adquirir o colocar acciones representativas de su capital social o títulos de crédito que las representen, en cuyo caso, tales personas e instituciones fiduciarias se abstendrán de enviar órdenes de compra o venta, según corresponda, salvo que se trate de ofertas públicas.
 
-*Párrafo reformado DOF 10-01-2014*
+La ausencia de dichas políticas, lineamientos o mecanismos no excusará a las personas e instituciones fiduciarias antes referidas, de su obligación de realizar la consulta a que se refiere el párrafo inmediato anterior, en todo caso, a través de la persona responsable que hubiere designado la emisora o emisora simplificada para operar su fondo de recompra, previo a la concertación de operaciones.
 
-La ausencia de dichas políticas, lineamientos o mecanismos no excusará a las personas e instituciones fiduciarias antes referidas, de su obligación de realizar la consulta a que se refiere el párrafo inmediato anterior, en todo caso, a través de la persona responsable que hubiere designado la emisora para operar su fondo de recompra, previo a la concertación de operaciones.
+Lo previsto en este artículo será aplicable a las operaciones con títulos opcionales o instrumentos financieros derivados que tengan como subyacente acciones representativas del capital social de la emisora o emisora simplificada, o títulos de crédito que las representen.
 
-*Párrafo adicionado DOF 10-01-2014*
-
-Lo previsto en este artículo será aplicable a las operaciones con títulos opcionales o instrumentos financieros derivados que tengan como subyacente acciones representativas del capital social de la emisora o títulos de crédito que las representen.
+*Artículo reformado DOF 10-01-2014, 28-12-2023*
 
 ##### Artículo 367.
 
 Las personas a que se refiere el primer párrafo del artículo 366 de esta Ley, no estarán sujetas a lo previsto en el referido precepto, cuando se trate de alguno de los actos siguientes:
 
-I. Traspasos de acciones que la emisora de que se trate realice a las instituciones fiduciarias de fideicomisos irrevocables, que se constituyan con el único fin de establecer planes de opciones de compra de acciones para empleados y de los fondos de pensiones, jubilaciones o primas de antigüedad del personal de una emisora, personas morales que ésta controle o que la controlen y cualquier otro fondo con fines semejantes, siempre que la emisora comunique al público tal circunstancia en forma previa a la realización de los mencionados traspasos, dando a conocer las condiciones y causas que los motivan y ajustándose a las disposiciones de carácter general que expida la Comisión.
+I. Traspasos de acciones que la emisora de que se trate realice a las instituciones fiduciarias de fideicomisos irrevocables, que se constituyan con el único fin de establecer planes de opciones de compra de acciones para empleados y de los fondos de pensiones, jubilaciones o primas de antigüedad del personal de una emisora o emisora simplificada, personas morales que ésta controle o que la controlen y cualquier otro fondo con fines semejantes, siempre que la emisora o emisora simplificada comunique al público tal circunstancia en forma previa a la realización de los mencionados traspasos, dando a conocer las condiciones y causas que los motivan y ajustándose a las disposiciones de carácter general que expida la Comisión.
 
-Los planes de opciones de compra de acciones para empleados y de los fondos de pensiones, jubilaciones o primas de antigüedad del personal de una emisora o personas morales que ésta controle y cualquier otro fondo con fines semejantes, deberán ser previamente aprobados por la asamblea de accionistas de la emisora de que se trate y prever un trato general y equivalente para empleados que mantengan condiciones similares de trabajo.
+Los planes de opciones de compra de acciones para empleados y de los fondos de pensiones, jubilaciones o primas de antigüedad del personal de una emisora o emisora simplificada, o personas morales que ésta controle y cualquier otro fondo con fines semejantes, deberán ser previamente aprobados por la asamblea de accionistas de la emisora o emisora simplificada de que se trate y prever un trato general y equivalente para empleados que mantengan condiciones similares de trabajo.
 
-II. Operaciones de colocación que la emisora de que se trate realice con las personas e instituciones fiduciarias a que se refiere el primer párrafo de este artículo, cuando dichas personas o instituciones ejerzan derechos derivados de títulos opcionales de compra liquidables en especie emitidos por la emisora, cuyo subyacente corresponda a las acciones de la emisora o títulos de crédito que las representen. Lo anterior, siempre que los títulos opcionales hayan sido adquiridos en el mercado secundario por persona distinta a la emisora o en oferta pública.
+*Fracción reformada DOF 28-12-2023*
 
-III. Las adquisiciones o colocaciones de acciones propias o títulos de crédito que representen dichas acciones, que la emisora de que se trate efectúe con las instituciones fiduciarias mencionadas en este artículo, siempre y cuando se cumplan las condiciones siguientes:
+II. Operaciones de colocación que la emisora o emisora simplificada de que se trate realice con las personas e instituciones fiduciarias a que se refiere el primer párrafo de este artículo, cuando dichas personas o instituciones ejerzan derechos derivados de títulos opcionales de compra liquidables en especie emitidos por la emisora o emisora simplificada, cuyo subyacente corresponda a las acciones de la emisora o emisora simplificada, o títulos de crédito que las representen. Lo anterior, siempre que los títulos opcionales hayan sido adquiridos en el mercado secundario por persona distinta a la emisora o emisora simplificada, o en oferta pública.
 
-a) Que las instituciones fiduciarias acrediten haber ordenado la presentación en bolsa, de posturas de compra o venta sobre las acciones de la emisora o títulos de crédito que representen dichas acciones, así como el mantenimiento de dichas posturas, durante un lapso mínimo de una hora, en la sesión bursátil que corresponda.
+*Fracción reformada DOF 28-12-2023*
 
-b) Que la emisora dé a conocer al público, a través de los medios que establezca la bolsa, su intención de participar en una operación de subasta, al menos diez minutos antes de la transmisión a bolsa de las posturas derivadas de sus órdenes.
+III. Las adquisiciones o colocaciones de acciones propias o títulos de crédito que representen dichas acciones, que la emisora o emisora simplificada de que se trate efectúe con las instituciones fiduciarias mencionadas en este artículo, siempre y cuando se cumplan las condiciones siguientes:
+
+*Párrafo reformado DOF 28-12-2023*
+
+a) Que las instituciones fiduciarias acrediten haber ordenado la presentación en bolsa, de posturas de compra o venta sobre las acciones de la emisora o emisora simplificada, o títulos de crédito que representen dichas acciones, así como el mantenimiento de dichas posturas, durante un lapso mínimo de una hora, en la sesión bursátil que corresponda.
+
+*Inciso reformado DOF 28-12-2023*
+
+b) Que la emisora o emisora simplificada dé a conocer al público, a través de los medios que establezca la bolsa, su intención de participar en una operación de subasta, al menos diez minutos antes de la transmisión a bolsa de las posturas derivadas de sus órdenes.
+
+*Inciso reformado DOF 28-12-2023*
 
 c) Que la adquisición o colocación se lleve a cabo mediante operaciones de subasta en los términos del reglamento interior de la bolsa de valores correspondiente en cuyo caso las instituciones fiduciarias a que se hace referencia, deberán instruir la presentación de su postura al mismo precio al que instruyeron las órdenes a que se refiere el inciso a) anterior.
 
-IV. Las adquisiciones o colocaciones que la emisora lleve a cabo con las personas a que se refiere el artículo 363, fracciones I y II, de esta Ley, en cumplimiento de estipulaciones contenidas en acuerdos o contratos reconocidos en los estatutos de la emisora de que se trate, en los cuales se establezcan derechos a favor de socios estratégicos cuya tenencia de valores se encuentre restringida hasta un determinado porcentaje del capital social, siempre que la emisora comunique tal circunstancia a la bolsa, a través de los medios que esta última establezca.
+IV. Las adquisiciones o colocaciones que la emisora lleve a cabo con las personas a que se refiere el artículo 363, fracciones I y II, de esta Ley, en cumplimiento de estipulaciones contenidas en acuerdos o contratos reconocidos en los estatutos de la emisora o emisora simplificada de que se trate, en los cuales se establezcan derechos a favor de socios estratégicos cuya tenencia de valores se encuentre restringida hasta un determinado porcentaje del capital social, siempre que la emisora o emisora simplificada comunique tal circunstancia a la bolsa, a través de los medios que esta última establezca.
+
+*Fracción reformada DOF 28-12-2023*
 
 La Comisión, mediante disposiciones de carácter general, podrá establecer excepciones adicionales a las señaladas en este artículo.
 
 ##### Artículo 368.
 
-Se prohíbe la difusión de información falsa o que induzca a error sobre valores, o bien, respecto de la situación financiera, administrativa, económica, operacional o jurídica de una emisora, a través de prospectos de colocación, suplementos, folletos, reportes y demás documentos informativos y, en general, de cualquier medio masivo de comunicación.
+Se prohíbe la difusión de información falsa o que induzca a error sobre valores, o bien, respecto de la situación financiera, administrativa, económica, operacional o jurídica de una emisora o emisora simplificada, a través de prospectos de colocación, suplementos, folletos, reportes y demás documentos informativos y, en general, de cualquier medio masivo de comunicación.
 
-Se considerará que existe difusión de información que induce a error, salvo prueba en contrario, cuando en algún prospecto de colocación, suplemento, folleto, reporte, revelación de evento relevante y demás documentos informativos, se haya omitido, ya sea total o parcialmente, información relevante por parte de una emisora, intermediarios del mercado de valores, asesores en inversiones, auditores externos, licenciados en derecho, expertos independientes, proveedores de precios e instituciones calificadoras de valores, en el ámbito de su competencia, o bien, se haya incluido información errónea. El supuesto anterior no resultará aplicable cuando se trate de información cuya divulgación se encuentre prohibida en la legislación o regulación aplicable.
+Se considerará que existe difusión de información que induce a error, salvo prueba en contrario, cuando en algún prospecto de colocación, suplemento, folleto, reporte, revelación de evento relevante y demás documentos informativos, se haya omitido, ya sea total o parcialmente, información relevante por parte de una emisora o emisora simplificada, intermediarios del mercado de valores, asesores en inversiones, auditores externos, licenciados en derecho, expertos independientes, proveedores de precios e instituciones calificadoras de valores, en el ámbito de su competencia, o bien, se haya incluido información errónea. El supuesto anterior no resultará aplicable cuando se trate de información cuya divulgación se encuentre prohibida en la legislación o regulación aplicable.
 
-*Artículo reformado DOF 10-01-2014*
+*Artículo reformado DOF 10-01-2014, 28-12-2023*
 
 ##### Artículo 369.
 
-Se prohíbe la difusión o entrega de información falsa o que induzca al error sobre valores, productos financieros, o bien, respecto de la situación financiera, administrativa, económica, operacional o jurídica de una emisora, por parte de intermediarios del mercado de valores, apoderados de éstos o asesores en inversiones. La misma prohibición resultará aplicable respecto de los servicios asesorados o no asesorados en términos de los artículos 191 y 200, fracción I, párrafos cuarto y quinto de esta Ley o cualquier otro servicio que proporcionen los intermediarios del mercado de valores, apoderados de éstos o asesores en inversiones.
+Se prohíbe la difusión o entrega de información falsa o que induzca al error sobre valores, productos financieros, o bien, respecto de la situación financiera, administrativa, económica, operacional o jurídica de una emisora o emisora simplificada, por parte de intermediarios del mercado de valores, apoderados de éstos o asesores en inversiones. La misma prohibición resultará aplicable respecto de los servicios asesorados o no asesorados en términos de los artículos 191 y 200, fracción I, párrafos cuarto y quinto de esta Ley o cualquier otro servicio que proporcionen los intermediarios del mercado de valores, apoderados de éstos o asesores en inversiones.
+
+*Párrafo reformado DOF 28-12-2023*
 
 Se considerará que existe difusión de información que induce a error en los supuestos a que se refiere el segundo párrafo del artículo 368.
 
@@ -5425,6 +5865,10 @@ Los miembros del consejo de administración, director general o su equivalente y
 
 Igual prohibición resultará aplicable a los miembros del consejo de administración director general o su equivalente y demás directivos de las emisoras de certificados bursátiles a que alude el artículo 62 de esta Ley o, según sea el caso, del fideicomitente, integrantes del comité técnico, del administrador del patrimonio fideicomitido de certificados bursátiles fiduciarios a que alude el artículo 62 de la presente Ley.
 
+La prohibición establecida en el presente artículo resultará igualmente aplicable a los miembros del consejo de administración, director general o su equivalente y demás directivos de las emisoras simplificadas.
+
+*Párrafo adicionado DOF 28-12-2023*
+
 *Artículo adicionado DOF 10-01-2014*
 
 ##### Artículo 371.
@@ -5447,9 +5891,13 @@ VI. Las emisoras.
 
 *Fracción adicionada DOF 10-01-2014*
 
-VII. Los asesores en inversiones.
+VII. Las emisoras simplificadas.
 
-*Fracción adicionada DOF 10-01-2014*
+*Fracción adicionada DOF 28-12-2023*
+
+VIII. Los asesores en inversiones.
+
+*Fracción adicionada DOF 10-01-2014. Recorrida DOF 28-12-2023*
 
 ##### Artículo 372.
 
@@ -5583,9 +6031,13 @@ Los accionistas, consejeros y directivos que ordenen o insten a directivos o emp
 
 ##### Artículo 388.
 
-Los delitos previstos en esta Ley únicamente se perseguirán a petición de la Secretaría, previa opinión de la Comisión; salvo tratándose de los delitos previstos en los artículos 375, 377, 384 y 386 de esta Ley, en cuyo caso las víctimas, ofendidos o los titulares de las cuentas de que se traten, también podrán formular directamente la querella.
+Los delitos previstos en esta Ley únicamente se perseguirán a petición de la Secretaría, previa opinión de la Comisión; salvo tratándose de los delitos previstos en los artículos 375, 377, 383, cuando se trate de operaciones relacionadas con emisoras simplificadas, 384 y 386 de esta Ley, en cuyo caso las víctimas, ofendidos o los titulares de las cuentas de que se traten, también podrán formular directamente la querella.
 
-*Párrafo reformado DOF 10-01-2014*
+*Párrafo reformado DOF 10-01-2014, 28-12-2023*
+
+Para el ejercicio de la acción penal relacionada con el delito previsto en el artículo 383, cuando se trate de operaciones relacionadas con emisoras simplificadas, la fiscalía podrá solicitar a la Secretaría una opinión técnica con el propósito de valorar si los elementos incorporados a la carpeta de investigación correspondiente, acreditan o no el tipo penal indicado.
+
+*Párrafo adicionado DOF 28-12-2023*
 
 Tratándose del delito previsto en el artículo 386 del presente ordenamiento legal, únicamente podrá perseguirse por querella de las víctimas u ofendidos que sean titulares de al menos treinta y tres por ciento del capital social de la sociedad anónima promotora de inversión bursátil o sociedad anónima bursátil afectada, o bien, a petición de la Secretaría, previa opinión de la Comisión, siempre que así lo soliciten las víctimas u ofendidos que sean titulares de al menos el diez por ciento del capital social de la sociedad de que se trate.
 
@@ -5609,11 +6061,25 @@ En los procedimientos administrativos previstos en esta Ley se admitirán las pr
 
 *Párrafo reformado DOF 10-01-2014*
 
-Una vez desahogado el derecho de audiencia a que hace referencia el artículo 391 de esta Ley, o bien, presentado el escrito mediante el cual se interponga recurso de revocación, únicamente se admitirán pruebas supervenientes, siempre y cuando no se haya emitido la resolución correspondiente.
+Una vez desahogado el derecho de audiencia a que hacen referencia los artículos 153, 268, 269, 298, 299, 319, 320, 332, 340 y 391 de esta Ley, o bien, presentado el escrito mediante el cual se interponga recurso de revisión, únicamente se admitirán pruebas supervenientes, siempre y cuando no se haya emitido la resolución correspondiente.
+
+*Párrafo reformado DOF 24-01-2024*
 
 La Comisión podrá allegarse de los medios de prueba que considere necesarios, pudiendo al efecto acordar sobre la admisibilidad de las pruebas ofrecidas. Sólo podrán rechazarse las pruebas propuestas por los interesados cuando no fuesen ofrecidas conforme a derecho, no tengan relación con el fondo del asunto, sean improcedentes, innecesarias o contrarias a la moral y al derecho. La valoración de las pruebas se hará conforme a lo establecido en el Código Federal de Procedimientos Civiles.
 
-Concluido el desahogo de pruebas se emitirá la resolución correspondiente, sin que para emitir dicha resolución sea necesaria la notificación previa al interesado.
+*Reforma DOF 24-01-2024: Derogó del artículo el entonces párrafo cuarto*
+
+##### Artículo 389 Bis.
+
+Los procedimientos administrativos de revocación de concesiones o autorizaciones referidos por los artículos 153, 268, 269, 298, 299, 319, 320, 332 y 340 de esta Ley, se sujetarán a lo dispuesto por los artículos 389 y 391 de esta Ley en lo que resulte aplicable.
+
+Para efectos de los procedimientos señalados en el párrafo anterior, una vez concluido el plazo establecido por la fracción I del referido artículo 391 y, en su caso el de su ampliación, la Comisión o la Secretaría, según corresponda, contarán con un plazo que no excederá de ciento ochenta días hábiles para emitir y notificar la resolución que ponga fin al procedimiento administrativo de revocación.
+
+En los supuestos previstos por los artículos 268, 298 y 319, la Comisión Nacional Bancaria y de Valores y el Banco de México, según corresponda, deberán emitir la opinión requerida, con al menos treinta días hábiles de anticipación a que fenezca el plazo previsto para dictar la resolución que ponga fin al procedimiento de revocación. En caso de que cualquiera de las opiniones referidas sea emitida con posterioridad al plazo señalado, la Secretaría podrá resolver lo que corresponda con las constancias que obren en el expediente, sin necesidad de considerar la opinión presentada extemporáneamente.
+
+La declaración de revocación de las concesiones y autorizaciones a que se refiere el primer párrafo de este artículo se publicarán en el Diario Oficial de la Federación y deberán inscribirse en el Registro Público de Comercio que corresponda al domicilio social de la sociedad de que se trate, para lo cual el Registro únicamente requerirá previa notificación. La revocación de las autorizaciones a que se refieren los artículos 153, 268, 269, 332 y 340 pondrá en estado de disolución y liquidación a la sociedad correspondiente a partir de la fecha en que se le notifique sin necesidad del acuerdo de la asamblea de accionistas.
+
+*Artículo adicionado DOF 24-01-2024*
 
 ##### Artículo 390.
 
@@ -5639,7 +6105,9 @@ La Comisión, en la imposición de sanciones de carácter administrativo, a que 
 
 *Párrafo reformado DOF 10-01-2014*
 
-I. Se otorgará audiencia al presunto infractor, quien en un plazo de diez días hábiles, contado a partir del día hábil siguiente a aquél en que surta efectos la notificación correspondiente, deberá manifestar por escrito lo que a su interés convenga, ofrecer pruebas y formular alegatos. La Comisión, a petición de parte, podrá ampliar por una sola ocasión el plazo a que se refiere esta fracción, hasta por el mismo lapso, atendiendo a las circunstancias particulares del caso. La notificación surtirá efectos al día hábil siguiente a aquél en que se practique.
+I. Se otorgará audiencia al presunto infractor quien, en un plazo de diez días hábiles, contado a partir del día hábil siguiente a aquél en que surta efectos la notificación correspondiente, deberá manifestar por escrito lo que a su interés convenga y ofrecer pruebas. La Comisión, a petición de parte, podrá ampliar por una sola ocasión el plazo a que se refiere esta fracción, hasta por el mismo lapso, atendiendo a las circunstancias particulares del caso. La notificación surtirá efectos al día hábil siguiente a aquél en que se practique.
+
+*Fracción reformada DOF 24-01-2024*
 
 II. En caso de que el presunto infractor no hiciere uso del derecho de audiencia a que se refiere la fracción anterior dentro del plazo concedido, o bien, habiéndolo ejercido no lograre desvanecer las imputaciones vertidas en su contra, se tendrán por acreditadas las infracciones imputadas y se procederá a la imposición de la sanción correspondiente.
 
@@ -5676,6 +6144,14 @@ e) Que la conducta infractora a que se refiere el proceso administrativo pueda s
 f) Las demás circunstancias que la Comisión estime aplicables para tales efectos.
 
 *Fracción adicionada DOF 10-01-2014*
+
+Concluido el plazo a que se refiere la fracción I del presente artículo, y en su caso el de su ampliación, la Comisión contará con un plazo de hasta sesenta días hábiles para el desahogo de las pruebas. Una vez desahogadas las pruebas admitidas al presunto infractor, la Comisión le notificará la apertura del periodo de cinco días hábiles para formular alegatos. La notificación se podrá realizar por estrados o por cualquier otro medio que determine la Comisión.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Al día hábil siguiente al vencimiento del plazo para formular alegatos, se tendrá por cerrada la instrucción y la Autoridad respectiva contará con un plazo no mayor a ciento ochenta días hábiles para emitir y notificar la resolución que ponga fin al procedimiento sancionador e imponer, en su caso, las sanciones que conforme a derecho procedan.
+
+*Párrafo adicionado DOF 24-01-2024*
 
 Las sanciones serán impuestas por la Junta de Gobierno de la Comisión, la que podrá delegar esa facultad en razón de la naturaleza de la infracción o del monto de la multa, al presidente o a los demás servidores públicos de la propia Comisión.
 
@@ -5873,11 +6349,9 @@ g) Los accionistas que se encuentren presentes o deliberen en una operación en 
 
 h) Las sociedades anónimas bursátiles que emitan acciones distintas de las ordinarias, sin contar con la autorización de la Comisión a que se refiere el artículo 54, segundo párrafo, de esta Ley.
 
-i) Las personas que contraviniendo lo dispuesto en el artículo 55 de esta Ley:
+i) Se deroga
 
-1\. Instrumenten mecanismos para negociar u ofrecer de manera conjunta acciones ordinarias con acciones de voto limitado, restringido o sin derecho a voto.
-
-2\. Afecten en fideicomiso acciones ordinarias que tengan por objeto la emisión de certificados de participación que las representen, con la finalidad de impedir a la totalidad de sus titulares, ejercer libremente los derechos de voto que les corresponden.
+*Inciso derogado DOF 28-12-2023*
 
 j) Se deroga
 
@@ -6674,3 +7148,47 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 28 de noviembre de 2018.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a los cuatro días del mes de diciembre de dos mil dieciocho.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Mercado de Valores y de la Ley de Fondos de Inversión.
+
+*Publicado en el Diario Oficial de la Federación el 28 de diciembre de 2023*
+
+**Artículo Primero.-** Se reforman los artículos 2, fracción XVIII, segundo párrafo; 10, fracción II; 22, primer párrafo; 48, fracción I; 54, primer párrafo; 56, fracción VI; 71, fracción I; 73, fracciones I y II; 74; 75, segundo párrafo; 81, primer y cuarto párrafos; 83, último párrafo; 93, segundo párrafo, fracción VI; 115, fracción III, inciso b); 171, fracciones I y VII; 177 Bis, último párrafo; 199, primer párrafo; 204, segundo párrafo; 215, tercer párrafo; 225, segundo párrafo y fracción IV; 226, fracciones I y IX, y último párrafo; 227, fracción I; 227 Bis, fracciones II, III, y el segundo párrafo; 229, segundo párrafo; 242; 243, segundo párrafo; 244, fracciones IV y IX; 249, último párrafo; 252 Bis, último párrafo; 282, tercer, cuarto y quinto párrafos; 288, fracciones I, segundo párrafo y II; 290, último párrafo; 325, fracción IV; 338; 342; 343, segundo párrafo; 344; 346, actual segundo párrafo; 347, primer párrafo; 351, primer, segundo y tercer párrafos; 360, primer párrafo; 362, primer párrafo; 363, primer párrafo, fracciones I, II, III, IV, V, VI, VIII y IX; 364, fracciones I y III, y cuarto párrafo; 365, párrafos primero, segundo, fracciones III, V, incisos a), b) y e), y tercero; 366; 367, fracciones I, II, III, incisos a) y b), y IV; 368; 369, primer párrafo; 388, primer párrafo; se adicionan los artículos 2, con las fracciones V Bis y XII Bis; 6, con un cuarto párrafo, recorriéndose los subsecuentes en su orden; 9 Bis; 55 Bis; 70 Bis; 75, con un último párrafo; 79, con un último párrafo; 85, con un último párrafo; 86 Bis; 90 Bis; 91, con un último párrafo; 95, con un segundo párrafo; 104, con un sexto y séptimo párrafos; 105, tercer párrafo, recorriendo el subsecuente; 107, con un segundo y cuarto párrafos, recorriéndose los subsecuentes en su orden; 108, fracciones I, con un segundo párrafo, y III, con un segundo párrafo; 108 Bis; 177 Ter; 225, segundo párrafo, con las fracciones VI y VII, y quinto, sexto, séptimo y octavo párrafos, recorriéndose los subsecuentes; 225 Bis; 225 Bis 1; 225 Bis 2; 227 Bis, con las fracciones VI, VII y VIII; 247, fracción IV, con un segundo párrafo, recorriéndose el subsecuente; 248, con un último párrafo; 339, con un segundo párrafo, recorriéndose los subsecuentes en su orden; 345, con un último párrafo; 346, con un segundo párrafo, recorriéndose el subsecuente; 352, con un último párrafo; 353, con un último párrafo; 370 Bis, con un último párrafo; 371, con una fracción VII, recorriéndose la subsecuente en su orden; 388, con un segundo párrafo, recorriéndose los subsecuentes en su orden; y se derogan los artículos 19, fracción I, incisos b) y c); 20, fracciones I, inciso b) y II; 21, tercer y cuarto párrafos; 48, fracciones II y III; 54, segundo y tercer párrafos; 55; 225, actual quinto párrafo, recorriéndose los subsecuentes; 392, fracción III, inciso i), de la Ley del Mercado de Valores, para quedar como sigue:
+
+……….
+
+DISPOSICIONES TRANSITORIAS DE LA LEY DEL MERCADO DE VALORES
+
+**Único.-** La Comisión Nacional Bancaria y de Valores deberá emitir las Disposiciones de carácter general a que se refiere el presente Decreto en un plazo no mayor a 365 días naturales contados a partir del día siguiente de su entrada en vigor.
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 15 de noviembre de 2023.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Pedro Vázquez González, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas leyes financieras en materia de procedimiento administrativo.
+
+*Publicado en el Diario Oficial de la Federación el 24 de enero de 2024*
+
+**Artículo Cuarto.-** Se reforman los artículos 389, párrafo segundo; y 391, fracción I; y se adicionan los artículos 389 Bis; 391, con los párrafos segundo y tercero, recorriéndose los subsecuentes; y se deroga el artículo 389, párrafo último, de la Ley del Mercado de Valores, para quedar como sigue:
+
+………..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Los procedimientos administrativos sancionadores que, a la fecha de entrada del presente Decreto, se hubieren iniciado deberán continuarse hasta su conclusión, conforme al procedimiento vigente al momento de su notificación al presunto infractor.
+
+**Tercero.-** Las resoluciones que pongan fin a los procedimientos administrativos de revocación que se hubieren iniciado mediante la notificación del acto a través del cual se concede el derecho de audiencia, antes de la entrada en vigor del presente Decreto, deberán continuarse hasta su conclusión, conforme al procedimiento vigente al momento de su notificación a la institución o entidad correspondiente.
+
+**Cuarto.-** La sustanciación y resolución de los procedimientos sancionadores que, a la fecha de entrada del presente Decreto, hubiere iniciado el Banco de México se regirán por lo dispuesto en las Reglas de Supervisión, Programas de Autocorrección y del Procedimiento Sancionador, vigentes en la misma fecha de entrada en vigor del presente Decreto.
+
+Ciudad de México, a 13 de diciembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 17 de enero de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
