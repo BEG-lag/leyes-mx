@@ -3,12 +3,12 @@ title: Ley de Protección y Defensa al Usuario de Servicios Financieros
 abbreviation: LPDUSF
 slug: lpdusf
 published_dof: 1999-01-18
-last_reform_dof: 2018-03-09
+last_reform_dof: 2024-01-24
 articles: 129
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/64_090318.doc
-archived: https://web.archive.org/web/20181105064756/http://www.diputados.gob.mx:80/LeyesBiblio/doc/64_090318.doc
-source_sha256: 00dac045cccc2dfc19ec7d925ef7753ca186491b8441e60757d5458ee14efaa2
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LPDUSF.doc
+archived: https://web.archive.org/web/20240405093848/https://www.diputados.gob.mx/LeyesBiblio/doc/LPDUSF.doc
+source_sha256: caffec47ee139df85045d25b9d4144e915c74265608f84ae04c5717aad6805a8
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lpdusf.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 18 de enero de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-03-2018
+Última reforma publicada DOF 24-01-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -101,7 +101,13 @@ El Ejecutivo Federal, a través de la Secretaría, podrá interpretar para efect
 
 #### Artículo 7o.
 
-Para efecto de las notificaciones de los actos administrativos que emita la Comisión Nacional, a falta de norma que provea un procedimiento específico, se aplicará lo dispuesto en la Ley Federal de Procedimiento Administrativo.
+Las notificaciones que realice la Comisión Nacional podrán efectuarse electrónicamente mediante los sistemas que la misma señale en las disposiciones de carácter general que al efecto emita. En lo no previsto en las disposiciones señaladas en el presente párrafo respecto de las notificaciones electrónicas, así como en el caso en que no sea posible la notificación a través de dicha vía, será aplicable el Código Fiscal de la Federación en la parte relativa a las notificaciones.
+
+*Párrafo reformado DOF 24-01-2024*
+
+Todas las actuaciones deberán practicarse en días y horas hábiles. Serán días hábiles, todos los días del año, salvo sábados y domingos, así como los que determine la Comisión Nacional, mediante publicación que realice en el Diario Oficial de la Federación. Serán horas hábiles las comprendidas entre las nueve y las dieciocho horas.
+
+*Párrafo adicionado DOF 24-01-2024*
 
 Esta disposición no será aplicable a las notificaciones y resoluciones dictadas dentro del procedimiento de arbitraje seguido conforme a lo previsto en esta Ley.
 
@@ -1511,13 +1517,37 @@ Cuando la Comisión Nacional, además de imponer la sanción respectiva, requier
 
 #### Artículo 96.
 
-Para poder imponer la multa que corresponda, la Comisión Nacional deberá oír previamente a la Institución Financiera presuntamente infractora, dentro del plazo que fije la propia Comisión Nacional y que no podrá ser inferior a cinco días hábiles y tener en cuenta las condiciones económicas de la misma, la gravedad de la falta cometida, así como la necesidad de evitar reincidencias y prácticas tendientes a contravenir las disposiciones contenidas en esta Ley.
+Para poder imponer la multa que corresponda, la Comisión Nacional deberá oír previamente a la Institución Financiera presuntamente infractora y tener en cuenta las condiciones económicas de la misma, la gravedad de la falta cometida, así como la necesidad de evitar reincidencias y prácticas tendientes a contravenir las disposiciones contenidas en esta Ley.
 
-La facultad de la Comisión Nacional para imponer sanciones caducará en un plazo de cinco años, contado a partir del día siguiente a aquel en que se realizó la conducta o se actualizó el supuesto de la infracción.
+La facultad de la Comisión Nacional para imponer las sanciones de carácter administrativo señaladas en esta Ley, caducará en un plazo de cinco años, contados a partir del día siguiente a aquel en que se realizó la conducta o se actualizó el supuesto de la infracción.
 
-*Párrafo adicionado DOF 10-01-2014*
+El plazo de cinco años previsto en el párrafo anterior se interrumpirá, para efectos del inicio del procedimiento administrativo sancionador, a partir del momento de la notificación al presunto infractor del oficio mediante el cual se le concede el derecho de audiencia, en términos de lo previsto en el primer párrafo del presente artículo, sin que ello implique exceder el plazo señalado en el párrafo anterior.
 
-*Artículo reformado DOF 05-01-2000*
+Asimismo, el plazo de cinco años previsto por este artículo se suspenderá:
+
+I. Hasta por dos años, cuando la Institución Financiera: no se ubique en el domicilio registrado ante la Comisión Nacional sin que haya presentado el aviso de cambio correspondiente, o hubiere señalado un domicilio incorrecto.
+
+El citado plazo se reanudará a partir de la fecha en que la Comisión Nacional tenga conocimiento del domicilio actual.
+
+II. Cuando la Institución Financiera haya controvertido cualquiera de los actos relacionados con el proceso de imposición de la sanción. Dicha suspensión se computará desde la fecha de interposición del medio de defensa y hasta aquella en que se dicte la resolución definitiva correspondiente.
+
+Previo a la imposición de las sanciones, se notificarán por escrito al presunto infractor los hechos que se le imputan y las disposiciones que se consideren probablemente infringidas.
+
+En la notificación a que se refiere el párrafo inmediato anterior, se deberá otorgar el derecho de audiencia al presunto infractor, a fin de que, dentro de un plazo que no podrá ser inferior a diez días hábiles, contados a partir del día hábil siguiente a aquél en que surta efectos la notificación correspondiente, manifieste lo que a su interés convenga y ofrezca pruebas por escrito. La Comisión Nacional, a petición de parte, podrá ampliar por una sola ocasión el plazo mencionado, hasta por el mismo lapso, atendiendo a las circunstancias particulares del caso.
+
+Concluido el plazo a que se refiere el párrafo anterior y, en su caso, el de su ampliación, la Comisión Nacional contará con hasta sesenta días hábiles para el desahogo de las pruebas.
+
+En el procedimiento administrativo sancionador se admitirán toda clase de pruebas, excepto la testimonial y la confesión de las Comisiones Nacionales o de sus servidores públicos, mediante absolución de posiciones.
+
+El ofrecimiento, admisión, preparación, desahogo y valoración de las pruebas se hará en los términos y condiciones establecidos en el Código Federal de Procedimientos Civiles.
+
+Una vez desahogadas las pruebas admitidas al presunto infractor, la Comisión Nacional le notificará la apertura del periodo de cinco días hábiles para formular alegatos.
+
+Al día hábil siguiente al vencimiento del plazo para formular alegatos, se tendrá por cerrada la instrucción y la Comisión Nacional contará con un plazo que no excederá de ciento ochenta días hábiles para emitir y notificar la resolución que ponga fin al procedimiento sancionador a que se refiere el presente Capítulo, imponiendo, en su caso, las sanciones que conforme a derecho procedan.
+
+Para la imposición de sanciones se considerarán graves los incumplimientos sancionados en términos de las fracciones I, de la III a la V y de la XI a la XVI del artículo 94 de esta Ley.
+
+*Artículo reformado DOF 05-01-2000, 10-01-2014, 24-01-2024*
 
 #### Artículo 97.
 
@@ -1936,3 +1966,25 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 1 de marzo de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en el municipio de Acapulco de Juárez, estado de Guerrero, a ocho de marzo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas leyes financieras en materia de procedimiento administrativo.
+
+*Publicado en el Diario Oficial de la Federación el 24 de enero de 2024*
+
+**Artículo Segundo.-** Se reforman los artículos 7o., párrafo primero; y 96; y se adiciona el artículo 7o., con un párrafo segundo, recorriéndose el subsecuente, de la Ley de Protección y Defensa al Usuario de Servicios Financieros, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Los procedimientos administrativos sancionadores que, a la fecha de entrada del presente Decreto, se hubieren iniciado deberán continuarse hasta su conclusión, conforme al procedimiento vigente al momento de su notificación al presunto infractor.
+
+**Tercero.-** Las resoluciones que pongan fin a los procedimientos administrativos de revocación que se hubieren iniciado mediante la notificación del acto a través del cual se concede el derecho de audiencia, antes de la entrada en vigor del presente Decreto, deberán continuarse hasta su conclusión, conforme al procedimiento vigente al momento de su notificación a la institución o entidad correspondiente.
+
+**Cuarto.-** La sustanciación y resolución de los procedimientos sancionadores que, a la fecha de entrada del presente Decreto, hubiere iniciado el Banco de México se regirán por lo dispuesto en las Reglas de Supervisión, Programas de Autocorrección y del Procedimiento Sancionador, vigentes en la misma fecha de entrada en vigor del presente Decreto.
+
+Ciudad de México, a 13 de diciembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 17 de enero de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
