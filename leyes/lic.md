@@ -3,12 +3,12 @@ title: Ley de Instituciones de Crédito
 abbreviation: LIC
 slug: lic
 published_dof: 1990-07-18
-last_reform_dof: 2022-03-11
+last_reform_dof: 2024-01-24
 articles: 492
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIC.doc
-archived: https://web.archive.org/web/20220404202124/http://www.diputados.gob.mx/LeyesBiblio/doc/LIC.doc
-source_sha256: 3764696d3be4419fe397940ec2b88fb0176dd1ba22e6df138181567e79b9ad6a
-retrieved: 2022-04-04
+archived: https://web.archive.org/web/20240405093352/https://www.diputados.gob.mx/LeyesBiblio/doc/LIC.doc
+source_sha256: 13547b9c5d4f0ba64668a36834a800fc9a9c07ae2e5fb860eb05f20068b2106e
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lic.htm
 history_since: 2006-07-18
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 18 de julio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 11-03-2022
+Última reforma publicada DOF 24-01-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -2229,6 +2229,10 @@ El Banco de México, de oficio o a petición de cualquier interesado, podrá ver
 
 Contra las resoluciones por las que el Banco de México imponga alguna multa, procederá el recurso de reconsideración previsto en los artículos 64 y 65 de la Ley del Banco de México, el cual será de agotamiento obligatorio y deberá interponerse dentro de los 15 días hábiles bancarios siguientes a la fecha de notificación de tales resoluciones. Respecto de lo que se resuelva en ese medio de defensa, se estará a lo previsto en el último párrafo del artículo 65 de la Ley del Banco de México. La ejecución de las resoluciones de multas se hará conforme a los artículos 66 y 67 de la Ley del Banco de México.
 
+Las notificaciones, trámite y resolución del recurso de reconsideración se regirán por la Ley del Banco de México, su Reglamento Interior y las reglas de carácter general emitidas al efecto por el propio Banco.
+
+*Párrafo adicionado DOF 24-01-2024*
+
 *Artículo adicionado DOF 15-06-2007*
 
 ##### Artículo 48 Bis 2.
@@ -3717,9 +3721,13 @@ El uso de las palabras a que se refiere el artículo 105 de esta Ley, en el nomb
 
 ##### Artículo 107 Bis.
 
-Las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros, así como el Instituto para la Protección al Ahorro Bancario, en el ámbito de sus respectivas competencias, en la imposición de sanciones de carácter administrativo a que se refiere esta Ley, se sujetarán a lo siguiente:
+Las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros, así como el Instituto para la Protección al Ahorro Bancario y el Banco de México, en el ámbito de sus respectivas competencias, en la imposición de sanciones de carácter administrativo a que se refiere esta Ley, se sujetarán a lo siguiente:
 
-I. Se otorgará audiencia al presunto infractor, quien, en un plazo de diez días hábiles contado a partir del día hábil siguiente a aquel en que surta efectos la notificación correspondiente, deberá manifestar por escrito lo que a su interés convenga, ofrecer pruebas y formular alegatos. Las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros, así como el Instituto para la Protección al Ahorro Bancario, a petición de parte, podrán ampliar por una sola ocasión el plazo a que se refiere esta fracción, hasta por el mismo lapso, para lo cual considerará las circunstancias particulares del caso. La notificación surtirá efectos al día hábil siguiente a aquel en que se practique.
+*Párrafo reformado DOF 24-01-2024*
+
+I. Se otorgará audiencia al presunto infractor, quien, en un plazo de diez días hábiles contado a partir del día hábil siguiente a aquel en que surta efectos la notificación correspondiente, deberá manifestar por escrito lo que a su interés convenga y ofrecer pruebas. Las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros, así como el Instituto para la Protección al Ahorro Bancario y el Banco de México, a petición de parte, podrán ampliar por una sola ocasión el plazo a que se refiere esta fracción, hasta por el mismo lapso, para lo cual considerará las circunstancias particulares del caso. La notificación surtirá efectos al día hábil siguiente a aquel en que se practique.
+
+*Fracción reformada DOF 24-01-2024*
 
 II En caso de que el presunto infractor no hiciere uso del derecho de audiencia a que se refiere la fracción anterior dentro del plazo concedido o bien, habiéndolo ejercido no lograre desvanecer las imputaciones vertidas en su contra, se tendrán por acreditadas las infracciones imputadas y se procederá a la imposición de la sanción administrativa correspondiente.
 
@@ -3749,7 +3757,21 @@ d) La negligencia inexcusable o dolo con que se hubiere actuado;
 
 e) Que la conducta infractora a que se refiere el proceso administrativo pueda ser constitutiva de un delito, o
 
-f) Las demás circunstancias que las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros, así como el Instituto para la Protección al Ahorro Bancario estimen aplicables para tales efectos.
+f) Las demás circunstancias que las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros, así como el Instituto para la Protección al Ahorro Bancario y el Banco de México, según corresponda, estimen aplicables para tales efectos.
+
+*Inciso reformado DOF 24-01-2024*
+
+Concluido el plazo a que se refiere la fracción I del presente artículo, y en su caso el de su ampliación, las Comisiones Nacionales Bancaria y de Valores, para la Protección y Defensa de los Usuarios de Servicios Financieros, así como el Instituto para la Protección al Ahorro Bancario y el Banco de México, según corresponda, contarán con hasta sesenta días hábiles para el desahogo de las pruebas.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Una vez desahogadas las pruebas admitidas al presunto infractor, la autoridad que corresponda, de las señaladas en el párrafo anterior, le notificará la apertura del periodo de cinco días hábiles para formular alegatos. La autoridad respectiva podrá realizar dicha notificación por estrados o por cualquier otro medio, en los casos en que así lo determine.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Al día hábil siguiente al vencimiento del plazo para formular alegatos, se tendrá por cerrada la instrucción y la autoridad respectiva contará con un plazo no mayor a ciento ochenta días hábiles para emitir y notificar la resolución que ponga fin al procedimiento sancionador, así como para imponer, en su caso, las sanciones que conforme a derecho procedan.
+
+*Párrafo adicionado DOF 24-01-2024*
 
 *Artículo adicionado DOF 01-02-2008. Reformado DOF 25-06-2009, 10-01-2014*
 
@@ -3949,9 +3971,25 @@ Las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa 
 
 ##### Artículo 109 Bis 1.
 
-Las facultades de las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros, así como del Instituto para la Protección al Ahorro Bancario para imponer las sanciones de carácter administrativo previstas en esta Ley, así como en las disposiciones que de ella emanen, caducará en un plazo de cinco años, contado a partir del día hábil siguiente al que se realizó la conducta o se actualizó el supuesto de infracción.
+Las facultades de las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros, así como del Instituto para la Protección al Ahorro Bancario y del Banco de México para imponer las sanciones de carácter administrativo previstas en esta Ley, así como en las disposiciones que de ella emanen, caducará en un plazo de cinco años, contado a partir del día hábil siguiente al que se realizó la conducta o se actualizó el supuesto de infracción. Para el caso de conductas continuas, el plazo referido se computará a partir del momento en que cese la misma y tratándose de continuadas, se contará a partir de la consumación de la última conducta.
 
-El plazo de caducidad señalado en el párrafo inmediato anterior se interrumpirá al iniciarse los procedimientos relativos. Se entenderá que el procedimiento de que se trata ha iniciado a partir de la notificación al presunto infractor del oficio mediante el cual se le concede el derecho de audiencia a que hace referencia la fracción I del artículo 107 Bis de esta ley.
+*Párrafo reformado DOF 24-01-2024*
+
+La caducidad referida en el párrafo anterior se interrumpirá a partir de la notificación al presunto infractor del oficio mediante el cual se le concede el derecho de audiencia.
+
+*Párrafo reformado DOF 24-01-2024*
+
+Asimismo, el plazo de cinco años previsto por este artículo se suspenderá:
+
+I. Hasta por dos años, cuando el presunto infractor: no se ubique en el domicilio registrado ante la autoridad respectiva sin que haya presentado el aviso de cambio correspondiente, o hubiere señalado un domicilio incorrecto.
+
+El citado plazo se reanudará a partir de la fecha en que la Autoridad tenga conocimiento del domicilio actual.
+
+II. Cuando el presunto infractor haya controvertido cualquiera de los actos relacionados con el proceso de imposición de la sanción. Dicha suspensión se computará desde la fecha de interposición del medio de defensa y hasta aquella en que se dicte la resolución definitiva correspondiente.
+
+En adición a lo previsto en los dos párrafos anteriores, se observará respecto del Banco de México, además, lo dispuesto en las reglas de carácter general emitidas por el propio Banco.
+
+*Párrafo con fracciones adicionado DOF 24-01-2024*
 
 Para calcular el importe de las multas en aquellos supuestos contemplados por esta Ley a razón de días de salario, se tendrá como base el salario mínimo general diario vigente en el Distrito Federal el día en que se realice la conducta sancionada o se actualice el supuesto que dé motivo a la sanción correspondiente.
 
@@ -9133,3 +9171,25 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 15 de febrero de 2022.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Delgadillo García, Secretaria.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 24 de febrero de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas leyes financieras en materia de procedimiento administrativo.
+
+*Publicado en el Diario Oficial de la Federación el 24 de enero de 2024*
+
+**Artículo Tercero.-** Se reforman los artículos 107 Bis, párrafo primero, fracciones I y IV, inciso f); 109 Bis 1, párrafos primero y segundo; y se adicionan los artículos 48 Bis 1, con un último párrafo; 107 Bis, con los párrafos segundo, tercero y cuarto; y 109 Bis 1, con un párrafo tercero, recorriéndose los subsecuentes, de la Ley de Instituciones de Crédito, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Los procedimientos administrativos sancionadores que, a la fecha de entrada del presente Decreto, se hubieren iniciado deberán continuarse hasta su conclusión, conforme al procedimiento vigente al momento de su notificación al presunto infractor.
+
+**Tercero.-** Las resoluciones que pongan fin a los procedimientos administrativos de revocación que se hubieren iniciado mediante la notificación del acto a través del cual se concede el derecho de audiencia, antes de la entrada en vigor del presente Decreto, deberán continuarse hasta su conclusión, conforme al procedimiento vigente al momento de su notificación a la institución o entidad correspondiente.
+
+**Cuarto.-** La sustanciación y resolución de los procedimientos sancionadores que, a la fecha de entrada del presente Decreto, hubiere iniciado el Banco de México se regirán por lo dispuesto en las Reglas de Supervisión, Programas de Autocorrección y del Procedimiento Sancionador, vigentes en la misma fecha de entrada en vigor del presente Decreto.
+
+Ciudad de México, a 13 de diciembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 17 de enero de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
