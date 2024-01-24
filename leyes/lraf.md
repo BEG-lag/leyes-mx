@@ -3,12 +3,12 @@ title: Ley para Regular las Agrupaciones Financieras
 abbreviation: LRAF
 slug: lraf
 published_dof: 2014-01-10
-last_reform_dof: 2018-03-09
+last_reform_dof: 2024-01-24
 articles: 193
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRAF_090318.doc
-archived: https://web.archive.org/web/20181105070356/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LRAF_090318.doc
-source_sha256: ec156fed92b8b9db417c72b093126a6ebdb0e32760dd303c17fe7005be103f68
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRAF.doc
+archived: https://web.archive.org/web/20240405093711/https://www.diputados.gob.mx/LeyesBiblio/doc/LRAF.doc
+source_sha256: 88ed0169deb5c208774a9480e8bcd55a0a1eac67d0d8dad2c541df5d2e3b7b44
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lraf.htm
 history_since: 2014-01-10
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 10 de enero de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-03-2018
+Última reforma publicada DOF 24-01-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1717,9 +1717,19 @@ IV. Las entidades financieras integrantes del Grupo Financiero cumplan con los r
 
 Lo anterior, sin perjuicio de los procedimientos que, en su caso, deban efectuarse ante la Comisión Federal de Competencia Económica o cualquier otra autoridad.
 
+La declaración de revocación se publicará en el Diario Oficial de la Federación y deberá inscribirse en el Registro Público de Comercio que corresponda al domicilio social de la Sociedad Controladora de que se trate, para lo cual el Registro únicamente requerirá previa notificación. Una vez inscrita la revocación en el Registro Público de Comercio, la sociedad deberá dar aviso a la Secretaría de dicha inscripción.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Al revocarse la autorización de la Sociedad Controladora las entidades financieras integrantes del Grupo Financiero deberán dejar de ostentarse como integrantes del mismo. Dichas entidades financieras contarán con un plazo máximo de sesenta días hábiles contado a partir de la publicación de la revocación en el citado Diario Oficial, para suspender la oferta de los productos y prestación de los servicios financieros en las sucursales de las demás entidades financieras que integraban el Grupo Financiero.
+
+*Párrafo adicionado DOF 24-01-2024*
+
 ##### Artículo 123.
 
-La Secretaría, oyendo la opinión del Banco de México y, según corresponda, de las Comisiones Nacionales Bancaria y de Valores, de Seguros y Fianzas o del Sistema de Ahorro para el Retiro, así como de la Sociedad Controladora del Grupo Financiero afectado, podrá declarar la revocación de la autorización otorgada para la organización de la Sociedad Controladora y la constitución y funcionamiento del Grupo Financiero prevista en el presente ordenamiento legal, en los siguientes casos:
+La Secretaría, oyendo la opinión del Banco de México y, según corresponda, de las Comisiones Nacionales Bancaria y de Valores, de Seguros y Fianzas o del Sistema de Ahorro para el Retiro, y previa audiencia de la Sociedad Controladora del Grupo Financiero afectado, podrá declarar la revocación de la autorización otorgada para la organización de la Sociedad Controladora y la constitución y funcionamiento del Grupo Financiero prevista en el presente ordenamiento legal, en los siguientes casos:
+
+*Párrafo reformado DOF 24-01-2024*
 
 I. Si la Sociedad Controladora de que se trate no presenta el instrumento público en el que conste la escritura constitutiva para su aprobación dentro de los noventa días siguientes posteriores a la fecha en que se haya notificado la autorización de que se trate;
 
@@ -1735,11 +1745,25 @@ VI. Si transcurrido el plazo de nueve meses, contado a partir de la declaración
 
 Lo anterior, sin perjuicio de los procedimientos que, en su caso, deban efectuarse ante la Comisión Federal de Competencia Económica o cualquier otra autoridad.
 
-La declaración de revocación se publicará en el Diario Oficial de la Federación, se inscribirá en la oficina del Registro Público de Comercio que corresponda al domicilio social de la Sociedad Controladora de que se trate, y pondrá en estado de disolución y liquidación a dicha sociedad sin necesidad del acuerdo de la asamblea de accionistas.
+Para efectos de lo previsto por el primer párrafo de este artículo, se otorgará audiencia a la Sociedad Controladora de que se trate, a efecto que, dentro del plazo de diez días hábiles contado a partir del día hábil siguiente a aquél en que surta efectos la notificación correspondiente, manifieste por escrito lo que a su interés convenga y ofrezca pruebas.
 
-Una vez inscrita la revocación en el Registro Público de Comercio, la sociedad deberá dar aviso a la Secretaría de dicha inscripción.
+*Párrafo adicionado DOF 24-01-2024*
+
+La Secretaría, a petición de parte, podrá ampliar por una sola ocasión el plazo previsto por el párrafo anterior, hasta por el mismo lapso, para lo cual considerará las circunstancias particulares del caso. Las notificaciones surtirán efectos al día hábil siguiente a aquél en que se practiquen. Concluido el plazo a que se refiere el párrafo anterior, y en su caso el de su ampliación, la Secretaría contará con un plazo de hasta sesenta días hábiles para el desahogo de las pruebas. Transcurrido el plazo para el desahogo de las pruebas, la Sociedad Controladora contará con cinco días hábiles para formular alegatos. Al día hábil siguiente al vencimiento de dicho plazo se tendrá por cerrada la instrucción y la Secretaría contará con un plazo que no excederá de ciento ochenta días hábiles para emitir y notificar la resolución que ponga fin al procedimiento de revocación a que se refiere el presente artículo.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+El Banco de México y, según corresponda, las Comisiones Nacionales Bancaria y de Valores, de Seguros y Fianzas o del Sistema de Ahorro para el Retiro, deberán emitir la opinión a que se refiere el primer párrafo de este artículo, con al menos treinta días hábiles de anticipación a que fenezca el plazo previsto para dictar la resolución que ponga fin al procedimiento de revocación. En caso de que cualquiera de las opiniones referidas sea emitida con posterioridad al plazo señalado, la Secretaría podrá resolver lo que corresponda con las constancias que obren en el expediente, sin necesidad de considerar la opinión presentada extemporáneamente.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+La declaración de revocación se publicará en el Diario Oficial de la Federación y deberá inscribirse en el Registro Público de Comercio que corresponda al domicilio social de la Sociedad Controladora de que se trate, para lo cual el Registro únicamente requerirá previa notificación. La revocación pondrá en estado de disolución y liquidación a la Sociedad Controladora a partir de la fecha en que se le notifique sin necesidad del acuerdo de la asamblea de accionistas.
+
+*Párrafo reformado DOF 24-01-2024*
 
 Al revocarse la autorización de la Sociedad Controladora las entidades financieras integrantes del Grupo Financiero deberán dejar de ostentarse como integrantes del mismo. Dichas entidades financieras contarán con un plazo máximo de sesenta días hábiles contado a partir de la publicación de la revocación en el citado Diario Oficial, para suspender la oferta de los productos y prestación de los servicios financieros en las sucursales de las demás entidades financieras que integraban el Grupo Financiero.
+
+*Reforma DOF 24-01-2024: Derogó del artículo el entonces párrafo cuarto*
 
 ##### Artículo 124.
 
@@ -1969,7 +1993,9 @@ En caso de que el infractor pague las multas impuestas por la Comisión Supervis
 
 La Comisión Supervisora, en la imposición de sanciones de carácter administrativo a que se refiere esta Ley, se sujetará a lo siguiente:
 
-I. Se otorgará audiencia al presunto infractor, quien, en un plazo de diez días hábiles contado a partir del día hábil siguiente a aquél en que surta efectos la notificación correspondiente, deberá manifestar por escrito lo que a su interés convenga, ofrecer pruebas y formular alegatos. La referida Comisión, a petición de parte, podrá ampliar por una sola ocasión el plazo a que se refiere esta fracción, hasta por el mismo lapso, para lo cual considerará las circunstancias particulares del caso. La notificación surtirá efectos al día hábil siguiente a aquél en que se practique, y
+I. Se otorgará audiencia al presunto infractor, quien, en un plazo de diez días hábiles contado a partir del día hábil siguiente a aquél en que surta efectos la notificación correspondiente, deberá manifestar por escrito lo que a su interés convenga y ofrecer pruebas. La referida Comisión, a petición de parte, podrá ampliar por una sola ocasión el plazo a que se refiere esta fracción, hasta por el mismo lapso, para lo cual considerará las circunstancias particulares del caso. La notificación surtirá efectos al día hábil siguiente a aquél en que se practique, y
+
+*Fracción reformada DOF 24-01-2024*
 
 II. En caso de que el presunto infractor no hiciere uso del derecho de audiencia dentro del plazo concedido o bien, habiéndolo ejercido no lograre desvanecer las imputaciones vertidas en su contra, se tendrán por acreditadas las infracciones imputadas y se procederá a la imposición de la sanción administrativa correspondiente.
 
@@ -1982,6 +2008,18 @@ b) La reincidencia, las causas que la originaron y, en su caso, las acciones cor
 c) La cuantía de la operación, y
 
 d) La intención de realizar la conducta.
+
+Concluido el plazo a que se refiere la fracción I del presente artículo, y en su caso el de su ampliación, la Comisión Supervisora contará con un plazo de hasta sesenta días hábiles para el desahogo de las pruebas.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Una vez desahogadas las pruebas admitidas al presunto infractor, la Comisión Supervisora notificará la apertura del periodo de cinco días hábiles para formular alegatos. La Comisión respectiva podrá realizar dicha notificación por estrados o por cualquier otro medio, que determine.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Al día hábil siguiente al vencimiento del plazo para formular alegatos, se tendrá por cerrada la instrucción y la Comisión respectiva contará con un plazo no mayor a ciento ochenta días hábiles para emitir y notificar la resolución que ponga fin al procedimiento sancionador e imponer, en su caso, las sanciones que conforme a derecho procedan.
+
+*Párrafo adicionado DOF 24-01-2024*
 
 ##### Artículo 144.
 
@@ -2598,3 +2636,25 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 1 de marzo de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en el municipio de Acapulco de Juárez, estado de Guerrero, a ocho de marzo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas leyes financieras en materia de procedimiento administrativo.
+
+*Publicado en el Diario Oficial de la Federación el 24 de enero de 2024*
+
+**Artículo Quinto.-** Se reforman los artículos 123, párrafos primero y actual tercero; y 143, fracción I; y se adicionan los artículos 122, con los párrafos tercero y cuarto; 123, con los párrafos tercero, cuarto y quinto, recorriéndose los subsecuentes; y 143, con los párrafos segundo, tercero y cuarto; y se deroga el artículo 123, actual cuarto párrafo, de la Ley para Regular las Agrupaciones Financieras, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Los procedimientos administrativos sancionadores que, a la fecha de entrada del presente Decreto, se hubieren iniciado deberán continuarse hasta su conclusión, conforme al procedimiento vigente al momento de su notificación al presunto infractor.
+
+**Tercero.-** Las resoluciones que pongan fin a los procedimientos administrativos de revocación que se hubieren iniciado mediante la notificación del acto a través del cual se concede el derecho de audiencia, antes de la entrada en vigor del presente Decreto, deberán continuarse hasta su conclusión, conforme al procedimiento vigente al momento de su notificación a la institución o entidad correspondiente.
+
+**Cuarto.-** La sustanciación y resolución de los procedimientos sancionadores que, a la fecha de entrada del presente Decreto, hubiere iniciado el Banco de México se regirán por lo dispuesto en las Reglas de Supervisión, Programas de Autocorrección y del Procedimiento Sancionador, vigentes en la misma fecha de entrada en vigor del presente Decreto.
+
+Ciudad de México, a 13 de diciembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 17 de enero de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
