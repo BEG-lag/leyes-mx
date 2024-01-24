@@ -3,12 +3,12 @@ title: Ley General de Organizaciones y Actividades Auxiliares del Crédito
 abbreviation: LGOAAC
 slug: lgoaac
 published_dof: 1985-01-14
-last_reform_dof: 2018-03-09
+last_reform_dof: 2024-01-24
 articles: 264
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/139_090318.doc
-archived: https://web.archive.org/web/20181105062939/http://www.diputados.gob.mx:80/LeyesBiblio/doc/139_090318.doc
-source_sha256: 783eb70462ef0326232ffe93c8382f663c6d5773326dbd237572d798e533666b
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGOAAC.doc
+archived: https://web.archive.org/web/20240405093605/https://www.diputados.gob.mx/LeyesBiblio/doc/LGOAAC.doc
+source_sha256: 51b6aa0eeecb51ec3d8b8eb0535774f281f40c5bf7638585d55e04b71db48ad1
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgoaac.htm
 history_since: 2006-07-18
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 14 de enero de 198
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-03-2018
+Última reforma publicada DOF 24-01-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -1897,7 +1897,25 @@ XI. En el caso previsto por el artículo 63 de esta Ley, y
 
 XII. Si no exhibe a la Comisión Nacional Bancaria y de Valores la constancia de las visitas realizadas a las bodegas habilitadas en términos de lo dispuesto por el artículo 17 de esta Ley.
 
-La declaración de revocación se inscribirá en el Registro Público de Comercio, previa orden de la Secretaría de Hacienda y Crédito Público y se publicará en el Diario Oficial de la Federación. La revocación incapacitará a la sociedad para realizar sus operaciones a partir de la fecha en que se notifique la misma y se pondrá en estado de disolución y liquidación.
+La Secretaría otorgará el derecho de audiencia a la sociedad interesada, a fin de que dentro del plazo de diez días hábiles, contados a partir del día hábil siguiente a aquél en que surta efectos la notificación correspondiente, manifieste por escrito lo que a su interés convenga y ofrezca pruebas. La Secretaría, a petición de parte, podrá ampliar por una sola ocasión el plazo a que se refiere esta fracción, hasta por el mismo lapso, atendiendo a las circunstancias particulares del caso. Las notificaciones surtirán efectos al día hábil siguiente a aquél en que se practiquen.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Concluido el plazo a que se refiere la fracción I de este artículo, y en su caso el de su ampliación, la Secretaría contará con un plazo de hasta sesenta días hábiles para el desahogo de las pruebas.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Transcurrido el plazo para el desahogo de las pruebas, la Secretaría notificará al presunto infractor la apertura del periodo de cinco días hábiles para formular alegatos. La Secretaría podrá realizar dicha notificación por estrados o por cualquier otro medio, que determine. Al día hábil siguiente al vencimiento del plazo para formular alegatos, se tendrá por cerrada la instrucción y la Secretaría contará con un plazo no mayor a ciento ochenta días hábiles para emitir y notificar la resolución que ponga fin al procedimiento de revocación a que se refiere el presente artículo.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+La Comisión Nacional Bancaria y de Valores y el Banco de México, deberán emitir la opinión requerida en términos del primer párrafo de este artículo, con al menos treinta días hábiles de anticipación a que fenezca el plazo previsto para dictar la resolución que ponga fin al procedimiento de revocación. En caso de que cualquiera de las opiniones sea emitida con posterioridad al plazo señalado, la Secretaría podrá resolver lo que corresponda con las constancias que obren en el expediente, sin necesidad de considerar las opiniones.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+La declaración de revocación se publicará en el Diario Oficial de la Federación y deberá inscribirse en el Registro Público de Comercio que corresponda al domicilio social de la Sociedad de que se trate, para lo cual el Registro únicamente requerirá previa notificación de la Secretaría de Hacienda y Crédito Público. La revocación incapacitará a la sociedad para realizar sus operaciones a partir de la fecha en que se notifique la misma y la pondrá en estado de disolución y liquidación sin necesidad del acuerdo de la asamblea de accionistas.
+
+*Párrafo reformado DOF 24-01-2024*
 
 La Comisión Nacional Bancaria y de Valores promoverá ante la autoridad judicial para que designe al liquidador, si en el plazo de sesenta días hábiles de publicada en el Diario Oficial de la Federación la revocación no hubiere sido designado. Cuando la Comisión o el liquidador encuentre que existe imposibilidad de llevar a cabo la liquidación de la sociedad, lo hará del conocimiento del juez competente para que ordene la cancelación de su inscripción en el Registro Público de Comercio, la que surtirá sus efectos transcurridos ciento ochenta días naturales a partir del mandamiento judicial.
 
@@ -2229,7 +2247,25 @@ VI. Si sus administradores han intervenido en operaciones que infrinjan las disp
 
 VII. En cualquier otro establecido por la Ley.
 
-La declaración de revocación se inscribirá en el Registro Público de Comercio, previa orden de la Secretaría de Hacienda y Crédito Público y se publicará en el Diario Oficial de la Federación. La revocación incapacitará a la sociedad para realizar sus operaciones a partir de la fecha en que se notifique la misma y se pondrá en estado de disolución y liquidación.
+La Secretaría otorgará el derecho de audiencia a la sociedad interesada, a fin de que, dentro del plazo de diez días hábiles, contado a partir del día hábil siguiente a aquél en que surta efectos la notificación correspondiente, manifieste por escrito lo que a su interés convenga y ofrezca pruebas. La Secretaría, a petición de parte, podrá ampliar por una sola ocasión el plazo a que se refiere esta fracción, hasta por el mismo lapso, atendiendo a las circunstancias particulares del caso. Las notificaciones surtirán efectos al día hábil siguiente a aquél en que se practiquen.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Concluido el plazo a que se refiere la fracción I de este artículo, y en su caso el de su ampliación, la Secretaría contará con un plazo de hasta sesenta días hábiles para el desahogo de las pruebas.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Transcurrido el plazo para el desahogo de las pruebas, la Secretaría notificará la apertura del periodo de cinco días hábiles para formular alegatos. La Secretaría podrá realizar dicha notificación por estrados o por cualquier otro medio, que determine. Al día hábil siguiente al vencimiento del plazo para formular alegatos, se tendrá por cerrada la instrucción y la Secretaría contará con un plazo no mayor a ciento ochenta días hábiles para emitir y notificar la resolución que ponga fin al procedimiento de revocación.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+La Comisión Nacional Bancaria y de Valores y el Banco de México, deberán emitir la opinión requerida en términos del primer párrafo de este artículo, con al menos treinta días hábiles de anticipación a que fenezca el plazo previsto para dictar la resolución que ponga fin al procedimiento de revocación. En caso de que cualquiera de las opiniones sea emitida con posterioridad al plazo señalado, la Secretaría podrá resolver lo que corresponda con las constancias que obren en el expediente, sin necesidad de considerar las opiniones.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+La declaración de revocación se publicará en el Diario Oficial de la Federación y deberá inscribirse en el Registro Público de Comercio que corresponda al domicilio social de la Sociedad de que se trate, para lo cual el Registro únicamente requerirá previa notificación de la Secretaría de Hacienda y Crédito Público. La revocación incapacitará a la sociedad para realizar sus operaciones a partir de la fecha en que se notifique la misma y la pondrá en estado de disolución y liquidación sin necesidad del acuerdo de la asamblea de accionistas.
+
+*Párrafo reformado DOF 24-01-2024*
 
 La Comisión Nacional Bancaria y de Valores promoverá ante la autoridad judicial para que designe al liquidador si en el plazo de sesenta días hábiles de publicada en el Diario Oficial de la Federación la revocación no hubiere sido designado. Cuando la Secretaría o el liquidador encuentre que existe imposibilidad de llevar a cabo la liquidación de la sociedad, lo hará del conocimiento del juez competente para que ordene la cancelación de su inscripción en el Registro Público de Comercio, la que surtirá sus efectos transcurridos ciento ochenta días naturales a partir del mandamiento judicial.
 
@@ -2565,6 +2601,10 @@ La supervisión del Banco de México respecto de las operaciones que las socieda
 
 Contra las resoluciones por las que el Banco de México imponga alguna multa, procederá el recurso de reconsideración previsto en los artículos 64 y 65 de la Ley del Banco de México, el cual será de agotamiento obligatorio y deberá interponerse dentro de los quince días hábiles bancarios siguientes a la fecha de notificación de tales resoluciones. Respecto de lo que se resuelva en ese medio de defensa, se estará a lo previsto en el último párrafo del artículo 65 de la Ley del Banco de México. La ejecución de las resoluciones de multas se hará conforme a los artículos 66 y 67 de la Ley del Banco de México.
 
+Las notificaciones, trámite y resolución del recurso de reconsideración se regirán por la Ley del Banco de México, su Reglamento Interior y las reglas de carácter general emitidas por el propio Banco.
+
+*Párrafo adicionado DOF 24-01-2024*
+
 Las disposiciones previstas en las fracciones I a IV anteriores, serán aplicables sin perjuicio que se trate de sociedades de objeto múltiple reguladas que emitan deuda en el mercado de valores.
 
 *Artículo adicionado DOF 18-07-2006. Reformado DOF 10-01-2014*
@@ -2826,6 +2866,14 @@ d) La negligencia inexcusable o dolo con que se hubiere actuado;
 e) Que la conducta infractora a que se refiere el proceso administrativo pueda ser constitutiva de un delito, o
 
 f) Las demás circunstancias que la Comisión Nacional Bancaria y de Valores estime aplicables para tales efectos.
+
+Concluido el plazo a que se refiere la fracción I de este artículo, y en su caso el de su ampliación, la Comisión Nacional Bancaria y de Valores contará con un plazo de hasta sesenta días hábiles para el desahogo de las pruebas. Transcurrido el plazo para el desahogo de las pruebas, la Comisión notificará la apertura del periodo de cinco días hábiles para formular alegatos. La Comisión podrá realizar dicha notificación por estrados o por cualquier otro medio, que determine.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Al día hábil siguiente al vencimiento del plazo para formular alegatos, se tendrá por cerrada la instrucción y la Comisión contará con un plazo no mayor a ciento ochenta días hábiles para emitir y notificar la resolución que ponga fin al procedimiento sancionador e imponer, en su caso, las sanciones que conforme a derecho procedan.
+
+*Párrafo adicionado DOF 24-01-2024*
 
 *Artículo adicionado DOF 10-01-2014*
 
@@ -4260,3 +4308,25 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 1 de marzo de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en el municipio de Acapulco de Juárez, estado de Guerrero, a ocho de marzo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas leyes financieras en materia de procedimiento administrativo.
+
+*Publicado en el Diario Oficial de la Federación el 24 de enero de 2024*
+
+**Artículo Sexto.-** Se reforman los artículos 78, actual párrafo segundo; y 87, actual párrafo segundo; y se adiciona el artículo 78, con los párrafos segundo, tercero, cuarto y quinto, recorriéndose los subsecuentes; y 87, con los párrafos segundo, tercero, cuarto y quinto, recorriéndose los subsecuentes; 87-D, con un párrafo décimo, recorriéndose el subsecuente; y 88 Bis, con los párrafos segundo y tercero, de la Ley General de Organizaciones y Actividades Auxiliares del Crédito, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Los procedimientos administrativos sancionadores que, a la fecha de entrada del presente Decreto, se hubieren iniciado deberán continuarse hasta su conclusión, conforme al procedimiento vigente al momento de su notificación al presunto infractor.
+
+**Tercero.-** Las resoluciones que pongan fin a los procedimientos administrativos de revocación que se hubieren iniciado mediante la notificación del acto a través del cual se concede el derecho de audiencia, antes de la entrada en vigor del presente Decreto, deberán continuarse hasta su conclusión, conforme al procedimiento vigente al momento de su notificación a la institución o entidad correspondiente.
+
+**Cuarto.-** La sustanciación y resolución de los procedimientos sancionadores que, a la fecha de entrada del presente Decreto, hubiere iniciado el Banco de México se regirán por lo dispuesto en las Reglas de Supervisión, Programas de Autocorrección y del Procedimiento Sancionador, vigentes en la misma fecha de entrada en vigor del presente Decreto.
+
+Ciudad de México, a 13 de diciembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 17 de enero de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
