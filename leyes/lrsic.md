@@ -3,12 +3,11 @@ title: Ley para Regular las Sociedades de Información Crediticia
 abbreviation: LRSIC
 slug: lrsic
 published_dof: 2002-01-15
-last_reform_dof: 2018-03-09
+last_reform_dof: 2024-01-24
 articles: 85
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/237_090318.doc
-archived: https://web.archive.org/web/20181105064306/http://www.diputados.gob.mx:80/LeyesBiblio/doc/237_090318.doc
-source_sha256: 138092a8085818c65a74b1cc610b8b32c15f42a234163db592ba32e4d2f18d28
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRSIC.doc
+source_sha256: b87de863d20305a76c1659b16438d1b06a5a5911d104316d5db156502557f260
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrsic.htm
 history_since: 2004-01-23
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 15 de enero de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-03-2018
+Última reforma publicada DOF 24-01-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -331,7 +330,9 @@ Las Sociedades requerirán autorización de la Secretaría para fusionarse o esc
 
 ##### Artículo 17.
 
-Las Sociedades estarán sujetas a la inspección y vigilancia de la Comisión, a la que deberán cubrir las cuotas en los términos que establezca la Secretaría.
+Las Sociedades estarán sujetas a la inspección y vigilancia de la Comisión, a la que deberán cubrir las cuotas en los términos que establezca la Secretaría, así como a la del Banco de México, en el ámbito de sus respectivas competencias.
+
+*Párrafo reformado DOF 24-01-2024*
 
 Las Sociedades deberán proporcionar a los Usuarios, Clientes y autoridades competentes la información y documentos que el Banco de México y la Comisión determinen mediante disposiciones de carácter general, en términos de la ley que les corresponda, con el fin de que las Sociedades cumplan debidamente con sus funciones y obligaciones. Asimismo, las Sociedades deberán proporcionar tanto al Banco de México como a la Comisión, en los plazos y a través de los medios que éstas establezcan mediante las respectivas disposiciones de carácter general que al efecto emitan, la información que requieran para el ejercicio de las atribuciones que la ley confiere a cada autoridad, así como con el propósito de divulgación estadística u otra que se determine mediante disposiciones de carácter general.
 
@@ -385,7 +386,9 @@ III. Realizar actividades no contempladas en esta ley y demás disposiciones apl
 
 ##### Artículo 19.
 
-La Secretaría, escuchando a la Sociedad afectada y oyendo la opinión del Banco de México y de la Comisión, podrá revocar la autorización otorgada en los casos en que la Sociedad:
+La Secretaría, con la opinión de la Comisión y del Banco de México y previa audiencia de la sociedad interesada, podrá revocar la autorización otorgada en los casos en que la Sociedad:
+
+*Párrafo reformado DOF 24-01-2024*
 
 I. Se niegue reiteradamente a proporcionar información y documentos al Banco de México o a cualquiera de las comisiones encargadas de la inspección y vigilancia de las Entidades que solicite dicha información en los términos dispuestos por esta ley;
 
@@ -410,6 +413,26 @@ VII. Omitan de manera reiterada transmitir o actualizar a otras Sociedades la in
 VIII. Infrinja de manera grave o reiterada esta ley o cualquier otra disposición aplicable.
 
 *Fracción recorrida DOF 25-05-2010*
+
+La Secretaría otorgará el derecho de audiencia a la sociedad interesada, a fin de que, dentro del plazo de diez días hábiles, contado a partir del día hábil en que surta efectos la notificación correspondiente, manifieste por escrito lo que a su interés convenga y ofrezca pruebas. La Secretaría, a petición de parte, podrá ampliar por una sola ocasión el plazo a que se refiere esta fracción, hasta por el mismo lapso, atendiendo a las circunstancias particulares del caso. Las notificaciones surtirán efectos al día hábil siguiente a aquél en que se practiquen.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Concluido el plazo a que se refiere el párrafo anterior, y en su caso, el de su ampliación, la Secretaría contará con un plazo de hasta sesenta días hábiles para el desahogo de las pruebas. Transcurrido el plazo para el desahogo de las pruebas, la Secretaría notificará la apertura del periodo de cinco días hábiles para formular alegatos. La Secretaría podrá realizar dicha notificación por estrados o por cualquier otro medio, que determine. Al día hábil siguiente al vencimiento del plazo para formular alegatos, se tendrá por cerrada la instrucción y la Secretaría contará con un plazo no mayor a ciento ochenta días hábiles para emitir y notificar la resolución que ponga fin al procedimiento de revocación.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+La Comisión y el Banco de México, deberán emitir la opinión a que se refiere el primer párrafo de este artículo, con al menos treinta días hábiles de anticipación a que fenezca el plazo previsto para dictar la resolución que ponga fin al procedimiento de revocación. En caso de que cualquiera de las opiniones referidas sea emitida con posterioridad al plazo señalado, la Secretaría podrá resolver lo que corresponda con las constancias que obren en el expediente, sin necesidad de considerar la opinión presentada extemporáneamente.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+La declaración de revocación se publicará en el Diario Oficial de la Federación y deberá inscribirse en el Registro Público de Comercio que corresponda al domicilio social de la Sociedad de que se trate, para lo cual el Registro únicamente requerirá previa notificación de la Secretaría. La revocación incapacitará a la sociedad para realizar sus actividades a partir de la fecha en que se notifique la misma y la pondrá en estado de disolución y liquidación sin necesidad del acuerdo de la asamblea de accionistas.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Una vez inscrita la revocación en el Registro Público de Comercio, la Comisión Nacional Bancaria y de Valores promoverá ante la autoridad judicial para que designe al liquidador si en el plazo de sesenta días hábiles de publicada la revocación en el Diario Oficial de la Federación no hubiere sido designado.
+
+*Párrafo adicionado DOF 24-01-2024*
 
 ##### Artículo 19 Bis.
 
@@ -881,11 +904,21 @@ Para la imposición de las sanciones, la Comisión, el Banco de México, la Prof
 
 *Párrafo reformado DOF 01-02-2008*
 
-I. Se otorgará derecho de audiencia al presunto infractor, quien en un plazo de cinco días hábiles, contado a partir del día hábil siguiente a aquél en que surta efectos la notificación correspondiente, deberá manifestar por escrito lo que a su interés convenga y aportar las pruebas que juzgue convenientes. La notificación surtirá efectos al día hábil siguiente a aquél en que se practique.
+I. Se otorgará derecho de audiencia al presunto infractor quien, dentro del plazo de diez días hábiles, contado a partir del día hábil siguiente a aquel en que surta efectos la notificación correspondiente, deberá manifestar por escrito lo que a su interés convenga y aportar las pruebas que juzgue convenientes. La Comisión, el Banco de México, la Profeco y la Condusef, según corresponda, a petición de parte, podrán ampliar por una sola ocasión el plazo a que se refiere esta fracción, hasta por el mismo lapso, atendiendo a las circunstancias particulares del caso. Las notificaciones surtirán sus efectos al día hábil siguiente a aquel en que se practiquen.
+
+*Fracción reformada DOF 24-01-2024*
 
 II. En el supuesto de que el presunto infractor no haga uso del derecho de audiencia, dentro del plazo concedido, o bien, que habiéndolo ejercido no logre desvanecer las imputaciones vertidas en su contra, se impondrá la sanción correspondiente.
 
 III. En la imposición de las sanciones se tomará en cuenta la gravedad de la infracción, los antecedentes personales y la condición económica del infractor.
+
+Concluido el plazo a que se refiere la fracción I del presente artículo y, en su caso el de su ampliación, la Comisión, el Banco de México, la Profeco y la Condusef, según corresponda, contarán con un plazo de hasta sesenta días hábiles para el desahogo de las pruebas.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Transcurrido el plazo para el desahogo de las pruebas, la autoridad correspondiente de las señaladas en el párrafo anterior, notificará la apertura del periodo de cinco días hábiles para formular alegatos. La autoridad correspondiente podrá realizar dicha notificación por estrados o por cualquier otro medio, que determine. Al día hábil siguiente al vencimiento del plazo para formular alegatos, se tendrá por cerrada la instrucción y la autoridad contará con un plazo no mayor a ciento ochenta días hábiles para emitir y notificar la resolución que ponga fin al procedimiento sancionador.
+
+*Párrafo adicionado DOF 24-01-2024*
 
 Por antecedentes personales, se entenderá:
 
@@ -915,7 +948,19 @@ Para calcular el importe de las multas a que se refiere la presente ley, se tend
 
 ##### Artículo 54.
 
-La facultad del Banco de México, de la Profeco, de la Condusef y de la Comisión para imponer las sanciones de carácter administrativo previstas en esta Ley, caducará en un plazo de cinco años, contado a partir de la realización de la infracción. El plazo de referencia se interrumpirá al iniciarse el procedimiento administrativo relativo.
+La facultad del Banco de México, de la Profeco, de la Condusef y de la Comisión para imponer las sanciones de carácter administrativo previstas en esta Ley, caducará en un plazo de cinco años, contado a partir de la realización de la infracción. El plazo de referencia se interrumpirá al iniciarse el procedimiento administrativo relativo. En el caso de una conducta continua, el plazo referido deberá computarse a partir de que cesó la conducta infractora. Tratándose de conductas continuadas, el plazo referido correrá a partir de que se consumó la última conducta.
+
+*Párrafo reformado DOF 24-01-2024*
+
+Asimismo, el plazo de cinco años previsto por este artículo se suspenderá:
+
+I. Hasta por dos años, cuando la Entidad Financiera: no se ubique en el domicilio registrado ante la Autoridad respectiva sin que haya presentado el aviso de cambio correspondiente, o hubiere señalado un domicilio incorrecto.
+
+El citado plazo se reanudará a partir de la fecha en que la Autoridad tenga conocimiento del domicilio actual.
+
+II. Cuando la Entidad Financiera haya controvertido cualquiera de los actos relacionados con el proceso de imposición de la sanción. Dicha suspensión se computará desde la fecha de interposición del medio de defensa y hasta aquella en que se dicte la resolución definitiva correspondiente.
+
+*Párrafo con fracciones adicionado DOF 24-01-2024*
 
 Se entenderá que el procedimiento administrativo de que se trata ha iniciado, cuando el Banco de México, la Comisión, la Profeco o la Condusef, según corresponda, notifiquen al presunto infractor las irregularidades vertidas en su contra.
 
@@ -1644,3 +1689,25 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 1 de marzo de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en el municipio de Acapulco de Juárez, estado de Guerrero, a ocho de marzo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas leyes financieras en materia de procedimiento administrativo.
+
+*Publicado en el Diario Oficial de la Federación el 24 de enero de 2024*
+
+**Artículo Séptimo.-** Se reforman los artículos 17, párrafo primero; 19, párrafo primero; 53, fracción I; y 54, párrafo primero; y se adicionan los artículos 19, con los párrafos segundo, tercero, cuarto, quinto y sexto; 53, con los párrafos segundo y tercero, recorriéndose el subsecuente; 54, con un párrafo segundo, recorriéndose el subsecuente, de la Ley para Regular las Sociedades de Información Crediticia, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Los procedimientos administrativos sancionadores que, a la fecha de entrada del presente Decreto, se hubieren iniciado deberán continuarse hasta su conclusión, conforme al procedimiento vigente al momento de su notificación al presunto infractor.
+
+**Tercero.-** Las resoluciones que pongan fin a los procedimientos administrativos de revocación que se hubieren iniciado mediante la notificación del acto a través del cual se concede el derecho de audiencia, antes de la entrada en vigor del presente Decreto, deberán continuarse hasta su conclusión, conforme al procedimiento vigente al momento de su notificación a la institución o entidad correspondiente.
+
+**Cuarto.-** La sustanciación y resolución de los procedimientos sancionadores que, a la fecha de entrada del presente Decreto, hubiere iniciado el Banco de México se regirán por lo dispuesto en las Reglas de Supervisión, Programas de Autocorrección y del Procedimiento Sancionador, vigentes en la misma fecha de entrada en vigor del presente Decreto.
+
+Ciudad de México, a 13 de diciembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 17 de enero de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
