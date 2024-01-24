@@ -3,12 +3,12 @@ title: Ley de Uniones de Crédito
 abbreviation: LUC
 slug: luc
 published_dof: 2008-08-20
-last_reform_dof: 2014-01-10
+last_reform_dof: 2024-01-24
 articles: 151
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LUC.doc
-archived: https://web.archive.org/web/20181105071811/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LUC.doc
-source_sha256: a3a73de06e6e622caf0f9baf057fb3b8a8822affca95ba065f87a84a5b93e6dc
-retrieved: 2018-11-05
+archived: https://web.archive.org/web/20240405093609/https://www.diputados.gob.mx/LeyesBiblio/doc/LUC.doc
+source_sha256: 978cf9222da1bfc44994e4e8089550409be7d2733d1c7cfa227b9f7aa2a796c5
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/luc.htm
 history_since: 2008-08-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 20 de agosto de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 10-01-2014
+Última reforma publicada DOF 24-01-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1271,9 +1271,17 @@ Una vez revocada la autorización para operar otorgada a la unión, no podrá co
 
 #### Artículo 99.
 
-La declaración de revocación se inscribirá en el Registro Público de Comercio previa orden de la Comisión, se publicará en el Diario Oficial de la Federación y pondrá en estado de disolución y liquidación a la sociedad, sin necesidad del acuerdo de la asamblea de accionistas, esto último salvo tratándose de uniones que se transformen al amparo del artículo 98 Bis de esta Ley. La revocación incapacitará a la sociedad para realizar las operaciones a que se refiere el artículo 40 de esta Ley, a partir de la fecha en que se notifique la misma.
+La Comisión otorgará el derecho de audiencia a que se refiere el artículo 97, a la sociedad interesada a fin de que, dentro del plazo de diez días hábiles, contado a partir del día hábil siguiente a aquél en que surta efectos la notificación correspondiente, manifieste por escrito lo que a su interés convenga y ofrezca pruebas. La Comisión, a petición de parte, podrá ampliar por una sola ocasión el plazo a que se refiere esta fracción, hasta por el mismo lapso, atendiendo a las circunstancias particulares del caso. Las notificaciones surtirán efectos al día hábil siguiente a aquél en que se practiquen.
 
-*Artículo reformado DOF 10-01-2014*
+Concluido el plazo a que se refiere el párrafo anterior, y en su caso el de su ampliación, la Comisión contará con un plazo de hasta sesenta días hábiles para el desahogo de las pruebas.
+
+Transcurrido el plazo para el desahogo de las pruebas, la Comisión notificará a la Unión de que se trate la apertura del periodo de cinco días hábiles para formular alegatos. La Comisión respectiva podrá realizar dicha notificación por estrados o por cualquier otro medio, que determine.
+
+Al día hábil siguiente al vencimiento del plazo para formular alegatos, se tendrá por cerrada la instrucción y la Comisión contará con un plazo no mayor a ciento ochenta días hábiles para emitir y notificar la resolución que ponga fin al procedimiento a que se refiere el artículo 97.
+
+La declaración de revocación se publicará en el Diario Oficial de la Federación y deberá inscribirse en el Registro Público de Comercio que corresponda al domicilio social de la Unión de que se trate, para lo cual el Registro únicamente requerirá previa notificación de la Comisión; asimismo, pondrá en estado de disolución y liquidación a la sociedad, sin necesidad del acuerdo de la asamblea de accionistas, esto último salvo tratándose de uniones que se transformen al amparo del artículo 98 Bis de esta Ley. La revocación incapacitará a la sociedad para realizar las operaciones a que se refiere el artículo 40 de esta Ley, a partir de la fecha en que se notifique la misma.
+
+*Artículo reformado DOF 10-01-2014, 24-01-2024*
 
 #### Artículo 100.
 
@@ -1491,6 +1499,14 @@ Una vez desahogado el derecho de audiencia a que se refiere el artículo 110 de 
 
 *Párrafo reformado DOF 10-01-2014*
 
+Concluido el plazo a que se refiere la fracción I del artículo 110, y en su caso el de su ampliación, la Comisión contará con un plazo de hasta sesenta días hábiles para el desahogo de las pruebas. Transcurrido el plazo para el desahogo de las pruebas, la Comisión notificará a la presunta infractora la apertura del periodo de cinco días hábiles para formular alegatos. La Comisión respectiva podrá realizar dicha notificación por estrados o por cualquier otro medio, que determine.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Al día hábil siguiente al vencimiento del plazo para formular alegatos, se tendrá por cerrada la instrucción y la Comisión contará con un plazo no mayor a ciento ochenta días hábiles para emitir y notificar la resolución que ponga fin a los procedimientos administrativos de sanción a que se refiere la presente Ley.
+
+*Párrafo adicionado DOF 24-01-2024*
+
 La Comisión podrá allegarse de los medios de prueba que considere necesarios, así como acordar sobre la admisibilidad de las pruebas ofrecidas. Sólo podrán rechazarse las pruebas aportadas por los interesados cuando no fuesen ofrecidas conforme a derecho, no tengan relación con el fondo del asunto, sean improcedentes, innecesarias o contrarias a la moral o al derecho. La valoración de las pruebas se hará conforme a lo establecido por el Código Federal de Procedimientos Civiles.
 
 #### Artículo 109.
@@ -1509,9 +1525,9 @@ En caso de que el infractor pague las multas impuestas por la mencionada Comisi�
 
 La Comisión, en la imposición de sanciones de carácter administrativo a que se refiere esta ley, se sujetará a lo siguiente:
 
-I. Se otorgará audiencia al presunto infractor, quien, en un plazo de diez días hábiles contado a partir del día hábil siguiente a aquel en que surta efectos la notificación correspondiente, deberá manifestar por escrito lo que a su interés convenga, ofrecer pruebas y formular alegatos. La Comisión, a petición de parte, podrá ampliar por una sola ocasión el plazo a que se refiere esta fracción, hasta por el mismo lapso, para lo cual considerará las circunstancias particulares del caso. La notificación surtirá efectos al día hábil siguiente a aquel en que se practique;
+I. Se otorgará audiencia al presunto infractor, quien, en un plazo de diez días hábiles contado a partir del día hábil siguiente a aquel en que surta efectos la notificación correspondiente, deberá manifestar por escrito lo que a su interés convenga y ofrecer pruebas. La Comisión, a petición de parte, podrá ampliar por una sola ocasión el plazo a que se refiere esta fracción, hasta por el mismo lapso, para lo cual considerará las circunstancias particulares del caso. Las notificaciones surtirán efectos al día hábil siguiente a aquel en que se practiquen;
 
-*Fracción reformada DOF 10-01-2014*
+*Fracción reformada DOF 10-01-2014, 24-01-2024*
 
 II. En caso de que el presunto infractor no hiciere uso del derecho de audiencia a que se refiere la fracción anterior, dentro del plazo concedido o bien, habiéndolo ejercido no lograre desvanecer las imputaciones vertidas en su contra, se tendrán por acreditadas las infracciones imputadas y se procederá a la imposición de la sanción administrativa correspondiente, y
 
@@ -2082,3 +2098,25 @@ En los procedimientos administrativos que se encuentren en trámite, el interesa
 México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas leyes financieras en materia de procedimiento administrativo.
+
+*Publicado en el Diario Oficial de la Federación el 24 de enero de 2024*
+
+**Artículo Décimo Primero.-** Se reforman los artículos 99; y 110, fracción I; y se adiciona el artículo 108, con los párrafos tercero y cuarto, recorriéndose el subsecuente, de la Ley de Uniones de Crédito, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Los procedimientos administrativos sancionadores que, a la fecha de entrada del presente Decreto, se hubieren iniciado deberán continuarse hasta su conclusión, conforme al procedimiento vigente al momento de su notificación al presunto infractor.
+
+**Tercero.-** Las resoluciones que pongan fin a los procedimientos administrativos de revocación que se hubieren iniciado mediante la notificación del acto a través del cual se concede el derecho de audiencia, antes de la entrada en vigor del presente Decreto, deberán continuarse hasta su conclusión, conforme al procedimiento vigente al momento de su notificación a la institución o entidad correspondiente.
+
+**Cuarto.-** La sustanciación y resolución de los procedimientos sancionadores que, a la fecha de entrada del presente Decreto, hubiere iniciado el Banco de México se regirán por lo dispuesto en las Reglas de Supervisión, Programas de Autocorrección y del Procedimiento Sancionador, vigentes en la misma fecha de entrada en vigor del presente Decreto.
+
+Ciudad de México, a 13 de diciembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 17 de enero de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
