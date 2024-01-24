@@ -3,12 +3,12 @@ title: Ley del Seguro Social
 abbreviation: LSS
 slug: lss
 published_dof: 1995-12-21
-last_reform_dof: 2023-01-20
-articles: 383
+last_reform_dof: 2024-01-24
+articles: 385
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSS.doc
-archived: https://web.archive.org/web/20230219221100/http://www.diputados.gob.mx/LeyesBiblio/doc/LSS.doc
-source_sha256: 5f974b5deb30581b9ae9cb3d1deb21d50a76eede81560e8df6cff9b53dbe1d9b
-retrieved: 2023-02-19
+archived: https://web.archive.org/web/20240405093546/https://www.diputados.gob.mx/LeyesBiblio/doc/LSS.doc
+source_sha256: d859596848be3fcf33512c0203c32d19885860b3ec88957e67786e0a7d5212b4
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lss.htm
 history_since: 2006-08-11
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 21 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-01-2023
-
-> Nota de vigencia: Las reformas a los artículos 5 A, fracción XII; 64, párrafo tercero, fracción II; 65; 66, párrafos primero, tercero y cuarto; 69; 84, fracciones I, II, III y IV; 127, párrafo primero, fracción IV y párrafos segundo y tercero, 130; 137; 138, párrafo primero, fracciones I, III y IV; 165, párrafos primero y segundo; 166, párrafo primero; y las adiciones de los artículos 5 A, con las fracciones XX y XXI; y 140, con un párrafo segundo, de esta Ley, publicadas en el DOF 20-01-2023, entrarán en vigor el 20 de julio de 2023.
+Última reforma publicada DOF 24-01-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -111,21 +109,23 @@ XVIII. Salarios o salario: la retribución que la Ley Federal del Trabajo define
 
 *Fracción reformada DOF 29-04-2005, 16-01-2009, 20-01-2023*
 
-XIX. Trabajador eventual del campo: persona física que es contratada para labores de siembra, deshije, cosecha, recolección, preparación de productos para su primera enajenación y otras de análoga naturaleza agrícola, ganadera, forestal o mixta, a cielo abierto o en invernadero. Puede ser contratada por uno o más patrones durante un año, por períodos que en ningún caso podrán ser superiores a veintisiete semanas por cada patrón. En caso de rebasar dicho período por patrón será considerado trabajador permanente. Para calcular las semanas laboradas y determinar la forma de cotización se estará a lo previsto en la ley y en el reglamento respectivo;
+XIX. Persona trabajadora del campo temporal: es aquella persona física que realiza labores dirigidas a la obtención de alimentos o productos primarios a través de la realización de diversas tareas agrícolas, hortícolas, ganaderas, forestales, acuícolas, avícolas, apícolas u otras semejantes, siempre que éstos no sean sometidos a algún tipo de proceso industrial y en tanto se desarrollen en ámbitos rurales. Su contratación es por obra, tiempo determinado o por temporada conforme a la naturaleza o necesidades propias de las actividades mencionadas. En caso de laborar de forma continua por un periodo mayor a veintisiete semanas para una o varias personas empleadoras será considerado trabajador permanente. Para calcular las semanas laboradas y determinar la forma de cotización se estará a lo previsto en la ley y en el reglamento respectivo;
 
-*Fracción adicionada DOF 29-04-2005. Reformada DOF 20-01-2023*
+*Fracción adicionada DOF 29-04-2005. Reformada DOF 20-01-2023, 24-01-2024*
 
-XX. Unión civil: es el acto jurídico bilateral que se constituye cuando las personas físicas de diferente o del mismo sexo, mayores de edad y con capacidad jurídica plena, establecen un hogar común con voluntad de permanencia y ayuda mutua, por el que se deriven obligaciones alimentarias, de sucesión o semejantes y que esté reconocido en la legislación de los estados, cualquiera que sea la denominación que adquiera, y
+XX. Trabajador Independiente o por cuenta propia: persona física que no esté sujeta a una relación de subordinación laboral y que no recibe un salario sino genera ingresos por el libre ejercicio de su profesión, oficio o actividad, así como los ejidatarios, comuneros, colonos y pequeños propietarios, patrones con trabajadores asegurados a su servicio o aquellas personas que cubran el pago de las cuotas obrero patronales establecidas para la incorporación voluntaria al régimen obligatorio exceptuando a los sujetos de aseguramiento establecidos en la fracción V del artículo 13;
 
-*Fracción adicionada DOF 20-01-2023*
+*Fracción adicionada DOF 01-12-2023*
 
-XXI. Servicio de guardería: derecho de las madres y padres trabajadores asegurados, viudas y viudos o divorciados con la custodia de sus hijos, durante su jornada laboral.
+XXI. Unión civil: es el acto jurídico bilateral que se constituye cuando las personas físicas de diferente o del mismo sexo, mayores de edad y con capacidad jurídica plena, establecen un hogar común con voluntad de permanencia y ayuda mutua, por el que se deriven obligaciones alimentarias, de sucesión o semejantes y que esté reconocido en la legislación de los estados, cualquiera que sea la denominación que adquiera, y
 
-*Fracción adicionada DOF 20-01-2023*
+*Fracción adicionada DOF 20-01-2023. Recorrida DOF 01-12-2023*
+
+XXII. Servicio de guardería: derecho de las madres y padres trabajadores asegurados, viudas y viudos o divorciados con la custodia de sus hijos, durante su jornada laboral.
 
 Por lo que respecta a los matrimonios celebrados entre personas del mismo sexo, esta ley reconoce tales uniones con los mismos derechos y obligaciones que los celebrados entre hombre y mujer.
 
-*Párrafo adicionado DOF 20-01-2023*
+*Fracción adicionada DOF 20-01-2023. Recorrida DOF 01-12-2023*
 
 *Artículo adicionado DOF 20-12-2001*
 
@@ -205,15 +205,21 @@ IV. Las personas trabajadoras del hogar.
 
 Voluntariamente podrán ser sujetos de aseguramiento al régimen obligatorio:
 
-I. Los trabajadores en industrias familiares y los independientes, como profesionales, comerciantes en pequeño, artesanos y demás trabajadores no asalariados;
+I. Los trabajadores independientes o por cuenta propia;
+
+*Fracción reformada DOF 01-12-2023*
 
 II. Se deroga.
 
 *Fracción derogada DOF 02-07-2019*
 
-III. Los ejidatarios, comuneros, colonos y pequeños propietarios;
+III. Se deroga.
 
-IV. Los patrones personas físicas con trabajadores asegurados a su servicio, y
+*Fracción derogada DOF 01-12-2023*
+
+IV. Se deroga.
+
+*Fracción derogada DOF 01-12-2023*
 
 V. Los trabajadores al servicio de las administraciones públicas de la Federación, entidades federativas y municipios que estén excluidas o no comprendidas en otras leyes o decretos como sujetos de seguridad social.
 
@@ -241,7 +247,9 @@ VII. Las demás modalidades que se requieran conforme a esta Ley y sus reglament
 
 ##### Artículo 15.
 
-Los patrones están obligados a:
+Las personas empleadoras están obligadas a:
+
+*Párrafo reformado DOF 24-01-2024*
 
 I. Registrarse e inscribir a sus trabajadores en el Instituto, comunicar sus altas y bajas, las modificaciones de su salario y los demás datos, dentro de plazos no mayores de cinco días hábiles;
 
@@ -269,9 +277,9 @@ VII. Cumplir con las obligaciones que les impone el capítulo sexto del Título 
 
 VIII. Cumplir con las demás disposiciones de esta Ley y sus reglamentos, y
 
-IX. Expedir y entregar, tratándose de trabajadores eventuales de la ciudad o del campo, constancia de los días laborados de acuerdo a lo que establezcan los reglamentos respectivos.
+IX. Expedir y entregar, tratándose de personas trabajadoras temporales o eventuales de la ciudad o del campo, constancia de los días laborados de acuerdo con lo que establezcan los reglamentos respectivos.
 
-*Fracción reformada DOF 20-12-2001*
+*Fracción reformada DOF 20-12-2001, 24-01-2024*
 
 Las disposiciones contenidas en las fracciones I, II, III y VI no son aplicables en los casos de construcción, ampliación o reparación de inmuebles, cuando los trabajos se realicen en forma personal por el propietario, o bien, obras realizadas por cooperación comunitaria, debiéndose comprobar el hecho, en los términos del reglamento respectivo.
 
@@ -1290,6 +1298,10 @@ La asegurada tendrá derecho durante el embarazo y el puerperio a un subsidio en
 
 En los casos en que la fecha fijada por los médicos del Instituto no concuerde exactamente con la del parto, deberán cubrirse a la asegurada los subsidios correspondientes por cuarenta y dos días posteriores al mismo, sin importar que el período anterior al parto se haya excedido. Los días en que se haya prolongado el período anterior al parto, se pagarán como continuación de incapacidades originadas por enfermedad. El subsidio se pagará por períodos vencidos que no excederán de una semana.
 
+El subsidio en dinero a que se refiere el presente artículo, a solicitud expresa de la asegurada que se encuentre certificada de su estado de embarazo por el Instituto, con atención médica institucional o externa, se pagará mediante la emisión de un certificado único de incapacidad por ochenta y cuatro días, el cual deberá ser entregado en una sola exhibición, desde el inicio de la incapacidad.
+
+*Párrafo adicionado DOF 24-03-2023*
+
 ##### Artículo 102.
 
 Para que la asegurada tenga derecho al subsidio que se señala en el artículo anterior, se requiere:
@@ -1301,6 +1313,16 @@ II. Que se haya certificado por el Instituto el embarazo y la fecha probable del
 III. Que no ejecute trabajo alguno mediante retribución durante los períodos anteriores y posteriores al parto.
 
 Si la asegurada estuviera percibiendo otro subsidio, se cancelará el que sea por menor cantidad.
+
+##### Artículo 102 Bis.
+
+A solicitud expresa de la asegurada, con la previa autorización escrita del médico del Instituto o, en su caso, del médico externo que lleve el control y vigilancia prenatal, y tomando en cuenta la opinión del patrón y la naturaleza del trabajo que desempeñe, se podrán transferir hasta cuatro de las seis semanas de descanso previas al parto para después del mismo.
+
+En caso de que se presente autorización de médicos particulares, ésta deberá contener el nombre y número de cédula profesional de quien los expida, la fecha y el estado médico de la trabajadora.
+
+Las disposiciones reglamentarias establecerán el procedimiento.
+
+*Artículo adicionado DOF 24-03-2023*
 
 ##### Artículo 103.
 
@@ -1570,9 +1592,13 @@ No se tendrá derecho a la pensión de viudez que establece el artículo anterio
 
 I. Cuando la muerte del asegurado acaeciera antes de cumplir seis meses de matrimonio;
 
-II. Cuando hubiese contraído matrimonio con el asegurado después de haber cumplido éste los cincuenta y cinco años de edad, a menos que a la fecha de la muerte haya transcurrido un año desde la celebración del enlace, y
+II. Se deroga.
 
-III. Cuando al contraer matrimonio el asegurado recibía una pensión de invalidez, vejez o cesantía en edad avanzada, a menos de que a la fecha de la muerte haya transcurrido un año desde la celebración del matrimonio.
+*Fracción derogada DOF 24-03-2023*
+
+III. Se deroga.
+
+*Fracción derogada DOF 24-03-2023*
 
 Las limitaciones que establece este Artículo no regirán cuando al morir el asegurado o pensionado la viuda compruebe haber tenido hijos con él.
 
@@ -2409,9 +2435,9 @@ I. Promoción de la salud, difundiendo los conocimientos necesarios a través de
 
 *Fracción reformada DOF 20-12-2001*
 
-II. Educación higiénica, materno infantil, sanitaria y de primeros auxilios; prevención de enfermedades y accidentes;
+II. Educación higiénica, materno infantil, sanitaria y de primeros auxilios; apoyo a la nutrición de las trabajadoras derechohabientes embarazadas, durante la gestación y a sus hijas e hijos en el periodo neonatal mediante el refuerzo y seguimiento nutricional correspondiente; prevención de enfermedades y accidentes;
 
-*Fracción reformada DOF 20-12-2001*
+*Fracción reformada DOF 20-12-2001, 25-04-2023*
 
 III. Mejoramiento de la calidad de vida a través de estrategias que aseguren costumbres y estilos de vida saludables, que propicien la equidad de género, desarrollen la creatividad y las potencialidades individuales, y fortalezcan la cohesión familiar y social;
 
@@ -2555,15 +2581,17 @@ I. Podrá efectuarse en forma individual o de grupo a solicitud, por escrito, de
 
 II. El esquema de aseguramiento, para los sujetos que señala este capítulo, comprende:
 
-a) Para los sujetos a que se refieren las fracciones I y III del artículo 13 de esta Ley, las prestaciones en especie del seguro de enfermedades y maternidad y las correspondientes de los seguros de invalidez y vida, así como de retiro y vejez, en los términos de los capítulos respectivos;
+a) Para los sujetos a que se refiere la fracción I del artículo 13 de esta Ley, las prestaciones del seguro de enfermedades y maternidad, por lo que se refiere a las prestaciones en especie estarán sujetos a los tiempos de espera determinados en el reglamento de la ley en la materia, las del seguro de riesgos de trabajo, las correspondientes de los seguros de invalidez y vida, retiro, cesantía en edad avanzada y vejez, así como las del seguro de guarderías y prestaciones sociales, en los términos de los capítulos respectivos;
 
-*Inciso reformado DOF 20-12-2001*
+*Inciso reformado DOF 20-12-2001, 01-12-2023*
 
 b) Se deroga.
 
 *Inciso derogado DOF 16-11-2022*
 
-c) Para los sujetos a que se refiere la fracción IV del artículo 13 de esta Ley, las prestaciones del seguro de riesgos de trabajo, las prestaciones en especie del seguro de enfermedades y maternidad y las correspondientes de los seguros de invalidez y vida, así como de retiro y vejez, en los términos de los capítulos respectivos;
+c) Se deroga.
+
+*Inciso derogado DOF 01-12-2023*
 
 d) Para los sujetos a que se refiere la fracción V del artículo 13 de esta Ley, las prestaciones del seguro de riesgos de trabajo, las prestaciones en especie del seguro de enfermedades y maternidad y las correspondientes de los seguros de invalidez y vida, así como de retiro, cesantía en edad avanzada y vejez, en los términos de los capítulos respectivos, y
 
@@ -2581,19 +2609,21 @@ Sólo se perderá la calidad de asegurado si se dejan de tener las característi
 
 ##### Artículo 224.
 
-Los sujetos de aseguramiento comprendidos en este capítulo cotizarán por anualidades adelantadas.
+Los sujetos de aseguramiento comprendidos en este capítulo cotizarán por mensualidad, bimestralidad, semestralidad o anualidad adelantadas, a elección del asegurado. En el caso de pago en parcialidades no se le aplicarán al importe a pagar actualizaciones ni recargos.
 
-El Instituto, en atención a las características de orden económico y de organización de los grupos solicitantes, así como de los sujetos que contraten individualmente, podrá autorizar una periodicidad diferente en el pago de las cuotas, en cuyo caso suspenderá el Instituto el otorgamiento de las prestaciones relativas cuando se deje de cubrir una de las parcialidades acordadas.
+Lo dispuesto en el párrafo anterior resulta aplicable con independencia de que una persona pudiera cotizar simultáneamente como Trabajador Independiente o por cuenta propia y como trabajador sujeto a una relación personal subordinada regulada por la Ley Federal del Trabajo.
 
-*Párrafo reformado DOF 20-12-2001*
+En ese caso, la persona que se ubique en ambos supuestos podrá optar por afiliarse voluntariamente como Trabajador Independiente o por cuenta propia, caso en el cual deberá realizar los pagos de las cuotas obrero patronales correspondientes, con independencia de las obligaciones de pago que deriven de la relación laboral personal subordinada regulada por la Ley Federal del Trabajo.
 
-Lo dispuesto en los párrafos anteriores no será aplicable tratándose del aseguramiento de los sujetos señalados en la fracción V, del artículo 13 de esta Ley, respecto a los cuales se aplicarán las disposiciones establecidas para los sujetos indicados en la fracción I, del artículo 12.
-
-*Párrafo adicionado DOF 20-12-2001*
+*Artículo reformado DOF 20-12-2001, 01-12-2023*
 
 ##### Artículo 225.
 
 Al llevarse a cabo los actos que determinen la incorporación de los sujetos de aseguramiento de este capítulo y al abrirse los períodos de inscripción relativos, el Instituto podrá establecer plazos de espera para el disfrute de las prestaciones en especie del seguro de enfermedades y maternidad.
+
+El Consejo Técnico podrá expedir las reglas de carácter general que en su caso resulten aplicables para el aseguramiento de los sujetos a que se refiere la fracción I del artículo 13 de esta Ley.
+
+*Párrafo adicionado DOF 01-12-2023*
 
 ##### Artículo 226.
 
@@ -2605,9 +2635,11 @@ Las cuotas obrero patronales correspondientes a los sujetos de este capítulo se
 
 Aclaración al párrafo DOF 16-01-1996
 
-I. Un salario mínimo del Distrito Federal vigente en el momento de la incorporación, o de la renovación anual, para los sujetos a que se refieren las fracciones I, III y IV del artículo 13 de esta Ley, y
+I. Los ingresos reportados provenientes de la actividad que dio origen al aseguramiento, para los sujetos a que se refiere la fracción I del artículo 13 de esta Ley.
 
-*Fracción reformada DOF 20-12-2001*
+Para efectos del cálculo de las cuotas obrero patronales se considerarán los límites establecidos en el artículo 28 de la presente Ley, y
+
+*Fracción reformada DOF 20-12-2001, 01-12-2023*
 
 II. Conforme al salario real integrado de acuerdo con el artículo 27 de este ordenamiento, para las personas a que se refiere la fracción V del artículo 13 de esta Ley.
 
@@ -2627,15 +2659,15 @@ I. Para las y los sujetos a que se refiere la fracción V del artículo 13, de a
 
 *Fracción reformada DOF 16-11-2022*
 
-II. Para los sujetos a que se refieren las fracciones I, III y IV del artículo 13 de esta Ley, les corresponderá cubrir íntegramente la cuota obrero-patronal, contribuyendo el Estado conforme le corresponda a cada ramo de seguro, de acuerdo a lo dispuesto en esta Ley, incluyendo la cuota social.
+II. Para los sujetos a que se refiere la fracción I del artículo 13 de esta Ley, les corresponderá cubrir íntegramente la cuota obrero-patronal, contribuyendo el Estado conforme le corresponda a cada ramo de seguro, de acuerdo con lo dispuesto en esta Ley, incluyendo la cuota social.
 
-*Fracción reformada DOF 20-12-2001*
+*Fracción reformada DOF 20-12-2001, 01-12-2023*
 
 ##### Artículo 229.
 
-En el caso de los sujetos a que se refieren las fracciones I y III del artículo 13 de esta Ley, el Instituto podrá convenir, previa conformidad de los sujetos de aseguramiento, con empresas, instituciones de crédito o entidades públicas o privadas, con las que aquéllos tengan relaciones comerciales o jurídicas derivadas de su actividad, que dichas entidades sean las que retengan y enteren las cuotas correspondientes y, de ser procedente, sus accesorios legales, casos en los cuales éstas serán solidariamente responsables.
+En el caso de los sujetos a que se refiere la fracción I del artículo 13 de esta Ley, el Instituto podrá convenir, previa conformidad de los sujetos de aseguramiento, con empresas, instituciones de crédito o entidades públicas o privadas, con las que aquéllos tengan relaciones comerciales o jurídicas derivadas de su actividad, que dichas entidades sean las que retengan y enteren las cuotas correspondientes y, de ser procedente, sus accesorios legales, casos en los cuales éstas serán solidariamente responsables.
 
-*Artículo reformado DOF 20-12-2001*
+*Artículo reformado DOF 20-12-2001, 01-12-2023*
 
 ##### Artículo 230.
 
@@ -2643,15 +2675,13 @@ Los sujetos a que se refiere el artículo 13 de esta Ley podrán gestionar y obt
 
 ##### Artículo 231.
 
-La incorporación voluntaria al régimen obligatorio termina:
+La incorporación voluntaria al régimen obligatorio establecida en el artículo 13, fracciones I y V, termina por declaración expresa firmada por el sujeto o grupo de asegurados, o por no pagar las cuotas correspondientes.
 
-I. Para los sujetos a que se refieren las fracciones I, III, IV y V del artículo 13 de esta Ley por:
+*Párrafo reformado DOF 01-12-2023*
 
-*Fracción reformada DOF 20-12-2001*
+I. Se deroga.
 
-a) Declaración expresa firmada por el sujeto o grupo de asegurados, y
-
-b) No pagar la cuota;
+*Fracción reformada DOF 20-12-2001. Derogada DOF 01-12-2023*
 
 II. Se deroga.
 
@@ -2687,15 +2717,19 @@ Aquellos productores del campo que estuvieran incorporados por la vía de Decret
 
 ##### Artículo 237.
 
-Los trabajadores asalariados, eventuales y permanentes en actividades del campo, se comprenden en el artículo 12, fracción I, de esta Ley y accederán a la seguridad social en los términos y formas que establezca la misma, conforme a las modalidades que para el efecto establezcan los reglamentos que correspondan.
+Las personas trabajadoras asalariadas, permanentes y temporales en actividades del campo, se comprenden en el artículo 12, fracción I, de esta Ley y accederán a la seguridad social en los términos y formas que establezca la misma, conforme a las modalidades que para el efecto establezcan los reglamentos que correspondan.
 
-*Artículo reformado DOF 20-12-2001*
+*Artículo reformado DOF 20-12-2001, 24-01-2024*
 
 ##### Artículo 237-A.
 
-En aquellos lugares donde el Instituto no cuente con instalaciones, a juicio del propio Instituto, para prestar los servicios de salud que tiene encomendados, éste podrá celebrar convenios con los patrones del campo, para que éstos otorguen a sus trabajadores las prestaciones en especie correspondientes al Seguro de Enfermedades y Maternidad a que se refiere la Sección Segunda, Capítulo IV, del Título Segundo de esta Ley, relativas a servicios médicos y hospitalarios, pudiendo convenirse en la reversión de una parte de la cuota obrero patronal en proporción a la naturaleza y cuantía de los servicios otorgados, a través de un esquema programado de reembolsos, en los términos que establezcan las reglas de carácter general que para tal efecto expida el Consejo Técnico.
+En aquellos lugares donde el Instituto no cuente con instalaciones, a juicio del propio Instituto, para prestar los servicios de salud que tiene encomendados, éste podrá celebrar convenios con las personas empleadoras del campo, para que éstos otorguen a las personas trabajadoras del campo las prestaciones en especie correspondientes al Seguro de Enfermedades y Maternidad a que se refiere la Sección Segunda, Capítulo IV, del Título Segundo de esta Ley, relativas a servicios médicos y hospitalarios, pudiendo convenirse en la reversión de una parte de la cuota obrero patronal en proporción a la naturaleza y cuantía de los servicios otorgados, a través de un esquema programado de reembolsos, en los términos que establezcan las reglas de carácter general que para tal efecto expida el Consejo Técnico.
 
-Asimismo, en aquellos lugares donde el Instituto no cuente con instalaciones, a juicio del propio Instituto, para prestar los servicios de guardería que tiene encomendados, éste podrá celebrar convenios con los patrones del campo y organizaciones de trabajadores eventuales del campo para la subrogación de los servicios que contempla el Ramo de Guarderías a que se refiere la Sección Primera, Capítulo VII, del Título Segundo, de esta Ley, en los términos que establezcan las reglas de carácter general que para tal efecto expida el Consejo Técnico.
+*Párrafo reformado DOF 24-01-2024*
+
+Asimismo, en aquellos lugares donde el Instituto no cuente con instalaciones, a juicio del propio Instituto, para prestar los servicios de guardería que tiene encomendados, éste podrá celebrar convenios con las personas empleadoras del campo y organizaciones de personas trabajadoras temporales del campo para la subrogación de los servicios que contempla el Ramo de Guarderías a que se refiere la Sección Primera, Capítulo VII, del Título Segundo, de esta Ley, en los términos que establezcan las reglas de carácter general que para tal efecto expida el Consejo Técnico.
+
+*Párrafo reformado DOF 24-01-2024*
 
 En todo caso, los patrones del campo y las organizaciones a que se refiere este artículo estarán obligados a proporcionar al Instituto los informes y estadísticas que éste les exigiere y a sujetarse a las instrucciones, normas técnicas, inspecciones y vigilancia prescritas por el propio Instituto, en los términos de las reglas de carácter general que con respecto a los servicios médicos y de guarderías expida el Consejo Técnico.
 
@@ -2725,11 +2759,21 @@ En su caso, cubrirán la parte de la cuota obrero patronal que les corresponde c
 
 El Instituto podrá verificar que los patrones del campo se encuentran al corriente en cuanto al cumplimiento de las obligaciones a su cargo derivadas de esta Ley, previamente al otorgamiento de los subsidios, apoyos o beneficios, derivados del Presupuesto de Egresos de la Federación, que dichos patrones del campo soliciten al Gobierno Federal, a través de la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación.
 
-Para tales efectos, sin perjuicio del ejercicio de las facultades de comprobación que le corresponden al Instituto en su carácter de organismo fiscal autónomo, la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación, deberá proporcionar semestralmente al Instituto el padrón de patrones del campo que sean sujetos de las disposiciones contenidas en este Capítulo, correspondientes a los sectores agrícola, ganadero, forestal y mixto, identificando a aquellos sujetos a recibir subsidios, apoyos o beneficios derivados del Presupuesto de Egresos de la Federación.
+Para tales efectos, sin perjuicio del ejercicio de las facultades de comprobación que le corresponden al Instituto en su carácter de organismo fiscal autónomo, la Secretaría de Agricultura y Desarrollo Rural, deberá proporcionar semestralmente al Instituto el padrón de personas empleadoras del campo que sean sujetas de las disposiciones contenidas en este Capítulo, correspondientes a los sectores agrícola, hortícola, ganadero, forestal, acuícola, apícolas u otras semejantes, identificando a aquellas sujetas a recibir subsidios, apoyos o beneficios derivados del Presupuesto de Egresos de la Federación.
 
-A solicitud del Instituto, y de acuerdo al convenio que éste firme con la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación para este fin, esta última suspenderá la entrega de subsidios, apoyos, o beneficios que, con cargo a su presupuesto provengan del Presupuesto de Egresos de la Federación, a patrones del campo que no cumplan las disposiciones en materia de seguridad social establecidas en esta Ley.
+*Párrafo reformado DOF 24-01-2024*
+
+A solicitud del Instituto, y de acuerdo con el convenio que éste firme con la Secretaría de Agricultura y Desarrollo Rural para este fin, esta última suspenderá la entrega de subsidios, apoyos, o beneficios que, con cargo a su presupuesto provengan del Presupuesto de Egresos de la Federación, a personas empleadoras del campo que no cumplan las disposiciones en materia de seguridad social establecidas en esta Ley.
+
+*Párrafo reformado DOF 24-01-2024*
 
 *Artículo adicionado DOF 29-04-2005*
+
+##### Artículo 237-E.
+
+Las trabajadoras del campo temporales embarazadas durante el tiempo de efectiva prestación de servicios tienen derecho a las prestaciones correspondientes al Seguro de Enfermedades y Maternidad a que se refieren las Secciones Segunda y Tercera del Capítulo IV, del Título Segundo de esta Ley, relativas a servicios médicos y hospitalarios.
+
+*Artículo adicionado DOF 24-01-2024*
 
 ##### Artículo 238.
 
@@ -2952,6 +2996,10 @@ XIII. Establecer los procedimientos para la inscripción, cobro de cuotas y otor
 XIV. Determinar los créditos a favor del Instituto y las bases para la liquidación de cuotas y recargos, así como sus accesorios y fijarlos en cantidad líquida, cobrarlos y percibirlos, de conformidad con la presente Ley y demás disposiciones aplicables.
 
 Las liquidaciones de las cuotas del seguro de retiro, cesantía en edad avanzada y vejez podrán ser emitidas y notificadas conjuntamente con las liquidaciones de las aportaciones y descuentos correspondientes al Fondo Nacional de la Vivienda por el personal del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, previo convenio de coordinación con el citado Instituto;
+
+Tratándose de personas que se hayan inscrito voluntariamente al régimen obligatorio de esta Ley, dentro del cálculo de las cuotas obrero patronales, se realizará el cálculo correspondiente a las aportaciones de vivienda sobre el ingreso reportado;
+
+*Párrafo adicionado DOF 29-11-2023*
 
 XV. Determinar la existencia, contenido y alcance de las obligaciones incumplidas por los patrones y demás sujetos obligados en los términos de esta Ley, aplicando en su caso, los datos con los que cuente o con apoyo en los hechos que conozca con motivo del ejercicio de las facultades de comprobación de que goza como autoridad fiscal o bien, a través de los expedientes o documentos proporcionados por otras autoridades fiscales;
 
@@ -3955,9 +4003,11 @@ La Secretaría de Hacienda y Crédito Público aprobará la metodología para de
 
 ##### Artículo 303.
 
-Los servidores públicos del Instituto, están obligados a observar en el cumplimiento de sus obligaciones, los principios de responsabilidad, ética profesional, excelencia, honradez, lealtad, imparcialidad, eficiencia, calidez y calidad en la prestación de los servicios y en la atención a los derechohabientes y estarán sujetos a las responsabilidades civiles o penales en que pudieran incurrir como encargados de un servicio público.
+Los servidores públicos del Instituto, están obligados a observar en el cumplimiento de sus obligaciones, los principios de responsabilidad, ética profesional, excelencia, honradez, lealtad, imparcialidad, eficiencia, calidez, buen trato y calidad en la prestación de los servicios y en la atención a los derechohabientes y estarán sujetos a las responsabilidades civiles o penales en que pudieran incurrir como encargados de un servicio público.
 
-*Artículo reformado DOF 20-12-2001*
+Por lo que el Instituto, implementará de forma periódica y programada las estrategias de capacitación y actualización entre otras: en materia de ética y protocolos que aseguren una atención digna y eficiente a los derechohabientes, con observancia del respeto a los derechos humanos, no discriminación e igualdad de género.
+
+*Artículo reformado DOF 20-12-2001, 29-11-2023*
 
 ##### Artículo 303 A.
 
@@ -5373,3 +5423,127 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 6 de diciembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de enero de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se adicionan los artículos 101 y 102 Bis a la Ley del Seguro Social.
+
+*Publicado en el Diario Oficial de la Federación el 24 de marzo de 2023*
+
+**Artículo Único.-** Se adicionan un tercer párrafo al artículo 101 y un artículo 102 Bis a la Ley del Seguro Social, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 2 de febrero de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Delgadillo García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 14 de marzo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se derogan las fracciones II y III del artículo 132 de la Ley del Seguro Social, y las fracciones II y III del artículo 136 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 24 de marzo de 2023*
+
+**Artículo Primero.-** Se derogan las fracciones II y III del artículo 132 de la Ley del Seguro Social, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Instituto Mexicano del Seguro Social y el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado deberán tomar en cuenta el presente Decreto, para que sea considerado en el presupuesto de egresos del año próximo inmediato.
+
+Ciudad de México, a 02 de febrero de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Delgadillo García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 14 de marzo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción II del artículo 210 de la Ley del Seguro Social, en materia de apoyo nutricional en periodo de gestación y periodo neonatal.
+
+*Publicado en el Diario Oficial de la Federación el 25 de abril de 2023*
+
+**Artículo Único.-** Se reforma la fracción II del artículo 210 de la Ley del Seguro Social, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Instituto, con cargo a su presupuesto aprobado, contará con un plazo de ciento ochenta días para adecuar su normatividad interna y para adoptar las medidas administrativas, que le permitan establecer la forma en cómo se dará seguimiento nutricional a los menores y establecer el plazo por el cual se podrá otorgar el apoyo nutricional a las madres embarazadas, por lo que no se requerirán recursos adicionales para tales efectos y no se incrementará el presupuesto para el presente ejercicio fiscal.
+
+Ciudad de México, a 16 de marzo de 2023.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Santiago Creel Miranda, Presidente.- Sen. José Narro Céspedes, Secretario.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 20 de abril de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 251 de la Ley del Seguro Social y 146 de la Ley Federal del Trabajo, y se adiciona un artículo 59 Bis a la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.
+
+*Publicado en el Diario Oficial de la Federación el 29 de noviembre de 2023*
+
+**Artículo Primero.-** Se adiciona un tercer párrafo a la fracción XIV del artículo 251 de la Ley del Seguro Social, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el primero de enero del año posterior a su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 17 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Claudia Esther Balderas Espinoza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 22 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan el artículo 303 de la Ley del Seguro Social y el artículo 29 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 29 de noviembre de 2023*
+
+**Artículo Primero.-** Se reforma el primer párrafo y se adiciona un segundo párrafo al artículo 303 de la Ley del Seguro Social, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las autoridades del Instituto Mexicano del Seguro Social y del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, deberán realizar las adecuaciones correspondientes a su normatividad interna durante los siguientes seis meses, contados a partir de la publicación del presente Decreto.
+
+Ciudad de México, a 17 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Claudia Esther Balderas Espinoza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 29 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Seguro Social.
+
+*Publicado en el Diario Oficial de la Federación el 1 de diciembre de 2023*
+
+**Artículo Único.-** Se reforman los artículos 13, fracción I; 222, fracción II, inciso a); 224; 227, fracción I; 228, fracción II; 229; 231, primer párrafo; se adicionan los artículos 5 A, con una nueva fracción XX, recorriéndose las actuales XX y XXI para ser XXI y XXII; 225, segundo párrafo; 227, fracción I, segundo párrafo; y se derogan las fracciones III y IV del artículo 13; el inciso c), de la fracción II del artículo 222, y la fracción I del artículo 231, de la Ley del Seguro Social, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las personas que a la entrada en vigor del presente Decreto se encuentren aseguradas por incorporación voluntaria al régimen obligatorio al amparo de las fracciones I, III y IV del artículo 13 de la Ley del Seguro Social, continuarán gozando de las prestaciones en los términos y condiciones con las que iniciaron su aseguramiento hasta la finalización del mismo, pudiendo prorrogar su aseguramiento bajo las condiciones del nuevo esquema de aseguramiento, reconociendo para tal efecto los derechos previamente adquiridos dentro del esquema en el que se encontraban asegurados.
+
+**Tercero.-** El Instituto Mexicano del Seguro Social contará con un plazo no mayor de 180 días contados a partir de la entrada en vigor del presente Decreto, para realizar las modificaciones necesarias a su normatividad administrativa.
+
+**Cuarto.-** Se derogan las disposiciones legales, administrativas y reglamentarias que se opongan a las contenidas en el presente Decreto.
+
+Ciudad de México, a 18 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Olga Luz Espinosa Morales, Secretaria.- Sen. Claudia Esther Balderas Espinoza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 22 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Trabajo y de la Ley del Seguro Social, en materia de derechos laborales de las personas trabajadoras del campo.
+
+*Publicado en el Diario Oficial de la Federación el 24 de enero de 2024*
+
+**Artículo Segundo.-** Se reforman la fracción XIX del artículo 5 A; la fracción IX del artículo 15; el artículo 237; los párrafos primero y segundo del artículo 237-A; el segundo y tercer párrafos del artículo 237-D, y se adiciona el artículo 237-E de la Ley del Seguro Social, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de diciembre de 2023.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Pedro Vázquez González, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 17 de enero de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
