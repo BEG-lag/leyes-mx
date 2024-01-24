@@ -3,12 +3,12 @@ title: Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro
 abbreviation: LRASCAP
 slug: lrascap
 published_dof: 2009-08-13
-last_reform_dof: 2021-05-20
+last_reform_dof: 2024-01-24
 articles: 144
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP_200521.doc
-archived: https://web.archive.org/web/20220404202124/http://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP_200521.doc
-source_sha256: 113259a26a46652e85b81057fd3d1746496e06374c7b977d37111e9fe01d9265
-retrieved: 2022-04-04
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP.doc
+archived: https://web.archive.org/web/20240306202111/https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP.doc
+source_sha256: 96edc27ca9e121577c1b8b69ca0543fd29090b78ac3d18110af1206e17f41020
+retrieved: 2024-03-06
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrascap.htm
 history_since: 2009-08-21
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 13 de agosto de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 24-01-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1637,9 +1637,21 @@ IV. Si la Comisión confirma los supuestos para ser clasificada en la categoría
 
 *Fracción adicionada DOF 28-04-2014*
 
-La Comisión deberá hacer del conocimiento de la Sociedad de que se trate y de manera previa a que ordene su disolución y liquidación, la actualización de cualquiera de los supuestos señalados en las fracciones anteriores, a fin de que dicha Sociedad en un plazo de 90 días siguientes a la notificación del escrito correspondiente, manifieste lo que a su derecho convenga. Una vez escuchada la Sociedad Cooperativa de Ahorro y Préstamo de que se trate, y siempre que subsistan los incumplimientos detectados, la Comisión deberá emitir la orden de disolución y liquidación debidamente fundada y motivada, derivada de resolución administrativa, previamente agotado el procedimiento administrativo, y verificando las formalidades esenciales.
+La Comisión deberá notificar a la Sociedad de que se trate y de manera previa a que ordene su disolución y liquidación, la actualización de cualquiera de los supuestos señalados en las fracciones anteriores, a fin de que dicha Sociedad dentro del plazo de diez días hábiles, contado a partir del día hábil siguiente a aquél en que surta efectos la notificación correspondiente, manifieste por escrito lo que a su interés convenga y ofrezca pruebas. La Comisión, a petición de parte, podrá ampliar por una sola ocasión el plazo a que se refiere esta fracción, hasta por el mismo lapso, atendiendo a las circunstancias particulares del caso. Las notificaciones surtirán efectos al día hábil siguiente a aquél en que se practiquen.
 
-La orden que emita la Comisión incapacitará a la Sociedad Cooperativa de Ahorro y Préstamo de que se trate para realizar sus operaciones a partir de la fecha en que se notifique la misma y se pondrá en estado de disolución y liquidación, sin necesidad del acuerdo de la asamblea de Socios. Dicha orden de disolución y liquidación se inscribirá en el Registro Público de Comercio que corresponda al domicilio social de la Sociedad Cooperativa de Ahorro y Préstamo de que se trate. En todo caso, el cargo de liquidador deberá recaer en algunas de las personas a que se refiere la fracción IV del Artículo 91 de la presente Ley.
+*Párrafo reformado DOF 24-01-2024*
+
+Concluido el plazo a que se refiere el párrafo anterior, y en su caso el de su ampliación, la Comisión contará con un plazo de hasta sesenta días hábiles para el desahogo de las pruebas. Una vez desahogadas las pruebas admitidas, la Comisión notificará a la Sociedad la apertura del periodo de cinco días hábiles para formular alegatos. La Comisión podrá realizar dicha notificación por estrados o por cualquier otro medio, que determine.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Al día hábil siguiente al vencimiento del plazo para formular alegatos, se tendrá por cerrada la instrucción y la Comisión contará con un plazo no mayor a ciento ochenta días hábiles para emitir y notificar la resolución que corresponda, y siempre que subsistan los incumplimientos detectados, la Comisión deberá emitir la orden de disolución y liquidación debidamente fundada y motivada, y verificando las formalidades esenciales.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+La orden que emita la Comisión incapacitará a la Sociedad Cooperativa de Ahorro y Préstamo de que se trate para realizar sus operaciones a partir de la fecha en que se notifique la misma y la pondrá en estado de disolución y liquidación, sin necesidad del acuerdo de la asamblea de Socios. Dicha orden de disolución y liquidación deberá inscribirse en el Registro Público de Comercio que corresponda al domicilio social de la Sociedad Cooperativa de Ahorro y Préstamo de que se trate, para lo cual el Registro únicamente requerirá previa notificación de la Comisión. En todo caso, el cargo de liquidador deberá recaer en algunas de las personas a que se refiere la fracción IV del Artículo 91 de la presente Ley.
+
+*Párrafo reformado DOF 24-01-2024*
 
 La Comisión podrá promover ante la autoridad judicial para que designe al liquidador, si en el plazo de 60 días hábiles siguientes a la inscripción de la orden a que se refiere el primer párrafo del presente Artículo, no hubiere sido designado. Cuando la propia Comisión encuentre que existe imposibilidad de llevar a cabo la liquidación de la Sociedad Cooperativa de Ahorro y Préstamo, podrá hacerlo del conocimiento del juez competente para que ordene la cancelación de su inscripción en el Registro Público de Comercio, la que surtirá sus efectos transcurridos 180 días hábiles a partir del mandamiento judicial. Los interesados podrán oponerse a esta cancelación dentro del citado plazo de 60 días hábiles, ante la propia autoridad judicial.
 
@@ -1679,7 +1691,25 @@ XIV. A solicitud de la propia Sociedad Cooperativa de Ahorro y Préstamo, cuando
 
 XV. En cualquier otro establecido por esta Ley.
 
-La declaración de revocación se inscribirá en el Registro Público de Comercio que corresponda al domicilio social de la Sociedad Cooperativa de Ahorro y Préstamo de que se trate y se publicará en el Diario Oficial de la Federación y en 2 periódicos de amplia circulación del ámbito geográfico en que operaba.
+La Comisión otorgará el derecho de audiencia a la sociedad interesada, a fin de que dentro del plazo de diez días hábiles, contado a partir del día hábil siguiente a aquél en que surta efectos la notificación correspondiente, manifieste por escrito lo que a su interés convenga y ofrezca pruebas. La Comisión, a petición de parte, podrá ampliar por una sola ocasión el plazo a que se refiere esta fracción, hasta por el mismo lapso, atendiendo a las circunstancias particulares del caso. Las notificaciones surtirán efectos al día hábil siguiente a aquél en que se practiquen.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Concluido el plazo a que se refiere el párrafo anterior, y en su caso el de su ampliación, la Comisión contará con un plazo de hasta sesenta días hábiles para el desahogo de las pruebas.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Transcurrido el plazo para el desahogo de las pruebas, la Comisión notificará a la Sociedad Cooperativa la apertura del periodo de cinco días hábiles para formular alegatos. La Comisión respectiva podrá realizar dicha notificación por estrados o por cualquier otro medio, que determine.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Al día hábil siguiente al vencimiento del plazo para formular alegatos, se tendrá por cerrada la instrucción y la Comisión contará con un plazo no mayor a ciento ochenta días hábiles para emitir y notificar la resolución que ponga fin al procedimiento a que se refiere el presente artículo.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+La declaración de revocación se publicará en el Diario Oficial de la Federación y en 2 periódicos de amplia circulación del ámbito geográfico en que operaba, y deberá inscribirse en el Registro Público de Comercio que corresponda al domicilio social de la Sociedad Cooperativa de Ahorro y Préstamo de que se trate, para lo cual el Registro únicamente requerirá previa notificación de la Comisión.
+
+*Párrafo reformado DOF 24-01-2024*
 
 La revocación, salvo que se trate del supuesto previsto por la fracción XIII anterior, incapacitará a la Sociedad Cooperativa de Ahorro y Préstamo de que se trate para realizar sus operaciones a partir de la fecha en que se notifique la misma y la pondrá en estado de disolución y liquidación, sin necesidad del acuerdo de la asamblea de Socios. En todo caso, el cargo de liquidador deberá recaer en algunas de las personas a que se refiere la fracción IV del Artículo 91 de la presente Ley.
 
@@ -1871,6 +1901,18 @@ Una vez desahogado el derecho de audiencia a que se refiere el artículo 99 de e
 
 *Párrafo reformado DOF 10-01-2014*
 
+Concluido el plazo a que se refiere la fracción I del artículo 99, y en su caso el de su ampliación, la Comisión contará con un plazo de hasta sesenta días hábiles para el desahogo de las pruebas.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Transcurrido el plazo para el desahogo de las pruebas, la Comisión notificará la apertura del periodo de cinco días hábiles para formular alegatos. La Comisión respectiva podrá realizar dicha notificación por estrados o por cualquier otro medio, que determine.
+
+*Párrafo adicionado DOF 24-01-2024*
+
+Al día hábil siguiente al vencimiento del plazo para formular alegatos, se tendrá por cerrada la instrucción y la Comisión contará con un plazo no mayor a ciento ochenta días hábiles para emitir y notificar la resolución que ponga fin al procedimiento a que se refiere el presente artículo.
+
+*Párrafo adicionado DOF 24-01-2024*
+
 La Comisión podrá allegarse de los medios de prueba que considere necesarios, así como acordar sobre la admisibilidad de las pruebas ofrecidas. Solo podrán rechazarse las pruebas aportadas por los interesados cuando no fuesen ofrecidas conforme a derecho, no tengan relación con el fondo del asunto, sean improcedentes, innecesarias o contrarias a la moral o al derecho. La valoración de las pruebas se hará conforme a lo establecido por el Código Federal de Procedimientos Civiles.
 
 ##### Artículo 98.
@@ -1889,9 +1931,9 @@ En caso de que el infractor pague las multas impuestas por la mencionada Comisi�
 
 La Comisión, en la imposición de sanciones de carácter administrativo a que se refiere esta Ley, se sujetará a lo siguiente:
 
-I. Otorgará audiencia al presunto infractor, quien, en un plazo de diez días hábiles contado a partir del día hábil siguiente a aquel en que surta efectos la notificación correspondiente, deberá manifestar por escrito lo que a su interés convenga, ofrecer pruebas y formular alegatos. La Comisión, a petición de parte, podrá ampliar por una sola ocasión el plazo a que se refiere esta fracción, hasta por el mismo lapso, para lo cual considerará las circunstancias particulares del caso. La notificación surtirá efectos al día hábil siguiente a aquel en que se practique;
+I. Otorgará audiencia al presunto infractor, quien, en un plazo de diez días hábiles contado a partir del día hábil siguiente a aquel en que surta efectos la notificación correspondiente, deberá manifestar por escrito lo que a su interés convenga y ofrecer pruebas. La Comisión, a petición de parte, podrá ampliar por una sola ocasión el plazo a que se refiere esta fracción, hasta por el mismo lapso, para lo cual considerará las circunstancias particulares del caso. La notificación surtirá efectos al día hábil siguiente a aquel en que se practique;
 
-*Fracción reformada DOF 10-01-2014*
+*Fracción reformada DOF 10-01-2014, 24-01-2024*
 
 II. En caso de que el presunto infractor no hiciere uso del derecho de audiencia a que se refiere la fracción anterior, dentro del plazo concedido o bien, habiéndolo ejercido no lograre desvanecer las imputaciones vertidas en su contra, se tendrán por acreditadas las infracciones imputadas y se procederá a la imposición de la sanción administrativa correspondiente;
 
@@ -2756,3 +2798,25 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas leyes financieras en materia de procedimiento administrativo.
+
+*Publicado en el Diario Oficial de la Federación el 24 de enero de 2024*
+
+**Artículo Décimo.-** Se reforman los artículos 83, párrafos segundo y actual tercero; 84, actual párrafo segundo; y 99, fracción I; y se adicionan los artículos 83, con los párrafos tercero y cuarto, recorriéndose los subsecuentes; 84, con los párrafos segundo, tercero, cuarto y quinto, recorriéndose los subsecuentes; 97, con los párrafos tercero, cuarto y quinto, recorriéndose el subsecuente, de la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Los procedimientos administrativos sancionadores que, a la fecha de entrada del presente Decreto, se hubieren iniciado deberán continuarse hasta su conclusión, conforme al procedimiento vigente al momento de su notificación al presunto infractor.
+
+**Tercero.-** Las resoluciones que pongan fin a los procedimientos administrativos de revocación que se hubieren iniciado mediante la notificación del acto a través del cual se concede el derecho de audiencia, antes de la entrada en vigor del presente Decreto, deberán continuarse hasta su conclusión, conforme al procedimiento vigente al momento de su notificación a la institución o entidad correspondiente.
+
+**Cuarto.-** La sustanciación y resolución de los procedimientos sancionadores que, a la fecha de entrada del presente Decreto, hubiere iniciado el Banco de México se regirán por lo dispuesto en las Reglas de Supervisión, Programas de Autocorrección y del Procedimiento Sancionador, vigentes en la misma fecha de entrada en vigor del presente Decreto.
+
+Ciudad de México, a 13 de diciembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 17 de enero de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
