@@ -3,21 +3,23 @@ title: Ley Orgánica del Tribunal Federal de Justicia Administrativa
 abbreviation: LOTFJA
 slug: lotfja
 published_dof: 2016-07-18
-last_reform_dof: null
+last_reform_dof: 2024-01-26
 articles: 70
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOTFJA.doc
-archived: https://web.archive.org/web/20190711032832/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LOTFJA.doc
-source_sha256: 2ef92c2f0cbf3a3c839bcfa414431c243c86827fcb6998345d52545b2433df7d
-retrieved: 2019-07-11
+archived: https://web.archive.org/web/20240405093514/https://www.diputados.gob.mx/LeyesBiblio/doc/LOTFJA.doc
+source_sha256: de1de18db1693c97294ff9621b47f3f2c35d7abd08a91c6780983d5b00c3e946
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lotfja.htm
 history_since: 2016-07-18
 ---
 
 # LEY ORGÁNICA DEL TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 18 de julio de 2016
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 18 de julio de 2016
+Última reforma publicada DOF 26-01-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -126,6 +128,10 @@ XVII. Las resoluciones de la Contraloría General del Instituto Nacional Elector
 XVIII. Las sanciones y demás resoluciones emitidas por la Auditoría Superior de la Federación, en términos de la Ley de Fiscalización y Rendición de Cuentas de la Federación, y
 
 XIX. Las señaladas en esta y otras leyes como competencia del Tribunal.
+
+El Tribunal podrá llevar a cabo mecanismos alternativos de solución de controversias a través del Centro Público, de conformidad con lo dispuesto en la Ley General de Mecanismos Alternativos de Solución de Controversias, el Reglamento que expida el Pleno General y demás disposiciones aplicables.
+
+*Párrafo adicionado DOF 26-01-2024*
 
 Para los efectos del primer párrafo de este artículo, las resoluciones se considerarán definitivas cuando no admitan recurso administrativo o cuando la interposición de éste sea optativa.
 
@@ -1224,3 +1230,25 @@ Todas las referencias que en las leyes se haga al Tribunal Federal de Justicia F
 Ciudad de México, a 6 de julio de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Dip. Juan Manuel Celis Aguirre, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciocho de julio de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se expide la Ley General de Mecanismos Alternativos de Solución de Controversias y se reforma y adiciona la Ley Orgánica del Poder Judicial de la Federación y la Ley Orgánica del Tribunal Federal de Justicia Administrativa.
+
+*Publicado en el Diario Oficial de la Federación el 26 de enero de 2024*
+
+**Artículo Tercero.** Se adiciona un segundo párrafo y se recorren los subsecuentes para quedar como párrafos tercero y cuarto al artículo 3 de la Ley Orgánica del Tribunal Federal de Justicia Administrativa, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Congreso General de los Estados Unidos Mexicanos, contará con un plazo máximo de 180 días naturales para la expedición de las adecuaciones normativas correspondientes al cumplimiento del presente Decreto.
+
+**Tercero.-** El Tribunal Federal de Justicia Administrativa, contará con un plazo máximo de 180 días naturales, para la expedición de las disposiciones aplicables para el cumplimiento del presente Decreto.
+
+Ciudad de México, a 13 de diciembre de 2023.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Olga Luz Espinosa Morales, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 24 de enero de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
