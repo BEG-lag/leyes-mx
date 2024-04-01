@@ -3,12 +3,11 @@ title: Ley General de Pesca y Acuacultura Sustentables
 abbreviation: LGPAS
 slug: lgpas
 published_dof: 2007-07-24
-last_reform_dof: 2023-12-04
+last_reform_dof: 2024-04-01
 articles: 167
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS.doc
-archived: https://web.archive.org/web/20240405093448/https://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS.doc
-source_sha256: 2e32b6cbdecda96fc64b04be7451d6f101f572f7d4145c8983260d2045bef9ae
-retrieved: 2024-04-05
+source_sha256: 5219e86102d5fceea67e83dcc32db1337788a020c304884f011de51a2adbe7db
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpas.htm
 history_since: 2007-07-24
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de julio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 04-12-2023
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -59,7 +58,9 @@ III. Establecer las bases para la ordenación, conservación, la protección, la
 
 IV. Fijar las normas básicas para planear y regular el aprovechamiento de los recursos pesqueros y acuícolas, en medios o ambientes seleccionados, controlados, naturales, acondicionados o artificiales, ya sea que realicen el ciclo biológico parcial o completo, en aguas marinas, continentales o salobres, así como en terrenos del dominio público o de propiedad privada;
 
-V. Procurar el derecho al acceso, uso y disfrute preferente de los recursos pesqueros y acuícolas de las comunidades y pueblos indígenas, en los términos de la presente Ley, de los lugares que ocupen y habiten;
+V. Procurar el derecho al acceso, uso y disfrute preferente de los recursos pesqueros y acuícolas de los pueblos y comunidades indígenas y afromexicanas, en los términos de la presente Ley, de los lugares que ocupen y habiten;
+
+*Fracción reformada DOF 01-04-2024*
 
 VI. Establecer las bases y los mecanismos de coordinación entre las autoridades de la Federación, las entidades federativas y los municipios, para el mejor cumplimiento del objeto de esta Ley;
 
@@ -547,9 +548,9 @@ XII. Transversalidad para la instrumentación de políticas públicas con enfoqu
 
 *Fracción adicionada DOF 17-03-2015*
 
-XIII. Impulso regional equilibrado y equitativo, que priorice el desarrollo de las comunidades y pueblos indígenas;
+XIII. Impulso regional equilibrado y equitativo, que priorice el desarrollo de los pueblos y comunidades indígenas y afromexicanas;
 
-*Fracción adicionada DOF 17-03-2015*
+*Fracción adicionada DOF 17-03-2015. Reformada DOF 01-04-2024*
 
 XIV. Financiamiento para el desarrollo e innovación tecnológica y científica, modernización de la flota pesquera, unidades de cultivo, técnicas ecoeficientes, plantas procesadoras, métodos y artes de captura;
 
@@ -591,7 +592,9 @@ V. Investigación y desarrollo tecnológico para el manejo y procesamiento de re
 
 VI. Investigación científica y tecnológica orientada a incrementar la capacidad de producción pesquera;
 
-VII. Programas que fomenten la pesca de los habitantes de las comunidades indígenas, utilizando sus artes y métodos de pesca tradicionales;
+VII. Programas que fomenten la pesca de los habitantes de los pueblos y comunidades indígenas y afromexicanas, utilizando sus artes y métodos de pesca tradicionales;
+
+*Fracción reformada DOF 01-04-2024*
 
 VIII. Estudios para identificar los cuerpos de agua susceptibles de ser restaurados para la recuperación de los ecosistemas y, por ende, el incremento de la producción;
 
@@ -621,7 +624,9 @@ XV. Apoyos a los pescadores y acuacultores que se dediquen de manera legal y sus
 
 Para las acciones de inspección y vigilancia, la Secretaría, con la participación que corresponda a la Secretaría de Marina, tendrá como función primordial la salvaguarda de los recursos pesqueros y acuícolas, así como la prevención de infracciones administrativas.
 
-La Secretaría, en coordinación con los gobiernos de las entidades federativas y con la colaboración de los productores pesqueros y acuícolas, comunidades indígenas, los gobiernos municipales y otras instituciones públicas formulará, operará y evaluará el Programa Integral de Inspección y Vigilancia Pesquera y Acuícola para el Combate a la Pesca Ilegal, especialmente en las zonas sobreexplotadas y de repoblación, para enfrentarla con diversas acciones, así como para prevenir actos sancionados por la presente Ley y otras disposiciones aplicables.
+La Secretaría, en coordinación con los gobiernos de las entidades federativas y con la colaboración de los productores pesqueros y acuícolas, pueblos y comunidades indígenas y afromexicanas, los gobiernos municipales y otras instituciones públicas formulará, operará y evaluará el Programa Integral de Inspección y Vigilancia Pesquera y Acuícola para el Combate a la Pesca Ilegal, especialmente en las zonas sobreexplotadas y de repoblación, para enfrentarla con diversas acciones, así como para prevenir actos sancionados por la presente Ley y otras disposiciones aplicables.
+
+*Párrafo reformado DOF 01-04-2024*
 
 La Secretaría dispondrá de los recursos humanos, técnicos, financieros y materiales necesarios para la ejecución de las acciones previstas en el Programa y promoverá la participación de las demás dependencias y entidades de la Administración Pública Federal, de las entidades federativas y de los municipios, en los términos de la distribución de competencias y de los acuerdos o convenios que para tal efecto se celebren.
 
@@ -963,11 +968,17 @@ Los permisos se otorgarán cuando por la cuantía de la inversión no se requier
 
 El otorgamiento de concesiones y permisos, quedará sujeto a las modalidades que dicte el interés público, condicionado siempre a la disponibilidad y preservación del recurso de que se trate. La Secretaría basará sus decisiones en criterios de equidad social y en la información científica disponible del recurso pesquero. Asimismo, se otorgarán preferentemente a los habitantes de las comunidades locales, siempre y cuando utilicen artes de pesca autorizadas.
 
-En igualdad de circunstancias, tendrán preferencia las solicitudes de las comunidades indígenas. Cuando la concesión o permiso pueda afectar el hábitat de alguna comunidad indígena la autoridad deberá recabar el parecer de los representantes de dicha comunidad.
+En igualdad de circunstancias, tendrán preferencia las solicitudes de los pueblos y comunidades indígenas y afromexicanas. Cuando la concesión o permiso pueda afectar el hábitat de algún pueblo o comunidad indígena o afromexicana la autoridad deberá recabar el parecer de los representantes de dicha comunidad.
 
-Con el fin de apoyar las actividades productivas de las comunidades indígenas, la Secretaría promoverá programas que favorezcan su desarrollo sustentable. Asimismo les dotará de estímulos, recursos y tecnologías para que incrementen sus capacidades productivas.
+*Párrafo reformado DOF 01-04-2024*
 
-La Secretaría establecerá los procedimientos y mecanismos necesarios, para que los títulos o documentos en los que consten las concesiones y permisos, sean traducidos a las lenguas de los concesionarios o permisionarios pertenecientes a los pueblos indígenas, o bien, para asegurar que les sea interpretado su contenido.
+Con el fin de apoyar las actividades productivas de los pueblos y comunidades indígenas y afromexicanas, la Secretaría promoverá programas que favorezcan su desarrollo sustentable. Asimismo, les dotará de estímulos, recursos y tecnologías para que incrementen sus capacidades productivas.
+
+*Párrafo reformado DOF 01-04-2024*
+
+La Secretaría establecerá los procedimientos y mecanismos necesarios, para que los títulos o documentos en los que consten las concesiones y permisos, sean traducidos a las lenguas de los concesionarios o permisionarios pertenecientes a los pueblos y comunidades indígenas y afromexicanas o bien, para asegurar que les sea interpretado su contenido.
+
+*Párrafo reformado DOF 01-04-2024*
 
 ##### ARTÍCULO 44.
 
@@ -2526,3 +2537,19 @@ Por lo anterior, la entrada en vigor del presente Decreto no implicará erogacio
 Ciudad de México, a 25 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Olga Luz Espinosa Morales, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 22 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Cuadragésimo Segundo.-** Se reforman los artículos 2o., fracción V; 17, fracción XIII; 20, fracción VII; 21, segundo párrafo y 43, segundo, tercero y cuarto párrafos, de la Ley General de Pesca y Acuacultura Sustentables, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
