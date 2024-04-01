@@ -3,12 +3,11 @@ title: Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de
 abbreviation: LFFAOSC
 slug: lffaosc
 published_dof: 2004-02-09
-last_reform_dof: 2022-05-11
+last_reform_dof: 2024-04-01
 articles: 32
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFFAOSC.doc
-archived: https://web.archive.org/web/20220617232211/http://www.diputados.gob.mx/LeyesBiblio/doc/LFFAOSC.doc
-source_sha256: 4b03e888d396a2d252624c562e709c5697276edc5a0d5ed99f245d8c3a86b43a
-retrieved: 2022-06-17
+source_sha256: 2ae3ec0f51fffbe60b5972c87610f96ee618dd77fcf8dc35bf4fe3eef7d50cc8
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lffaosc.htm
 history_since: 2004-02-09
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de febrero de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 11-05-2022
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -103,7 +102,9 @@ III. Cívicas, enfocadas a promover la participación ciudadana en asuntos de in
 
 IV. Asistencia jurídica;
 
-V. Apoyo para el desarrollo de los pueblos y comunidades indígenas;
+V. Apoyo para el desarrollo de los pueblos y comunidades indígenas y afromexicanas;
+
+*Fracción reformada DOF 01-04-2024*
 
 VI. Promoción de la equidad de género;
 
@@ -624,3 +625,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Décimo Segundo.-** Se reforma el artículo 5, fracción V, de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
