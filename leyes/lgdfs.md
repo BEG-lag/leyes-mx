@@ -3,12 +3,11 @@ title: Ley General de Desarrollo Forestal Sustentable
 abbreviation: LGDFS
 slug: lgdfs
 published_dof: 2018-06-05
-last_reform_dof: 2022-04-28
+last_reform_dof: 2024-04-01
 articles: 173
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS.doc
-archived: https://web.archive.org/web/20230219224153/http://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS.doc
-source_sha256: a9b4892ffbca518540d96b14a4920abd30316c441ececec1fbb5f5ea56d7a5e0
-retrieved: 2023-02-19
+source_sha256: c919ea8b7a5ee8f7d78922bef5fca6e1d2dacf3b9afe3f885644f66f58dc9b85
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdfs.htm
 history_since: 2018-06-05
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 5 de junio de 2018
 
 TEXTO VIGENTE
 
-Última reforma publicada 28-04-2022
+Última reforma publicada 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -41,7 +40,9 @@ Artículo Primero.- Se expide la Ley General de Desarrollo Forestal Sustentable.
 
 ##### Artículo 1.
 
-La presente Ley es Reglamentaria del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, sus disposiciones son de orden e interés público y de observancia general en todo el territorio nacional, y tiene por objeto regular y fomentar el manejo integral y sustentable de los territorios forestales, la conservación, protección, restauración, producción, ordenación, el cultivo, manejo y aprovechamiento de los ecosistemas forestales del país y sus recursos; así como distribuir las competencias que en materia forestal correspondan a la Federación, las Entidades Federativas, Municipios y Demarcaciones Territoriales de la Ciudad de México, bajo el principio de concurrencia previsto en el artículo 73, fracción XXIX-G de la Constitución Política de los Estados Unidos Mexicanos, con el fin de propiciar el desarrollo forestal sustentable. Cuando se trate de recursos forestales cuya propiedad o legítima posesión corresponda a los pueblos y comunidades indígenas se observará lo dispuesto por el artículo 2o. de la Constitución Política de los Estados Unidos Mexicanos.
+La presente Ley es Reglamentaria del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, sus disposiciones son de orden e interés público y de observancia general en todo el territorio nacional, y tiene por objeto regular y fomentar el manejo integral y sustentable de los territorios forestales, la conservación, protección, restauración, producción, ordenación, el cultivo, manejo y aprovechamiento de los ecosistemas forestales del país y sus recursos; así como distribuir las competencias que en materia forestal correspondan a la Federación, las Entidades Federativas, Municipios y Demarcaciones Territoriales de la Ciudad de México, bajo el principio de concurrencia previsto en el artículo 73, fracción XXIX-G de la Constitución Política de los Estados Unidos Mexicanos, con el fin de propiciar el desarrollo forestal sustentable. Cuando se trate de recursos forestales cuya propiedad o legítima posesión corresponda a los pueblos y comunidades indígenas y afromexicanas se observará lo dispuesto por el artículo 2o. de la Constitución Política de los Estados Unidos Mexicanos.
+
+*Artículo reformado DOF 01-04-2024*
 
 ##### Artículo 2.
 
@@ -69,7 +70,9 @@ X. Garantizar, observar y promover el derecho al acceso a la información públi
 
 XI. Promover la prevención y el manejo integral de los agentes disruptivos que afecten a los ecosistemas forestales, mitigar sus efectos y restaurar los daños causados por estos;
 
-XII. Promover, en la política forestal, acciones afirmativas tendientes a garantizar la igualdad sustantiva de oportunidades para las mujeres, la población indígena, los jóvenes y las personas con capacidades diferentes, y
+XII. Promover, en la política forestal, acciones afirmativas tendientes a garantizar la igualdad sustantiva de oportunidades para las mujeres, las personas pertenecientes a los pueblos y comunidades indígenas y afromexicanas, los jóvenes y las personas con capacidades diferentes, y
+
+*Fracción reformada DOF 01-04-2024*
 
 XIII. Respetar, en el ámbito de la Ley, los derechos de las comunidades indígenas, afromexicanas y equiparables, así como el uso y disfrute de sus recursos forestales en los términos de normatividad nacional aplicable y los instrumentos internacionales vinculantes. Así como fomentar mecanismos de manejo y protección de los ecosistemas forestales de conformidad a sus prácticas y perspectivas, salvaguardando el conocimiento de las mismas, respetando sus derechos de consulta libre, previa e informada y su derecho de conocimiento fundamentado previo, según corresponda.
 
@@ -133,9 +136,13 @@ XXVI. Fomentar actividades que protejan la biodiversidad de los bosques producti
 
 XXVII. Promover acciones con fines de conservación y restauración de suelos;
 
-XXVIII. Contribuir al desarrollo socioeconómico de los pueblos y comunidades indígenas, así como de ejidatarios, comuneros, cooperativas, pequeños propietarios y demás poseedores de recursos forestales;
+XXVIII. Contribuir al desarrollo socioeconómico de los pueblos y comunidades indígenas y afromexicanas, así como de ejidatarios, comuneros, cooperativas, pequeños propietarios y demás poseedores de recursos forestales;
 
-XXIX. Proteger los derechos de las comunidades indígenas, equiparables a los de las comunidades indígenas y propietarios forestales, así como los derechos humanos en lo concerniente a la aplicación de la Ley;
+*Fracción reformada DOF 01-04-2024*
+
+XXIX. Proteger los derechos de los pueblos y comunidades indígenas y afromexicanas, equiparables a los de las comunidades indígenas y afromexicanas y propietarios forestales, así como los derechos humanos en lo concerniente a la aplicación de la Ley;
+
+*Fracción reformada DOF 01-04-2024*
 
 XXX. Desarrollar y fortalecer la capacidad institucional en un esquema de descentralización, desconcentración, coordinación, concurrencia y participación social;
 
@@ -145,11 +152,17 @@ XXXII. Dotar de mecanismos de coordinación, concertación y cooperación a las 
 
 XXXIII. Mejorar la efectividad de la coordinación en materia forestal en los ámbitos nacional, regional, estatal, municipal y de las demarcaciones territoriales de la Ciudad de México;
 
-XXXIV. Garantizar la participación de la sociedad, incluyendo a los pueblos y comunidades indígenas, en la aplicación, evaluación y seguimiento de la política forestal;
+XXXIV. Garantizar la participación de la sociedad, incluyendo a los pueblos y comunidades indígenas y afromexicanas, en la aplicación, evaluación y seguimiento de la política forestal;
 
-XXXV. Promover el diseño y la aplicación de instrumentos económicos para fomentar el desarrollo forestal, la provisión de servicios ambientales, los conocimientos, innovaciones y prácticas de las comunidades indígenas y locales, acciones de restauración de cuencas y conservación de la biodiversidad, así como medidas de prevención, adaptación y mitigación ante el cambio climático;
+*Fracción reformada DOF 01-04-2024*
 
-XXXVI. Impulsar el manejo forestal comunitario y el desarrollo de la empresa social forestal y comunal en los pueblos y comunidades indígenas y comunidades equiparables;
+XXXV. Promover el diseño y la aplicación de instrumentos económicos para fomentar el desarrollo forestal, la provisión de servicios ambientales, los conocimientos, innovaciones y prácticas de los pueblos y comunidades indígenas y afromexicanas y locales, acciones de restauración de cuencas y conservación de la biodiversidad, así como medidas de prevención, adaptación y mitigación ante el cambio climático;
+
+*Fracción reformada DOF 01-04-2024*
+
+XXXVI. Impulsar el manejo forestal comunitario y el desarrollo de la empresa social forestal y comunal en los pueblos y comunidades indígenas y afromexicanas y comunidades equiparables;
+
+*Fracción reformada DOF 01-04-2024*
 
 XXXVII. Impulsar y fomentar el manejo forestal sustentable como eje del desarrollo integral de las regiones rurales;
 
@@ -173,7 +186,9 @@ II. La ejecución de obras destinadas a la conservación, restauración, protecc
 
 ##### Artículo 5.
 
-La propiedad de los recursos forestales comprendidos dentro del territorio nacional corresponde a los ejidos, las comunidades, pueblos y comunidades indígenas, personas físicas o morales, la Federación, las Entidades Federativas, Municipios y Demarcaciones Territoriales de la Ciudad de México que sean propietarios de los terrenos donde aquéllos se ubiquen. Los procedimientos establecidos por esta Ley no alterarán el régimen de propiedad de dichos terrenos.
+La propiedad de los recursos forestales comprendidos dentro del territorio nacional corresponde a los ejidos, las comunidades, pueblos y comunidades indígenas y afromexicanas, personas físicas o morales, la Federación, las Entidades Federativas, Municipios y Demarcaciones Territoriales de la Ciudad de México que sean propietarios de los terrenos donde aquéllos se ubiquen. Los procedimientos establecidos por esta Ley no alterarán el régimen de propiedad de dichos terrenos.
+
+*Artículo reformado DOF 01-04-2024*
 
 ##### Artículo 6.
 
@@ -285,7 +300,9 @@ XXXIII. Legítimo poseedor: El poseedor de buena fe en los términos del Código
 
 XXXIV. Manejo del Fuego en Áreas Forestales: Es el proceso que comprende el conjunto de acciones y procedimientos que tiene por objeto evaluar y manejar los riesgos planteados por el uso del fuego, su rol ecológico, los beneficios económicos, sociales y ambientales en los ecosistemas forestales en los que ocurre;
 
-XXXV. Manejo forestal comunitario: Es el que realizan, de manera colectiva, en las diversas fases de la cadena de valor, los núcleos agrarios, los pueblos indígenas, comunidades, propietarios y poseedores legítimos, bajo los principios de sustentabilidad, equidad, inclusión y respeto a las tradiciones, usos y costumbres;
+XXXV. Manejo forestal comunitario: Es el que realizan, de manera colectiva, en las diversas fases de la cadena de valor, los núcleos agrarios, los pueblos y comunidades indígenas y afromexicanas, comunidades, propietarios y poseedores legítimos, bajo los principios de sustentabilidad, equidad, inclusión y respeto a las tradiciones, usos y costumbres;
+
+*Fracción reformada DOF 01-04-2024*
 
 XXXVI. Manejo forestal sustentable: Es el proceso que comprende el conjunto de acciones y procedimientos que tienen por objeto la ordenación, el cultivo, la protección, la conservación, la restauración y el aprovechamiento de los recursos y servicios ambientales de un ecosistema forestal, considerando los principios ecológicos, respetando la integralidad funcional e interdependencia de recursos y sin que disminuya o ponga en riesgo la capacidad productiva de los ecosistemas y recursos existentes en la misma;
 
@@ -435,7 +452,9 @@ III. Mecanismos para el seguimiento y control del cumplimiento de derechos y sal
 
 Los instrumentos legales y de política para regular y fomentar la conservación, mejora y desarrollo de los recursos forestales, deben garantizar el respeto a las salvaguardas reconocidas por el derecho internacional, así como lo siguiente:
 
-I. Consentimiento libre, previo e informado de ejidos, comunidades y pueblos indígenas;
+I. Consentimiento libre, previo e informado de ejidos, comunidades y pueblos y comunidades indígenas y afromexicanas;
+
+*Fracción reformada DOF 01-04-2024*
 
 II. Distribución equitativa de beneficios;
 
@@ -447,9 +466,13 @@ V. Pluralidad y participación social;
 
 VI. Transparencia, acceso a la información y rendición de cuentas;
 
-VII. Reconocimiento y respeto a las formas de organización interna y libre determinación de los pueblos indígenas y comunidades equiparables, y
+VII. Reconocimiento y respeto a las formas de organización interna y libre determinación de los pueblos y comunidades indígenas y afromexicanas y comunidades equiparables, y
 
-VIII. Reconocimiento y respeto de las prácticas culturales tradicionales de las comunidades locales e indígenas.
+*Fracción reformada DOF 01-04-2024*
+
+VIII. Reconocimiento y respeto de las prácticas culturales tradicionales de las comunidades locales y de los pueblos y comunidades indígenas y afromexicanas.
+
+*Fracción reformada DOF 01-04-2024*
 
 Los principios que guían la construcción y aplicación del Marco de Implementación y Cumplimiento de Salvaguardas son: Legalidad, acceso a la justicia, operatividad, complementariedad, integralidad, transparencia y rendición de cuentas, pluriculturalidad, participación plena y sustentabilidad.
 
@@ -603,9 +626,13 @@ XXI. Prestar asesoría y capacitación en prácticas y métodos que conlleven un
 
 XXII. Asesorar y capacitar a los propietarios y poseedores forestales en la elaboración y ejecución de programas de manejo forestal, y en la formulación de avisos para el establecimiento de plantaciones forestales comerciales, así como en la diversificación de las actividades forestales;
 
-XXIII. Capacitar a los pueblos indígenas, a los ejidos y comunidades forestales, en el desarrollo de su organización, así como en la creación de empresas sociales forestales;
+XXIII. Capacitar a los pueblos y comunidades indígenas y afromexicanas, a los ejidos y comunidades forestales, en el desarrollo de su organización, así como en la creación de empresas sociales forestales;
 
-XXIV. Brindar atención, de forma coordinada con la Federación, Municipios y Demarcaciones Territoriales de la Ciudad de México, a los asuntos relacionados con la conservación y mejoramiento de ecosistemas forestales de los pueblos y comunidades indígenas;
+*Fracción reformada DOF 01-04-2024*
+
+XXIV. Brindar atención, de forma coordinada con la Federación, Municipios y Demarcaciones Territoriales de la Ciudad de México, a los asuntos relacionados con la conservación y mejoramiento de ecosistemas forestales de los pueblos y comunidades indígenas y afromexicanas;
+
+*Fracción reformada DOF 01-04-2024*
 
 XXV. Diseñar, en coordinación con la Federación y con apego a los instrumentos de planeación de política nacional, estrategias y programas que contribuyan a la reducción de emisiones por deforestación y degradación forestal;
 
@@ -859,13 +886,17 @@ XV. Ejecutar y promover programas productivos, de restauración, de protección,
 
 XVI. Fomentar y favorecer la cadena productiva forestal y de sus recursos asociados, impulsando actividades forestales diversificadas e integradas, así como la exportación de productos forestales procesados y sus derivados;
 
-XVII. Coordinar con las autoridades de las Entidades Federativas, Municipales y Demarcaciones Territoriales de la Ciudad de México, los programas y acciones que coadyuven con los pueblos y comunidades indígenas en la conservación y mejoramiento de su territorio y a preservar la integridad de sus tierras, promoviendo el desarrollo sustentable de las mismas, con base en programas educativos de contenido forestal;
+XVII. Coordinar con las autoridades de las Entidades Federativas, Municipales y Demarcaciones Territoriales de la Ciudad de México, los programas y acciones que coadyuven con los pueblos y comunidades indígenas y afromexicanas en la conservación y mejoramiento de su territorio y a preservar la integridad de sus tierras, promoviendo el desarrollo sustentable de las mismas, con base en programas educativos de contenido forestal;
+
+*Fracción reformada DOF 01-04-2024*
 
 XVIII. Impulsar la participación directa de los propietarios y poseedores de los recursos forestales en la protección, vigilancia, ordenación, aprovechamiento, cultivo, transformación y comercialización de los mismos;
 
 XIX. Constituirse en enlace con otras dependencias y entidades de la Administración Pública Federal y con los gobiernos de las Entidades Federativas, de los Municipios, y de las Demarcaciones Territoriales de la Ciudad de México para la ejecución de sus respectivos programas de manejo del fuego;
 
-XX. Brindar asesoría y capacitación a los pueblos y comunidades indígenas, respetando su diversidad cultural y patrimonio cultural inmaterial para que éstos puedan organizarse para la producción y aprovechamientos forestales en los términos previstos por esta Ley y de acuerdo con sus usos y costumbres cuando así proceda;
+XX. Brindar asesoría y capacitación a los pueblos y comunidades indígenas y afromexicanas, respetando su diversidad cultural y patrimonio cultural inmaterial para que éstos puedan organizarse para la producción y aprovechamientos forestales en los términos previstos por esta Ley y de acuerdo con sus usos y costumbres cuando así proceda;
+
+*Fracción reformada DOF 01-04-2024*
 
 XXI. Ejecutar y promover programas productivos, de restauración, de protección, de conservación y de aprovechamiento sustentable de los ecosistemas forestales y de los suelos en terrenos forestales o preferentemente forestales;
 
@@ -1043,7 +1074,9 @@ VIII. Vigilar que la capacidad de transformación de la industria forestal exist
 
 IX. Promover una cultura forestal que fomente el cuidado, preservación y aprovechamiento forestal sustentable, así como de sus bienes y servicios ambientales, su valoración económica, social y de seguridad que se proyecte en actitudes, conductas y hábitos de consumo responsable;
 
-X. La protección de los derechos de los pueblos y comunidades indígenas, así como de ejidatarios, comuneros, pequeños propietarios y los legítimos poseedores de recursos forestales;
+X. La protección de los derechos de los pueblos y comunidades indígenas y afromexicanas, así como de ejidatarios, comuneros, pequeños propietarios y los legítimos poseedores de recursos forestales;
+
+*Fracción reformada DOF 01-04-2024*
 
 XI. Un enfoque territorial y ecosistémico, que coordine acciones de los diversos agentes involucrados en los territorios forestales, y
 
@@ -1057,7 +1090,9 @@ En la planeación y realización de acciones a cargo de las dependencias y entid
 
 Son criterios obligatorios de política forestal de carácter social, los siguientes:
 
-I. El respeto a los derechos de los pueblos y comunidades indígenas y equiparables y la participación plena y efectiva de ellos y sus organizaciones en la elaboración y ejecución de los programas forestales de las áreas en que habiten, en concordancia con la Ley de Desarrollo Rural Sustentable y otros ordenamientos; así como a su conocimiento de la naturaleza, cultura y tradiciones;
+I. El respeto a los derechos de los pueblos y comunidades indígenas y afromexicanas y equiparables y la participación plena y efectiva de ellos y sus organizaciones en la elaboración y ejecución de los programas forestales de las áreas en que habiten, en concordancia con la Ley de Desarrollo Rural Sustentable y otros ordenamientos; así como a su conocimiento de la naturaleza, cultura y tradiciones;
+
+*Fracción reformada DOF 01-04-2024*
 
 II. La incorporación efectiva de los propietarios forestales y sus organizaciones en la silvicultura, producción, industria y comercio de los productos forestales, la diversificación o uso múltiple y los bienes y servicios ambientales;
 
@@ -1557,7 +1592,9 @@ La ejecución, desarrollo y cumplimiento de los programas de manejo forestal y l
 
 ##### Artículo 60.
 
-La Secretaría y la Comisión establecerán los procedimientos y mecanismos necesarios, para que los títulos o documentos en los que consten las autorizaciones, sean traducidos a las lenguas de los solicitantes o titulares de aprovechamientos forestales pertenecientes a pueblos y comunidades indígenas, o bien, para asegurar que les sea interpretado su contenido.
+La Secretaría y la Comisión establecerán los procedimientos y mecanismos necesarios, para que los títulos o documentos en los que consten las autorizaciones, sean traducidos a las lenguas de los solicitantes o titulares de aprovechamientos forestales pertenecientes a pueblos y comunidades indígenas y afromexicanas, o bien, para asegurar que les sea interpretado su contenido.
+
+*Artículo reformado DOF 01-04-2024*
 
 ##### Artículo 61.
 
@@ -1857,9 +1894,11 @@ En el Reglamento se establecerán los requisitos para solicitar la autorización
 
 ##### Artículo 87.
 
-Las colectas y usos con fines comerciales o de investigación de los recursos biológicos forestales deberán reconocer los derechos de las comunidades indígenas a la propiedad, conocimiento y uso de las variedades locales.
+Las colectas y usos con fines comerciales o de investigación de los recursos biológicos forestales deberán reconocer los derechos de los pueblos y comunidades indígenas y afromexicanas a la propiedad, conocimiento y uso de las variedades locales.
 
-Cuando además se pretenda aprovechar los conocimientos, las innovaciones y las prácticas de los pueblos y comunidades indígenas y locales sobre los recursos biológicos forestales, deberá reconocerse la propiedad del conocimiento de los pueblos indígenas y presentar un convenio celebrado entre el solicitante de la autorización a que se refiere el artículo anterior y la comunidad titular del conocimiento, en el que se acredite que se cuenta con el consentimiento previo, expreso e informado de ésta.
+Cuando además se pretenda aprovechar los conocimientos, las innovaciones y las prácticas de los pueblos y comunidades indígenas y afromexicanas y locales sobre los recursos biológicos forestales, deberá reconocerse la propiedad del conocimiento de los pueblos y comunidades indígenas y afromexicanas y presentar un convenio celebrado entre el solicitante de la autorización a que se refiere el artículo anterior y la comunidad titular del conocimiento, en el que se acredite que se cuenta con el consentimiento previo, expreso e informado de ésta.
+
+*Artículo reformado DOF 01-04-2024*
 
 ##### Artículo 88.
 
@@ -1871,7 +1910,9 @@ En su caso podrán emitirse Normas Oficiales Mexicanas en dichas materias.
 
 ##### Artículo 89.
 
-La Comisión promoverá el conocimiento tradicional del uso de los recursos forestales de los pueblos y comunidades indígenas y ejidos.
+La Comisión promoverá el conocimiento tradicional del uso de los recursos forestales de los pueblos y comunidades indígenas y afromexicanas y ejidos.
+
+*Artículo reformado DOF 01-04-2024*
 
 ##### Artículo 90.
 
@@ -2463,7 +2504,9 @@ III. Establecer espacios orientados a elevar el nivel de cultura, educación y c
 
 IV. Promover la actualización de los contenidos curriculares en materia de conservación, protección, restauración y aprovechamientos forestales en el sistema educativo nacional, que fortalezcan y fomenten la cultura forestal;
 
-V. Propiciar la divulgación, el uso, respeto y reconocimiento de costumbres, tradiciones y prácticas culturales propias de los pueblos y comunidades indígenas que habitan en las regiones forestales;
+V. Propiciar la divulgación, el uso, respeto y reconocimiento de costumbres, tradiciones y prácticas culturales propias de los pueblos y comunidades indígenas y afromexicanas que habitan en las regiones forestales;
+
+*Fracción reformada DOF 01-04-2024*
 
 VI. Contribuir al diseño, formulación, elaboración y publicación de materiales de comunicación educativa y guías técnicas actualizadas, que vinculen la relación de la sociedad y lo forestal;
 
@@ -2503,7 +2546,9 @@ La Secretaría y la Comisión desarrollarán mecanismos de vinculación social p
 
 ##### Artículo 147.
 
-El Ejecutivo Federal, por conducto de la Secretaría y de la Comisión, de acuerdo a sus atribuciones, promoverá la participación de la sociedad en la planeación, diseño, aplicación y evaluación de los programas e instrumentos de la política forestal a que se refiere esta Ley, con base al Sistema Nacional de Planeación Democrática, convocando a las organizaciones de silvicultores, productores forestales, industriales, núcleos agrarios y comunidades indígenas, instituciones educativas y de investigación, agrupaciones sociales y privadas, asociaciones o individuos relacionados con los servicios forestales y demás personas interesadas para que manifiesten su opinión y propuestas respecto de los programas e instrumentos de la política forestal nacional, regional, estatal, distrital, o municipal o de las Demarcaciones Territoriales de la Ciudad de México.
+El Ejecutivo Federal, por conducto de la Secretaría y de la Comisión, de acuerdo a sus atribuciones, promoverá la participación de la sociedad en la planeación, diseño, aplicación y evaluación de los programas e instrumentos de la política forestal a que se refiere esta Ley, con base al Sistema Nacional de Planeación Democrática, convocando a las organizaciones de silvicultores, productores forestales, industriales, núcleos agrarios, pueblos y comunidades indígenas y afromexicanas, instituciones educativas y de investigación, agrupaciones sociales y privadas, asociaciones o individuos relacionados con los servicios forestales y demás personas interesadas para que manifiesten su opinión y propuestas respecto de los programas e instrumentos de la política forestal nacional, regional, estatal, distrital, o municipal o de las Demarcaciones Territoriales de la Ciudad de México.
+
+*Artículo reformado DOF 01-04-2024*
 
 ##### Artículo 148.
 
@@ -2543,7 +2588,9 @@ Dicho Consejo será presidido por el Titular de la Secretaría, siendo el Presid
 
 La Secretaría y la Comisión, junto con los gobiernos de las Entidades Federativas, integrarán los Consejos Estatales Forestales, mismos que fungirán como órganos de carácter consultivo y de asesoramiento en las materias de esta Ley.
 
-Para el caso de estos, se garantizará en todo momento la participación de los representantes de comunidades forestales, académicos, pueblos indígenas, profesional, industrial, sociedad civil, jóvenes, mujeres, y Gobierno Federal; siendo así de manera enunciativa más no limitativa.
+Para el caso de estos, se garantizará en todo momento la participación de los representantes de comunidades forestales, académicos, pueblos y comunidades indígenas y afromexicanas, profesional, industrial, sociedad civil, jóvenes, mujeres, y Gobierno Federal; siendo así de manera enunciativa más no limitativa.
+
+*Párrafo reformado DOF 01-04-2024*
 
 En las leyes locales de la materia y sus reglamentos, se establecerá la composición y funcionamiento de estos. Asimismo, se establecerá la vinculación de los Consejos Estatales Forestales con los Consejos en materia de Medio Ambiente y Desarrollo Rural Sustentable en los ámbitos previstos en las leyes correspondientes.
 
@@ -2890,3 +2937,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 15 de marzo de 2022.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Delgadillo García, Secretaria.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Segundo.-** Se reforman el artículo 1; la fracción XII del artículo 2; las fracciones XXVIII, XXIX, XXXIV, XXXV y XXXVI del artículo 3; el artículo 5; la fracción XXXV del artículo 7; las fracciones I, VII y VIII, del tercer párrafo del artículo 8; las fracciones XXIII y XXIV del artículo 11; las fracciones XVII y XX del artículo 20; la fracción X del artículo 29; la fracción I del artículo 31; los artículos 60; 87; y 89; la fracción V del artículo 144; el artículo 147 y el segundo párrafo del artículo 153 de la Ley General de Desarrollo Forestal Sustentable, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
