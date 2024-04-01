@@ -3,12 +3,11 @@ title: Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrol
 abbreviation: LGAHOTDU
 slug: lgahotdu
 published_dof: 2016-11-28
-last_reform_dof: 2021-06-01
+last_reform_dof: 2024-04-01
 articles: 119
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_010621.doc
-archived: https://web.archive.org/web/20210821100045/http://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_010621.doc
-source_sha256: 3a20fefd2a592c9449fad1013b87b7d49c2fd9b0aa5e74253d53f6934db7cba5
-retrieved: 2021-08-21
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU.doc
+source_sha256: 6d4165f22b6b4ad972b7fc2b9423fcd5ff27e8f41a4717a01c2fa249ef50ff7b
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgahotdu.htm
 history_since: 2016-11-28
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 28 de noviembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-06-2021
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -675,7 +674,9 @@ VIII. Las políticas generales para el ordenamiento territorial, de las zonas me
 
 IX. Los lineamientos y estrategias que orienten la inversión pública y privada a proyectos prioritarios para el Desarrollo Urbano del país;
 
-X. Las metas generales en cuanto a la calidad de vida en los Centros de Población urbanos y rurales del país, así como en las comunidades indígenas;
+X. Las metas generales en cuanto a la calidad de vida en los Centros de Población urbanos y rurales del país, así como en los pueblos y comunidades indígenas y afromexicanas;
+
+*Fracción reformada DOF 01-04-2024*
 
 XI. Los requerimientos globales de Reservas territoriales para el Desarrollo Urbano, así como los mecanismos para satisfacer dichas necesidades;
 
@@ -925,7 +926,9 @@ El decreto a que se refiere el párrafo anterior, contendrá las determinaciones
 
 #### Artículo 50.
 
-La fundación de Centros de Población deberá realizarse en tierras susceptibles para el aprovechamiento urbano, evaluando su impacto ambiental y respetando primordialmente las áreas naturales protegidas, el patrón de Asentamiento Humano rural y las comunidades indígenas.
+La fundación de Centros de Población deberá realizarse en tierras susceptibles para el aprovechamiento urbano, evaluando su impacto ambiental y respetando primordialmente las áreas naturales protegidas, el patrón de Asentamiento Humano rural y los pueblos y comunidades indígenas y afromexicanas.
+
+*Artículo reformado DOF 01-04-2024*
 
 #### Artículo 51.
 
@@ -1455,7 +1458,9 @@ II. La supervisión del financiamiento, construcción y operación de proyectos 
 
 III. El financiamiento y operación de proyectos estratégicos urbanos, habitacionales, industriales, comerciales, recreativos y turísticos;
 
-IV. La ejecución de acciones y obras urbanas para el Mejoramiento y Conservación de zonas populares de los Centros de Población y de las comunidades rurales e indígenas;
+IV. La ejecución de acciones y obras urbanas para el Mejoramiento y Conservación de zonas populares de los Centros de Población, de las comunidades rurales, y de los pueblos y comunidades indígenas y afromexicanas;
+
+*Fracción reformada DOF 01-04-2024*
 
 V. La protección del Patrimonio Natural y Cultural de los Centros de Población;
 
@@ -1798,3 +1803,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Edgar Guzmán Valdez, Secretario.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Séptimo.-** Se reforman la fracción X del artículo 26, el artículo 50 y la fracción IV del artículo 93 de la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María
