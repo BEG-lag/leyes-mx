@@ -3,12 +3,11 @@ title: Ley de la Comisión Nacional de los Derechos Humanos
 abbreviation: LCNDH
 slug: lcndh
 published_dof: 1992-06-29
-last_reform_dof: 2023-01-19
+last_reform_dof: 2024-04-01
 articles: 86
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCNDH.doc
-archived: https://web.archive.org/web/20230219214736/http://www.diputados.gob.mx/LeyesBiblio/doc/LCNDH.doc
-source_sha256: a6b55f0ffad4e7d2574957599b1d2f695d7a69af3da0c513781d9b1e651bc43e
-retrieved: 2023-02-19
+source_sha256: 5abb28482f042d488490c838d2545b1cf74b14b79272b6baa66d5cba1c75b394
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcndh.htm
 history_since: 2006-06-30
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 29 de junio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-01-2023
+Últimas reformas publicadas DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -77,11 +76,15 @@ El personal de la Comisión Nacional deberá manejar de manera confidencial la i
 
 #### Artículo 5o.
 
-La Comisión Nacional se integrará con un Presidente, una Secretaría Ejecutiva, Visitadores Generales así como el número de visitadores adjuntos y personal profesional, técnico y administrativo necesario para la realización de sus funciones.
+La Comisión Nacional se integrará con una Presidencia, una Secretaría Ejecutiva, Visitadurías Generales, así como el número de visitadurías adjuntas y personal profesional, técnico y administrativo necesario para la realización de sus funciones.
 
-*Párrafo reformado DOF 15-06-2012*
+*Párrafo reformado DOF 15-06-2012, 26-03-2024*
 
 La Comisión Nacional para el mejor desempeño de sus responsabilidades contará con un Consejo.
+
+En la designación de las Visitadurías Generales se debe aplicar el principio de paridad de género.
+
+*Párrafo adicionado DOF 26-03-2024*
 
 #### Artículo 6o.
 
@@ -121,7 +124,9 @@ XI Bis.- Presidir y garantizar el cumplimiento de las atribuciones conferidas al
 
 *Fracción adicionada DOF 26-06-2017*
 
-XII. Supervisar el respeto a los derechos humanos en el sistema de reinserción social del país mediante la elaboración de un diagnóstico anual sobre la situación que éstos guarden.
+XII.- Supervisar el respeto a los derechos humanos en el sistema de reinserción social y en las estancias migratorias del país mediante la elaboración de un diagnóstico anual sobre la situación que éstos guarden.
+
+*Párrafo reformado DOF 01-04-2024*
 
 En dicho diagnóstico deberán incluirse, además de las evaluaciones que la Comisión pondere, datos estadísticos sobre el número, las causas y efectos de los homicidios, así como de las riñas, motines, desórdenes, abusos y quejas documentadas que sucedan en las prisiones, centros de detención y retención federales y locales.
 
@@ -130,6 +135,10 @@ El diagnóstico se hará del conocimiento de las dependencias federales y locale
 *Fracción reformada DOF 10-06-2013*
 
 XIII.- Formular programas y proponer acciones en coordinación con las dependencias competentes que impulsen el cumplimiento dentro del territorio nacional de los tratados, convenciones y acuerdos internacionales signados y ratificados por México en materia de derechos humanos;
+
+XIII Bis.- Promover la cultura de la paz;
+
+*Fracción adicionada DOF 01-04-2024*
 
 XIV.- Proponer al Ejecutivo Federal, en los términos de la legislación aplicable, la suscripción de convenios o acuerdos internacionales en materia de derechos humanos;
 
@@ -575,9 +584,9 @@ La Comisión Nacional designará personal de guardia para recibir y atender las 
 
 #### Artículo 29.
 
-La Comisión Nacional deberá poner a disposición de los reclamantes formularios que faciliten el trámite, y en todos los casos ejercerá la suplencia en la deficiencia de la queja, para lo cual la Comisión orientará y apoyará a los comparecientes sobre el contenido de su queja o reclamación. Las quejas también podrán presentarse oralmente, cuando los comparecientes no puedan escribir o sean menores de edad. Tratándose de personas que no hablen o entiendan correctamente el idioma español, o de aquellas pertenecientes a los pueblos o comunidades indígenas que así lo requieran o personas con discapacidad auditiva, se les proporcionará gratuitamente un traductor o intérprete que tenga conocimiento de su lengua y cultura, o en su caso intérprete de lengua de señas mexicanas.
+La Comisión Nacional deberá poner a disposición de los reclamantes formularios que faciliten el trámite, y en todos los casos ejercerá la suplencia en la deficiencia de la queja, para lo cual la Comisión orientará y apoyará a los comparecientes sobre el contenido de su queja o reclamación. Las quejas también podrán presentarse oralmente, cuando los comparecientes no puedan escribir o sean menores de edad. Tratándose de personas que no hablen o entiendan correctamente el idioma español, o de aquellas pertenecientes a los pueblos y comunidades indígenas y afromexicanas que así lo requieran o personas con discapacidad auditiva, se les proporcionará gratuitamente un traductor o intérprete que tenga conocimiento de su lengua y cultura, o en su caso intérprete de lengua de señas mexicanas.
 
-*Artículo reformado DOF 23-04-2013*
+*Artículo reformado DOF 23-04-2013, 01-04-2024*
 
 #### Artículo 30.
 
@@ -1372,3 +1381,67 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 13 de diciembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de enero de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforma y adiciona el artículo 5o. de la Ley de la Comisión Nacional de los Derechos Humanos.
+
+*Publicado en el Diario Oficial de la Federación el 26 de marzo de 2024*
+
+**Artículo Único.-** Se reforma el primer párrafo y se adiciona un tercer párrafo al artículo 5o. de la Ley de la Comisión Nacional de los Derechos Humanos, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 8 de febrero de 2024.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Pedro Vázquez González, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 25 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción XII del artículo 6o. de la Ley de la Comisión Nacional de los Derechos Humanos.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Único.-** Se reforma la fracción XII, primer párrafo, del artículo 6o. de la Ley de la Comisión Nacional de los Derechos Humanos, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción XIII Bis al artículo 6o. de la Ley de la Comisión Nacional de los Derechos Humanos.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Único.-** Se adiciona una fracción XIII Bis al artículo 6o. de la Ley de la Comisión Nacional de los Derechos Humanos, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Vigésimo Segundo.-** Se reforma el artículo 29 de la Ley de la Comisión Nacional de los Derechos Humanos, para quedar como sigue:
+
+………..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
