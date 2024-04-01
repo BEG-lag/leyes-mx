@@ -3,21 +3,22 @@ title: Ley Federal de Zonas Económicas Especiales
 abbreviation: LFZEE
 slug: lfzee
 published_dof: 2016-06-01
-last_reform_dof: null
+last_reform_dof: 2024-04-01
 articles: 50
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFZEE.doc
-archived: https://web.archive.org/web/20190711024208/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFZEE.doc
-source_sha256: 0857d88dda8574e2a63dbf64b2cf878580812f7dffabfbbbf4cc9b6f399ddc47
-retrieved: 2019-07-11
+source_sha256: fc27c3020f0b6952ccb81c290dbcdd699df90f23dd63409bfc8d82dbc2f0ea58
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfzee.htm
 history_since: 2016-06-01
 ---
 
 # LEY FEDERAL DE ZONAS ECONÓMICAS ESPECIALES
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 1 de junio de 2016
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 1 de junio de 2016
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -375,7 +376,9 @@ La Secretaría deberá informar al Administrador Integral sobre la presencia de 
 
 #### Artículo 18.
 
-Con la finalidad de tomar en cuenta los intereses y derechos de las comunidades y pueblos indígenas en las Zonas y su Área de Influencia, la Comisión Nacional para el Desarrollo de los Pueblos Indígenas, la Secretaría de Gobernación y la Secretaría, en forma coordinada, realizarán los procedimientos de consulta previa, libre e informada necesarios y cualquier otra actividad necesaria para su salvaguarda, con la participación que corresponda a las entidades federativas y municipios involucrados.
+Con la finalidad de tomar en cuenta los intereses y derechos de los pueblos y comunidades indígenas y afromexicanas en las Zonas y su Área de Influencia, el Instituto Nacional de los Pueblos Indígenas, la Secretaría de Gobernación y la Secretaría, en forma coordinada, realizarán los procedimientos de consulta previa, libre e informada necesarios y cualquier otra actividad necesaria para su salvaguarda, con la participación que corresponda a las entidades federativas y municipios involucrados.
+
+*Párrafo reformado DOF 01-04-2024*
 
 En términos del Programa de Desarrollo se fomentarán programas de vinculación con empresas y trabajadores locales, y de responsabilidad social, con el objeto de promover el desarrollo humano y sustentable de las comunidades o localidades en las que se ubique la Zona y su Área de Influencia.
 
@@ -948,3 +951,21 @@ Las responsabilidades administrativas a que se refiere el presente Capítulo ser
 Ciudad de México, a 27 de abril de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Ramón Bañales Arambula, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en Lázaro Cárdenas, Michoacán, a treinta y uno de mayo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Noveno.-** Se reforma el artículo 18, primer párrafo, de la Ley Federal de Zonas Económicas Especiales, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
