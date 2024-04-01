@@ -3,23 +3,23 @@ title: Ley de la Fiscalía General de la República
 abbreviation: LFGR
 slug: lfgr
 published_dof: 2021-05-20
-last_reform_dof: 2023-09-27
+last_reform_dof: 2024-04-01
 articles: 101
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFGR.doc
-archived: https://web.archive.org/web/20240405093357/https://www.diputados.gob.mx/LeyesBiblio/doc/LFGR.doc
-source_sha256: 2ba29282d77d70e1a6372dcc7d3e0f10d29160d6efade7f08cb587597acfe3b0
-retrieved: 2024-04-05
+archived: https://web.archive.org/web/20240629192003/http://www.diputados.gob.mx/LeyesBiblio/doc/LFGR.doc
+source_sha256: 3f42ec58d15bf37f87399dc51bd5143cdb293274f19e125dde87de4c2f767b25
+retrieved: 2024-06-29
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfgr.htm
 history_since: 2021-05-20
 ---
 
 # LEY DE LA FISCALÍA GENERAL DE LA REPÚBLICA
 
-TEXTO VIGENTE
-
 Nueva Ley publicada en el Diario Oficial de la Federación el 20 de mayo de 2021
 
-Declaratoria de invalidez de artículos por Sentencia de la SCJN DOF 27-09-2023 y notificados los puntos resolutivos previamente al Congreso de la Unión para efectos legales el 28-03-2023
+TEXTO VIGENTE
+
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -223,7 +223,9 @@ IV. A la Fiscalía Especializada en materia de Delitos Electorales, la investiga
 
 V. A la Fiscalía Especializada en materia de Combate a la Corrupción, la investigación y persecución de los delitos contenidos en el Título Décimo del Libro Segundo del Código Penal Federal;
 
-VI. A la Fiscalía Especializada en materia de Derechos Humanos, la investigación y persecución de los delitos del orden federal previstos en: la Ley General para Prevenir, Investigar y Sancionar la Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes; en la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas; y de conocer de los delitos cometidos contra algún periodista, persona o instalación que dolosamente afecten, limiten o menoscaben el derecho a la información o a la libertad de expresión; de delitos derivados de asuntos de violaciones o violaciones graves a derechos humanos denunciados por la Comisión Nacional de los Derechos Humanos; de los delitos del orden federal en los que el sujeto pasivo o activo del mismo sea una persona migrante y, en ejercicio de la facultad de atracción, cuando se trate de un asunto de trascendencia social, la cual deberá ejercerse obligatoriamente cuando exista una declaración de violaciones graves a derechos humanos; de los delitos del orden federal en los que se encuentren involucradas personas de algún pueblo o comunidad indígena y, en ejercicio de la facultad de atracción, cuando se trate de un asunto de trascendencia social; así como de intervenir con las unidades administrativas de la Institución en el trámite y seguimiento de las Quejas, Conciliaciones y Recomendaciones de la Comisión Nacional de los Derechos Humanos. Asimismo, brindar atención a las víctimas u ofendidos del delito y facilitar el acceso de la comunidad a los servicios requeridos por ésta, en el ámbito de competencia de la Fiscalía General, promoviendo acciones de coordinación con dependencias y entidades federales, estatales y municipales;
+VI. A la Fiscalía Especializada en materia de Derechos Humanos, la investigación y persecución de los delitos del orden federal previstos en: la Ley General para Prevenir, Investigar y Sancionar la Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes; en la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas; y de conocer de los delitos cometidos contra algún periodista, persona o instalación que dolosamente afecten, limiten o menoscaben el derecho a la información o a la libertad de expresión; de delitos derivados de asuntos de violaciones o violaciones graves a derechos humanos denunciados por la Comisión Nacional de los Derechos Humanos; de los delitos del orden federal en los que el sujeto pasivo o activo del mismo sea una persona migrante y, en ejercicio de la facultad de atracción, cuando se trate de un asunto de trascendencia social, la cual deberá ejercerse obligatoriamente cuando exista una declaración de violaciones graves a derechos humanos; de los delitos del orden federal en los que se encuentren involucradas personas pertenecientes a pueblos y comunidades indígenas o afromexicanas y, en ejercicio de la facultad de atracción, cuando se trate de un asunto de trascendencia social; así como de intervenir con las unidades administrativas de la Institución en el trámite y seguimiento de las Quejas, Conciliaciones y Recomendaciones de la Comisión Nacional de los Derechos Humanos. Asimismo, brindar atención a las víctimas u ofendidos del delito y facilitar el acceso de la comunidad a los servicios requeridos por ésta, en el ámbito de competencia de la Fiscalía General, promoviendo acciones de coordinación con dependencias y entidades federales, estatales y municipales;
+
+*Fracción reformada DOF 01-04-2024*
 
 VII. A la Fiscalía Especializada en Delitos de Violencia Contra las Mujeres y Trata de Personas, la investigación y persecución de los delitos del orden federal previstos en: el Código Penal Federal, relativos a hechos de violencia contra las mujeres por su condición de género y a los cometidos contra niñas, niños y adolescentes que sean competencia de la Federación; y en la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos;
 
@@ -1801,7 +1803,7 @@ Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Pres
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
 
-RESOLUTIVOS DE SENTENCIA DE LA SCJN
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
 
 PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 98/2021, promovida por la Comisión Nacional de los Derechos Humanos.
 
@@ -1930,3 +1932,19 @@ Firman la señora Ministra Presidenta y la señora Ministra Ponente con el Secre
 Ministra Presidenta, Norma Lucía Piña Hernández.- Firmado electrónicamente.- Ministra Ponente, Ana Margarita Ríos Farjat.- Firmado electrónicamente.- Secretario General de Acuerdos, Rafael Coello Cetina.- Firmado electrónicamente.
 
 EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de noventa y tres fojas útiles en las que se cuenta esta certificación, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 98/2021, promovida por la Comisión Nacional de los Derechos Humanos, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veintitrés de marzo de dos mil veintitrés. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a catorce de agosto de dos mil veintitrés.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Vigésimo Octavo.-** Se reforma el artículo 13, fracción VI, de la Ley de la Fiscalía General de la República, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
