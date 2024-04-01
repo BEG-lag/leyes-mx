@@ -3,12 +3,12 @@ title: Ley General de Contabilidad Gubernamental
 abbreviation: LGCG
 slug: lgcg
 published_dof: 2008-12-31
-last_reform_dof: 2018-01-30
+last_reform_dof: 2024-04-01
 articles: 87
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG_300118.doc
-archived: https://web.archive.org/web/20181105065916/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCG_300118.doc
-source_sha256: 04caf245c00f6a5eaae1f988c08aaa7b1d1558f0acd7ad18958831d333eab768
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc
+archived: https://web.archive.org/web/20240628104358/https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc
+source_sha256: d81bc9042a027195756538e51dc4135478d664d323092a5c48950552da517525
+retrieved: 2024-06-28
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcg.htm
 history_since: 2008-12-31
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-01-2018
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -363,7 +363,9 @@ Si, transcurrido el plazo, el comité hubiera emitido observaciones, corresponde
 
 En caso de que el consejo no apruebe el proyecto en cuestión o determine que deben realizarse modificaciones, devolverá el proyecto al secretario técnico para que realice los ajustes que correspondan.
 
-El consejo, al emitir sus decisiones, tomará en cuenta las características de los municipios con población indígena para que se contribuya al desarrollo y mejoramiento de sus condiciones. Asimismo, el consejo debe asegurarse que sus disposiciones se emitan en pleno respeto a los derechos que la constitución otorga a los pueblos y las comunidades indígenas.
+El consejo, al emitir sus decisiones, tomará en cuenta las características de los municipios con personas pertenecientes a pueblos y comunidades Indígenas y afromexicanas para que se contribuya al desarrollo y mejoramiento de sus condiciones. Asimismo, el consejo debe asegurarse que sus disposiciones se emitan en pleno respeto a los derechos que la constitución otorga a los pueblos y comunidades indígenas y afromexicanas.
+
+*Párrafo reformado DOF 01-04-2024*
 
 La Secretaría de Hacienda podrá emitir, previa opinión de la Secretaría de la Función Pública, en el ámbito federal, las disposiciones correspondientes, en tanto el consejo decide en definitiva sobre la aprobación del proyecto en cuestión.
 
@@ -1569,3 +1571,19 @@ Para efectos del cuarto párrafo del artículo 14 de la Ley de Disciplina Financ
 Ciudad de México, a 13 de diciembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintinueve de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Cuarto.-** Se reforma el quinto párrafo del artículo 14 de la Ley General de Contabilidad Gubernamental, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
