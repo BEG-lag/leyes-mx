@@ -3,12 +3,11 @@ title: Ley de Premios, Estímulos y Recompensas Civiles
 abbreviation: LPERC
 slug: lperc
 published_dof: 1975-12-31
-last_reform_dof: 2022-05-10
+last_reform_dof: 2024-04-01
 articles: 146
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LPERC.doc
-archived: https://web.archive.org/web/20221104222740/https://www.diputados.gob.mx/LeyesBiblio/doc/LPERC.doc
-source_sha256: 829f7fc25147efae9d03f32c74fa6fd3f70fd1e99f8f123a529f37a1d23dc046
-retrieved: 2022-11-04
+source_sha256: 1e3105752aea873f138312f4be62f606343e4a4ffd65d3c4d666b54d48593282
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lperc.htm
 history_since: 2006-06-30
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 10-05-2022
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1109,9 +1108,9 @@ El premio será entregado el 19 de septiembre de cada año, por el Presidente de
 
 ### Artículo 106.
 
-El Premio Nacional de Trabajo y Cultura Indígena es el reconocimiento que el Estado Mexicano confiere a las personas y comunidades que se han destacado por su empeño y dedicación al trabajo en favor de su pueblo. Con el otorgamiento de este galardón, también se reconoce la labor sobresaliente y continua que hace posible la conservación, rescate y promoción de las manifestaciones culturales propias de los pueblos y comunidades indígenas.
+El Premio Nacional de Trabajo y Cultura Indígena y Afromexicana es el reconocimiento que el Estado Mexicano confiere a las personas y comunidades pertenecientes a los pueblos y comunidades indígenas y afromexicanas que se han destacado por su empeño y dedicación al trabajo en favor de su pueblo. Con el otorgamiento de este galardón, también se reconoce la labor sobresaliente y continua que hace posible la conservación, rescate y promoción de las manifestaciones culturales propias de los pueblos y comunidades indígenas y afromexicanas.
 
-*Artículo adicionado DOF 07-03-2003. Reformado DOF 15-06-2004*
+*Artículo adicionado DOF 07-03-2003. Reformado DOF 15-06-2004, 01-04-2024*
 
 ### Artículo 107.
 
@@ -1874,3 +1873,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 05 de abril de 2022.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Karen Michel González Márquez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Vigésimo.-** Se reforma el artículo 106 de la Ley de Premios, Estímulos y Recompensas Civiles, para quedar como sigue:
+
+……..…
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
