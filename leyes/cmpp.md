@@ -3,12 +3,12 @@ title: Código Militar de Procedimientos Penales
 abbreviation: CMPP
 slug: cmpp
 published_dof: 2016-05-16
-last_reform_dof: 2023-09-05
+last_reform_dof: 2024-04-01
 articles: 452
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP.doc
-archived: https://web.archive.org/web/20240405093804/https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP.doc
-source_sha256: dae92b49fc5522a175d0d2e74eb4ca9a1fd197e716fff3f392b84943cad69045
-retrieved: 2024-04-05
+archived: https://web.archive.org/web/20251227203731/https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP.doc
+source_sha256: 707620a8c5aeb09beab9592dcc66f5fb6f096c47e11bc1094cf4d807921710f9
+retrieved: 2025-12-27
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cmpp.htm
 history_since: 2016-05-16
 ---
@@ -19,11 +19,7 @@ Nuevo Código publicado en el Diario Oficial de la Federación el 16 de mayo de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 21-06-2018
-
-Declaratoria de invalidez de artículos por Sentencia de la SCJN DOF 05-09-2023 y notificados los puntos resolutivos previamente al Congreso de la Unión para efectos legales el 19-04-2023
-
-> Nota de vigencia de los efectos de la declaratoria de invalidez: La declaratoria de invalidez de los artículos 10, párrafo segundo y 43, párrafos del primero al cuarto y sexto de este Código, contenidos en el Decreto publicado en el DOF 16-05-2016, notificada dicha declaratoria al Congreso de la Unión el 19 de abril de 2023 y publicada en el DOF 05-09-2023, surtirá sus efectos el 19 de abril de 2024.
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1223,7 +1219,9 @@ IX. A acceder a la justicia de manera pronta, gratuita e imparcial respecto de s
 
 X. A participar en los mecanismos alternativos de solución de controversias.
 
-XI. A recibir gratuitamente la asistencia de un intérprete o traductor desde la denuncia hasta la conclusión del procedimiento penal, cuando la víctima u ofendido pertenezca a un grupo étnico o pueblo indígena o no conozca o no comprenda el idioma español.
+XI. A recibir gratuitamente la asistencia de un intérprete o traductor desde la denuncia hasta la conclusión del procedimiento penal, cuando la víctima u ofendido pertenezca a un grupo étnico o pueblo o comunidad indígena o afromexicana o no conozca o no comprenda el idioma español.
+
+*Fracción reformada DOF 01-04-2024*
 
 XII. En caso de tener alguna discapacidad, a que se realicen los ajustes al procedimiento penal que sean necesarios para salvaguardar sus derechos.
 
@@ -5296,3 +5294,19 @@ Firman la señora Ministra Presidenta y el señor Ministro Ponente con el Secret
 Presidenta, Ministra Norma Lucía Piña Hernández.- Firmado electrónicamente.- Ponente, Ministro Luis María Aguilar Morales.- Firmado electrónicamente.- Secretario General de Acuerdos, Lic. Rafael Coello Cetina.- Firmado electrónicamente.
 
 EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de ciento cuatro fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 46/2016, promovida por la Comisión Nacional de los Derechos Humanos, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del diecisiete de abril de dos mil veintitrés. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a siete de agosto de dos mil veintitrés.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Trigésimo Séptimo.-** Se reforma el artículo 106, fracción XI, del Código Militar de Procedimientos Penales, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
