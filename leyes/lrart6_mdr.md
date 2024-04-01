@@ -3,21 +3,23 @@ title: Ley Reglamentaria del artículo 6o., párrafo primero, de la Constitució
 abbreviation: LRART6 MDR
 slug: lrart6_mdr
 published_dof: 2015-11-04
-last_reform_dof: 2018-05-30
+last_reform_dof: 2024-04-01
 articles: 42
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRArt6_MDR_300518.doc
-archived: https://web.archive.org/web/20181105070407/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LRArt6_MDR_300518.doc
-source_sha256: 5d4459230fded6c7c33401473668492ef261927876e0b0b51cc5f9e6cadc3e81
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRArt6_MDR.doc
+archived: https://web.archive.org/web/20240630102736/https://www.diputados.gob.mx/LeyesBiblio/doc/LRArt6_MDR.doc
+source_sha256: 485e85d3eb1023e032f030d4f2619a6ad92723f8e10da91b1adceb728a9c7cd6
+retrieved: 2024-06-30
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrart6_mdr.htm
 history_since: 2015-11-04
 ---
 
 # LEY REGLAMENTARIA DEL ARTÍCULO 6o., PÁRRAFO PRIMERO, DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN MATERIA DEL DERECHO DE RÉPLICA
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 4 de noviembre de 2015
+
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-05-2018
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -63,7 +65,9 @@ Cuando la persona física afectada se encuentre imposibilitada para ejercer por 
 
 Las personas morales ejercerán el derecho de réplica a través de su representante legal.
 
-Cuando el derecho de réplica se ejerza ante los sujetos obligados operados o administrados por pueblos o comunidades indígenas, el procedimiento se seguirá de conformidad con las condiciones que determinen sus propias formas de organización, en tanto no contravengan los principios que establece la Constitución, esta Ley y las demás aplicables.
+Cuando el derecho de réplica se ejerza ante los sujetos obligados operados o administrados por pueblos y comunidades indígenas y afromexicanas, el procedimiento se seguirá de conformidad con las condiciones que determinen sus propias formas de organización, en tanto no contravengan los principios que establece la Constitución, esta Ley y las demás aplicables.
+
+*Párrafo reformado DOF 01-04-2024*
 
 Los partidos políticos, los precandidatos y los candidatos a puestos de elección popular, debidamente registrados ante las instancias electorales correspondientes, podrán ejercer el derecho de réplica respecto de la información inexacta o falsa que difundan los medios de comunicación en términos de lo dispuesto por esta Ley. Tratándose de los sujetos a que hace referencia este párrafo y en los periodos que la Constitución y la legislación electoral prevean [para las precampañas y campañas electorales] todos los días se considerarán hábiles.
 
@@ -438,3 +442,19 @@ EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA
 Ciudad de México, a 24 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Itzel Sarahí Ríos de la Mora, Secretaria.- Dip. Verónica Bermúdez Torres, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinticinco de mayo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Vigésimo Cuarto.-** Se reforma el artículo 3, párrafo cuarto de la Ley Reglamentaria del Artículo 6o., párrafo primero, de la Constitución Política de los Estados Unidos Mexicanos, en Materia del Derecho de Réplica, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
