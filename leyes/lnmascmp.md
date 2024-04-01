@@ -3,12 +3,11 @@ title: Ley Nacional de Mecanismos Alternativos de Solución de Controversias en 
 abbreviation: LNMASCMP
 slug: lnmascmp
 published_dof: 2014-12-29
-last_reform_dof: 2021-05-20
+last_reform_dof: 2024-04-01
 articles: 52
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNMASCMP_200521.doc
-archived: https://web.archive.org/web/20220404202130/http://www.diputados.gob.mx/LeyesBiblio/doc/LNMASCMP_200521.doc
-source_sha256: 1acc00ad74363db5fcf61d9150cbbc6061bdb3aae79296df341a6f8a291c0820
-retrieved: 2022-04-04
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNMASCMP.doc
+source_sha256: 3756e92e38bf8746c7a786835a6d7f5a8fe60f00912552b59ff0b119e2fa316f
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lnmascmp.htm
 history_since: 2014-12-29
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 29 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -267,7 +266,9 @@ Las sesiones de Mecanismos Alternativos se realizarán únicamente con la presen
 
 En caso de que se suscite alguna duda de índole jurídica que no pueda ser resuelta por los auxiliares y expertos invocados por el Facilitador, cualquiera de los Intervinientes podrá solicitar la suspensión de la sesión a fin de que pueda consultar con su abogado, si lo tuviere.
 
-Cuando los Intervinientes sean miembros de comunidades indígenas o personas que no entiendan el idioma español, deberán ser asistidos durante las sesiones por un intérprete de conformidad con la legislación procedimental penal aplicable.
+Cuando los intervinientes sean personas pertenecientes a pueblos y comunidades indígenas y afromexicanas o personas que no entiendan el idioma español, deberán ser asistidos durante las sesiones por un intérprete de conformidad con la legislación procedimental penal aplicable.
+
+*Párrafo reformado DOF 01-04-2024*
 
 Al inicio de la sesión del Mecanismo Alternativo, el Facilitador hará saber a los Intervinientes las características del mecanismo, las reglas a observar, así como sus derechos y obligaciones. Se explicará que el mecanismo es confidencial en los términos que establece la fracción III del artículo 4 de esta Ley.
 
@@ -764,3 +765,19 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Trigésimo Segundo.-** Se reforma el artículo 19, tercer párrafo, de la Ley Nacional de Mecanismos Alternativos de Solución de Controversias en Materia Penal, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
