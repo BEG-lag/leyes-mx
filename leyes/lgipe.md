@@ -3,12 +3,12 @@ title: Ley General de Instituciones y Procedimientos Electorales
 abbreviation: LGIPE
 slug: lgipe
 published_dof: 2014-05-23
-last_reform_dof: 2023-03-02
+last_reform_dof: 2024-04-01
 articles: 497
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPE.doc
-archived: https://web.archive.org/web/20240405093802/https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPE.doc
-source_sha256: 827ea54557a3435a4e80e424d3f2268823f2deca9f469df432dfaed098639d50
-retrieved: 2024-04-05
+archived: https://web.archive.org/web/20240913193042/https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPE.doc
+source_sha256: 83b4ceaebbbfea5b3176f5e1fa561370e908cf28faf3f0d8499fe3ff91dda06a
+retrieved: 2024-09-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgipe.htm
 history_since: 2014-05-23
 ---
@@ -17,11 +17,9 @@ history_since: 2014-05-23
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 23 de mayo de 2014
 
-Última reforma publicada DOF 02-03-2023
-
 TEXTO VIGENTE
 
-Sentencia de la SCJN con declaratoria de invalidez del Decreto de reforma DOF 02-03-2023, publicada en el Diario Oficial de la Federación el 24 de noviembre de 2023
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -511,9 +509,13 @@ En el registro de las candidaturas a los cargos de presidente o presidenta, alca
 
 Las fórmulas de candidaturas deberán considerar suplentes del mismo género que la persona propietaria.
 
-3\. Los pueblos y comunidades indígenas tienen derecho a elegir, en los municipios con población indígena, representantes ante los Ayuntamientos. Las constituciones y leyes de las entidades federativas reconocerán y regularán estos derechos en los municipios, así como el de elegir a sus autoridades, con el propósito de fortalecer la participación y representación política de conformidad con sus tradiciones y normas internas, garantizando el principio de paridad de género, en cumplimiento de lo establecido en el artículo 2o. de la Constitución, de manera gradual.
+3\. Los pueblos y comunidades indígenas y afromexicanas tienen derecho a elegir, en los municipios con personas pertenecientes a pueblos y comunidades indígenas o afromexicanas, según corresponda, representantes ante los Ayuntamientos. Las constituciones y leyes de las entidades federativas reconocerán y regularán estos derechos en los municipios, así como el de elegir a sus autoridades, con el propósito de fortalecer la participación y representación política de conformidad con sus tradiciones y normas internas, garantizando el principio de paridad de género, en cumplimiento de lo establecido en el artículo 2o. de la Constitución, de manera gradual.
 
-4\. Los pueblos y comunidades indígenas en las entidades federativas elegirán, de acuerdo con sus principios, normas, procedimientos y prácticas tradicionales, a las autoridades o representantes para el ejercicio de sus formas propias de gobierno interno, garantizando la participación de hombres y mujeres en condiciones de igualdad y paridad, guardando las normas establecidas en la Constitución, las constituciones locales y las leyes aplicables.
+*Numeral reformado DOF 01-04-2024*
+
+4\. Los pueblos y comunidades indígenas y afromexicanas en las entidades federativas elegirán, de acuerdo con sus principios, normas, procedimientos y prácticas tradicionales, a las autoridades o representantes para el ejercicio de sus formas propias de gobierno interno, garantizando la participación de hombres y mujeres en condiciones de igualdad y paridad, guardando las normas establecidas en la Constitución, las constituciones locales y las leyes aplicables.
+
+*Numeral reformado DOF 01-04-2024*
 
 *Artículo reformado DOF 13-04-2020*
 
@@ -10366,3 +10368,19 @@ Firman la señora Ministra Presidenta y el señor Ministro Ponente con el Secret
 Presidenta, Ministra Norma Lucía Piña Hernández.- Firmado electrónicamente.- Ponente, Ministro Javier Laynez Potisek.- Firmado electrónicamente.- Secretario General de Acuerdos, Lic. Rafael Coello Cetina.- Firmado electrónicamente.
 
 EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de setenta y tres fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 71/2023 y sus acumuladas 75/2023, 89/2023, 90/2023, 91/2023, 92/2023 y 93/2023, promovidas por el Partido Movimiento Ciudadano, el Partido de la Revolución Democrática, el Partido Acción Nacional, por Diputados y Senadores del Congreso de la Unión, por el Partido Revolucionario Institucional y el Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veintidós de junio de dos mil veintitrés. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a veintitrés de octubre de dos mil veintitrés.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Cuadragésimo Tercero.-** Se reforman los artículos 26, numerales 3 y 4 de la Ley General de Instituciones y Procedimientos Electorales, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
