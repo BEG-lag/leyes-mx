@@ -3,12 +3,11 @@ title: Ley General de Prestación de Servicios para la Atención, Cuidado y Desa
 abbreviation: LGPSACDII
 slug: lgpsacdii
 published_dof: 2011-10-24
-last_reform_dof: 2018-06-25
+last_reform_dof: 2024-04-01
 articles: 76
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_250618.doc
-archived: https://web.archive.org/web/20181105070045/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPSACDII_250618.doc
-source_sha256: f3bbf53371640aacbb1914bbb95ed2d1e41ca6ecd1fd4285c36964265f78838f
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII.doc
+source_sha256: 2637446664da15725bd5eb91cd1fe6c6f50d4c988a0c286b227dadd1453a5221
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpsacdii.htm
 history_since: 2011-10-24
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de octubre de 2
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 25-06-2018
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -205,7 +204,9 @@ La Política Nacional a la que se refiere el presente Capítulo, deberá tener a
 
 I. Garantizar el reconocimiento de la dignidad de niñas y niños, a partir de la creación de las condiciones necesarias de respeto, protección y ejercicio pleno de sus derechos;
 
-II. Promover el acceso de niñas y niños con discapacidad, que se encuentren en situación de calle, que habiten en el medio rural, migrantes o jornaleros agrícolas, comunidades indígenas y en general población que habite en zonas marginadas o de extrema pobreza, a los servicios que señala esta Ley, sin importar sus condiciones físicas, intelectuales o sensoriales, acorde con los modelos de atención;
+II. Promover el acceso de niñas y niños con discapacidad, que se encuentren en situación de calle, que habiten en el medio rural, migrantes o jornaleros agrícolas, pueblos y comunidades indígenas y afromexicanas y en general población que habite en zonas marginadas o de extrema pobreza, a los servicios que señala esta Ley, sin importar sus condiciones físicas, intelectuales o sensoriales, acorde con los modelos de atención;
+
+*Fracción reformada DOF 01-04-2024*
 
 III. Definir criterios estandarizados de calidad y seguridad;
 
@@ -968,3 +969,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Sofía Del Sagrario De León Maza, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinte de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Cuadragésimo Primero.-** Se reforma el artículo 19, fracción II, de la Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
