@@ -3,12 +3,11 @@ title: Ley Orgánica del Banco Nacional de Comercio Exterior
 abbreviation: LOBNCE
 slug: lobnce
 published_dof: 1986-01-20
-last_reform_dof: 2014-01-10
+last_reform_dof: 2024-04-01
 articles: 37
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/165.doc
-archived: https://web.archive.org/web/20181105063829/http://www.diputados.gob.mx:80/LeyesBiblio/doc/165.doc
-source_sha256: 83f841400699effd25408f8df9ececdaec47e366d5b582f7a4722ab745b8dc53
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOBNCE.doc
+source_sha256: f1aff9b53ce00feb200a3e0839bac1428e68d03e27de6ed39c33e6591c5e29d4
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lobnce.htm
 history_since: 2005-08-01
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 20 de enero de 198
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 10-01-2014
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -83,9 +82,9 @@ VII. Cuando sea de interés promover las exportaciones mexicanas, podrá otorgar
 
 VIII. Propiciar acciones conjuntas de financiamiento y asistencia en materia de comercio exterior con otras instituciones de crédito, fondos de fomento, fideicomisos, organizaciones auxiliares del crédito y con los sectores social y privado;
 
-VIII Bis.- Propiciar acciones conjuntas de financiamiento y asistencia para las personas, empresas y organizaciones productivas y de comercialización, en pueblos y comunidades indígenas, en materia de comercio exterior con otras instituciones de crédito, fondos de fomento, fideicomisos, organizaciones auxiliares del crédito y con los sectores social y privado;
+VIII Bis.- Propiciar acciones conjuntas de financiamiento y asistencia para las personas, empresas y organizaciones productivas y de comercialización, en pueblos y comunidades indígenas y afromexicanas, en materia de comercio exterior con otras instituciones de crédito, fondos de fomento, fideicomisos, organizaciones auxiliares del crédito y con los sectores social y privado;
 
-*Fracción adicionada DOF 01-08-2005*
+*Fracción adicionada DOF 01-08-2005. Reformada DOF 01-04-2024*
 
 IX. Podrá ser agente financiero del Gobierno Federal en lo relativo a la negociación, contratación y manejo de créditos del exterior, ya sea que éstos sean otorgados por instituciones del extranjero, privadas, gubernamentales e intergubernamentales;
 
@@ -612,3 +611,19 @@ VI. Cuando éste u otros decretos, códigos, leyes, reglamentos o disposiciones 
 México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Décimo Sexto.-** Se reforma el artículo 6o., fracción VIII Bis, de la Ley Orgánica del Banco Nacional de Comercio Exterior, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
