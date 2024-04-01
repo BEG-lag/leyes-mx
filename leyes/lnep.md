@@ -3,23 +3,22 @@ title: Ley Nacional de Ejecución Penal
 abbreviation: LNEP
 slug: lnep
 published_dof: 2016-06-16
-last_reform_dof: 2018-05-09
+last_reform_dof: 2024-04-01
 articles: 207
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNEP.doc
-archived: https://web.archive.org/web/20240405093559/https://www.diputados.gob.mx/LeyesBiblio/doc/LNEP.doc
-source_sha256: 1b0c02d1bf87f9183458b21f6c50559b92042072e3d46fc9d17b29f0020619ca
-retrieved: 2024-04-05
+source_sha256: 54b9975e3e82d64f1578b1409a460d30a595e1bdcc04e9b686c749de93fe69c7
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lnep.htm
 history_since: 2016-06-16
 ---
 
 # LEY NACIONAL DE EJECUCIÓN PENAL
 
-TEXTO VIGENTE
-
 Nueva Ley publicada en el Diario Oficial de la Federación el 16 de junio de 2016
 
-Declaración de invalidez de artículos por Sentencia de la SCJN DOF 09-05-2018
+TEXTO VIGENTE
+
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -797,7 +796,9 @@ XIII. De clasificación de áreas;
 
 XIV. De visitas y entrevistas con las personas defensoras;
 
-XV. De actuación en casos que involucren personas indígenas privadas de la libertad;
+XV. De actuación en casos que involucren personas pertenecientes a pueblos o comunidades indígenas o afromexicanas privadas de la libertad;
+
+*Fracción reformada DOF 01-04-2024*
 
 XVI. Del tratamiento de adicciones;
 
@@ -837,11 +838,15 @@ Los servicios de atención psicológica o psiquiátrica se prestarán por person
 
 ##### Artículo 35.
 
-Personas indígenas privadas de la libertad
+Personas pertenecientes a pueblos o comunidades indígenas o afromexicanas privadas de la libertad.
 
-Para determinar el Centro Penitenciario en el que tendrá lugar la privación de la libertad de las personas indígenas se ponderará la importancia que para la persona tenga la pertenencia a su comunidad.
+Para determinar el Centro Penitenciario en el que tendrá lugar la privación de la libertad de las personas pertenecientes a pueblos o comunidades indígenas o afromexicanas se ponderará la importancia que para la persona tenga la pertenencia a su comunidad.
 
-La Autoridad Penitenciaria debe adoptar los medios necesarios para que las personas indígenas privadas de la libertad puedan conservar sus usos y costumbres, dentro de las limitaciones naturales que impone el régimen de disciplina del Centro y que no padezcan formas de asimilación forzada, se menoscabe su cultura, o se les segregue. La educación básica que reciban será bilingüe.
+*Párrafo y epígrafe del artículo reformados DOF 01-04-2024*
+
+La Autoridad Penitenciaria debe adoptar los medios necesarios para que las personas pertenecientes a pueblos o comunidades indígenas o afromexicanas privadas de la libertad puedan conservar sus usos y costumbres, dentro de las limitaciones naturales que impone el régimen de disciplina del Centro y que no padezcan formas de asimilación forzada, se menoscabe su cultura, o se les segregue. La educación básica que reciban será bilingüe.
+
+*Párrafo reformado DOF 01-04-2024*
 
 Se deberá contar con un intérprete certificado por el Instituto Nacional de Lenguas Indígenas que hable y entienda la lengua madre de la persona privada de su libertad para asegurar que entienda todo el proceso que se sigue en su contra, así como sus obligaciones y derechos.
 
@@ -1409,7 +1414,9 @@ La educación es el conjunto de actividades de orientación, enseñanza y aprend
 
 La educación que se imparta en los Centros Penitenciarios será laica, gratuita y tendrá contenidos de carácter académico, cívico, social, higiénico, artístico, físico y ético, orientados en el respeto a la ley, las instituciones y los derechos humanos. Será, en todo caso, orientada por las técnicas de la pedagogía y quedará a cargo de profesores o maestros especializados. Así mismo las personas privadas de su libertad que obtengan una certificación por la autoridad educativa correspondiente podrán realizar las labores de docencia a las que hace referencia el presente artículo.
 
-Tratándose de personas indígenas, la educación que se les imparta será bilingüe y acorde a su cultura, para conservar y enriquecer sus lenguas, y la instrucción deberá ser proporcionada por maestros o profesores que comprendan su lengua.
+Tratándose de personas pertenecientes a pueblos o comunidades indígenas o afromexicanas, la educación que se les imparta será bilingüe y acorde a su cultura, para conservar y enriquecer sus lenguas, y la instrucción deberá ser proporcionada por maestros o profesores que comprendan su lengua.
+
+*Párrafo reformado DOF 01-04-2024*
 
 ##### Artículo 84.
 
@@ -2986,3 +2993,19 @@ Firman el señor Ministro Presidente y el señor Ministro Ponente, con el Secret
 El Presidente, Ministro Luis María Aguilar Morales.- Rúbrica.- El Ponente, Ministro Arturo Zaldívar Lelo de Larrea.- Rúbrica.- El Secretario General de Acuerdos, Rafael Coello Cetina.- Rúbrica.
 
 LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, CERTIFICA: Que esta fotocopia constante de veintisiete fojas útiles, concuerda fiel y exactamente con el original de la sentencia del cuatro de abril de dos mil diecisiete, dictada por el Tribunal Pleno en la acción de inconstitucionalidad 61/2016. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a dieciocho de abril de dos mil dieciocho.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Trigésimo Quinto.-** Se reforman los artículos 33, fracción XV; 35, párrafos primero y segundo y 83, tercer párrafo, de la Ley Nacional de Ejecución Penal, para quedar como sigue:
+
+…….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
