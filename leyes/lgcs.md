@@ -3,12 +3,11 @@ title: Ley General de Comunicación Social
 abbreviation: LGCS
 slug: lgcs
 published_dof: 2018-05-11
-last_reform_dof: 2023-06-02
+last_reform_dof: 2024-04-01
 articles: 45
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCS.doc
-archived: https://web.archive.org/web/20240405093840/https://www.diputados.gob.mx/LeyesBiblio/doc/LGCS.doc
-source_sha256: c78e665b19e115cc8c053e23fca8ace04083cee15017e443798b5a442c871951
-retrieved: 2024-04-05
+source_sha256: ba73397a0d9142e0ab7525b2f4fdda40e9a26b21f164ff1cdf69f66aca2b6c9e
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcs.htm
 history_since: 2018-05-11
 ---
@@ -19,9 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de mayo de 2018
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 02-06-2023
-
-Sentencia de la SCJN con declaratoria de invalidez del Decreto de reforma DOF 27-12-2022, publicada en el Diario Oficial de la Federación el 24 de noviembre de 2023
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -443,7 +440,9 @@ Se procurará que las Campañas de Comunicación Social se transmitan en version
 
 Las Campañas de Comunicación Social deberán considerar el uso de la Lengua de Señas Mexicanas por medio de un intérprete, subtitulaje, así como de textos o tecnologías que permitan el acceso a los contenidos de Comunicación Social en televisión a las personas con discapacidad auditiva.
 
-En comunidades indígenas, se procurará que las Campañas de Comunicación Social se difundan en la lengua o las lenguas correspondientes.
+En pueblos y comunidades indígenas y afromexicanas, se procurará que las Campañas de Comunicación Social se difundan en la lengua o las lenguas correspondientes.
+
+*Párrafo reformado DOF 01-04-2024*
 
 #### Artículo 13.
 
@@ -1368,3 +1367,19 @@ Firman la señora Ministra Presidenta y el señor Ministro Ponente con el Secret
 Ministra Presidenta, Norma Lucía Piña Hernández.- Firmado electrónicamente.- Ministro Ponente, Alberto Pérez Dayán.- Firmado electrónicamente.- Secretario General de Acuerdos, Lic. Rafael Coello Cetina.- Firmado electrónicamente.
 
 EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: la presente copia fotostática constante de noventa y ocho fojas útiles en las que se cuenta esta certificación, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 29/2023 y sus acumuladas 30/2023, 31/2023, 37/2023, 38/2023, 43/2023 y 47/2023, promovidas por los partidos políticos de la Revolución Democrática, Acción Nacional, Revolucionario Institucional, diversos Diputados y diversos Senadores integrantes de la Sexagésima Quinta Legislatura del Congreso de la Unión, Partido Político Movimiento Ciudadano y Partido Político del Estado de Jalisco denominado Hagamos, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del ocho de mayo de dos mil veintitrés. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a treinta de mayo de dos mil veintitrés.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Quinto.-** Se reforma el tercer párrafo del artículo 12 de la Ley General de Comunicación Social, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
