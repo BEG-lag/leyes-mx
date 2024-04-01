@@ -3,12 +3,11 @@ title: Ley Federal de Defensoría Pública
 abbreviation: LFDefP
 slug: lfdefp
 published_dof: 1998-05-28
-last_reform_dof: 2022-05-18
+last_reform_dof: 2024-04-01
 articles: 42
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFDefP.doc
-archived: https://web.archive.org/web/20230219221843/http://www.diputados.gob.mx/LeyesBiblio/doc/LFDefP.doc
-source_sha256: 0fcde161f31d9650f39c702c3138a5423f97b92e3227a32555d6f0292f79bbba
-retrieved: 2023-02-19
+source_sha256: 1a4d750cfd9623a803e4ce1314b158fd3ecd62ea9c458778175111a8542222fc
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfdefp.htm
 history_since: 1998-05-28
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 28 de mayo de 1998
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 18-05-2022
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -269,9 +268,9 @@ III. Los trabajadores eventuales o subempleados;
 
 IV. Los que reciban, bajo cualquier concepto, ingresos mensuales inferiores a los previstos en las bases generales de organización y funcionamiento;
 
-V. Los indígenas;
+V. Las personas pertenecientes a pueblos y comunidades indígenas y afromexicanas;
 
-*Fracción reformada DOF 01-05-2019*
+*Fracción reformada DOF 01-05-2019, 01-04-2024*
 
 VI. Las personas que por cualquier razón social o económica tengan la necesidad de estos servicios, y
 
@@ -325,7 +324,9 @@ III. Los abogados correspondientes, en solidaridad con las finalidades sociales 
 
 #### Artículo 20 Bis.
 
-A fin de garantizar el derecho a la defensa en materia penal y a la asesoría jurídica a favor de las personas pertenecientes a los pueblos y comunidades indígenas, a través del acceso a la jurisdicción en la lengua indígena nacional en que sean hablantes, el Instituto Federal de Defensoría Pública actuará en coordinación con traductores e intérpretes que tengan conocimiento de la lengua y cultura a la que aquéllos pertenezcan.
+A fin de garantizar el derecho a la defensa en materia penal y a la asesoría jurídica a favor de las personas pertenecientes a los pueblos y comunidades indígenas y afromexicanas, a través del acceso a la jurisdicción en la lengua indígena nacional en que sean hablantes, el Instituto Federal de Defensoría Pública actuará en coordinación con traductores e intérpretes que tengan conocimiento de la lengua y cultura a la que aquéllos pertenezcan.
+
+*Párrafo reformado DOF 01-04-2024*
 
 Para los efectos a que se refiere el párrafo anterior, el Instituto celebrará convenios de colaboración con las instituciones que puedan coadyuvar a la obtención de esos fines y promoverá la formación tanto de defensores públicos como de asesores jurídicos bilingües indígenas.
 
@@ -1070,3 +1071,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. María Macarena Chávez Flores, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Décimo Tercero.-** Se reforman los artículos 15, fracción V y 20 Bis, primer párrafo, de la Ley Federal de Defensoría Pública, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
