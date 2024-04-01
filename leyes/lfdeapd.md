@@ -3,12 +3,11 @@ title: Ley Federal de Declaración Especial de Ausencia para Personas Desapareci
 abbreviation: LFDEAPD
 slug: lfdeapd
 published_dof: 2018-06-22
-last_reform_dof: 2021-05-20
+last_reform_dof: 2024-04-01
 articles: 33
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFDEAPD_200521.doc
-archived: https://web.archive.org/web/20210825114300/http://www.diputados.gob.mx/LeyesBiblio/doc/LFDEAPD_200521.doc
-source_sha256: 13702926f444ba590a33d4da0f6dcf13f0af599c3d52b44d4c754535049d743b
-retrieved: 2021-08-25
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFDEAPD.doc
+source_sha256: 002fb259c9e603d5c5690e697dc8e2a9cb5c8ce7dffcaaaed19722391254bbd0
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfdeapd.htm
 history_since: 2018-06-22
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 22 de junio de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -89,7 +88,9 @@ Las acciones, medidas y procedimientos establecidos en esta Ley se rigen por los
 
 I. Celeridad. El procedimiento de la Declaración Especial de Ausencia deberá atender los plazos señalados por esta Ley y evitar cualquier tipo de retrasos indebidos o injustificados. El procedimiento de la Declaración Especial de Ausencia no podrá exceder los seis meses sin que exista una resolución de Declaración Especial de Ausencia por parte del Órgano Jurisdiccional.
 
-II. Enfoque Diferencial y Especializado. Las autoridades que apliquen esta Ley, están obligadas, en el respectivo ámbito de sus competencias, a brindar una atención especializada, garantías especiales y medidas de protección a los grupos de población con características particulares o con mayor situación de vulnerabilidad en razón de su edad, género, preferencia u orientación sexual, etnia, discapacidad y otros; en consecuencia, se reconoce que ciertos daños requieren de una atención especializada que responda a las particularidades y grado de vulnerabilidad de las Víctimas. Entre los grupos antes señalados, están considerados como expuestos a un mayor riesgo de violación de sus derechos, a las niñas, niños, adolescentes, mujeres, adultos mayores, personas en situación de discapacidad, migrantes, miembros de pueblos y comunidades indígenas, personas defensoras de derechos humanos, periodistas y personas en situación de desplazamiento forzado interno.
+II. Enfoque Diferencial y Especializado. Las autoridades que apliquen esta Ley, están obligadas, en el respectivo ámbito de sus competencias, a brindar una atención especializada, garantías especiales y medidas de protección a los grupos de población con características particulares o con mayor situación de vulnerabilidad en razón de su edad, género, preferencia u orientación sexual, etnia, discapacidad y otros; en consecuencia, se reconoce que ciertos daños requieren de una atención especializada que responda a las particularidades y grado de vulnerabilidad de las Víctimas. Entre los grupos antes señalados, están considerados como expuestos a un mayor riesgo de violación de sus derechos, a las niñas, niños, adolescentes, mujeres, adultos mayores, personas en situación de discapacidad, migrantes, personas pertenecientes a pueblos y comunidades indígenas y afromexicanas, personas defensoras de derechos humanos, periodistas y personas en situación de desplazamiento forzado interno.
+
+*Fracción reformada DOF 01-04-2024*
 
 III. Gratuidad. Todas las acciones, procedimientos y cualquier otro trámite que esté relacionado con la Declaración Especial de Ausencia serán gratuitos para los Familiares y demás personas previstas en esta Ley.
 
@@ -175,7 +176,9 @@ Tratándose de la fracción VIII, el Órgano Jurisdiccional no podrá interpreta
 
 ### Artículo 11.
 
-Cuando la persona que solicite la Declaración Especial de Ausencia pertenezca a una comunidad o pueblo indígena o sea extranjera y no hable el idioma español, se proporcionará, de oficio, una persona traductora o intérprete para todo acto en el que tenga que intervenir.
+Cuando la persona que solicite la Declaración Especial de Ausencia pertenezca a pueblos y comunidades indígenas y afromexicanas, o sea extranjera y no hable el idioma español, se proporcionará, de oficio, una persona traductora o intérprete para todo acto en el que tenga que intervenir.
+
+*Artículo reformado DOF 01-04-2024*
 
 ### Artículo 12.
 
@@ -436,3 +439,19 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Décimo Cuarto.-** Se reforman los artículos 4, fracción II y 11 de la Ley Federal de Declaración Especial de Ausencia para Personas Desaparecidas, para quedar como sigue:
+
+…….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
