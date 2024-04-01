@@ -3,12 +3,11 @@ title: Ley Orgánica del Banco Nacional de Obras y Servicios Públicos
 abbreviation: LOBNOSP
 slug: lobnosp
 published_dof: 1986-01-20
-last_reform_dof: 2014-01-10
+last_reform_dof: 2024-04-01
 articles: 36
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/166.doc
-archived: https://web.archive.org/web/20181105063835/http://www.diputados.gob.mx:80/LeyesBiblio/doc/166.doc
-source_sha256: 73084a10aabb297783eb8b24605685a627417cb0a30cb86c55ccf55db8f6ef47
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOBNOSP.doc
+source_sha256: 3c0effe253368392b29117cae3006c72335ba3b42f1078068f790afa7b81535c
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lobnosp.htm
 history_since: 2005-08-01
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 20 de enero de 198
 
 TEXTO VIGENTE.
 
-Última reforma publicada DOF 10-01-2014
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -79,9 +78,9 @@ III. Financiar y proporcionar asistencia técnica a los municipios para la formu
 
 *Fracción reformada DOF 24-06-2002*
 
-III Bis.- Promover programas de financiamiento para ampliar la cobertura de los servicios públicos y generar la infraestructura productiva necesaria para impulsar el desarrollo regional de las zonas indígenas;
+III Bis. Promover programas de financiamiento para ampliar la cobertura de los servicios públicos y generar la infraestructura productiva necesaria para impulsar el desarrollo regional de las zonas indígenas y afromexicanas;
 
-*Fracción adicionada DOF 01-08-2005*
+*Fracción adicionada DOF 01-08-2005. Reformada DOF 01-04-2024*
 
 IV. Otorgar asistencia técnica y financiera para la mejor utilización de los recursos crediticios y el desarrollo de las administraciones locales, financiar proyectos de infraestructura y servicios públicos. La Sociedad no podrá administrar obras y servicios públicos realizados con sus financiamientos;
 
@@ -726,3 +725,19 @@ VI. Cuando éste u otros decretos, códigos, leyes, reglamentos o disposiciones 
 México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Décimo Octavo.-** Se reforma el artículo 6o. fracción III Bis, de la Ley Orgánica del Banco Nacional de Obras y Servicios Públicos, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
