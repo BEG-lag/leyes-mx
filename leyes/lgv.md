@@ -3,12 +3,11 @@ title: Ley General de Víctimas
 abbreviation: LGV
 slug: lgv
 published_dof: 2013-01-09
-last_reform_dof: 2023-04-25
+last_reform_dof: 2024-04-01
 articles: 203
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGV.doc
-archived: https://web.archive.org/web/20240405093425/https://www.diputados.gob.mx/LeyesBiblio/doc/LGV.doc
-source_sha256: 5b5f6a3d5e32f2b7c2b2bfc01faf56c104a604d90cd89f97ed4273040afd1989
-retrieved: 2024-04-05
+source_sha256: f15fb4c548e0fc302a05e021a7fb6759356d45ba093dfce83d9b602a480d9574
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgv.htm
 history_since: 2013-01-09
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de enero de 2013
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 25-04-2023
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Congreso de la Unión.
 
@@ -121,9 +120,9 @@ Enfoque diferencial y especializado.- Esta Ley reconoce la existencia de grupos 
 
 *Párrafo reformado DOF 03-05-2013*
 
-Las autoridades que deban aplicar esta Ley ofrecerán, en el ámbito de sus respectivas competencias, garantías especiales y medidas de protección a los grupos expuestos a un mayor riesgo de violación de sus derechos, como niñas y niños, jóvenes, mujeres, adultos mayores, personas en situación de discapacidad, migrantes, miembros de pueblos indígenas, personas defensoras de derechos humanos, periodistas y personas en situación de desplazamiento interno. En todo momento se reconocerá el interés superior del menor.
+Las autoridades que deban aplicar esta Ley ofrecerán, en el ámbito de sus respectivas competencias, garantías especiales y medidas de protección a los grupos expuestos a un mayor riesgo de violación de sus derechos, como niñas y niños, jóvenes, mujeres, adultos mayores, personas en situación de discapacidad, migrantes, personas pertenecientes a pueblos y comunidades indígenas y afromexicanas, personas defensoras de derechos humanos, periodistas y personas en situación de desplazamiento interno. En todo momento se reconocerá el interés superior del menor.
 
-*Párrafo reformado DOF 03-05-2013*
+*Párrafo reformado DOF 03-05-2013, 01-04-2024*
 
 Este principio incluye la adopción de medidas que respondan a la atención de dichas particularidades y grado de vulnerabilidad, reconociendo igualmente que ciertos daños sufridos por su gravedad requieren de un tratamiento especializado para dar respuesta a su rehabilitación y reintegración a la sociedad.
 
@@ -339,9 +338,9 @@ XIX. A ser beneficiaria de las acciones afirmativas y programas sociales públic
 
 XX. A participar en la formulación, implementación y seguimiento de la política pública de prevención, ayuda, atención, asistencia y reparación integral;
 
-XXI. A que las políticas públicas que son implementadas con base en la presente Ley tengan un enfoque transversal de género y diferencial, particularmente en atención a la infancia, los adultos mayores, la población indígena y las personas en situación de desplazamiento interno;
+XXI. A que las políticas públicas que son implementadas con base en la presente Ley tengan un enfoque transversal de género y diferencial, particularmente en atención a la infancia, los adultos mayores, los pueblos y comunidades indígenas y afromexicanas y las personas en situación de desplazamiento interno;
 
-*Fracción reformada DOF 03-01-2017*
+*Fracción reformada DOF 03-01-2017, 01-04-2024*
 
 XXII. A no ser discriminadas ni limitadas en sus derechos;
 
@@ -721,9 +720,9 @@ Las medidas de reparación integral previstas en el presente artículo podrán c
 
 La gravedad del daño sufrido por las víctimas será el eje que determinará prioridad en su asistencia, en la prestación de servicios y en la implementación de acciones dentro de las instituciones encargadas de brindarles atención y tratamiento.
 
-Los servicios a que se refiere la presente Ley tomarán en cuenta si la víctima pertenece a un grupo en condiciones de vulnerabilidad, sus características y necesidades especiales, particularmente tratándose de los grupos expuestos a un mayor riesgo de violación de sus derechos, como niñas, niños y adolescentes, mujeres, adultos mayores, personas con discapacidad, migrantes, indígenas, personas defensoras de derechos humanos, periodistas y personas en situación de desplazamiento interno.
+Los servicios a que se refiere la presente Ley tomarán en cuenta si la víctima pertenece a un grupo en condiciones de vulnerabilidad, sus características y necesidades especiales, particularmente tratándose de los grupos expuestos a un mayor riesgo de violación de sus derechos, como niñas, niños y adolescentes, mujeres, adultos mayores, personas con discapacidad, migrantes, personas pertenecientes a pueblos y comunidades indígenas y afromexicanas, personas defensoras de derechos humanos, periodistas y personas en situación de desplazamiento interno.
 
-*Párrafo reformado DOF 03-01-2017*
+*Párrafo reformado DOF 03-01-2017, 01-04-2024*
 
 Las medidas de ayuda inmediata previstas en el presente Capítulo podrán cubrirse con cargo a los Recursos de Ayuda, según corresponda, en coordinación con las autoridades correspondientes en el ámbito de sus competencias.
 
@@ -943,9 +942,9 @@ El sistema nacional de seguridad pública recabará y concentrará información 
 
 #### Artículo 45.
 
-Conforme a los lineamientos desarrollados por la Comisión Ejecutiva, las secretarías, dependencias, organismos y entidades del orden federal y de las entidades federativas del sector salud, educación, desarrollo social y las demás obligadas, así como aquellos municipios que cuenten con la infraestructura y la capacidad de prestación de servicios, en el marco de sus competencias y fundamentos legales de actuación, deberán tener en cuenta las principales afectaciones y consecuencias del hecho victimizante, respetando siempre los principios generales establecidos en la presente Ley y en particular el enfoque diferencial para los grupos expuestos a un mayor riesgo de violación de sus derechos, como niñas, niños y adolescentes, mujeres, adultos mayores, personas con discapacidad, migrantes, indígenas, personas defensoras de derechos humanos, periodistas y personas en situación de desplazamiento interno.
+Conforme a los lineamientos desarrollados por la Comisión Ejecutiva, las secretarías, dependencias, organismos y entidades del orden federal y de las entidades federativas del sector salud, educación, desarrollo social y las demás obligadas, así como aquellos municipios que cuenten con la infraestructura y la capacidad de prestación de servicios, en el marco de sus competencias y fundamentos legales de actuación, deberán tener en cuenta las principales afectaciones y consecuencias del hecho victimizante, respetando siempre los principios generales establecidos en la presente Ley y en particular el enfoque diferencial para los grupos expuestos a un mayor riesgo de violación de sus derechos, como niñas, niños y adolescentes, mujeres, adultos mayores, personas con discapacidad, migrantes, pueblos y comunidades indígenas y afromexicanas, personas defensoras de derechos humanos, periodistas y personas en situación de desplazamiento interno.
 
-*Artículo reformado DOF 03-05-2013, 03-01-2017*
+*Artículo reformado DOF 03-05-2013, 03-01-2017, 01-04-2024*
 
 #### Artículo 46.
 
@@ -955,9 +954,9 @@ Todas las medidas de asistencia, atención, protección o servicios otorgados po
 
 #### Artículo 47.
 
-Las políticas y acciones establecidas en este Capítulo tienen por objeto asegurar el acceso de las víctimas a la educación y promover su permanencia en el sistema educativo si como consecuencia del delito o de la violación a derechos humanos se interrumpen los estudios, para lo cual se tomarán medidas para superar esta condición provocada por el hecho victimizante, particularmente niñas, niños y adolescentes, mujeres, personas con discapacidad, migrantes, indígenas y personas en situación de desplazamiento interno. La educación deberá contar con enfoque transversal de género y diferencial, de inclusión social y con perspectiva de derechos. Se buscará garantizar la exención para las víctimas de todo tipo de costos académicos en las instituciones públicas de educación preescolar, primaria, secundaria y media superior.
+Las políticas y acciones establecidas en este Capítulo tienen por objeto asegurar el acceso de las víctimas a la educación y promover su permanencia en el sistema educativo si como consecuencia del delito o de la violación a derechos humanos se interrumpen los estudios, para lo cual se tomarán medidas para superar esta condición provocada por el hecho victimizante, particularmente niñas, niños y adolescentes, mujeres, personas con discapacidad, migrantes, personas pertenecientes a pueblos y comunidades indígenas y afromexicanas y personas en situación de desplazamiento interno. La educación deberá contar con enfoque transversal de género y diferencial, de inclusión social y con perspectiva de derechos. Se buscará garantizar la exención para las víctimas de todo tipo de costos académicos en las instituciones públicas de educación preescolar, primaria, secundaria y media superior.
 
-*Artículo reformado DOF 03-05-2013, 03-01-2017*
+*Artículo reformado DOF 03-05-2013, 03-01-2017, 01-04-2024*
 
 #### Artículo 48.
 
@@ -1855,9 +1854,9 @@ Estos programas también podrán ser creados por la Comisión Ejecutiva a propue
 
 #### Artículo 91.
 
-Los diagnósticos nacionales que elabore la Comisión Ejecutiva deberán ser situacionales y focalizados a situaciones específicas que se enfrenten en determinado territorio o que enfrentan ciertos grupos de víctimas tales como niños y niñas, indígenas, migrantes, mujeres, personas con discapacidad, de delitos tales como feminicidio, violencia familiar, sexual, secuestro, homicidios o de determinadas violaciones a derechos humanos tales como desaparición forzada, ejecución arbitraria, tortura, tratos crueles, inhumanos o degradantes, detención arbitraria, entre otros.
+Los diagnósticos nacionales que elabore la Comisión Ejecutiva deberán ser situacionales y focalizados a situaciones específicas que se enfrenten en determinado territorio o que enfrentan ciertos grupos de víctimas tales como niños y niñas, personas pertenecientes a pueblos y comunidades indígenas y afromexicanas, migrantes, mujeres, personas con discapacidad, de delitos tales como violencia familiar, sexual, secuestro, homicidios o de determinadas violaciones a derechos humanos tales como desaparición forzada, ejecución arbitraria, tortura, tratos crueles, inhumanos o degradantes, detención arbitraria, entre otros.
 
-*Párrafo reformado DOF 25-04-2023*
+*Párrafo reformado DOF 25-04-2023, 01-04-2024*
 
 Los diagnósticos servirán de base para crear programas especiales, reorganizar o redireccionar acciones, políticas públicas o leyes que de acuerdo a su naturaleza y competencia llevan a cabo los integrantes del Sistema, así como para canalizar o distribuir los recursos necesarios.
 
@@ -2343,7 +2342,9 @@ III. Canalizar a las víctimas a las instituciones que les prestan ayuda, atenci
 
 IV. Generar, tomar, realizar e implementar las acciones que sean necesarias, en coordinación con las demás autoridades, para alcanzar los objetivos y el respeto irrestricto de los derechos establecidos en la presente Ley;
 
-V. Implementar programas de prevención y erradicación de la violencia, especialmente la ejercida contra niñas, niños, jóvenes, mujeres, indígenas, adultos mayores, dentro y fuera del seno familiar;
+V. Implementar programas de prevención y erradicación de la violencia, especialmente la ejercida contra niñas, niños, jóvenes, mujeres, personas pertenecientes a pueblos y comunidades indígenas y afromexicanas, adultos mayores, dentro y fuera del seno familiar;
+
+*Fracción reformada DOF 01-04-2024*
 
 VI. Participar, ejecutar y dar seguimiento activamente a las acciones del Programa que les corresponda, con la finalidad de diseñar nuevos modelos de prevención y atención a las víctimas, en colaboración con las demás autoridades encargadas de la aplicación de la presente Ley;
 
@@ -3686,3 +3687,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 15 de marzo de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 20 de abril de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Trigésimo Noveno.-** Se reforman los artículos 5, undécimo párrafo; 7, fracción XXI; 28, segundo párrafo; 45; 47; 91, primer párrafo y 116, fracción V, de la Ley General de Víctimas, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
