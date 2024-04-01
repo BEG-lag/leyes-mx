@@ -3,12 +3,11 @@ title: Ley del Instituto Mexicano de la Juventud
 abbreviation: LIMJ
 slug: limj
 published_dof: 1999-01-06
-last_reform_dof: 2022-03-23
+last_reform_dof: 2024-04-01
 articles: 20
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIMJ.doc
-archived: https://web.archive.org/web/20220404202152/http://www.diputados.gob.mx/LeyesBiblio/doc/LIMJ.doc
-source_sha256: 1e7e930b9c0ac393c04e57e9b8ecbe1c283cdafdb06b298677cb6556ea95ae23
-retrieved: 2022-04-04
+source_sha256: 07a5ec4b850ab83716d4bafe5030d204c38054cd15a52b41e077d7b05cf6ab96
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/limj.htm
 history_since: 2006-06-22
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 6 de enero de 1999
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 23-03-2022
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -63,9 +62,9 @@ II. Definir e instrumentar una política nacional de juventud, que permita incor
 
 *Fracción recorrida DOF 05-08-2011*
 
-III. Proponer al Ejecutivo Federal programas especiales orientados a mejorar las condiciones de salud y educación de los jóvenes indígenas, así como los espacios para la convivencia y recreación, sin menoscabo de las atribuciones que en estos propósitos competen a otras dependencias;
+III. Proponer al Ejecutivo Federal programas especiales orientados a mejorar las condiciones de salud y educación de los jóvenes pertenecientes a pueblos y comunidades indígenas y afromexicanas, así como los espacios para la convivencia y recreación, sin menoscabo de las atribuciones que en estos propósitos competen a otras dependencias;
 
-*Fracción recorrida DOF 05-08-2011*
+*Fracción recorrida DOF 05-08-2011. Reformada DOF 01-04-2024*
 
 IV. Asesorar al Ejecutivo Federal en la planeación y programación de las políticas y acciones relacionadas con el desarrollo de la juventud, de acuerdo al Plan Nacional de Desarrollo;
 
@@ -157,9 +156,9 @@ X. Prestar los servicios que se establezcan en los programas que formule el Inst
 
 *Fracción recorrida DOF 05-08-2011*
 
-XI. Promover y ejecutar acciones para el reconocimiento público y difusión de las actividades sobresalientes de los jóvenes mexicanos en distintos ámbitos del acontecer nacional y, en especial, aquellas que reconozcan y fomenten la herencia cultural de los pueblos y comunidades indígenas y fortalezcan el respeto y el conocimiento de las diversas culturas existentes en el país;
+XI. Promover y ejecutar acciones para el reconocimiento público y difusión de las actividades sobresalientes de los jóvenes mexicanos en distintos ámbitos del acontecer nacional y, en especial, aquellas que reconozcan y fomenten la herencia cultural de los pueblos y comunidades indígenas y afromexicanas y fortalezcan el respeto y el conocimiento de las diversas culturas existentes en el país;
 
-*Fracción recorrida DOF 05-08-2011*
+*Fracción recorrida DOF 05-08-2011. Reformada DOF 01-04-2024*
 
 XII. Diseñar, implementar y ejecutar, con una perspectiva de transversalidad, programas destinados al aprovechamiento de las capacidades y potencialidades de los jóvenes: en su desarrollo económico y productivo, a través de la incorporación laboral, de la asignación de fondos destinados a la generación y fortalecimiento del autoempleo donde los jóvenes tengan participación directa ya sea en su creación, desarrollo o inclusión laboral; en su desarrollo social, a través del conocimiento, aprecio y creación de la cultura en los ámbitos de expresión de las artes y del humanismo, la organización juvenil, el liderazgo social y la participación ciudadana; y en general en todas aquellas actividades que, de acuerdo a su capacidad presupuestal, estén orientadas al desarrollo integral de la juventud;
 
@@ -169,9 +168,9 @@ XIII. Elaborar, en coordinación con las dependencias y las entidades de la Admi
 
 *Fracción reformada y recorrida DOF 05-08-2011*
 
-XIV. Proponer a la Secretaría de Educación Pública la operación de programas especiales de becas para fortalecer la educación bilingüe e intercultural, la alfabetización, la conclusión de la educación básica, la capacitación productiva y la educación media superior y superior de los estudiantes indígenas;
+XIV. Proponer a la Secretaría de Educación Pública la operación de programas especiales de becas para fortalecer la educación bilingüe e intercultural, la alfabetización, la conclusión de la educación básica, la capacitación productiva y la educación media superior y superior de las y los estudiantes pertenecientes a pueblos y comunidades indígenas y afromexicanas;
 
-*Fracción reformada y recorrida DOF 05-08-2011*
+*Fracción reformada y recorrida DOF 05-08-2011. Reformada DOF 01-04-2024*
 
 XV. Difundir en las dependencias y entidades de la Administración Pública Federal, así como en los gobiernos de los estados y municipios, la información y los compromisos asumidos por el Estado Mexicano en los Tratados Internacionales en materia de juventud, y
 
@@ -411,7 +410,9 @@ El Consejo ciudadano de seguimiento de políticas públicas en materia de juvent
 
 ### Artículo 15 Bis.
 
-El Consejo ciudadano se integrará con 20 jóvenes mayores de edad y de manera equitativa en cuanto a su género, los cuales serán seleccionados por la Junta Directiva de conformidad con la convocatoria pública difundida previamente entre las instituciones de educación superior, las organizaciones juveniles vinculadas con el trabajo comunitario, político o social, los sectores público y privado, y los pueblos y comunidades indígenas.
+El Consejo ciudadano se integrará con 20 jóvenes mayores de edad y de manera equitativa en cuanto a su género, los cuales serán seleccionados por la Junta Directiva de conformidad con la convocatoria pública difundida previamente entre las instituciones de educación superior, las organizaciones juveniles vinculadas con el trabajo comunitario, político o social, los sectores público y privado, y los pueblos y comunidades indígenas y afromexicanas.
+
+*Párrafo reformado DOF 01-04-2024*
 
 Los cargos de consejero son honoríficos y se desempeñarán por un período de dos años. El Consejo ciudadano se renovará por mitad cada año.
 
@@ -588,3 +589,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 17 de febrero de 2022.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Jessica María Guadalupe Ortega de la Cruz, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 7 de marzo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Décimo Quinto.-** Se reforman los artículos 3, fracción III; 4, fracciones XI y XIV y 15 Bis, primer párrafo, de la Ley del Instituto Mexicano de la Juventud, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
