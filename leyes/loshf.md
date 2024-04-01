@@ -3,12 +3,11 @@ title: Ley Orgánica de Sociedad Hipotecaria Federal
 abbreviation: LOSHF
 slug: loshf
 published_dof: 2001-10-11
-last_reform_dof: 2014-01-10
+last_reform_dof: 2024-04-01
 articles: 38
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/234.doc
-archived: https://web.archive.org/web/20181105064255/http://www.diputados.gob.mx:80/LeyesBiblio/doc/234.doc
-source_sha256: 672144acda0576a4055d00788b7cb2ca5f0605069a2e78460226178775a5be1c
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOSHF.doc
+source_sha256: bf69d45d7588192a212d14c8a6d9eb1773e9e31f71d5a31800e1394b5383af96
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/loshf.htm
 history_since: 2006-06-22
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de octubre de 2
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 10-01-2014
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -49,9 +48,9 @@ Sociedad Hipotecaria Federal, Sociedad Nacional de Crédito, tendrá por objeto 
 
 Asimismo, podrá garantizar financiamientos relacionados con el equipamiento de conjuntos habitacionales.
 
-La Sociedad Hipotecaria Federal desarrollará programas que promuevan la construcción de viviendas en zonas y comunidades indígenas en el territorio nacional con los recursos que se aprueben para tal efecto en el presupuesto de egresos.
+La Sociedad Hipotecaria Federal desarrollará programas que promuevan la construcción de viviendas en zonas de pueblos y comunidades indígenas y afromexicanas en el territorio nacional con los recursos que se aprueben para tal efecto en el presupuesto de egresos.
 
-*Párrafo adicionado DOF 01-08-2005*
+*Párrafo adicionado DOF 01-08-2005. Reformado DOF 01-04-2024*
 
 Para efectos de esta Ley, se entenderá por mercado secundario de créditos, todas aquellas operaciones por medio de las cuales se efectúe la venta de la cartera hipotecaria, fiduciaria o de títulos emitidos con la garantía de dicha cartera a terceras personas.
 
@@ -760,3 +759,19 @@ VI. Cuando éste u otros decretos, códigos, leyes, reglamentos o disposiciones 
 México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Vigésimo Séptimo.-** Se reforma el artículo 2o., tercer párrafo, de la Ley Orgánica de Sociedad Hipotecaria Federal, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
