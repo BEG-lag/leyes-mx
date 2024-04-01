@@ -3,12 +3,11 @@ title: Ley Federal de Responsabilidades de los Servidores Públicos
 abbreviation: LFRSP
 slug: lfrsp
 published_dof: 1982-12-31
-last_reform_dof: 2023-12-20
+last_reform_dof: 2024-04-01
 articles: 94
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFRSP.doc
-archived: https://web.archive.org/web/20240405093656/https://www.diputados.gob.mx/LeyesBiblio/doc/LFRSP.doc
-source_sha256: b8903bcde6fd970372a35a109d1b06ec33970033eec91df02d7a4c0d0e4b41db
-retrieved: 2024-04-05
+source_sha256: ae6a9efdc6212570bd0013b62ca92498ed5cea99ae0c0249d32dbcde1fc3a00e
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfrsp.htm
 history_since: 2003-06-13
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-12-2023
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -121,9 +120,9 @@ Si la resolución que se dicte en el juicio político es condenatoria, se sancio
 
 #### ARTÍCULO 9o.
 
-Cualquier ciudadano, bajo su más estricta responsabilidad podrá formular por escrito, denuncia contra un servidor público ante la Cámara de Diputados por las conductas a las que se refiere el artículo 7 de esta propia Ley y por las conductas que determina el párrafo segundo del artículo 5 de esta misma Ley, por lo que toca a los Gobernadores de los Estados, Diputados a las Legislaturas Locales y Magistrados de los Tribunales de Justicia Locales. En el caso de ciudadanos, pueblos y comunidades indígenas del país, serán asistidos por traductores para elaborar la denuncia, si así lo solicitan. Dicha denuncia podrá presentarse por escrito en la lengua indígena.
+Cualquier ciudadano, bajo su más estricta responsabilidad podrá formular por escrito, denuncia contra un servidor público ante la Cámara de Diputados por las conductas a las que se refiere el artículo 7 de esta propia Ley y por las conductas que determina el párrafo segundo del artículo 5 de esta misma Ley, por lo que toca a los Gobernadores de los Estados, Diputados a las Legislaturas Locales y Magistrados de los Tribunales de Justicia Locales. En el caso de ciudadanos, personas pertenecientes a pueblos y comunidades indígenas y afromexicanas del país, serán asistidos por traductores para elaborar la denuncia, si así lo solicitan. Dicha denuncia podrá presentarse por escrito en la lengua indígena.
 
-*Párrafo reformado DOF 13-06-2003*
+*Párrafo reformado DOF 13-06-2003, 01-04-2024*
 
 La denuncia deberá estar apoyada en pruebas documentales o elementos probatorios suficientes para establecer la existencia de la infracción y estar en condiciones de presumir la responsabilidad del denunciado. En caso de que el denunciante no pudiera aportar dichas pruebas por encontrarse éstas en posesión de una autoridad, la Subcomisión de Examen Previo, ante el señalamiento del denunciante, podrá solicitarlas para los efectos conducentes.
 
@@ -325,9 +324,9 @@ La Sección respectiva practicará las diligencias que no requieran la presencia
 
 El Juez de Distrito practicará las diligencias que le encomiende la Sección respectiva, con estricta sujeción a las determinaciones que aquélla le comunique.
 
-Todas las comunicaciones oficiales que deban girarse para la práctica de las diligencias a que se refiere este artículo, se entregarán personalmente o se enviarán por correo, en pieza certificada y con acuse de recibo, libres de cualquier costo. Aquellas que involucren a un ciudadano, pueblo o comunidad indígena, podrán remitirse, a elección de éstos, en español o traducirse a lengua indígena que cuente con expresión escrita.
+Todas las comunicaciones oficiales que deban girarse para la práctica de las diligencias a que se refiere este artículo, se entregarán personalmente o se enviarán por correo, en pieza certificada y con acuse de recibo, libres de cualquier costo. Aquellas que involucren a un ciudadano, pueblos y comunidades indígenas y afromexicanas, podrán remitirse, a elección de éstos, en español o traducirse a lengua indígena que cuente con expresión escrita.
 
-*Párrafo reformado DOF 13-06-2003*
+*Párrafo reformado DOF 13-06-2003, 01-04-2024*
 
 #### ARTÍCULO 34.
 
@@ -1268,3 +1267,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 25 de octubre de 2023.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Olga Luz Espinosa Morales, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México,, a 13 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Décimo Primero.-** Se reforman los artículos 9o. primer párrafo y 33, cuarto párrafo, de la Ley Federal de Responsabilidades de los Servidores Públicos, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
