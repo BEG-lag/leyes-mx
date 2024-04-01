@@ -3,12 +3,11 @@ title: Ley de Asistencia Social
 abbreviation: LASoc
 slug: lasoc
 published_dof: 2004-09-02
-last_reform_dof: 2023-01-06
+last_reform_dof: 2024-04-01
 articles: 68
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LASoc.doc
-archived: https://web.archive.org/web/20230219212224/http://www.diputados.gob.mx/LeyesBiblio/doc/LASoc.doc
-source_sha256: 6b70a6f34f0adb245a2656549ff7a4c0d67e2333e7efc9311779e3d342aa7b87
-retrieved: 2023-02-19
+source_sha256: 42dc3136433a44a813d18d5a82917ff76ef32e9e5d088b2a7852f3216131dbf4
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lasoc.htm
 history_since: 2004-09-02
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 2 de septiembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 06-01-2023
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -619,7 +618,9 @@ Los trabajadores del Organismo estarán incorporados al régimen de la Ley del I
 
 ### Artículo 44.
 
-Con el propósito de asegurar la adecuada coordinación de acciones en el ámbito de la prestación de los servicios de asistencia social y con el objeto de favorecer prioritariamente a los grupos sociales más vulnerables, en los términos del Sistema Nacional de Planeación, de la Ley General de Salud, y de este Ordenamiento, El Organismo, celebrará acuerdos y concertará acciones con los sectores público, social y privado; y en su caso, con las autoridades de las diferentes comunidades indígenas de las entidades federativas.
+Con el propósito de asegurar la adecuada coordinación de acciones en el ámbito de la prestación de los servicios de asistencia social y con el objeto de favorecer prioritariamente a los grupos sociales más vulnerables, en los términos del Sistema Nacional de Planeación, de la Ley General de Salud, y de este Ordenamiento, El Organismo, celebrará acuerdos y concertará acciones con los sectores público, social y privado; y en su caso, con las autoridades de los diferentes pueblos y comunidades indígenas y afromexicanas de las entidades federativas.
+
+*Artículo reformado DOF 01-04-2024*
 
 ### Artículo 45.
 
@@ -974,3 +975,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 16 de noviembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 4 de enero de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Vigésimo Noveno.-** Se reforma el artículo 44 de la Ley de Asistencia Social, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
