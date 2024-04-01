@@ -3,12 +3,12 @@ title: Ley General de Cultura y Derechos Culturales
 abbreviation: LGCDC
 slug: lgcdc
 published_dof: 2017-06-19
-last_reform_dof: 2023-12-29
+last_reform_dof: 2024-04-01
 articles: 42
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC.doc
-archived: https://web.archive.org/web/20240405093516/https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC.doc
-source_sha256: 42eea47a469e941a183ad4935996b8b6ce67f639e830b9dae582dc1902eed7e2
-retrieved: 2024-04-05
+archived: https://web.archive.org/web/20240702014926/https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC.doc
+source_sha256: 543322e3c14f049ae74ed8ebc2fa0488af318f18a9ad3a08ee785e01ba75abf8
+retrieved: 2024-07-02
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcdc.htm
 history_since: 2017-06-19
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 19 de junio de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 29-12-2023
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -73,9 +73,9 @@ Para el cumplimiento de esta Ley la Secretaría de Cultura conducirá la políti
 
 #### Artículo 5.
 
-La política cultural del Estado deberá contener acciones para promover la cooperación solidaria de todos aquellos que participen en las actividades culturales incluidos, el conocimiento, desarrollo y difusión de las culturas de los pueblos indígenas del país, y la erradicación de estereotipos socioculturales de género que propician la violencia contra las mujeres y niñas; mediante el establecimiento de acciones que permitan vincular al sector cultural con el sector educativo, turístico, de desarrollo social, del medio ambiente, económico, las tecnologías de la información y las comunicaciones y demás sectores de la sociedad.
+La política cultural del Estado deberá contener acciones para promover la cooperación solidaria de todos aquellos que participen en las actividades culturales incluidos, el conocimiento, desarrollo y difusión de las culturas de los pueblos y comunidades indígenas y afromexicanas del país, y la erradicación de estereotipos socioculturales de género que propician la violencia contra las mujeres y niñas; mediante el establecimiento de acciones que permitan vincular al sector cultural con el sector educativo, turístico, de desarrollo social, del medio ambiente, económico, las tecnologías de la información y las comunicaciones y demás sectores de la sociedad.
 
-*Artículo reformado DOF 29-11-2023*
+*Artículo reformado DOF 29-11-2023, 01-04-2024*
 
 #### Artículo 6.
 
@@ -95,9 +95,9 @@ III. Reconocimiento de la diversidad cultural del país;
 
 IV. Reconocimiento de la identidad y dignidad de las personas;
 
-V. Libre determinación y autonomía de los pueblos indígenas y sus comunidades;
+V. Libre determinación y autonomía de los pueblos y comunidades indígenas y afromexicanas, y
 
-*Fracción reformada DOF 29-11-2023*
+*Fracción reformada DOF 29-11-2023, 01-04-2024*
 
 VI. Igualdad de género, y
 
@@ -253,7 +253,9 @@ Los gobiernos de las entidades federativas, municipios y alcaldías de la Ciudad
 
 #### Artículo 21.
 
-La Secretaría de Cultura impulsará la coordinación de acciones entre los prestadores de servicios culturales de los sectores público, social y privado, sus trabajadores y usuarios de los mismos, así como de las autoridades o representantes de las comunidades de los pueblos indígenas y se regirá conforme a los lineamientos que establezca el Reglamento de esta Ley y en los términos de las disposiciones que al efecto se expidan.
+La Secretaría de Cultura impulsará la coordinación de acciones entre los prestadores de servicios culturales de los sectores público, social y privado, sus trabajadores y usuarios de los mismos, así como de las autoridades o representantes de los pueblos y comunidades indígenas y afromexicanas y se regirá conforme a los lineamientos que establezca el Reglamento de esta Ley y en los términos de las disposiciones que al efecto se expidan.
+
+*Artículo reformado DOF 01-04-2024*
 
 #### Artículo 22.
 
@@ -379,7 +381,9 @@ En el marco de la Reunión Nacional de Cultura, la Secretaría de Cultura, como 
 
 #### Artículo 37.
 
-La Federación, las entidades federativas, los municipios y las alcaldías de la Ciudad de México promoverán la participación corresponsable de la sociedad en la planeación y evaluación de la política pública en materia cultural.
+La Federación, las entidades federativas, los municipios y las alcaldías de la Ciudad de México promoverán la participación corresponsable de la sociedad, de los pueblos y comunidades indígenas y afromexicanas, en la planeación y evaluación de la política pública en materia cultural.
+
+*Artículo reformado DOF 01-04-2024*
 
 #### Artículo 38.
 
@@ -506,3 +510,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 22 de noviembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 27 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Tercero.-** Se reforman el artículo 5; la fracción V del artículo 7, los artículos 21 y 37 de la Ley General de Cultura y Derechos Culturales, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
