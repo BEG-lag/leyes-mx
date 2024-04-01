@@ -3,12 +3,12 @@ title: Ley General de Turismo
 abbreviation: LGT
 slug: lgt
 published_dof: 2009-06-17
-last_reform_dof: 2023-05-03
+last_reform_dof: 2024-04-01
 articles: 73
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGT.doc
-archived: https://web.archive.org/web/20230602033022/https://www.diputados.gob.mx/LeyesBiblio/doc/LGT.doc
-source_sha256: 7e9707018cfe69befa4f8a9f478b742e93f576723260e0a28dcd41577e6ecaea
-retrieved: 2023-06-02
+archived: https://web.archive.org/web/20240630125940/https://www.diputados.gob.mx/LeyesBiblio/doc/LGT.doc
+source_sha256: e08d3628eeab54c3e8a3e09963a8c9adc591d62282fc1b9d1cb0374a5ea28c44
+retrieved: 2024-06-30
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgt.htm
 history_since: 2009-06-17
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 17 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 03-05-2023
-
-> Nota de vigencia: La derogación de la fracción IV del artículo 43 de esta Ley, publicada en el DOF 03-05-2023, entrará en vigor el 1 de enero de 2024.
+Última reforma publicada DOF 01-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -89,7 +87,9 @@ XIII. Determinar las normas para la integración y operación del Registro Nacio
 
 XIV. Establecer las bases para la orientación y asistencia a los turistas nacionales y extranjeros, definiendo sus derechos y obligaciones, y
 
-XV. Fomentar y desarrollar acciones para diversificar la actividad turística, todas las modalidades turísticas se considerarán como un factor de desarrollo local integrado, apoyando el aprovechamiento de las actividades propias de las comunidades.
+XV. Fomentar y desarrollar acciones para diversificar la actividad turística, todas las modalidades turísticas se considerarán como un factor de desarrollo local integrado, apoyando el aprovechamiento de las actividades propias de las comunidades, incluidos los pueblos y comunidades indígenas y afromexicanas.
+
+*Fracción reformada DOF 01-04-2024*
 
 #### Artículo 3.
 
@@ -173,9 +173,9 @@ VI. Coadyuvar a la aplicación de los instrumentos de política ambiental y de c
 
 VII. Formular las bases de coordinación entre los ámbitos de gobierno, para el establecimiento, regulación, administración y vigilancia de las Zonas de Desarrollo Turístico Sustentable;
 
-VIII. Promover la infraestructura y equipamiento, que contribuyan al fomento y desarrollo de la actividad turística, en coordinación con los Estados, Municipios y la Ciudad de México, y con la participación de los sectores social y privado, mismas que estarán sujetas a la disponibilidad de los recursos aprobados en el Presupuesto de Egresos de la Federación;
+VIII. Promover la infraestructura y equipamiento, que contribuyan al fomento y desarrollo de la actividad turística, en coordinación con los Estados, Municipios y la Ciudad de México, y con la participación de los pueblos y comunidades indígenas y afromexicanas y los sectores social y privado, mismas que estarán sujetas a la disponibilidad de los recursos aprobados en el Presupuesto de Egresos de la Federación;
 
-*Fracción reformada DOF 22-12-2017*
+*Fracción reformada DOF 22-12-2017, 01-04-2024*
 
 IX. Promover acuerdos de cooperación y coordinación con el sector privado y social para el impulso, fomento y desarrollo de la actividad turística;
 
@@ -527,9 +527,9 @@ IV. Establecer de manera coordinada los lineamientos o directrices que permitan 
 
 La integración, expedición, ejecución y evaluación del ordenamiento turístico general del territorio se llevará a cabo de conformidad con lo dispuesto en esta Ley y su Reglamento, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General de Asentamientos Humanos y demás disposiciones legales aplicables.
 
-Los Estados, los Municipios y la Ciudad de México, deberán participar en la formulación del Programa de Ordenamiento Turístico General del Territorio en los términos de esta Ley y demás disposiciones aplicables. Asimismo, la Secretaría deberá promover la participación de grupos y organizaciones sociales y empresariales, instituciones académicas y de investigación, y demás personas interesadas.
+Los Estados, los Municipios y la Ciudad de México, deberán participar en la formulación del Programa de Ordenamiento Turístico General del Territorio en los términos de esta Ley y demás disposiciones aplicables. Asimismo, la Secretaría deberá promover la participación de grupos y organizaciones sociales y empresariales, instituciones académicas y de investigación, pueblos y comunidades indígenas y afromexicanas, y demás personas interesadas.
 
-*Párrafo reformado DOF 22-12-2017*
+*Párrafo reformado DOF 22-12-2017, 01-04-2024*
 
 #### Artículo 26.
 
@@ -1396,3 +1396,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 28 de abril de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María del Carmen Pinete Vargas, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 3 de mayo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Cuadragésimo Cuarto.-** Se reforman las fracciones XV del artículo 2, la fracción VIII del artículo 4o. y el segundo párrafo del artículo 25 de la Ley General de Turismo, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
