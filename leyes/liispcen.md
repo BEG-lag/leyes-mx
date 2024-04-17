@@ -3,12 +3,11 @@ title: Ley para Impulsar el Incremento Sostenido de la Productividad y la Compet
 abbreviation: LIISPCEN
 slug: liispcen
 published_dof: 2015-05-06
-last_reform_dof: 2017-05-17
+last_reform_dof: 2024-04-17
 articles: 21
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIISPCEN_170517.doc
-archived: https://web.archive.org/web/20181105070208/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LIISPCEN_170517.doc
-source_sha256: 2450b5c158c645518dd9a1de0bea5ed4155632048cbb7cce2d05e41465b4cd7b
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIISPCEN.doc
+source_sha256: 4c60185715d17ecd5918946db6151ba1ac8b65a7ae7f142d3d1eb934e758fb28
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/liispcen.htm
 history_since: 2015-05-06
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 6 de mayo de 2015
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 17-05-2017
+Última reforma publicada DOF 17-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -201,11 +200,15 @@ I. Analizar y concertar visiones, objetivos, estrategias, decisiones y acciones 
 
 II. Proponer y concertar objetivos, estrategias, metas, compromisos, acciones e indicadores de desempeño tendientes a incrementar la productividad y la competitividad del país, en especial, de los sectores y regiones económicas seleccionadas;
 
-III. Analizar, cuando se estime conveniente o a solicitud del Titular del Ejecutivo Federal, las políticas, los programas, las reglas de operación, proyectos y cambios regulatorios, para estimular eficazmente el incremento sostenido de la productividad y la competitividad, así como el desarrollo industrial sustentable de la economía nacional, de un sector económico específico, o bien, de una región determinada del país, y emitir las recomendaciones que estime pertinentes;
+III. Analizar, cuando se estime conveniente o a solicitud de la persona Titular del Ejecutivo Federal, las políticas, los programas, las reglas de operación, proyectos y cambios regulatorios, para estimular eficazmente el incremento sostenido de la productividad y la competitividad, así como el desarrollo industrial sustentable de la economía nacional, de un sector económico específico, o bien, de una región determinada del país, y emitir las recomendaciones que estime pertinentes;
+
+*Fracción reformada DOF 17-04-2024*
 
 IV. Opinar sobre el Programa Especial para la Productividad y la Competitividad, previamente a su aprobación;
 
-V. Identificar sectores económicos y regiones específicas del territorio nacional que, en su consideración, deban recibir prioridad en la formulación e implementación de políticas, programas, proyectos y cambios regulatorios para potenciar su desarrollo en materia del incremento sostenido de la productividad y competitividad;
+V. Identificar sectores económicos y regiones específicas del territorio nacional que, en su consideración, deban recibir prioridad en la formulación e implementación de políticas, programas, proyectos y cambios regulatorios para potenciar su desarrollo en materia del incremento sostenido de la productividad y competitividad, utilizando el enfoque de derechos humanos, de género, de interseccionalidad e interculturalidad;
+
+*Fracción reformada DOF 17-04-2024*
 
 VI. Proponer mecanismos para la coordinación de acciones y esfuerzos de los sectores público, privado y social en materia de información, inversiones, producción y demás factores que promuevan el cambio estructural de la economía nacional;
 
@@ -229,7 +232,13 @@ XIV. Promover una relación estrecha y constante entre las instituciones de educ
 
 XV. Aprobar sus lineamientos de operación, así como sus programas de trabajo;
 
-XVI. Promover la certificación de competencias de los trabajadores, y
+XVI. Promover la certificación de competencias de las personas trabajadoras;
+
+*Fracción reformada DOF 17-04-2024*
+
+XVI Bis. Impulsar la participación laboral de las mujeres y personas jóvenes, en términos del Programa Especial para la Productividad y la Competitividad, y
+
+*Fracción adicionada DOF 17-04-2024*
 
 XVII. Las demás que le confieran las disposiciones jurídicas aplicables.
 
@@ -237,17 +246,37 @@ XVII. Las demás que le confieran las disposiciones jurídicas aplicables.
 
 El Comité Nacional de Productividad estará integrado, cuando menos, por las personas siguientes:
 
-I. El Titular del Ejecutivo Federal, en calidad de presidente honorario;
+I. La persona Titular del Ejecutivo Federal, en calidad de presidente o presidenta honoraria;
 
-II. El Secretario de Hacienda y Crédito Público, quien lo presidirá;
+*Fracción reformada DOF 17-04-2024*
 
-III. El Secretario de Economía;
+II. La persona titular de la Secretaría de Hacienda y Crédito Público, quien lo presidirá;
 
-IV. El Secretario de Educación Pública;
+*Fracción reformada DOF 17-04-2024*
 
-V. El Secretario del Trabajo y Previsión Social;
+III. La persona titular de la Secretaría de Economía;
 
-VI. El Director General del Consejo Nacional de Ciencia y Tecnología;
+*Fracción reformada DOF 17-04-2024*
+
+IV. La persona titular de la Secretaría de Educación Pública;
+
+*Fracción reformada DOF 17-04-2024*
+
+V. La persona titular de la Secretaría del Trabajo y Previsión Social;
+
+*Fracción reformada DOF 17-04-2024*
+
+V Bis. La persona titular del Instituto Mexicano de la Juventud;
+
+*Fracción adicionada DOF 17-04-2024*
+
+V Ter. La persona titular del Instituto Nacional de las Mujeres;
+
+*Fracción adicionada DOF 17-04-2024*
+
+VI. La persona titular de la Dirección General del Consejo Nacional de Humanidades, Ciencias y Tecnologías;
+
+*Fracción reformada DOF 17-04-2024*
 
 VII. Representantes de organizaciones empresariales;
 
@@ -255,11 +284,17 @@ VIII. Representantes de organizaciones sindicales de trabajadores, y
 
 IX. Representantes de instituciones académicas y de capacitación para el trabajo.
 
-El Titular del Ejecutivo Federal fijará las bases para determinar la forma de designación de los miembros del Comité a que se refieren las fracciones VII a IX, sujetándose a los principios de representatividad e inclusión en su integración.
+La persona Titular del Ejecutivo Federal fijará las bases para determinar la forma de designación de las personas integrantes del Comité a que se refieren las fracciones VII a IX, sujetándose a los principios de representatividad, paridad de género e inclusión en su integración.
 
-Los miembros titulares podrán designar a sus respectivos suplentes. En el caso de las fracciones I a VI, el suplente deberá contar con nivel jerárquico inmediato inferior al del titular.
+*Párrafo reformado DOF 17-04-2024*
 
-La participación de los miembros en el Comité será honorífica.
+Las personas integrantes titulares podrán designar a sus respectivos suplentes. En el caso de las fracciones I a VI, el suplente deberá contar con nivel jerárquico inmediato inferior al de la persona titular.
+
+*Párrafo reformado DOF 17-04-2024*
+
+La participación de las personas integrantes en el Comité será honorífica.
+
+*Párrafo reformado DOF 17-04-2024*
 
 ### Artículo 13.
 
@@ -396,3 +431,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 23 de marzo de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a los dieciséis días del mes de mayo de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley para Impulsar el Incremento Sostenido de la Productividad y la Competitividad de la Economía Nacional.
+
+*Publicado en el Diario Oficial de la Federación el 17 de abril de 2024*
+
+**Artículo Único.-** Se reforman los artículos 11, fracciones III, V y XVI, y 12, fracciones I, II, III, IV, V y VI, y párrafos segundo, tercero y cuarto; y se adicionan las fracciones XVI Bis al artículo 11, y las fracciones V Bis y V Ter al artículo 12, de la Ley para Impulsar el Incremento Sostenido de la Productividad y la Competitividad de la Economía Nacional, para quedar como sigue:
+
+…….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de marzo de 2024.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Pedro Vázquez González, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de abril de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
