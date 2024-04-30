@@ -3,12 +3,12 @@ title: Ley Federal de Presupuesto y Responsabilidad Hacendaria
 abbreviation: LFPRH
 slug: lfprh
 published_dof: 2006-03-30
-last_reform_dof: 2023-11-13
-articles: 121
+last_reform_dof: 2024-04-30
+articles: 122
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc
-archived: https://web.archive.org/web/20240405093519/https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc
-source_sha256: 10e33c6225d4298a9286c406eeeb1b968f7495358d28bc0aabe963bf79b4cd97
-retrieved: 2024-04-05
+archived: https://web.archive.org/web/20241230150916/https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc
+source_sha256: 2c81c49a401724836bc27c22554cd772490c382a13f23beff769eaeed1c46d33
+retrieved: 2024-12-30
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfprh.htm
 history_since: 2006-03-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 13-11-2023
+Última reforma publicada DOF 30-04-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -555,6 +555,12 @@ Los ingresos, por concepto de aprovechamientos, que correspondan a las disponibi
 
 *Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 11-10-2022 y publicada DOF 26-06-2023 (En las porciones normativas “o remanentes de recursos” y “preferentemente”)*
 
+#### Artículo 19 Quater.
+
+Los ingresos que correspondan a la Federación, conforme a lo establecido en los convenios de colaboración administrativa en materia fiscal federal celebrados entre la Secretaría y las entidades federativas, en términos de la Ley de Coordinación Fiscal, respecto de los montos pagados por los créditos fiscales federales propios que realicen las entidades federativas, sus municipios o cualquiera de sus entes públicos, se concentrarán en la Tesorería de la Federación, bajo la naturaleza de aprovechamientos, tendrán el carácter de ingresos excedentes y serán destinados por la Secretaría, a través de la unidad competente en materia de seguros, pensiones y seguridad social, al fideicomiso público no considerado entidad paraestatal denominado Fondo de Pensiones para el Bienestar.
+
+*Artículo adicionado DOF 30-04-2024*
+
 #### Artículo 20.
 
 Los Poderes Legislativo y Judicial y los entes autónomos podrán autorizar erogaciones adicionales a las aprobadas en sus respectivos presupuestos, con cargo a los ingresos excedentes que en su caso generen, siempre y cuando:
@@ -613,6 +619,12 @@ IV. El monto de recursos que, conforme a esta Ley, su Reglamento, las respectiva
 
 V. Los recursos de los Fondos, en tanto no sean utilizados, deberán permanecer depositados en cuentas y, en su caso, subcuentas establecidas por la institución fiduciaria, de acuerdo con las instrucciones que para tal efecto realice la Secretaría y lo estipulado en el fideicomiso, según corresponda;
 
+V Bis. Tratándose del Fondo de Estabilización de los Ingresos Presupuestarios, la Secretaría podrá realizar aportaciones adicionales de activos financieros o títulos de crédito, del Gobierno Federal, siempre y cuando se cumpla con lo señalado en el artículo 17 de esta Ley.
+
+Para efectos de lo dispuesto en el párrafo anterior, y en términos de las disposiciones jurídicas aplicables, los recursos de los Fondos establecidos para la administración, manejo y uso de las aportaciones de seguridad social de las y los trabajadores, no serán considerados activos financieros del Gobierno Federal;
+
+*Fracción adicionada DOF 17-04-2024*
+
 VI. La política de inversión de los recursos que integran los fondos y, en su caso, los medios para la protección de los mismos, incluyendo la adquisición de coberturas, deberán determinarse por la Secretaría, de acuerdo con las reglas de operación correspondientes;
 
 VII. La Secretaría, conforme a las disposiciones aplicables, reportará al Congreso de la Unión acerca de los ingresos, egresos y reservas de los fondos, en los Informes Trimestrales, y
@@ -656,6 +668,10 @@ La Secretaría cumplirá estrictamente los calendarios de presupuesto autorizado
 La Secretaría reportará en los informes trimestrales a la Cámara de Diputados los saldos en líneas globales por dependencia o entidad, por unidad responsable y por programa, para evitar acumulación de saldos o subejercicios presupuestarios.
 
 Los subejercicios de los presupuestos de las dependencias y entidades que resulten, deberán subsanarse en un plazo máximo de 90 días naturales. En caso contrario dichos recursos se reasignarán a los programas sociales y de inversión en infraestructura que la Cámara de Diputados haya previsto en el Presupuesto de Egresos. La Secretaría estará obligada a reportar al respecto oportunamente a la Cámara, así como hacerle llegar la información necesaria.
+
+En caso de que durante el ejercicio fiscal correspondiente se presente un ahorro o economías presupuestarias en el costo financiero de la deuda del Gobierno Federal, se podrán efectuar las adecuaciones presupuestarias correspondientes para destinar dicho ahorro o economías al Fondo de Estabilización de los Ingresos Presupuestarios, conforme lo determine la Secretaría.
+
+*Párrafo adicionado DOF 17-04-2024*
 
 ## TÍTULO SEGUNDO · De la Programación, Presupuestación y Aprobación
 
@@ -3176,3 +3192,77 @@ EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA
 Ciudad de México, a 25 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 8 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se adicionan diversas disposiciones de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
+
+*Publicado en el Diario Oficial de la Federación el 17 de abril de 2024*
+
+**Artículo Único.** Se adicionan los artículos 21 Bis, con una fracción V Bis, y 23, con un último párrafo, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Ejecutivo Federal deberá realizar las reformas necesarias al Reglamento de la Ley Federal de Presupuesto y Responsabilidad Hacendaria de conformidad con lo previsto en este Decreto, dentro de los 90 días naturales posteriores a la entrada en vigor del presente Decreto.
+
+**Tercero.-** El Ejecutivo Federal, por conducto de la Secretaría de Hacienda y Crédito Público, deberá realizar las modificaciones necesarias a las reglas de operación del Fondo de Estabilización de los Ingresos Presupuestarios y al contrato de Fideicomiso constituido para la administración de los recursos aportados a dicho Fondo, dentro de los 90 días naturales posteriores a la entrada en vigor de las reformas al Reglamento de la Ley Federal de Presupuesto y Responsabilidad Hacendaria a que se refiere el Transitorio Segundo del presente Decreto.
+
+Ciudad de México, a 13 de marzo de 2024.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Pedro Vázquez González, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de abril de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Seguro Social, de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, de la Ley de los Sistemas de Ahorro para el Retiro, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, y del Decreto por el que se extingue el organismo público descentralizado denominado Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, y se abroga su Ley Orgánica, publicado en el Diario Oficial de la Federación el 29 de mayo de 2023, para la creación del Fondo de Pensiones para el Bienestar.
+
+*Publicado en el Diario Oficial de la Federación el 30 de abril de 2024*
+
+**QUINTO.** Se adiciona un artículo 19 Quater a la Ley Federal de Presupuesto y Responsabilidad Hacendaria, para quedar como sigue:
+
+……..
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación, excepto por la reforma al artículo 39 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, la cual entrará en vigor el primer día hábil del ejercicio fiscal posterior a la publicación del presente Decreto.
+
+**SEGUNDO.** El Banco de México actuará como fiduciario en el fideicomiso público no considerado entidad paraestatal denominado Fondo de Pensiones para el Bienestar a que se refiere el artículo 19 Quater, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria. Para tal efecto, será constituido por la Secretaría de Hacienda y Crédito Público en el Banco de México, por lo que únicamente le serán aplicables las disposiciones que regulan a dicho instituto central en su carácter de órgano autónomo, así como en la realización de la encomienda fiduciaria, y en términos de lo que establezca el Decreto que el Ejecutivo Federal emita dentro de los 60 días posteriores a la entrada en vigor de este Decreto.
+
+El Decreto que el Ejecutivo Federal emita deberá prever, entre otros, lo siguiente:
+
+a) El Fondo de Pensiones para el Bienestar tendrá entre sus fines recibir, administrar, invertir y entregar los recursos que le sean aportados conforme a las disposiciones aplicables, pudiendo establecerse aportaciones adicionales a su patrimonio.
+
+b) Los recursos del patrimonio del Fondo de Pensiones para el Bienestar deberán permanecer afectos al fideicomiso e invertirse en el mismo hasta que sean destinados a sus fines, por lo que no podrán utilizarse para contribuir al equilibrio presupuestario.
+
+c) El Fondo de Pensiones para el Bienestar brindará a los institutos de seguridad social los recursos necesarios para procurar que los trabajadores que alcancen los sesenta y cinco años de edad y cuya pensión sea igual o menor a dieciséis mil setecientos setenta y siete pesos con sesenta y ocho centavos, que equivale al salario mensual promedio registrado en 2023 en el Instituto Mexicano del Seguro Social actualizado por la inflación estimada para el año 2024, reciban un complemento a las obligaciones del Gobierno Federal en relación con la pensión que se obtenga conforme a las disposiciones aplicables para que sea igual a su último salario hasta por el monto descrito en este párrafo. Dicho monto deberá actualizarse el primero de enero de cada año, de acuerdo con la inflación estimada para el año correspondiente. Lo anterior, siempre y cuando hayan iniciado la cotización en términos de la Ley del Seguro Social a partir del día primero de julio de mil novecientos noventa y siete, así como para aquellos trabajadores que se encuentren bajo el régimen de cuentas individuales que cotizan en el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado. El complemento a que se refiere este inciso es intransferible y será exigible por los trabajadores que obtengan su dictamen o concesión de pensión, según corresponda, a partir de que transcurran 60 días de la constitución del Fondo de Pensiones para el Bienestar. Dicho complemento estará sujeto a la suficiencia del Fondo, así como a las reglas que determine la Secretaría de Hacienda y Crédito Público.
+
+d) El Fondo de Pensiones para el Bienestar contará con un Comité Técnico que deberá emitir las reglas de operación sobre la recepción, administración, inversión, entregas y rendimientos de recursos a los institutos de seguridad social.
+
+**TERCERO.** Los ingresos por los conceptos a que se refiere el artículo 19 Quater, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria que se hayan recibido durante el ejercicio fiscal 2024 con anterioridad a la entrada en vigor de este Decreto, se destinarán en los términos de la disposición antes señalada.
+
+**CUARTO.** A partir de la constitución del Fondo de Pensiones para el Bienestar, el Instituto para Devolver al Pueblo lo Robado deberá concentrar al final de cada bimestre en la Tesorería de la Federación bajo la naturaleza de aprovechamientos el 75% de los remanente netos que obtenga derivados de la enajenación que lleve a cabo de bienes provenientes de entidades transferentes en materia aduanera y fiscal, durante el ejercicio fiscal de 2024 y los ejercicios fiscales subsecuentes, los cuales tendrán el carácter de ingresos excedentes y serán destinados por la Secretaría de Hacienda y Crédito Público, a través de la unidad competente en materia de seguros, pensiones y seguridad social al Fondo de Pensiones para el Bienestar. El 25% restante será administrado de conformidad con las disposiciones aplicables.
+
+**QUINTO.** A partir de la fecha de entrada en vigor este Decreto, queda sin efecto lo previsto en el transitorio Vigésimo Segundo de la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2024, exclusivamente por lo que se refiere al destino de los recursos que obtenga el Instituto para Devolver al Pueblo lo Robado en cumplimiento de su objeto, así como las demás disposiciones que contravengan o se opongan a lo previsto en el presente Decreto.
+
+**SEXTO.** El dictamen a que se refiere el Artículo Séptimo del Decreto por el que se extingue el organismo público descentralizado denominado Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, y se abroga su Ley Orgánica, deberá ser emitido por el Instituto para Devolver al Pueblo lo Robado en un plazo máximo de 15 días posteriores a la entrada en vigor de este Decreto.
+
+**SÉPTIMO.** A partir de la fecha de entrada en vigor de este Decreto, queda sin efecto lo previsto en el transitorio Vigésimo Cuarto de la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2024, exclusivamente por lo que se refiere al destino de los ingresos propios de las entidades paraestatales sectorizadas en las secretarías de la Defensa Nacional y de Marina, mismos que serán destinados por la Secretaría de Hacienda y Crédito Público en un 75 por ciento al Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas y en un 25 por ciento a través de la unidad competente en materia de seguros, pensiones y seguridad social al Fondo de Pensiones para el Bienestar.
+
+**OCTAVO.** El Consejo de Administración del Instituto del Fondo Nacional de la Vivienda para los Trabajadores emitirá las disposiciones de carácter general a que se refiere el artículo 39 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores dentro de los 90 días naturales siguientes a la entrada en vigor del presente Decreto.
+
+Los intereses correspondientes al ejercicio fiscal 2024 que deberán pagarse a las subcuentas de vivienda se calcularán, aprobarán y abonarán conforme a las disposiciones vigentes con anterioridad a la aprobación del presente Decreto.
+
+**NOVENO.** El Instituto Mexicano del Seguro Social, el Instituto del Fondo Nacional de la Vivienda para los Trabajadores, las Administradoras de Fondos para el Retiro, las administradoras prestadoras de servicio, el Fondo de la Vivienda a que hace referencia la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, y las instituciones que realicen funciones similares de naturaleza pública deberán transferir al Fondo de Pensiones para el Bienestar, en un plazo de hasta 60 días naturales contados a partir de su constitución, los recursos correspondientes a las Subcuentas de Retiro, Cesantía en Edad Avanzada y Vejez, subcuenta de Vivienda conforme a lo establecido en las leyes de seguridad social que correspondan, o aquellos recursos que formen parte de sus respectivas reservas relacionados con las subcuentas referidas y que hayan sido constituidas previo a la entrada en vigor de este Decreto, según corresponda.
+
+Para lo anterior, una vez que alguno de los Institutos transfiera al Fondo de Pensiones para el Bienestar los recursos de la subcuenta bajo su administración, incluyendo la de los trabajadores a que se refiere este Decreto que hubieran llegado a cumplir setenta o setenta y cinco años, según corresponda, lo deberá comunicar al resto de participantes del Sistema de Ahorro para el Retiro para que, en su caso, transfieran la otra subcuenta, a efecto de consolidar el ahorro de los titulares de las cuentas individuales en el referido fideicomiso.
+
+**DÉCIMO.** El Instituto Mexicano del Seguro Social, el Instituto del Fondo Nacional de la Vivienda para los Trabajadores y el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, en el ámbito de sus competencias, deberán garantizar el establecimiento de una ventanilla única para el cálculo y pago de los recursos provenientes del Fondo de Pensiones para el Bienestar en los términos del Decreto que para tales efectos emita el Ejecutivo Federal.
+
+Dichos recursos serán transferidos por el Fondo de Pensiones para el Bienestar al Instituto Mexicano del Seguro Social, al Instituto del Fondo Nacional de la Vivienda para los Trabajadores o al Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, a efecto de que éstos realicen los pagos correspondientes en términos de la normativa aplicable, por lo que el Fondo no responderá ni se subrogará en las obligaciones a cargo de dichos institutos, ni respecto del destino que los mismos den a los recursos.
+
+**DÉCIMO PRIMERO.** Dentro de los 30 días hábiles siguientes de la entrada en vigor del presente Decreto, la Comisión Nacional del Sistema de Ahorro para el Retiro deberá modificar las disposiciones de carácter general a las que se refiere el artículo 37 A de la Ley de los Sistemas de Ahorro para el Retiro a fin de que se incluya permanentemente en los estados de cuenta que emiten las administradoras de fondo para el retiro, el saldo relacionado con los recursos de las Subcuentas de Retiro, Cesantía en Edad Avanzada y Vejez, así como los recursos de vivienda que, en su caso, sean transferidos al Fondo de Pensiones para el Bienestar.
+
+En el mismo plazo señalado en el párrafo anterior, el Instituto Nacional de la Vivienda para los Trabajadores deberá modificar sus canales de atención digital para dar a conocer permanentemente a los derechohabientes el saldo de su subcuenta de vivienda que, en su caso, sea transferido al Fondo de Pensiones para el Bienestar.
+
+Ciudad de México, a 25 de abril de 2024.- Dip. Karla Yuritzi Almazán Burgos, Vicepresidenta en funciones de Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de abril de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
