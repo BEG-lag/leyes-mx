@@ -3,12 +3,12 @@ title: Ley Orgánica del Ejército y Fuerza Aérea Mexicanos
 abbreviation: LOEFAM
 slug: loefam
 published_dof: 1986-12-26
-last_reform_dof: 2023-09-20
+last_reform_dof: 2024-05-03
 articles: 232
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc
-archived: https://web.archive.org/web/20240405093525/https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc
-source_sha256: bbd60a86f01ba9f49aa548e59376bd92d8ca106f1f95fa4e9032109dfab23b21
-retrieved: 2024-04-05
+archived: https://web.archive.org/web/20250729140207/https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc
+source_sha256: 2537b79bfa6eccbd198c107086ace345d0fb47a468caf3e97ab865a7cc436b10
+retrieved: 2025-07-29
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/loefam.htm
 history_since: 1998-01-23
 ---
@@ -19,11 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 03-05-2023
-
-Declaratoria de invalidez de artículos por Sentencia de la SCJN DOF 20-09-2023 y notificados los puntos resolutivos previamente al Congreso de la Unión para efectos legales el 25-04-2023
-
-> Nota de vigencia de los efectos de la declaratoria de invalidez: La declaratoria de invalidez de los artículos 138, fracción VII y 170, fracción II, apartado H, de esta Ley, contenidos en el “Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal; de la Ley de la Guardia Nacional; de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, y de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, en Materia de Guardia Nacional y Seguridad Pública”, publicado en el Diario Oficial de la Federación el 9 de septiembre de 2022; así como de los artículos transitorios tercero, sexto y séptimo del referido Decreto, notificada dicha declaratoria al Congreso de la Unión el 25 de abril de 2023 y publicada en el DOF 20-09-2023, surtirá sus efectos a partir del 1 de enero de 2024.
+Última reforma publicada DOF 03-05-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1757,9 +1753,9 @@ En este caso, antes de girarse la orden de baja, se le emplazará por medio de p
 
 C. Por desaparición del militar, comprobada esta circunstancia mediante los partes oficiales, siempre que dure en esta situación más de tres meses, en caso de que el individuo de que se trate apareciera y justifique su ausencia, será reincorporado al activo;
 
-D. Tratándose del personal de Tropa y de los militares de la clase de Auxiliares, además de las causas señaladas en los incisos que anteceden, podrán ser dados de baja por observar mala conducta, determinada por el Consejo de Honor de la Unidad o Dependencia a que pertenezcan, o por colocarse en situación de no poder cumplir con sus obligaciones militares, por causas no imputables a la Secretaría de la Defensa Nacional. En ambos casos, siempre será oído en defensa el afectado;
+D. Por observar mala conducta determinada por el Consejo de Honor de la Unidad, Dependencia o Establecimiento de Educación Militar a que pertenezcan, o por colocarse en situación de no poder cumplir con sus obligaciones militares, por causas no imputables a la Secretaría de la Defensa Nacional, tratándose del personal de Tropa, de los militares de la clase de Auxiliares y de los discentes del Sistema Educativo Militar, a quienes se les otorgará la garantía de audiencia en su defensa;
 
-*Inciso reformado DOF 01-06-2011*
+*Inciso reformado DOF 01-06-2011, 03-05-2024*
 
 E. Los Militares Auxiliares causarán baja, además cuando no se consideren necesarios sus servicios o a consecuencia de cambios orgánicos en las estructuras de las Unidades o Dependencias. En estos casos, también será oído en defensa el afectado.
 
@@ -1771,9 +1767,9 @@ F. Por adquirir otra nacionalidad;
 
 *Inciso adicionado DOF 23-01-1998. Reformado DOF 01-06-2011, 09-09-2022*
 
-G. Para los Soldados y Cabos, por la rescisión del contrato de enganche o del de su renovación, otorgándoles la garantía de audiencia por quince días hábiles en los términos del Reglamento de Reclutamiento de Personal para el Ejército y Fuerza Aérea Mexicanos, y
+G. La rescisión del contrato de enganche o del de su renovación, para las y los Soldados, Cabos y discentes del Sistema Educativo Militar, a quienes se les otorgará la garantía de audiencia dentro de los quince días hábiles siguientes al de su notificación en los términos del Reglamento de Reclutamiento de Personal para el Ejército y Fuerza Aérea Mexicanos, y
 
-*Inciso adicionado DOF 01-06-2011. Reformado DOF 06-11-2014, 09-09-2022*
+*Inciso adicionado DOF 01-06-2011. Reformado DOF 06-11-2014, 09-09-2022, 03-05-2024*
 
 H. [Para el personal de Tropa y de los militares de la clase de Auxiliares asignado a la Guardia Nacional, por remoción, previo otorgamiento de garantía de audiencia.]
 
@@ -2914,3 +2910,25 @@ Firman la señora Ministra Presidenta y el señor Ministro Ponente con el Secret
 Ministra Presidenta, Norma Lucía Piña Hernández.- Firmado electrónicamente.- Ministro Ponente, Juan Luis González Alcántara Carrancá.- Firmado electrónicamente.- Secretario General de Acuerdos, Rafael Coello Cetina.- Firmado electrónicamente.
 
 EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de ciento doce fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 137/2022, promovida por diversas Senadoras y Senadores integrantes del Congreso de la Unión, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veinte de abril de dos mil veintitrés. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a ocho de agosto de dos mil veintitrés.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos y de la Ley de Disciplina del Ejército y Fuerza Aérea Mexicanos, en materia de disciplina de discentes.
+
+*Publicado en el Diario Oficial de la Federación el 3 de mayo de 2024*
+
+**Artículo Primero.-** Se reforma el artículo 170, párrafo primero, fracción II, apartados D y G, de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto autorizado para la Secretaría de la Defensa Nacional, por lo que no incrementará su presupuesto regularizable y no se autorizarán recursos adicionales para el ejercicio fiscal que se trate.
+
+**Tercero.-** En un plazo de 90 días naturales a partir de la entrada en vigor del presente Decreto, el Ejecutivo Federal deberá realizar las adecuaciones normativas al Reglamento de la Ley de Educación Militar del Ejército y Fuerza Aérea Mexicanos, en materia de baja definitiva de las fuerzas armadas de discentes, a fin de proveer la exacta observancia de la reforma.
+
+**Cuarto.-** Se derogan aquellas disposiciones que se opongan al presente Decreto.
+
+Ciudad de México, a 2 de abril de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Vania Roxana Ávila García, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de abril de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
