@@ -3,12 +3,12 @@ title: Ley de Disciplina del Ejército, Fuerza Aérea y Guardia Nacional
 abbreviation: LDEFAM
 slug: ldefam
 published_dof: 1926-03-15
-last_reform_dof: 2004-12-10
+last_reform_dof: 2024-05-03
 articles: 53
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/33.doc
-archived: https://web.archive.org/web/20181105064611/http://www.diputados.gob.mx:80/LeyesBiblio/doc/33.doc
-source_sha256: 46d27241d4bf877b43fcdb4c4def744ced5e9dbda30ca122f64a754db638dbb7
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LDEFAM.doc
+archived: https://web.archive.org/web/20240629184132/https://www.diputados.gob.mx/LeyesBiblio/doc/LDEFAM.doc
+source_sha256: 7e3602310cd05e0250c82c3dc22c02b52aa8b68bbc660075878174d4bfaa22c7
+retrieved: 2024-06-29
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldefam.htm
 history_since: 2004-12-10
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 15 de marzo de 192
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 10-12-2004
+Última reforma publicada DOF 03-05-2024
 
 Al margen un sello que dice: Poder Ejecutivo Federal.- Estados Unidos Mexicanos.- México.- Secretaría de Gobernación.
 
@@ -371,9 +371,9 @@ I.- Acordar las notas que hayan de ponerse en las Hojas de Servicios de los Ofic
 
 II.- Dictaminar sobre los castigos correccionales que deban imponerse desde Capitán 1o. hasta el Soldado, por faltas, cuyo conocimiento sea de la competencia de este Consejo.
 
-III.- Acordar se solicite la baja del Ejército y Fuerza Aérea por determinación de mala conducta, para el personal de Tropa y de los militares de la clase de auxiliar, y
+III.- Acordar se solicite la baja del Ejército y Fuerza Aérea por determinación de mala conducta, para el personal de Tropa, militares de la clase de auxiliar y discentes del Sistema Educativo Militar, y
 
-*Fracción reformada DOF 11-12-1995; 10-12-2004*
+*Fracción reformada DOF 11-12-1995, 10-12-2004, 03-05-2024*
 
 IV.- Turnar al Ministerio Público, las constancias respectivas en los casos en que determine que es competencia de los tribunales correspondientes.
 
@@ -504,3 +504,25 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 9 de noviembre de 2004.- Sen. Diego Fernández de Cevallos Ramos, Presidente.- Dip. Manlio Fabio Beltrones Rivera, Presidente.- Sen. Rafael Melgoza Radillo, Secretario.- Dip. Graciela Larios Rivas, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los seis días del mes de diciembre de dos mil cuatro.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos y de la Ley de Disciplina del Ejército y Fuerza Aérea Mexicanos, en materia de disciplina de discentes.
+
+*Publicado en el Diario Oficial de la Federación el 3 de mayo de 2024*
+
+**Artículo Segundo.-** Se reforma el artículo 36, párrafo primero, fracción III, de la Ley de Disciplina del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto autorizado para la Secretaría de la Defensa Nacional, por lo que no incrementará su presupuesto regularizable y no se autorizarán recursos adicionales para el ejercicio fiscal que se trate.
+
+**Tercero.-** En un plazo de 90 días naturales a partir de la entrada en vigor del presente Decreto, el Ejecutivo Federal deberá realizar las adecuaciones normativas al Reglamento de la Ley de Educación Militar del Ejército y Fuerza Aérea Mexicanos, en materia de baja definitiva de las fuerzas armadas de discentes, a fin de proveer la exacta observancia de la reforma.
+
+**Cuarto.-** Se derogan aquellas disposiciones que se opongan al presente Decreto.
+
+Ciudad de México, a 2 de abril de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Vania Roxana Ávila García, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de abril de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
