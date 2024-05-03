@@ -3,12 +3,11 @@ title: Ley para la Comprobación, Ajuste y Cómputo de Servicios en el Ejército
 abbreviation: LCACSEFAM
 slug: lcacsefam
 published_dof: 2006-02-09
-last_reform_dof: 2009-06-12
+last_reform_dof: 2024-05-03
 articles: 37
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCACSEFAM.doc
-archived: https://web.archive.org/web/20181105065231/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LCACSEFAM.doc
-source_sha256: 55628a41eced1d05f39eb9cff49badd0885b75732bec527c7700fe92368972e4
-retrieved: 2018-11-05
+source_sha256: 7c501745a4e0ef078366ca4423a2f378548ddcb0cc3fb72e8c006419fde110af
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcacsefam.htm
 history_since: 2006-02-09
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de febrero de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 12-06-2009
+Última reforma publicada DOF 03-05-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -121,9 +120,13 @@ No se harán más abonos o deducciones que los reconocidos expresamente en la le
 
 #### Artículo 15.
 
-Se abonará doble tiempo al militar que:
+Se abonará doble tiempo al personal militar que:
 
-I. Se encuentre en campaña;
+*Párrafo reformado DOF 03-05-2024*
+
+I. Se encuentre en campaña o en operaciones;
+
+*Fracción reformada DOF 03-05-2024*
 
 II. Preste sus servicios en áreas de hospitales o enfermerías militares consideradas como infectocontagiosas;
 
@@ -430,3 +433,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de abril de 2009.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Margarita Arenas Guzman, Secretaria.- Sen. Gabino Cué Monteagudo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 15 de la Ley para la Comprobación, Ajuste y Cómputo de Servicios en el Ejército y Fuerza Aérea Mexicanos, para duplicar el cómputo de tiempo en operaciones.
+
+*Publicado en el Diario Oficial de la Federación el 3 de mayo de 2024*
+
+**Artículo Único.-** Se reforma el artículo 15, párrafo primero y fracción I, de la Ley para la Comprobación, Ajuste y Cómputo de Servicios en el Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se derogan aquellas disposiciones que se opongan al presente Decreto.
+
+**Tercero.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto aprobado para los ejecutores del gasto en el presente ejercicio fiscal, por lo que no se autorizarán recursos adicionales para tales efectos.
+
+Ciudad de México, a 2 de abril de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de abril de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
