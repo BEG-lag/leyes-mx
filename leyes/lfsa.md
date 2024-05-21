@@ -3,12 +3,11 @@ title: Ley Federal de Sanidad Animal
 abbreviation: LFSA
 slug: lfsa
 published_dof: 2007-07-25
-last_reform_dof: 2022-05-11
-articles: 176
+last_reform_dof: 2024-05-21
+articles: 177
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFSA.doc
-archived: https://web.archive.org/web/20221007014235/https://www.diputados.gob.mx/LeyesBiblio/doc/LFSA.doc
-source_sha256: 0f3dba240fca1500b41f94701ec938cdd126f0587085e65e3d8bd9d292be3c03
-retrieved: 2022-10-07
+source_sha256: ee1e815e94e745b563aa882d1c30af5db798837211267331a17a182bd43c4456
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfsa.htm
 history_since: 2007-07-25
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de julio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 11-05-2022
+Última reforma publicada DOF 21-05-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1859,15 +1858,25 @@ Para los efectos del párrafo anterior, se establecen cinco tipos de sanciones c
 
 La Secretaría impondrá las multas teniendo en cuenta la gravedad de la falta y las condiciones económicas del infractor, conforme a la tabla del artículo siguiente y de acuerdo con el tabulador que se indica.
 
-A. De 20 a 1000 días de salario mínimo.
+A. De 20 a 1000 veces el valor diario de la Unidad de Medida y Actualización.
 
-B. De 1000 a 10,000 días de salario mínimo.
+*Inciso reformado DOF 21-05-2024*
 
-C. De 10,000 a 50,000 días de salario mínimo.
+B. De 1000 a 10,000 veces el valor diario de la Unidad de Medida y Actualización.
 
-D. De 50,000 a 100,000 días de salario mínimo.
+*Inciso reformado DOF 21-05-2024*
 
-Para los efectos del presente artículo por salario se entiende el salario mínimo general vigente en el Distrito Federal, al momento de cometerse la infracción.
+C. De 10,000 a 50,000 veces el valor diario de la Unidad de Medida y Actualización.
+
+*Inciso reformado DOF 21-05-2024*
+
+D. De 50,000 a 100,000 veces el valor diario de la Unidad de Medida y Actualización.
+
+*Inciso reformado DOF 21-05-2024*
+
+Para los efectos de esta Ley, se entenderá por el valor diario de la Unidad de Medida y Actualización vigente al momento de cometerse la conducta sancionada.
+
+*Párrafo reformado DOF 21-05-2024*
 
 #### Artículo 170.
 
@@ -1945,25 +1954,111 @@ La suspensión temporal por la revocación.
 
 #### Artículo 171.
 
-Al que ingrese al territorio nacional animales, bienes de origen animal, así como productos para uso o consumo animal y por cualquier medio evada un punto de inspección en materia zoosanitaria y puso en peligro o en riesgo la situación zoosanitaria del país incumpliendo el carácter normativo respectivo, se le impondrá la pena de dos a diez años de prisión y multa de hasta mil veces el salario mínimo vigente en la zona económica de la que se trate.
+Al que ingrese al territorio nacional animales, bienes de origen animal, así como productos para uso o consumo animal y por cualquier medio evada un punto de inspección en materia zoosanitaria y puso en peligro o en riesgo la situación zoosanitaria del país incumpliendo el carácter normativo respectivo, se le impondrá la pena de dos a diez años de prisión y multa de hasta mil veces el valor diario de la Unidad de Medida y Actualización.
+
+*Artículo reformado DOF 21-05-2024*
 
 #### Artículo 172.
 
-Al que introduzca al territorio nacional o dentro de éste, transporte o comercie con animales vivos, sus productos o subproductos, que hayan sido alimentados con una sustancia cuyo uso esté prohibido para tal fin en las disposiciones de sanidad animal o de buenas prácticas pecuarias emitidas por la Secretaría, teniendo conocimiento de cualquiera de esos hechos, se le impondrá una pena de cuatro a ocho años de prisión y multa de quinientos hasta tres mil veces el salario mínimo vigente en la zona económica en que se llevó a cabo el hecho y en caso de reincidencia se duplicará la pena y la multa.
+Al que introduzca al territorio nacional o dentro de éste, transporte o comercie con animales vivos, sus productos o subproductos, que hayan sido alimentados con una sustancia cuyo uso esté prohibido conforme a los artículos 93 y 172 Bis de esta Ley o de buenas prácticas pecuarias emitidas por la Secretaría, teniendo conocimiento de cualquiera de esos hechos, se le impondrá una pena de cuatro a ocho años de prisión y multa de quinientas hasta tres mil veces el valor diario de la Unidad de Medida y Actualización y en caso de reincidencia se duplicará la pena y la multa.
+
+*Artículo reformado DOF 21-05-2024*
+
+#### Artículo 172 Bis.
+
+Se consideran sustancias o productos prohibidos para uso o consumo en animales destinados al abasto, las siguientes:
+
+I. Carbadox (QCA)
+
+II. Cloranfenicol
+
+III. Clorhidrato de Clenbuterol o Clorhidrato de Clembuterol o Clenbuterol o Clembuterol
+
+IV. Clorhidrato de Fenilefrina
+
+V. Cristal violeta
+
+VI. Cumarina en saborizantes artificiales
+
+VII. Dienoestrol
+
+VIII. Dietilestilbestrol (DES)
+
+IX. Dimetridazol
+
+X. Feniltiouracilo
+
+XI. Furaltadona (AMOZ)
+
+XII. Furazolidona (AOZ)
+
+XIII. Hexoestrol
+
+XIV. Lindano
+
+XV. Metiltiouracilo
+
+XVI. Metronidazol
+
+XVII. Nifupirazina
+
+XVIII. Nifuraldezona
+
+XIX. Nitrofurantoina (AHD)
+
+XX. Nitrofurazona
+
+XXI. Nitrovin (Nitrovina)
+
+XXII. Olaquindox (MQCA)
+
+XXIII. Orciprenaline
+
+XXIV. Oxazolidona
+
+XXV. Pigmentantes sintéticos del grupo de los sudanes
+
+XXVI. Propiltiouracilo
+
+XXVII. Rodinazol o Ronidazol
+
+XXVIII. Roxarsona (3-Nitro)
+
+XXIX. Salbutamol
+
+XXX. Tapazol
+
+XXXI. Tinidazol
+
+XXXII. Tiouracil
+
+El Carbadox (QCA) está prohibido para todos los porcinos adultos y además para todas las edades de las demás especies de animales destinadas para el abasto.
+
+Se entenderán como animales para abasto a aquellos animales cuyo destino final sea el consumo humano.
+
+Al listado de sustancias y productos y sus sales, precursores, metabolitos y derivados químicos, previstos en este artículo, se entenderán incorporados los que dé a conocer la Secretaría en términos de lo dispuesto en el artículo 93 de esta Ley.
+
+*Artículo adicionado DOF 21-05-2024*
 
 #### Artículo 173.
 
-Al que sin autorización de las autoridades zoosanitarias competentes o contraviniendo los términos en que ésta haya sido concedida, importe, posea, transporte, almacene, comercialice o en general realice actos con cualquier sustancia cuyo uso esté prohibido para alimentación de animales en las disposiciones de sanidad animal o de buenas prácticas pecuarias emitidas por la Secretaría, se le impondrá una pena de cuatro a ocho años de prisión y multa de quinientos hasta tres mil veces el salario mínimo vigente en la zona económica en que se llevó a cabo el hecho y en caso de reincidencia se duplicará la pena y la multa, siempre y cuando esos actos sean con la finalidad de adicionarlas a los alimentos o bebidas de animales cuyos productos o subproductos estén destinados al consumo humano.
+Al que sin autorización de las autoridades zoosanitarias competentes o contraviniendo los términos en que ésta haya sido concedida, importe, posea, transporte, almacene, comercialice o en general realice actos con cualquier sustancia cuyo uso esté prohibido conforme a los artículos 93 y 172 Bis de esta Ley para alimentación de animales en las disposiciones de sanidad animal o de buenas prácticas pecuarias emitidas por la Secretaría, se le impondrá una pena de cuatro a ocho años de prisión y multa de quinientas hasta tres mil veces el valor diario de la Unidad de Medida y Actualización y en caso de reincidencia se duplicará la pena y la multa, siempre y cuando esos actos sean con la finalidad de adicionarlas a los alimentos o bebidas de animales cuyos productos o subproductos estén destinados al consumo humano.
+
+*Párrafo reformado DOF 21-05-2024*
 
 Se presumirá que existe esa finalidad, cuando las sustancias a que se refiere ese artículo se encuentren en el interior de establecimientos dedicados a la producción animal o a la fabricación y expendio de alimentos para ganado.
 
 #### Artículo 174.
 
-Al que ordene el suministro o suministre a animales destinados al abasto alguna sustancia o alimento prohibidos a los que hace alusión esta Ley y demás disposiciones de salud animal, será sancionado con tres a siete años de prisión y de diez mil a cincuenta mil días de salario mínimo de multa.
+Al que distribuya, ordene el suministro o suministre a animales destinados al abasto alguna sustancia o alimento prohibidos conforme a los artículos 93 y 172 Bis de esta Ley, y demás disposiciones de salud animal, será sancionado con tres a siete años de prisión y de diez mil a cincuenta mil veces el valor diario de la Unidad de Medida y Actualización.
+
+*Artículo reformado DOF 21-05-2024*
 
 #### Artículo 175.
 
-Se sancionará con penalidad de uno a cinco años de prisión y multa de hasta mil veces de salario mínimo general vigente en la zona económica en que se lleve a cabo sin perjuicio de las sanciones administrativas que pudieran generarse:
+Se sancionará con penalidad de uno a cinco años de prisión y multa de hasta mil veces el valor diario de la Unidad de Medida y Actualización, sin perjuicio de las sanciones administrativas que pudieran generarse.
+
+*Párrafo reformado DOF 21-05-2024*
 
 Al que emita documentos en materia zoosanitaria sin observar los procedimientos establecidos para su expedición.
 
@@ -2058,3 +2153,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 169, 171, 172, 173, 174 y 175 y, se adiciona un artículo 172 Bis de la Ley Federal de Sanidad Animal.
+
+*Publicado en el Diario Oficial de la Federación el 21 de mayo de 2024*
+
+**Artículo Único.** Se reforman los artículos 169, apartados A, B, C, D y segundo párrafo; 171, 172, 173, primer párrafo, 174 y 175, primer párrafo y se adiciona un artículo 172 Bis de la Ley Federal de Sanidad Animal, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 3 de abril de 2024.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Pedro Vázquez González, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de mayo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
