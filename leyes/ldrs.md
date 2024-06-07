@@ -3,12 +3,11 @@ title: Ley de Desarrollo Rural Sustentable
 abbreviation: LDRS
 slug: ldrs
 published_dof: 2001-12-07
-last_reform_dof: 2021-06-03
+last_reform_dof: 2024-06-07
 articles: 193
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/235_030621.doc
-archived: https://web.archive.org/web/20210825041034/http://www.diputados.gob.mx/LeyesBiblio/doc/235_030621.doc
-source_sha256: 5e51e2908c3e6427bcf8c5495a54213cad71a4a1fb94ab6b77243903dafcc7ad
-retrieved: 2021-08-25
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LDRS.doc
+source_sha256: b7923f2ddc65f56330db2a08d99d85377583ee6c220acf3456d5a50603dff2c8
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldrs.htm
 history_since: 2001-12-07
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de diciembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 03-06-2021
+Última reforma publicada DOF 07-06-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -57,7 +56,9 @@ I. Actividades Agropecuarias. Los procesos productivos primarios basados en recu
 
 II. Actividades Económicas de la Sociedad Rural. Las actividades agropecuarias y otras actividades productivas, industriales, comerciales y de servicios;
 
-III. Agentes de la Sociedad Rural. Personas físicas o morales de los sectores social y privado que integran a la sociedad rural;
+III. Agentes de la Sociedad Rural. Personas físicas o morales de los sectores social y privado que integran a la sociedad rural, incluyendo a los participantes en la producción, transporte, distribución y comercialización de productos, insumos y fertilizantes;
+
+*Fracción reformada DOF 07-06-2024*
 
 IV. Agroforestal (Uso). La combinación de agricultura y ganadería conjuntamente con el cultivo y aprovechamiento de especies forestales;
 
@@ -183,6 +184,10 @@ V. Valorar las diversas funciones económicas, ambientales, sociales y culturale
 
 Tendrán carácter prioritario las acciones que el Estado, a través de los tres órdenes de gobierno y en los términos de las leyes aplicables, realice en el medio rural. En dichas acciones, que se efectuarán bajo los criterios de equidad social y de género, integralidad, productividad y sustentabilidad, podrán participar los sectores social y privado.
 
+Se declara de interés social y orden público la cadena de producción de fertilizantes en el país.
+
+*Párrafo adicionado DOF 07-06-2024*
+
 Los compromisos y responsabilidades que en materia de esta Ley, el Gobierno Federal acuerde frente a los particulares y a los otros órdenes de gobierno, deberán quedar establecidos en el Plan Nacional de Desarrollo y en los programas sectoriales y especiales aplicables y se atenderán en los términos que proponga el Ejecutivo Federal y apruebe la Cámara de Diputados en el Presupuesto de Egresos de la Federación.
 
 El Ejecutivo Federal considerará las adecuaciones presupuestales, en términos reales, que de manera progresiva se requieran en cada período para propiciar el cumplimiento de los objetivos y metas de mediano plazo; de desarrollo rural sustentable que establezca el Plan Nacional de Desarrollo.
@@ -289,7 +294,9 @@ X. Equidad de género, la protección de la familia, el impulso a los programas 
 
 XI. Impulso a la educación cívica, a la cultura de la legalidad y combate efectivo a la ilegalidad en el medio rural;
 
-XII. Impulso a la cultura y al desarrollo de las formas específicas de organización social y capacidad productiva de los pueblos indígenas, particularmente para su integración al desarrollo rural sustentable de la Nación;
+XII. Impulso a la cultura y al desarrollo de las formas específicas de organización social y capacidad productiva de los pueblos y comunidades indígenas y afromexicanas, particularmente para su integración al desarrollo rural sustentable de la Nación;
+
+*Fracción reformada DOF 01-04-2024*
 
 XIII. Seguridad en la tenencia y disposición de la tierra;
 
@@ -573,15 +580,21 @@ V. El fomento de la sanidad vegetal, la salud animal y la inocuidad de los produ
 
 VI. El fomento de la eficacia de los procesos de extracción o cosecha, acondicionamiento con grados de calidad del producto, empaque, acopio y comercialización;
 
-VII. El fortalecimiento de los servicios de apoyo a la producción, en particular el financiamiento, el aseguramiento, el almacenamiento, el transporte, la producción y abasto de insumos y la información económica y productiva;
+VII. El fortalecimiento de los servicios de apoyo a la producción, en particular el financiamiento, el aseguramiento, el almacenamiento, el transporte, la producción y abasto de insumos y fertilizantes, y la información económica y productiva;
+
+*Fracción reformada DOF 07-06-2024*
 
 VIII. El fomento a los sistemas familiares de producción;
 
 IX. El impulso a la industria, agroindustria y la integración de cadenas productivas, así como el desarrollo de la infraestructura industrial en el medio rural;
 
-X. El impulso a las actividades económicas no agropecuarias en el que se desempeñan los diversos agentes de la sociedad rural;
+X. El impulso a las actividades económicas no agropecuarias en las que se desempeñan los diversos agentes de la sociedad rural, promoviendo la inversión de los sectores social y privado;
 
-XI. La creación de condiciones adecuadas para enfrentar el proceso de globalización;
+*Fracción reformada DOF 07-06-2024*
+
+XI. La creación de condiciones adecuadas para enfrentar el proceso de globalización, disminuyendo la importación de insumos y fertilizantes del extranjero;
+
+*Fracción reformada DOF 07-06-2024*
 
 XII. La valorización y pago de los servicios ambientales;
 
@@ -861,7 +874,9 @@ II. La aplicación de un esquema que permita el desarrollo sostenido y eficiente
 
 III. El desarrollo de unidades de producción demostrativas como instrumentos de capacitación, inducción y administración de riesgos hacia el cambio tecnológico; y
 
-IV. La preservación y recuperación de las prácticas y los conocimientos tradicionales vinculados al aprovechamiento sustentable de los recursos naturales, su difusión, el intercambio de experiencias, la capacitación de campesino a campesino, y entre los propios productores y agentes de la sociedad rural, y las formas directas de aprovechar el conocimiento, respetando usos y costumbres, tradición y tecnologías en el caso de las comunidades indígenas.
+IV. La preservación y recuperación de las prácticas y los conocimientos tradicionales vinculados al aprovechamiento sustentable de los recursos naturales, su difusión, el intercambio de experiencias, la capacitación de campesino a campesino, y entre los propios productores y agentes de la sociedad rural, y las formas directas de aprovechar el conocimiento, respetando usos y costumbres, tradición y tecnologías en el caso de los pueblos y comunidades indígenas y afromexicanas.
+
+*Fracción reformada DOF 01-04-2024*
 
 ### CAPÍTULO IV · De la Reconversión Productiva Sustentable
 
@@ -909,7 +924,9 @@ III. Adoptar innovaciones tecnológicas;
 
 IV. Conservar y manejar el medio ambiente;
 
-V. Buscar la transformación tecnológica y la adaptación de tecnologías y procesos acordes a la cultura y los recursos naturales de los pueblos indígenas y las comunidades rurales;
+V. Buscar la transformación tecnológica y la adaptación de tecnologías y procesos acordes a la cultura y los recursos naturales de los pueblos y comunidades indígenas y afromexicanas y las comunidades rurales;
+
+*Fracción reformada DOF 01-04-2024*
 
 VI. Reorganizar y mejorar la eficiencia en el trabajo;
 
@@ -1665,7 +1682,9 @@ La Comisión Intersecretarial, con la participación del Consejo Mexicano, estab
 
 #### Artículo 154.
 
-Los programas del Gobierno Federal, impulsarán una adecuada integración de los factores del bienestar social como son la salud, la seguridad social, la educación, la alimentación, la vivienda, la equidad de género, la atención a los jóvenes, personas de la tercera edad, grupos vulnerables, jornaleros agrícolas y migrantes, los derechos de los pueblos indígenas, la cultura y la recreación; mismos que deberán aplicarse con criterios de equidad.
+Los programas del Gobierno Federal, impulsarán una adecuada integración de los factores del bienestar social como son la salud, la seguridad social, la educación, la alimentación, la vivienda, la equidad de género, la atención a los jóvenes, personas de la tercera edad, grupos vulnerables, jornaleros agrícolas y migrantes, los derechos de los pueblos y comunidades indígenas y afromexicanas, la cultura y la recreación; mismos que deberán aplicarse con criterios de equidad.
+
+*Párrafo reformado DOF 01-04-2024*
 
 Para el desarrollo de estos programas, el Ejecutivo Federal mediante convenios con los gobiernos de las entidades federativas y a través de éstos con los municipales, fomentará el Programa Especial Concurrente, conjuntamente con la organización social, para coadyuvar a superar la pobreza, estimular la solidaridad social, el mutualismo y la cooperación. Para los efectos del referido programa, de manera enunciativa y no restrictiva, de acuerdo con las disposiciones constitucionales y la legislación aplicable, se seguirán los lineamientos siguientes:
 
@@ -1811,15 +1830,19 @@ En los procesos de reestructuración de las unidades productivas que se promueva
 
 #### Artículo 175.
 
-Los ejidatarios, comuneros, pueblos indígenas, propietarios o poseedores de los predios y demás población que detente o habite las áreas naturales protegidas en cualesquiera de sus categorías, tendrán prioridad para obtener los permisos, autorizaciones y concesiones para desarrollar obras o actividades económicas en los términos de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, de la Ley General de Vida Silvestre, de las normas oficiales mexicanas y demás ordenamientos aplicables.
+Los ejidatarios, comuneros, pueblos y comunidades indígenas y afromexicanas, propietarios o poseedores de los predios y demás población que detente o habite las áreas naturales protegidas en cualesquiera de sus categorías, tendrán prioridad para obtener los permisos, autorizaciones y concesiones para desarrollar obras o actividades económicas en los términos de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, de la Ley General de Vida Silvestre, de las normas oficiales mexicanas y demás ordenamientos aplicables.
+
+*Párrafo reformado DOF 01-04-2024*
 
 El Gobierno Federal, prestará asesoría técnica y legal para que los interesados formulen sus proyectos y tengan acceso a los apoyos gubernamentales.
 
 #### Artículo 176.
 
-Los núcleos agrarios, los pueblos indígenas y los propietarios podrán realizar las acciones que se admitan en los términos de la presente Ley, de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, Ley General de Vida Silvestre y de toda la normatividad aplicable sobre el uso, extracción, aprovechamiento y apropiación de la biodiversidad y los recursos genéticos.
+Los núcleos agrarios, los pueblos y comunidades indígenas y afromexicanas y los propietarios podrán realizar las acciones que se admitan en los términos de la presente Ley, de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, de la Ley General de Vida Silvestre y de toda la normatividad aplicable sobre el uso, extracción, aprovechamiento y apropiación de la biodiversidad y los recursos genéticos.
 
-La Comisión Intersecretarial, con la participación del Consejo Mexicano, establecerá las medidas necesarias para garantizar la integridad del patrimonio de biodiversidad nacional, incluidos los organismos generados en condiciones naturales y bajo cultivo por los productores, así como la defensa de los derechos de propiedad intelectual de las comunidades indígenas y campesinos.
+La Comisión Intersecretarial, con la participación del Consejo Mexicano, establecerá las medidas necesarias para garantizar la integridad del patrimonio de biodiversidad nacional, incluidos los organismos generados en condiciones naturales y bajo cultivo por los productores, así como la defensa de los derechos de propiedad intelectual de los pueblos y comunidades indígenas y afromexicanas y campesinos.
+
+*Artículo reformado DOF 01-04-2024*
 
 #### Artículo 177.
 
@@ -2252,3 +2275,37 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 28 de abril de 2021.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Dip. Martha Hortencia Garay Cadena, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 28 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Vigésimo Sexto.-** Se reforman los artículos 15, fracción XII; 52, fracción IV; 56, fracción V; 154, primer párrafo; 175, primer párrafo y 176, de la Ley de Desarrollo Rural Sustentable, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan los artículos 3o.; 6o. y 32 de la Ley de Desarrollo Rural Sustentable.
+
+*Publicado en el Diario Oficial de la Federación el 7 de junio de 2024*
+
+**Artículo Único.-** Se reforman los artículos 3o., fracción III, y 32, fracciones VII, X y XI; y se adiciona un segundo párrafo, recorriéndose los subsecuentes, al artículo 6o. de la Ley de Desarrollo Rural Sustentable, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se derogan las disposiciones que se opongan al presente Decreto.
+
+Ciudad de México, a 25 de abril de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 7 de junio de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
