@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2024-01-03
-articles: 705
+last_reform_dof: 2024-06-07
+articles: 706
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGS.doc
-archived: https://web.archive.org/web/20240405093757/https://www.diputados.gob.mx/LeyesBiblio/doc/LGS.doc
-source_sha256: 64a7eeb4c313d0129d30c4bb293aeb71a473f7120b8757031dfd7b1de4dea01d
-retrieved: 2024-04-05
+archived: https://web.archive.org/web/20260210163818/https://www.diputados.gob.mx/LeyesBiblio/doc/LGS.doc
+source_sha256: 4de596d7f8a52387d30c00188ca446071270ec6f998f8c915e21ce9d1deccfe0
+retrieved: 2026-02-10
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 03-01-2024
+Última reforma publicada DOF 07-06-2024
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -101,9 +101,9 @@ III. La coordinación, evaluación y seguimiento de los servicios de salud a los
 
 IV. La atención materno-infantil;
 
-IV Bis. El programa de nutrición materno-infantil en los pueblos y comunidades indígenas;
+IV Bis. El programa de nutrición materno-infantil en los pueblos y comunidades indígenas y afromexicanas;
 
-*Fracción adicionada DOF 19-09-2006*
+*Fracción adicionada DOF 19-09-2006. Reformada DOF 01-04-2024*
 
 IV Bis 1. La salud visual;
 
@@ -277,9 +277,9 @@ III. Colaborar al bienestar social de la población mediante servicios de asiste
 
 IV. Dar impulso al desarrollo de la familia y de la comunidad, así como a la integración social y al crecimiento físico y mental de la niñez;
 
-IV Bis. Impulsar el bienestar y el desarrollo de las familias y comunidades indígenas que propicien el desarrollo de sus potencialidades político sociales y culturales; con su participación y tomando en cuenta sus valores y organización social;
+IV BIS. Impulsar el bienestar y el desarrollo de las familias y pueblos y comunidades indígenas y afromexicanas que propicien el desarrollo de sus potencialidades político sociales y culturales; con su participación y tomando en cuenta sus valores y organización social;
 
-*Fracción adicionada DOF 19-09-2006*
+*Fracción adicionada DOF 19-09-2006. Reformada DOF 01-04-2024*
 
 V. Apoyar el mejoramiento de las condiciones sanitarias del medio ambiente que propicien el desarrollo satisfactorio de la vida;
 
@@ -287,13 +287,13 @@ VI. Impulsar un sistema racional de administración y desarrollo de los recursos
 
 *Fracción reformada DOF 27-05-1987*
 
-VI Bis. Promover el conocimiento y desarrollo de la medicina tradicional indígena y su práctica en condiciones adecuadas;
+VI Bis. Promover el respeto, conocimiento y desarrollo de la medicina tradicional indígena y su práctica en condiciones dignas, incluida la partería tradicional;
 
-*Fracción adicionada DOF 19-09-2006*
+*Fracción adicionada DOF 19-09-2006. Reformada DOF 26-03-2024*
 
-VII.- Coadyuvar a la modificación de los patrones culturales que determinen hábitos, costumbres y actitudes relacionados con la salud y con el uso de los servicios que se presten para su protección;
+VII. Coadyuvar a la adopción de hábitos, costumbres y actitudes relacionados con la salud y con el uso de los servicios que presten para su protección;
 
-*Fracción reformada DOF 27-05-1987, 15-01-2013*
+*Fracción reformada DOF 27-05-1987, 15-01-2013, 26-03-2024*
 
 VIII. Promover un sistema de fomento sanitario que coadyuve al desarrollo de productos y servicios que no sean nocivos para la salud;
 
@@ -397,9 +397,9 @@ La Secretaría de Salud coordinará la concordancia de los programas federales e
 
 #### Artículo 10.
 
-La Secretaria de Salud promoverá la participación, en el sistema nacional de salud, de los prestadores de servicios de salud, de los sectores público, social y privado, de sus trabajadores y de los usuarios de los mismos, así como de las autoridades o representantes de las comunidades indígenas, en los términos de las disposiciones que al efecto se expidan.
+La Secretaría de Salud promoverá la participación, en el sistema nacional de salud, de los prestadores de servicios de salud, de los sectores público, social y privado, de sus trabajadores y de los usuarios de los mismos, así como de las autoridades o representantes de los pueblos y comunidades indígenas y afromexicanas, en los términos de las disposiciones que al efecto se expidan.
 
-*Párrafo reformado DOF 27-05-1987, 19-09-2006*
+*Párrafo reformado DOF 27-05-1987, 19-09-2006, 01-04-2024*
 
 Asimismo, fomentará la coordinación con los proveedores de insumos para la salud, a fin de racionalizar y procurar la disponibilidad de estos últimos.
 
@@ -417,9 +417,9 @@ El ejercicio de la objeción de conciencia no derivará en ningún tipo de discr
 
 #### Artículo 11.
 
-La concertación de acciones entre la Secretaria de Salud y las autoridades de las comunidades indígenas, los integrantes de los sectores social y privado, se realizará mediante convenios y contratos, los cuales se ajustarán a las siguientes bases:
+La concertación de acciones entre la Secretaría de Salud y las autoridades de los pueblos y comunidades indígenas y afromexicanas, los integrantes de los sectores social y privado, se realizará mediante convenios y contratos, los cuales se ajustarán a las siguientes bases:
 
-*Párrafo reformado DOF 27-05-1987, 19-09-2006*
+*Párrafo reformado DOF 27-05-1987, 19-09-2006, 01-04-2024*
 
 I. Definición de las responsabilidades que asuman las partes;
 
@@ -1039,9 +1039,9 @@ Los usuarios tendrán el derecho de elegir, de manera libre y voluntaria, al mé
 
 Los usuarios tendrán derecho a recibir información suficiente, clara, oportuna, y veraz, así como la orientación que sea necesaria respecto de su salud y sobre los riesgos y alternativas de los procedimientos, diagnósticos terapéuticos y quirúrgicos que se le indiquen o apliquen.
 
-Cuando se trate de la atención a los usuarios originarios de pueblos y comunidades indígenas, estos tendrán derecho a obtener información necesaria en su lengua.
+Cuando se trate de la atención a los usuarios originarios de pueblos y comunidades indígenas y afromexicanas, estos tendrán derecho a obtener información necesaria en su lengua.
 
-*Párrafo adicionado DOF 05-03-2012*
+*Párrafo adicionado DOF 05-03-2012. Reformado DOF 01-04-2024*
 
 *Artículo adicionado DOF 17-04-2009*
 
@@ -1109,9 +1109,9 @@ Los prestadores de servicios de salud, para efectos de identificación de usuari
 
 #### Artículo 54.
 
-Las autoridades sanitarias competentes y las propias instituciones de salud, establecerán procedimientos de orientación y asesoría a los usuarios sobre el uso de los servicios de salud que requieran, así como mecanismos para que los usuarios o solicitantes presenten sus quejas, reclamaciones y sugerencias respecto de la prestación de los servicios de salud y en relación a la falta de probidad, en su caso, de los servidores públicos. En el caso de las poblaciones o comunidades indígenas las autoridades sanitarias brindarán la asesoría y en su caso la orientación en español y en la lengua o lenguas en uso en la región o comunidad.
+Las autoridades sanitarias competentes y las propias instituciones de salud, establecerán procedimientos de orientación y asesoría a los usuarios sobre el uso de los servicios de salud que requieran, así como mecanismos para que los usuarios o solicitantes presenten sus quejas, reclamaciones y sugerencias respecto de la prestación de los servicios de salud y en relación a la falta de probidad, en su caso, de los servidores públicos. En el caso de los pueblos y comunidades indígenas y afromexicanas, las autoridades sanitarias brindarán la asesoría y en su caso la orientación en español y en la lengua o lenguas en uso en la región o comunidad.
 
-*Artículo reformado DOF 19-09-2006*
+*Artículo reformado DOF 19-09-2006, 01-04-2024*
 
 #### Artículo 55.
 
@@ -1241,9 +1241,9 @@ III Bis. Acciones de diagnóstico y atención temprana de la displasia en el des
 
 *Fracción adicionada DOF 16-12-2016*
 
-IV. Acciones de capacitación para fortalecer la competencia técnica de las parteras tradicionales, para la atención del embarazo, parto y puerperio.
+IV. Acciones para respetar, garantizar y proteger el ejercicio de las parteras tradicionales, en condiciones de dignidad y acorde con sus métodos y prácticas curativas, así como el uso de sus recursos bioculturales. Para lo anterior, se les brindarán los apoyos necesarios sin condicionamientos o certificaciones, siendo suficiente el reconocimiento comunitario.
 
-*Fracción adicionada DOF 31-05-2009*
+*Fracción adicionada DOF 31-05-2009. Reformada DOF 26-03-2024*
 
 *Artículo reformado DOF 14-06-1991*
 
@@ -2565,9 +2565,9 @@ IV. Las leyes que expidan los estados, con fundamento en los artículos 5o. y 12
 
 #### Artículo 79.
 
-Para el ejercicio de actividades profesionales en el campo de la medicina, farmacia, odontología, veterinaria, biología, bacteriología, enfermería, terapia física, trabajo social, química, psicología, optometría, ingeniería sanitaria, nutrición, dietología, patología y sus ramas, y las demás que establezcan otras disposiciones legales aplicables, se requiere que los títulos profesionales o certificados de especialización hayan sido legalmente expedidos y registrados por las autoridades educativas competentes.
+Para el ejercicio de actividades profesionales en el campo de la medicina, farmacia, odontología, veterinaria, biología, bacteriología, enfermería, partería profesional, terapia física, trabajo social, química, psicología, optometría, ingeniería sanitaria, nutrición, dietología, patología y sus ramas, y las demás que establezcan otras disposiciones legales aplicables, se requiere que los títulos profesionales o certificados de especialización hayan sido legalmente expedidos y registrados por las autoridades educativas competentes.
 
-*Párrafo reformado DOF 08-12-2017, 24-01-2020*
+*Párrafo reformado DOF 08-12-2017, 24-01-2020, 26-03-2024*
 
 Para el ejercicio de actividades técnicas y auxiliares que requieran conocimientos específicos en el campo de la atención médica prehospitalaria, medicina, odontología, veterinaria, enfermería, laboratorio clínico, radiología, optometría, terapia física, terapia ocupacional, terapia del lenguaje, prótesis y órtesis, trabajo social, nutrición, citotecnología, patología, bioestadística, codificación clínica, bioterios, farmacia, saneamiento, histopatología y embalsamiento y sus ramas, se requiere que los diplomas correspondientes hayan sido legalmente expedidos y registrados por las autoridades educativas competentes.
 
@@ -2897,9 +2897,9 @@ En coordinación con la Secretaría de Hacienda y Crédito Público y de conform
 
 #### Artículo 106.
 
-Las dependencias y entidades de la Administración Pública Federal, los gobiernos de las entidades federativas, los municipios y las autoridades de las comunidades indígenas cuando proceda, así como las personas físicas y morales de los sectores social y privado, que generen y manejen la información a que se refiere el artículo 104 de esta ley, deberán suministrarla a la Secretaría de Salud, con la periodicidad y en los términos que ésta señale, para la elaboración de las estadísticas nacionales para la salud.
+Las dependencias y entidades de la Administración Pública Federal, los gobiernos de las entidades federativas, los municipios y las autoridades de los pueblos y comunidades indígenas y afromexicanas cuando proceda, así como las personas físicas y morales de los sectores social y privado, que generen y manejen la información a que se refiere el artículo 104 de esta ley, deberán suministrarla a la Secretaría de Salud, con la periodicidad y en los términos que esta señale, para la elaboración de las estadísticas nacionales para la salud.
 
-*Artículo reformado DOF 27-05-1987, 19-09-2006*
+*Artículo reformado DOF 27-05-1987, 19-09-2006, 01-04-2024*
 
 #### Artículo 107.
 
@@ -4195,7 +4195,9 @@ II. La prevención, detección temprana, diagnóstico oportuno, derivación, tra
 
 III. El fomento de la creación de redes de apoyo de la sociedad civil, para miembros de la familia y otros miembros de la comunidad que pudieran resultar afectados directa o indirectamente por dicho uso nocivo;
 
-IV. La educación que promueva el conocimiento sobre los efectos del uso nocivo del alcohol en la salud y en las relaciones sociales, dirigida a la población en general, especialmente a la familia, niñas, niños, adolescentes, jóvenes, mujeres embarazadas, comunidades indígenas y otros grupos vulnerables;
+IV. La educación que promueva el conocimiento sobre los efectos del uso nocivo del alcohol en la salud y en las relaciones sociales, dirigida a la población en general, especialmente a la familia, niñas, niños, adolescentes, jóvenes, mujeres embarazadas, pueblos y comunidades indígenas y afromexicanas y otros grupos vulnerables;
+
+*Fracción reformada DOF 01-04-2024*
 
 V. El establecimiento de un sistema de monitoreo interno y un programa de seguimiento y evaluación de metas y logros internos del Programa para la prevención y reducción del uso nocivo del alcohol que incluya al menos el uso nocivo del alcohol, las conductas relacionadas al uso nocivo del alcohol y su impacto en la salud; y
 
@@ -7891,7 +7893,9 @@ V. Los demás que se determinen en esta ley y sus reglamentos.
 
 El certificado de nacimiento se expedirá para cada nacido vivo una vez comprobado el hecho. Para tales efectos, se entenderá por nacido vivo, al producto de la concepción expulsado o extraído de forma completa del cuerpo de su madre, independientemente de la duración del embarazo, que después de dicha separación respire o dé cualquier otra señal de vida como frecuencia cardiaca, pulsaciones de cordón umbilical o movimientos efectivos de los músculos de contracción voluntaria, tanto si se ha cortado o no el cordón umbilical y esté o no desprendida la placenta.
 
-El certificado de nacimiento será expedido por profesionales de la medicina o personas autorizadas para ello por la autoridad sanitaria competente.
+El certificado de nacimiento será expedido por profesionales de la medicina, parteras tradicionales y personas autorizadas para ello por la autoridad sanitaria competente.
+
+*Párrafo reformado DOF 26-03-2024*
 
 *Artículo adicionado DOF 24-04-2013*
 
@@ -7945,6 +7949,10 @@ Los certificados a que se refiere este título, se extenderán en los modelos ap
 
 *Párrafo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997*
 
+Los que se autoricen para las parteras tradicionales, o los que ellas elaboren, serán de la mayor sencillez, con lenguaje adecuado a su cultura e identidad y contendrán los datos básicos previstos en el artículo 389 Bis.
+
+*Párrafo adicionado DOF 26-03-2024*
+
 Las autoridades judiciales o administrativas sólo admitirán como válidos los certificados que se ajusten a lo dispuesto en el párrafo anterior.
 
 La Secretaría de Salud, los gobiernos de las entidades federativas y los Servicios Estatales de Salud, en el ámbito de sus respectivas competencias y de conformidad con la normatividad que se expida para tal efecto, llevarán a cabo acciones necesarias para la implementación de los certificados a que se refiere este Título, incluyendo las relacionadas con la captura, generación e intercambio de la información relacionada con la expedición de dichos certificados y de acuerdo a lo dispuesto por el Título Sexto.
@@ -7965,9 +7973,9 @@ Corresponde a la Secretaría de Salud y a los gobiernos de las entidades federat
 
 *Párrafo reformado DOF 27-05-1987*
 
-La participación de las autoridades municipales y de las autoridades de las comunidades indígenas, estará determinada por los convenios que celebren con los gobiernos de las respectivas entidades federativas y por lo que dispongan los ordenamientos locales.
+La participación de las autoridades municipales y de las autoridades de los pueblos y comunidades indígenas y afromexicanas, estará determinada por los convenios que celebren con los gobiernos de las respectivas entidades federativas y por lo que dispongan los ordenamientos locales.
 
-*Párrafo reformado DOF 19-09-2006*
+*Párrafo reformado DOF 19-09-2006, 01-04-2024*
 
 #### Artículo 394.
 
@@ -8121,9 +8129,9 @@ Son competentes para ordenar o ejecutar medidas de seguridad, la Secretaría de 
 
 *Párrafo reformado DOF 27-05-1987*
 
-La participación de los municipios y de las autoridades de las comunidades indígenas estará determinada por los convenios que celebren con los gobiernos de las respectivas entidades federativas y por lo que dispongan los ordenamientos locales.
+La participación de los municipios y de las autoridades de los pueblos y comunidades indígenas y afromexicanas estará determinada por los convenios que celebren con los gobiernos de las respectivas entidades federativas y por lo que dispongan los ordenamientos locales.
 
-*Párrafo reformado DOF 19-09-2006*
+*Párrafo reformado DOF 19-09-2006, 01-04-2024*
 
 #### Artículo 404.
 
@@ -8785,6 +8793,12 @@ A quien contrate, autorice, conduzca, participe o desarrolle pruebas cosméticas
 
 *Artículo adicionado DOF 14-10-2021*
 
+#### Artículo 465 Ter.
+
+Las personas profesionales, técnicas o auxiliares de las disciplinas para la salud y relacionadas con las prácticas médicas que realicen, impartan, apliquen, obliguen o financien tratamientos, terapias o cualquier tipo de servicios o prácticas, quirúrgicas o de otra índole, con el objeto de obstaculizar, restringir, impedir, menoscabar, anular o suprimir la orientación sexual, identidad o expresión de género de una persona, serán sancionadas en términos de lo dispuesto por el artículo 209 Quintus del Código Penal Federal y además, serán suspendidas en el ejercicio profesional de uno a tres años.
+
+*Artículo adicionado DOF 07-06-2024*
+
 #### Artículo 466.
 
 Al que sin consentimiento de una mujer o aun con su consentimiento, si ésta fuere menor o incapaz, realice en ella inseminación artificial, se le aplicará prisión de uno a tres años, si no se produce el embarazo como resultado de la inseminación; si resulta embarazo, se impondrá prisión de dos a ocho años.
@@ -8799,7 +8813,9 @@ Al que induzca o propicie que menores de edad o incapaces consuman, mediante cua
 
 Al que venda o suministre a menores de edad o incapaces, mediante cualquier forma, substancias que se encuentren comprendidas dentro de los supuestos a que se refieren las fracciones [IV] y V del artículo 245 de esta Ley, se aplicará de 7 a 15 años de prisión.
 
-*Artículo adicionado DOF 04-12-2013. Declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 23-03-2015 (En la porción normativa que remite a la fracción IV del artículo 245 de la propia Ley)*
+*Artículo adicionado DOF 04-12-2013*
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 23-03-2015 (En la porción normativa que remite a la fracción IV del artículo 245 de la propia Ley)*
 
 #### Artículo 468.
 
@@ -12130,3 +12146,59 @@ Las entidades federativas comprobarán el ejercicio de los recursos del Fondo de
 Ciudad de México, a 12 de diciembre de 2023.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Brenda Espinoza Lopez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 27 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, en materia de partería tradicional.
+
+*Publicado en el Diario Oficial de la Federación el 26 de marzo de 2024*
+
+**Artículo Único.-** Se reforman las fracciones VI Bis y VII del artículo 6o.; la fracción IV del artículo 64; el primer párrafo del artículo 79; el artículo 389 Bis, segundo párrafo, y se adiciona un segundo párrafo, recorriéndose los subsecuentes, al artículo 392 de la Ley General de Salud, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El titular del Poder Ejecutivo Federal expedirá en un plazo de 180 días las adecuaciones a la reglamentación correspondiente.
+
+**Tercero.** Para los efectos de lo previsto en el artículo 64, fracción IV de la Ley General de Salud la exención de certificación no será aplicable en el caso de las parteras técnicas, sin perjuicio de los derechos laborales del personal activo, de conformidad con la normatividad vigente.
+
+**Cuarto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto corresponderán a las dependencias y entidades competentes y se realizarán con cargo a su presupuesto aprobado por la Cámara de Diputados para el ejercicio fiscal que corresponda.
+
+Ciudad de México, a 08 de febrero de 2024.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Pedro Vázquez González, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 25 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Cuadragésimo.-** Se reforman los artículos 3o., fracción IV Bis; 6o., fracción IV Bis; 10, primer párrafo; 11, primer párrafo; 51 Bis 1, párrafo segundo; 54; 106; 185 Bis 2, fracción IV; 393, párrafo segundo y 403, párrafo segundo, de la Ley General de Salud, para quedar como sigue:
+
+………..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se adicionan un artículo 209 Quintus al Código Penal Federal y un artículo 465 Ter a la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 7 de junio de 2024*
+
+**Artículo Segundo.-** Se adiciona un artículo 465 Ter a la Ley General de Salud, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+
+Ciudad de México, a 25 de abril de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 7 de junio de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
