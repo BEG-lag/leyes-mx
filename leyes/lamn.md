@@ -3,21 +3,22 @@ title: Ley de Amnistía
 abbreviation: LAmn
 slug: lamn
 published_dof: 2020-04-22
-last_reform_dof: null
-articles: 8
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LAmn_220420.doc
-archived: https://web.archive.org/web/20200720020415/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LAmn_220420.doc
-source_sha256: 023bc15af91b80ae82d7e8c801616f9937d3e70ba28c7e0fb8f415a0f6916997
-retrieved: 2020-07-20
+last_reform_dof: 2024-06-14
+articles: 9
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LAmn.doc
+source_sha256: 1001b679f41de26843ecd160ee7beb7699b15820e77f06e5809712209aa080bb
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lamn.htm
 history_since: 2020-04-22
 ---
 
 # LEY DE AMNISTÍA
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 22 de abril de 2020
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 22 de abril de 2020
+Última reforma publicada DOF 14-06-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -109,6 +110,20 @@ Las personas a quienes beneficie esta Ley, no podrán ser en lo futuro detenidas
 
 La Secretaría de Gobernación coordinará las acciones para facilitar la reinserción social de las personas beneficiarias de esta Ley, en términos de la legislación aplicable.
 
+## Artículo 9.
+
+Por determinación exclusiva de la persona titular del Poder Ejecutivo Federal se podrá otorgar el beneficio de la amnistía de manera directa, sin sujetarse al procedimiento establecido en este ordenamiento, en casos específicos que reúnan las siguientes condiciones:
+
+I. Que la amnistía se otorgue a personas que aporten elementos comprobables que resulten útiles para conocer la verdad de los hechos en casos que sean relevantes para el Estado Mexicano, y
+
+II. Que en contra de la persona o personas a las que se conceda la amnistía, se haya ejercido la acción penal, estén siendo procesados o se encuentren sentenciados por cualquier delito.
+
+En los casos a que se refiere esta disposición no será aplicable lo dispuesto en el artículo 2 de la presente Ley.
+
+La amnistía concedida en términos de lo dispuesto por este artículo extinguirá las acciones penales y las sanciones impuestas.
+
+*Artículo adicionado DOF 14-06-2024*
+
 ## Transitorios
 
 **Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, sin perjuicio de lo previsto en el siguiente párrafo.
@@ -126,3 +141,23 @@ Dentro de los sesenta días hábiles siguientes a la entrada en vigor del presen
 Ciudad de México, a 20 de abril de 2020.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Julieta Macías Rábago, Secretaria.- Sen. Primo Dothé Mata, Secretario.- Rúbricas."
 
 cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 22 de abril de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se adiciona un artículo 9 a la Ley de Amnistía, en materia de otorgamiento de amnistía de manera directa.
+
+*Publicado en el Diario Oficial de la Federación el 14 de junio de 2024*
+
+**Artículo Único.-** Se adiciona un artículo 9 a la Ley de Amnistía, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Ejecutivo Federal podrá emitir los acuerdos que considere necesarios para la aplicación de lo dispuesto en el presente Decreto.
+
+Ciudad de México, a 24 de abril de 2024.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Vania Roxana Ávila García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 14 de junio de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
