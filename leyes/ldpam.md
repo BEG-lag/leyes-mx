@@ -3,12 +3,11 @@ title: Ley de los Derechos de las Personas Adultas Mayores
 abbreviation: LDPAM
 slug: ldpam
 published_dof: 2002-06-25
-last_reform_dof: 2022-05-10
+last_reform_dof: 2024-06-14
 articles: 52
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LDPAM.doc
-archived: https://web.archive.org/web/20221006211302/https://www.diputados.gob.mx/LeyesBiblio/doc/LDPAM.doc
-source_sha256: d5f913242898198a4d11e0bd47872d97c04f4a6d98307c4ca89e004fdbf3b0be
-retrieved: 2022-10-06
+source_sha256: 3d4a58a0af267d3bc2accba7b54f7e0958a24c7a349b9c64744dbb95f3d5d2a0
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldpam.htm
 history_since: 2006-01-26
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 10-05-2022
+Última reforma publicada DOF 14-06-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -531,7 +530,9 @@ V. El establecimiento de convenios de colaboración con las instituciones públi
 
 Corresponde a las instituciones públicas de vivienda de interés social, garantizar:
 
-I. Las acciones necesarias a fin de concretar programas de vivienda que permitan a las personas adultas mayores la obtención de créditos accesibles para adquirir una vivienda propia o remodelarla en caso de ya contar con ella, y
+I. Las acciones necesarias a fin de concretar programas de vivienda que permitan a las personas adultas mayores la obtención de créditos accesibles para adquirir una vivienda propia o bien, remodelarla o adaptarla en caso de ya contar con ella, y
+
+*Fracción reformada DOF 14-06-2024*
 
 II. El acceso a proyectos de vivienda de interés social que ofrezcan igual oportunidad a las parejas compuestas por personas adultas mayores, solas o jefes de familia.
 
@@ -725,13 +726,17 @@ i. Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado;
 
 *Inciso reformado DOF 17-12-2015*
 
-j. Secretaría de Comunicaciones y Transportes, y
+j. Secretaría de Infraestructura, Comunicaciones y Transportes;
 
-*Inciso adicionado DOF 25-04-2012. Reformado DOF 17-12-2015*
+*Inciso adicionado DOF 25-04-2012. Reformado DOF 17-12-2015, 14-06-2024*
 
-k. Secretaría de Cultura.
+k. Secretaría de Cultura, y
 
-*Inciso adicionado DOF 17-12-2015*
+*Inciso adicionado DOF 17-12-2015. Reformado DOF 14-06-2024*
+
+l. Comisión Nacional de Vivienda.
+
+*Inciso adicionado DOF 14-06-2024*
 
 Los representantes propietarios designarán a sus suplentes, quienes deberán tener un nivel mínimo de Director General.
 
@@ -1254,3 +1259,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 29 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Vivienda, de la Ley de los Derechos de las Personas Adultas Mayores y de la Ley General para la Inclusión de las Personas con Discapacidad.
+
+*Publicado en el Diario Oficial de la Federación el 14 de junio de 2024*
+
+**Artículo Segundo.-** Se reforma la fracción I del artículo 21; y el inciso j del artículo 30 y se adiciona un inciso l al artículo 30 de la Ley de los Derechos de las Personas Adultas Mayores, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 29 de abril de 2024.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Navor Alberto Rojas Mancera, Secretario.- Dip. Pedro Vázquez González, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 14 de junio de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
