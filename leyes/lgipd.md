@@ -3,12 +3,11 @@ title: Ley General para la Inclusión de las Personas con Discapacidad
 abbreviation: LGIPD
 slug: lgipd
 published_dof: 2011-05-30
-last_reform_dof: 2023-01-06
+last_reform_dof: 2024-06-14
 articles: 60
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD.doc
-archived: https://web.archive.org/web/20230219225254/http://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD.doc
-source_sha256: 07e2c85a1a94d352c4500cecd6c7b2a63b196bbd9f83f173b48ed171cbdb1a89
-retrieved: 2023-02-19
+source_sha256: db48f05cd76a6b45bcbf3d6f3214f8f3fa89aecc21afc1c52442bc59d9928cde
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgipd.htm
 history_since: 2011-05-30
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de mayo de 2011
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 06-01-2023
+Última reforma publicada DOF 14-06-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -263,7 +262,9 @@ La Secretaría de Salud promoverá el derecho de las personas con discapacidad a
 
 I. Diseñar, ejecutar y evaluar programas de salud pública para la orientación, prevención, detección, estimulación temprana, atención integral o especializada, rehabilitación y habilitación, para las diferentes discapacidades;
 
-II. Crear o fortalecer establecimientos de salud y de asistencia social que permita ejecutar los programas señalados en la fracción anterior, los cuales se extenderán a las regiones rurales y comunidades indígenas, considerando los derechos humanos, dignidad, autonomía y necesidades de las personas con discapacidad;
+II. Crear o fortalecer establecimientos de salud y de asistencia social que permitan ejecutar los programas señalados en la fracción anterior, los cuales se extenderán a las regiones rurales, las comunidades indígenas y afromexicanas, considerando los derechos humanos, dignidad, autonomía y necesidades de las personas con discapacidad;
+
+*Fracción reformada DOF 01-04-2024, 04-04-2024*
 
 III. Elaborar e implementar en coordinación con la Secretaría de Educación Pública, en lo que corresponda, programas de educación, capacitación, formación y especialización para la salud en materia de discapacidad, a fin de que los profesionales de la salud proporcionen a las personas con discapacidad una atención digna y de calidad, sobre la base de un consentimiento libre e informado;
 
@@ -417,7 +418,9 @@ III. Que la adecuación de las instalaciones públicas sea progresiva.
 
 #### Artículo 18.
 
-Las personas con discapacidad tienen derecho a una vivienda digna. Los programas de vivienda del sector público o sector privado deberán incluir proyectos arquitectónicos de construcciones que consideren sus necesidades de accesibilidad. Las instituciones públicas de vivienda otorgarán facilidades para recibir créditos o subsidios para la adquisición, redención de pasivos y construcción o remodelación de vivienda.
+Las personas con discapacidad tienen derecho a una vivienda digna. Los programas de vivienda del sector público o sector privado deberán incluir proyectos arquitectónicos de construcciones que consideren sus necesidades de accesibilidad. Las instituciones públicas de vivienda otorgarán facilidades para recibir créditos o subsidios para la adquisición, redención de pasivos y construcción, remodelación o adaptación de vivienda.
+
+*Artículo reformado DOF 14-06-2024*
 
 ### Capítulo V · Transporte Público y Comunicaciones
 
@@ -447,7 +450,9 @@ La Secretaría de Desarrollo Social promoverá el derecho de las personas con di
 
 I. Establecer medidas que garanticen el acceso de las personas con discapacidad en todas las acciones, programas de protección y desarrollo social y estrategias de reducción de la pobreza, en observancia de todas aquellas disposiciones que les sean aplicables de la Ley General de Desarrollo Social;
 
-II. Establecer programas para la prestación de servicios de asistencia social para personas con discapacidad en situación de pobreza, abandono o marginación, incluidos servicios de capacitación, asistencia financiera y servicios de cuidados temporales, los cuales se extenderán a las regiones rurales y comunidades indígenas;
+II. Establecer programas para la prestación de servicios de asistencia social para personas con discapacidad en situación de pobreza, abandono o marginación, incluidos servicios de capacitación, asistencia financiera y servicios de cuidados temporales, los cuales se extenderán a las regiones rurales, las comunidades indígenas y afromexicanas;
+
+*Fracción reformada DOF 01-04-2024, 04-04-2024*
 
 III. Promover la apertura de establecimientos especializados para la asistencia, protección y albergue para personas con discapacidad en situación de pobreza, abandono o marginación, y
 
@@ -691,9 +696,9 @@ II. El Director General.
 
 #### Artículo 44.
 
-La Junta de Gobierno del Consejo estará integrada por diez representantes del Poder Ejecutivo Federal, uno de la Comisión Nacional de los Derechos Humanos y cinco representantes de la Asamblea Consultiva.
+La Junta de Gobierno del Consejo estará integrada por once representantes del Poder Ejecutivo Federal, uno de la Comisión Nacional de los Derechos Humanos y cinco representantes de la Asamblea Consultiva.
 
-*Párrafo reformado DOF 17-12-2015*
+*Párrafo reformado DOF 17-12-2015, 14-06-2024*
 
 Los representantes del Poder Ejecutivo Federal serán los titulares de las siguientes dependencias y entidades:
 
@@ -715,9 +720,17 @@ VI. Secretaría de Comunicaciones y Transportes;
 
 VII. Sistema Nacional para el Desarrollo Integral de la Familia;
 
-VIII. Consejo Nacional para Prevenir la Discriminación, y
+VIII. Consejo Nacional para Prevenir la Discriminación;
 
-IX. Comisión Nacional de Cultura Física y Deporte.
+*Fracción reformada DOF 14-06-2024*
+
+IX. Comisión Nacional de Cultura Física y Deporte, y
+
+*Fracción reformada DOF 14-06-2024*
+
+X. Comisión Nacional de Vivienda.
+
+*Fracción adicionada DOF 14-06-2024*
 
 Los integrantes designados por la Asamblea Consultiva durarán en su encargo tres años, pudiendo ser ratificados por otro periodo igual. Este cargo tendrá el carácter de honorífico.
 
@@ -1054,3 +1067,51 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 16 de noviembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Sarai Núñez Cerón, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 4 de enero de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Trigésimo Sexto.-** Se reforman los artículos 7, fracción II y 21, fracción II, de la Ley General para la Inclusión de las Personas con Discapacidad, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción II del artículo 7 y la fracción II del artículo 21 de la Ley General para la Inclusión de las Personas con Discapacidad.
+
+*Publicado en el Diario Oficial de la Federación el 4 de abril de 2024*
+
+**Artículo Único.-** Se reforma la fracción II del artículo 7 y la fracción II del artículo 21 de la Ley General para la Inclusión de las Personas con Discapacidad, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 14 de febrero de 2024.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Pedro Vázquez González, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Vivienda, de la Ley de los Derechos de las Personas Adultas Mayores y de la Ley General para la Inclusión de las Personas con Discapacidad.
+
+*Publicado en el Diario Oficial de la Federación el 14 de junio de 2024*
+
+**Artículo Tercero.** Se reforma el artículo 18; y se adiciona una fracción X al artículo 44 de la Ley General para la Inclusión de las Personas con Discapacidad, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 29 de abril de 2024.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Navor Alberto Rojas Mancera, Secretario.- Dip. Pedro Vázquez González, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 14 de junio de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
