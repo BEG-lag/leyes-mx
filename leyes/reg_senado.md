@@ -3,12 +3,11 @@ title: Reglamento del Senado de la República
 abbreviation: REG SENADO
 slug: reg_senado
 published_dof: 2010-06-04
-last_reform_dof: 2023-12-05
+last_reform_dof: 2024-12-06
 articles: 317
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado.doc
-archived: https://web.archive.org/web/20240405093805/https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado.doc
-source_sha256: d1eae86af9f013f6981c487528b3d356502309c259c1ae61faf87c8905799af7
-retrieved: 2024-04-05
+source_sha256: 1cc8ab9f4c07d4a6370c0bea5feeeead5ebcdb952d1b07f2e84be8d865f175e6
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado.htm
 history_since: 2014-12-22
 ---
@@ -19,7 +18,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 4 de junio 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 05-12-2023
+Última reforma publicada DOF 06-12-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Senadores.- México D.F.
 
@@ -935,7 +934,9 @@ I. Presentación de iniciativas, hasta por diez minutos;
 
 II. Presentación de dictámenes a nombre de las comisiones, hasta por diez minutos, excepto cuando se trata de reformas constitucionales, en cuyo caso se cuenta hasta con quince minutos, en una o varias intervenciones;
 
-III. Presentación de voto particular, hasta por diez minutos;
+III. Presentación de voto particular, hasta por seis minutos;
+
+*Fracción reformada DOF 06-12-2024*
 
 IV. Posicionamiento de grupo parlamentario, hasta por diez minutos;
 
@@ -1601,13 +1602,15 @@ III. Revisar y evaluar, en lo que corresponde, el informe sobre el estado que gu
 
 ##### Artículo 139.
 
-1\. Las reuniones de las comisiones son ordinarias y extraordinarias. Para las primeras se emite convocatoria con una anticipación mínima de setenta y dos horas, mediante la publicación en la Gaceta, y el envío directo a cada integrante.
+1\. Las reuniones de las comisiones son ordinarias y extraordinarias. Para las primeras se emite convocatoria con una anticipación mínima de treinta y seis horas, con la publicación en la Gaceta y el envío directo a cada integrante.
 
-*Numeral reformado DOF 23-05-2018*
+*Numeral reformado DOF 23-05-2018, 06-12-2024*
 
 2\. Durante los recesos del Senado, las reuniones ordinarias se convocan cuando menos con cinco días de anticipación.
 
-3\. Las reuniones extraordinarias se convocan con la anticipación que se requiera, previo acuerdo de la Junta Directiva, a través de comunicación directa a los integrantes de la comisión. De ser posible, la convocatoria respectiva se publica en la Gaceta.
+3\. Las reuniones extraordinarias se convocan con anticipación no menor a doce horas, previo acuerdo de la Junta Directiva, a través de comunicación directa a los integrantes de la comisión. De ser posible, la convocatoria respectiva se publica en la Gaceta.
+
+*Numeral reformado DOF 06-12-2024*
 
 ##### Artículo 140.
 
@@ -2095,7 +2098,9 @@ II. La Secretaría hace constar por escrito el trámite y lo cumple a más tarda
 
 1\. El proyecto de dictamen formulado por la comisión coordinadora se somete a la consideración de las otras dictaminadoras, a fin de incorporar sus observaciones y propuestas.
 
-2\. Una vez puestos de acuerdo los responsables de su formulación en las comisiones unidas, el proyecto de dictamen se distribuye a todos los integrantes de las mismas, por lo menos, veinticuatro horas antes de la reunión en que deba discutirse y votarse.
+2\. Una vez puestos de acuerdo los responsables de su formulación en las comisiones unidas, el proyecto de dictamen se distribuye a todos los integrantes de las mismas, por lo menos, veinticuatro horas antes de la reunión ordinaria en que deba discutirse y votarse. Tratándose de reuniones extraordinarias, el proyecto de dictamen se distribuirá doce horas antes a todas las personas integrantes para su conocimiento.
+
+*Numeral reformado DOF 06-12-2024*
 
 ##### Artículo 187.
 
@@ -2107,7 +2112,9 @@ II. La Secretaría hace constar por escrito el trámite y lo cumple a más tarda
 
 1\. Todo dictamen debe ser firmado por los integrantes de las comisiones unidas; las firmas en el dictamen sin otra indicación se consideran a favor del mismo.
 
-2\. De no presentar voto particular, los senadores que votan en contra o en abstención, lo pueden hacer constar con esos términos junto a su firma en el dictamen.
+2\. Los senadores que voten en contra o en abstención, lo pueden hacer constar en esos términos junto a su firma en el dictamen.
+
+*Numeral reformado DOF 06-12-2024*
 
 3\. Si uno o más integrantes de las comisiones disienten de la mayoría a favor del dictamen, pueden presentar voto particular en los términos de este Reglamento.
 
@@ -2205,9 +2212,9 @@ X. Lugar y fecha de la reunión de las comisiones unidas o de cada una de las co
 
 *Fe de erratas al numeral DOF 09-02-2011*
 
-I. Una vez leído o presentado el dictamen conforme lo señala el artículo 196 de este Reglamento, o bien se haya dispensado su lectura, si hay voto particular respecto de todos sus elementos, su autor o uno de sus autores expone los motivos y el contenido del mismo;
+I. Una vez leído, o bien se haya dispensado su lectura, se presentará el dictamen conforme lo señala el artículo 196 de este Reglamento;
 
-*Fe de erratas a la fracción DOF 09-02-2011*
+*Fe de erratas a la fracción DOF 09-02-2011. Reformada DOF 06-12-2024*
 
 II. De haber acuerdo para ello, se expresan las posiciones de los grupos parlamentarios. Las intervenciones se realizan en orden creciente al número de integrantes de cada Grupo;
 
@@ -2223,7 +2230,9 @@ VII. Si el Pleno responde que no ha sido suficientemente debatido, continúan la
 
 VIII. Cuando únicamente se registran oradores para intervenir en un solo sentido, pueden hacerlo hasta dos de ellos. Al concluir, el Presidente procede conforme a lo indicado en la fracción V de este artículo y, de acuerdo con la respuesta del Pleno, continúa una intervención más y así sucesivamente, o se declara concluido el debate y el dictamen se somete a votación; y
 
-IX. Cuando se agota la lista de los oradores registrados, el Presidente declara concluido el debate en lo general, y se procede a la votación del dictamen.
+IX. Cuando se agota la lista de los oradores registrados, el Presidente declara concluido el debate en lo general; si hay voto particular respecto de todos sus elementos, su autora o autor o uno de sus autoras o autores exponen los motivos y el contenido del mismo; enseguida, se procede a la votación del dictamen.
+
+*Fracción reformada DOF 06-12-2024*
 
 ##### Artículo 200.
 
@@ -2291,7 +2300,9 @@ VII. Agotada la lista de intervenciones registradas, se declara concluido el deb
 
 ##### Artículo 207.
 
-1\. Los votos particulares constituyen la expresión de las minorías de una o más comisiones dictaminadoras, o de uno o varios de sus integrantes, en sentido diverso al dictamen suscrito por la mayoría.
+1\. Los votos particulares constituyen la expresión de las minorías de una o más comisiones dictaminadoras, o de uno o varios de sus integrantes, en sentido diverso al dictamen suscrito por la mayoría, siempre que hayan manifestado en sentido negativo, por escrito, su voluntad al momento de recoger la votación para aprobar el proyecto de dictamen que fue sometido a su consideración.
+
+*Numeral reformado DOF 06-12-2024*
 
 2\. Un voto particular puede referirse a la totalidad del dictamen o sólo a una de sus partes.
 
@@ -2322,6 +2333,10 @@ VIII. Lugar y fecha de su emisión.
 1\. Los votos particulares se presentan ante el Presidente de la comisión coordinadora de los trabajos de dictamen.
 
 2\. El trámite de los votos particulares ante el Pleno, se sujeta a las reglas que señala el Capítulo anterior.
+
+3\. No se dará trámite alguno al voto particular que no satisfaga los elementos señalados en el numeral 1 del artículo 208 de este Reglamento y que no exprese su postura en contra del dictamen.
+
+*Numeral adicionado DOF 06-12-2024*
 
 ##### Artículo 210.
 
@@ -3886,3 +3901,17 @@ SALÓN DE SESIONES DE LA HONORABLE CÁMARA DE SENADORES.- Ciudad de México, a 1
 **Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
 
 SALÓN DE SESIONES DE LA HONORABLE CÁMARA DE SENADORES.- Ciudad de México, a 5 de diciembre de 2023.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Rúbrica.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversos artículos del Reglamento del Senado de la República, en materia de reunión de comisiones y votos particulares.
+
+*Publicado en el Diario Oficial de la Federación el 6 de diciembre de 2024*
+
+**Artículo Único.-** Se reforman la fracción III del numeral 1 del artículo 76; los numerales 1 y 3 del artículo 139, el numeral 2 del artículo 186, el numeral 2 del artículo 188, las fracciones I y IX del numeral 1 del artículo 199, y el numeral 1 del artículo 207; y se adiciona un numeral 3 al artículo 209, del Reglamento del Senado de la República, para quedar como sigue:
+
+……
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA HONORABLE CÁMARA DE SENADORES.- Ciudad de México, a 5 de diciembre de 2024.- Sen. Gerardo Fernández Noroña, Presidente.- Rúbrica.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbrica.
