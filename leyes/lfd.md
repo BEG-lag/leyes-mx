@@ -3,12 +3,12 @@ title: Ley Federal de Derechos
 abbreviation: LFD
 slug: lfd
 published_dof: 1981-12-31
-last_reform_dof: 2023-12-29
-articles: 784
+last_reform_dof: 2024-12-19
+articles: 785
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFD.doc
-archived: https://web.archive.org/web/20240405093749/https://www.diputados.gob.mx/LeyesBiblio/doc/LFD.doc
-source_sha256: 652696732053323755196139d44721e46f7a66a7e062c77ed8e9657f786e7bfd
-retrieved: 2024-04-05
+archived: https://web.archive.org/web/20250811165736/https://www.diputados.gob.mx/LeyesBiblio/doc/LFD.doc
+source_sha256: 5a32c3faf8a1c25b2351c30e13d716ce64b880fe562427c6fdb8acd4c2c53199
+retrieved: 2025-08-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfd.htm
 history_since: 2006-02-03
 ---
@@ -19,15 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 13-11-2023
-
-Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 29-12-2023
-
-> Nota sobre las cantidades de la Ley:
-> Todas las cantidades de esta Ley establecidas para el año 2024, han sido actualizadas con base en la “cuota sin ajuste” del Anexo 19 de la Resolución Miscelánea Fiscal para 2024, contenido en la Resolución Miscelánea Fiscal para 2024 y sus anexos 1, 5, 8, 15, 19 y 27, publicada en el DOF 29-12-2023.
->
-> Nota de vigencia:
-> La derogación de la fracción XI del artículo 232, publicada por Decreto DOF 09-12-2019, “surtirá efectos a partir de la entrada en vigor de las disposiciones a que se refieren los artículos 12, fracción XXXIV y 72 de la Ley de la Industria Eléctrica, que emita la Comisión Reguladora de Energía”, de conformidad con la fracción II del artículo Primero Transitorio de dicho Decreto.
+Última reforma publicada DOF 19-12-2024
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -59,7 +51,7 @@ Cuando se concesione o autorice que la prestación de un servicio que grava esta
 
 Las cuotas de los derechos que se establecen en esta Ley se actualizarán anualmente el primero de enero de cada año, considerando el periodo comprendido desde el decimotercer mes inmediato anterior y hasta el último mes anterior a aquél en que se efectúa la actualización.
 
-*Párrafo reformado DOF 26-12-1990, 28-12-1994, 31-12-1998, 31-12-2000, 31-12-2003, 27-11-2009, 11-12-2013*
+*Párrafo reformado DOF 28-12-1989, 26-12-1990, 28-12-1994, 31-12-1998, 31-12-2000, 31-12-2003, 27-11-2009, 11-12-2013*
 
 Los derechos que se adicionen a la presente Ley o que hayan sufrido modificaciones en su cuota, durante el transcurso del ejercicio fiscal que corresponda, se actualizarán en el mes de enero del ejercicio fiscal en que se actualicen las demás cuotas de derechos conforme al párrafo anterior, considerando solamente la parte proporcional del incremento porcentual de que se trate, para lo cual se considerará el periodo comprendido desde el mes en que entró en vigor la adición o modificación y hasta el último mes del ejercicio en el que se efectúa la actualización. Para las actualizaciones subsecuentes del mismo derecho, las cuotas de los derechos a que se refiere este párrafo, se actualizarán conforme a lo dispuesto en el párrafo anterior.
 
@@ -93,7 +85,7 @@ Los organismos públicos descentralizados que en cumplimiento al objeto para el 
 
 Cuando se constituyan o modifiquen organismos descentralizados que en cumplimiento del objeto para el que fueron creados presten servicios exclusivos del Estado o usen o aprovechen bienes del dominio público de la Nación, estarán obligados a pagar por concepto de derechos el 10% de sus ingresos mensuales totales provenientes de la realización de las actividades propias de su objeto.
 
-*Párrafo reformado DOF 03-12-1993*
+*Párrafo reformado DOF 28-12-1989, 03-12-1993*
 
 Los derechos que están obligados a pagar los organismos descentralizados por prestar servicios exclusivos del Estado en cumplimiento del objeto para el que fueron creados, se destinarán al organismo de que se trate en caso de encontrarse en estado deficitario para cubrir sus gastos de operación, conservación, mantenimiento e inversión hasta por el monto de la deficiencia presupuestal correspondiente. Esta circunstancia y el monto correspondiente se determinará por la Secretaría de Hacienda y Crédito Público la que, en su caso, podrá otorgar la autorización respectiva. Las cantidades excedentes no tendrán destino específico.
 
@@ -141,7 +133,7 @@ Lo dispuesto en el párrafo cuarto de este artículo no será aplicable a los de
 
 Los servidores públicos encargados de la prestación de los servicios, así como de la administración de los bienes del dominio público de la Nación que regula esta Ley, serán responsables de la vigilancia del pago y, en su caso, del cobro y entero de los derechos previstos en la misma. La omisión total o parcial en el cobro y entero de los derechos, afectará el presupuesto del ente encargado de la prestación de los servicios públicos o de la administración del uso, goce, explotación o aprovechamiento de los bienes de dominio público de la nación, en un equivalente a dos veces el valor de la omisión efectuada, sin perjuicio de las demás sanciones establecidas en otras Leyes para los citados servidores públicos.
 
-*Párrafo reformado DOF 20-12-1991, 18-12-1992, 30-12-2002, 11-12-2013*
+*Párrafo adicionado DOF 28-12-1989. Reformado DOF 20-12-1991, 18-12-1992, 30-12-2002, 11-12-2013*
 
 Cuando los derechos a que se refiere esta Ley se incrementen en cantidades equivalentes a gastos y viáticos, en ningún caso el personal oficial que preste el servicio podrá cobrarlos directamente de los particulares.
 
@@ -193,9 +185,13 @@ Tratándose de los derechos que se causen por ejercicios, cuando el uso o aprove
 
 *Reforma DOF 30-12-2002: Derogó del artículo el entonces párrafo séptimo (antes reformado DOF 15-12-1995)*
 
-*Reforma DOF 24-12-2007: Derogó del artículo el entonces párrafo décimo primero (antes antes adicionado DOF 20-12-1991 y reformado DOF 18-12-1992, 01-01-2002, 30-12-2002)*
+*Reforma DOF 24-12-2007: Derogó del artículo el entonces párrafo décimo primero (antes adicionado DOF 20-12-1991 y reformado*
 
-*Reforma DOF 24-12-2007: Derogó del artículo los entonces párrafos décimo segundo a décimo cuarto*
+DOF 18-12-1992, 01-01-2002, 30-12-2002)
+
+*Reforma DOF 24-12-2007: Derogó del artículo el entonces párrafo décimo segundo (antes reformado DOF 28-12-1989)*
+
+*Reforma DOF 24-12-2007: Derogó del artículo los entonces párrafos décimo tercero y décimo cuarto*
 
 ##### Artículo 5o.
 
@@ -215,6 +211,8 @@ II.- Reposición de constancias o duplicados de las misma, así como de
 
 calcomanías \$221.58
 
+*Fracción reformada DOF 28-12-1989*
+
 III.- Compulsa de documentos, por hoja \$15.34
 
 IV.- Copias de planos certificados, por cada una \$159.90
@@ -223,7 +221,11 @@ IV.- Copias de planos certificados, por cada una \$159.90
 
 V.- Legalización de firmas \$721.07
 
+*Fracción reformada DOF 28-12-1989*
+
 VI.- Por cualquier otra certificación o expedición de constancias distintas de la señaladas en las fracciones que anteceden \$221.58
+
+*Fracción reformada DOF 28-12-1989*
 
 VII.- Por la prestación de servicios fuera de la población donde radique la autoridad que los proporciona, una cantidad equivalente a los viáticos a que los empleados tengan derecho por el desempeño de su trabajo fuera del lugar de su adscripción, incluidos los gastos de pasaje por el viaje redondo.
 
@@ -271,7 +273,7 @@ IV.- (Se deroga).
 
 En todo caso, las autoridades fiscales podrán autorizar el pago en cualquier otra moneda.
 
-*Reforma DOF 20-12-1991: Derogó del artículo el entonces párrafo sexto (antes reformado DOF 26-12-1990)*
+*Reforma DOF 20-12-1991: Derogó del artículo el entonces párrafo sexto (antes reformado DOF 28-12-1989, 26-12-1990)*
 
 *Reforma DOF 18-12-1992: Derogó del artículo el entonces párrafo segundo*
 
@@ -303,9 +305,9 @@ Por la recepción, estudio de la solicitud y, en su caso, la expedición del doc
 
 *Párrafo reformado DOF 18-11-2015*
 
-I. Visitante sin permiso para realizar actividades remuneradas \$717.14
+I. Visitante sin permiso para realizar actividades remuneradas \$860.56
 
-*Fracción reformada DOF 18-11-2015, 07-12-2016*
+*Fracción reformada DOF 18-11-2015, 07-12-2016, 19-12-2024*
 
 II. Visitante con permiso para realizar actividades remuneradas \$4,000.63
 
@@ -385,9 +387,9 @@ II. Visitantes sin permiso para realizar actividades remuneradas que se ubiquen 
 
 a). Ingresen a territorio nacional por vía terrestre, siempre que su estancia en el país no exceda de siete días. En caso de que se exceda dicho periodo el derecho se pagará al momento de la salida del territorio nacional.
 
-b). Pasajeros o miembros de la tripulación a bordo de buques de crucero en travesía internacional, que desembarquen para visitar el país en los puertos mexicanos que formen parte de su travesía turística y embarquen en el mismo buque para continuar su viaje, siempre y cuando no excedan de veintiún días, contados a partir del primer arribo
+b). Miembros de la tripulación a bordo de buques de crucero en travesía internacional, que desembarquen en los puertos mexicanos y embarquen en el mismo buque para continuar su viaje, siempre y cuando no excedan de veintiún días, contados a partir del primer arribo a territorio nacional.
 
-a territorio nacional.
+*Inciso reformado DOF 19-12-2024*
 
 c). Miembros de la tripulación que ingresen al país a bordo de cualquier tipo de buque distinto al previsto en el inciso anterior y desembarquen en puertos mexicanos y embarquen en el mismo buque para continuar su viaje, siempre y cuando no excedan de quince días, contados a partir del primer arribo a territorio nacional.
 
@@ -399,9 +401,9 @@ e). Cuando sean autorizados bajo los convenios de cooperación o intercambio edu
 
 ##### Artículo 12.
 
-Por la prestación de los servicios migratorios en aeropuertos a pasajeros de vuelos internacionales que abandonen el territorio nacional, se cobrará la cuota de \$185.91
+Por la prestación de los servicios migratorios en aeropuertos a pasajeros de vuelos internacionales que abandonen el territorio nacional, se cobrará la cuota de \$223.09
 
-*Párrafo reformado DOF 09-12-2019*
+*Párrafo reformado DOF 09-12-2019, 19-12-2024*
 
 Tratándose de pasajeros que abandonen el país vía aérea, el derecho previsto en este artículo, deberá ser recaudado y enterado por las empresas de transporte aéreo internacional de pasajeros.
 
@@ -535,19 +537,13 @@ No se pagarán derechos por servicios migratorios por el cotejo de documentos pa
 
 ##### Artículo 18-A.
 
-Los ingresos que se obtengan por la recaudación del derecho relativo al visitante sin permiso para realizar actividades remuneradas que ingresen al país con fines turísticos, a que se refiere el artículo 8o., fracción I, de esta Ley, se destinarán al fideicomiso público federal sin estructura que constituya la empresa de participación estatal mayoritaria, sectorizada a la Secretaría de la Defensa Nacional, denominada Tren Maya, S.A. de C.V., en términos de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y su Reglamento, para el pago de la operación, prestación de servicios, administración, explotación, construcción, planeación, adquisición, proyectos o programas, arrendamiento, obra complementaria, equipamiento, instalación, estudio, proyecto e inversión en infraestructura, entre otros, relacionados con el objeto social de la citada entidad paraestatal.
+El 67% de los ingresos que se obtengan por la recaudación del derecho relativo al visitante sin permiso para realizar actividades remuneradas que ingresen al país con fines turísticos a que se refiere el artículo 8o., fracción I, de esta Ley, se destinarán a la Secretaría de la Defensa Nacional para el pago de la operación, prestación de servicios, administración, explotación, construcción, planeación, adquisición, proyectos o programas, arrendamiento, obra complementaria, equipamiento, instalación, estudio, proyecto e inversión en infraestructura, entre otros, relacionados con los objetos sociales de las empresas de participación estatal mayoritaria, sectorizadas a la Secretaría de la Defensa Nacional. Dichos recursos deberán aportarse por la citada dependencia al fideicomiso público federal sin estructura previsto en el artículo 220-A, párrafo segundo, de esta Ley, en el que esa Secretaría funge como unidad responsable para que, por conducto de dicho fideicomiso se realicen los pagos referidos. La recaudación del 33% restante deberá concentrarse en la Tesorería de la Federación y no tendrá destino específico en los términos de la Ley Federal de Derechos.
 
-*Párrafo reformado DOF 13-11-2008, 12-12-2011, 09-12-2019, 03-05-2023, 13-11-2023*
+El 83% de los ingresos que se obtengan por la recaudación del derecho relativo a la prestación de servicios migratorios en aeropuertos a pasajeros de vuelos internacionales que abandonen el territorio nacional a que se refiere el artículo 12 de esta Ley, se deberá destinar a programas de modernización, equipamiento e infraestructura para mejorar el control fronterizo en la línea divisoria internacional del sur del país, así como a mejorar las instalaciones, equipos, mobiliario, sistemas y la calidad integral de los servicios en materia migratoria que presta el Instituto Nacional de Migración. La recaudación del 17% restante deberá concentrarse en la Tesorería de la Federación y no tendrá destino específico en los términos de la Ley Federal de Derechos.
 
-Los demás ingresos que se obtengan por la recaudación de los derechos establecidos en esta Sección, serán destinados a programas de modernización, equipamiento e infraestructura para mejorar el control fronterizo en la línea divisoria internacional del sur del país y a mejorar las instalaciones, equipos, mobiliario, sistemas y la calidad integral de los servicios en materia migratoria que presta el Instituto Nacional de Migración.
+El 100% de los demás ingresos que se obtengan por la recaudación de los derechos establecidos en esta Sección, se deberá destinar al Instituto Nacional de Migración para los programas señalados en el párrafo anterior.
 
-*Párrafo reformado DOF 12-12-2011*
-
-*Reforma DOF 09-12-2019: Derogó del artículo el entonces párrafo tercero (antes adicionado DOF 18-11-2010)*
-
-*Reforma DOF 13-11-2023: Derogó del artículo el entonces párrafo segundo (antes adicionado DOF 03-05-2023)*
-
-*Artículo adicionado DOF 18-12-1992. Reformado DOF 01-01-2002, 27-12-2006, 24-12-2007*
+*Artículo adicionado DOF 18-12-1992. Reformado DOF 01-01-2002, 27-12-2006, 24-12-2007, 13-11-2008, 18-11-2010, 12-12-2011, 09-12-2019, 03-05-2023, 13-11-2023, 19-12-2024*
 
 ##### Artículo 18-B.
 
@@ -570,6 +566,8 @@ III.- Duplicado de certificado de licitud de título \$2,077.84
 IV.- Duplicado de licitud de contenido \$2,597.30
 
 V.- Registro de cambio de editor responsable \$3,701.58
+
+*Fracción adicionada DOF 28-12-1989*
 
 VI. (Se deroga).
 
@@ -655,7 +653,7 @@ IV. (Se deroga).
 
 *Fracción adicionada DOF 31-12-1998. Derogada DOF 31-12-2000. Adicionada DOF 30-12-2002. Derogada DOF 01-12-2004*
 
-*Artículo reformado DOF 26-12-1990, 20-12-1991, 03-12-1993, 28-12-1994, 30-12-1996*
+*Artículo reformado DOF 28-12-1989, 26-12-1990, 20-12-1991, 03-12-1993, 28-12-1994, 30-12-1996*
 
 ##### Artículo 19-D.
 
@@ -725,7 +723,7 @@ IX. (Se deroga).
 
 *Fracción adicionada DOF 31-12-1999. Derogada DOF 09-12-2019*
 
-*Artículo reformado DOF 26-12-1990, 20-12-1991, 18-12-1992, 03-12-1993, 28-12-1994, 15-12-1995, 30-12-1996*
+*Artículo adicionado DOF 28-12-1989. Reformado DOF 26-12-1990, 20-12-1991, 18-12-1992, 03-12-1993, 28-12-1994, 15-12-1995, 30-12-1996*
 
 ##### Artículo 19-F.
 
@@ -1003,7 +1001,7 @@ Los derechos que se obtengan por concepto de las fracciones anteriores se destin
 
 *Párrafo adicionado DOF 04-06-2002*
 
-*Artículo reformado DOF 26-12-1990, 20-12-1991*
+*Artículo reformado DOF 28-12-1989, 26-12-1990, 20-12-1991*
 
 ##### Artículo 23.
 
@@ -1147,7 +1145,7 @@ IX. Por la expedición de los certificados de presunción de nacionalidad mexica
 
 (Se deroga).
 
-*Artículo derogado DOF 20-12-1991*
+*Artículo adicionado DOF 28-12-1989. Derogado DOF 20-12-1991*
 
 #### Sección Tercera · Permisos Conforme al Artículo 27 Constitucional y Cartas de Naturalización
 
@@ -1467,7 +1465,7 @@ XXXI. Por la solicitud, análisis y, en su caso, la certificación o renovación
 
 *Reforma DOF 27-12-2006: Derogó del artículo el entonces párrafo segundo (antes reformado DOF 01-12-2004)*
 
-*Artículo reformado DOF 26-12-1990, 20-12-1991, 28-12-1994, 15-12-1995, 30-12-1996, 31-12-2003*
+*Artículo reformado DOF 28-12-1989, 26-12-1990, 20-12-1991, 28-12-1994, 15-12-1995, 30-12-1996, 31-12-2003*
 
 ##### Artículo 29-A.
 
@@ -1489,9 +1487,9 @@ II. Solicitud de autorización de difusión de información con fines de promoci
 
 No se pagarán los derechos a que se refiere esta fracción, cuando la solicitud se presente conjuntamente con la autorización señalada en la fracción I de este artículo.
 
-*Artículo reformado DOF 26-12-1990, 20-12-1991, 28-12-1994, 15-12-1995, 30-12-1996, 29-12-1997, 31-12-1998, 31-12-2000, 31-12-2003,*
+*Artículo reformado DOF 28-12-1989, 26-12-1990, 20-12-1991, 28-12-1994, 15-12-1995, 30-12-1996, 29-12-1997, 31-12-1998, 31-12-2000,*
 
-01-12-2004
+31-12-2003, 01-12-2004
 
 ##### Artículo 29-B.
 
@@ -1677,7 +1675,7 @@ Tratándose de ampliación de la inscripción de acciones, la base del cobro ser
 
 *Párrafo reformado DOF 13-11-2008*
 
-*Artículo reformado DOF 26-12-1990, 28-12-1994, 15-12-1995, 30-12-1996, 31-12-2000, 31-12-2003*
+*Artículo adicionado DOF 28-12-1989. Reformado DOF 26-12-1990, 28-12-1994, 15-12-1995, 30-12-1996, 31-12-2000, 31-12-2003*
 
 ##### Artículo 29-C.
 
@@ -1859,17 +1857,9 @@ La cuota que resulte de conformidad con lo previsto en esta fracción en ningún
 
 *Párrafo reformado DOF 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007*
 
-XIV. Financiera Rural:
+XIV. (Se deroga).
 
-La Financiera Rural, pagará una cuota equivalente al resultado de la suma de las siguientes cantidades:
-
-a). Una cuota de \$3,385,587.83
-
-b). El resultado de multiplicar 0.240474 al millar, por el total de sus activos.
-
-*Inciso reformado DOF 21-12-2005, 27-12-2006, 24-12-2007*
-
-*Fracción adicionada DOF 01-12-2004*
+*Fracción adicionada DOF 01-12-2004. Reformada DOF 21-12-2005, 27-12-2006, 24-12-2007. Derogada DOF 19-12-2024*
 
 XV. Fideicomisos Públicos:
 
@@ -2501,7 +2491,7 @@ La Secretaría de Hacienda y Crédito Público, como facilidad administrativa, p
 
 *Párrafo adicionado DOF 12-11-2021*
 
-*Artículo reformado DOF 26-12-1990, 20-12-1991, 18-12-1992*
+*Artículo reformado DOF 28-12-1989, 26-12-1990, 20-12-1991, 18-12-1992*
 
 ##### Artículo 30-A.
 
@@ -2623,7 +2613,7 @@ V. Por la emisión del dictamen para el inicio de operaciones de instituciones d
 
 Las instituciones que emitan fianzas conforme a la Ley de Instituciones de Seguros y de Fianzas sometidas a la inspección y vigilancia de la Comisión Nacional de Seguros y Fianzas, deberán pagar por tal concepto un derecho, de acuerdo con lo siguiente:
 
-*Párrafo reformado DOF 18-11-2015*
+*Párrafo reformado DOF 28-12-1989, 18-11-2015*
 
 I. Las instituciones que emitan fianzas pagarán el equivalente al 3.5% de las primas que perciban.
 
@@ -2633,7 +2623,7 @@ Tratándose de primas por concepto de reafianzamiento recibido de empresas extra
 
 II. (Se deroga).
 
-*Fracción derogada DOF 18-11-2015*
+*Fracción reformada DOF 28-12-1989. Derogada DOF 18-11-2015*
 
 III. Las sociedades controladoras de grupos financieros \$936,314.03 anuales.
 
@@ -2695,7 +2685,7 @@ IX. Por la presentación de una sola prueba del examen de acreditación de la ca
 
 *Fracción adicionada DOF 18-11-2010*
 
-*Artículo reformado DOF 26-12-1990*
+*Artículo reformado DOF 28-12-1989, 26-12-1990*
 
 ##### Artículo 31-A-1.
 
@@ -2743,7 +2733,7 @@ III. Las Empresas Operadoras de la Base de Datos Nacional SAR \$3,385,587.83 por
 
 El pago de derechos a que se refiere la presente fracción deberá enterarse a más tardar el día 20 del mes de enero del ejercicio fiscal que transcurra. En caso que se incorpore una nueva Administradora de Fondos para el Retiro o institución pública que realice funciones similares durante el año calendario, el pago por la nueva entidad deberá cubrirse a más tardar el último día hábil del mes inmediato posterior al mes en que se autorice ésta y será proporcional al número de meses que resten al año calendario de que se trate.
 
-*Artículo reformado DOF 20-12-1991, 18-12-1992, 03-12-1993. Derogado DOF 30-12-1996. Adicionado DOF 31-12-1998.*
+*Artículo reformado DOF 28-12-1989, 20-12-1991, 18-12-1992, 03-12-1993. Derogado DOF 30-12-1996. Adicionado DOF 31-12-1998.*
 
 *Reformado DOF 31-12-1999, 31-12-2000, 01-12-2004, 24-12-2007*
 
@@ -2751,19 +2741,23 @@ El pago de derechos a que se refiere la presente fracción deberá enterarse a m
 
 Cada entidad que pertenezca al sector de sociedades controladoras de grupos financieros, entendiéndose como tales a las sociedades controladoras previstas en la Ley para Regular las Agrupaciones Financieras, pagará anualmente el derecho de inspección y vigilancia conforme a la cuota de \$510,716.74
 
-*Artículo reformado DOF 20-12-1991, 18-12-1992, 03-12-1993, 15-12-1995. Derogado DOF 30-12-1996. Adicionado DOF 01-01-2002. Reformado DOF 01-12-2004, 24-12-2007. Derogado DOF 18-11-2010. Adicionado DOF 12-12-2011*
+*Artículo reformado DOF 28-12-1989, 20-12-1991, 18-12-1992, 03-12-1993, 15-12-1995. Derogado DOF 30-12-1996. Adicionado*
+
+DOF 01-01-2002. Reformado DOF 01-12-2004, 24-12-2007. Derogado DOF 18-11-2010. Adicionado DOF 12-12-2011
 
 ##### Artículo 33.
 
 (Se deroga).
 
-*Artículo reformado DOF 20-12-1991, 18-12-1992, 03-12-1993, 15-12-1995. Derogado DOF 30-12-1996. Adicionado DOF 01-12-2004. Reformado DOF 24-12-2007. Derogado DOF 18-11-2010*
+*Artículo reformado DOF 28-12-1989, 20-12-1991, 18-12-1992, 03-12-1993, 15-12-1995. Derogado DOF 30-12-1996. Adicionado*
+
+DOF 01-12-2004. Reformado DOF 24-12-2007. Derogado DOF 18-11-2010
 
 ##### Artículo 33-A.
 
 (Se deroga).
 
-*Artículo reformado DOF 20-12-1991, 18-12-1992, 03-12-1993, 15-12-1995. Derogado DOF 30-12-1996*
+*Artículo reformado DOF 28-12-1989, 20-12-1991, 18-12-1992, 03-12-1993, 15-12-1995. Derogado DOF 30-12-1996*
 
 ##### Artículo 34.
 
@@ -2781,7 +2775,9 @@ Por el estudio de la solicitud y, en su caso, autorización para organizarse y o
 
 Los ingresos que se obtengan por la recaudación de los derechos por los servicios a que se refiere esta Sección, se destinarán a la Comisión Nacional del Sistema de Ahorro para el Retiro.
 
-*Artículo reformado DOF 20-12-1991, 18-12-1992, 03-12-1993, 15-12-1995. Derogado DOF 30-12-1996. Adicionado DOF 01-12-2004*
+*Artículo reformado DOF 28-12-1989, 20-12-1991, 18-12-1992, 03-12-1993, 15-12-1995. Derogado DOF 30-12-1996. Adicionado*
+
+DOF 01-12-2004
 
 ##### Artículo 36.
 
@@ -2793,7 +2789,7 @@ Los ingresos que se obtengan por la recaudación de los derechos por los servici
 
 (Se deroga).
 
-*Artículo reformado DOF 20-12-1991. Derogado DOF 15-12-1995*
+*Artículo reformado DOF 28-12-1989, 20-12-1991. Derogado DOF 15-12-1995*
 
 #### Sección Tercera · Servicios Aduaneros
 
@@ -2917,7 +2913,7 @@ Se pagarán derechos por el manejo, almacenaje y custodia de mercancías de come
 
 I. En mercancías de importación, dos días naturales, excepto en recintos fiscales que se encuentren en aduanas de tráfico marítimo, en cuyo caso el plazo será de siete días naturales.
 
-*Fracción reformada DOF 26-12-1990, 30-12-1996, 01-12-2004, 08-12-2020*
+*Fracción reformada DOF 28-12-1989, 26-12-1990, 30-12-1996, 01-12-2004, 08-12-2020*
 
 II. En mercancías de exportación o retorno al extranjero, quince días naturales, excepto minerales en cuyo caso el plazo será de treinta días naturales.
 
@@ -2925,17 +2921,21 @@ II. En mercancías de exportación o retorno al extranjero, quince días natural
 
 Las mercancías por las que hubiere desistimiento del régimen de exportación, o en las que ésta no se concrete por cualquier otra causa, pagarán el derecho de almacenaje correspondiente, desde el primer día en que hayan quedado en depósito en cada aduana.
 
-*Fracción reformada DOF 26-12-1990*
+*Fracción reformada DOF 28-12-1989, 26-12-1990*
 
 III. A partir del día siguiente a aquel en que se notifique que están a disposición de los interesados las mercancías que hubieran sido embargadas o secuestradas.
 
-*Fracción reformada DOF 26-12-1990, 01-12-2004*
+*Fracción reformada DOF 28-12-1989, 26-12-1990, 01-12-2004*
 
 IV. Diez días naturales de aquél en que queden en depósito ante la aduana, en los demás casos.
+
+*Fracción reformada DOF 28-12-1989*
 
 Los plazos a que se refieren las fracciones I y II de este artículo se computarán a partir del día siguiente a aquél en que el almacén reciba las mercancías.
 
 *Párrafo adicionado DOF 30-12-1996. Reformado DOF 18-11-2010*
+
+*Reforma DOF 28-12-1989: Derogó del artículo el entonces párrafo segundo*
 
 ##### Artículo 42.
 
@@ -2963,6 +2963,8 @@ II.- Se pagará por cada día de almacenaje el doble de las cuotas establecidas 
 
 a).- Las contenidas en cajas, contenedores, cartones, rejas y otros empaques y envases, cuyo volumen sea de más de 5 metros cúbicos.
 
+*Inciso reformado DOF 28-12-1989*
+
 b) Las que deban guardarse en cajas fuertes o bajo custodia especial.
 
 c) Las explosivas, inflamables, contaminantes, radioactivas y corrosivas.
@@ -2983,7 +2985,7 @@ Para los efectos del presente artículo, los contenedores vacíos se considerar�
 
 (Se deroga).
 
-*Artículo reformado DOF 20-12-1991. Derogado DOF 18-12-1992*
+*Artículo reformado DOF 28-12-1989, 20-12-1991. Derogado DOF 18-12-1992*
 
 ##### Artículo 44.
 
@@ -3026,6 +3028,8 @@ En los casos de reexpedición de mercancías para despacho en una aduana interio
 ##### Artículo 48.
 
 Los interesados dispondrán de tres días hábiles para el retiro de sus mercancías, contados a partir de la fecha en que hubieran pagado los derechos de almacenaje. Transcurrido dicho término sin haber retirado las mercancías, se cubrirán estos derechos por todo el tiempo que continúe el almacenaje, a partir del día siguiente a aquél en que se efectuó el pago, hasta el momento en que se retiren.
+
+*Párrafo reformado DOF 28-12-1989*
 
 Los almacenistas serán responsables de cualquier omisión en el cobro de los derechos de almacenaje, originada por la inexactitud del lugar en que los efectos hayan estado depositados, así como por la indebida entrega de mercancías que ya estén abandonadas, o no se haya pagado, parcial o totalmente el derecho de almacenaje.
 
@@ -3119,13 +3123,13 @@ Tratándose de los derechos de trámite aduanero que se recauden en Colombia, Nu
 
 *Párrafo adicionado DOF 20-12-1991*
 
-*Artículo reformado DOF 26-12-1990*
+*Artículo reformado DOF 28-12-1989, 26-12-1990*
 
 ##### Artículo 50.
 
 (Se deroga).
 
-*Artículo adicionado DOF 26-12-1990. Reformado DOF 18-12-1992, 26-07-1993. Derogado DOF 01-12-2004*
+*Artículo derogado DOF 28-12-1989. Adicionado DOF 26-12-1990. Reformado DOF 18-12-1992, 26-07-1993. Derogado DOF 01-12-2004*
 
 ##### Artículo 50-A.
 
@@ -3195,6 +3199,8 @@ Por los servicios de análisis de laboratorios derivados del cumplimiento de las
 
 (Se deroga).
 
+*Artículo derogado DOF 28-12-1989*
+
 #### Sección Quinta · Acuñación de Moneda Metálica y Desmonetización de Billetes
 
 ##### Artículo 53-A.
@@ -3215,7 +3221,7 @@ Por los servicios de análisis de laboratorios derivados del cumplimiento de las
 
 (Se deroga).
 
-*Artículo reformado DOF 20-12-1991, 03-12-1993. Derogado DOF 01-01-2002*
+*Artículo reformado DOF 28-12-1989, 20-12-1991, 03-12-1993. Derogado DOF 01-01-2002*
 
 #### Sección Séptima · Registro de Bancos y Entidades de Financiamiento, Fondos de Pensiones y Jubilaciones y Fondos de Inversión del Extranjero
 
@@ -3355,9 +3361,9 @@ V. Aprobación o modificación de los Modelos de Convenios y Contratos para la r
 
 Energía: \$21,074.61
 
-*Artículo derogado DOF 26-12-1990. Adicionado DOF 18-12-1992. Derogado DOF 30-12-1996. Adicionado DOF 31-12-1998.*
+*Artículo reformado DOF 28-12-1989. Derogado DOF 26-12-1990. Adicionado DOF 18-12-1992. Derogado DOF 30-12-1996. Adicionado*
 
-*Reformado DOF 31-12-1999, 30-12-2002, 31-12-2003, 01-12-2004, 27-12-2006*
+DOF 31-12-1998. Reformado DOF 31-12-1999, 30-12-2002, 31-12-2003, 01-12-2004, 27-12-2006
 
 ##### Artículo 56 Bis.
 
@@ -3583,9 +3589,9 @@ Los ingresos que se obtengan por el pago de derechos por los servicios que sean 
 
 ##### Artículo 63.
 
-Por el estudio, trámite y resolución de cada solicitud de concesión o asignación minera, se pagarán los derechos que resulten de aplicar la siguiente tabla al número de hectáreas que pretende amparar la solicitud:
+Por la expedición del título de concesión minera o por la recepción de la solicitud, estudio, trámite y, en su caso, expedición del título de asignación minera, se pagarán los derechos que resulten de aplicar la siguiente tabla:
 
-*Párrafo reformado DOF 21-12-2005*
+*Párrafo reformado DOF 21-12-2005, 19-12-2024*
 
 |   |   |   |   |
 |---|---|---|---|
@@ -3748,7 +3754,7 @@ Por la prestación de servicios relativos a las visitas para dictaminar sobre la
 
 (Se deroga).
 
-*Artículo reformado DOF 20-12-1991, 18-12-1992, 03-12-1993, 28-12-1994. Derogado DOF 18-11-2010*
+*Artículo reformado DOF 28-12-1989, 20-12-1991, 18-12-1992, 03-12-1993, 28-12-1994. Derogado DOF 18-11-2010*
 
 ##### Artículo 72.
 
@@ -3818,11 +3824,13 @@ XIII.- (Se deroga).
 
 *Fracción adicionada DOF 20-12-1991. Derogada DOF 28-12-1994*
 
+*Artículo reformado DOF 28-12-1989*
+
 ##### Artículo 72-A.
 
 (Se deroga).
 
-*Artículo derogado DOF 20-12-1991*
+*Artículo reformado DOF 28-12-1989. Derogado DOF 20-12-1991*
 
 ##### Artículo 73.
 
@@ -3866,7 +3874,7 @@ Por la autorización para el uso de hologramas con que marcarán las obras o ins
 
 de \$901.26
 
-*Artículo adicionado DOF 26-12-1990. Reformado DOF 18-12-1992, 28-12-1994*
+*Artículo derogado DOF 28-12-1989. Adicionado DOF 26-12-1990. Reformado DOF 18-12-1992, 28-12-1994*
 
 ##### Artículo 73-G.
 
@@ -4024,7 +4032,7 @@ VI. Por la acreditación como prestador de servicios de certificación para la p
 
 (Se deroga)
 
-*Artículo adicionado DOF 26-12-1990. Derogado DOF 20-12-1991*
+*Artículo derogado DOF 28-12-1989. Adicionado DOF 26-12-1990. Derogado DOF 20-12-1991*
 
 ### CAPITULO VII · Secretaría de Agricultura, Ganadería y Desarrollo Rural
 
@@ -4036,13 +4044,13 @@ VI. Por la acreditación como prestador de servicios de certificación para la p
 
 (Se deroga).
 
-*Artículo reformado DOF 20-12-1991, 18-12-1992, 30-12-1996. Derogado DOF 29-12-1997*
+*Artículo reformado DOF 28-12-1989, 20-12-1991, 18-12-1992, 30-12-1996. Derogado DOF 29-12-1997*
 
 ##### Artículo 82-A.
 
 (Se deroga).
 
-*Artículo reformado DOF 20-12-1991, 18-12-1992. Derogado DOF 29-12-1997*
+*Artículo reformado DOF 28-12-1989, 20-12-1991, 18-12-1992. Derogado DOF 29-12-1997*
 
 ##### Artículo 82-B.
 
@@ -4060,7 +4068,7 @@ VI. Por la acreditación como prestador de servicios de certificación para la p
 
 (Se deroga).
 
-*Artículo reformado DOF 26-12-1990. Derogado DOF 20-12-1991. Adicionado DOF 18-12-1992. Reformado DOF 15-12-1995.*
+*Artículo reformado DOF 28-12-1989, 26-12-1990. Derogado DOF 20-12-1991. Adicionado DOF 18-12-1992. Reformado DOF 15-12-1995.*
 
 *Derogado DOF 29-12-1997*
 
@@ -4074,13 +4082,13 @@ VI. Por la acreditación como prestador de servicios de certificación para la p
 
 (Se deroga).
 
-*Artículo derogado DOF 20-12-1991*
+*Artículo reformado DOF 28-12-1989. Derogado DOF 20-12-1991*
 
 ##### Artículo 83-C.
 
 (Se deroga).
 
-*Artículo derogado DOF 20-12-1991*
+*Artículo reformado DOF 28-12-1989. Derogado DOF 20-12-1991*
 
 ##### Artículo 83-D.
 
@@ -4190,7 +4198,7 @@ En caso de que la expedición de los certificados señalados en las fracciones V
 
 *Párrafo adicionado DOF 11-12-2013*
 
-*Artículo reformado DOF 26-12-1990, 20-12-1991, 18-12-1992, 03-12-1993, 15-12-1995, 10-05-1996, 30-12-1996*
+*Artículo adicionado DOF 28-12-1989. Reformado DOF 26-12-1990, 20-12-1991, 18-12-1992, 03-12-1993, 15-12-1995, 10-05-1996, 30-12-1996*
 
 ##### Artículo 86-B.
 
@@ -4512,13 +4520,15 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
-*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1998, 31-12-1999, 01-01-2002, 31-12-2003. Derogado DOF 18-11-2015*
+*Artículo derogado DOF 28-12-1989. Adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1998, 31-12-1999, 01-01-2002,*
+
+31-12-2003. Derogado DOF 18-11-2015
 
 ##### Artículo 92.
 
 (Se deroga).
 
-*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997. Derogado DOF 31-12-1998*
+*Artículo derogado DOF 28-12-1989. Adicionado DOF 30-12-1996. Reformado DOF 29-12-1997. Derogado DOF 31-12-1998*
 
 ##### Artículo 92-A.
 
@@ -4530,13 +4540,15 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
-*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999, 31-12-2003. Derogado DOF 18-11-2015*
+*Artículo derogado DOF 28-12-1989. Adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999, 31-12-2003. Derogado*
+
+DOF 18-11-2015
 
 ##### Artículo 94.
 
 (Se deroga).
 
-*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
+*Artículo derogado DOF 28-12-1989. Adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
 
 ##### Artículo 94-A.
 
@@ -4548,59 +4560,73 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
-*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
+*Artículo derogado DOF 28-12-1989. Adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
 
 ##### Artículo 96.
 
 (Se deroga).
 
-*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
+*Artículo derogado DOF 28-12-1989. Adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
 
 ##### Artículo 97.
 
 (Se deroga).
 
-*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999, 01-01-2002, 31-12-2003. Derogado DOF 18-11-2015*
+*Artículo derogado DOF 28-12-1989. Adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999, 01-01-2002, 31-12-2003. Derogado DOF 18-11-2015*
 
 ##### Artículo 98.
 
 (Se deroga).
 
-*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
+*Artículo derogado DOF 28-12-1989. Adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
 
 ##### Artículo 99.
 
 (Se deroga).
 
-*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
+*Artículo derogado DOF 28-12-1989. Adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
 
 ##### Artículo 100.
 
 (Se deroga).
 
-*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999, 21-12-2005. Derogado DOF 18-11-2015*
+*Artículo derogado DOF 28-12-1989. Adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999, 21-12-2005. Derogado*
+
+DOF 18-11-2015
 
 ##### Artículo 100-A.
 
 (Se deroga).
 
+*Artículo derogado DOF 28-12-1989*
+
 ##### Artículo 101.
 
 (Se deroga).
 
-*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
+*Artículo derogado DOF 28-12-1989. Adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
 
 ##### Artículo 102.
 
 (Se deroga).
 
-*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999, 27-12-2006. Derogado DOF 18-11-2015*
+*Artículo derogado DOF 28-12-1989. Adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999, 27-12-2006. Derogado*
+
+DOF 18-11-2015
 
 ##### Artículo 103.
 
 (Se deroga).
 
-*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999, 01-01-2002, 30-12-2002, 01-12-2004, 21-12-2005, 27-12-2006. Derogado DOF 18-11-2010*
+*Artículo derogado DOF 28-12-1989. Adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999, 01-01-2002, 30-12-2002,*
+
+01-12-2004, 21-12-2005, 27-12-2006. Derogado DOF 18-11-2010
+
+##### Artículo 103-A.
+
+(Se deroga).
+
+*Artículo derogado DOF 28-12-1989*
 
 ##### Artículo 104.
 
@@ -4612,39 +4638,55 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
-*Artículo adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999, 01-01-2002, 24-12-2007. Derogado DOF 18-11-2015*
+*Artículo derogado DOF 28-12-1989. Adicionado DOF 30-12-1996. Reformado DOF 29-12-1997, 31-12-1999, 01-01-2002, 24-12-2007. Derogado DOF 18-11-2015*
 
 ##### Artículo 106.
 
 (Se deroga).
 
+*Artículo derogado DOF 28-12-1989*
+
 ##### Artículo 107.
 
 (Se deroga).
+
+*Artículo derogado DOF 28-12-1989*
 
 ##### Artículo 108.
 
 (Se deroga).
 
+*Artículo derogado DOF 28-12-1989*
+
 ##### Artículo 109.
 
 (Se deroga).
+
+*Artículo derogado DOF 28-12-1989*
 
 ##### Artículo 110.
 
 (Se deroga).
 
+*Artículo derogado DOF 28-12-1989*
+
 ##### Artículo 111.
 
 (Se deroga).
+
+*Artículo derogado DOF 28-12-1989*
 
 ##### Artículo 112.
 
 (Se deroga).
 
+*Artículo derogado DOF 28-12-1989*
+
 ##### Artículo 112-A.
 
 (Se deroga).
+
+*Artículo derogado DOF 28-12-1989*
 
 ##### Artículo 112-B.
 
@@ -4660,33 +4702,49 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
+*Artículo derogado DOF 28-12-1989*
+
 ##### Artículo 115.
 
 (Se deroga).
+
+*Artículo derogado DOF 28-12-1989*
 
 ##### Artículo 115-A.
 
 (Se deroga).
 
+*Artículo derogado DOF 28-12-1989*
+
 ##### Artículo 115-B.
 
 (Se deroga).
+
+*Artículo derogado DOF 28-12-1989*
 
 ##### Artículo 115-C.
 
 (Se deroga).
 
+*Artículo derogado DOF 28-12-1989*
+
 ##### Artículo 115-D.
 
 (Se deroga).
+
+*Artículo derogado DOF 28-12-1989*
 
 ##### Artículo 115-E.
 
 (Se deroga).
 
+*Artículo derogado DOF 28-12-1989*
+
 ##### Artículo 115-F.
 
 (Se deroga).
+
+*Artículo derogado DOF 28-12-1989*
 
 ##### Artículo 115-G.
 
@@ -4696,29 +4754,43 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
+*Artículo derogado DOF 28-12-1989*
+
 ##### Artículo 115-I.
 
 (Se deroga).
+
+*Artículo derogado DOF 28-12-1989*
 
 ##### Artículo 115-J.
 
 (Se deroga).
 
+*Artículo derogado DOF 28-12-1989*
+
 ##### Artículo 115-K.
 
 (Se deroga).
+
+*Artículo derogado DOF 28-12-1989*
 
 ##### Artículo 115-L.
 
 (Se deroga).
 
+*Artículo derogado DOF 28-12-1989*
+
 ##### Artículo 115-M.
 
 (Se deroga).
 
+*Artículo derogado DOF 28-12-1989*
+
 ##### Artículo 115-N.
 
 (Se deroga).
+
+*Artículo derogado DOF 28-12-1989*
 
 #### Sección Segunda · Servicios de Telégrafos y Teléfonos
 
@@ -4748,35 +4820,39 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
-*Artículo reformado DOF 26-12-1990, 03-12-1993, 28-12-1994, 15-12-1995, 10-05-1996, 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
+*Artículo reformado DOF 28-12-1989, 26-12-1990, 03-12-1993, 28-12-1994, 15-12-1995, 10-05-1996, 29-12-1997, 31-12-1999. Derogado*
+
+DOF 18-11-2015
 
 ##### Artículo 120-A.
 
 (Se deroga).
 
+*Artículo derogado DOF 28-12-1989*
+
 ##### Artículo 121.
 
 (Se deroga).
 
-*Artículo reformado DOF 26-12-1990, 03-12-1993, 15-12-1995. Derogado DOF 30-12-1996*
+*Artículo reformado DOF 28-12-1989, 26-12-1990, 03-12-1993, 15-12-1995. Derogado DOF 30-12-1996*
 
 ##### Artículo 122.
 
 (Se deroga).
 
-*Artículo reformado DOF 26-12-1990, 20-12-1991, 28-12-1994, 15-12-1995, 10-05-1996. Derogado DOF 30-12-1996*
+*Artículo reformado DOF 28-12-1989, 26-12-1990, 20-12-1991, 28-12-1994, 15-12-1995, 10-05-1996. Derogado DOF 30-12-1996*
 
 ##### Artículo 122-A.
 
 (Se deroga).
 
-*Artículo derogado DOF 26-12-1990*
+*Artículo adicionado DOF 28-12-1989. Derogado DOF 26-12-1990*
 
 ##### Artículo 123.
 
 (Se deroga).
 
-*Artículo reformado DOF 26-12-1990, 20-12-1991, 28-12-1994, 15-12-1995, 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
+*Artículo reformado DOF 28-12-1989, 26-12-1990, 20-12-1991, 28-12-1994, 15-12-1995, 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
 
 ##### Artículo 123-A.
 
@@ -4848,7 +4924,7 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
-*Artículo reformado DOF 26-12-1990, 20-12-1991, 28-12-1994. Derogado DOF 15-12-1995. Adicionado DOF 31-12-1999.*
+*Artículo reformado DOF 28-12-1989, 26-12-1990, 20-12-1991, 28-12-1994. Derogado DOF 15-12-1995. Adicionado DOF 31-12-1999.*
 
 *Derogado DOF 18-11-2015*
 
@@ -4856,25 +4932,25 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
-*Artículo reformado DOF 26-12-1990. Derogado DOF 29-12-1997*
+*Artículo reformado DOF 28-12-1989, 26-12-1990. Derogado DOF 29-12-1997*
 
 ##### Artículo 128.
 
 (Se deroga).
 
-*Artículo reformado DOF 26-12-1990, 20-12-1991. Derogado DOF 30-12-1996*
+*Artículo reformado DOF 28-12-1989, 26-12-1990, 20-12-1991. Derogado DOF 30-12-1996*
 
 ##### Artículo 128-A.
 
 (Se deroga).
 
-*Artículo derogado DOF 03-12-1993*
+*Artículo reformado DOF 28-12-1989. Derogado DOF 03-12-1993*
 
 ##### Artículo 128-B.
 
 (Se deroga).
 
-*Artículo reformado DOF 26-12-1990, 20-12-1991, 18-12-1992, 28-12-1994. Derogado DOF 15-12-1995*
+*Artículo reformado DOF 28-12-1989, 26-12-1990, 20-12-1991, 18-12-1992, 28-12-1994. Derogado DOF 15-12-1995*
 
 ##### Artículo 128-C.
 
@@ -4886,13 +4962,13 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
-*Artículo reformado DOF 26-12-1990, 18-12-1992, 03-12-1993, 10-05-1996. Derogado DOF 30-12-1996*
+*Artículo adicionado DOF 28-12-1989. Reformado DOF 26-12-1990, 18-12-1992, 03-12-1993, 10-05-1996. Derogado DOF 30-12-1996*
 
 ##### Artículo 128-E.
 
 (Se deroga).
 
-*Artículo derogado DOF 29-12-1997*
+*Artículo adicionado DOF 28-12-1989. Derogado DOF 29-12-1997*
 
 ##### Artículo 128-F.
 
@@ -4904,11 +4980,13 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
-*Artículo derogado DOF 26-12-1990*
+*Artículo reformado DOF 28-12-1989. Derogado DOF 26-12-1990*
 
 ##### Artículo 129-A.
 
 (Se deroga).
+
+*Artículo derogado DOF 28-12-1989*
 
 ##### Artículo 130.
 
@@ -4920,39 +4998,55 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
-*Artículo reformado DOF 20-12-1991. Derogado DOF 30-12-1996. Adicionado DOF 18-11-2010. Derogado DOF 18-11-2015*
+*Artículo reformado DOF 28-12-1989, 20-12-1991. Derogado DOF 30-12-1996. Adicionado DOF 18-11-2010. Derogado DOF 18-11-2015*
 
 ##### Artículo 132.
 
 (Se deroga).
 
+*Artículo derogado DOF 28-12-1989*
+
 ##### Artículo 133.
 
 (Se deroga).
+
+*Artículo derogado DOF 28-12-1989*
 
 ##### Artículo 133-A.
 
 (Se deroga).
 
+*Artículo derogado DOF 28-12-1989*
+
 ##### Artículo 133-B.
 
 (Se deroga).
+
+*Artículo derogado DOF 28-12-1989*
 
 ##### Artículo 133-C.
 
 (Se deroga).
 
+*Artículo derogado DOF 28-12-1989*
+
 ##### Artículo 133-D.
 
 (Se deroga).
+
+*Artículo derogado DOF 28-12-1989*
 
 ##### Artículo 133-E.
 
 (Se deroga).
 
+*Artículo derogado DOF 28-12-1989*
+
 ##### Artículo 134.
 
 (Se deroga).
+
+*Artículo derogado DOF 28-12-1989*
 
 ##### Artículo 135.
 
@@ -4964,15 +5058,19 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
+*Artículo derogado DOF 28-12-1989*
+
 ##### Artículo 137.
 
 (Se deroga).
+
+*Artículo derogado DOF 28-12-1989*
 
 ##### Artículo 138.
 
 (Se deroga).
 
-*Artículo reformado DOF 26-12-1990, 15-12-1995, 10-05-1996, 30-12-1996, 29-12-1997, 31-12-1999, 31-12-2003, 01-12-2004, 21-12-2005. Derogado DOF 18-11-2015*
+*Artículo reformado DOF 28-12-1989, 26-12-1990, 15-12-1995, 10-05-1996, 30-12-1996, 29-12-1997, 31-12-1999, 31-12-2003, 01-12-2004, 21-12-2005. Derogado DOF 18-11-2015*
 
 ##### Artículo 139.
 
@@ -4986,19 +5084,19 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 (Se deroga).
 
-*Artículo reformado DOF 26-12-1990. Derogado DOF 15-12-1995*
+*Artículo reformado DOF 28-12-1989, 26-12-1990. Derogado DOF 15-12-1995*
 
 ##### Artículo 141-A.
 
 (Se deroga).
 
-*Artículo reformado DOF 30-12-1996, 29-12-1997, 31-12-1999, 30-12-2002, 18-11-2010. Derogado DOF 18-11-2015*
+*Artículo reformado DOF 28-12-1989, 30-12-1996, 29-12-1997, 31-12-1999, 30-12-2002, 18-11-2010. Derogado DOF 18-11-2015*
 
 ##### Artículo 141-B.
 
 (Se deroga).
 
-*Artículo reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
+*Artículo adicionado DOF 28-12-1989. Reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
 
 #### Sección Cuarta · Servicio de Correos
 
@@ -5194,9 +5292,9 @@ IX. Por el estudio y, en su caso, aprobación de terceros para que lleven a cabo
 
 *Fracción adicionada DOF 18-11-2015*
 
-*Artículo reformado DOF 26-12-1990, 20-12-1991, 18-12-1992, 03-12-1993, 30-12-1996, 29-12-1997, 31-12-1999, 31-12-2000, 31-12-2003,*
+*Artículo reformado DOF 28-12-1989, 26-12-1990, 20-12-1991, 18-12-1992, 03-12-1993, 30-12-1996, 29-12-1997, 31-12-1999, 31-12-2000,*
 
-01-12-2004
+31-12-2003, 01-12-2004
 
 ##### Artículo 149.
 
@@ -5230,7 +5328,7 @@ por vehículo, por permiso \$907.33
 
 VIII. Permiso por un solo viaje para vehículos privados de autotransporte de objetos voluminosos o de gran peso, con exceso de peso o dimensión, por permiso \$864.46
 
-*Artículo reformado DOF 26-12-1990, 20-12-1991, 30-12-1996, 29-12-1997, 31-12-1999, 31-12-2000, 01-12-2004*
+*Artículo reformado DOF 28-12-1989, 26-12-1990, 20-12-1991, 30-12-1996, 29-12-1997, 31-12-1999, 31-12-2000, 01-12-2004*
 
 #### Sección Sexta · Servicios a la Navegación en el Espacio Aéreo Mexicano y Técnico Aeronáuticos
 
@@ -5314,7 +5412,7 @@ VI. Que participen en festivales aéreos organizados por la autoridad aeronáuti
 
 (Se deroga).
 
-*Artículo adicionado DOF 26-12-1990. Derogado DOF 20-12-1991*
+*Artículo derogado DOF 28-12-1989. Adicionado DOF 26-12-1990. Derogado DOF 20-12-1991*
 
 ##### Artículo 153.
 
@@ -5564,9 +5662,9 @@ No se pagarán los derechos a que se refiere este artículo cuando los servicios
 
 (Se deroga).
 
-*Artículo reformado DOF 26-12-1990, 20-12-1991, 18-12-1992, 03-12-1993, 28-12-1994, 29-12-1997, 31-12-1999, 24-12-2007, 13-11-2008,*
+*Artículo reformado DOF 28-12-1989, 26-12-1990, 20-12-1991, 18-12-1992, 03-12-1993, 28-12-1994, 29-12-1997, 31-12-1999, 24-12-2007,*
 
-12-12-2011. Derogado DOF 13-11-2023
+13-11-2008, 12-12-2011. Derogado DOF 13-11-2023
 
 ##### Artículo 163.
 
@@ -5584,15 +5682,15 @@ No se pagarán los derechos a que se refiere este artículo cuando los servicios
 
 (Se deroga).
 
-*Artículo reformado DOF 26-12-1990, 20-12-1991, 15-12-1995, 30-12-1996, 29-12-1997, 31-12-1998, 31-12-1999, 01-01-2002, 12-12-2011,*
+*Artículo reformado DOF 28-12-1989, 26-12-1990, 20-12-1991, 15-12-1995, 30-12-1996, 29-12-1997, 31-12-1998, 31-12-1999, 01-01-2002,*
 
-18-11-2015, 09-12-2019. Derogado DOF 13-11-2023
+12-12-2011, 18-11-2015, 09-12-2019. Derogado DOF 13-11-2023
 
 ##### Artículo 165-A.
 
 (Se deroga).
 
-*Artículo reformado DOF 220-12-1991, 8-12-1994, 31-12-1999, 01-01-2002. Derogado DOF 12-12-2011*
+*Artículo adicionado DOF 28-12-1989. Reformado DOF 220-12-1991, 8-12-1994, 31-12-1999, 01-01-2002. Derogado DOF 12-12-2011*
 
 ##### Artículo 166.
 
@@ -5712,7 +5810,7 @@ No se pagarán los derechos a que se refiere este artículo cuando los servicios
 
 (Se deroga).
 
-*Artículo reformado DOF 15-12-1995, 31-12-1999, 18-11-2015, 09-12-2019. Derogado DOF 13-11-2023*
+*Artículo reformado DOF 28-12-1989, 15-12-1995, 31-12-1999, 18-11-2015, 09-12-2019. Derogado DOF 13-11-2023*
 
 ##### Artículo 171-A.
 
@@ -5894,6 +5992,8 @@ IV.- A desnivel \$8,514.35
 
 V.- Pasos superiores \$16,936.85
 
+*Artículo adicionado DOF 28-12-1989*
+
 ##### Artículo 172-B.
 
 Por la autorización para la construcción de obras de vías destinadas al transporte ferroviario, se pagará el derecho de autorización de obras de vías, conforme a las siguientes cuotas:
@@ -5910,6 +6010,8 @@ V.- Vías particulares \$8,329.26
 
 VI.- Levantamientos de vías \$8,329.26
 
+*Artículo adicionado DOF 28-12-1989*
+
 ##### Artículo 172-C.
 
 Por las autorizaciones de derecho de vías ferroviarias, se pagará el derecho respectivo, conforme a las siguientes cuotas:
@@ -5924,13 +6026,15 @@ IV.- Permutas \$3,417.99
 
 V.- Construcciones de edificios \$8,329.26
 
+*Artículo adicionado DOF 28-12-1989*
+
 ##### Artículo 172-D.
 
 Por la autorización para operar el transporte multimodal, se pagará la cuota
 
 de \$4,508.07
 
-*Artículo derogado DOF 20-12-1991. Adicionado DOF 28-12-1994*
+*Artículo recorrido (antes Artículo 172-A) DF 28-12-1989. Derogado DOF 20-12-1991. Adicionado DOF 28-12-1994*
 
 ##### Artículo 172-E.
 
@@ -5958,7 +6062,7 @@ VI.- Por asignación de inicial y número, o matrícula al equipo ferroviario \$
 
 *Fracción adicionada DOF 31-12-1999*
 
-*Artículo derogado DOF 20-12-1991. Adicionado DOF 30-12-1996*
+*Artículo recorrido (antes Artículo 172-B) DF 28-12-1989. Derogado DOF 20-12-1991. Adicionado DOF 30-12-1996*
 
 ##### Artículo 172-F.
 
@@ -6099,6 +6203,10 @@ III. Con propósitos de radioaficionados:
 a). Por la expedición del título de concesión \$2,112.14
 
 b). Por la prórroga \$1,081.21
+
+No pagarán los derechos a que se refiere esta fracción, los integrantes de Grupos Voluntarios que desempeñen labores de rescate y auxilio, siempre que cuenten con la constancia de registro nacional o regional, ni los servidores públicos que obtengan la certificación de competencia en materia de protección civil, en términos de las disposiciones jurídicas aplicables.
+
+*Párrafo adicionado DOF 19-12-2024*
 
 C. Para uso público y social:
 
@@ -6366,9 +6474,9 @@ II. Tratándose de las concesiones para uso social y público, previstas en el a
 
 *Fracción reformada DOF 09-12-2019*
 
-III. No se pagarán los derechos a que se refieren los artículos 5, fracciones I y III, 173, 174-A, 174-B y 174-C, cuando el servicio se vincule a concesiones para uso social comunitario o indígena.
+III. No se pagarán los derechos a que se refieren los artículos 5o., fracciones I y III, 173, 174-A, 174-B y 174-C, de esta Ley cuando el servicio se vincule a concesiones para uso social comunitario o de pueblos y comunidades indígenas y afromexicanas.
 
-*Fracción reformada DOF 07-12-2016, 09-12-2019*
+*Fracción reformada DOF 07-12-2016, 09-12-2019, 19-12-2024*
 
 IV. Tratándose de las modificaciones de concesiones para uso público y social previstas en el artículo 174-C, se pagará el 50% de las cuotas establecidas en el mismo, según corresponda.
 
@@ -10576,7 +10684,9 @@ Los ingresos que se obtengan por la recaudación de los derechos a que se refier
 
 Por el uso o aprovechamiento no extractivo de los elementos naturales y escénicos que se realizan en las Áreas Naturales Protegidas marinas, insulares y terrestres sujetos al régimen de dominio público de la Federación, derivado de actividades recreativas, turísticas y deportivas de buceo autónomo, buceo libre, esquí acuático, recorridos en embarcaciones motorizadas y no motorizadas, observación de fauna marina en general, pesca deportiva en cualquiera de sus modalidades, la navegación en mares, canales, esteros, rías y lagunas costeras, ciclismo, paseo a caballo, rappel, montañismo, excursionismo, alta montaña, campismo, pernocta, observación de aves y otra fauna y flora silvestre, espeleología, escalada en roca, visitas guiadas y no guiadas, descenso en ríos, uso de kayak y otras embarcaciones a remo o motorizadas y recorridos en vehículos motorizados se pagarán derechos, conforme a las siguientes cuotas:
 
-I. Por persona, por día, por cada Área Natural Protegida considerada como de capacidad de carga baja por la alta vulnerabilidad y fragilidad de sus ecosistemas, de conformidad con la siguiente lista: \$108.66
+I. Por persona, por día, por cada Área Natural Protegida considerada como de capacidad de carga baja por la alta vulnerabilidad y fragilidad de sus ecosistemas, de conformidad con la siguiente lista: \$217.32
+
+*Párrafo reformado DOF 19-12-2024*
 
 Parque Nacional Bahía de Loreto
 
@@ -10616,13 +10726,17 @@ Reserva de la Biosfera Tiburón Ballena
 
 Área de Protección de Flora y Fauna Yum Balam
 
-I Bis. Por persona, por día, por cada Área Natural Protegida considerada como de muy baja capacidad de carga por la muy alta vulnerabilidad y fragilidad de sus ecosistemas, de conformidad con la siguiente lista: \$1,811.01
+I Bis. Por persona, por día, por cada Área Natural Protegida considerada como de muy baja capacidad de carga por la muy alta vulnerabilidad y fragilidad de sus ecosistemas, de conformidad con la siguiente lista: \$3,622.02
+
+*Párrafo reformado DOF 19-12-2024*
 
 Parque Nacional Revillagigedo
 
 Reserva de la Biosfera Isla Guadalupe
 
-I Ter. Por persona, por día, por cada Área Natural Protegida considerada como de capacidad de carga media por la mediana vulnerabilidad y fragilidad de sus ecosistemas, de conformidad con la siguiente lista: \$60.37
+I Ter. Por persona, por día, por cada Área Natural Protegida considerada como de capacidad de carga media por la mediana vulnerabilidad y fragilidad de sus ecosistemas, de conformidad con la siguiente lista: \$120.74
+
+*Párrafo reformado DOF 19-12-2024*
 
 Parque Nacional Arrecife de Puerto Morelos
 
@@ -10736,9 +10850,9 @@ Parque Nacional Cumbres de Majalca
 
 Parque Nacional Isla Isabel
 
-I Quáter. Por persona, por día, por cada Área Natural Protegida considerada como de baja capacidad de carga por la muy alta vulnerabilidad y fragilidad de sus ecosistemas, de conformidad con la siguiente lista: \$362.20
+I Quáter. Por persona, por día, por cada Área Natural Protegida considerada como de baja capacidad de carga por la muy alta vulnerabilidad y fragilidad de sus ecosistemas, de conformidad con la siguiente lista: \$724.40
 
-*Párrafo reformado DOF 12-11-2021*
+*Párrafo reformado DOF 12-11-2021, 19-12-2024*
 
 Reserva de la Biosfera Banco Chinchorro
 
@@ -10748,13 +10862,17 @@ Reserva de la Biosfera Islas Marías
 
 Parque Nacional Arrecife Alacranes
 
-II. Por las demás Áreas Naturales Protegidas no enlistadas en las fracciones I, I Bis, I Ter y I Quáter por persona, por día, por Área Natural Protegida: \$46.23
+II. Por las demás Áreas Naturales Protegidas no enlistadas en las fracciones I, I Bis, I Ter y I Quáter por persona, por día, por Área Natural Protegida: \$92.46
+
+*Párrafo reformado DOF 19-12-2024*
 
 No pagarán el derecho establecido en esta fracción, las personas que hayan pagado el derecho señalado en las fracciones I, I Bis, I Ter y I Quáter de este artículo, siempre y cuando la visita a las Áreas Naturales Protegidas por las que se efectúa el pago previsto en esta fracción se realice el mismo día.
 
 *Fracción reformada DOF 12-11-2021*
 
-III. Las personas podrán optar por pagar los derechos a que se refiere este artículo, por persona, por año, para todas las Áreas Naturales Protegidas, con excepción de las señaladas en la fracción I Bis del presente artículo: \$1,811.01
+III. Las personas podrán optar por pagar los derechos a que se refiere este artículo, por persona, por año, para todas las Áreas Naturales Protegidas, con excepción de las señaladas en la fracción I Bis del presente artículo: \$3,622.02
+
+*Fracción reformada DOF 19-12-2024*
 
 La obligación del pago de los derechos previstos en las fracciones I, I Bis, I Ter, I Quáter y II de este artículo, será de los titulares de registros, autorizaciones, permisos o concesiones para la prestación de servicios turísticos, deportivos, recreativos y náutico-recreativos o acuático-recreativos. En los casos en que las actividades a las que se refieren las fracciones de este artículo se realicen sin la participación de los titulares mencionados, la obligación del pago será de cada individuo.
 
@@ -10764,9 +10882,9 @@ No pagarán los derechos a que se refieren las fracciones I, I Bis, I Ter, I Qu�
 
 *Párrafo reformado DOF 12-11-2021*
 
-Estarán exentos del pago de los derechos a que se refieren las fracciones I, I Bis, I Ter, I Quáter y II de este artículo, los menores de 12 años, los discapacitados, los adultos mayores con credencial del Instituto Nacional de las Personas Adultas Mayores, los pensionados y los jubilados. Los estudiantes y profesores con credencial vigente tendrán un 50% de descuento, así como los habitantes de los municipios que se ubiquen en las zonas de alta y muy alta marginación, identificados en el listado de la Declaratoria de las Zonas de Atención Prioritaria, siempre que se acredite con una identificación oficial con domicilio en dichos municipios.
+Estarán exentos del pago de los derechos a que se refieren las fracciones I, I Bis, I Ter, I Quáter y II de este artículo, los menores de 12 años, las personas con discapacidad, las personas adultas mayores con credencial del Instituto Nacional de las Personas Adultas Mayores, los pensionados y los jubilados. Los estudiantes y profesores con credencial vigente, así como los habitantes de los municipios que se ubiquen en las zonas de alta y muy alta marginación, identificados en el listado de la Declaratoria de las Zonas de Atención Prioritaria, siempre que se acredite con una identificación oficial con domicilio en dichos municipios, tendrán un 75% de descuento. Los visitantes nacionales y los extranjeros residentes en el país, que acrediten su nacionalidad y residencia, respectivamente, tendrán un 50% de descuento.
 
-*Párrafo reformado DOF 12-11-2021*
+*Párrafo reformado DOF 12-11-2021, 19-12-2024*
 
 Los ingresos que se obtengan por la recaudación de los derechos a que se refiere este artículo, se destinarán a la Comisión Nacional de Áreas Naturales Protegidas, para el manejo sustentable de las Áreas Naturales Protegidas.
 
@@ -10775,6 +10893,10 @@ El pago del derecho a que se refiere este artículo, no exime a los obligados de
 En el caso de que para acceder a una determinada Área Natural Protegida que por sus características geográficas sea contigua con otra y solamente se pueda acceder a la misma transitando por la otra, únicamente se pagarán los derechos a los que hacen referencia las fracciones I, I Bis, I Ter, I Quáter y II, según sea el caso, por aquélla en la que usen o aprovechen los elementos naturales marinos, insulares y terrestres de la misma, siempre y cuando sea en el mismo día y no se usen o aprovechen los elementos del Área Natural Protegida contigua.
 
 *Párrafo reformado DOF 12-11-2021*
+
+Las cuotas de los derechos señalados en el presente artículo, se ajustarán para su pago a múltiplos de \$5.00. Para efectuar este ajuste, las cuotas aumentarán o disminuirán, según sea el caso, a la unidad de ajuste más próxima. Cuando la cuota se encuentre a la misma distancia de dos unidades de ajuste, se disminuirá a la unidad inmediata anterior.
+
+*Párrafo adicionado DOF 19-12-2024*
 
 *Artículo adicionado DOF 31-12-1999. Reformado DOF 01-01-2002, 30-12-2002, 31-12-2003, 01-12-2004, 21-12-2005, 27-12-2006, 24-12-2007, 13-11-2008, 11-12-2013, 08-12-2020*
 
@@ -11201,7 +11323,9 @@ Tratándose de servicios complementarios, por lo que se refiere al suministro de
 
 Las personas titulares de concesiones a que se refiere la Ley de Aeropuertos, determinarán el derecho, por cada ejercicio fiscal, aplicando la tasa del 9% a la suma de los ingresos brutos por servicios aeroportuarios, complementarios y comerciales, señalados en la Ley de Aeropuertos y su Reglamento, conforme a sus estados financieros dictaminados.
 
-Los ingresos que se obtengan por la recaudación de este derecho se concentrarán en la Tesorería de la Federación y se destinarán a las secretarías de la Defensa Nacional y de Marina para el fortalecimiento del sistema aeroportuario bajo su coordinación, a través de los fideicomisos públicos federales sin estructura que se constituyan para tal fin, en términos de la Ley de Presupuesto y Responsabilidad Hacendaria y su Reglamento. Dichas secretarías fungirán como unidades responsables, respectivamente, de los fideicomisos a que se refiere el presente párrafo.
+Los ingresos que se obtengan por la recaudación de este derecho se concentrarán en la Tesorería de la Federación y se destinarán en un 60% a la Secretaría de la Defensa Nacional y en un 40% a la Secretaría de Marina para el fortalecimiento de los sistemas aeroportuarios bajo la coordinación de dichas dependencias. Estas secretarías aportarán dichos recursos a los fideicomisos públicos federales sin estructura constituidos para esos efectos, en términos de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y su Reglamento, en los que dichas secretarías fungen como unidades responsables, respectivamente.
+
+*Párrafo reformado DOF 19-12-2024*
 
 *Artículo adicionado DOF 13-11-2023*
 
@@ -11689,11 +11813,11 @@ Los contribuyentes de los derechos a que se refiere el presente Capítulo, al mo
 
 *Párrafo reformado DOF 12-12-2011*
 
-I.- El costo comprobado de los aparatos de medición y los gastos de su instalación que se efectúen a partir de 1998, sin incluir las cantidades que además se carguen o cobren al adquirente por otras contribuciones, para calcular el volumen de agua explotada, usada o aprovechada, en los términos de la presente Ley.
+I.- El costo comprobado de los aparatos de medición que adquieran y cumplan con las características y especificaciones señaladas en las reglas de carácter general emitidas por la Comisión Nacional del Agua, así como los gastos de su instalación, sin incluir las cantidades que además se carguen o cobren al adquirente por otras contribuciones, para calcular el volumen de agua explotada, usada o aprovechada, en los términos de la presente Ley.
 
-A fin de hacer efectiva dicha disminución, los contribuyentes deberán presentar ante las oficinas de la Comisión Nacional del Agua, para su verificación y sellado, el original de la factura de compra del aparato de medición y de su instalación, que deberán cumplir con los requisitos fiscales a que se refiere el artículo 29-A del Código Fiscal de la Federación.
+A fin de hacer efectiva dicha disminución, los contribuyentes deberán conservar y presentar ante las oficinas de la Comisión Nacional del Agua, para su verificación, el comprobante fiscal de la compra del aparato de medición y de su instalación, que deberá cumplir con los requisitos fiscales a que se refiere el artículo 29-A del Código Fiscal de la Federación.
 
-*Párrafo reformado DOF 31-12-1999, 31-12-2000*
+*Fracción reformada DOF 31-12-1999, 31-12-2000, 19-12-2024*
 
 II. (Se deroga).
 
@@ -11713,9 +11837,13 @@ El contribuyente deberá utilizar las lecturas de los medidores a que se refiere
 
 Hasta que la Comisión Nacional del Agua instale el aparato de medición a que se refiere el presente artículo el contribuyente estará obligado a:
 
-I. Adquirir e instalar directamente un aparato de medición que cumpla con las reglas de carácter general que emita la Comisión Nacional del Agua o, en su caso, conservar el que tenga instalado.
+I. Adquirir e instalar o, en su caso, conservar un aparato de medición que cumpla con las reglas de carácter general que emita la Comisión Nacional del Agua.
 
-II. Calcular y pagar el derecho conforme a los artículos 223 y 226 de esta Ley, utilizando para tales efectos las lecturas del aparato de medición con el que cuenten.
+*Fracción reformada DOF 19-12-2024*
+
+II. Calcular y pagar el derecho conforme a los artículos 223 y 226 de esta Ley, utilizando para tales efectos las lecturas del aparato de medición a que hace referencia la fracción anterior.
+
+*Fracción reformada DOF 19-12-2024*
 
 III. Determinar el volumen usado, explotado o aprovechado a través de métodos indirectos cuando se trate de contribuyentes con uso agrícola y pecuario.
 
@@ -12047,9 +12175,9 @@ e). Las instituciones de crédito y entidades financieras que sean autorizadas p
 
 Las personas físicas y las morales, titulares de concesiones o permiso para el uso, goce o explotación de bienes del dominio público que queden afectos a servicios públicos distintos a los señalados en el artículo anterior, así como los permisionarios de servicios portuarios a que se refiere el artículo 37 de la Ley de Puertos, pagarán el derecho de uso, goce o explotación que ascenderá al 5% de los ingresos brutos que obtengan por esos conceptos.
 
-No pagarán los derechos a que se refiere este artículo, los permisionarios de servicios portuarios de pilotaje en puerto.
+No pagarán los derechos a que se refiere este artículo, los permisionarios de servicios portuarios de pilotaje en puerto, ni las personas titulares de concesiones a que se refiere el artículo 220-A de esta Ley.
 
-*Párrafo adicionado DOF 30-12-2002*
+*Párrafo adicionado DOF 30-12-2002. Reformado DOF 23-04-2024*
 
 *Artículo reformado DOF 15-12-1995*
 
@@ -12124,21 +12252,21 @@ Las zonas a que se refiere el artículo 232-C de esta Ley, son las siguientes:
 
 ZONA I. Estado de Campeche: Calkiní, Escárcega, Hecelchakán, Palizada y Tenabo; Estado de Chiapas: Acapetahua, Arriaga, Huixtla, Mapastepec, Mazatán, Pijijiapan, Suchiate y Villa Comaltitlán; Estado de Guerrero: Cuajinicuilapa, Coyuca de Benítez, Florencio Villarreal y San Marcos; Estado de Oaxaca: San Dionisio del Mar, San Francisco del Mar, San Francisco lxhuatán, San Mateo del Mar, San Miguel del Puerto, San Pedro Huamelula, San Pedro Huilotepec, San Pedro Tapanatepec, San Pedro Tututepec, Santa María Huazolotitlán, Santa María Tonameca, Santa María Xadani, Santiago Astata, Santiago Jamiltepec, Santiago Pinotepa Nacional, Santiago Tapextla, Santo Domingo Armenta, Santos Reyes Nopala, Santo Domingo Tehuantepec y Santo Domingo Zanatepec; Estado de Sinaloa: Angostura, Elota, Escuinapa de Hidalgo, Guasave, Rosario y San Ignacio; Estado de Sonora: Bacum, Benito Juárez, Cajeme, Empalme, Etchojoa, Pitiquito, San Ignacio Río Muerto, y San Luis Río Colorado; Estado de Tabasco: Cárdenas, Centla y Paraíso.
 
-ZONA II. Estado de Guerrero: Azoyu, Copala, Benito Juárez y Tecpan de Galeana; Estado de Jalisco: Cabo Corrientes y Tomatlán; Estado de Michoacán: Aquila; Estado de Nayarit: Santiago Ixcuintla; Estado de Oaxaca: Juchitán de Zaragoza, y Santa María Colotepec; Estado de Quintana Roo: Felipe Carrillo Puerto; Estado de Sinaloa: Culiacán; Estado de Tamaulipas: Aldama, Matamoros, San Fernando y Soto la Marina; Estado de Veracruz: Tamalín, Tantima y Pánuco.
+ZONA II. Estado de Guerrero: Marquelia, Copala, Benito Juárez y Tecpan de Galeana; Estado de Jalisco: Cabo Corrientes y Tomatlán; Estado de Michoacán: Aquila; Estado de Nayarit: Santiago Ixcuintla; Estado de Oaxaca: Juchitán de Zaragoza y Santa María Colotepec; Estado de Quintana Roo: Felipe Carrillo Puerto; Estado de Sinaloa: Culiacán; Estado de Tamaulipas: Aldama, Matamoros, San Fernando y Soto la Marina; Estado de Veracruz: Tamalín y Tantima.
 
-*Párrafo de zona reformado DOF 31-12-1999*
+*Párrafo de zona reformado DOF 31-12-1999, 19-12-2024*
 
-ZONA III. Estado de Campeche: Champotón y Seybaplaya; Estado de Colima: Armería y Tecomán; Estado de Chiapas: Tapachula y Tonalá; Estado de Guerrero: Petatlán y La Unión; Estado de Jalisco: La Huerta; Estado de Michoacán: Coahuayana y Lázaro Cárdenas; Estado de Oaxaca: Salina Cruz y San Pedro Pochutla; Estado de Sinaloa: Ahome; Estado de Sonora: Caborca, Hermosillo y Huatabampo; Estado de Tamaulipas: Altamira, Cd. Madero; Estado de Veracruz: San Rafael, Medellín de Bravo y Pueblo Viejo; Estado de Yucatán: Hunucma, Sinanche, Yobain, Dzidzantún, Dzilam de Bravo y Tizimín.
+ZONA III. Estado de Campeche: Champotón y Seybaplaya; Estado de Colima: Armería y Tecomán; Estado de Chiapas: Tapachula y Tonalá; Estado de Guerrero: Petatlán y La Unión; Estado de Jalisco: La Huerta; Estado de Michoacán: Coahuayana y Lázaro Cárdenas; Estado de Oaxaca: Salina Cruz y San Pedro Pochutla; Estado de Sinaloa: Ahome; Estado de Sonora: Caborca, Hermosillo y Huatabampo; Estado de Tamaulipas: Altamira, Cd. Madero; Estado de Veracruz: Medellín de Bravo y Pueblo Viejo; Estado de Yucatán: Hunucma, Sinanche, Yobain, Dzidzantún, Dzilam de Bravo y Tizimín.
 
-*Párrafo de zona reformado DOF 08-12-2020, 14-11-2022*
+*Párrafo de zona reformado DOF 08-12-2020, 14-11-2022, 19-12-2024*
 
-ZONA IV. Estado de Campeche: El Carmen; Estado de Nayarit: Tecuala; Estado de Quintana Roo: Lázaro Cárdenas y Othón P. Blanco; Estado de Veracruz: Ángel R. Cabada, La Antigua, Lerdo de Tejada, Mecayapan, Ozuluama, Pajapan, Papantla, Tatahuicapan, Tampico Alto; Estado de Yucatán: Telchac Puerto, Río Lagartos y San Felipe.
+ZONA IV. Estado de Campeche: El Carmen; Estado de Nayarit: Tecuala y Rosamorada; Estado de Quintana Roo: Lázaro Cárdenas y Othón P. Blanco; Estado de Veracruz: Ángel R. Cabada, La Antigua, Lerdo de Tejada, Mecayapan, Ozuluama, Pajapan, Papantla, Tatahuicapan, Tampico Alto; Estado de Yucatán: Telchac Puerto, Río Lagartos y San Felipe.
 
-*Párrafo de zona reformado DOF 09-12-2019, 08-12-2020*
+*Párrafo de zona reformado DOF 09-12-2019, 08-12-2020, 19-12-2024*
 
-ZONA V. Estado de Baja California: Mexicali y San Felipe; Estado de Campeche: Campeche; Estado de Nayarit: San Blas; Estado de Sinaloa: Navolato; Estado de Veracruz: Vega de Alatorre, Tamiahua, Nautla, Alto Lucero, Cazones de Herrera, San Andrés Tuxtla, Catemaco, Actopan, Úrsulo Galván, Agua Dulce y Tuxpan; Estado de Yucatán: Celestum e Ixil.
+ZONA V. Estado de Baja California: Mexicali y San Felipe; Estado de Campeche: Campeche; Estado de Nayarit: San Blas; Estado de Sinaloa: Navolato; Estado de Veracruz: Vega de Alatorre, Tamiahua, Nautla, Alto Lucero, Cazones de Herrera, San Andrés Tuxtla, Catemaco, Actopan, Úrsulo Galván, Agua Dulce y Tuxpan; Estado de Yucatán: Celestum, Dzemul e Ixil.
 
-*Párrafo de zona reformado DOF 14-11-2022*
+*Párrafo de zona reformado DOF 14-11-2022, 19-12-2024*
 
 ZONA VI. Estado de Baja California: Ensenada y San Quintín; Estado de Baja California Sur: Comondú; Estado de Veracruz: Alvarado y Tecolutla; Estado de Yucatán: Progreso.
 
@@ -12538,9 +12666,9 @@ II. Se podrá optar por pagar el derecho a que se refiere este artículo, por pe
 
 *Párrafo reformado DOF 31-12-2003, 21-12-2005. Reformado con fracciones DOF 27-12-2006*
 
-Estarán exentos del pago del derecho a que se refiere la fracción I de este artículo, los menores de 12 años, los discapacitados, los adultos mayores con credencial del Instituto Nacional de las Personas Adultas Mayores, los pensionados y los jubilados. Los estudiantes y profesores con credencial vigente tendrán un 50% de descuento.
+Estarán exentos del pago del derecho a que se refiere la fracción I de este artículo, los menores de 12 años, las personas con discapacidad, las personas adultas mayores con credencial del Instituto Nacional de las Personas Adultas Mayores, los pensionados y los jubilados. Los estudiantes y profesores con credencial vigente tendrán un 50% de descuento.
 
-*Párrafo reformado DOF 21-12-2005, 27-12-2006, 08-12-2020*
+*Párrafo reformado DOF 21-12-2005, 27-12-2006, 08-12-2020, 19-12-2024*
 
 No pagarán el derecho a que se refiere la fracción I de este artículo, las personas que accedan a los centros para la protección y conservación de las tortugas con fines de investigación, previa acreditación por la dirección de dichos centros, así como los residentes permanentes de las localidades contiguas a los centros para la protección y conservación de las tortugas y de los centros para la conservación e investigación de la vida silvestre, siempre y cuando cuenten con la certificación de esta calidad otorgada por la autoridad responsable, previa presentación de la documentación correspondiente y realicen actividades recreativas sin fines de lucro.
 
@@ -12555,6 +12683,10 @@ Los ingresos que se obtengan por la recaudación del derecho a que se refiere es
 Los residentes de la zona de influencia de las Áreas Naturales Protegidas que realicen algunas de las actividades a que se hace referencia en este precepto, que demuestren dicha calidad ante la autoridad competente, pagarán el 50% de la cuota establecida en el presente artículo.
 
 *Párrafo adicionado DOF 18-11-2010*
+
+Las cuotas de los derechos señalados en el presente artículo, se ajustarán para su pago a múltiplos de \$5.00. Para efectuar este ajuste, las cuotas aumentarán o disminuirán, según sea el caso, a la unidad de ajuste más próxima. Cuando la cuota se encuentre a la misma distancia de dos unidades de ajuste, se disminuirá a la unidad inmediata anterior.
+
+*Párrafo adicionado DOF 19-12-2024*
 
 *Artículo adicionado DOF 30-12-2002*
 
@@ -13582,9 +13714,9 @@ La cancelación de una concesión o asignación minera por el incumplimiento en 
 
 ##### Artículo 268.
 
-Los titulares de concesiones y asignaciones mineras, así como los adquirentes de derechos relativos a esas concesiones que obtengan ingresos derivados de la enajenación o venta de la actividad extractiva, pagarán anualmente el derecho especial sobre minería, aplicando la tasa del 7.5% a la diferencia positiva que resulte de disminuir a dichos ingresos, las deducciones permitidas en este artículo, mediante declaración que se presentará ante las oficinas autorizadas por el Servicio de Administración Tributaria a más tardar el último día hábil del mes de marzo del año siguiente a aquel al que corresponda el pago.
+Los titulares de concesiones y asignaciones mineras, así como los adquirentes de derechos relativos a esas concesiones que obtengan ingresos derivados de la enajenación o venta de la actividad extractiva, pagarán anualmente el derecho especial sobre minería, aplicando la tasa del 8.5% a la diferencia positiva que resulte de disminuir a dichos ingresos, las deducciones permitidas en este artículo, mediante declaración que se presentará ante las oficinas autorizadas por el Servicio de Administración Tributaria a más tardar el último día hábil del mes de marzo del año siguiente a aquel al que corresponda el pago.
 
-*Párrafo reformado DOF 08-12-2020*
+*Párrafo reformado DOF 08-12-2020, 19-12-2024*
 
 Los ingresos a que se refiere el párrafo anterior, corresponderán a los ingresos acumulables que obtenga el concesionario o asignatario minero, así como el adquirente de derechos relativos a una concesión minera, determinados conforme a lo dispuesto por la Ley del Impuesto sobre la Renta, con excepción de los establecidos en las fracciones IX, X y XI del artículo 18 de dicha ley, o las que las sustituyan.
 
@@ -13634,9 +13766,9 @@ Para el caso de que la determinación del cumplimiento del plazo de dos años a 
 
 ##### Artículo 270.
 
-Los titulares de concesiones y asignaciones mineras, así como los adquirentes de derechos relativos a esas concesiones, pagarán anualmente el derecho extraordinario sobre minería, aplicando la tasa del 0.5% a los ingresos derivados de la enajenación del oro, plata y platino, mediante declaración que se presentará ante las oficinas autorizadas por el Servicio de Administración Tributaria a más tardar el último día hábil del mes de marzo del año siguiente a aquel al que corresponda el pago.
+Los titulares de concesiones y asignaciones mineras, así como los adquirentes de derechos relativos a esas concesiones, pagarán anualmente el derecho extraordinario sobre minería, aplicando la tasa del 1% a los ingresos derivados de la enajenación del oro, plata y platino, mediante declaración que se presentará ante las oficinas autorizadas por el Servicio de Administración Tributaria a más tardar el último día hábil del mes de marzo del año siguiente a aquel al que corresponda el pago.
 
-*Párrafo reformado DOF 08-12-2020*
+*Párrafo reformado DOF 08-12-2020, 19-12-2024*
 
 El derecho a que se refiere el presente artículo, se calculará considerando los ingresos acumulables totales de los sujetos a que se refiere el párrafo anterior determinados conforme a lo dispuesto por la Ley del Impuesto sobre la Renta, por la enajenación o venta del oro, plata y platino, independientemente del número de concesiones, asignaciones o derechos derivados de esas concesiones de las que sean titulares.
 
@@ -13694,9 +13826,9 @@ Los Estados y la Ciudad de México participarán en los ingresos de los derechos
 
 *Párrafo reformado DOF 07-12-2016*
 
-Para los efectos del artículo 2o. de la Ley de Coordinación Fiscal, no se incluirá en la recaudación federal participable, la recaudación total que se obtenga de los derechos a que se refieren los artículos 268, 269 y 270 de esta Ley, y se destinará por la Secretaría de Hacienda y Crédito Público en un 85% a la Secretaría de Educación Pública, a la Secretaría de Salud, así como a otras dependencias y entidades de la Administración Pública Federal que lleven a cabo las acciones a que se refiere el artículo 271 de esta Ley, mismas que, en un 80% de la recaudación total de los derechos citados, deberán aplicar en términos de lo dispuesto por el citado artículo 271 y el 5% restante para que desempeñen las funciones encomendadas en el presente artículo; en un 5% a la Secretaría de Economía, para la realización de acciones de fortalecimiento del sector minero, así como de mejora a los sistemas de registro y control de la actividad minera; y en un 10% al Gobierno Federal, mismos que se destinarán a programas de infraestructura aprobados en el Presupuesto de Egresos de la Federación del ejercicio que corresponda.
+Para los efectos del artículo 2o. de la Ley de Coordinación Fiscal, no se incluirá en la recaudación federal participable, la recaudación total que se obtenga de los derechos a que se refieren los artículos 268, 269 y 270 de esta Ley, y se destinará por la Secretaría de Hacienda y Crédito Público en un 69% a la Secretaría de Educación Pública, a la Secretaría de Salud, así como a otras dependencias y entidades de la Administración Pública Federal que lleven a cabo las acciones a que se refiere el artículo 271 de esta Ley, mismas que, en un 65% de la recaudación total de los derechos citados, deberán aplicar en términos de lo dispuesto por el citado artículo 271 y el 4% restante para los costos y erogaciones en los que incurran directamente las dependencias y entidades citadas, para realizar las acciones a que se refiere el mencionado artículo 271; en un 4% a la Secretaría de Economía, para la realización de acciones de fortalecimiento del sector minero, así como de mejora a los sistemas de registro y control de la actividad minera, y en un 8% al Gobierno Federal, mismos que se destinarán a programas de infraestructura aprobados en el Presupuesto de Egresos de la Federación del ejercicio que corresponda.
 
-*Párrafo reformado DOF 07-12-2016, 09-12-2019, 12-11-2021, 14-11-2022*
+*Párrafo reformado DOF 07-12-2016, 09-12-2019, 12-11-2021, 14-11-2022, 19-12-2024*
 
 *Reforma DOF 09-12-2019: Derogó del artículo los entonces párrafos tercero a sexto*
 
@@ -13786,7 +13918,9 @@ El monto del derecho a pagar será enterado por el contribuyente en los término
 
 Los contribuyentes a que se refieren las fracciones I y III del artículo 277-B de esta Ley, podrán acreditar contra el derecho del trimestre a su cargo la cantidad que resulte de aplicar el siguiente procedimiento:
 
-I. Se deberán obtener las concentraciones de contaminantes de la descarga de sólidos suspendidos totales, demanda química de oxígeno y carbono orgánico total, expresadas en miligramos por litro, mediante el muestreo y análisis a que se refiere el artículo 278-B de esta Ley.
+I. Se deberán obtener las concentraciones de contaminantes de la descarga de sólidos suspendidos totales, demanda química de oxígeno o carbono orgánico total, expresadas en miligramos por litro, mediante el muestreo y análisis a que se refiere el artículo 278-B de esta Ley.
+
+*Párrafo reformado DOF 19-12-2024*
 
 Si los cloruros son mayores o iguales a 1,000 miligramos por litro, se obtendrán las concentraciones de carbono orgánico total, en lugar de la demanda química de oxígeno.
 
@@ -14252,11 +14386,13 @@ Cuando los recursos asignados no sean devueltos por el contribuyente en el plazo
 
 ##### Artículo 281-A.
 
-Los contribuyentes del derecho a que se refiere el presente Capítulo, al momento de presentar sus declaraciones podrán disminuir del pago del derecho respectivo, el costo comprobado de los aparatos de medición y de su instalación, sin incluir las cantidades que además se carguen o cobren al adquirente por otras contribuciones.
+Los contribuyentes del derecho a que se refiere el presente Capítulo, al momento de presentar sus declaraciones podrán disminuir del pago del derecho respectivo, el costo comprobado de los aparatos de medición que adquieran y cumplan con las características y especificaciones señaladas en las reglas de carácter general emitidas por la Comisión Nacional del Agua, así como los gastos de su instalación, sin incluir las cantidades que además se carguen o cobren al adquirente por otras contribuciones.
 
-A fin de hacer efectiva dicha disminución, los contribuyentes deberán presentar ante las oficinas de la Comisión Nacional del Agua, para su verificación y sellado, el original de la factura de compra de los aparatos de medición y de su instalación, que deberán cumplir con los requisitos fiscales a que se refiere el artículo 29-A del Código Fiscal de la Federación.
+*Párrafo reformado DOF 19-12-2024*
 
-*Párrafo reformado DOF 31-12-1999, 31-12-2000, 24-12-2007*
+A fin de hacer efectiva dicha disminución, los contribuyentes deberán conservar y presentar ante las oficinas de la Comisión Nacional del Agua, para su verificación y sellado, el comprobante fiscal de la compra de los aparatos de medición y de su instalación, que deberá cumplir con los requisitos fiscales a que se refiere el artículo 29-A del Código Fiscal de la Federación.
+
+*Párrafo reformado DOF 31-12-1999, 31-12-2000, 24-12-2007, 19-12-2024*
 
 El monto a acreditar deberá asentarse en la declaración trimestral definitiva, debiendo precisar en la declaración respectiva la fecha de adquisición y el costo total de los aparatos de medición y de su instalación debidamente comprobado. Cuando el monto a acreditar sea mayor al derecho a cargo, el excedente se descontará en las siguientes declaraciones trimestrales definitivas.
 
@@ -14315,11 +14451,11 @@ Tabla LÍMITES PERMISIBLES PARA METALES Y CIANUROS
 
 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Parámetros (\*)<br>(miligramos por litro, excepto cuando se especifique) | Ríos, arroyos, canales, drenes | Embalses, lagos y lagunas | Zonas marinas mexicanas | Suelo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Parámetros (miligramos por litro) | Ríos, arroyos, canales, drenes | Embalses, lagos y lagunas | Zonas marinas mexicanas | Suelo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  | Riego de áreas verdes | Infiltración y otros riegos | Cárstico |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | PM | PD | VI | PM | PD | VI | PM | PD | VI | PM | PD | VI | PM | PD | VI | PM | PD | VI |  | Arsénico | 0,2 | 0,3 | 0,4 | 0,1 | 0,15 | 0,2 | 0,2 | 0,3 | 0,4 | 0,2 | 0,3 | 0,4 | 0,1 | 0,15 | 0,2 | 0,1 | 0,15 | 0,2 |  | Cadmio | 0,2 | 0,3 | 0,4 | 0,1 | 0,15 | 0,2 | 0,2 | 0,3 | 0,4 | 0,05 | 0,075 | 0,1 | 0,1 | 0,15 | 0,2 | 0,05 | 0,075 | 0,1 |  | Cianuro | 1 | 2 | 3 | 1 | 1,5 | 2 | 2 | 2,50 | 3 | 2 | 2,5 | 3 | 1 | 1,50 | 2 | 1 | 1,5 | 2 |  | Cobre | 4 | 5 | 6 | 4 | 5 | 6 | 4 | 5 | 6 | 4 | 5 | 6 | 4 | 5 | 6 | 4 | 5 | 6 |  | Cromo | 1 | 1,25 | 1,5 | 0,5 | 0,75 | 1 | 1 | 1,25 | 1,5 | 0,5 | 0,75 | 1 | 0,5 | 0,75 | 1 | 0,5 | 0,75 | 1 |  | Mercurio | 0,01 | 0,015 | 0,02 | 0,005 | 0,008 | 0,01 | 0,01 | 0,015 | 0,02 | 0,005 | 0,008 | 0,01 | 0,005 | 0,008 | 0,01 | 0,008 | 0,01 | 30 |  | Niquel | 2 | 3 | 4 | 2 | 3 | 4 | 2 | 3 | 4 | 2 | 3 | 4 | 2 | 3 | 4 | 2 | 3 | 4 |  | Plomo | 0,2 | 0,3 | 0,4 | 0,2 | 0,3 | 0,4 | 0,5 | 0,75 | 1 | 0,5 | 0,75 | 1 | 0,2 | 0,3 | 0,4 | 0,2 | 0,3 | 0,4 |  | Zinc | 10 | 15 | 20 | 10 | 15 | 20 | 10 | 15 | 20 | 10 | 15 | 20 | 10 | 15 | 20 | 10 | 15 | 20 |  | Parámetros medidos de manera total | P.M: Promedio Mensual<br>P.D: Promedio Diario<br>V.I: Valor Instantáneo |
+|  | P.M. | P.D. | V.I. | P.M. | P.D. | V.I. | P.M. | P.D. | V.I. | P.M. | P.D. | V.I. | P.M. | P.D. | V.I. | P.M. | P.D. | V.I. |  | Arsénico | 0,2 | 0,3 | 0,4 | 0,1 | 0,15 | 0,2 | 0,2 | 0,3 | 0,4 | 0,2 | 0,3 | 0,4 | 0,1 | 0,15 | 0,2 | 0,1 | 0,15 | 0,2 |  | Cadmio | 0,2 | 0,3 | 0,4 | 0,1 | 0,15 | 0,2 | 0,2 | 0,3 | 0,4 | 0,05 | 0,075 | 0,1 | 0,1 | 0,15 | 0,2 | 0,05 | 0,075 | 0,1 |  | Cianuro | 1 | 2 | 3 | 1 | 1,5 | 2 | 2 | 2,50 | 3 | 2 | 2,5 | 3 | 1 | 1,50 | 2 | 1 | 1,5 | 2 |  | Cobre | 4 | 5 | 6 | 4 | 5 | 6 | 4 | 5 | 6 | 4 | 5 | 6 | 4 | 5 | 6 | 4 | 5 | 6 |  | Cromo | 1 | 1,25 | 1,5 | 0,5 | 0,75 | 1 | 1 | 1,25 | 1,5 | 0,5 | 0,75 | 1 | 0,5 | 0,75 | 1 | 0,5 | 0,75 | 1 |  | Mercurio | 0,01 | 0,015 | 0,02 | 0,005 | 0,008 | 0,01 | 0,01 | 0,015 | 0,02 | 0,005 | 0,008 | 0,01 | 0,005 | 0,008 | 0,01 | 0,005 | 0,008 | 0,01 |  | Níquel | 2 | 3 | 4 | 2 | 3 | 4 | 2 | 3 | 4 | 2 | 3 | 4 | 2 | 3 | 4 | 2 | 3 | 4 |  | Plomo | 0,2 | 0,3 | 0,4 | 0,2 | 0,3 | 0,4 | 0,5 | 0,75 | 1 | 0,5 | 0,75 | 1 | 0,2 | 0,3 | 0,4 | 0,2 | 0,3 | 0,4 |  | Zinc | 10 | 15 | 20 | 10 | 15 | 20 | 10 | 15 | 20 | 10 | 15 | 20 | 10 | 15 | 20 | 10 | 15 | 20 |  | Parámetros medidos de manera total | P.M: Promedio Mensual<br>P.D: Promedio Diario<br>V.I: Valor Instantáneo |
 
-*Tabla reformada DOF 13-11-2023*
+*Tabla reformada DOF 13-11-2023, 19-12-2024*
 
 Para tales efectos, el contribuyente deberá medir el volumen en cada punto de descarga en términos del artículo 277-A de esta Ley y acompañar a la declaración del trimestre respectivo el reporte que emita el laboratorio acreditado ante la entidad autorizada por la Secretaría de Economía y aprobado por la Comisión Nacional del Agua, que acredite que la calidad de la descarga se efectúa en términos del párrafo anterior.
 
@@ -14867,9 +15003,9 @@ I. Para el caso de la fracción I, el derecho se pagará como sigue:
 
 El usuario deberá calcular y enterar mensualmente el derecho, a través de cualquier medio de pago autorizado por el Servicio de Administración Tributaria mediante reglas de carácter general, incluyendo la presentación de declaración, a más tardar el día 17 del mes siguiente a aquél al que corresponda el pago, entregando a la Secretaría de Comunicaciones y Transportes a través de SENEAM, dentro de los cinco días siguientes a aquél en el que se efectuó el pago, copia de la Declaración General de Pago de Derechos con el sello legible de la oficina autorizada, así como el archivo electrónico que contenga los datos de las operaciones que dieron lugar al pago del derecho.
 
-En el caso de que el contribuyente incumpla con la presentación del comprobante de pago que contenga el cálculo de las operaciones aeronáuticas realizadas, SENEAM comunicará de este hecho al Servicio de Administración Tributaria, quien realizará el requerimiento del pago del derecho que corresponda en términos del artículo 3o. de esta Ley. La Secretaría de Comunicaciones y Transportes, a través de la Unidad de Asuntos Jurídicos, comunicará al usuario la suspensión del uso, goce o aprovechamiento del espacio aéreo mexicano, atendiendo a lo dispuesto en el referido artículo 3o. de esta Ley.
+En el caso de que el contribuyente incumpla con la presentación del comprobante de pago que contenga el cálculo de las operaciones aeronáuticas realizadas, SENEAM llevará a cabo el procedimiento previsto en el artículo 3o. de esta Ley.
 
-*Párrafo reformado DOF 11-12-2013*
+*Párrafo reformado DOF 11-12-2013, 19-12-2024*
 
 Los contribuyentes que no cuenten con cédula de Registro Federal de Contribuyentes, domicilio fiscal en los Estados Unidos Mexicanos o representante legal dentro del territorio nacional, no podrán optar por pagar el derecho conforme a la fracción I del artículo 289, por lo que deberán efectuar el pago en efectivo a Aeropuertos y Servicios Auxiliares o al concesionario autorizado para el suministro de combustible, cada vez que le sea suministrado el mismo a la aeronave de que se trate, de conformidad con lo dispuesto en las fracciones II y III del artículo 289 de esta Ley, según corresponda.
 
@@ -14901,7 +15037,9 @@ I. Que presten servicios de búsqueda o salvamento, auxilio en zonas de desastre
 
 II. En misiones diplomáticas acreditadas por la Secretaría de Relaciones Exteriores, siempre y cuando existan convenios de reciprocidad.
 
-III. Vuelos de enseñanza, que realicen las escuelas de aviación.
+III. (Se deroga).
+
+*Fracción derogada DOF 19-12-2024*
 
 IV. Destinadas a la verificación y certificación de radares y radioayudas a la navegación aérea propiedad de la Secretaría de Comunicaciones y Transportes.
 
@@ -15846,6 +15984,8 @@ IX.- Para los efectos de lo dispuesto en el artículo 223 apartado A, fracción 
 DISPOSICION TRANSITORIA
 
 **ARTICULO TRIGESIMO QUINTO.-** Las reformas a los artículos 49 y 50 de la Ley Federal de Derechos, entrarán en vigor a partir del 1o. de febrero de 1990.
+
+………
 
 **TRANSITORIOS**
 
@@ -20513,3 +20653,65 @@ Para los efectos de los artículos 1o., cuarto y sexto párrafos, 6o., primer p�
 Atentamente.
 
 Ciudad de México, a 15 de diciembre de 2023.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria, con fundamento en el artículo 4, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria, firma el Administrador General Jurídico, Lic. Ricardo Carrasco Varona.- Rúbrica.
+
+### DECRETO por el que se reforma el segundo párrafo del artículo 232-A de la Ley Federal de Derechos.
+
+*Publicado en el Diario Oficial de la Federación el 23 de abril de 2024*
+
+**Artículo Único.-** Se reforma el artículo 232-A, segundo párrafo, de la Ley Federal de Derechos, para quedar como sigue:
+
+…….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 12 de marzo de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Vania Roxana Ávila García, Secretaria.- Sen. Ricardo Velázquez Meza, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 22 de abril de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Derechos.
+
+*Publicado en el Diario Oficial de la Federación el 19 de diciembre de 2024*
+
+**Artículo Único.** Se reforman los artículos 8o., fracción I; 11, fracción II, inciso b; 12, párrafo primero; 18-A, párrafos primero y segundo; 63, párrafo primero; 174-L, fracción III; 198, fracciones I, I Bis, I Ter, I Quáter, II, III, y párrafo cuarto; 220-A, párrafo segundo; 224-A, fracción I; 225, fracciones I y II; 232-D, ZONAS II, III, IV y V; 238-C, párrafo segundo; 268, párrafo primero; 270, párrafo primero; 275, párrafo segundo; 278, fracción I, párrafo primero; 281-A, párrafos primero y segundo; 282, fracción I, Tabla LÍMITES PERMISIBLES PARA METALES Y CIANUROS, y 291, fracción I, párrafo tercero; se adicionan los artículos 18-A, con un párrafo tercero; 173, apartado B, fracción III, con un párrafo segundo; 198, con un párrafo octavo, y 238-C, con un párrafo séptimo, y se derogan los artículos 29-D, fracción XIV, y 292, fracción III, de la Ley Federal de Derechos, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor a partir del 1 de enero de 2025.
+
+**Segundo.-** Durante el año 2025, en materia de derechos se aplicarán las siguientes disposiciones:
+
+I. Las entidades financieras sujetas a la supervisión de la Comisión Nacional Bancaria y de Valores a que se refiere el artículo 29-D de la Ley Federal de Derechos vigente para el ejercicio fiscal de 2025, con excepción de las instituciones de banca múltiple, en lugar de pagar el derecho por concepto de inspección y vigilancia a que se refiere el citado artículo 29-D, podrán pagar la cuota que de conformidad con las disposiciones vigentes en el ejercicio fiscal de 2024 hubieren optado por pagar para el referido ejercicio fiscal, más el 4.5% de dicha cuota. En ningún caso los derechos a pagar para el ejercicio fiscal de 2025 por concepto de inspección y vigilancia, podrán ser inferiores a la cuota mínima establecida para cada sector para el ejercicio fiscal de 2025, conforme a lo previsto en el propio artículo 29-D.
+
+Las entidades financieras a que se refiere el artículo 29-D, fracciones I, III, V, VI, VIII, XI, XIII, XVIII y XIX, de la Ley Federal de Derechos que se hayan constituido en el ejercicio fiscal de 2024, podrán optar por pagar la cuota mínima correspondiente para el ejercicio fiscal de 2025 conforme a las citadas fracciones del artículo 29-D, en lugar de pagar el derecho por concepto de inspección y vigilancia en términos de lo dispuesto en tales fracciones de la referida Ley.
+
+Tratándose de las casas de bolsa, para determinar la cuota mínima correspondiente al ejercicio fiscal de 2025 para los efectos de la opción a que se refieren los párrafos anteriores, se considerará como capital mínimo requerido para funcionar como casa de bolsa el equivalente en moneda nacional a tres millones de unidades de inversión.
+
+II. Las instituciones de banca múltiple a que se refiere el artículo 29-D, fracción IV, de la Ley Federal de Derechos, en lugar de pagar el derecho por concepto de inspección y vigilancia a que se refiere dicha fracción, podrán optar por pagar la cuota que de conformidad con las disposiciones vigentes en el ejercicio fiscal de 2024 hubieren optado por pagar para dicho ejercicio fiscal, más el 10% del resultado de la suma de los incisos a) y b) de la propia fracción IV del citado artículo 29-D. En ningún caso los derechos a pagar podrán ser inferiores a la cuota mínima establecida para dicho sector para el ejercicio fiscal de 2025, conforme a lo previsto en la mencionada fracción IV del artículo 29-D.
+
+Las entidades financieras a que se refiere el párrafo anterior que se hayan constituido en el ejercicio fiscal de 2024, podrán optar por pagar la cuota mínima para el ejercicio fiscal de 2025 conforme a la citada fracción del referido artículo 29-D, en lugar de pagar el derecho por concepto de inspección y vigilancia en términos de lo dispuesto en dicha fracción.
+
+III. Las bolsas de valores a que se refiere el artículo 29-E, fracción III, de la Ley Federal de Derechos vigente para el ejercicio fiscal de 2025, en lugar de pagar el derecho por concepto de inspección y vigilancia a que se refiere el citado artículo 29-E, fracción III, podrán optar por pagar la cantidad equivalente en moneda nacional que resulte de multiplicar 1% por su capital contable. En caso de ejercer la opción a que se refiere la presente fracción, las bolsas de valores deberán estarse a lo dispuesto por el artículo 29-K, fracción II, de la Ley Federal de Derechos.
+
+IV. Cuando los contribuyentes ejerzan la opción de pagar los derechos por concepto de inspección y vigilancia en los términos previstos en las fracciones I, II y III de este artículo y realicen el pago anual durante el primer trimestre del ejercicio fiscal de 2025, no les será aplicable el descuento del 5% establecido en la fracción I del artículo 29-K de la Ley Federal de Derechos.
+
+V. Para los efectos de lo dispuesto en los artículos 244, 244-A, 244-B, 244-E, 244-E-1, 244-G, 244-H, 244-I y 244-J de la Ley Federal de Derechos, las cuotas previstas en dichas disposiciones no se actualizarán de conformidad con el párrafo cuarto del artículo 1o. de la citada Ley, durante el ejercicio fiscal de 2025.
+
+Las personas concesionarias de las bandas de frecuencias del espectro radioeléctrico sujetas al pago de los derechos mencionados en el párrafo anterior, deberán pagar durante el ejercicio fiscal de 2025, los derechos vigentes correspondientes al ejercicio fiscal de 2024.
+
+**Tercero.-** Se instruye a la empresa de participación estatal mayoritaria Tren Maya, S.A. de C.V., para que, en un plazo de 30 días naturales posteriores a la entrada en vigor del presente Decreto, lleve a cabo todos los actos necesarios para la extinción del fideicomiso público de administración y pago sin estructura orgánica denominado “Fideicomiso del artículo 18-A de la Ley Federal de Derechos”, en términos de las disposiciones jurídicas aplicables.
+
+Los remanentes del patrimonio del fideicomiso referido en el párrafo anterior que se generen a su extinción, previo pago de los honorarios fiduciarios que en su caso correspondan, deben transferirse en su totalidad al fideicomiso público previsto en el artículo 220-A, párrafo segundo, de la Ley Federal de Derechos, en el que la Secretaría de la Defensa Nacional funge como unidad responsable, sin necesidad de que se concentren en la Tesorería de la Federación.
+
+Asimismo, se deben transferir o ceder al fideicomiso público previsto en el artículo 220-A, párrafo segundo, de la Ley Federal de Derechos, en el que la Secretaría de la Defensa Nacional funge como unidad responsable, todos los recursos, derechos y obligaciones que, hasta la fecha de publicación del presente Decreto en el Diario Oficial de la Federación, se hayan adquirido con cargo al patrimonio del “Fideicomiso del artículo 18-A de la Ley Federal de Derechos”, por lo que a partir de ese día, este último fideicomiso no debe adquirir compromisos adicionales con cargo a su patrimonio.
+
+**Cuarto.-** La Secretaría de la Defensa Nacional, en su carácter de unidad responsable del fideicomiso público sin estructura previsto en el artículo 220-A, párrafo segundo, de la Ley Federal de Derechos, debe realizar las gestiones necesarias para que, dentro de los 20 días naturales posteriores a la entrada en vigor del presente Decreto, se modifique el contrato del citado fideicomiso con el objeto de adicionar dentro de sus fines lo señalado en el párrafo primero del artículo 18-A de la Ley Federal de Derechos, y que dentro de su patrimonio se puedan recibir los recursos remanentes, derechos y obligaciones que se transfieran o cedan derivado de la extinción del “Fideicomiso del artículo 18-A de la Ley Federal de Derechos”.
+
+El fideicomiso a que hace referencia el artículo 220-A, párrafo segundo, de la Ley Federal de Derechos, en el cual funge como unidad responsable la Secretaría de la Defensa Nacional, deberá contar con las subcuentas necesarias que permitan distinguir el origen de los recursos, montos, el porcentaje y la entidad paraestatal a quien se le asignarán los mismos, en términos de las disposiciones aplicables, así como el fin al cual serán aplicados los recursos de cada subcuenta.
+
+Ciudad de México, a 3 de diciembre de 2024.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. José Luis Montalvo Luna, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de diciembre de 2024.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
