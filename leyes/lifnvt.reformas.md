@@ -1,0 +1,30 @@
+# Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores: reformas
+
+Texto vigente: [`lifnvt.md`](lifnvt.md) · Fuente: [LeyesBiblio, Cámara de Diputados](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt.htm)
+
+Publicación original en el DOF: **24-04-1972** · Decretos de reforma: **22**
+
+| # | DOF | Decreto |
+|---:|---|---|
+| 31 | [21-02-2025](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref31_21feb25.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores y de la Ley Federal del Trabajo, en materia de vivienda con orientación social. |
+| 25 | [16-12-2020](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref25_16dic20.pdf) | DECRETO por el que se reforma el artículo 37 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores. |
+| 24 | [16-12-2020](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref24_16dic20.pdf) | DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores y de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado. |
+| 23 | [01-05-2019](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref23_01may19.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Trabajo, de la Ley Orgánica del Poder Judicial de la Federación, de la Ley Federal de la Defensoría Pública, de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores y de la Ley del Seguro Social, en materia de Justicia Laboral, Libertad Sindical y Negociación Colectiva. |
+| 22 | [24-01-2017](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref22_24ene17.pdf) | DECRETO por el que se reforman y derogan diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores. |
+| 19 | [04-06-2015](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref19_04jun15.pdf) | DECRETO por el que se adiciona un artículo 29 Bis a la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores. |
+| 17 | [15-01-2014](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref17_15ene14.pdf) | DECRETO por el que se adiciona el artículo 71 a la Ley del Instituto del Fondo Nacional para la Vivienda de los Trabajadores. |
+| 16 | [09-04-2012](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref16_09abr12.pdf) | DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia. |
+| 14 | [01-06-2005](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref14_01jun05.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores. |
+| 13 | [25-05-2001](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref13_25may01.pdf) | DECRETO por el que se adiciona un tercer párrafo al artículo 47 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores. |
+| 12 | [31-12-2000](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref12_31dic00.pdf) | DECRETO por el que se reforman diversas disposiciones fiscales. |
+| 11 | [06-01-1997](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref11_06ene97_ima.pdf) | DECRETO por el que se reforma y adiciona diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores. |
+| 10 | [22-07-1994](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref10_22jul94_ima.pdf) | DECRETO para la coordinación de los Sistemas de Ahorro para el Retiro. |
+| 9 | [24-02-1992](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref09_fe_12mar92_ima.pdf) | DECRETO que reforma, adiciona y deroga diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores. |
+| 8 | 28-12-1989 | LEY que establece, reforma, adiciona y deroga diversas disposiciones fiscales y que adiciona la Ley General de Sociedades Mercantiles. |
+| 7 | [30-04-1986](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref07_30abr86_ima.pdf) | DECRETO por el que se reforma, adiciona y deroga diversas disposiciones fiscales. |
+| 6 | [13-01-1986](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref06_13ene86_ima.pdf) | DECRETO por el que se reforman y adicionan las leyes Federal del Trabajo y del Instituto del Fondo Nacional de la Vivienda para los Trabajadores. |
+| 5 | [08-02-1985](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref05_08feb85_ima.pdf) | Decreto por el que se reforma el artículo 51 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores. |
+| 4 | [30-12-1983](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref04_30dic83_ima.pdf) | Decreto de Reformas a la Ley Federal del Trabajo y a la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores. |
+| 3 | [07-01-1982](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref03_07ene82_ima.pdf) | Decreto por el que se reforma y adiciona varios artículos de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores. |
+| 2 | [13-11-1981](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref02_13nov81_ima.pdf) | Decreto por el que se adiciona e; Artículo 42 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores y un Artículo 68 a la misma. |
+| 1 | [23-12-1974](https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref01_23dic74_ima.pdf) | DECRETO por el que se reforman diversas leyes para concordarlas con el Decreto que reformó el artículo 43 y demás relativos, de la Constitución Política de los Estados Unidos Mexicanos. |
