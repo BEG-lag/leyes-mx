@@ -3,12 +3,11 @@ title: Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarro
 abbreviation: LFMPED
 slug: lfmped
 published_dof: 2014-08-11
-last_reform_dof: 2022-05-11
+last_reform_dof: 2025-03-18
 articles: 25
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFMPED.doc
-archived: https://web.archive.org/web/20220818015058/https://www.diputados.gob.mx/LeyesBiblio/doc/LFMPED.doc
-source_sha256: 3850a9df36adf425091693af1f8e4a97d4891c00b4c6baafbd5ba0da320d8a48
-retrieved: 2022-08-18
+source_sha256: 7a4d4acedfca365c34647f770546df5f1994057e447348e23a1d2de3e1c88013
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfmped.htm
 history_since: 2014-08-11
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de agosto de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 11-05-2022
+Última reforma publicada DOF 18-03-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -65,7 +64,9 @@ El Banco de México, en su carácter de fiduciario, quedará sujeto a lo dispues
 
 El patrimonio del Fondo Mexicano del Petróleo se constituirá por:
 
-I. Los ingresos derivados de las asignaciones y los contratos a que se refiere el artículo 1 de esta Ley;
+I. Los ingresos derivados de las asignaciones y los contratos a que se refiere el artículo 1 de esta Ley, los cuales incluyen los acuerdos o resoluciones de unificación;
+
+*Fracción reformada DOF 18-03-2025*
 
 II. El producto de las inversiones que se deriven de los recursos del Fondo Mexicano del Petróleo, y
 
@@ -149,11 +150,15 @@ b) Instruir al fiduciario para que realice las transferencias a la Tesorería de
 
 c) Fijar las políticas y lineamientos conforme a los cuales el fiduciario realice las operaciones previstas en el artículo 18 de esta Ley y, en caso que así lo resuelva, determinar las características de éstas;
 
-d) Aprobar, a propuesta del Coordinador Ejecutivo, los lineamientos para la apertura de las cuentas y subcuentas en el Banco de México que se determinen en términos de los mismos, para la correcta recepción, administración y distribución de los ingresos derivados de las asignaciones y contratos a que se refiere el artículo 1 de esta Ley, así como las transferencias a la Tesorería de la Federación, el ahorro de largo plazo e inversiones, además de cualquier otra necesaria para el cumplimiento del fin del Fondo Mexicano del Petróleo;
+d) Aprobar, a propuesta del Coordinador Ejecutivo, los lineamientos para la apertura de las cuentas y subcuentas en el Banco de México que se determinen en términos de los mismos, para la correcta recepción, administración y distribución de los ingresos derivados de las asignaciones y contratos a que se refiere el artículo 1 de esta Ley, que incluyen los acuerdos o resoluciones de unificación, así como las transferencias a la Tesorería de la Federación, el ahorro de largo plazo e inversiones, además de cualquier otra necesaria para el cumplimiento del fin del Fondo Mexicano del Petróleo;
+
+*Inciso reformado DOF 18-03-2025*
 
 e) Recomendar a la Cámara de Diputados, cuando la Reserva del Fondo sea mayor al 3% del Producto Interno Bruto del año previo, por conducto de su Presidente, la asignación de recursos a los siguientes rubros: al fondo para el sistema de pensión universal; a financiar proyectos de inversión en ciencia, tecnología e innovación, y en energías renovables; fondear un vehículo de inversión especializado en proyectos petroleros, coordinado por la Secretaría de Energía y, en su caso, en inversiones en infraestructura para el desarrollo nacional; y a becas para la formación de capital humano en universidades y posgrados; en proyectos de mejora a la conectividad; así como para el desarrollo regional de la industria, en términos del artículo 94 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria;
 
-f) Conocer y requerir al Coordinador Ejecutivo la información relativa a los flujos esperados por los pagos que deriven de las asignaciones y los contratos a que se refiere el párrafo séptimo del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, que el fiduciario pudiera requerir para llevar a cabo la planeación y administración de la tesorería;
+f) Conocer y requerir al Coordinador Ejecutivo la información relativa a los flujos esperados por los pagos que deriven de las asignaciones y los contratos a que se refiere el párrafo séptimo del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, los cuales incluyen los acuerdos o resoluciones de unificación, que el fiduciario pudiera requerir para llevar a cabo la planeación y administración de la tesorería;
+
+*Inciso reformado DOF 18-03-2025*
 
 g) Designar al Secretario y al Prosecretario del Comité, y
 
@@ -191,7 +196,9 @@ V. No haber sido servidor público de cualquier nivel de gobierno ni haber ocupa
 
 VI. No ejercer un empleo, cargo o comisión simultáneo que le impida el adecuado ejercicio de su función de miembro independiente, y
 
-VII. No haber sido accionista, socio o dueño, funcionario, directivo, representante legal o asesor importante de cualquier asignatario o contratista, en los dos años anteriores a su nombramiento, ni tener litigio pendiente con cualquier asignatario o contratista el día de la designación.
+VII. No haber sido accionista, socio o dueño, funcionario, directivo, representante legal o asesor importante de cualquier asignatario, contratista, o participante en un Contrato Mixto derivado de una Asignación para Desarrollo Mixto, en los dos años anteriores a su nombramiento, ni tener litigio pendiente con cualquier asignatario o contratista el día de la designación.
+
+*Fracción reformada DOF 18-03-2025*
 
 ### Artículo 10.
 
@@ -253,7 +260,9 @@ El Ejecutivo Federal determinará, previa audiencia del interesado, si se config
 
 Los recursos entregados al Fondo Mexicano del Petróleo serán destinados a lo siguiente:
 
-I. En términos de la Ley de Ingresos sobre Hidrocarburos, el fiduciario realizará los pagos derivados de las asignaciones y los contratos a que se refiere el párrafo séptimo del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, a más tardar a los cinco días hábiles bancarios posteriores a que el Coordinador Ejecutivo lo autorice;
+I. En términos de la Ley de Ingresos sobre Hidrocarburos, el fiduciario debe realizar los pagos derivados de las asignaciones y los contratos a que se refiere el párrafo séptimo del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, así como los relativos a los acuerdos o resoluciones de unificación, a más tardar a los cinco días hábiles bancarios posteriores a que el Coordinador Ejecutivo lo autorice;
+
+*Fracción reformada DOF 18-03-2025*
 
 II. En términos del Título Quinto de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y conforme al calendario que establezca el fideicomitente, el fiduciario realizará transferencias ordinarias en el siguiente orden de prelación:
 
@@ -349,7 +358,9 @@ El auditor externo del Banco de México que contrate el Secretario de Hacienda y
 
 El auditor tendrá las más amplias facultades para examinar y dictaminar los estados financieros del Fondo Mexicano del Petróleo, así como para revisar la contabilidad y demás documentación relacionada.
 
-Además de lo anterior, el auditor a que se refiere el presente artículo podrá revisar el cumplimiento de las obligaciones previstas en los contratos para la exploración y extracción de hidrocarburos a que se refiere la Ley de Hidrocarburos, así como las acciones tomadas por las autoridades competentes en su administración, analizando si las modalidades de contratación y las contraprestaciones pactadas obedecen a maximizar los ingresos de la Nación, con base en las circunstancias observadas al momento de la determinación.
+Además de lo anterior, el auditor a que se refiere el presente artículo puede revisar el cumplimiento de las obligaciones previstas en los contratos para la exploración y extracción de hidrocarburos a que se refiere la Ley del Sector Hidrocarburos, así como las acciones tomadas por las autoridades competentes en su administración, analizando si las modalidades de contratación y las contraprestaciones pactadas obedecen a maximizar los ingresos de la Nación, con base en las circunstancias observadas al momento de la determinación.
+
+*Párrafo reformado DOF 18-03-2025*
 
 El auditor externo referido deberá enviar al Ejecutivo Federal y al Congreso de la Unión copia de los dictámenes y resultados de revisión que lleve a cabo en cumplimiento a lo dispuesto por el presente artículo y que presente al Comité.
 
@@ -359,7 +370,9 @@ El Fondo Mexicano del Petróleo deberá contar con un sistema informático que p
 
 ### Artículo 24.
 
-El Fondo Mexicano del Petróleo deberá coordinarse con la Comisión Nacional de Hidrocarburos, quien le proporcionará toda la información técnica y operativa que sea necesaria para el correcto cumplimiento de su fin.
+El Fondo Mexicano del Petróleo debe coordinarse con la Secretaría de Energía quien le debe proporcionar toda la información técnica y operativa que sea necesaria para el correcto cumplimiento de su fin.
+
+*Artículo reformado DOF 18-03-2025*
 
 ## CAPÍTULO V · De las responsabilidades y sanciones
 
@@ -516,3 +529,29 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 15 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Luis Enrique Martínez Ventura, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se expiden la Ley de la Empresa Pública del Estado, Comisión Federal de Electricidad; la Ley de la Empresa Pública del Estado, Petróleos Mexicanos; la Ley del Sector Eléctrico; la Ley del Sector Hidrocarburos; la Ley de Planeación y Transición Energética; la Ley de Biocombustibles; la Ley de Geotermia y, la Ley de la Comisión Nacional de Energía; se reforman diversas disposiciones de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo y, se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal.
+
+*Publicado en el Diario Oficial de la Federación el 18 de marzo de 2025*
+
+**ARTÍCULO NOVENO.-** Se reforman la fracción I del artículo 4; los incisos d) y f) de la fracción II del artículo 8; la fracción VII del artículo 9; la fracción I del artículo 16; el tercer párrafo del artículo 22, y el artículo 24 de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** En los instrumentos de coordinación y colaboración administrativa para el intercambio de información y asistencia técnica, cuando se haga referencia a la Comisión Nacional de Hidrocarburos se debe entender por la Secretaría de Energía, en tanto no se dejen sin efectos o se celebren los nuevos convenios de colaboración administrativa correspondientes.
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La Cámara de Diputados debe realizar las previsiones presupuestales necesarias para que las dependencias y entidades puedan cumplir las atribuciones conferidas en este Decreto.
+
+Ciudad de México, a 12 de marzo de 2025.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. José Luis Montalvo Luna, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de marzo de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
