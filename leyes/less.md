@@ -3,12 +3,11 @@ title: Ley de la Economía Social y Solidaria
 abbreviation: LESS
 slug: less
 published_dof: 2012-05-23
-last_reform_dof: 2023-12-29
+last_reform_dof: 2025-04-16
 articles: 58
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc
-archived: https://web.archive.org/web/20240405093438/https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc
-source_sha256: 3a9c3c8cbf2752a1552059ade90e466f055a2dcba09350021cdb0140bcbdd156
-retrieved: 2024-04-05
+source_sha256: 020f86aa14d118bad72877ed08904a637d8cbcfa1c519827e48680ff731699d8
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/less.htm
 history_since: 2012-05-23
 ---
@@ -21,7 +20,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 23 de mayo de 2012
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 29-12-2023
+Última reforma publicada DOF 16-04-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -373,7 +372,9 @@ XV. (Se deroga)
 
 XVI. Establecer un Observatorio del Sector Social de la Economía, que sirva como herramienta para la sistematización de las experiencias nacionales del Sector;
 
-XVII. Definir las distintas regiones geoeconómicas necesarias para el cumplimento de las disposiciones contenidas en la presente Ley, y
+XVII. Definir las distintas regiones geoeconómicas necesarias para el cumplimento de las disposiciones contenidas en la presente Ley;
+
+*Fracción reformada DOF 16-04-2025*
 
 XVIII. Publicar anualmente un compendio de información básica vía digital y/o impresa sobre los Organismos del Sector, que incluya a todos aquellos organismos beneficiados;
 
@@ -387,9 +388,13 @@ XX. Favorecer cadenas productivas de valor, locales, regionales, nacionales y gl
 
 *Fracción adicionada DOF 11-06-2013*
 
-XXI. El Instituto en materia de fomento, determinará las reglas, lineamientos y, en general, todo lo necesario a fin de garantizar el adecuado ejercicio de los recursos públicos, en la prestación de apoyos y estímulos a los organismos del sector, y
+XXI. El Instituto en materia de fomento, determinará las reglas, lineamientos y, en general, todo lo necesario a fin de garantizar el adecuado ejercicio de los recursos públicos, en la prestación de apoyos y estímulos a los organismos del sector;
 
-*Fracción adicionada DOF 11-06-2013*
+*Fracción adicionada DOF 11-06-2013. Reformada DOF 16-04-2025*
+
+XXI Bis. Definir e implementar el modelo de certificación de las Sociedades Cooperativas y de los demás Organismos del Sector Social de la Economía, respecto del cumplimiento de la presente Ley, particularmente en lo que corresponde a los fines, valores, principios y prácticas del cooperativismo y de la Economía Social y Solidaria. Para coadyuvar en la implementación de dicho modelo de certificación, el Instituto podrá suscribir convenios de coordinación con las entidades federativas, los municipios y las alcaldías de la Ciudad de México, y
+
+*Fracción adicionada DOF 16-04-2025*
 
 XXII. Las demás que señale el Acuerdo.
 
@@ -705,7 +710,9 @@ Los miembros de los Órganos encargados de la administración, la vigilancia y e
 
 Sin perjuicio de los derechos y prerrogativas que establecen las leyes relativas a las distintas formas asociativas, se reconocen a los Organismos del Sector los siguientes derechos:
 
-I. Ser sujetos de fomento y apoyo a sus actividades económicas por parte del Estado;
+I. Ser sujetos de fomento y apoyo a sus actividades económicas por parte del Estado, previa certificación emitida por el Instituto;
+
+*Fracción reformada DOF 16-04-2025*
 
 II. Gozar de autonomía en cuanto a su régimen interno;
 
@@ -729,7 +736,9 @@ Los Organismos del Sector deberán ajustarse a lo siguiente:
 
 *Párrafo reformado DOF 11-06-2013*
 
-I. Cumplir y hacer cumplir los principios, valores y prácticas consagrados en la presente Ley;
+I. Cumplir y hacer cumplir los fines, valores, principios y prácticas previstos en la presente Ley, lo cual acreditarán conforme al modelo de certificación correspondiente;
+
+*Fracción reformada DOF 16-04-2025*
 
 II. Establecer fondos de reserva, previsión social y educación de acuerdo a las leyes específicas, con porcentajes de los excedentes o beneficios percibidos en sus actividades económicas; sin que ello les implique mayores cargas de las que se consideren en los ordenamientos legales que, en su caso, las rijan en función de su naturaleza jurídica;
 
@@ -767,7 +776,9 @@ XVI. En caso de disolución, transmitir los bienes que haya adquirido con apoyos
 
 *Fracción reformada DOF 11-06-2013*
 
-XVII. Contribuir al desarrollo socioeconómico nacional;
+XVII. Contribuir al desarrollo socioeconómico nacional, y
+
+*Fracción reformada DOF 16-04-2025*
 
 XVIII. Las demás que señale la presente Ley y leyes aplicables.
 
@@ -1022,3 +1033,69 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 14 de noviembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 27 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público y, se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Austeridad Republicana; de la Ley de la Economía Social y Solidaria y de la Ley General de Sociedades Cooperativas.
+
+*Publicado en el Diario Oficial de la Federación el 16 de abril de 2025*
+
+**Artículo Tercero.-** Se reforman los artículos 14, fracciones XVII y XXI; 44, fracción I, y 45, fracciones I y XVII, y se adiciona una fracción XXI Bis, recorriéndose la subsecuente en su orden, al artículo 14, de la Ley de la Economía Social y Solidaria, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se abroga la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público, publicada en el Diario Oficial de la Federación el 4 de enero de 2000 y sus modificaciones posteriores.
+
+**Tercero.-** Las disposiciones relativas a la Plataforma Digital de Contrataciones Públicas entrarán en vigor en la fecha de inicio de operación de cada uno de los módulos que la integran conforme a los avisos que dé a conocer la Secretaría Anticorrupción y Buen Gobierno en el Diario Oficial de la Federación.
+
+Los módulos de la Plataforma Digital de Contrataciones Públicas necesarios para realizar los procedimientos de contratación en materia de adquisiciones, arrendamientos y servicios previstos en el artículo 81 de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público, deberán estar en completa operación dentro de los dieciocho meses siguientes a la entrada en vigor del presente ordenamiento. La Plataforma Digital de Contrataciones Públicas deberá iniciar operaciones en su totalidad en un plazo no mayor a treinta meses, contados a partir de la fecha de entrada en vigor de la presente Ley.
+
+En tanto entran en vigor las disposiciones a que se refiere el párrafo anterior seguirán aplicando en lo conducente las relativas al Sistema Electrónico de Información Pública Gubernamental denominado CompraNet.
+
+En tanto entra en operación la Plataforma Digital de Contrataciones Públicas, la difusión y el comunicado de los acuerdos marco, la solicitud de cotización de la adjudicación directa con negociación, así como el anuncio del diálogo competitivo, se publicarán en el Sistema Electrónico de Información Pública Gubernamental denominado CompraNet.
+
+**Cuarto.-** El Ejecutivo Federal deberá realizar las reformas necesarias al Reglamento de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público en un plazo no mayor de noventa días hábiles, contados a partir de la entrada en vigor del presente Decreto, a fin de adecuarlo al contenido del mismo. Hasta en tanto eso suceda, se continuará aplicando el Reglamento vigente en lo que no se opongan al presente instrumento.
+
+**Quinto.-** Los procedimientos de contratación que se encuentren en trámite a la fecha de entrada en vigor de la presente Ley, continuarán tramitándose hasta su conclusión conforme a las disposiciones vigentes al momento de su inicio.
+
+**Sexto.-** Los procedimientos de conciliación, de inconformidad y de sanción que se encuentren en trámite o pendientes de resolución a la fecha de entrada en vigor de la presente Ley, deberán sustanciarse y concluirse de conformidad con las disposiciones vigentes al momento de haberse iniciado tales procedimientos.
+
+**Séptimo.-** Las infracciones que hayan sido cometidas con anterioridad a la entrada en vigor de la presente Ley, serán sancionadas de conformidad con la legislación vigente al momento de su comisión.
+
+**Octavo.-** A partir de la fecha de entrada en vigor del presente Decreto, todas las referencias en los demás ordenamientos jurídicos que se hagan a los contratos marco, deberán entenderse hechas a los acuerdos marco.
+
+**Noveno.-** Los lineamientos y disposiciones a que hace referencia la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público, deberán ser emitidos en un plazo no mayor a doce meses, contados a partir de la entrada en vigor del presente Decreto.
+
+Las políticas, bases y lineamientos a que hace referencia el artículo 4 de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público, deberán ser emitidos en un plazo no mayor a ocho meses contados a partir de la entrada en vigor del presente Decreto. En tanto no se emitan dichas políticas, bases y lineamientos, las dependencias y entidades continuarán utilizando las disposiciones vigentes.
+
+**Décimo.-** La instalación del Comité de Contrataciones Estratégicas deberá llevarse a cabo a más tardar en los treinta días hábiles posteriores a la publicación de la presente Ley, asimismo la lista de bienes y servicios a contratar de manera consolidada para el ejercicio fiscal 2025, deberá ser aprobada por dicho órgano colegiado en un plazo no mayor a sesenta días hábiles a partir de su instalación.
+
+**Décimo Primero.-** El Instituto Nacional de la Economía Social deberá implementar el modelo de certificación de las Sociedades Cooperativas y de los demás Organismos del Sector Social de la Economía, a más tardar, a los ciento ochenta días naturales siguientes a la entrada en vigor del presente Decreto.
+
+**Décimo Segundo.-** Las Sociedades Cooperativas que se hayan constituido legalmente previo a la entrada en vigor del presente Decreto, podrán registrarse en el Padrón Nacional de Sociedades Cooperativas, conforme a las disposiciones que establezca el Instituto.
+
+**Décimo Tercero.-** Para efectos del cumplimiento del artículo 17 de la Ley General de Sociedades Cooperativas, se otorgan los siguientes plazos:
+
+I. Cuatro meses a partir de la entrada en vigor del presente Decreto, para emitir el Acuerdo a que se refiere su primer párrafo.
+
+II. Cuatro meses contados a partir de la entrada en vigor del Acuerdo que establece el inciso anterior, para que la Secretaría de Bienestar y la Secretaría de Economía, suscriban el instrumento a que se refiere su segundo párrafo.
+
+**Décimo Cuarto.-** El sistema electrónico para que las Cooperativas formalicen sus Actas Constitutivas a que se refiere el artículo 13 de la Ley General de Sociedades Cooperativas, deberá ponerse en funcionamiento en un plazo máximo de seis meses contados a partir de la suscripción del instrumento referido en el transitorio anterior.
+
+**Décimo Quinto.-** Para efectos de lo previsto en el artículo 18, fracciones I y II, de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público, se mantienen con plenos efectos las disposiciones siguientes:
+
+I. El Decreto por el que se establecen diversas medidas en materia de adquisiciones, uso de papel y de la certificación de manejo sustentable de bosques por la Administración Pública Federal, publicado en el Diario Oficial de la Federación el 5 de septiembre de 2007;
+
+II. La Circular que contiene los Lineamientos generales relativos a los aspectos de sustentabilidad ambiental para las adquisiciones, arrendamientos y servicios del sector público, publicada en el Diario Oficial de la Federación el 31 de octubre de 2007;
+
+III. El Oficio UNAOPSPF/309/AD/0725/2007, de fecha 31 de octubre de 2007, emitido por la entonces Unidad de Normatividad de Adquisiciones, Obras Públicas, Servicios y Patrimonio Federal de la Secretaría de la Función Pública, disponible en el Sistema Electrónico de Información Pública Gubernamental denominado CompraNet, y
+
+IV. Los Lineamientos para las adquisiciones de papel para uso de oficina por parte de las dependencias y entidades de la Administración Pública Federal, publicados en el Diario Oficial de la Federación el 2 de octubre de 2009.
+
+**Décimo Sexto.-** Las dependencias y entidades tendrán un plazo de tres meses contado a partir de la entrada en vigor del presente Decreto, para revisar que la información de sus procedimientos de contratación y los datos relevantes de los contratos publicados en CompraNet que se publicaron a partir del año 2020, sea congruente con la que obra en sus expedientes de contratación con la finalidad de que la información que se migre a la Plataforma sea consistente. En caso de requerirse actualizaciones deberán solicitarse a la Dirección General de Innovación en Contrataciones Públicas de la Secretaría Anticorrupción y Buen Gobierno, fundando y motivando dicho requerimiento.
+
+Ciudad de México, a 10 de abril de 2025.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. José Luis Montalvo Luna, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de abril de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
