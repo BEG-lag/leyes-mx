@@ -3,12 +3,11 @@ title: Reglamento de la Cámara de Diputados
 abbreviation: REG DIPUTADOS
 slug: reg_diputados
 published_dof: 2010-12-24
-last_reform_dof: 2023-12-22
+last_reform_dof: 2025-05-07
 articles: 323
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados.doc
-archived: https://web.archive.org/web/20240405093626/https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados.doc
-source_sha256: 0d19831dd12ff75cec627c1a94e605936180372aadd47dba12e8232c87264fbb
-retrieved: 2024-04-05
+source_sha256: 7f3f079a5e6259fa8e86369bc726c4ddb9a8b241ab516347964f154a69a63e3e
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_diputados.htm
 history_since: 2014-09-08
 ---
@@ -19,7 +18,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 24 de dicie
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 22-12-2023
+Última reforma publicada DOF 07-05-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Diputados.
 
@@ -65,9 +64,13 @@ X. Ley: La Ley Orgánica del Congreso General de los Estados Unidos Mexicanos;
 
 XI. Mesa Directiva: La Mesa Directiva de la Cámara de Diputados;
 
-XII. Presidente: La Diputada o Diputado que preside la Mesa Directiva de la Cámara de Diputados;
+XII. Presidencia: La Diputada o Diputado que preside la Mesa Directiva de la Cámara de Diputados;
 
-XIII. Presidente de la Junta Directiva: La Diputada o Diputado que preside el órgano de dirección de la comisión o comité;
+*Fracción reformada DOF 07-05-2025*
+
+XIII. Presidencia de la Junta Directiva: La Diputada o Diputado que preside el órgano de dirección de la comisión o comité;
+
+*Fracción reformada DOF 07-05-2025*
 
 XIV. Reglamento: El Reglamento de la Cámara de Diputados;
 
@@ -545,6 +548,10 @@ V. Para ocupar un cargo dentro de su partido político.
 
 6\. Los Secretarios de Estado ocuparán el lugar que les asigne la Mesa Directiva.
 
+7\. La Presidencia designará comisiones de cortesía, conformadas por una diputada o diputado, integrante de cada grupo parlamentario, que acompañarán a su entrada y salida, hasta la puerta exterior del Salón de Sesiones, a las diputadas y diputados que se presenten a rendir protesta, a servidoras y servidores públicos e invitadas o invitados especiales, que asistan a una sesión.
+
+*Numeral adicionado DOF 07-05-2025*
+
 ##### Artículo 30.
 
 1\. En el caso de reuniones interparlamentarias con legisladores de otras naciones o de organismos binacionales o multilaterales, así como en reuniones con jefes de Estado o de gobierno de otros países, sólo con el acuerdo de la Junta se podrá hacer uso del Salón de sesiones o de otro espacio que se considere adecuado para ello, dentro del Recinto.
@@ -931,9 +938,9 @@ I. La Secretaría presentará el asunto al Pleno,
 
 II. El Presidente, atendiendo el tema de cada asunto, informará al Pleno de su envío a la comisión o comisiones que corresponda, señalando para qué efectos se turna, y
 
-III. La Secretaría hará constar por escrito el trámite y lo cumplimentará dentro de las setenta y dos horas siguientes. Para este efecto bastará la firma de un Secretario.
+III. La Secretaría hará constar el trámite el mismo día, en un sistema electrónico de gestión de turno y lo cumplimentará por escrito dentro de las setenta y dos horas siguientes. Para este efecto bastará la firma de un Secretario.
 
-*Fracción reformada DOF 20-04-2011*
+*Fracción reformada DOF 20-04-2011, 07-05-2025*
 
 ##### Artículo 67.
 
@@ -2841,19 +2848,21 @@ IV. Los demás asuntos que no ameriten dictamen.
 
 ##### Artículo 183.
 
-1\. La comisión que considere conveniente prorrogar la decisión del asunto turnado, deberá hacer la solicitud al Presidente, por conducto de su Junta Directiva, dentro del término para dictaminar, establecido en el artículo anterior.
+1\. La comisión que considere conveniente prorrogar la decisión del asunto turnado, lo deberá acordar a través de su Junta Directiva, dentro del término para dictaminar, establecido en el artículo anterior e informar a la Mesa Directiva.
 
-2\. La Mesa Directiva deberá resolver las solicitudes de prórroga, considerando las circunstancias y argumentos de la petición. En caso de otorgarse, las comisiones tendrán hasta cuarenta y cinco días más, contados a partir del día siguiente en que se hubiese cumplido el término. No podrá haber más de una prórroga.
+*Numeral reformado DOF 07-05-2025*
 
-*Numeral reformado DOF 20-04-2011*
+2\. Se deroga.
 
-3\. La solicitud que realice la comisión, así como el acuerdo por el que la Mesa Directiva resuelva, serán publicados en la Gaceta.
+*Numeral reformado DOF 20-04-2011. Derogado DOF 07-05-2025*
 
-*Numeral adicionado DOF 20-04-2011*
+3\. Se deroga.
 
-4\. Las solicitudes de prórroga no procederán tratándose de iniciativas con trámite preferente.
+*Numeral adicionado DOF 20-04-2011. Derogado DOF 07-05-2025*
 
-*Numeral adicionado DOF 31-12-2012*
+4\. Se deroga.
+
+*Numeral adicionado DOF 31-12-2012. Derogado DOF 07-05-2025*
 
 ##### Artículo 184.
 
@@ -2865,7 +2874,9 @@ IV. Los demás asuntos que no ameriten dictamen.
 
 ##### Artículo 185.
 
-1\. Cuando se trate de asuntos que por su naturaleza requieran de un plazo distinto, la comisión deberá solicitar a la Mesa Directiva, por conducto de su Junta Directiva, dentro del término para dictaminar, el tiempo necesario para la formulación del dictamen. En la solicitud se establecerán las circunstancias y argumentos para tal fin.
+Se deroga.
+
+*Artículo derogado DOF 07-05-2025*
 
 ##### Artículo 186.
 
@@ -3333,9 +3344,9 @@ II. Acerca de la aplicación y el destino final de los recursos que les haya asi
 
 2\. El Presidente deberá elaborar listas de oradores a favor y en contra, que leerá completas antes de iniciar la discusión.
 
-3\. Los oradores harán uso de la palabra alternadamente hasta por tres minutos, y procederá la votación de cada reserva después de su presentación.
+3\. Los oradores harán uso de la palabra alternadamente hasta por cinco minutos, y procederá la votación de cada reserva después de su presentación.
 
-*Numeral reformado DOF 20-04-2011*
+*Numeral reformado DOF 20-04-2011, 07-05-2025*
 
 4\. El Presidente preguntará al Pleno si el asunto se encuentra suficientemente discutido, cuando haya concluido la segunda ronda. En caso afirmativo, se procederá a la votación, en caso negativo, se leerá la lista de los oradores aún inscritos en ambos sentidos y continuará el desahogo de la siguiente ronda en los términos expuestos. Concluida la discusión se procederá a la votación.
 
@@ -3359,17 +3370,17 @@ II. La Junta deberá acordar y solicitar a la Mesa Directiva, que el Área Jurí
 
 *Fracción reformada DOF 20-04-2011*
 
-III. La Junta dará a conocer el proyecto de demanda anexando la opinión técnica, la cual deberá entregarse a todas las diputadas y los diputados, en versión electrónica o impresa para los diputados y diputadas que lo soliciten al menos veinticuatro horas antes de su discusión y votación en el Pleno, y
+III. Una vez que se emita la opinión jurídica sobre la demanda, la Junta analizará y resolverá mediante el sistema de voto ponderado de sus integrantes. De lograrse la mayoría, se dará curso ante la Suprema Corte de Justicia de la Nación, en ningún caso tardará más de tres días después de haber sido votada.
 
-*Fracción reformada DOF 20-04-2011*
+*Fracción reformada DOF 20-04-2011, 07-05-2025*
 
-IV. Si el Pleno aprueba su presentación, el Presidente deberá dar curso en tiempo y forma ante la Suprema Corte de Justicia de la Nación, en ningún caso tardará más de tres días después de haber sido votada.
+IV. Se deroga.
 
-*Fracción adicionada DOF 20-04-2011*
+*Fracción adicionada DOF 20-04-2011. Derogada DOF 07-05-2025*
 
-2\. Sin perjuicio de lo dispuesto en los párrafos anteriores, el Presidente podrá por sí mismo, en uso de la representación originaria que ostenta de la Cámara, como lo dispone el artículo 23, numeral 1, inciso l), de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos, presentar demanda de controversia constitucional cuando lo estime necesario para defender los intereses de ésta, aún en los períodos de receso.
+2\. Se deroga.
 
-*Numeral reformado DOF 20-04-2011*
+*Numeral reformado DOF 20-04-2011. Derogado DOF 07-05-2025*
 
 ### CAPITULO V · De las Acciones de Inconstitucionalidad
 
@@ -3727,7 +3738,9 @@ IV. Dictar las medidas que estime pertinentes con base a la Ley y el presente Re
 
 ##### Artículo 262.
 
-1\. La Cámara podrá realizar inscripciones dentro del Recinto, en los espacios adecuados para tal fin, conforme a los Criterios para las Inscripciones de Honor en el Recinto de la Cámara de Diputados que emita la Comisión de Régimen, Reglamentos y Prácticas Parlamentarias. Para ello, deberá presentarse iniciativa en los términos de este Reglamento.
+1\. La Cámara podrá realizar inscripciones dentro del Recinto, en los espacios adecuados para tal fin, conforme al Reglamento para las Inscripciones de Honor en el Recinto de la Cámara de Diputados, que emita la Comisión de Régimen, Reglamentos y Prácticas Parlamentarias. Para ello, se deberá presentar una iniciativa, en los términos de este Reglamento.
+
+*Artículo reformado DOF 02-05-2024*
 
 ### CAPITULO III · Del Cabildeo
 
@@ -4359,17 +4372,25 @@ V. Anunciado el resultado de una votación, ésta no podrá modificarse por ning
 
 1\. Los órganos de gobierno, las comisiones ordinarias, comités y demás órganos legislativos, así como sus Juntas Directivas podrán realizar en todo momento y, a convocatoria de su respectiva Presidencia, con el acuerdo de su Junta Directiva, sus reuniones en la modalidad semipresencial, con el quórum establecido en el presente Reglamento, ya sea que las diputadas y los diputados concurran de manera física al lugar donde se cite la reunión o de forma telemática utilizando la Plataforma Digital.
 
-2\. Las convocatorias a reuniones ordinarias o extraordinarias deberán publicarse en la Gaceta Parlamentaria y se remitirán por vía electrónica al correo institucional de la diputada y del diputado que conformen la comisión o comité u órgano legislativo respectivo, con la anticipación que establece el Reglamento.
+2\. Las convocatorias a reuniones ordinarias o extraordinarias deberán publicarse en la Gaceta y se remitirán por vía electrónica al correo institucional de la diputada y del diputado que conformen la comisión o comité u órgano legislativo respectivo, con la anticipación que establece el Reglamento.
 
-3\. En caso de que una diputada o un diputado concurra de manera telemática, lo comunicará por vía electrónica al Presidente de la comisión o comité u órgano legislativo, para que le sea proporcionada la contraseña de acceso a la reunión por vía telemática.
+*Numeral reformado DOF 07-05-2025*
+
+3\. En caso de que una diputada o un diputado decida asistir, de manera telemática, lo comunicará, por vía electrónica, a la Presidencia de la comisión o comité u órgano legislativo, para que, el equipo técnico autorizado para ello, proporcione el usuario y la contraseña de acceso a la reunión convocada en modalidad semipresencial.
+
+*Numeral reformado DOF 07-05-2025*
 
 *Artículo adicionado DOF 18-10-2023*
 
 ##### Artículo 313.
 
-1\. La votación de los dictámenes que se aborden en la reunión respectiva se realizará mediante firma autógrafa para las diputadas y los diputados que concurran de manera física a la misma, y mediante la Plataforma Digital para los que concurran de manera telemática, garantizando, en todo momento, la inclusión de las Firmas Electrónicas al dictamen que en cualquier sentido se vote, mismas que deberán adjuntarse al dictamen que se remita a la Mesa Directiva y se publique en la Gaceta Parlamentaria. De toda asistencia y votación la Secretaría Técnica de la comisión o comité u órgano legislativo generará un registro electrónico para debida constancia en la propuesta de acta que realice la Secretaría de la Junta Directiva.
+1\. La votación de los dictámenes que se discutan en la reunión respectiva, se realizará a través de la Plataforma Digital, garantizando, en todo momento, la inclusión de las Firmas Electrónicas al dictamen que se remita a la Mesa Directiva y se publique en la Gaceta. La Secretaría Técnica, de la comisión o comité u órgano legislativo, generará un registro electrónico de todas las asistencias y votaciones para debida constancia en la propuesta de acta que realice la Secretaría de la Junta Directiva.
 
-2\. Las Secretarías Técnicas elaborarán un reporte de resultados de las votaciones, en donde consten los votos registrados presencialmente, los emitidos por medio de la Plataforma Digital y, en su caso, los que se emitan de viva voz, cuando ésta no se pueda utilizar por las diputadas y los diputados que concurran de manera remota, así como el sentido de cada voto. Cada asunto que se remita a la Mesa Directiva deberá contar con el mismo para poder ser procesado.
+*Numeral reformado DOF 07-05-2025*
+
+2\. Las Secretarías Técnicas elaborarán un reporte de resultados de las votaciones, en donde consten los votos emitidos por medio de la Plataforma Digital y, en su caso, los que se emitan de viva voz, cuando ésta no se pueda utilizar por las diputadas y los diputados, así como el sentido de cada voto. Todos los asuntos que tengan una votación nominal y que se remitan a la Mesa Directiva deberán acompañarse con el reporte de resultados y la lista de asistencia respectivos, para poder ser procesados.
+
+*Numeral reformado DOF 07-05-2025*
 
 3\. Las Secretarías Técnicas videograbarán las reuniones, que se celebren por la Plataforma Digital de videoconferencia, a efecto de contar con un respaldo de la participación, asistencia y registro de la emisión del voto de sus integrantes y, de esta manera darle certeza jurídica a las mismas. Una copia de la videograbación se entregará a la brevedad a la Mesa Directiva, como parte del expediente del asunto legislativo correspondiente.
 
@@ -5040,3 +5061,33 @@ SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓ
 **Segundo.** Para el caso de las minutas cuyo plazo para ser dictaminadas haya vencido se declara finalizado el proceso legislativo. La Presidencia de la Mesa Directiva enviará a la Colegisladora, antes de que concluya el año legislativo, un listado con el objeto de que proceda en consecuencia y actualice sus registros parlamentarios.
 
 SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 12 de diciembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Rúbrica.- Dip. Pedro Vázquez González, Secretario.- Rúbrica.
+
+### DECRETO por el que se expide el Reglamento para las Inscripciones de Honor en el Recinto de la Cámara de Diputados y se reforma el artículo 262 del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 2 de mayo de 2024*
+
+**Artículo Segundo.-** Se reforma el numeral 1 del artículo 262 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se abrogan los Criterios para Inscripciones de Honor de la Cámara de Diputados, publicados en el Diario Oficial de la Federación, el 3 de octubre de 2011.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 23 de abril de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Rúbrica.- Dip. Brenda Espinoza Lopez, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Cámara de Diputados, en materia de lenguaje inclusivo y optimización de trámites y procedimientos parlamentarios.
+
+*Publicado en el Diario Oficial de la Federación el 7 de mayo de 2025*
+
+**Artículo Único.-** Se reforman los artículos 2, numeral 1, fracciones XII y XIII; 66, numeral 1, fracción III; 183, numeral 1; 231, numeral 3; 233, numeral 1, fracción III; 312, numerales 2 y 3; y 313, numerales 1 y 2; se adiciona el numeral 7, al artículo 29 y se derogan los numerales 2, 3 y 4 del artículo 183, el artículo 185, y la fracción IV, numeral 1 y el numeral 2, del artículo 233 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 29 de abril de 2025.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Rúbrica.- Dip. José Luis Montalvo Luna, Secretario.- Rúbrica.
