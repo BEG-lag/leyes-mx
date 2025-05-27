@@ -1,0 +1,35 @@
+{
+  "slug": "reg_lsem",
+  "title": "Reglamento de la Ley del Servicio Exterior Mexicano",
+  "abbreviation": "RLSEM",
+  "published_dof": "2017-04-28",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2017-04-28",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSEM_orig_28abr17.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley del Servicio Exterior Mexicano.",
+      "dof_date": "2018-11-02",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSEM_ref01_02nov18.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se deroga el Artículo Sexto Transitorio del diverso por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley del Servicio Exterior Mexicano, publicado el 2 de noviembre de 2018.",
+      "dof_date": "2019-10-17",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSEM_ref02_17oct19.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman los artículos 82 y 84 del Reglamento de la Ley del Servicio Exterior Mexicano.",
+      "dof_date": "2025-05-27",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSEM_ref03_27may25.doc"
+    }
+  ]
+}
