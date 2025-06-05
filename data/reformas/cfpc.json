@@ -1,0 +1,75 @@
+{
+  "slug": "cfpc",
+  "title": "Código Federal de Procedimientos Civiles",
+  "abbreviation": "CFPC",
+  "published_dof": "1943-02-24",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc.htm",
+  "original": {
+    "dof_date": "1943-02-24",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc/CFPC_orig_24feb43_ima.zip"
+  },
+  "errata": [
+    {
+      "dof_date": "1943-03-13",
+      "url": null
+    }
+  ],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversos artículos del Código Federal de Procedimientos Civiles.",
+      "dof_date": "1988-01-12",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc/CFPC_ref01_12ene88_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Código de Comercio y del Código Federal de Procedimientos Civiles.",
+      "dof_date": "1993-07-22",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc/CFPC_ref02_22jul93_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Código Civil para el Distrito Federal en Materia Común y para toda la República en Materia Federal, del Código Federal de Procedimientos Civiles, del Código de Comercio y de la Ley Federal de Protección al Consumidor.",
+      "dof_date": "2000-05-29",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc/CFPC_ref03_29may00.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc/CFPC_ref03_29may00.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Código Federal de Procedimientos Civiles.",
+      "dof_date": "2002-12-18",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc/CFPC_ref04_18dic02.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc/CFPC_ref04_18dic02.doc"
+    },
+    {
+      "number": 5,
+      "title": "DECRETO por el que se modifica el artículo quinto transitorio del decreto por el que se reforman y adicionan diversas disposiciones del Código Civil para el Distrito Federal en Materia Común y para toda la República en Materia Federal, del Código Federal de Procedimientos Civiles, del Código de Comercio y de la Ley Federal de Protección al Consumidor, publicado el 29 de mayo de 2000.",
+      "dof_date": "2003-06-13",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc/CFPC_ref05_13jun03.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc/CFPC_ref05_13jun03.doc"
+    },
+    {
+      "number": 6,
+      "title": "DECRETO por el que se reforman diversas disposiciones del Código Federal de Procedimientos Civiles.",
+      "dof_date": "2008-06-20",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc/CFPC_ref06_20jun08.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc/CFPC_ref06_20jun08.doc"
+    },
+    {
+      "number": 7,
+      "title": "DECRETO por el que se reforma la fracción III del artículo 1347-A del Código de Comercio y la fracción III del artículo 571 del Código Federal de Procedimientos Civiles.",
+      "dof_date": "2008-12-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc/CFPC_ref07_30dic08.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc/CFPC_ref07_30dic08.doc"
+    },
+    {
+      "number": 12,
+      "title": "DECRETO por el que se expide la Ley de la Fiscalía General de la República, se abroga la Ley Orgánica de la Fiscalía General de la República y se reforman, adicionan y derogan diversas disposiciones de distintos ordenamientos legales.",
+      "dof_date": "2021-05-20",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc/CFPC_ref12_20may21.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc/CFPC_ref12_20may21.doc"
+    }
+  ]
+}
