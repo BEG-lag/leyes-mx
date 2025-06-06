@@ -3,12 +3,11 @@ title: Ley que Establece Bases para la Ejecución en México, por el Poder Ejecu
 abbreviation: LCCAIF
 slug: lccaif
 published_dof: 1960-12-31
-last_reform_dof: 2014-12-29
+last_reform_dof: 2025-06-06
 articles: 11
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/199_291214.doc
-archived: https://web.archive.org/web/20181105064026/http://www.diputados.gob.mx:80/LeyesBiblio/doc/199_291214.doc
-source_sha256: 2330e5e8a37e4c21cf3847ba8b23a14a4c2764a36db68779781000a7ab107701
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCCAIF.doc
+source_sha256: 170bf3c6782f44ad1ca7b7ecb7cc183d2a3700e74569f951c5607856651cce0b
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lccaif.htm
 history_since: 1997-05-07
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 29-12-2014
+Última reforma publicada DOF 06-06-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -39,13 +38,11 @@ Se aprueba el Convenio Constitutivo de la Asociación Internacional de Fomento, 
 
 ## ARTICULO 2o.
 
-Se autoriza al Gobierno Federal para que por conducto del Banco de México efectúe la siguiente aportación a la Asociación Internacional de Fomento hasta por el equivalente en Derechos Especiales de Giro, que a continuación se indica:
-
-a) 66´140,000 (sesenta y seis millones ciento cuarenta mil), por concepto de suscripción adicional correspondiente a la Decimosexta Reposición de Capital, cantidad que se adicionará a las suscripciones anteriores efectuadas por nuestro país.
+Se Autoriza al Gobierno Federal efectuar una aportación a la Asociación Internacional de Fomento hasta por el equivalente a 17,000,000 (diecisiete millones) de dólares de los Estados Unidos de América, correspondiente a la vigésima reposición de recursos. Esta cantidad se debe adicionar a las aportaciones anteriores efectuadas por nuestro país.
 
 *Artículo reformado DOF 08-01-1981, 28-12-1981, 04-11-1983. Fe de erratas al artículo DOF 21-05-1984. Reformado DOF 24-12-1984,*
 
-13-01-1986, 19-01-1988, 26-07-1990, 16-07-1993, 07-05-1997, 30-12-2008, 22-01-2009, 29-12-2014
+13-01-1986, 19-01-1988, 26-07-1990, 16-07-1993, 07-05-1997, 30-12-2008, 22-01-2009, 29-12-2014, 06-06-2025
 
 ## ARTICULO 3o.
 
@@ -95,7 +92,9 @@ Los funcionarios y empleados de la Asociación Internacional de Fomento, así co
 
 ## ARTICULO 11.
 
-El Gobierno Federal requerirá la autorización expresa del Congreso de la Unión para aceptar modificaciones a la suscripción de México a la Asociación Internacional de Fomento, aceptar enmiendas al Convenio respectivo, hacer préstamos a este Organismo y separarse del mismo.
+El Gobierno Federal requiere exclusivamente de la aprobación de la Cámara de Senadores del Congreso de la Unión, para la terminación, denuncia, suspensión, modificación, enmienda, retiro de reservas y formulación de declaraciones interpretativas del Convenio Constitutivo de la Asociación Internacional de Fomento. Esto de conformidad con lo dispuesto en el artículo 76, fracción I, segundo párrafo, de la Constitución Política de los Estados Unidos Mexicanos.
+
+*Artículo reformado DOF 06-06-2025*
 
 ## TRANSITORIO
 
@@ -196,3 +195,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 4 de diciembre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Lucero Saldaña Pérez, Secretaria.- Dip. Fernando Bribiesca Sahagún, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de diciembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma la Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo de la Asociación Internacional de Fomento.
+
+*Publicado en el Diario Oficial de la Federación el 6 de junio de 2025*
+
+**Artículo Primero.-** Se reforman los artículos 2o. y 11 de la Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo de la Asociación Internacional de Fomento, publicada en el Diario Oficial de la Federación el 31 de diciembre de 1960, modificada por decretos publicados en el Diario Oficial de la Federación el 8 de enero de 1981, 28 de diciembre de 1981, 4 de noviembre de 1983, 24 de diciembre de 1984, 13 de enero de 1986, 19 de enero de 1988, 26 de julio de 1990, 16 de julio de 1993, 7 de mayo de 1997, 1 de junio de 2001, 30 de diciembre de 2008, 22 de enero de 2009 y 29 de diciembre de 2014, para quedar como sigue:
+
+…….
+
+**Artículo Segundo.-** Se autoriza al Ejecutivo Federal para actualizar las aportaciones a que se refiere la Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo de la Asociación Internacional de Fomento, para dar cumplimiento a lo dispuesto en el artículo anterior.
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 28 de abril de 2025.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Lizeth Sánchez García, Secretaria.- Dip. Nayeli Arlen Fernández Cruz, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 06 de junio de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
