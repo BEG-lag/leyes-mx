@@ -3,12 +3,11 @@ title: Ley Orgánica del Congreso General de los Estados Unidos Mexicanos
 abbreviation: LOCG
 slug: locg
 published_dof: 1999-09-03
-last_reform_dof: 2022-12-09
+last_reform_dof: 2025-07-07
 articles: 151
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOCGEUM.doc
-archived: https://web.archive.org/web/20230219230517/http://www.diputados.gob.mx/LeyesBiblio/doc/LOCGEUM.doc
-source_sha256: 7941533debe1fb3196b62664d2ce0d7aa784128d2d342c2a64c8eb8e4123e078
-retrieved: 2023-02-19
+source_sha256: 80b9b09d20e647f852243f7d3cf9b41cd388e03b64ac5deb0226fbdd53c76069
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/locg.htm
 history_since: 2021-10-06
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 3 de septiembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-12-2022
+Última reforma publicada DOF 07-07-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Congreso de la Unión.
 
@@ -995,17 +994,19 @@ d) Cumplir las demás funciones que le confieren esta ley y los ordenamientos re
 
 ##### ARTICULO 53.
 
-1\. La Cámara cuenta con su propia Contraloría Interna, cuyo titular tiene a su cargo practicar auditorías, revisiones, investigaciones y verificaciones; recibir quejas y denuncias y aplicar los procedimientos y sanciones inherentes a las responsabilidades administrativas; así como conocer de los recursos de revocación, de conformidad con la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos, y llevar a cabo los procedimientos derivados de las inconformidades presentadas por contratistas y proveedores conforme a la normatividad aplicable. La Contraloría se ubica en el ámbito de la Conferencia para la Dirección y Programación de los Trabajos Legislativos y debe presentar a ésta un informe trimestral sobre el cumplimiento de sus funciones. Su titular es nombrado a propuesta de dicha Conferencia, por las dos terceras partes de los individuos presentes en el Pleno.
+1\. La Cámara cuenta con su propia Contraloría Interna, cuyo titular tiene a su cargo practicar auditorías, revisiones, investigaciones y verificaciones; recibir quejas y denuncias y aplicar los procedimientos y sanciones inherentes a las responsabilidades administrativas, así como conocer de los recursos de revocación, de conformidad con la Ley General de Responsabilidades Administrativas; llevar a cabo los procedimientos derivados de las inconformidades presentadas por contratistas y proveedores conforme a la normatividad aplicable; recibir y resguardar las declaraciones de situación patrimonial, de intereses y constancia de presentación de declaración fiscal que deban presentar las personas servidoras públicas y vigilar su registro; dar seguimiento y verificar la evolución patrimonial e intereses y, en su caso, emitir los certificados de no anomalías en la evolución patrimonial; participar en actos de fiscalización en materia de adquisiciones, obra pública y servicios relacionados con las mismas, vigilar el cumplimiento de la Norma en materia de entrega y recepción, practicar evaluaciones del desempeño a las unidades administrativas y parlamentarias, así como emitir opiniones a los proyectos de actualización de la normatividad interna; vigilar la atención de las obligaciones de transparencia que le competen conforme a sus atribuciones; tutelar los derechos de acceso a la información y la protección de datos personales; conocer y resolver los recursos de revisión interpuestos por personas solicitantes. La Contraloría se ubica en el ámbito de la Conferencia para la Dirección y Programación de los Trabajos Legislativos y debe presentar a ésta un informe trimestral sobre el cumplimiento de sus funciones. Su titular es nombrado a propuesta de dicha Conferencia, por las dos terceras partes de los individuos presentes en el Pleno.
 
-2\. La Contraloría Interna cuenta con las Direcciones Generales de Auditoría, de Control y Evaluación y de Quejas, Denuncias e Inconformidades.
+2\. La Contraloría Interna cuenta con las Direcciones Generales de Auditoría; de Control y Evaluación; de Quejas, Denuncias e Inconformidades; y de Situación y Evolución Patrimonial:
 
-a) A la Dirección General de Auditoría le corresponde elaborar, aplicar y verificar el cumplimiento del programa anual de control y auditoría, realizar auditorías y aclaración de las observaciones hasta la solventación y/o elaboración de los dictámenes de responsabilidades; vigilar que el manejo y aplicación de los recursos financieros, humanos y materiales se lleven a cabo de acuerdo con las disposiciones aplicables.
+a) A la Dirección General de Auditoría le corresponde elaborar, aplicar y verificar el cumplimiento del programa anual de auditoría, realizar auditorías y aclaración de las observaciones hasta la solventación y/o elaboración de los proyectos de oficio de vista; vigilar que el manejo y aplicación de los recursos financieros, humanos y materiales se lleven a cabo de acuerdo con las disposiciones aplicables.
 
-b) A la Dirección General de Control y Evaluación le corresponde diseñar, implantar, supervisar y evaluar los mecanismos de control de la gestión de las unidades administrativas de la Cámara y participar en actos de fiscalización.
+b) A la Dirección General de Control y Evaluación le corresponde diseñar, implantar, supervisar y evaluar los mecanismos de control de la gestión de las unidades administrativas de la Cámara; intervenir en actos de control y verificación, de entrega y recepción y promover la cultura de mejora continua y de rendición de cuentas.
 
-c) A la Dirección General de Quejas, Denuncias e Inconformidades le corresponde recibir e investigar las quejas, denuncias e inconformidades interpuestas contra servidores públicos de la Cámara, en el desempeño de sus funciones o con motivo de ellas, notificar el inicio del procedimiento de responsabilidad administrativa, investigar y substanciar los procedimientos en materia de responsabilidades administrativas e inconformidades previstos en las disposiciones legales y normativas aplicables, dictar las resoluciones correspondientes, e imponer las sanciones en términos de la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos; atender e intervenir en los diferentes medios de impugnación ante las autoridades competentes e interponer los recursos legales que correspondan en los asuntos que intervenga, así como representar a la Contraloría Interna en los recursos legales y ante las autoridades jurisdiccionales locales o federales.
+c) A la Dirección General de Quejas, Denuncias e Inconformidades le corresponde recibir e investigar las quejas, denuncias e inconformidades interpuestas contra personas servidoras públicas de la Cámara, en el desempeño de sus funciones o con motivo de ellas, notificar el inicio del procedimiento de responsabilidad administrativa, investigar y substanciar los procedimientos en materia de responsabilidades administrativas, dictar las resoluciones correspondientes, e imponer las sanciones en términos de la Ley General de Responsabilidades Administrativas; atender e intervenir en los diferentes medios de impugnación ante las autoridades competentes e interponer los recursos legales que correspondan en los asuntos que intervenga, representar a la Contraloría Interna en los recursos legales y ante las autoridades jurisdiccionales locales o federales, substanciar y/o resolver las inconformidades, conciliaciones y medios de impugnación previstos en las disposiciones en materia de adquisiciones, arrendamientos, servicios, obras públicas y servicios relacionados con las mismas de la Cámara de Diputados y los Lineamientos Generales en Materia de Administración del Canal de Televisión del Congreso General de los Estados Unidos Mexicanos.
 
-*Artículo reformado DOF 24-12-2007*
+d) A la Dirección General de Situación y Evolución Patrimonial le corresponde asesorar, recibir, resguardar y registrar las declaraciones de situación patrimonial y de intereses que deban presentar las personas servidoras públicas; dar seguimiento, investigar y verificar la evolución patrimonial; emitir el certificado de no anomalías conforme a la ley de la materia y demás disposiciones aplicables, así como, certificar documentos que, por el ejercicio de sus funciones, obren en sus archivos.
+
+*Artículo reformado DOF 24-12-2007, 07-07-2025*
 
 ##### ARTICULO 54.
 
@@ -1119,9 +1120,13 @@ k) Aprobado el dictamen, cuando así lo acuerde el Presidente, el candidato cuyo
 
 ##### ARTICULO 57 QUÁTER.
 
-1\. La Cámara de Diputados a través de la instancia que determine la ley, podrá investigar, sustanciar, y resolver sobre las faltas administrativas no graves de los titulares de los Órganos Internos de Control de los organismos con autonomía reconocida en la Constitución y que ejerzan recursos del Presupuesto de Egresos de la Federación.
+1\. La Cámara de Diputados a través de la Dirección General de Quejas, Denuncias e Inconformidades de la Contraloría Interna, podrá investigar, sustanciar, y resolver sobre las faltas administrativas no graves de las personas titulares de los Órganos Internos de Control de los organismos con autonomía reconocida en la Constitución y que ejerzan recursos del Presupuesto de Egresos de la Federación.
 
-2\. Asimismo será competente para investigar y sustanciar las faltas administrativas graves cuya sanción corresponde al Tribunal Federal de Justicia Administrativa, de conformidad con lo dispuesto por la Ley General de Responsabilidades Administrativas y demás normas jurídicas aplicables.
+*Numeral reformado DOF 07-07-2025*
+
+2\. Asimismo será competente para investigar y sustanciar las faltas administrativas graves de las personas titulares de los Órganos Internos de Control de los organismos con autonomía reconocida en la Constitución, cuya sanción corresponde al Tribunal Federal de Justicia Administrativa, de conformidad con lo dispuesto por la Ley General de Responsabilidades Administrativas y demás normas jurídicas aplicables.
+
+*Numeral reformado DOF 07-07-2025*
 
 3\. En el ejercicio de sus funciones, dicha instancia deberá garantizar la separación entre las áreas encargadas de la investigación, sustanciación y resolución de los procedimientos, en los términos previstos por la Ley General de Responsabilidades Administrativas.
 
@@ -1875,9 +1880,17 @@ k) Realizar la defensa jurídica de las resoluciones que emita, cuando sean impu
 
 l) Expedir con la intervención de su titular, la certificación de los documentos que obren en sus archivos cuando así se requiera;
 
-m) Emitir las normas administrativas internas, en el ámbito de sus atribuciones, que estime convenientes para regular su funcionamiento, las cuales deberán ser previamente sancionadas por la Mesa Directiva, y
+m) Emitir las normas administrativas internas, en el ámbito de sus atribuciones, que estime convenientes para regular su funcionamiento, las cuales deberán ser previamente sancionadas por la Mesa Directiva;
 
-n) Las demás que determine la Mesa Directiva.
+*Inciso reformado DOF 02-07-2025*
+
+n) Ejercer las funciones, competencias y atribuciones en materia de Transparencia, Acceso a la Información Pública y Protección de Datos Personales en Posesión de Sujetos Obligados que se establecen en las leyes de la materia, y
+
+*Inciso adicionado DOF 02-07-2025*
+
+ñ) Las demás que determine la Mesa Directiva.
+
+*Inciso recorrido DOF 02-07-2025*
 
 2\. La Contraloría Interna se auxiliará de las áreas que a continuación se enlistan, cuyas funciones se organizarán y desarrollarán en los ordenamientos administrativos y manuales correspondientes:
 
@@ -1887,9 +1900,17 @@ b) Subcontraloría de Responsabilidades, Quejas y Denuncias;
 
 c) Subcontraloría de Evaluación de la Gestión Administrativa;
 
-d) Subcontraloría de Evaluación de la Gestión Parlamentaria, y
+d) Subcontraloría de Evaluación de la Gestión Parlamentaria;
 
-e) Coordinación de Auditoría a Grupos Parlamentarios.
+*Inciso reformado DOF 02-07-2025*
+
+e) Coordinación de Auditoría a Grupos Parlamentarios, y
+
+*Inciso reformado DOF 02-07-2025*
+
+f) Unidad de Anticorrupción y Transparencia.
+
+*Inciso adicionado DOF 02-07-2025*
 
 3\. Las resoluciones del contralor interno se darán a conocer previamente a la Mesa Directiva por conducto de su Presidente.
 
@@ -3058,3 +3079,33 @@ Ciudad de México, a 5 de octubre de 2021.- Dip. Sergio Carlos Gutiérrez Luna, 
 **Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
 
 Ciudad de México, a 4 de noviembre de 2022.- Sen. Alejandro Armenta Mier, Presidente.- Rúbrica.- Dip. Santiago Creel Miranda, Presidente.- Rúbrica.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbrica.- Dip. María del Carmen Pinete Vargas, Secretaria.- Rúbrica.
+
+### DECRETO por el que se adicionan un inciso n) al numeral 1, y un inciso f) al numeral 2 al artículo 113 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 2 de julio de 2025*
+
+**Artículo Único.-** Se adicionan un inciso n), recorriéndose el subsecuente en su orden, al numeral 1, y un inciso f) al numeral 2 al artículo 113 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos, para quedar como sigue:
+
+…….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 23 de junio de 2025.- Sen. Gerardo Fernández Noroña, Presidente.- Rúbrica.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Rúbrica.- Sen. Julieta Andrea Ramírez Padilla, Secretaria.- Rúbrica.- Dip. Nayeli Arlen Fernández Cruz, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan los artículos 53 y 57 QUÁTER, de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 7 de julio de 2025*
+
+**Artículo Único.-** Se reforman los artículos 53 y 57 QUÁTER, numerales 1 y 2, de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** En un plazo no mayor a seis meses, a partir de la entrada en vigor de esta reforma, se deberán adecuar los instrumentos normativos internos, conforme a las atribuciones conferidas en el presente Decreto a la Contraloría Interna de la Cámara de Diputados.
+
+Ciudad de México, a 26 de junio de 2025.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Rúbrica.- Sen. Gerardo Fernández Noroña, Presidente.- Rúbrica.- Dip. José Luis Montalvo Luna, Secretario.- Rúbrica.- Sen. Lizeth Sánchez García, Secretaria.- Rúbrica.
