@@ -3,12 +3,11 @@ title: Código de Justicia Militar
 abbreviation: CJM
 slug: cjm
 published_dof: 1933-08-31
-last_reform_dof: 2023-09-05
-articles: 949
+last_reform_dof: 2025-07-16
+articles: 954
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/CJM.doc
-archived: https://web.archive.org/web/20240405093616/https://www.diputados.gob.mx/LeyesBiblio/doc/CJM.doc
-source_sha256: 13f7f5243cdfdde27b1c5cf4d6ef888070f4349d28c4379acc488d7aca798010
-retrieved: 2024-04-05
+source_sha256: ed80465d36d0081dbf589ee5efff761139184fd066eeb106422016cd79d97af3
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cjm.htm
 history_since: 2005-06-29
 ---
@@ -19,9 +18,7 @@ Nuevo Código publicado en el Diario Oficial de la Federación el 31 de agosto d
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 21-06-2018
-
-Declaratoria de invalidez de artículos por Sentencia de la SCJN DOF 05-09-2023 y notificados los puntos resolutivos previamente al Congreso de la Unión para efectos legales el 19-04-2023
+Última reforma publicada DOF 16-07-2025
 
 Al margen un sello que dice: Poder Ejecutivo Federal.- Estados Unidos Mexicanos.- México.- Secretaría de Gobernación.
 
@@ -43,7 +40,9 @@ CODIGO DE JUSTICIA MILITAR
 
 La administración de la justicia militar corresponde a:
 
-I.- El Supremo Tribunal Militar;
+I.- El Tribunal Superior Militar;
+
+*Fracción reformada DOF 16-07-2025*
 
 II.- (Se deroga).
 
@@ -57,29 +56,33 @@ III. (Se deroga).
 
 *Fracción derogada DOF 16-05-2016*
 
-III Bis. Los Jueces Militares de Control, y
+III Bis.- Los Juzgados Militares de Control;
 
-*Fracción adicionada DOF 16-05-2016*
+*Fracción adicionada DOF 16-05-2016. Reformada DOF 16-07-2025*
 
 IV. (Se deroga).
 
 *Fracción derogada DOF 16-05-2016*
 
-V.- Los Jueces de Ejecución de Sentencia.
+V.- Los Juzgados Militares de Ejecución de Sentencia.
+
+*Fracción reformada DOF 16-07-2025*
 
 *Artículo reformado DOF 13-06-2014*
 
 ##### Artículo 2o.
 
-Son auxiliares de la administración de justicia:
+Son auxiliares de la administración de justicia militar:
 
-I. Los Jueces de Control del orden común o federal;
+*Párrafo reformado DOF 16-07-2025*
 
-*Fracción reformada DOF 16-05-2016*
+I.- Las personas Juzgadoras de Control del orden común o federal;
 
-II.- La policía ministerial militar, policía militar y la policía civil;
+*Fracción reformada DOF 16-05-2016, 16-07-2025*
 
-*Fracción reformada DOF 13-06-2014, 16-05-2016*
+II.- La Policía Ministerial Militar, Policía Militar, Policía Naval y la Guardia Nacional;
+
+*Fracción reformada DOF 13-06-2014, 16-05-2016, 16-07-2025*
 
 III.- (Se deroga).
 
@@ -89,21 +92,23 @@ III Bis.- La Coordinación de Servicios Periciales y Ciencias Forenses;
 
 *Fracción adicionada DOF 16-05-2016*
 
-IV.- El jefe del archivo judicial y biblioteca, y
+IV.- La persona titular del archivo judicial y biblioteca, y
 
-*Fracción reformada DOF 16-05-2016*
+*Fracción reformada DOF 16-05-2016, 16-07-2025*
 
 V.- Los demás a quienes las leyes les atribuyan ese carácter.
 
 *Fracción reformada DOF 16-05-2016*
 
-#### CAPITULO II · Del Supremo Tribunal Militar
+#### CAPITULO II · Del Tribunal Superior Militar
+
+*Denominación del Capítulo reformada DOF 16-07-2025*
 
 ##### Artículo 3o.
 
-El Tribunal Superior Militar se compondrá: de un presidente, general de División procedente de arma Diplomado de Estado Mayor y cuatro magistrados, generales de Brigada del servicio de Justicia Militar.
+El Tribunal Superior Militar se compondrá de un presidente, General de División procedente de arma de Estado Mayor y cuatro magistrados, Generales de Brigada del servicio de Justicia Militar.
 
-*Artículo reformado DOF 16-05-2016*
+*Artículo reformado DOF 16-05-2016, 16-07-2025*
 
 ##### Artículo 4o.
 
@@ -143,13 +148,15 @@ Para ser secretario de acuerdos del Tribunal Superior Militar se requiere: ser m
 
 ##### Artículo 7o.
 
-La Secretaría de la Defensa Nacional nombrará al presidente y magistrados del Supremo Tribunal Militar, por acuerdo del Presidente de la República; los secretarios y personal subalterno del mismo, serán nombrados por la propia Secretaría. La protesta se otorgará por el presidente y los magistrados, ante la referida Secretaría de la Defensa Nacional y por los secretarios y personal subalterno, ante el citado Supremo Tribunal.
+La Secretaría de la Defensa Nacional nombrará a la persona titular de la presidencia y de las magistraturas del Tribunal Superior Militar por acuerdo de la persona titular de la Presidencia de la República; los secretarios y personal subalterno del mismo, serán nombrados por la propia Secretaría. La protesta se otorgará por la persona titular de la presidencia y de las magistraturas, ante la referida Secretaría de la Defensa Nacional y por los secretarios y personal subalterno, ante el citado Tribunal.
 
-*Artículo reformado DOF 09-04-2012*
+*Artículo reformado DOF 09-04-2012, 16-07-2025*
 
 ##### Artículo 8o.
 
-Las faltas temporales del presidente del Supremo Tribunal, se suplirán por los magistrados en el orden de su designación. Al secretario de acuerdos lo suplirá el secretario auxiliar, y a éste uno de los oficiales mayores.
+Las faltas temporales de la persona titular de la presidencia del Tribunal Superior Militar, se suplirán por las personas titulares de las magistraturas en el orden de su designación. Al secretario de acuerdos lo suplirá el secretario auxiliar, y a éste uno de los oficiales mayores.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 9o.
 
@@ -163,15 +170,25 @@ El Tribunal Superior Militar funcionará en pleno y en salas unitarias. En pleno
 
 ##### Artículo 9o. Bis.
 
-Habrá un Tribunal Militar de Juicio Oral, cuando menos en cada una de las plazas en que se encuentre establecida una prisión militar, con la jurisdicción que determine la Secretaría de la Defensa Nacional, se integrará de la forma siguiente:
+Habrá un Tribunal Militar de Juicio Oral, cuando menos en cada una de las plazas en que se encuentre establecida una prisión militar, con la jurisdicción que determine la Secretaría de la Defensa Nacional, cuya integración será de la forma siguiente:
 
-I.- Dos jueces pertenecientes al Servicio de Justicia Militar o Naval licenciados en derecho, fungiendo como presidente el de mayor jerarquía y en caso de igualdad, el de mayor antigüedad.
+*Párrafo reformado DOF 16-07-2025*
 
-II.- Uno de Arma del Ejército o Fuerza Aérea o su equivalente en la Armada de México.
+I.- Dos Personas Juzgadoras pertenecientes al Servicio de Justicia Militar o Naval Licenciados en Derecho, fungiendo como Presidente el de mayor jerarquía y en caso de igualdad, el de mayor antigüedad.
 
-III.- Los secretarios que las necesidades del servicio requieran.
+*Fracción reformada DOF 16-07-2025*
 
-IV.- Un administrador de la sala de Audiencias.
+II.- Una Persona Juzgadora de Arma del Ejército o Fuerza Aérea o su equivalente en la Armada.
+
+*Fracción reformada DOF 16-07-2025*
+
+III.- Las personas secretarias que las necesidades del servicio requieran.
+
+*Fracción reformada DOF 16-07-2025*
+
+IV.- Una persona administradora de la sala de audiencias.
+
+*Fracción reformada DOF 16-07-2025*
 
 V.- El personal subalterno que las necesidades del servicio requieran.
 
@@ -373,9 +390,13 @@ V. El personal administrativo de apoyo que sea necesario.
 
 ##### Artículo 30 Quáter.
 
-Para ser Juez Militar de Control será indispensable reunir los requisitos siguientes:
+Para ser titular de un Juzgado Militar de Control será indispensable reunir los requisitos siguientes:
 
-I.- Ostentar la jerarquía de Coronel o Teniente Coronel del servicio de Justicia Militar o sus equivalentes en la Armada de México.
+*Párrafo reformado DOF 16-07-2025*
+
+I.- Ostentar la jerarquía de Coronel o Teniente Coronel del servicio de Justicia Militar o sus equivalentes en la Armada.
+
+*Fracción reformada DOF 16-07-2025*
 
 II.- Contar con siete años de experiencia profesional en el Servicio de Justicia Militar o Naval.
 
@@ -417,9 +438,13 @@ V. El personal subalterno que las necesidades del servicio requieran.
 
 ##### Artículo 30 Séptimus.
 
-Para ser Juez Militar de Ejecución de Sentencias, será indispensable reunir los requisitos siguientes:
+Para ser titular de un Juzgado Militar de Ejecución de Sentencias, será indispensable reunir los requisitos siguientes:
 
-I. Ostentar la jerarquía de Coronel o Teniente Coronel del servicio de Justicia Militar o sus equivalentes en la Armada de México.
+*Párrafo reformado DOF 16-07-2025*
+
+I.- Ostentar la jerarquía de Coronel o Teniente Coronel del servicio de Justicia Militar o sus equivalentes en la Armada.
+
+*Fracción reformada DOF 16-07-2025*
 
 II. Contar con siete años de experiencia profesional en el Servicio de Justicia Militar o Naval.
 
@@ -463,9 +488,9 @@ III. Reunir además los requisitos previstos en las fracciones III y V del artí
 
 ##### Artículo 34.
 
-El archivo judicial constituye parte integrante de la Dirección General de Archivo e Historia, a cuyo reglamento se sujetará en el orden técnico, sin perjuicio de que para su funcionamiento especial se rija por las instrucciones particulares que dé la Secretaría de la Defensa Nacional por conducto del presidente del Supremo Tribunal Militar, cuerpo al que el mencionado archivo quedará adscrito.
+El archivo judicial constituye parte integrante de la Dirección General de Archivo e Historia, a cuyo reglamento se sujetará en el orden técnico, sin perjuicio de que para su funcionamiento especial se rija por las instrucciones particulares que dé la Secretaría de la Defensa Nacional por conducto de la persona titular de la presidencia del Tribunal Superior Militar, cuerpo al que el mencionado archivo quedará adscrito.
 
-*Artículo reformado DOF 09-04-2012, 13-06-2014*
+*Artículo reformado DOF 09-04-2012, 13-06-2014, 16-07-2025*
 
 ##### Artículo 35.
 
@@ -621,19 +646,25 @@ II. Las de los Fiscales Militares Adjunto y Especiales y las de los agentes del 
 
 ##### Artículo 47.
 
-En el ejercicio de la investigación de los delitos que sean competencia de la jurisdicción militar, la Policía Ministerial Militar actuará bajo la conducción y mando del Ministerio Público, y se compondrá:
+En el ejercicio de la investigación de los delitos que sean competencia de la jurisdicción militar, la Policía Ministerial Militar y en su caso, las Policías Militar, Naval y la Guardia Nacional, actuarán bajo la conducción y mando del Ministerio Público Militar.
 
-*Párrafo reformado DOF 22-07-1994, 13-06-2014*
+*Párrafo reformado DOF 22-07-1994, 13-06-2014, 16-07-2025*
+
+La Policía Ministerial Militar, se compondrá:
+
+*Párrafo adicionado DOF 16-07-2025*
 
 I. (Se deroga).
 
 *Fracción derogada DOF 22-07-1994*
 
-II.- de un cuerpo permanente;
+II.- De un cuerpo permanente, y
 
-III.- De los militares que en virtud de su cargo o comisión, desempeñen accidentalmente las funciones de Policía Ministerial Militar.
+*Fracción reformada DOF 16-07-2025*
 
-*Fracción reformada DOF 13-06-2014*
+III.- Del personal militar que, en virtud de su cargo o comisión, desempeñen accidentalmente las funciones de Policía Ministerial Militar.
+
+*Fracción reformada DOF 13-06-2014, 16-07-2025*
 
 ##### Artículo 48.
 
@@ -645,21 +676,15 @@ La Policía Ministerial Militar permanente se compondrá del personal que design
 
 Las funciones de la Policía Ministerial Militar a que se refiere la fracción III del artículo 47, se ejercen:
 
-*Párrafo reformado DOF 13-06-2014*
+I.- Por los Jefes y Oficiales del Servicio de Vigilancia y sus equivalentes en la Armada y Guardia Nacional;
 
-I.- Por los Jefes y Oficiales del Servicio de Vigilancia;
+II.- Por los Oficiales de Cuartel, de Día, de Permanencia y sus equivalentes en la Armada y Guardia Nacional;
 
-II.- Por los Oficiales de Cuartel, de Día, de Permanencia y sus equivalentes en la Armada;
+III.- Por los Comandantes de Guardia y sus equivalentes en la Armada y Guardia Nacional, y
 
-*Fracción reformada DOF 13-06-2014*
+IV.- Por Comandantes de los Servicios de Arma y sus equivalentes en la Armada y Guardia Nacional.
 
-III.- Por los Comandantes de Guardia:
-
-IV.- Por Comandantes de los Servicios de Arma.
-
-*Fracción reformada DOF 13-06-2014*
-
-*Artículo reformado DOF 29-09-1937*
+*Artículo reformado DOF 29-09-1937, 13-06-2014, 16-07-2025*
 
 ##### Artículo 49 Bis.
 
@@ -757,13 +782,13 @@ La defensa pública de calidad a que se refiere el artículo 17 de la Constituci
 
 ##### Artículo 51.
 
-La acción de la Defensoría de Oficio Militar, en favor de los imputados a quienes deba prestar sus servicios, no se limitará a los tribunales militares, sino se extenderá a los del orden común y federal, cuando los hechos tengan relación con actos del servicio.
+La acción de la Defensoría de Oficio Militar, en favor de las personas militares imputadas quienes deban prestar sus servicios, no se limitará a los tribunales militares, sino se extenderá a los del orden común y federal, cuando los hechos tengan relación con actos del servicio.
 
-La defensa es un derecho fundamental e irrenunciable que asiste a todo imputado.
+La defensa es un derecho fundamental e irrenunciable que asiste al personal militar imputado.
 
-Se entenderá por una defensa técnica la que debe realizar el Defensor de Oficio Militar a favor del imputado desde su detención y a lo largo de todo su proceso, sin perjuicio de los actos de defensa material que el propio imputado pueda llevar a cabo.
+Se entenderá por una defensa técnica la que debe realizar la Defensoría de Oficio Militar a favor de la persona imputada desde su detención y a lo largo de todo su proceso, sin perjuicio de los actos de defensa material que el propio imputado pueda llevar a cabo.
 
-*Artículo reformado DOF 16-05-2016*
+*Artículo reformado DOF 16-05-2016, 16-07-2025*
 
 #### CAPITULO II · De la Defensoría de Oficio Militar
 
@@ -823,35 +848,37 @@ II.- Los del orden común o federal, siempre y cuando no tenga la condición de 
 
 *Párrafo reformado DOF 13-06-2014*
 
-a).- Que fueren cometidos por militares en los momentos de estar en servicio o con motivo de actos del mismo;
+a).- Que fueren cometidos por el personal militar, en los momentos de estar en servicio o con motivo de actos del mismo;
 
-b).- Que fueren cometidos por militares en un buque de guerra o en edificio o punto militar u ocupado militarmente, siempre que, como consecuencia, se produzca tumulto o desorden en la tropa que se encuentre en el sitio donde el delito se haya cometido o se interrumpa o perjudique el servicio militar;
+*Inciso reformado DOF 16-07-2025*
 
-*Inciso reformado DOF 13-06-2014*
+b).- Que fueren cometidos por el personal militar en un buque de guerra o en edificio o punto militar u ocupado militarmente o siempre que, como consecuencia, se produzca tumulto o desorden en la tropa que se encuentre en el sitio donde el delito se haya cometido o se interrumpa o perjudique el servicio militar;
+
+*Inciso reformado DOF 13-06-2014, 16-07-2025*
 
 c).- Se deroga.
 
 *Inciso derogado DOF 13-06-2014*
 
-d).- Que fueren cometidos por militares frente a tropa formada o ante la bandera;
+d).- Que fueren cometidos por personal militar frente a tropa formada o ante la bandera;
 
-*Inciso reformado DOF 13-06-2014*
+*Inciso reformado DOF 13-06-2014, 16-07-2025*
 
-e).- Que el delito fuere cometido por militares en conexión con otro de aquellos a que se refiere la fracción I.
+e).- Que el delito fuere cometido por personal militar en conexión con otro de aquellos a que se refiere la fracción I.
 
-*Inciso reformado DOF 13-06-2014*
+*Inciso reformado DOF 13-06-2014, 16-07-2025*
 
-Los delitos del orden común o federal que fueren cometidos por militares en tiempo de guerra, territorio declarado en ley marcial, o cualquiera de los supuestos previstos en la Constitución, corresponderán a la jurisdicción militar siempre y cuando el sujeto pasivo no tenga la condición de civil.
+Los delitos del orden común o federal que fueren cometidos por personal militar en tiempo de guerra, territorio declarado en ley marcial, o cualquiera de los supuestos previstos en la Constitución, corresponderán a la jurisdicción militar siempre y cuando el sujeto pasivo no tenga la condición de civil.
 
-*Párrafo adicionado DOF 13-06-2014*
+*Párrafo adicionado DOF 13-06-2014. Reformado DOF 16-07-2025*
 
-En todos los casos, cuando concurran militares y civiles como sujetos activos, solo los primeros podrán ser juzgados por la justicia militar.
+En todos los casos, cuando concurran personal militar y civiles como sujetos activos, solo los primeros podrán ser juzgados por la justicia militar.
 
-*Párrafo reformado DOF 13-06-2014*
+*Párrafo reformado DOF 13-06-2014, 16-07-2025*
 
-Los delitos del orden común que exijan querella, necesaria para su averiguación y castigo, no serán de la competencia de los tribunales militares, sino en los casos previstos en el inciso (e) de la fracción II.
+Los delitos del orden común que exijan querella, necesaria para su averiguación y sanción, no serán de la competencia de los tribunales militares, sino en los casos previstos en el inciso e) de la fracción II.
 
-*Fe de erratas al párrafo DOF 27-09-1933. Reformado DOF 13-06-2014*
+*Fe de erratas al párrafo DOF 27-09-1933. Reformado DOF 13-06-2014, 16-07-2025*
 
 ##### Artículo 58.
 
@@ -863,9 +890,9 @@ La jurisdicción penal militar, no es prorrogable ni renunciable.
 
 ##### Artículo 60.
 
-Cuando haya de juzgarse a un militar por delito de la competencia del fuero militar, encontrándose procesado por alguno del orden común o federal, la autoridad judicial militar si tiene conocimiento del lugar en que el inculpado se halle detenido, y si no, desde el momento en que tal circunstancia le fuere sabida, librará oficio informativo a la autoridad judicial del orden común o federal, solicitando su colaboración para celebrar la audiencia inicial o el acto procesal que corresponda.
+Cuando haya de juzgarse al personal militar por delito de la competencia de la jurisdicción militar, encontrándose sujeto a proceso por alguno del orden común o federal, la autoridad judicial militar si tiene conocimiento del lugar en que la persona inculpada se halle detenida, y si no, desde el momento en que tal circunstancia le fuere sabida, librará oficio informativo a la autoridad judicial del orden común o federal, solicitando su colaboración para celebrar la audiencia inicial o el acto procesal que corresponda.
 
-*Artículo reformado DOF 16-05-2016*
+*Artículo reformado DOF 16-05-2016, 16-07-2025*
 
 ##### Artículo 61.
 
@@ -901,7 +928,9 @@ Si el ejército estuviere en territorio de una potencia amiga o neutral, se obse
 
 *Artículo derogado DOF 16-05-2016*
 
-#### CAPITULO II · Supremo Tribunal Militar y secretarios
+#### CAPITULO II · Tribunal Superior Militar y secretarios
+
+*Denominación del Capítulo reformada DOF 16-07-2025*
 
 ##### Artículo 67.
 
@@ -975,69 +1004,91 @@ También conocerá de las resoluciones emitidas por el Tribunal Militar de Juici
 
 ##### Artículo 68.
 
-Son atribuciones del Supremo Tribunal Militar:
+Son atribuciones del Tribunal Superior Militar:
 
-I. Conceder licencias a los magistrados, jueces, secretarios y demás empleados subalternos del tribunal, hasta por ocho días, dando aviso a la Secretaría de la Defensa Nacional;
+*Párrafo reformado DOF 16-07-2025*
 
-*Fracción reformada DOF 09-04-2012*
+I.- Conceder licencias a las personas magistradas, jueces, secretarias y demás empleadas subalternas del tribunal, hasta por ocho días, dando aviso a la Secretaría de la Defensa Nacional;
 
-II.- resolver las reclamaciones de los jueces contra excitativas de justicia y demás providencias y acuerdos del presidente del Supremo Tribunal, en ejercicio de sus atribuciones;
+*Fracción reformada DOF 09-04-2012, 16-07-2025, 16-07-2025*
+
+II.- Resolver las reclamaciones de los jueces contra excitativas de justicia y demás providencias y acuerdos del presidente del Tribunal Superior Militar, en ejercicio de sus atribuciones;
+
+*Fracción reformada DOF 16-07-2025*
 
 III. Proponer a la Secretaría de la Defensa Nacional las reformas que estime conveniente se introduzcan en la legislación militar;
 
 *Fracción reformada DOF 09-04-2012, 16-05-2016*
 
-IV. Expedir acuerdos y circulares, dando instrucciones a los funcionarios de la administración de justicia militar, encaminadas a obtener el mejor desempeño de su cargo;
+IV.- Expedir acuerdos y circulares, dando instrucciones a las personas funcionarias de la administración de justicia militar, encaminadas a obtener el mejor desempeño de su cargo;
 
-*Fracción reformada DOF 16-05-2016*
+*Fracción reformada DOF 16-05-2016, 16-07-2025*
 
-V. formular el reglamento del mismo Supremo Tribunal y someterlo a la aprobación de la Secretaría de la Defensa Nacional;
+V.- Formular el reglamento del mismo Tribunal Superior Militar y someterlo a la aprobación de la Secretaría de la Defensa Nacional;
 
-*Fracción reformada DOF 09-04-2012*
+*Fracción reformada DOF 09-04-2012, 16-07-2025*
 
-VI. proponer a la Secretaría de la Defensa Nacional los cambios de residencia y jurisdicción de funcionarios y empleados de justicia militar, según lo exijan las necesidades del servicio;
+VI.- Proponer a la Secretaría de la Defensa Nacional los cambios de residencia y jurisdicción de personas funcionarias y empleadas de justicia militar, según lo exijan las necesidades del servicio;
 
-*Fracción reformada DOF 09-04-2012*
+*Fracción reformada DOF 09-04-2012, 16-07-2025*
 
-VII. Suministrar al Fiscal General de Justicia Militar, los datos necesarios para la formación de la estadística criminal militar;
+VII.- Suministrar a la Fiscalía General de Justicia Militar, los datos necesarios para la formación de la estadística criminal militar;
 
-*Fracción reformada DOF 16-05-2016*
+*Fracción reformada DOF 16-05-2016, 16-07-2025*
 
 VII Bis. Resolver las apelaciones cuya competencia no esté señalada para las salas unitarias;
 
 *Fracción adicionada DOF 16-05-2016*
 
-VIII.- las demás que determinen las leyes y reglamentos.
+VIII.- Las demás que determinen las leyes y reglamentos.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 69.
 
-Corresponde al presidente del Supremo Tribunal Militar:
+Corresponde a la persona titular de la presidencia del Tribunal Superior Militar:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I. Presidir las audiencias y dirigir los debates;
 
 *Fracción reformada DOF 16-05-2016*
 
-II.- recibir quejas e informes sobre demoras, excesos o faltas en el despacho de los negocios. Si las faltas fueren leves, dictará las providencias oportunas para su corrección; pero si fueren graves, dará cuenta al Supremo Tribunal para que resuelva;
+II.- Recibir quejas e informes sobre demoras, excesos o faltas en el despacho de los negocios. Si las faltas fueren leves, dictará las providencias oportunas para su corrección; pero si fueren graves, dará cuenta al Tribunal Superior Militar para que resuelva;
 
-III. comunicar a la Secretaría de la Defensa Nacional, las faltas absolutas o temporales de los magistrados, jueces, secretarios y demás subalternos de la administración de justicia militar;
+*Fracción reformada DOF 16-07-2025*
 
-*Fracción reformada DOF 09-04-2012*
+III.- Comunicar a la Secretaría de la Defensa Nacional, las faltas absolutas o temporales de las personas magistradas, jueces, secretarias y demás personal subalterno de la administración de justicia militar;
 
-IV.- conceder licencias económicas hasta por tres días al personal a que se refiere la fracción anterior;
+*Fracción reformada DOF 09-04-2012, 16-07-2025*
 
-V.- llevar la correspondencia oficial, dictando los acuerdos económicos conforme al reglamento interior;
+IV.- Conceder licencias económicas hasta por tres días al personal a que se refiere la fracción anterior;
 
-VI.- despachar excitativas de justicia, a petición de parte, contra los jueces militares;
+*Fracción reformada DOF 16-07-2025*
 
-VII.- glosar y llevar las cuentas de los gastos de oficio;
+V.- Llevar la correspondencia oficial, dictando los acuerdos económicos conforme al reglamento interior;
 
-VIII. llevar con toda escrupulosidad, por duplicado, las hojas de actuación de todos los funcionarios y empleados que dependen del Supremo Tribunal Militar, haciendo en ellas las anotaciones que procedan, especialmente las que se refieran a quejas que se hayan declarado fundadas y correcciones disciplinarias impuestas, con expresión del motivo de ellas y agregando copia certificada del título de abogado de la persona de que se trate, cuando por la ley sea necesario para el desempeño de algún cargo. El duplicado se remitirá a la Secretaría de la Defensa Nacional;
+*Fracción reformada DOF 16-07-2025*
 
-*Fracción reformada DOF 09-04-2012*
+VI.- Despachar excitativas de justicia, a petición de parte, contra las personas juzgadoras militares;
 
-IX.- dictar las medidas que estime convenientes, en lo tocante al archivo judicial y biblioteca, de acuerdo con lo expresado en el artículo 34;
+*Fracción reformada DOF 16-07-2025*
 
-X.- lo demás que determinen las leyes y reglamentos.
+VII.- Glosar y llevar las cuentas de los gastos de oficio;
+
+*Fracción reformada DOF 16-07-2025*
+
+VIII.- Llevar con toda escrupulosidad, por duplicado, las hojas de actuación de todas las personas funcionarias y empleadas que dependen del Tribunal Superior Militar, haciendo en ellas las anotaciones que procedan, especialmente las que se refieran a quejas que se hayan declarado fundadas y correcciones disciplinarias impuestas, con expresión del motivo de ellas y agregando copia certificada del título de abogado de la persona de que se trate, cuando por la ley sea necesario para el desempeño de algún cargo. El duplicado se remitirá a la Secretaría de la Defensa Nacional;
+
+*Fracción reformada DOF 09-04-2012, 16-07-2025*
+
+IX.- Dictar las medidas que estime convenientes, en lo tocante al archivo judicial y biblioteca, de acuerdo con lo expresado en el artículo 34, y
+
+*Fracción reformada DOF 16-07-2025*
+
+X.- Lo demás que determinen las leyes y reglamentos.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 70.
 
@@ -1061,7 +1112,9 @@ VII. Proporcionar los expedientes a las partes para informarse de ellos, tomar a
 
 ##### Artículo 71.
 
-El secretario auxiliar del Supremo Tribunal Militar, desempeñará las labores que le encomiende el secretario de acuerdos y las mismas que éste, cuando lo supla.
+El secretario auxiliar del Tribunal Superior Militar, desempeñará las labores que le encomiende la persona secretaria de acuerdos y las mismas que éste, cuando lo supla.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### CAPITULO II BIS · Tribunales Militares de Juicio Oral, Jueces de Control y de Ejecución de Sentencias
 
@@ -1145,15 +1198,15 @@ XII. Las demás que le otorgue la ley.
 
 ##### Artículo 76 Bis.
 
-Los jueces de Ejecución de Sentencias, velarán porque el Sistema Penitenciario Militar se organice sobre la base del trabajo, la capacitación para el mismo, la educación, la salud, el deporte y el adiestramiento militar como medios para mantener al sentenciado apto para su reincorporación a las actividades militares cuando corresponda y su reinserción a la sociedad, aprovechando el tiempo de intercambio para lograr, en lo posible, que el sentenciado una vez liberado, respete la ley y sea capaz de proveer sus necesidades.
+Las Personas Juzgadoras de Ejecución de Sentencias, velarán porque el Sistema Penitenciario Militar se organice sobre la base del trabajo, la capacitación para el mismo, la educación, la salud, el deporte y el adiestramiento militar como medios para mantener a la persona sentenciada apta para su reincorporación a las actividades militares cuando corresponda y su reinserción a la sociedad, aprovechando el tiempo de intercambio para lograr, en lo posible, que una vez liberada, respete la ley y sea capaz de proveer sus necesidades.
 
-Así mismo, serán competentes para resolver sobre el otorgamiento de los beneficios que correspondan a las personas que hayan sido sentenciados por órganos del fuero militar.
-
-*Artículo adicionado DOF 13-06-2014*
+*Artículo adicionado DOF 13-06-2014. Reformado DOF 16-07-2025*
 
 ##### Artículo 76 Ter.
 
-El Juez de Ejecución de Sentencias, tendrá las facultades y obligaciones siguientes:
+La Persona Juzgadora de Ejecución de Sentencias, tendrá las facultades y obligaciones siguientes:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I. Controlar que la ejecución de toda pena o medida de seguridad, se realice de conformidad con la sentencia definitiva que se haya impuesto;
 
@@ -1161,23 +1214,39 @@ II. Ordenar el cumplimiento de la sentencia que determina la privación de la li
 
 III. Hacer cumplir, sustituir, modificar, cesar o declarar extintas las penas o medidas de seguridad;
 
-IV. Realizar el cómputo de la duración de las penas o medidas de seguridad, tomando en consideración la información técnico-jurídica que le proporcionen los Directores de las Prisiones, la Dirección y los organismos auxiliares, respetando la garantía de legalidad del procedimiento, los derechos y las garantías que asistan al sentenciado durante la ejecución de las mismas;
+IV.- Realizar el cómputo de la duración de las penas o medidas de seguridad, tomando en consideración la información técnico-jurídica que le proporcionen las personas titulares de las prisiones, de la Dirección y de los organismos auxiliares, respetando la garantía de legalidad del procedimiento, los derechos y las garantías que asistan a la persona sentenciada durante la ejecución de las mismas;
+
+*Fracción reformada DOF 16-07-2025*
 
 V. Resolver en audiencia oral, sobre las peticiones o planteamientos de las partes, relativos a las materias siguientes:
 
-a) La revocación de cualquier beneficio y sustitutivos concedidos a los sentenciados o de aquellos que por su naturaleza e importancia requieran ofrecimiento, admisión, desahogo y debate de medios de pruebas.
+a).- La revocación de cualquier beneficio y sustitutivos concedidos a las personas sentenciadas o de aquellas que por su naturaleza e importancia requieran ofrecimiento, admisión, desahogo y debate de medios de pruebas.
 
-b) La libertad preparatoria y la reducción de la pena;
+*Inciso reformado DOF 16-07-2025*
 
-VI. Decretar como medida de seguridad, a petición del Director de la prisión, el externamiento y la custodia del sentenciado, al tenerse conocimiento, previo examen médico correspondiente, de que padezca alguna enfermedad mental de tipo crónico, continuo e irreversible, a cargo de una institución del sector salud, de representante legal o tutor debidamente acreditado, para que se le brinde atención y tratamiento médico o de tipo asilar;
+b).- La libertad preparatoria y la reducción de las penas;
 
-VII. Ordenar el traslado de sentenciados a los diversos Centros Penitenciarios;
+*Inciso reformado DOF 16-07-2025*
 
-VIII. Rehabilitar los derechos de los sentenciados, una vez que se cumpla con el término de la suspensión señalado en la sentencia, en los casos de indulto o de reconocimiento de inocencia;
+VI.- Decretar como medida de seguridad, a petición de la persona Directora de la prisión, el externamiento y la custodia de la persona sentenciada, al tenerse conocimiento, previo examen médico correspondiente, de que padezca alguna enfermedad mental de tipo crónico, continuo e irreversible, a cargo de una institución del sector salud, de la persona representante legal o tutora debidamente acreditada, para que se le brinde atención y tratamiento médico o de tipo asilar;
 
-IX. Entregar al sentenciado su constancia de libertad definitiva;
+*Fracción reformada DOF 16-07-2025*
 
-X. Informar a las autoridades correspondientes, cuando los sentenciados cumplan sus sentencias, y
+VII.- Ordenar el traslado de las personas sentenciadas a los diversos Centros Penitenciarios;
+
+*Fracción reformada DOF 16-07-2025*
+
+VIII.- Rehabilitar los derechos de las personas sentenciadas, una vez que se cumpla con el término de la suspensión señalada en la sentencia, en los casos de indulto o de reconocimiento de inocencia;
+
+*Fracción reformada DOF 16-07-2025*
+
+IX.- Entregar a la persona sentenciada su constancia de libertad definitiva;
+
+*Fracción reformada DOF 16-07-2025*
+
+X.- Informar a las autoridades correspondientes, cuando las personas sentenciadas cumplan con las penas impuestas, y
+
+*Fracción reformada DOF 16-07-2025*
 
 XI. Las demás atribuciones que este Código y otros ordenamientos le asignen.
 
@@ -1303,25 +1372,33 @@ XX. Las demás que le confieran las disposiciones legales aplicables.
 
 ##### Artículo 81 Bis.
 
-Son facultades del Fiscal General, las cuales en su ausencia delega al Fiscal General Adjunto, al Fiscal Militar Auxiliar y al Fiscal Militar de Investigación del Delito y Control de Procesos, las siguientes:
+Son facultades de la o del Fiscal General, las cuales, en su ausencia, delega a la persona titular de la Fiscalía General Adjunta, de la Fiscalía Militar Auxiliar y de la Fiscalía Militar de Investigación del Delito y Control de Procesos, las siguientes:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I. Autorizar al Agente del Ministerio Público el desistimiento de la acción penal conforme a lo dispuesto en el Código Militar de Procedimientos Penales;
 
 II. Autorizar al Ministerio Público la solicitud sobre la cancelación de las órdenes de aprehensión en términos del Código Militar de Procedimientos Penales;
 
-III. Autorizar al Ministerio Público que solicite al Juez Militar de Control la no imposición de la prisión preventiva oficiosa para que la sustituya por otra medida cautelar en términos del Código Militar de Procedimientos Penales;
+III.- Autorizar al Ministerio Público que solicite a la Persona Juzgadora Militar de Control la no imposición de la prisión preventiva oficiosa para que la sustituya por otra medida cautelar en términos del Código Militar de Procedimientos Penales;
+
+*Fracción reformada DOF 16-07-2025*
 
 IV. Autorizar a la Policía Ministerial Militar en el marco de una investigación, la entrega vigilada y las operaciones encubiertas en términos del Código Militar de Procedimientos Penales;
 
 V. Autorizar al Ministerio Público la aplicación de los criterios de oportunidad conforme al Código Militar de Procedimientos Penales;
 
-VI. Solicitar a la Autoridad Judicial Federal, la autorización para practicar intervención a comunicaciones privadas exclusivamente respecto a los hechos que se investigan en el ámbito de su competencia a personal militar y en términos del Código Militar de Procedimientos Penales;
+VI.- Solicitar a la Autoridad Judicial Federal, la autorización para practicar intervención a comunicaciones privadas exclusivamente respecto a los hechos que se investigan en el ámbito de su competencia al personal militar y en términos del Código Militar de Procedimientos Penales;
+
+*Fracción reformada DOF 16-07-2025*
 
 VII. [Solicitar previa autorización judicial a los concesionarios o permisionarios o comercializadoras del servicio de telecomunicaciones o comunicación vía satélite, la localización geográfica en tiempo real de los equipos de comunicación móvil asociados a una línea que se encuentren relacionados exclusivamente con los hechos que se investigan a personal militar en el ámbito de su competencia y en términos del Código Militar de Procedimientos Penales;]
 
 *Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
 
-VIII. Pronunciarse cuando el Juez Militar de Control haga de su conocimiento el incumplimiento del Ministerio Público de los deberes previstos en el Código Militar de Procedimientos Penales;
+VIII.- Pronunciarse cuando la Persona Juzgadora Militar de Control haga de su conocimiento el incumplimiento del Ministerio Público de los deberes previstos en el Código Militar de Procedimientos Penales;
+
+*Fracción reformada DOF 16-07-2025*
 
 IX. Las demás que le confieran las disposiciones legales aplicables.
 
@@ -1361,7 +1438,9 @@ XIII. Las demás que les confieran las Leyes y Reglamentos Militares o el Fiscal
 
 ##### Artículo 83.
 
-Las funciones del Ministerio Público, son las siguientes:
+Las funciones del Ministerio Público Militar, son las siguientes:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I. Vigilar que en toda investigación de los delitos se cumpla estrictamente con el respeto de los derechos humanos reconocidos en la Constitución y en los tratados internacionales firmados y ratificados por el estado mexicano;
 
@@ -1383,63 +1462,99 @@ IX. Instruir a la Policía Ministerial Militar sobre la legalidad, pertinencia, 
 
 X. Requerir informes o documentación a otras autoridades y a particulares, así como solicitar la práctica de peritajes y diligencias para la obtención de otros medios de prueba;
 
-XI. Solicitar al Fiscal General o al Fiscal General Adjunto, requieran la autorización para practicar intervención a comunicaciones privadas ante el Juez Federal cuando lo requiera la investigación, que se realice sobre los hechos probablemente cometidos por personal militar, que sean exclusivamente competencia de la jurisdicción castrense;
+XI.- Solicitar a la o al Fiscal General o Fiscal General Adjunto, que requiera a los concesionarios o permisionarios o comercializadoras del servicio de telecomunicaciones o comunicación vía satélite, la localización geográfica en tiempo real de los equipos de comunicación móvil asociados a una línea que se encuentren relacionados con los hechos que se investigan, probablemente cometidos por personal militar exclusivamente en el ámbito de competencia de la Jurisdicción Militar;
 
-XII. Gestionar en coordinación con la Policía Ministerial Militar la autorización del Fiscal General o Fiscal General Adjunto, para realizar dentro de la investigación la entrega vigilada y las operaciones encubiertas;
+*Fracción reformada DOF 16-07-2025*
 
-XIII. [Solicitar al Fiscal General o Fiscal General Adjunto, que requiera a los concesionarios o permisionarios o comercializadoras del servicio de telecomunicaciones o comunicación vía satélite, la localización geográfica en tiempo real de los equipos de comunicación móvil asociados a una línea que se encuentren relacionados con los hechos que se investigan, probablemente cometidos por personal militar, exclusivamente en el ámbito de competencia de la justicia militar;]
+XII.- Gestionar en coordinación con la Policía Ministerial Militar la autorización de la o del Fiscal General o Fiscal General Adjunto, para realizar dentro de la investigación la entrega vigilada y las operaciones encubiertas;
+
+*Fracción reformada DOF 16-07-2025*
+
+XIII.- Solicitar a la o al Fiscal General o Fiscal General Adjunto, que requiera a los concesionarios o permisionarios o comercializadoras del servicio de telecomunicaciones o comunicación vía satélite, la localización geográfica en tiempo real de los equipos de comunicación móvil asociados a una línea que se encuentren relacionados con los hechos que se investigan, probablemente cometidos por personal militar, exclusivamente en el ámbito de competencia de la justicia militar;
 
 *Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada DOF 05-09-2023*
 
+*Fracción reformada DOF 16-07-2025*
+
 XIV. Solicitar al Órgano jurisdiccional militar la autorización de actos de investigación y demás actuaciones que sean necesarias dentro de la misma;
 
-XV. Proporcionar información veraz sobre los hechos, sobre los hallazgos en la investigación al imputado o su defensor y la víctima u ofendido, sin ocultar elemento alguno que pudiera resultar favorable para la posición que ellos asuman, salvo aquellos que deban mantenerse en reserva previa autorización del Juez Militar de Control y en su caso efectuar el descubrimiento probatorio en el momento procesal oportuno;
+XV.- Proporcionar información veraz sobre los hechos, sobre los hallazgos en la investigación al personal militar imputado o su defensa y la víctima u ofendido, sin ocultar elemento alguno que pudiera resultar favorable para la posición que ellos asuman, salvo aquellos que deban mantenerse en reserva previa autorización de la Persona Juzgadora Militar de Control y en su caso efectuar el descubrimiento probatorio en el momento procesal oportuno;
+
+*Fracción reformada DOF 16-07-2025*
 
 XVI. Realizar una investigación objetiva que contemple tanto a los elementos de cargo como de descargo a efecto de garantizar el respeto de los derechos de las partes y el debido proceso, al grado de que, si al concluir la investigación complementaria, solicite el sobreseimiento del proceso, o bien, en la audiencia de juicio solicite la absolución o una condena más leve, que aquella que sugiere la acusación, si estas son procedentes;
 
-XVII. Ordenar la detención y la retención de los imputados cuando resulte procedente en los términos que establece este Código;
+XVII.- Ordenar la detención y la retención de las personas militares imputadas cuando resulte procedente en los términos que establece este Código;
 
-XVIII. Solicitar al personal militar la aportación voluntaria de muestras de fluido corporal, vello o cabello, exámenes corporales de carácter biológico, extracciones de sangre u otros análogos, así como que se le permita obtener imágenes internas o externas de alguna parte del cuerpo, siempre que no implique riesgos para la salud y la dignidad de la persona, debiendo constar el registro correspondiente de su consentimiento y en caso de negativa solicitar al Juez Militar de Control la autorización para su obtención;
+*Fracción reformada DOF 16-07-2025*
 
-XIX. Brindar las medidas de seguridad necesarias, a efecto de garantizar que las víctimas u ofendidos o testigos del delito puedan llevar a cabo la identificación del imputado, sin riesgo para ellos;
+XVIII.- Solicitar al personal militar la aportación voluntaria de muestras de fluido corporal, vello o cabello, exámenes corporales de carácter biológico, extracciones de sangre u otros análogos, así como que se le permita obtener imágenes internas o externas de alguna parte del cuerpo, siempre que no implique riesgos para la salud y la dignidad de la persona, debiendo constar el registro correspondiente de su consentimiento y en caso de negativa solicitar a la Persona Juzgadora Militar de Control la autorización para su obtención;
 
-XX. Determinar el archivo temporal y el no ejercicio de la acción penal, así como ejercer la facultad de no investigar en los casos autorizados por el Código Militar de Procedimientos Penales, sometiéndola a consideración del Fiscal General;
+*Fracción reformada DOF 16-07-2025*
 
-XXI. Aplicar los criterios de oportunidad con autorización del Fiscal General o Fiscal General Adjunto;
+XIX.- Brindar las medidas de seguridad necesarias, a efecto de garantizar que las víctimas u ofendidos o testigos del delito puedan llevar a cabo la identificación del personal militar imputado, sin riesgo para ellos;
+
+*Fracción reformada DOF 16-07-2025*
+
+XX.- Determinar el archivo temporal y el no ejercicio de la acción penal, así como ejercer la facultad de no investigar en los casos autorizados por el Código Militar de Procedimientos Penales, sometiéndola a consideración de la o del Fiscal General;
+
+*Fracción reformada DOF 16-07-2025*
+
+XXI.- Aplicar los criterios de oportunidad con autorización de la o del Fiscal General o Fiscal General Adjunto;
+
+*Fracción reformada DOF 16-07-2025*
 
 XXII. Asistir en forma oportuna a todas las audiencias relativas a la investigación que práctica, realizando las peticiones en base a los datos y medios de prueba que las sustenten; así como los alegatos y objeciones que en cada caso procedan;
 
 XXIII. Promover las acciones necesarias para que se provea la seguridad y proporcionar el auxilio a víctimas u ofendidos de los delitos competencia de la Jurisdicción Militar, testigos, peritos y, en general, a todos los sujetos que con motivo de su intervención en el procedimiento, cuya vida o integridad corporal se encuentren en riesgo inminente;
 
-XXIV. Canalizar a menores de edad, personas con discapacidad, o adultos mayores que dependan del imputado a instituciones de asistencia social, cuando no haya personas que puedan hacerse cargo de su cuidado;
+XXIV.- Canalizar a menores de edad, personas con discapacidad, o adultos mayores que dependan del personal militar imputado a instituciones de asistencia social, cuando no haya personas que puedan hacerse cargo de su cuidado;
+
+*Fracción reformada DOF 16-07-2025*
 
 XXV. Ejercer la acción penal cuando proceda;
 
-XXVI. Desistirse de la acción penal, con autorización del Fiscal General o Fiscal General Adjunto;
+XXVI.- Desistirse de la acción penal, con autorización de la o del Fiscal General o Fiscal General Adjunto;
 
-XXVII. Solicitar al Juez Militar de Control las órdenes de aprehensión, comparecencia o citatorio cuando pretenda formular la imputación;
+*Fracción reformada DOF 16-07-2025*
+
+XXVII.- Solicitar a la Persona Juzgadora Militar de Control las órdenes de aprehensión, comparecencia o citatorio cuando pretenda formular la imputación;
+
+*Fracción reformada DOF 16-07-2025*
 
 XXVIII. Solicitar las órdenes para efectuar un cateo, en los términos y condiciones que señala la ley;
 
-XXIX. Solicitar al Juez Militar de Control la cancelación de las órdenes de aprehensión con autorización del Fiscal General o Fiscal General Adjunto;
+XXIX.- Solicitar a la Persona Juzgadora Militar de Control la cancelación de las órdenes de aprehensión con autorización de la o del Fiscal General o Fiscal General Adjunto;
+
+*Fracción reformada DOF 16-07-2025*
 
 XXX. Poner a disposición del Órgano jurisdiccional militar a las personas detenidas dentro de los plazos establecidos en el presente Código;
 
-XXXI. Solicitar al Juez Militar de Control la no imposición de la prisión oficiosa pidiendo su sustitución por otra medida cautelar con autorización del Fiscal General o Fiscal General Adjunto;
+XXXI.- Solicitar a la Persona Juzgadora Militar de Control la no imposición de la prisión oficiosa pidiendo su sustitución por otra medida cautelar con autorización del Fiscal General o Fiscal General Adjunto;
+
+*Fracción reformada DOF 16-07-2025*
 
 XXXII. Promover las formas anticipadas de terminación del proceso penal, de conformidad con las disposiciones aplicables;
 
 XXXIII. Solicitar la reclasificación de la conducta o hecho por los cuales se hubiese ejercido la acción penal;
 
-XXXIV. Solicitar al Juez Militar de Control las providencias precautorias;
+XXXIV.- Solicitar a la Persona Juzgadora Militar de Control las providencias precautorias;
 
-XXXV. Decretar las medidas de protección y solicitar su ratificación ante el Juez Militar de Control;
+*Fracción reformada DOF 16-07-2025*
 
-XXXVI. Solicitar las medidas cautelares aplicables al imputado en el proceso, en atención a las disposiciones conducentes y promover su cumplimiento;
+XXXV.- Decretar las medidas de protección y solicitar su ratificación ante la Persona Juzgadora Militar de Control;
+
+*Fracción reformada DOF 16-07-2025*
+
+XXXVI.- Solicitar las medidas cautelares aplicables al personal militar imputado en el proceso, en atención a las disposiciones conducentes y promover su cumplimiento;
+
+*Fracción reformada DOF 16-07-2025*
 
 XXXVII. Autorizar la dispensa de la necropsia previa solicitud de los familiares;
 
-XXXVIII. Comunicar al Órgano jurisdiccional militar y al imputado los hechos, así como los datos de prueba que los sustentan y la fundamentación jurídica, atendiendo al objetivo o finalidad de cada etapa del procedimiento;
+XXXVIII.- Comunicar al Órgano jurisdiccional militar y al personal militar imputado los hechos, así como los datos de prueba que los sustentan y la fundamentación jurídica, atendiendo al objetivo o finalidad de cada etapa del procedimiento;
+
+*Fracción reformada DOF 16-07-2025*
 
 XXXIX. Solicitar al Órgano jurisdiccional militar la imposición de las penas o medidas de seguridad que correspondan;
 
@@ -1459,13 +1574,17 @@ XLVI. Determinar el destino final de bienes puestos a su disposición que no hay
 
 XLVII. Solicitar la aplicación de las medidas de apremio previstas en el Código Militar de Procedimientos Penales, para hacer cumplir sus determinaciones, independientemente de la facultad para iniciar investigación, en caso de que se cometa un delito;
 
-XLVIII. Efectuar el registro de militares detenidos y puestos a su disposición en relación a la integración de carpetas de investigación, así como atender las solicitudes de información sobre dicho registro;
+XLVIII.- Efectuar el registro del personal militar detenido y puesto a su disposición en relación a la integración de carpetas de investigación, así como atender las solicitudes de información sobre dicho registro;
+
+*Fracción reformada DOF 16-07-2025*
 
 XLIX. Mantener la secrecía de la investigación, permitiendo el acceso de ella sólo al personal autorizado por la ley,
 
 L. Interponer los recursos legales en contra de autos y sentencias, así como las excepciones, incidentes, nulidad, saneamiento y convalidación de actos en términos del Código Militar de Procedimientos Penales,
 
-LI. Intervenir en los incidentes relativos a la ejecución, sustitución, modificación o extinción de las penas o medidas de seguridad, así como en el otorgamiento de beneficios preliberacionales y demás actos en que se requiera ante el Juez de ejecución,
+LI.- Intervenir en los incidentes relativos a la ejecución, sustitución, modificación o extinción de las penas o medidas de seguridad, así como en el otorgamiento de beneficios preliberacionales y demás actos en que se requiera ante la Persona Juzgadora de Ejecución, y
+
+*Fracción reformada DOF 16-07-2025*
 
 LII. Las demás que las leyes determinen.
 
@@ -1483,29 +1602,41 @@ LII. Las demás que las leyes determinen.
 
 ##### Artículo 85.
 
-Son facultades y deberes del Defensor General:
+Son facultades y deberes de la persona Titular de la Defensoría de Oficio Militar:
 
-I. Disponer que los defensores, en los asuntos del orden militar, brinden asesoría técnica legal y defensa penal al personal militar durante el procedimiento penal, cuando los requiera el Agente del Ministerio Público o el Órgano jurisdiccional militar, según sea el caso;
+*Párrafo reformado DOF 16-07-2025*
+
+I.- Disponer que las o los defensores, en los asuntos de la Jurisdicción Militar brinden una asesoría legal y defensa técnica adecuada al personal militar durante el procedimiento penal, cuando los requiera el Agente del Ministerio Público Militar o el Órgano jurisdiccional militar según sea el caso;
+
+*Fracción reformada DOF 16-07-2025*
 
 II. Tratándose de asuntos de defensa en el procedimiento penal ante tribunales del orden común y federal, el Defensor General, previa solicitud del interesado, podrá autorizar la defensa, siempre y cuando se trate de hechos que estén vinculados con actos del servicio y no cuente con defensor;
 
-III. Dar a los Defensores las instrucciones que estime necesarias para que desempeñen debidamente sus funciones, expedirles circulares, dictar todas las acciones administrativas o disciplinarias para dar calidad profesional a la garantía de defensa;
+III.- Dar a las o los defensores las instrucciones que estime necesarias para que desempeñen debidamente sus funciones, expedirles circulares, dictar todas las acciones administrativas o disciplinarias para dar calidad profesional a la garantía de defensa;
+
+*Fracción reformada DOF 16-07-2025*
 
 IV. Calificar las excusas que tuvieren los defensores para intervenir en determinado asunto;
 
 V. Solicitar a la Secretaría correspondiente las remociones que sean necesarias para el mejor servicio;
 
-VI. Presidir el consejo técnico que substanciará y resolverá los procedimientos derivados de las quejas que se formulen en contra de los Defensores públicos militares;
+VI.- Presidir el consejo técnico que substanciará y resolverá los procedimientos derivados de las quejas que se formulen en contra de los Defensores de Oficio Militar;
+
+*Fracción reformada DOF 16-07-2025*
 
 VII. Recabar de las oficinas públicas, toda clase de informes o documentos que sean necesarios en el ejercicio de sus funciones;
 
 VIII. Dirigir la formación de la estadística y rendir los informes que le sean solicitados oficialmente;
 
-IX. Encomendar a cualquiera de los defensores el despacho de determinado asunto, relacionado con actos propios del servicio, independientemente de sus labores permanentes;
+IX.- Encomendar a cualquiera de las o los defensores el despacho de determinado asunto, relacionado con actos propios del servicio, independientemente de sus labores permanentes;
+
+*Fracción reformada DOF 16-07-2025*
 
 X. Informar a las Secretarías de los asuntos administrativos de su competencia;
 
-XI. Supervisar las actividades de los defensores, con el fin de verificar que su desempeño profesional cumpla con el principio constitucional de una defensa adecuada;
+XI.- Supervisar las actividades de las o los defensores, con el fin de verificar que su desempeño profesional cumpla con el principio constitucional de una defensa adecuada;
+
+*Fracción reformada DOF 16-07-2025*
 
 XII. Llevar a cabo mensualmente visitas de cárcel, en el lugar de su residencia;
 
@@ -1519,9 +1650,13 @@ XV. Las demás que determinen las leyes y reglamentos.
 
 ##### Artículo 86.
 
-Son obligaciones comunes de los defensores:
+Son obligaciones comunes de la defensa:
 
-I. Asistir jurídicamente al imputado, acusado o sentenciado desde el momento de su designación ante el Órgano investigador o Jurisdiccional, en la práctica de diligencias, así como en todas las audiencias que establezca la ley, siempre que no tengan impedimento legal para dichos efectos, presentando los argumentos y ofreciendo los datos y medios de prueba pertinentes que sean necesarios para llevar a cabo una defensa adecuada;
+*Párrafo reformado DOF 16-07-2025*
+
+I.- Asistir jurídicamente a la persona militar imputada, acusada o sentenciada desde el momento de su designación ante el Órgano investigador o Jurisdiccional, en la práctica de diligencias, así como en todas las audiencias que establezca la ley, siempre que no tengan impedimento legal para dichos efectos, presentando los argumentos y ofreciendo los datos y medios de prueba pertinentes que sean necesarios para llevar a cabo una defensa adecuada;
+
+*Fracción reformada DOF 16-07-2025*
 
 II. Abrir un expediente de control de cada uno de los asuntos a su cargo, que se integrará con las promociones y escritos derivados del caso;
 
@@ -1529,19 +1664,31 @@ III. Realizar las acciones necesarias que tengan por objeto la impugnación, mod
 
 IV. Formular sus promociones en forma clara y precisa, con consideraciones de hecho y de derecho, fundamentándolas tanto en la legislación nacional como en los instrumentos internacionales;
 
-V. Promover a favor de su representado la aplicación de soluciones alternas o formas de terminación anticipada del procedimiento penal;
+V.- Promover a favor de su representada o representado la aplicación de soluciones alternas o formas de terminación anticipada del procedimiento penal;
 
-VI. Asesorar al imputado para la celebración de los acuerdos que permitan salidas alternas y terminación anticipada en el procedimiento penal;
+*Fracción reformada DOF 16-07-2025*
 
-VII. Consultar al Jefe o Subjefe de la Defensoría, o bien al Jefe de la Sección Técnica o Subsección de Defensores, en todos los asuntos que estime necesario, exponiéndole el caso de que se trate y la opinión que de él se haya formado;
+VI.- Asesorar a la persona militar imputada para la celebración de los acuerdos que permitan salidas alternas y terminación anticipada en el procedimiento penal;
+
+*Fracción reformada DOF 16-07-2025*
+
+VII.- Consultar a la Jefa o Jefe o Subjefa o Subjefe de la Defensoría, o bien a la Jefa o Jefe de la Sección Técnica o Subsección de Defensores, en todos los asuntos que estime necesario, exponiéndole el caso de que se trate y la opinión que de él se haya formado;
+
+*Fracción reformada DOF 16-07-2025*
 
 VIII. Mantener informados a sus representados del estado de sus procesos;
 
-IX. Informar y presentar por escrito al Defensor General, los motivos de excusa que tuvieren para intervenir en los asuntos en que se consideren impedidos;
+IX.- Informar y presentar por escrito a la persona titular de la Defensoría General, los motivos de excusa que tuvieren para intervenir en los asuntos en que se consideren impedidas o impedidos;
 
-X. Rendir los informes mensuales de los procesos a su cargo y los demás que les ordene el Defensor General;
+*Fracción reformada DOF 16-07-2025*
 
-XI. Cumplir con la asignación que les haga el Defensor General de la Defensoría para intervenir en los asuntos del orden común o federal, ejerciendo sus facultades y obligaciones al respecto;
+X.- Rendir los informes mensuales de los procesos a su cargo y los demás que les ordene la persona titular de la Defensoría General;
+
+*Fracción reformada DOF 16-07-2025*
+
+XI.- Cumplir con la asignación que les haga la persona titular de la Defensoría General para intervenir en los asuntos del orden común o federal, ejerciendo sus facultades y obligaciones al respecto;
+
+*Fracción reformada DOF 16-07-2025*
 
 XII. Solicitar al Centro Militar de Ciencias Forenses su intervención para recabar peritajes que resulten necesarios para respaldar la defensa instrumentada;
 
@@ -1551,11 +1698,15 @@ XIV. Actuar en estricto apego a los principios de legalidad, objetividad, eficie
 
 XV. Colaborar con la Defensoría Pública Federal y de la Entidades Federativas en los términos de los convenios que se suscriban;
 
-XVI. Intervenir en los incidentes relativos a la ejecución, sustitución, modificación o extinción de las penas o medidas de seguridad, así como en el otorgamiento de beneficios preliberacionales y demás actos en que se requiera ante el Juez de ejecución;
+XVI.- Intervenir en los incidentes relativos a la ejecución, sustitución, modificación o extinción de las penas o medidas de seguridad, así como en el otorgamiento de beneficios preliberacionales y demás actos en que se requiera ante la Persona Juzgadora de Ejecución;
+
+*Fracción reformada DOF 16-07-2025*
 
 XVII. Interponer los recursos o incidentes en términos de la legislación aplicable y en su caso promover el juicio de amparo en defensa de sus representados;
 
-XVIII. Previa designación, proporcionar asesoría legal y representar a los militares en los procedimientos administrativos de responsabilidad ante el Órgano interno de control, en las Secretarías de la Defensa Nacional o de Marina, según corresponda; siempre que se trate de procedimientos derivados de la actuación del personal militar en ejercicio de sus funciones castrenses;
+XVIII.- Previa designación, proporcionar asesoría legal y representar al personal militar, en los procedimientos administrativos de responsabilidad ante el Órgano Interno de Control Específico que corresponda; siempre que se trate de procedimientos derivados de su actuación en ejercicio de sus funciones;
+
+*Fracción reformada DOF 16-07-2025*
 
 XIX. Asistir a la audiencia de individualización de sanciones, cumpliendo las obligaciones previstas en la fracción I;
 
@@ -1647,9 +1798,11 @@ Todo delito del orden militar produce responsabilidad criminal, esto es, sujeta 
 
 ##### Artículo 100.
 
-El militar que descubra o tenga noticia de cualquier modo, de la comisión de algún delito de la competencia de los tribunales militares, está obligado a ponerlo inmediatamente en conocimiento del Ministerio Público, por los conductos debidos.
+El personal militar, que descubra o tenga noticia de cualquier modo, de la comisión de algún delito de la competencia de la Jurisdicción Militar, está obligado a ponerlo inmediatamente en conocimiento del Ministerio Público, por los conductos debidos.
 
-La infracción de este precepto no será punible cuando el delincuente esté ligado con el militar por vínculos de parentesco de consanguinidad en línea recta sin limitación de grado, y en la colateral hasta el cuarto, o de afinidad hasta el segundo, inclusive.
+La infracción de este precepto no será punible cuando quien lo descubra o tenga noticia del delito esté ligado con el delincuente, por vínculos de parentesco de consanguinidad en línea recta sin limitación de grado, y en la colateral hasta el cuarto, o de afinidad hasta el segundo, inclusive.
+
+*Artículo reformado DOF 16-07-2025*
 
 ### TITULO PRIMERO · De los delitos y de los responsables
 
@@ -1677,13 +1830,17 @@ La inocencia de todo imputado se presumirá mientras no se declare su responsabi
 
 ##### Artículo 103.
 
-Para que la imprudencia sea punible, se necesita que se consume, y que no sea tan leve que, si fuere delito intencional, sólo se castigaría con prisión de un mes.
+Para que la imprudencia sea punible, se necesita que se consume, y que no sea tan leve que, si fuere delito intencional, sólo se penalizaría con prisión de un mes.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### CAPITULO II · De las faltas
 
 ##### Artículo 104.
 
-Las infracciones que solamente constituyan faltas, serán castigadas de acuerdo con lo que prevenga la Ordenanza o leyes que la substituyan.
+Las infracciones que solamente constituyan faltas, serán sancionadas de acuerdo con lo que prevenga la Ordenanza o leyes que la substituyan.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### CAPITULO III · Grados del delito intencional
 
@@ -1717,17 +1874,29 @@ Son autores de un delito:
 
 I.- Los que lo conciben, resuelven cometerlo, lo preparan y ejecutan, ya sea por sí mismos o por medio de otros a quienes compelen o inducen a delinquir, abusando aquéllos de su autoridad o poder, o valiéndose de amagos o amenazas graves, de la fuerza física, de dádivas, de promesas o de culpables maquinaciones o artificios;
 
-II.- los que son la causa determinante del delito, aunque no lo ejecuten por sí ni hayan preparado la ejecución, y se valgan de otros medios diversos de los enumerados en la fracción anterior para hacer que otros los cometan;
+II.- Los que son la causa determinante del delito, aunque no lo ejecuten por sí ni hayan preparado la ejecución, y se valgan de otros medios diversos de los enumerados en la fracción anterior para hacer que otros los cometan;
 
-III.- los que con carteles dirigidos al pueblo, o al ejército, o haciendo circular manuscritos o impresos, o por medio de discursos estimulen a cometer un delito determinado, si éste llega a ejecutarse, aunque sólo se designen genéricamente las víctimas;
+*Fracción reformada DOF 16-07-2025*
 
-IV.- los que ejecuten materialmente el acto en que el delito queda consumado, exceptuando el caso del artículo siguiente;
+III.- Los que con carteles dirigidos al pueblo o a la Fuerza Armada Permanente o haciendo circular manuscritos o impresos, o por medio de discursos estimulen a cometer un delito determinado, si éste llega a ejecutarse, aunque sólo se designen genéricamente las víctimas;
 
-V.- los que ejecutan hechos que son la causa impulsiva del delito, o que se encaminan inmediata y directamente a su ejecución, o que son tan necesarios en los actos de verificarse ésta, que sin ellos no puede consumarse;
+*Fracción reformada DOF 16-07-2025*
 
-VI.- los que ejecutan hechos que, aunque a primera vista parecen secundarios, son de los más peligrosos, o requieren mayor audacia en el agente, y
+IV.- Los que ejecuten materialmente el acto en que el delito queda consumado, exceptuando el caso del artículo siguiente;
 
-VII.- los que teniendo por su empleo o comisión el deber de impedir o de castigar un delito, se obligan con el delincuente a no estorbarle que lo cometa, o a procurarle la impunidad en el caso de ser acusado.
+*Fracción reformada DOF 16-07-2025*
+
+V.- Los que ejecutan hechos que son la causa impulsiva del delito, o que se encaminan inmediata y directamente a su ejecución, o que son tan necesarios en los actos de verificarse ésta, que sin ellos no puede consumarse;
+
+*Fracción reformada DOF 16-07-2025*
+
+VI.- Los que ejecutan hechos que, aunque a primera vista parecen secundarios, son de los más peligrosos, o requieren mayor audacia en el agente, y
+
+*Fracción reformada DOF 16-07-2025*
+
+VII.- Los que teniendo por su empleo o comisión el deber de impedir o de castigar un delito, se obligan con el delincuente a no estorbarle que lo cometa, o a procurarle la impunidad en el caso de ser acusado.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 110.
 
@@ -1769,7 +1938,9 @@ IV.- que estando presentes a la ejecución de éste, hayan hecho cuanto estaba d
 
 ##### Artículo 113.
 
-En el caso del artículo anterior, serán castigados como autores del delito no concertado, los que no lo ejecuten materialmente, si faltare cualquiera de los dos primeros requisitos que dicho artículo exige. Pero cuando falte el tercero o cuarto, serán castigados como cómplices.
+En el caso del artículo anterior, serán sancionados como autores del delito no concertado, los que no lo ejecuten materialmente, si faltare cualquiera de los dos primeros requisitos que dicho artículo exige. Pero cuando falte el tercero o cuarto, serán sancionados como cómplices.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 114.
 
@@ -1803,7 +1974,9 @@ Son encubridores de segunda clase: los que adquieren una cosa robada aunque no s
 
 ##### Artículo 118.
 
-Son encubridores de tercera clase: los que teniendo por su empleo o comisión el deber de impedir o castigar un delito, favorecen a los delincuentes sin previo acuerdo con ellos, ejecutando alguno de los hechos enumerados en las fracciones I y II del artículo 116 u ocultando a los culpables.
+Son encubridores de tercera clase: Quienes teniendo por su empleo o comisión el deber de impedir o sancionar un delito, favorecen a los delincuentes sin previo acuerdo con ellos, ejecutando alguno de los hechos enumerados en las fracciones I y II del artículo 116 u ocultando a los culpables.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### CAPITULO VIII · Circunstancias excluyentes de responsabilidad
 
@@ -1811,37 +1984,37 @@ Son encubridores de tercera clase: los que teniendo por su empleo o comisión el
 
 Son excluyentes:
 
-I.- Hallarse el acusado en estado de enajenación mental al cometer la infracción;
+I.- Hallarse la persona militar acusada en estado de enajenación mental al cometer la infracción;
 
-II.- hallarse el acusado, al cometer la infracción, en un estado de inconsciencia de sus actos, determinado por el empleo accidental e involuntario de substancias tóxicas, embriagantes o enervantes, o por un estado toxinfeccioso agudo o por un trastorno mental involuntario de carácter patológico y transitorio;
+II.- Hallarse la persona militar acusada, al cometer la infracción, en un estado de inconsciencia de sus actos, determinado por el empleo accidental e involuntario de substancias tóxicas, embriagantes o enervantes, o por un estado toxinfeccioso agudo o por un trastorno mental involuntario de carácter patológico y transitorio;
 
-III.- obrar el acusado en defensa de su persona o de su honor, salvo lo dispuesto en el artículo 292, repeliendo una agresión, actual, violenta, sin derecho y de la cual resulte un peligro inminente, a no ser que se pruebe que intervino alguna de las circunstancias siguientes:
+III.- Obrar la persona militar acusada en defensa de su persona o de su honor, salvo lo dispuesto en el artículo 292, repeliendo una agresión, actual, violenta, sin derecho y de la cual resulte un peligro inminente, a no ser que se pruebe que intervino alguna de las circunstancias siguientes:
 
-1a.- Que el agredido provocó la agresión, dando causa inmediata y suficiente para ella;
+1a.- Que la persona agredida provocó la agresión, dando causa inmediata y suficiente para ella;
 
-2a.- que previó la agresión y pudo fácilmente evitarla por otros medios legales;
+2a.- Que previó la agresión y pudo fácilmente evitarla por otros medios legales;
 
-3a.- que no hubo necesidad racional del medio empleado en la defensa, y
+3a.- Que no hubo necesidad racional del medio empleado en la defensa, y
 
-4a.- que el daño que iba a causar el agresor era fácilmente reparable después por medios legales, o era notoriamente de poca importancia comparado con el que causó la defensa.
+4a.- Que el daño que iba a causar el agresor era fácilmente reparable después por medios legales, o era notoriamente de poca importancia comparado con el que causó la defensa;
 
-IV.- obrar en cumplimiento de un deber legal o en el ejercicio legítimo de un derecho, autoridad, empleo o cargo público;
+IV.- Obrar en cumplimiento de un deber legal o en el ejercicio legítimo de un derecho, autoridad, empleo o cargo público;
 
-V.- ejecutar un hecho que no es delictuoso sino por circunstancias particulares del ofendido, si el acusado las ignoraba inculpablemente al tiempo de obrar;
+V.- Ejecutar un hecho que no es delictuoso sino por circunstancias particulares del ofendido, si el acusado las ignoraba inculpablemente al tiempo de obrar;
 
-VI.- obedecer a un superior aun cuando su mandato constituya un delito, excepto en los casos en que esta circunstancia sea notoria o se pruebe que el acusado la conocía;
+VI.- Obedecer a un superior aun cuando su mandato constituya un delito, excepto en los casos en que esta circunstancia sea notoria o se pruebe que el acusado la conocía;
 
-VII.- infringir una Ley Penal dejando de hacer lo que mande por un impedimento legítimo o insuperable, salvo que, cuando tratándose de la falta de cumplimiento de una orden absoluta e incondicional para una operación militar, no probare el acusado haber hecho todo lo posible, aun con inminente peligro de su vida, para cumplir con esa orden;
+VII.- Infringir una Ley Penal dejando de hacer lo que mande por un impedimento legítimo o insuperable, salvo que, cuando tratándose de la falta de cumplimiento de una orden absoluta e incondicional para una operación militar, no probare el acusado haber hecho todo lo posible, aun con inminente peligro de su vida, para cumplir con esa orden;
 
-VIII.- causar daño por mero accidente sin intención ni imprudencia alguna, ejecutando un hecho lícito con todas las precauciones debidas;
+VIII.- Causar daño por mero accidente sin intención ni imprudencia alguna, ejecutando un hecho lícito con todas las precauciones debidas;
 
-IX.- obrar impulsado por una fuerza física irresistible, y
+IX.- Obrar impulsado por una fuerza física irresistible, y
 
-X.- obrar violentado por el temor fundado e irresistible de un mal inminente y grave en la persona del infractor.
+X.- Obrar violentado por el temor fundado e irresistible de un mal inminente y grave en la persona del infractor.
 
-Las dos últimas excluyentes no procederán en los delitos cometidos por infracción de los deberes que la Ordenanza o leyes que la substituyan, imponga a cada militar según su categoría en el ejército o el cargo o comisión que desempeñe en él.
+Las dos últimas excluyentes no procederán en los delitos cometidos por infracción de los deberes que las disposiciones legales impongan al personal militar, según su jerarquía o el cargo o comisión que desempeñe.
 
-Las circunstancias excluyentes se podrán hacer valer de oficio.
+*Artículo reformado DOF 16-07-2025*
 
 #### CAPITULO IX · Circunstancias que atenúan o agravan la responsabilidad
 
@@ -1929,13 +2102,9 @@ La pena de prisión consiste en la privación de la libertad desde dieciséis d�
 
 ##### Artículo 129.
 
-Los militares que estuvieren sujetos a prisión preventiva por imputárseles la comisión de delitos cometidos en agravio de civiles, podrán permanecer en prisiones militares cuando la autoridad militar competente lo estime imprescindible para preservar los derechos del procesado o así lo requieran las necesidades del servicio de justicia. En este caso, a solicitud del imputado, dicha autoridad deberá elevar ante el juez que instruya el proceso la solicitud donde funde y motive tal necesidad a efecto de que se acuerde lo conducente. La autoridad militar colaborará con los órganos jurisdiccionales del fuero ordinario para que el procesado comparezca ante dichas instancias siempre que se requiera.
+El personal militar que estuviere sujeto a prisión preventiva por la comisión de delitos cometidos en agravio de civiles, podrá permanecer en prisiones militares cuando la autoridad militar competente lo estime imprescindible para preservar sus derechos o así lo requieran las necesidades del servicio de justicia. En este caso, a solicitud del personal militar imputado, dicha autoridad deberá elevar ante la Persona Juzgadora que instruya el proceso, la solicitud donde funde y motive tal necesidad a efecto de que se acuerde lo conducente. La autoridad militar colaborará con los órganos jurisdiccionales del fuero ordinario para que el personal militar imputado comparezca ante dichas instancias siempre que se requiera.
 
-Los sentenciados a pena privativa de libertad podrán compurgar la pena en prisión militar o en centros de reinserción social del orden común o federal, si lo estima necesario la autoridad militar competente para preservar los derechos del sentenciado. En este caso, a solicitud del sentenciado, la autoridad militar deberá elevar ante el órgano jurisdiccional que haya dictado la sentencia la solicitud donde funde y motive tal necesidad a efecto de que se acuerde lo conducente, observando lo dispuesto por el párrafo séptimo del artículo 18 de la Constitución Política de los Estados Unidos Mexicanos.
-
-No podrán considerarse prisión militar los buques, cuarteles u oficinas militares.
-
-*Artículo reformado DOF 29-06-2005, 13-06-2014*
+*Artículo reformado DOF 29-06-2005, 13-06-2014, 16-07-2025*
 
 ##### Artículo 130.
 
@@ -1947,7 +2116,9 @@ No podrán considerarse prisión militar los buques, cuarteles u oficinas milita
 
 ##### Artículo 131.
 
-La pena de suspensión de empleo consiste en la privación temporal del que hubiere estado desempeñando el sentenciado, y de la remuneración, honores, consideraciones e insignias correspondientes a aquél, así como del uso de condecoraciones para todos los militares, de distintivos para los individuos de tropa y del de uniforme para los oficiales.
+La pena de suspensión de empleo consiste en la privación temporal que hubiere estado desempeñando la persona sentenciada, y de la remuneración, honores, consideraciones e insignias correspondientes a aquél, así como del uso de condecoraciones, de distintivos para el personal de tropa y del uniforme para los oficiales.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 132.
 
@@ -1955,7 +2126,9 @@ La suspensión de comisión militar que sólo podrá ser aplicada a los oficiale
 
 ##### Artículo 133.
 
-Los condenados a la pena de suspensión de empleo o comisión, no quedarán exentos durante el tiempo de ella de los deberes correspondientes a su carácter de militares que fueren compatibles con los efectos de esa misma pena.
+Quienes sean sentenciados a la suspensión de empleo o comisión, no quedarán exentos durante el tiempo de ella de los deberes correspondientes a su carácter de militares, que fueren compatibles con los efectos de esa misma pena.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 134.
 
@@ -1965,21 +2138,29 @@ Se contará la suspensión desde que se notifique la sentencia irrevocable siemp
 
 ##### Artículo 135.
 
-Los sargentos y cabos suspensos en sus empleos, continuarán sirviendo como soldados y percibirán el haber de éstos en cualquier cuerpo o dependencia diferente de aquel de que formaban parte, salvo que no lo hubiere en el lugar donde deban extinguir su condena, sin abonárseles en uno ni en otro caso el tiempo de la suspensión, en el de servicios o de enganche. Respecto de los oficiales, tampoco se computará el tiempo que dure la suspensión de empleo, en el de servicios, haciéndose constar así en la hoja respectiva.
+El Personal de sargentos y cabos suspensos en sus empleos, continuarán sirviendo como soldados y percibirán el haber de éstos en cualquier cuerpo o dependencia diferente de aquel de que formaban parte, salvo que no lo hubiere en el lugar donde deban extinguir su condena, sin abonárseles en uno ni en otro caso el tiempo de la suspensión, en el de servicios o de enganche. Respecto de los oficiales, tampoco se computará el tiempo que dure la suspensión de empleo, en el de servicios, haciéndose constar así en la hoja respectiva.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### CAPITULO IV · De la destitución de empleo
 
 ##### Artículo 136.
 
-La destitución de empleo consiste en la privación absoluta del empleo militar que estuviere desempeñando el inculpado, importando, además, las consecuencias legales expresadas en los artículos siguientes:
+La destitución de empleo consiste en la privación absoluta del empleo militar que estuviere desempeñando la persona sentenciada, importando, además, las consecuencias legales expresadas en los artículos siguientes.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 137.
 
-Los sargentos y cabos destituidos de sus respectivos empleos, perderán los derechos adquiridos en virtud del tiempo de servicios así como el de usar condecoraciones o distintivos, y serán dados de baja, a no ser que no hubieren cumplido aún el tiempo de enganche, pues entonces continuarán sirviendo en calidad de soldados, y siempre que fuere posible, en distinto cuerpo o dependencia de aquel a que hubieren pertenecido, aunque sin perjuicio de recobrar sus empleos por la escala de ascensos, salvo la incapacidad relativa mientras se disfruta de libertad preparatoria.
+El personal de sargento y cabo destituido de su respectivo empleo, perderá los derechos adquiridos en virtud del tiempo de servicios así como el de usar condecoraciones o distintivos, y será dado de baja, a no ser que no hubiere cumplido aún el tiempo de enganche, entonces continuará sirviendo en calidad de soldado y siempre que fuere posible, en distinto cuerpo o dependencia de aquel a que hubiere pertenecido, aunque sin perjuicio de recobrar su empleo por la escala de ascensos, salvo la incapacidad relativa mientras se disfruta de libertad preparatoria.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 138.
 
-Los oficiales destituidos de su empleo perderán los derechos adquiridos en virtud del tiempo de servicios prestados, y el de usar uniforme y condecoraciones, quedando inhabilitados para volver a pertenecer al ejército por el término que se fije en la condena.
+El personal de oficiales destituidos de su empleo perderán los derechos adquiridos en virtud del tiempo de servicios prestados, y el de usar uniforme y condecoraciones, quedando inhabilitado para volver a pertenecer a la Fuerza Armada Permanente por el término que se fije en la sentencia.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 139.
 
@@ -1989,7 +2170,9 @@ Cuándo además de la destitución se hubiese impuesto una pena privativa de lib
 
 ##### Artículo 140.
 
-El tribunal que imponga la destitución como pena o como consecuencia de la pena de prisión, fijará el término de la inhabilitación para volver al ejército cuando la ley no lo señale. Cuando se imponga la pena de destitución concurriendo con una privativa de libertad, la inhabilitación no podrá exceder de un término igual al de esta pena ni bajar de un año ni pasar de diez.
+El Tribunal que imponga la destitución como pena o como consecuencia de la pena de prisión, fijará el término de la inhabilitación para volver a la Fuerza Armada Permanente cuando la ley no lo señale. Cuando se imponga la pena de destitución concurriendo con una privativa de libertad, la inhabilitación no podrá exceder de un término igual al de esta pena ni bajar de un año ni pasar de diez.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 141.
 
@@ -2059,7 +2242,9 @@ Cuando un delito pueda ser considerado bajo dos o más aspectos, y en cada uno d
 
 ##### Artículo 148.
 
-No es imputable al acusado el aumento de gravedad proveniente de circunstancias particulares del ofendido, si las ignoraba inculpablemente al cometer el delito.
+No es imputable al personal militar sentenciado el aumento de gravedad proveniente de circunstancias particulares del ofendido, si las ignoraba inculpablemente al cometer el delito.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 149.
 
@@ -2067,21 +2252,23 @@ Las circunstancias calificativas o modificativas de la pena que tienen relación
 
 ##### Artículo 150.
 
-Si el sentenciado ha permanecido preso mayor tiempo del que debiere durar la pena privativa de libertad que haya de imponérsele y hubiere que aplicarle además la de suspensión de empleo o comisión o la de destitución de empleo, el juez disminuirá del tiempo de la suspensión o de la inhabilitación para volver al ejército el exceso de la prisión sufrida.
+Si el personal militar sentenciado ha permanecido preso mayor tiempo del que debiere durar la pena privativa de libertad que haya de imponérsele y hubiere que aplicarle además la de suspensión de empleo o comisión o la de destitución de empleo, la Persona Juzgadora disminuirá del tiempo de la suspensión o de la inhabilitación para volver a la Fuerza Armada Permanente el exceso de la prisión sufrida.
 
-*Artículo reformado DOF 13-06-2014*
+*Artículo reformado DOF 13-06-2014, 16-07-2025*
 
 ##### Artículo 151.
 
-Siempre que a determinado responsable de un delito se hubiere de imponer una pena que le resulte inaplicable por ser incompatible alguna de las circunstancias de ella con las personales del sentenciado o se hubiere de imponer una parte proporcional de alguna pena indivisible, se observará lo siguiente:
+Siempre que a determinado responsable de un delito se hubiere de imponer una pena que le resulte inaplicable por ser incompatible alguna de las circunstancias de ella con las personales de la persona sentenciada o se hubiere de imponer una parte proporcional de alguna pena indivisible, se observará lo siguiente:
 
-*Párrafo reformado DOF 29-06-2005, 13-06-2014*
+*Párrafo reformado DOF 29-06-2005, 13-06-2014, 16-07-2025*
 
 I. (Se deroga).
 
 *Fracción derogada DOF 29-06-2005*
 
-II.- si la pena fuere la de suspensión de empleo o comisión o la de destitución de empleo, se aplicará proporcionalmente la de prisión, computada conforme a la mitad de la duración que hubieren debido tener la suspensión o la inhabilitación para volver a pertenecer al ejército.
+II.- Si la pena fuere la de suspensión de empleo o comisión o la de destitución de empleo, se aplicará proporcionalmente la de prisión, computada conforme a la mitad de la duración que hubieren debido tener la suspensión o la inhabilitación para volver a pertenecer a la Fuerza Armada Permanente.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 152.
 
@@ -2093,9 +2280,9 @@ En cualquier caso que la pena que deba imponerse al responsable de un delito sea
 
 ##### Artículo 152 bis.
 
-A partir del primero de agosto de mil novecientos noventa y cuatro, para la fijación de sanciones que resulten aplicables según este Código, los importes establecidos en pesos se convertirán en días de salario mínimo general en el Distrito Federal vigente al momento de la realización del delito, a razón de veinte días por cada cien pesos o su proporción equivalente.
+Para la fijación de sanciones que resulten aplicables según este Código, los importes establecidos se calcularán de acuerdo a la Unidad de Medida y Actualización, que es la referencia económica para determinar la cuantía del pago al momento de la realización del delito.
 
-*Artículo adicionado DOF 22-07-1994*
+*Artículo adicionado DOF 22-07-1994. Reformado DOF 16-07-2025*
 
 #### CAPITULO II · Aplicación de penas a los menores de dieciocho años y a los alumnos de los establecimientos de educación militar
 
@@ -2113,13 +2300,15 @@ Los alumnos de los establecimientos de educación militar mayores de dieciocho a
 
 ##### Artículo 155.
 
-Para los efectos de este Código, todos los militares que ingresen a alguno de los expresados establecimientos, pierden la jerarquía que tengan en el ejército, cualquiera que ella sea; debiendo ser considerados simplemente como alumnos y sin que se tomen en cuenta los diversos grados que dentro del establecimiento de que se trata se les otorguen.
+Para los efectos de este Código, el personal militar que ingrese a alguno de los expresados establecimientos, pierde la jerarquía que tenga en la Fuerza Armada Permanente, cualquiera que ella sea; debiendo ser considerado simplemente como alumno y sin que se tomen en cuenta los diversos grados que dentro del establecimiento de que se trata se les otorguen.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 156.
 
-Para los mismos efectos del artículo que antecede, los alumnos cadetes de los establecimientos de educación militar, con relación a los demás miembros del ejército, serán considerados como sargentos primeros.
+Para los mismos efectos del artículo que antecede, los alumnos cadetes de los establecimientos de educación militar, con relación a los demás miembros de la Fuerza Armada Permanente, serán considerados como sargentos primeros.
 
-*Fe de erratas al artículo DOF 27-09-1933*
+*Fe de erratas al artículo DOF 27-09-1933. Reformado DOF 16-07-2025*
 
 #### CAPITULO III · Aplicación de penas a los delitos de imprudencia
 
@@ -2145,21 +2334,25 @@ En ningún caso la pena que se imponga excederá de las tres cuartas partes de l
 
 ##### Artículo 158.
 
-El conato se castigará con la quinta parte de la pena que se aplicaría al imputado, si hubiera consumado el delito.
+El conato se castigará con la quinta parte de la pena que se aplicaría al personal militar imputado, si hubiera consumado el delito.
 
-*Artículo reformado DOF 13-06-2014*
+*Artículo reformado DOF 13-06-2014, 16-07-2025*
 
 ##### Artículo 159.
 
-El delito frustrado se castigará:
+El delito frustrado se sancionará:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Cuando el delito no se consume por tratarse de un delito irrealizable, porque es imposible o porque son evidentemente inadecuados los medios empleados, con un tercio a dos quintos de la pena que se impondría si el delito se hubiera consumado, y
 
-II.- cuando el delito no se consume por causas extrañas a la voluntad del agente diversas de las que se expresan en la fracción anterior, con dos quintos a dos tercios de la que se aplicaría si se hubiera consumado el delito.
+II.- Cuando el delito no se consume por causas extrañas a la voluntad del agente diversas de las que se expresan en la fracción anterior, con dos quintos a dos tercios de la que se aplicaría si se hubiera consumado el delito.
 
-*Fe de erratas a la fracción DOF 27-09-1933*
+*Fe de erratas a la fracción DOF 27-09-1933. Reformada DOF 16-07-2025*
 
-El juez tendrá en cuenta lo dispuesto en los artículos 146 y 147.
+La Persona Juzgadora tendrá en cuenta lo dispuesto en los artículos 146 y 147.
+
+*Párrafo reformado DOF 16-07-2025*
 
 #### CAPITULO V · Aplicación de penas en caso de acumulación y reincidencia
 
@@ -2307,7 +2500,9 @@ Toda pena de prisión por dos o más años, será siempre impuesta con calidad d
 
 ##### Artículo 183.
 
-La retención se hará efectiva cuando el condenado con esa calidad, tuviere mala conducta durante el último tercio de su condena incurriendo en faltas de disciplina o en infracciones del reglamento de la prisión, siempre que tengan el carácter de graves a juicio del Supremo Tribunal Militar.
+La retención se hará efectiva cuando la persona condenada con esa calidad, tuviere mala conducta durante el último tercio de su condena incurriendo en faltas de disciplina o en infracciones del reglamento de la prisión, siempre que tengan el carácter de graves a juicio del Tribunal Superior Militar.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### CAPITULO III · De la libertad preparatoria
 
@@ -2341,7 +2536,9 @@ IV.- por resolución judicial irrevocable.
 
 ##### Artículo 187.
 
-El acusado puede alegar en cualquier estado del proceso las excepciones enumeradas, y los jueces las suplirán de oficio tan luego como tengan conocimiento de ellas.
+La persona justiciable puede alegar en cualquier estado del proceso las excepciones enumeradas, y los jueces las suplirán de oficio tan luego como tengan conocimiento de ellas.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 188.
 
@@ -2455,9 +2652,9 @@ El indulto en ningún caso extinguirá la obligación de reparar el daño causad
 
 ##### Artículo 202.
 
-En el caso de reconocimiento de inocencia, se relevará de toda pena al sentenciado y si está detenido, se le pondrá en inmediata libertad.
+En el caso de reconocimiento de inocencia, se relevará de toda pena a la persona sentenciada y si está recluida, se le pondrá en inmediata libertad.
 
-*Artículo reformado DOF 24-06-1993, 29-06-2005*
+*Artículo reformado DOF 24-06-1993, 29-06-2005, 16-07-2025*
 
 ### TITULO SEXTO · Delitos contra la seguridad exterior de la Nación
 
@@ -2471,57 +2668,101 @@ Se impondrá pena de treinta a sesenta años de prisión, a quien:
 
 I.- Induzca a una potencia extranjera a declarar la guerra a México, o se concierte con ella para el mismo fin;
 
-II.- se pase al enemigo;
+II.- Se pase al enemigo;
 
-III.- se levante en armas para desmembrar el territorio nacional. Los individuos de tropa que incurran en este delito, no siendo jefes o promovedores del movimiento, sufrirán la pena de quince años de prisión;
+*Fracción reformada DOF 16-07-2025*
 
-IV.- entregue al enemigo, la fuerza, barco, aeronave, o cualquier otra unidad de combate, que tenga a sus órdenes, la plaza o puesto confiado a su cargo, la bandera, las provisiones de boca o guerra, o le proporcione cualquier otro recurso o medios de ofensa o defensa;
+III.- Se levante en armas para desmembrar el territorio nacional. El personal de tropa que incurra en este delito, no siendo jefes o promovedores del movimiento, sufrirán la pena de quince años de prisión;
 
-V.- induzca a tropas mexicanas, o que se hallen al servicio de México, para que se pasen a la fuerza enemiga, o reclute gente para el servicio del enemigo;
+*Fracción reformada DOF 16-07-2025*
 
-VI.- comunique al enemigo el estado o la situación de las tropas mexicanas, o de las que estuvieren al servicio de México, de barcos, aeronaves, armas, municiones o víveres de que disponga, algún plan de operaciones, itinerarios militares, o entregue planos de fuertes, bahías, fondeaderos, campamentos, posiciones o terrenos, y en general, cualquier informe que pueda favorecer sus operaciones de guerra o perjudicar las del ejército nacional;
+IV.- Entregue al enemigo, la fuerza, barco, aeronave, o cualquier otra unidad de combate, que tenga a sus órdenes, la plaza o puesto confiado a su cargo, la bandera, las provisiones de boca o guerra, o le proporcione cualquier otro recurso o medios de ofensa o defensa;
 
-VII.- excite una revuelta entre las tropas o a bordo de un buque o aeronave al servicio de la nación, al frente del enemigo;
+*Fracción reformada DOF 16-07-2025*
 
-VIII.- haga señales militares al frente del enemigo u otras indicaciones propias y conducentes para inquietar a las tropas nacionales, o para engañarlas, excitarlas a la fuga, causar su pérdida o la de los barcos o aeronaves o impedir la reunión de unas y otros, si estuvieren divididos;
+V.- Induzca a tropas mexicanas, o que se hallen al servicio de México, para que se pasen a la fuerza enemiga, o reclute gente para el servicio del enemigo;
 
-IX.- entable o facilite con personas que estén al servicio del enemigo y sin la autorización competente, relaciones verbales o por escrito, acerca de asuntos concernientes a las operaciones de guerra. Lo anterior no comprende los tratados y convenios militares que puedan negociarse con los jefes de fuerzas enemigas, para celebrar armisticio, capitulación, canje de prisioneros o para otros fines lícitos;
+*Fracción reformada DOF 16-07-2025*
 
-X.- circule o haga circular dolosamente entre las tropas o tripulaciones, proclamas, manifiestos u otras publicaciones del enemigo desfavorables a las fuerzas nacionales;
+VI.- Comunique al enemigo el estado o la situación de las tropas mexicanas, o de las que estuvieren al servicio de México, de barcos, aeronaves, armas, municiones o víveres de que disponga, algún plan de operaciones, itinerarios militares, o entregue planos de fuertes, bahías, fondeaderos, campamentos, posiciones o terrenos, y en general, cualquier informe que pueda favorecer sus operaciones de guerra o perjudicar las de la Fuerza Armada Permanente;
 
-XI.- trasmita al enemigo algún libro o apuntes de señales, las combinaciones de los toques u otros signos convencionales para comunicarse;
+*Fracción reformada DOF 16-07-2025*
 
-XII.- fatigue o canse intencionalmente a las tropas, tripulaciones, extravíe el rumbo de buques o aeronaves o imposibilite por cualquier medio a la tripulación o a las tropas para la maniobra, o al buque o aeronave para el combate;
+VII.- Excite una revuelta entre las tropas o a bordo de un buque o aeronave al servicio de la nación, al frente del enemigo;
 
-XIII.- no ejecute, en todo o en parte, una orden del servicio o la modifique de propia autoridad para favorecer los designios del enemigo;
+*Fracción reformada DOF 16-07-2025*
 
-XIV.- malverse caudales o efectos del ejército en campaña y con daño de las operaciones de guerra o de las tropas;
+VIII.- Haga señales militares al frente del enemigo u otras indicaciones propias y conducentes para inquietar a las tropas nacionales, o para engañarlas, excitarlas a la fuga, causar su pérdida o la de los barcos o aeronaves o impedir la reunión de unas y otros, si estuvieren divididos;
 
-XV.- falsifique o altere un documento relativo al servicio militar, o haga a sabiendas uso de él, siempre que se emplee para causar perturbaciones o quebrantos en las operaciones de la guerra u ocasione la entrega de una plaza o puesto militar;
+*Fracción reformada DOF 16-07-2025*
 
-XVI.- dé a sus superiores noticias contrarias a lo que supiere acerca de las operaciones de guerra, o no les comunique los datos que tenga sobre dichas operaciones y de los proyectos o movimientos del enemigo;
+IX.- Entable o facilite con personas que estén al servicio del enemigo y sin la autorización competente, relaciones verbales o por escrito, acerca de asuntos concernientes a las operaciones de guerra. Lo anterior no comprende los tratados y convenios militares que puedan negociarse con los jefes de fuerzas enemigas, para celebrar armisticio, capitulación, canje de prisioneros o para otros fines lícitos;
 
-XVII.- en campaña o en territorio declarado en estado de sitio o de guerra, inutilice de propósito caminos, vías férreas, comunicaciones telegráficas o de otra clase y sus aparatos, o cause averías que interrumpan el servicio, destruya canales, puentes, obras de defensa, barcos, aeronaves, armas, municiones o cualquier otro material de guerra o víveres para el aprovisionamiento del ejército, o intercepte convoyes o correspondencia, o de cualquier otro modo entorpezca dolosamente las operaciones de las fuerzas nacionales o facilite las del enemigo;
+*Fracción reformada DOF 16-07-2025*
 
-XVIII.- trasmita falsamente al frente del enemigo, órdenes, avisos o comunicaciones relativos al servicio de guerra o al especial de la marina y aviación, o deje de trasmitirlos con entera exactitud, para favorecer los intereses o propósitos de aquel;
+X.- Circule o haga circular dolosamente entre las tropas o tripulaciones, proclamas, manifiestos u otras publicaciones del enemigo desfavorables a las fuerzas nacionales;
 
-XIX.- sirva como guía o conductor para una empresa de guerra, o de piloto, práctico o de cualquiera otra manera en una naval o de aviación, contra las tropas de la República, o sus barcos de guerra o corsarios o aeronaves, o siendo guía o conductor de dichas tropas, las extravíe dolosamente, o les cambie rumbo a los barcos o aeronaves nacionales, o procure por cualquier medio su pérdida;
+*Fracción reformada DOF 16-07-2025*
 
-XX.- ponga en libertad a los prisioneros de guerra o de cualquier otro modo proteja su fuga al frente del enemigo, en el combate o durante la retirada;
+XI.- Trasmita al enemigo algún libro o apuntes de señales, las combinaciones de los toques u otros signos convencionales para comunicarse;
 
-XXI.- sea cómplice o encubridor de los espías o exploradores del enemigo, y
+*Fracción reformada DOF 16-07-2025*
 
-XXII.- esté de acuerdo con el gobierno o súbdito de una potencia extranjera, para ocasionar cualquier daño o perjuicio a la patria.
+XII.- Fatigue o canse intencionalmente a las tropas, tripulaciones, extravíe el rumbo de buques o aeronaves o imposibilite por cualquier medio a la tripulación o a las tropas para la maniobra, o al buque o aeronave para el combate;
+
+*Fracción reformada DOF 16-07-2025*
+
+XIII.- No ejecute, en todo o en parte, una orden del servicio o la modifique de propia autoridad para favorecer los designios del enemigo;
+
+*Fracción reformada DOF 16-07-2025*
+
+XIV.- Malverse caudales o efectos de la Fuerza Armada Permanente en campaña y con daño de las operaciones de guerra o de las tropas;
+
+*Fracción reformada DOF 16-07-2025*
+
+XV.- Falsifique o altere un documento relativo al servicio militar, o haga a sabiendas uso de él, siempre que se emplee para causar perturbaciones o quebrantos en las operaciones de la guerra u ocasione la entrega de una plaza o puesto militar;
+
+*Fracción reformada DOF 16-07-2025*
+
+XVI.- Dé a sus superiores noticias contrarias a lo que supiere acerca de las operaciones de guerra, o no les comunique los datos que tenga sobre dichas operaciones y de los proyectos o movimientos del enemigo;
+
+*Fracción reformada DOF 16-07-2025*
+
+XVII.- En campaña o en territorio declarado en estado de sitio o de guerra, inutilice de propósito caminos, vías férreas, comunicaciones telegráficas o de otra clase y sus aparatos, o cause averías que interrumpan el servicio, destruya canales, puentes, obras de defensa, barcos, aeronaves, armas, municiones o cualquier otro material de guerra o víveres para el aprovisionamiento de la Fuerza Armada Permanente, o intercepte convoyes o correspondencia, o de cualquier otro modo entorpezca dolosamente las operaciones de las fuerzas nacionales o facilite las del enemigo;
+
+*Fracción reformada DOF 16-07-2025*
+
+XVIII.- Trasmita falsamente al frente del enemigo, órdenes, avisos o comunicaciones relativos al servicio de guerra o al especial de la marina y aviación, o deje de trasmitirlos con entera exactitud, para favorecer los intereses o propósitos de aquel;
+
+*Fracción reformada DOF 16-07-2025*
+
+XIX.- Sirva como guía o conductor para una empresa de guerra, o de piloto, práctico o de cualquiera otra manera en una naval o de aviación, contra las tropas de la República, o sus barcos de guerra o corsarios o aeronaves, o siendo guía o conductor de dichas tropas, las extravíe dolosamente, o les cambie rumbo a los barcos o aeronaves nacionales, o procure por cualquier medio su pérdida;
+
+*Fracción reformada DOF 16-07-2025*
+
+XX.- Ponga en libertad a los prisioneros de guerra o de cualquier otro modo proteja su fuga al frente del enemigo, en el combate o durante la retirada;
+
+*Fracción reformada DOF 16-07-2025*
+
+XXI.- Sea cómplice o encubridor de los espías o exploradores del enemigo, y
+
+*Fracción reformada DOF 16-07-2025*
+
+XXII.- Esté de acuerdo con el gobierno o súbdito de una potencia extranjera, para ocasionar cualquier daño o perjuicio a la patria.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 204.
 
-En el caso de la fracción XX del artículo anterior, se impondrá la pena de nueve años de prisión, siempre que entre el procesado y el prisionero a quien hubiere puesto en libertad o cuya evasión hubiere favorecido, existan circunstancias personales de parentesco por consanguinidad en línea recta sin limitación de grado, y en la colateral hasta el cuarto grado o por afinidad hasta el segundo, inclusive, u otras igualmente atendibles a juicio de los tribunales.
+En el caso de la fracción XX del artículo anterior, se impondrá la pena de nueve años de prisión, siempre que entre la persona militar procesada y la persona privada de su libertad a quien hubiere puesto en libertad o cuya evasión hubiere favorecido, existan circunstancias personales de parentesco por consanguinidad en línea recta sin limitación de grado, y en la colateral hasta el cuarto grado o por afinidad hasta el segundo, inclusive, u otras igualmente atendibles a juicio de los tribunales.
 
-*Artículo reformado DOF 29-06-2005, 13-06-2014*
+*Artículo reformado DOF 29-06-2005, 13-06-2014, 16-07-2025*
 
 ##### Artículo 205.
 
-Se castigará con prisión de cinco años a los que conspiren para cometer el delito de traición.
+Se impondrá la pena de cinco años de prisión al personal militar que conspire para cometer el delito de traición.
+
+*Párrafo reformado DOF 16-07-2025*
 
 Hay conspiración siempre que dos o más personas resuelven de concierto cometer el delito acordando los medios de llevar a efecto su determinación.
 
@@ -2535,29 +2776,39 @@ A quien se introduzca en las plazas, fuertes, puestos militares o entre las trop
 
 ##### Artículo 207.
 
-El espía que habiendo logrado su objeto se hubiere incorporado a su ejército y fuere aprehendido después, no será castigado por su anterior delito de espionaje, sino que será considerado como prisionero de guerra.
+El espía que habiendo logrado su objeto se hubiere incorporado a su Ejército y fuere aprehendido después, no será sancionado por su anterior delito de espionaje, sino que será considerado como prisionero de guerra.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### CAPITULO III · Delitos contra el derecho de gentes
 
 ##### Artículo 208.
 
-Se impondrá pena de treinta a sesenta años de prisión, al que sin motivo justificado:
+Se impondrá pena de treinta a sesenta años de prisión, a quien sin motivo justificado:
 
-*Párrafo reformado DOF 29-06-2005*
+*Párrafo reformado DOF 29-06-2005, 16-07-2025*
 
 I.- Ejecute actos de hostilidad contra fuerzas, barcos, aeronaves, personas o bienes de una nación extranjera, si por su actitud sobreviniese una declaración de guerra o se produjesen violencias o represalias;
 
-II.- viole tregua, armisticio, capitulación u otro convenio celebrado con el enemigo, si por su conducta se reanudaran las hostilidades.
+II.- Viole tregua, armisticio, capitulación u otro convenio celebrado con el enemigo, si por su conducta se reanudaran las hostilidades.
+
+*Párrafo reformado DOF 16-07-2025*
 
 En los casos previstos en las fracciones anteriores, si no hubiese declaración de guerra o reanudación de hostilidades, la pena será de ocho años de prisión, y
 
-III.- prolongue las hostilidades o un bloqueo después de haber recibido el aviso oficial de la paz.
+III.- Prolongue las hostilidades o un bloqueo después de haber recibido el aviso oficial de la paz.
+
+*Fracción reformada DOF 16-07-2025*
+
+En los casos previstos en las fracciones I y II, si no hubiese declaración de guerra o reanudación de hostilidades, la pena será de ocho años de prisión.
+
+*Párrafo adicionado DOF 16-07-2025*
 
 ##### Artículo 209.
 
-Se castigará con la pena de doce años de prisión al que, sin exigencia extrema de las operaciones de la guerra, incendie edificios, devaste sementeras, saquee pueblos o caseríos, ataque hospitales, ambulancias o asilos de beneficencia dados a conocer por los signos establecidos, o cuyo carácter pueda distinguirse a lo lejos de cualquier modo, o destruya bibliotecas, museos, archivos, acueductos u obras notables de arte; así como vías de comunicación.
+Se impondrá la pena de doce años de prisión a quien, sin exigencia extrema de las operaciones de la guerra, incendie edificios, devaste sementeras, saquee pueblos o caseríos, ataque hospitales, ambulancias o asilos de beneficencia dados a conocer por los signos establecidos, o cuyo carácter pueda distinguirse a lo lejos de cualquier modo, o destruya bibliotecas, museos, archivos, acueductos u obras notables de arte; así como vías de comunicación.
 
-*Fe de erratas al párrafo DOF 27-09-1933*
+*Fe de erratas al párrafo DOF 27-09-1933. Reformado DOF 16-07-2025*
 
 A los promovedores se les impondrá pena de treinta a sesenta años de prisión.
 
@@ -2593,29 +2844,35 @@ Si al apresar una embarcación cometieren innecesariamente homicidios, lesiones 
 
 ##### Artículo 214.
 
-Se impondrá la pena de un año de prisión al que ofenda de palabra a un parlamentario del enemigo. Si la ofensa fuere de obra se castigará según el daño que cause, teniéndose como circunstancia agravante la calidad del ofendido.
+Se impondrá la pena de un año de prisión a quien ofenda de palabra a un parlamentario del enemigo. Si la ofensa fuere de obra se sancionará según el daño que cause, teniéndose como circunstancia agravante la calidad de la parte ofendida.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 215.
 
-Será castigado con cinco años de prisión el que sin estar autorizado exija el pago de alguna contribución de guerra, o servicios personales; haga requisición de víveres, o elementos de transporte, tome rehenes, o ejecute cualquiera otra clase de vejaciones en la población civil de país enemigo.
+Será sancionado con cinco años de prisión a quien sin estar autorizado exija el pago de alguna contribución de guerra, o servicios personales; haga requisición de víveres, o elementos de transporte, tome rehenes, o ejecute cualquiera otra clase de vejaciones en la población civil de país enemigo.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### CAPITULO IV · Violación de neutralidad o de inmunidad diplomática
 
 ##### Artículo 216.
 
-Será castigado con cinco años de prisión:
+Será sancionado con cinco años de prisión:
 
-I.- El que sin estar autorizado reclute tropas en la República para el servicio de una potencia extranjera, cualquiera que sea el objeto que se proponga o a la nación que intente hostilizar;
+I.- Quien sin estar autorizado reclute tropas en la República para el servicio de una potencia extranjera, cualquiera que sea el objeto que se proponga o a la nación que intente hostilizar;
 
-*Fracción reformada DOF 21-06-2018*
+II.- La persona comandante de un buque o piloto de una aeronave, que durante una guerra en que no intervenga México, transporte contrabando de guerra para cualquiera de los beligerantes; así como el que ejecutare cualquier acto no especificado en este capítulo, que comprometa la neutralidad del país o infrinja las disposiciones publicadas por el gobierno para mantenerla, y
 
-II.- el comandante de un buque y el piloto de una aeronave, que durante una guerra en que no intervenga México, transporte contrabando de guerra para cualquiera de los beligerantes; así como el que ejecutare cualquier acto no especificado en este capítulo, que comprometa la neutralidad del país o infrinja las disposiciones publicadas por el gobierno para mantenerla, y
+III.- Quien combata o persiga buques o aeronaves del enemigo en las aguas territoriales o en el espacio aéreo de una potencia neutral, aun cuando tuviere conocimiento de que tales buques o aeronaves transportaren contrabando de guerra, en caso de conflicto internacional en que intervenga México.
 
-III.- el que combata o persiga buques o aeronaves del enemigo en las aguas territoriales o en el espacio aéreo de una potencia neutral, aun cuando tuviere conocimiento de que tales buques o aeronaves transportaren contrabando de guerra, en caso de conflicto internacional en que intervenga México.
+*Artículo reformado DOF 21-06-2018, 16-07-2025*
 
 ##### Artículo 217.
 
-El que violare la inmunidad personal o real de algún diplomático, será castigado con la pena de tres años de prisión.
+Quien violare la inmunidad personal o real de algún diplomático, será sancionado con la pena de tres años de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ### TITULO SEPTIMO · Delitos contra la seguridad interior de la nación
 
@@ -2623,19 +2880,23 @@ El que violare la inmunidad personal o real de algún diplomático, será castig
 
 ##### Artículo 218.
 
-Se comete el delito de rebelión militar, cuando se alzan en armas elementos del ejército contra el gobierno de la República, para:
+Se comete el delito de rebelión militar, cuando se alzan en armas integrantes de la Fuerza Armada Permanente contra el gobierno de la República, para:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Abolir o reformar la Constitución Federal;
 
-II.- impedir la elección de los Supremos Poderes de la Federación, su integración, o el libre ejercicio de sus funciones, o usurpar éstas;
+II.- Impedir la elección de los Supremos Poderes de la Federación, su integración, o el libre ejercicio de sus funciones, o usurpar éstas;
 
-III.- separar de su cargo al Presidente de la República, los Secretarios de Estado, magistrados de la Suprema Corte o Procurador General de la República, y
+*Fracción reformada DOF 16-07-2025*
 
-*Fe de erratas a la fracción DOF 27-09-1933*
+III.- Separar de su cargo a la persona titular de la Presidencia de la República, las personas titulares de las Secretarías de Estado, ministras y ministros de la Suprema Corte o persona titular de la Fiscalía General de la República, y
 
-IV.- abolir o reformar la Constitución Política de alguno de los Estados de la Federación, las instituciones que de ella emanen, impedir la integración de éstas o la elección correspondiente; o para lograr la separación del gobernador, miembros del Tribunal Superior o Procurador General de Justicia; todo ello, cuando interviniendo los Poderes de la Unión en la forma prescrita por el artículo 122 de la Constitución Federal, los alzados no depongan, sin resistencia, las armas.
+*Fe de erratas a la fracción DOF 27-09-1933. Reformada DOF 16-07-2025*
 
-*Fe de erratas a la fracción DOF 27-09-1933*
+IV.- Abolir o reformar la Constitución Política de alguno de los Estados de la Federación, las instituciones que de ella emanen, impedir la integración de éstas o la elección correspondiente; o para lograr la separación de las gobernadoras y gobernadores, miembros del Tribunal Superior o persona titular de la Fiscalía General de Justicia; todo ello, cuando interviniendo los Poderes de la Unión en la forma prescrita por el artículo 122 de la Constitución Federal, los alzados no depongan, sin resistencia, las armas.
+
+*Fe de erratas a la fracción DOF 27-09-1933. Reformada DOF 16-07-2025*
 
 ##### Artículo 219.
 
@@ -2643,27 +2904,41 @@ Se impondrá pena de treinta a sesenta años de prisión:
 
 *Párrafo reformado DOF 29-06-2005*
 
-I.- Al que promueva o dirija una rebelión;
+I.- Quien promueva o dirija una rebelión;
 
-II.- a quien ejerza mando en una región o plaza que se adhiera a la rebelión;
+*Fracción reformada DOF 16-07-2025*
 
-III.- al que mandando una corporación utilice sus fuerzas para rebelarse; y al jefe de una dependencia que emplee los elementos a su disposición para el mismo objeto, y
+II.- Quien ejerza mando en una región o plaza que se adhiera a la rebelión;
 
-IV.- al oficial que utilice las fuerzas de su mando, para rebelarse o adherirse a la rebelión cuando no se encuentre en conexión inmediata con la corporación a que pertenezca.
+*Fracción reformada DOF 16-07-2025*
+
+III.- Quien mandando una corporación utilice sus fuerzas para rebelarse; y al jefe de una dependencia que emplee los elementos a su disposición para el mismo objeto, y
+
+*Fracción reformada DOF 16-07-2025*
+
+IV.- Al personal de oficiales que utilice las fuerzas de su mando, para rebelarse o adherirse a la rebelión cuando no se encuentre en conexión inmediata con la corporación a que pertenezca.
+
+*Fracción reformada DOF 16-07-2025*
 
 La pena será de seis años de prisión cuando las personas a quienes se refieren las cuatro fracciones anteriores, se rindan con todos sus elementos, antes de efectuarse alguna acción armada con fuerzas del gobierno de la República.
 
-Los sargentos, cabos y soldados que se rindieren con sus pertrechos de guerra no sufrirán castigo alguno.
+El personal de tropa que se rindiere con sus pertrechos de guerra no sufrirá sanción alguna.
+
+*Párrafo reformado DOF 16-07-2025*
 
 ##### Artículo 220.
 
-Se castigará con la pena de ocho años de prisión a los oficiales que fuera de los casos previstos en el artículo que antecede se adhieran o participen en alguna forma en la rebelión; y a los que no empleen todos los medios que estén a su alcance para impedir la rebelión de sus fuerzas.
+Se sancionará con la pena de ocho años de prisión al personal de oficiales que fuera de los casos previstos en el artículo que antecede se adhieran o participen en alguna forma en la rebelión; y a los que no empleen todos los medios que estén a su alcance para impedir la rebelión de sus fuerzas.
 
-Los sargentos sufrirán la mitad de la pena dicha, los cabos una cuarta parte y los soldados un año de prisión.
+El personal de sargentos sufrirá la mitad de la pena, el de cabos una cuarta parte y el de soldados un año de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 221.
 
-Se castigará con la pena de seis años de prisión, a quienes teniendo conocimiento de que se trata de cometer el delito de rebelión no lo denuncien a la autoridad que corresponda. Cuando la denuncia se haga en tiempo oportuno para evitar la ejecución del delito, no se impondrá castigo alguno.
+Se sancionará con la pena de seis años de prisión, a quienes teniendo conocimiento de que se trata de cometer el delito de rebelión no lo denuncien a la autoridad que corresponda. Cuando la denuncia se haga en tiempo oportuno para evitar la ejecución del delito, no se impondrá sanción alguna.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 222.
 
@@ -2671,27 +2946,39 @@ Los rebeldes no serán responsables de las muertes o lesiones inferidas en el ac
 
 ##### Artículo 223.
 
-Se castigará con prisión de tres años a los que conspiren para cometer el delito de rebelión.
+Se sancionará con prisión de tres años a los que conspiren para cometer el delito de rebelión.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### CAPITULO II · Sedición
 
 ##### Artículo 224.
 
-Cometen el delito de sedición los que, reunidos tumultuariamente, en número de diez o más, resistan a una autoridad o la ataquen con alguno de los objetos siguientes:
+Cometen el delito de sedición quienes, reunidos tumultuariamente, en número de diez o más, resistan a una autoridad o la ataquen con alguno de los objetos siguientes:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- De impedir la promulgación o la ejecución de una ley o la celebración de una elección popular que no sea de las que menciona la fracción II del artículo 218;
 
-II.- de impedir el libre ejercicio de sus funciones, o el cumplimiento de una providencia judicial o administrativa.
+II.- De impedir el libre ejercicio de sus funciones, o el cumplimiento de una providencia judicial o administrativa.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 225.
 
-La sedición se castigará cuando no se causare daño en las personas o en la propiedad:
+La sedición se sancionará cuando no se causare daño en las personas o en la propiedad:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Con cuatro años de prisión a los promovedores o directores;
 
-II.- con dos años a los demás si fueren oficiales, y
+II.- Con dos años a los demás si fueren oficiales, y
 
-III.- con seis meses a la tropa.
+*Fracción reformada DOF 16-07-2025*
+
+III.- Con seis meses a la tropa.
+
+*Fracción reformada DOF 16-07-2025*
 
 En caso de que se causare daño se impondrá la pena que corresponda, según las reglas de acumulación.
 
@@ -2701,49 +2988,75 @@ Cuando los sediciosos se disolvieren o sometieren a la autoridad legítima antes
 
 ##### Artículo 227.
 
-Se castigará con prisión de seis meses a los que conspiren para cometer el delito de sedición.
+Se sancionará con prisión de seis meses a los que conspiren para cometer el delito de sedición.
 
-### TITULO OCTAVO · Delitos contra la existencia y seguridad del ejército
+*Artículo reformado DOF 16-07-2025*
+
+### TITULO OCTAVO · Delitos contra la existencia y seguridad de la Fuerza Armada Permanente
+
+*Denominación del Título reformada DOF 16-07-2025*
 
 #### CAPITULO I · Falsificación
 
 ##### Artículo 228.
 
-Será castigado con la pena de tres años de prisión todo el que fraudulentamente y con el objeto de obtener algún provecho para sí o para otro, o con el de causar algún perjuicio:
+Será sancionado con la pena de tres años de prisión al personal militar que fraudulentamente y con el objeto de obtener algún provecho para sí o para otro, o con el de causar algún perjuicio:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Ponga una firma o rúbrica falsas, aunque sean imaginarias, o altere una verdadera, en algún documento militar;
 
-II.- aproveche indebidamente una firma o rúbrica en blanco, ajenas, extendiendo algún despacho, patente, orden de pago o cualquiera otro documento relativo a la posición o servicios militares, suyos o de otra persona;
+II.- Aproveche indebidamente una firma o rúbrica en blanco, ajenas, extendiendo algún despacho, patente, orden de pago o cualquiera otro documento relativo a la posición o servicios militares, suyos o de otra persona;
 
-III.- altere el texto de algún documento militar verdadero después de concluído y firmado, variando en él nombres, empleos o grados, fechas, cantidades o cualquiera otra circunstancia o punto substancial, ya sea añadiendo, enmendando o borrando, en todo o en parte, una o más palabras o variando la puntuación;
+*Fracción reformada DOF 16-07-2025*
 
-IV.- expida o extienda testimonio o copia certificada supuestos de documentos militares que no existan, o de los existentes que carezcan de los requisitos legales, suponiendo falsamente que los tienen o agregando o suprimiendo en la copia, algo que importe una variación substancial, y
+III.- Altere el texto de algún documento militar verdadero después de concluido y firmado, variando en él nombres, empleos o grados, fechas, cantidades o cualquiera otra circunstancia o punto substancial, ya sea añadiendo, enmendando o borrando, en todo o en parte, una o más palabras o variando la puntuación;
 
-V.- se atribuya o atribuya a la persona a cuyo nombre extienda el documento, un nombre o una investidura, calidad o circunstancia que no tenga y que sea necesaria para la validez del acto.
+*Fracción reformada DOF 16-07-2025*
+
+IV.- Expida o extienda testimonio o copia certificada supuestos de documentos militares que no existan, o de los existentes que carezcan de los requisitos legales, suponiendo falsamente que los tienen o agregando o suprimiendo en la copia, algo que importe una variación substancial, y
+
+*Fracción reformada DOF 16-07-2025*
+
+V.- Se atribuya o atribuya a la persona a cuyo nombre extienda el documento, un nombre o una investidura, calidad o circunstancia que no tenga y que sea necesaria para la validez del acto.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 229.
 
-La pena señalada en el artículo anterior, se aplicará siempre que el que hubiere infringido ese precepto, no llegare a hacer uso del documento falso o falsificado, pues si lo hiciere, la pena será la de cuatro años de prisión; y si con el uso de ese documento se cometiere otro delito, se observarán las reglas de acumulación.
+La pena señalada en el artículo anterior, se aplicará siempre que, quien hubiere infringido ese precepto, no llegare a hacer uso del documento falso o falsificado, pues si lo hiciere, la pena será la de cuatro años de prisión; y si con el uso de ese documento se cometiere otro delito, se observarán las reglas de acumulación.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 230.
 
-También se impondrá la pena de tres años de prisión, al funcionario o empleado en el fuero de guerra que, a sabiendas, consigne o haga consignar, en las averiguaciones o en los procesos, hechos falsos, o que altere el texto de las actuaciones.
+Se impondrá la pena de tres años de prisión, a quien, prestando sus servicios en el fuero de guerra, intencionalmente consigne o haga consignar, en las investigaciones o en los procesos, hechos falsos, o que altere el texto de las actuaciones.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 231.
 
-El que falsifique los sellos, timbres o marcas militares que se usen en la correspondencia, libros, actas o documentos oficiales destinados a marcar el armamento, equipo, vestuario u otros objetos pertenecientes al ejército, será castigado con la pena de cuatro años de prisión. La misma pena se aplicará a los que, a sabiendas, hagan uso de dichos sellos, timbres o marcas.
+Quien falsifique los sellos, timbres o marcas militares que se usen en la correspondencia, libros, actas o documentos oficiales destinados a marcar el armamento, equipo, vestuario u otros objetos pertenecientes a la Fuerza Armada Permanente, será sancionado con la pena de cuatro años de prisión. La misma pena se aplicará a los que, intencionalmente hagan uso de dichos sellos, timbres o marcas.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 232.
 
-El que habiéndose proporcionado las marcas, timbres o sellos verdaderos, destinados a los usos que indica el artículo anterior, los utilice de un modo fraudulento en perjuicio de la nación y en beneficio propio o ajeno, o en perjuicio de otro, será castigado con la pena de seis años de prisión.
+Quien habiéndose proporcionado las marcas, timbres o sellos verdaderos, destinados a los usos que indica el artículo anterior, los utilice de un modo fraudulento en perjuicio de la nación y en beneficio propio o ajeno, o en perjuicio de otro, será sancionado con la pena de seis años de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 233.
 
-El que a sabiendas haga uso de pesas o medidas falsas, para entregar o recibir los objetos que tenga a su cargo, sufrirá la pena de cuatro años de prisión.
+Quien intencionalmente haga uso de pesas o medidas falsas, para entregar o recibir los objetos que tenga a su cargo, se le impondrá la pena de cuatro años de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 234.
 
-El que falsifique o adultere, o haga falsificar o adulterar los víveres, forrajes, líquidos, medicinas u otras substancias confiadas a su guarda o vigilancia, o que conociendo su falsificación o adulteración las distribuya o haga distribuir a la tropa, caballos, ganado de tiro o acémilas, será castigado con la pena de cinco años de prisión.
+Quien falsifique o adultere, o haga falsificar o adulterar los víveres, forrajes, líquidos, medicinas u otras substancias confiadas a su guarda o vigilancia, o que conociendo su falsificación o adulteración las distribuya o haga distribuir a la tropa, caballos, ganado de tiro o acémilas, será sancionado con la pena de cinco años de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 235.
 
@@ -2757,39 +3070,51 @@ A los responsables de los delitos expresados en los cinco artículos precedentes
 
 ##### Artículo 237.
 
-El que intencionalmente altere, cambie, destruya o modifique los diarios de bitácora, navegación, o desviación del compás o cronómetros o libros de cargo, estudios científicos o relativos a una navegación, o que dé un falso rumbo, u observaciones de situación distintas de las verdaderas, será castigado con ocho meses de prisión, si no resultare daño. Si resultare éste, la pena será de tres años de prisión, y si se perdiere el buque, se impondrá pena de treinta a sesenta años de prisión.
+Quien intencionalmente altere, cambie, destruya o modifique los diarios de bitácora, navegación, o desviación del compás o cronómetros o libros de cargo, estudios científicos o relativos a una navegación, o que dé un falso rumbo, u observaciones de situación distintas de las verdaderas, será sancionado con ocho meses de prisión, si no resultare daño. Si resultare éste, la pena será de tres años de prisión, y si se perdiere el buque, se impondrá pena de treinta a sesenta años de prisión.
 
-*Artículo reformado DOF 29-06-2005*
+*Artículo reformado DOF 29-06-2005, 16-07-2025*
 
 ##### Artículo 238.
 
-El que altere o cambie los planos o modelos de alguna construcción naval, o la construcción misma, destinada al servicio de la Armada, sufrirá la pena de un año de prisión, y si por esta causa se originare algún daño, la pena será de seis años.
+Quien altere o cambie los planos o modelos de alguna construcción naval, o la construcción misma, destinada al servicio de la Armada, sufrirá la pena de un año de prisión, y si por esta causa se originare algún daño, la pena será de seis años.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### CAPITULO II · Fraude, malversación y retención de haberes
 
 ##### Artículo 239.
 
-Será castigado con la pena de tres años de prisión:
+Se le impondrá la pena de tres años de prisión:
 
-I.- El que en las listas de Revista o cualquier otro documento militar haga aparecer una cantidad de hombres, animales, haberes, jornales o forrajes mayor de la que justamente deba figurar, o algún individuo que realmente no exista o que existiendo no prestase servicio;
+I.- Quien en las listas de Revista o cualquier otro documento militar haga aparecer una cantidad de personas, animales, haberes, jornales o forrajes mayor de la que justamente deba figurar, o algún individuo que realmente no exista o que existiendo no prestase servicio;
 
-II.- El que, en ejercicio de sus funciones o con miras interesadas, favorezca a un contratista o proveedor en la contrata respectiva, presente cuentas o relaciones inexactas sobre gastos del servicio, naturaleza, cantidad o calidad de los trabajos, mano de obra o provisiones destinadas al uso militar; efectúe compras de estas últimas a precio mayor que el de plaza, o celebre otros contratos onerosos; no dé cuenta oportunamente a la Secretaría de la Defensa Nacional o de Marina, según corresponda, de los fondos que tuviere en su poder por economías de forrajes o gasto común; firme o autorice orden, libramiento o cualquier otro documento de pago o de crédito extendido por los que se hallen a sus órdenes y que difiera en cantidad de lo que arroje la liquidación o ajuste correspondiente; ordene o haga consumos innecesarios de víveres, municiones, pertrechos, combustibles u otros efectos destinados al servicio; cambie sin autorización las monedas o valores que hubiere recibido, por otros distintos o que de cualquiera otra manera no especificada en este o en alguno de los demás preceptos contenidos en el presente capítulo, alcance un lucro indebido, con perjuicio de los intereses del ejército o de los individuos pertenecientes a él, valiéndose para ello del engaño o aprovechándose del error de otra persona.
+II.- Quien en ejercicio de sus funciones o con miras interesadas, favorezca a un contratista o proveedor en la contrata respectiva, presente cuentas o relaciones inexactas sobre gastos del servicio, naturaleza, cantidad o calidad de los trabajos, mano de obra o provisiones destinadas al uso militar; efectúe compras de estas últimas a precio mayor que el de plaza, o celebre otros contratos onerosos; no dé cuenta oportunamente a la Secretaría de la Defensa Nacional o de Marina, según corresponda, de los fondos que tuviere en su poder por economías de forrajes o gasto común; firme o autorice orden, libramiento o cualquier otro documento de pago o de crédito extendido por los que se hallen a sus órdenes y que difiera en cantidad de lo que arroje la liquidación o ajuste correspondiente; ordene o haga consumos innecesarios de víveres, municiones, pertrechos, combustibles u otros efectos destinados al servicio; cambie sin autorización las monedas o valores que hubiere recibido, por otros distintos o que de cualquiera otra manera no especificada en este o en alguno de los demás preceptos contenidos en el presente capítulo, alcance un lucro indebido, con perjuicio de los intereses de la Fuerza Armada Permanente o del personal perteneciente a ésta, valiéndose para ello del engaño o aprovechándose del error de otra persona.
 
-*Fracción reformada DOF 09-04-2012, 13-06-2014*
+*Artículo reformado DOF 09-04-2012, 13-06-2014, 16-07-2025*
 
 ##### Artículo 240.
 
-El jefe de corporación o de alguna otra dependencia del ejército, del detall, el encargado del mando de la compañía, escuadrón o batería, y en la Marina los oficiales del cargo o brigada en que apareciere cometido el delito consignado en la fracción I del artículo precedente, si no debieren ser castigados conforme a ese precepto, lo serán por su omisión en la vigilancia que les está encomendada, con la pena de cuatro meses de suspensión de empleo.
+El jefe de corporación o de alguna otra dependencia de la Fuerza Armada Permanente, del detall, el encargado del mando de la compañía, escuadrón o batería, y en la Marina los oficiales del cargo o brigada en que apareciere cometido el delito consignado en la fracción I del artículo precedente, si no debieren ser sancionados conforme a ese precepto, lo serán por su omisión en la vigilancia que les está encomendada, con la pena de cuatro meses de suspensión de empleo.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 241.
 
-El que malverse dinero, valores o cualesquiera otros efectos pertenecientes al Ejército o al personal que lo compone, que hubiere recibido en virtud de su empleo o de su comisión fija o accidental, será castigado:
+Quien malverse dinero, valores o cualesquiera otros efectos pertenecientes a la Fuerza Armada Permanente o al personal que la compone, que hubiere recibido en virtud de su empleo o de su comisión fija o accidental, será sancionado:
 
-I. Con prisión de ocho meses si el valor de lo sustraído no excediere de veinte salarios mínimos;
+*Párrafo reformado DOF 16-07-2025*
 
-II. Con prisión de dos años, si el valor de lo sustraído pasare de veinte salarios mínimos y no excediere de doscientos, y
+I.- Con prisión de ocho meses si el valor de lo sustraído no excediere de veinte Unidades de Medida y Actualización;
 
-III. Cuando excediere de doscientos salarios mínimos se impondrá la pena de la fracción anterior, aumentada en un mes por cada veinte salarios mínimos o fracción, pero sin que pueda exceder de doce años de prisión.
+*Fracción reformada DOF 16-07-2025*
+
+II.- Con prisión de dos años, si el valor de lo sustraído pasare de veinte Unidades de Medida y Actualización y no excediere de doscientos, y
+
+*Fracción reformada DOF 16-07-2025*
+
+III.- Cuando excediere de doscientas Unidades de Medida y Actualización se impondrá la pena de la fracción anterior, aumentada en un mes por cada veinte Unidades de Medida y Actualización, pero sin que pueda exceder de doce años de prisión.
+
+*Fracción reformada DOF 16-07-2025*
 
 En los casos de las fracciones anteriores, además de las penas privativas de libertad señaladas, se impondrá la destitución de empleo con inhabilitación de diez años para el servicio.
 
@@ -2799,17 +3124,25 @@ En los casos de las fracciones anteriores, además de las penas privativas de li
 
 ##### Artículo 242.
 
-Las penas mencionadas en el artículo anterior se duplicarán cuando el infractor se fugue para substraerse al castigo.
+Las penas mencionadas en el artículo anterior se duplicarán cuando la persona infractora se fugue para substraerse a la sanción.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 243.
 
 Las penas establecidas en el artículo 241, se reducirán, si lo que se hubiere sustraído fuere devuelto antes de tres días, contados desde que hubiere sido descubierto el delito en la corporación o dependencia:
 
-I. A dos meses de prisión si el valor de lo sustraído no excediere de veinte salarios mínimos;
+I.- A dos meses de prisión si el valor de lo sustraído no excediere de veinte Unidades de Medida y Actualización;
 
-II. A cuatro meses de prisión, si ese valor excediere de veinte salarios mínimos y no pasare de doscientos, y
+*Fracción reformada DOF 16-07-2025*
 
-III. A un año de prisión en los demás casos, aumentando quince días por cada veinte salarios mínimos o fracción de exceso, sobre doscientos, pero sin que la pena pueda exceder de ocho años de prisión.
+II.- A cuatro meses de prisión, si ese valor excediere de veinte Unidades de Medida y Actualización y no pasare de doscientas, y
+
+*Fracción reformada DOF 16-07-2025*
+
+III.- A un año de prisión en los demás casos, aumentando quince días por cada veinte Unidades de Medida y Actualización o fracción de exceso, sobre doscientas, pero sin que la pena pueda exceder de ocho años de prisión.
+
+*Fracción reformada DOF 16-07-2025*
 
 Si la devolución se efectuare después de tres días, y antes de que se pronuncie sentencia definitiva, la pena aplicable consistirá en el mínimo de la privativa de libertad correspondiente, conforme al indicado artículo 241 y en la destitución que el mismo precepto establece.
 
@@ -2819,63 +3152,93 @@ Si la devolución se efectuare después de tres días, y antes de que se pronunc
 
 ##### Artículo 244.
 
-En los casos de conato de malversación de fondos o efectos, además de la pena privativa de libertad que corresponda, se impondrá la de destitución de empleo, con inhabilitación para desempeñar cualquier otro en el ejército durante cinco años.
+En los casos de conato de malversación de fondos o efectos, además de la pena privativa de libertad que corresponda, se impondrá la de destitución de empleo, con inhabilitación para desempeñar cualquier otro en la Fuerza Armada Permanente durante cinco años.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 245.
 
-El que indebidamente retuviere los haberes, raciones o prendas que por razón de sus funciones estuviere obligado a entregar o distribuir, será castigado:
+Quien indebidamente retuviere los haberes, raciones o prendas que por razón de sus funciones estuviere obligado a entregar o distribuir, será sancionado:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Si esa retención la efectuare en provecho propio o en el de otro, conforme a lo prevenido en el artículo 241 y según el valor de los objetos substraídos, y
 
-II.- si dicha retención la hiciere sin aprovechar para sí o para otros, los haberes, raciones o prendas, con la mitad de la pena que corresponda, conforme a las reglas establecidas en el mismo precepto.
+II.- Si dicha retención la hiciere sin aprovechar para sí o para otros, los haberes, raciones o prendas, con la mitad de la pena que corresponda, conforme a las reglas establecidas en el mismo precepto.
 
-#### CAPITULO III · Extravío, enajenación, robo y destrucción de lo perteneciente al ejército
+*Fracción reformada DOF 16-07-2025*
+
+#### CAPITULO III · Extravío, enajenación, robo y destrucción de lo perteneciente a la Fuerza Armada Permanente
+
+*Denominación del Capítulo reformada DOF 16-07-2025*
 
 ##### Artículo 246.
 
-A los individuos de tropa que enajenen o empeñen las prendas de vestuario o equipo de uso personal, se les impondrá la pena de tres meses de prisión en el cuartel, sin perjuicio del servicio. Los mismos individuos que enajenen o empeñen caballos, acémilas, armas, municiones u otros objetos militares destinados para el servicio, sufrirán en los términos expresados, cinco meses de prisión en tiempo de paz, y once, en campaña. Todo el que, sin estar comprendido en cualquiera de los casos previstos en el artículo 241, enajene o dé en prenda los objetos militares o efectos destinados al uso del ejército que tuviese bajo su inmediata vigilancia y cuya enajenación no haya sido autorizada, será castigado con la pena de dos años de prisión, y la de destitución de empleo, siempre que pudiere serle aplicable y ya sea que proceda o no como consecuencia de la anterior.
+Al personal de tropa que enajene o empeñe las prendas de vestuario o equipo de uso personal, se le impondrá la pena de seis meses de prisión. El mismo personal que enajene o empeñe caballos, acémilas, armas, municiones u otros objetos destinados para el servicio, sufrirán en los términos expresados, de uno a cinco años de prisión en tiempo de paz, y de tres a diez años, en campaña. Quien sin estar comprendido en cualquiera de los casos previstos en el artículo 241, enajene o dé en prenda los objetos o efectos destinados al uso de la Fuerza Armada Permanente que tuviese bajo su inmediata vigilancia y cuya enajenación no haya sido autorizada, será sancionado con la pena de dos años de prisión, y la de destitución de empleo, siempre que pudiere serle aplicable y ya sea que proceda o no como consecuencia de la anterior.
 
-A los que para provecho propio o de otros, compren, oculten o reciban en prenda cualquiera de los objetos a que el presente artículo se contrae, se les castigará de igual manera a la establecida en él acerca de los que enajenen o empeñen tales objetos.
+Quienes para provecho propio o de otros, compren, oculten o reciban en prenda cualquiera de los objetos a que el presente artículo se contrae, se les sancionará de igual manera a la establecida en él acerca de los que enajenen o empeñen tales objetos.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 247.
 
-Serán castigados con la pena de tres meses de prisión sin perjuicio del servicio:
+Se impondrá la pena de seis meses de prisión:
 
-I.- Los individuos de tropa que extravíen en tiempo de paz el caballo, las armas, las municiones u otros objetos que se les hubiere entregado para el servicio, excepto las prendas de vestuario de uso personal. En campaña se duplicará la pena, y
+I.- Al personal de tropa que extravíe en tiempo de paz el caballo, las armas, las municiones u otros objetos que se le hubiere entregado para el servicio, excepto las prendas de vestuario de uso personal. En campaña se duplicará la pena, y
 
-II.- los soldados o clases que extravíen objetos militares o efectos destinados al uso del ejército, que tuvieren bajo su inmediata vigilancia, siempre que no debieren ser castigados administrativamente y sin perjuicio de que se haga el descuento del valor de los objetos extraviados.
+II.- El personal de tropa o su equivalente en la Armada que extravíe objetos o efectos destinados al uso de la Fuerza Armada Permanente, que tuviere bajo su inmediata vigilancia, siempre que no debiere ser sancionado administrativamente y sin perjuicio de que se haga el descuento del valor de los objetos extraviados.
 
-Los oficiales en el caso de la fracción II del presente artículo, además de la pena privativa de libertad, sufrirán la de suspensión de empleo o comisión, por el término de seis meses.
+El personal de Oficiales en el caso de la fracción II del presente artículo, además de la sanción privativa de libertad, sufrirán la de suspensión de empleo o comisión, por el término de seis meses.
 
-*Párrafo reformado DOF 13-06-2014*
+*Artículo reformado DOF 13-06-2014, 16-07-2025*
 
 ##### Artículo 248.
 
-Al que extravíe la bandera o estandarte de una corporación en un cuartel o en marcha, se le castigará, en tiempo de paz, con ocho meses de prisión, y en campaña, con dos años.
+Quien extravíe la bandera o estandarte de una corporación en un cuartel o en marcha, se le sancionará, en tiempo de paz, con ocho meses de prisión, y en campaña, con dos años.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 249.
 
-Al que cometa el delito de robo de valores o efectos pertenecientes al ejército, será castigado:
+A la persona militar que cometa el delito de robo de valores o efectos pertenecientes a la Fuerza Armada Permanente, será sancionada:
 
-I.- Con cuatro meses de prisión si el valor de lo robado no excediere de cincuenta pesos;
+*Párrafo reformado DOF 16-07-2025*
 
-II.- con seis meses de prisión si el valor de lo robado fuere de cincuenta pesos sin exceder de cien;
+I.- Con cuatro meses de prisión si el valor de lo robado no excediere de diez Unidades de Medida y Actualización;
 
-III.- con un año y seis meses de prisión, si el valor de lo robado llegare a cien pesos sin exceder de mil;
+*Fracción reformada DOF 16-07-2025*
 
-IV.- con un mes de aumento a la pena señalada en la fracción anterior, por cada cien pesos o fracción que excediere de mil pesos, y
+II.- Con seis meses de prisión si el valor de lo robado es mayor a diez Unidades de Medida y Actualización sin exceder de veinte;
 
-V.- con un año de aumento a las penas que fijan las fracciones que anteceden:
+*Fracción reformada DOF 16-07-2025*
+
+III.- Con un año y seis meses de prisión, si el valor de lo robado es mayor a veinte Unidades de Medida y Actualización sin exceder de doscientas;
+
+*Fracción reformada DOF 16-07-2025*
+
+IV.- Con un mes de aumento a la pena señalada en la fracción anterior, por cada veinte Unidades de Medida y Actualización o fracción que excediere de doscientas;
+
+*Fracción reformada DOF 16-07-2025*
+
+V.- Con un año de aumento a las penas que fijan las fracciones que anteceden:
+
+*Párrafo reformado DOF 16-07-2025*
 
 a).- Si el delito se comete en un lugar cerrado o en edificio que esté habitado o destinado para habitación, y
 
-b).- si el delincuente es obrero y el delito se comete en el taller en que aquél preste sus servicios.
+b).- Si el delincuente es obrero y el delito se comete en el taller en que aquél preste sus servicios.
+
+*Inciso reformado DOF 16-07-2025*
+
+Se entenderá por el delito de robo quien se apodera de una cosa ajena mueble, sin derecho y sin consentimiento de la persona que pueda disponer de ella.
+
+*Párrafo adicionado DOF 16-07-2025*
 
 ##### Artículo 250.
 
-El que, maliciosamente y fuera de los casos previstos en el artículo 203, fracción XVII y 363, destruya o devaste por otros medios que no sean el incendio o la explosión de una mina, edificios, fábricas, buques de guerra, aeronaves u otras construcciones militares, almacenes, talleres o arsenales o establecimientos de marina, será castigado con la pena de siete años de prisión.
+Quien maliciosamente y fuera de los casos previstos en el artículo 203, fracción XVII y 363, destruya o devaste por otros medios que no sean el incendio o la explosión de una mina, edificios, fábricas, buques de guerra, aeronaves u otras construcciones militares, almacenes, talleres o arsenales o establecimientos de marina, será sancionado con la pena de siete años de prisión.
 
-*Fe de erratas al párrafo DOF 27-09-1933*
+*Fe de erratas al párrafo DOF 27-09-1933. Reformado DOF 16-07-2025*
 
 Igual pena tendrá el que maliciosamente comunique el agua de mar con los pañoles de pólvora, municiones o víveres, si por esa causa se inutilizaren dichos efectos.
 
@@ -2893,15 +3256,17 @@ Al que por medio de barrenos o abertura de una o más válvulas, produzca malici
 
 ##### Artículo 253.
 
-El que, con intención dolosa, destruya o haga destruir frente al enemigo, objetos necesarios para la defensa o el ataque, o para la navegación o maniobras de un buque, todo o parte del material de guerra, aeronaves, armas, municiones, víveres o efectos de campamento o del servicio de barco, se le impondrá pena de treinta a sesenta años de prisión.
+Quien con intención dolosa destruya o haga destruir frente al enemigo, objetos necesarios para la defensa o el ataque, o para la navegación o maniobras de un buque, todo o parte del material de guerra, aeronaves, armas, municiones, víveres o efectos de campamento o del servicio de barco, se le impondrá pena de treinta a sesenta años de prisión.
 
-*Fe de erratas al párrafo DOF 27-09-1933. Reformado DOF 29-06-2005*
+*Fe de erratas al párrafo DOF 27-09-1933. Reformado DOF 29-06-2005, 16-07-2025*
 
 Si el delito a que el presente artículo se contrae no hubiere sido perpetrado frente al enemigo ni estuviere comprendido en la fracción XVII del artículo 203, la pena será la de ocho años de prisión.
 
 ##### Artículo 254.
 
-La misma pena de ocho años de prisión se impondrá a todo el que dolosa o deliberadamente destruya, queme o inutilice los libros, cartas náuticas, planos, actas, archivos o instrumentos científicos pertenecientes al ejército.
+La misma pena de ocho años de prisión se impondrá a quien dolosamente destruya, queme o inutilice los libros, cartas náuticas, planos, actas, archivos o instrumentos científicos pertenecientes a la Fuerza Armada Permanente.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### CAPITULO IV · Deserción e insumisión
 
@@ -2909,63 +3274,97 @@ La misma pena de ocho años de prisión se impondrá a todo el que dolosa o deli
 
 ##### Artículo 255.
 
-La deserción de los individuos de tropa que no estuvieren en servicio, se entenderá realizada, a falta de cualquier otro hecho que la demuestre:
+La deserción del personal de tropa que no estuviere en servicio, se entenderá realizada, a falta de cualquier otro hecho que la demuestre:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Cuando faltaren sin motivo legítimo a la revista de administración y no se presenten a justificar, dentro de las veinticuatro horas siguientes;
 
-II.- cuando faltaren sin impedimento justificado por tres días consecutivos a las listas de diana y retreta de las fuerzas a que pertenezcan o a las dependencias de que formen parte;
+II.- Cuando faltare sin impedimento justificado por tres días consecutivos a las listas de diana y retreta de las fuerzas a que pertenezcan o a las dependencias de que formen parte;
 
-III.- cuando tratándose de marineros, se quedaren en tierra a la salida del buque a que pertenezcan, siempre que tuvieren oportuno conocimiento de ella, o faltaren por tres días consecutivos a bordo del barco, y
+*Fracción reformada DOF 16-07-2025*
 
-IV.- cuando se separen sin permiso del superior que tenga facultad para concederlo, una noche del campamento o guarnición en que se hallen, o se separen en tiempo de paz, a más de veinte kilómetros de distancia del campamento, cuarenta de la guarnición, o quince del puerto en donde esté el barco a que pertenezcan; y en campaña, a cualquiera distancia de la plaza, buque o punto militar.
+III.- Cuando tratándose de marineros, se quedaren en tierra a la salida del buque a que pertenezcan, siempre que tuvieren oportuno conocimiento de ella, o faltaren por tres días consecutivos a bordo del barco, y
+
+*Fracción reformada DOF 16-07-2025*
+
+IV.- Cuando se separen sin permiso del superior que tenga facultad para concederlo, una noche del campamento o guarnición en que se hallen, o se separen en tiempo de paz, a más de veinte kilómetros de distancia del campamento, cuarenta de la guarnición, o quince del puerto en donde esté el barco a que pertenezcan; y en campaña, a cualquiera distancia de la plaza, buque o punto militar.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 256.
 
-Los desertores comprendidos en el artículo que antecede, serán castigados en tiempo de paz:
+El personal militar que deserte comprendido en el artículo que antecede, será sancionado en tiempo de paz:
 
 I.- Con la pena de dos meses de prisión en un cuartel o buque, sin perjuicio del servicio, si se presentaren voluntariamente dentro de ocho días, contados desde aquel en que se hubiere realizado su separación ilegal del servicio militar;
 
-II.- con la de tres meses de prisión en un cuartel o buque, sin perjuicio del servicio, si dicha presentación la efectuaren después del plazo señalado en la fracción anterior, y
+II.- Con la pena de tres meses de prisión en un cuartel o buque, sin perjuicio del servicio, si dicha presentación la efectuaren después del plazo señalado en la fracción anterior, y
 
-III.- con la de seis meses de prisión en un cuartel o buque, sin perjuicio del servicio, y destinados al de policía u obras militares, si fueren aprehendidos.
+III.- Con la pena de seis meses de prisión en un cuartel o buque, sin perjuicio del servicio, y destinados al de policía u obras militares, si fueren aprehendidos.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 257.
 
-Los individuos de tropa que debieren ser condenados al mismo tiempo por varios de los delitos a que se refiere el artículo anterior o por uno solo de ellos cuando lo hubieren sido ya por otro de ese mismo género, en sentencia irrevocable pronunciada con anterioridad, serán castigados:
+El personal de tropa que debiere ser condenado al mismo tiempo por varios de los delitos a que se refiere el artículo anterior o por uno solo de ellos cuando lo hubieren sido ya por otro de ese mismo género, en sentencia irrevocable pronunciada con anterioridad, será sancionado:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Con la pena de cuatro meses de prisión en un cuartel o buque, sin perjuicio del servicio, si se presentaren voluntariamente dentro del término de ocho días contados desde aquel en que hubieren realizado su separación ilegal del servicio militar;
 
-II.- con la de seis meses de prisión en un cuartel o buque, sin perjuicio del servicio, si esa presentación la hicieren después del plazo mencionado, y
+II.- Con la de seis meses de prisión en un cuartel o buque, sin perjuicio del servicio, si esa presentación la hicieren después del plazo mencionado, y
 
-III.- con la de ocho meses de prisión en un cuartel o buque, sin perjuicio del servicio, y destinados al de policía u obras militares, si fueren aprehendidos.
+*Fracción reformada DOF 16-07-2025*
+
+III.- Con la de ocho meses de prisión en un cuartel o buque, sin perjuicio del servicio, y destinados al de policía u obras militares, si fueren aprehendidos.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 258.
 
-A los sargentos y cabos a quienes en virtud de lo dispuesto en los dos artículos que anteceden hubiere que imponer la pena de prisión por haber sido aprehendidos, serán destituidos de sus respectivos empleos; en los otros casos a que los mismos preceptos se refieren, además de la pena de prisión correspondiente, sufrirán la de suspensión de empleo por otro tiempo igual al de aquélla, y el servicio a que durante una y otra debe destinárseles, lo prestarán en calidad de soldados y siempre que fuere posible conforme a lo mandado en el artículo 135, en un cuerpo o dependencia diversos de los que forman parte.
+Al personal de sargentos y cabos a quienes en virtud de lo dispuesto en los dos artículos que anteceden hubiere que imponer la pena de prisión por haber sido aprehendidos, serán destituidos de sus respectivos empleos; en los otros casos a que los mismos preceptos se refieren, además de la pena de prisión correspondiente, sufrirán la de suspensión de empleo por otro tiempo igual al de aquélla, y el servicio a que durante una y otra debe destinárseles, lo prestarán en calidad de soldados y siempre que fuere posible conforme a lo mandado en el artículo 135, en un cuerpo o dependencia diversos de los que forman parte.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 259.
 
-Serán castigados con la pena de un mes de prisión únicamente, los soldados que, habiendo desertado en los casos del artículo 256, justifiquen para su defensa, que no les fueron leídas cuando sentaron plaza, y una vez al mes lo menos, las disposiciones penales relativas a la deserción, o que cometieron el delito por no habérseles asistido en el pre, rancho, ración o vestuario correspondiente; por no habérseles cumplido cualquiera otra condición de su empeño en el servicio, siempre que la falta de pre, rancho, ración o vestuario, se haya efectuado solamente respecto de los individuos de que se trata y no de sus demás compañeros, y que aquéllos comprueben también que, habiéndose quejado, no se les hizo justicia; y que la deserción no haya sido llevada a cabo por tres o más individuos reunidos.
+Se impondrá la pena de un mes de prisión, al personal de soldados que, habiendo desertado en los casos del artículo 256, justifiquen para su defensa, que no les fueron leídas cuando sentaron plaza, y una vez al mes lo menos, las disposiciones penales relativas a la deserción, o que cometieron el delito por no habérseles asistido en el pre, rancho, ración o vestuario correspondiente; por no habérseles cumplido cualquiera otra condición de su empeño en el servicio, siempre que la falta de pre, rancho, ración o vestuario, se haya efectuado solamente respecto de los individuos de que se trata y no de sus demás compañeros, y que aquéllos comprueben también que, habiéndose quejado, no se les hizo justicia; y que la deserción no haya sido llevada a cabo por tres o más individuos reunidos.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 260.
 
-Los individuos de tropa que desertaren efectuando su separación ilegal del servicio militar en tiempo de paz, y cuando estén desempeñando actos propios de ese mismo servicio y distintos de los especificados en el artículo siguiente, serán castigados con la pena de dos años de prisión, si el servicio de que se trate fuere de armas, y con la de un año si fuese económico del cuartel o buque, o cualquiera otro que no sea de armas. Los sargentos y cabos sufrirán, además, en todos esos casos, la destitución del empleo.
+El personal de tropa que en tiempo de paz deserte efectuando su separación ilegal del servicio y cuando esté desempeñando actos propios de ese mismo servicio y distintos de los especificados en el artículo siguiente, será sancionado con la pena de dos años de prisión, si el servicio de que se trate fuere de armas, y con un año si no fuese de armas. Al personal de sargentos y cabos, además, en todos esos casos, la destitución del empleo.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 261.
 
-Los individuos de tropa que desertaren en tiempo de paz, y en alguno de los casos o con alguna de las circunstancias que especialmente se preven en seguida, serán castigados:
+Al personal de tropa que desertare en tiempo de paz, y en alguno de los casos o con alguna de las circunstancias que especialmente se prevén en seguida, será sancionado:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- El que deserte de la escolta de prisioneros, detenidos o presos o de cualquiera otra no especificada en este artículo, con la pena de tres años de prisión;
 
-II.- el que deserte estando de guardia, o de la escolta de municiones, o llevándose el caballo, mula o montura, o el marino que deserte llevándose un bote o usando de él exclusivamente para ese objeto, con la de cuatro años;
+II.- El que deserte estando de guardia, o de la escolta de municiones, o llevándose el caballo, mula o montura, o la persona integrante de la Armada que deserte llevándose un bote o usando de él exclusivamente para ese objeto, con la de cuatro años;
 
-III.- el que deserte llevándose el fusil, carabina, pistola o sable, o tratándose de los marinos, cualquiera otra arma u objeto, que hubiere recibido para su uso en el servicio de mar y con la obligación de devolverlo, con la de cinco años;
+*Fracción reformada DOF 16-07-2025*
 
-IV.- el que deserte estando de centinela, con la de seis años;
+III.- El que deserte llevándose el fusil, carabina, pistola o sable, o tratándose de clases y marinería, cualquiera otra arma u objeto, que hubiere recibido para su uso en el servicio de mar y con la obligación de devolverlo, con la de cinco años;
 
-V.- el que deserte escalando u horadando los muros o tapias del cuartel o puesto militar u ocupado militarmente o saliendo de a bordo por cualquier medio que no sea de los autorizados para el desembarco, con la de tres años, y
+*Fracción reformada DOF 16-07-2025*
 
-VI.- el que deserte estando en una fortaleza o plaza fuerte, con la de cuatro años.
+IV.- El que deserte estando de centinela, con la de seis años;
+
+*Fracción reformada DOF 16-07-2025*
+
+V.- El que deserte escalando u horadando los muros o tapias del cuartel o puesto militar u ocupado militarmente o saliendo de a bordo por cualquier medio que no sea de los autorizados para el desembarco, con la de tres años, y
+
+*Fracción reformada DOF 16-07-2025*
+
+VI.- El que deserte estando en una fortaleza o plaza fuerte, con la de cuatro años.
+
+*Fracción reformada DOF 16-07-2025*
 
 A las clases a quienes se hubiere de aplicar alguna de las penas señaladas en las fracciones anteriores, se les impondrá también la destitución de empleo, ya sea que proceda o no como consecuencia de la privativa de libertad.
 
@@ -2977,17 +3376,23 @@ En los casos de las dos primeras fracciones del artículo anterior, si el que de
 
 ##### Artículo 263.
 
-El soldado que desertare estando de guardia o de centinela, o cuando esté formando parte de una escolta, si hubiere sido nombrado para alguno de esos servicios antes de haber cumplido cuatro meses de instrucción contados desde el día en que haya sentado plaza en su corporación, será castigado con el mínimo de la pena señalada en la disposición legal que, sin esa circunstancia, se le hubiere debido aplicar. De la misma manera será castigado el marino que en iguales condiciones desertare estando de guardia militar o de centinela, o formando parte de una escolta, o esquifazón de botes.
+El personal de soldados que desertare estando de guardia o de centinela, o cuando esté formando parte de una escolta, o desempeñando un servicio de seguridad, si hubiere sido nombrado para alguno de esos servicios antes de haber cumplido cuatro meses de instrucción contados desde el día en que haya sentado plaza en su corporación, será sancionado con el mínimo de la pena señalada en la disposición legal que, sin esa circunstancia, se le hubiere debido aplicar. De la misma manera será sancionada la persona integrante de la Armada que en iguales condiciones desertare estando de guardia militar o de centinela, o formando parte de una escolta, o esquifazón de botes.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 264.
 
-Cuando la deserción de los individuos de tropa se efectuare en campaña, se observarán las siguientes reglas:
+Cuando la deserción del personal de tropa se efectuare en campaña, se observarán las siguientes reglas:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- En los casos a que se refiere los artículos 256, 257 y 263, se impondrá la penalidad establecida en esos preceptos, duplicándose los términos señalados en ellos para la prisión.
 
-Los sargentos y cabos serán además destituidos de su empleo.
+El personal de sargentos y cabos será además destituido de su empleo.
 
-II.- En los casos previstos en los artículo 260, 261 y 262, se aumentarán en dos años, las penas privativas de libertad respectivamente señaladas en esos preceptos.
+*Párrafo reformado DOF 16-07-2025*
+
+II.- En los casos previstos en los artículo (sic DOF 13-06-2014) 260, 261 y 262, se aumentarán en dos años, las penas privativas de libertad respectivamente señaladas en esos preceptos.
 
 *Fracción reformada DOF 13-06-2014*
 
@@ -2995,31 +3400,49 @@ II.- En los casos previstos en los artículo 260, 261 y 262, se aumentarán en d
 
 ##### Artículo 265.
 
-Los individuos de tropa que después de haber desertado dentro de la República, hayan salido de los límites de ésta, o que desertaren estando fuera de ella, serán castigados con arreglo a las disposiciones siguientes:
+El personal de tropa que después de haber desertado dentro de la República, hayan salido de los límites de ésta, o que desertaren estando fuera de ella, será sancionado con arreglo a las disposiciones siguientes:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Si el delito fuere cometido en tiempo de paz, la pena será de cuatro años de prisión;
 
-II.- si fuere cometido en campaña, será la de siete años de prisión;
+II.- Si fuere cometido en campaña, será la de siete años de prisión;
 
-III.- si fuere cometido en tiempo de paz, pero llevándose el que lo perpetrare, el caballo, mula o montura, o el fusil, carabina, pistola o sable, o bote u otro objeto destinado al servicio de la Armada, la pena será la de ocho años de prisión, y
+*Fracción reformada DOF 16-07-2025*
 
-IV.- si fuere cometido en campaña, llevándose el culpable algo de lo expresado en la fracción anterior la pena será la de diez años de prisión.
+III.- Si fuere cometido en tiempo de paz, pero llevándose el que lo perpetrare, el caballo, mula o montura, o el fusil, carabina, pistola o sable, o bote u otro objeto destinado al servicio de la Armada, la pena será la de ocho años de prisión, y
+
+*Fracción reformada DOF 16-07-2025*
+
+IV.- Si fuere cometido en campaña, llevándose el culpable algo de lo expresado en la fracción anterior la pena será la de diez años de prisión.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 266.
 
-El individuo de clases o marinería que durante las faenas que fueren consecuencia de un naufragio o suceso peligroso para la embarcación se ausentare durante dos días sin permiso del superior será castigado como desertor en campaña aun cuando el hecho tuviere lugar en tiempo de paz. Si el delito se cometiere en campaña, será considerado como desertor frente al enemigo.
+El personal de clases o marinería que durante las faenas que fueren consecuencia de un naufragio o suceso peligroso para la embarcación se ausentare durante dos días sin permiso del superior será sancionado como desertor en campaña aun cuando el hecho tuviere lugar en tiempo de paz. Si el delito se cometiere en campaña, será considerado como desertor frente al enemigo.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 267.
 
-Los oficiales que desertaren en tiempo de paz y en alguno de los casos enumerados en el presente artículo, serán castigados:
+El personal de Oficiales que desertaren en tiempo de paz y en alguno de los casos enumerados en el presente artículo, será sancionado:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- El que deserte desempeñando cualquiera comisión distinta de las que se especifican en las fracciones posteriores, si el servicio de que se trate fuere de armas, con la pena de tres años de prisión; con la de un año y seis meses, si aquél fuere económico de cuartel o buque o cualquiera otro que no sea de armas; y en ambos casos, con la de destitución, ya sea que proceda o no como consecuencia de las anteriores;
 
-II.- el que deserte de la escolta de prisioneros, detenidos o presos o de cualquiera otra no especificada en este artículo, con la de cinco años de prisión o con la de cuatro, según que el que desertare fuere o no el comandante de la escolta;
+II.- El que deserte de la escolta de prisioneros, detenidos o presos o de cualquiera otra no especificada en este artículo, con la de cinco años de prisión o con la de cuatro, según que el que desertare fuere o no el comandante de la escolta;
 
-III.- El que desertare estando de guardia, o de la escolta de municiones, con la de ocho años de prisión, o con la de seis, según que el que desertare fuere o no comandante de la guardia o de la escolta, y
+*Fracción reformada DOF 16-07-2025*
 
-IV.- El que sin estar desempeñando servicio de armas desertare al extranjero, con la de siete años de prisión; si estuviere desempeñando ese servicio, con la de nueve años, y si fuere el comandante de un punto, fuerza o buque, con la de once.
+III.- El que desertare estando de guardia, o de la escolta de municiones, con la de ocho años de prisión, o con la de seis, según que el que desertare fuere o no comandante de la guardia o de la escolta;
+
+*Fracción reformada DOF 16-07-2025*
+
+IV.- El que sin estar desempeñando servicio de armas desertare al extranjero, con la de siete años de prisión; si estuviere desempeñando ese servicio, con la de nueve años, y si fuere el comandante de un punto, fuerza o buque, con la de once;
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 268.
 
@@ -3053,39 +3476,51 @@ X.- Que disfrutando de licencia ilimitada no se hubieren presentado después de 
 
 ##### Artículo 270.
 
-Los comprendidos en el artículo anterior, serán castigados:
+Los comprendidos en el artículo anterior, serán sancionados:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- En los casos de las fracciones I y II, con un año de prisión y destitución de empleo;
 
-II.- en los casos de las fracciones III a VII, con seis meses de prisión, y
+II.- En los casos de las fracciones III a VII, con seis meses de prisión, y
 
-III.- en los casos de las fracciones VIII a X, con destitución de empleo.
+*Fracción reformada DOF 16-07-2025*
 
-*Fe de erratas a la fracción DOF 27-09-1933*
+III.- En los casos de las fracciones VIII a X, con destitución de empleo.
+
+*Fe de erratas a la fracción DOF 27-09-1933. Reformada DOF 16-07-2025*
 
 ##### Artículo 271.
 
-Siempre que al aplicarse la penalidad establecida en los artículos 267, 268 y 270 deba imponerse la destitución de empleo, se fijará en diez años al término de la inhabilitación para volver al ejército.
+Siempre que al aplicarse la penalidad establecida en los artículos 267, 268 y 270 deba imponerse la destitución de empleo, se fijará en diez años al término de la inhabilitación para volver a la Fuerza Armada Permanente.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 272.
 
-Los que desertaren frente al enemigo, marchando a encontrarlo, esperándolo a la defensiva, bajo su persecución o durante la retirada, se les impondrá pena de treinta a sesenta años de prisión.
+Quien desertare frente al enemigo, marchando a encontrarlo, esperándolo a la defensiva, bajo su persecución o durante la retirada, se les impondrá pena de treinta a sesenta años de prisión.
 
-*Artículo reformado DOF 29-06-2005*
+*Artículo reformado DOF 29-06-2005, 16-07-2025*
 
 ##### Artículo 273.
 
-La deserción en actos del servicio o en campaña, se entenderá perpetrada, siempre que para llevarla a cabo se hubiere empleado un medio violento, cuando el autor del delito se ponga fuera del alcance de las armas de sus perseguidores, o eluda toda persecución, y en defecto de lo anterior o de cualquiera otro hecho que demuestre la separación ilegal del servicio militar, por el transcurso de veinticuatro horas, sin que el individuo de que se trate se presente a su inmediato superior o a la fuerza a que pertenezca. La deserción frente al enemigo se entenderá cometida en el acto de separarse un militar, indebidamente, de las filas, o un marino, del buque o fuerza a que pertenezca.
+La deserción en actos del servicio o en campaña, se entenderá perpetrada, siempre que para llevarla a cabo se hubiere empleado un medio violento, cuando el autor del delito se ponga fuera del alcance de las armas de sus perseguidores, o eluda toda persecución, y en defecto de lo anterior o de cualquiera otro hecho que demuestre la separación ilegal del servicio militar, por el transcurso de veinticuatro horas, sin que la persona de que se trate se presente a su inmediato superior o a la fuerza a que pertenezca. La deserción frente al enemigo se entenderá cometida en el acto de separarse un militar, indebidamente, de las filas, o un marino, del buque o fuerza a que pertenezca.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 274.
 
-Siempre que tres o más individuos reunidos cometieren simultáneamente alguno de los delitos consignados en este capítulo, se observará lo que a continuación se expresa:
+Siempre que tres o más personas militares reunidas cometieren simultáneamente alguno de los delitos consignados en este capítulo, se observará lo que a continuación se expresa:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I. A los que en el caso de haber cometido el delito aisladamente, hubiere debido aplicársele pena de treinta a sesenta años de prisión, se les impondrá ésta;
 
 *Fracción reformada DOF 29-06-2005*
 
-II.- a los que en ese mismo caso hubiere debido imponérseles una privativa de libertad, sola o reunida a otra de distinta especie, se les impondrá el máximo de aquélla aumentada en una cuarta parte de su duración, y las demás que hubiere debido imponérseles en el caso indicado, y
+II.- A los que en ese mismo caso hubiere debido imponérseles una privativa de libertad, sola o reunida a otra de distinta especie, se les impondrá el máximo de aquélla aumentada en una cuarta parte de su duración, y las demás que hubiere debido imponérseles en el caso indicado, y
+
+*Fracción reformada DOF 16-07-2025*
 
 III. Al que hubiere encabezado la reunión o grupo si fuere individuo de tropa se le castigará con la pena de trece años de prisión, siempre que conforme a lo prevenido en la fracción I, no debiere imponérsele pena de treinta a sesenta años de prisión; pero si fuere oficial o el delito se hubiere cometido en campaña, se le aplicará en todo caso esa última pena.
 
@@ -3093,13 +3528,21 @@ III. Al que hubiere encabezado la reunión o grupo si fuere individuo de tropa s
 
 ##### Artículo 275.
 
-Lo que por causas legítima se hubieren dispersado del cuerpo de tropas o buque a que pertenezcan, serán castigados como desertores, según las circunstancias que hayan intervenido en su separación, si tan luego como les fuera posible, no se presentaren a su mismo cuerpo de tropas o buque o a otras fuerzas o buques de guerra nacionales o a la autoridad militar, marítima o consular más próxima.
+Los que por causa legítima se hubieren dispersado del cuerpo de tropas o buque a que pertenezcan, serán sancionados como desertores, según las circunstancias que hayan intervenido en su separación, si tan luego como les fuera posible, no se presentaren a su mismo cuerpo de tropas o buque o a otras fuerzas o buques de guerra nacionales o a la autoridad militar, marítima o consular más próxima.
 
-Las mismas reglas se observarán respecto de los militares que habiendo caído prisioneros de guerra, no se presenten oportunamente a quien corresponda después de recobrar su libertad.
+*Párrafo reformado DOF 16-07-2025*
 
-Se impondrá la pena de un mes de prisión al miembro de las reservas del Ejercito o de la Guardia Nacional, que, sin impedimento justificado, no se presente al lugar que se le designe en el llamamiento, dentro del plazo correspondiente.
+Las mismas reglas se observarán respecto de las personas militares que habiendo caído prisioneros de guerra, no se presenten oportunamente a quien corresponda después de recobrar su libertad.
 
-Comete el delito de insumisión el conscripto que por virtud del sorteo le corresponda prestar servicio activo, no se presente a la autoridad respectiva dentro del plazo señalado para ser encuadrado en las unidades del Ejército.
+*Párrafo reformado DOF 16-07-2025*
+
+Se impondrá la pena de un mes de prisión al miembro de las reservas de la Fuerza Armada Permanente, que, sin impedimento justificado, no se presente al lugar que se le designe en el llamamiento, dentro del plazo correspondiente.
+
+*Párrafo reformado DOF 16-07-2025*
+
+Comete el delito de insumisión el conscripto que por virtud del sorteo le corresponda prestar servicio activo, no se presente a la autoridad respectiva dentro del plazo señalado para ser encuadrado en las unidades de la Fuerza Armada Permanente.
+
+*Párrafo reformado DOF 16-07-2025*
 
 A los infractores se les impondrá la pena de un mes de prisión. La pena privativa de libertad no releva de la obligación de prestar el servicio.
 
@@ -3113,13 +3556,15 @@ A los infractores se les impondrá la pena de un mes de prisión. La pena privat
 
 ##### Artículo 275 Bis.
 
-Al militar que se incorpore a la delincuencia organizada se le aplicará pena de prisión de treinta a sesenta años y baja de la Fuerza Armada.
+A la persona militar que se incorpore a la delincuencia organizada se le aplicará pena de prisión de treinta a sesenta años y baja de la Fuerza Armada Permanente.
 
-*Artículo adicionado DOF 16-11-2011*
+*Artículo adicionado DOF 16-11-2011. Reformado DOF 16-07-2025*
 
 ##### Artículo 275 Ter.
 
-Se sancionará con pena de prisión de quince a sesenta años y baja de la Fuerza Armada que corresponda, al militar que:
+Se aplicará la pena de prisión de quince a sesenta años y baja de la Fuerza Armada que corresponda, a la persona militar que:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I. Utilice la fuerza, embarcación, aeronave, o cualquier otro bien o recurso humano que tenga bajo su cargo o mando a favor de cualquier miembro de la delincuencia organizada o asociación delictuosa;
 
@@ -3145,7 +3590,9 @@ XI. Ponga en libertad a cualquier miembro de la delincuencia organizada o asocia
 
 Las penas previstas en este capítulo se impondrán además de las que correspondan a los delitos que resulten cometidos por las actividades del individuo u organización delictiva de que se trate.
 
-Para los efectos de este capítulo, se entenderá por Fuerzas Armadas Mexicanas, a las instituciones armadas de la Unión, a saber: Ejército, Armada y Fuerza Aérea.
+Para los efectos de este capítulo, se entenderá por Fuerzas Armadas Mexicanas, a las instituciones armadas de la Unión, a saber: Ejército, Armada, Fuerza Aérea y Guardia Nacional.
+
+*Párrafo reformado DOF 16-07-2025*
 
 Para los efectos de este capítulo se entenderá por delincuencia organizada la prevista en el artículo 2o. de la Ley Federal contra la Delincuencia Organizada y por asociación delictuosa, la prevista en el artículo 164 del Código Penal Federal.
 
@@ -3155,7 +3602,9 @@ Para los efectos de este capítulo se entenderá por delincuencia organizada la 
 
 ##### Artículo 276.
 
-El que lesionándose o de cualquiera otra manera se inutilice voluntariamente, por sí o por medio de otro, para el servicio militar, será castigado con las penas de un año y seis meses de prisión y destitución de empleo.
+La persona militar que lesionándose o de cualquiera otra manera se inutilice voluntariamente, por sí o por medio de otra, para el servicio, será sancionada con un año y seis meses de prisión y destitución de empleo.
+
+*Párrafo reformado DOF 16-07-2025*
 
 Las mismas penas se impondrán al que a petición de otro, lo inutilice con el objeto indicado.
 
@@ -3163,27 +3612,35 @@ Las mismas penas se impondrán al que a petición de otro, lo inutilice con el o
 
 Se impondrá la pena de ocho meses de prisión, a quien se valga de recursos o medios fraudulentos que lo imposibiliten para el cumplimiento de alguna obligación militar.
 
-#### CAPITULO VI · Insultos, amenazas o violencias contra centinelas, guardias, tropa formada, salvaguardias, bandera y ejército
+#### CAPITULO VI · Insultos, amenazas o violencias contra Centinelas, Guardias, Tropa formada, Salvaguardias, Seguridad Física a Instalaciones o Personas, Bandera y Fuerza Armada Permanente
+
+*Denominación del Capítulo reformada DOF 16-07-2025*
 
 ##### Artículo 278.
 
-El que ofenda o amenace a un centinela, a un miembro de una guardia, a un vigilante, serviola, guardián o salvaguardia y el que destruya ésta si fuere escrita, será castigado con la pena de un año de prisión.
+Quien ofenda o amenace a un centinela, a un miembro de una guardia, a un vigilante, serviola, guardián o salvaguardia y el que destruya ésta si fuere escrita, será sancionada con la pena de un año de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 279.
 
-El que cometa violencia contra cualquiera de los individuos mencionados en el artículo anterior, será sancionado:
+Quien cometa violencia contra cualquiera de los individuos mencionados en el artículo anterior, será sancionado:
 
-*Párrafo reformado DOF 29-06-2005*
+*Párrafo reformado DOF 29-06-2005, 16-07-2025*
 
 I. Con pena de treinta a sesenta años de prisión si hiciere uso de armas, y
 
 *Fracción reformada DOF 29-06-2005*
 
-II.- con la pena de cinco años de prisión, si la violencia se cometiere sin hacer uso de armas.
+II.- Con la pena de cinco años de prisión, si la violencia se cometiere sin hacer uso de armas.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 280.
 
-El que injurie, difame o calumnie al ejército o a instituciones que de él dependan, armas, cuerpos, guardias o tropa formada, será castigado con un año de prisión.
+Quien injurie, difame o calumnie a la Fuerza Armada Permanente o a las instituciones que de ésta dependan, armas, cuerpos, guardias o tropa formada, será sancionado con un año de prisión.
+
+*Párrafo reformado DOF 16-07-2025*
 
 Se impondrá la pena de un año seis meses de prisión, al que ultraje la bandera nacional.
 
@@ -3191,17 +3648,23 @@ Se impondrá la pena de un año seis meses de prisión, al que ultraje la bander
 
 ##### Artículo 281.
 
-El que injurie o ultraje a un miembro de la policía que esté en ejercicio de sus funciones, será castigado con nueve meses de prisión; y si lo desobedece o resiste a la orden que le haya intimado en uso de sus facultades o ejerza violencia contra él, la pena será de un año y seis meses de prisión.
+Quien injurie o ultraje a un miembro de la policía que esté en ejercicio de sus funciones, será sancionado con nueve meses de prisión; y si lo desobedece o resiste a la orden que le haya intimado en uso de sus facultades o ejerza violencia contra él, la pena será de un año y seis meses de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### CAPITULO VIII · Falsa Alarma
 
 ##### Artículo 282.
 
-El que ocasione dolosamente una falsa alarma, o que en marcha o en campamento, guarnición, cuartel o dependencia del ejército cause dolosamente una confusión o desorden en la tropa o en las formaciones de los buques, o aeronaves, en las dotaciones o en la población donde las fuerzas estuvieren, será castigado:
+Quien intencionalmente ocasione una falsa alarma, o que en marcha o en campamento, guarnición, cuartel o dependencia cause intencionalmente una confusión o desorden en la tropa y sus equivalentes en la Armada o en las formaciones de los buques, o aeronaves, en las dotaciones o en la población donde las fuerzas estuvieren, será sancionado:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Con seis meses de prisión en tiempo de paz;
 
-II.- con un año de prisión estando en campaña, y
+II.- Con un año de prisión estando en campaña, y
+
+*Fracción reformada DOF 16-07-2025*
 
 III. Con pena de treinta a sesenta años de prisión, si estando frente al enemigo, se hubiere causado daño a las tropas, embarcaciones o aeronaves.
 
@@ -3221,31 +3684,47 @@ La insubordinación puede cometerse dentro del servicio o fuera de él.
 
 Se entenderá que la insubordinación se comete en el servicio:
 
-I.- Cuando el inferior y el superior o solamente uno de ellos se encuentre en servicio, y
+I.- Cuando el personal subordinado y el superior o solamente uno de ellos se encuentre en servicio, y
 
-II.- cuando tenga lugar el delito, con motivo de actos del servicio, aun cuando se encuentren francos el inferior y el superior, en el momento de realizarse aquél.
+II.- Cuando tenga lugar el delito, con motivo de actos del servicio, aun cuando se encuentren francos el personal subordinado y el superior, en el momento de realizarse aquél.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 285.
 
-La insubordinación en servicio, se castigará:
+La insubordinación en servicio, se sancionará:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Con la pena de un año seis meses de prisión si se hiciere por medio de palabras o ademanes, por escrito o de cualquiera otra manera que no constituya una vía de hecho;
 
-II.- con la pena de tres años de prisión si el delito consistiere en alguna amenaza;
+II.- Con la pena de tres años de prisión si el delito consistiere en alguna amenaza;
 
-III.- con cinco años de prisión cuando se llegue a las vías de hecho, pero sin causar lesión;
+*Fracción reformada DOF 16-07-2025*
 
-IV.- con seis años de prisión si causare una o varias lesiones que por su naturaleza ordinaria no tarden en curar más de quince días;
+III.- Con cinco años de prisión cuando se llegue a las vías de hecho, pero sin causar lesión;
 
-V.- con siete años de prisión cuando la enfermedad pase de quince días y sea temporal;
+*Fracción reformada DOF 16-07-2025*
 
-VI.- con ocho años de prisión cuando quede al ofendido una cicatriz en la cara perpetuamente notable, o se le disminuya la facultad de oír, se le debilite para siempre la vista, o se le entorpezca o debilite permanentemente una mano, un pie, un brazo o una pierna o cualquier otro órgano, el uso de la palabra o alguna de las facultades mentales;
+IV.- Con seis años de prisión si causare una o varias lesiones que por su naturaleza ordinaria no tarden en curar más de quince días;
 
-VII.- con nueve años de prisión, cuando resulte una enfermedad seguramente incurable, la inutilización completa o la pérdida de un ojo o de la facultad de oír, de un brazo, de una mano, de una pierna, de un pie, o de cualquier otro órgano, o cuando el individuo quede con una deformidad perpetuamente notable en parte visible.
+*Fracción reformada DOF 16-07-2025*
 
-Si la deformidad fuere en la cara, se tendrá esta circunstancia como agravante;
+V.- Con siete años de prisión cuando la enfermedad pase de quince días y sea temporal;
 
-VIII.- con diez años de prisión cuando resulte incapacidad permanente para trabajar, enajenación mental, pérdida de la vista, o del habla, o de las funciones sexuales, y
+*Fracción reformada DOF 16-07-2025*
+
+VI.- Con ocho años de prisión cuando quede al ofendido una cicatriz en la cara perpetuamente notable, o se le disminuya la facultad de oír, se le debilite para siempre la vista, o se le entorpezca o debilite permanentemente una mano, un pie, un brazo o una pierna o cualquier otro órgano, el uso de la palabra o alguna de las facultades mentales;
+
+*Fracción reformada DOF 16-07-2025*
+
+VII.- Con nueve años de prisión, cuando resulte una enfermedad seguramente incurable, la inutilización completa o la pérdida de un ojo o de la facultad de oír, de un brazo, de una mano, de una pierna, de un pie, o de cualquier otro órgano, o cuando el individuo quede con una deformidad perpetuamente notable en parte visible. Si la deformidad fuere en la cara, se tendrá esta circunstancia como agravante;
+
+*Fracción reformada DOF 16-07-2025*
+
+VIII.- Con diez años de prisión cuando resulte incapacidad permanente para trabajar, enajenación mental, pérdida de la vista, o del habla, o de las funciones sexuales, y
+
+*Fracción reformada DOF 16-07-2025*
 
 IX. Con pena de treinta a sesenta años de prisión cuando se causare la muerte del superior.
 
@@ -3255,9 +3734,9 @@ Cuando las lesiones hayan puesto en peligro la vida del ofendido, se agregarán 
 
 ##### Artículo 286.
 
-La insubordinación fuera del servicio, cuando se cometa de cualquiera de las maneras previstas en los artículos anteriores, será castigada con la mitad de las penas que en ellos se establecen, pero si la insubordinación provocara la muerte del superior, se le impondrá pena de treinta a sesenta años de prisión.
+La insubordinación fuera del servicio, cuando se cometa de cualquiera de las maneras previstas en los artículos anteriores, será sancionada con la mitad de las penas que en ellos se establecen, pero si la insubordinación provocara la muerte del superior, se le impondrá pena de treinta a sesenta años de prisión.
 
-*Artículo reformado DOF 29-06-2005*
+*Artículo reformado DOF 29-06-2005, 16-07-2025*
 
 ##### Artículo 287.
 
@@ -3267,17 +3746,21 @@ Si el delito de insubordinación a que se refieren las fracciones I al VIII del 
 
 ##### Artículo 288.
 
-Cuando el inferior haya sido excitado u obligado a cometer súbitamente alguno de los delitos previstos en este capítulo, por algún acto del superior contrario a las prescripciones legales o en el que éste se haya excedido en el uso de sus facultades, se le aplicará la mitad del mínimo de la pena que corresponda.
+Cuando el personal subordinado haya sido excitado u obligado a cometer súbitamente alguno de los delitos previstos en este capítulo, por algún acto del superior contrario a las prescripciones legales o en el que éste se haya excedido en el uso de sus facultades, se le aplicará la mitad del mínimo de la pena que corresponda.
 
-*Artículo reformado DOF 29-06-2005*
+*Artículo reformado DOF 29-06-2005, 16-07-2025*
 
 ##### Artículo 289.
 
-Si en los casos del artículo que antecede, los actos del superior constituyen un maltrato o un tratamiento degradante para el inferior, los términos establecidos en ese mismo precepto para la pena que deba imponerse, serán a su vez reducidos a la mitad.
+Si en los casos del artículo que antecede, los actos del superior constituyen un maltrato o un tratamiento degradante para el personal subordinado, los términos establecidos en ese mismo precepto para la pena que deba imponerse, serán a su vez reducidos a la mitad.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 290.
 
-El que por violencia o amenaza intentara impedir la ejecución de una orden del servicio dada por un superior u obligar a éste a que la ejecute o a que la dé o se abstenga de darla, será castigado con la pena de diez años de prisión.
+Quien por violencia o amenaza intentara impedir la ejecución de una orden del servicio dada por un superior u obligar a éste a que la ejecute o a que la dé o se abstenga de darla, será castigado con la pena de diez años de prisión.
+
+*Párrafo reformado DOF 16-07-2025*
 
 Si el delito de que se trata en este artículo fuere cometido sobre las armas o delante de la bandera o tropa formada o durante zafarrancho de combate con armas, se impondrá pena de treinta a sesenta años de prisión.
 
@@ -3297,17 +3780,21 @@ Cuando la insubordinación consistiere en vías de hecho o estuviere comprendida
 
 ##### Artículo 293.
 
-Comete el delito de abuso de autoridad, el militar que trate a un inferior de un modo contrario a las prescripciones legales.
+Comete el delito de abuso de autoridad, la persona militar que trate al personal subordinado de un modo contrario a las prescripciones legales.
 
-Este delito puede cometerse dentro y fuera del servicio.
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 294.
 
-El superior que diere órdenes de interés personal a un inferior, estorbare sin motivo justificado la ejecución de las que éste hubiere dado en uso de sus facultades, le impidiese de cualquier modo el cumplimiento de sus deberes, le exigiese el de actos que no tengan relación con el servicio o que de cualquiera manera le hiciere contraer obligaciones que sean en perjuicio del desempeño de sus deberes, será castigado con la pena de cuatro meses de prisión.
+Quien diere órdenes de interés personal a una persona subordinada, estorbare sin motivo justificado la ejecución de las que éste hubiere dado en uso de sus facultades, le impidiese de cualquier modo el cumplimiento de sus deberes, le exigiese el de actos que no tengan relación con el servicio o que de cualquier manera le hiciere contraer obligaciones que sean en perjuicio del desempeño de sus deberes, será sancionado con cuatro meses de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 295.
 
-El superior que impidiere a uno o varios inferiores que formulen, retiren o prosigan sus quejas o reclamaciones, amenazándolos o valiéndose de otros medios ilícitos, o que hiciere desaparecer una queja, petición, reclamación o cualquier documento militar, o se negare a darles curso o a proveer en ellos, o a expedir a un individuo de tropa, la certificación de cumplido teniendo el deber de hacerlo, será castigado con la pena de suspensión de empleo por tres meses.
+Quien impidiere al personal subordinado que formule, retire o prosiga su queja o reclamación, amenazándolo o valiéndose de otros medios ilícitos, o que hiciere desaparecer una queja, petición, reclamación o cualquier documento militar, o se negare a darles curso o a proveer en ellos, o a expedir a un individuo de tropa, la certificación de cumplido teniendo el deber de hacerlo, será sancionado con la pena de suspensión de empleo por tres meses.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 296.
 
@@ -3315,29 +3802,45 @@ Al que se extralimite en el derecho de imponer castigos correccionales, aplicand
 
 ##### Artículo 297.
 
-El que insulte a un inferior o procure inducirlo a una acción degradante o a una infracción legal, sufrirá la pena de seis meses de prisión. Si la infracción se llevare a efecto se castigará el delito que resulte.
+Quien insulte a una persona subordinada o procure inducirle a una acción degradante o a una infracción legal, se le impondrá la pena de seis meses de prisión. Si la infracción se llevare a efecto se sancionará el delito que resulte.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 298.
 
-El que infiera golpes o de cualquiera otra manera maltrate de obra a un inferior sin lesionarlo, será castigado con la pena de un año de prisión.
+Quien infiera golpes o de cualquiera otra manera maltrate de obra al personal subordinado sin lesionarlo, será sancionado con la pena de un año de prisión.
 
-El que mandare dar golpes a un inferior o que innecesariamente mandare cualquier otro maltratamiento de obra contra él, será castigado con la pena de dos años de prisión, si el ofendido no resultare lesionado.
+Quien mandare dar golpes al personal subordinado o que innecesariamente mandare cualquier otro maltratamiento de obra contra éste, será sancionado con la pena de dos años de prisión, si el ofendido no resultare lesionado.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 299.
 
-El que infiera alguna lesión a un inferior será castigado:
+Quien infiera alguna lesión al personal subordinado será sancionado:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Con un año de prisión si fuere de las comprendidas en la fracción IV del artículo 285;
 
-II.- con dos años de prisión, si fuere de las clasificadas en la fracción V;
+II.- Con dos años de prisión, si fuere de las clasificadas en la fracción V;
 
-III.- con cuatro años de prisión, si fuere de las mencionadas en la fracción VI;
+*Fracción reformada DOF 16-07-2025*
 
-IV.- con seis años y seis meses de prisión, si se tratare de las que cita la fracción VII;
+III.- Con cuatro años de prisión, si fuere de las mencionadas en la fracción VI;
 
-V.- con ocho años de prisión, si fuere de las expresadas en la fracción VIII;
+*Fracción reformada DOF 16-07-2025*
 
-VI.- con diez años y seis meses de prisión, si resultare homicidio simple, y
+IV.- Con seis años y seis meses de prisión, si se tratare de las que cita la fracción VII;
+
+*Fracción reformada DOF 16-07-2025*
+
+V.- Con ocho años de prisión, si fuere de las expresadas en la fracción VIII;
+
+*Fracción reformada DOF 16-07-2025*
+
+VI.- Con diez años y seis meses de prisión, si resultare homicidio simple, y
+
+*Fracción reformada DOF 16-07-2025*
 
 VII. Con pena de treinta a sesenta años de prisión si resultare homicidio calificado.
 
@@ -3349,27 +3852,37 @@ Cuando las lesiones hayan puesto en peligro la vida del ofendido, se agregarán 
 
 ##### Artículo 300.
 
-El que indebidamente haga que una fuerza armada le preste auxilio en una riña o pendencia, que por esa causa tome mayores proporciones, sufrirá la pena de dos años de prisión, sin perjuicio de que, conforme a las reglas generales de aplicación de penas, se le imponga la que corresponda, en virtud de los demás delitos que con esos actos hubiere cometido.
+Quien indebidamente haga que una fuerza armada le preste auxilio en una riña o pendencia, que por esa causa tome mayores proporciones, se le impondrá la pena de dos años de prisión, sin perjuicio de que, conforme a las reglas generales de aplicación de penas, se le imponga la que corresponda, en virtud de los demás delitos que con esos actos hubiere cometido.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### CAPITULO III · Desobediencia
 
 ##### Artículo 301.
 
-Comete el delito de desobediencia el que no ejecuta o respeta una orden del superior, la modifica de propia autoridad o se extralimita al ejecutarla. Lo anterior se entiende salvo el caso de la necesidad impuesta al inferior, para proceder como fuere conveniente, por circunstancias imprevistas que puedan constituir un peligro justificado, para la fuerza de que dependa o que tuviese a sus órdenes.
+Comete el delito de desobediencia el personal subordinado que no ejecute o respete una orden del superior, la modifique de propia autoridad o se extralimite al ejecutarla. Lo anterior se entiende salvo el caso de la necesidad impuesta al subalterno, para proceder como fuere conveniente, por circunstancias imprevistas que puedan constituir un peligro justificado, para la fuerza de que dependa o que tuviese a sus órdenes.
 
-La desobediencia puede cometerse dentro y fuera del servicio.
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 302.
 
-El delito de desobediencia cometido fuera del servicio, se castigará con la pena de nueve meses de prisión.
+El delito de desobediencia cometido fuera del servicio, se sancionará con la pena de nueve meses de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 303.
 
-La desobediencia en actos del servicio será castigada con un año de prisión, excepto en los casos siguientes:
+La desobediencia en actos del servicio será sancionada con un año de prisión, excepto en los casos siguientes:
 
-I.- Cuando ocasione un mal grave que se castigará con dos años de prisión;
+*Párrafo reformado DOF 16-07-2025*
 
-II.- cuando fuere cometida en campaña, que se castigará con cinco años de prisión, y si resultare perjuicio a las operaciones militares, con diez años de prisión, y
+I.- Cuando ocasione un mal grave que se sancionará con dos años de prisión;
+
+*Fracción reformada DOF 16-07-2025*
+
+II.- Cuando fuere cometida en campaña, que se sancionará con cinco años de prisión, y si resultare perjuicio a las operaciones militares, con diez años de prisión, y
+
+*Fracción reformada DOF 16-07-2025*
 
 III. Cuando se efectúe frente al enemigo, marchando a encontrarlo, esperándolo a la defensiva, persiguiéndolo o durante la retirada, se impondrá pena de treinta a sesenta años de prisión.
 
@@ -3377,21 +3890,31 @@ III. Cuando se efectúe frente al enemigo, marchando a encontrarlo, esperándolo
 
 ##### Artículo 304.
 
-Los marineros que cometan a bordo el delito de desobediencia, serán castigados:
+El personal de la Armada de México que cometa a bordo el delito de desobediencia, será sancionado:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Con un año y seis meses de prisión si el barco fuere convoyando buques mercantes que no conduzcan tropas, armas, pertrechos, víveres, o cualquier otro elemento de guerra;
 
-II.- con dos años de prisión si se ocasionare un daño grave, encontrándose el barco en situación peligrosa o convoyando buques mercantes que no conduzcan tropas o cualquiera de los efectos a que se refiere la fracción anterior;
+II.- Con dos años de prisión si se ocasionare un daño grave, encontrándose el barco en situación peligrosa o convoyando buques mercantes que no conduzcan tropas o cualquiera de los efectos a que se refiere la fracción anterior;
 
-III.- con cuatro años de prisión si el daño grave fuere causado a los buques convoyados, y con ocho años de prisión si se perdieren alguno o algunos de éstos por esa causa, y
+*Fracción reformada DOF 16-07-2025*
 
-IV.- con cuatro años de prisión en tiempo de paz y cinco en campaña, si la desobediencia fuere cometida formando parte el barco de una escuadra, y con la de cinco años de prisión, en tiempo de paz y diez en campaña, si de esa desobediencia resultare algún daño a las operaciones navales.
+III.- Con cuatro años de prisión si el daño grave fuere causado a los buques convoyados, y con ocho años de prisión si se perdieren alguno o algunos de éstos por esa causa, y
+
+*Fracción reformada DOF 16-07-2025*
+
+IV.- Con cuatro años de prisión en tiempo de paz y cinco en campaña, si la desobediencia fuere cometida formando parte el barco de una escuadra, y con la de cinco años de prisión, en tiempo de paz y diez en campaña, si de esa desobediencia resultare algún daño a las operaciones navales.
+
+*Fracción reformada DOF 16-07-2025*
 
 #### CAPITULO IV · Asonada
 
 ##### Artículo 305.
 
-Los que en grupo de cinco, por lo menos, o sin llegar a ese número cuando formen la mitad o más de una fuerza aislada, rehusen obedecer las órdenes de un superior, las resistan o recurran a vías de hecho para impedirlas, serán castigados:
+El personal militar que, en grupo de cinco, por lo menos, o sin llegar a ese número cuando forme la mitad o más de una fuerza aislada, rehúse obedecer las órdenes de un superior, las resista o recurra a vías de hecho para impedirlas, serán sancionados:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Con diez años de prisión los promovedores, instigadores o cabecillas del delito y con cinco años de prisión, los que hubieren secundado a los anteriores, si el delito se cometiere en tiempo de paz, y
 
@@ -3401,15 +3924,19 @@ II. Con pena de treinta a sesenta años de prisión, a todos los promovedores, i
 
 ##### Artículo 306.
 
-El marino que a fin de realizar el delito a que se refiere el artículo anterior, desatracase de un buque de guerra o de otro al servicio de la Armada, una lancha o bote armado, o sacare fuerzas armadas de buques, arsenal, destacamento u otro establecimiento marítimo, será castigado con cinco años de prisión.
+La persona integrante de la Armada que a fin de realizar el delito a que se refiere el artículo anterior, desatracase de un buque de guerra o de otro al servicio de la Armada, una lancha o bote armado, o sacare fuerzas armadas de buques, arsenal, destacamento u otro establecimiento marítimo, será sancionada con cinco años de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 307.
 
-Si consumado el motín, en campaña, los que tomaren parte en él, volvieren al orden, antes de cometerse algún otro delito, serán castigados con la pena de diez años de prisión, si hubieren sido los promovedores, instigadores o cabecillas de la asonada; y con cinco años de prisión los demás amotinados.
+Si consumado el motín, en campaña, el personal que tomare parte en él, volviere al orden, antes de cometerse algún otro delito, será sancionado con diez años de prisión, si hubiere promovido, instigado o sido cabecilla de la asonada; y con cinco años de prisión los demás amotinados.
 
-En tiempo de paz se reducirán a la mitad las penas señaladas.
+En tiempo de paz se reducirán a la mitad las sanciones señaladas.
 
-En ambos casos no sufrirán castigo alguno los soldados que justifiquen haberse amotinado contra su voluntad y que no pudieron abandonar las filas.
+En ambos casos no sufrirá sanción alguna los soldados que justifiquen haberse amotinado contra su voluntad y que no pudieron abandonar las filas.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 308.
 
@@ -3419,7 +3946,9 @@ En este caso, los soldados que justifiquen los extremos del artículo anterior, 
 
 ##### Artículo 309.
 
-La conspiración para cometer el delito de asonada, se castigará con un año de prisión en tiempo de paz y con tres años de prisión, en campaña.
+La conspiración para cometer el delito de asonada, se sancionará con un año de prisión en tiempo de paz y con tres años de prisión, en campaña.
+
+*Artículo reformado DOF 16-07-2025*
 
 ### TITULO DECIMO · Delitos cometidos en ejercicio de las funciones militares o con motivo de ellas
 
@@ -3433,13 +3962,19 @@ El de abandono de mando, consiste en la abstención para tomar el que por ley u 
 
 ##### Artículo 311.
 
-Los oficiales que cometan el delito de abandono en tiempo de paz, serán castigados:
+El personal de oficiales que cometan el delito de abandono en tiempo de paz, será sancionado:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Con la pena de dos años de prisión el que abandone un servicio de armas y con un año de prisión si el servicio no fuere de armas;
 
-II.- con tres años de prisión el que abandone la custodia o la escolta de prisioneros, detenidos o presos. Al comandante de la escolta se le impondrá la pena de cuatro años de prisión, y
+II.- Con tres años de prisión el que abandone la custodia o la escolta de prisioneros, detenidos o presos. Al comandante de la escolta se le impondrá la pena de cuatro años de prisión, y
 
-III.- con cuatro años y seis meses de prisión al que abandone la guardia o una escolta de municiones. Al comandante de la guardia o de la escolta se le aplicará la pena de seis años de prisión.
+*Fracción reformada DOF 16-07-2025*
+
+III.- Con cuatro años y seis meses de prisión al que abandone la guardia o una escolta de municiones. Al comandante de la guardia o de la escolta se le aplicará la pena de seis años de prisión.
+
+*Fracción reformada DOF 16-07-2025*
 
 Las penas señaladas se aumentarán con un año de prisión, si el delito se cometiere en campaña; si se cometiere frente al enemigo la pena será de treinta a sesenta años de prisión.
 
@@ -3447,7 +3982,9 @@ Las penas señaladas se aumentarán con un año de prisión, si el delito se com
 
 ##### Artículo 312.
 
-El abandono de puesto se castigará:
+El abandono de puesto se sancionará:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Con la pena de doce años de prisión cuando el comandante de un buque o encargado de un puesto, defendiéndose en cualquiera de ellos, lo abandone o pierda, sin haber hecho todo lo posible para conservarlo y mantener el honor de las armas;
 
@@ -3461,13 +3998,19 @@ III. Con pena de treinta a sesenta años de prisión, cuando el militar abandone
 
 ##### Artículo 313.
 
-Los individuos de tropa que cometan el delito de abandono en tiempo de paz, serán castigados:
+El personal de tropa que cometa el delito de abandono en tiempo de paz, será sancionado:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Con la pena de dos años de prisión si abandonaren la custodia o escolta de prisioneros, detenidos o presos. Al comandante de la escolta se le impondrá la pena de tres años de prisión;
 
-II.- con tres años de prisión el que abandone la guardia o la escolta de municiones. Al comandante de la guardia o escolta se le aplicará la pena de cuatro años y seis meses de prisión, y
+II.- Con tres años de prisión el que abandone la guardia o la escolta de municiones. Al comandante de la guardia o escolta se le aplicará la pena de cuatro años y seis meses de prisión, y
 
-III.- con cuatro años y seis meses de prisión al que abandone el puesto de centinela.
+*Fracción reformada DOF 16-07-2025*
+
+III.- Con cuatro años y seis meses de prisión al que abandone el puesto de centinela.
+
+*Fracción reformada DOF 16-07-2025*
 
 Las penas señaladas se aumentarán en un año de prisión, cuando el delito se cometa en campaña; si se efectuare frente al enemigo, se impondrá pena de treinta a sesenta años de prisión.
 
@@ -3475,7 +4018,9 @@ Las penas señaladas se aumentarán en un año de prisión, cuando el delito se 
 
 ##### Artículo 314.
 
-Los individuos de tropa que abandonen en tiempo de paz la comisión del servicio que estuvieren desempeñando, serán castigados con la pena de un año y seis meses de prisión, si el servicio de que se trate fuere el de armas, y con la de seis meses de prisión, si fuere económico del cuartel o del buque o cualquiera otro que no sea el de armas.
+El personal de tropa que abandone en tiempo de paz la comisión del servicio que estuviere desempeñando, será sancionado con la pena de un año y seis meses de prisión, si el servicio de que se trate fuere el de armas, y con la de seis meses de prisión, si fuere económico del cuartel o del buque o cualquiera otro que no sea el de armas.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 315.
 
@@ -3485,7 +4030,11 @@ El abandono de mando se sancionará con un año y seis meses de prisión en tiem
 
 ##### Artículo 316.
 
-El comandante de un barco que en caso de naufragio, abandonare el buque confiado a su cuidado sin poner antes todos los medios que estuvieren a su alcance para conseguir salvarlo, y sin cuidar previamente del embarque y salvación de las demás personas que estuvieren a bordo, sufrirá la pena de seis años de prisión. El segundo comandante que en casos semejantes se separase de a bordo sin orden legítima para ello o sin llenar previamente los requisitos exigidos por la Ordenanza de la Armada, será castigado con cuatro años de prisión.
+La persona comandante de un barco que, en caso de naufragio, abandonare el buque confiado a su cuidado sin poner antes todos los medios que estuvieren a su alcance para conseguir salvarlo, y sin cuidar previamente del embarque y salvación de las demás personas que estuvieren a bordo, sufrirá la pena de seis años de prisión.
+
+El segundo comandante que en casos semejantes se separase de a bordo sin orden legítima para ello o sin llenar previamente los requisitos exigidos por la Ordenanza de la Armada, será sancionado con cuatro años de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 317.
 
@@ -3493,35 +4042,53 @@ El comandante de embarcación menor, que en momentos de combate, naufragio o inc
 
 ##### Artículo 318.
 
-El marino que abandone su buque, sin motivo legítimo para ello o sin permiso de sus superiores, será castigado:
+El personal de la Armada de México que abandone su buque, sin motivo legítimo para ello o sin permiso de sus superiores, será sancionado:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Con dos meses de prisión si el buque estuviere anclado en un puerto de la República o en aguas territoriales de ella;
 
-II.- con tres meses de prisión, si el buque estuviere anclado en puerto extranjero o en aguas territoriales de potencia amiga o neutral;
+II.- Con tres meses de prisión, si el buque estuviere anclado en puerto extranjero o en aguas territoriales de potencia amiga o neutral;
 
-III.- con la pena de un año y seis meses de prisión en los casos de las dos fracciones anteriores, si el abandono se efectúa en campaña. Al comandante de buque, si fuere el delincuente, se le impondrá además la pena de suspensión de empleo o comisión por cinco años;
+*Fracción reformada DOF 16-07-2025*
 
-IV.- con diez años de prisión si el abandono se realiza a la vista del enemigo;
+III.- Con la pena de un año y seis meses de prisión en los casos de las dos fracciones anteriores, si el abandono se efectúa en campaña. Al comandante de buque, si fuere el delincuente, se le impondrá además la pena de suspensión de empleo o comisión por cinco años;
 
-V.- con seis años de prisión cuando el abandono se cometa en ocasión de peligro para la seguridad del buque y en tiempo de paz; en tiempo de guerra, se le impondrá la pena de doce años de prisión, y
+*Fracción reformada DOF 16-07-2025*
 
-VI. Con pena de treinta a sesenta años de prisión a los oficiales y de doce años de prisión a los marineros, si el abandono se comete cuando el buque esté varado o acosado por el enemigo y su comandante hubiere dispuesto salvarlo o defenderlo.
+IV.- Con diez años de prisión si el abandono se realiza a la vista del enemigo;
 
-*Fracción reformada DOF 29-06-2005*
+*Fracción reformada DOF 16-07-2025*
+
+V.- Con seis años de prisión cuando el abandono se cometa en ocasión de peligro para la seguridad del buque y en tiempo de paz; en tiempo de guerra, se le impondrá la pena de doce años de prisión;
+
+*Fracción reformada DOF 16-07-2025*
+
+VI.- Con la pena de treinta a sesenta años de prisión al personal de oficiales y de doce años de prisión a los marineros, si el abandono se comete cuando el buque esté varado o acosado por el enemigo y su comandante hubiere dispuesto salvarlo o defenderlo.
+
+*Fracción reformada DOF 29-06-2005, 16-07-2025*
 
 ##### Artículo 319.
 
-El marino encargado de un buque o convoy, que lo abandone sin motivo poderoso ni justificado, sufrirá la pena:
+El personal de la Armada de México de un buque o convoy, que lo abandone sin motivo poderoso ni justificado, se le impondrá la pena:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I. De treinta a sesenta años de prisión, si el escoltado fuere buque de la armada o convoy o buque mercante que transporte tropas, efectos militares, víveres, combustible, pertrechos de guerra o caudales del Estado, y si por el abandono fueren apresados o destruidos por el enemigo, alguno o todos los buques;
 
 *Fe de erratas a la fracción DOF 27-09-1933. Reformada DOF 29-06-2005*
 
-II.- de diez años de prisión si no fuere apresado ni destruido por el enemigo ningún buque de los convoyados, o si no transportare tropas ni efectos de los que expresa la fracción anterior;
+II.- De diez años de prisión si no fuere apresado ni destruido por el enemigo ningún buque de los convoyados, o si no transportare tropas ni efectos de los que expresa la fracción anterior;
 
-III.- de once años de prisión, si por el abandono resultare naufragio, y la pérdida de toda o parte de la tripulación, tropas o efectos, y
+*Fracción reformada DOF 16-07-2025*
 
-IV.- de siete meses de prisión y destitución de empleo, en todos los demás casos.
+III.- De once años de prisión, si por el abandono resultare naufragio, y la pérdida de toda o parte de la tripulación, tropas o efectos, y
+
+*Fracción reformada DOF 16-07-2025*
+
+IV.- De siete meses de prisión y destitución de empleo, en todos los demás casos.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 320.
 
@@ -3535,17 +4102,23 @@ Al marino encargado de la escolta de un buque o de la conducción de un convoy, 
 
 ##### Artículo 322.
 
-El marino que formando parte de la tripulación de un bote, abandone éste sin permiso del superior, será castigado con prisión de dos meses.
+El personal de la Armada de México que formando parte de la tripulación de un bote, abandone éste sin permiso del superior, será sancionado con prisión de dos meses.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### CAPITULO II · Extralimitación y usurpación de mando o comisión
 
 ##### Artículo 323.
 
-El que indebidamente asuma o retenga un mando o comisión del servicio o ejerza funciones de éste que no le correspondan, será castigado:
+Quien indebidamente asuma o retenga un mando o comisión del servicio o ejerza funciones de éste que no le correspondan, será sancionado:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Con la pena de tres años y seis meses de prisión, si no se ocasionare perjuicio grave en el servicio;
 
-II.- con la pena de siete años de prisión si causa perjuicio grave, y
+II.- Con la pena de siete años de prisión si causa perjuicio grave, y
+
+*Fracción reformada DOF 16-07-2025*
 
 III. Con pena de treinta a sesenta años de prisión si ocasionare perjuicio grave en el servicio, se cometiere este delito frente al enemigo, en marcha hacia él, esperándolo a la defensiva, bajo su persecución o durante la retirada.
 
@@ -3555,19 +4128,27 @@ III. Con pena de treinta a sesenta años de prisión si ocasionare perjuicio gra
 
 ##### Artículo 324.
 
-Las violencias contra los prisioneros, detenidos, presos o heridos o algún miembro de su familia, que estuviese en unión o en presencia de ellos, se castigará:
+Las violencias contra los prisioneros, detenidos, presos o heridos o algún miembro de su familia, que estuviese en unión o en presencia de ellos, se sancionará:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Con seis meses de prisión cuando el maltrato sea de palabra;
 
-II.- con la pena que corresponda a la lesión causada, cuando el maltrato sea de obra, teniéndose como circunstancia agravante la condición del ofendido;
+II.- Con la pena que corresponda a la lesión causada, cuando el maltrato sea de obra, teniéndose como circunstancia agravante la condición del ofendido;
 
-III.- con dos años de prisión, si el maltrato no causa lesión, pero implica padecimientos físicos y crueles, o priva al herido, prisionero, detenido o preso, de la curación o del alimento necesarios;
+*Fracción reformada DOF 16-07-2025*
 
-IV.- con seis años de prisión, cuando al prisionero, detenido o preso que se fugue o intente fugarse, se le haga fuego, hiriéndolo, sin que haya habido necesidad absolutamente indispensable para usar de ese recurso extremo. Si resultare la muerte del ofendido se impondrá la pena de quince años de prisión;
+III.- Con dos años de prisión, si el maltrato no causa lesión, pero implica padecimientos físicos y crueles, o priva al herido, prisionero, detenido o preso, de la curación o del alimento necesarios;
 
-*Fe de erratas a la fracción DOF 27-09-1933*
+*Fracción reformada DOF 16-07-2025*
 
-V.- con dos años de prisión cuando se obligue al prisionero a combatir contra su bandera, y
+IV.- Con seis años de prisión, cuando al prisionero, detenido o preso que se fugue o intente fugarse, se le haga fuego, hiriéndolo, sin que haya habido necesidad absolutamente indispensable para usar de ese recurso extremo. Si resultare la muerte del ofendido se impondrá la pena de quince años de prisión;
+
+*Fe de erratas a la fracción DOF 27-09-1933. Reformada DOF 16-07-2025*
+
+V.- Con dos años de prisión cuando se obligue al prisionero a combatir contra su bandera, y
+
+*Fracción reformada DOF 16-07-2025*
 
 VI.- Con un año de prisión cuando se despoje de sus vestidos u otros objetos, al herido, prisionero, detenido o preso, para apropiárselos.
 
@@ -3575,7 +4156,9 @@ VI.- Con un año de prisión cuando se despoje de sus vestidos u otros objetos, 
 
 ##### Artículo 325.
 
-Se castigará con cinco años de prisión al que, valiéndose de su posición en el ejercito, o de la fuerza armada, o aprovechándose en campaña del temor ocasionado por la guerra, y con objeto de una apropiación ilegítima, se haga entregar o arrebate del dominio ajeno, las cosas pertenecientes a los habitantes del lugar.
+Se impondrá la pena de cinco años de prisión a quien valiéndose de su posición en la Fuerza Armada Permanente o aprovechándose en campaña del temor ocasionado por la guerra, y con objeto de una apropiación ilegítima, se haga entregar o arrebate del dominio ajeno, las cosas pertenecientes a los habitantes del lugar.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 326.
 
@@ -3583,7 +4166,9 @@ La misma pena señalada en el artículo anterior se aplicará al que valiéndose
 
 ##### Artículo 327.
 
-El militar que abuse de los poderes que le fueren conferidos para hacer requisiciones, o que rehuse dar recibo de las cantidades o efectos proporcionados, será castigado con la pena de un año de prisión.
+El personal militar que abuse de los poderes que le fueren conferidos para hacer requisiciones, o que rehúse dar recibo de las cantidades o efectos proporcionados, será sancionado con la pena de un año de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 328.
 
@@ -3597,13 +4182,15 @@ Todo el que por alguno de los medios expresados en el artículo 325 cometiere co
 
 ##### Artículo 330.
 
-El que hiciere innecesariamente uso de las armas contra cualquiera persona, o que sin autorización ejerciere cualquier otro acto injustificado de violencia contra algún individuo, será castigado con la pena de un año de prisión. Si se causare daño se estará al delito que resultare, cuando la pena que corresponda a éste sea mayor que la señalada en este artículo.
+Quien hiciere innecesariamente uso de las armas contra cualquier persona, o que sin autorización ejerciere cualquier otro acto injustificado de violencia contra algún individuo, será sancionado con la pena de un año de prisión. Si se causare daño se estará al delito que resultare, cuando la pena que corresponda a éste sea mayor que la señalada en este artículo.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 331.
 
-El que obligue a los dueños o encargados de la casa donde esté alojado, a que se le ministre, bajo cualquier pretexto, alguna cosa o servicio que no tenga derecho a pretender; que dolosamente se apodere de los objetos o efectos existentes en la casa o los destruya o deteriore, o que maltrate de palabra o de obra a algún individuo de la familia o a los sirvientes será castigado con la pena de seis meses de prisión.
+Quien obligue a los dueños o encargados de la casa donde esté alojado, a que se le ministre, bajo cualquier pretexto, alguna cosa o servicio que no tenga derecho a pretender; que dolosamente se apodere de los objetos o efectos existentes en la casa o los destruya o deteriore, o que maltrate de palabra o de obra a algún individuo de la familia o a los sirvientes será sancionado con la pena de seis meses de prisión.
 
-*Fe de erratas al artículo DOF 27-09-1933*
+*Fe de erratas al artículo DOF 27-09-1933. Reformado DOF 16-07-2025*
 
 ##### Artículo 332.
 
@@ -3611,29 +4198,41 @@ Se impondrá la pena de dos meses de prisión a quien se apodere de un alojamien
 
 ##### Artículo 333.
 
-El que fuera de los casos a que se contraen los artículos 325 y 326 se apodere sin autorización legítima, de carros, carretas, mulas, caballos u otros medios de conducción para un servicio exclusivamente particular, será castigado con la pena de seis meses de prisión, sin perjuicio de que si alguno de los hechos a que este artículo se contrae implicase, además, la infracción de otro precepto legal, se observe lo dispuesto en las reglas generales sobre aplicación de las penas.
+Quien fuera de los casos a que se contraen los artículos 325 y 326 se apodere sin autorización legítima, de carros, carretas, mulas, caballos u otros medios de conducción para un servicio exclusivamente particular, será sancionado con la pena de seis meses de prisión, sin perjuicio de que si alguno de los hechos a que este artículo se contrae implicase, además, la infracción de otro precepto legal, se observe lo dispuesto en las reglas generales sobre aplicación de las penas.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 334.
 
-El que, sin exigirlo las operaciones militares, y valiéndose de su propia autoridad o de la fuerza armada, destruyere maliciosa y arbitrariamente los víveres, mercancías u otros objetos de propiedad ajena, será castigado con prisión de tres años.
+Quien, sin exigirlo las operaciones militares, y valiéndose de su propia autoridad o de la fuerza armada, destruyere maliciosa y arbitrariamente los víveres, mercancías u otros objetos de propiedad ajena, será sancionado con prisión de tres años.
+
+*Párrafo reformado DOF 16-07-2025*
 
 En caso de devastación de fincas, plantíos, sembrados, bosques o vías de comunicación pública, o saqueo de pueblos y caseríos, la pena será la de siete años de prisión.
 
 ##### Artículo 335.
 
-El que yendo en marcha con una fuerza se apodere, sin autorización, de objetos de propiedad particular, será castigado con las penas de tres años de prisión y destitución.
+Quien yendo en marcha con una fuerza se apodere, sin autorización, de objetos de propiedad particular, será sancionado con las penas de tres años de prisión y destitución.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 336.
 
 Se impondrán las penas de dos años de prisión y destitución:
 
+*Párrafo reformado DOF 16-07-2025*
+
 I.- A quien se apodere indebidamente, de objetos pertenecientes al botín de guerra o presas marítimas, y
 
-II.- al que sin necesidad apremiante abra las escotillas, rompa los sellos que las aseguren o disponga de objetos o útiles que pertenezcan a las presas, y al que destruya o altere los roles, conocimientos, facturas y demás documentos que amparen la carga que transporte la referida presa.
+II.- Quien sin necesidad apremiante abra las escotillas, rompa los sellos que las aseguren o disponga de objetos o útiles que pertenezcan a las presas, y al que destruya o altere los roles, conocimientos, facturas y demás documentos que amparen la carga que transporte la referida presa.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 337.
 
-El que valiéndose de su posición o autoridad o de la fuerza que esté a sus órdenes, auxilie la introducción de contrabando en la República, o lo introduzca por sí mismo, o que requerido por autoridades o funcionarios competentes para que preste el auxilio de dicha fuerza a fin de impedir la introducción del contrabando o aprehenderlo, se rehuse a ello sin causa justificada, será castigado con prisión de cinco años.
+Quien valiéndose de su posición o autoridad o de la fuerza que esté a sus órdenes, auxilie la introducción de contrabando en la República, o lo introduzca por sí mismo, o que requerido por autoridades o funcionarios competentes para que preste el auxilio de dicha fuerza a fin de impedir la introducción del contrabando o aprehenderlo, se rehúse a ello sin causa justificada, será sancionado con prisión de cinco años.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 337 Bis.
 
@@ -3643,11 +4242,15 @@ Las conductas descritas en los capítulos III y IV de este Título sólo serán 
 
 ### TITULO DECIMOPRIMERO · Delitos contra el deber y decoro militares
 
-#### CAPITULO I · Infracción de deberes comunes a todos los que están obligados a servir en el Ejército
+#### CAPITULO I · Infracción de deberes comunes a todos los que están obligados a servir en la Fuerza Armada Permanente
+
+*Denominación del Capítulo reformada DOF 16-07-2025*
 
 ##### Artículo 338.
 
-El que revele un asunto que se le hubiere confiado como del servicio, y que por su propia naturaleza o por circunstancias especiales deba tener el carácter de reservado, o sobre el cual se le tuviere prevenido reserva, o que encargado de llevar una orden por escrito u otra comunicación recomendadas especialmente a su vigilancia, las extravíe por no haber cuidado escrupulosamente de ellas, o no las entregue a la persona a quien fueren dirigidas o no intentare destruirlas de cualquier modo y a cualquiera costa cuando estuviere en peligro de caer prisionero o ser sorprendido, será castigado:
+Quien revele un asunto que se le hubiere confiado como del servicio, y que por su propia naturaleza o por circunstancias especiales deba tener el carácter de reservado, o sobre el cual se le tuviere prevenido reserva, o que encargado de llevar una orden por escrito u otra comunicación recomendadas especialmente a su vigilancia, las extravíe por no haber cuidado escrupulosamente de ellas, o no las entregue a la persona a quien fueren dirigidas o no intentare destruirlas de cualquier modo y a cualquiera costa cuando estuviere en peligro de caer prisionero o ser sorprendido, se le sancionará:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Si se hubiere cometido en tiempo de paz, con la pena de dos años de prisión; en el caso de revelación de asuntos militares y en el de extravío o falta de entrega de una orden o comunicación, con la de tres meses de prisión, y
 
@@ -3661,213 +4264,289 @@ Si no hubiere resultado grave daño, con la de cuatro años de prisión.
 
 ##### Artículo 339.
 
-Los que deliberen en grupo sobre actos de un superior, en términos que exciten a la desobediencia, o a la falta de respeto hacia él, serán castigados:
+Quienes deliberen en grupo sobre actos de un superior, en términos que exciten a la desobediencia, o a la falta de respeto hacia él, serán sancionados:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Con un año de prisión en tiempo de paz;
 
-II.- con dos años de prisión estando en campaña, y
+II.- Con dos años de prisión estando en campaña, y
 
-III.- con diez años de prisión estando frente al enemigo, o esperándolo a la defensiva, marchando a encontrarlo, bajo la persecución o durante la retirada.
+*Fracción reformada DOF 16-07-2025*
+
+III.- Con diez años de prisión estando frente al enemigo, o esperándolo a la defensiva, marchando a encontrarlo, bajo la persecución o durante la retirada.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 340.
 
-El comandante de buque o de tropas que en operaciones de guerra no preste respectivamente el auxilio que le sea reclamado por cualquier buque de la armada o fuerza comprometida, pudiendo hacerlo, será castigado con la pena de ocho años de prisión.
+La persona comandante de buque o de tropas que en operaciones de guerra no preste respectivamente el auxilio que le sea reclamado por cualquier buque de la armada o fuerza comprometida, pudiendo hacerla, será sancionada con la pena de ocho años de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 341.
 
-El marino que dejare de prestar auxilio, sin causa ni motivo legítimo, a buques nacionales o amigos, así de guerra como mercantes, que se hallaren en peligro, o rehusare prestarlo a buque enemigo, si lo solicitare con promesa de rendirse por hallarse en riesgo, será castigado con la pena de seis años de prisión o con la de cuatro años, según que tuviere o no la categoría de oficial.
+La persona integrante de la Armada que dejare de prestar auxilio, sin causa ni motivo legítimo, a buques nacionales o amigos, así de guerra como mercantes, que se hallaren en peligro, o rehusare prestarlo a buque enemigo, si lo solicitare con promesa de rendirse por hallarse en riesgo, será sancionada con la pena de seis años de prisión o con la de cuatro años, según que tuviere o no la jerarquía de oficial.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 342.
 
-Los que eleven o hagan llegar a sus superiores, por escrito o de palabra, recursos, peticiones, quejas o reclamaciones sobre asuntos relativos al servicio, o a la posición militar o de interés personal de los recurrentes, serán castigados:
+Quienes eleven o hagan llegar a sus superiores, por escrito o de palabra, recursos, peticiones, quejas o reclamaciones sobre asuntos relativos al servicio, o a la posición militar o de interés personal de los recurrentes, serán sancionados:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Si lo hicieren con fundamento de datos o aseveraciones falsas, con la pena de once meses de prisión;
 
-II.- si lo hicieren en voz de cuerpo, ya sea uno en representación de otros, o dos o más reunidos, con la de cuatro meses de prisión, y
+II.- Si lo hicieren en voz de cuerpo, ya sea uno en representación de otros, o dos o más reunidos, con la de cuatro meses de prisión, y
 
-III.- si lo hicieren salvando conductos, siempre que esto no fuere necesario o permitido por la misma ley, con dieciséis días de prisión.
+*Fracción reformada DOF 16-07-2025*
+
+III.- Si lo hicieren salvando conductos, siempre que esto no fuere necesario o permitido por la misma ley, con dieciséis días de prisión.
+
+*Fracción reformada DOF 16-07-2025*
 
 Las penas señaladas en este artículo serán aplicables también, en sus respectivos casos, al superior que conociendo la falsedad de los fundamentos en que se apoye una queja o petición, oculte la verdad al darle curso o al informar acerca de ella, o que diere curso a cualquiera de las instancias a que se refieren las fracciones II y III.
 
 ##### Artículo 343.
 
-Será castigado con la pena de dos años de prisión:
+Será sancionado con la pena de dos años de prisión:
 
-I.- El que sobre cualquier asunto del servicio dé a sus superiores, por escrito o de palabra, informe o parte contrario a lo que sepa.
+*Párrafo reformado DOF 16-07-2025*
+
+I.- Quien sobre cualquier asunto del servicio dé a sus superiores, por escrito o de palabra, informe o parte contrario a lo que sepa;
+
+*Párrafo reformado DOF 16-07-2025*
 
 Si del parte falso resultare grave perjuicio a la tropa o embarcación, se aplicará el doble de la pena.
 
 Queda excluido de esta prevención, el caso previsto en la fracción XVI del artículo 203;
 
-II.- el que interrogado por el superior sobre asuntos del servicio o puntos relacionados con él, oculte a sabiendas la verdad;
+II.- Quien interrogado por el superior sobre asuntos del servicio o puntos relacionados con él, oculte a sabiendas la verdad;
 
-III.- quien expida certificado o suscriba cualquier otro documento con objeto de comprobar servicios militares, antigüedad de ellos, campañas o acciones de guerra, alcances u otros créditos y en general hechos relativos al servicio, sabiendo que es falso lo que certifica, refiere o asegura;
+*Fracción reformada DOF 16-07-2025*
 
-IV.- el interesado que presente dichos documentos o certificados falsos, ante los tribunales u oficinas militares;
+III.- Quien expida certificado o suscriba cualquier otro documento con objeto de comprobar servicios militares, antigüedad de ellos, campañas o acciones de guerra, alcances u otros créditos y en general hechos relativos al servicio, sabiendo que es falso lo que certifica, refiere o asegura;
 
-V.- el que en el ejercicio de sus funciones, y con objeto de favorecer a algún individuo del Ejército, certifique con falsedad la existencia de males o enfermedades, encubra u oculte éstos, y
+*Fracción reformada DOF 16-07-2025*
 
-VI.- el que sustraiga dolosamente, oculte o destruya expedientes o documentos o parte de ellos, correspondientes a oficinas militares.
+IV.- La persona interesada que presente dichos documentos o certificados falsos, ante los tribunales u oficinas militares;
+
+*Fracción reformada DOF 16-07-2025*
+
+V.- Quien en el ejercicio de sus funciones, y con objeto de favorecer a algún individuo del Ejército, certifique con falsedad la existencia de males o enfermedades, encubra u oculte éstos, y
+
+*Fracción reformada DOF 16-07-2025*
+
+VI.- Quien sustraiga dolosamente, oculte o destruya expedientes o documentos o parte de ellos, correspondientes a oficinas militares.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 344.
 
-Al que conociendo la falsedad de cualquier documento no la revele al darle curso o al informar acerca de su contenido, y al que certifique hechos que no le consten aunque sean ciertos, se le impondrá la pena de once meses de prisión.
+Quien conociendo la falsedad de cualquier documento no la revele al darle curso o al informar acerca de su contenido, y al que certifique hechos que no le consten aunque sean ciertos, se le impondrá la pena de once meses de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 345.
 
-Al oficial que en el servicio o después de haber recibido una orden relativa a él, se inhabilite por embriaguez o por cualquiera perturbación transitoria de las facultades mentales, procurada voluntariamente, para desempeñarlo, se le castigará con la pena de once meses de prisión, y a los cabos y sargentos con tres meses de prisión.
+Al personal de Oficiales que en el servicio o después de haber recibido una orden relativa a él, se inhabilite por embriaguez o por cualquiera perturbación transitoria de las facultades mentales, procurada voluntariamente para desempeñarlo, se le sancionará con la pena de once meses de prisión, y al personal de cabos y sargentos con tres meses de prisión.
 
-Si la falta en el cumplimiento de sus obligaciones importare otro delito, se procederá conforme a las reglas de acumulación.
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 346.
 
-Será castigado con la pena de un año de prisión:
+Será sancionado con la pena de un año de prisión:
 
-I.- El que sin causa justificada deje de presentarse en el lugar o ante la autoridad correspondiente, en caso de alarma o cuando se dé el toque de generala, y tratándose de marinos, el de zafarrancho de combate con armas.
+I.- Quien sin causa justificada deje de presentarse en el lugar o ante la autoridad correspondiente, en caso de alarma o cuando se dé el toque de generala, y tratándose de marinos, el de zafarrancho de combate con armas.
 
-*Fe de erratas al párrafo DOF 27-09-1933*
+Si la persona infractora fuere oficial se le impondrá, además, la destitución de empleo, siempre que por su omisión se hubiere originado daño grave en el servicio o que el delito se cometiere en campaña;
 
-Si el infractor fuere oficial, se le impondrá además, la destitución de empleo, siempre que por su omisión se hubiere originado daño grave en el servicio o que el delito se cometiere en campaña;
+II.- Quien no se presente a desempeñar la comisión del servicio diversa de las que por razón de su cargo o empleo estuviere obligado a desempeñar habitualmente, dentro del término que al ser destinado a dicha comisión se le hubiere prescrito para encargarse de ella, y
 
-II.- el que no se presente a desempeñar la comisión del servicio diversa de las que por razón de su cargo o empleo estuviere obligado a desempeñar habitualmente, dentro del término que al ser destinado a dicha comisión se le hubiere prescrito para encargarse de ella, y
+III.- Quien mantenga en cualquier forma correspondencia con el enemigo sobre asuntos extraños al servicio y a las operaciones de guerra, sin conocimiento del jefe superior de quien dependa.
 
-III.- el que mantenga en cualquier forma correspondencia con el enemigo sobre asuntos extraños al servicio y a las operaciones de guerra, sin conocimiento del jefe superior de quien dependa.
+*Fe de erratas al artículo DOF 27-09-1933. Reformado DOF 16-07-2025*
 
 ##### Artículo 347.
 
-El que ejerciendo mando o desempeñando servicio de armas, y requerido por la autoridad competente de cualquier orden, no prestare la cooperación a que esté obligado, para la administración de justicia u otro servicio público, sin causa justificada, incurrirá en las penas de ocho meses de prisión y un año de suspensión de empleo o comisión.
+Quien ejerciendo mando o desempeñando servicio de armas, y requerido por la autoridad competente de cualquier orden, no prestare la cooperación a que esté obligado, para la administración de justicia u otro servicio público, sin causa justificada, incurrirá en las penas de ocho meses de prisión y un año de suspensión de empleo o comisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 348.
 
-Será castigado con la pena de seis meses de prisión el que filié en una corporación o dependencia del Ejército a un individuo, a sabiendas de que es desertor o que con ese conocimiento lo retenga en una de aquéllas sin dar el aviso correspondiente.
+Será sancionado con la pena de seis meses de prisión quien filié en una corporación o dependencia de la Fuerza Armada Permanente a una persona, a sabiendas de que es desertora o que con ese conocimiento la retenga en una de aquéllas sin dar el aviso correspondiente.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 349.
 
-Será castigado con la pena de tres meses de prisión el que en el acto de ser filiado oculte su nombre o apellido, y tome otros imaginarios o de otras personas, o que oculte el lugar de su nacimiento, edad o estado civil.
+Será sancionado con la pena de tres meses de prisión el que en el acto de ser filiado oculte su nombre o apellido, y tome otros imaginarios o de otras personas, o que oculte el lugar de su nacimiento, edad o estado civil.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 350.
 
-Se impondrá la pena de dos meses de prisión a los individuos de tropa que cambien de corporación sin orden para ello antes de consumar deserción y siempre que al separarse de aquélla a que pertenecían no hubieren cometido otro delito consignado en este Código.
+Se impondrá la pena de dos meses de prisión al personal de tropa que cambien de corporación sin orden para ello antes de consumar deserción y siempre que al separarse de aquélla a que pertenecían no hubieren cometido otro delito consignado en este Código.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 351.
 
-El que para asuntos del servicio o con motivo de él hiciere uso del nombre de un superior sin autorización de éste y sin causa justificada ni extrema necesidad para obrar de esa manera, será castigado con la pena de un año y seis meses de prisión.
+Quien para asuntos del servicio o con motivo de él hiciere uso del nombre de un superior sin autorización de éste y sin causa justificada ni extrema necesidad para obrar de esa manera, será sancionado con la pena de un año y seis meses de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### CAPITULO II · Infracción de los deberes de centinela, vigilante, serviola, tope y timonel
 
 ##### Artículo 352.
 
-Al centinela que se le encuentre con cualquiera perturbación transitoria de las facultades mentales procurada voluntariamente, se le castigará:
+A la persona militar que realice el servicio de centinela que se le encuentre con cualquiera perturbación transitoria de las facultades mentales procurada voluntariamente, se le sancionará:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Con tres meses de prisión en tiempo de paz;
 
-II.- con nueve meses de prisión, en campaña, y
+II.- Con nueve meses de prisión, en campaña, y
 
-III.- con tres años y seis meses de prisión, frente al enemigo.
+*Fracción reformada DOF 16-07-2025*
+
+III.- Con tres años y seis meses de prisión, frente al enemigo.
+
+*Fracción reformada DOF 16-07-2025*
 
 Si se le encuentra dormido sin la perturbación a que antes se hace referencia, se le impondrá la mitad de las penas señaladas.
 
 ##### Artículo 353.
 
-El vigilante, serviola, tope o timonel de cuarto, que se hallare con alguna perturbación transitoria de sus facultades mentales procurada voluntariamente, incurrirá en la pena:
+A la persona militar que realice el servicio de vigilante, serviola, tope o timonel de cuarto, que se hallare con alguna perturbación transitoria de sus facultades mentales procurada voluntariamente, incurrirá en la pena:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- De ocho meses de prisión en campaña de guerra; de tres años de prisión si el buque sufriere averías graves, y de cuatro años y seis meses de prisión, si se ocasionare la pérdida del barco, y
 
 *Fe de erratas a la fracción DOF 27-09-1933*
 
-II.- de seis años de prisión frente al enemigo; de nueve años de prisión si se produjeren averías graves en el buque, y de once años y seis meses de prisión si se pierde el barco.
+II.- De seis años de prisión frente al enemigo; de nueve años de prisión si se produjeren averías graves en el buque, y de once años y seis meses de prisión si se pierde el barco.
+
+*Fracción reformada DOF 16-07-2025*
 
 Si se encuentra dormido sin la perturbación que antes se menciona, sufrirá la mitad de las penas señaladas.
 
 ##### Artículo 354.
 
-Al centinela, vigilante, serviola o tope que no esté en su puesto con suma vigilancia o deje de cumplir cualquiera de los demás deberes que expresamente le imponen las leyes o los reglamentos, y cuya infracción no esté especialmente prevista en este Capítulo, se le impondrá la pena de dos meses de prisión.
+A la persona militar que realice el servicio de centinela, vigilante, serviola o tope que no esté en su puesto con suma vigilancia o deje de cumplir cualquiera de los demás deberes que expresamente le imponen las leyes o los reglamentos, y cuya infracción no esté especialmente prevista en este Capítulo, se le impondrá la pena de dos meses de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 355.
 
-El centinela, vigilante, serviola o tope que no dé aviso de las novedades que advierta o no cumpla o ejecute exactamente la consigna que se le haya dado, o que fuera del caso previsto en la fracción XI del artículo 203, la revele, será castigado:
+A la persona militar que realice el servicio de centinela, vigilante, serviola o tope que no dé aviso de las novedades que advierta o no cumpla o ejecute exactamente la consigna que se le haya dado, o que fuera del caso previsto en la fracción XI del artículo 203, la revele, será sancionada:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Con la pena de seis años de prisión, si estuviere frente al enemigo;
 
-II.- con la de cuatro años de prisión, si estuviere en campaña; pero no frente al enemigo, y
+II.- Con la de cuatro años de prisión, si estuviere en campaña; pero no frente al enemigo, y
 
-III.- con prisión de cinco meses, en los demás casos del servicio ordinario.
+*Fracción reformada DOF 16-07-2025*
+
+III.- Con prisión de cinco meses, en los demás casos del servicio ordinario.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 356.
 
-Al centinela que faltando a lo prevenido en la ordenanza, no haga respetar su persona, cualquiera que sea el que intente atropellarla o no defienda su puesto contra tropa armada o grupo de gente, hasta repeler la agresión o perder la vida, se le impondrá pena de seis meses de prisión, en el primer caso, y en el segundo, pena de treinta a sesenta años de prisión.
+A la persona militar que realice el servicio de centinela que faltando a lo prevenido en la Ordenanza, no haga respetar su persona, cualquiera que sea el que intente atropellarla o no defienda su puesto contra tropa armada o grupo de gente, hasta repeler la agresión o perder la vida, se le impondrá pena de seis meses de prisión, en el primer caso, y en el segundo, pena de treinta a sesenta años de prisión.
 
-*Artículo reformado DOF 29-06-2005*
+*Artículo reformado DOF 29-06-2005, 16-07-2025*
 
 ##### Artículo 357.
 
-El centinela que dejare de marcar el alto a una persona, o de hacerle fuego si no obedeciere, en los casos en que debiera hacerlo conforme a lo prevenido en la Ordenanza, será castigado con la pena de siete años de prisión.
+A la persona militar que realice el servicio de centinela que dejare de marcar el alto a una persona, o de hacerle fuego si no obedeciere, en los casos en que debiera hacerlo conforme a lo prevenido en la Ordenanza, será sancionada con la pena de siete años de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 358.
 
-El centinela, vigilante, serviola o tope, que no diere aviso oportuno de la proximidad de una embarcación que se dirija al buque donde aquél desempeñe su servicio, será castigado:
+A la persona militar que realice el servicio de centinela, vigilante, serviola o tope, que no diere aviso oportuno de la proximidad de una embarcación que se dirija al buque donde aquél desempeñe su servicio, será sancionada:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- En tiempo de paz, con dos meses de prisión;
 
-II.- en campaña de guerra, con un año y seis meses de prisión, y
+II.- En campaña de guerra, con un año y seis meses de prisión, y
 
-*Fe de erratas a la fracción DOF 27-09-1933*
+*Fe de erratas a la fracción DOF 27-09-1933. Reformada DOF 16-07-2025*
 
-III.- al frente del enemigo, con la pena de siete años de prisión, y si resultare perjuicio al barco o a las operaciones de guerra, con la de ocho años.
+III.- Al frente del enemigo, con la pena de siete años de prisión, y si resultare perjuicio al barco o a las operaciones de guerra, con la de ocho años.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 359.
 
-El centinela, vigilante, serviola o tope, que viendo que se le aproxima el enemigo no dé la voz de alarma, o no haga fuego, o se retire sin orden para ello, se le impondrá pena de treinta a sesenta años de prisión.
+A la persona militar que realice el servicio de centinela, vigilante, serviola o tope, que viendo que se le aproxima el enemigo no dé la voz de alarma, o no haga fuego, o se retire sin orden para ello, se le impondrá pena de treinta a sesenta años de prisión.
 
-*Fe de erratas al artículo DOF 27-09-1933. Reformado DOF 29-06-2005*
+*Fe de erratas al artículo DOF 27-09-1933. Reformado DOF 29-06-2005, 16-07-2025*
 
 ##### Artículo 360.
 
-El centinela que se deje relevar por otro que no sea el cabo de cuarto que lo hubiere apostado o el que le haya dado a reconocer como tal el comandante del puesto, o quien autorizadamente haga sus veces, o que entregare su arma a otra persona, será castigado con dos años de prisión, en tiempo de paz; en campaña, con la de cuatro años, y frente al enemigo, con la de trece años de prisión.
+A la persona militar que realice el servicio de centinela que se deje relevar por otro que no sea el cabo de cuarto que lo hubiere apostado o el que le haya dado a reconocer como tal el comandante del puesto, o quien autorizadamente haga sus veces, o que entregare su arma a otra persona, será sancionada con dos años de prisión, en tiempo de paz; en campaña, con la de cuatro años, y frente al enemigo, con la de trece años de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 361.
 
-El vigilante, serviola o tope, que se deje relevar sin la orden del contramaestre de guardia o persona que haga sus veces, con autorización del oficial de guardia, será castigado con un año de prisión en tiempo de paz, y en campaña de guerra con tres años. Si el delito se cometiere al frente del enemigo, la pena será de ocho años de prisión.
+A la persona militar que realice el servicio de vigilante, serviola o tope, que se deje relevar sin la orden del contramaestre de guardia o persona que haga sus veces, con autorización del oficial de guardia, será sancionada con un año de prisión en tiempo de paz, y en campaña de guerra con tres años. Si el delito se cometiere al frente del enemigo, la pena será de ocho años de prisión.
 
-*Fe de erratas al artículo DOF 27-09-1933*
+*Fe de erratas al artículo DOF 27-09-1933. Reformado DOF 16-07-2025*
 
 #### CAPITULO III · Infracción de deberes especiales de marinos
 
 ##### Artículo 362.
 
-Será sancionado con pena de treinta a sesenta años de prisión:
+Será sancionada con pena de treinta a sesenta años de prisión:
 
-*Párrafo reformado DOF 29-06-2005*
+*Párrafo reformado DOF 29-06-2005, 16-07-2025*
 
-I.- El comandante u oficial de guardia que deliberadamente perdiere su buque;
+I.- La persona comandante u oficial de guardia que deliberadamente perdiere su buque;
 
-II.- el marino que causare daño en buque del Estado, o a su servicio, con propósito de ocasionar su pérdida o impedir la expedición a que estuviere destinado, estando el buque empeñado en combate, o en situación peligrosa para su seguridad;
+*Fracción reformada DOF 16-07-2025*
+
+II.- La persona integrante de la Armada que causare daño en buque del Estado, o a su servicio, con propósito de ocasionar su pérdida o impedir la expedición a que estuviere destinado, estando el buque empeñado en combate, o en situación peligrosa para su seguridad;
+
+*Párrafo reformado DOF 16-07-2025*
 
 Si el buque no estuviere en esa situación y se realizase su pérdida o se impidiese la expedición, la pena será de trece años de prisión, y de diez años en cualquier otro caso, y
 
-III.- el marino que rehusare situarse o permanecer en el punto que se le hubiere señalado en el combate o que se ocultare o volviere la espalda al enemigo durante aquél.
+III.- La persona integrante de la Armada que rehusare situarse o permanecer en el punto que se le hubiere señalado en el combate o que se ocultare o volviere la espalda al enemigo durante aquél.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 363.
 
-Serán sancionados con pena de once años de prisión, los marinos que, faltando a la obediencia debida a sus jefes, incendiaren o destruyeren buques, edificios u otras propiedades. A los promovedores y al de mayor empleo o antigüedad de los del Cuerpo Militar, les será impuesta pena de treinta a sesenta años de prisión.
+Serán sancionados con pena de once años de prisión, las personas integrantes de la Armada que, faltando a la obediencia debida a sus jefes, incendiaren o destruyeren buques, edificios u otras propiedades. A los promovedores y al de mayor empleo o antigüedad de los del Cuerpo Militar, les será impuesta pena de treinta a sesenta años de prisión.
 
-*Artículo reformado DOF 29-06-2005*
+*Artículo reformado DOF 29-06-2005, 16-07-2025*
 
 ##### Artículo 364.
 
-El comandante de buque subordinado o cualquier oficial que se separe maliciosamente con su embarcación del grupo, escuadra o división a que pertenezca, será castigado:
+La persona comandante de buque subordinado o cualquier oficial que se separe maliciosamente con su embarcación del grupo, escuadra o división a que pertenezca, será sancionada:
 
-*Fe de erratas al párrafo DOF 27-09-1933*
+*Fe de erratas al párrafo DOF 27-09-1933. Reformado DOF 16-07-2025*
 
 I.- Con destitución o suspensión de empleo o comisión por cinco años en tiempo de paz, si no resultare algún daño al grupo, escuadra o división o a sus tripulantes; en caso contrario se impondrá la pena de seis años de prisión;
 
 *Fe de erratas a la fracción DOF 27-09-1933*
 
-II.- con siete años de prisión, en campaña de guerra;
+II.- Con siete años de prisión, en campaña de guerra;
 
-*Fe de erratas a la fracción DOF 27-09-1933*
+*Fe de erratas a la fracción DOF 27-09-1933. Reformada DOF 16-07-2025*
 
-III.- con trece años de prisión, frente al enemigo, y
+III.- Con trece años de prisión, frente al enemigo, y
+
+*Fracción reformada DOF 16-07-2025*
 
 IV. Con pena de treinta a sesenta años de prisión cuando en los casos de estas dos últimas fracciones resultare algún daño al grupo, escuadra o división o a sus tripulantes, o si se ocasionare la pérdida del combate.
 
@@ -3875,53 +4554,75 @@ IV. Con pena de treinta a sesenta años de prisión cuando en los casos de estas
 
 ##### Artículo 365.
 
-El que sin motivo justificado variare o mandare variar el rumbo dado por el comandante, será castigado con la pena:
+Quien sin motivo justificado variare o mandare variar el rumbo dado por el comandante, será sancionado con la pena:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- De trece años de prisión si se perdiere el buque, o en campaña de guerra se malograse la expedición o se retardase con grave perjuicio del servicio;
 
 *Fe de erratas a la fracción DOF 27-09-1933*
 
-II.- de nueve años de prisión si en tiempo de paz se malograse la expedición o se retardase con grave perjuicio del servicio, y
+II.- De nueve años de prisión si en tiempo de paz se malograse la expedición o se retardase con grave perjuicio del servicio, y
 
-III.- de tres años de prisión en cualquier otro caso.
+*Fracción reformada DOF 16-07-2025*
+
+III.- De tres años de prisión en cualquier otro caso.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 366.
 
-El marino que por negligencia diere lugar a que sean conocidas la seña o contraseña o las señales secretas de reconocimiento, será castigado:
+La persona integrante de la Armada que por negligencia diere lugar a que sean conocidas la seña o contraseña o las señales secretas de reconocimiento, será sancionada:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- En campaña de guerra u ocasionándose perjuicio, con la pena de siete años de prisión, y
 
 *Fe de erratas a la fracción DOF 27-09-1933*
 
-II.- en cualquier otro caso, con la pena de suspensión de empleo o comisión, por un año, siendo oficial y no siéndolo, con la de seis meses de prisión.
+II.- En cualquier otro caso, con la pena de suspensión de empleo o comisión, por un año, siendo oficial y no siéndolo, con la de seis meses de prisión.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 367.
 
-Será castigado con la pena de siete años de prisión:
+Será sancionada con la pena de siete años de prisión:
 
-I.- El marino que pudiendo combatir o perseguir al enemigo, dejare de hacerlo, y
+I.- La persona integrante de la Armada que pudiendo combatir o perseguir al enemigo, dejare de hacerlo, y
 
-II.- el marino que pierda el buque que estuviere a su cargo, por no tomar las medidas preventivas o no pedir oportunamente los recursos necesarios, constándole el peligro de ser atacado.
+II.- La persona integrante de la Armada que pierda el buque que estuviere a su cargo, por no tomar las medidas preventivas o no pedir oportunamente los recursos necesarios, constándole el peligro de ser atacado.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 368.
 
-Será castigado con la pena de cuatro años de prisión, el comandante de buque que arbolando bandera falsa, inicie o sostenga combate.
+Será castigado con la pena de cuatro años de prisión, la persona comandante de buque que arbolando bandera falsa, inicie o sostenga combate.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 369.
 
-El marino que indebidamente causare averías abordando buque de guerra o mercante, sufrirá la pena de tres años de prisión.
+La persona integrante de la Armada que indebidamente causare averías abordando buque de guerra o mercante, sufrirá la pena de tres años de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 370.
 
-El marino que sin la debida autorización introduzca o permita introducir luces o materiales inflamables en pañoles o almacenes que contengan efectos de fácil combustión, será castigado:
+La persona integrante de la Armada que sin la debida autorización introduzca o permita introducir luces o materiales inflamables en pañoles o almacenes que contengan efectos de fácil combustión, será sancionada:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Con un año y seis meses de prisión, si el culpable fuese el centinela, vigilante, pañolero o encargado de almacén, y
 
-II.- con nueve meses de prisión si el culpable no fuese de los expresados en la fracción anterior.
+II.- Con nueve meses de prisión si el culpable no fuese de los expresados en la fracción anterior.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 371.
 
-El individuo de marinería o tropa que prestando servicio de armas o marinero, no siendo de centinela, vigilante, tope o serviola, se hallare dormido, sin autorización, ebrio, o con cualquiera perturbación transitoria de las facultades mentales, procurada voluntariamente, será castigado con la pena de:
+La persona integrante de la Armada o tropa que, prestando servicio de armas o marinero, no siendo de centinela, vigilante, tope o serviola, se hallare dormido, sin autorización, ebrio, o con cualquiera perturbación transitoria de las facultades mentales, procurada voluntariamente, será sancionada con la pena de:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Un año de prisión, si el hecho ocurriese al frente o proximidad del enemigo;
 
@@ -3929,29 +4630,43 @@ II.- Seis meses de prisión si el hecho se efectuare en campaña de guerra o en 
 
 *Fe de erratas a la fracción DOF 27-09-1933*
 
-III.- cuatro meses de prisión en los demás casos.
+III.- Cuatro meses de prisión en los demás casos.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 372.
 
-El oficial de guardia que se durmiere, embriagare o se procure voluntariamente cualquiera perturbación transitoria de sus facultades mentales, o se ocupare en cualquiera distracción que lo separe de la constante vigilancia que debe observar en su servicio, conforme a la Ordenanza sufrirá la pena:
+La persona que desempeñe el servicio de oficial de guardia que se durmiere, embriagare o se procure voluntariamente cualquiera perturbación transitoria de sus facultades mentales, o se ocupare en cualquiera distracción que lo separe de la constante vigilancia que debe observar en su servicio, conforme a la Ordenanza sufrirá la pena:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- De nueve años de prisión, si por esta causa se perdiere el buque por apresamiento, varada o naufragio, o se causare el naufragio de otro, por abordaje o se verificare el hecho al frente del enemigo;
 
-II.- de tres años y seis meses de prisión, si por esta causa sin perderse el buque, se ocasionaren en él averías graves o se causaren a otro buque por abordaje, o se perdiere el puesto, y
+II.- De tres años y seis meses de prisión, si por esta causa sin perderse el buque, se ocasionaren en él averías graves o se causaren a otro buque por abordaje, o se perdiere el puesto, y
 
-III.- de cuatro meses de prisión, en cualquier otro caso.
+*Fracción reformada DOF 16-07-2025*
+
+III.- De cuatro meses de prisión, en cualquier otro caso.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 373.
 
-Los vigilantes de fogones y los que tengan luces consignadas, que permitan actos que puedan producir incendio, serán castigados con la pena de nueve meses de prisión.
+Las personas vigilantes de fogones y quienes tengan luces consignadas, que permitan actos que puedan producir incendio, serán castigados con la pena de nueve meses de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 374.
 
-El comandante de buque de la armada que mande que éste haga honores o los reciba sin arbolar su propia bandera, será destituido de su empleo.
+La persona comandante de buque de la armada que mande que éste haga honores o los reciba sin arbolar su propia bandera, será destituida de su empleo.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 375.
 
-Será castigado con la pena de un año de prisión, el que en cualquiera otra forma faltare a los deberes referentes al servicio de guardia de mar o puerto, si no resultare daño o pérdida de embarcación.
+Será sancionado con la pena de un año de prisión, quien en cualquiera otra forma faltare a los deberes referentes al servicio de guardia de mar o puerto, si no resultare daño o pérdida de embarcación.
+
+*Párrafo reformado DOF 16-07-2025*
 
 Si resultare daño o pérdida, la pena será de cuatro años de prisión.
 
@@ -3959,53 +4674,69 @@ Si resultare daño o pérdida, la pena será de cuatro años de prisión.
 
 ##### Artículo 376.
 
-Será sancionado con pena de treinta a sesenta años de prisión:
+Será sancionada con pena de treinta a sesenta años de prisión:
 
-*Párrafo reformado DOF 29-06-2005*
+I.- La persona aviadora que frente al enemigo dolosamente destruya su aeronave, y
 
-I.- El aviador que frente al enemigo dolosamente destruya su aeronave, y
+II.- La persona aviadora que rehusare operar en la zona que se le hubiese señalado en el combate o que sin autorización se separe de aquélla, se ocultare o volviere la espalda al enemigo.
 
-II.- El aviador que rehusare operar en la zona que se le hubiese señalado en el combate o que sin autorización se separe de aquélla, se ocultare o volviere la espalda al enemigo.
+*Artículo reformado DOF 29-06-2005, 16-07-2025*
 
 ##### Artículo 377.
 
-El aviador que en tiempo de paz, deliberadamente o por descuido, negligencia o impericia, causare daño a una aeronave del Estado o al servicio de éste, sufrirá la pena de cinco años de prisión y si la aeronave quedare destruida, la de ocho años.
+La persona aviadora que en tiempo de paz, deliberadamente o por descuido, negligencia o impericia, causare daño a una aeronave del Estado o al servicio de éste, sufrirá la pena de cinco años de prisión y si la aeronave quedare destruida, la de ocho años.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 378.
 
-El aviador que sin motivo justificado, según dictamen de peritos, variare o mandare variar el rumbo que se le haya señalado, será castigado:
+La persona aviadora que sin motivo justificado, según dictamen de peritos, variare o mandare variar el rumbo que se le haya señalado, será sancionada:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Con la pena de diez años de prisión si se destruyese la aeronave, o en campaña se malograsen las operaciones o se retardasen con grave perjuicio para el servicio, y
 
-II.- con la de tres años de prisión si el hecho tuviere lugar en tiempo de paz.
+II.- Con la de tres años de prisión si el hecho tuviere lugar en tiempo de paz.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 379.
 
-El aviador que por descuido o negligencia diere lugar a que sean conocidas la seña y contraseña o las señales secretas de reconocimiento, será castigado:
+La persona aviadora que por descuido o negligencia diere lugar a que sean conocidas la seña y contraseña o las señales secretas de reconocimiento, será sancionada:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- En campaña u ocasionándose perjuicio, con la pena de siete años de prisión, y
 
-II.- en cualquiera otro caso, con la pena de suspensión de empleo por un año.
+II.- En cualquiera otro caso, con la pena de suspensión de empleo por un año.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### Artículo 380.
 
-Será castigado con la pena de cuatro años de prisión, el que pudiendo combatir o perseguir al enemigo, dejare de hacerlo.
+Será sancionado con la pena de cuatro años de prisión, el que pudiendo combatir o perseguir al enemigo, dejare de hacerlo.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 381.
 
-Será castigado con nueve meses de prisión, el aviador:
+Se sancionará con nueve meses de prisión, a la persona aviadora:
 
-I.- Que en tiempo de paz, habiendo recibido órdenes de salida, no lo haga a la hora fijada, o que no llegue al lugar de su destino, en el tiempo regularmente calculado, sin motivo justificado, y
+I.- Que en tiempo de paz, habiendo recibido órdenes de salida, incumpla con la hora fijada, o que no llegue al lugar de su destino, en el tiempo regularmente calculado, sin motivo justificado, y
 
-II.- que cometa cualquiera otra infracción grave a los reglamentos del arma, no prevista en este Capítulo.
+II.- Que cometa cualquiera otra infracción grave a los reglamentos del arma, no prevista en este Capítulo.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### CAPITULO V · Infracción de deberes militares correspondientes a cada militar según su comisión o empleo
 
 ##### Artículo 382.
 
-El que infrinja alguno de los deberes que le corresponden, según su comisión o empleo, o deje de cumplirlo sin causa justificada, y el hecho u omisión no constituyere un delito especialmente previsto por este Código, será castigado con la pena de un año de prisión. Cuando la infracción sea debida a torpeza o descuido, la pena será de cuatro meses de prisión.
+Quien infrinja alguno de los deberes que le corresponden, según su comisión o empleo, o deje de cumplirlo sin causa justificada, y el hecho u omisión no constituyere un delito especialmente previsto por este Código, será sancionado con la pena de un año de prisión. Cuando la infracción sea debida a torpeza o descuido, la pena será de cuatro meses de prisión.
 
-Si resultare daño a algún individuo, se procederá conforme a las reglas generales sobre aplicación de penas.
+Si resultare daño a alguna persona, se procederá conforme a las reglas generales sobre aplicación de penas.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 383.
 
@@ -4013,7 +4744,9 @@ Si de la infracción resultare daño a un buque o aeronave, por este solo motivo
 
 ##### Artículo 384.
 
-Cuando la infracción ocasionare daño a las tropas, o la pérdida de un buque o aeronave, se castigará con diez años de prisión.
+Cuando la infracción ocasionare daño a las tropas, o la pérdida de un buque o aeronave, se sancionará con diez años de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 385.
 
@@ -4025,99 +4758,159 @@ Si de la infracción resultare la derrota de las tropas, o la pérdida de un buq
 
 ##### Artículo 386.
 
-El prisionero que vuelva a tomar las armas en contra de la Nación, después de haberse comprometido bajo su palabra de honor a no hacerlo, y que en estas condiciones fuere capturado, se le impondrá pena de treinta a sesenta años de prisión.
+La persona prisionera que vuelva a tomar las armas en contra de la Nación, después de haberse comprometido bajo su palabra de honor a no hacerlo, y que en estas condiciones fuere capturado, se le impondrá pena de treinta a sesenta años de prisión.
 
-*Párrafo reformado DOF 29-06-2005*
+Se impondrá la misma pena a la persona prisionera que habiéndose comprometido en idénticas circunstancias a guardar su prisión, se evada y sea después aprehendido, prestando servicios de armas en contra de la República.
 
-Se impondrá la misma pena al prisionero que habiéndose comprometido en idénticas circunstancias a guardar su prisión, se evada y sea después aprehendido, prestando servicios de armas en contra de la República.
+Las personas prisioneras que se amotinen, serán juzgadas y sancionadas como responsables del delito de asonada.
 
-Los prisioneros que se amotinen, serán juzgados y castigados como responsables del delito de asonada.
+*Artículo reformado DOF 29-06-2005, 16-07-2025*
 
 ##### Artículo 387.
 
-Cuando el encargado de conducir o custodiar un prisionero, proteja su fuga o lo ponga indebidamente en libertad, será castigado con la pena de tres años de prisión. Cuando quien auxilie en su fuga no sea el encargado de la custodia, será castigado con la pena de dos años de prisión.
+Cuando la persona encargada de conducir o custodiar a una persona prisionera, proteja su fuga o lo ponga indebidamente en libertad, será sancionada con la pena de tres años de prisión. Cuando quien auxilie en su fuga no sea la persona encargada de la custodia, será sancionada con la pena de dos años de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 388.
 
-Cuando el encargado de la custodia de un prisionero auxilie su fuga, empleando la violencia física por medio de fractura, horadación, excavación, escalamiento o llaves falsas o violencia moral valiéndose de su posición militar, será castigado con cuatro años de prisión en el caso del artículo 387. Cuando el que auxilie la fuga no sea el encargado de la custodia, sufrirá las dos terceras partes de esa pena.
+Cuando la persona encargada de la custodia de una persona prisionera auxilie su fuga, empleando la violencia física por medio de fractura, horadación, excavación, escalamiento o llaves falsas o violencia moral valiéndose de su posición militar, será sancionada con cuatro años de prisión en el caso del artículo 387. Cuando el que auxilie la fuga no sea la persona encargada de la custodia, sufrirá las dos terceras partes de esa pena.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 389.
 
-Cuando se evada un prisionero que se encuentre en las condiciones que mencionan los artículos 203, fracción XX y 386, se impondrá pena de treinta a sesenta años de prisión a quien haya auxiliado su fuga, sea o no el encargado de su custodia.
+Cuando se evada una persona prisionera que se encuentre en las condiciones que mencionan los artículos 203, fracción XX y 386, se sancionará con pena de treinta a sesenta años de prisión a quien haya auxiliado su fuga, sea o no la persona encargada de su custodia.
 
-*Artículo reformado DOF 29-06-2005*
+*Artículo reformado DOF 29-06-2005, 16-07-2025*
 
 ##### Artículo 390.
 
-Cuando la evasión se efectuare por negligencia de los custodios, se aplicará la mitad de las penas mencionadas, si fueren privativas de la libertad; pero si por las gestiones de alguno de los responsables se lograre la reaprehensión del prófugo antes de tres meses contados desde que se hubiere efectuado la evasión, dichas penas se podrán reducir a la cuarta parte.
+Cuando la evasión se efectuare por negligencia de las personas custodias, se aplicará la mitad de las penas mencionadas, si fueren privativas de la libertad; pero si por las gestiones de alguno de los responsables se lograre la reaprehensión del prófugo antes de tres meses contados desde que se hubiere efectuado la evasión, dichas penas se podrán reducir a la cuarta parte.
 
-*Fe de erratas al artículo DOF 27-09-1933 Reformado DOF 29-06-2005*
+*Fe de erratas al artículo DOF 27-09-1933 Reformado DOF 29-06-2005, 16-07-2025*
 
 ##### Artículo 391.
 
-Los presos o detenidos militares que se evadan horadando muros o escalando, fracturando puertas, falseando cerraduras, saliendo de a bordo de los buques por otros sitios que los destinados para el desembarque, o empleando algún otro medio violento, serán sancionados con pena de diez meses de prisión, sin perjuicio de la que estuvieren extinguiendo, y si aún no hubiere recaído sentencia definitiva en su proceso, se les aplicará la misma pena, sin perjuicio también de la que en virtud de aquél haya de imponérseles. Tratándose de oficiales no destituidos de sus respectivos empleos, al efectuarse la evasión, serán destituidos, y la pena expresada en este artículo le será aplicada aun cuando para evadirse no hubieren usado violencia.
+Las personas militares privadas de su libertad que se evadan horadando muros o escalando, fracturando puertas, falseando cerraduras, saliendo de a bordo de los buques por otros sitios que los destinados para el desembarque, o empleando algún otro medio violento, serán sancionados con diez meses de prisión, sin perjuicio de la que estuvieren extinguiendo, y si aún no hubiere recaído sentencia definitiva en su proceso, se les aplicará la misma pena, sin perjuicio también de la que en virtud de aquél haya de imponérseles. Tratándose de oficiales no destituidos de sus respectivos empleos, al efectuarse la evasión, serán destituidos, y la pena expresada en este artículo le será aplicada aun cuando para evadirse no hubieren usado violencia.
 
-*Artículo reformado DOF 29-06-2005*
+*Artículo reformado DOF 29-06-2005, 16-07-2025*
 
 ##### Artículo 392.
 
-Cuando el encargado de conducir o custodiar un preso o detenido, proteja su fuga, o lo ponga indebidamente en libertad, será castigado:
+Cuando la persona encargada de conducir o custodiar a otra privada de su libertad, proteja su fuga, o la ponga indebidamente en libertad, será sancionada:
 
-I. Con pena de cinco años de prisión, si el delito imputado al preso o detenido tuviera señalada la de quince años de prisión o más;
+I.- Con pena de cinco años de prisión, si el delito imputado a la persona privada de su libertad tuviera señalada la de quince años de prisión o más;
 
-*Fracción reformada DOF 29-06-2005*
+II.- Con la pena de tres años de prisión, si la del delito imputado no fuere menor de diez años, ni llegare a quince;
 
-II.- con la pena de tres años de prisión, si la del delito imputado no fuere menor de diez años, ni llegare a quince;
+III.- Con la pena de año y medio de prisión, si la del delito imputado pasare de cinco años y no llegare a diez, y
 
-III.- con la pena de año y medio de prisión, si la del delito imputado pasare de cinco años y no llegare a diez, y
+IV.- Con la pena de un año de prisión en todos los demás casos.
 
-IV.- con la pena de un año de prisión en todos los demás casos.
+*Artículo reformado DOF 29-06-2005, 16-07-2025*
 
 ##### Artículo 393.
 
-Si se tratare de un preso o detenido militar y quien proteja o auxilie la fuga, lo haga con las circunstancias mencionadas en el artículo 388 se aplicará al responsable la pena que corresponda conforme al artículo anterior, aumentada en un tercio de su duración.
+Si se tratare de una persona militar privada de su libertad y quien proteja o auxilie la fuga, lo haga con las circunstancias mencionadas en el artículo 388 se aplicará a la responsable la pena que corresponda conforme al artículo anterior, aumentada en un tercio de su duración.
 
-Cuando se trate de detenidos o presos civiles, quien proteja o auxilie su fuga, será castigado con las penas que menciona el artículo anterior, pero calculando la pena del delito imputado al prófugo, por el término medio que señale el Código Penal que deba aplicarse.
+Cuando se trate de personas civiles privadas de su libertad, quien proteja o auxilie su fuga, será sancionada con las penas que menciona el artículo anterior, pero calculando la pena del delito imputado a la persona prófuga, por el término medio que señale el Código Penal que deba aplicarse.
 
-Cuando, en los casos de estos dos últimos preceptos, los que auxilien la fuga no sean los encargados de la custodia, se impondrán las dos terceras partes de las penas señaladas.
+Cuando, en los casos de estos dos últimos preceptos, las personas que auxilien la fuga no sean las personas encargadas de la custodia, se impondrán las dos terceras partes de las penas señaladas.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 394.
 
-Si la evasión de los detenidos o presos se efectuare por negligencia de los responsables mencionados en el artículo 396, éstos serán castigados con la mitad de la pena que, conforme a las disposiciones relativas de este capítulo se les debería imponer si hubieren auxiliado la fuga; pero si merced a las gestiones de uno o algunos de ellos, se lograre reaprehender a los prófugos antes de tres meses contados desde que se hubiere efectuado la evasión, él, o los que hubieren hecho esas gestiones, solo sufrirán la cuarta parte de la citada pena, sin que en caso alguno, pueda ser menor de diez y seis días de prisión.
+Si la evasión de las personas detenidas o privadas de su libertad se efectuare por negligencia de las personas responsables mencionadas en el artículo 396, éstas serán sancionadas con la mitad de la pena que, conforme a las disposiciones relativas de este capítulo se les debería imponer si hubieren auxiliado la fuga; pero si merced a las gestiones de uno o algunos de ellos, se lograre reaprehender a los prófugos antes de tres meses contados desde que se hubiere efectuado la evasión, él, o los que hubieren hecho esas gestiones, solo sufrirán la cuarta parte de la citada pena, sin que en caso alguno, pueda ser menor de diez y seis días de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 395.
 
-El que auxilie la fuga general de los presos o detenidos existentes en un edificio o buque destinado para la guarda de unos u otros, será castigado con la pena de diez años de prisión. Si el que cometiere ese delito fuere el jefe del establecimiento o embarcación, o el encargado de vigilar por la seguridad de dichos presos o detenidos, la pena será de trece años de prisión.
+Quien auxilie la fuga general de las personas privadas de su libertad existentes en un edificio o buque destinado para su custodia, será sancionada con la pena de diez años de prisión. Si el que cometiere ese delito fuere la persona titular del establecimiento o embarcación, o la encargada de vigilar por la seguridad de dichas personas, la pena será de trece años de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 396.
 
 Siempre que se evadan uno o más prisioneros, presos o detenidos, se hará efectiva la responsabilidad del que mandare la escolta o fuerza encargado directamente de la custodia de él o de los que se hubieren evadido, sin perjuicio de exigirla también a todos los demás individuos de esa misma escolta o fuerza, que con sus actos u omisiones apareciere que hubieren favorecido la evasión.
 
+#### CAPITULO VI BIS · Delitos especiales del personal integrante de la Guardia Nacional
+
+*Capítulo adicionado DOF 16-07-2025*
+
+##### Artículo 396 Bis.
+
+La persona integrante de la Guardia Nacional que haga uso, proporcione o permita el empleo de armas, identificaciones, uniformes, insignias, vehículos o cualquier otro bien de la Institución, para la comisión de un delito, será sancionada con prisión de seis a diez años.
+
+*Artículo adicionado DOF 16-07-2025*
+
+##### Artículo 396 Ter.
+
+Quien utilice su pertenencia o el servicio en la Institución para solicitar o recibir sin derecho para sí o para otro, dinero o dádiva, o acepte una promesa, se le impondrá sanción de cuatro a ocho años de prisión, destitución de su empleo e inhabilitación.
+
+*Artículo adicionado DOF 16-07-2025*
+
+##### Artículo 396 Quáter.
+
+Quien con motivo de sus funciones haciendo uso de su uniforme, insignias, cargo o cualquier elemento que lo identifique como integrante de esta Institución, realice malos tratos u ofensas contra alguna persona, se le impondrá la sanción de seis meses de prisión.
+
+*Artículo adicionado DOF 16-07-2025*
+
+##### Artículo 396 Quinquies.
+
+Abuso de confianza.
+
+El personal integrante de Guardia Nacional que causaré baja de la Institución y no haga la entrega o devolución de todo el vestuario, armamento, municiones, equipo y demás bienes que le fue proporcionado para el desempeño de sus funciones, se le sancionará con:
+
+I.- Prisión hasta de un año cuando el monto del abuso no exceda de 200 Unidades de Medida y Actualización;
+
+II.- Si excede de esta cantidad, pero no de 2000 Unidades de Medida y Actualización, la prisión será de uno a tres años, y
+
+III.- Si el monto es mayor a 2000 Unidades de Medida y Actualización, la prisión será de tres a seis años.
+
+*Artículo adicionado DOF 16-07-2025*
+
+##### Artículo 396 Sexies.
+
+Quien simule el robo o extravío de armamento o municiones que tenga de cargo o bajo su resguardo, será sancionado de uno a siete años de prisión.
+
+*Artículo adicionado DOF 16-07-2025*
+
 #### CAPITULO VII · Contra el honor militar
 
 ##### Artículo 397.
 
-Será sancionado con pena de treinta a sesenta años de prisión:
+Se le impondrá la sanción de treinta a sesenta años de prisión:
 
-*Párrafo reformado DOF 29-06-2005*
+*Párrafo reformado DOF 29-06-2005, 16-07-2025*
 
-I.- El que por cobardía sea el primero en huir en una acción de guerra, al frente del enemigo, marchando a encontrarlo o esperándolo a la defensiva;
+I.- Quien por cobardía sea el primero en huir en una acción de guerra, al frente del enemigo, marchando a encontrarlo o esperándolo a la defensiva;
 
-II.- el que custodiando una bandera o estandarte, no lo defienda en un combate, hasta perder la vida si fuere necesario;
+*Fracción reformada DOF 16-07-2025*
 
-III.- el comandante de tropas o de un buque o fuerzas navales o de aeronave, que contraviniendo las disposiciones disciplinarias, se rinda o capitule, el primero en campo raso y los segundos sin que sea como consecuencia de combate o bloqueo, o antes de haber agotado los medios de defensa de que pudieren disponer.
+II.- Quien custodiando una bandera o estandarte, no lo defienda en un combate, hasta perder la vida si fuere necesario;
+
+*Fracción reformada DOF 16-07-2025*
+
+III.- La persona comandante de tropas o de un buque o fuerzas navales o de aeronave, que contraviniendo las disposiciones disciplinarias, se rinda o capitule, el primero en campo raso y los segundos sin que sea como consecuencia de combate o bloqueo, o antes de haber agotado los medios de defensa de que pudieren disponer;
+
+*Párrafo reformado DOF 16-07-2025*
 
 En los demás casos de rendición o capitulación en contra de las prescripciones disciplinarias, la pena aplicable, será la de destitución de empleo e inhabilitación por diez años para volver al servicio; y
 
-IV.- los subalternos que obliguen a sus superiores por medio de la fuerza, a capitular.
+IV.- Las personas subalternas que obliguen a sus superiores por medio de la fuerza, a capitular.
+
+*Fracción reformada DOF 16-07-2025*
 
 No servirá de excusa al comandante de una plaza, fuerza, buque o aeronave, el haber sido violentado por sus subordinados para rendirse o capitular.
 
 ##### Artículo 398.
 
-El que convoque, en contravención a prescripciones disciplinarias, a una junta para deliberar sobre la capitulación, sufrirá por ese solo hecho la pena de destitución de empleo e inhabilitación por diez años para servir al Ejército; pero si se celebrare la junta, y de ella resultare la rendición o capitulación, se le impondrá pena de treinta a sesenta años de prisión.
+Quien convoque, en contravención a prescripciones disciplinarias, a una junta para deliberar sobre la capitulación, sufrirá por ese solo hecho la pena de destitución de empleo e inhabilitación por diez años para servir al Ejército; pero si se celebrare la junta, y de ella resultare la rendición o capitulación, se le impondrá pena de treinta a sesenta años de prisión.
 
-*Párrafo reformado DOF 29-06-2005*
+*Párrafo reformado DOF 29-06-2005, 16-07-2025*
 
 El hecho de concurrir a una junta convocada con el fin y condiciones expresados, aunque se votare en sentido diverso al de la capitulación, será castigado con suspensión de empleo por cinco años.
 
@@ -4127,75 +4920,101 @@ Si el voto es en pro de la capitulación indebida, se impondrá pena de treinta 
 
 ##### Artículo 399.
 
-Si en contravención a las prescripciones legales, se reuniere una junta de guerra para deliberar sobre las operaciones militares, el que la hubiere convocado sufrirá por ese solo hecho, la pena de destitución de empleo con inhabilitación por cinco años para volver a formar parte del ejército.
+Si en contravención a las prescripciones legales, se reuniere una junta de guerra para deliberar sobre las operaciones militares, el que la hubiere convocado sufrirá por ese solo hecho, la pena de destitución de empleo con inhabilitación por cinco años para volver a formar parte de la Fuerza Armada Permanente.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 400.
 
-Sufrirá la pena de doce años de prisión, el que durante el combate o marchando a él, y fuera de los casos previstos en los artículos 397, fracción I, 376, fracción II y 362, fracción III, se esconda, huya o se retire con pretexto de herida o contusión que no le imposibilite para cumplir con su deber o que de cualquier otro modo esquive el combate en que deba hallarse.
+Se le impondrá la pena de doce años de prisión quien, durante el combate o marchando a él, y fuera de los casos previstos en los artículos 397, fracción I, 376, fracción II y 362, fracción III, se esconda, huya o se retire con pretexto de herida o contusión que no le imposibilite para cumplir con su deber o que de cualquier otro modo esquive el combate en que deba hallarse.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 401.
 
-Cualquier militar, aunque sea extraño a la tripulación de un buque, que grite a fin de que cese el combate o no se emprenda, y el marino que, a la vista del enemigo, diere voces o ejecutase actos que pudieren producir el abandono del combate o la dispersión de los buques o tropas, serán castigados: el primero, con la pena de siete años de prisión, y el segundo con la de doce años.
+Quien, aunque sea extraño a la tripulación de un buque, grite a fin de que cese el combate o no se emprenda, y la persona integrante de la Armada que, a la vista del enemigo, diere voces o ejecutase actos que pudieren producir el abandono del combate o la dispersión de los buques o tropas, se le impondrá la sanción: el primero, la pena de siete años de prisión, y el segundo la de doce años.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 402.
 
-Serán castigados con la pena de dos años de prisión, los militares que cometan actos deshonestos entre sí o con civiles, en buque de guerra, edificios, puntos o puestos militares o cualquiera otra dependencia del ejército, si no mediaren violencias.
+Se les impondrá la pena de dos años de prisión, a quienes cometan actos deshonestos entre sí o con civiles, en buque de guerra, edificios, puntos o puestos militares o cualquiera otra dependencia de la Fuerza Armada Permanente, si no mediaren violencias. Al personal de oficiales además de la pena privativa de libertad serán destituidos de sus empleos, quedando inhabilitados por diez años para volver al servicio, ya sea o no que proceda como consecuencia de la de prisión.
 
-Los oficiales, además de la pena privativa de libertad serán destituidos de sus empleos, quedando inhabilitados por diez años para volver al servicio, ya sea o no que proceda como consecuencia de la de prisión.
-
-*Párrafo reformado DOF 13-06-2014*
-
-Si mediare violencia, se observarán las reglas generales sobre aplicación de penas.
-
-Los que cometan este delito fuera de los lugares antes mencionados, serán castigados con la mitad de las penas que se establecen; pero en todo caso, los oficiales serán destituidos de sus empleos o inhabilitados por el tiempo mencionado.
+*Artículo reformado DOF 13-06-2014, 16-07-2025*
 
 ##### Artículo 403.
 
-Será castigado con las penas de un año y seis meses de prisión y destitución de empleo, el que en demostración de menosprecio, devuelva sus nombramientos, despachos, diplomas o se despoje de sus insignias o condecoraciones.
+Será sancionado con las penas de un año y seis meses de prisión y destitución de empleo, quien, en demostración de menosprecio, devuelva sus nombramientos, despachos, diplomas o se despoje de sus insignias o condecoraciones.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 404.
 
-Al que lleve públicamente uniforme, insignias, distintivos o condecoraciones militares, que no esté legítimamente autorizado para usar, o se atribuya grados o empleos del ejército o de la armada, que no le correspondan, se le castigará con la pena de cuatro meses de prisión.
+Al que lleve públicamente uniforme, insignias, distintivos o condecoraciones militares, que no esté legítimamente autorizado para usar, o se atribuya grados o empleos del Ejército o de la Armada, que no le correspondan, se le sancionará con la pena de cuatro meses de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 405.
 
-El oficial del ejército mexicano que habiendo caído prisionero en poder del enemigo, se obligue a no volver a tomar las armas contra éste, empeñando para ello su palabra de honor, será destituido de su empleo y quedará inhabilitado por diez años para el servicio.
+El personal de oficiales que, habiendo caído prisionero en poder del enemigo, se obligue a no volver a tomar las armas contra éste, empeñando para ello su palabra de honor, será destituido de su empleo y quedará inhabilitado por diez años para el servicio.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 406.
 
-El oficial que abandone el arresto en alojamiento, será castigado con la pena de cuarenta y cinco días de prisión, y al que abandone cualquier otro arresto, se le impondrá la de tres meses de prisión.
+El personal de oficiales que abandone el arresto en alojamiento, se le impondrá la pena de cuarenta y cinco días de prisión, y al que abandone cualquier otro arresto, con la de tres meses de prisión.
 
-El que reincida, sufrirá la pena privativa de libertad correspondiente, y además, la suspensión de empleo por un término igual al de aquélla.
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 407.
 
-Se impondrá la pena de cuatro meses de prisión, al oficial que cometa alguno de los hechos o alguna de las omisiones que a continuación se expresan:
+Se impondrá la pena de cuatro meses de prisión, al personal de oficiales que cometa alguno de los hechos o alguna de las omisiones que a continuación se expresan:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Excusarse de hacer la fatiga que le toque, por enfermedades supuestas;
 
-II.- la asistencia a mancebías, portando uniforme o distintivo militar;
+II.- La asistencia a mancebías, portando uniforme o distintivo militar;
 
-III.- presentarse públicamente en estado de embriaguez, portando uniforme o distintivo militar. Los sargentos y cabos sufrirán en este caso dos meses de prisión;
+*Fracción reformada DOF 16-07-2025*
 
-IV.- verter especies que puedan causar tibieza o desagrado en el servicio;
+III.- Presentarse públicamente en estado de embriaguez, portando uniforme o distintivo militar. Los sargentos y cabos sufrirán en este caso dos meses de prisión;
 
-V.- murmurar con motivo de las disposiciones superiores, o censurarlas;
+*Fracción reformada DOF 16-07-2025*
 
-VI.- no reprimir o comunicar al superior inmediato las murmuraciones o censuras de los inferiores; y
+IV.- Verter especies que puedan causar tibieza o desagrado en el servicio;
 
-VII.- hacer préstamos usurarios a la clase de tropa, y exigir dádivas o préstamos de sus inferiores.
+*Fracción reformada DOF 16-07-2025*
+
+V.- Murmurar con motivo de las disposiciones superiores, o censurarlas;
+
+*Fracción reformada DOF 16-07-2025*
+
+VI.- No reprimir o comunicar al personal superior inmediato las murmuraciones o censuras de su personal subordinado, y
+
+*Fracción reformada DOF 16-07-2025*
+
+VII.- Hacer préstamos usurarios a la clase de tropa, y exigir dádivas o préstamos de las personas subordinadas.
+
+*Fracción reformada DOF 16-07-2025*
 
 En caso de que se cometan dos infracciones de las enumeradas en este precepto, dentro del período de un año, por el nuevo delito, se impondrá la pena de prisión señalado y la de destitución de empleo, fijándose el término de inhabilitación para volver al servicio, en dos años.
 
 ##### Artículo 408.
 
-Se castigará con tres meses de suspensión de empleo al oficial que:
+Se le impondrá la pena de tres meses de suspensión de empleo al personal de oficiales que:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Acostumbre no pagar las deudas contraídas;
 
-II.- viole la palabra de honor empeñada;
+II.- Viole la palabra de honor empeñada;
 
-III.- venda o dé en prenda condecoraciones, despachos, diplomas o documentos de identificación, y
+*Fracción reformada DOF 16-07-2025*
+
+III.- Venda o dé en prenda condecoraciones, despachos, diplomas o documentos de identificación, y
+
+*Fracción reformada DOF 16-07-2025*
 
 IV.- Promueva colectas, haga suscripciones o lleve a cabo otras exacciones, sin autorización de la Secretaría de la Defensa Nacional o de Marina según corresponda.
 
@@ -4207,7 +5026,9 @@ Para los efectos de este artículo, se entenderá que hay reincidencia, cuando s
 
 ##### Artículo 409.
 
-Sufrirán las penas de seis meses de prisión y destitución de empleo, los sargentos y cabos que después de haber incurrido en dos correcciones disciplinarias, dentro del período de un año, persistieren en su mala conducta.
+Se impondrán las penas de seis meses de prisión y destitución de empleo, al personal de sargentos y cabos que después de haber incurrido en dos correcciones disciplinarias, dentro del período de un año, persistieren en su mala conducta.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### CAPITULO VIII · Duelo
 
@@ -4293,87 +5114,119 @@ Las penas privativas de libertad señaladas en este capítulo, no producirán co
 
 ##### Artículo 421.
 
-Los funcionarios y empleados en la Administración de Justicia Militar, serán responsables por los delitos que cometan en el ejercicio de sus funciones, ya sean éstas permanentes o accidentales, así como por los demás delitos del fuero de guerra o del orden común que cometan durante el tiempo de su encargo.
+Las personas servidoras públicas en la Administración de Justicia Militar, serán responsables por los delitos que cometan en el ejercicio de sus funciones, ya sean éstas permanentes o accidentales, así como por los demás delitos del fuero de guerra o del orden común que cometan durante el tiempo de su encargo.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 422.
 
-Serán castigados con la pena de seis meses de suspensión de empleo, el funcionario o empleado que cometa alguno de los delitos siguientes:
+Será sancionada con la pena de seis meses de suspensión de empleo, la persona servidora pública que cometa alguno de los delitos siguientes:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Conocer de asunto para el que tenga impedimento legal, o abstenerse de conocer del que le corresponda, sin tener dicho impedimento;
 
-II. Apremiar o violentar a los indiciados, procesados y sentenciados para que declaren en determinado sentido;
+II.- Apremiar o violentar a la persona imputada, procesada y sentenciada para que declaren en determinado sentido;
 
-*Fracción reformada DOF 22-07-1994*
+*Fracción reformada DOF 22-07-1994, 16-07-2025*
 
-III.- retardar o entorpecer maliciosamente, o por negligencia, la Administración de Justicia;
+III.- Retardar o entorpecer maliciosamente, o por negligencia, la Administración de Justicia;
 
-IV.- dictar u omitir una resolución violando algún precepto terminante de la ley, o contrario a las actuaciones de un juicio, siempre que se obre por motivos inmorales y no por simple error de opinión;
+*Fracción reformada DOF 16-07-2025*
 
-V.- tratándose del Ministerio Público, cuando deje de interponer los recursos legales o de promover las diligencias conducentes al esclarecimiento de la verdad, o a la rectitud de los procedimientos;
+IV.- Dictar u omitir una resolución violando algún precepto terminante de la ley, o contrario a las actuaciones de un juicio, siempre que se obre por motivos inmorales y no por simple error de opinión;
 
-VI.- hacer entrega indebida de un expediente; y
+*Fracción reformada DOF 16-07-2025*
 
-VII.- tratar en el ejercicio de su cargo, con ofensa, a las personas que asistan a su oficina.
+V.- Tratándose del Ministerio Público, cuando deje de interponer los recursos legales o de promover las diligencias conducentes al esclarecimiento de la verdad, o a la rectitud de los procedimientos;
 
-La reincidencia será castigada con destitución.
+*Fracción reformada DOF 16-07-2025*
+
+VI.- Hacer entrega indebida de un expediente, y
+
+*Fracción reformada DOF 16-07-2025*
+
+VII.- Tratar en el ejercicio de su cargo, con ofensa, a las personas que asistan a su oficina.
+
+*Fracción reformada DOF 16-07-2025*
+
+La reincidencia será sancionada con destitución.
+
+*Párrafo reformado DOF 16-07-2025*
 
 ##### Artículo 423.
 
-Se impondrá la pena de un año y seis meses de prisión:
+Se sancionará con un año y seis meses de prisión:
 
-I.- Al funcionario que dicte una sentencia con violación de algún precepto terminante de la ley o manifiestamente contraria a las constancias procesales, cuando se obre por motivos inmorales y no por simple error de opinión;
+*Párrafo reformado DOF 16-07-2025*
 
-II.- a los miembros de un Consejo de Guerra que, sin causa justificada, se rehusen a desempeñar sus funciones;
+I.- A la persona servidora pública que dicte una sentencia con violación de algún precepto terminante de la ley o manifiestamente contraria a las constancias procesales, cuando se obre por motivos inmorales y no por simple error de opinión;
 
-III.- a los miembros de un Consejo de Guerra que maliciosamente voten un interrogatorio, condenando o absolviendo en contra de las constancias procesales; y
+*Fracción reformada DOF 16-07-2025*
 
-IV.- a los funcionarios y empleados que arbitrariamente decreten o ejecuten la aprehensión de alguna persona, cateen habitaciones, o cometan cualquier otro abuso de sus facultades.
+II.- A la persona integrante de un Consejo de Guerra que, sin causa justificada, se rehúse a desempeñar sus funciones;
 
-V. A los funcionarios y empleados que detengan a un indiciado sin ponerlo a disposición de la autoridad inmediata sin demora.
+*Fracción reformada DOF 16-07-2025*
 
-*Fracción adicionada DOF 22-07-1994*
+III.- A la persona integrante de un Consejo de Guerra que maliciosamente vote un interrogatorio, condenando o absolviendo en contra de las constancias procesales;
+
+*Fracción reformada DOF 16-07-2025*
+
+IV.- A la persona servidora pública que arbitrariamente decrete o ejecute la aprehensión de alguna persona, catee habitaciones, o cometa cualquier otro abuso de sus facultades, y
+
+*Fracción reformada DOF 16-07-2025*
+
+V.- A la persona servidora pública que detenga a una persona indiciada sin ponerla a disposición de manera inmediata ante la autoridad correspondiente.
+
+*Fracción adicionada DOF 22-07-1994. Reformada DOF 16-07-2025*
 
 Si el acto importare la comisión de otro delito, se observarán las reglas de acumulación.
 
 ##### Artículo 424.
 
-Se impondrá pena de tres años de prisión y destitución de empleo a los funcionarios o empleados que substraigan, oculten o destruyan expedientes de averiguación previa o constancias procesales, objetos, instrumentos o productos del delito.
+Se sancionará con la pena de tres años de prisión y destitución de empleo a la persona servidora pública que substraiga, oculte o destruya expedientes de carpetas de investigación o constancias procesales, objetos, instrumentos o productos del delito.
 
-*Artículo reformado DOF 22-07-1994*
+*Artículo reformado DOF 22-07-1994, 16-07-2025*
 
 ##### Artículo 425.
 
-Los defensores de oficio serán castigados: con suspensión de empleo de seis meses, cuando por negligencia o descuido no pidan, con la debida oportunidad, la práctica de determinadas diligencias, no interpongan los recursos correspondientes, no reiteren, modifiquen, cambien o adicionen sus conclusiones, conforme a la franquicia que les concede este Código, o con cualquiera otra omisión, perjudiquen a sus representados.
+El personal de defensoría de oficio será sancionado: con suspensión de empleo de seis meses, cuando por negligencia o descuido no pida, con la debida oportunidad, la práctica de determinadas diligencias, no interponga los recursos correspondientes, no reitere, modifique, cambie o adicione sus conclusiones, conforme a la franquicia que les concede este Código, o con cualquiera otra omisión, perjudique a sus representados.
 
-*Artículo reformado DOF 22-07-1994*
+*Artículo reformado DOF 22-07-1994, 16-07-2025*
 
 ##### Artículo 426.
 
-Serán destituidos de su empleo e inhabilitados por dos años para volver al servicio, los funcionarios y empleados que por sí o por interpósita persona soliciten o reciban indebidamente dinero o cualquiera otra dádiva, para hacer o dejar de hacer algo justo o injusto, relacionado con sus funciones.
+Será destituida de su empleo e inhabilitada por dos años para volver al servicio, la persona servidora pública que por sí o por interpósita persona solicite o reciba indebidamente dinero o cualquiera otra dádiva, para hacer o dejar de hacer algo relacionado con sus funciones.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### CAPITULO II · Delitos con motivo de la administración de justicia
 
 ##### Artículo 427.
 
-El que ejerza arbitrariamente una influencia ilegal en los procedimientos, para que den por resultado la absolución o la condenación de los acusados, sufrirá la pena de tres años de prisión.
+Quien ejerza arbitrariamente una influencia ilegal en los procedimientos, para que den por resultado la absolución o la condenación de los acusados, será sancionado con la pena de tres años de prisión.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 428.
 
-Se impondrá la pena de diez años de prisión al que por medio de un desorden o tumulto estorbe el curso de la Justicia Militar.
+Se sancionará con la pena de diez años de prisión a quien por medio de un desorden o tumulto estorbe el curso de la Justicia Militar.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### Artículo 429.
 
-Será castigado con la pena de dos años de prisión, el que declare falsamente como testigo en una averiguación o en un proceso, ya sea afirmando, negando u ocultando la existencia de alguna circunstancia que pueda servir de prueba de la verdad o falsedad del hecho u omisión imputados, o que aumente o disminuya su gravedad.
+Será sancionado con la pena de dos años de prisión, quien declare falsamente como testigo en una investigación o en un proceso, ya sea afirmando, negando u ocultando la existencia de alguna circunstancia que pueda servir de prueba de la verdad o falsedad del hecho u omisión imputados, o que aumente o disminuya su gravedad.
 
-La pena será de cinco años si al falso testimonio se le hubiere dado fuerza probatoria, y se ha impuesto al sentenciado una pena mayor de la que le correspondería sin ese testimonio o si por éste se le hubiese condenado.
+La pena será de cinco años si al falso testimonio se le hubiere dado fuerza probatoria, y se ha impuesto a la persona sentenciada una pena mayor de la que le correspondería sin ese testimonio o si por éste se le hubiese condenado.
 
-*Fe de erratas al párrafo DOF 27-09-1933. Reformado DOF 13-06-2014*
+*Fe de erratas al párrafo DOF 27-09-1933. Reformado DOF 13-06-2014, 16-07-2025*
 
 ##### Artículo 430.
 
-El funcionario o empleado que al ejecutar una sentencia de los Tribunales Militares, la altere en contra o a favor del sentenciado, se le impondrá pena de uno a tres años de prisión.
+La persona servidora pública que al ejecutar una sentencia de los Tribunales Militares, la altere en contra o a favor de la persona sentenciada se le impondrá pena de uno a tres años de prisión.
 
-*Artículo reformado DOF 29-06-2005, 13-06-2014*
+*Artículo reformado DOF 29-06-2005, 13-06-2014, 16-07-2025*
 
 ##### Artículo 431.
 
@@ -4383,13 +5236,15 @@ El funcionario o empleado que al ejecutar una sentencia de los Tribunales Milita
 
 ##### Artículo 432.
 
-El que sin ser funcionario o empleado de la Administración de Justicia Militar, substraiga dolosamente, oculte o destruya constancias procesales, objetos, instrumentos o productos del delito, será castigado con la pena de dos años de prisión.
+La persona que sin ser servidora pública de la Administración de Justicia Militar, substraiga dolosamente, oculte o destruya constancias procesales, objetos, instrumentos o productos del delito, se le impondrá la pena de dos años de prisión.
 
-*Artículo reformado DOF 22-07-1994*
+*Artículo reformado DOF 22-07-1994, 16-07-2025*
 
 ##### Artículo 433.
 
-Los jefes y empleados de las prisiones militares, que maltraten, indebidamente, de palabra o de obra a los presos o detenidos en ellas, serán castigados como reos del delito de abuso de autoridad.
+El personal a cargo de las prisiones militares que maltraten indebidamente, de palabra o de obra a las personas privadas de su libertad, se le iniciará la investigación correspondiente.
+
+*Artículo reformado DOF 16-07-2025*
 
 ### TITULO DECIMOTERCERO · Definiciones
 
@@ -4397,51 +5252,69 @@ Los jefes y empleados de las prisiones militares, que maltraten, indebidamente, 
 
 Para los efectos de este Libro Segundo se entenderá:
 
-*Fe de erratas al párrafo DOF 27-09-1933*
+I.- Por Fuerza Armada, a la fuerza pública de diversas milicias, armas y cuerpos que sirven a la Nación para hacer la guerra en defensa de su independencia, integridad y decoro y para asegurar el orden constitucional y la paz interior;
 
-I.- Por ejército, la fuerza pública de diversas milicias, armas y cuerpos que sirven a la Nación para hacer la guerra en defensa de su independencia, integridad y decoro y para asegurar el orden constitucional y la paz interior;
+Se comprenden también bajo esa denominación, todos los conjuntos de fuerzas organizadas o que se organicen por la Federación o por los Estados en caso de guerra extranjera o grave trastorno del orden público;
 
-II.- se comprenden también bajo esa denominación, todos los conjuntos de fuerzas organizadas o que se organicen por la Federación o por los Estados; así como la Guardia Nacional en caso de guerra extranjera o grave trastorno del orden público;
+II.- Por Fuerza Armada Permanente a la integrada por el Ejército, la Fuerza Aérea, la Armada y la Guardia Nacional;
 
-III.- por oficiales, los comprendidos desde la categoría de subteniente hasta la de general de división, en el ejército y sus equivalentes en la armada nacional;
+III.- Por oficiales, los comprendidos desde la jerarquía de subteniente hasta la de general de división, en el Ejército, Fuerza Aérea, Guardia Nacional y sus equivalentes en la Armada;
 
-IV.- por superior:
+IV.- Por superior:
 
-1o.- Al que ejerza autoridad, mando o jurisdicción por empleo o comisión conferidos por autoridad competente, o por sucesión de mando con arreglo a la Ordenanza o leyes que la sustituyan en asuntos de su autoridad, mando o jurisdicción; y
+1o.- Al que ejerza autoridad, mando o jurisdicción por empleo o comisión conferidos por autoridad competente, o por sucesión de mando con arreglo a la Ordenanza o leyes que la sustituyan en asuntos de su autoridad, mando o jurisdicción, y
 
-2o. al de mayor categoría en los demás casos;
+2o.- Al de mayor categoría en los demás casos;
 
-V.- por aeronave todo aparato capaz de remontarse o circular por los aires;
+V.- Por aeronave todo aparato capaz de remontarse o circular por los aires;
 
-VI.- por tropa formada la reunión de cualquier número de militares colocados ordenadamente para todo acto del servicio;
+VI.- Por tropa formada la reunión de cualquier número de militares colocados ordenadamente para todo acto del servicio;
 
-VII.- por servicio de armas, el que para su ejecución reclama el empleo de ellas de cualquiera naturaleza que sean, con arreglo a las disposiciones de la Ordenanza o leyes que la sustituyan, aun cuando el que desempeñe ese servicio no las tenga o no deba tenerlas precisamente consigo durante la facción;
+VII.- Por servicio de armas, el que para su ejecución requiere el empleo de ellas de cualquiera naturaleza que sean, con arreglo a las disposiciones legales, aun cuando el que desempeñe ese servicio no las tenga o no deba tenerlas precisamente consigo durante la facción;
 
-VIII.- por servicio económico, se entenderá el desempeño de una comisión de cualquiera naturaleza, con arreglo a las disposiciones de la Ordenanza o leyes que la sustituyan u órdenes recibidas, y para cuya ejecución no se requiere el empleo de armas;
+VIII.- Por Servicio económico, se entenderá el desempeño de una comisión de cualquier naturaleza, con arreglo a las disposiciones legales u órdenes recibidas, para cuya ejecución, no se requiere el empleo de armas;
 
-IX.- por orden del servicio la dictada para la ejecución de uno de los actos a que se contraen las dos fracciones anteriores;
+IX.- Por orden del servicio: La dictada para la ejecución de actos del servicio, sean de arma o económicos;
 
-X.- por estar los militares en campaña:
+X.- Por estar los militares en campaña:
 
-1o. Cuando la guerra haya sido declarada conforme a la Constitución;
+1o.- Cuando la guerra haya sido declarada conforme a la Constitución;
 
-*Numeral reformado DOF 13-06-2014*
+2o.- Cuando se hallen en un lugar donde la guerra exista de hecho, o formando parte de fuerzas, de cualquiera clase que sean, destinadas a operaciones militares contra enemigos exteriores o rebeldes;
 
-2o.- cuando se hallen en un lugar donde la guerra exista de hecho, o formando parte de fuerzas, de cualquiera clase que sean, destinadas a operaciones militares contra enemigos exteriores o rebeldes;
+3o.- Cuando se hallen en territorio mexicano declarado en estado de sitio, con arreglo a las leyes, o en aguas territoriales nacionales;
 
-3o.- cuando se hallen en territorio mexicano declarado en estado de sitio, con arreglo a las leyes, o en aguas territoriales nacionales;
+4o.- Cuando hayan caído en poder del enemigo como prisioneros, y
 
-4o.- cuando hayan caído en poder del enemigo como prisioneros; y
+5o.- Cuando se hayan embarcado con plaza o sin ella en escuadra, división, grupo o buque suelto, sea de guerra o corsario, apresado o fletado por el gobierno y destinado a operaciones de guerra, contra enemigos exteriores o rebeldes.
 
-5o.- cuando se hayan embarcado con plaza o sin ella en escuadra, división, grupo o buque suelto, sea de guerra o corsario, apresado o fletado por el gobierno y destinado a operaciones de guerra, contra enemigos exteriores o rebeldes.
+En los casos que hubiere duda acerca de si la fuerza a que pertenecía el procesado, estaba o no en campaña al cometer el delito por el cual se le juzgue, se consultará sobre el particular a la Secretaría de la Defensa Nacional o de Marina según corresponda;
 
-En los casos que hubiere duda acerca de si la fuerza a que pertenecía el procesado, estaba o no en campaña al cometer el delito por el cual se le juzgue, se consultará sobre el particular a la Secretaría de la Defensa Nacional o de Marina según corresponda, y
+XI.- Por estar frente al enemigo o durante la retirada, tenerlo a la vista o hallarse a una distancia igual o menor que la de treinta kilómetros respecto de los puntos avanzados de aquél, o encontrarse en las mismas aguas territoriales tratándose de fuerzas marítimas, o en cualquier caso, bajo la acción del fuego enemigo;
 
-*Párrafo reformado DOF 09-04-2012, 13-06-2014*
+XII.- Por tropa, las personas militares con las jerarquías de soldado hasta la de sargento primero, en el Ejército, Fuerza Aérea y Guardia Nacional y sus equivalentes en la Armada;
 
-XI.- por estar frente al enemigo o durante la retirada, tenerlo a la vista o hallarse a una distancia igual o menor que la de treinta kilómetros respecto de los puntos avanzados de aquél, o encontrarse en las mismas aguas territoriales tratándose de fuerzas marítimas, o en cualquier caso, bajo la acción del fuego enemigo.
+XIII.- Por sargento, la persona militar en la jerarquía respectiva y su equivalente en la Armada;
 
-*Fe de erratas a la fracción DOF 27-09-1933*
+XIV.- Por cabo, la persona militar con tal jerarquía y su equivalente en la Armada;
+
+XV.- Por clases, las personas militares con la jerarquía de cabo hasta la de sargento primero, en el Ejército, Fuerza Aérea y Guardia Nacional y sus equivalentes en la Armada;
+
+XVI.- Por soldado, a la persona militar con tal jerarquía y su equivalente en la Armada;
+
+XVII.- Órgano jurisdiccional militar, el Tribunal Superior Militar, Tribunales Militares de Juicio Oral, Juzgados Militares de Control y de Ejecución de Sentencias;
+
+XVIII.- Campamento, tipo de estacionamiento de las tropas bajo tiendas de campaña o barracas, área con instalaciones diversas para el alojamiento, el adiestramiento y la atención de las necesidades de las tropas;
+
+XIX.- Guarnición, Órgano de mando dependiente de un Cuartel General de Zona Militar, establecido por la Secretaría de la Defensa Nacional en aquellas plazas en que lo estima conveniente;
+
+XX.- Militar, toda persona que forma parte de la Fuerza Armada Permanente;
+
+XXI.- Maltrato, consiste en varios actos repetidos que le causan daño o sufrimiento a una persona, o también la no adopción de medidas apropiadas para evitar otros daños, y
+
+XXII.- Policía, se refiere a las corporaciones pertenecientes a la Policía Ministerial, Militar, Naval y Guardia Nacional.
+
+*Fe de erratas al artículo DOF 27-09-1933. Reformado DOF 09-04-2012, 13-06-2014, 16-07-2025*
 
 ## LIBRO TERCERO · Del Procedimiento
 
@@ -8122,3 +8995,33 @@ Firman la señora Ministra Presidenta y el señor Ministro Ponente con el Secret
 Presidenta, Ministra Norma Lucía Piña Hernández.- Firmado electrónicamente.- Ponente, Ministro Luis María Aguilar Morales.- Firmado electrónicamente.- Secretario General de Acuerdos, Lic. Rafael Coello Cetina.- Firmado electrónicamente.
 
 EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de ciento cuatro fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 46/2016, promovida por la Comisión Nacional de los Derechos Humanos, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del diecisiete de abril de dos mil veintitrés. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a siete de agosto de dos mil veintitrés.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de la Guardia Nacional y se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal; Ley Orgánica del Ejército y Fuerza Aérea Mexicanos; Ley de Educación Militar del Ejército y Fuerza Aérea Mexicanos; Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos; Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas; Ley de Disciplina del Ejército y Fuerza Aérea Mexicanos; del Código de Justicia Militar y del Código Militar de Procedimientos Penales.
+
+*Publicado en el Diario Oficial de la Federación el 16 de julio de 2025*
+
+**Artículo Octavo.-** Se reforman los artículos 1, fracciones I, III Bis y V; 2, párrafo primero, fracciones I, II y IV; 3; 7; 8; 9 Bis párrafo primero, fracciones I, II, III y IV; 30 Quáter, párrafo primero, fracción I; 30 Septimus, párrafo primero, fracción I; 34; 47, párrafo primero, fracciones II y III; 49; 51; 57, del párrafo primero, de la fracción II, incisos a), b), d), y e), párrafo segundo, tercero y cuarto; 60; 68, párrafo primero, fracciones I, II, IV, V, VI, VII y VIII; 69, párrafo primero, fracciones II, III, IV, V, VI, VII, VIII, IX y X; 71; 76 Bis; 76 Ter, párrafo primero, fracciones IV, V, en los incisos a) y b), VI, VII, VIII, IX y X; 81 Bis, párrafo primero y fracciones III, VI y VIII; 83, párrafo primero, fracciones XI, XII, XIII, XV, XVII, XVIII, XIX, XX, XXI, XXIV, XXVI, XXVII, XXIX, XXXI, XXXIV, XXXV, XXXVI, XXXVIII, XLVIII y LI; 85, párrafo primero y fracciones I, III, VI, IX y XI; 86, párrafo primero, fracciones I, V, VI, VII, IX, X, XI, XVI y XVIII; 100; 103; 104; 109, fracciones II, III, IV, V, VI y VII; 113; 118; 119; 129; 131; 133; 135; 136; 137; 138; 140; 148; 150; 151, párrafo primero, fracción II; 152 Bis; 155; 156; 158; 159, párrafo primero, fracción II y párrafo segundo; 183; 187; 202; 203, fracciones II, III, IV, V, VI, VII, VIII, IX, X, XI, XII, XIII, XIV, XV, XVI, XVII, XVIII, XIX, XX, XXI y XXII; 204; 205, párrafo primero; 207; 208, párrafo primero, fracciones II y III; 209, párrafo primero; 214; 215; 216; 217; 218, párrafo primero, fracciones II, III y IV; 219, del párrafo primero, las fracciones I, II, III y IV, párrafo tercero; 220; 221; 223; 224, párrafo primero, fracción II; 225, párrafo primero, fracciones II y III; 227; 228, párrafo primero, fracciones II, III, IV y V; 229; 230; 231; 232; 233; 234; 237; 238; 239; 240; 241, párrafo primero, fracciones I, II y III; 242; 243, del párrafo primero, las fracciones I, II y III; 244; 245, párrafo primero, fracción II; 246; 247; 248; 249, párrafo primero, fracciones I, II, III, IV y V, inciso b); 250, párrafo primero; 253, párrafo primero; 254; 255, párrafo primero, fracciones II, III y IV; 256; 257, párrafo primero, fracciones II y III; 258; 259; 260; 261, párrafo primero, fracciones II, III, IV, V y VI; 263; 264, párrafo primero, de la fracción I, párrafo segundo; 265, párrafo primero, fracciones II, III y IV; 266; 267, párrafo primero, fracciones II, III, y IV; 270, párrafo primero, fracciones II y III; 271; 272; 273; 274, párrafo primero, fracción II; 275, párrafos primero, segundo, tercero y cuarto; 275 Bis; 275 Ter, párrafos primero y tercero; 276, párrafo primero; 278; 279, párrafo primero, fracción II; 280, párrafo primero; 281; 282, párrafo primero, fracción II; 284; 285, párrafo primero, fracciones II, III, IV, V, VI, VII y VIII; 286; 288; 289; 290, párrafo primero; 293; 294; 295; 297; 298; 299, párrafo primero, fracciones II, III, IV, V y VI; 300; 301; 302; 303, párrafo primero, fracciones I y II; 304, párrafo primero, fracciones II, III y IV; 305, párrafo primero; 306; 307; 309; 311, párrafo primero, fracciones II y III; 312, párrafo primero; 313, párrafo primero, fracciones II y III; 314; 316; 318, párrafo primero, fracciones II, III, IV, V y VI; 319, párrafo primero, fracciones II, III y IV; 322; 323, párrafo primero, fracción II; 324, párrafo primero, fracciones II, III, IV y V; 325; 327; 330; 331; 333; 334, párrafo primero; 335; 336, del párrafo primero, fracción II; 337; 338, párrafo primero; 339, párrafo primero, fracciones II y III; 340; 341; 342, párrafo primero, fracciones II y III; 343, párrafo primero, fracciones I, II, III, IV, V y VI; 344; 345; 346; 347; 348; 349; 350; 351; 352, párrafo primero, fracciones II y III; 353, párrafo primero, fracción II; 354; 355, párrafo primero, fracciones II y III; 356; 357; 358, párrafo primero, fracciones II y III; 359; 360; 361; 362, párrafo primero, fracciones I, II, en su párrafo primero, fracción III; 363; 364, párrafo primero, fracciones II y III; 365, párrafo primero, fracciones II y III; 366, párrafo primero, fracción II; 367; 368; 369; 370, párrafo primero, fracción II; 371, párrafo primero, fracción III; 372, párrafo primero, fracciones II y III; 373; 374; 375, párrafo primero; 376; 377; 378, párrafo primero, fracción II; 379, párrafo primero, fracción II; 380; 381; 382; 384; 386; 387; 388; 389; 390; 391; 392; 393; 394; 395; 397, párrafo primero, fracciones I, II, III, párrafo primero y IV, párrafo primero; 398, párrafo primero; 399; 400; 401; 402; 403; 404; 405; 406; 407, párrafo primero, fracciones II, III, IV, V, VI y VII; 408, párrafo primero, fracciones II y III; 409; 421; 422, párrafos primero y segundo, fracciones II, III, IV, V, VI y VII; 423, párrafo primero, fracciones I, II, III, IV y V; 424; 425; 426; 427; 428; 429; 430; 432; 433; 434, de su primer párrafo las fracciones I, II, III, IV, V, VI, VII, VIII, IX, X y XI; así como las denominaciones del Libro Primero, Título Primero Capítulo II; Título Quinto, Capítulo II; del Libro Segundo, Título Octavo y sus Capítulos III y VI; Título Decimoprimero, Capítulo I, y se adicionan a los artículos 47, el párrafo segundo; 208, párrafo segundo; 249, párrafo segundo; 396 Bis; 396 Ter; 396 Quáter; 396 Quinquies; 396 Sexies; 434, fracciones XII, XIII, XIV, XV, XVI, XVII, XVIII, XIX, XX, XXI y XXII así como en el Libro Segundo del Título Decimoprimero, un Capítulo VI Bis, del Código de Justicia Militar, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se abroga la Ley de la Guardia Nacional, publicada en el Diario Oficial de la Federación el 27 de mayo de 2019.
+
+**Tercero.-** Las disposiciones legales, lineamientos, acuerdos y cualquier otra normativa de carácter general que se hayan emitido como consecuencia de la Ley a que se refiere el transitorio anterior seguirán vigentes hasta en tanto no se emita la normatividad que las sustituya o las deje sin efectos.
+
+**Cuarto.-** Se contará con 180 días, a partir de la entrada en vigor de este Decreto, para realizar las adecuaciones reglamentarias en materia de Guardia Nacional.
+
+**Quinto.-** Los asuntos que se encuentren en trámite al entrar en vigor el presente Decreto se resolverán conforme a las disposiciones legales vigentes al momento del inicio de su tramitación.
+
+**Sexto.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo al presupuesto autorizado para la Secretaría de la Defensa Nacional, por lo que no incrementará su presupuesto regularizable y no se autorizarán recursos adicionales para el presente ejercicio fiscal.
+
+**Séptimo.-** Por lo que hace a la reforma de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, el personal militar que pase de la clasificación de auxiliar a la de especialista y que no cuente con un Nombramiento o Patente, se les extenderá el correspondiente, respetando su antigüedad en el empleo y especialidad.
+
+**Octavo.-** Hasta en tanto la persona titular del Ejecutivo Federal expida el Reglamento de Reclutamiento de Personal para el Ejército, Fuerza Aérea y Guardia Nacional, se aplicará lo dispuesto en el Reglamento vigente en la materia.
+
+Ciudad de México, a 30 de junio de 2025.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. José Luis Montalvo Luna, Secretario.- Sen. Lizeth Sánchez García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de julio de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
