@@ -3,12 +3,11 @@ title: Ley Orgánica del Ejército y Fuerza Aérea Mexicanos
 abbreviation: LOEFAM
 slug: loefam
 published_dof: 1986-12-26
-last_reform_dof: 2024-05-03
-articles: 232
+last_reform_dof: 2025-07-16
+articles: 233
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc
-archived: https://web.archive.org/web/20250729140207/https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc
-source_sha256: 2537b79bfa6eccbd198c107086ace345d0fb47a468caf3e97ab865a7cc436b10
-retrieved: 2025-07-29
+source_sha256: b3c46493af17abfb883ad2ef8d3b0a74b86b88d0073c3a6c7d13aa4a0242c4e1
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/loefam.htm
 history_since: 1998-01-23
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 03-05-2024
+Última reforma publicada DOF 16-07-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -50,6 +49,16 @@ III. Auxiliar a la población civil en casos de necesidades públicas;
 IV. Realizar acciones cívicas y obras sociales que tiendan al progreso del país; y
 
 V. En caso de desastre prestar ayuda para el mantenimiento del orden, auxilio de las personas y sus bienes y la reconstrucción de las zonas afectadas.
+
+##### ARTICULO 1/o BIS.
+
+La Guardia Nacional, como fuerza de seguridad pública, profesional, de carácter permanente e integrada por personal militar con formación policial para el cumplimiento de sus fines señalados en la Constitución Política de los Estados Unidos Mexicanos, contará con la estructura orgánica y de dirección previstas en su propia ley.
+
+La Guardia Nacional como Fuerza Armada Permanente, dependiente de la Secretaría del ramo de Defensa Nacional, participará con el Ejército y Fuerza Aérea Mexicanos, en la defensa de la integridad, independencia y soberanía de la Nación, así como garantizar la seguridad interior, en los términos previstos en la Constitución Política de los Estados Unidos Mexicanos.
+
+Las disposiciones contenidas en la presente Ley, serán aplicables en lo conducente a la Guardia Nacional.
+
+*Artículo adicionado DOF 16-07-2025*
 
 ##### ARTICULO 2/o.
 
@@ -129,7 +138,9 @@ Sin distinción de género, los miembros del Ejército y Fuerza Aérea Mexicanos
 
 ##### ARTICULO 11.
 
-El Mando Supremo del Ejército y Fuerza Aérea Mexicanos, corresponde al Presidente de la República, quien lo ejercerá por sí o a través del Secretario de la Defensa Nacional; para el efecto, durante su mandato se le denominará Comandante Supremo de las Fuerzas Armadas.
+El Mando Supremo del Ejército, Fuerza Aérea y Guardia Nacional, corresponde a la persona titular de la Presidencia de la República, quien lo ejercerá por sí o a través de la persona titular de la Secretaría de la Defensa Nacional; para el efecto, durante su mandato se le denominará persona Comandante Supremo de las Fuerzas Armadas.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### ARTICULO 12.
 
@@ -177,7 +188,9 @@ Se organizará y funcionará de acuerdo con el Reglamento respectivo.
 
 ##### ARTICULO 16.
 
-El Alto Mando del Ejército y Fuerza Aérea lo ejercerá el Secretario de la Defensa Nacional, el cual será un General de División del Ejército, hijo de padres mexicanos; y que, con objeto de establecer distinción respecto del resto de militares del mismo grado, se le denominará solamente General.
+El Alto Mando del Ejército, Fuerza Aérea y Guardia Nacional, lo ejercerá la persona titular de la Secretaría de la Defensa Nacional, la cual será una persona con la jerarquía de General de División del Ejército, hijo de padres mexicanos y que, con objeto de establecer distinción respecto del resto de militares del mismo grado, se le denominará solamente General.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### ARTICULO 17.
 
@@ -195,7 +208,9 @@ Para el efecto, el Secretario de la Defensa Nacional, asignará a cada Funcionar
 
 ##### ARTICULO 20.
 
-Para el cumplimiento de las funciones del Alto Mando, la Secretaría de la Defensa Nacional se constituye en Cuartel General Superior del Ejército y Fuerza Aérea.
+Para el cumplimiento de las funciones del Alto Mando, la Secretaría de la Defensa Nacional se constituye en Cuartel General Superior del Ejército, Fuerza Aérea y Guardia Nacional.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Sección Segunda · ORGANOS DEL ALTO MANDO
 
@@ -209,7 +224,9 @@ I. Estado Mayor Conjunto de la Defensa Nacional;
 
 *Fracción reformada DOF 18-02-2022*
 
-II. Inspección y Contraloría General del Ejército y Fuerza Aérea;
+II. Inspección y Contraloría General del Ejército, Fuerza Aérea y Guardia Nacional;
+
+*Fracción reformada DOF 16-07-2025*
 
 III. Órganos del Fuero de Guerra;
 
@@ -229,9 +246,9 @@ ESTADO MAYOR CONJUNTO DE LA DEFENSA NACIONAL
 
 ##### ARTICULO 22.
 
-El Estado Mayor Conjunto de la Defensa Nacional es el órgano técnico operativo, colaborador inmediato del Alto Mando, a quien auxilia en la Planeación y coordinación de los asuntos relacionados con la Defensa Nacional y con la organización, adiestramiento, operación y desarrollo de las Fuerzas Armadas de tierra y aire y transforma las decisiones en directivas, instrucciones y órdenes, verificando su cumplimiento.
+El Estado Mayor Conjunto de la Defensa Nacional es el órgano técnico operativo, colaborador inmediato del Alto Mando, a quien auxilia en la planeación y coordinación de los asuntos relacionados con la defensa nacional, la seguridad pública y la organización, adiestramiento, operación y desarrollo del Ejército, Fuerza Aérea y Guardia Nacional; transforma las decisiones en directivas, instrucciones y órdenes, verificando su cumplimiento.
 
-*Artículo reformado DOF 18-02-2022*
+*Artículo reformado DOF 18-02-2022, 16-07-2025*
 
 ##### ARTICULO 23.
 
@@ -239,15 +256,21 @@ El Estado Mayor Conjunto de la Defensa Nacional estará formado por personal de 
 
 *Artículo reformado DOF 18-02-2022, 03-05-2023*
 
-INSPECCION Y CONTRALORIA GENERAL DEL EJERCITO Y FUERZA AEREA
+INSPECCION Y CONTRALORIA GENERAL DEL EJERCITO, FUERZA AEREA Y GUARDIA NACIONAL
+
+*Denominación reformada DOF 16-07-2025*
 
 ##### ARTICULO 24.
 
-La Inspección y Contraloría General del Ejército y Fuerza Aérea es el órgano encargado de la supervisión, fiscalización y auditoría del personal, material, animales e instalaciones en sus aspectos técnico, administrativos y financieros, así como del adiestramiento de los individuos y de las unidades.
+La Inspección y Contraloría General del Ejército, Fuerza Aérea y Guardia Nacional es el órgano encargado de la supervisión, fiscalización y auditoría del personal, material, animales e instalaciones en sus aspectos técnicos, administrativos y financieros, así como del adiestramiento de los individuos y de las unidades.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### ARTICULO 25.
 
-La Inspección y Contraloría General del Ejército y Fuerza Aérea, se integrará con personal del Ejército y Fuerza Aérea.
+La Inspección y Contraloría General del Ejército, Fuerza Aérea y Guardia Nacional se integrará con personal del Ejército, Fuerza Aérea y Guardia Nacional.
+
+*Artículo reformado DOF 16-07-2025*
 
 ORGANOS DEL FUERO DE GUERRA
 
@@ -287,15 +310,17 @@ Los cargos que desempeña el personal que integra las Dependencias del Tribunal 
 
 ##### ARTICULO 31.
 
-Los Consejos de Honor y los Superiores Jerárquicos y de cargo conocen de las faltas en contra de la disciplina militar en los términos que establezcan las Leyes y Reglamentos.
+El Consejo Superior de Disciplina, los consejos de honor y los superiores jerárquicos y de cargo conocen de las faltas en contra de la disciplina militar en los términos que establezcan las leyes y reglamentos.
+
+*Artículo reformado DOF 16-07-2025*
 
 DIRECCIONES GENERALES DE LA SECRETARIA DE LA DEFENSA NACIONAL
 
 ##### ARTICULO 32.
 
-Las Direcciones Generales de las Armas, de los servicios y de otras funciones administrativas de la Secretaría de la Defensa Nacional, tendrán a su cargo las actividades relacionadas con el asesoramiento al Alto Mando y a los Comandantes del Ejército y de la Fuerza Aérea, así como la dirección, manejo y verificación de todos los asuntos militares no incluidos en los de carácter táctico o estratégico, que tiendan a la satisfacción de la moral militar y de las necesidades sociales y materiales del Ejército y Fuerza Aérea; de acuerdo con el Reglamento Interior de la Secretaría de la Defensa Nacional u ordenamiento que haga sus veces.
+Las direcciones generales de las armas, de los servicios y de otras funciones administrativas de la Secretaría de la Defensa Nacional, tendrán a su cargo las actividades relacionadas con el asesoramiento al Alto Mando y a los comandantes del Ejército, Fuerza Aérea y Guardia Nacional, así como la dirección, manejo y verificación de todos los asuntos militares no incluidos en los de carácter táctico o estratégico, que tiendan a la satisfacción de la moral militar y de las necesidades sociales y materiales, de acuerdo con el Reglamento Interior de la Secretaría de la Defensa Nacional.
 
-*Artículo reformado DOF 18-02-2022*
+*Artículo reformado DOF 18-02-2022, 16-07-2025*
 
 EL CENTRO NACIONAL DE VIGILANCIA Y PROTECCIÓN DEL ESPACIO AÉREO
 
@@ -325,21 +350,25 @@ Los Mandos Superiores, según su función, se dividen en Operativos y de Servici
 
 Los Mandos Superiores Operativos recaerán en:
 
-I. La persona Comandante del Ejército;
+I. La persona Comandante del Ejército Mexicano;
 
-*Fracción reformada DOF 03-05-2023*
+*Fracción reformada DOF 03-05-2023, 16-07-2025*
 
-II. La persona Comandante de la Fuerza Aérea;
+II. La persona Comandante de la Fuerza Aérea Mexicana;
 
-*Fracción reformada DOF 03-05-2023*
+*Fracción reformada DOF 03-05-2023, 16-07-2025*
 
-III. Las personas Comandantes de Regiones Militares o Aéreas;
+II BIS. La persona Comandante de la Guardia Nacional;
 
-*Fracción reformada DOF 03-05-2023*
+*Fracción adicionada DOF 16-07-2025*
 
-IV. Las personas Comandantes de Zonas Militares;
+III. Las personas Comandantes de Regiones Militares o Aéreas, así como Coordinadores Territoriales;
 
-*Fracción reformada DOF 03-05-2023*
+*Fracción reformada DOF 03-05-2023, 16-07-2025*
+
+IV. Las personas Comandantes de Zonas Militares y Coordinadores Estatales;
+
+*Fracción reformada DOF 03-05-2023, 16-07-2025*
 
 IV BIS. Las personas Comandantes de Bases Aéreas Militares;
 
@@ -353,9 +382,9 @@ VI. Las personas Comandantes de las Unidades conjuntas o combinadas, y
 
 *Fracción reformada DOF 03-05-2023*
 
-VII. Las personas Comandantes de las Unidades Circunstanciales que el Alto Mando determine implementar.
+VII. Las personas Comandantes y Coordinadores de las Unidades Circunstanciales que el Alto Mando determine implementar.
 
-*Fracción reformada DOF 03-05-2023*
+*Fracción reformada DOF 03-05-2023, 16-07-2025*
 
 *Artículo reformado DOF 18-02-2022*
 
@@ -649,6 +678,10 @@ Los Servicios son componentes del Ejército y Fuerza Aérea, que tienen como mis
 
 Los Servicios quedan constituidos por órganos de dirección y órganos de ejecución.
 
+Los servicios del Ejército y Fuerza Aérea Mexicanos apoyan a la Guardia Nacional para satisfacer sus necesidades de vida y operación.
+
+*Párrafo adicionado DOF 16-07-2025*
+
 ##### ARTICULO 68.
 
 Los Servicios del Ejército y Fuerza Aérea son:
@@ -743,7 +776,9 @@ Servicio de Ingenieros
 
 ##### ARTICULO 76.
 
-El Servicio de Ingenieros es parte integrante del Arma de Ingenieros, y será dirigido por el director general de dicha arma.
+El Servicio de Ingenieros es parte integrante del Arma de Ingenieros y será dirigido por la persona titular de la dirección general de dicha arma, que deberá ostentar la jerarquía de General en activo.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### ARTICULO 77.
 
@@ -775,7 +810,9 @@ El Servicio Cartográfico tendrá a su cargo todos los trabajos de este tipo y l
 
 ##### ARTICULO 79.
 
-El Director del Servicio Cartográfico será un General procedente de Arma.
+La persona titular de la Dirección del Servicio Cartográfico deberá ostentar la jerarquía de General en activo.
+
+*Artículo reformado DOF 16-07-2025*
 
 Servicio de Transmisiones
 
@@ -791,7 +828,9 @@ III. Auxiliar a los mandos en todos los niveles, en el empleo, operación y cons
 
 ##### ARTICULO 81.
 
-El Director del Servicio de Transmisiones será un General perteneciente a dicho servicio.
+La persona titular de la Dirección del Servicio de Transmisiones deberá ostentar la jerarquía de General en activo.
+
+*Artículo reformado DOF 16-07-2025*
 
 Servicio de Materiales de Guerra
 
@@ -809,9 +848,9 @@ IV. Apoyar a otros Servicios en la instalación, operación y mantenimiento de e
 
 ##### ARTICULO 83.
 
-El Director del Servicio de Materiales de Guerra será un General Ingeniero Industrial.
+La persona titular de la Dirección del Servicio de Materiales de Guerra deberá ostentar la jerarquía de General en activo.
 
-*Fe de erratas al artículo DOF 13-02-1987*
+*Fe de erratas al artículo DOF 13-02-1987. Reformado DOF 16-07-2025*
 
 Servicio de Transportes
 
@@ -837,7 +876,9 @@ VII. Recibir, almacenar y abastecer de combustibles y lubricantes a las Unidades
 
 ##### ARTICULO 85.
 
-El Director del Servicio de Transportes, será un General procedente de Arma.
+La persona titular de la Dirección del Servicio de Transportes deberá ostentar la jerarquía de General en activo.
+
+*Artículo reformado DOF 16-07-2025*
 
 Servicio de Administración
 
@@ -859,7 +900,9 @@ V. Proporcionar personal especialista para la administración de las Unidades, D
 
 ##### ARTICULO 87.
 
-El Director del Servicio de Administración será un General perteneciente a dicho servicio.
+La persona titular de la dirección del Servicio de Administración deberá ostentar la jerarquía de General en activo.
+
+*Artículo reformado DOF 16-07-2025*
 
 Servicio de Intendencia
 
@@ -881,7 +924,9 @@ VI. Fabricar, producir, adquirir, y almacenar los abastecimientos de su responsa
 
 ##### ARTICULO 89.
 
-El Director del Servicio de Intendencia, será un General perteneciente a dicho servicio.
+La persona titular de la Dirección del Servicio de Intendencia deberá ostentar la jerarquía de General en activo.
+
+*Artículo reformado DOF 16-07-2025*
 
 Servicio de Sanidad
 
@@ -905,7 +950,9 @@ V. Asesorar el adiestramiento en la impartición de primeros auxilios, de los in
 
 ##### ARTICULO 91.
 
-El Director del Servicio de Sanidad será un General Médico Cirujano.
+La persona titular de la Dirección del Servicio de Sanidad deberá ostentar la jerarquía de General en activo.
+
+*Artículo reformado DOF 16-07-2025*
 
 Servicio de Justicia
 
@@ -933,9 +980,9 @@ VII. Practicar los estudios sobre recompensas a los militares.
 
 ##### ARTICULO 93.
 
-El Director del Servicio de Justicia, será un General Licenciado en Derecho, de dicho servicio.
+La persona titular de la Dirección del Servicio de Justicia deberá ostentar la jerarquía de General en activo.
 
-*Fe de erratas al artículo DOF 13-02-1987*
+*Fe de erratas al artículo DOF 13-02-1987. Reformado DOF 16-07-2025*
 
 Servicio de Veterinaria y Remonta
 
@@ -955,7 +1002,9 @@ V. Recibir, almacenar, abastecer, reparar, mantener, recuperar y controlar el ma
 
 ##### ARTICULO 95.
 
-El jefe del Servicio de Veterinaria y Remonta será un Coronel Médico Veterinario.
+La persona titular del Servicio de Veterinaria y Remonta deberá ostentar la jerarquía de General en activo.
+
+*Artículo reformado DOF 16-07-2025*
 
 Servicio de Informática
 
@@ -981,9 +1030,9 @@ VI. Las demás que le confieran esta Ley y cualquier disposición aplicable.
 
 ##### ARTICULO 95 TER.
 
-El Director del Servicio de informática será un General Ingeniero en Computación e Informática.
+La persona titular de la Dirección del Servicio de Informática deberá ostentar la jerarquía de General en activo.
 
-*Artículo adicionado DOF 06-11-2014*
+*Artículo adicionado DOF 06-11-2014. Reformado DOF 16-07-2025*
 
 Servicio de Archivo
 
@@ -1007,9 +1056,9 @@ V. Las demás que le confieran esta Ley y la normatividad aplicable.
 
 ##### ARTICULO 95 QUINQUIES.
 
-La persona titular de la Dirección del servicio de archivo deberá contar con el grado de General procedente de Arma.
+La persona titular de la Dirección del Servicio de Archivo deberá ostentar la jerarquía de General en activo.
 
-*Artículo adicionado DOF 03-05-2023*
+*Artículo adicionado DOF 03-05-2023. Reformado DOF 16-07-2025*
 
 Servicio Meteorológico
 
@@ -1029,7 +1078,9 @@ IV. Recibir, abastecer, instalar, operar y mantener en condiciones operativas el
 
 ##### ARTICULO 97.
 
-El Servicio Meteorológico, operará bajo la supervisión de la Comandancia de la Fuerza Aérea y su Director será un General perteneciente a dicho servicio.
+El Servicio Meteorológico operará bajo la supervisión de la Comandancia de la Fuerza Aérea y la persona titular de la Dirección deberá ostentar la jerarquía de General en activo.
+
+*Artículo reformado DOF 16-07-2025*
 
 Servicio de Defensa Aérea
 
@@ -1053,9 +1104,9 @@ V. Formar parte de las tripulaciones de vuelo de la Fuerza Aérea en tareas prop
 
 ##### ARTICULO 99.
 
-La persona titular de la Dirección del Servicio de Defensa Aérea deberá contar con el grado de General perteneciente a dicho Servicio.
+La persona titular de la Dirección del Servicio de Defensa Aérea deberá ostentar la jerarquía de General en activo.
 
-*Artículo reformado DOF 03-05-2023*
+*Artículo reformado DOF 03-05-2023, 16-07-2025*
 
 Servicio de Mantenimiento de Material Aéreo
 
@@ -1079,9 +1130,9 @@ V. Formar parte de las tripulaciones de vuelo de la Fuerza Aérea en tareas prop
 
 ##### ARTICULO 101.
 
-La persona titular de la Dirección del Servicio de Mantenimiento de Material Aéreo deberá contar con el grado de General perteneciente a dicho Servicio.
+La persona titular de la Dirección del Servicio de Mantenimiento de Material Aéreo deberá ostentar la jerarquía de General en activo.
 
-*Artículo reformado DOF 03-05-2023*
+*Artículo reformado DOF 03-05-2023, 16-07-2025*
 
 Servicio de Logística Aérea
 
@@ -1105,9 +1156,9 @@ V. Llevar el registro estadístico de las refacciones y partes de aviación de l
 
 ##### ARTICULO 101 TER.
 
-La persona titular de la Dirección del Servicio de Logística Aérea deberá contar con el grado de General perteneciente a dicho Servicio.
+La persona titular de la Dirección del Servicio de Logística Aérea deberá ostentar la jerarquía de General en activo.
 
-*Artículo adicionado DOF 03-05-2023*
+*Artículo adicionado DOF 03-05-2023. Reformado DOF 16-07-2025*
 
 Servicio de Material Aéreo Electrónico
 
@@ -1131,9 +1182,9 @@ V. Formar parte de las tripulaciones de vuelo de la Fuerza Aérea en tareas prop
 
 ##### ARTICULO 101 QUINQUIES.
 
-La persona titular de la Dirección del Servicio de Material Aéreo Electrónico deberá contar con el grado de General perteneciente a dicho Servicio.
+La persona titular de la Dirección del Servicio de Material Aéreo Electrónico deberá ostentar la jerarquía de General en activo.
 
-*Artículo adicionado DOF 03-05-2023*
+*Artículo adicionado DOF 03-05-2023. Reformado DOF 16-07-2025*
 
 Servicio de Material Bélico de Fuerza Aérea
 
@@ -1163,9 +1214,9 @@ VIII. Formar parte de las tripulaciones de vuelo de la Fuerza Aérea en tareas p
 
 ##### ARTICULO 101 SEPTIES.
 
-La persona titular de la Dirección del Servicio de Material Bélico de Fuerza Aérea deberá contar con el grado de General perteneciente a dicho Servicio.
+La persona titular de la Dirección del Servicio de Material Bélico de Fuerza Aérea deberá ostentar la jerarquía de General en activo.
 
-*Artículo adicionado DOF 03-05-2023*
+*Artículo adicionado DOF 03-05-2023. Reformado DOF 16-07-2025*
 
 ### CAPITULO V · CUERPOS ESPECIALES
 
@@ -1265,7 +1316,9 @@ El Cuerpo de Música Militar, tendrá a su cargo la organización, funcionamient
 
 ##### ARTICULO 114.
 
-El Cuerpo de Música Militar, estará integrado por el personal que se encuentre dedicado profesional y exclusivamente a las actividades que le son peculiares. Su personal es de las Clases de Servicio y Auxiliares.
+El Cuerpo de Música Militar, estará integrado por el personal que se encuentre dedicado profesional y exclusivamente a las actividades que le son peculiares. Su personal es de la Clase de Servicio.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### ARTICULO 115.
 
@@ -1329,9 +1382,11 @@ En los sistemas de selección no podrán existir más diferencias por razón de 
 
 ##### ARTICULO 123.
 
-El Plan General de Educación Militar, determinará los Cursos que deban impartirse en los diversos establecimientos de Educación Militar, así como en las Unidades y Dependencias del Ejército y Fuerza Aérea.
+El Plan General de Educación Militar, determinará los cursos que deban impartirse en los diversos establecimientos de educación militar, así como en las unidades y dependencias del Ejército, Fuerza Aérea y Guardia Nacional.
 
-La apliación de estos Cursos, será supervisada por la Dirección General de Educación Militar.
+La aplicación de estos cursos será supervisada por la Dirección General de Educación Militar.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### ARTICULO 124.
 
@@ -1343,7 +1398,9 @@ La Secretaría de la Defensa Nacional, expedirá los títulos profesionales, Dip
 
 ##### ARTICULO 125.
 
-Los uniformes y las divisas en el Ejército y Fuerza Aérea, estarán especificados en el Reglamento respectivo y son de su uso exclusivo, por lo que no podrán ser utilizados por personas, Corporaciones o Dependencias que les sean ajenas. Quienes violen estas disposiciones quedarán sujetos a lo que dispone la Ley Penal de la Materia.
+Los uniformes y las divisas en el Ejército, Fuerza Aérea y Guardia Nacional, estarán especificados en el reglamento respectivo y son de su uso exclusivo, por lo que no podrán ser utilizados por personas, corporaciones o dependencias que les sean ajenas. Quienes violen estas disposiciones quedarán sujetos a lo que dispone la ley penal de la materia.
+
+*Artículo reformado DOF 16-07-2025*
 
 ## TITULO QUINTO · PERSONAL DEL EJERCITO Y FUERZA AEREA MEXICANOS
 
@@ -1379,41 +1436,59 @@ IV. Tropa.
 
 Los grados en el orden decreciente son como sigue:
 
-I. Generales en el Ejército y Fuerza Aérea:
+I. Generales en el Ejército, Fuerza Aérea y Guardia Nacional:
+
+*Párrafo reformado DOF 16-07-2025*
 
 A. General de División;
 
-B. General de Brigada o General de Ala; y
+B. General de Brigada o General de Ala, y
+
+*Apartado reformado DOF 16-07-2025*
 
 C. General Brigadier o General de Grupo.
 
-II. Jefes en el Ejército y Fuerza Aérea:
+II. Jefes en el Ejército, Fuerza Aérea y Guardia Nacional:
+
+*Párrafo reformado DOF 16-07-2025*
 
 A. Coronel;
 
-B. Teniente Coronel; y
+B. Teniente Coronel, y
+
+*Apartado reformado DOF 16-07-2025*
 
 C. Mayor.
 
-III. Oficiales en el Ejército y Fuerza Aérea:
+III. Oficiales en el Ejército, Fuerza Aérea y Guardia Nacional:
+
+*Párrafo reformado DOF 16-07-2025*
 
 A. Capitán Primero;
 
 B. Capitán Segundo;
 
-C. Teniente; y
+C. Teniente, y
+
+*Apartado reformado DOF 16-07-2025*
 
 D. Subteniente.
 
-IV. Tropa en el Ejército y Fuerza Aérea.
+IV. Tropa en el Ejército, Fuerza Aérea y Guardia Nacional:
+
+*Párrafo reformado DOF 16-07-2025*
 
 A. Clases.
 
 a. Sargento Primero;
 
-b. Sargento Segundo; y
+b. Sargento Segundo;
 
-c. Cabo; y
+*Inciso reformado DOF 16-07-2025*
+
+c. Cabo, y
+
+*Inciso reformado DOF 16-07-2025*
 
 B. Soldado.
 
@@ -1469,13 +1544,19 @@ Militares son las mujeres y los hombres que legalmente pertenecen a las Fuerzas 
 
 ##### ARTICULO 133.
 
-Los militares en el Ejército y Fuerza Aérea, atendiendo a la clase de servicios que desempeñan, se clasifican en:
+Los militares en el Ejército, Fuerza Aérea y Guardia Nacional, atendiendo a la clase de servicios que desempeñan, se clasifican en:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I. De Arma;
 
-II. De Servicio; y
+II. De Servicio, y
 
-III. Auxiliares.
+*Fracción reformada DOF 16-07-2025*
+
+III. De Guardia Nacional.
+
+*Fracción reformada DOF 16-07-2025*
 
 ##### ARTICULO 134.
 
@@ -1487,7 +1568,9 @@ Son Militares de Servicio, los que técnicamente se educan para el mando, adiest
 
 ##### ARTICULO 136.
 
-Son Militares Auxiliares, los que desempeñan actividades técnicas y profesionales exclusivamente en los servicios del Ejército y Fuerza Aérea; mientras pertenezcan a esta clase, su permanencia en las Fuerzas Armadas, será fijada en el contrato respectivo.
+Derogado
+
+*Artículo derogado DOF 16-07-2025*
 
 ### CAPITULO III · SITUACION DE LOS MILITARES
 
@@ -1567,7 +1650,9 @@ El personal de los Servicios encuadrado en las pequeñas unidades de las Armas d
 
 ##### ARTICULO 147.
 
-El personal Auxiliar del Ejército y Fuerza Aérea, será utilizado exclusivamente en comisiones del servicio propias de su Profesión o Especialidad. Cuando se requiera y después de recibir el adiestramiento militar apropiado desempeñará servicios económicos y de armas. Por ningún motivo se le asignarán funciones que específicamente correspondan a los ayudantes de los Altos Funcionarios y de Agregados Militares en el extranjero, ni deberán estar a disposición.
+El personal especialista del Ejército y Fuerza Aérea Mexicanos, será utilizado exclusivamente en comisiones del servicio propias de su profesión o especialidad. Cuando se requiera y después de recibir el adiestramiento militar apropiado desempeñará servicios económicos y de armas.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### ARTICULO 148.
 
@@ -1591,15 +1676,13 @@ II. Por enganche voluntario, seleccionando a los individuos que lo soliciten, ba
 
 ##### ARTICULO 150.
 
-El personal civil o militar que sea admitido para efectuar Cursos de Formación en los Planteles de Educación Militar, deberá firmar contrato o compromiso, respectivamente, en el que se establezca que queda obligado a servir al Ejército y Fuerza Aérea, como mínimo, un tiempo doble al que haya durado el Curso correspondiente.
+El personal civil o militar que sea admitido para efectuar cursos de formación en los planteles de educación militar deberá firmar un contrato o compromiso, respectivamente, en el que se establezca que queda obligado a servir al Ejército, Fuerza Aérea y Guardia Nacional, como mínimo, un tiempo doble al que haya durado el curso correspondiente.
 
-Los miembros del Ejército y Fuerza Aérea, que sean designados o autorizados a su solicitud, para efectuar Cursos de Capacitación, Actualización, Aplicación, Especialización, Perfeccionamiento, de Postgraduados, Superiores y otros en el país, además del tiempo a que ya están obligados por disposición legal o por compromiso suscrito, servirán un año adicional por cada año o fracción igual o mayor a seis meses y, en el supuesto que dicho periodo sea menor de seis meses, el tiempo adicional será igual a la duración del Curso.
+Los miembros del Ejército, Fuerza Aérea y Guardia Nacional que sean designados o autorizados a su solicitud para efectuar cursos de capacitación, actualización, aplicación, especialización, perfeccionamiento de postgraduados, superiores y otros en el país, además del tiempo a que ya están obligados por disposición legal o por compromiso suscrito, servirán un año adicional por cada año o fracción igual o mayor a seis meses y, en el supuesto que dicho periodo sea menor de seis meses, el tiempo adicional será igual a la duración del curso.
 
-*Párrafo reformado DOF 06-11-2014*
+En todos los casos, cuando los cursos se realicen en el extranjero y a costa del interesado, el tiempo adicional se duplicará y, si las erogaciones son a cargo del erario nacional, el tiempo adicional de servicios se triplicará.
 
-En todos los casos, cuando los Cursos se realicen en el extranjero y a costa del interesado, el tiempo adicional se duplicará y, si las erogaciones son a cargo del Erario Nacional, el tiempo adicional de servicios se triplicará.
-
-*Párrafo adicionado DOF 06-11-2014*
+*Artículo reformado DOF 06-11-2014, 16-07-2025*
 
 ##### ARTICULO 151.
 
@@ -1609,17 +1692,21 @@ Los Generales, Jefes, Oficiales y Sargentos graduados en los Planteles Militares
 
 El personal Profesionista y Técnico que requiera el activo de los Servicios del Ejército y Fuerza Aérea, de cuyas especialidades no existan Escuelas o Cursos Militares de Formación, podrá proceder:
 
-I. De los militares de Arma y de Servicio que lo soliciten y que acrediten con Título Profesional, Diploma o Certificado, según corresponda, los conocimientos respectivos. Estos militares cubrirán las vacantes existentes con la jerarquía que ostenten o cuando deban tener una superior de acuerdo con la presente Ley, con esta última jerarquía.
+I. De los militares de Arma y de Servicio que lo soliciten y que acrediten con título profesional, diploma o certificado, según corresponda, los conocimientos respectivos. Estos militares cubrirán las vacantes existentes con la jerarquía que ostenten o cuando deban tener una superior de acuerdo con la presente Ley, con esta última jerarquía.
 
-*Fe de erratas a la fracción DOF 13-02-1987*
+*Fe de erratas a la fracción DOF 13-02-1987. Reformada DOF 16-07-2025*
 
-II. Reclutándolo de los egresados de las Escuelas y Universidades civiles, que acrediten con Título Profesional, Diploma o Certificado, según corresponda, los conocimientos respectivos. Causarán alta en los Servicios con el carácter de militares auxiliares, con la jerarquía inicial que para su Especialidad establece esta Ley y deberán efectuar el Curso de Capacitación Militar correspondiente.
+II. Reclutándolo de los egresados de las escuelas y universidades civiles que acrediten con título profesional, diploma o certificado, según corresponda, los conocimientos respectivos. Causarán alta en los servicios, con jerarquía inicial que para su especialidad establece esta Ley y deberán efectuar el curso de capacitación militar correspondiente.
+
+*Fracción reformada DOF 16-07-2025*
 
 III. En todos los casos los militares tendrán preferencia para ocupar las plazas de que se trata.
 
 ##### ARTICULO 153.
 
-La Secretaría de la Defensa Nacional determinará el tiempo de duración de los contratos de enganche; para el personal que sea aceptado para prestar servicios en el Ejército y Fuerza Aérea en la clase de Arma o Servicio, no podrá exceder de tres años y para el que lo sea en la clase de Auxiliares no excederá de cinco años.
+La Secretaría de la Defensa Nacional determinará el tiempo de duración de los contratos de enganche; para el personal que sea aceptado para prestar servicios en el Ejército, Fuerza Aérea y Guardia Nacional en la clase de Arma, Servicio o Guardia Nacional, no podrá exceder de tres años.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### ARTICULO 154.
 
@@ -1629,13 +1716,15 @@ En el caso de los Soldados, el total de tiempo de servicios de sus contratos de 
 
 ##### ARTICULO 155.
 
-El Alto Mando del Ejército y Fuerza Aérea, otorgará a los militares de la clase de Auxiliares, los grados iniciales con que ingresarán a las Fuerzas Armadas, de conformidad con lo estipulado para cada Especialidad en los Artículos 193 y 195 de la presente Ley.
+El Alto Mando del Ejército, Fuerza Aérea y Guardia Nacional, otorgará a los militares especialistas, los grados iniciales con que ingresarán a las Fuerzas Armadas, de conformidad con lo estipulado para cada especialidad en los artículos 193 y 195 de la presente Ley.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### ARTICULO 156.
 
-El personal de Militares Auxiliares que ostente grados comprendidos en la clasificación de Tropa, podrá ser reenganchado por períodos que no excederán de cinco años, tantas veces como a juicio de la Secretaría de la Defensa Nacional, considere necesarios sus servicios, hasta el límite de edad para permanecer en el Servicio Activo que señala la Ley de la materia.
+Derogado
 
-*Fe de erratas al artículo DOF 13-02-1987*
+*Fe de erratas al artículo DOF 13-02-1987. Derogado DOF 16-07-2025*
 
 Del Adiestramiento
 
@@ -1645,7 +1734,9 @@ El adiestramiento militar, en el Ejército y Fuerza Aérea, es obligatorio para 
 
 ##### ARTICULO 158.
 
-Los Cursos de Capacitación para los militares Auxiliares, se les impartirán a su ingreso a los Servicios del Ejército y Fuerza Aérea, conforme a lo que establezca el Plan General de Educación Militar.
+Los cursos de capacitación para los militares a que se refiere el artículo 152, fracción II de esta Ley, se les impartirán a su ingreso en los Servicios del Ejército y Fuerza Aérea Mexicanos, conforme a lo que establezca el Plan General de Educación Militar.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### ARTICULO 159.
 
@@ -1673,33 +1764,59 @@ El personal de las clases de Arma y de Servicio del Ejército y Fuerza Aérea, a
 
 ##### ARTICULO 163.
 
-Es facultad del Alto Mando, otorgar a los militares de la clase de Auxiliares, según corresponda, los diferentes grados comprendidos en la clasificación de Tropa, siempre que exista vacante.
+Derogado
+
+*Artículo derogado DOF 16-07-2025*
 
 De las Reclasificaciones
 
 ##### ARTICULO 164.
 
-El personal del activo del Ejército y Fuerza Aérea, podrá ser reclasificado de:
+El personal del activo del Ejército, Fuerza Aérea y Guardia Nacional, podrá ser reclasificado de:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I. Una Fuerza Armada a otra;
 
-II. Un Arma a Otra;
+II. Un Arma a otra;
 
-III. Un Arma a un Servicio;
+*Fracción reformada DOF 16-07-2025*
 
-IV. Un Servicio a un Arma;
+III. Un Arma a Guardia Nacional o a un Servicio;
 
-V. Un Servicio a Otro, y
+*Fracción reformada DOF 16-07-2025*
 
-VI. Una Especialidad a Otra.
+IV. Un Servicio a un Arma o Guardia Nacional;
 
-Las reclasificaciones se realizarán para satisfacer las necesidades del Ejército o de la Fuerza Aérea Mexicanos y podrán llevarse a cabo por disposición del Secretario de la Defensa Nacional en casos específicos o por concurso en el que el interesado satisfaga los requisitos que se establezcan en la convocatoria respectiva.
+*Fracción reformada DOF 16-07-2025*
 
-En el caso de la fracción IV de este artículo, la reclasificación sólo procederá por disposición del Secretario de la Defensa Nacional y, en tiempo de paz, el interesado deberá manifestar su consentimiento para esta reclasificación.
+IV BIS. De Guardia Nacional a un Arma o a un Servicio;
 
-En los supuestos de reclasificación por disposición del Secretario de la Defensa Nacional, el personal deberá satisfacer los requisitos que para el efecto se establezcan, así como realizar y aprobar previamente el curso de capacitación que corresponda y la nueva Patente o Nombramiento deberá expedirse con la antigüedad que posea el interesado en su grado.
+*Fracción adicionada DOF 16-07-2025*
 
-Para el caso de que la reclasificación sea por concurso en el que el interesado haya satisfecho los requisitos establecidos en la convocatoria respectiva, se concederá siempre que exista vacante, y la nueva Patente o Nombramiento deberá expedirse con la fecha en que se verifique la reclasificación.
+V. Un Servicio a otro, y
+
+*Fracción reformada DOF 16-07-2025*
+
+VI. Una especialidad a otra.
+
+*Fracción reformada DOF 16-07-2025*
+
+Las reclasificaciones se realizarán para satisfacer las necesidades del Ejército, Fuerza Aérea y Guardia Nacional y podrán llevarse a cabo por disposición de la persona titular de la Secretaría de la Defensa Nacional en casos específicos o por concurso en el que la persona interesada satisfaga los requisitos que se establezcan en la convocatoria respectiva.
+
+*Párrafo reformado DOF 16-07-2025*
+
+En el caso de la fracción IV de este artículo, la reclasificación sólo procederá por disposición de la persona titular de la Secretaría de la Defensa Nacional y, en tiempo de paz, la persona interesada deberá manifestar su consentimiento para esta reclasificación.
+
+*Párrafo reformado DOF 16-07-2025*
+
+En los supuestos de reclasificación por disposición de la persona titular de la Secretaría de la Defensa Nacional, el personal deberá satisfacer los requisitos que para el efecto se establezcan, así como realizar y aprobar previamente el curso de capacitación que corresponda y la nueva patente o nombramiento deberá expedirse con la antigüedad que posea la persona interesada en su grado.
+
+*Párrafo reformado DOF 16-07-2025*
+
+Para el caso de que la reclasificación sea por concurso en el que la persona interesada haya satisfecho los requisitos establecidos en la convocatoria respectiva, se concederá siempre que exista vacante y la nueva patente o nombramiento deberá expedirse con la fecha en que se verifique la reclasificación.
+
+*Párrafo reformado DOF 16-07-2025*
 
 En cualquiera de los casos de reclasificación, deberá cancelarse la Patente o Nombramiento anterior.
 
@@ -1709,15 +1826,21 @@ De la Veteranización
 
 ##### ARTICULO 165.
 
-El personal Auxiliar del Ejército y Fuerza Aérea, mientras tenga asignados grados que correspondan a la clasificación de Tropa, no podrá pasar a la clase de Servicio.
+Derogado
+
+*Artículo derogado DOF 16-07-2025*
 
 ##### ARTICULO 166.
 
-El personal de Oficiales, Jefes y Generales Auxiliares, pasará a la clase de Servicio después de cinco años ininterrumpidos de servicios en su Especialidad, siempre que a juicio de la Secretaría de la Defensa Nacional, sus actividades se consideren utilizables para el Ejército y Fuerza Aérea.
+Derogado
+
+*Artículo derogado DOF 16-07-2025*
 
 ##### ARTICULO 167.
 
-La Veteranización del personal Auxiliar se sujetará además de lo dispuesto en el Artículo anterior, a los requisitos establecidos sobre aptitud profesional, buena conducta militar y civil y buena salud y capacidad física. Aquel personal que no sea acreedor a este beneficio, causará baja del activo del Ejército y Fuerza Aérea al cumplir el tiempo de servicios especificados en su contrato de enganche.
+Derogado
+
+*Artículo derogado DOF 16-07-2025*
 
 De las Vacaciones
 
@@ -1735,7 +1858,9 @@ De las Bajas
 
 ##### ARTICULO 170.
 
-La baja es la separación definitiva de los miembros del Ejército y Fuerza Aérea, del activo de dichas Instituciones y procederá por ministerio de Ley o por Acuerdo del Secretario de la Defensa Nacional en los siguientes casos:
+La baja es la separación definitiva de los miembros del Ejército y Fuerza Aérea Mexicanos, del activo de dichas instituciones y procederá por ministerio de ley o por acuerdo de la persona titular de la Secretaría de la Defensa Nacional en los siguientes casos:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I. Procede por ministerio de Ley:
 
@@ -1743,41 +1868,51 @@ A. Por Muerte; y
 
 B. Por sentencia ejecutoriada que la ordene, dictada por Tribunal competente del Fuero Militar. En estos casos la Secretaría de la Defensa Nacional, deberá girar las órdenes que procedan para que la baja surta sus efectos.
 
-II. Procede por acuerdo del Secretario de la Defensa Nacional:
+II. Procede por acuerdo de la persona titular de la Secretaría de la Defensa Nacional:
 
-A. Por Solicitud del interesado que sea aceptada;
+*Párrafo reformado DOF 16-07-2025*
 
-B. Por ser declarado el militar prófugo de la justicia, por el Tribunal Militar al que hubiere sido consignado, sin perjuicio del proceso que se le siga y siempre que dure en esta situación más de tres meses.
+A. Por solicitud de la persona interesada que sea aceptada;
 
-En este caso, antes de girarse la orden de baja, se le emplazará por medio de publicación en la Orden General de la Plaza de México, expresándose el fundamento y motivo, a fin de que dentro del término de quince días a partir de la publicación, manifieste a la Dirección de su Arma o Servicio lo que estime necesario en su defensa; expirado el plazo sin que comparezca por escrito o personalmente, se le tendrá por conforme;
+*Apartado reformado DOF 16-07-2025*
+
+B. Por ser declarado el militar prófugo de la justicia por el Tribunal Militar al que hubiere sido consignado, sin perjuicio del proceso que se le siga y siempre que dure en esta situación más de tres meses.
+
+En este caso, antes de girarse la orden de baja, se le emplazará por medio de publicación en la Orden General de la Plaza de México, expresándose el fundamento y motivo, a fin de que, dentro del término de quince días a partir de la publicación, manifieste a la dirección de su Arma o Servicio lo que estime necesario en su defensa; expirado el plazo sin que comparezca por escrito o personalmente, se le tendrá por conforme;
+
+*Apartado reformado DOF 16-07-2025*
 
 C. Por desaparición del militar, comprobada esta circunstancia mediante los partes oficiales, siempre que dure en esta situación más de tres meses, en caso de que el individuo de que se trate apareciera y justifique su ausencia, será reincorporado al activo;
 
-D. Por observar mala conducta determinada por el Consejo de Honor de la Unidad, Dependencia o Establecimiento de Educación Militar a que pertenezcan, o por colocarse en situación de no poder cumplir con sus obligaciones militares, por causas no imputables a la Secretaría de la Defensa Nacional, tratándose del personal de Tropa, de los militares de la clase de Auxiliares y de los discentes del Sistema Educativo Militar, a quienes se les otorgará la garantía de audiencia en su defensa;
+D. Por observar mala conducta determinada por el Consejo de Honor de la unidad, dependencia o establecimiento de educación militar a que pertenezcan, o por colocarse en situación de no poder cumplir con sus obligaciones militares, por causas no imputables a la Secretaría de la Defensa Nacional, tratándose del personal de Tropa y de las personas discentes del Sistema Educativo Militar, a quienes se les otorgará la garantía de audiencia en su defensa;
 
-*Inciso reformado DOF 01-06-2011, 03-05-2024*
+*Apartado reformado DOF 01-06-2011, 03-05-2024, 16-07-2025*
 
-E. Los Militares Auxiliares causarán baja, además cuando no se consideren necesarios sus servicios o a consecuencia de cambios orgánicos en las estructuras de las Unidades o Dependencias. En estos casos, también será oído en defensa el afectado.
+E. Derogado
 
-Si la baja se le da al Auxiliar sin que la hubiera motivado su mala conducta y habiendo prestado más de cinco años de servicios, tendrá derecho a una compensación que deberá otorgar el Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, cuyo monto será el equivalente al fijado para el retiro con el grado que tenía al ser dado de baja;
+*Apartado reformado DOF 01-06-2011. Derogado DOF 16-07-2025*
 
-*Párrafo reformado DOF 01-06-2011*
+F. Por adquirir otra nacionalidad, y
 
-F. Por adquirir otra nacionalidad;
+*Apartado adicionado DOF 23-01-1998. Reformado DOF 01-06-2011, 09-09-2022, 16-07-2025*
 
-*Inciso adicionado DOF 23-01-1998. Reformado DOF 01-06-2011, 09-09-2022*
+G. La rescisión del contrato de enganche o del de su renovación, para las y los Soldados, Cabos y discentes del Sistema Educativo Militar, a quienes se les otorgará la garantía de audiencia dentro de los quince días hábiles siguientes al de su notificación en los términos del Reglamento de Reclutamiento de Personal para el Ejército, Fuerza Aérea y Guardia Nacional.
 
-G. La rescisión del contrato de enganche o del de su renovación, para las y los Soldados, Cabos y discentes del Sistema Educativo Militar, a quienes se les otorgará la garantía de audiencia dentro de los quince días hábiles siguientes al de su notificación en los términos del Reglamento de Reclutamiento de Personal para el Ejército y Fuerza Aérea Mexicanos, y
-
-*Inciso adicionado DOF 01-06-2011. Reformado DOF 06-11-2014, 09-09-2022, 03-05-2024*
+*Apartado adicionado DOF 01-06-2011. Reformado DOF 06-11-2014, 09-09-2022, 03-05-2024, 16-07-2025*
 
 H. [Para el personal de Tropa y de los militares de la clase de Auxiliares asignado a la Guardia Nacional, por remoción, previo otorgamiento de garantía de audiencia.]
 
-*Inciso adicionado DOF 09-09-2022*
+*Apartado adicionado DOF 09-09-2022*
 
-*Inciso declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 25-04-2023 y publicada DOF 20-09-2023*
+*Apartado declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 25-04-2023 y publicada DOF 20-09-2023*
 
-Salvo los casos de la Fracción I apartado A y Fracción II apartado E, la baja del Ejército y Fuerza Aérea, implica la pérdida del derecho a reclamar prestaciones o beneficios con base en el tiempo de servicios que se tuvo y en todos los casos el de usar uniformes, condecoraciones y divisas militares.
+Salvo el caso de la fracción I, apartado A, la baja del Ejército y Fuerza Aérea Mexicanos, implica la pérdida del derecho a reclamar prestaciones o beneficios con base en el tiempo de servicios que se tuvo y en todos los casos el de usar uniformes, condecoraciones y divisas militares.
+
+*Párrafo reformado DOF 16-07-2025*
+
+Sin perjuicio de lo señalado en el presente artículo, el acuerdo de baja respectivo podrá emitirse por la persona titular de la dirección general que controla técnica y administrativamente al personal de que se trate, de acuerdo con lo previsto en la presente Ley, el Reglamento Interior de la Secretaría de la Defensa Nacional y demás ordenamientos aplicables.
+
+*Párrafo adicionado DOF 16-07-2025*
 
 De las Licencias
 
@@ -2095,25 +2230,39 @@ De Subteniente a General de Brigada;
 
 C. De Transmisiones.
 
-De Soldado a General de Brigada; y
+De Soldado a General de Brigada, y
+
+*Párrafo reformado DOF 16-07-2025*
 
 D. Especialistas del Servicio de Transmisiones.
 
 De Soldado a Teniente Coronel.
 
-V. De Materiales de Guerra, que se divide en dos grupos:
+V. De Materiales de Guerra, que se divide en tres grupos:
+
+*Párrafo reformado DOF 16-07-2025*
 
 A. Ingenieros Industriales.
 
-De Subteniente a General de Brigada, y
+De Subteniente a General de Brigada;
+
+*Párrafo reformado DOF 16-07-2025*
 
 *Inciso reformado DOF 01-06-2011*
 
 B. De Materiales de Guerra.
 
-De Soldado a Coronel.
+De Soldado a Coronel, y
+
+*Párrafo reformado DOF 16-07-2025*
 
 *Inciso reformado DOF 06-11-2014*
+
+C. De operarios de industria militar.
+
+De Soldado a Capitán Primero.
+
+*Apartado adicionado DOF 16-07-2025*
 
 VI. De Transportes, que se divide en cuatro grupos:
 
@@ -2127,7 +2276,9 @@ De Cabo a Capitán Segundo;
 
 C. Motociclistas.
 
-De Cabo a Subteniente; y
+De Cabo a Subteniente, y
+
+*Párrafo reformado DOF 16-07-2025*
 
 D. Especialistas del Servicio de Transportes.
 
@@ -2157,7 +2308,7 @@ D. Especialistas del Servicio de Administración.
 
 De Soldado a Teniente Coronel, y
 
-*Párrafo reformado DOF 03-05-2023*
+*Párrafo reformado DOF 03-05-2023, 16-07-2025*
 
 E. Pagadores.
 
@@ -2165,9 +2316,17 @@ De Capitán Segundo a Coronel.
 
 *Inciso adicionado DOF 03-05-2023*
 
-VIII. De Intendencia.
+VIII. De Intendencia, que se divide en dos grupos:
 
-De Soldado a General de Brigada.
+A. De Intendencia.
+
+De Soldado a General de Brigada, y
+
+B. Especialistas del Servicio de Intendencia.
+
+De Soldado a Capitán Primero.
+
+*Fracción reformada DOF 16-07-2025*
 
 IX. De Sanidad, que se divide en cinco grupos:
 
@@ -2191,7 +2350,9 @@ De Soldado a Coronel;
 
 D. Enfermeras.
 
-De Soldado a Coronel; y
+De Soldado a Coronel, y
+
+*Párrafo reformado DOF 16-07-2025*
 
 *Inciso reformado DOF 06-11-2014*
 
@@ -2227,7 +2388,9 @@ XII. De Informática, que se divide en dos grupos:
 
 A. Ingeniero en Computación e Informática.
 
-De Subteniente a General de Brigada; y
+De Subteniente a General de Brigada, y
+
+*Párrafo reformado DOF 16-07-2025*
 
 B. Especialistas del Servicio de Informática.
 
@@ -2239,19 +2402,27 @@ XII BIS. Del Servicio de Archivo, que se divide en cinco grupos:
 
 A. Licenciados en Archivonomía.
 
-De Subteniente a Teniente Coronel.
+De Subteniente a Teniente Coronel;
+
+*Párrafo reformado DOF 16-07-2025*
 
 B. Licenciados en Historia.
 
-De Subteniente a Teniente Coronel.
+De Subteniente a Teniente Coronel;
+
+*Párrafo reformado DOF 16-07-2025*
 
 C. Licenciados en Biblioteconomía.
 
-De Subteniente a Teniente Coronel.
+De Subteniente a Teniente Coronel;
+
+*Párrafo reformado DOF 16-07-2025*
 
 D. Archivistas.
 
-De Soldado a Teniente Coronel.
+De Soldado a Teniente Coronel, y
+
+*Párrafo reformado DOF 16-07-2025*
 
 E. Especialistas del Servicio de Archivo.
 
@@ -2271,7 +2442,9 @@ De Subteniente a General Brigadier;
 
 B. Aerologistas.
 
-De Subteniente a Coronel; y
+De Subteniente a Coronel, y
+
+*Párrafo reformado DOF 16-07-2025*
 
 C. Especialistas del Servicio Meteorológico.
 
@@ -2397,7 +2570,9 @@ El personal del activo únicamente podrá ocupar un lugar en un solo esfalafón 
 
 ##### ARTICULO 198.
 
-Los militares auxiliares no tendrán escalafones; para su control, cada una de las Direcciones de los Servicios correspondientes o quienes hagan sus veces, llevarán un registro organizado por grados, antigüedad y especialidades.
+Los militares especialistas no tendrán escalafones; para su control, cada una de las direcciones de los Servicios correspondientes o quienes hagan sus veces, llevarán un registro organizado por grados, antigüedad y especialidades.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### ARTICULO 199.
 
@@ -2455,13 +2630,15 @@ La Comandancia de la Fuerza Aérea, las Direcciones Generales y los Departamento
 
 ##### ARTICULO 206.
 
-El Gobierno Federal proporcionará los medios al personal del Ejército y Fuerza Aérea: vestuario, equipo, alimentación y alojamiento cuando el servicio se preste en Instalaciones militares; viáticos suficientes cuando el servicio no se desempeñe en ellas; pasajes, transporte de menaje de casa y pagas de marcha, cuando el cambio de radicación obedezca a órdenes de autoridad competente; y demás prestaciones que exija el servicio.
+El Gobierno Federal proporcionará los medios al personal del Ejército, Fuerza Aérea y Guardia Nacional: vestuario; equipo; alimentación y alojamiento cuando el servicio se preste en instalaciones militares; viáticos suficientes cuando el servicio no se desempeñe en ellas; pasajes; transporte de menaje de casa y pagas de marcha, cuando el cambio de radicación obedezca a órdenes de autoridad competente, y demás prestaciones que exija el servicio.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### ARTICULO 207.
 
-La Secretaría de la Defensa Nacional hará con oportunidad las previsiones de gasto público que habrá de realizarse para el sostenimiento del Ejército y Fuerza Aérea, a fin de que puedan cumplir con las misiones generales que tienen encomendadas, dichas previsiones deberán incluir también los recursos económicos para cubrir los conceptos señalados en el Artículo anterior, debiendo observarse las normas contenidas en la Ley Federal de Presupuesto y Responsabilidad Hacendaria, así como el reglamento de ésta, o los Ordenamientos que los substituyan.
+La Secretaría de la Defensa Nacional hará con oportunidad las previsiones de gasto público que habrá de realizarse para el sostenimiento del Ejército, Fuerza Aérea y Guardia Nacional, a fin de que puedan cumplir con las misiones generales que tienen encomendadas, dichas previsiones deberán incluir también los recursos económicos para cubrir los conceptos señalados en el artículo anterior, debiendo observarse las normas contenidas en la Ley Federal de Presupuesto y Responsabilidad Hacendaria, así como el reglamento de ésta, o los ordenamientos que los substituyan.
 
-*Artículo reformado DOF 21-06-2018*
+*Artículo reformado DOF 21-06-2018, 16-07-2025*
 
 ### CAPITULO III · RECURSOS ANIMALES
 
@@ -2469,7 +2646,9 @@ La Secretaría de la Defensa Nacional hará con oportunidad las previsiones de g
 
 ##### ARTICULO 208.
 
-Los recursos animales son los necesarios para el Ejército y Fuerza Aérea en el cumplimiento de sus funciones, tareas y servicios específicos.
+Los recursos animales son los necesarios para el Ejército, Fuerza Aérea y Guardia Nacional en el cumplimiento de sus funciones, tareas y servicios específicos.
+
+*Artículo reformado DOF 16-07-2025*
 
 ## TITULO SEPTIMO · DE LOS EDIFICIOS E INSTALACIONES
 
@@ -2479,9 +2658,9 @@ Los recursos animales son los necesarios para el Ejército y Fuerza Aérea en el
 
 ##### ARTICULO 209.
 
-Los edificios e instalaciones del Ejército y Fuerza Aérea son de carácter permanente o transitorio y comprenden bienes muebles, construcciones, terrenos, Campos Militares, Bases Aéreas y Aeródromos, destinados al alojamiento y operación de las Unidades y el establecimiento de Dependencias, Cuarteles, Oficinas, Almacenes, Parques, Talleres, Prisiones y Juzgados Militares de Control, Hospitales, Escuelas, Criaderos de Ganado, Polígonos de Tiro, así como los destinados al adiestramiento, experimentación, pruebas y Unidades Habitacionales y demás necesarios para sus fines.
+Los edificios e instalaciones destinados al Ejército, Fuerza Aérea y Guardia Nacional son de carácter permanente o transitorio y comprenden bienes muebles, construcciones, terrenos, campos militares, bases aéreas y aeródromos, destinados al alojamiento y operación de las Unidades y el establecimiento de dependencias, cuarteles, oficinas, almacenes, parques, talleres, prisiones y juzgados militares de control, hospitales, escuelas, criaderos de ganado, polígonos de tiro, así como los destinados al adiestramiento, experimentación, pruebas y unidades habitacionales y demás necesarios para sus fines.
 
-*Artículo reformado DOF 21-06-2018*
+*Artículo reformado DOF 21-06-2018, 16-07-2025*
 
 ## TRANSITORIOS
 
@@ -2932,3 +3111,33 @@ EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA
 Ciudad de México, a 2 de abril de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Vania Roxana Ávila García, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de abril de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de la Guardia Nacional y se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal; Ley Orgánica del Ejército y Fuerza Aérea Mexicanos; Ley de Educación Militar del Ejército y Fuerza Aérea Mexicanos; Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos; Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas; Ley de Disciplina del Ejército y Fuerza Aérea Mexicanos; del Código de Justicia Militar y del Código Militar de Procedimientos Penales.
+
+*Publicado en el Diario Oficial de la Federación el 16 de julio de 2025*
+
+**Artículo Tercero.-** Se reforman los artículos 11; 16; 20; 21, fracción II; 22; 24; 25; 31; 32; 34, fracciones I, II, III, IV y VII; 76; 79; 81; 83; 85; 87; 89; 91; 93; 95; 95 TER; 95 QUINQUIES; 97; 99; 101; 101 TER; 101 QUINQUIES; 101 SEPTIES; 114; 123; 125; 129, fracción I y apartado B, fracción II y apartado B, fracción III y apartado C y fracción IV y apartado A, incisos b y c; 133, párrafo primero y fracción III; 147; 150; 152, fracciones I y II; 153; 155; 158; 164, párrafos primero y fracciones II, III, IV, V y VI, segundo, tercero, cuarto y quinto; 170, párrafos primero, fracciones II, apartados A, B, D, F y G, y segundo; 193, fracciones IV, apartado C, párrafo segundo, V, párrafo primero, apartado A, párrafo segundo, apartado B, párrafo segundo, VI, apartado C, párrafo segundo, VII, apartado D, párrafo segundo, VIII, IX, apartado D, párrafo segundo, XII, apartado A, párrafo segundo, XII BIS, apartados A, párrafo segundo, B, párrafo segundo, C, párrafo segundo y D, párrafo segundo, y XIII, apartado B, párrafo segundo; 198; 206; 207; 208, y 209, así como la denominación de “INSPECCION Y CONTRALORIA GENERAL DEL EJERCITO Y FUERZA AEREA” prevista en la Sección Segunda del Capítulo III del Título Tercero; se adicionan el artículo 1/o. BIS; al 34, la fracción II BIS; al 67, un párrafo tercero; al 164, párrafo primero, la fracción IV BIS; al 170, un párrafo tercero; al 193, fracciones V, el apartado C, y se derogan los artículos 136; 156; 163; 165; 166; 167, y 170, párrafo primero, fracción II, apartado E, de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se abroga la Ley de la Guardia Nacional, publicada en el Diario Oficial de la Federación el 27 de mayo de 2019.
+
+**Tercero.-** Las disposiciones legales, lineamientos, acuerdos y cualquier otra normativa de carácter general que se hayan emitido como consecuencia de la Ley a que se refiere el transitorio anterior seguirán vigentes hasta en tanto no se emita la normatividad que las sustituya o las deje sin efectos.
+
+**Cuarto.-** Se contará con 180 días, a partir de la entrada en vigor de este Decreto, para realizar las adecuaciones reglamentarias en materia de Guardia Nacional.
+
+**Quinto.-** Los asuntos que se encuentren en trámite al entrar en vigor el presente Decreto se resolverán conforme a las disposiciones legales vigentes al momento del inicio de su tramitación.
+
+**Sexto.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo al presupuesto autorizado para la Secretaría de la Defensa Nacional, por lo que no incrementará su presupuesto regularizable y no se autorizarán recursos adicionales para el presente ejercicio fiscal.
+
+**Séptimo.-** Por lo que hace a la reforma de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, el personal militar que pase de la clasificación de auxiliar a la de especialista y que no cuente con un Nombramiento o Patente, se les extenderá el correspondiente, respetando su antigüedad en el empleo y especialidad.
+
+**Octavo.-** Hasta en tanto la persona titular del Ejecutivo Federal expida el Reglamento de Reclutamiento de Personal para el Ejército, Fuerza Aérea y Guardia Nacional, se aplicará lo dispuesto en el Reglamento vigente en la materia.
+
+Ciudad de México, a 30 de junio de 2025.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. José Luis Montalvo Luna, Secretario.- Sen. Lizeth Sánchez García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de julio de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
