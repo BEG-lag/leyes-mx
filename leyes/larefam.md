@@ -3,27 +3,24 @@ title: Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Naci
 abbreviation: LAREFAM
 slug: larefam
 published_dof: 2003-10-30
-last_reform_dof: 2023-09-20
+last_reform_dof: 2025-07-16
 articles: 78
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LAREFAM.doc
-archived: https://web.archive.org/web/20240405093649/https://www.diputados.gob.mx/LeyesBiblio/doc/LAREFAM.doc
-source_sha256: 52ecd7e9eda8a1e16ead4f36ff4adfaf139af7393c6f2cf70dcf53a7ef769bf8
-retrieved: 2024-04-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LAREFAGN.doc
+source_sha256: 5c2dc8d1bb74530196a55a8bed503d792cc427efb74050cbd73b6f392bb46c07
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/larefam.htm
 history_since: 2003-10-30
 ---
 
-# LEY DE ASCENSOS Y RECOMPENSAS DEL EJÉRCITO Y FUERZA AÉREA MEXICANOS
+# LEY DE ASCENSOS Y RECOMPENSAS DEL EJÉRCITO, FUERZA AÉREA Y GUARDIA NACIONAL
+
+(Antes “Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos”)
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 30 de octubre de 2003
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-09-2022
-
-Declaratoria de invalidez de artículos por Sentencia de la SCJN DOF 20-09-2023 y notificados los puntos resolutivos previamente al Congreso de la Unión para efectos legales el 25-04-2023
-
-> Nota de vigencia de los efectos de la declaratoria de invalidez: La declaratoria de invalidez del artículo 1º, párrafo segundo, de esta Ley, contenido en el “Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal; de la Ley de la Guardia Nacional; de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, y de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, en Materia de Guardia Nacional y Seguridad Pública”, publicado en el Diario Oficial de la Federación el 9 de septiembre de 2022; así como de los artículos transitorios tercero, sexto y séptimo del referido Decreto, notificada dicha declaratoria al Congreso de la Unión el 25 de abril de 2023 y publicada en el DOF 20-09-2023, surtirá sus efectos a partir del 1 de enero de 2024.
+Última reforma publicada DOF 16-07-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -35,31 +32,41 @@ DECRETO
 
 "EL CONGRESO DE LOS ESTADOS UNIDOS MEXICANOS, DECRETA:
 
-LEY DE ASCENSOS Y RECOMPENSAS DEL EJÉRCITO Y FUERZA AÉREA MEXICANOS
+LEY DE ASCENSOS Y RECOMPENSAS DEL EJÉRCITO, FUERZA AÉREA Y GUARDIA NACIONAL
+
+*Denominación de la Ley reformada DOF 16-07-2025*
 
 ## TÍTULO PRIMERO · Disposiciones preliminares
 
 #### ARTÍCULO 1.
 
-La presente Ley regula los ascensos y las recompensas de los militares pertenecientes al Ejército y Fuerza Aérea Mexicanos y su aplicación corresponderá al Presidente de los Estados Unidos Mexicanos y a la Secretaría de la Defensa Nacional.
+La presente Ley regula los ascensos y las recompensas del personal militar pertenecientes al Ejército, Fuerza Aérea y Guardia Nacional, su aplicación corresponderá a la persona titular de la Presidencia de los Estados Unidos Mexicanos y a la Secretaría de la Defensa Nacional.
 
-[Asimismo, es aplicable al personal de las citadas Fuerzas Armadas que se encuentre asignado en la Guardia Nacional, homologándosele el tiempo de servicios en esta situación como tiempo en unidades del Ejército y unidades de vuelo de la Fuerza Aérea.]
+*Artículo reformado DOF 09-09-2022*
 
-*Párrafo adicionado DOF 09-09-2022*
+*Artículo declarado parcialmente inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 25-04-2023 y publicada DOF 20-09-2023*
 
-*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 25-04-2023 y publicada DOF 20-09-2023*
+*Artículo reformado DOF 16-07-2025*
 
 #### ARTÍCULO 2.
 
-En la presente Ley se entenderá por:
+Para efectos de esta Ley, se entenderá por:
 
-I. Presidente de la República, el Presidente de los Estados Unidos Mexicanos;
+*Párrafo reformado DOF 16-07-2025*
+
+I. Presidencia de la República, la persona titular de la Presidencia de los Estados Unidos Mexicanos;
+
+*Fracción reformada DOF 16-07-2025*
 
 II. Secretaría, la Secretaría de la Defensa Nacional;
 
-III. Secretario, el Titular de la Secretaría;
+III. Secretario, la persona titular de la Secretaría;
 
-IV. Ejército y Fuerza Aérea, el Ejército y Fuerza Aérea Mexicanos;
+*Fracción reformada DOF 16-07-2025*
+
+IV. Ejército, Fuerza Aérea y Guardia Nacional, el Ejército Mexicano, la Fuerza Aérea Mexicana y la Guardia Nacional;
+
+*Fracción reformada DOF 16-07-2025*
 
 V. Ley Orgánica, la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos;
 
@@ -67,21 +74,25 @@ VI. Ley, la presente Ley;
 
 VII. Reglamento, el Reglamento de la Ley;
 
-VIII. Ascenso, el acto de mando mediante el cual es conferido al militar un grado superior en el orden jerárquico dentro de la escala que fija la Ley Orgánica;
+VIII. Ascenso, el acto de mando mediante el cual es conferido al militar un grado superior en el orden jerárquico dentro de la escala que fija la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos y la Ley de la Guardia Nacional;
 
-IX. Recompensas, las condecoraciones, menciones honoríficas, distinciones y citaciones que se otorgan a las personas civiles o militares, unidades o dependencias del Ejército y Fuerza Aérea, para premiar su heroísmo, capacidad profesional, servicios a la Patria o demás hechos meritorios;
+*Fracción reformada DOF 16-07-2025*
 
-X. Concursante, el militar con jerarquía hasta de Mayor del Ejército o de la Fuerza Aérea que sustenta exámenes para cubrir una vacante en el grado inmediato superior;
+IX. Recompensas, las condecoraciones, menciones honoríficas, distinciones y citaciones que se otorgan a las personas civiles o militares, unidades o dependencias del Ejército, Fuerza Aérea y Guardia Nacional para premiar su heroísmo, capacidad profesional, servicios a la Patria o demás hechos meritorios;
 
-*Fracción reformada DOF 05-08-2011*
+*Fracción reformada DOF 16-07-2025*
+
+X. Concursante, el militar con jerarquía hasta de Mayor del Ejército, Fuerza Aérea y Guardia Nacional que sustenta exámenes para cubrir una vacante en el grado inmediato superior;
+
+*Fracción reformada DOF 05-08-2011, 16-07-2025*
 
 XI. Participante, el militar que es evaluado con el fin de ser propuesto para un ascenso, y
 
 *Fracción reformada DOF 05-08-2011*
 
-XII. Militares, son las mujeres y los hombres que legalmente pertenecen al Ejército y Fuerza Aérea, con un grado de la escala jerárquica. Estarán sujetos a las obligaciones y derechos que para ellos establecen la Constitución, la presente Ley y demás ordenamientos castrenses.
+XII. Militares, son las mujeres y los hombres que legalmente forman parte del Ejército, Fuerza Aérea y Guardia Nacional, con un grado de la escala jerárquica. Estarán sujetos a las obligaciones y derechos que para ellos establecen la Constitución, la presente Ley, los ordenamientos castrenses y la Ley de la Guardia Nacional.
 
-*Fracción adicionada DOF 05-08-2011*
+*Fracción adicionada DOF 05-08-2011. Reformada DOF 16-07-2025*
 
 ## TÍTULO SEGUNDO · De los ascensos
 
@@ -89,9 +100,11 @@ XII. Militares, son las mujeres y los hombres que legalmente pertenecen al Ejér
 
 #### ARTÍCULO 3.
 
-El ascenso de los Generales, Jefes y Oficiales del Ejército y Fuerza Aérea, es facultad exclusiva del Presidente de la República, quien la ejercerá con arreglo a las disposiciones de esta Ley.
+El ascenso de los Generales, Jefes y Oficiales del Ejército, Fuerza Aérea y Guardia Nacional, es facultad exclusiva de la persona titular de la Presidencia de la República, quien la ejercerá con arreglo a las disposiciones de esta Ley.
 
-Sin perjuicio de lo dispuesto en el párrafo que antecede, el ascenso de Oficiales podrá ser determinado por el Secretario, previo acuerdo del Presidente de la República.
+Sin perjuicio de lo dispuesto en el párrafo que antecede, el ascenso de oficiales podrá ser determinado por la persona titular de la Secretaría, previo acuerdo, de la persona titular de la Presidencia de la República.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### ARTÍCULO 4.
 
@@ -101,9 +114,13 @@ Es facultad del Secretario ascender a los militares de clase de Tropa. Asimismo,
 
 Los ascensos serán conferidos por rigurosa escala jerárquica, en los siguientes términos:
 
-I. De Cabo a Coronel, el ascenso será conferido precisamente dentro del arma o servicio, y
+I. De Cabo a Coronel, el ascenso será conferido precisamente dentro del arma, servicio o de la Guardia Nacional, y
 
-II. De General Brigadier o de Grupo a General de División, no se expresará la procedencia de los militares de arma, pero sí su clasificación técnica, en caso de que cuenten con ella.
+*Fracción reformada DOF 16-07-2025*
+
+II. De General Brigadier o de Grupo a General de División, no se expresará la procedencia de los militares de arma, pero sí su clasificación técnica, en caso de que cuenten con ella o precedida de Guardia Nacional, según corresponda.
+
+*Fracción reformada DOF 16-07-2025*
 
 #### ARTÍCULO 6.
 
@@ -117,7 +134,9 @@ II. En tiempo de guerra.
 
 #### ARTÍCULO 7.
 
-Los ascensos en tiempo de paz tienen por finalidad cubrir las vacantes que ocurran en los cuadros del Ejército o de la Fuerza Aérea, con militares aptos y preparados para el desempeño del grado inmediato superior y, asimismo, estimular a los militares que se encuentren comprendidos en los casos previstos en los artículos 19 y 31 de esta Ley.
+Los ascensos en tiempo de paz tienen por finalidad cubrir las vacantes que ocurran en los cuadros del Ejército, Fuerza Aérea y Guardia Nacional, con militares aptos y preparados para el desempeño del grado inmediato superior y, asimismo, estimular a los militares que se encuentren comprendidos en los casos previstos en los artículos 19 y 31 de esta Ley.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### ARTÍCULO 8.
 
@@ -131,7 +150,9 @@ III. A la buena conducta militar y civil;
 
 IV. A la buena salud;
 
-V. A la aprobación en los cursos de formación, capacitación, de perfeccionamiento o superiores y demás que estatuya la normativa vigente en materia de educación militar para el grado inmediato superior;
+V. A la aprobación en los cursos de formación, capacitación, de perfeccionamiento o superiores y demás que estatuya la normativa vigente en materia de educación militar y policial para el grado inmediato superior;
+
+*Fracción reformada DOF 16-07-2025*
 
 VI. A la aptitud profesional, y
 
@@ -141,13 +162,23 @@ VII. A la capacidad física.
 
 En tiempo de paz, los ascensos serán conferidos mediante las modalidades siguientes:
 
-I. Por propuesta, previo concurso en cada Organismo, para cubrir las plazas de Cabo de las Armas y Servicios y las de Sargento de los Servicios o Especialidades que carezcan de escuela de formación;
+I. Por propuesta, previo concurso en cada organismo, para cubrir las plazas de Cabo de las Armas, Servicios o de la Guardia Nacional y las de Sargento de los servicios o especialidades que carezcan de escuela de formación;
+
+*Fracción reformada DOF 16-07-2025*
 
 II. Por egreso de algún establecimiento de educación militar, al aprobar satisfactoriamente el curso respectivo, de conformidad con lo establecido en el Reglamento Interior de cada plantel militar;
 
-III. Por aprobar satisfactoriamente el cuarto año en las carreras que imparten las Escuelas Militar de Ingenieros y Médico Militar, y ser considerados como pasantes, de conformidad con lo establecido en el Reglamento Interior de cada plantel militar;
+III. Por aprobar satisfactoriamente el cuarto año en las carreras que imparten las Escuelas Militar de Ingeniería, de Medicina y de Odontología, y ser considerados como pasantes, de conformidad con lo establecido en el Reglamento Interior de cada plantel militar;
 
-*Fracción reformada DOF 01-06-2011*
+*Fracción reformada DOF 01-06-2011, 15-04-2025*
+
+III Bis. Por cursar una especialidad con una duración mínima de tres años en la Escuela Militar de Graduados de Sanidad, los Mayores y Oficiales Médicos Cirujanos que tengan derecho a participar en la promoción general, estarán exentos de presentar los exámenes teóricos y podrán ascender por rigurosa escala jerárquica, hasta el grado de Teniente Coronel, siempre y cuando cumplan los demás requisitos establecidos en esta Ley, su reglamento y disposiciones que emita el Estado Mayor Conjunto de la Defensa Nacional;
+
+*Fracción adicionada DOF 15-04-2025*
+
+III Ter. Por acreditar una especialidad con una duración mínima de tres años en la Escuela Militar de Graduados de Sanidad u otra institución educativa, nacional o internacional, los Mayores y Oficiales Médicos Cirujanos que cuenten con cédula profesional y certificado de especialidad avalado por el Comité Normativo Nacional de Consejos de Especialidades Médicas, podrán ascender por rigurosa escala jerárquica hasta Teniente Coronel, siempre y cuando reúnan los demás requisitos establecidos en esta Ley, su reglamento, el artículo 196 de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, así como las disposiciones que emita el Estado Mayor Conjunto de la Defensa Nacional;
+
+*Fracción adicionada DOF 15-04-2025*
 
 IV. Por acreditación de la aptitud profesional en la promoción especial para Subtenientes egresados de las escuelas de formación;
 
@@ -155,9 +186,13 @@ V. Por concurso de selección para cubrir las plazas de Subteniente a Teniente C
 
 a. Promoción de especialistas para Sargentos Primeros de los servicios y especialidades que carecen de escuela de formación, y
 
-b. La promoción general para los Subtenientes hasta Mayores de las armas o servicios.
+b. La promoción general para los Subtenientes hasta Mayores de las armas, servicios o de Guardia Nacional.
 
-VI. Por acuerdo del Presidente de la República, tomando en consideración los resultados de la promoción superior para los ascensos a Coronel y hasta General de División, y
+*Inciso reformado DOF 16-07-2025*
+
+VI. Por acuerdo de la persona titular del Ejecutivo Federal, tomando en consideración los resultados de la promoción superior para los ascensos a Coronel y hasta General de División, y
+
+*Fracción reformada DOF 15-04-2025*
 
 VII. Por los supuestos del artículo 31 de esta Ley.
 
@@ -177,7 +212,9 @@ Las notas contenidas en tales documentos complementarán los datos que arrojen l
 
 Para ascender a Cabo será necesario que el Soldado satisfaga los siguientes requisitos:
 
-I. Haber servido cuando menos un año en el Ejército o Fuerza Aérea, y
+I. Haber servido cuando menos un año en el Ejército, Fuerza Aérea o Guardia Nacional, y
+
+*Fracción reformada DOF 16-07-2025*
 
 II. Satisfacer los requisitos señalados en las fracciones III, IV, VI y VII del artículo 8.
 
@@ -185,7 +222,9 @@ II. Satisfacer los requisitos señalados en las fracciones III, IV, VI y VII del
 
 Para ascender de Cabo a Sargento Segundo y de Sargento Segundo a Sargento Primero, será necesario que el militar satisfaga los siguientes requisitos:
 
-I. Tener una antigüedad mínima de un año en el grado y haber servido durante ella encuadrado en unidades de su arma o en funciones militares propias de su especialidad, cuando se trate de militares de Servicio;
+I. Tener una antigüedad mínima de un año en el grado y haber servido durante ella encuadrado en unidades de su arma o en funciones militares propias de su especialidad, cuando se trate de militares de Servicio y en funciones de la Guardia Nacional;
+
+*Fracción reformada DOF 16-07-2025*
 
 II. Aprobar el curso respectivo en la Escuela de Clases que corresponda, y
 
@@ -195,7 +234,9 @@ III. Satisfacer los requisitos señalados en las fracciones III, IV, VI y VII de
 
 Para ascender de Sargento Primero a Subteniente, será necesario que el militar satisfaga los siguientes requisitos:
 
-I. Tener una antigüedad mínima de un año en el grado y haber servido durante ella encuadrado en unidades de su arma o en funciones militares propias de su especialidad, cuando se trate de militares de Servicio;
+I. Tener una antigüedad mínima de un año en el grado y haber servido durante ella encuadrado en unidades de su arma, en funciones militares propias de su especialidad, cuando se trate de militares de Servicio y su equivalente en la Guardia Nacional, respecto a Unidades y funciones de seguridad pública;
+
+*Fracción reformada DOF 16-07-2025*
 
 II. Aprobar el curso respectivo en la Escuela de Formación que corresponda, y
 
@@ -209,17 +250,23 @@ I. Tener como mínimo 8 años de Servicio a la fecha prevista para el ascenso de
 
 II. Haber prestado 5 años de servicios como mínimo en la especialidad, y
 
-III. Acreditar los conocimientos de su especialidad mediante certificado expedido por la Dirección General de Educación Militar y Rectoría de la Universidad del Ejército y Fuerza Aérea Mexicanos.
+III. Acreditar los conocimientos de su especialidad mediante certificado expedido por la Dirección General de Educación Militar y Rectoría de la Universidad del Ejército, Fuerza Aérea y Guardia Nacional.
+
+*Fracción reformada DOF 16-07-2025*
 
 #### ARTÍCULO 15.
 
 En tiempo de paz, los ascensos de Subteniente hasta Teniente Coronel, sólo serán conferidos en concurso de selección, en el que podrán participar los militares del mismo escalafón y jerarquía para establecer su derecho al ascenso, previa comprobación de las circunstancias señaladas en el artículo 8 de esta Ley.
 
-Quedan exceptuados de esta disposición los ascensos a que se refieren las fracciones II, III, V inciso a, y VII del artículo 9 de esta Ley, los cuales serán conferidos fuera de concurso. Los militares que asciendan con base en la fracción VII del artículo mencionado, estarán obligados a efectuar y aprobar los cursos estatuidos por la normativa vigente en materia de educación militar al momento de su ascenso, para quedar capacitados en el desempeño de su nuevo empleo.
+Quedan exceptuados de esta disposición los ascensos a que se refieren las fracciones II, III, III Ter, V inciso a, y VII del artículo 9 de esta Ley, los cuales serán conferidos fuera de concurso. Los militares que asciendan con base en la fracción VII del artículo mencionado, estarán obligados a efectuar y aprobar los cursos estatuidos por la normativa vigente en materia de educación militar al momento de su ascenso, para quedar capacitados en el desempeño de su nuevo empleo.
+
+*Párrafo reformado DOF 15-04-2025*
 
 #### ARTÍCULO 16.
 
-La Secretaría determinará las fechas de los concursos de selección, y con base en las vacantes que existan, el número de plazas a cubrir en cada grado y en cada Arma o Servicio. Estas plazas se otorgarán a los militares que, además de satisfacer los requisitos previstos en el artículo 8 obtengan las puntuaciones más altas en el concurso; debiendo ocupar en el escalafón el lugar que le corresponda, de acuerdo con las disposiciones legales respectivas.
+La Secretaría determinará las fechas de los concursos de selección y con base en las vacantes que existan, el número de plazas a cubrir en cada grado y en cada Arma, Servicio o Guardia Nacional. Estas plazas se otorgarán a los militares que, además de satisfacer los requisitos previstos en el artículo 8 obtengan las puntuaciones más altas en el concurso; debiendo ocupar en el escalafón el lugar que le corresponda, de acuerdo con las disposiciones legales respectivas.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### ARTÍCULO 17.
 
@@ -269,21 +316,31 @@ A. Los Subtenientes:
 
 a. De Arma, encuadrados en las unidades del Ejército o en las unidades de vuelo de la Fuerza Aérea, y
 
-b. De Servicio, en los servicios orgánicos de las unidades del Ejército, de las unidades de vuelo de la Fuerza Aérea o en las unidades de sus servicios no encuadradas. En los servicios en los que no existan unidades organizadas, desempeñando actividades militares propias de su especialidad.
+b. De Servicio, en los servicios orgánicos de las unidades del Ejército, Guardia Nacional o de las unidades de vuelo de la Fuerza Aérea o en las unidades de sus servicios no encuadradas. En los servicios en los que no existan unidades organizadas, desempeñando actividades militares propias de su especialidad;
 
-c. Los que hayan obtenido su grado conforme a la fracción III del artículo 9 de esta Ley, como discentes en dichas Instituciones Educativas Militares o en actividades militares propias de su especialidad.
+*Inciso reformado DOF 16-07-2025*
 
-*Subinciso adicionado DOF 01-06-2011*
+c. De Guardia Nacional, encuadrados en las unidades de la Guardia Nacional o desempeñando actividades propias de su especialidad, y
+
+*Inciso adicionado DOF 16-07-2025*
+
+d. Los que hayan obtenido su grado conforme a la fracción III del artículo 9 de esta Ley, como discentes en dichas instituciones educativas militares o en actividades militares propias de su especialidad.
+
+*Inciso adicionado DOF 01-06-2011. Reformado y recorrido DOF 16-07-2025*
 
 B. Los Tenientes:
 
 a. De arma, en cualquiera de las situaciones siguientes:
 
-1\. Encuadrados en las unidades del Ejército y en las unidades de vuelo de la Fuerza Aérea;
+1\. Encuadrados en las unidades del Ejército, Guardia Nacional o en las unidades de vuelo de la Fuerza Aérea;
+
+*Numeral reformado DOF 16-07-2025*
 
 2\. En unidades orgánicas de los establecimientos de Educación Militar;
 
-3\. Como profesores o instructores, encuadrados en los establecimientos de que trata la fracción anterior;
+3\. Como personas docentes o instructoras, encuadradas en los establecimientos de que trata la fracción anterior;
+
+*Numeral reformado DOF 16-07-2025*
 
 4\. Como Oficiales en instrucción en cursos de aplicación, superiores o de perfeccionamiento;
 
@@ -295,11 +352,15 @@ a. De arma, en cualquiera de las situaciones siguientes:
 
 b. De Servicio, en cualquiera de las situaciones· siguientes:
 
-1\. En los servicios orgánicos de las unidades del Ejército, de las unidades de vuelo de la Fuerza Aérea o en unidades de sus servicios no encuadradas. En los servicios en los que no existan unidades organizadas, desempeñando actividades militares propias de su especialidad;
+1\. En los servicios orgánicos de las unidades del Ejército, de la Guardia Nacional, de las unidades de vuelo de la Fuerza Aérea o en unidades de sus servicios no encuadradas;
+
+*Numeral reformado DOF 16-07-2025*
 
 2\. En unidades orgánicas de los establecimientos de Educación Militar;
 
-3\. Como profesores o instructores, encuadrados en los establecimientos de que trata la fracción anterior;
+3\. Como personas docentes o instructoras, encuadradas en los establecimientos de que trata la fracción anterior;
+
+*Numeral reformado DOF 16-07-2025*
 
 4\. Como Oficiales en instrucción en cursos de aplicación, superiores o de perfeccionamiento;
 
@@ -309,15 +370,35 @@ b. De Servicio, en cualquiera de las situaciones· siguientes:
 
 *Inciso con numerales reformado DOF 15-04-2020*
 
+c. De Guardia Nacional, en cualquiera de las situaciones siguientes:
+
+1\. De Guardia Nacional, encuadrados en las unidades de la Guardia Nacional o desempeñando actividades propias de su especialidad;
+
+2\. En unidades orgánicas de los establecimientos de educación militar;
+
+3\. Como personas docentes o instructoras, encuadradas en los establecimientos de que trata la fracción anterior;
+
+4\. Como Oficiales en instrucción en cursos de aplicación, superiores o de perfeccionamiento;
+
+5\. En actividades contenidas en el Capítulo VII de la Carta de la Organización de las Naciones Unidas, y
+
+6\. En otras actividades militares propias de su especialidad.
+
+*Inciso con numerales adicionado DOF 16-07-2025*
+
 C. Los Capitanes:
 
 a. De Arma, en cualquiera de las situaciones siguientes:
 
-1\. Encuadrados en las unidades del Ejército o en las unidades de vuelo de la Fuerza Aérea;
+1\. Encuadrados en las unidades del Ejército, Guardia Nacional o en las unidades de vuelo de la Fuerza Aérea;
+
+*Numeral reformado DOF 16-07-2025*
 
 2\. En unidades orgánicas de los establecimientos de Educación Militar;
 
-3\. Como profesores o instructores, encuadrados en los establecimientos de que trata la fracción anterior;
+3\. Como personas docentes o instructoras, encuadradas en los establecimientos de que trata la fracción anterior;
+
+*Numeral reformado DOF 16-07-2025*
 
 4\. Como Oficiales en instrucción en cursos de aplicación, superiores o de perfeccionamiento;
 
@@ -329,11 +410,15 @@ a. De Arma, en cualquiera de las situaciones siguientes:
 
 b. De servicio, en cualquiera de las situaciones siguientes:
 
-1\. En los servicios orgánicos de las unidades del Ejército, de las unidades de vuelo de la Fuerza Aérea o en unidades de sus servicios no encuadradas. En los servicios en los que no existan unidades organizadas, desempeñando actividades militares propias de su especialidad;
+1\. En los servicios orgánicos de las unidades del Ejército, de la Guardia Nacional, de las unidades de vuelo de la Fuerza Aérea o unidades de sus servicios no encuadradas. En los servicios en los que no existan unidades organizadas, desempeñando actividades militares propias de su especialidad;
+
+*Numeral reformado DOF 16-07-2025*
 
 2\. En unidades orgánicas de los establecimientos de Educación Militar;
 
-3\. Como profesores o instructores, encuadrados en los establecimientos de que trata la fracción anterior;
+3\. Como personas docentes o instructoras, encuadradas en los establecimientos de que trata la fracción anterior;
+
+*Numeral reformado DOF 16-07-2025*
 
 4\. Como Oficiales en instrucción en los cursos de aplicación, superiores o de perfeccionamiento;
 
@@ -342,6 +427,22 @@ b. De servicio, en cualquiera de las situaciones siguientes:
 6\. En otras actividades militares propias de su especialidad.
 
 *Inciso con numerales reformado DOF 15-04-2020*
+
+c. De Guardia Nacional, en cualquiera de las situaciones siguientes:
+
+1\. De Guardia Nacional, encuadrados en las unidades de la Guardia Nacional o desempeñando actividades propias de su especialidad;
+
+2\. En unidades orgánicas de los establecimientos de Educación Militar;
+
+3\. Como personas docentes o instructoras, encuadradas en los establecimientos de que trata la fracción anterior;
+
+4\. Como Oficiales en instrucción en cursos de aplicación, superiores o de perfeccionamiento;
+
+5\. En actividades contenidas en el Capítulo VII de la Carta de la Organización de las Naciones Unidas, y
+
+6\. En otras actividades militares propias de su especialidad.
+
+*Inciso con numerales adicionado DOF 16-07-2025*
 
 IV. Tener buena salud y estar capacitado físicamente para el desempeño de las funciones propias del grado inmediato superior;
 
@@ -363,7 +464,9 @@ A. Una vez cumplido un año de su egreso, para el personal cuyos estudios tengan
 
 *Párrafo reformado DOF 22-11-2021*
 
-Lo anterior, siempre que hayan servido durante ese tiempo en las unidades del Ejército ejerciendo el mando o en unidades de vuelo de la Fuerza Aérea, si se trata de Pilotos Aviadores; tratándose de Oficiales de servicio, en los Servicios Orgánicos de las Unidades del Ejército, de unidades de vuelo de la Fuerza Aérea o en unidades de sus Servicios no encuadradas; y, en aquellos Servicios en que no existan unidades organizadas, desempeñando actividades militares propias de su especialidad.
+Lo anterior, siempre que hayan servido durante ese tiempo en las unidades del Ejército o Guardia Nacional, ejerciendo el mando o en unidades de vuelo de la Fuerza Aérea, si se trata de pilotos aviadores; tratándose de Oficiales de servicio, en los Servicios Orgánicos de las Unidades del Ejército, de la Guardia Nacional, de unidades de vuelo de la Fuerza Aérea o en unidades de sus Servicios no encuadradas; y, en aquellos Servicios en que no existan unidades organizadas, desempeñando actividades militares propias de su especialidad.
+
+*Párrafo reformado DOF 16-07-2025*
 
 B. Una vez cumplido un año de antigüedad en el grado, del ascenso obtenido conforme a la fracción III del artículo 9 de esta Ley.
 
@@ -397,11 +500,15 @@ III. Haber prestado sus servicios en ese grado en la forma siguiente:
 
 A. De Arma, en cualquiera de las situaciones siguientes:
 
-a. Encuadrados en las unidades del Ejército o en las unidades de vuelo de la Fuerza Aérea;
+a. Encuadrados en las unidades del Ejército, Guardia Nacional o en las unidades de vuelo de la Fuerza Aérea;
+
+*Inciso reformado DOF 16-07-2025*
 
 b. En las unidades Orgánicas de los Establecimientos de Educación Militar;
 
-c. Como profesores o instructores, encuadrados en los establecimientos de que trata la fracción anterior;
+c. Como personas docentes o instructoras, encuadradas en los establecimientos de que trata la fracción anterior;
+
+*Inciso reformado DOF 16-07-2025*
 
 d. Como Jefe en instrucción en los cursos superiores o de perfeccionamiento;
 
@@ -413,11 +520,15 @@ f. En otras actividades militares propias de su especialidad.
 
 B. De servicio, en cualquiera de las situaciones siguientes:
 
-a. En los servicios orgánicos de las unidades del Ejército, de las unidades de vuelo de la Fuerza Aérea o en unidades de sus servicios no encuadradas. En los servicios en los que no existan unidades organizadas, desempeñando actividades militares propias de su especialidad;
+a. En los servicios orgánicos de las unidades del Ejército, de la Guardia Nacional, de las unidades de vuelo de la Fuerza Aérea o en unidades de sus servicios no encuadradas. En los servicios en los que no existan unidades organizadas, desempeñando actividades militares propias de su especialidad;
+
+*Inciso reformado DOF 16-07-2025*
 
 b. En las unidades orgánicas de los establecimientos de educación Militar;
 
-c. Como profesores o instructores, encuadrados en los establecimientos de que trata la fracción anterior;
+c. Como personas docentes o instructoras, encuadradas en los establecimientos de que trata la fracción anterior;
+
+*Inciso reformado DOF 16-07-2025*
 
 d. Como Jefes en instrucción en los cursos superiores o de perfeccionamiento;
 
@@ -426,6 +537,22 @@ e. En actividades contenidas en el Capítulo VII de la Carta de la Organización
 f. En actividades militares propias de su especialidad.
 
 *Apartado con incisos reformado DOF 15-04-2020*
+
+C. De Guardia Nacional, en cualquiera de las situaciones siguientes:
+
+a. Encuadrados en las unidades de la Guardia Nacional o desempeñando actividades propias de su especialidad;
+
+b. En unidades orgánicas de los establecimientos de educación militar;
+
+c. Como personas docentes o instructoras, encuadradas en los establecimientos de que trata la fracción anterior;
+
+d. Como Jefes en instrucción en cursos de aplicación, superiores o de perfeccionamiento;
+
+e. En actividades contenidas en el Capítulo VII de la Carta de la Organización de las Naciones Unidas, y
+
+f. En otras actividades militares propias de su especialidad.
+
+*Apartado con incisos adicionado DOF 16-07-2025*
 
 IV. Tener buena salud y estar capacitado físicamente para el desempeño de las funciones propias del grado inmediato superior;
 
@@ -441,19 +568,23 @@ En los servicios en que no existan Escuelas de Formación de Oficiales y Clases,
 
 #### ARTÍCULO 22.
 
-Los Tenientes, Capitanes y Mayores de las Armas o Servicios que sean designados ayudantes del Presidente de la República, del Secretario y demás funcionarios de la Secretaría; así como los encuadrados en los Estados Mayores, Cuarteles Generales, escalones sanitarios de diferente tipo, así como en los diversos organismos del Ejército y Fuerza Aérea Mexicanos, tendrán derecho a participar en concursos de selección para el ascenso, computándoseles el tiempo que duren en esa situación, para los mismos efectos que establecen los artículos 18, fracción II, y 20, fracción II de esta Ley, siempre que reúnan los demás requisitos señalados en dichos preceptos.
+Los Tenientes, Capitanes y Mayores de las Armas, Servicios y de Guardia Nacional que sean designados ayudantes de la Presidencia de la República, del Secretario y demás funcionarios de la Secretaría; así como los encuadrados en los Estados Mayores, Cuarteles Generales, escalones sanitarios de diferente tipo, así como en los diversos organismos del Ejército, Fuerza Aérea y Guardia Nacional, tendrán derecho a participar en concursos de selección para el ascenso, computándoseles el tiempo que duren en esa situación, para los mismos efectos que establecen los artículos 18, fracción II y 20, fracción II de esta Ley, siempre que reúnan los demás requisitos señalados en dichos preceptos.
 
-*Artículo reformado DOF 15-04-2020*
+*Artículo reformado DOF 15-04-2020, 16-07-2025*
 
 #### ARTÍCULO 23.
 
-El Estado Mayor de la Secretaría formulará las convocatorias, instructivos y demás documentos que deban servir de base para los concursos de selección y, asimismo, designará los jurados examinadores y estudiará los expedientes que al efecto se integren para verificar el estricto cumplimiento de las disposiciones vigentes.
+El Estado Mayor Conjunto de la Defensa Nacional formulará las convocatorias, instructivos y demás documentos que deban servir de base para los concursos de selección, designará las personas que integrarán el jurado examinador y estudiará los expedientes que al efecto se integren para verificar el estricto cumplimiento de las disposiciones vigentes.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### ARTÍCULO 24.
 
-Los Organismos con funciones de Dirección de Armas y Servicios del Ejército y Fuerza Aérea, remitirán al Estado Mayor de la Secretaría, la documentación del personal que satisfaga los requisitos para tomar parte en el concurso de selección respectivo. Asimismo y, por separado, remitirán una relación justificada de aquellos que deban ser excluidos por no reunir los requisitos establecidos en esta Ley.
+Los organismos con funciones de Dirección de Armas y Servicios del Ejército, Fuerza Aérea y la Comandancia de la Guardia Nacional, remitirán al Estado Mayor Conjunto de la Defensa Nacional, la documentación del personal que satisfaga los requisitos para tomar parte en el concurso de selección respectivo. Asimismo, por separado, remitirán una relación justificada de aquellos que deban ser excluidos por no reunir los requisitos establecidos en esta Ley.
 
-Por conducto de los Organismos a que se refiere el párrafo anterior, el Estado Mayor de la Secretaría comunicará oportunamente al personal que tenga derecho a participar en el concurso de selección, la fecha y lugar en que deberán presentarse a las pruebas correspondientes. De igual forma, se notificará, a quienes hayan sido excluidos, el motivo y fundamento de su exclusión.
+Por conducto de los organismos a que se refiere el párrafo anterior, el Estado Mayor Conjunto de la Defensa Nacional comunicará oportunamente al personal que tenga derecho a participar en el concurso de selección, la fecha y lugar en que deberán presentarse a las pruebas correspondientes. De igual forma, se notificará, a quienes hayan sido excluidos, el motivo y fundamento de su exclusión.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### ARTÍCULO 25.
 
@@ -485,7 +616,9 @@ En los casos a que se refiere el artículo anterior, el militar tendrá derecho,
 
 #### ARTÍCULO 30.
 
-Cuando, de conformidad a lo ordenado por el artículo 28, dos o más militares hayan sido declarados con derecho al ascenso por el jurado, el Estado Mayor les otorgará un número de orden para que conforme a él sean ascendidos, de acuerdo con la puntuación alcanzada y, en igualdad de circunstancias, atendiendo a su mayor antigüedad, en términos de lo dispuesto en el artículo 44.
+Cuando, de conformidad a lo establecido en el artículo 28 de esta Ley, dos o más militares hayan sido declarados con derecho al ascenso por el jurado, el Estado Mayor Conjunto de la Defensa Nacional les otorgará un número de orden para que conforme a él sean ascendidos, de acuerdo con la puntuación alcanzada y, en igualdad de circunstancias, atendiendo a su mayor antigüedad, en términos de lo dispuesto en el artículo 44 de esta Ley.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### ARTÍCULO 31.
 
@@ -499,7 +632,11 @@ II. Sean autores de un invento o innovación de verdadera utilidad y de gran imp
 
 En tales casos, la Secretaría designará un jurado idóneo que investigue y juzgue sobre dichos actos, inventos o innovaciones. El dictamen del jurado será sometido a consideración del Presidente de la República, quien resolverá en definitiva sobre el ascenso del interesado.
 
-Los ascendidos en esta forma tendrán obligación de concurrir posteriormente a los cursos que marque la normativa vigente en materia de educación militar, sin cuyo requisito no podrán tomar parte en promociones ulteriores.
+El dictamen del jurado será sometido a consideración de la persona titular de la Presidencia de la República, la que resolverá en definitiva sobre el ascenso del interesado.
+
+*Párrafo reformado DOF 16-07-2025*
+
+> Nota: El Decreto de reforma DOF 16-07-2025 establece en la instrucción que se reforma el artículo “31, párrafo segundo”. Sin embargo, en el cuerpo del articulado la reforma al artículo 31 se determina al párrafo tercero, dejando sin efecto el contenido del entonces párrafo tercero y repitiendo el contenido de la parte final del actual párrafo segundo.
 
 #### ARTÍCULO 31 Bis.
 
@@ -519,23 +656,47 @@ Los ascensos a los grados de Coronel, General Brigadier o de Grupo, de Brigada o
 
 #### ARTÍCULO 33.
 
-Para los efectos del artículo anterior, la Secretaría constituirá una Comisión de Evaluación de la Promoción Superior, la cual tendrá como propósito integrar los expedientes y reunir los elementos de juicio que el Secretario presentará a consideración del Presidente de la República, atendiendo a lo dispuesto por el artículo 8 de esta Ley.
+Para los efectos del artículo anterior, la Secretaría constituirá una comisión de evaluación de la promoción superior, la cual tendrá como propósito integrar los expedientes y reunir los elementos de juicio que la persona titular de la Secretaría presentará a consideración de la persona titular de la Presidencia de la República, atendiendo a lo dispuesto por el artículo 8 de esta Ley.
+
+*Párrafo reformado DOF 16-07-2025*
 
 Dicha Comisión estará integrada por:
 
-I. Presidente: Subsecretario de la Defensa Nacional;
+I. Presidencia: Persona titular de la Subsecretaría de la Defensa Nacional;
 
-II. Primer Vocal: Oficial Mayor de la Secretaría;
+*Fracción reformada DOF 16-07-2025*
 
-III. Segundo Vocal: Inspector y Contralor del Ejército y Fuerza Aérea;
+II. Primera Vocalía: Persona titular de la Oficialía Mayor de la Secretaría;
 
-IV. Tercer Vocal: Jefe del Estado Mayor de la Defensa Nacional;
+*Fracción reformada DOF 16-07-2025*
 
-V. Cuarto Vocal: Comandante de la Fuerza Aérea;
+III. Segunda Vocalía: Persona titular de la Inspección y Contraloría del Ejército, Fuerza Aérea y Guardia Nacional;
 
-VI. Secretario: Subjefe Administrativo y Logístico del Estado Mayor de la Defensa Nacional, y
+*Fracción reformada DOF 16-07-2025*
 
-VII. Secretario Adjunto: Jefe de la Sección de Recursos Humanos del Estado Mayor de la Defensa Nacional.
+IV. Tercera Vocalía: Persona titular de la Jefatura del Estado Mayor Conjunto de la Secretaría de la Defensa Nacional;
+
+*Fracción reformada DOF 16-07-2025*
+
+V. Cuarta Vocalía: Persona titular de la Comandancia del Ejército;
+
+*Fracción reformada DOF 16-07-2025*
+
+V BIS. Quinta Vocalía: Persona titular de la Comandancia de la Fuerza Aérea;
+
+*Fracción adicionada DOF 16-07-2025*
+
+V TER. Sexta Vocalía: Persona titular de la Comandancia de la Guardia Nacional;
+
+*Fracción adicionada DOF 16-07-2025*
+
+VI. Secretaría: Persona titular de la Subjefatura Administrativa y Logística del Estado Mayor Conjunto de la Defensa Nacional, y
+
+*Fracción reformada DOF 16-07-2025*
+
+VII. Secretaría Adjunta: Jefe de la Sección de Recursos Humanos del Estado Mayor Conjunto de la Defensa Nacional.
+
+*Fracción reformada DOF 16-07-2025*
 
 #### ARTÍCULO 34.
 
@@ -559,7 +720,9 @@ IV. Buena salud.
 
 La Secretaría podrá considerar en la convocatoria respectiva la participación de personal que se ubique en alguna de las hipótesis previstas en el artículo 226 Bis de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas. En este supuesto, el personal que participe deberá cumplir con las condiciones siguientes:
 
-a. Su condición de salud no haya requerido cambio de arma a servicio en términos del citado numeral;
+a. Su condición de salud no haya requerido cambio de arma o de Guardia Nacional a servicio en términos del citado numeral;
+
+*Inciso reformado DOF 16-07-2025*
 
 b. Lo solicite por escrito, y
 
@@ -593,7 +756,9 @@ VI. Encontrarse en trámite de retiro potestativo.
 
 #### ARTÍCULO 36.
 
-Los militares auxiliares no podrán ascender mientras no sean veteranizados.
+Derogado
+
+*Artículo derogado DOF 16-07-2025*
 
 #### ARTÍCULO 37.
 
@@ -605,7 +770,9 @@ Una vez obtenido el ascenso, la patente o nombramiento será expedido de inmedia
 
 #### ARTÍCULO 39.
 
-Los nombramientos de los Cabos, Sargentos Segundos y Primeros, serán firmados por los Directores de las Armas o de los Servicios correspondientes.
+Los nombramientos de los Cabos, Sargentos Segundos y Primeros, serán firmados por los Directores de las Armas, de los Servicios o por la Comandancia de la Guardia Nacional, según corresponda.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### ARTÍCULO 40.
 
@@ -625,9 +792,13 @@ II. Motivo del ascenso;
 
 III. Fecha de antigüedad en el grado, y
 
-IV. Expresión del arma o servicio a que pertenezcan, hasta el grado de Coronel.
+IV. Expresión del arma o servicio a que pertenezcan o de Guardia Nacional, hasta el grado de Coronel.
 
-En las patentes de los Generales procedentes de Servicio, se hará constar el Servicio a que pertenezcan; mientras que, en la de los Generales procedentes de Arma, no se incluirá esta mención.
+*Fracción reformada DOF 16-07-2025*
+
+En las patentes de Generales procedentes de Servicio, se hará constar el Servicio a que pertenezcan; en las de Generales procedentes de Arma, no se incluirá esta mención. En las de los Generales de la Guardia Nacional, se hará constar esa denominación.
+
+*Párrafo reformado DOF 16-07-2025*
 
 #### ARTÍCULO 43.
 
@@ -669,7 +840,9 @@ Terminado el conflicto, los militares ascendidos de conformidad con este Capítu
 
 #### ARTÍCULO 50.
 
-Con el fin de premiar a los militares, a las corporaciones o a las dependencias del Ejército y Fuerza Aérea por su heroísmo, capacidad profesional, servicios a la patria y demás hechos meritorios, se establecen las siguientes recompensas:
+Con el fin de premiar a los militares u organismos del Ejército, Fuerza Aérea o Guardia Nacional, por su heroísmo, capacidad profesional, servicios a la patria y demás hechos meritorios, se establecen las siguientes recompensas:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I. Condecoraciones;
 
@@ -691,7 +864,9 @@ La Secretaría recabará en todos los casos la documentación que justifique el 
 
 #### ARTÍCULO 53.
 
-Las condecoraciones se otorgarán por el Ejército y Fuerza Aérea y serán las siguientes:
+Las condecoraciones se otorgarán por el Ejército, Fuerza Aérea o Guardia Nacional y serán las siguientes:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I. Valor Heroico;
 
@@ -733,11 +908,15 @@ La Condecoración al Valor Heroico tiene por objeto premiar a los militares que,
 
 #### ARTÍCULO 55.
 
-La Condecoración al Mérito Militar se otorgará por disposición del Presidente de la República, a propuesta del Secretario, a militares o civiles, nacionales o extranjeros, y tiene por objeto:
+La Condecoración al mérito militar se otorgará por disposición de la persona titular de la Presidencia de la República, a propuesta de la persona titular de la Secretaría, a militares o civiles, nacionales o extranjeros, y tiene por objeto:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I. Premiar a militares mexicanos, por los actos de relevancia excepcional que realicen en beneficio de las Fuerzas Armadas del País, y
 
-II. Reconocer a militares extranjeros, así como a civiles, nacionales o extranjeros, por sus actividades o acciones que contribuyan al desarrollo o representen un beneficio al Ejército y Fuerza Aérea.
+II. Reconocer a militares extranjeros, así como a civiles, nacionales o extranjeros, por sus actividades o acciones que contribuyan al desarrollo o representen un beneficio al Ejército, Fuerza Aérea o Guardia Nacional.
+
+*Fracción reformada DOF 16-07-2025*
 
 Esta condecoración será de cuatro grados:
 
@@ -753,11 +932,17 @@ IV. Venera, que se otorgará a civiles nacionales o extranjeros.
 
 #### ARTÍCULO 56.
 
-La Condecoración al Mérito Técnico se concederá por disposición del Presidente de la República, a propuesta del Secretario, a militares o civiles, nacionales o extranjeros. Esta condecoración será de dos clases:
+La Condecoración al Mérito Técnico se concederá por disposición de la persona titular de la Presidencia de la República, a propuesta de la persona titular de la Secretaría, a militares o civiles, nacionales o extranjeros.
 
-I. La de Primera Clase, se otorgará a quienes sean autores de un invento de verdadera utilidad para la defensa de la Nación o de positivo beneficio para el Ejército o Fuerza Aérea, y
+Esta condecoración será de tres clases:
 
-II. La de Segunda Clase, se conferirá a los que inicien reformas o métodos de instrucción o de defensa, que impliquen un progreso real para el Ejército o Fuerza Aérea.
+I. La de primera clase, se otorgará a quienes sean autores de un invento de verdadera utilidad para la defensa de la Nación o de positivo beneficio para el Ejército, Fuerza Aérea o Guardia Nacional;
+
+II. La de segunda clase, se conferirá a quienes inicien reformas o métodos de instrucción o de defensa, que impliquen un progreso real para el Ejército, Fuerza Aérea o Guardia Nacional, y
+
+III. La de tercera clase, se otorgará al personal militar o civil, nacional o extranjero que contribuya en los proyectos de edición bibliográfica en beneficio del Ejército, Fuerza Aérea y Guardia Nacional.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### ARTÍCULO 57.
 
@@ -785,9 +970,9 @@ IV. De Tercera Clase.
 
 #### ARTÍCULO 60.
 
-La condecoración de perseverancia premiará los servicios ininterrumpidos en el activo, a los miembros del Ejército y Fuerza Aérea; para los efectos de este artículo, no se considera como interrupción de servicios, encontrarse el militar gozando de la licencia por edad límite.
+La condecoración de perseverancia premiará los servicios ininterrumpidos en el activo, a los miembros del Ejército, Fuerza Aérea o Guardia Nacional; para los efectos de este artículo, no se considera como interrupción de servicios, encontrarse el militar gozando de la licencia por edad límite.
 
-*Párrafo reformado DOF 12-06-2009*
+*Párrafo reformado DOF 12-06-2009, 16-07-2025*
 
 Esta condecoración será de nueve clases: “Por la Patria”; “Institucional”; “Extraordinaria”; “Especial”; “Primera”; “Segunda”; “Tercera”; “Cuarta”, y “Quinta”. Se concederá, por su orden, a los militares que cumplan 50, 45, 40, 35, 30, 25, 20, 15 y 10 años de servicios.
 
@@ -813,9 +998,11 @@ VI. Por estar o haber estado en situación de retiro.
 
 #### ARTÍCULO 62.
 
-La Condecoración de Retiro se otorgará por la Secretaría al personal del Ejército y Fuerza Aérea Mexicanos que cumpla más de cuarenta y cinco años de servicios efectivos.
+La condecoración de retiro se otorgará por la Secretaría al personal del Ejército, Fuerza Aérea o Guardia Nacional, que cumpla más de cuarenta y cinco años de servicios efectivos.
 
-Esta condecoración es independiente de la Condecoración de Perseverancia, por conferirse sólo a quienes hayan pasado a situación de retiro y contribuido en su esfera de acción al progreso del Ejército y Fuerza Aérea.
+Esta condecoración es independiente de la condecoración de perseverancia, por conferirse sólo a quienes hayan pasado a situación de retiro y contribuido en su esfera de acción al progreso del Ejército, Fuerza Aérea o Guardia Nacional.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### ARTÍCULO 63.
 
@@ -823,7 +1010,9 @@ La Condecoración de Servicios Distinguidos se concederá por acuerdo del Secret
 
 I. A los militares que en el transcurso de su carrera militar, además de perenne entrega y lealtad a la institución, demuestren sobrado celo, esmero y dedicación en el cumplimiento de su deber. Los mandos superiores formularán la propuesta correspondiente, y
 
-II. A militares extranjeros, así como a civiles nacionales o extranjeros, para reconocer sus actividades o hechos que sean de interés relevante para el Ejército y Fuerza Aérea.
+II. A militares extranjeros, así como a civiles nacionales o extranjeros, para reconocer sus actividades o hechos que sean de interés relevante para el Ejército, Fuerza Aérea o Guardia Nacional.
+
+*Fracción reformada DOF 16-07-2025*
 
 *Artículo reformado DOF 27-01-2017*
 
@@ -833,7 +1022,9 @@ La Condecoración de la Legión de Honor se otorgará a los militares que cumpla
 
 #### ARTÍCULO 65.
 
-La Condecoración al Mérito Deportivo se concederá a los miembros del Ejército y Fuerza Aérea que se distingan en cualesquiera de las ramas del deporte, compitiendo en representación de las Fuerzas Armadas.
+La condecoración al mérito deportivo se concederá a los miembros del Ejército, Fuerza Aérea o Guardia Nacional, que se distingan en cualesquiera de las ramas del deporte, compitiendo en representación de las Fuerzas Armadas.
+
+*Párrafo reformado DOF 16-07-2025*
 
 Esta Condecoración será de cuatro clases: Primera, Segunda, Tercera y Cuarta, en términos de la reglamentación de esta Ley.
 
@@ -855,11 +1046,11 @@ Los Diplomas serán autorizados por el Presidente de la República en los casos 
 
 #### ARTÍCULO 68.
 
-Para premiar los hechos heroicos o excepcionalmente meritorios de las Corporaciones del Ejército o Fuerza Aérea, se concederán a sus banderas o estandartes las Condecoraciones al Valor Heroico o al Mérito Militar en Grado de Orden, por acuerdo del Presidente de la República a propuesta del Secretario.
+Para premiar los hechos heroicos o excepcionalmente meritorios de las corporaciones del Ejército, Fuerza Aérea o Guardia Nacional, se concederán a sus banderas o estandartes las condecoraciones al valor heroico o al mérito militar en grado de orden, por acuerdo de la persona titular de la Presidencia de la República a propuesta de la persona titular de la Secretaría.
 
-La Condecoración al Mérito Militar de Grado de Orden también podrá otorgarse a las banderas o estandartes de corporaciones u organismos, nacionales o internacionales, por hechos excepcionalmente meritorios en beneficio del Ejército y Fuerza Aérea.
+La condecoración al mérito militar en grado de orden también podrá otorgarse a las banderas o estandartes de corporaciones u organismos, nacionales o internacionales, por hechos excepcionalmente meritorios en beneficio del Ejército, Fuerza Aérea o Guardia Nacional.
 
-*Artículo reformado DOF 27-01-2017*
+*Artículo reformado DOF 27-01-2017, 16-07-2025*
 
 #### ARTÍCULO 69.
 
@@ -869,7 +1060,9 @@ El Reglamento de esta Ley determinará la forma, tamaño, material y demás cara
 
 #### ARTÍCULO 70.
 
-Cuando algún militar, grupo de militares o Unidades del Ejército o Fuerza Aérea ejecuten acciones meritorias que, sin ser de las que dan derecho a obtener las demás recompensas especificadas en esta Ley, constituyan un ejemplo digno de tomarse en consideración y de ser emulado, serán recompensados con Mención Honorífica otorgada por la Secretaría, a propuesta de los Mandos Territoriales o de Tropas.
+Cuando algún militar, grupo de militares o Unidades del Ejército, Fuerza Aérea o Guardia Nacional, ejecuten acciones meritorias que, sin ser de las que dan derecho a obtener las demás recompensas especificadas en esta Ley, constituyan un ejemplo digno de tomarse en consideración y de ser emulado, serán recompensados con mención honorífica otorgada por la persona titular de la Secretaría, a propuesta de los mandos territoriales, de Tropas o de Guardia Nacional.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### ARTÍCULO 71.
 
@@ -879,13 +1072,17 @@ La Mención Honorífica Colectiva se comunicará al Comandante de la Unidad o De
 
 #### ARTÍCULO 72.
 
-Las Unidades, Dependencias e Instalaciones del Ejército y Fuerza Aérea que se distingan por su buen funcionamiento y organización administrativa, serán premiados con Mención Honorífica.
+Las unidades, dependencias e instalaciones del Ejército, Fuerza Aérea o Guardia Nacional que se distingan por su buen funcionamiento y organización administrativa, serán premiados con mención honorífica.
+
+*Artículo reformado DOF 16-07-2025*
 
 ### Capítulo IV · De las Distinciones
 
 #### ARTÍCULO 73.
 
-Las Distinciones se otorgan a los miembros del Ejército y Fuerza Aérea, cualquiera que sea su jerarquía, cuando hayan sobresalido en concursos militares por su competencia profesional, celo en el cumplimiento de sus deberes y haber observado durante su carrera militar, una conducta ejemplar.
+Las distinciones se otorgan a los miembros del Ejército, Fuerza Aérea o Guardia Nacional, cualquiera que sea su jerarquía, cuando hayan sobresalido en concursos militares por su competencia profesional, celo en el cumplimiento de sus deberes y haber observado durante su carrera militar una conducta ejemplar.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### ARTÍCULO 74.
 
@@ -895,9 +1092,9 @@ El número de Soldados de Primera no estará sujeto a planilla.
 
 #### ARTÍCULO 75.
 
-Las Distinciones tendrán las formas que fije la normativa vigente.
+Las distinciones tendrán las formas que fije la normativa vigente. De las distinciones otorgadas se llevará un registro en las direcciones respectivas de las Armas, Servicios o de la Comandancia de la Guardia Nacional.
 
-De las distinciones otorgadas se llevará un registro en las Direcciones respectivas de las Armas o Servicios.
+*Artículo reformado DOF 16-07-2025*
 
 ### Capítulo V · De las Citaciones
 
@@ -1234,3 +1431,55 @@ Firman la señora Ministra Presidenta y el señor Ministro Ponente con el Secret
 Ministra Presidenta, Norma Lucía Piña Hernández.- Firmado electrónicamente.- Ministro Ponente, Juan Luis González Alcántara Carrancá.- Firmado electrónicamente.- Secretario General de Acuerdos, Rafael Coello Cetina.- Firmado electrónicamente.
 
 EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de ciento doce fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 137/2022, promovida por diversas Senadoras y Senadores integrantes del Congreso de la Unión, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veinte de abril de dos mil veintitrés. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a ocho de agosto de dos mil veintitrés.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 15 de abril de 2025*
+
+**Artículo Único.-** Se reforman los artículos 9, fracciones III y VI, y 15 segundo párrafo, y se adicionan al artículo 9, las fracciones III Bis y III Ter, de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo al presupuesto autorizado para la Secretaría de la Defensa Nacional, por lo que no incrementará su presupuesto regularizable y no se autorizarán recursos adicionales para el presente ejercicio fiscal.
+
+**Tercero.-** La Secretaría de la Defensa Nacional, conforme a su presupuesto autorizado, determinará el número de vacantes que se otorgarán anualmente al personal objeto de la presente reforma.
+
+**Cuarto.-** Todas las referencias que hagan mención a la Escuela Militar de Ingenieros y a la Escuela Médico Militar contenidas en otros ordenamientos, se entenderán realizadas a la Escuela Militar de Ingeniería y a la Escuela Militar de Medicina.
+
+Ciudad de México, a 1 de abril de 2025.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. Julieta Villalpando Riquelme, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 14 de abril de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de la Guardia Nacional y se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal; Ley Orgánica del Ejército y Fuerza Aérea Mexicanos; Ley de Educación Militar del Ejército y Fuerza Aérea Mexicanos; Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos; Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas; Ley de Disciplina del Ejército y Fuerza Aérea Mexicanos; del Código de Justicia Militar y del Código Militar de Procedimientos Penales.
+
+*Publicado en el Diario Oficial de la Federación el 16 de julio de 2025*
+
+**Artículo Quinto.-** Se reforman los artículos 1; 2, párrafo primero, fracciones I, III, IV, VIII, IX, X y XII; 3; 5, fracciones I y II; 7; 8, fracción V; 9, fracciones I y V, inciso b; 11, fracción I; 12, fracción I; 13, fracción I; 14, fracción III; 16; 18, fracción III, apartados A, inciso b y actual inciso c, que pasa a ser el inciso d, B, incisos a, numerales I y 3, b, numerales 1 y 3 y apartado C, incisos a, numerales 1 y 3, b, numerales 1 y 3; 19, apartado A, párrafo segundo; 20, fracción III, apartados A, incisos a y c, B, incisos a y c; 22; 23; 24; 30; 31, párrafo segundo; 33, párrafos primero y segundo, fracciones I, II, III, IV, V, VI y VII; 34, fracción IV, inciso a; 39; 42, párrafos primero, fracción IV y segundo; 50, párrafo primero; 53, párrafo primero; 55, párrafo primero, fracción II; 56; 60, párrafo primero; 62; 63, fracción II; 65, párrafo primero; 68; 70; 72; 73; 75, así como la denominación de la ley; se adicionan a los artículos 18, fracción III, apartados A, el inciso c, apartado B, el inciso c, apartado C, el inciso c; 20, fracción III, el apartado C; 33, las fracciones V Bis y V Ter, y 56, la fracción III, y se deroga el artículo 36 de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se abroga la Ley de la Guardia Nacional, publicada en el Diario Oficial de la Federación el 27 de mayo de 2019.
+
+**Tercero.-** Las disposiciones legales, lineamientos, acuerdos y cualquier otra normativa de carácter general que se hayan emitido como consecuencia de la Ley a que se refiere el transitorio anterior seguirán vigentes hasta en tanto no se emita la normatividad que las sustituya o las deje sin efectos.
+
+**Cuarto.-** Se contará con 180 días, a partir de la entrada en vigor de este Decreto, para realizar las adecuaciones reglamentarias en materia de Guardia Nacional.
+
+**Quinto.-** Los asuntos que se encuentren en trámite al entrar en vigor el presente Decreto se resolverán conforme a las disposiciones legales vigentes al momento del inicio de su tramitación.
+
+**Sexto.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo al presupuesto autorizado para la Secretaría de la Defensa Nacional, por lo que no incrementará su presupuesto regularizable y no se autorizarán recursos adicionales para el presente ejercicio fiscal.
+
+**Séptimo.-** Por lo que hace a la reforma de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, el personal militar que pase de la clasificación de auxiliar a la de especialista y que no cuente con un Nombramiento o Patente, se les extenderá el correspondiente, respetando su antigüedad en el empleo y especialidad.
+
+**Octavo.-** Hasta en tanto la persona titular del Ejecutivo Federal expida el Reglamento de Reclutamiento de Personal para el Ejército, Fuerza Aérea y Guardia Nacional, se aplicará lo dispuesto en el Reglamento vigente en la materia.
+
+Ciudad de México, a 30 de junio de 2025.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. José Luis Montalvo Luna, Secretario.- Sen. Lizeth Sánchez García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de julio de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
