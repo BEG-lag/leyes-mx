@@ -3,12 +3,12 @@ title: Ley Federal de Presupuesto y Responsabilidad Hacendaria
 abbreviation: LFPRH
 slug: lfprh
 published_dof: 2006-03-30
-last_reform_dof: 2024-04-30
+last_reform_dof: 2025-07-16
 articles: 122
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc
-archived: https://web.archive.org/web/20241230150916/https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc
-source_sha256: 2c81c49a401724836bc27c22554cd772490c382a13f23beff769eaeed1c46d33
-retrieved: 2024-12-30
+archived: https://web.archive.org/web/20250918133920/https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc
+source_sha256: 3d1ea092a465f7aaa9e7a18067abca50ca628d2015d11d24a13dda80dc2b9722
+retrieved: 2025-09-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfprh.htm
 history_since: 2006-03-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-04-2024
+Última reforma publicada DOF 16-07-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1141,7 +1141,9 @@ d) Se podrán plantear requerimientos específicos de información;
 
 e) En su caso, se podrán proponer acciones para avanzar en el logro de los objetivos planteados en el Plan Nacional de Desarrollo y los programas que deriven del mismo; y
 
-f) En el caso del Presupuesto de Egresos, la Comisión de Presupuesto y Cuenta Pública de la Cámara de Diputados deberá establecer mecanismos de participación de las Comisiones Ordinarias en el examen y discusión del Presupuesto por sectores. Los legisladores de dichas Comisiones deberán tomar en cuenta en sus consideraciones y propuestas la disponibilidad de recursos, así como la evaluación de los programas y proyectos y las medidas que podrán impulsar el logro de los objetivos y metas anuales.
+f) En el caso del Presupuesto de Egresos, la Comisión de Presupuesto y Cuenta Pública de la Cámara de Diputados deberá establecer mecanismos de participación de las Comisiones Ordinarias en el examen y discusión del Presupuesto por sectores. Las personas legisladoras de dichas Comisiones deberán tomar en cuenta en sus consideraciones y propuestas la disponibilidad de recursos, así como la evaluación que realice la Secretaría y el Instituto Nacional de Estadística y Geografía, en el ámbito de sus respectivas competencias y las medidas que podrán impulsar el logro de los objetivos y metas anuales.
+
+*Inciso reformado DOF 16-07-2025*
 
 IX. Podrán establecerse mecanismos de coordinación, colaboración y entendimiento entre el Poder Ejecutivo y el Poder Legislativo, con el objeto de hacer más eficiente el proceso de integración, aprobación y evaluación del Presupuesto de Egresos.
 
@@ -1697,9 +1699,9 @@ Las dependencias, o las entidades a través de su respectiva dependencia coordin
 
 *Párrafo reformado DOF 01-10-2007*
 
-Las evaluaciones se realizarán conforme al programa anual que al efecto se establezca.
+Las evaluaciones se realizarán conforme al programa anual que al efecto establezca la Secretaría.
 
-*Párrafo reformado DOF 01-10-2007*
+*Párrafo reformado DOF 01-10-2007, 16-07-2025*
 
 Las dependencias y entidades deberán reportar el resultado de las evaluaciones en los informes trimestrales que correspondan.
 
@@ -2199,8 +2201,6 @@ Para efectos del párrafo anterior, el Ejecutivo Federal enviará trimestralment
 
 *Párrafo reformado DOF 24-01-2014*
 
-El Consejo Nacional de Evaluación de la Política de Desarrollo Social coordinará las evaluaciones en materia de desarrollo social en términos de lo dispuesto en la Ley General de Desarrollo Social y lo dispuesto en esta Ley.
-
 La evaluación del desempeño se realizará a través de la verificación del grado de cumplimiento de objetivos y metas, con base en indicadores estratégicos y de gestión que permitan conocer los resultados de la aplicación de los recursos públicos federales. Para tal efecto, las instancias públicas a cargo de la evaluación del desempeño se sujetarán a lo siguiente:
 
 I. Efectuarán las evaluaciones por sí mismas o a través de personas físicas y morales especializadas y con experiencia probada en la materia que corresponda evaluar, que cumplan con los requisitos de independencia, imparcialidad, transparencia y los demás que se establezcan en las disposiciones aplicables;
@@ -2236,6 +2236,8 @@ V. Las evaluaciones deberán incluir información desagregada por sexo relaciona
 *Fracción reformada DOF 19-01-2012*
 
 VI. Deberán dar seguimiento a la atención de las recomendaciones que se emitan derivado de las evaluaciones correspondientes.
+
+*Reforma DOF 16-07-2025: Derogó del artículo el entonces párrafo tercero*
 
 *Artículo reformado DOF 01-10-2007*
 
@@ -3266,3 +3268,59 @@ En el mismo plazo señalado en el párrafo anterior, el Instituto Nacional de la
 Ciudad de México, a 25 de abril de 2024.- Dip. Karla Yuritzi Almazán Burgos, Vicepresidenta en funciones de Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de abril de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Desarrollo Social, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y de la Ley General de Contabilidad Gubernamental.
+
+*Publicado en el Diario Oficial de la Federación el 16 de julio de 2025*
+
+**Artículo Segundo.-** Se reforman los artículos 42, fracción VIII, inciso f, y 78, segundo párrafo, y se deroga del artículo 110, el párrafo tercero, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+A la entrada en vigor del presente Decreto se extingue el organismo descentralizado de la Administración Pública Federal, sectorizado a la Secretaría de Bienestar, denominado Consejo Nacional de Evaluación de la Política de Desarrollo Social, conservando su personalidad jurídica para llevar a cabo los actos a que se refiere éste.
+
+**Segundo.-** Las disposiciones y demás ordenamientos jurídicos relacionados con el objeto del presente Decreto seguirán vigentes en lo que no se opongan al mismo, hasta en tanto se emitan las disposiciones que los sustituyan.
+
+**Tercero.-** El Consejo Nacional de Evaluación de la Política de Desarrollo Social transferirá los recursos presupuestarios, financieros y materiales, además de los inmuebles, derechos y obligaciones sobre dichos recursos al Instituto Nacional de Estadística y Geografía, en los términos que determinen ambas instituciones, sin perjuicio de lo dispuesto en el Artículo Tercero Transitorio del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de simplificación orgánica, publicado en el Diario Oficial de la Federación el 20 de diciembre de 2024, a más tardar a los 20 días naturales contados a partir de la entrada en vigor del presente Decreto.
+
+El Consejo Nacional de Evaluación de la Política de Desarrollo Social deberá entregar a la Secretaría de Hacienda y Crédito Público la información necesaria para integrar la Cuenta Pública y demás informes correspondientes al primer trimestre del presente año, de conformidad con las disposiciones jurídicas aplicables, dentro de los 10 días hábiles siguientes a la entrada en vigor del presente Decreto.
+
+**Cuarto.-** El Instituto Nacional de Estadística y Geografía en la implementación del presente Decreto, deberá dar cumplimiento con lo establecido en el artículo 134, párrafo tercero, de la Constitución Política de los Estados Unidos Mexicanos, para ajustar su estructura orgánica de conformidad con los principios de racionalidad y austeridad republicana, y evitar todo tipo de duplicidad de funciones, con base en las necesidades de mejora y modernización de la gestión pública.
+
+**Quinto.-** Se llevarán a cabo las gestiones a fin de que el Consejo Nacional de Evaluación de la Política de Desarrollo Social, en coordinación con la Secretaría de Bienestar, concluya la relación laboral con todo su personal en los términos legales que correspondan. Los pagos correspondientes se realizarán con cargo al patrimonio del Consejo Nacional de Evaluación de la Política de Desarrollo Social.
+
+Las personas servidoras públicas del Consejo Nacional de Evaluación de la Política de Desarrollo Social que dejen de prestar sus servicios en dicho Consejo y que estén obligadas a presentar declaración patrimonial y de intereses, de conformidad con las disposiciones jurídicas aplicables, lo realizarán en los sistemas que la Secretaría Anticorrupción y Buen Gobierno tenga habilitados para tales efectos y conforme a la normativa aplicable a la Administración Pública Federal.
+
+El Instituto Nacional de Estadística y Geografía, conforme a su estructura orgánica y ocupacional, así como a su disponibilidad presupuestaria, contratará al personal que requiera bajo el régimen laboral previsto en el artículo 123, Apartado B, de la Constitución Política de los Estados Unidos Mexicanos, en concordancia con la normativa del Instituto.
+
+**Sexto.-** A partir de la fecha de entrada en vigor de este Decreto, las referencias y atribuciones que, en los ordenamientos jurídicos se hagan o le confieran al Consejo Nacional de Evaluación de la Política de Desarrollo Social, deberán entenderse hechas o conferidas al Instituto Nacional de Estadística y Geografía cuando se refieran a la medición de la pobreza y evaluación integral de la Política de Desarrollo Social.
+
+Asimismo, las referencias y atribuciones que se hagan o le confieran al Consejo Nacional de Evaluación de la Política de Desarrollo Social, deberán entenderse hechas o conferidas a la Secretaría de Hacienda y Crédito Público cuando se refieran al Presupuesto basado en Resultados y al Sistema de Evaluación del Desempeño.
+
+**Séptimo.-** Los instrumentos jurídicos celebrados por el Consejo Nacional de Evaluación de la Política de Desarrollo Social seguirán vigentes y surtiendo sus efectos, hasta en tanto se determine su modificación, terminación o celebración de nuevos instrumentos jurídicos.
+
+**Octavo.-** Los asuntos relacionados con el ejercicio de las atribuciones objeto del presente Decreto, que se encuentren en trámite, continuarán a cargo de las instituciones que asuman las atribuciones en términos del presente Decreto, y serán resueltas conforme a las disposiciones jurídicas vigentes al momento de su inicio.
+
+Las obligaciones a cargo del Consejo Nacional de Evaluación de la Política de Desarrollo Social al momento de su extinción estarán a cargo del Instituto Nacional de Estadística y Geografía, incluyendo la defensa legal ante cualquier autoridad administrativa, laboral o jurisdiccional.
+
+**Noveno.-** El acervo de información estadística, indicadores, estudios, bases de datos, informes y cualquier otro documento publicado o por publicar elaborado o en posesión del Consejo Nacional de Evaluación de la Política de Desarrollo Social deberá ser puesto a disposición del Instituto Nacional de Estadística y Geografía y, una vez revisado, será puesto a disposición de la ciudadanía en un portal electrónico público.
+
+**Décimo.-** Para efectos de lo dispuesto en los transitorios tercero, séptimo, octavo y noveno del presente Decreto, el Consejo Nacional de Evaluación de la Política de Desarrollo Social deberá integrar, en la fecha de publicación de este instrumento, un Comité de Transferencia conformado por las personas titulares de la Dirección General de Administración del Instituto Nacional de Estadística y Geografía, de la Secretaría Ejecutiva y de la Coordinación General de Administración del Consejo Nacional de Evaluación de la Política de Desarrollo Social, así como cuatro personas servidoras públicas quienes deberán de tener al menos el nivel de Dirección de área o equivalente, así como tener conocimiento o estar a cargo de los asuntos que se mencionan en dichos transitorios.
+
+El Comité de Transferencia estará vigente por un periodo de 20 días naturales contados a partir de la entrada en vigor del presente Decreto, en el que sus integrantes participarán con las diversas autoridades competentes para recibir los asuntos que se señalan en los transitorios antes citados y realizar las demás acciones que se consideren necesarias para dichos efectos.
+
+Una vez concluido el plazo que se refiere el párrafo anterior, y en caso de existir acciones pendientes, se estará a lo previsto en el segundo párrafo del transitorio octavo de este Decreto.
+
+**Décimo Primero.-** El Instituto Nacional de Estadística y Geografía deberá realizar las reformas necesarias a su Reglamento Interior para atender lo dispuesto en el presente Decreto, a más tardar dentro de los 20 días naturales siguientes, contados a partir de la entrada en vigor del presente Decreto.
+
+**Décimo Segundo.-** El Instituto Nacional de Estadística y Geografía no formará parte del Consejo Intersectorial a que se refiere el artículo 61 de la Ley General de la Alimentación Adecuada y Sostenible.
+
+**Décimo Tercero.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, deberán cubrirse con cargo al presupuesto aprobado para el presente ejercicio fiscal y subsecuentes de los ejecutores de gasto competentes, debiendo realizarse mediante movimientos compensados conforme a las disposiciones jurídicas aplicables, toda vez que no se autorizarán ampliaciones al presupuesto regularizable de dichos ejecutores de gasto.
+
+Ciudad de México, a 26 de junio de 2025.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. José Luis Montalvo Luna, Secretario.- Sen. Lizeth Sánchez García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de julio de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
