@@ -3,23 +3,24 @@ title: Ley de Disciplina del Ejército, Fuerza Aérea y Guardia Nacional
 abbreviation: LDEFAM
 slug: ldefam
 published_dof: 1926-03-15
-last_reform_dof: 2024-05-03
-articles: 53
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LDEFAM.doc
-archived: https://web.archive.org/web/20240629184132/https://www.diputados.gob.mx/LeyesBiblio/doc/LDEFAM.doc
-source_sha256: 7e3602310cd05e0250c82c3dc22c02b52aa8b68bbc660075878174d4bfaa22c7
-retrieved: 2024-06-29
+last_reform_dof: 2025-07-16
+articles: 57
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LDEFAGN.doc
+source_sha256: fe642a2a7b2ef02a056895628aca01657acbbf4488554ad29d5495782c8abecf
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldefam.htm
 history_since: 2004-12-10
 ---
 
-# LEY DE DISCIPLINA DEL EJÉRCITO Y FUERZA AÉREA MEXICANOS
+# LEY DE DISCIPLINA DEL EJÉRCITO, FUERZA AÉREA Y GUARDIA NACIONAL
+
+(Antes “Ley de Disciplina del Ejército y Fuerza Aérea Mexicanos”)
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 15 de marzo de 1926
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 03-05-2024
+Última reforma publicada DOF 16-07-2025
 
 Al margen un sello que dice: Poder Ejecutivo Federal.- Estados Unidos Mexicanos.- México.- Secretaría de Gobernación.
 
@@ -29,9 +30,9 @@ El C. Presidente Constitucional de los Estados Unidos Mexicanos, se ha servido d
 
 Que en uso de la autorización concedida al Ejecutivo de la Unión por Decreto de 7 de enero de 1926 he tenido a bien expedir la siguiente
 
-LEY DE DISCIPLINA DEL EJERCITO Y FUERZA AEREA MEXICANOS
+LEY DE DISCIPLINA DEL EJÉRCITO, FUERZA AÉREA Y GUARDIA NACIONAL
 
-*Denominación de la Ley reformada DOF 11-12-1995*
+*Denominación de la Ley reformada DOF 11-12-1995, 16-07-2025*
 
 ## CAPÍTULO I · Disposiciones Generales
 
@@ -39,33 +40,35 @@ LEY DE DISCIPLINA DEL EJERCITO Y FUERZA AEREA MEXICANOS
 
 ### Artículo 1o.
 
-La presente Ley tiene por objeto preservar la disciplina militar como principio de orden y obediencia que regula la conducta de los individuos que integran el Ejército y Fuerza Aérea Mexicanos. Sus disposiciones son de observancia obligatoria para todos los militares que integran el Ejército y Fuerza Aérea Mexicanos de conformidad con su Ley Orgánica.
+La presente Ley tiene por objeto preservar la disciplina militar como principio de orden y obediencia que regula la conducta de los individuos que integran el Ejército, Fuerza Aérea y Guardia Nacional. Sus disposiciones son de observancia obligatoria para todos los militares que integran el Ejército, Fuerza Aérea y Guardia Nacional.
 
-*Artículo reformado DOF 11-12-1995; 10-12-2004*
+Para el caso de la Guardia Nacional, además de lo dispuesto en esta Ley, le aplicará lo dispuesto en la Ley de la Guardia Nacional y su reglamento.
 
-### Artículo 1 Bis.
+*Artículo reformado DOF 11-12-1995; 10-12-2004, 16-07-2025*
 
-El servicio de las armas exige que el militar lleve el cumplimiento del deber hasta el sacrificio y que anteponga al interés personal, el respeto a la Constitución Política de los Estados Unidos Mexicanos, la soberanía de la Nación, la lealtad a las instituciones y el honor del Ejército y Fuerza Aérea Mexicanos.
+### Artículo 1o Bis.
 
-*Artículo adicionado DOF 10-12-2004*
+El servicio de las armas exige que el militar lleve el cumplimiento del deber hasta el sacrificio y que anteponga al interés personal, el respeto a la Constitución Política de los Estados Unidos Mexicanos, la soberanía de la Nación, la lealtad a las instituciones y el honor del Ejército, Fuerza Aérea y Guardia Nacional.
+
+*Artículo adicionado DOF 10-12-2004. Reformado DOF 16-07-2025*
 
 ### Artículo 2o.
 
-El militar debe observar buen comportamiento, para que el pueblo deposite su confianza en el Ejército y Fuerza Aérea y los considere como la salvaguarda de sus derechos.
+El militar debe observar buen comportamiento, para que el pueblo deposite su confianza en el Ejército, Fuerza Aérea y Guardia Nacional y los considere como la salvaguarda de sus derechos.
 
-*Artículo reformado DOF 11-12-1995*
+*Artículo reformado DOF 11-12-1995, 16-07-2025*
 
 ### Artículo 3o.
 
-La disciplina en el Ejército y Fuerza Aérea es la norma a que los militares deben ajustar su conducta; tiene como bases la obediencia, y un alto concepto del honor, de la justicia y de la moral, y por objeto, el fiel y exacto cumplimiento de los deberes que prescriben las leyes y reglamentos militares.
+La disciplina en el Ejército, Fuerza Aérea y Guardia Nacional, es la norma a la que los militares deben ajustar su conducta; tiene como bases la obediencia, y un alto concepto del honor, de la justicia y de la moral, y por objeto, el fiel y exacto cumplimiento de los deberes que prescriben las leyes y reglamentos militares.
 
-*Artículo reformado DOF 11-12-1995*
+*Artículo reformado DOF 11-12-1995, 16-07-2025*
 
-### Artículo 3 Bis.
+### Artículo 3o Bis.
 
-La disciplina es la base fundamental del Ejército y Fuerza Aérea Mexicanos, los cuales existen primordialmente para defender los intereses de la Patria y preservar su vida institucional.
+La disciplina es la base fundamental del Ejército, Fuerza Aérea y Guardia Nacional, los cuales existen primordialmente para defender los intereses de la Patria y preservar su vida institucional.
 
-*Artículo adicionado DOF 10-12-2004*
+*Artículo adicionado DOF 10-12-2004. Reformado DOF 16-07-2025*
 
 ### Artículo 4o.
 
@@ -163,9 +166,9 @@ El comandante de las tropas que arribe a una ciudad o lugar en que no hubiere au
 
 ### Artículo 21.
 
-El militar debe comportarse con el más alto grado de cortesía y educación, guardando la compostura que corresponde a su dignidad y la marcialidad que debe ostentar como miembro del Ejército y Fuerza Aérea.
+El militar debe comportarse con el más alto grado de cortesía y educación, guardando la compostura que corresponde a su dignidad y la marcialidad que debe ostentar como miembro del Ejército, Fuerza Aérea y Guardia Nacional.
 
-*Artículo reformado DOF 10-12-2004*
+*Artículo reformado DOF 10-12-2004, 16-07-2025*
 
 ### Artículo 22.
 
@@ -195,9 +198,9 @@ El militar, atendiendo a su honor y principios, debe obrar con equidad y justici
 
 ### Artículo 24 Ter.
 
-Correctivo disciplinario es la medida coercitiva que se impone a todo militar del Ejército y Fuerza Aérea Mexicanos, por haber infringido las leyes o reglamentos militares, siempre y cuando no constituyan un delito.
+El correctivo disciplinario es la medida coercitiva que se impone a todo militar del Ejército, Fuerza Aérea y Guardia Nacional, por haber infringido las leyes, reglamentos militares, siempre y cuando no constituyan un delito.
 
-*Artículo adicionado DOF 10-12-2004*
+*Artículo adicionado DOF 10-12-2004. Reformado DOF 16-07-2025*
 
 ### Artículo 24 Quáter.
 
@@ -205,9 +208,17 @@ Los correctivos disciplinarios se clasifican en:
 
 I.- Amonestación;
 
-II.- Arresto, y
+II. Arresto;
 
-III.- Cambio de unidad, dependencia, instalación o comisión en observación de su conducta, determinado por el Consejo de Honor.
+*Fracción reformada DOF 16-07-2025*
+
+III. Cambio de unidad, dependencia, instalación o comisión en observación de su conducta, determinado por el Consejo de Honor, y
+
+*Fracción reformada DOF 16-07-2025*
+
+IV. Suspensión hasta por treinta días naturales, dictaminada por el Consejo de Honor o por el Consejo Superior de Disciplina.
+
+*Fracción adicionada DOF 16-07-2025*
 
 *Artículo adicionado DOF 10-12-2004*
 
@@ -223,11 +234,11 @@ Queda prohibida la reprensión que, por ser afrentosa y degradante, es contraria
 
 ### Artículo 25.
 
-El arresto es la reclusión que sufre un militar en el interior de las unidades, dependencias o instalaciones militares y puede ser impuesto con o sin perjuicio del servicio.
+El arresto es el correctivo disciplinario que se impone a un militar y que debe cumplir en el interior de las unidades, dependencias o instalaciones militares, puede ser impuesto con o sin perjuicio del servicio.
 
-En el primer caso, sólo podrán desempeñarse aquellos servicios que no requieran salir del alojamiento, por estar el militar a disposición de su Comandante o Jefe de la Unidad, Dependencia o Instalación.
+En el primer caso, sólo podrán desempeñarse aquellos servicios que no requieran salir del alojamiento, por estar el militar a disposición de su Comandante o Jefe de la Unidad, dependencia o instalación.
 
-*Artículo reformado DOF 10-12-2004*
+*Artículo reformado DOF 10-12-2004, 16-07-2025*
 
 ### Artículo 26.
 
@@ -263,11 +274,13 @@ El militar que ejerce Superioridad jerárquica o de cargo, podrá imponer correc
 
 *Párrafo reformado DOF 10-12-2004*
 
-“Superioridad jerárquica” es la que corresponde a la dignidad militar que representa el grado, con arreglo a la escala del Ejército y Fuerza Aérea.
+Superioridad jerárquica, es la que corresponde a la dignidad militar que representa el grado, con arreglo a la escala del Ejército, Fuerza Aérea y Guardia Nacional.
 
-*Párrafo reformado DOF 11-12-1995*
+*Párrafo reformado DOF 11-12-1995, 16-07-2025*
 
-Superioridad de cargo es la inherente a la comisión que desempeña un militar, por razón de sus funciones, y de la autoridad de que está investido.
+Superioridad de cargo, es la inherente a la comisión que desempeña un militar, por razón de sus funciones y de la autoridad de que está investido.
+
+*Párrafo reformado DOF 16-07-2025*
 
 ### Artículo 32.
 
@@ -301,7 +314,9 @@ I.- El Secretario, Subsecretario y Oficial Mayor de la Secretaría de la Defensa
 
 II.- En las tropas a su mando:
 
-a) Los Comandantes del Ejército y la Fuerza Aérea, los Comandantes de Mandos Territoriales, de Unidades y Organismos Circunstanciales;
+a) Los Comandantes del Ejército, de la Fuerza Aérea y de la Guardia Nacional, los Comandantes de Mandos Territoriales, de Unidades y Organismos Circunstanciales; así como, los Coordinadores Territoriales, Estatales y de Unidad de nivel Batallón y Grupos Especializados, Jefes y Oficiales Comandantes de Unidades destacamentadas;
+
+*Inciso reformado DOF 16-07-2025*
 
 b) Los Directores Generales de las Armas y Servicios, y
 
@@ -331,15 +346,21 @@ El militar que esté cumpliendo un arresto y se haga acreedor a otro, empezará 
 
 *Artículo adicionado DOF 10-12-2004*
 
+### Artículo 33 Sexies.
+
+La suspensión es el correctivo disciplinario que se impone a la persona militar por observar mala conducta, determinada por el Consejo de Honor o por el Consejo Superior de Disciplina, consistente en la separación del empleo hasta por treinta días, sin goce de haberes y demás emolumentos, así como la interrupción del tiempo de servicios.
+
+*Artículo adicionado DOF 16-07-2025*
+
 ## CAPÍTULO IV · Consejo de Honor
 
 *Capítulo adicionado DOF 10-12-2004*
 
 ### Artículo 34.
 
-El Consejo de Honor se establecerá en las unidades y dependencias del Ejército y Fuerza Aérea; se constituirá con un presidente y cuatro vocales en las unidades y con un presidente y dos vocales en las dependencias, conforme al Reglamento respectivo.
+El Consejo de Honor se establecerá en las unidades y dependencias del Ejército, Fuerza Aérea y Guardia Nacional; se constituirá con un presidente y cuatro vocales en las unidades y con un presidente y dos vocales en las dependencias, conforme al Reglamento respectivo.
 
-*Artículo reformado DOF 11-12-1995; 10-12-2004*
+*Artículo reformado DOF 11-12-1995; 10-12-2004, 16-07-2025*
 
 ### Artículo 35.
 
@@ -371,21 +392,73 @@ I.- Acordar las notas que hayan de ponerse en las Hojas de Servicios de los Ofic
 
 II.- Dictaminar sobre los castigos correccionales que deban imponerse desde Capitán 1o. hasta el Soldado, por faltas, cuyo conocimiento sea de la competencia de este Consejo.
 
-III.- Acordar se solicite la baja del Ejército y Fuerza Aérea por determinación de mala conducta, para el personal de Tropa, militares de la clase de auxiliar y discentes del Sistema Educativo Militar, y
+III. Acordar se solicite la baja del Ejército, Fuerza Aérea y Guardia Nacional por determinación de mala conducta, para el personal de Tropa y discentes del Sistema Educativo Militar;
 
-*Fracción reformada DOF 11-12-1995, 10-12-2004, 03-05-2024*
+*Fracción reformada DOF 11-12-1995, 10-12-2004, 03-05-2024, 16-07-2025*
 
 IV.- Turnar al Ministerio Público, las constancias respectivas en los casos en que determine que es competencia de los tribunales correspondientes.
 
 *Fracción adicionada DOF 11-12-1995*
 
-En caso de la fracción III se otorgará al militar un plazo de quince días naturales para que manifieste lo que su interés convenga.
+V. Acordar se solicite la suspensión hasta por treinta días del empleo por determinación de mala conducta al personal de Oficiales y Tropa del Ejército, Fuerza Aérea y Guardia Nacional.
 
-*Párrafo adicionado DOF 10-12-2004*
+*Fracción adicionada DOF 16-07-2025*
+
+En el caso de las fracciones III y V se otorgará al militar un plazo de quince días naturales para que manifieste lo que a su interés convenga.
+
+*Párrafo adicionado DOF 10-12-2004. Reformado DOF 16-07-2025*
+
+## CAPÍTULO IV BIS · Consejo Superior de Disciplina
+
+*Capítulo adicionado DOF 16-07-2025*
+
+### Artículo 36 Bis.
+
+El Consejo Superior de Disciplina es un órgano colegiado que conocerá de la conducta de los Generales y Jefes del Ejército, Fuerza Aérea y Guardia Nacional.
+
+*Artículo adicionado DOF 16-07-2025*
+
+### Artículo 36 Ter.
+
+El Consejo Superior de Disciplina está integrado por:
+
+I. Presidente: La persona titular de la Subsecretaría de la Defensa Nacional;
+
+II. Primera vocalía: La persona titular de la Oficialía Mayor de la Secretaría de la Defensa Nacional;
+
+III. Segunda vocalía: La persona titular de la Inspección y Contraloría del Ejército, Fuerza Aérea y Guardia Nacional;
+
+IV. Tercera vocalía: La persona titular de la Jefatura del Estado Mayor Conjunto de la Defensa Nacional;
+
+V. Cuarta vocalía: La persona titular de la Comandancia del Ejército Mexicano;
+
+VI. Quinta vocalía: La persona titular de la Comandancia de la Fuerza Aérea Mexicana;
+
+VII. Sexta vocalía: La persona titular de la Comandancia de la Guardia Nacional;
+
+VIII. Secretaría del Consejo: La persona titular de la Subjefatura Administrativa y Logística del Estado Mayor Conjunto de la Defensa Nacional;
+
+IX. Secretaría Adjunta del Consejo: La persona titular de la Jefatura de la Sección Primera (Recursos Humanos) del Estado Mayor Conjunto de la Defensa Nacional;
+
+X. Primera asesoría: La persona titular de la Unidad de Asuntos Jurídicos de la Secretaría de la Defensa Nacional, y
+
+XI. Segunda asesoría: La persona titular de la Asesoría Jurídica del Estado Mayor Conjunto de la Defensa Nacional.
+
+*Artículo adicionado DOF 16-07-2025*
+
+### Artículo 36 Quáter.
+
+El Consejo Superior de Disciplina, está facultado para acordar se solicite la suspensión hasta por 30 días del empleo por determinación de mala conducta al personal de Generales y Jefes del Ejército, Fuerza Aérea y Guardia Nacional.
+
+Se otorgará al militar un plazo de quince días naturales para que manifieste lo que a su interés convenga.
+
+*Artículo adicionado DOF 16-07-2025*
 
 ### Artículo 37.
 
-Los castigos correccionales a que se refiere la fracción II del artículo anterior son:
+Los castigos correccionales a que se refiere la fracción II del artículo 36 son:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I.- Para las clases y soldados, el cambio de unidad, dependencia e instalación o el arresto hasta por quince días en prisión militar, y
 
@@ -427,9 +500,9 @@ El militar que tenga alguna queja en relación con las disposiciones superiores 
 
 ### Artículo 43.
 
-Todo militar que infrinja la presente Ley, así como algún precepto reglamentario, se hará acreedor a un correctivo disciplinario, de acuerdo con su jerarquía en el Ejército y Fuerza Aérea y, si la magnitud de su falta constituye un delito, quedará sujeto a lo dispuesto por el Código de Justicia Militar.
+Todo militar que infrinja la presente Ley, así como algún precepto reglamentario, se hará acreedor a un correctivo disciplinario, de acuerdo con su jerarquía en el Ejército, Fuerza Aérea y Guardia Nacional y, si la magnitud de su falta constituye un delito, quedará sujeto a lo dispuesto por el Código de Justicia Militar.
 
-*Artículo adicionado DOF 10-12-2004*
+*Artículo adicionado DOF 10-12-2004. Reformado DOF 16-07-2025*
 
 ## TRANSITORIOS
 
@@ -526,3 +599,33 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 2 de abril de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Vania Roxana Ávila García, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de abril de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de la Guardia Nacional y se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal; Ley Orgánica del Ejército y Fuerza Aérea Mexicanos; Ley de Educación Militar del Ejército y Fuerza Aérea Mexicanos; Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos; Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas; Ley de Disciplina del Ejército y Fuerza Aérea Mexicanos; del Código de Justicia Militar y del Código Militar de Procedimientos Penales.
+
+*Publicado en el Diario Oficial de la Federación el 16 de julio de 2025*
+
+**Artículo Séptimo.-** Se reforman los artículos 1o.; 1o Bis; 2o.; 3o.; 3o Bis; 21; 24 Ter; 25; 31, párrafos segundo y tercero; 33 Bis, párrafo primero, fracción II, inciso a); 34; 36, del párrafo primero, la fracción III y párrafo segundo; 37, párrafo primero; 43, así como la denominación de la ley, y se adicionan a los artículos 1, un párrafo segundo; al 24 Quáter, la fracción IV; el 33 Sexies y al 36, la fracción V, así como el CAPÍTULO IV BIS denominado “Consejo Superior de Disciplina”, el 36 Bis; 36 Ter y 36 Quáter, de la Ley de Disciplina del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se abroga la Ley de la Guardia Nacional, publicada en el Diario Oficial de la Federación el 27 de mayo de 2019.
+
+**Tercero.-** Las disposiciones legales, lineamientos, acuerdos y cualquier otra normativa de carácter general que se hayan emitido como consecuencia de la Ley a que se refiere el transitorio anterior seguirán vigentes hasta en tanto no se emita la normatividad que las sustituya o las deje sin efectos.
+
+**Cuarto.-** Se contará con 180 días, a partir de la entrada en vigor de este Decreto, para realizar las adecuaciones reglamentarias en materia de Guardia Nacional.
+
+**Quinto.-** Los asuntos que se encuentren en trámite al entrar en vigor el presente Decreto se resolverán conforme a las disposiciones legales vigentes al momento del inicio de su tramitación.
+
+**Sexto.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo al presupuesto autorizado para la Secretaría de la Defensa Nacional, por lo que no incrementará su presupuesto regularizable y no se autorizarán recursos adicionales para el presente ejercicio fiscal.
+
+**Séptimo.-** Por lo que hace a la reforma de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, el personal militar que pase de la clasificación de auxiliar a la de especialista y que no cuente con un Nombramiento o Patente, se les extenderá el correspondiente, respetando su antigüedad en el empleo y especialidad.
+
+**Octavo.-** Hasta en tanto la persona titular del Ejecutivo Federal expida el Reglamento de Reclutamiento de Personal para el Ejército, Fuerza Aérea y Guardia Nacional, se aplicará lo dispuesto en el Reglamento vigente en la materia.
+
+Ciudad de México, a 30 de junio de 2025.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. José Luis Montalvo Luna, Secretario.- Sen. Lizeth Sánchez García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de julio de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
