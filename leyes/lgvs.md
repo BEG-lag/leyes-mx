@@ -3,12 +3,11 @@ title: Ley General de Vida Silvestre
 abbreviation: LGVS
 slug: lgvs
 published_dof: 2000-07-03
-last_reform_dof: 2021-05-20
+last_reform_dof: 2025-07-16
 articles: 143
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/146_200521.doc
-archived: https://web.archive.org/web/20220404202135/http://www.diputados.gob.mx/LeyesBiblio/doc/146_200521.doc
-source_sha256: 5c172e68f7c7d9171e05acf0f8c445820d8551efeed8738d214e9e05af18e45d
-retrieved: 2022-04-04
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGVS.doc
+source_sha256: 888a24272755b8d2f793b7129ca40ad9f97966ee6315a02552b33209cf75c855
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgvs.htm
 history_since: 2006-06-26
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 3 de julio de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 16-07-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -797,21 +796,33 @@ VI. Se contravengan en la solicitud o plan de manejo las disposiciones de esta L
 
 ##### Artículo 47 Bis 4.
 
-Son causas de revocación de la autorización de aprovechamiento en las Unidades de Manejo para la Conservación de Vida Silvestre, de fauna silvestre:
+Son causas de revocación de la autorización de aprovechamiento en las Unidades de Manejo para la Conservación de Vida Silvestre y los predios o instalaciones que manejan vida silvestre en forma confinada, fuera de su hábitat natural, las siguientes:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I. No se cumpla con la tasa de aprovechamiento y su temporalidad;
 
 II. Se ponga en riesgo la continuidad de las especies o poblaciones comprendidas en la tasa de aprovechamiento;
 
-III. Se detecten inconsistencias en el plan de manejo, en los estudios de población, muestreos o inventarios que presente el responsable de la unidad registrada;
+III. Se detecten inconsistencias en el plan de manejo, en los estudios de población, muestreos o inventarios que presente el responsable de las Unidades de Manejo para la Conservación de Vida Silvestre y los predios o instalaciones que manejan vida silvestre en forma confinada, fuera de su hábitat natural;
+
+*Fracción reformada DOF 16-07-2025*
 
 IV. Se detecte duplicidad en los estudios de población y en las tasas de aprovechamiento en más de una Unidad de Manejo para la Conservación de Vida Silvestre;
 
 V. Durante la visita de supervisión establecida en el artículo 43 de la Ley, se detecten acciones u omisiones violatorias a la presente Ley, su Reglamento y demás disposiciones jurídicas aplicables;
 
-VI. El Informe anual de actividades no sea presentado durante dos años consecutivos, y
+VI. El Informe anual de actividades no sea presentado durante dos años consecutivos;
 
-VII. Se omita la presentación del informe de contingencias o emergencias que ponga en riesgo a la vida silvestre, su hábitat natural o la salud de la población humana, en los términos señalados por la Ley y su Reglamento.
+*Fracción reformada DOF 16-07-2025*
+
+VII. Se omita la presentación del informe de contingencias o emergencias que ponga en riesgo a la vida silvestre, su hábitat natural o la salud de la población humana, en los términos señalados por la Ley y su Reglamento, y
+
+*Fracción reformada DOF 16-07-2025*
+
+VIII. El incumplimiento de lo establecido en el artículo 60 Bis de esta Ley.
+
+*Fracción adicionada DOF 16-07-2025*
 
 La revocación de la autorización de aprovechamiento no implica la eliminación del registro en el Sistema.
 
@@ -961,23 +972,29 @@ La Secretaría suscribirá convenios y acuerdos de concertación y coordinación
 
 ##### Artículo 60 Bis.
 
-Ningún ejemplar de mamífero marino, cualquiera que sea la especie podrá ser sujeto de aprovechamiento extractivo, ya sea de subsistencia o comercial, con excepción de la captura que tenga por objeto la investigación científica y la educación superior de instituciones acreditadas.
+Ningún ejemplar de mamífero marino puede ser sujeto de aprovechamiento extractivo, con excepción de la captura que tenga por objeto la investigación científica con fines de protección y conservación de dicha especie y población. La investigación debe ser realizada o avalada por una institución académica o de investigación con registro oficial y contar con un protocolo autorizado por la Secretaría.
 
-El promovente de una autorización para la captura de mamíferos marinos a los que se refiere este artículo, deberá entregar a la autoridad correspondiente un protocolo completo que sustente su solicitud. El resto del trámite quedará sujeto a las disposiciones de la presente Ley y demás ordenamientos aplicables.
+Queda prohibida la posesión y utilización de mamíferos marinos para cualquier actividad que no sean las permitidas en este artículo, con excepción de aquellos:
+
+I. Cuya finalidad sea su reproducción para la conservación a través de la recuperación, la reintroducción y la repoblación de especies y poblaciones amenazadas o en peligro de extinción, o
+
+II. Que sean rescatados y depositados por las autoridades competentes, y no tengan fines de lucro.
+
+Queda prohibida la reproducción de los ejemplares de mamíferos marinos, salvo lo establecido en la fracción I del párrafo segundo del presente artículo.
+
+Para el caso de los ejemplares de mamíferos marinos destinados a la reintroducción o repoblación, estos no podrán ser objeto de exhibición ni de actividades con fines de lucro.
+
+Para el caso de las especies pertenecientes al grupo de los cetáceos, los ejemplares deben estar ubicados en corrales marinos y no en instalaciones de concreto, como albercas y estanques. En caso de que lo anterior no sea posible por la geografía en la que se encuentren dichas instalaciones, los cetáceos deben permanecer en instalaciones abiertas que reciban intercambio de agua del exterior, ya sea por flujo de mareas o por medio de un sistema de bombeo.
+
+Para casos de contingencia, emergencia zoosanitaria, o cualquier otra situación que ponga en riesgo o peligro a los ejemplares de mamíferos marinos, deben trasladarse de manera temporal a instalaciones sin contacto o comunicación directa con el mar, para garantizar su integridad.
+
+El promovente de una autorización para la captura de mamíferos marinos a los que se refiere este artículo deberá entregar a la autoridad correspondiente un protocolo completo que sustente su solicitud. El resto del trámite quedará sujeto a las disposiciones de la presente Ley y demás ordenamientos aplicables.
 
 Para el caso de varamientos de mamíferos marinos se procederá siempre a lo determinado en el “Protocolo de atención para varamiento de mamíferos marinos”.
 
-*Párrafo adicionado DOF 16-11-2011*
+Ningún ejemplar de primate, cualquiera que sea la especie, podrá ser sujeto de aprovechamiento extractivo, ya sea de subsistencia o comercial. Solo se podrá autorizar la captura para actividades de restauración, repoblamiento y de reintroducción de dichas especies en su hábitat natural.
 
-Queda prohibida la utilización de ejemplares de mamíferos marinos en espectáculos itinerantes.
-
-*Párrafo adicionado DOF 26-01-2015*
-
-Ningún ejemplar de primate, cualquiera que sea la especie, podrá ser sujeto de aprovechamiento extractivo, ya sea de subsistencia o comercial. Sólo se podrá autorizar la captura para actividades de restauración, repoblamiento y de reintroducción de dichas especies en su hábitat natural.
-
-*Párrafo adicionado DOF 26-01-2006*
-
-*Artículo adicionado DOF 10-01-2002*
+*Artículo adicionado DOF 10-01-2002. Reformado DOF 26-01-2006, 16-11-2011, 26-01-2015, 16-07-2025*
 
 ##### Artículo 60 Bis 1.
 
@@ -1607,7 +1624,9 @@ XV. Marcar y facturar ejemplares de la vida silvestre, así como sus partes o de
 
 XVI. Alterar para fines ilícitos las marcas y facturas de ejemplares de la vida silvestre, así como de sus partes o derivados.
 
-XVII. Omitir la presentación de los informes ordenados por esta Ley y demás disposiciones que de ella se deriven.
+XVII. Omitir la presentación de los informes e inventarios ordenados por esta Ley y demás disposiciones que de ella se deriven;
+
+*Fracción reformada DOF 16-07-2025*
 
 XVIII. Realizar la colecta científica sin la autorización requerida o contraviniendo sus términos.
 
@@ -1628,6 +1647,10 @@ XXIII. Realizar actos que contravengan las disposiciones de trato digno y respet
 XXIV. Realizar actos que contravengan las disposiciones de conservación de vida silvestre fuera de su hábitat natural, establecidas en la presente Ley y en las disposiciones que de ella se deriven.
 
 *Fracción adicionada DOF 09-01-2015*
+
+XXV. Realizar actividades que contravengan lo establecido en el artículo 60 Bis.
+
+*Fracción adicionada DOF 16-07-2025*
 
 Se considerarán infractores no sólo las personas que hayan participando en su comisión, sino también quienes hayan participado en su preparación o en su encubrimiento.
 
@@ -1683,9 +1706,9 @@ II. Con el equivalente de 50 a 50000 veces la Unidad de Medida y Actualización 
 
 *Fracción reformada DOF 10-01-2002, 09-01-2015, 13-05-2016, 19-12-2016*
 
-III. Con el equivalente de 200 a 75000 veces la Unidad de Medida y Actualización a quien cometa la infracción señalada en la fracción III del artículo 122 de la presente Ley.
+III. Con el equivalente de 200 a 75000 veces la Unidad de Medida y Actualización a quien cometa alguna de las infracciones señaladas en las fracciones III y XXV del artículo 122 de la presente Ley.
 
-*Fracción adicionada DOF 19-12-2016*
+*Fracción adicionada DOF 19-12-2016. Reformada DOF 16-07-2025*
 
 La imposición de las multas se realizará con base en la Unidad de Medida y Actualización al momento de cometerse la infracción.
 
@@ -2291,3 +2314,55 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan los artículos 47 Bis 4; 60 Bis; 122 y 127 de la Ley General de Vida Silvestre.
+
+*Publicado en el Diario Oficial de la Federación el 16 de julio de 2025*
+
+**Artículo Único.-** Se reforman el párrafo primero y la fracción III del artículo 47 Bis 4; el artículo 60 Bis; la fracción XVII del artículo 122; la fracción III del artículo 127, y se adicionan la fracción VIII al párrafo primero del artículo 47 Bis 4 y, la fracción XXV al artículo 122, de la Ley General de Vida Silvestre, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Los propietarios y poseedores de mamíferos marinos bajo cuidado profesional continuarán realizando las actividades que les fueron aprobadas en sus planes de manejo antes de la entrada en vigor del presente Decreto, hasta la baja de los ejemplares con excepción de la reproducción de acuerdo con lo establecido en este Decreto.
+
+Los propietarios y poseedores de mamíferos marinos cuentan con un plazo de 90 días naturales, contado a partir de la entrada en vigor del presente Decreto para entregar un inventario de ejemplares a la Secretaría.
+
+Dicho inventario debe indicar lo siguiente:
+
+a) Nombre científico;
+
+b) Nombre común;
+
+c) Sistema y número de marca;
+
+d) Sexo;
+
+e) Edad;
+
+f) Nombre propio, en su caso;
+
+g) Documento que demuestre su legal procedencia;
+
+h) Tratándose de hembras, si se encuentra gestante y, en su caso, el tiempo de gestación;
+
+i) Tratándose de ejemplares nacidos bajo cuidado profesional, fecha de nacimiento, sistema y número de marca de los progenitores, y
+
+j) Para el caso de ejemplares de especies pertenecientes al grupo de los cetáceos deben incluir fotografías de aletas pectorales, dorsal y caudal, así como de cualquier otra marca de identificación visible.
+
+**Tercero.-** El control de la reproducción de mamíferos marinos debe llevarse a cabo aplicando la mejor metodología para cada especie, ejemplar e instalación, asegurando el trato digno y respetuoso. Al acontecer un nacimiento por caso fortuito, los propietarios o poseedores de los ejemplares reproductores financiarán la manutención y cuidados, los cuales no pueden ser objeto de lucro directo o indirecto, y deben notificar a la Secretaría para que determine si las medidas para evitar la reproducción fueron aplicadas y, en su caso, establecer el manejo de la madre y la cría, incluida su reubicación y custodia de acuerdo con lo dispuesto en el artículo 60 Bis.
+
+**Cuarto.-** Los propietarios y poseedores de cetáceos bajo cuidado profesional cuentan con un plazo máximo de dieciocho meses posteriores a la presentación del inventario a que se refiere el Transitorio Segundo de este Decreto para reubicar a los ejemplares en corrales marinos o en alguno de los supuestos establecidos en el artículo 60 Bis de esta Ley, de conformidad con los protocolos de traslado que emita la Secretaría de Medio Ambiente y Recursos Naturales.
+
+**Quinto.-** Para el caso de las especies pertenecientes al grupo de los cetáceos reportados en el inventario a que hace referencia el Transitorio Segundo del presente Decreto, únicamente se permiten actividades en las que el contacto físico entre humanos y ejemplares esté limitado a las conductas de nado libre, interacciones supervisadas por un entrenador, técnico, manejador o asistente, sin tocar los ojos, espiráculo y genitales. Queda prohibida la monta de ejemplares, nadar sujetos de las aletas, empujar con los pies a los participantes o cualquier otra actividad que comprometa su integridad, asegurando en todo momento el trato digno y respetuoso.
+
+**Sexto.-** Los propietarios y poseedores de mamíferos marinos que cuenten con autorización previa a la entrada en vigor del presente Decreto y consideren que alguno de sus ejemplares puede ser candidato para su liberación, deberán notificarlo a la Secretaría, conforme a lo establecido en la presente Ley, a fin de que, en su caso, se realice la evaluación y se aplique la metodología correspondiente.
+
+**Séptimo.-** El Ejecutivo Federal expedirá la actualización del Reglamento de la Ley General de Vida Silvestre dentro de los 180 días naturales siguientes de la entrada en vigor del presente Decreto.
+
+Ciudad de México, a 25 de junio de 2025.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Lizeth Sánchez García, Secretaria.- Dip. José Luis Montalvo Luna, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de julio de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
