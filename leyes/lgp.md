@@ -3,12 +3,11 @@ title: Ley General de Población
 abbreviation: LGP
 slug: lgp
 published_dof: 1974-01-07
-last_reform_dof: 2018-07-12
-articles: 159
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/140_120718.doc
-archived: https://web.archive.org/web/20181105062947/http://www.diputados.gob.mx:80/LeyesBiblio/doc/140_120718.doc
-source_sha256: 538a92239cbeb1dc841bfcec7afcea19d1dbfd55e1d2eaf5d37bb46940d1fda1
-retrieved: 2018-11-05
+last_reform_dof: 2025-07-16
+articles: 165
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGP.doc
+source_sha256: cd82baefda1278b1e13e36c7aa2bb0b884de19d6d6a22b68319e3e3efb21e1d6
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgp.htm
 history_since: 1999-01-04
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de enero de 1974
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 12-07-2018
+Última reforma publicada DOF 16-07-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -687,7 +686,63 @@ El Catálogo de los Extranjeros residentes en la República Mexicana se integra 
 
 Al incorporar a una persona en el Registro Nacional de Población, se le asignará una clave que se denominará Clave Unica de Registro de Población. Esta servirá para registrarla e identificarla en forma individual.
 
+La Clave Única de Registro de Población es la fuente única de identidad de las personas, de nacionalidad mexicana, o extranjera que se encuentre en condición de estancia regular en el país, integrada de una secuencia alfanumérica de 18 caracteres que permite identificarlas, la cual contará con, al menos, los siguientes datos:
+
+I. Nombres y apellidos, según corresponda;
+
+II. Fecha de nacimiento, empezando por año, mes y día;
+
+III. Sexo o género;
+
+IV. Lugar de nacimiento, y
+
+V. Nacionalidad.
+
+*Párrafo con fracciones adicionado DOF 16-07-2025*
+
 *Artículo reformado DOF 22-07-1992*
+
+### Artículo 91 Bis.
+
+La Clave Única de Registro de Población que, además de los datos previstos en el artículo 91 de esta Ley, contenga huellas dactilares y fotografía, será el documento nacional de identificación obligatorio, de aceptación universal y obligatoria en todo el territorio nacional, y estará disponible en formato físico y digital.
+
+La Secretaría de Gobernación llevará a cabo acciones para integrar los datos biométricos de las personas a la Clave Única de Registro de Población, mediante:
+
+I. La transferencia de los datos biométricos que obren en poder de las autoridades de los tres órdenes de gobierno al Registro Nacional de Población, previa autorización de su titular, o
+
+II. La asistencia de los titulares a los centros que al efecto habilite la Secretaría de Gobernación para tal efecto.
+
+La integración de los datos biométricos se realizará, previo consentimiento de las personas titulares.
+
+La Secretaría de Gobernación, a través del Registro Nacional de Población, establecerá mecanismos de coordinación y colaboración con las distintas autoridades de los tres órdenes de gobierno para los fines del presente artículo.
+
+*Artículo adicionado DOF 16-07-2025*
+
+### Artículo 91 Ter.
+
+La Clave Única de Registro de Población que cuente con los datos biométricos se vinculará con el Registro del Sistema Nacional de Salud, que prevé la Ley General de Salud. Asimismo, podrá integrarse a otros registros y sistemas nacionales, en términos de las leyes y normativa aplicable.
+
+*Artículo adicionado DOF 16-07-2025*
+
+### Artículo 91 Quater.
+
+El Registro Nacional de Población contará con una Plataforma Única de Identidad, para la consulta, validación y gestión de las Claves Únicas de Registro de Población que permita la integración de los datos a que se refiere el artículo 91 Bis de la presente Ley, a fin de brindar el Servicio Nacional de Identificación Personal.
+
+*Artículo adicionado DOF 16-07-2025*
+
+### Artículo 91 Quinquies.
+
+La versión digital de la Clave Única de Registro de Población como identificación estará a cargo de la Agencia de Transformación Digital y Telecomunicaciones.
+
+*Artículo adicionado DOF 16-07-2025*
+
+### Artículo 91 Sexies.
+
+En los términos que fije el Reglamento de esta Ley, así como en otras disposiciones jurídicas aplicables, la Clave Única de Registro de Población deberá ser empleada en los procesos de validación y autenticación de la Identidad de las personas en medios digitales.
+
+Todo ente público o particular estará obligado a solicitar la Clave Única de Registro de Población para la prestación de sus trámites y servicios.
+
+*Artículo adicionado DOF 16-07-2025*
 
 ### Artículo 92.
 
@@ -894,6 +949,12 @@ VI. Cometan actos u omisiones que violen los derechos humanos de las personas qu
 Las autoridades federales, estatales o municipales que incurran en violaciones a la presente Ley o a las disposiciones que la reglamenten, que no constituyan delitos, serán sancionados con multa hasta de cinco mil pesos y destitución en caso de reincidencia.
 
 *Artículo recorrido (antes artículo 94) DOF 22-07-1992*
+
+### Artículo 114 Bis.
+
+Las autoridades de los tres órdenes de gobierno y particulares que incumplan con las obligaciones previstas en el artículo 91 Bis de esta Ley, previo apercibimiento por el reiterado incumplimiento, serán sancionadas con multas de 10,000 a 20,000 veces el valor diario de la Unidad de Medida y Actualización.
+
+*Artículo adicionado DOF 16-07-2025*
 
 ### Artículo 115.
 
@@ -1422,3 +1483,33 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 25 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a seis de julio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, así como de la Ley General de Población, en materia de fortalecimiento de búsqueda, localización e identificación de personas desaparecidas.
+
+*Publicado en el Diario Oficial de la Federación el 16 de julio de 2025*
+
+**Artículo Segundo.-** Se adicionan los artículos 91, párrafo segundo; 91 Bis; 91 Ter; 91 Quater; 91 Quinquies; 91 Sexies; y 114 Bis, de la Ley General de Población, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** La Secretaría de Gobernación, con el apoyo técnico de la Agencia de Transformación Digital y Telecomunicaciones, desarrollará la Plataforma Única de Identidad en un plazo no mayor a 90 días naturales siguientes a la entrada en vigor del presente Decreto.
+
+**Segundo.** Para los efectos del último párrafo del artículo 91 Bis del ordenamiento que se adiciona, las autoridades de los tres órdenes de gobierno habilitarán en un plazo no mayor a 90 días naturales siguientes a la entrada en vigor del presente Decreto los mecanismos necesarios que permitan la consulta, transferencia y validación de la información correspondiente para su integración a la Clave Única de Registro de Población mediante la Plataforma Única de Identidad.
+
+**Tercero.** A la entrada en operación del Registro del Sistema Nacional de Salud que prevé la Ley General de Salud, la Secretaría de Gobernación, a través del Registro Nacional de Población, y en coordinación con las autoridades competentes en materia de salud, adoptará las medidas necesarias para su integración con la Clave Única de Registro de Población.
+
+**Cuarto.** Para los efectos del artículo 91 Sexies de este ordenamiento, en un plazo de 90 días naturales contados a partir de la entrada en vigor del presente Decreto, todos los entes públicos y privados adoptarán las medidas necesarias para incluir la Clave Única de Registro de Población como requisito en los trámites y servicios que tengan a su cargo.
+
+**Quinto.** La Secretaría de Gobernación, en un plazo no mayor a 120 días naturales siguientes a la entrada en vigor del presente Decreto, establecerá el Programa de Integración al Registro Nacional de Población de los datos biométricos de niñas, niños y adolescentes, determinando la coordinación y colaboración con aquellas autoridades de cualquier orden de gobierno que correspondan, las cuales contribuirán de manera efectiva y obligatoria a la integración de la Clave Única de Registro de Población.
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La Cámara de Diputados deberá realizar las previsiones presupuestales necesarias para que los entes públicos puedan cumplir con lo previsto en este Decreto.
+
+Ciudad de México, a 30 de junio de 2025.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de julio de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
