@@ -1,0 +1,28 @@
+{
+  "slug": "lotfja",
+  "title": "Ley Orgánica del Tribunal Federal de Justicia Administrativa",
+  "abbreviation": "LOTFJA",
+  "published_dof": "2016-07-18",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lotfja.htm",
+  "original": {
+    "dof_date": "2016-07-18",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lotfja/LOTFJA_orig_18jul16.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se expide la Ley General de Mecanismos Alternativos de Solución de Controversias y se reforma y adiciona la Ley Orgánica del Poder Judicial de la Federación y la Ley Orgánica del Tribunal Federal de Justicia Administrativa.",
+      "dof_date": "2024-01-26",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lotfja/LOTFJA_ref01_26ene24.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lotfja/LOTFJA_ref01_26ene24.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones a la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos, al Código Fiscal de la Federación y a la Ley Orgánica del Tribunal Federal de Justicia Administrativa.",
+      "dof_date": "2025-10-16",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lotfja/LOTFJA_ref02_16oct25.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lotfja/LOTFJA_ref02_16oct25.doc"
+    }
+  ]
+}
