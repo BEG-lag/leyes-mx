@@ -3,12 +3,11 @@ title: Ley Federal de Responsabilidad Ambiental
 abbreviation: LFRA
 slug: lfra
 published_dof: 2013-06-07
-last_reform_dof: 2021-05-20
+last_reform_dof: 2025-11-14
 articles: 56
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFRA_200521.doc
-archived: https://web.archive.org/web/20210824083944/http://www.diputados.gob.mx/LeyesBiblio/doc/LFRA_200521.doc
-source_sha256: 12f30e69075c58c2394393d51a3a5e3ac17247706baabe65dfb2834006444a7e
-retrieved: 2021-08-24
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFRA.doc
+source_sha256: 3892159c3224d09b5d94cb89242ca38ca892faec3e64ecf7d2aa1e1608b0f90f
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfra.htm
 history_since: 2013-06-07
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de junio de 2013
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 14-11-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -137,7 +136,9 @@ En términos de lo dispuesto por la Ley General del Equilibrio Ecológico y la P
 
 ##### Artículo 9o.
 
-En lo no previsto por esta Ley, se aplicarán las disposiciones del Código Civil Federal y del Código Federal de Procedimientos Civiles, siempre que no contravengan lo dispuesto en esta Ley.
+En lo no previsto por esta Ley, se aplicarán las disposiciones del Código Civil Federal y del Código Nacional de Procedimientos Civiles y Familiares, siempre que no contravengan lo dispuesto en esta Ley.
+
+*Artículo reformado DOF 14-11-2025*
 
 ### CAPÍTULO SEGUNDO · Obligaciones derivadas de los daños ocasionados al ambiente
 
@@ -295,7 +296,9 @@ La sanción económica que corresponda será impuesta individualmente a cada una
 
 ##### Artículo 27.
 
-Las personas e instituciones legitimadas conforme al artículo 28 de la presente Ley, podrán demandar la responsabilidad ambiental y el cumplimiento de las obligaciones, pagos y prestaciones previstos en este Título, en términos de lo dispuesto por la presente Ley, el Código Federal de Procedimientos Civiles, o de conformidad a la ley federal que regule los procedimientos judiciales a los que hace referencia el artículo 17 de la Constitución Política de los Estados Unidos Mexicanos.
+Las personas e instituciones legitimadas conforme al artículo 28 de la presente Ley, podrán demandar la responsabilidad ambiental y el cumplimiento de las obligaciones, pagos y prestaciones previstos en este Título, en términos de lo dispuesto por la presente Ley, el Código Nacional de Procedimientos Civiles y Familiares, o de conformidad a la ley federal que regule los procedimientos judiciales a los que hace referencia el artículo 17 de la Constitución Política de los Estados Unidos Mexicanos.
+
+*Artículo reformado DOF 14-11-2025*
 
 ##### Artículo 28.
 
@@ -309,7 +312,9 @@ III. La Federación a través de la procuraduría, y
 
 IV. Las Procuradurías o instituciones que ejerzan funciones de protección ambiental de las entidades federativas y del Distrito Federal en el ámbito de su circunscripción territorial, conjuntamente con la procuraduría.
 
-Las personas morales referidas en la fracción II de este artículo, deberán acreditar que fueron legalmente constituidas por lo menos tres años antes de la presentación de la demanda por daño ocasionado al ambiente. Asimismo deberán cumplir por los requisitos previstos por el Código Federal de Procedimientos Civiles.
+Las personas morales referidas en la fracción II de este artículo, deberán acreditar que fueron legalmente constituidas por lo menos tres años antes de la presentación de la demanda por daño ocasionado al ambiente. Asimismo deberán cumplir por los requisitos previstos por el Código Nacional de Procedimientos Civiles y Familiares.
+
+*Párrafo reformado DOF 14-11-2025*
 
 Los legitimados en las fracciones I y II tendrán además derecho e interés legítimo para reclamar el pago de las erogaciones que hayan hecho para acreditar la responsabilidad ambiental.
 
@@ -333,13 +338,17 @@ La autoridad jurisdiccional que conozca de las acciones y demandas a que hace re
 
 ##### Artículo 32.
 
-En adición a lo dispuesto por el Código Federal de Procedimiento Civiles, durante el procedimiento el Juez podrá decretar las medidas precautorias siguientes:
+En adición a lo dispuesto por el Código Nacional de Procedimientos Civiles y Familiares, durante el procedimiento el Juez podrá decretar las medidas precautorias siguientes:
+
+*Párrafo reformado DOF 14-11-2025*
 
 I. El aseguramiento de documentos, libros, cosas, papeles y bienes relacionados con los daños, así como con el cumplimiento de las obligaciones jurídicas del demandado, previstas por las Leyes ambientales y los tratados internacionales de los que México sea Parte, y
 
 II. El aseguramiento o toma de muestras de sustancias peligrosas, materiales, residuos, líquidos, contaminantes y de los elementos naturales relacionados con el daño ocasionado al ambiente.
 
-Las medidas cautelares se tramitarán y resolverán de conformidad con lo establecido por el Código Federal de Procedimientos Civiles.
+Las medidas cautelares se tramitarán y resolverán de conformidad con lo establecido por el Código Nacional de Procedimientos Civiles y Familiares.
+
+*Párrafo reformado DOF 14-11-2025*
 
 ##### Artículo 33.
 
@@ -355,7 +364,9 @@ El Juez requerirá a la Secretaría y a la Procuraduría para que aporten todos 
 
 ##### Artículo 35.
 
-Para acreditar los hechos o circunstancias en relación al estado base, el daño ocasionado al ambiente, así como el nexo causal, las partes y las autoridades podrán utilizar fotografías, imágenes de satélite, estudios de poblaciones y en general toda clase de elementos aportados por la técnica y la ciencia. Salvo en los casos en que el Código Federal de Procedimientos Civiles otorgue mayor valor probatorio, estos medios de prueba constituirán indicios.
+Para acreditar los hechos o circunstancias en relación al estado base, el daño ocasionado al ambiente, así como el nexo causal, las partes y las autoridades podrán utilizar fotografías, imágenes de satélite, estudios de poblaciones y en general toda clase de elementos aportados por la técnica y la ciencia. Salvo en los casos en que el Código Nacional de Procedimientos Civiles y Familiares otorgue mayor valor probatorio, estos medios de prueba constituirán indicios.
+
+*Artículo reformado DOF 14-11-2025*
 
 ##### Artículo 36.
 
@@ -367,7 +378,9 @@ El nexo de causalidad entre el daño ocasionado y la conducta imputada al demand
 
 ##### Artículo 37.
 
-Además de lo previsto por el Código Federal de Procedimientos Civiles, la sentencia condenatoria que se dicte deberá precisar:
+Además de lo previsto por el Código Nacional de Procedimientos Civiles y Familiares, la sentencia condenatoria que se dicte deberá precisar:
+
+*Párrafo reformado DOF 14-11-2025*
 
 I. La obligación de reparar ambientalmente el daño que corresponda;
 
@@ -383,7 +396,9 @@ VI. Los plazos para el cumplimiento de las obligaciones del responsable.
 
 ##### Artículo 38.
 
-De conformidad a lo previsto por el Código Federal de Procedimientos Civiles, una vez que cause ejecutoria la sentencia que resulte condenatoria, el juez dará vista a las partes para que dentro del término de treinta días se pronuncien sobre:
+De conformidad a lo previsto por el Código Nacional de Procedimientos Civiles y Familiares, una vez que cause ejecutoria la sentencia que resulte condenatoria, el juez dará vista a las partes para que dentro del término de treinta días se pronuncien sobre:
+
+*Párrafo reformado DOF 14-11-2025*
 
 I. La forma, términos y niveles de reparación material ambiental del daño ocasionado al ambiente que se propongan para cumplir esas obligaciones;
 
@@ -455,7 +470,9 @@ Dicha dependencia informará bimestralmente al Juez sobre los avances en el cump
 
 ##### Artículo 43.
 
-Para salvaguardar el interés público del procedimiento judicial, las personas que tengan legitimación activa, deberán cumplir con los requisitos previstos por el Código Federal de Procedimientos Civiles, y deberá salvaguardar la representación adecuada, de conformidad con lo previsto en dicho ordenamiento.
+Para salvaguardar el interés público del procedimiento judicial, las personas que tengan legitimación activa, deberán cumplir con los requisitos previstos por el Código Nacional de Procedimientos Civiles y Familiares, y deberá salvaguardar la representación adecuada, de conformidad con lo previsto en dicho ordenamiento.
+
+*Artículo reformado DOF 14-11-2025*
 
 ##### Artículo 44.
 
@@ -493,7 +510,9 @@ Toda persona tiene el derecho de resolver las controversias de carácter jurídi
 
 Las personas ambientalmente responsables y los legitimados para accionar judicialmente en términos del Título Primero de esta Ley, podrán resolver los términos del conflicto producido por el daño ocasionado al ambiente, mediante los mecanismos alternativos de mediación, conciliación y los demás que sean adecuados para la solución pacífica de la controversia, de conformidad a lo previsto por esta Ley, o las disposiciones reglamentarias del párrafo cuarto del artículo 17 de la Constitución Política de los Estados Unidos Mexicanos.
 
-En lo no previsto por el presente Título se aplicará supletoriamente lo dispuesto por el Código Federal de Procedimientos Civiles, siempre que no contravenga lo dispuesto por esta Ley.
+En lo no previsto por el presente Título se aplicará supletoriamente lo dispuesto por el Código Nacional de Procedimientos Civiles y Familiares, siempre que no contravenga lo dispuesto por esta Ley.
+
+*Párrafo reformado DOF 14-11-2025*
 
 ##### Artículo 48.
 
@@ -553,7 +572,9 @@ Todo servidor público está obligado a notificar de manera inmediata al Ministe
 
 ##### Artículo 55.
 
-Para efectos de lograr la reparación y compensación de los daños ocasionados al ambiente la Procuraduría será coadyuvante del Ministerio Público, en los términos previstos por el Código Federal de Procedimientos Penales. Lo anterior, sin perjuicio de la coadyuvancia que pueda hacer la víctima o el ofendido por sí mismo o a través de su representante legal.
+Para efectos de lograr la reparación y compensación de los daños ocasionados al ambiente la Procuraduría será coadyuvante del Ministerio Público, en los términos previstos por el Código Nacional de Procedimientos Penales. Lo anterior, sin perjuicio de la coadyuvancia que pueda hacer la víctima o el ofendido por sí mismo o a través de su representante legal.
+
+*Párrafo reformado DOF 14-11-2025*
 
 La Secretaría y la Procuraduría proporcionarán los dictámenes técnicos o periciales que le requiera el Ministerio Público o las autoridades judiciales, con motivo de los procedimientos penales que se inicien por la comisión de delitos contra el ambiente o la gestión ambiental.
 
@@ -654,3 +675,31 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2025*
+
+**Artículo Cuadragésimo.-** Se reforman los artículos 9o.; 27; 28, segundo párrafo; 32, primer y segundo párrafos; 35; 37, primer párrafo; 38, primer párrafo; 43; 47, tercer párrafo y 55, primer párrafo, de la Ley Federal de Responsabilidad Ambiental, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La aplicación de lo dispuesto en el presente Decreto entrará en vigor en cada una de las entidades federativas al mismo tiempo que la Declaratoria de aplicación gradual que expidan los Congresos Locales para efecto de la entrada en vigor del Código Nacional de Procedimientos Civiles y Familiares, de conformidad con el Artículo Segundo Transitorio del Decreto publicado en el Diario Oficial de la Federación el 7 de junio de 2023.
+
+En el orden federal, la aplicación de lo dispuesto en el presente Decreto entrará en vigor de conformidad con la Declaratoria de aplicación gradual que, indistinta y sucesivamente, realicen para el Código Nacional de Procedimientos Civiles y Familiares las Cámaras de Diputados y Senadores que integran el Congreso de la Unión.
+
+En todos los casos, vencido el plazo sin que se hubiera emitido la Declaratoria respectiva, la entrada en vigor de lo previsto en el presente Decreto será automática a partir del 1o. de abril de 2027.
+
+**Tercero.** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto conforme con lo dispuesto en el artículo anterior, continuarán su sustanciación con la legislación aplicable al momento del inicio de los mismos, salvo que las partes conjuntamente opten por la regulación del contenido del Código Nacional de Procedimientos Civiles y Familiares.
+
+No procederá la acumulación de procesos cuando alguno de ellos se tramite conforme con el Código Nacional de Procedimientos Civiles y Familiares y el otro proceso conforme a un Código abrogado.
+
+**Cuarto.** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el artículo Sexto Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
+
+Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
