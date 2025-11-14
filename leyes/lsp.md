@@ -3,21 +3,22 @@ title: Ley de Sistemas de Pagos
 abbreviation: LSP
 slug: lsp
 published_dof: 2002-12-12
-last_reform_dof: null
+last_reform_dof: 2025-11-14
 articles: 44
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/255.doc
-archived: https://web.archive.org/web/20181105064415/http://www.diputados.gob.mx:80/LeyesBiblio/doc/255.doc
-source_sha256: 37cfafbed82c7149d0039bd0a2b0e6db53743e27f1e938cf7f658528e5fe713c
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSP.doc
+source_sha256: d3b2c522a1f394ea3d137697c5e240c0acea310cfa48d3912afebfa89df94bbe
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsp.htm
 history_since: 2002-12-12
 ---
 
 # LEY DE SISTEMAS DE PAGOS
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 12 de diciembre de 2002
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 12 de diciembre de 2002
+Última reforma publicada DOF 14-11-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -123,7 +124,9 @@ El Banco de México podrá interpretar, para efectos administrativos, los precep
 
 #### Artículo 9o.
 
-Son de aplicación supletoria a la presente Ley, en el orden que a continuación se indica: la Ley del Banco de México; las leyes mercantiles especiales; el Código de Comercio; el Código Civil Federal; los usos mercantiles, y el Código Federal de Procedimientos Civiles.
+Son de aplicación supletoria a la presente Ley, en el orden que a continuación se indica: la Ley del Banco de México; las leyes mercantiles especiales; el Código de Comercio; el Código Civil Federal; los usos mercantiles, y el Código Nacional de Procedimientos Civiles y Familiares.
+
+*Artículo reformado DOF 14-11-2025*
 
 #### Artículo 10.
 
@@ -143,7 +146,9 @@ No obstante lo dispuesto en los párrafos anteriores, los acreedores, los órgan
 
 Cuando, en términos de las disposiciones legales aplicables, se solicite la declaración de concurso mercantil de algún Participante o alguna otra de naturaleza equivalente, que tenga por objeto prohibir, suspender o de cualquier forma limitar los pagos que deba realizar un Participante en los Sistemas de Pagos, al contestar la demanda, el Participante de que se trate deberá presentar una relación completa de los Sistemas de Pagos en los que tenga aquel carácter, indicando, al efecto, el domicilio de los Administradores de los Sistemas respectivos, así como la demás información que resulte necesaria, a efecto de llevar a cabo las notificaciones que correspondan en términos del artículo siguiente. Si al contestar la demanda el Participante no presenta la información a que se refiere este artículo o ésta es confusa, incorrecta o incompleta, el juez deberá, por una sola vez, prevenir al actor para que la presente, aclare, corrija o complete, según sea el caso, en un plazo máximo de tres días hábiles.
 
-De no proporcionarse la información prevista en el párrafo anterior junto con la contestación a la demanda o de no aclarar, corregir o completar su contenido cuando así se solicite, el juez hará uso en contra del Participante de alguno de los medios de apremio previstos en el Código Federal de Procedimientos Civiles.
+De no proporcionarse la información prevista en el párrafo anterior junto con la contestación a la demanda o de no aclarar, corregir o completar su contenido cuando así se solicite, el juez hará uso en contra del Participante de alguno de los medios de apremio previstos en el Código Nacional de Procedimientos Civiles y Familiares.
+
+*Párrafo reformado DOF 14-11-2025*
 
 #### Artículo 13.
 
@@ -299,7 +304,9 @@ Asimismo, lo previsto en este ordenamiento es sin perjuicio de las atribuciones 
 
 #### Artículo 33.
 
-Contra las resoluciones de las multas previstas en los artículos 23 y 24 de esta Ley, procederá el recurso de reconsideración, el cual será de agotamiento obligatorio. Dicho recurso se sustanciará y resolverá de conformidad con lo dispuesto por los artículos 64 y 65 de la Ley del Banco de México; 42 a 52 del Reglamento Interior del propio Banco, así como por las disposiciones contenidas en el presente capítulo y, en lo no previsto en tales disposiciones, se aplicará supletoriamente el Código Federal de Procedimientos Civiles.
+Contra las resoluciones de las multas previstas en los artículos 23 y 24 de esta Ley, procederá el recurso de reconsideración, el cual será de agotamiento obligatorio. Dicho recurso se sustanciará y resolverá de conformidad con lo dispuesto por los artículos 64 y 65 de la Ley del Banco de México; 42 a 52 del Reglamento Interior del propio Banco, así como por las disposiciones contenidas en el presente capítulo y, en lo no previsto en tales disposiciones, se aplicará supletoriamente el Código Nacional de Procedimientos Civiles y Familiares.
+
+*Artículo reformado DOF 14-11-2025*
 
 #### Artículo 34.
 
@@ -386,3 +393,33 @@ Dentro de los diez días hábiles bancarios siguientes a aquel en que se realice
 México, D.F., a 7 de noviembre de 2002.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Beatriz Elena Paredes Rangel, Presidenta.- Sen. Sara Castellanos Cortés, Secretario.- Dip. Rodolfo Dorador Pérez Gavilán, Secretario.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los once días del mes de diciembre de dos mil dos.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2025*
+
+**Artículo Vigésimo Quinto.-** Se reforman los artículos 9o.; 12, segundo párrafo, y 33 de la Ley de Sistemas de Pagos, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La aplicación de lo dispuesto en el presente Decreto entrará en vigor en cada una de las entidades federativas al mismo tiempo que la Declaratoria de aplicación gradual que expidan los Congresos Locales para efecto de la entrada en vigor del Código Nacional de Procedimientos Civiles y Familiares, de conformidad con el Artículo Segundo Transitorio del Decreto publicado en el Diario Oficial de la Federación el 7 de junio de 2023.
+
+En el orden federal, la aplicación de lo dispuesto en el presente Decreto entrará en vigor de conformidad con la Declaratoria de aplicación gradual que, indistinta y sucesivamente, realicen para el Código Nacional de Procedimientos Civiles y Familiares las Cámaras de Diputados y Senadores que integran el Congreso de la Unión.
+
+En todos los casos, vencido el plazo sin que se hubiera emitido la Declaratoria respectiva, la entrada en vigor de lo previsto en el presente Decreto será automática a partir del 1o. de abril de 2027.
+
+**Tercero.** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto conforme con lo dispuesto en el artículo anterior, continuarán su sustanciación con la legislación aplicable al momento del inicio de los mismos, salvo que las partes conjuntamente opten por la regulación del contenido del Código Nacional de Procedimientos Civiles y Familiares.
+
+No procederá la acumulación de procesos cuando alguno de ellos se tramite conforme con el Código Nacional de Procedimientos Civiles y Familiares y el otro proceso conforme a un Código abrogado.
+
+**Cuarto.** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el artículo Sexto Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
+
+Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
