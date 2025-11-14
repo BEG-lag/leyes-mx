@@ -3,12 +3,11 @@ title: Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia d
 abbreviation: LGPSEDMTP
 slug: lgpsedmtp
 published_dof: 2012-06-14
-last_reform_dof: 2023-04-05
+last_reform_dof: 2025-11-14
 articles: 126
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP.doc
-archived: https://web.archive.org/web/20230602040120/https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP.doc
-source_sha256: 14f976542867fce8d2fc623839958831b499a93b5577882e3d97f144923842fd
-retrieved: 2023-06-02
+source_sha256: f73c5b75655cfce73a9f5d8ec6008971dde584376b7f12f3c654c40618bfe713
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpsedmtp.htm
 history_since: 2012-06-14
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 14 de junio de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 05-04-2023
+Última reforma publicada DOF 14-11-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -99,6 +98,18 @@ X. Presunción de minoría de edad: En los casos que no pueda determinarse o exi
 
 XI. Las medidas de atención, asistencia y protección, beneficiarán a todas las víctimas de los delitos previstos por esta Ley, con independencia de si el sujeto activo ha sido identificado, aprehendido, juzgado o sentenciado, así como de la relación familiar, de dependencia, laboral o económica que pudiera existir entre éste y la víctima.
 
+XII. Interseccionalidad: Herramienta analítica que reconoce que las desigualdades sistemáticas se configuran a partir de la superposición de diferentes factores sociales como el género, la etnia y la clase social. En consecuencia, tanto las desventajas como los privilegios que tiene una persona en un momento y lugar determinados no pueden entenderse de su identidad. Por el contrario, se debe prestar atención al conjunto de relaciones de poder que le afectan, incluidas aquellas fuerzas a nivel macro como el pasado colonial y la pobreza; y las fuerzas a nivel micro, entre ellas el estado de salud de una persona y la estructura de su familia o comunidad.
+
+*Fracción adicionada DOF 07-06-2024*
+
+XIII. Interculturalidad: Es una metodología que permite la interacción respetuosa entre diferentes culturas y grupos étnicos, mediante la cual se reconoce y valora la diversidad cultural, buscando la igualdad de derechos y oportunidades para todas las personas, independientemente de su origen cultural o étnico.
+
+*Fracción adicionada DOF 07-06-2024*
+
+XIV. Enfoque de Derechos Humanos: Metodología basada en estándares internacionales de derechos humanos. Su objetivo es analizar las desigualdades y corregir las prácticas discriminatorias y las distribuciones injustas de poder que impiden el progreso del desarrollo y que a menudo se centran en grupos históricamente discriminados.
+
+*Fracción adicionada DOF 07-06-2024*
+
 ##### Artículo 4o.
 
 Para los efectos de la presente Ley se entenderá por:
@@ -139,13 +150,19 @@ XVI. Publicidad engañosa: Para los fines de esta Ley, se considerará engañosa
 
 XVII. Situación de vulnerabilidad: Condición particular de la víctima derivada de uno o más de las siguientes circunstancias que puedan derivar en que el sujeto pasivo realice la actividad, servicio o labor que se le pida o exija por el sujeto activo del delito:
 
-a) Su origen, edad, sexo, condición socioeconómica precaria;
+a) Su origen, edad, sexo, condición socioeconómica precaria, religión, u orientación sexual;
 
-b) Nivel educativo, falta de oportunidades, embarazo, violencia o discriminación sufridas previas a la trata y delitos relacionados;
+*Inciso reformado DOF 07-06-2024*
+
+b) Nivel educativo, falta de oportunidades, embarazo, condición de salud, violencia o discriminación sufridas previas a la trata y delitos relacionados;
+
+*Inciso reformado DOF 07-06-2024*
 
 c) Situación migratoria, trastorno físico o mental o discapacidad;
 
-d) Pertenecer o ser originario de un pueblo o comunidad indígena;
+d) Pertenecer a pueblos o comunidades indígenas o afromexicanas;
+
+*Inciso reformado DOF 07-06-2024*
 
 e) Ser una persona mayor de sesenta años;
 
@@ -237,7 +254,9 @@ V. El trabajo o servicios forzados, en los términos del artículo 22 de la pres
 
 VI. La mendicidad forzosa, en los términos del artículo 24 de la presente Ley;
 
-VII. La utilización de personas menores de dieciocho años en actividades delictivas, en los términos del artículo 25 de la presente Ley;
+VII. La utilización de personas menores de dieciocho años o que no tenga la capacidad de comprender el significado del hecho, o no tenga la capacidad de resistir la conducta, en actividades delictivas, en los términos del artículo 25 de la presente Ley;
+
+*Fracción reformada DOF 07-06-2024*
 
 VIII. La adopción ilegal de persona menor de dieciocho años, en los términos de los artículos 26 y 27 de la presente Ley;
 
@@ -291,6 +310,14 @@ Tratándose de personas menores de edad o personas que no tiene la capacidad de 
 
 Será sancionado con pena de 10 a 15 años de prisión y de un mil a 30 mil días multa, al que someta a una persona o se beneficie de someter a una persona para que realice actos pornográficos, o produzca o se beneficie de la producción de material pornográfico, o engañe o participe en engañar a una persona para prestar servicios sexuales o realizar actos pornográficos.
 
+Para lo anterior, también se considerará el uso de las tecnologías de la información y comunicación, tales como herramientas, programas, plataformas y dispositivos que se utilizan para procesar, administrar, editar, difundir, o crear contenido con la información o material que devenga de una persona víctima.
+
+*Párrafo adicionado DOF 07-06-2024*
+
+Si se utiliza con los fines de los párrafos anteriores a personas pertenecientes a pueblos y comunidades indígenas y afromexicanas, se impondrá una pena de 16 a 21 años de prisión y de un mil 500 a 45 mil días multa.
+
+*Párrafo adicionado DOF 07-06-2024*
+
 ##### Artículo 15.
 
 Será sancionado con pena de 5 a 15 años de prisión y de un mil a 30 mil días multa, al que se beneficie económicamente de la explotación de una persona mediante el comercio, distribución, exposición, circulación u oferta de libros, revistas, escritos, grabaciones, filmes, fotografías, anuncios impresos, imágenes u objetos, de carácter lascivo o sexual, reales o simulados, sea de manera física, o a través de cualquier medio.
@@ -311,7 +338,9 @@ Se impondrá pena de 5 a 15 años de prisión y de un mil a 20 mil días multa a
 
 ##### Artículo 18.
 
-Se impondrá pena de 15 a 25 años de prisión y de un mil a 20 mil días multa, al que promueva, publicite, invite, facilite o gestione por cualquier medio a que una o más personas viajen al interior o exterior del territorio nacional con la finalidad de que realicen cualquier tipo de actos sexuales, reales o simulados, con una o varias personas menores de dieciocho años de edad, o con una o varias personas que no tienen capacidad para comprender el significado del hecho o con una o varias personas que no tienen capacidad para resistirlo, y se beneficie económicamente de ello.
+Se impondrá pena de 15 a 25 años de prisión y de un mil a 20 mil días multa, al que promueva, publicite, invite, facilite o gestione por cualquier medio a que una o más personas viajen al interior o exterior del territorio nacional con la finalidad de que realicen cualquier tipo de actos sexuales, reales o simulados, con una o varias personas menores de dieciocho años de edad, o con una o varias personas que no tienen capacidad para comprender el significado del hecho o con una o varias personas que no tienen capacidad para resistirlo, así como con una o varias personas pertenecientes a pueblos o comunidades indígenas o afromexicanas y se beneficie económicamente de ello.
+
+*Artículo reformado DOF 07-06-2024*
 
 ##### Artículo 19.
 
@@ -345,6 +374,14 @@ II. Existencia de una manifiesta desproporción entre la cantidad de trabajo rea
 
 III. Salario por debajo de lo legalmente establecido.
 
+IV. Jornadas de trabajo por encima de lo estipulado por la Ley.
+
+*Fracción adicionada DOF 07-06-2024*
+
+Tratándose de personas pertenecientes a pueblos y comunidades indígenas y afromexicanas las penas previstas serán de 4 a 12 años de prisión, y de 7 mil a 70 mil días multa.
+
+*Párrafo adicionado DOF 07-06-2024*
+
 ##### Artículo 22.
 
 Será sancionado con pena de 10 a 20 años de prisión, y de 5 mil a 50 mil días multa, quien tenga o mantenga a una persona en trabajos forzados.
@@ -377,11 +414,15 @@ Será sancionado con prisión de 4 a 9 años y de 500 a 20 mil días multa, a qu
 
 Se entiende por explotación de la mendicidad ajena, obtener un beneficio al obligar a una persona a pedir limosna o caridad contra su voluntad, recurriendo a la amenaza de daño grave, un daño grave o al uso de la fuerza u otras formas de coacción, o el engaño.
 
-Si se utiliza con los fines del párrafo primero de este artículo a personas menores de dieciocho años, mayores de setenta, mujeres embarazadas, personas con lesiones, enfermedades o discapacidad física o psicológica, se impondrá pena de 9 a 15 años de prisión y de un mil a 25 mil días multa.
+Si se utiliza con los fines del párrafo primero de este artículo a personas menores de dieciocho años, o que no tenga la capacidad de comprender el significado del hecho, o no tenga capacidad de resistir la conducta; personas mayores de sesenta años, pertenecientes a pueblos y comunidades indígenas y afromexicanas, mujeres embarazadas, personas con lesiones, enfermedades o discapacidad física o psicológica, se impondrá pena de 9 a 15 años de prisión y de un mil a 25 mil días multa.
+
+*Párrafo reformado DOF 07-06-2024*
 
 ##### Artículo 25.
 
-Será sancionado con pena de 10 a 20 años de prisión y de un mil a 20 mil días multa, a quien utilice a personas menores de dieciocho años en cualquiera de las actividades delictivas señaladas en el artículo 2o de la Ley Federal contra la Delincuencia Organizada.
+Será sancionado con pena de 10 a 20 años de prisión y de un mil a 20 mil días multa, a quien utilice a personas menores de dieciocho años o que no tenga la capacidad de comprender el significado del hecho, o no tenga capacidad de resistir la conducta, en cualquiera de las actividades delictivas señaladas en el artículo 2o. de la Ley Federal contra la Delincuencia Organizada.
+
+*Artículo reformado DOF 07-06-2024*
 
 ##### Artículo 26.
 
@@ -435,6 +476,10 @@ Al que dé en comodato, en arrendamiento o alquile un bien inmueble, casa o habi
 
 Se sancionará con pena de 2 a 40 años de prisión y de un mil a 25 mil días multa, además de las que resulten por la comisión de conductas previstas en otros ordenamientos legales aplicables, al que, a sabiendas de su situación de trata, adquiera, use, compre, solicite o alquile servicios de una persona para cualquiera de los fines previstos en los delitos materia de la presente Ley.
 
+La pena se incrementará cuando la víctima sea una persona menor de 18 años o que no tenga la capacidad de comprender el significado del hecho, o que no tenga la capacidad de resistirlo; mayores de sesenta años, personas pertenecientes a pueblos y comunidades indígenas y afromexicanas, mujeres embarazadas, o personas con discapacidad, de 12 a 50 años de prisión y de 12 mil a 50 mil días multa, además de las que resulten por la comisión de conductas previstas en otros ordenamientos legales aplicables.
+
+*Párrafo adicionado DOF 07-06-2024*
+
 ##### Artículo 36.
 
 Además de lo que al respecto disponga el Código Penal Federal, se aplicará pena de 3 a 6 años de prisión y de un mil a 10 mil días multa, al que divulgue, sin motivo fundado, información reservada o confidencial relacionada con los delitos, procesos y personas objeto de esta Ley o relacionada con el Programa de Protección de Víctimas, Ofendidos y Testigos.
@@ -479,9 +524,13 @@ V. El delito cause la muerte o el suicidio de la víctima;
 
 VI. El delito cause daño o lesiones corporales graves a la víctima y enfermedades psicológicas o físicas, incluido el VIH/SIDA;
 
-VII. El delito sea cometido contra una mujer embarazada, personas con discapacidad física o psicológica, menor de dieciocho años de edad o de la tercera edad que no tengan capacidad de valerse por sí misma;
+VII. El delito sea cometido contra una mujer embarazada, personas con discapacidad física o psicológica, menor de dieciocho años de edad o que no tenga la capacidad de comprender el significado o no tenga la capacidad de resistir la conducta, o de la tercera edad que no tengan capacidad de valerse por sí misma;
 
-VIII. Cuando la víctima pertenezca a un grupo indígena y en razón de ello sea objeto de alguna condición de desventaja o tenga una condición de vulnerabilidad;
+*Fracción reformada DOF 07-06-2024*
+
+VIII. Cuando la víctima pertenezca a pueblos o comunidades indígenas y afromexicanas, y en razón de ello sea objeto de alguna condición de desventaja o tenga una condición de vulnerabilidad;
+
+*Fracción reformada DOF 07-06-2024*
 
 IX. El delito comprenda más de una víctima;
 
@@ -591,13 +640,19 @@ II. A falta de la víctima o de la o las personas ofendidas, sus dependientes ec
 
 La reparación del daño se podrá reclamar en forma conexa a la responsabilidad penal, por la vía civil; y cuando sea exigible a terceros, tendrá el carácter de responsabilidad civil.
 
-Lo anterior de conformidad a lo establecido en los códigos Civil y de Procedimientos Civiles que corresponda.
+Lo anterior de conformidad a lo establecido en el Código Civil que corresponda y en el Código Nacional de Procedimientos Civiles y Familiares.
+
+*Párrafo reformado DOF 14-11-2025*
 
 ##### Artículo 51.
 
-Son obligaciones de las autoridades para garantizar la reparación del daño:
+Son obligaciones de las autoridades para garantizar la reparación integral del daño:
 
-I. Realizar todas las acciones y diligencias necesarias para que la víctima sea restituida en el goce y ejercicio de sus derechos;
+*Párrafo reformado DOF 07-06-2024*
+
+I. Realizar todas las acciones y diligencias necesarias bajo los más altos estándares internacionales de debida diligencia para que la víctima sea restituida en el goce y ejercicio de sus derechos;
+
+*Fracción reformada DOF 07-06-2024*
 
 II. Proporcionar los tratamientos médicos y psicológicos para la recuperación de la víctima, en los términos de la Constitución.
 
@@ -747,13 +802,23 @@ Asimismo, deberán proporcionar a las víctimas en un idioma o lengua con su res
 
 III. Diseñar y poner en marcha modelos de protección y asistencia inmediatas a víctimas o posibles víctimas ante la comisión o posible comisión de los delitos previstos en esta Ley;
 
-IV. Generar modelos y Protocolos de Asistencia y Protección, según sus necesidades;
+IV. Generar modelos y Protocolos de Asistencia y Protección, según sus necesidades, salvaguardando en todo momento su dignidad y garantizando sus derechos humanos;
 
-V. Proveer la debida protección y asistencia en albergues durante su recuperación, rehabilitación y resocialización, así como en los lugares adecuados para garantizar su seguridad.
+*Fracción reformada DOF 07-06-2024*
+
+V. Proveer la debida protección, asistencia y atención integral a las víctimas en refugios y albergues durante su recuperación, rehabilitación y resocialización, garantizando en todo momento su seguridad, así como un trato digno respetuoso y adecuado a su contexto.
+
+*Párrafo reformado DOF 07-06-2024*
 
 Estos programas dependerán de las instancias competentes para prestar atención a las víctimas, ya sean federal o de las entidades federativas, por sí mismas o en coordinación con instituciones especializadas públicas o privadas, en términos de la normativa aplicable, en los que podrán participar la sociedad civil coordinadamente con las áreas responsables.
 
-VI. Diseñar y aplicar modelos que ofrezcan alternativas dignas y apropiadas para las víctimas, con el propósito de restituirles sus derechos humanos, especialmente mujeres, niñas, niños y adolescentes;
+En el caso de los refugios estos deberán ser especializados en brindar atención integral a las víctimas de trata de personas, garantizando en todo momento su seguridad, así como un trato digno, respetuoso y adecuado a su contexto.
+
+*Párrafo adicionado DOF 07-06-2024*
+
+VI. Diseñar y aplicar modelos con perspectiva de género y salvaguardando el interés superior de la niñez que ofrezcan alternativas dignas y apropiadas para las víctimas, con el propósito de restituirles sus derechos humanos, especialmente mujeres, niñas, niños y adolescentes;
+
+*Fracción reformada DOF 07-06-2024*
 
 VII. Generar y aplicar programas de protección y asistencia a las víctimas, ofendidos y testigos de delitos en que se encuentre involucrado el crimen organizado, que incluirán cambio de identidad y reubicación nacional o internacional.
 
@@ -821,7 +886,9 @@ Asimismo, se tomarán medidas para prevenir cualquier riesgo de revictimización
 
 Entre éstas medidas se incluirán, de manera enunciativa pero no limitativa y de manera única o combinada, de acuerdo a las necesidades de las víctimas y de las características y el entorno del delito cometido, las siguientes:
 
-I. Mecanismos judiciales y administrativos que les permitan obtener reparación mediante procedimientos expeditos, justos, poco costosos y accesibles, e informarles de sus derechos para obtener reparación mediante estos mecanismos;
+I. Mecanismos judiciales y administrativos que les permitan obtener reparación mediante procedimientos expeditos, justos, poco costosos, accesibles y que privilegien en todo momento su seguridad, dignidad y protección a sus derechos humanos e informarles de sus derechos para obtener reparación mediante estos mecanismos;
+
+*Fracción reformada DOF 07-06-2024*
 
 II. Mantenerlas informadas en su idioma de su papel en cada momento del proceso, así como del alcance, el desarrollo cronológico y la marcha de las actuaciones y de la decisión de sus causas;
 
@@ -853,7 +920,9 @@ En todo momento la autoridad que corresponda les informarán y gestionarán los 
 
 ##### Artículo 70.
 
-Para mejor atender las necesidades de las víctimas de los delitos objeto de esta Ley, se proporcionará al personal de policía, justicia, salud, servicios sociales, capacitación que los sensibilice sobre dichas necesidades, así como directrices que garanticen que esta ayuda sea siempre especializada y oportuna.
+Para brindar una atención oportuna y acorde a las necesidades de las víctimas de los delitos objeto de esta Ley, se proporcionará al personal de policía, justicia, salud, servicios sociales, capacitación con perspectiva de género, enfoque de derechos humanos, interculturalidad y atendiendo al interés superior de la niñez, que los sensibilice sobre dichas necesidades, así como directrices que garanticen que esta ayuda sea siempre especializada y oportuna.
+
+*Artículo reformado DOF 07-06-2024*
 
 ##### Artículo 71.
 
@@ -1219,7 +1288,9 @@ IV. Construcción de albergues, refugios y casas de medio camino especializados 
 
 V. Garantizar que la estancia en los refugios, albergues, y casas de medio camino o en cualquier otra instalación diseñada para la asistencia y protección de las víctimas de los delitos previstos en la presente Ley sea de carácter voluntario y cuenten con medios para poder comunicarse, siempre y cuando el o los sujetos activos del delito no se presuman integrantes de la delincuencia organizada y estas medidas pongan en peligro su vida, su integridad y su seguridad y las de las demás víctimas con las que comparta las medidas de protección y asistencia;
 
-VI. Garantizar que bajo ninguna circunstancia se alberge a víctimas nacionales o extranjeras, en centros preventivos, penitenciarios o estaciones migratorias, ni lugares habilitados para ese efecto;
+VI. Garantizar que bajo ninguna circunstancia se alberge a víctimas nacionales o extranjeras, en centros preventivos, penitenciarios, refugios para mujeres víctimas de violencia o estaciones migratorias, ni lugares habilitados para ese efecto;
+
+*Fracción reformada DOF 07-06-2024*
 
 VII. Garantizar protección frente a posibles represalias, intimidaciones, agresiones o venganzas de los responsables del delito o de quienes estén ligados con ellos a:
 
@@ -1257,7 +1328,9 @@ V. Establecer medidas destinadas a proteger los derechos y la identidad de las v
 
 La Comisión diseñará el proyecto del Programa Nacional, que definirá la Política del Estado Mexicano frente a los delitos previstos en esta Ley, que deberá contemplar, como mínimo, los siguientes rubros:
 
-I. Diagnóstico de la incidencia, modalidades, causas y consecuencias y su comportamiento delictivo, así como los grupos afectados o en mayor grado de vulnerabilidad;
+I. Diagnóstico de la incidencia, modalidades, causas y consecuencias y su comportamiento delictivo, así como los grupos afectados o en mayor grado de vulnerabilidad, así como las rutas y sitios más usuales para captar, trasladar y explotar a las personas;
+
+*Fracción reformada DOF 07-06-2024*
 
 II. Compromisos adquiridos por el Gobierno de México sobre la materia frente a la comunidad internacional;
 
@@ -1507,13 +1580,17 @@ I. En concordancia con el Programa Nacional, formular políticas e instrumentar 
 
 II. Proponer a la Comisión Intersecretarial contenidos nacionales y regionales, para ser incorporados al Programa Nacional;
 
-III. Prestar servicios de formación, actualización, capacitación y profesionalización para las y los actores institucionales que participan en los procesos de prevención y combate a los delitos previstos en esta Ley y de asistencia y protección de las víctimas, de conformidad con las disposiciones generales que las autoridades federales determinen;
+III. Prestar servicios de formación, actualización, capacitación y profesionalización con perspectiva de género, interculturalidad y atendiendo al interés superior de la niñez, para las y los actores institucionales que participan en los procesos de prevención y combate a los delitos previstos en esta Ley y de asistencia y protección de las víctimas, de conformidad con las disposiciones generales que las autoridades federales determinen;
+
+*Fracción reformada DOF 07-06-2024*
 
 IV. Implementar, en coordinación con la Federación, programas y proyectos de atención, educación, capacitación e investigación en materia de esclavitud, trata de personas o explotación y demás delitos previstos en esta Ley;
 
 V. Impulsar programas para prevenir los factores de riesgo para posibles víctimas de los delitos previstos en esta Ley que incluyan programas de desarrollo local;
 
-VI. Creación de refugios, albergues y casas de medio camino para las víctimas, ofendidos y testigos de los delitos que esta Ley define como del fuero común, o apoyar a las organizaciones de la sociedad civil, para la creación y operación de los mismos, hasta la total recuperación de las víctimas, ofendidos y testigos de los delitos contenidos en la presente Ley;
+VI. Creación de refugios, albergues y casas de medio camino adecuados al contexto específico para las víctimas, ofendidos y testigos de los delitos que esta Ley define como del fuero común, o apoyar a las organizaciones de la sociedad civil, para la creación y operación de los mismos, hasta la total recuperación de las víctimas, ofendidos y testigos de los delitos contenidos en la presente Ley;
+
+*Fracción reformada DOF 07-06-2024*
 
 VII. Revisar y evaluar la eficacia de las políticas, programas y acciones con base en los lineamientos que para tal efecto desarrollen las autoridades federales;
 
@@ -1870,3 +1947,49 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 21 de febrero de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Delgadillo García, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 23 de marzo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos.
+
+*Publicado en el Diario Oficial de la Federación el 7 de junio de 2024*
+
+**Artículo Único.-** Se reforman los artículos 4o., fracción XVII, incisos a), b) y d); 10, fracción VII; 18; 24, tercer párrafo; 25; 42, fracciones VII y VIII; 51, primer párrafo y fracción I; 62, fracciones IV, V, primer párrafo y VI; 67, fracción I; 70; 90, fracción VI; 92, fracción I; 114, fracciones III y VI; se adicionan las fracciones XII, XIII y XIV al artículo 3o.; un segundo y tercer párrafos al artículo 14; una fracción IV y un último párrafo al artículo 21; un segundo párrafo al artículo 35; un tercer párrafo a la fracción V del artículo 62, de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y Para la Protección y Asistencia a las Víctimas de Estos Delitos, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las obligaciones que se generen con motivo de la entrada en vigor del presente Decreto se sujetarán a la disponibilidad presupuestaria de los ejecutores de gasto responsables para el presente ejercicio fiscal y los subsecuentes.
+
+Ciudad de México, a 25 de abril de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Vania Roxana Ávila García, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 7 de junio de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2025*
+
+**Artículo Sexagésimo Séptimo.-** Se reforma el segundo párrafo del artículo 50 de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La aplicación de lo dispuesto en el presente Decreto entrará en vigor en cada una de las entidades federativas al mismo tiempo que la Declaratoria de aplicación gradual que expidan los Congresos Locales para efecto de la entrada en vigor del Código Nacional de Procedimientos Civiles y Familiares, de conformidad con el Artículo Segundo Transitorio del Decreto publicado en el Diario Oficial de la Federación el 7 de junio de 2023.
+
+En el orden federal, la aplicación de lo dispuesto en el presente Decreto entrará en vigor de conformidad con la Declaratoria de aplicación gradual que, indistinta y sucesivamente, realicen para el Código Nacional de Procedimientos Civiles y Familiares las Cámaras de Diputados y Senadores que integran el Congreso de la Unión.
+
+En todos los casos, vencido el plazo sin que se hubiera emitido la Declaratoria respectiva, la entrada en vigor de lo previsto en el presente Decreto será automática a partir del 1o. de abril de 2027.
+
+**Tercero.** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto conforme con lo dispuesto en el artículo anterior, continuarán su sustanciación con la legislación aplicable al momento del inicio de los mismos, salvo que las partes conjuntamente opten por la regulación del contenido del Código Nacional de Procedimientos Civiles y Familiares.
+
+No procederá la acumulación de procesos cuando alguno de ellos se tramite conforme con el Código Nacional de Procedimientos Civiles y Familiares y el otro proceso conforme a un Código abrogado.
+
+**Cuarto.** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el artículo Sexto Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
+
+Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
