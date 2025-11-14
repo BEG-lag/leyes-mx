@@ -3,12 +3,11 @@ title: Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Consti
 abbreviation: LRFIYII ART105
 slug: lrfiyii_art105
 published_dof: 1995-05-11
-last_reform_dof: 2022-02-18
+last_reform_dof: 2025-11-14
 articles: 74
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRFIyII_Art105.doc
-archived: https://web.archive.org/web/20220404202827/http://www.diputados.gob.mx/LeyesBiblio/doc/LRFIyII_Art105.doc
-source_sha256: 09de003e50b9eb108f0892f1bcd708d1bb33d8fba429857e703462e8bdd0eef3
-retrieved: 2022-04-04
+source_sha256: fac8515efa7514cf54e6666aab68068976fe0296ea7695db897298aa8742723f
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrfiyii_art105.htm
 history_since: 1996-11-22
 ---
@@ -19,9 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de mayo de 1995
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-06-2021
-
-Declaratoria de invalidez de artículo transitorio de decreto de reforma por Sentencia de la SCJN DOF 18-02-2022
+Última reforma publicada DOF 14-11-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -39,9 +36,9 @@ LEY REGLAMENTARIA DE LAS FRACCIONES I Y II DEL ARTICULO 105 DE LA CONSTITUCION P
 
 ##### ARTICULO 1o.
 
-La Suprema Corte de Justicia de la Nación conocerá y resolverá con base en las disposiciones del presente Título, las controversias constitucionales en las que se hagan valer violaciones a la Constitución Política de los Estados Unidos Mexicanos, así como las acciones de inconstitucionalidad a que se refieren las fracciones I y II del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos. A falta de disposición expresa, se estará a las prevenciones del Código Federal de Procedimientos Civiles.
+La Suprema Corte de Justicia de la Nación conocerá y resolverá con base en las disposiciones del presente Título, las controversias constitucionales en las que se hagan valer violaciones a la Constitución Política de los Estados Unidos Mexicanos, así como las acciones de inconstitucionalidad a que se refieren las fracciones I y II del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos. A falta de disposición expresa, se estará a las prevenciones del Código Nacional de Procedimientos Civiles y Familiares.
 
-*Artículo reformado DOF 07-06-2021*
+*Artículo reformado DOF 07-06-2021, 14-11-2025*
 
 ##### ARTICULO 2o.
 
@@ -59,49 +56,71 @@ III. No correrán durante los periodos de receso, ni en los días en que se susp
 
 ##### ARTICULO 4o.
 
-Las resoluciones deberán notificarse al día siguiente al en que se hubiesen pronunciado, mediante publicación en lista y por oficio entregado en el domicilio de las partes, por conducto del actuario o mediante correo en pieza certificada con acuse de recibo. En casos urgentes, podrá ordenarse que la notificación se haga por vía telegráfica.
+Las resoluciones deberán notificarse al día siguiente al en que se hubiesen pronunciado, mediante publicación en lista y por oficio entregado en el domicilio de las partes, por conducto del actuario o actuaria o mediante correo en pieza certificada con acuse de recibo. Las resoluciones también podrán ser notificadas por medios electrónicos a las partes que así lo autoricen. Asimismo, podrá ordenarse que la notificación se haga por vía telegráfica.
 
-Las notificaciones al Presidente de los Estados Unidos Mexicanos se entenderán con el secretario de estado o jefe de departamento administrativo a quienes corresponda el asunto, o con el Consejero Jurídico del Gobierno, considerando las competencias establecidas en la ley.
+*Párrafo reformado DOF 03-04-2025*
+
+Las notificaciones a la persona titular de la Presidencia de los Estados Unidos Mexicanos se entenderán con la persona secretaria de estado o jefa de departamento administrativo a quienes corresponda el asunto, o con la persona titular de la Consejería Jurídica del Gobierno, considerando las competencias establecidas en la ley.
+
+*Párrafo reformado DOF 03-04-2025*
 
 Las partes podrán designar a una o varias personas para oír notificaciones, imponerse de los autos y recibir copias de traslado.
 
 ##### ARTICULO 5o.
 
-Las partes estarán obligadas a recibir los oficios de notificación que se les dirijan a sus oficinas, domicilio o lugar en que se encuentren. En caso de que las notificaciones se hagan por conducto de actuario, se hará constar el nombre de la persona con quien se entienda la diligencia y si se negare a firmar el acta o a recibir el oficio, la notificación se tendrá por legalmente hecha.
+Las partes estarán obligadas a recibir los oficios de notificación que se les dirijan a sus oficinas, domicilio o lugar en que se encuentren. En caso de que las notificaciones se hagan por conducto de actuario o actuaria, se hará constar el nombre de la persona con quien se entienda la diligencia y si se negare a firmar el acta o a recibir el oficio, la notificación se tendrá por legalmente hecha.
+
+*Artículo reformado DOF 03-04-2025*
 
 ##### ARTICULO 6o.
 
 Las notificaciones surtirán sus efectos a partir del día siguiente al en que hubieren quedado legalmente hechas.
 
-Las notificaciones que no fueren hechas en la forma establecida en este Título serán nulas. Declarada la nulidad se impondrá multa de uno a diez días al responsable, quien en caso de reincidencia será destituido de su cargo.
+Las notificaciones que no fueren hechas en la forma establecida en este Título serán nulas. Declarada la nulidad se impondrá multa de dos a veintitrés Unidades de Medida y Actualización a la persona responsable, quien en caso de reincidencia será destituida de su cargo.
+
+*Párrafo reformado DOF 03-04-2025*
 
 ##### ARTICULO 7o.
 
-Las demandas o promociones de término podrán presentarse fuera del horario de labores, ante el Secretario General de Acuerdos o ante la persona designada por éste.
+Las demandas o promociones de término podrán presentarse fuera del horario de labores, ante la persona titular de la Secretaría General de Acuerdos o ante la persona designada por ésta.
+
+*Artículo reformado DOF 03-04-2025*
 
 ##### ARTICULO 8o.
 
-Cuando las partes radiquen fuera del lugar de residencia de la Suprema Corte de Justicia de la Nación, las promociones se tendrán por presentadas en tiempo si los escritos u oficios relativos se depositan dentro de los plazos legales, en las oficinas de correos, mediante pieza certificada con acuse de recibo, o se envían desde la oficina de telégrafos que corresponda. En estos casos se entenderá que las promociones se presentan en la fecha en que las mismas se depositan en la oficina de correos o se envían desde la oficina de telégrafos, según sea el caso, siempre que tales oficinas se encuentren ubicadas en el lugar de residencia de las partes.
+Cuando las partes radiquen fuera del lugar de residencia de la Suprema Corte de Justicia de la Nación, las promociones se tendrán por presentadas en tiempo si los escritos u oficios relativos se depositan dentro de los plazos legales, en las oficinas de correos, mediante pieza certificada con acuse de recibo, se envían desde la oficina de telégrafos que corresponda, o se envíen por medios electrónicos haciendo uso de la Firma Electrónica. En estos casos se entenderá que las promociones se presentan en la fecha en que las mismas se depositan en la oficina de correos o se envían desde la oficina de telégrafos o a través de medios electrónicos que registren la fecha y hora de envío, según sea el caso.
+
+*Artículo reformado DOF 03-04-2025*
 
 ##### ARTICULO 9o.
 
-Las multas previstas en esta ley se impondrán a razón de días de salario, sirviendo como base para calcularlas el mínimo general vigente en el Distrito Federal al momento de realizarse la conducta sancionada.
+Las multas previstas en esta ley se impondrán en términos del valor diario de la Unidad de Medida y Actualización vigente al momento de realizarse la conducta sancionada.
+
+*Artículo reformado DOF 03-04-2025*
 
 ##### ARTICULO 9o Bis.
 
-De manera excepcional, y sólo cuando exista urgencia atendiendo al interés social o al orden público, las Cámaras del Congreso de la Unión, a través de sus presidentes, o el Ejecutivo Federal, por conducto de su Consejero Jurídico, podrán solicitar al Presidente de la Suprema Corte de Justicia de la Nación que las controversias constitucionales o acciones de inconstitucionalidad sean substanciadas y resueltas de manera prioritaria, sin modificar de ningún modo los plazos previstos en la ley.
+De manera excepcional, y sólo cuando exista urgencia atendiendo al interés social o al orden público, las Cámaras del Congreso de la Unión, a través de sus presidentes o presidentas, o el Ejecutivo Federal, por conducto de su Consejera o Consejero Jurídico, podrán solicitar a la persona titular de la Presidencia de la Suprema Corte de Justicia de la Nación que las controversias constitucionales o acciones de inconstitucionalidad sean substanciadas y resueltas de manera prioritaria, sin modificar de ningún modo los plazos previstos en la ley.
+
+*Párrafo reformado DOF 03-04-2025*
 
 La urgencia en los términos de este artículo se justificará cuando:
 
-I. Se trate de controversias constitucionales o acciones de inconstitucionalidad promovidas para la defensa de grupos vulnerables en los términos de la ley.
+I. Se trate de controversias constitucionales o acciones de inconstitucionalidad promovidas para la defensa de grupos en situación de vulnerabilidad en los términos de la ley.
+
+*Fracción reformada DOF 03-04-2025*
 
 II. Se trate de controversias constitucionales o acciones de inconstitucionalidad en materia de competencia económica, monopolios y libre concurrencia.
 
 III. Se trate de prevenir daños irreversibles al equilibrio ecológico en dichas controversias constitucionales o acciones de inconstitucionalidad.
 
-IV. En aquéllos casos que el Pleno de la Suprema Corte de Justicia de la Nación estime procedentes.
+IV. En aquellos casos que el Pleno de la Suprema Corte de Justicia de la Nación estime procedentes.
 
-Recibida la solicitud, el Presidente de la Suprema Corte de Justicia de la Nación, la someterá a consideración del Pleno, que resolverá de forma definitiva por mayoría simple. La resolución incluirá las providencias que resulten necesarias.
+*Fracción reformada DOF 03-04-2025*
+
+Recibida la solicitud, la persona titular de la Presidencia de la Suprema Corte de Justicia de la Nación, la someterá a consideración del Pleno, que resolverá de forma definitiva por mayoría simple. La resolución incluirá las providencias que resulten necesarias.
+
+*Párrafo reformado DOF 03-04-2025*
 
 Para la admisión, trámite y resolución de las solicitudes, así como las previsiones a que hace referencia este artículo, deberán observarse los acuerdos generales que al efecto emita la Suprema Corte de Justicia de la Nación.
 
@@ -123,17 +142,21 @@ II. Como demandada o demandado, la entidad, poder u órgano que hubiere emitido 
 
 III. Como tercero o terceros interesados, las entidades, poderes u órganos a que se refiere la fracción I del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos, que sin tener el carácter de actores o demandados, pudieran resultar afectados por la sentencia que llegare a dictarse, y
 
-IV. El Fiscal General de la República.
+*Fracción reformada DOF 03-04-2025*
 
-*Fracción reformada DOF 20-05-2021*
+IV. La persona titular de la Fiscalía General de la República.
+
+*Fracción reformada DOF 20-05-2021, 03-04-2025*
 
 ##### ARTICULO 11.
 
-El actor, el demandado y, en su caso, el tercero interesado deberán comparecer a juicio por conducto de los funcionarios que, en términos de las normas que los rigen, estén facultados para representarlos. En todo caso, se presumirá que quien comparezca a juicio goza de la representación legal y cuenta con la capacidad para hacerlo, salvo prueba en contrario.
+El actor, el demandado y, en su caso, el tercero interesado deberán comparecer a juicio por conducto de las personas funcionarias que, en términos de las normas que les rigen, estén facultadas para representarlos. En todo caso, se presumirá que quien comparezca a juicio goza de la representación legal y cuenta con la capacidad para hacerlo, salvo prueba en contrario.
 
-En las controversias constitucionales no se admitirá ninguna forma diversa de representación a la prevista en el párrafo anterior; sin embargo, por medio de oficio podrán acreditarse delegados para que hagan promociones, concurran a las audiencias y en ellas rindan pruebas, formulen alegatos y promuevan los incidentes y recursos previstos en esta ley.
+En las controversias constitucionales no se admitirá ninguna forma diversa de representación a la prevista en el párrafo anterior; sin embargo, por medio de oficio podrán acreditarse personas delegadas para que hagan promociones, concurran a las audiencias y en ellas rindan pruebas, formulen alegatos y promuevan los incidentes y recursos previstos en esta ley.
 
-El Presidente de los Estados Unidos Mexicanos será representado por el secretario de estado, por el jefe del departamento administrativo o por el Consejero Jurídico del Gobierno, conforme lo determine el propio Presidente, y considerando para tales efectos las competencias establecidas en la ley. El acreditamiento de la personalidad de estos servidores públicos y su suplencia se harán en los términos previstos en las leyes o reglamentos interiores que correspondan.
+La persona titular de la Presidencia de los Estados Unidos Mexicanos será representado o representada por el secretario o secretaria de estado, por el jefe o jefa del departamento administrativo o por el Consejero o la Consejera Jurídica del Gobierno, conforme lo determine el propio Presidente o Presidenta, y considerando para tales efectos las competencias establecidas en la ley. El acreditamiento de la personalidad de estas personas servidoras públicas y su suplencia se harán en los términos previstos en las leyes o reglamentos interiores que correspondan.
+
+*Artículo reformado DOF 03-04-2025*
 
 ### Capítulo II · De los incidentes
 
@@ -145,23 +168,29 @@ Son incidentes de especial pronunciamiento el de nulidad de notificaciones, el d
 
 ##### ARTICULO 13.
 
-Los incidentes de especial pronunciamiento podrán promoverse por las partes ante el ministro instructor antes de que se dicte sentencia.
+Los incidentes de especial pronunciamiento podrán promoverse por las partes ante la ministra o el ministro instructor antes de que se dicte sentencia.
 
-Tratándose del incidente de reposición de autos, el ministro instructor ordenará certificar la existencia anterior y la falta posterior del expediente, quedando facultado para llevar a cabo aquellas investigaciones que no sean contrarias a derecho.
+Tratándose del incidente de reposición de autos, la ministra o el ministro instructor ordenará certificar la existencia anterior y la falta posterior del expediente, quedando facultada o facultado para llevar a cabo aquellas investigaciones que no sean contrarias a derecho.
 
-Los incidentes se sustanciarán en una audiencia en la que el ministro instructor recibirá las pruebas y los alegatos de las partes y dictará la resolución que corresponda.
+Los incidentes se sustanciarán en una audiencia en la que la ministra o el ministro instructor recibirá las pruebas y los alegatos de las partes y dictará la resolución que corresponda.
+
+*Artículo reformado DOF 03-04-2025*
 
 #### Sección II · De la suspensión
 
 ##### ARTICULO 14.
 
-Tratándose de las controversias constitucionales, el ministro instructor, de oficio o a petición de parte, podrá conceder la suspensión del acto que las motivare, hasta antes de que se dicte la sentencia definitiva. La suspensión se concederá con base en los elementos que sean proporcionados por las partes o recabados por el ministro instructor en términos del artículo 35, en aquello que resulte aplicable.
+Tratándose de las controversias constitucionales, la ministra o el ministro instructor, de oficio o a petición de parte, podrá conceder la suspensión del acto que las motivare, hasta antes de que se dicte la sentencia definitiva. La suspensión se concederá con base en los elementos que sean proporcionados por las partes o recabados por la ministra o el ministro instructor en términos del artículo 35, en aquello que resulte aplicable.
 
-La suspensión no podrá otorgarse en aquellos casos en que la controversia se hubiere planteado respecto de normas generales.
+Tratándose de controversias constitucionales planteadas respecto de normas generales, en ningún caso su admisión dará lugar a la suspensión de la norma cuestionada.
+
+*Artículo reformado DOF 03-04-2025*
 
 ##### ARTICULO 15.
 
-La suspensión no podrá concederse en los casos en que se pongan en peligro la seguridad o economía nacionales, las instituciones fundamentales del orden jurídico mexicano o pueda afectarse gravemente a la sociedad en una proporción mayor a los beneficios que con ella pudiera obtener el solicitante.
+La suspensión no podrá concederse en los casos en que se pongan en peligro la seguridad o economía nacionales, las instituciones fundamentales del orden jurídico mexicano o pueda afectarse gravemente a la sociedad en una proporción mayor a los beneficios que con ella pudiera obtener la parte solicitante.
+
+*Artículo reformado DOF 03-04-2025*
 
 ##### ARTICULO 16.
 
@@ -169,9 +198,11 @@ La suspensión se tramitará por vía incidental y podrá ser solicitada por las
 
 ##### ARTICULO 17.
 
-Hasta en tanto no se dicte la sentencia definitiva, el ministro instructor podrá modificar o revocar el auto de suspensión por él mismo dictado, siempre que ocurra un hecho superveniente que lo fundamente.
+Hasta en tanto no se dicte la sentencia definitiva, la ministra o el ministro instructor podrá modificar o revocar el auto de suspensión que hubiera dictado, siempre que ocurra un hecho superveniente que lo fundamente.
 
-Si la suspensión hubiere sido concedida por el Pleno de la Suprema Corte de Justicia de la Nación al resolver el recurso de reclamación previsto en el artículo 51, el ministro instructor someterá a la consideración del propio Pleno los hechos supervenientes que fundamenten la modificación o revocación de la misma, a efecto de que éste resuelva lo conducente.
+Si la suspensión hubiere sido concedida por el Pleno de la Suprema Corte de Justicia de la Nación al resolver el recurso de reclamación previsto en el artículo 51, la ministra o el ministro instructor someterá a la consideración del propio Pleno los hechos supervenientes que fundamenten la modificación o revocación de la misma, a efecto de que éste resuelva lo conducente.
+
+*Artículo reformado DOF 03-04-2025*
 
 ##### ARTICULO 18.
 
@@ -203,9 +234,13 @@ VII. Cuando la demanda se presentare fuera de los plazos previstos en el artícu
 
 *Fracción reformada DOF 07-06-2021*
 
-VIII. Cuando de la demanda se advierta que no se hacen valer violaciones a la Constitución Política de los Estados Unidos Mexicanos, y
+VIII. Cuando de la demanda se advierta que no se hacen valer violaciones a la Constitución Política de los Estados Unidos Mexicanos;
 
-*Fracción adicionada DOF 07-06-2021*
+*Fracción adicionada DOF 07-06-2021. Reformada DOF 03-04-2025*
+
+VIII Bis. Cuando tengan por objeto controvertir adiciones o reformas a la Constitución Política de los Estados Unidos Mexicanos, y
+
+*Fracción adicionada DOF 03-04-2025*
 
 IX. En los demás casos en que la improcedencia resulte de alguna disposición de esta Ley.
 
@@ -245,7 +280,9 @@ III. Tratándose de los conflictos de límites distintos de los previstos en el 
 
 El escrito de demanda deberá señalar:
 
-I. La entidad, poder u órgano actor, su domicilio y el nombre y cargo del funcionario que los represente;
+I. La entidad, poder u órgano actor, su domicilio y el nombre y cargo de la persona funcionaria que los represente;
+
+*Fracción reformada DOF 03-04-2025*
 
 II. La entidad, poder u órgano demandado y su domicilio;
 
@@ -273,15 +310,21 @@ II. Las razones o fundamentos jurídicos que se estimen pertinentes para sostene
 
 ##### ARTICULO 24.
 
-Recibida la demanda, el Presidente de la Suprema Corte de Justicia de la Nación designará, según el turno que corresponda, a un ministro instructor a fin de que ponga el proceso en estado de resolución.
+Recibida la demanda, la persona titular de la Presidencia de la Suprema Corte de Justicia de la Nación designará, según el turno que corresponda, a una ministra o a un ministro instructor a fin de que ponga el proceso en estado de resolución.
+
+*Artículo reformado DOF 03-04-2025*
 
 ##### ARTICULO 25.
 
-El ministro instructor examinará ante todo el escrito de demanda, y si encontrare motivo manifiesto e indudable de improcedencia, la desechará de plano.
+El ministro instructor o la ministra instructora examinará ante todo el escrito de demanda, y si encontrare motivo manifiesto e indudable de improcedencia, la desechará de plano.
+
+*Artículo reformado DOF 03-04-2025*
 
 ##### ARTICULO 26.
 
-Admitida la demanda, el ministro instructor ordenará emplazar a la parte demandada para que dentro del término de treinta días produzca su contestación, y dará vista a las demás partes para que dentro del mismo plazo manifiesten lo que a su derecho convenga.
+Admitida la demanda, el ministro instructor o la ministra instructora ordenará emplazar a la parte demandada para que dentro del término de treinta días produzca su contestación, y dará vista a las demás partes para que dentro del mismo plazo manifiesten lo que a su derecho convenga.
+
+*Párrafo reformado DOF 03-04-2025*
 
 Al contestar la demanda, la parte demandada podrá, en su caso, reconvenir a la actora, aplicándose al efecto lo dispuesto en esta ley para la demanda y contestación originales.
 
@@ -291,15 +334,17 @@ El actor podrá ampliar su demanda dentro de los quince días siguientes al de l
 
 ##### ARTICULO 28.
 
-Si los escritos de demanda, contestación, reconvención o ampliación fueren obscuros o irregulares, el ministro instructor prevendrá a los promoventes para que subsanen las irregularidades dentro del plazo de cinco días.
+Si los escritos de demanda, contestación, reconvención o ampliación fueren obscuros o irregulares, la ministra o el ministro instructor prevendrá a las o los promoventes para que subsanen las irregularidades dentro del plazo de cinco días.
 
-De no subsanarse las irregularidades requeridas, y si a juicio del ministro instructor la importancia y trascendencia del asunto lo amerita, correrá traslado al Fiscal General de la República por cinco días, y con vista en su pedimento si lo hiciere, admitirá o desechará la demanda dentro de las cuarenta y ocho horas siguientes.
+De no subsanarse las irregularidades requeridas, y si a juicio de la ministra o del ministro instructor la importancia y trascendencia del asunto lo amerita, correrá traslado a la persona titular de la Fiscalía General de la República por cinco días, y con vista en su pedimento si lo hiciere, admitirá o desechará la demanda dentro de las cuarenta y ocho horas siguientes.
 
-*Párrafo reformado DOF 20-05-2021*
+*Artículo reformado DOF 20-05-2021, 03-04-2025*
 
 ##### ARTICULO 29.
 
-Habiendo transcurrido el plazo para contestar la demanda y, en su caso, su ampliación o la reconvención, el ministro instructor señalará fecha para una audiencia de ofrecimiento y desahogo de pruebas que deberá verificarse dentro de los treinta días siguientes. El ministro instructor podrá ampliar el término de celebración de la audiencia, cuando la importancia y trascendencia del asunto así lo amerite.
+Habiendo transcurrido el plazo para contestar la demanda y, en su caso, su ampliación o la reconvención, la ministra o el ministro instructor señalará fecha para una audiencia de ofrecimiento y desahogo de pruebas que deberá verificarse dentro de los treinta días siguientes. El ministro instructor o la ministra instructora podrá ampliar el término de celebración de la audiencia, cuando la importancia y trascendencia del asunto así lo amerite.
+
+*Artículo reformado DOF 03-04-2025*
 
 ##### ARTICULO 30.
 
@@ -307,19 +352,27 @@ La falta de contestación de la demanda o, en su caso, de la reconvención dentr
 
 ##### ARTICULO 31.
 
-Las partes podrán ofrecer todo tipo de pruebas, excepto la de posiciones y aquellas que sean contrarias a derecho. En cualquier caso, corresponderá al ministro instructor desechar de plano aquellas pruebas que no guarden relación con la controversia o no influyan en la sentencia definitiva.
+Las partes podrán ofrecer todo tipo de pruebas, excepto la de posiciones y aquellas que sean contrarias a derecho. En cualquier caso, corresponderá a la ministra o al ministro instructor desechar de plano aquellas pruebas que no guarden relación con la controversia o no influyan en la sentencia definitiva.
+
+*Artículo reformado DOF 03-04-2025*
 
 ##### ARTICULO 32.
 
 Las pruebas deberán ofrecerse y rendirse en la audiencia, excepto la documental que podrá presentarse con anterioridad, sin perjuicio de que se haga relación de ella en la propia audiencia y se tenga como recibida en ese acto, aunque no exista gestión expresa del interesado.
 
-Las pruebas testimonial, pericial y de inspección ocular deberán anunciarse diez días antes de la fecha de la audiencia, sin contar esta última ni la de ofrecimiento, exhibiendo copia de los interrogatorios para los testigos y el cuestionario para los peritos, a fin de que las partes puedan repreguntar en la audiencia. En ningún caso se admitirán más de tres testigos por cada hecho.
+Las pruebas testimonial, pericial y de inspección ocular deberán anunciarse diez días antes de la fecha de la audiencia, sin contar esta última ni la de ofrecimiento, exhibiendo copia de los interrogatorios para las o los testigos y el cuestionario para las personas peritas, a fin de que las partes puedan repreguntar en la audiencia. En ningún caso se admitirán más de tres testigos por cada hecho.
 
-Al promoverse la prueba pericial, el ministro instructor designará al perito o peritos que estime convenientes para la práctica de la diligencia. Cada una de las partes podrá designar también un perito para que se asocie al nombrado por el ministro instructor o rinda su dictamen por separado. Los peritos no son recusables, pero el nombrado por el ministro instructor deberá excusarse de conocer cuando en él ocurra alguno de los impedimentos a que se refiere la Ley Orgánica del Poder Judicial de la Federación.
+*Párrafo reformado DOF 03-04-2025*
+
+Al promoverse la prueba pericial, el ministro instructor o la ministra instructora designará a la o las personas peritas que estime convenientes para la práctica de la diligencia. Cada una de las partes podrá designar también a una persona perita para que se asocie a la nombrada por la ministra o el ministro instructor o rinda su dictamen por separado. Las personas peritas no son recusables, pero la nombrada por la ministra o el ministro instructor deberá excusarse de conocer cuando en ella ocurra alguno de los impedimentos a que se refiere la Ley Orgánica del Poder Judicial de la Federación.
+
+*Párrafo reformado DOF 03-04-2025*
 
 ##### ARTICULO 33.
 
-A fin de que las partes puedan rendir sus pruebas, todas las autoridades tienen obligación de expedirles oportunamente las copias o documentos que soliciten y, en caso contrario, pedirán al ministro instructor que requiera a los omisos. Si a pesar del requerimiento no se expidieren las copias o documentos, el ministro instructor, a petición de parte, hará uso de los medios de apremio y denunciará a la autoridad omisa por desobediencia a su mandato.
+A fin de que las partes puedan rendir sus pruebas, todas las autoridades tienen obligación de expedirles oportunamente las copias o documentos que soliciten y, en caso contrario, pedirán a la ministra o al ministro instructor que requiera a los omisos. Si a pesar del requerimiento no se expidieren las copias o documentos, la ministra o el ministro instructor, a petición de parte, hará uso de los medios de apremio y denunciará a la autoridad omisa por desobediencia a su mandato.
+
+*Artículo reformado DOF 03-04-2025*
 
 ##### ARTICULO 34.
 
@@ -327,15 +380,21 @@ Las audiencias se celebrarán con o sin la asistencia de las partes o de sus rep
 
 ##### ARTICULO 35.
 
-En todo tiempo, el ministro instructor podrá decretar pruebas para mejor proveer, fijando al efecto fecha para su desahogo. Asimismo, el propio ministro podrá requerir a las partes para que proporcionen los informes o aclaraciones que estime necesarios para la mejor resolución del asunto.
+En todo tiempo, la ministra o el ministro instructor podrá decretar pruebas para mejor proveer, fijando al efecto fecha para su desahogo. Asimismo, el propio ministro o ministra podrá requerir a las partes para que proporcionen los informes o aclaraciones que estime necesarios para la mejor resolución del asunto.
+
+*Artículo reformado DOF 03-04-2025*
 
 ##### ARTICULO 36.
 
-Una vez concluida la audiencia, el ministro instructor someterá a la consideración del Tribunal Pleno el proyecto de resolución respectivo en los términos previstos en la Ley Orgánica del Poder Judicial de la Federación.
+Una vez concluida la audiencia, la ministra o el ministro instructor someterá a la consideración del Tribunal Pleno el proyecto de resolución respectivo en los términos previstos en la Ley Orgánica del Poder Judicial de la Federación.
+
+*Artículo reformado DOF 03-04-2025*
 
 ##### ARTICULO 37.
 
-La Suprema Corte de Justicia de la Nación, a solicitud de alguno de sus integrantes podrá, mediante acuerdos generales, acordar el aplazamiento de la resolución de los juicios de amparo radicados en ella, hasta en tanto se resuelva una controversia constitucional siempre que las normas impugnadas en unos y otra fueren las mismas. En este supuesto, no correrá el término de caducidad previsto en el artículo 74, fracción V de la Ley de Amparo.
+La Suprema Corte de Justicia de la Nación, a solicitud de alguno o alguna de sus integrantes podrá, mediante acuerdos generales, acordar el aplazamiento de la resolución de los juicios de amparo radicados en ella, hasta en tanto se resuelva una controversia constitucional siempre que las normas impugnadas en unos y otra fueren las mismas. En este supuesto, no correrá el término de caducidad previsto en el artículo 74, fracción V de la Ley de Amparo.
+
+*Artículo reformado DOF 03-04-2025*
 
 ##### ARTICULO 38.
 
@@ -375,7 +434,9 @@ VI. En su caso, el término en el que la parte condenada deba realizar una actua
 
 ##### ARTICULO 42.
 
-Siempre que las controversias versen sobre disposiciones generales de los Estados o de los Municipios impugnadas por la Federación, de los Municipios impugnadas por los Estados, o en los casos a que se refieren los incisos c), h) y k) de la fracción I del artículo 105 constitucional, y la resolución de la Suprema Corte de Justicia las declare inválidas, dicha resolución tendrá efectos generales cuando hubiera sido aprobada por una mayoría de por lo menos ocho votos.
+Siempre que las controversias versen sobre disposiciones generales de las entidades federativas, de los Municipios o de las demarcaciones territoriales de la Ciudad de México impugnadas por la Federación; de los Municipios o de las demarcaciones territoriales de la Ciudad de México impugnadas por las entidades federativas, o en los casos a que se refieren los incisos c), h), k) y l) de la fracción I del artículo 105 constitucional, y la resolución de la Suprema Corte de Justicia las declare inválidas, dicha resolución tendrá efectos generales cuando hubiere sido aprobada por una mayoría de por lo menos seis votos.
+
+*Párrafo reformado DOF 03-04-2025*
 
 En aquellas controversias respecto de normas generales en que no se alcance la votación mencionada en el párrafo anterior, el Pleno de la Suprema Corte de Justicia declarará desestimadas dichas controversias. En estos casos no será aplicable lo dispuesto en el artículo siguiente.
 
@@ -383,7 +444,9 @@ En todos los demás casos las resoluciones tendrán efectos únicamente respecto
 
 ##### ARTICULO 43.
 
-Las razones que justifiquen las decisiones de las sentencias aprobadas por cuando menos ocho votos, serán obligatorias para todas las autoridades jurisdiccionales de la federación y de las entidades federativas. Las cuestiones de hecho o de derecho que no sean necesarias para justificar la decisión no serán obligatorias.
+Las razones que justifiquen las decisiones de las sentencias aprobadas por cuando menos seis votos, serán obligatorias para todas las autoridades jurisdiccionales de la federación y de las entidades federativas. Las cuestiones de hecho o de derecho que no sean necesarias para justificar la decisión no serán obligatorias.
+
+*Párrafo reformado DOF 03-04-2025*
 
 La Suprema Corte no estará obligada a seguir sus propios precedentes. Sin embargo, para que pueda apartarse de ellos deberá proporcionar argumentos suficientes que justifiquen el cambio de criterio.
 
@@ -393,9 +456,11 @@ La Suprema Corte estará vinculada por sus precedentes en los términos antes de
 
 ##### ARTICULO 44.
 
-Dictada la sentencia, el Presidente de la Suprema Corte de Justicia de la Nación ordenará notificarla a las partes, y mandará publicarla de manera íntegra en el Semanario Judicial de la Federación, conjuntamente con los votos particulares que se formulen.
+Dictada la sentencia, la persona titular de la Presidencia de la Suprema Corte de Justicia de la Nación ordenará notificarla a las partes, y mandará publicarla de manera íntegra en el Semanario Judicial de la Federación, conjuntamente con los votos particulares que se formulen.
 
-Cuando en la sentencia se declare la invalidez de normas generales, el Presidente de la Suprema Corte de Justicia de la Nación ordenará, además, su inserción en el Diario Oficial de la Federación y en el órgano oficial en que tales normas se hubieren publicado.
+Cuando en la sentencia se declare la invalidez de normas generales, la persona titular de la Presidencia de la Suprema Corte de Justicia de la Nación ordenará, además, su inserción en el Diario Oficial de la Federación y en el órgano oficial en que tales normas se hubieren publicado.
+
+*Artículo reformado DOF 03-04-2025*
 
 ##### ARTICULO 45.
 
@@ -407,15 +472,21 @@ La declaración de invalidez de las sentencias no tendrá efectos retroactivos, 
 
 ##### ARTICULO 46.
 
-Las partes condenadas informarán en el plazo otorgado por la sentencia, del cumplimiento de la misma al Presidente de la Suprema Corte de Justicia de la Nación, quien resolverá si aquélla ha quedado debidamente cumplida.
+Las partes condenadas informarán, en el plazo otorgado por la sentencia, del cumplimiento de la misma a la persona titular de la Presidencia de la Suprema Corte de Justicia de la Nación, quien resolverá si aquélla ha quedado debidamente cumplida.
 
-Una vez transcurrido el plazo fijado en la sentencia para el cumplimiento de alguna actuación sin que ésta se hubiere producido, las partes podrán solicitar al Presidente de la Suprema Corte de Justicia de la Nación que requiera a la obligada para que de inmediato informe sobre su cumplimiento. Si dentro de las cuarenta y ocho horas siguientes a la notificación de dicho requerimiento la ejecutoria no estuviere cumplida, cuando la naturaleza del acto así lo permita, no se encontrase en vía de ejecución o se tratare de eludir su cumplimiento, el Presidente de la Suprema Corte de Justicia de la Nación turnará el asunto al ministro ponente para que someta al Pleno el proyecto por el cual se aplique el último párrafo del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos.
+Una vez transcurrido el plazo fijado en la sentencia para el cumplimiento de alguna actuación sin que ésta se hubiere producido, las partes podrán solicitar a la persona titular de la Presidencia de la Suprema Corte de Justicia de la Nación que requiera a la obligada para que de inmediato informe sobre su cumplimiento. Si dentro de las cuarenta y ocho horas siguientes a la notificación de dicho requerimiento la ejecutoria no estuviere cumplida, cuando la naturaleza del acto así lo permita, no se encontrase en vía de ejecución o se tratare de eludir su cumplimiento, la persona titular de la Presidencia de la Suprema Corte de Justicia de la Nación turnará el asunto al ministro o ministra ponente para que someta al Pleno el proyecto por el cual se aplique el antepenúltimo párrafo del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos.
+
+*Artículo reformado DOF 03-04-2025*
 
 ##### ARTICULO 47.
 
-Cuando cualquiera autoridad aplique una norma general o acto declarado inválido, cualquiera de las partes podrá denunciar el hecho ante el Presidente de la Suprema Corte de Justicia de la Nación, quien dará vista a la autoridad señalada como responsable, para que en el plazo de quince días deje sin efectos el acto que se le reclame, o para que alegue lo que conforme a derecho corresponda.
+Cuando cualquier autoridad aplique una norma general o acto declarado inválido, cualquiera de las partes podrá denunciar el hecho ante la persona titular de Presidencia de la Suprema Corte de Justicia de la Nación, quien dará vista a la autoridad señalada como responsable, para que en el plazo de quince días deje sin efectos el acto que se le reclame, o para que alegue lo que conforme a derecho corresponda.
 
-Si en los casos previstos anteriormente, las autoridades no dejan sin efectos los actos de que se trate, el Presidente de la Suprema Corte de Justicia de la Nación turnará el asunto al Ministro Ponente para que a la vista de los alegatos, si los hubiere, someta al Tribunal Pleno la resolución respectiva a esta cuestión. Si el Pleno declara que efectivamente hay una repetición o aplicación indebida de una norma general o acto declarado inválido, mandará que se cumpla con lo dispuesto por el último párrafo del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos.
+*Párrafo reformado DOF 03-04-2025*
+
+Si en los casos previstos anteriormente, las autoridades no dejan sin efectos los actos de que se trate, la persona titular de la Presidencia de la Suprema Corte de Justicia de la Nación turnará el asunto al ministro o ministra Ponente para que a la vista de los alegatos, si los hubiere, someta al Tribunal Pleno la resolución respectiva a esta cuestión. Si el Pleno declara que efectivamente hay una repetición o aplicación indebida de una norma general o acto declarado inválido, mandará que se cumpla con lo dispuesto por el antepenúltimo párrafo del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos.
+
+*Párrafo reformado DOF 03-04-2025*
 
 La persona que sin ser parte en la controversia constitucional respectiva, y que con posterioridad a que surtan los efectos de la declaración de invalidez de una norma general, se vea afectada con su aplicación, podrá denunciar dicho acto de conformidad con el procedimiento previsto para tal efecto en la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -423,11 +494,15 @@ La persona que sin ser parte en la controversia constitucional respectiva, y que
 
 ##### ARTICULO 48.
 
-Lo dispuesto en el artículo anterior, se entenderá sin perjuicio de que el Presidente de la Suprema Corte de Justicia de la Nación haga cumplir la ejecutoria de que se trate, dictando las providencias que estime necesarias.
+Lo dispuesto en el artículo anterior se entenderá sin perjuicio de que la persona titular de la Presidencia de la Suprema Corte de Justicia de la Nación haga cumplir la ejecutoria de que se trate, dictando las providencias que estime necesarias.
+
+*Artículo reformado DOF 03-04-2025*
 
 ##### ARTICULO 49.
 
-Cuando en términos de los artículos 46 y 47, la Suprema Corte de Justicia de la Nación hiciere una consignación por incumplimiento de ejecutoria o por repetición del acto invalidado, los jueces de distrito se limitarán a sancionar los hechos materia de la consignación en los términos que prevea la legislación penal federal para el delito de abuso de autoridad.
+Cuando en términos de los artículos 46 y 47, la Suprema Corte de Justicia de la Nación hiciere una consignación por incumplimiento de ejecutoria o por repetición del acto invalidado, los jueces y juezas de distrito se limitarán a sancionar los hechos materia de la consignación en los términos que prevea la legislación penal federal para el delito de abuso de autoridad.
+
+*Párrafo reformado DOF 03-04-2025*
 
 Si de la consignación hecha por la Suprema Corte de Justicia de la Nación, o durante la secuela del proceso penal, se presume la posible comisión de un delito distinto a aquel que fue materia de la propia consignación, se procederá en los términos dispuestos en la parte final del párrafo segundo del artículo 19 de la Constitución Política de los Estados Unidos Mexicanos y en lo que sobre el particular establezcan los ordenamientos de la materia.
 
@@ -447,13 +522,21 @@ I. Contra los autos o resoluciones que admitan o desechen una demanda, su contes
 
 II. Contra los autos o resoluciones que pongan fin a la controversia o que por su naturaleza trascendental y grave puedan causar un agravio material a alguna de las partes no reparable en la sentencia definitiva;
 
-III. Contra las resoluciones dictadas por el ministro instructor al resolver cualquiera de los incidentes previstos en el artículo 12;
+III. Contra las resoluciones dictadas por la ministra o el ministro instructor al resolver cualquiera de los incidentes previstos en el artículo 12;
 
-IV. Contra los autos del ministro instructor en que se otorgue, niegue, modifique o revoque la suspensión;
+*Fracción reformada DOF 03-04-2025*
 
-V. Contra los autos o resoluciones del ministro instructor que admitan o desechen pruebas;
+IV. Contra los autos de la ministra o del ministro instructor en que se otorgue, niegue, modifique o revoque la suspensión;
 
-VI. Contra los autos o resoluciones del Presidente de la Suprema Corte de Justicia de la Nación que tengan por cumplimentadas las ejecutorias dictadas por el Pleno de la Suprema Corte de Justicia de la Nación; y
+*Fracción reformada DOF 03-04-2025*
+
+V. Contra los autos o resoluciones de la ministra o del ministro instructor que admitan o desechen pruebas;
+
+*Fracción reformada DOF 03-04-2025*
+
+VI. Contra los autos o resoluciones de la persona titular de la Presidencia de la Suprema Corte de Justicia de la Nación que tengan por cumplimentadas las ejecutorias dictadas por el Pleno de la Suprema Corte de Justicia de la Nación, y
+
+*Fracción reformada DOF 03-04-2025*
 
 VII. En los demás casos que señale esta ley.
 
@@ -463,11 +546,15 @@ El recurso de reclamación deberá interponerse en un plazo de cinco días y en 
 
 ##### ARTICULO 53.
 
-El recurso de reclamación se promoverá ante el Presidente de la Suprema Corte de Justicia de la Nación, quien correrá traslado a las demás partes para que dentro del plazo de cinco días aleguen lo que a su derecho convenga. Transcurrido este último plazo, el Presidente de la Suprema Corte de Justicia de la Nación turnará los autos a un ministro distinto del instructor a fin de que elabore el proyecto de resolución que deba someterse al Tribunal Pleno.
+El recurso de reclamación se promoverá ante la persona titular de la Presidencia de la Suprema Corte de Justicia de la Nación, quien correrá traslado a las demás partes para que dentro del plazo de cinco días aleguen lo que a su derecho convenga. Transcurrido este último plazo, la persona titular de la Presidencia de la Suprema Corte de Justicia de la Nación turnará los autos a una ministra o un ministro distinto del instructor o instructora, a fin de que elabore el proyecto de resolución que deba someterse al Tribunal Pleno.
+
+*Artículo reformado DOF 03-04-2025*
 
 ##### ARTICULO 54.
 
-Cuando el recurso de reclamación se interponga sin motivo, se impondrá al recurrente o a su representante, a su abogado o a ambos, una multa de diez a ciento veinte días de salario.
+Cuando el recurso de reclamación se interponga sin motivo, se impondrá al o la recurrente o a su representante, a su persona abogada, o a ambos, una multa de veintitrés a doscientos setenta y cinco Unidades de Medida y Actualización.
+
+*Artículo reformado DOF 03-04-2025*
 
 #### Sección II · De la queja
 
@@ -483,23 +570,33 @@ II. Contra la parte condenada, por exceso o defecto en la ejecución de una sent
 
 El recurso de queja se interpondrá:
 
-I. En los casos de la fracción I del artículo 55, ante el ministro instructor hasta en tanto se falle la controversia en lo principal, y
+I. En los casos de la fracción I del artículo 55, ante la ministra o el ministro instructor hasta en tanto se falle la controversia en lo principal, y
 
-II. Tratándose de la fracción II del propio artículo 55, ante el Presidente de la Suprema Corte de Justicia de la Nación dentro del año siguiente al de la notificación a la parte interesada de los actos por los que se haya dado cumplimiento a la sentencia, o al en que la entidad o poder extraño afectado por la ejecución tenga conocimiento de esta última.
+*Fracción reformada DOF 03-04-2025*
+
+II. Tratándose de la fracción II del propio artículo 55, ante la persona titular de la Presidencia de la Suprema Corte de Justicia de la Nación dentro del año siguiente al de la notificación a la parte interesada de los actos por los que se haya dado cumplimiento a la sentencia, o al en que la entidad o poder extraño afectado por la ejecución tenga conocimiento de esta última.
+
+*Fracción reformada DOF 03-04-2025*
 
 ##### ARTICULO 57.
 
-Admitido el recurso se requerirá a la autoridad contra la cual se hubiere interpuesto para que dentro de un plazo de quince días deje sin efectos la norma general o acto que diere lugar al recurso o, para que rinda un informe y ofrezca pruebas. La falta o deficiencia de este informe establecerá la presunción de ser ciertos los hechos imputados, sin perjuicio de que se le imponga una multa de diez a ciento ochenta días de salario.
+Admitido el recurso se requerirá a la autoridad contra la cual se hubiere interpuesto para que dentro de un plazo de quince días deje sin efectos la norma general o acto que diere lugar al recurso o, para que rinda un informe y ofrezca pruebas. La falta o deficiencia de este informe establecerá la presunción de ser ciertos los hechos imputados, sin perjuicio de que se le imponga una multa de veintitrés a cuatrocientos doce Unidades de Medida y Actualización.
 
-Transcurrido el término señalado en el párrafo anterior y siempre que subsista la materia del recurso, en el supuesto de la fracción I del artículo precedente, el ministro instructor fijará fecha para la celebración de una audiencia dentro de los diez días siguientes a fin de que se desahoguen las pruebas y se formulen por escrito los alegatos; para el caso de la fracción II, el Presidente de la Suprema Corte de Justicia de la Nación, turnará el expediente a un ministro instructor para los mismos efectos.
+Transcurrido el término señalado en el párrafo anterior y siempre que subsista la materia del recurso, en el supuesto de la fracción I del artículo precedente, la ministra o el ministro instructor fijará fecha para la celebración de una audiencia dentro de los diez días siguientes a fin de que se desahoguen las pruebas y se formulen por escrito los alegatos; para el caso de la fracción II, la persona titular de la Presidencia de la Suprema Corte de Justicia de la Nación, turnará el expediente a una ministra o un ministro instructor para los mismos efectos.
+
+*Artículo reformado DOF 03-04-2025*
 
 ##### ARTICULO 58.
 
-El ministro instructor elaborará el proyecto de resolución respectivo y lo someterá al Tribunal Pleno, quien de encontrarlo fundado, sin perjuicio de proveer lo necesario para el cumplimiento debido de la suspensión o para la ejecución de que se trate, determine en la propia resolución lo siguiente:
+La ministra o el ministro instructor elaborará el proyecto de resolución respectivo y lo someterá al Tribunal Pleno, quien de encontrarlo fundado, sin perjuicio de proveer lo necesario para el cumplimiento debido de la suspensión o para la ejecución de que se trate, determinará en la propia resolución lo siguiente:
+
+*Párrafo reformado DOF 03-04-2025*
 
 I. Si se trata del supuesto previsto en la fracción I del artículo 55, que la autoridad responsable sea sancionada en los términos establecidos en el Código Penal para el delito de abuso de autoridad, por cuanto hace a la desobediencia cometida, independientemente de cualquier otro delito en que incurra, y
 
-II. En el caso a que se refiere la fracción II del artículo 55, que se aplique lo dispuesto en el último párrafo del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos.
+II. En el caso a que se refiere la fracción II del artículo 55, que se aplique lo dispuesto en el antepenúltimo párrafo del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos.
+
+*Fracción reformada DOF 03-04-2025*
 
 ## Título III · De las Acciones de inconstitucionalidad
 
@@ -521,7 +618,9 @@ En materia electoral, para el cómputo de los plazos, todos los días son hábil
 
 La demanda por la que se ejercita la acción de inconstitucionalidad deberá contener:
 
-I. Los nombres y firmas de los promoventes;
+I. Los nombres y firmas de las y los promoventes;
+
+*Fracción reformada DOF 03-04-2025*
 
 II. Los órganos legislativos y ejecutivo que hubieran emitido y promulgado las normas generales impugnadas;
 
@@ -535,9 +634,13 @@ V. Los conceptos de invalidez.
 
 ##### ARTICULO 62.
 
-En los casos previstos en los incisos a), b), d) y e) de la fracción II del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos, la demanda en que se ejercite la acción deberá estar firmada por cuando menos el treinta y tres por ciento de los integrantes de los correspondientes órganos legislativos.
+En los casos previstos en los incisos a), b) y d) de la fracción II del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos, la demanda en que se ejercite la acción deberá estar firmada por cuando menos el treinta y tres por ciento de los y las integrantes de los correspondientes órganos legislativos.
 
-La parte demandante, en la instancia inicial, deberá designar como representantes comunes a cuando menos dos de sus integrantes, quienes actuarán conjunta o separadamente durante todo el procedimiento y aun después de concluido éste. Si no se designaren representantes comunes, el Presidente de la Suprema Corte de Justicia de la Nación lo hará de oficio. Los representantes comunes podrán acreditar delegados para que hagan promociones, concurran a las audiencias y en ellas rindan pruebas y formulen alegatos, así como para que promuevan los incidentes y recursos previstos en esta ley.
+*Párrafo reformado DOF 03-04-2025*
+
+La parte demandante, en la instancia inicial, deberá designar como representantes comunes a cuando menos dos de sus integrantes, quienes actuarán conjunta o separadamente durante todo el procedimiento y aun después de concluido éste. Si no se designaren representantes comunes, la persona titular de la Presidencia de la Suprema Corte de Justicia de la Nación lo hará de oficio. Los representantes comunes podrán acreditar personas delegadas para que hagan promociones, concurran a las audiencias y en ellas rindan pruebas y formulen alegatos, así como para que promuevan los incidentes y recursos previstos en esta ley.
+
+*Párrafo reformado DOF 03-04-2025*
 
 En los términos previstos por el inciso f) de la fracción II del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos, se considerarán parte demandante en los procedimientos por acciones en contra de leyes electorales, además de las señaladas en la fracción I del artículo 10 de esta ley, a los partidos políticos con registro por conducto de sus dirigencias nacionales o estatales, según corresponda, a quienes les será aplicable, en lo conducente, lo dispuesto en los dos primeros párrafos del artículo 11 de este mismo ordenamiento.
 
@@ -545,37 +648,45 @@ En los términos previstos por el inciso f) de la fracción II del artículo 105
 
 ##### ARTICULO 63.
 
-El Presidente de los Estados Unidos Mexicanos será representado en las acciones de inconstitucionalidad en términos del tercer párrafo del artículo 11 de esta ley.
+La persona titular de la Presidencia de los Estados Unidos Mexicanos será representado o representada en las acciones de inconstitucionalidad en términos del tercer párrafo del artículo 11 de esta ley.
+
+*Artículo reformado DOF 03-04-2025*
 
 ### Capítulo II · Del Procedimiento
 
 ##### ARTICULO 64.
 
-Iniciado el procedimiento, conforme al artículo 24, si el escrito en que se ejercita la acción fuere obscuro o irregular, el ministro instructor prevendrá al demandante o a sus representantes comunes para que hagan las aclaraciones que correspondan dentro del plazo de cinco días. Una vez transcurrido este plazo, dicho ministro dará vista a los órganos legislativos que hubieren emitido la norma y el órgano ejecutivo que la hubiere promulgado, para que dentro del plazo de quince días rindan un informe que contenga las razones y fundamentos tendientes a sostener la validez de la norma general impugnada o la improcedencia de la acción de inconstitucionalidad. Tratándose del Congreso de la Unión, cada una de las Cámaras rendirá por separado el informe previsto en este artículo.
+Iniciado el procedimiento, conforme al artículo 24, si el escrito en que se ejercita la acción fuere obscuro o irregular, la ministra o el ministro instructor prevendrá al demandante o a sus representantes comunes para que hagan las aclaraciones que correspondan dentro del plazo de cinco días. Una vez transcurrido este plazo, dicho ministro o ministra dará vista a los órganos legislativos que hubieren emitido la norma y el órgano ejecutivo que la hubiere promulgado, para que dentro del plazo de quince días rindan un informe que contenga las razones y fundamentos tendientes a sostener la validez de la norma general impugnada o la improcedencia de la acción de inconstitucionalidad. Tratándose del Congreso de la Unión, cada una de las Cámaras rendirá por separado el informe previsto en este artículo.
+
+*Párrafo reformado DOF 03-04-2025*
 
 En los procedimientos por acciones en contra de leyes electorales, los plazos a que se refiere el párrafo anterior serán, respectivamente, de tres días para hacer aclaraciones y de seis días para rendir el informe que contenga las razones y fundamentos tendientes a sostener la constitucionalidad de la ley impugnada.
 
 *Párrafo adicionado DOF 22-11-1996*
 
-La admisión de una acción de inconstitucionalidad no dará lugar a la suspensión de la norma cuestionada.
+Tratándose de acciones de inconstitucionalidad planteadas respecto de normas generales, en ningún caso su admisión dará lugar a la suspensión de la norma cuestionada.
+
+*Párrafo reformado DOF 03-04-2025*
 
 ##### ARTICULO 65.
 
-En las acciones de inconstitucionalidad, el ministro instructor de acuerdo al artículo 25, podrá aplicar las causales de improcedencia establecidas en el artículo 19 de esta ley, con excepción de su fracción II respecto de leyes electorales, así como las causales de sobreseimiento a que se refieren las fracciones II y III del artículo 20.
+En las acciones de inconstitucionalidad, la ministra o el ministro instructor de acuerdo con el artículo 25, podrá aplicar las causales de improcedencia establecidas en el artículo 19 de esta ley, con excepción de su fracción II respecto de leyes electorales, así como las causales de sobreseimiento a que se refieren las fracciones II y III del artículo 20.
 
-*Párrafo reformado DOF 22-11-1996*
+Las causales previstas en las fracciones III y IV del artículo 19 sólo podrán aplicarse cuando los supuestos contemplados en éstas se presenten respecto de otra acción de inconstitucionalidad.
 
-La causales previstas en las fracciones III y IV del artículo 19 sólo podrán aplicarse cuando los supuestos contemplados en éstas se presenten respecto de otra acción de inconstitucionalidad.
+*Artículo reformado DOF 22-11-1996, 03-04-2025*
 
 ##### ARTICULO 66.
 
-Salvo en los casos en que el Fiscal General de la República hubiere ejercitado la acción, el ministro instructor le dará vista con el escrito y con los informes a que se refiere el artículo anterior, a efecto de que, hasta antes de la citación para sentencia, formule el pedimento que corresponda.
+Salvo en los casos en que la persona titular de la Fiscalía General de la República hubiere ejercitado la acción, la ministra o el ministro instructor le dará vista con el escrito y con los informes a que se refiere el artículo anterior, a efecto de que, hasta antes de la citación para sentencia, formule el pedimento que corresponda.
 
-*Artículo reformado DOF 20-05-2021*
+*Artículo reformado DOF 20-05-2021, 03-04-2025*
 
 ##### ARTICULO 67.
 
-Después de presentados los informes previstos en el artículo 64 o habiendo transcurrido el plazo para ello, el ministro instructor pondrá los autos a la vista de las partes a fin de que dentro del plazo de cinco días formulen alegatos.
+Después de presentados los informes previstos en el artículo 64 o habiendo transcurrido el plazo para ello, la ministra o el ministro instructor pondrá los autos a la vista de las partes a fin de que dentro del plazo de cinco días formulen alegatos.
+
+*Párrafo reformado DOF 03-04-2025*
 
 Cuando la acción intentada se refiera a leyes electorales, el plazo señalado en el párrafo anterior será de dos días.
 
@@ -583,27 +694,29 @@ Cuando la acción intentada se refiera a leyes electorales, el plazo señalado e
 
 ##### ARTICULO 68.
 
-Hasta antes de dictarse sentencia, el ministro instructor podrá solicitar a las partes o a quien juzgue conveniente, todos aquellos elementos que a su juicio resulten necesarios para la mejor solución del asunto.
+Hasta antes de dictarse sentencia, la ministra o el ministro instructor podrá solicitar a las partes o a quien juzgue conveniente, todos aquellos elementos que a su juicio resulten necesarios para la mejor solución del asunto.
 
-Cuando la acción de inconstitucionalidad se interponga en contra de una ley electoral, el ministro instructor podrá solicitar opinión a la Sala Superior del Tribunal Electoral del Poder Judicial de la Federación.
+Cuando la acción de inconstitucionalidad se interponga en contra de una ley electoral, la ministra o el ministro instructor podrá solicitar opinión a la Sala Superior del Tribunal Electoral del Poder Judicial de la Federación.
 
-*Párrafo adicionado DOF 22-11-1996*
+Agotado el procedimiento, la ministra o el ministro instructor propondrá al Pleno de la Suprema Corte de Justicia de la Nación el proyecto de sentencia para la resolución definitiva del asunto planteado.
 
-Agotado el procedimiento, el ministro instructor propondrá al Pleno de la Suprema Corte de Justicia de la Nación el proyecto de sentencia para la resolución definitiva del asunto planteado.
+En los casos de materia electoral, el proyecto de sentencia a que se refiere el párrafo anterior deberá ser sometido al Pleno dentro de los cinco días siguientes a aquel en que se haya agotado el procedimiento, debiéndose dictar el fallo por el Pleno a más tardar en un plazo de cinco días, contados a partir de que la ministra o el ministro instructor haya presentado su proyecto.
 
-En los casos de materia electoral, el proyecto de sentencia a que se refiere el párrafo anterior deberá ser sometido al Pleno dentro de los cinco días siguientes a aquel en que se haya agotado el procedimiento, debiéndose dictar el fallo por el Pleno a más tardar en un plazo de cinco días, contados a partir de que el ministro instructor haya presentado su proyecto.
-
-*Párrafo adicionado DOF 22-11-1996*
+*Artículo reformado DOF 22-11-1996, 03-04-2025*
 
 ##### ARTICULO 69.
 
-El Presidente de la Suprema Corte de Justicia de la Nación, de oficio o a petición de parte, podrá decretar la acumulación de dos o más acciones de inconstitucionalidad siempre que en ellas se impugne la misma norma.
+La persona titular de la Presidencia de la Suprema Corte de Justicia de la Nación, de oficio o a petición de parte, podrá decretar la acumulación de dos o más acciones de inconstitucionalidad siempre que en ellas se impugne la misma norma.
+
+*Párrafo reformado DOF 03-04-2025*
 
 Cuando exista conexidad entre acciones de inconstitucionalidad, controversias constitucionales y juicios de amparo, se estará a lo dispuesto en los artículos 37 y 38 de esta ley.
 
 ##### ARTICULO 70.
 
-El recurso de reclamación previsto en el artículo 51 únicamente procederá en contra de los autos del ministro instructor que decreten la improcedencia o el sobreseimiento de la acción.
+El recurso de reclamación previsto en el artículo 51 únicamente procederá en contra de los autos de la ministra o del ministro instructor que decreten la improcedencia o el sobreseimiento de la acción.
+
+*Párrafo reformado DOF 03-04-2025*
 
 En materia electoral el plazo para interponer el recurso de reclamación a que se refiere el párrafo anterior será de tres días y el Pleno de la Suprema Corte lo resolverá de plano, dentro de los tres días siguientes a su interposición.
 
@@ -623,7 +736,9 @@ Las sentencias que dicte la Suprema Corte de Justicia de la Nación sobre la no 
 
 ##### ARTICULO 72.
 
-Las resoluciones de la Suprema Corte de Justicia sólo podrán declarar la invalidez de las normas impugnadas, si fueren aprobadas por cuando menos ocho votos. Si no se aprobaran por la mayoría indicada, el Tribunal Pleno desestimará la acción ejercitada y ordenará el archivo del asunto.
+Las resoluciones de la Suprema Corte de Justicia sólo podrán declarar la invalidez de las normas impugnadas, si fueren aprobadas por cuando menos seis votos. Si no se aprobaran por la mayoría indicada, el Tribunal Pleno desestimará la acción ejercitada y ordenará el archivo del asunto.
+
+*Párrafo reformado DOF 03-04-2025*
 
 Si con posterioridad a la entrada en vigor de la declaratoria se aplicara la norma general declarada inválida, el afectado podrá denunciar dicho acto de conformidad con el procedimiento previsto para tal efecto en la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -950,3 +1065,57 @@ Firman el señor Ministro Presidente y el Ponente con el Secretario General de A
 Presidente, Ministro Arturo Zaldívar Lelo de Larrea.- Firmado electrónicamente.- Ponente, Ministro José Fernando Franco González Salas.- Firmado electrónicamente.- Secretario General de Acuerdos, Licenciado Rafael Coello Cetina.- Firmado electrónicamente.
 
 EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de cincuenta y seis fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 95/2021 y su acumulada 105/2021, promovidas por diversos integrantes de las Cámaras de Senadores y de Diputados del Congreso de la Unión, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del dieciséis de noviembre dos mil veintiuno. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a treinta y uno de enero de dos mil veintidós.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 3 de abril de 2025*
+
+**Artículo Único.-** Se reforman los artículos 4o., párrafos primero y segundo; 5o.; 6o., párrafo segundo; 7o.; 8o.; 9o.; 9o. Bis, párrafo primero, las fracciones I y IV, y párrafo tercero; 10, fracciones III y IV; 11; 13; 14; 15; 17; 19, fracción VIII; 22, fracción I; 24; 25; 26, párrafo primero; 28; 29; 31; 32, párrafos segundo y tercero; 33; 35; 36; 37; 42, párrafo primero; 43, párrafo primero; 44; 46; 47, párrafos primero y segundo; 48; 49, párrafo primero; 51, fracciones III, IV, V y VI; 53; 54; 56, fracciones I y II; 57; 58, párrafo primero y fracción II; 61, fracción I; 62, párrafos primero y segundo; 63; 64, párrafos primero y tercero; 65; 66; 67, párrafo primero; 68; 69, párrafo primero; 70, párrafo primero y, 72, párrafo primero; y se adiciona una fracción VIII Bis al artículo 19, de la Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Hasta en tanto las Ministras y Ministros electos tomen protesta de su encargo ante el Senado de la República el 1o. de septiembre de 2025, la Suprema Corte de Justicia de la Nación se regirá por las reglas de votación contenidas en la Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos vigente con anterioridad a la publicación de este Decreto. Lo anterior, a efecto de que:
+
+I. Las resoluciones de la Suprema Corte de Justicia de la Nación sólo podrán declarar la invalidez de las normas impugnadas si fueren aprobadas por cuando menos ocho votos. Si no se aprobaran por la mayoría indicada, el Tribunal Pleno desestimará la acción ejercitada y ordenará el archivo del asunto.
+
+II. Las razones que justifiquen las decisiones de las sentencias aprobadas por cuando menos ocho votos, serán obligatorias para todas las autoridades jurisdiccionales de la Federación y de las entidades federativas. Las cuestiones de hecho o derecho que no sean necesarias para justificar la decisión no serán obligatorias.
+
+III. Siempre que las controversias versen sobre disposiciones generales de las entidades federativas, de los Municipios o de las demarcaciones territoriales de la Ciudad de México impugnadas por la Federación; de los Municipios o de las demarcaciones territoriales de la Ciudad de México impugnadas por las entidades federativas, o en los casos a que se refieren los incisos c), h), k) y l) de la fracción I del artículo 105 constitucional, y la resolución de la Suprema Corte de Justicia las declare inválidas, dicha resolución tendrá efectos generales cuando hubiere sido aprobada por una mayoría de por lo menos ocho votos.
+
+**Tercero.** Lo previsto en el transitorio anterior será aplicable en la resolución de todos los asuntos que se encuentren admitidos o pendientes de resolución al momento de la entrada en vigor del presente Decreto, independientemente de la etapa en la que se encuentren dichos asuntos; así como para los que se admitan con posterioridad, y previo a la toma de protesta referida en el artículo anterior.
+
+Ciudad de México, a 25 de febrero de 2025.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. José Luis Montalvo Luna, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de abril de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2025*
+
+**Artículo Quincuagésimo Noveno.-** Se reforma el artículo 1o. de la Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La aplicación de lo dispuesto en el presente Decreto entrará en vigor en cada una de las entidades federativas al mismo tiempo que la Declaratoria de aplicación gradual que expidan los Congresos Locales para efecto de la entrada en vigor del Código Nacional de Procedimientos Civiles y Familiares, de conformidad con el Artículo Segundo Transitorio del Decreto publicado en el Diario Oficial de la Federación el 7 de junio de 2023.
+
+En el orden federal, la aplicación de lo dispuesto en el presente Decreto entrará en vigor de conformidad con la Declaratoria de aplicación gradual que, indistinta y sucesivamente, realicen para el Código Nacional de Procedimientos Civiles y Familiares las Cámaras de Diputados y Senadores que integran el Congreso de la Unión.
+
+En todos los casos, vencido el plazo sin que se hubiera emitido la Declaratoria respectiva, la entrada en vigor de lo previsto en el presente Decreto será automática a partir del 1o. de abril de 2027.
+
+**Tercero.** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto conforme con lo dispuesto en el artículo anterior, continuarán su sustanciación con la legislación aplicable al momento del inicio de los mismos, salvo que las partes conjuntamente opten por la regulación del contenido del Código Nacional de Procedimientos Civiles y Familiares.
+
+No procederá la acumulación de procesos cuando alguno de ellos se tramite conforme con el Código Nacional de Procedimientos Civiles y Familiares y el otro proceso conforme a un Código abrogado.
+
+**Cuarto.** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el artículo Sexto Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
+
+Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
