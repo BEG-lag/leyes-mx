@@ -3,12 +3,11 @@ title: Ley de la Policía Federal
 abbreviation: LPF
 slug: lpf
 published_dof: 2009-06-01
-last_reform_dof: 2011-06-24
+last_reform_dof: 2025-11-14
 articles: 55
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LPF.doc
-archived: https://web.archive.org/web/20210422185108/http://www.diputados.gob.mx/LeyesBiblio/doc/LPF.doc
-source_sha256: 7f27878b72c4fd887a85c0bd4f3c77ae4574f88e2a7305ec9f2be9f08bb58baf
-retrieved: 2021-04-22
+source_sha256: 26149696d995a9c30483eb34439240ffdeec3235dc45c5f117a2e9171b38d05c
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lpf.htm
 history_since: 2009-06-01
 ---
@@ -19,9 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 1 de junio de 2009
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 25-05-2011
-
-Declaración de invalidez de artículos por Sentencia de la SCJN DOF 24-06-2011
+Última reforma publicada DOF 14-11-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -755,7 +752,9 @@ Los acuerdos dictados durante el procedimiento, serán firmados por el President
 
 #### Artículo 42.
 
-Para lo no previsto en el presente capítulo se aplicará de manera supletoria el Código Federal de Procedimientos Civiles.
+Para lo no previsto en el presente capítulo se aplicará de manera supletoria el Código Nacional de Procedimientos Civiles y Familiares.
+
+*Artículo reformado DOF 14-11-2025*
 
 ## Capítulo IX · Del auxilio a la Policía Federal y de los Servicios Técnicos Especializados.
 
@@ -1062,3 +1061,31 @@ El señor Ministro Presidente Juan N. Silva Meza declaró que el asunto se resol
 El Ministro Presidente, Juan N. Silva Meza.- Rúbrica.- El Ministro Ponente, Sergio A. Valls Hernández.- Rúbrica.- El Secretario General de Acuerdos, Rafael Coello Cetina.- Rúbrica.
 
 EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACION, CERTIFICA: Que esta fotocopia constante de ciento doce fojas útiles, concuerda fiel y exactamente con su original que corresponde a la sentencia del catorce de abril de dos mil once, dictada por el Tribunal Pleno en la acción de inconstitucionalidad 48/2009, promovida por la Comisión Nacional de los Derechos Humanos. Se certifica para su publicación en el Diario Oficial de la Federación.- México, Distrito Federal, a ocho de junio de dos mil once.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2025*
+
+**Artículo Vigésimo Primero.-** Se reforma el artículo 42 de la Ley de la Policía Federal, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La aplicación de lo dispuesto en el presente Decreto entrará en vigor en cada una de las entidades federativas al mismo tiempo que la Declaratoria de aplicación gradual que expidan los Congresos Locales para efecto de la entrada en vigor del Código Nacional de Procedimientos Civiles y Familiares, de conformidad con el Artículo Segundo Transitorio del Decreto publicado en el Diario Oficial de la Federación el 7 de junio de 2023.
+
+En el orden federal, la aplicación de lo dispuesto en el presente Decreto entrará en vigor de conformidad con la Declaratoria de aplicación gradual que, indistinta y sucesivamente, realicen para el Código Nacional de Procedimientos Civiles y Familiares las Cámaras de Diputados y Senadores que integran el Congreso de la Unión.
+
+En todos los casos, vencido el plazo sin que se hubiera emitido la Declaratoria respectiva, la entrada en vigor de lo previsto en el presente Decreto será automática a partir del 1o. de abril de 2027.
+
+**Tercero.** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto conforme con lo dispuesto en el artículo anterior, continuarán su sustanciación con la legislación aplicable al momento del inicio de los mismos, salvo que las partes conjuntamente opten por la regulación del contenido del Código Nacional de Procedimientos Civiles y Familiares.
+
+No procederá la acumulación de procesos cuando alguno de ellos se tramite conforme con el Código Nacional de Procedimientos Civiles y Familiares y el otro proceso conforme a un Código abrogado.
+
+**Cuarto.** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el artículo Sexto Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
+
+Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
