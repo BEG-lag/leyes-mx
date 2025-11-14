@@ -3,12 +3,11 @@ title: Ley para Regular las Agrupaciones Financieras
 abbreviation: LRAF
 slug: lraf
 published_dof: 2014-01-10
-last_reform_dof: 2024-01-24
+last_reform_dof: 2025-11-14
 articles: 193
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRAF.doc
-archived: https://web.archive.org/web/20240405093711/https://www.diputados.gob.mx/LeyesBiblio/doc/LRAF.doc
-source_sha256: 88ed0169deb5c208774a9480e8bcd55a0a1eac67d0d8dad2c541df5d2e3b7b44
-retrieved: 2024-04-05
+source_sha256: 460b46aae114f316f3283785bcd904f7031df54ad6017a77d1bd11b7b04f257e
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lraf.htm
 history_since: 2014-01-10
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 10 de enero de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 24-01-2024
+Última reforma publicada DOF 14-11-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1971,7 +1970,9 @@ En los procedimientos administrativos de imposición de sanciones previstos en e
 
 Una vez desahogado el derecho de audiencia a que se refiere el artículo 143 de esta Ley o bien, presentado el escrito mediante el cual se interponga recurso de revisión, únicamente se admitirán pruebas supervenientes, siempre y cuando no se haya emitido la resolución correspondiente.
 
-La Comisión Supervisora podrá allegarse de los medios de prueba que considere necesarios, pudiendo al efecto acordar sobre la admisibilidad de las pruebas ofrecidas. Sólo podrán rechazarse las pruebas aportadas por los interesados cuando no fuesen ofrecidas conforme a derecho, no tengan relación con el fondo del asunto, sean improcedentes, innecesarias o contrarias a la moral o al derecho. La valoración de las pruebas se hará conforme a lo establecido por el Código Federal de Procedimientos Civiles.
+La Comisión Supervisora podrá allegarse de los medios de prueba que considere necesarios, pudiendo al efecto acordar sobre la admisibilidad de las pruebas ofrecidas. Sólo podrán rechazarse las pruebas aportadas por los interesados cuando no fuesen ofrecidas conforme a derecho, no tengan relación con el fondo del asunto, sean improcedentes, innecesarias o contrarias a la moral o al derecho. La valoración de las pruebas se hará conforme a lo establecido por el Código Nacional de Procedimientos Civiles y Familiares.
+
+*Párrafo reformado DOF 14-11-2025*
 
 Concluido el desahogo de pruebas se emitirá la resolución correspondiente, sin que, para emitir dicha resolución, sea necesaria la notificación previa al interesado.
 
@@ -2221,7 +2222,9 @@ La pena a que se refiere este artículo será de uno a tres años de prisión cu
 
 Los delitos previstos en esta Ley únicamente se perseguirán a petición de la Secretaría, previa opinión de la Comisión Supervisora, salvo tratándose del delito previsto en el artículo anterior del presente ordenamiento legal, el cual únicamente podrá perseguirse por querella de las víctimas u ofendidos que sean titulares de al menos treinta y tres por ciento del capital social de la Sociedad Controladora del Grupo Financiero o de las entidades financieras en las que ejerza el Control, o bien, a petición de la Secretaría, previa opinión de la Comisión Supervisora, siempre que así lo soliciten las víctimas u ofendidos que sean titulares de al menos el diez por ciento del capital social de la sociedad de que se trate.
 
-Dicha Comisión podrá abstenerse de emitir la opinión a que se refiere este artículo, cuando se trate de delitos en que los daños y perjuicios causados no excedan de 25,000 días de salario mínimo general diario vigente para el Distrito Federal, siempre y cuando se haya reparado el daño y resarcido el perjuicio a la víctima u ofendido, sin que hubiese mediado acto de autoridad alguna; que se trate de hechos en los que participen personas que no hayan estado relacionadas anteriormente con hechos ilícitos que afecten al sistema financiero; que no se trate de delito grave en términos del artículo 194 del Código Federal de Procedimientos Penales, y que a juicio de la referida Comisión los probables responsables hubiesen colaborado eficazmente, proporcionando información veraz para la investigación respectiva.
+Dicha Comisión podrá abstenerse de emitir la opinión a que se refiere este artículo, cuando se trate de delitos en que los daños y perjuicios causados no excedan de 25,000 días de salario mínimo general diario vigente para el Distrito Federal, siempre y cuando se haya reparado el daño y resarcido el perjuicio a la víctima u ofendido, sin que hubiese mediado acto de autoridad alguna; que se trate de hechos en los que participen personas que no hayan estado relacionadas anteriormente con hechos ilícitos que afecten al sistema financiero; que no se trate de delito grave en términos del Código Nacional de Procedimientos Penales, y que a juicio de la referida Comisión los probables responsables hubiesen colaborado eficazmente, proporcionando información veraz para la investigación respectiva.
+
+*Párrafo reformado DOF 14-11-2025*
 
 En los asuntos en que la Comisión Supervisora se hubiere abstenido de emitir la opinión a que se refiere el primer párrafo de este artículo, deberá informar a la Secretaría sobre su determinación.
 
@@ -2658,3 +2661,31 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 13 de diciembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 17 de enero de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2025*
+
+**Artículo Quincuagésimo Quinto.-** Se reforman los artículos 141, tercer párrafo y 161, segundo párrafo, de la Ley para Regular las Agrupaciones Financieras, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La aplicación de lo dispuesto en el presente Decreto entrará en vigor en cada una de las entidades federativas al mismo tiempo que la Declaratoria de aplicación gradual que expidan los Congresos Locales para efecto de la entrada en vigor del Código Nacional de Procedimientos Civiles y Familiares, de conformidad con el Artículo Segundo Transitorio del Decreto publicado en el Diario Oficial de la Federación el 7 de junio de 2023.
+
+En el orden federal, la aplicación de lo dispuesto en el presente Decreto entrará en vigor de conformidad con la Declaratoria de aplicación gradual que, indistinta y sucesivamente, realicen para el Código Nacional de Procedimientos Civiles y Familiares las Cámaras de Diputados y Senadores que integran el Congreso de la Unión.
+
+En todos los casos, vencido el plazo sin que se hubiera emitido la Declaratoria respectiva, la entrada en vigor de lo previsto en el presente Decreto será automática a partir del 1o. de abril de 2027.
+
+**Tercero.** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto conforme con lo dispuesto en el artículo anterior, continuarán su sustanciación con la legislación aplicable al momento del inicio de los mismos, salvo que las partes conjuntamente opten por la regulación del contenido del Código Nacional de Procedimientos Civiles y Familiares.
+
+No procederá la acumulación de procesos cuando alguno de ellos se tramite conforme con el Código Nacional de Procedimientos Civiles y Familiares y el otro proceso conforme a un Código abrogado.
+
+**Cuarto.** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el artículo Sexto Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
+
+Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
