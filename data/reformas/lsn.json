@@ -1,0 +1,49 @@
+{
+  "slug": "lsn",
+  "title": "Ley de Seguridad Nacional",
+  "abbreviation": "LSN",
+  "published_dof": "2005-01-31",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsn.htm",
+  "original": {
+    "dof_date": "2005-01-31",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsn/LSN_orig_31ene05.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforma el artículo 58 y se adiciona un segundo párrafo al artículo 56 de la Ley de Seguridad Nacional.",
+      "dof_date": "2005-12-26",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsn/LSN_ref01_26dic05.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsn/LSN_ref01_26dic05.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal contra la Delincuencia Organizada, de la Ley de Seguridad Nacional, del Código Nacional de Procedimientos Penales, del Código Fiscal de la Federación y del Código Penal Federal.",
+      "dof_date": "2019-11-08",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsn/LSN_ref02_08nov19.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsn/LSN_ref02_08nov19.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se adicionan diversas disposiciones a la Ley de Seguridad Nacional.",
+      "dof_date": "2020-12-18",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsn/LSN_ref03_18dic20.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsn/LSN_ref03_18dic20.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se expide la Ley de la Fiscalía General de la República, se abroga la Ley Orgánica de la Fiscalía General de la República y se reforman, adicionan y derogan diversas disposiciones de distintos ordenamientos legales.",
+      "dof_date": "2021-05-20",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsn/LSN_ref04_20may21.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsn/LSN_ref04_20may21.doc"
+    },
+    {
+      "number": 5,
+      "title": "DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.",
+      "dof_date": "2025-11-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsn/LSN_ref05_14nov25.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsn/LSN_ref05_14nov25.doc"
+    }
+  ]
+}
