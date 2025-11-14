@@ -1,0 +1,40 @@
+{
+  "slug": "lfcsq",
+  "title": "Ley Federal para el Control de Sustancias Químicas Susceptibles de Desvío para la Fabricación de Armas Químicas",
+  "abbreviation": "LFCSQ",
+  "published_dof": "2009-06-09",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfcsq.htm",
+  "original": {
+    "dof_date": "2009-06-09",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfcsq/LFCSQ_orig_09jun09.pdf"
+  },
+  "errata": [
+    {
+      "dof_date": "2009-07-03",
+      "url": null
+    }
+  ],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se expide la Ley de la Fiscalía General de la República, se abroga la Ley Orgánica de la Fiscalía General de la República y se reforman, adicionan y derogan diversas disposiciones de distintos ordenamientos legales.",
+      "dof_date": "2021-05-20",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfcsq/LFCSQ_ref01_20may21.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfcsq/LFCSQ_ref01_20may21.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal para el Control de Sustancias Químicas Susceptibles de Desvío para la Fabricación de Armas Químicas.",
+      "dof_date": "2024-06-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfcsq/LFCSQ_ref02_14jun24.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfcsq/LFCSQ_ref02_14jun24.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.",
+      "dof_date": "2025-11-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfcsq/LFCSQ_ref03_14nov25.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfcsq/LFCSQ_ref03_14nov25.doc"
+    }
+  ]
+}
