@@ -1,0 +1,16 @@
+# Ley de Fondos de Inversión: reformas
+
+Texto vigente: [`lfi.md`](lfi.md) · Fuente: [LeyesBiblio, Cámara de Diputados](https://www.diputados.gob.mx/LeyesBiblio/ref/lfi.htm)
+
+Publicación original en el DOF: **04-06-2001** · Decretos de reforma: **8**
+
+| # | DOF | Decreto |
+|---:|---|---|
+| 8 | [14-11-2025](https://www.diputados.gob.mx/LeyesBiblio/ref/lfi/LFI_ref08_14nov25.pdf) | DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares. |
+| 7 | [24-01-2024](https://www.diputados.gob.mx/LeyesBiblio/ref/lfi/LFI_ref07_24ene24.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas leyes financieras en materia de procedimiento administrativo. |
+| 6 | [28-12-2023](https://www.diputados.gob.mx/LeyesBiblio/ref/lfi/LFI_ref06_28dic23.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Mercado de Valores y de la Ley de Fondos de Inversión. |
+| 5 | [20-05-2021](https://www.diputados.gob.mx/LeyesBiblio/ref/lfi/LFI_ref05_20may21.pdf) | DECRETO por el que se expide la Ley de la Fiscalía General de la República, se abroga la Ley Orgánica de la Fiscalía General de la República y se reforman, adicionan y derogan diversas disposiciones de distintos ordenamientos legales. |
+| 4 | [13-06-2014](https://www.diputados.gob.mx/LeyesBiblio/ref/lfi/LFI_ref04_13jun14.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Código de Comercio, de la Ley General de Sociedades Mercantiles, de la Ley de Fondos de Inversión, de la Ley General de Títulos y Operaciones de Crédito, de la Ley Federal de Derechos y de la Ley Orgánica de la Administración Pública Federal, en relación con la Miscelánea en Materia Mercantil. |
+| 3 | [10-01-2014](https://www.diputados.gob.mx/LeyesBiblio/ref/lfi/LFI_ref03_10ene14.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones en materia financiera y se expide la Ley para Regular las Agrupaciones Financieras. |
+| 2 | [28-06-2007](https://www.diputados.gob.mx/LeyesBiblio/ref/lfi/LSI_ref02_28jun07.pdf) | DECRETO por el que se reforman diversas disposiciones del Código Penal Federal; del Código Federal de Procedimientos Penales; de la Ley Federal contra la Delincuencia Organizada; de la Ley de Instituciones de Crédito; de la Ley de Ahorro y Crédito Popular; de la Ley de los Sistemas de Ahorro para el Retiro; de la Ley de Sociedades de Inversión; de la Ley del Mercado de Valores; de la Ley Federal de Instituciones de Fianzas; de la Ley General de Instituciones y Sociedades Mutualistas de Seguros; y de la Ley General de Organizaciones y Actividades Auxiliares del Crédito. |
+| 1 | [28-01-2004](https://www.diputados.gob.mx/LeyesBiblio/ref/lfi/LSI_ref01_28ene04.pdf) | DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Instituciones de Crédito; de la Ley de Ahorro y Crédito Popular; de la Ley de los Sistemas de Ahorro para el Retiro; de la Ley Federal de Instituciones de Fianzas; de la Ley General de Instituciones y Sociedades Mutualistas de Seguros; de la Ley del Mercado de Valores; de la Ley de Sociedades de Inversión, y de la Ley General de Organizaciones y Actividades Auxiliares del Crédito. |
