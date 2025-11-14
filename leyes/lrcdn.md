@@ -3,21 +3,22 @@ title: Ley de Responsabilidad Civil por Daños Nucleares
 abbreviation: LRCDN
 slug: lrcdn
 published_dof: 1974-12-31
-last_reform_dof: null
+last_reform_dof: 2025-11-14
 articles: 31
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/67.doc
-archived: https://web.archive.org/web/20181105065017/http://www.diputados.gob.mx:80/LeyesBiblio/doc/67.doc
-source_sha256: 34d9e1b778d88633fccbd6b6dfa1b4a3c23324d983999e03af091ffe1bed875f
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRCDN.doc
+source_sha256: 1b1095773e32dfd6ef681e90b96ee183c0e931dc55ab729b067b20208f92977f
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrcdn.htm
 history_since: 1974-12-31
 ---
 
 # LEY DE RESPONSABILIDAD CIVIL POR DAÑOS NUCLEARES
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de 1974
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de 1974
+Última reforma publicada DOF 14-11-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -199,7 +200,9 @@ III.- En contra del transportista o porteador que, sin consentimiento del operad
 
 ### ARTICULO 25.
 
-Los Tribunales Federales del domicilio del demandado, conocerán de acuerdo a las normas del Código Federal de Procedimientos Civiles, de las controversias que se susciten con motivo de la aplicación de la presente ley.
+Los Tribunales Federales del domicilio del demandado, conocerán de acuerdo a las normas del Código Nacional de Procedimientos Civiles y Familiares, de las controversias que se susciten con motivo de la aplicación de la presente ley.
+
+*Artículo reformado DOF 14-11-2025*
 
 ### ARTICULO 26.
 
@@ -242,3 +245,33 @@ La presente ley entrará en vigor al día siguiente de su publicación en el "Di
 México, D.F., a 29 de diciembre de 1974.- "Año de la República Federal y del Senado".- Píndaro Urióstegui Miranda, D.P.- Francisco Luna Kan, S.P.- Feliciano Calzada Padrón, D. S.- Agustín Ruiz Soto, S.S.- Rúbricas.
 
 En cumplimiento de lo dispuesto por la fracción I del artículo 89 de la Constitución Política de los Estados Unidos Mexicanos y para su debida publicación y observancia, expido el presente Decreto, en la Residencia del Poder Ejecutivo Federal, en la ciudad de México, Distrito Federal, a los veintinueve días del mes de diciembre de mil novecientos setenta y cuatro.- "Año de la República Federal y del Senado".- Luis Echeverría Alvarez.- Rúbrica.- El Secretario de Gobernación, Mario Moya Palencia.- Rúbrica.- El Secretario de Hacienda y Crédito Público, José López Portillo.- Rúbrica.- El Secretario del Patrimonio Nacional, Horacio Flores de la Peña.- Rúbrica.- El Secretario de Relaciones Exteriores, Emilio O. Rabasa.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2025*
+
+**Artículo Vigésimo Tercero.-** Se reforma el artículo 25 de la Ley de Responsabilidad Civil por Daños Nucleares, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La aplicación de lo dispuesto en el presente Decreto entrará en vigor en cada una de las entidades federativas al mismo tiempo que la Declaratoria de aplicación gradual que expidan los Congresos Locales para efecto de la entrada en vigor del Código Nacional de Procedimientos Civiles y Familiares, de conformidad con el Artículo Segundo Transitorio del Decreto publicado en el Diario Oficial de la Federación el 7 de junio de 2023.
+
+En el orden federal, la aplicación de lo dispuesto en el presente Decreto entrará en vigor de conformidad con la Declaratoria de aplicación gradual que, indistinta y sucesivamente, realicen para el Código Nacional de Procedimientos Civiles y Familiares las Cámaras de Diputados y Senadores que integran el Congreso de la Unión.
+
+En todos los casos, vencido el plazo sin que se hubiera emitido la Declaratoria respectiva, la entrada en vigor de lo previsto en el presente Decreto será automática a partir del 1o. de abril de 2027.
+
+**Tercero.** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto conforme con lo dispuesto en el artículo anterior, continuarán su sustanciación con la legislación aplicable al momento del inicio de los mismos, salvo que las partes conjuntamente opten por la regulación del contenido del Código Nacional de Procedimientos Civiles y Familiares.
+
+No procederá la acumulación de procesos cuando alguno de ellos se tramite conforme con el Código Nacional de Procedimientos Civiles y Familiares y el otro proceso conforme a un Código abrogado.
+
+**Cuarto.** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el artículo Sexto Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
+
+Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
