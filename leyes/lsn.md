@@ -3,12 +3,11 @@ title: Ley de Seguridad Nacional
 abbreviation: LSN
 slug: lsn
 published_dof: 2005-01-31
-last_reform_dof: 2021-05-20
+last_reform_dof: 2025-11-14
 articles: 76
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSegNac_200521.doc
-archived: https://web.archive.org/web/20210826065204/http://www.diputados.gob.mx/LeyesBiblio/doc/LSegNac_200521.doc
-source_sha256: 8c9de6c8419f0e0441f50965f80d4c826147b208bd6fb0b3335aec8a4baa34ed
-retrieved: 2021-08-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSN.doc
+source_sha256: f246049b4cc3fd9380378a53f463edf54df0951a8b373df2e4b1b340e6598274
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsn.htm
 history_since: 2005-12-26
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de enero de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 14-11-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -103,9 +102,11 @@ XII. Actos tendentes a destruir o inhabilitar la infraestructura de carácter es
 
 *Fracción reformada DOF 08-11-2019*
 
-XIII. Actos ilícitos en contra del fisco federal a los que hace referencia el artículo 167 del Código Nacional de Procedimientos Penales.
+XIII. [Actos ilícitos en contra del fisco federal a los que hace referencia el artículo 167 del Código Nacional de Procedimientos Penales.]
 
 *Fracción adicionada DOF 08-11-2019*
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 25-11-2022 y publicada DOF 20-08-2025*
 
 ##### Artículo 6.
 
@@ -143,7 +144,9 @@ I. Respecto del apoyo que deban prestar las Instancias se estará a lo dispuesto
 
 II. En lo relativo al régimen disciplinario de los servidores públicos de las dependencias federales que integran el Consejo, se aplicará la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos;
 
-III. Con referencia al control judicial de la inteligencia para la Seguridad Nacional, será aplicable en lo conducente el Código Federal de Procedimientos Civiles y la Ley Orgánica del Poder Judicial de la Federación;
+III. Con referencia al control judicial de la inteligencia para la Seguridad Nacional, será aplicable en lo conducente el Código Nacional de Procedimientos Civiles y Familiares y la Ley Orgánica del Poder Judicial de la Federación;
+
+*Fracción reformada DOF 14-11-2025*
 
 IV. En materia de coadyuvancia y de intervención de comunicaciones privadas, será aplicable el Código Federal de Procedimientos Penales y la Ley Federal contra la Delincuencia Organizada;
 
@@ -870,3 +873,141 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 130/2019 y su acumulada 136/2019, promovida por la Comisión Nacional de los Derechos Humanos y diversos integrantes de la Cámara de Senadores del Congreso de la Unión.
+
+Notificados al Congreso de la Unión para efectos legales el 25 de noviembre de 2022
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/MOKM/450/2022
+
+MAESTRA CARMINA CORTÉS RODRÍGUEZ
+
+SECRETARIA DE LA SECCIÓN DE TRÁMITE
+
+DE CONTROVERSIAS CONSTITUCIONALES Y
+
+DE ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el veinticuatro de noviembre de dos mil veintidós, resolvió la acción de inconstitucionalidad 130/2019 y su acumulada 136/2019, promovida por la Comisión Nacional de los Derechos Humanos y diversos integrantes de la Cámara de Senadores del Congreso de la Unión, en los términos siguientes:
+
+“PRIMERO: Es procedente y parcialmente fundada la presente acción de inconstitucionalidad y su acumulada.
+
+**SEGUNDO.** Se reconoce la validez del procedimiento legislativo por el que se emitió el Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal contra la Delincuencia Organizada, de la Ley de Seguridad Nacional, del Código Nacional de Procedimientos Penales, del Código Fiscal de la Federación y del Código Penal Federal, publicado en el Diario Oficial de la Federación el ocho de noviembre de dos mil diecinueve, en términos del apartado VI de esta ejecutoría.
+
+**TERCERO.** Se reconoce la validez del artículo 113 Bis, párrafo primero, del Código Fiscal de la Federación, reformado mediante el Decreto publicado en el Diario Oficial de la Federación el ocho de noviembre de dos mil diecinueve, de conformidad-con lo expuesto en el apartado VI de esta decisión.
+
+**CUARTO.** Se declara la invalidez de los artículos 167, párrafo séptimo, del Código Nacional de Procedimientos Penales, 5, fracción XIII, de la Ley de Seguridad Nacional, y 2°, párrafo primero, fracciones VIII, VIII Bis y VIII Ter, de la Ley Federal contra la Delincuencia Organizada, contenidas en el Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal contra la Delincuencia Organizada, de la Ley de Seguridad Nacional, del Código Nacional de Procedimientos Penales, del Código Fiscal de la Federación y del Código Penal Federal, publicado en el Diario Oficial de la Federación el ocho de noviembre de dos mil diecinueve, las cuales surtirán sus efectos a partir de la notificación de sus puntos resolutivos al Congreso de la Unión, en el entendido de que únicamente la invalidez de este último precepto de la Ley Federal contra la Delincuencia Organizada tendrá efectos retroactivos al uno de enero de dos mil veinte, fecha en que entró en vigor el decreto por el que fue adicionado, en atención a lo determinado en los apartados VI y VII de esta determinación.
+
+**QUINTO.** Se declara la invalidez por extensión, de los artículos 187, párrafo segundo, en su porción normativa ‘Tampoco serán procedentes los acuerdos reparatorios para las hipótesis previstas en las fracciones I, II y III del párrafo séptimo del artículo 167 del presente Código’, y 192, párrafo tercero, en su porción normativa ‘La suspensión condicional será improcedente para las hipótesis previstas en las fracciones I, II y III del párrafo séptimo del artículo 167 del presente Código’, del Código Nacional de Procedimientos Penales, reformado y adicionado mediante el Decreto publicado en el Diario Oficial de la Federación el ocho de noviembre de dos mil diecinueve, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, de conformidad con lo expuesto en los apartados VI y VII de esta sentencia.
+
+**SEXTO.** Publíquese esta resolución en el Diario Oficial de la Federación y en el Semanario Judicial de la Federación y su Gaceta.
+
+Cabe señalar que el Tribunal Pleno determinó que la declaratoria de invalidez decretada surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación, inclusive al titular del Poder Ejecutivo Federal.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso de la Unión.
+
+Atentamente
+
+Ciudad de México; 24 de noviembre de 2022
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el viernes 25 de noviembre de 2022 a las 12:11 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 130/2019 y su acumulada 136/2019, así como los Votos Concurrente y Particular de la señora Ministra Ana Margarita Ríos Farjat, Concurrente y Aclaratorio del señor Ministro Juan Luis González Alcántara Carrancá y Concurrente de la señora Ministra Presidenta Norma Lucía Piña Hernández.
+
+*Publicada en el Diario Oficial de la Federación el 20 de agosto de 2025*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 130/2019 Y SU ACUMULADA 136/2019
+
+PROMOVENTES: COMISIÓN NACIONAL DE LOS DERECHOS HUMANOS Y DIVERSOS INTEGRANTES DE LA CÁMARA DE SENADORES DEL CONGRESO DE LA UNIÓN
+
+VISTO BUENO
+
+SR. MINISTRO
+
+PONENTE: MINISTRO LUIS MARÍA AGUILAR MORALES
+
+COTEJÓ
+
+SECRETARIOS: LUIS ALBERTO TREJO OSORNIO
+
+ROBERTO NEGRETE ROMERO
+
+Ciudad de México. El Tribunal Pleno de la Suprema Corte de Justicia de la Nación, en sesión correspondiente al veinticuatro de noviembre de dos mil veintidós, emite la siguiente:
+
+SENTENCIA
+
+……..
+
+VIII. DECISIÓN.
+
+594\. Por lo antes expuesto, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación resuelve:
+
+**PRIMERO.** Es procedente y parcialmente fundada la presente acción de inconstitucionalidad y su acumulada.
+
+**SEGUNDO.** Se reconoce la validez del procedimiento legislativo por el que se emitió el Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal contra la Delincuencia Organizada, de la Ley de Seguridad Nacional, del Código Nacional de Procedimientos Penales, del Código Fiscal de la Federación y del Código Penal Federal, publicado en el Diario Oficial de la Federación el ocho de noviembre de dos mil diecinueve, en términos del apartado VI de esta ejecutoria.
+
+**TERCERO.** Se reconoce la validez del artículo 113 Bis, párrafo primero, del Código Fiscal de la Federación, reformado mediante el Decreto publicado en el Diario Oficial de la Federación el ocho de noviembre de dos mil diecinueve, de conformidad con lo expuesto en el apartado VI de esta decisión.
+
+**CUARTO.** Se declara la invalidez de los artículos 167, párrafo séptimo, del Código Nacional de Procedimientos Penales, 5, fracción XIII, de la Ley de Seguridad Nacional, y 2º, párrafo primero, fracciones VIII, VIII Bis y VIII Ter, de la Ley Federal contra la Delincuencia Organizada, contenidas en el Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal contra la Delincuencia Organizada, de la Ley de Seguridad Nacional, del Código Nacional de Procedimientos Penales, del Código Fiscal de la Federación y del Código Penal Federal, publicado en el Diario Oficial de la Federación el ocho de noviembre de dos mil diecinueve, las cuales surtirán sus efectos a partir de la notificación de sus puntos resolutivos al Congreso de la Unión, en el entendido de que únicamente la invalidez de este último precepto de la Ley Federal contra la Delincuencia Organizada tendrá efectos retroactivos al uno de enero de dos mil veinte, fecha en que entró en vigor el decreto por el que fue adicionado, en atención a lo determinado en los apartados VI y VII de esta determinación.
+
+**QUINTO.** Se declara la invalidez, por extensión, de los artículos 187, párrafo segundo, en su porción normativa “Tampoco serán procedentes los acuerdos reparatorios para las hipótesis previstas en las fracciones I, II y III del párrafo séptimo del artículo 167 del presente Código”, y 192, párrafo tercero, en su porción normativa “La suspensión condicional será improcedente para las hipótesis previstas en las fracciones I, II y III del párrafo séptimo del artículo 167 del presente Código”, del Código Nacional de Procedimientos Penales, reformado y adicionado mediante el Decreto publicado en el Diario Oficial de la Federación el ocho de noviembre de dos mil diecinueve, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, de conformidad con lo expuesto en los apartados VI y VII de esta sentencia.
+
+**SEXTO.** Publíquese esta resolución en el Diario Oficial de la Federación y en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese; mediante oficio a las partes, al titular de la Fiscalía General de la República, a las Fiscalías Generales de las entidades federativas y a los Tribunales Superiores de Justicia de las entidades federativas del País y, en su oportunidad, archívese el expediente como asunto concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+…….
+
+El señor Ministro Presidente Zaldívar Lelo de Larrea declaró que el asunto se resolvió en los términos propuestos.
+
+En la sesión privada ordinaria celebrada el primero de abril de dos mil veinticinco, se aprobó el texto del engrose por unanimidad de ocho votos de las señoras Ministras y los señores Ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá con precisiones, Esquivel Mossa, Ortiz Ahlf, Pardo Rebolledo, Laynez Potisek, Pérez Dayán con precisiones y Presidenta Piña Hernández con precisiones. La señora Ministra Ana Margarita Ríos Farjat no asistió a la sesión por gozar de vacaciones al haber integrado la Comisión de Receso correspondiente al segundo período de sesiones de dos mil veinticuatro. La señora Ministras Batres Guadarrama estuvo ausente en la votación.
+
+La señora Ministra Presidenta Piña Hernández declaró que en los términos antes precisados se aprobó el texto del engrose de la sentencia emitida en la acción de inconstitucionalidad 130/2019 y su acumulada 136/2019.
+
+Firma el Secretario General de Acuerdos, quien da fe y certifica, para los efectos de lo previsto en el artículo 68, fracciones III y XIII, del Reglamento Interior de la Suprema Corte de Justicia de la Nación, la causa por la cual el engrose no se suscribe ni por el Ministro Presidente ni por el Ministro que presentó como ponente la propuesta de resolución que se discutió y aprobó en la sesión en la que se dictó la sentencia de la presente acción de inconstitucionalidad y su acumulada.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, CERTIFICA: Para efectos de lo previsto en el artículo 68, fracciones III y XIII, del Reglamento Interior de la Suprema Corte de Justicia de la Nación, ante la conclusión de los períodos constitucionales de los Ministros Arturo Zaldívar Lelo de Larrea y Luis María Aguilar Morales, el primero con motivo de la renuncia aprobada por el Senado de la República en su sesión del quince de noviembre de dos mil veintitrés, al tenor de su comunicado número 451 de esa fecha y, el segundo, por virtud de la terminación de dicho periodo el treinta de noviembre de dos mil veinticuatro, se hace constar que, como se advierte de las actas de las sesiones públicas del cinco, seis y ocho de septiembre, así como del veintidós y veinticuatro de noviembre de dos mil veintidós, en dichas sesiones se analizó y resolvió el proyecto presentado por el Ministro Aguilar Morales respecto de la acción de inconstitucionalidad 130/2019 y su acumulada 136/2019, en las cuales fungió como Presidente el Ministro Zaldívar Lelo de Larrea; posteriormente, en términos de la última parte de la fracción IV del artículo 14 de la Ley Orgánica del Poder Judicial de la Federación, el engrose respectivo circuló para observaciones del veintidós al veintiocho de noviembre de dos mil veinticuatro, plazo durante el cual se recibieron las observaciones de la Ministra Presidenta Norma Lucía Piña Hernández, las que se incorporaron al engrose y en sesión privada del Tribunal Pleno del primero de abril de dos mil veinticinco se aprobó el texto del engrose, lo que se precisa para los efectos de lo establecido en la primera parte de la fracción IV del artículo 14 de la Ley Orgánica del Poder Judicial de la Federación abrogada, aplicable en términos de lo previsto en el artículo tercero transitorio de la Ley Orgánica del Poder Judicial de la Federación vigente a partir del veintiuno de diciembre de dos mil veinticuatro.- Ciudad de México a veintiuno de abril de dos mil veinticinco.- Rúbrica.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de noventa y ocho fojas útiles en las que se cuenta esta certificación, concuerda fiel y exactamente con el original de la sentencia emitida en la acción de inconstitucionalidad 130/2019 y su acumulada 136/2019, promovidas por la Comisión Nacional de los Derechos Humanos y diversos integrantes de la Cámara de Senadores del Congreso de la Unión, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veinticuatro de noviembre de dos mil veintidós, con la certificación correspondiente del Secretario General de Acuerdos en términos de lo previsto en el artículo 68, fracciones III y XIII, del Reglamento Interior de la Suprema Corte de Justicia de la Nación, para los efectos de lo establecido en el artículo 14, fracción IV, de la Ley Orgánica del Poder Judicial de la Federación. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación. Ciudad de México, a veintitrés de junio de dos mil veinticinco.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2025*
+
+**Artículo Vigésimo Cuarto.-** Se reforma la fracción III del artículo 8 de la Ley de Seguridad Nacional, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La aplicación de lo dispuesto en el presente Decreto entrará en vigor en cada una de las entidades federativas al mismo tiempo que la Declaratoria de aplicación gradual que expidan los Congresos Locales para efecto de la entrada en vigor del Código Nacional de Procedimientos Civiles y Familiares, de conformidad con el Artículo Segundo Transitorio del Decreto publicado en el Diario Oficial de la Federación el 7 de junio de 2023.
+
+En el orden federal, la aplicación de lo dispuesto en el presente Decreto entrará en vigor de conformidad con la Declaratoria de aplicación gradual que, indistinta y sucesivamente, realicen para el Código Nacional de Procedimientos Civiles y Familiares las Cámaras de Diputados y Senadores que integran el Congreso de la Unión.
+
+En todos los casos, vencido el plazo sin que se hubiera emitido la Declaratoria respectiva, la entrada en vigor de lo previsto en el presente Decreto será automática a partir del 1o. de abril de 2027.
+
+**Tercero.** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto conforme con lo dispuesto en el artículo anterior, continuarán su sustanciación con la legislación aplicable al momento del inicio de los mismos, salvo que las partes conjuntamente opten por la regulación del contenido del Código Nacional de Procedimientos Civiles y Familiares.
+
+No procederá la acumulación de procesos cuando alguno de ellos se tramite conforme con el Código Nacional de Procedimientos Civiles y Familiares y el otro proceso conforme a un Código abrogado.
+
+**Cuarto.** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el artículo Sexto Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
+
+Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
