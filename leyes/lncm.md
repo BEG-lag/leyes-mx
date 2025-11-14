@@ -3,12 +3,11 @@ title: Ley de Navegación y Comercio Marítimos
 abbreviation: LNCM
 slug: lncm
 published_dof: 2006-06-01
-last_reform_dof: 2020-12-07
+last_reform_dof: 2025-11-14
 articles: 334
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNCM_071220.doc
-archived: https://web.archive.org/web/20220404202224/http://www.diputados.gob.mx/LeyesBiblio/doc/LNCM_071220.doc
-source_sha256: 186555d52879433a55c05ea2987f5616d8f38e47d2539db5e743dbcd9d598164
-retrieved: 2022-04-04
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc
+source_sha256: b52f68e760944958166877a0a036d9bb4edb2cb9941f6d2d96e841c986b8a9c4
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lncm.htm
 history_since: 2006-06-01
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 1 de junio de 2006
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-12-2020
+Última reforma publicada DOF 14-11-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -137,7 +136,9 @@ V. La Ley Federal de Competencia Económica;
 
 VI. La Ley Federal de Procedimiento Administrativo;
 
-VII. Los Códigos Civil Federal y Federal de Procedimientos Civiles;
+VII. Los Códigos Civil Federal y Nacional de Procedimientos Civiles y Familiares;
+
+*Fracción reformada DOF 14-11-2025*
 
 VIII. La Ley del Contrato de Seguro y la Ley General de Instituciones y Sociedades Mutualistas de Seguros;
 
@@ -1475,7 +1476,9 @@ IV. Indemnizaciones de seguro.
 
 #### Artículo 105.
 
-La acción hipotecaria prescribirá en tres años, contados a partir del vencimiento del crédito que garantiza. Para la ejecución de la hipoteca marítima se estará a lo dispuesto en el título respectivo de esta Ley y supletoriamente a lo dispuesto en el Código Federal de Procedimientos Civiles.
+La acción hipotecaria prescribirá en tres años, contados a partir del vencimiento del crédito que garantiza. Para la ejecución de la hipoteca marítima se estará a lo dispuesto en el título respectivo de esta Ley y supletoriamente a lo dispuesto en el Código Nacional de Procedimientos Civiles y Familiares.
+
+*Artículo reformado DOF 14-11-2025*
 
 #### Artículo 106.
 
@@ -2521,7 +2524,9 @@ La relación jurídica existente entre vendedor y comprador será independiente 
 
 #### Artículo 264.
 
-Salvo lo dispuesto expresamente en esta Ley, a los procesos y procedimientos de naturaleza marítima regulados en este título se les aplicarán de modo supletorio, las normas del Código de Comercio, y, en su defecto, las del Código Federal de Procedimientos Civiles.
+Salvo lo dispuesto expresamente en esta Ley, a los procesos y procedimientos de naturaleza marítima regulados en este título se les aplicarán de modo supletorio, las normas del Código de Comercio, y, en su defecto, las del Código Nacional de Procedimientos Civiles y Familiares.
+
+*Párrafo reformado DOF 14-11-2025*
 
 Los tribunales federales y la Secretaría, en sus respectivos ámbitos de competencia, serán los facultados para conocer de los procesos y procedimientos regulados por esta Ley, y por lo dispuesto en los Tratados Internacionales, sin perjuicio de que, en los términos de las normas aplicables, las partes sometan sus diferencias a decisión arbitral. La elección de la ley aplicable será reconocida de acuerdo a lo previsto por esta Ley y en su defecto por el Código de Comercio y el Código Civil Federal, en ese orden.
 
@@ -2641,7 +2646,9 @@ Será competente para conocer del embargo precautorio el Juez de Distrito del lu
 
 #### Artículo 275.
 
-Es competente para conocer del proceso hipotecario marítimo, el Juez de Distrito con jurisdicción en el domicilio del deudor o en el del puerto de matrícula de la embarcación, a elección del actor, y para su tramitación, se observarán las reglas del Capítulo III del Título Séptimo "Del Juicio Hipotecario" del Código de Procedimientos Civiles para el Distrito Federal, en lo no previsto en las fracciones siguientes:
+Es competente para conocer del proceso hipotecario marítimo, el Juez de Distrito con jurisdicción en el domicilio del deudor o en el del puerto de matrícula de la embarcación, a elección del actor, y para su tramitación, se observarán las reglas del Juicio hipotecario del Código Nacional de Procedimientos Civiles y Familiares, en lo no previsto en las fracciones siguientes:
+
+*Párrafo reformado DOF 14-11-2025*
 
 I. Al admitir el Juez de Distrito la demanda, ordenará el embargo de la embarcación y mandará hacer las anotaciones respectivas en el folio correspondiente del Registro Público Marítimo Nacional. Asimismo, admitida la demanda, el Juez de Distrito lo comunicará por vía telefónica y la confirmará por cualquier medio de transmisión de textos a la Secretaría y a la capitanía de puerto a efecto de que no se otorgue despacho ni se permita la salida del puerto a la embarcación;
 
@@ -3234,3 +3241,31 @@ Las Secretarías de Hacienda y Crédito Público y de la Función Pública estab
 Ciudad de México, a 28 de octubre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Julieta Macías Rábago, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de diciembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2025*
+
+**Artículo Décimo Noveno.-** Se reforman los artículos 6, fracción VII; 105; 264, primer párrafo y, 275, primer párrafo, de la Ley de Navegación y Comercio Marítimos, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La aplicación de lo dispuesto en el presente Decreto entrará en vigor en cada una de las entidades federativas al mismo tiempo que la Declaratoria de aplicación gradual que expidan los Congresos Locales para efecto de la entrada en vigor del Código Nacional de Procedimientos Civiles y Familiares, de conformidad con el Artículo Segundo Transitorio del Decreto publicado en el Diario Oficial de la Federación el 7 de junio de 2023.
+
+En el orden federal, la aplicación de lo dispuesto en el presente Decreto entrará en vigor de conformidad con la Declaratoria de aplicación gradual que, indistinta y sucesivamente, realicen para el Código Nacional de Procedimientos Civiles y Familiares las Cámaras de Diputados y Senadores que integran el Congreso de la Unión.
+
+En todos los casos, vencido el plazo sin que se hubiera emitido la Declaratoria respectiva, la entrada en vigor de lo previsto en el presente Decreto será automática a partir del 1o. de abril de 2027.
+
+**Tercero.** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto conforme con lo dispuesto en el artículo anterior, continuarán su sustanciación con la legislación aplicable al momento del inicio de los mismos, salvo que las partes conjuntamente opten por la regulación del contenido del Código Nacional de Procedimientos Civiles y Familiares.
+
+No procederá la acumulación de procesos cuando alguno de ellos se tramite conforme con el Código Nacional de Procedimientos Civiles y Familiares y el otro proceso conforme a un Código abrogado.
+
+**Cuarto.** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el artículo Sexto Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
+
+Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
