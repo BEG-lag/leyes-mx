@@ -3,12 +3,11 @@ title: Ley de Instituciones de Seguros y de Fianzas
 abbreviation: LISF
 slug: lisf
 published_dof: 2013-04-04
-last_reform_dof: 2024-01-24
+last_reform_dof: 2025-11-14
 articles: 510
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc
-archived: https://web.archive.org/web/20240405093416/https://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc
-source_sha256: f1659f73c202cc31a449d25a3c73ffb0564dea55d6d10cf7c1141261ecf26819
-retrieved: 2024-04-05
+source_sha256: 1cb3917b683a58699a58fca36957dbbb151a0159b20aacf6dc779f56b23fbaec
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lisf.htm
 history_since: 2013-04-04
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de abril de 2013
 
 TEXTO VIGENTE
 
-Ultima reforma publicada DOF 24-01-2024
+Ultima reforma publicada DOF 14-11-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -2557,7 +2556,9 @@ j) A falta de postores, la Institución tendrá la facultad de adjudicarse el in
 
 k) El producto de la venta será entregado a la Institución y, en su caso, a la fiduciaria, para que se aplique en la cantidad necesaria a recuperar lo pagado por la Institución, los accesorios del caso, los gastos y costas respectivos, así como las primas que estuvieren pendientes de pago, todo ello con base en los términos de la contratación con el deudor hipotecario o con el fideicomitente, según sea el caso. De existir algún remanente, se pondrá a disposición de este último y, en su caso, se hará la consignación respectiva, acompañando la documentación relativa a las aplicaciones a que se refiere este inciso, y
 
-l) Para lo que no se encuentre previsto en las presentes reglas, se aplicará supletoriamente el Código Federal de Procedimientos Civiles, en la inteligencia de que en todo momento las Instituciones estarán obligadas a respetar los derechos de los acreedores preferentes.
+l) Para lo que no se encuentre previsto en las presentes reglas, se aplicará supletoriamente el Código Nacional de Procedimientos Civiles y Familiares, en la inteligencia de que en todo momento las Instituciones estarán obligadas a respetar los derechos de los acreedores preferentes.
+
+*Inciso reformado DOF 14-11-2025*
 
 ##### ARTÍCULO 194.
 
@@ -3921,7 +3922,9 @@ Los intermediarios del mercado de valores y las instituciones depositarias de lo
 
 b) Tratándose de mandamientos de embargo dictados por la autoridad judicial o administrativa, la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros determinará los bienes de la Institución que deban afectarse en garantía exclusiva del cumplimiento de las obligaciones por las que se ordenó el embargo. La referida Comisión dictará las disposiciones de carácter general sobre el depósito de dichos bienes;
 
-VI. El Código de Comercio y el Código Federal de Procedimientos Civiles, en ese orden, son supletorios de las reglas procesales contenidas en este artículo y son aplicables al juicio todas las instituciones procesales que establecen dichos ordenamientos;
+VI. El Código de Comercio y el Código Nacional de Procedimientos Civiles y Familiares, en ese orden, son supletorios de las reglas procesales contenidas en este artículo y son aplicables al juicio todas las instituciones procesales que establecen dichos ordenamientos;
+
+*Fracción reformada DOF 14-11-2025*
 
 VII. Los particulares podrán elegir libremente jueces federales o locales para el trámite de su reclamación, y
 
@@ -3931,7 +3934,9 @@ VIII. Las Instituciones tendrán derecho, en los términos de la legislación ap
 
 Las fianzas que se otorguen ante autoridades judiciales, que no sean del orden penal, se harán efectivas a elección de los acreedores de la obligación principal, siguiendo los procedimientos establecidos en los artículos 279 y 280 de la presente Ley.
 
-Para el caso de que se hagan exigibles las fianzas señaladas en el párrafo anterior, durante la tramitación de los procesos en los que hayan sido exhibidas, el acreedor de la obligación principal podrá iniciar un incidente para su pago, ante la propia autoridad judicial que conozca del proceso de que se trate, en los términos del Código Federal de Procedimientos Civiles. En este supuesto, al escrito incidental se acompañarán los documentos que justifiquen la exigibilidad de la obligación garantizada por la fianza.
+Para el caso de que se hagan exigibles las fianzas señaladas en el párrafo anterior, durante la tramitación de los procesos en los que hayan sido exhibidas, el acreedor de la obligación principal podrá iniciar un incidente para su pago, ante la propia autoridad judicial que conozca del proceso de que se trate, en los términos del Código Nacional de Procedimientos Civiles y Familiares. En este supuesto, al escrito incidental se acompañarán los documentos que justifiquen la exigibilidad de la obligación garantizada por la fianza.
+
+*Párrafo reformado DOF 14-11-2025*
 
 ##### ARTÍCULO 282.
 
@@ -6543,7 +6548,9 @@ En los procedimientos administrativos de imposición de sanciones previstos en e
 
 Una vez desahogado el derecho de audiencia a que se refiere el artículo 478 de esta Ley, o bien presentado el escrito mediante el cual se interponga recurso de revocación, únicamente se admitirán pruebas supervenientes, siempre y cuando no se haya emitido la resolución correspondiente.
 
-La Comisión podrá allegarse de los medios de prueba que considere necesarios, así como acordar sobre la admisibilidad de las pruebas ofrecidas. Sólo podrán rechazarse las pruebas aportadas por los interesados cuando no fuesen ofrecidas conforme a derecho, no tengan relación con el fondo del asunto, sean improcedentes, innecesarias o contrarias a la moral o al derecho. La valoración de las pruebas se hará conforme a lo establecido por el Código Federal de Procedimientos Civiles.
+La Comisión podrá allegarse de los medios de prueba que considere necesarios, así como acordar sobre la admisibilidad de las pruebas ofrecidas. Sólo podrán rechazarse las pruebas aportadas por los interesados cuando no fuesen ofrecidas conforme a derecho, no tengan relación con el fondo del asunto, sean improcedentes, innecesarias o contrarias a la moral o al derecho. La valoración de las pruebas se hará conforme a lo establecido por el Código Nacional de Procedimientos Civiles y Familiares.
+
+*Párrafo reformado DOF 14-11-2025*
 
 ##### ARTÍCULO 480.
 
@@ -7256,3 +7263,31 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 13 de diciembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Diana Estefanía Gutiérrez Valtierra, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 17 de enero de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2025*
+
+**Artículo Décimo Sexto.-** Se reforman los artículos 193, fracción III, inciso l; 280, fracción VI; 281, segundo párrafo y, 479, último párrafo, de la Ley de Instituciones de Seguros y de Fianzas, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La aplicación de lo dispuesto en el presente Decreto entrará en vigor en cada una de las entidades federativas al mismo tiempo que la Declaratoria de aplicación gradual que expidan los Congresos Locales para efecto de la entrada en vigor del Código Nacional de Procedimientos Civiles y Familiares, de conformidad con el Artículo Segundo Transitorio del Decreto publicado en el Diario Oficial de la Federación el 7 de junio de 2023.
+
+En el orden federal, la aplicación de lo dispuesto en el presente Decreto entrará en vigor de conformidad con la Declaratoria de aplicación gradual que, indistinta y sucesivamente, realicen para el Código Nacional de Procedimientos Civiles y Familiares las Cámaras de Diputados y Senadores que integran el Congreso de la Unión.
+
+En todos los casos, vencido el plazo sin que se hubiera emitido la Declaratoria respectiva, la entrada en vigor de lo previsto en el presente Decreto será automática a partir del 1o. de abril de 2027.
+
+**Tercero.** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto conforme con lo dispuesto en el artículo anterior, continuarán su sustanciación con la legislación aplicable al momento del inicio de los mismos, salvo que las partes conjuntamente opten por la regulación del contenido del Código Nacional de Procedimientos Civiles y Familiares.
+
+No procederá la acumulación de procesos cuando alguno de ellos se tramite conforme con el Código Nacional de Procedimientos Civiles y Familiares y el otro proceso conforme a un Código abrogado.
+
+**Cuarto.** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el artículo Sexto Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
+
+Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
