@@ -3,12 +3,11 @@ title: Ley de Vertimientos en las Zonas Marinas Mexicanas
 abbreviation: LVZMM
 slug: lvzmm
 published_dof: 2014-01-17
-last_reform_dof: 2020-04-13
+last_reform_dof: 2025-11-14
 articles: 68
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LVZMM_130420.doc
-archived: https://web.archive.org/web/20200720020846/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LVZMM_130420.doc
-source_sha256: fac9a3753feff5ff56ca805b59651009bd1b2d30a78416e5014d8625ebd5636e
-retrieved: 2020-07-20
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LVZMM.doc
+source_sha256: 1d032528fd5f5823f088606738c25d878186bfe3b02fcd036be8b9c606d802a1
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lvzmm.htm
 history_since: 2014-01-17
 ---
@@ -19,9 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 17 de enero de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada 13-04-2020
-
-> Nota de vigencia: El artículo 3 Ter, adicionado por Decreto DOF 13-04-2020, entrará en vigor al expedirse las Normas Oficiales Mexicanas a las que alude el segundo párrafo del artículo citado.
+Última reforma publicada 14-11-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -783,7 +780,9 @@ Para el procedimiento económico coactivo previsto en este artículo se aplicar�
 
 Sin perjuicio de las sanciones a que se hagan acreedores los responsables del vertimiento por el incumplimiento de las acciones de remediación o del procedimiento económico coactivo previsto en el artículo anterior, la Secretaría ejercerá las acciones que procedan para recuperar los costos de la remedición, así como el pago de daños y perjuicios ocasionados por el vertimiento.
 
-Para las acciones a que se refiere el presente artículo se aplicarán las disposiciones del Código Federal de Procedimientos Civiles y en lo no previsto en la presente Ley respecto de la responsabilidad por daño o afectación al medio marino y los recursos naturales y ecosistemas que en él se desarrollan, se aplicarán supletoriamente el Código Civil Federal; la Ley General del Equilibrio Ecológico y la Protección al Ambiente y lo dispuesto en los Tratados Internacionales de los que México sea parte.
+Para las acciones a que se refiere el presente artículo se aplicarán las disposiciones del Código Nacional de Procedimientos Civiles y Familiares y en lo no previsto en la presente Ley respecto de la responsabilidad por daño o afectación al medio marino y los recursos naturales y ecosistemas que en él se desarrollan, se aplicarán supletoriamente el Código Civil Federal; la Ley General del Equilibrio Ecológico y la Protección al Ambiente y lo dispuesto en los Tratados Internacionales de los que México sea parte.
+
+*Párrafo reformado DOF 14-11-2025*
 
 #### Artículo 62.
 
@@ -830,3 +829,31 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 12 de marzo de 2020.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Primo Dothé Mata, Secretario.- Dip. Ma. Sara Rocha Medina, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 7 de abril de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2025*
+
+**Artículo Vigésimo Séptimo.-** Se reforma el segundo párrafo del artículo 61 de la Ley de Vertimientos en las Zonas Marinas Mexicanas, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La aplicación de lo dispuesto en el presente Decreto entrará en vigor en cada una de las entidades federativas al mismo tiempo que la Declaratoria de aplicación gradual que expidan los Congresos Locales para efecto de la entrada en vigor del Código Nacional de Procedimientos Civiles y Familiares, de conformidad con el Artículo Segundo Transitorio del Decreto publicado en el Diario Oficial de la Federación el 7 de junio de 2023.
+
+En el orden federal, la aplicación de lo dispuesto en el presente Decreto entrará en vigor de conformidad con la Declaratoria de aplicación gradual que, indistinta y sucesivamente, realicen para el Código Nacional de Procedimientos Civiles y Familiares las Cámaras de Diputados y Senadores que integran el Congreso de la Unión.
+
+En todos los casos, vencido el plazo sin que se hubiera emitido la Declaratoria respectiva, la entrada en vigor de lo previsto en el presente Decreto será automática a partir del 1o. de abril de 2027.
+
+**Tercero.** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto conforme con lo dispuesto en el artículo anterior, continuarán su sustanciación con la legislación aplicable al momento del inicio de los mismos, salvo que las partes conjuntamente opten por la regulación del contenido del Código Nacional de Procedimientos Civiles y Familiares.
+
+No procederá la acumulación de procesos cuando alguno de ellos se tramite conforme con el Código Nacional de Procedimientos Civiles y Familiares y el otro proceso conforme a un Código abrogado.
+
+**Cuarto.** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el artículo Sexto Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
+
+Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
