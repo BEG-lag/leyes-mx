@@ -1,0 +1,35 @@
+{
+  "slug": "lpf",
+  "title": "Ley de la Policía Federal",
+  "abbreviation": "LPF",
+  "published_dof": "2009-06-01",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lpf.htm",
+  "original": {
+    "dof_date": "2009-06-01",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lpf/LPF_orig_01jun09.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se expide la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos; y se reforman, adicionan y derogan diversas disposiciones del Código Federal de Procedimientos Penales, del Código Penal Federal, de la Ley Federal contra la Delincuencia Organizada, de la Ley Orgánica del Poder Judicial de la Federación, de la Ley de la Policía Federal, de la Ley Federal de Telecomunicaciones y de la Ley General del Sistema Nacional de Seguridad Pública.",
+      "dof_date": "2010-11-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lpf/LPF_ref01_30nov10.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lpf/LPF_ref01_30nov10.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se expide la Ley de Migración y se reforman, derogan y adicionan diversas disposiciones de la Ley General de Población, del Código Penal Federal, del Código Federal de Procedimientos Penales, de la Ley Federal contra la Delincuencia Organizada, de la Ley de la Policía Federal, de la Ley de Asociaciones Religiosas y Culto Público, de la Ley de Inversión Extranjera, y de la Ley General de Turismo.",
+      "dof_date": "2011-05-25",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lpf/LPF_ref02_25may11.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lpf/LPF_ref02_25may11.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.",
+      "dof_date": "2025-11-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lpf/LPF_ref03_14nov25.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lpf/LPF_ref03_14nov25.doc"
+    }
+  ]
+}
