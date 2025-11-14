@@ -3,12 +3,11 @@ title: Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Histó
 abbreviation: LFMZAAH
 slug: lfmzaah
 published_dof: 1972-05-06
-last_reform_dof: 2018-02-16
+last_reform_dof: 2025-11-14
 articles: 62
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/131_160218.doc
-archived: https://web.archive.org/web/20190711020754/http://www.diputados.gob.mx:80/LeyesBiblio/doc/131_160218.doc
-source_sha256: 157fe50c8a5bd52d96f18cbc26cc7053412dbf86baa9d444df24b7abc29118c0
-retrieved: 2019-07-11
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFMZAAH.doc
+source_sha256: 6a6b17f2f1b8c70e33e5d4fe1615b4cbc7a639e3b22aa57f6b9a843b2678bd68
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfmzaah.htm
 history_since: 1986-01-13
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 6 de mayo de 1972
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 16-02-2018
+Última reforma publicada DOF 14-11-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -127,9 +126,9 @@ Si se tratara de una declaratoria que corresponda expedir al Presidente de la Re
 
 VI. Las resoluciones a que se refiere la fracción anterior únicamente podrán ser impugnadas en términos de lo dispuesto por el artículo 83 de la Ley Federal de Procedimiento Administrativo.
 
-VII. Durante la tramitación del procedimiento, el Presidente de la República o el Secretario de Cultura, según corresponda, por conducto del titular del Instituto competente, podrá dictar las medidas precautorias para preservar y conservar el bien de que se trate, en términos de esta Ley, la Ley Federal de Procedimiento Administrativo y el Código Federal de Procedimientos Civiles.
+VII. Durante la tramitación del procedimiento, la persona titular de la Presidencia de la República o de la Secretaría de Cultura, según corresponda, por conducto del titular del Instituto competente, podrá dictar las medidas precautorias para preservar y conservar el bien de que se trate, en términos de esta Ley, la Ley Federal de Procedimiento Administrativo y el Código Nacional de Procedimientos Civiles y Familiares.
 
-*Fracción reformada DOF 16-02-2018*
+*Fracción reformada DOF 16-02-2018, 14-11-2025*
 
 El presente procedimiento no será aplicable en el caso previsto en el artículo 34 Bis de esta Ley.
 
@@ -744,3 +743,31 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 12 de diciembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de febrero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2025*
+
+**Artículo Cuadragésimo Quinto.-** Se reforma la fracción VII del primer párrafo del artículo 5o. TER de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La aplicación de lo dispuesto en el presente Decreto entrará en vigor en cada una de las entidades federativas al mismo tiempo que la Declaratoria de aplicación gradual que expidan los Congresos Locales para efecto de la entrada en vigor del Código Nacional de Procedimientos Civiles y Familiares, de conformidad con el Artículo Segundo Transitorio del Decreto publicado en el Diario Oficial de la Federación el 7 de junio de 2023.
+
+En el orden federal, la aplicación de lo dispuesto en el presente Decreto entrará en vigor de conformidad con la Declaratoria de aplicación gradual que, indistinta y sucesivamente, realicen para el Código Nacional de Procedimientos Civiles y Familiares las Cámaras de Diputados y Senadores que integran el Congreso de la Unión.
+
+En todos los casos, vencido el plazo sin que se hubiera emitido la Declaratoria respectiva, la entrada en vigor de lo previsto en el presente Decreto será automática a partir del 1o. de abril de 2027.
+
+**Tercero.** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto conforme con lo dispuesto en el artículo anterior, continuarán su sustanciación con la legislación aplicable al momento del inicio de los mismos, salvo que las partes conjuntamente opten por la regulación del contenido del Código Nacional de Procedimientos Civiles y Familiares.
+
+No procederá la acumulación de procesos cuando alguno de ellos se tramite conforme con el Código Nacional de Procedimientos Civiles y Familiares y el otro proceso conforme a un Código abrogado.
+
+**Cuarto.** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el artículo Sexto Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
+
+Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
