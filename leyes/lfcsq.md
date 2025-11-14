@@ -3,12 +3,11 @@ title: Ley Federal para el Control de Sustancias Químicas Susceptibles de Desv�
 abbreviation: LFCSQ
 slug: lfcsq
 published_dof: 2009-06-09
-last_reform_dof: 2021-05-20
+last_reform_dof: 2025-11-14
 articles: 75
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFCSQ.doc
-archived: https://web.archive.org/web/20240405093538/https://www.diputados.gob.mx/LeyesBiblio/doc/LFCSQ.doc
-source_sha256: da80cab4e9c1fe56073d2a486aafc0429de2255cb23d1e31532c37251101bb04
-retrieved: 2024-04-05
+source_sha256: 1141707ad51e9c41cdff1b3c7a9117cf088e975086312dd7d6d6620cf58f6209
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfcsq.htm
 history_since: 2009-07-03
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de junio de 2009
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 14-11-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -77,7 +76,9 @@ VI. Autoridad Nacional: Órgano auxiliar del Consejo, cuya finalidad es actuar c
 
 VII. CAS (Chemical Abstracts Service): Identificación numérica única para compuestos químicos, polímeros, secuencias biológicas preparadas y aleaciones, emitido por la Sociedad Química Americana;
 
-VIII. Centro: Centro de Investigación y Seguridad Nacional, órgano desconcentrado de la Secretaría de Gobernación;
+VIII. Centro: Centro Nacional de Inteligencia, órgano desconcentrado de la Secretaría de Seguridad y Protección Ciudadana;
+
+*Fracción reformada DOF 14-06-2024*
 
 IX. Consejo: El Consejo de Seguridad Nacional previsto en la Ley de Seguridad Nacional;
 
@@ -143,31 +144,55 @@ III. La Secretaría de la Defensa Nacional;
 
 IV. La Secretaría de Marina;
 
-V. La Secretaría de Seguridad Pública;
+V. La Secretaría de Seguridad y Protección Ciudadana;
+
+*Fracción reformada DOF 14-06-2024*
 
 VI. La Secretaría de Medio Ambiente y Recursos Naturales;
 
 VII. La Secretaría de Economía;
 
-VIII. La Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación;
+VIII. La Secretaría de Agricultura y Desarrollo Rural;
 
-IX. La Secretaría de Comunicaciones y Transportes;
+*Fracción reformada DOF 14-06-2024*
+
+IX. La Secretaría de Infraestructura, Comunicaciones y Transportes;
+
+*Fracción reformada DOF 14-06-2024*
 
 X. La Secretaría de Salud;
 
-XI. La Procuraduría General de la República;
+XI. Derogada.
 
-XII. El Servicio de Administración Tributaria, y
+*Fracción derogada DOF 14-06-2024*
+
+XII. El Servicio de Administración Tributaria;
+
+*Fracción reformada DOF 14-06-2024*
+
+XII Bis. La Agencia Nacional de Aduanas de México, y
+
+*Fracción adicionada DOF 14-06-2024*
 
 XIII. La Autoridad Nacional.
+
+Asimismo, participará en su implementación la Fiscalía General de la República.
+
+*Párrafo adicionado DOF 14-06-2024*
 
 Las autoridades a que se refiere el presente artículo, actuarán en el ámbito de sus respectivas competencias en términos de las disposiciones aplicables, en lo que se refiere al control de las importaciones, exportaciones y demás trámites administrativos respecto de las sustancias químicas del Listado Nacional, así como en la coordinación interinstitucional derivada de la aplicación de la presente Ley y el ejercicio de las demás facultades que les correspondan.
 
 Las dependencias, instituciones y órganos cuyos titulares sean integrantes del Consejo, serán autoridades competentes para aplicar la presente Ley de acuerdo con sus atribuciones legales y demás disposiciones jurídicas, en el marco del esquema de coordinación de acciones previsto en la Ley de Seguridad Nacional y sus disposiciones reglamentarias.
 
+La persona Titular de la Secretaría de Seguridad y Protección Ciudadana, previa opinión de la Autoridad Nacional, determinará mediante acuerdo que deberá publicarse en el Diario Oficial de la Federación, la adición o supresión de sustancias químicas que se sujetarán o excluirán del Listado Nacional (Apéndice Uno), y actualizará la relación de Estados Parte y No Parte de la Convención (Apéndice Dos).
+
+*Párrafo adicionado DOF 14-06-2024*
+
 #### Artículo 4.
 
-A falta de previsión expresa en la presente Ley, se aplicará supletoriamente la Ley de Seguridad Nacional y el Código Federal de Procedimientos Civiles, sin perjuicio de lo que establezca la Convención y otros tratados internacionales en la materia, de los que el Estado mexicano sea parte. En las notificaciones, requerimientos, inspecciones, revisiones y consultas previstas en esta Ley, se aplicará de manera supletoria lo establecido en el Código Fiscal de la Federación.
+A falta de previsión expresa en la presente Ley, se aplicará supletoriamente la Ley de Seguridad Nacional y el Código Nacional de Procedimientos Civiles y Familiares, sin perjuicio de lo que establezca la Convención y otros tratados internacionales en la materia, de los que el Estado mexicano sea parte. En las notificaciones, requerimientos, inspecciones, revisiones y consultas previstas en esta Ley, se aplicará de manera supletoria lo establecido en el Código Fiscal de la Federación.
+
+*Párrafo reformado DOF 14-11-2025*
 
 No será aplicable a la materia regulada por la presente Ley, la Ley Federal de Procedimiento Administrativo.
 
@@ -313,13 +338,13 @@ V. Omitan presentar su declaración Inicial, Anual o complementaria.
 
 #### Artículo 12.
 
-La Autoridad Nacional estará presidida por la Secretaría de Gobernación e integrada por representantes de las secretarías de Comunicaciones y Transportes; de la Defensa Nacional; Hacienda y Crédito Público; Marina; Relaciones Exteriores; Seguridad y Protección Ciudadana; así como del Centro. Dichos representantes deberán tener como mínimo el nivel de Subsecretarios de Estado o su equivalente, quienes podrán designar a sus respectivos suplentes, los cuales deberán tener el nivel jerárquico inmediato inferior.
+La Autoridad Nacional estará presidida por la Secretaría de Seguridad y Protección Ciudadana e integrada por representantes de las secretarías de Gobernación; Infraestructura, Comunicaciones y Transportes; de la Defensa Nacional; Hacienda y Crédito Público; Marina; Relaciones Exteriores; así como del Centro. Dichos representantes deberán tener como mínimo el nivel de subsecretaría de Estado o su equivalente, y podrán designar a sus respectivos suplentes, quienes deberán tener el nivel jerárquico inmediato inferior.
 
-*Párrafo reformado DOF 20-05-2021*
+*Párrafo reformado DOF 20-05-2021, 14-06-2024*
 
-Para un mejor conocimiento, por parte de sus integrantes, de los asuntos que se sometan a consideración de la Autoridad Nacional, podrán asistir a sus sesiones, en carácter de invitados, representantes de las secretarías de Agricultura y Desarrollo Rural; Economía; Medio Ambiente y Recursos Naturales; y Salud, así como representantes de otras dependencias o entidades de la Administración Pública Federal, de la Fiscalía General de la República o de algún otro organismo público o privado, cuando los asuntos a tratar así lo requieran, a propuesta de cualquiera de sus integrantes.
+Para un mejor conocimiento, por parte de sus integrantes, de los asuntos que se sometan a consideración de la Autoridad Nacional, podrán asistir a sus sesiones, en carácter de invitados, representantes de las secretarías de Agricultura y Desarrollo Rural; Economía; Medio Ambiente y Recursos Naturales, y Salud, así como representantes de otras dependencias o entidades de la Administración Pública Federal, del Servicio de Administración Tributaria, de la Agencia Nacional de Aduanas de México, de la Fiscalía General de la República o de algún otro organismo público o privado, cuando los asuntos a tratar así lo requieran, a propuesta de cualquiera de sus integrantes.
 
-*Párrafo reformado DOF 20-05-2021*
+*Párrafo reformado DOF 20-05-2021, 14-06-2024*
 
 Para efectos de la presente Ley, la Autoridad Nacional tendrá las siguientes funciones:
 
@@ -803,7 +828,9 @@ El recurso a que se refiere este Capítulo tendrá por objeto revocar, modificar
 
 #### Artículo 63.
 
-El recurso de reconsideración se tramitará y resolverá conforme a lo dispuesto en el presente Título y en lo no previsto en el mismo se estará a lo dispuesto en el Código Federal de Procedimientos Civiles, en lo conducente.
+El recurso de reconsideración se tramitará y resolverá conforme a lo dispuesto en el presente Título y en lo no previsto en el mismo se estará a lo dispuesto en el Código Nacional de Procedimientos Civiles y Familiares, en lo conducente.
+
+*Artículo reformado DOF 14-11-2025*
 
 #### Artículo 64.
 
@@ -903,7 +930,9 @@ Las pruebas supervenientes podrán presentarse siempre que no se haya dictado la
 
 Harán prueba plena la confesión expresa del recurrente, así como los hechos legalmente afirmados por autoridad en documentos públicos, incluyendo los digitales; pero, si en los documentos públicos citados se contienen declaraciones de verdad o manifestaciones de hechos de particulares, los documentos sólo probarán plenamente que, ante la autoridad que los expidió, se hicieron tales declaraciones o manifestaciones, pero no probarán la verdad de lo declarado o manifestado.
 
-Cuando se trate de documentos digitales sin firma electrónica o con firma electrónica distinta a una firma electrónica avanzada o sello digital, para su valoración, se estará a lo dispuesto por el artículo 210-A del Código Federal de Procedimientos Civiles.
+Cuando se trate de documentos digitales sin firma electrónica o con firma electrónica distinta a una firma electrónica avanzada o sello digital, para su valoración, se estará a lo dispuesto por los artículos 348, 349 y 350 del Código Nacional de Procedimientos Civiles y Familiares.
+
+*Párrafo reformado DOF 14-11-2025*
 
 #### Artículo 72.
 
@@ -950,14 +979,14 @@ LISTADO NACIONAL
 |   |   |   |   |   |
 |---|---|---|---|---|
 |  | SUSTANCIAS | NÚMERO DE CAS |  |  |
-| GRUPO 1 | GRUPO 1A | 1 | Alkil (metil, etil, propil (normal o isopropil)) fosfonofluoridatos de 0-alkilo (&lt;C10, incluido el cicloalkilo) |  |
-|  |  |  | ej.: Sarín: Metilfosfonofluoridato de 0-isopropilo | (107-44-8) |
-|  |  |  | Somán: Metilfosfonofluoridato de 0-pinacolilo | (96-64-0) |
-|  |  | 2 | N,N-dialkil (metil, etil, propil (normal o isopropil)) fosforamidocianidatos de 0-alkilo (&lt;C10, incluido el cicloalkilo) |  |
-|  |  |  | ej.: Tabún: N,N-dimetilfosforamidocianidato de 0-etilo | (77-81-6) |
-|  |  | 3 | S-2-dialkil (metil, etil, propil (normal o isopropil)) aminoetilalkil (metil, etil, propil (normal o isopropil)) fosfonotiolatos de 0-alkilo (H ó &lt;C10, incluido el cicloalkilo) y sales alkilatadas o protonadas correspondientes |  |
-|  |  |  | ej.: VX:S-2-diisopropilaminoetilmetilfosfonotiolato de 0-etilo | (50782-69-9) |
-|  |  | 4 | Mostazas de azufre: |  |
+| GRUPO 1 | GRUPO 1A | 1A.1 | Alquil (metil, etil, propil (normal o isopropil)) fosfonofluoridatos de O-alquilo (&lt;C10, incluido el cicloalquilo) |  |
+|  |  |  | ej.: Sarín: Metilfosfonofluoridato de O-isopropilo | (107-44-8) |
+|  |  |  | Somán: Metilfosfonofluoridato de O-pinacolilo | (96-64-0) |
+|  |  | 1A.2 | N,N-dialquil (metil, etil, propil (normal o isopropil)) fosforamidocianidatos de O-alquilo (&lt;C10, incluido el cicloalquilo) |  |
+|  |  |  | ej.: Tabún: N,N-dimetilfosforamidocianidato de O-etilo | (77-81-6) |
+|  |  | 1A.3 | S-2-dialquil (metil, etil, propil (normal o isopropil)) aminoetilalquil (metil, etil, propil (normal o isopropil)) fosfonotiolatos de O-alquilo (H o &lt;C10, incluido el cicloalquilo) y sales alquilatadas o protonadas correspondientes |  |
+|  |  |  | ej.: VX:S-2-diisopropilaminoetilmetilfosfonotiolato de O-etilo | (50782-69-9) |
+|  |  | 1A.4 | Mostazas de azufre: |  |
 |  |  |  | Clorometilsulfuro de 2-cloroetil | (2625-76-5) |
 |  |  |  | Gas mostaza: sulfuro de bis (2-cloroetilo) | (505-60-2) |
 |  |  |  | Bis(2-cloroetiltio)metano | (63869-13-6) |
@@ -967,107 +996,129 @@ LISTADO NACIONAL
 |  |  |  | 1,5-bis(2-cloroetiltio)pentano normal | (142868-94-8) |
 |  |  |  | Bis(2-cloroetiltiometil)éter | (63918-90-1) |
 |  |  |  | Mostaza O: bis(2-cloroetiltioetil)éter | (63918-89-8) |
-|  |  | 5 | Lewisitas: |  |
-|  |  |  | Lewisita 1:2-clorovinildicloroarsina | (541-25-3) |
+|  |  | 1A.5 | Lewisitas: |  |
+|  |  |  | Lewisita 1: 2-clorovinildicloroarsina | (541-25-3) |
 |  |  |  | Lewisita 2: bis(2-clorovinil) cloroarsina | (40334-69-8) |
 |  |  |  | Lewisita 3: tris(2-clorovinil) arsina | (40334-70-1) |
-|  |  | 6 | Mostazas de nitrógeno: |  |
+|  |  | 1A.6 | Mostazas de nitrógeno: |  |
 |  |  |  | HN1: bis(2-cloroetil) etilamina | (538-07-8) |
 |  |  |  | HN2: bis(2-cloroetil) metilamina | (51-75-2) |
 |  |  |  | HN3: tris(2-cloroetil) amina | (555-77-1) |
-|  |  | 7 | Saxitoxina | (35523-89-8) |
-|  |  | 8 | Ricina | (9009-86-3) |
+|  |  | 1A.7 | Saxitoxina | (35523-89-8) |
+|  |  | 1A.8 | Ricina | (9009-86-3) |
+|  |  | 1A.9 | Fluoruros de P-alquil (H o ≤C10, incluido el cicloalquilo) N-(1-(dialquil (≤C10, incluido el cicloalquilo) amino)) alquiliden (H o ≤C10, incluido el cicloalquilo) fosfonamídicos y sales alquilatadas o protonadas correspondientes |  |
+|  |  |  | ej.: fluoruro de N-(1-(di-n-decilamino)-n-deciliden)-P-decilfosfonamídico | (2387495-99-8) |
+|  |  |  | Metil-(1-(dietilamino)etiliden) fosfonamidofluoridato | (2387496-12-8) |
+|  |  | 1A.10 | O-alquil (H o ≤C10, incluido el cicloalquilo) N-(1-(dialquil (≤C10, incluido el cicloalquilo) amino)) alquiliden (H o ≤C10, incluido el cicloalquilo) fosforamidofluoridatos y sales alquilatadas o protonadas correspondientes |  |
+|  |  |  | ej.: O-n-decil N-(1-(di-n-decilamino)-n-deciliden) fosforamidofluoridato | (2387496-00-4) |
+|  |  |  | Metil (1-(dietilamino)etiliden) fosforamidofluoridato | (2387496-04-8) |
+|  |  |  | Etil (1-(dietilamino)etiliden) fosforamidofluoridato | (2387496-06-0) |
+|  |  | 1A.11 | Metil-(bis(dietilamino)metilen) fosfonamidofluoridato | (2387496-14-0) |
+|  |  | 1A.12 | Carbamatos (cuaternarios y bicuaternarios de dimetilcarbamoiloxipiridinas)<br>Cuaternarios de dimetilcarbamoiloxipiridinas:<br>Dibromuro de 1-[N,N-dialquil(≤С10)-N-(n-(hidroxil, ciano, acetoxi)alquil(≤С10)) amonio]-n-[N-(3-dimetilcarbamoxi-α-picolinil)-N,N-dialquil(≤С10) amonio]decano (n=1-8) |  |
+|  |  |  | ej.: Dibromuro de 1-[N,N-dimetil-N-(2-hidroxi)etilamonio]-10-[N-(3-dimetilcarbamoxi-α-picolinil)-N,N-dimetilamonio]decano | (77104-62-2) |
+|  |  |  | Bicuaternarios de dimetilcarbamoiloxipiridinas:<br>Dibromuro de 1,n-bis[N-(3-dimetilcarbamoxi-α-picolil)-N,N-dialquil(≤С10) amonio]-alcano-(2,(n-1)-diona) (n=2-12) |  |
+|  |  |  | ej.: Dibromuro de 1,10-bis[N-(3-dimetilcarbamoxi-α-picolil)-N-etil-N-metilamonio]decano-2,9-diona) | (77104-00-8) |
+|  | GRUPO 1B | 1B.1 | Fosfonildifluoruros de alquilo (metilo, etilo, propilo (normal o isopropilo)) |  |
+|  |  |  | ej.: DF: metilfosfonildifluoruro | (676-99-3) |
+|  |  | 1B.2 | O-2-dialquil (metil, etil, propil (normal o isopropil)) aminoetilalquil (metil, etil, propil (normal o isopropil)) fosfonitos de O-alquilo (H o &lt;C10, incluido el cicloalquilo) y sales alquilatadas o protonadas correspondientes |  |
+|  |  |  | ej.: QL: O-2-diisopropilaminoetilmetilfosfonito de O-etilo | (57856-11-8) |
+|  |  | 1B.3 | Cloro Sarín: metilfosfonocloridato de O-isopropilo | (1445-76-7) |
+|  |  | 1B.4 | Cloro Somán: metilfosfonocloridato de O-pinacolilo | (7040-57-5) |
 
 |   |   |   |   |   |
 |---|---|---|---|---|
 |  | SUSTANCIAS | NÚMERO DE CAS |  |  |
-|  | GRUPO 1B | 9 | Fosfonildifluoruros de alkilo (metilo, etilo, propilo (normal o isopropilo)) |  |
-|  |  |  | ej.: DF: metilfosfonildifluoruro | (676-99-3) |
-|  |  | 10 | 0-2-dialkil (metil, etil, propil (normal o isopropil)) aminoetilalkil (metil, etil, propil (normal o isopropil)) fosfonitos de 0-alkilo (H o &lt;C10, incluido el cicloalkilo) y sales alkilatadas o protonadas correspondientes |  |
-|  |  |  | ej.: QL: 0-2-diisopropilaminoetilmetilfosfonito de 0-etilo | (57856-11-8) |
-|  |  | 11 | Cloro Sarín: metilfosfonocloridato de 0-isopropilo | (1445-76-7) |
-|  |  | 12 | Cloro Somán: metilfosfonocloridato de O-pinacolilo | (7040-57-5) |
-| GRUPO 2 | GRUPO 2A | 1 | Amitón: Fosforotiolato de 0,0-dietil S-2-(dietilamino) etil y sales alkilatadas o protonadas correspondientes | (78-53-5) |
-|  |  | 2 | PFIB: 1,1,3,3,3-pentafluoro-2-(trifluorometil) de 1-propeno | (382-21-8) |
-|  |  | 3 | BZ: Bencilato de 3-quinuclidinilo (\*) | (6581-06-2) |
-|  | GRUPO 2B | 4 | Sustancias químicas, excepto las sustancias enumeradas en el Grupo 1, que contengan un átomo de fósforo al que esté enlazado un grupo metilo, etilio o propilo (normal o isopropilo), pero no otros átomos de carbono |  |
+| GRUPO 2 | GRUPO 2A | 2A.1 | Amitón: Fosforotiolato de O,O-dietil S-2-(dietilamino) etil y sales alquilatadas o protonadas correspondientes | (78-53-5) |
+|  |  | 2A.2 | PFIB: 1,1,3,3,3-pentafluoro-2-(trifluorometil) de 1-propeno | (382-21-8) |
+|  |  | 2A.3 | BZ: Bencilato de 3-quinuclidinilo (\*) | (6581-06-2) |
+|  | GRUPO 2B | 2B.1 | Sustancias químicas, excepto las sustancias enumeradas en el Grupo 1, que contengan un átomo de fósforo al que esté enlazado un grupo metilo, etilio o propilo (normal o isopropilo), pero no otros átomos de carbono |  |
 |  |  |  | ej.: dicloruro de metilfosfonilo | (676-97-1) |
 |  |  |  | metilfosfonato de dimetilo | (756-79-6) |
 |  |  |  | Excepción: Fonofos: etilfosfonotiolotionato de O-etilo S-fenilo | (944-22-9) |
-|  |  | 5 | Dihaluros N,N-dialkil (metil, etil, propil (normal o isopropil)) fosforamídicos |  |
-|  |  | 6 | N,N-dialkil (metil, etil, propil (normal o isopropil)) fosforamidatos dialkílicos (metílicos, etílicos, propílicos (propilo normal o isopropilo)). |  |
-|  |  | 7 | Tricloruro de arsénico | (7784-34-1) |
-|  |  | 8 | Ácido 2,2-difenil-2-hidroxiacético | (76-93-7) |
-|  |  | 9 | Quinuclidinol-3 | (1619-34-7) |
-|  |  | 10 | Cloruros de N,N-dialkil (metil, etil, propil (normal o isopropil)) aminoetilo-2 y sales protonadas correspondientes<br>Fe de erratas al numeral DOF 03-07-2009 |  |
-|  |  | 11 | N,N-dialkil (metil, etil, propil (propilo normal o isopropilo)) aminoetanoles-2 y sales protonadas correspondientes |  |
+|  |  | 2B.2 | Dihaluros N,N-dialquil (metil, etil, propil (normal o isopropil)) fosforamídicos |  |
+|  |  | 2B.3 | N,N-dialquil (metil, etil, propil (normal o isopropil)) fosforamidatos dialquílicos (metílicos, etílicos, propílicos (propilo normal o isopropilo)). |  |
+|  |  | 2B.4 | Tricloruro de arsénico | (7784-34-1) |
+|  |  | 2B.5 | Ácido 2,2-difenil-2-hidroxiacético | (76-93-7) |
+|  |  | 2B.6 | Quinuclidinol-3 | (1619-34-7) |
+|  |  | 2B.7 | Cloruros de N,N-dialquil (metil, etil, propil (normal o isopropil)) aminoetilo-2 y sales protonadas correspondientes |  |
+|  |  | 2B.8 | N,N-dialquil (metil, etil, propil (propilo normal o isopropilo)) aminoetanoles-2 y sales protonadas correspondientes |  |
 |  |  |  | Excepciones: N,N-dimetilaminoetanol y sales protonadas correspondientes | (108-01-0) |
 |  |  |  | N,N-dietilaminoetanol y sales protonadas correspondientes | (100-37-8) |
-|  |  | 12 | N,N-dialkil (metil, etil, propil (propilo normal o isopropilo)) aminoetanoltioles-2 y sales protonadas correspondientes |  |
-|  |  | 13 | Tiodiglicol: sulfuro de bis (2-hidroxietilo) | (111-48-8) |
-|  |  | 14 | Alcohol pinacolílico: 3,3-dimetilbutanol-2 | (464-07-3) |
-|  |  | 15 | Etilfosfonato de dietilo (78-38-6)<br>Fe de erratas al numeral DOF 03-07-2009 | (78-38-6) |
-|  |  | 16 | Metilfosfonito de O,O-dietilo | (15715-41-0) |
-|  |  | 17 | N,N-dimetilfosforamidato de dietilo | (2404-03-7) |
-|  |  | 18 | N,N-diisopropil-beta-aminoetanotiol | (5842-07-9) |
-|  |  | 19 | Cloruro de 2-cloroetildiisopropilamonio | (4261-68-1) |
-|  |  | 20 | 2-diisopropilaminoetanol | (96-80-0) |
-|  |  | 21 | 2-cloro-N,N-diisopropiletilamina | (96-79-7) |
-|  |  | 22 | Etilfosfonato de O,O-dimetilo | (6163-75-3) |
-|  |  | 23 | Dicloroetilfosfina | (1498-40-4) |
-|  |  | 24 | Difluoruro de etilfosfinilo | (430-78-4) |
-|  |  | 25 | Dicloruro etilfosfónico | (1066-50-8) |
-|  |  | 26 | Ácido metilfosfónico | (993-13-5) |
-|  |  | 27 | Metilfosfonato de dietilo | (683-08-9) |
-|  |  | 28 | Dicloruro dimetilfosforamídico | (677-43-0) |
-|  |  | 29 | Dicloruro de metilfosforotioato | (676-98-2) |
+|  |  | 2B.9 | N,N-dialquil (metil, etil, propil (propilo normal o isopropilo)) aminoetanoltioles-2 y sales protonadas correspondientes |  |
+|  |  | 2B.10 | Tiodiglicol: sulfuro de bis (2-hidroxietilo) | (111-48-8) |
+|  |  | 2B.11 | Alcohol pinacolílico: 3,3-dimetilbutanol-2 | (464-07-3) |
+|  |  | 2B.12 | Etilfosfonato de dietilo | (78-38-6) |
+|  |  | 2B.13 | Metilfosfonito de O,O-dietilo | (15715-41-0) |
+|  |  | 2B.14 | N,N-dimetilfosforamidato de dietilo | (2404-03-7) |
+|  |  | 2B.15 | N,N-diisopropil-beta-aminoetanotiol | (5842-07-9) |
+|  |  | 2B.16 | Cloruro de 2-cloroetildiisopropilamonio | (4261-68-1) |
+|  |  | 2B.17 | 2-diisopropilaminoetanol | (96-80-0) |
+|  |  | 2B.18 | 2-cloro-N,N-diisopropiletilamina | (96-79-7) |
+|  |  | 2B.19 | Etilfosfonato de O,O-dimetilo | (6163-75-3) |
+|  |  | 2B.20 | Dicloroetilfosfina | (1498-40-4) |
+|  |  | 2B.21 | Difluoruro de etilfosfinilo | (430-78-4) |
+|  |  | 2B.22 | Dicloruro etilfosfónico | (1066-50-8) |
+|  |  | 2B.23 | Ácido metilfosfónico | (993-13-5) |
+|  |  | 2B.24 | Metilfosfonato de dietilo | (683-08-9) |
+|  |  | 2B.25 | Dicloruro dimetilfosforamídico | (677-43-0) |
+|  |  | 2B.26 | Dicloruro de metilfosforotioato | (676-98-2) |
 
 |   |   |   |   |   |
 |---|---|---|---|---|
 |  | SUSTANCIAS | NÚMERO DE CAS |  |  |
-| GRUPO 3 | GRUPO 3A | 1 | Fosgeno: dicloruro de carbonilo | (75-44-5) |
-|  |  | 2 | Cloruro de cianógeno | (506-77-4) |
-|  |  | 3 | Cianuro de hidrógeno | (74-90-8) |
-|  |  | 4 | Cloropicrina: tricloronitrometano | (76-06-2) |
-|  | GRUPO 3B | 5 | Oxicloruro de fósforo | (10025-87-3) |
-|  |  | 6 | Tricloruro de fósforo | (7719-12-2) |
-|  |  | 7 | Pentacloruro de fósforo | (10026-13-8) |
-|  |  | 8 | Fosfito trimetílico | (121-45-9) |
-|  |  | 9 | Fosfito trietílico | (122-52-1) |
-|  |  | 10 | Fosfito dimetílico | (868-85-9) |
-|  |  | 11 | Fosfito dietílico | (762-04-9) |
-|  |  | 12 | Monocloruro de azufre | (10025-67-9) |
-|  |  | 13 | Dicloruro de azufre | (10545-99-0) |
-|  |  | 14 | Cloruro de tionilo | (7719-09-7) |
-|  |  | 15 | Etildietanolamina | (139-87-7) |
-|  |  | 16 | Metildietanolamina | (105-59-9) |
-|  |  | 17 | Trietanolamina | (102-71-6) |
-| GRUPO 4 |  | 1 | 1-metilpiperidin-3-ol | (3554-74-3) |
-|  |  | 2 | Fluoruro de Potasio (7789-23-3)<br>Fe de erratas al numeral DOF 03-07-2009 | (7789-23-3) |
-|  |  | 3 | 2-cloroetanol | (107-07-3) |
-|  |  | 4 | Dimetilamina | (124-40-3) |
-|  |  | 5 | Cloruro de dimetilamonio | (506-59-2) |
-|  |  | 6 | Fluoruro de Hidrógeno | (7664-39-3) |
-|  |  | 7 | Bencilato de metilo | (76-89-1) |
-|  |  | 8 | Quinuclidin-3-ona | (3731-38-2) |
-|  |  | 9 | 3,3-dimetilbutanona | (75-97-8) |
-|  |  | 10 | Cianuro de potasio | (151-50-8) |
-|  |  | 11 | Bifluoruro de potasio | (7789-29-9) |
-|  |  | 12 | Bifluoruro de amonio | (1341-49-7) |
-|  |  | 13 | Hidrogenodifluoruro de sodio | (1333-83-1) |
-|  |  | 14 | Fluoruro de sodio | (7681-49-4) |
-|  |  | 15 | Cianuro de sodio | (143-33-9) |
-|  |  | 16 | Pentasulfuro de fósforo | (1314-80-3) |
-|  |  | 17 | Diisopropilamina | (108-18-9) |
-|  |  | 18 | Sulfuro de disodio | (1313-82-2) |
-|  |  | 19 | Cloruro de tris(2-hidroxietil)amonio | (637-39-8) |
-|  |  | 20 | Fosfito triisopropilo | (116-17-6) |
-|  |  | 21 | O-O, Dietil fosforotioato | (2465-65-8) |
-|  |  | 22 | O-O, Dietil fosforoditioato | (298-06-6) |
-|  |  | 23 | Hexafluorosilicato de sodio | (16893-85-9) |
-|  |  | 24 | N,N-dietilaminoetanol y sales protonadas correspondientes | (100-37-8) |
-| GRUPO 5 |  | 1 | Sustancias Químicas Orgánicas Definidas (SQOD) |  |
-|  | SQOD |  | Excepciones: Polímeros y oligómeros que consistan en dos o más unidades repetidas;<br>Químicos y mezclas químicas producidas a través de procesos biológicos o de iomediación;<br>Productos provenientes de la refinación de petróleo crudo, incluyendo el petróleo crudo con contenidos de azufre;<br>Carburos de metal (ejemplo: químicos que consisten únicamente en metal y carbón);<br>SQOD producido por síntesis que sean ingredientes o co-productos de alimentos para el consumo humano y/o animal. |  |
+| GRUPO 3 | GRUPO 3A | 3A.1 | Fosgeno: dicloruro de carbonilo | (75-44-5) |
+|  |  | 3A.2 | Cloruro de cianógeno | (506-77-4) |
+|  |  | 3A.3 | Cianuro de hidrógeno | (74-90-8) |
+|  |  | 3A.4 | Cloropicrina: tricloronitrometano | (76-06-2) |
+|  | GRUPO 3B | 3B.1 | Oxicloruro de fósforo | (10025-87-3) |
+|  |  | 3B.2 | Tricloruro de fósforo | (7719-12-2) |
+|  |  | 3B.3 | Pentacloruro de fósforo | (10026-13-8) |
+|  |  | 3B.4 | Fosfito trimetílico | (121-45-9) |
+|  |  | 3B.5 | Fosfito trietílico | (122-52-1) |
+|  |  | 3B.6 | Fosfito dimetílico | (868-85-9) |
+|  |  | 3B.7 | Fosfito dietílico | (762-04-9) |
+|  |  | 3B.8 | Monocloruro de azufre | (10025-67-9) |
+|  |  | 3B.9 | Dicloruro de azufre | (10545-99-0) |
+|  |  | 3B.10 | Cloruro de tionilo | (7719-09-7) |
+|  |  | 3B.11 | Etildietanolamina | (139-87-7) |
+|  |  | 3B.12 | Metildietanolamina | (105-59-9) |
+|  |  | 3B.13 | Trietanolamina | (102-71-6) |
+
+|   |   |   |   |   |
+|---|---|---|---|---|
+|  | SUSTANCIAS | NÚMERO DE CAS |  |  |
+| GRUPO 4 |  | 4.1 | 1-metilpiperidin-3-ol | (3554-74-3) |
+|  |  | 4.2 | Fluoruro de potasio | (7789-23-3) |
+|  |  | 4.3 | 2-cloroetanol | (107-07-3) |
+|  |  | 4.4 | Dimetilamina | (124-40-3) |
+|  |  | 4.5 | Cloruro de dimetilamonio | (506-59-2) |
+|  |  | 4.6 | Fluoruro de hidrógeno | (7664-39-3) |
+|  |  | 4.7 | Bencilato de metilo | (76-89-1) |
+|  |  | 4.8 | Quinuclidin-3-ona | (3731-38-2) |
+|  |  | 4.9 | 3,3-dimetilbutanona | (75-97-8) |
+|  |  | 4.10 | Cianuro de potasio | (151-50-8) |
+|  |  | 4.11 | Bifluoruro de potasio | (7789-29-9) |
+|  |  | 4.12 | Bifluoruro de amonio | (1341-49-7) |
+|  |  | 4.13 | Hidrogenodifluoruro de sodio | (1333-83-1) |
+|  |  | 4.14 | Fluoruro de sodio | (7681-49-4) |
+|  |  | 4.15 | Cianuro de sodio | (143-33-9) |
+|  |  | 4.16 | Pentasulfuro de fósforo | (1314-80-3) |
+|  |  | 4.17 | Diisopropilamina | (108-18-9) |
+|  |  | 4.18 | Sulfuro de disodio | (1313-82-2) |
+|  |  | 4.19 | Cloruro de tris(2-hidroxietil)amonio | (637-39-8) |
+|  |  | 4.20 | Fosfito triisopropilo | (116-17-6) |
+|  |  | 4.21 | O-O, Dietil fosforotioato | (2465-65-8) |
+|  |  | 4.22 | O-O, Dietil fosforoditioato | (298-06-6) |
+|  |  | 4.23 | Hexafluorosilicato de sodio | (16893-85-9) |
+|  |  | 4.24 | N,N-dietilaminoetanol y sales protonadas correspondientes | (100-37-8) |
+
+|   |   |   |   |   |
+|---|---|---|---|---|
+|  | SUSTANCIAS | NÚMERO DE CAS |  |  |
+| GRUPO 5 |  | 5.1 | Sustancias Químicas Orgánicas Definidas (SQOD) |  |
+|  | SQOD |  | Excepciones: Polímeros y oligómeros que consistan en dos o más unidades repetidas;<br>Materiales y productos químicos y mezclas químicas producidas a través de procesos biológicos o de biorremediación;<br>Productos provenientes de la refinación de petróleo crudo, incluyendo el petróleo crudo con contenidos de azufre;<br>Carburos de metal (ejemplo: químicos que consisten únicamente en metal y carbón);<br>SQOD producido por síntesis que sean ingredientes o co-productos de alimentos para el consumo humano y/o animal. |  |
+
+*Fe de erratas al Apéndice DOF 03-07-2009. Apéndice Uno reformado en su totalidad DOF 14-06-2024*
 
 APÉNDICE DOS
 
@@ -1075,82 +1126,80 @@ ESTADOS PARTE
 
 |   |   |   |
 |---|---|---|
-| 1\. Afganistán | 41\. Costa Rica | 81\. Islandia |
-| 2\. Albania | 42\. Croacia | 82\. Islas Cook |
-| 3\. Alemania | 43\. Cuba | 83\. Islas Marshall |
-| 4\. Andorra | 44\. Dinamarca | 84\. Islas Salomón |
-| 5\. Antigua y Barbuda | 45\. Dominica | 85\. Italia |
-| 6\. Arabia Saudita | 46\. Ecuador | 86\. Jamaica |
-| 7\. Argelia | 47\. El Salvador | 87\. Japón |
-| 8\. Argentina | 48\. Emiratos Árabes Unidos | 88\. Jordania |
-| 9\. Armenia | 49\. Eritrea | 89\. Katar |
-| 10\. Australia | 50\. Eslovaquia | 90\. Kazajstán |
-| 11\. Austria | 51\. Eslovenia | 91\. Kenia |
-| 12\. Azerbaiyán | 52\. España | 92\. Kirguizstán |
-| 13\. Bahrain | 53\. Estados Federados de Micronesia | 93\. Kiribati |
-| 14\. Bangladesh | 54\. Estados Unidos | 94\. Kuwait |
-| 15\. Barbados | 55\. Estados Unidos Mexicanos | 95\. Latvia |
-| 16\. Bélgica | 56\. Estonia | 96\. Lesoto |
-| 17\. Belize | 57\. Etiopía | 97\. Liberia |
-| 18\. Benin | 58\. Federación Rusa | 98\. Libia |
-| 19\. Bielorrusia | 59\. Fiji | 99\. Liechtenstein |
-| 20\. Bolivia | 60\. Filipinas | 100\. Lituania |
-| 21\. Bosnia Herzegovina | 61\. Finlandia | 101\. Luxemburgo |
-| 22\. Botswana | 62\. Francia | 102\. Macedonia |
-| 23\. Brasil | 63\. Gabon | 103\. Madagascar |
-| 24\. Brunei Darussalam | 64\. Gambia | 104\. Malasia |
-| 25\. Bulgaria | 65\. Georgia | 105\. Malawi |
-| 26\. Burkina Faso | 66\. Ghana | 106\. Mali |
-| 27\. Burundi | 67\. Grecia | 107\. Malta |
-| 28\. Bután | 68\. Grenada | 108\. Marruecos |
-| 29\. Cabo Verde | 69\. Guatemala | 109\. Mauricio |
-| 30\. Camboya | 70\. Guinea | 110\. Mauritania |
-| 31\. Camerún | 71\. Guinea Bissau | 111\. Mónaco |
-| 32\. Canadá | 72\. Guinea Ecuatorial | 112\. Mongolia |
-| 33\. Chad | 73\. Guyana | 113\. Montenegro |
-| 34\. Chile | 74\. Haití | 114\. Mozambique |
-| 35\. China | 75\. Honduras | 115\. Namibia |
-| 36\. Chipre | 76\. Hungría | 116\. Nauru |
-| 37\. Colombia | 77\. India | 117\. Nepal |
-| 38\. Comoro | 78\. Indonesia | 118\. Nicaragua |
-| 39\. Congo | 79\. Irán (República Islámica de) | 119\. Níger |
-| 40\. Costa de Marfil | 80\. Irlanda | 120\. Nigeria |
-| 121\. Niue | 143\. Rumania | 165\. Tanzania |
-| 122\. Noruega | 144\. Samoa | 166\. Timor Oriental |
-| 123\. Nueva Zelanda | 145\. San Kitts y Nevis | 167\. Togo |
-| 124\. Omán | 146\. San Marino | 168\. Tonga |
-| 125\. Países Bajos | 147\. San Vicente y las Granadinas | 169\. Trinidad y Tobago |
-| 126\. Pakistán | 148\. Santa Lucía | 170\. Tunisia |
-| 127\. Palau | 149\. Santa Sede | 171\. Turkmenistán |
-| 128\. Panamá | 150\. Santo Tomé y Príncipe | 172\. Turquía |
-| 129\. Papua Nueva Guinea | 151\. Senegal | 173\. Tuvalu |
-| 130\. Paraguay | 152\. Serbia | 174\. Ucrania |
-| 131\. Perú | 153\. Seychelles | 175\. Uganda |
-| 132\. Polonia | 154\. Sierra Leona | 176\. Uruguay |
-| 133\. Portugal | 155\. Singapur | 177\. Uzbekistán |
-| 134\. Reino Unido de la Gran Bretaña | 156\. Sri Lanka | 178\. Vanuatu |
-| 135\. República Central Africana | 157\. Suazilandia | 179\. Venezuela |
-| 136\. República Checa | 158\. Sudáfrica | 180\. Vietnam |
-| 137\. República de Corea | 159\. Sudán | 181\. Yemen |
-| 138\. República de las Maldivas | 160\. Suecia | 182\. Yibuti |
-| 139\. República de Moldavia | 161\. Suiza | 183\. Zambia |
-| 140\. República Democrática del Congo | 162\. Suriman | 184\. Zimbawe |
-| 141\. República Democrática Popular de Lao | 163\. Tailandia |  |
-| 142\. Ruanda | 164\. Tajikistan |  |
+| 1\. Afganistán | 66\. Gambia | 131\. Pakistán |
+| 2\. Albania | 67\. Georgia | 132\. Palau |
+| 3\. Alemania | 68\. Ghana | 133\. Palestina |
+| 4\. Andorra | 69\. Grecia | 134\. Panamá |
+| 5\. Angola | 70\. Granada | 135\. Papua Nueva Guinea |
+| 6\. Antigua y Barbuda | 71\. Guatemala | 136\. Paraguay |
+| 7\. Arabia Saudita | 72\. Guinea | 137\. Perú |
+| 8\. Argelia | 73\. Guinea Bissau | 138\. Polonia |
+| 9\. Argentina | 74\. Guinea Ecuatorial | 139\. Portugal |
+| 10\. Armenia | 75\. Guyana | 140\. Reino Unido de la Gran Bretaña |
+| 11\. Australia | 76\. Haití | 141\. República Árabe Siria |
+| 12\. Austria | 77\. Honduras | 142\. República Central Africana |
+| 13\. Azerbaiyán | 78\. Hungría | 143\. República Checa |
+| 14\. Bahamas | 79\. India | 144\. República de Corea |
+| 15\. Baréin | 80\. Indonesia | 145\. República Dominicana |
+| 16\. Bangladesh | 81\. Irán (República Islámica de) | 146\. República de las Maldivas |
+| 17\. Barbados | 82\. Iraq | 147\. República de Moldavia |
+| 18\. Bélgica | 83\. Irlanda | 148\. República Democrática del Congo |
+| 19\. Belice | 84\. Islandia | 149\. República Democrática Popular de Lao |
+| 20\. Benin | 85\. Islas Cook | 150\. Ruanda |
+| 21\. Bielorrusia | 86\. Islas Marshall | 151\. Rumania |
+| 22\. Bolivia | 87\. Islas Salomón | 152\. Samoa |
+| 23\. Bosnia Herzegovina | 88\. Italia | 153\. San Kitts y Nevis |
+| 24\. Botswana | 89\. Jamaica | 154\. San Marino |
+| 25\. Brasil | 90\. Japón | 155\. San Vicente y las Granadinas |
+| 26\. Brunei Darussalam | 91\. Jordania | 156\. Santa Lucía |
+| 27\. Bulgaria | 92\. Katar | 157\. Santa Sede |
+| 28\. Burkina Faso | 93\. Kazajstán | 158\. Santo Tomé y Príncipe |
+| 29\. Burundi | 94\. Kenia | 159\. Senegal |
+| 30\. Bután | 95\. Kirguizistán | 160\. Serbia |
+| 31\. Cabo Verde | 96\. Kiribati | 161\. Seychelles |
+| 32\. Camboya | 97\. Kuwait | 162\. Sierra Leona |
+| 33\. Camerún | 98\. Letonia | 163\. Singapur |
+| 34\. Canadá | 99\. Lesoto | 164\. Somalia |
+| 35\. Chad | 100\. Líbano | 165\. Sri Lanka |
+| 36\. Chile | 101\. Liberia | 166\. Suazilandia |
+| 37\. China | 102\. Libia | 167\. Sudáfrica |
+| 38\. Chipre | 103\. Liechtenstein | 168\. Sudán |
+| 39\. Colombia | 104\. Lituania | 169\. Suecia |
+| 40\. Comoras | 105\. Luxemburgo | 170\. Suiza |
+| 41\. Congo | 106\. Macedonia | 171\. Suriman |
+| 42\. Costa de Marfil | 107\. Madagascar | 172\. Tailandia |
+| 43\. Costa Rica | 108\. Malasia | 173\. Tajikistan |
+| 44\. Croacia | 109\. Malawi | 174\. Tanzania |
+| 45\. Cuba | 110\. Mali | 175\. Timor Oriental |
+| 46\. Dinamarca | 111\. Malta | 176\. Togo |
+| 47\. Dominica | 112\. Marruecos | 177\. Tonga |
+| 48\. Ecuador | 113\. Mauricio | 178\. Trinidad y Tobago |
+| 49\. El Salvador | 114\. Mauritania | 179\. Túnez |
+| 50\. Emiratos Árabes Unidos | 115\. Mónaco | 180\. Turkmenistán |
+| 51\. Eritrea | 116\. Mongolia | 181\. Turquía |
+| 52\. Eslovaquia | 117\. Montenegro | 182\. Tuvalu |
+| 53\. Eslovenia | 118\. Mozambique | 183\. Ucrania |
+| 54\. España | 119\. Myanmar | 184\. Uganda |
+| 55\. Estados Federados de Micronesia | 120\. Namibia | 185\. Uruguay |
+| 56\. Estados Unidos | 121\. Nauru | 186\. Uzbekistán |
+| 57\. Estados Unidos Mexicanos | 122\. Nepal | 187\. Vanuatu |
+| 58\. Estonia | 123\. Nicaragua | 188\. Venezuela |
+| 59\. Etiopía | 124\. Níger | 189\. Vietnam |
+| 60\. Federación Rusa | 125\. Nigeria | 190\. Yemen |
+| 61\. Fiji | 126\. Niue | 191\. Djibouti |
+| 62\. Filipinas | 127\. Noruega | 192\. Zambia |
+| 63\. Finlandia | 128\. Nueva Zelanda | 193\. Zimbawe |
+| 64\. Francia | 129\. Omán |  |
+| 65\. Gabón | 130\. Países Bajos |  |
 
 ESTADOS NO PARTE
 
-> 1\. Angola
-> 2\. Bahamas
-> 3\. Corea del Norte
-> 4\. Egipto
-> 5\. Irak
-> 6\. Israel
-> 7\. Líbano
-> 8\. Myanmar
-> 9\. República Dominicana
-> 10\. Siria
-> 11\. Somalia
+> 1\. Corea del Norte
+> 2\. Egipto
+> 3\. Israel
+> 4\. Sudán del Sur
+
+Apéndice Dos reformado en su totalidad DOF 14-06-2024
 
 ## ARTÍCULO SEGUNDO.- ..........
 
@@ -1282,3 +1331,51 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal para el Control de Sustancias Químicas Susceptibles de Desvío para la Fabricación de Armas Químicas.
+
+*Publicado en el Diario Oficial de la Federación el 14 de junio de 2024*
+
+**Artículo Único.** Se reforman los artículos 2, fracción VIII; 3, fracciones V, VIII y IX, así como 12, párrafos primero y segundo; Apéndice Uno, Grupo 1, Grupo 1A, numerales 1A.1, 1A.2, 1A.3, 1A.4, 1A.5, 1A.6, 1A.7, 1A.8; Grupo 1B, 1B.1, 1B.2, 1B.3 y 1B.4; Grupo 2, Grupo 2A, numerales 2A.1, 2A.2 y 2A.3; Grupo 2B, numerales 2B.1, 2B.2, 2B.3, 2B.4, 2B.5, 2B.6, 2B.7, 2B.8, 2B.9, 2B.10, 2B.11, 2B.12, 2B.13, 2B.14, 2B.15, 2B.16, 2B.17, 2B.18, 2B.19, 2B.20, 2B.21, 2B.22, 2B.23, 2B.24, 2B.25 y 2B.26; Grupo 3, Grupo 3A, numerales 3A.1, 3A.2, 3A.3 y 3A.4; Grupo 3B, 3B.1, 3B.2, 3B.3, 3B.4, 3B.5, 3B.6, 3B.7, 3B.8, 3B.9, 3B.10, 3B.11, 3B.12 y 3B.13; Grupo 4, numerales 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 4.10, 4.11, 4.12, 4.13, 4.14, 4.15, 4.16, 4.17, 4.18, 4.19, 4.20, 4.21, 4.22, 4.23 y 4.24, Grupo 5, el numeral 5.1, y el Apéndice Dos, apartado de Estados Parte, numerales 5, 14, 15, 40, 65, 70, 82, 98, 100, 119, 133, 141, 145, 164, 179 y 191 y el Apartado de Estados No Parte; se derogan la fracción XI del artículo 3 y se adiciona la fracción XII Bis, un párrafo segundo, recorriéndose los subsecuentes y un párrafo quinto al artículo 3 y del Apéndice Uno, Grupo 1 los numerales 1A.9, 1A.10, 1A.11 y 1A.12, de la Ley Federal para el Control de Sustancias Químicas Susceptibles de Desvío para la Fabricación de Armas Químicas, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se derogan aquellas disposiciones que se opongan a lo previsto en el presente Decreto.
+
+**Tercero.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo a los recursos aprobados expresamente para esos fines por la Cámara de Diputados en los respectivos presupuestos de egresos de los ejecutores de gasto correspondientes, por lo que en ningún caso se autorizarán ampliaciones a sus presupuestos de egresos para el presente ejercicio fiscal.
+
+Ciudad de México, a 29 de abril de 2024.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Navor Alberto Rojas Mancera, Secretario.- Dip. Vania Roxana Ávila García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 14 de junio de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2025*
+
+**Artículo Cuadragésimo Tercero.-** Se reforman los artículos 4, primer párrafo; 63 y 71, cuarto párrafo, de la Ley Federal para el Control de Sustancias Químicas Susceptibles de Desvío para la Fabricación de Armas Químicas, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La aplicación de lo dispuesto en el presente Decreto entrará en vigor en cada una de las entidades federativas al mismo tiempo que la Declaratoria de aplicación gradual que expidan los Congresos Locales para efecto de la entrada en vigor del Código Nacional de Procedimientos Civiles y Familiares, de conformidad con el Artículo Segundo Transitorio del Decreto publicado en el Diario Oficial de la Federación el 7 de junio de 2023.
+
+En el orden federal, la aplicación de lo dispuesto en el presente Decreto entrará en vigor de conformidad con la Declaratoria de aplicación gradual que, indistinta y sucesivamente, realicen para el Código Nacional de Procedimientos Civiles y Familiares las Cámaras de Diputados y Senadores que integran el Congreso de la Unión.
+
+En todos los casos, vencido el plazo sin que se hubiera emitido la Declaratoria respectiva, la entrada en vigor de lo previsto en el presente Decreto será automática a partir del 1o. de abril de 2027.
+
+**Tercero.** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto conforme con lo dispuesto en el artículo anterior, continuarán su sustanciación con la legislación aplicable al momento del inicio de los mismos, salvo que las partes conjuntamente opten por la regulación del contenido del Código Nacional de Procedimientos Civiles y Familiares.
+
+No procederá la acumulación de procesos cuando alguno de ellos se tramite conforme con el Código Nacional de Procedimientos Civiles y Familiares y el otro proceso conforme a un Código abrogado.
+
+**Cuarto.** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el artículo Sexto Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
+
+Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
