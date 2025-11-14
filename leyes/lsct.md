@@ -3,12 +3,11 @@ title: Ley sobre la Celebración de Tratados
 abbreviation: LSCT
 slug: lsct
 published_dof: 1992-01-02
-last_reform_dof: 2021-05-20
+last_reform_dof: 2025-11-14
 articles: 11
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/216_200521.doc
-archived: https://web.archive.org/web/20220404202121/http://www.diputados.gob.mx/LeyesBiblio/doc/216_200521.doc
-source_sha256: f61bb9f7e2b2c21069bafc4f781fe13973e22eb43664175d7e02634e12856b36
-retrieved: 2022-04-04
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSCT.doc
+source_sha256: 6f18fa6153ca5983d8002b15146668fe39a5e4b6915d5c9c5b2acef02dc48529
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsct.htm
 history_since: 1992-01-02
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 2 de enero de 1992
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 14-11-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -111,7 +110,9 @@ De conformidad con los tratados aplicables, el Presidente de la República nombr
 
 ## Artículo 11.
 
-Las sentencias, laudos arbitrales y demás resoluciones jurisdiccionales derivados de la aplicación de los mecanismos internacionales para la solución de controversias legales a que se refiere el artículo 8o., tendrán eficacia y serán reconocidos en la República, y podrán utilizarse como prueba en los casos de nacionales que se encuentren en la misma situación jurídica, de conformidad con el Código Federal de Procedimientos Civiles y los tratados aplicables.
+Las sentencias, laudos arbitrales y demás resoluciones jurisdiccionales derivados de la aplicación de los mecanismos internacionales para la solución de controversias legales a que se refiere el artículo 8o., tendrán eficacia y serán reconocidos en la República, y podrán utilizarse como prueba en los casos de nacionales que se encuentren en la misma situación jurídica, de conformidad con el Código Nacional de Procedimientos Civiles y Familiares y los tratados aplicables.
+
+*Artículo reformado DOF 14-11-2025*
 
 ## TRANSITORIO
 
@@ -200,3 +201,31 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2025*
+
+**Artículo Sexagésimo Primero.-** Se reforma el artículo 11 de la Ley sobre la Celebración de Tratados, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La aplicación de lo dispuesto en el presente Decreto entrará en vigor en cada una de las entidades federativas al mismo tiempo que la Declaratoria de aplicación gradual que expidan los Congresos Locales para efecto de la entrada en vigor del Código Nacional de Procedimientos Civiles y Familiares, de conformidad con el Artículo Segundo Transitorio del Decreto publicado en el Diario Oficial de la Federación el 7 de junio de 2023.
+
+En el orden federal, la aplicación de lo dispuesto en el presente Decreto entrará en vigor de conformidad con la Declaratoria de aplicación gradual que, indistinta y sucesivamente, realicen para el Código Nacional de Procedimientos Civiles y Familiares las Cámaras de Diputados y Senadores que integran el Congreso de la Unión.
+
+En todos los casos, vencido el plazo sin que se hubiera emitido la Declaratoria respectiva, la entrada en vigor de lo previsto en el presente Decreto será automática a partir del 1o. de abril de 2027.
+
+**Tercero.** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto conforme con lo dispuesto en el artículo anterior, continuarán su sustanciación con la legislación aplicable al momento del inicio de los mismos, salvo que las partes conjuntamente opten por la regulación del contenido del Código Nacional de Procedimientos Civiles y Familiares.
+
+No procederá la acumulación de procesos cuando alguno de ellos se tramite conforme con el Código Nacional de Procedimientos Civiles y Familiares y el otro proceso conforme a un Código abrogado.
+
+**Cuarto.** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el artículo Sexto Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
+
+Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
