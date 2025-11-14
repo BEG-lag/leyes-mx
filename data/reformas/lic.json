@@ -1,0 +1,273 @@
+{
+  "slug": "lic",
+  "title": "Ley de Instituciones de Crédito",
+  "abbreviation": "LIC",
+  "published_dof": "1990-07-18",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic.htm",
+  "original": {
+    "dof_date": "1990-07-18",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_orig_18jul90_ima.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Instituciones de Crédito y de la Ley para regular las Agrupaciones Financieras.",
+      "dof_date": "1992-06-09",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_fe_03jul92_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Instituciones de Crédito y de la Ley para Regular las Agrupaciones Financieras.",
+      "dof_date": "1993-07-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref02_23jul93_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 3,
+      "title": "LEY del Banco de México.",
+      "dof_date": "1993-12-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref03_23dic93_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley para Regular las Agrupaciones Financieras, Ley de Instituciones de Crédito, Ley General de Organizaciones y Actividades Auxiliares del Crédito, Ley del Mercado de Valores, Ley de Sociedades de Inversión, Ley General de Instituciones y Sociedades Mutualistas de Seguros y Ley Federal de Instituciones de Fianzas.",
+      "dof_date": "1993-12-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref04_23dic93_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 5,
+      "title": "DECRETO para la coordinación de los Sistemas de Ahorro para el Retiro.",
+      "dof_date": "1994-07-22",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref05_22jul94_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 6,
+      "title": "DECRETO que reforma, adiciona y deroga diversas disposiciones de la Ley para Regular las Agrupaciones Financieras, de la Ley de Instituciones de Crédito y de la Ley del Mercado de Valores.",
+      "dof_date": "1995-02-15",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref06_15feb95.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 7,
+      "title": "LEY de la Comisión Nacional Bancaria y de Valores.",
+      "dof_date": "1995-04-28",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref07_28abr95.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 8,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Instituciones de Crédito, Ley del Mercado de Valores, Ley General de Organizaciones y Actividades Auxiliares del Crédito, Ley General de Instituciones y Sociedades Mutualistas de Seguros, Ley Federal de Instituciones de Fianzas, Ley del Banco de México y Ley del Servicio de Tesorería de la Federación.",
+      "dof_date": "1995-11-17",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref08_17nov95.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 9,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley para Regular las Agrupaciones Financieras; Ley de Instituciones de Crédito; Ley del Mercado de Valores; y Ley General de Organizaciones y Actividades Auxiliares del Crédito.",
+      "dof_date": "1996-04-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref09_30abr96.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 10,
+      "title": "DECRETO de Ley de los Sistemas de Ahorro para el Retiro y de Reformas y Adiciones a las leyes General de Instituciones y Sociedades Mutualistas de Seguros, para Regular las Agrupaciones Financieras, de Instituciones de Crédito, del Mercado de Valores y Federal de Protección al Consumidor.",
+      "dof_date": "1996-05-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref10_23may96.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 11,
+      "title": "DECRETO por el que se reforman diversas Leyes Financieras.",
+      "dof_date": "1997-05-07",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref11_07may97.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 12,
+      "title": "LEY de Protección y Defensa al Usuario de Servicios Financieros.",
+      "dof_date": "1999-01-18",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref12_18ene99.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 13,
+      "title": "DECRETO por el que se expide la Ley de Protección al Ahorro Bancario, y se reforman, adicionan y derogan diversas disposiciones de las leyes del Banco de México, de Instituciones de Crédito, del Mercado de Valores y para Regular las Agrupaciones Financieras.",
+      "dof_date": "1999-01-19",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref13_19ene99.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 14,
+      "title": "DECRETO por el que se reforma, adiciona y deroga diversas disposiciones de la Ley de Instituciones de Crédito, de la Ley General de Organizaciones y Actividades Auxiliares del Crédito, de la Ley Federal de Instituciones de Fianzas, de la Ley General de Instituciones y Sociedades Mutualistas de Seguros, de la Ley del Mercado de Valores, de la Ley de los Sistemas de Ahorro para el Retiro y del Código Federal de Procedimientos Penales.",
+      "dof_date": "1999-05-17",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref14_17may99.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 15,
+      "title": "DECRETO por el que se reforma, adiciona y deroga diversas disposiciones de la Ley de Protección y Defensa al Usuario de Servicios Financieros, de la Ley de Instituciones de Crédito, de la Ley General de Instituciones y Sociedades Mutualistas de Seguros, de la Ley Federal de Instituciones de Fianzas, y de la Ley de los Sistemas de Ahorro para el Retiro.",
+      "dof_date": "2000-01-05",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref15_05ene00.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref15_05ene00.doc"
+    },
+    {
+      "number": 16,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Títulos y Operaciones de Crédito, del Código de Comercio y de la Ley de Instituciones de Crédito.",
+      "dof_date": "2000-05-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref16_23may00.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref16_23may00.doc"
+    },
+    {
+      "number": 17,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Instituciones de Crédito y de la Ley para Regular las Agrupaciones Financieras.",
+      "dof_date": "2001-06-04",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref17_04jun01.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref17_04jun01.doc"
+    },
+    {
+      "number": 18,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Instituciones de Crédito; de la Ley Orgánica de Nacional Financiera; de la Ley Orgánica del Banco Nacional de Comercio Exterior; de la Ley Orgánica del Banco Nacional de Obras y Servicios Públicos; de la Ley Orgánica del Banco Nacional del Ejército, Fuerza Aérea y Armada; de la Ley Orgánica del Banco del Ahorro Nacional y Servicios Financieros y de la Ley Orgánica de Sociedad Hipotecaria Federal.",
+      "dof_date": "2002-06-24",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref18_24jun02.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref18_24jun02.doc"
+    },
+    {
+      "number": 19,
+      "title": "DECRETO por el que se reforma el artículo noveno transitorio del Decreto de Ley de los Sistemas de Ahorro para el Retiro y de reformas y adiciones a las leyes General de Instituciones y Sociedades Mutualistas de Seguros, para regular las Agrupaciones Financieras, de Instituciones de Crédito, del Mercado de Valores y Federal de Protección al Consumidor, publicado el 23 de mayo de 1996, así como los artículos segundo y tercero transitorios del Decreto por el que se reforma y adiciona la Ley de los Sistemas de Ahorro para el Retiro, publicado el 10 de diciembre de 2002.",
+      "dof_date": "2002-12-24",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref19_24dic02.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref19_24dic02.doc"
+    },
+    {
+      "number": 20,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Títulos y Operaciones de Crédito, del Código de Comercio, de la Ley de Instituciones de Crédito, de la Ley del Mercado de Valores, de la Ley General de Instituciones y Sociedades Mutualistas de Seguros, de la Ley Federal de Instituciones de Fianzas y de la Ley General de Organizaciones y Actividades Auxiliares del Crédito.",
+      "dof_date": "2003-06-13",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref20_13jun03.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref20_13jun03.doc"
+    },
+    {
+      "number": 21,
+      "title": "DECRETO por el que se reforma el artículo 49 de la Ley de Instituciones de Crédito.",
+      "dof_date": "2004-01-28",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref21_28ene04.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref21_28ene04.doc"
+    },
+    {
+      "number": 22,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Instituciones de Crédito; de la Ley de Ahorro y Crédito Popular; de la Ley de los Sistemas de Ahorro para el Retiro; de la Ley Federal de Instituciones de Fianzas; de la Ley General de Instituciones y Sociedades Mutualistas de Seguros; de la Ley del Mercado de Valores; de la Ley de Sociedades de Inversión, y de la Ley General de Organizaciones y Actividades Auxiliares del Crédito.",
+      "dof_date": "2004-01-28",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref22_28ene04.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref22_28ene04.doc"
+    },
+    {
+      "number": 23,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Instituciones de Crédito.",
+      "dof_date": "2004-06-16",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref23_16jun04.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref23_16jun04.doc"
+    },
+    {
+      "number": 24,
+      "title": "DECRETO por el que se reforma el primer párrafo del artículo 87 de la Ley de Instituciones de Crédito.",
+      "dof_date": "2004-11-05",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref24_05nov04.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref24_05nov04.doc"
+    },
+    {
+      "number": 25,
+      "title": "DECRETO por el que se adicionan un párrafo cuarto y un párrafo quinto al artículo 2o., y un párrafo tercero al artículo 103, pasando el actual tercero a ser cuarto y el cuarto a ser quinto; y se reforman el párrafo primero y la fracción segunda del artículo 103, ambos de la Ley de Instituciones de Crédito.",
+      "dof_date": "2005-11-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref25_30nov05.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref25_30nov05.doc"
+    },
+    {
+      "number": 26,
+      "title": "DECRETO por el que se reforma el artículo 117 y se deroga el artículo 118, de la Ley de Instituciones de Crédito.",
+      "dof_date": "2005-12-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref26_30dic05.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref26_30dic05.doc"
+    },
+    {
+      "number": 27,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Instituciones de Crédito, de la Ley para Regular las Agrupaciones Financieras y de la Ley de Protección al Ahorro Bancario.",
+      "dof_date": "2006-07-06",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref27_06jul06.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref27_06jul06.doc"
+    },
+    {
+      "number": 28,
+      "title": "DECRETO por el que se reforman, derogan y adicionan diversas disposiciones de la Ley General de Títulos y Operaciones de Crédito, Ley General de Organizaciones y Actividades Auxiliares del Crédito, Ley de Instituciones de Crédito, Ley General de Instituciones y Sociedades Mutualistas de Seguros, Ley Federal de Instituciones de Fianzas, Ley para Regular las Agrupaciones Financieras, Ley de Ahorro y Crédito Popular, Ley de Inversión Extranjera, Ley del Impuesto sobre la Renta, Ley del Impuesto al Valor Agregado y del Código Fiscal de la Federación.",
+      "dof_date": "2006-07-18",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref28_18jul06.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref28_18jul06.doc"
+    },
+    {
+      "number": 29,
+      "title": "DECRETO por el que se abroga la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, publicada el 26 de enero de 2004, se expide la Ley para la Transparencia y Ordenamiento de los Servicios Financieros y se reforman, adicionan y derogan diversas disposiciones de la Ley de Instituciones de Crédito y de la Ley de Protección y Defensa al Usuario de Servicios Financieros y la Ley de la Comisión Nacional Bancaria y de Valores.",
+      "dof_date": "2007-06-15",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref29_15jun07.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref29_15jun07.doc"
+    },
+    {
+      "number": 30,
+      "title": "DECRETO por el que se reforman diversas disposiciones del Código Penal Federal; del Código Federal de Procedimientos Penales; de la Ley Federal contra la Delincuencia Organizada; de la Ley de Instituciones de Crédito; de la Ley de Ahorro y Crédito Popular; de la Ley de los Sistemas de Ahorro para el Retiro; de la Ley de Sociedades de Inversión; de la Ley del Mercado de Valores; de la Ley Federal de Instituciones de Fianzas; de la Ley General de Instituciones y Sociedades Mutualistas de Seguros; y de la Ley General de Organizaciones y Actividades Auxiliares del Crédito.",
+      "dof_date": "2007-06-28",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref30_28jun07.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref30_28jun07.doc"
+    },
+    {
+      "number": 31,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Instituciones de Crédito, la Ley General de Títulos y Operaciones de Crédito y la Ley Orgánica del Banco Nacional de Obras y Servicios Públicos.",
+      "dof_date": "2008-02-01",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref31_01feb08.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref31_01feb08.doc"
+    },
+    {
+      "number": 32,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Instituciones de Crédito.",
+      "dof_date": "2008-02-06",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref32_06feb08.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref32_06feb08.doc"
+    },
+    {
+      "number": 33,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Instituciones de Crédito, de la Ley General de Títulos y Operaciones de Crédito, del Código Federal de Procedimientos Penales y del Código Penal Federal.",
+      "dof_date": "2008-06-26",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref33_26jun08.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref33_26jun08.doc"
+    },
+    {
+      "number": 34,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones al Código Fiscal de la Federación y a la Ley de Instituciones de Crédito.",
+      "dof_date": "2008-07-01",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref34_01jul08.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref34_01jul08.doc"
+    },
+    {
+      "number": 35,
+      "title": "DECRETO por el que se reforma el artículo 56 de la Ley de Instituciones de Crédito.",
+      "dof_date": "2009-03-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref35_23mar09.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref35_23mar09.doc"
+    },
+    {
+      "number": 39,
+      "title": "DECRETO por el que se expide la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo y se reforman, adicionan y derogan diversas disposiciones de la Ley General de Sociedades Cooperativas, de la Ley de Ahorro y Crédito Popular, de la Ley de la Comisión Nacional Bancaria y de Valores y de la Ley de Instituciones de Crédito.",
+      "dof_date": "2009-08-13",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref39_13ago09.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref39_13ago09.doc"
+    },
+    {
+      "number": 40,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, de la Ley de Instituciones de Crédito, de la Ley para Regular las Sociedades de Información Crediticia, de la Ley de Transparencia y de Fomento a la Competencia en el Crédito Garantizado, y de la Ley del Banco de México.",
+      "dof_date": "2010-05-25",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref40_25may10.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lic/LIC_ref40_25may10.doc"
+    }
+  ]
+}
