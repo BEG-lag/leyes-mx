@@ -3,25 +3,22 @@ title: Ley de Desarrollo Sustentable de la Caña de Azúcar
 abbreviation: LDSCA
 slug: ldsca
 published_dof: 2005-08-22
-last_reform_dof: 2008-10-20
+last_reform_dof: 2025-11-14
 articles: 150
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc
-archived: https://web.archive.org/web/20210422140413/http://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc
-source_sha256: 9f947af21045de98abccfdd65ccde742f49cb84e0ac24bf8d1c6c4577ad5c2cd
-retrieved: 2021-04-22
+source_sha256: e5c1e606a70f1fd0d76139f01ffe3908f04a6f4fa150f6febbc87568548837a1
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldsca.htm
 history_since: 2005-08-22
 ---
 
 # LEY DE DESARROLLO SUSTENTABLE DE LA CAÑA DE AZÚCAR
 
-TEXTO VIGENTE
-
 Nueva Ley publicada en el Diario Oficial de la Federación el 22 de agosto de 2005
 
-Declaración de invalidez de artículos por Sentencia de la SCJN DOF 07-12-2007
+TEXTO VIGENTE
 
-Voto Particular a Sentencia de la SCJN DOF 20-10-2008
+Última reforma publicada DOF 14-11-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1187,7 +1184,9 @@ c) Industriales, y
 
 d) Cualquiera de los sujetos anteriores y los Comités.
 
-Serán aplicables de manera supletoria, el Código de Comercio, el Código Civil Federal, el Código Federal de Procedimientos Civiles y la Ley General de Títulos y Operaciones de Crédito.
+Serán aplicables de manera supletoria, el Código de Comercio, el Código Civil Federal, el Código Nacional de Procedimientos Civiles y Familiares y la Ley General de Títulos y Operaciones de Crédito.
+
+*Párrafo reformado DOF 14-11-2025*
 
 ##### Artículo 119.
 
@@ -1419,7 +1418,9 @@ En la resolución de los conflictos, la Junta Permanente deberá dictar sus laud
 
 ##### Artículo 149.
 
-Los acuerdos de trámite podrán ser recurridos ante quien los haya emitido; las incidentales que no pongan fin al trámite, podrán recurrirse ante el Pleno; los laudos y las interlocutorias de éste se sujetarán, en su caso, a lo dispuesto en el Código Federal de Procedimientos Civiles.
+Los acuerdos de trámite podrán ser recurridos ante quien los haya emitido; las incidentales que no pongan fin al trámite, podrán recurrirse ante el Pleno; los laudos y las interlocutorias de éste se sujetarán, en su caso, a lo dispuesto en el Código Nacional de Procedimientos Civiles y Familiares.
+
+*Artículo reformado DOF 14-11-2025*
 
 ##### Artículo 150.
 
@@ -1514,3 +1515,31 @@ LICENCIADO JOSE JAVIER AGUILAR DOMINGUEZ, SECRETARIO GENERAL DE ACUERDOS DE LA S
 ### VOTO particular que formula el Ministro Sergio Salvador Aguirre Anguiano en la Acción de Inconstitucionalidad 27/2005, promovida por el Procurador General de la República en contra del Congreso de la Unión y del Presidente de la República.
 
 *Publicado en el Diario Oficial de la Federación el 20 de octubre de 2008*
+
+### DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2025*
+
+**Artículo Décimo Primero.-** Se reforman los artículos 118, segundo párrafo y, 149 de la Ley de Desarrollo Sustentable de la Caña de Azúcar, para quedar como sigue:
+
+………..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La aplicación de lo dispuesto en el presente Decreto entrará en vigor en cada una de las entidades federativas al mismo tiempo que la Declaratoria de aplicación gradual que expidan los Congresos Locales para efecto de la entrada en vigor del Código Nacional de Procedimientos Civiles y Familiares, de conformidad con el Artículo Segundo Transitorio del Decreto publicado en el Diario Oficial de la Federación el 7 de junio de 2023.
+
+En el orden federal, la aplicación de lo dispuesto en el presente Decreto entrará en vigor de conformidad con la Declaratoria de aplicación gradual que, indistinta y sucesivamente, realicen para el Código Nacional de Procedimientos Civiles y Familiares las Cámaras de Diputados y Senadores que integran el Congreso de la Unión.
+
+En todos los casos, vencido el plazo sin que se hubiera emitido la Declaratoria respectiva, la entrada en vigor de lo previsto en el presente Decreto será automática a partir del 1o. de abril de 2027.
+
+**Tercero.** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto conforme con lo dispuesto en el artículo anterior, continuarán su sustanciación con la legislación aplicable al momento del inicio de los mismos, salvo que las partes conjuntamente opten por la regulación del contenido del Código Nacional de Procedimientos Civiles y Familiares.
+
+No procederá la acumulación de procesos cuando alguno de ellos se tramite conforme con el Código Nacional de Procedimientos Civiles y Familiares y el otro proceso conforme a un Código abrogado.
+
+**Cuarto.** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el artículo Sexto Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
+
+Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
