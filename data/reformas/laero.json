@@ -1,0 +1,84 @@
+{
+  "slug": "laero",
+  "title": "Ley de Aeropuertos",
+  "abbreviation": "LAero",
+  "published_dof": "1995-12-22",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero.htm",
+  "original": {
+    "dof_date": "1995-12-22",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_orig_22dic95.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforma y adiciona la Ley de Aviación Civil y la Ley de Aeropuertos.",
+      "dof_date": "2006-07-05",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_ref01_05jul06.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_ref01_05jul06.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el se reforman los artículos 19 y 39 de la Ley de Aeropuertos.",
+      "dof_date": "2009-01-16",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_ref02_16ene09.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_ref02_16ene09.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforma el artículo 46 de la Ley de Aeropuertos.",
+      "dof_date": "2009-01-21",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_ref03_21ene09.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_ref03_21ene09.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Aviación Civil y de la Ley de Aeropuertos.",
+      "dof_date": "2015-01-26",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_ref04_26ene15.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_ref04_26ene15.doc"
+    },
+    {
+      "number": 5,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de las Leyes de Caminos, Puentes y Autotransporte Federal, de Puertos, de Aeropuertos, y Reglamentaria del Servicio Ferroviario.",
+      "dof_date": "2016-06-08",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_ref05_08jun16.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_ref05_08jun16.doc"
+    },
+    {
+      "number": 6,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Aviación Civil y de la Ley de Aeropuertos.",
+      "dof_date": "2018-06-18",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_ref06_18jun18.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_ref06_18jun18.doc"
+    },
+    {
+      "number": 7,
+      "title": "DECRETO por el que se expide la Ley de la Fiscalía General de la República, se abroga la Ley Orgánica de la Fiscalía General de la República y se reforman, adicionan y derogan diversas disposiciones de distintos ordenamientos legales.",
+      "dof_date": "2021-05-20",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_ref07_20may21.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_ref07_20may21.doc"
+    },
+    {
+      "number": 8,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversos artículos de la Ley Orgánica de la Administración Pública Federal, de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, de la Ley de Aeropuertos y de la Ley de Aviación Civil, en Materia de Protección del Espacio Aéreo Mexicano.",
+      "dof_date": "2023-05-03",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_ref08_03may23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_ref08_03may23.doc"
+    },
+    {
+      "number": 9,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Aeropuertos y de la Ley de Aviación Civil.",
+      "dof_date": "2023-05-03",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_ref09_03may23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_ref09_03may23.doc"
+    },
+    {
+      "number": 10,
+      "title": "DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.",
+      "dof_date": "2025-11-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_ref10_14nov25.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/laero/LAero_ref10_14nov25.doc"
+    }
+  ]
+}
