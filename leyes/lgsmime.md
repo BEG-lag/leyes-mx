@@ -3,13 +3,11 @@ title: Ley General del Sistema de Medios de Impugnación en Materia Electoral
 abbreviation: LGSMIME
 slug: lgsmime
 published_dof: 1996-11-22
-last_reform_dof: 2023-11-24
-last_decree_dof: 2022-12-20
-articles: 115
+last_reform_dof: 2025-11-14
+articles: 118
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGSMIME.doc
-archived: https://web.archive.org/web/20240405093453/http://www.diputados.gob.mx/LeyesBiblio/doc/LGSMIME.doc
-source_sha256: 79cf9433bd54610cb905bd48530069842e1810f778927c194ab5120f5391c27a
-retrieved: 2024-04-05
+source_sha256: 10645d1d75dcf8abd4409e98ae34eca3e530bae7522dd5eb614f082a55922279
+retrieved: 2026-12-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgsmime.htm
 history_since: 1996-11-22
 ---
@@ -18,13 +16,15 @@ history_since: 1996-11-22
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 22 de noviembre de 1996
 
-Última reforma publicada DOF 20-12-2022
-
 Ley Abrogada DOF 02-03-2023
 
-TEXTO “QUE RECUPERA VIGENCIA”
+Texto “Que Recupera Vigencia”
 
 Declaratoria de invalidez del Decreto DOF 02-03-2023 que abrogó esta Ley, por Sentencia de la SCJN publicada en el Diario Oficial de la Federación el 24 de noviembre de 2023
+
+TEXTO VIGENTE
+
+Última reforma publicada DOF 14-11-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -102,7 +102,9 @@ f) El recurso de revisión en contra de las resoluciones y sentencias emitidas e
 
 1\. Corresponde a los órganos del Instituto Federal Electoral conocer y resolver el recurso de revisión y al Tribunal Electoral del Poder Judicial de la Federación los demás medios de impugnación previstos en el artículo anterior, en la forma y términos establecidos por esta ley y por los acuerdos generales que en aplicación de la misma dicte la Sala Superior.
 
-2\. Para la sustanciación y resolución de los medios de impugnación de la competencia del Tribunal Electoral del Poder Judicial de la Federación, a falta de disposición expresa, se estará a lo dispuesto en el Código Federal de Procedimientos Civiles.
+2\. Para la sustanciación y resolución de los medios de impugnación de la competencia del Tribunal Electoral del Poder Judicial de la Federación, a falta de disposición expresa, se estará a lo dispuesto en el Código Nacional de Procedimientos Civiles y Familiares.
+
+*Numeral reformado DOF 14-11-2025*
 
 *Artículo reformado DOF 01-07-2008*
 
@@ -834,11 +836,19 @@ c) A los terceros interesados, por correo certificado o por telegrama o personal
 
 1\. Durante el proceso electoral federal y exclusivamente en la etapa de resultados y de declaraciones de validez, el juicio de inconformidad procederá para impugnar las determinaciones de las autoridades electorales federales que violen normas constitucionales o legales relativas a las elecciones de Presidente de los Estados Unidos Mexicanos, senadores y diputados, en los términos señalados por el presente ordenamiento.
 
+2\. Durante el proceso electoral para la elección de personas juzgadoras del Poder Judicial de la Federación, el juicio de inconformidad procederá para impugnar las determinaciones de las autoridades electorales federales que violen normas constitucionales o legales, en los términos señalados por esta ley. Los medios de impugnación no producirán efectos suspensivos sobre la resolución o acto impugnado.
+
+*Numeral adicionado DOF 15-10-2024*
+
 ##### Artículo 50.
 
-1\. Son actos impugnables a través del juicio de inconformidad, en los términos del Código Federal de Instituciones y Procedimientos Electorales y la presente ley, los siguientes:
+1\. Son actos impugnables a través del juicio de inconformidad, en los términos de la Ley General de Instituciones y Procedimientos Electorales y la presente ley, los siguientes:
 
-a) En la elección de Presidente de los Estados Unidos Mexicanos:
+*Párrafo reformado DOF 15-10-2024*
+
+a) En la elección de Presidente de los Estados Unidos Mexicanos y de personas ministras de la Suprema Corte de Justicia de la Nación, así como magistradas de la Sala Superior del Tribunal Electoral y del Tribunal de Disciplina Judicial:
+
+*Párrafo reformado DOF 15-10-2024*
 
 I. Los resultados consignados en las actas de cómputo distrital respectivas, por nulidad de la votación recibida en una o varias casillas o por error aritmético, y
 
@@ -854,7 +864,9 @@ II. Las determinaciones sobre el otorgamiento de las Constancias de Mayoría y V
 
 III. Los resultados consignados en las actas de cómputo distrital, por error aritmético.
 
-c) En la elección de diputados por el principio de representación proporcional, los resultados consignados en las actas de cómputo distrital respectivas:
+c) En la elección de diputados por el principio de representación proporcional, así como de personas magistradas de las Salas Regionales del Tribunal Electoral, los resultados consignados en las actas de cómputo distrital respectivas:
+
+*Párrafo reformado DOF 15-10-2024*
 
 I. Por nulidad de la votación recibida en una o varias casillas; o
 
@@ -873,6 +885,14 @@ e) En la elección de senadores por el principio de representación proporcional
 I. Por nulidad de la votación recibida en una o varias casillas; o
 
 II. Por error aritmético.
+
+f) En la elección de personas magistradas de Tribunales Colegiados de Circuito y de Apelación, así como personas juzgadoras de Juzgados de Distrito:
+
+I. Los resultados consignados en las actas de cómputo de entidad federativa, las declaraciones de validez de las elecciones y el otorgamiento de las Constancias de Mayoría y Validez, por nulidad de la votación recibida en una o varias casillas o por nulidad de la elección, y
+
+II. Los resultados consignados en las actas de cómputo de entidad federativa, por error aritmético.
+
+*Inciso adicionado DOF 15-10-2024*
 
 ##### Artículo 51.
 
@@ -934,9 +954,17 @@ e) La conexidad, en su caso, que guarde con otras impugnaciones.
 
 1\. Son competentes para resolver los juicios de inconformidad:
 
-a) La Sala Superior del Tribunal Electoral, respecto de la impugnación de los actos señalados en el inciso a) del párrafo 1 del artículo 50 del presente ordenamiento; y
+a) La Sala Superior del Tribunal Electoral del Poder Judicial de la Federación, respecto de la impugnación de los actos señalados en el inciso a) del párrafo 1 del artículo 50 del presente ordenamiento, con excepción de la elección de sus integrantes, en cuyo caso corresponderá conocer al Pleno de la Suprema Corte de Justicia de la Nación quien deberá observar lo dispuesto en esta ley;
 
-b) La Sala Regional que ejerza jurisdicción sobre la circunscripción plurinominal a la que pertenezca la autoridad electoral responsable de los actos a que se refieren los incisos b) al e) del párrafo 1 del artículo precisado en el inciso anterior.
+*Inciso reformado DOF 15-10-2024*
+
+b) La Sala Regional que ejerza jurisdicción sobre la circunscripción plurinominal a la que pertenezca la autoridad electoral responsable de los actos a que se refieren los incisos b) al e) del párrafo 1 del artículo precisado en el inciso anterior, con excepción de los cargos del Poder Judicial de la Federación, y
+
+*Inciso reformado DOF 15-10-2024*
+
+c) La Sala Superior del Tribunal Electoral del Poder Judicial de la Federación respecto de la impugnación de los actos correspondientes a los cargos del Poder Judicial de la Federación señalados en el inciso c) y en el inciso f) del párrafo del artículo señalado en el inciso anterior.
+
+*Inciso adicionado DOF 15-10-2024*
 
 #### CAPITULO IV · De la legitimación y de la personería
 
@@ -952,21 +980,33 @@ b) Los candidatos, exclusivamente cuando por motivos de inelegibilidad la autori
 
 *Párrafo adicionado DOF 01-07-2008*
 
+3\. Cuando se impugne la elección de personas juzgadoras del Poder Judicial de la Federación, el respectivo juicio de inconformidad deberá presentarse por la persona candidata interesada.
+
+*Numeral adicionado DOF 15-10-2024*
+
 #### CAPITULO V · De los plazos y de los términos
 
 ##### Artículo 55.
 
 1\. La demanda del juicio de inconformidad deberá presentarse dentro de los cuatro días contados a partir del día siguiente de que concluya la práctica de los cómputos:
 
-a) Distritales de la elección presidencial, para impugnar los actos a que se refiere el inciso a) del párrafo 1 del artículo 50 de este ordenamiento;
+a) Distritales de la elección presidencial y de la elección de personas ministras de la Suprema Corte de Justicia de la Nación, así como personas magistradas de la Sala Superior del Tribunal Electoral o del Tribunal de Disciplina Judicial, para impugnar los actos a que se refiere el inciso a) del párrafo 1 del artículo 50 de este ordenamiento;
+
+*Inciso reformado DOF 15-10-2024*
 
 b) Distritales de la elección de diputados por ambos principios, para impugnar los actos a que se refieren los incisos b) y c) del párrafo 1 del artículo 50 de este ordenamiento; y
 
-c) De entidades federativas de la elección de senadores por ambos principios y de asignación a la primera minoría, para impugnar los actos a que se refieren los incisos d) y e) del párrafo 1 del artículo 50 de este ordenamiento.
+c) De entidades federativas de la elección de senadores por ambos principios y de asignación a la primera minoría, así como la elección de personas magistradas de Tribunales de Circuito, de Apelación, de las Salas Regionales del Tribunal Electoral y juezas de Juzgados de Distrito, para impugnar los actos a que se refieren los incisos d), e) y f) del párrafo 1 del artículo 50 de este ordenamiento.
 
-2\. Cuando se impugne la elección de Presidente de los Estados Unidos Mexicanos por nulidad de toda la elección, el respectivo juicio de inconformidad deberá promoverse a más tardar dentro de los cuatro días posteriores a la presentación del informe a que se refiere el artículo 310 del Código Federal de Instituciones y Procedimientos Electorales.
+*Inciso reformado DOF 15-10-2024*
 
-*Párrafo adicionado DOF 01-07-2008*
+2\. Cuando se impugne la elección de Presidente de los Estados Unidos Mexicanos por nulidad de toda la elección, el respectivo juicio de inconformidad deberá promoverse a más tardar dentro de los cuatro días posteriores a la presentación del informe a que se refiere el artículo 326 de la Ley General de Instituciones y Procedimientos Electorales.
+
+*Numeral adicionado DOF 01-07-2008. Reformado DOF 15-10-2024*
+
+3\. Cuando se impugne la elección de personas ministras de la Suprema Corte de Justicia de la Nación, magistradas de la Sala Superior y del Tribunal de Disciplina Judicial, deberá promoverse a más tardar dentro de los cuatro días posteriores a que el Consejo General del Instituto realice la declaratoria de resultados correspondiente.
+
+*Numeral adicionado DOF 15-10-2024*
 
 #### CAPITULO VI · De las sentencias
 
@@ -1036,7 +1076,13 @@ c) En su caso, a la Oficialía Mayor de la Cámara del Congreso de la Unión que
 
 a) En juicios de inconformidad que se hayan promovido en contra de los resultados de las elecciones de diputados y senadores, así como las asignaciones por el principio de representación proporcional que respecto de dichas elecciones realice el Consejo General del Instituto, siempre y cuando se cumplan los presupuestos y requisitos establecidos en este ordenamiento, y
 
-b) En los demás medios de impugnación de la competencia de las Salas Regionales, cuando hayan determinado la no aplicación de una ley electoral por considerarla contraria a la Constitución.
+b) En los demás medios de impugnación de la competencia de las Salas Regionales, cuando hayan determinado la no aplicación de una ley electoral por considerarla contraria a la Constitución Federal.
+
+*Inciso reformado DOF 15-10-2024*
+
+2\. El recurso de reconsideración también procederá para impugnar las sentencias de las Salas Regionales vinculadas con los juicios relacionados con la elección de cargos del Poder Judicial de la Federación a que se refiere el artículo 96 de la Constitución Federal.
+
+*Numeral adicionado DOF 15-10-2024*
 
 *Artículo reformado DOF 01-07-2008*
 
@@ -1176,7 +1222,9 @@ c) A la Oficialía Mayor de la Cámara que corresponda del Congreso de la Unión
 
 ##### Artículo 71.
 
-1\. Las nulidades establecidas en este Título podrán afectar la votación emitida en una o varias casillas y, en consecuencia, los resultados del cómputo de la elección impugnada; o la elección en un distrito electoral uninominal para la fórmula de diputados de mayoría relativa; o la elección en una entidad federativa para la fórmula de senadores por el principio de mayoría relativa o la asignación de primera minoría; o la elección para Presidente de los Estados Unidos Mexicanos. Para la impugnación de la elección de diputados o senadores por el principio de representación proporcional, se estará a lo dispuesto por los párrafos 2 y 3 del artículo 52 de esta ley.
+1\. Las nulidades establecidas en este Título podrán afectar la votación emitida en una o varias casillas y, en consecuencia, los resultados del cómputo de la elección impugnada; o la elección en un distrito electoral uninominal para la fórmula de diputados de mayoría relativa; o la elección en una entidad federativa para la fórmula de senadores por el principio de mayoría relativa o la asignación de primera minoría; o la elección para Presidente de los Estados Unidos Mexicanos. Para la impugnación de la elección de diputados o senadores por el principio de representación proporcional, se estará a lo dispuesto por los párrafos 2 y 3 del artículo 52 de esta ley. Asimismo, podrán afectar los resultados del cómputo de las elecciones de personas integrantes del Poder Judicial de la Federación.
+
+*Numeral reformado DOF 15-10-2024*
 
 2\. Los efectos de las nulidades decretadas por el Tribunal Electoral respecto de la votación emitida en una o varias casillas o de una elección en un distrito electoral uninominal o en una entidad federativa, o bien, en la elección de Presidente de los Estados Unidos Mexicanos, se contraen exclusivamente a la votación o elección para la que expresamente se haya hecho valer el juicio de inconformidad, tomando en cuenta lo dispuesto en la parte final del párrafo anterior.
 
@@ -1266,6 +1314,24 @@ c) Cuando el candidato ganador de la elección resulte inelegible.
 
 *Artículo adicionado DOF 01-07-2008*
 
+##### Artículo 77 Ter.
+
+1\. Son causales de nulidad de la elección de personas juzgadoras del Poder Judicial de la Federación, adicionalmente a las aplicables previstas en la base VI del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos:
+
+a) Cuando alguna o algunas de las causales de nulidad previstas en el párrafo 1 del artículo 75 de esta ley, se acrediten en por lo menos el veinticinco por ciento de las casillas instaladas en el territorio nacional, o en el respectivo circuito judicial o circunscripción plurinominal y, en su caso, no se hayan corregido durante el recuento de votos;
+
+b) Cuando en el territorio nacional o en el respectivo circuito judicial o circunscripción plurinominal, no se instale el veinticinco por ciento o más de las casillas y consecuentemente la votación no hubiere sido recibida;
+
+c) Cuando la candidatura ganadora de la elección resulte inelegible;
+
+d) Cuando se acredite el uso de financiamiento público o privado, con excepción del legalmente permitido por la Ley General de Instituciones y Procedimientos Electorales, o
+
+e) Cuando se acredite que partidos políticos o personas servidoras públicas beneficiaron o perjudicaron indebidamente una campaña de una persona candidata.
+
+2\. Las causales de nulidad señaladas en el párrafo anterior deberán estar plenamente acreditadas y se debe demostrar que las mismas fueron determinantes para el resultado de la elección.
+
+*Artículo adicionado DOF 15-10-2024*
+
 ##### Artículo 78.
 
 1\. Las Salas del Tribunal Electoral podrán declarar la nulidad de una elección de diputados o senadores cuando se hayan cometido en forma generalizada violaciones sustanciales en la jornada electoral, en el distrito o entidad de que se trate, se encuentren plenamente acreditadas y se demuestre que las mismas fueron determinantes para el resultado de la elección, salvo que las irregularidades sean imputables a los partidos promoventes o sus candidatos.
@@ -1300,11 +1366,11 @@ A fin de salvaguardar las libertades de expresión, información y a fin de fort
 
 ##### Artículo 79.
 
-1\. El juicio para la protección de los derechos político-electorales, sólo procederá cuando el ciudadano por sí mismo y en forma individual o a través de sus representantes legales, haga valer presuntas violaciones a sus derechos de votar y ser votado en las elecciones populares, de asociarse individual y libremente para tomar parte en forma pacífica en los asuntos políticos y de afiliarse libre e individualmente a los partidos políticos. En el supuesto previsto en el inciso e) del párrafo 1 del siguiente artículo, la demanda deberá presentarse por conducto de quien ostente la representación legítima de la organización o agrupación política agraviada.
+1\. El juicio para la protección de los derechos político-electorales, sólo procederá cuando la ciudadanía en forma individual o a través de sus representantes legales, haga valer presuntas violaciones a sus derechos de votar y ser votado en las elecciones populares, de asociarse individual y libremente para tomar parte en forma pacífica en los asuntos políticos y de afiliarse libre e individualmente a los partidos políticos. En el supuesto previsto en el inciso e) del párrafo 1 del siguiente artículo, la demanda deberá presentarse por conducto de quien ostente la representación legítima de la organización o agrupación política agraviada.
 
-2\. Asimismo, resultará procedente para impugnar los actos y resoluciones por quien teniendo interés jurídico, considere que indebidamente se afecta su derecho para integrar las autoridades electorales de las entidades federativas.
+2\. Asimismo, resultará procedente para impugnar los actos y resoluciones por quien, teniendo interés jurídico, considere que indebidamente se afecta su derecho para integrar las autoridades electorales de las entidades federativas, así como la titularidad de los diversos cargos del Poder Judicial de la Federación electos por votación libre, directa y secreta, a que se refiere el artículo 96 de la Constitución Federal.
 
-*Artículo reformado DOF 01-07-2008*
+*Artículo reformado DOF 01-07-2008, 15-10-2024*
 
 ##### Artículo 80.
 
@@ -1337,6 +1403,12 @@ g) Considere que los actos o resoluciones del partido político al que está afi
 h) Considere que se actualiza algún supuesto de violencia política contra las mujeres en razón de género, en los términos establecidos en la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia y en la Ley General de Instituciones y Procedimientos Electorales.
 
 *Inciso adicionado DOF 13-04-2020*
+
+i) Considere que se violó su derecho político-electoral de ser votado o votada a alguno de los cargos del Poder Judicial de la Federación electos por votación libre, directa y secreta, a que se refiere el artículo 96 de la Constitución Federal.
+
+En estos casos no operará la suplencia de la queja.
+
+*Inciso adicionado DOF 15-10-2024*
 
 2\. El juicio sólo será procedente cuando el actor haya agotado todas las instancias previas y realizado las gestiones necesarias para estar en condiciones de ejercer el derecho político–electoral presuntamente violado, en la forma y en los plazos que las leyes respectivas establezcan para tal efecto.
 
@@ -1546,7 +1618,9 @@ a) La Ley Federal de los Trabajadores al Servicio del Estado;
 
 b) La Ley Federal del Trabajo;
 
-c) El Código Federal de Procedimientos Civiles;
+c) Código Nacional de Procedimientos Civiles y Familiares;
+
+*Inciso reformado DOF 14-11-2025*
 
 d) Las leyes de orden común;
 
@@ -1675,6 +1749,36 @@ c) Del acuerdo de desechamiento que emita el Instituto a una denuncia.
 1\. Para la tramitación, sustanciación y resolución del recurso previsto en este Libro, serán aplicables, en lo conducente, las reglas de procedimiento establecidas en esta Ley y en particular las señaladas en el recurso de apelación contenidas en el Título Tercero del Libro Segundo.
 
 *Artículo adicionado DOF 23-05-2014*
+
+## LIBRO SEPTIMO · Del Juicio Electoral
+
+*Libro adicionado DOF 15-10-2024*
+
+### TITULO UNICO · De las Reglas Particulares
+
+*Título adicionado DOF 15-10-2024*
+
+#### CAPITULO UNICO · De la Procedencia y Competencia
+
+*Capítulo adicionado DOF 15-10-2024*
+
+##### Artículo 111.
+
+1\. El Juicio Electoral será procedente para impugnar los actos y resoluciones que restrinjan el derecho a ser votadas de las personas candidatas a ministras, magistradas o juezas del Poder Judicial de la Federación en el proceso electoral respectivo.
+
+2\. Sólo podrán promover Juicio Electoral las personas que acrediten su interés jurídico como candidatas a ministras, magistradas o juezas del Poder Judicial de la Federación.
+
+3\. Las Salas del Tribunal Electoral, en sus respectivas jurisdicciones, serán competentes para conocer de este recurso. Tratándose de asuntos vinculados con la elección de personas magistradas de las Salas Regionales del Tribunal Electoral, será competente la Sala Superior. En los casos de asuntos vinculados con la elección de personas magistradas de la Sala Superior, será competente el Pleno de la Suprema Corte de Justicia de la Nación.
+
+4\. El plazo para impugnar será de tres días, contados a partir del día siguiente a aquél en que se haya notificado o tenga conocimiento de la resolución o el acto correspondiente.
+
+*Artículo adicionado DOF 15-10-2024*
+
+##### Artículo 112.
+
+1\. Para la tramitación, sustanciación y resolución del Juicio Electoral, serán aplicables, en lo conducente, las reglas de procedimiento establecidas en esta ley y en particular las señaladas en el recurso de apelación contenidas en el Título Tercero del Libro Segundo, con excepción de lo relacionado a las pruebas.
+
+*Artículo adicionado DOF 15-10-2024*
 
 ## TRANSITORIOS
 
@@ -2183,3 +2287,49 @@ Firman la señora Ministra Presidenta y el señor Ministro Ponente con el Secret
 Presidenta, Ministra Norma Lucía Piña Hernández.- Firmado electrónicamente.- Ponente, Ministro Javier Laynez Potisek.- Firmado electrónicamente.- Secretario General de Acuerdos, Lic. Rafael Coello Cetina.- Firmado electrónicamente.
 
 EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de setenta y tres fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 71/2023 y sus acumuladas 75/2023, 89/2023, 90/2023, 91/2023, 92/2023 y 93/2023, promovidas por el Partido Movimiento Ciudadano, el Partido de la Revolución Democrática, el Partido Acción Nacional, por Diputados y Senadores del Congreso de la Unión, por el Partido Revolucionario Institucional y el Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veintidós de junio de dos mil veintitrés. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a veintitrés de octubre de dos mil veintitrés.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General del Sistema de Medios de Impugnación en Materia Electoral.
+
+*Publicado en el Diario Oficial de la Federación el 15 de octubre de 2024*
+
+**Artículo Único.-** Se reforman el numeral 1 y sus incisos a) y c) del artículo 50; los incisos a) y b) del numeral 1 del artículo 53; los incisos a) y c) del numeral 1 y el numeral 2 del artículo 55; el inciso b) del numeral 1 del artículo 61; el numeral 1 del artículo 71; y el artículo 79, y se adicionan el numeral 2 al artículo 49; el inciso f) al numeral 1 del artículo 50; el inciso c) al numeral 1 del artículo 53; el numeral 3 al artículo 54; el numeral 3 al artículo 55; el numeral 2 al artículo 61; el artículo 77 Ter; el inciso i) al numeral 1 del artículo 80; el Libro Séptimo denominado “Del Juicio Electoral”, conformado por los artículos 111 y 112, de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+Ciudad de México, a 14 de octubre de 2024.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Julieta Andrea Ramírez Padilla, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de octubre de 2024.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- La Secretaria de Gobernación, Rosa Icela Rodríguez Velázquez.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2025*
+
+**Artículo Sexagésimo Segundo.-** Se reforman los artículos 4, párrafo 2 y 95, párrafo 1, inciso c) de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La aplicación de lo dispuesto en el presente Decreto entrará en vigor en cada una de las entidades federativas al mismo tiempo que la Declaratoria de aplicación gradual que expidan los Congresos Locales para efecto de la entrada en vigor del Código Nacional de Procedimientos Civiles y Familiares, de conformidad con el Artículo Segundo Transitorio del Decreto publicado en el Diario Oficial de la Federación el 7 de junio de 2023.
+
+En el orden federal, la aplicación de lo dispuesto en el presente Decreto entrará en vigor de conformidad con la Declaratoria de aplicación gradual que, indistinta y sucesivamente, realicen para el Código Nacional de Procedimientos Civiles y Familiares las Cámaras de Diputados y Senadores que integran el Congreso de la Unión.
+
+En todos los casos, vencido el plazo sin que se hubiera emitido la Declaratoria respectiva, la entrada en vigor de lo previsto en el presente Decreto será automática a partir del 1o. de abril de 2027.
+
+**Tercero.** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto conforme con lo dispuesto en el artículo anterior, continuarán su sustanciación con la legislación aplicable al momento del inicio de los mismos, salvo que las partes conjuntamente opten por la regulación del contenido del Código Nacional de Procedimientos Civiles y Familiares.
+
+No procederá la acumulación de procesos cuando alguno de ellos se tramite conforme con el Código Nacional de Procedimientos Civiles y Familiares y el otro proceso conforme a un Código abrogado.
+
+**Cuarto.** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el artículo Sexto Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
+
+Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
