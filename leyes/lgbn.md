@@ -3,12 +3,11 @@ title: Ley General de Bienes Nacionales
 abbreviation: LGBN
 slug: lgbn
 published_dof: 2004-05-20
-last_reform_dof: 2023-05-03
+last_reform_dof: 2025-11-14
 articles: 158
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGBN.doc
-archived: https://web.archive.org/web/20230602141322/https://www.diputados.gob.mx/LeyesBiblio/doc/LGBN.doc
-source_sha256: 825efbea13fc9ed918e30fb3c3c7d3e71e6e1aef653df9a5d2c26c63e02c98cf
-retrieved: 2023-06-02
+source_sha256: 66452bde41ca947cd80cacd960a94cf3ce9e549af4afd83dfaaa75a9db709f18
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgbn.htm
 history_since: 2004-05-20
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 20 de mayo de 2004
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 03-05-2023
+Última reforma publicada DOF 14-11-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -117,7 +116,9 @@ Los monumentos arqueológicos y los monumentos históricos y artísticos propied
 
 ##### ARTÍCULO 5.
 
-A falta de disposición expresa en esta Ley o en las demás disposiciones que de ella deriven, se aplicarán, en lo conducente, el Código Civil Federal, la Ley Federal de Procedimiento Administrativo y el Código Federal de Procedimientos Civiles.
+A falta de disposición expresa en esta Ley o en las demás disposiciones que de ella deriven, se aplicarán, en lo conducente, el Código Civil Federal, la Ley Federal de Procedimiento Administrativo y el Código Nacional de Procedimientos Civiles y Familiares.
+
+*Artículo reformado DOF 14-11-2025*
 
 ##### ARTÍCULO 6.
 
@@ -215,7 +216,9 @@ XIV.- Los demás bienes considerados de uso común por otras leyes que regulen b
 
 Todos los habitantes de la República pueden usar los bienes de uso común, sin más restricciones que las establecidas por las leyes y reglamentos administrativos.
 
-Para aprovechamientos especiales sobre los bienes de uso común, se requiere concesión, autorización o permiso otorgados con las condiciones y requisitos que establezcan las leyes.
+Para aprovechamientos especiales sobre los bienes de uso común, se requiere concesión, asignación, autorización o permiso otorgados con las condiciones y requisitos que establezcan las leyes.
+
+*Párrafo reformado DOF 16-07-2025*
 
 El acceso a las playas marítimas y la zona federal marítimo terrestre contigua a ellas no podrá ser inhibido, restringido, obstaculizado ni condicionado salvo en los casos que establezca el reglamento.
 
@@ -273,7 +276,9 @@ Los derechos de tránsito, de vista, de luz, de derrames y otros semejantes sobr
 
 ##### ARTÍCULO 16.
 
-Las concesiones, permisos y autorizaciones sobre bienes sujetos al régimen de dominio público de la Federación no crean derechos reales; otorgan simplemente frente a la administración y sin perjuicio de terceros, el derecho a realizar los usos, aprovechamientos o explotaciones, de acuerdo con las reglas y condiciones que establezcan las leyes y el título de la concesión, el permiso o la autorización correspondiente.
+Las concesiones, asignaciones, permisos y autorizaciones sobre bienes sujetos al régimen de dominio público de la Federación no crean derechos reales; otorgan simplemente frente a la administración y sin perjuicio de terceros, el derecho a realizar los usos, aprovechamientos o explotaciones, de acuerdo con las reglas y condiciones que establezcan las leyes y el título de la concesión o asignación, el permiso o la autorización correspondiente.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### ARTÍCULO 17.
 
@@ -295,9 +300,11 @@ VI.- Si existe algún motivo fundado de interés público.
 
 ##### ARTÍCULO 18.
 
-La revocación y la caducidad de las concesiones sobre bienes sujetos al régimen de dominio público de la Federación, cuando proceda conforme a la ley, se dictarán por las dependencias u organismos descentralizados que las hubieren otorgado, previa audiencia que se conceda a los interesados para que rindan pruebas y aleguen lo que a su derecho convenga.
+La revocación y la caducidad de las concesiones o asignaciones sobre bienes sujetos al régimen de dominio público de la Federación, cuando proceda conforme a la ley, se dictarán por las dependencias u organismos descentralizados que las hubieren otorgado, previa audiencia que se conceda a los interesados para que rindan pruebas y aleguen lo que a su derecho convenga.
 
-En el caso de que la declaratoria quede firme, los bienes materia de la concesión, sus mejoras y accesiones pasarán de pleno derecho al control y administración del concesionante, sin pago de indemnización alguna al concesionario.
+En el caso de que la declaratoria quede firme, los bienes materia de la concesión o asignación, sus mejoras y accesiones pasarán de pleno derecho al control y administración del concesionante, sin pago de indemnización alguna a la persona concesionaria o asignataria.
+
+*Artículo reformado DOF 16-07-2025*
 
 ##### ARTÍCULO 19.
 
@@ -628,6 +635,10 @@ VI.- Las concesiones sobre inmuebles federales;
 VII.- Las resoluciones judiciales o administrativas relativas a deslindes de inmuebles federales;
 
 VIII.- Las concesiones, permisos o autorizaciones que establezcan que los bienes afectos a las mismas, ingresarán al patrimonio de la Federación;
+
+VIII Bis.- Las asignaciones que se otorguen en materia ferroviaria;
+
+*Fracción adicionada DOF 16-07-2025*
 
 IX.- Las declaratorias por las que la Federación adquiere el dominio de los bienes afectos a las concesiones, permisos o autorizaciones que así lo establezcan;
 
@@ -1675,7 +1686,9 @@ Dicha resolución será notificada al interesado dentro de los cinco días hábi
 
 ##### ARTÍCULO 114.
 
-Una vez que quede firme la resolución pronunciada, la dependencia administradora de inmuebles que dictó la misma, procederá a ejecutarla, estando facultada para que, en caso de ser necesario, aplique las medidas de apremio previstas en el Código Federal de Procedimientos Civiles.
+Una vez que quede firme la resolución pronunciada, la dependencia administradora de inmuebles que dictó la misma, procederá a ejecutarla, estando facultada para que, en caso de ser necesario, aplique las medidas de apremio previstas en el Código Nacional de Procedimientos Civiles y Familiares.
+
+*Artículo reformado DOF 14-11-2025*
 
 ##### ARTÍCULO 115.
 
@@ -2470,3 +2483,59 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 28 de abril de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María del Carmen Pinete Vargas, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 3 de mayo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Reglamentaria del Servicio Ferroviario; de la Ley Orgánica de la Administración Pública Federal; de la Ley de Caminos, Puentes y Autotransporte Federal; de la Ley de Vías Generales de Comunicación, y de la Ley General de Bienes Nacionales, en materia ferroviaria y de armonización normativa.
+
+*Publicado en el Diario Oficial de la Federación el 16 de julio de 2025*
+
+**Artículo Quinto.-** Se reforman los artículos 8, párrafo segundo; 16, y 18, y se adiciona al artículo 42, la fracción VIII Bis, de la Ley General de Bienes Nacionales, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Las disposiciones relativas a la Ley Reglamentaria del Servicio Ferroviario entrarán en vigor el mismo día de la publicación del Decreto de Creación de la Agencia de Trenes y Transporte Público Integrado que emita la persona titular del Ejecutivo Federal.
+
+**Segundo.-** Los asuntos en trámite a la entrada en vigor de este ordenamiento que deban pasar de la Agencia Reguladora del Transporte Ferroviario a la Agencia de Trenes y Transporte Público Integrado, continuarán su trámite y serán resueltos por esta última.
+
+**Tercero.-** La Agencia de Trenes y Transporte Público Integrado deberá ser creada por el Ejecutivo Federal en un plazo no mayor a 90 días hábiles a partir de la publicación del presente Decreto.
+
+**Cuarto.-** Se derogan aquellas disposiciones que se opongan al contenido del presente Decreto.
+
+**Quinto.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo al presupuesto aprobado para tal fin a la Secretaría de Infraestructura, Comunicaciones y Transportes, por lo que no requerirá recursos adicionales para tales efectos y no incrementará su presupuesto regularizable en el ejercicio fiscal en el que entre en vigor este Decreto.
+
+**Sexto.** El Ejecutivo Federal contará con un plazo de 180 días naturales para emitir las modificaciones correspondientes al Reglamento del Servicio Ferroviario.
+
+Ciudad de México, a 26 de junio de 2025.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. José Luis Montalvo Luna, Secretario.- Sen. Lizeth Sánchez García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de julio de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2025*
+
+**Artículo Cuadragésimo Séptimo.-** Se reforman los artículos 5 y 114 de la Ley General de Bienes Nacionales, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La aplicación de lo dispuesto en el presente Decreto entrará en vigor en cada una de las entidades federativas al mismo tiempo que la Declaratoria de aplicación gradual que expidan los Congresos Locales para efecto de la entrada en vigor del Código Nacional de Procedimientos Civiles y Familiares, de conformidad con el Artículo Segundo Transitorio del Decreto publicado en el Diario Oficial de la Federación el 7 de junio de 2023.
+
+En el orden federal, la aplicación de lo dispuesto en el presente Decreto entrará en vigor de conformidad con la Declaratoria de aplicación gradual que, indistinta y sucesivamente, realicen para el Código Nacional de Procedimientos Civiles y Familiares las Cámaras de Diputados y Senadores que integran el Congreso de la Unión.
+
+En todos los casos, vencido el plazo sin que se hubiera emitido la Declaratoria respectiva, la entrada en vigor de lo previsto en el presente Decreto será automática a partir del 1o. de abril de 2027.
+
+**Tercero.** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto conforme con lo dispuesto en el artículo anterior, continuarán su sustanciación con la legislación aplicable al momento del inicio de los mismos, salvo que las partes conjuntamente opten por la regulación del contenido del Código Nacional de Procedimientos Civiles y Familiares.
+
+No procederá la acumulación de procesos cuando alguno de ellos se tramite conforme con el Código Nacional de Procedimientos Civiles y Familiares y el otro proceso conforme a un Código abrogado.
+
+**Cuarto.** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el artículo Sexto Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
+
+Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
