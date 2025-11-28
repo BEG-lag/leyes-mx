@@ -3,12 +3,11 @@ title: Ley Nacional de Extinción de Dominio
 abbreviation: LNED
 slug: lned
 published_dof: 2019-08-09
-last_reform_dof: 2022-01-06
+last_reform_dof: 2025-11-28
 articles: 251
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNED.doc
-archived: https://web.archive.org/web/20220404202124/http://www.diputados.gob.mx/LeyesBiblio/doc/LNED.doc
-source_sha256: 5e2406b3655e7895ebb975b991b80898d6ef9be8a2dad470f3ab600c3671faa2
-retrieved: 2022-04-04
+source_sha256: 31a6fa484538b2dd87002a6a9adac08fe5ec49834e135fe545d32f30bec9253d
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lned.htm
 history_since: 2019-08-09
 ---
@@ -19,9 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de agosto de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 22-01-2020
-
-Declaratoria de invalidez de artículos por Sentencia de la SCJN DOF 06-01-2022
+Última reforma publicada DOF 28-11-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -115,7 +112,9 @@ j) Recursos de procedencia ilícita.
 
 k) Extorsión.
 
-Los contemplados en el Código Penal Federal, en el artículo 390 y sus equivalentes en los códigos penales o leyes especiales de las Entidades Federativas.
+El contemplado en el artículo 15 de la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, y sus agravantes.
+
+*Párrafo reformado DOF 28-11-2025*
 
 ##### Artículo 2.
 
@@ -653,7 +652,9 @@ Cuando a solicitud fundada de la persona con discapacidad, o a juicio de la auto
 
 ##### Artículo 67.
 
-En el caso de los miembros de pueblos o comunidades indígenas, se les nombrará intérprete que tenga conocimiento de su lengua y cultura, aun cuando hablen el español, si así lo solicitan.
+En el caso de las personas pertenecientes a pueblos y comunidades indígenas y afromexicanas, se les nombrará intérprete que tenga conocimiento de su lengua y cultura indígenas, aun cuando hablen el español, si así lo solicitan.
+
+*Párrafo reformado DOF 01-04-2024*
 
 El órgano jurisdiccional garantizará el acceso a traductores e intérpretes que coadyuvarán en el proceso según se requiera.
 
@@ -1281,7 +1282,9 @@ Las resoluciones judiciales que se dicten serán orales, excepto los casos previ
 
 ##### Artículo 153.
 
-A fin de garantizarle a las personas indígenas el acceso pleno a la jurisdicción del Estado en los procedimientos en que sean parte, el Juez deberá considerar, al momento de dictar la resolución, sus usos, costumbres y especificidades culturales.
+A fin de garantizarles a las personas pertenecientes a pueblos y comunidades indígenas y afromexicanas el acceso pleno a la jurisdicción del Estado en los procedimientos en que sean parte, el Juez deberá considerar, al momento de dictar la resolución, sus usos, costumbres y especificidades culturales.
+
+*Artículo reformado DOF 01-04-2024*
 
 ##### Artículo 154.
 
@@ -2294,3 +2297,57 @@ Firman el señor Ministro Presidente y la señora Ministra Ponente, con el Secre
 Presidente, Ministro Arturo Zaldívar Lelo de Larrea.- Firmado electrónicamente.- Ponente, Ministra Norma Lucía Piña Hernández.- Firmado electrónicamente.- Secretario General de Acuerdos, Licenciado Rafael Coello Cetina.- Firmado electrónicamente.
 
 EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de ciento veinticinco fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 100/2019, promovida por la Comisión Nacional de los Derechos Humanos, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veintiuno de junio de dos mil veintiuno. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a nueve de diciembre de dos mil veintiuno.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Trigésimo Tercero.-** Se reforman los artículos 67, primer párrafo y 153 de la Ley Nacional de Extinción de Dominio, para quedar como sigue:
+
+………..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se expide la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos y, se reforman, adicionan y derogan diversas disposiciones del Código Penal Federal, del Código Nacional de Procedimientos Penales, de la Ley Federal contra la Delincuencia Organizada, de la Ley Nacional de Extinción de Dominio y de la Ley Orgánica del Poder Judicial de la Federación.
+
+*Publicado en el Diario Oficial de la Federación el 28 de noviembre de 2025*
+
+**Artículo Quinto.-** Se reforma el segundo párrafo del inciso k) del segundo párrafo de la fracción V del artículo 1 de la Ley Nacional de Extinción de Dominio, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Toda referencia al delito de extorsión contemplada en el Código Penal Federal, los códigos penales de las entidades federativas o en cualquier otra disposición, se entenderá hecha al delito de extorsión previsto en la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.
+
+**Tercero.** Se derogan todas las disposiciones legales que se opongan al presente Decreto.
+
+**Cuarto.** En los procesos pendientes de dictarse sentencia en primera y segunda instancia, a partir de la entrada en vigor de este Decreto, el órgano jurisdiccional, podrá efectuar la traslación del tipo en beneficio de la persona a sentenciar, de conformidad con la conducta delictiva de extorsión, sus modalidades o agravantes que se hayan acreditado.
+
+Tratándose de persona sentenciada, el juez de ejecución podrá considerar la revisión de las penas que se hayan impuesto para efectuar, en su caso, la traslación del tipo, siempre que la conducta, modalidades o agravantes proceda y resultase en su beneficio.
+
+**Quinto.** Las disposiciones relativas a los delitos de extorsión previstas tanto en el Código Penal Federal como en la legislación penal local vigente a la entrada en vigor del presente Decreto, seguirán aplicándose por los hechos realizados durante su vigencia. Asimismo, dichos preceptos seguirán aplicándose a las personas procesadas o sentenciadas por el delito de extorsión, sus modalidades, agravantes y sanciones, salvo lo dispuesto en el artículo anterior en lo relativo a la traslación del tipo y adecuación de la pena.
+
+Los procedimientos penales en materia de extorsión, iniciados antes de la entrada en vigor del presente Decreto, seguirán tramitándose hasta su conclusión conforme a las disposiciones aplicables antes de la vigencia del mismo.
+
+**Sexto.** En un plazo no mayor a 180 días naturales a partir de la entrada en vigor del presente Decreto, las legislaturas de las entidades federativas procederán a hacer las reformas legales para armonizarlas con el presente Decreto.
+
+**Séptimo.** Los centros penitenciarios tendrán 180 días hábiles contados a partir de la entrada en vigor del presente Decreto para establecer los procedimientos y tecnologías de inhibición de entrada y salida de llamadas de telefonía celular, de radiocomunicación, de transmisión de voz, datos o imagen a que se refiere el artículo 38 de la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.
+
+**Octavo.** El Centro de Atención a Denuncias a que refiere el artículo 41 de la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, entrará en funciones a más tardar en 180 días hábiles contados a partir de la entrada en vigor del presente Decreto, y contará con la suficiencia presupuestaria para su correcto funcionamiento con cargo a la secretaría del ramo de seguridad pública del Ejecutivo Federal.
+
+**Noveno.** Las erogaciones que, en su caso, se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto aprobado de los sujetos obligados por este instrumento, por lo que no incrementarán su presupuesto regularizable y no se autorizarán recursos adicionales para el presente ejercicio fiscal.
+
+**Décimo.** En tanto se creen las unidades especializadas de atención a los delitos de extorsión, previsto en el artículo 13 de la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, la Fiscalía General de la República, y las Fiscalías o Procuradurías locales deberán utilizar a las unidades especializadas contra el secuestro a que se refieren los artículos 41 y 42 de la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.
+
+Ciudad de México, a 25 de noviembre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. Simey Olvera Bautista, Secretaria.- Dip. Nayeli Arlen Fernández Cruz, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 28 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
