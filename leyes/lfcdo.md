@@ -3,12 +3,11 @@ title: Ley Federal contra la Delincuencia Organizada
 abbreviation: LFCDO
 slug: lfcdo
 published_dof: 1996-11-07
-last_reform_dof: 2021-05-20
+last_reform_dof: 2025-11-28
 articles: 57
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/101_200521.doc
-archived: https://web.archive.org/web/20220404202124/http://www.diputados.gob.mx/LeyesBiblio/doc/101_200521.doc
-source_sha256: 80b6013b6d37e5469a1884d7dde981b731c194b88de0d3c2ca61f226662379e2
-retrieved: 2022-04-04
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFCDO.doc
+source_sha256: 28dffb634f96fe87aba1ca51da4bf36c70dc89f38847f2d0aeff129f001478c8
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfcdo.htm
 history_since: 2004-12-21
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de noviembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-05-2021
+Última reforma publicada DOF 28-11-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -77,17 +76,23 @@ VII. Las conductas previstas en los artículos 9, 10, 11, 17 y 18 de la Ley Gene
 
 *Fracción adicionada DOF 30-11-2010*
 
-VIII. Contrabando y su equiparable, previstos en los artículos 102 y 105 del Código Fiscal de la Federación;
+VIII. [Contrabando y su equiparable, previstos en los artículos 102 y 105 del Código Fiscal de la Federación;]
 
 *Fracción adicionada DOF 16-06-2016. Reformada DOF 08-11-2019*
 
-VIII Bis. Defraudación fiscal, previsto en el artículo 108, y los supuestos de defraudación fiscal equiparada, previstos en los artículos 109, fracciones I y IV, ambos del Código Fiscal de la Federación, exclusivamente cuando el monto de lo defraudado supere 3 veces lo dispuesto en la fracción III del artículo 108 del Código Fiscal de la Federación;
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 25-11-2022 y publicada DOF 20-08-2025*
+
+VIII Bis. [Defraudación fiscal, previsto en el artículo 108, y los supuestos de defraudación fiscal equiparada, previstos en los artículos 109, fracciones I y IV, ambos del Código Fiscal de la Federación, exclusivamente cuando el monto de lo defraudado supere 3 veces lo dispuesto en la fracción III del artículo 108 del Código Fiscal de la Federación;]
 
 *Fracción adicionada DOF 08-11-2019*
 
-VIII Ter. Las conductas previstas en el artículo 113 Bis del Código Fiscal de la Federación, exclusivamente cuando las cifras, cantidad o valor de los comprobantes fiscales que amparan operaciones inexistentes, falsas o actos jurídicos simulados, superen 3 veces lo establecido en la fracción III del artículo 108 del Código Fiscal de la Federación;
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 25-11-2022 y publicada DOF 20-08-2025*
+
+VIII Ter. [Las conductas previstas en el artículo 113 Bis del Código Fiscal de la Federación, exclusivamente cuando las cifras, cantidad o valor de los comprobantes fiscales que amparan operaciones inexistentes, falsas o actos jurídicos simulados, superen 3 veces lo establecido en la fracción III del artículo 108 del Código Fiscal de la Federación;]
 
 *Fracción adicionada DOF 08-11-2019*
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 25-11-2022 y publicada DOF 20-08-2025*
 
 IX. Los previstos en las fracciones I y II del artículo 8; así como las fracciones I, II y III del artículo 9, estas últimas en relación con el inciso d), y el último párrafo de dicho artículo, todas de la Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos.
 
@@ -96,6 +101,10 @@ IX. Los previstos en las fracciones I y II del artículo 8; así como las fracci
 X. Contra el Ambiente previsto en la fracción IV del artículo 420 del Código Penal Federal.
 
 *Fracción adicionada DOF 07-04-2017*
+
+XI. Los delitos previstos en la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, en términos de lo dispuesto por el artículo 3o. de la presente Ley.
+
+*Fracción adicionada DOF 28-11-2025*
 
 Los delitos a que se refieren las fracciones previstas en el presente artículo que sean cometidos por algún miembro de la delincuencia organizada, serán investigados, procesados y sancionados conforme a las disposiciones de esta Ley.
 
@@ -117,7 +126,9 @@ También se sancionará con las penas contenidas en el artículo 4o. de esta Ley
 
 #### Artículo 3o.
 
-Las conductas que pudieran ser constitutivas de delitos del fuero común referidas en las fracciones V, VI y VII, así como las relativas a los delitos contra la salud en su modalidad narcomenudeo competencia de las autoridades locales referidas en la fracción IV, todas del artículo 2o. de la presente Ley, atribuibles a personas que forman parte de la delincuencia organizada, serán investigadas, perseguidas y, en su caso, procesadas conforme a las disposiciones de esta Ley siempre que el agente del Ministerio Público de la Federación ejerza la facultad de atracción o la competencia originaria, respectivamente. En estos casos, las autoridades judiciales federales serán las competentes para conocer tales delitos los cuales serán tipificados y sancionados conforme al ordenamiento penal de la entidad federativa aplicable en los casos de las fracciones V, VI y VII del artículo 2o. de esta Ley o bien, conforme a la legislación aplicable en los casos de los delitos contra la salud en su modalidad narcomenudeo referidos en la fracción IV del artículo 2o. de esta Ley.
+Las conductas que pudieran ser constitutivas de delitos del fuero común referidas en las fracciones V, VI y VII, así como las relativas a los delitos contra la salud en su modalidad narcomenudeo competencia de las autoridades locales referidas en la fracción IV, o de extorsión y otros delitos vinculados en la fracción XI, todas del artículo 2o. de la presente Ley, atribuibles a personas que forman parte de la delincuencia organizada, serán investigadas, perseguidas y, en su caso, procesadas conforme a las disposiciones de esta Ley siempre que el agente del Ministerio Público de la Federación ejerza la facultad de atracción o la competencia originaria, respectivamente. En estos casos, las autoridades judiciales federales serán las competentes para conocer tales delitos los cuales serán tipificados y sancionados conforme al ordenamiento penal de la entidad federativa aplicable en los casos de las fracciones V, VI y VII del artículo 2o. de esta Ley o bien, conforme a la legislación aplicable en los casos de los delitos contra la salud en su modalidad narcomenudeo referidos en la fracción IV o de extorsión y otros delitos vinculados en la fracción XI, del artículo 2o. de esta Ley.
+
+*Párrafo reformado DOF 28-11-2025*
 
 El delito de delincuencia organizada, así como los señalados en los artículos 2o., 2o. Bis y 2o. Ter de esta Ley, ameritarán prisión preventiva oficiosa.
 
@@ -1116,3 +1127,151 @@ Por cuanto hace a la estructura orgánica, así como a los recursos materiales, 
 Ciudad de México, a 29 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. María Merced González González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de mayo de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 130/2019 y su acumulada 136/2019, promovida por la Comisión Nacional de los Derechos Humanos y diversos integrantes de la Cámara de Senadores del Congreso de la Unión.
+
+Notificados al Congreso de la Unión para efectos legales el 25 de noviembre de 2022
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/MOKM/450/2022
+
+MAESTRA CARMINA CORTÉS RODRÍGUEZ
+
+SECRETARIA DE LA SECCIÓN DE TRÁMITE
+
+DE CONTROVERSIAS CONSTITUCIONALES Y
+
+DE ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+P R E S E N T E
+
+El Tribunal Pleno, en su sesión celebrada el veinticuatro de noviembre de dos mil veintidós, resolvió la acción de inconstitucionalidad 130/2019 y su acumulada 136/2019, promovida por la Comisión Nacional de los Derechos Humanos y diversos integrantes de la Cámara de Senadores del Congreso de la Unión, en los términos siguientes:
+
+“PRIMERO: Es procedente y parcialmente fundada la presente acción de inconstitucionalidad y su acumulada.
+
+**SEGUNDO.** Se reconoce la validez del procedimiento legislativo por el que se emitió el Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal contra la Delincuencia Organizada, de la Ley de Seguridad Nacional, del Código Nacional de Procedimientos Penales, del Código Fiscal de la Federación y del Código Penal Federal, publicado en el Diario Oficial de la Federación el ocho de noviembre de dos mil diecinueve, en términos del apartado VI de esta ejecutoría.
+
+**TERCERO.** Se reconoce la validez del artículo 113 Bis, párrafo primero, del Código Fiscal de la Federación, reformado mediante el Decreto publicado en el Diario Oficial de la Federación el ocho de noviembre de dos mil diecinueve, de conformidad-con lo expuesto en el apartado VI de esta decisión.
+
+**CUARTO.** Se declara la invalidez de los artículos 167, párrafo séptimo, del Código Nacional de Procedimientos Penales, 5, fracción XIII, de la Ley de Seguridad Nacional, y 2°, párrafo primero, fracciones VIII, VIII Bis y VIII Ter, de la Ley Federal contra la Delincuencia Organizada, contenidas en el Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal contra la Delincuencia Organizada, de la Ley de Seguridad Nacional, del Código Nacional de Procedimientos Penales, del Código Fiscal de la Federación y del Código Penal Federal, publicado en el Diario Oficial de la Federación el ocho de noviembre de dos mil diecinueve, las cuales surtirán sus efectos a partir de la notificación de sus puntos resolutivos al Congreso de la Unión, en el entendido de que únicamente la invalidez de este último precepto de la Ley Federal contra la Delincuencia Organizada tendrá efectos retroactivos al uno de enero de dos mil veinte, fecha en que entró en vigor el decreto por el que fue adicionado, en atención a lo determinado en los apartados VI y VII de esta determinación.
+
+**QUINTO.** Se declara la invalidez por extensión, de los artículos 187, párrafo segundo, en su porción normativa ‘Tampoco serán procedentes los acuerdos reparatorios para las hipótesis previstas en las fracciones I, II y III del párrafo séptimo del artículo 167 del presente Código’, y 192, párrafo tercero, en su porción normativa ‘La suspensión condicional será improcedente para las hipótesis previstas en las fracciones I, II y III del párrafo séptimo del artículo 167 del presente Código’, del Código Nacional de Procedimientos Penales, reformado y adicionado mediante el Decreto publicado en el Diario Oficial de la Federación el ocho de noviembre de dos mil diecinueve, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, de conformidad con lo expuesto en los apartados VI y VII de esta sentencia.
+
+**SEXTO.** Publíquese esta resolución en el Diario Oficial de la Federación y en el Semanario Judicial de la Federación y su Gaceta.
+
+Cabe señalar que el Tribunal Pleno determinó que la declaratoria de invalidez decretada surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación, inclusive al titular del Poder Ejecutivo Federal.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso de la Unión.
+
+Atentamente
+
+Ciudad de México; 24 de noviembre de 2022
+
+LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
+
+Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el viernes 25 de noviembre de 2022 a las 12:11 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 130/2019 y su acumulada 136/2019, así como los Votos Concurrente y Particular de la señora Ministra Ana Margarita Ríos Farjat, Concurrente y Aclaratorio del señor Ministro Juan Luis González Alcántara Carrancá y Concurrente de la señora Ministra Presidenta Norma Lucía Piña Hernández.
+
+*Publicada en el Diario Oficial de la Federación el 20 de agosto de 2025*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIÓN DE INCONSTITUCIONALIDAD 130/2019 Y SU ACUMULADA 136/2019
+
+PROMOVENTES: COMISIÓN NACIONAL DE LOS DERECHOS HUMANOS Y DIVERSOS INTEGRANTES DE LA CÁMARA DE SENADORES DEL CONGRESO DE LA UNIÓN
+
+VISTO BUENO
+
+SR. MINISTRO
+
+PONENTE: MINISTRO LUIS MARÍA AGUILAR MORALES
+
+COTEJÓ
+
+SECRETARIOS: LUIS ALBERTO TREJO OSORNIO
+
+ROBERTO NEGRETE ROMERO
+
+Ciudad de México. El Tribunal Pleno de la Suprema Corte de Justicia de la Nación, en sesión correspondiente al veinticuatro de noviembre de dos mil veintidós, emite la siguiente:
+
+SENTENCIA
+
+……..
+
+VIII. DECISIÓN.
+
+594\. Por lo antes expuesto, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación resuelve:
+
+**PRIMERO.** Es procedente y parcialmente fundada la presente acción de inconstitucionalidad y su acumulada.
+
+**SEGUNDO.** Se reconoce la validez del procedimiento legislativo por el que se emitió el Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal contra la Delincuencia Organizada, de la Ley de Seguridad Nacional, del Código Nacional de Procedimientos Penales, del Código Fiscal de la Federación y del Código Penal Federal, publicado en el Diario Oficial de la Federación el ocho de noviembre de dos mil diecinueve, en términos del apartado VI de esta ejecutoria.
+
+**TERCERO.** Se reconoce la validez del artículo 113 Bis, párrafo primero, del Código Fiscal de la Federación, reformado mediante el Decreto publicado en el Diario Oficial de la Federación el ocho de noviembre de dos mil diecinueve, de conformidad con lo expuesto en el apartado VI de esta decisión.
+
+**CUARTO.** Se declara la invalidez de los artículos 167, párrafo séptimo, del Código Nacional de Procedimientos Penales, 5, fracción XIII, de la Ley de Seguridad Nacional, y 2º, párrafo primero, fracciones VIII, VIII Bis y VIII Ter, de la Ley Federal contra la Delincuencia Organizada, contenidas en el Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal contra la Delincuencia Organizada, de la Ley de Seguridad Nacional, del Código Nacional de Procedimientos Penales, del Código Fiscal de la Federación y del Código Penal Federal, publicado en el Diario Oficial de la Federación el ocho de noviembre de dos mil diecinueve, las cuales surtirán sus efectos a partir de la notificación de sus puntos resolutivos al Congreso de la Unión, en el entendido de que únicamente la invalidez de este último precepto de la Ley Federal contra la Delincuencia Organizada tendrá efectos retroactivos al uno de enero de dos mil veinte, fecha en que entró en vigor el decreto por el que fue adicionado, en atención a lo determinado en los apartados VI y VII de esta determinación.
+
+**QUINTO.** Se declara la invalidez, por extensión, de los artículos 187, párrafo segundo, en su porción normativa “Tampoco serán procedentes los acuerdos reparatorios para las hipótesis previstas en las fracciones I, II y III del párrafo séptimo del artículo 167 del presente Código”, y 192, párrafo tercero, en su porción normativa “La suspensión condicional será improcedente para las hipótesis previstas en las fracciones I, II y III del párrafo séptimo del artículo 167 del presente Código”, del Código Nacional de Procedimientos Penales, reformado y adicionado mediante el Decreto publicado en el Diario Oficial de la Federación el ocho de noviembre de dos mil diecinueve, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, de conformidad con lo expuesto en los apartados VI y VII de esta sentencia.
+
+**SEXTO.** Publíquese esta resolución en el Diario Oficial de la Federación y en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese; mediante oficio a las partes, al titular de la Fiscalía General de la República, a las Fiscalías Generales de las entidades federativas y a los Tribunales Superiores de Justicia de las entidades federativas del País y, en su oportunidad, archívese el expediente como asunto concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+…….
+
+El señor Ministro Presidente Zaldívar Lelo de Larrea declaró que el asunto se resolvió en los términos propuestos.
+
+En la sesión privada ordinaria celebrada el primero de abril de dos mil veinticinco, se aprobó el texto del engrose por unanimidad de ocho votos de las señoras Ministras y los señores Ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá con precisiones, Esquivel Mossa, Ortiz Ahlf, Pardo Rebolledo, Laynez Potisek, Pérez Dayán con precisiones y Presidenta Piña Hernández con precisiones. La señora Ministra Ana Margarita Ríos Farjat no asistió a la sesión por gozar de vacaciones al haber integrado la Comisión de Receso correspondiente al segundo período de sesiones de dos mil veinticuatro. La señora Ministras Batres Guadarrama estuvo ausente en la votación.
+
+La señora Ministra Presidenta Piña Hernández declaró que en los términos antes precisados se aprobó el texto del engrose de la sentencia emitida en la acción de inconstitucionalidad 130/2019 y su acumulada 136/2019.
+
+Firma el Secretario General de Acuerdos, quien da fe y certifica, para los efectos de lo previsto en el artículo 68, fracciones III y XIII, del Reglamento Interior de la Suprema Corte de Justicia de la Nación, la causa por la cual el engrose no se suscribe ni por el Ministro Presidente ni por el Ministro que presentó como ponente la propuesta de resolución que se discutió y aprobó en la sesión en la que se dictó la sentencia de la presente acción de inconstitucionalidad y su acumulada.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, CERTIFICA: Para efectos de lo previsto en el artículo 68, fracciones III y XIII, del Reglamento Interior de la Suprema Corte de Justicia de la Nación, ante la conclusión de los períodos constitucionales de los Ministros Arturo Zaldívar Lelo de Larrea y Luis María Aguilar Morales, el primero con motivo de la renuncia aprobada por el Senado de la República en su sesión del quince de noviembre de dos mil veintitrés, al tenor de su comunicado número 451 de esa fecha y, el segundo, por virtud de la terminación de dicho periodo el treinta de noviembre de dos mil veinticuatro, se hace constar que, como se advierte de las actas de las sesiones públicas del cinco, seis y ocho de septiembre, así como del veintidós y veinticuatro de noviembre de dos mil veintidós, en dichas sesiones se analizó y resolvió el proyecto presentado por el Ministro Aguilar Morales respecto de la acción de inconstitucionalidad 130/2019 y su acumulada 136/2019, en las cuales fungió como Presidente el Ministro Zaldívar Lelo de Larrea; posteriormente, en términos de la última parte de la fracción IV del artículo 14 de la Ley Orgánica del Poder Judicial de la Federación, el engrose respectivo circuló para observaciones del veintidós al veintiocho de noviembre de dos mil veinticuatro, plazo durante el cual se recibieron las observaciones de la Ministra Presidenta Norma Lucía Piña Hernández, las que se incorporaron al engrose y en sesión privada del Tribunal Pleno del primero de abril de dos mil veinticinco se aprobó el texto del engrose, lo que se precisa para los efectos de lo establecido en la primera parte de la fracción IV del artículo 14 de la Ley Orgánica del Poder Judicial de la Federación abrogada, aplicable en términos de lo previsto en el artículo tercero transitorio de la Ley Orgánica del Poder Judicial de la Federación vigente a partir del veintiuno de diciembre de dos mil veinticuatro.- Ciudad de México a veintiuno de abril de dos mil veinticinco.- Rúbrica.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de noventa y ocho fojas útiles en las que se cuenta esta certificación, concuerda fiel y exactamente con el original de la sentencia emitida en la acción de inconstitucionalidad 130/2019 y su acumulada 136/2019, promovidas por la Comisión Nacional de los Derechos Humanos y diversos integrantes de la Cámara de Senadores del Congreso de la Unión, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veinticuatro de noviembre de dos mil veintidós, con la certificación correspondiente del Secretario General de Acuerdos en términos de lo previsto en el artículo 68, fracciones III y XIII, del Reglamento Interior de la Suprema Corte de Justicia de la Nación, para los efectos de lo establecido en el artículo 14, fracción IV, de la Ley Orgánica del Poder Judicial de la Federación. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación. Ciudad de México, a veintitrés de junio de dos mil veinticinco.- Rúbrica.
+
+### DECRETO por el que se expide la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos y, se reforman, adicionan y derogan diversas disposiciones del Código Penal Federal, del Código Nacional de Procedimientos Penales, de la Ley Federal contra la Delincuencia Organizada, de la Ley Nacional de Extinción de Dominio y de la Ley Orgánica del Poder Judicial de la Federación.
+
+*Publicado en el Diario Oficial de la Federación el 28 de noviembre de 2025*
+
+**Artículo Cuarto.-** Se reforma el párrafo primero del artículo 3o., y se adiciona una fracción XI al artículo 2o. de la Ley Federal contra la Delincuencia Organizada, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Toda referencia al delito de extorsión contemplada en el Código Penal Federal, los códigos penales de las entidades federativas o en cualquier otra disposición, se entenderá hecha al delito de extorsión previsto en la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.
+
+**Tercero.** Se derogan todas las disposiciones legales que se opongan al presente Decreto.
+
+**Cuarto.** En los procesos pendientes de dictarse sentencia en primera y segunda instancia, a partir de la entrada en vigor de este Decreto, el órgano jurisdiccional, podrá efectuar la traslación del tipo en beneficio de la persona a sentenciar, de conformidad con la conducta delictiva de extorsión, sus modalidades o agravantes que se hayan acreditado.
+
+Tratándose de persona sentenciada, el juez de ejecución podrá considerar la revisión de las penas que se hayan impuesto para efectuar, en su caso, la traslación del tipo, siempre que la conducta, modalidades o agravantes proceda y resultase en su beneficio.
+
+**Quinto.** Las disposiciones relativas a los delitos de extorsión previstas tanto en el Código Penal Federal como en la legislación penal local vigente a la entrada en vigor del presente Decreto, seguirán aplicándose por los hechos realizados durante su vigencia. Asimismo, dichos preceptos seguirán aplicándose a las personas procesadas o sentenciadas por el delito de extorsión, sus modalidades, agravantes y sanciones, salvo lo dispuesto en el artículo anterior en lo relativo a la traslación del tipo y adecuación de la pena.
+
+Los procedimientos penales en materia de extorsión, iniciados antes de la entrada en vigor del presente Decreto, seguirán tramitándose hasta su conclusión conforme a las disposiciones aplicables antes de la vigencia del mismo.
+
+**Sexto.** En un plazo no mayor a 180 días naturales a partir de la entrada en vigor del presente Decreto, las legislaturas de las entidades federativas procederán a hacer las reformas legales para armonizarlas con el presente Decreto.
+
+**Séptimo.** Los centros penitenciarios tendrán 180 días hábiles contados a partir de la entrada en vigor del presente Decreto para establecer los procedimientos y tecnologías de inhibición de entrada y salida de llamadas de telefonía celular, de radiocomunicación, de transmisión de voz, datos o imagen a que se refiere el artículo 38 de la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.
+
+**Octavo.** El Centro de Atención a Denuncias a que refiere el artículo 41 de la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, entrará en funciones a más tardar en 180 días hábiles contados a partir de la entrada en vigor del presente Decreto, y contará con la suficiencia presupuestaria para su correcto funcionamiento con cargo a la secretaría del ramo de seguridad pública del Ejecutivo Federal.
+
+**Noveno.** Las erogaciones que, en su caso, se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto aprobado de los sujetos obligados por este instrumento, por lo que no incrementarán su presupuesto regularizable y no se autorizarán recursos adicionales para el presente ejercicio fiscal.
+
+**Décimo.** En tanto se creen las unidades especializadas de atención a los delitos de extorsión, previsto en el artículo 13 de la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, la Fiscalía General de la República, y las Fiscalías o Procuradurías locales deberán utilizar a las unidades especializadas contra el secuestro a que se refieren los artículos 41 y 42 de la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.
+
+Ciudad de México, a 25 de noviembre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. Simey Olvera Bautista, Secretaria.- Dip. Nayeli Arlen Fernández Cruz, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 28 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
