@@ -3,12 +3,11 @@ title: Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas
 abbreviation: LISSFAM
 slug: lissfam
 published_dof: 2003-07-09
-last_reform_dof: 2019-05-07
+last_reform_dof: 2025-12-16
 articles: 231
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/84_070519.doc
-archived: https://web.archive.org/web/20190711031902/http://www.diputados.gob.mx:80/LeyesBiblio/doc/84_070519.doc
-source_sha256: 3edffed588defd5ae30107eb9bd5478ea3548113d356f8473c5fd8bd7728b438
-retrieved: 2019-07-11
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSFAM.doc
+source_sha256: d8699d2b5f5ff753226e3f2918c2242421cebbb8f6d920e297ed1b8702291570
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissfam.htm
 history_since: 2006-05-08
 ---
@@ -19,7 +18,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de julio de 2003
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-05-2019
+Última reforma publicada DOF 14-11-2025
+
+Declaratoria de inconstitucionalidad de artículos por Sentencia de la SCJN publicada en el DOF 16-12-2025 y notificado el Engrose de la Sentencia para efectos legales el 15-01-2026
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -51,7 +52,9 @@ II. Administrar su patrimonio exclusivamente para el fin señalado en la present
 
 III. Administrar los fondos que reciba con un destino específico, aplicándolos a los fines previstos;
 
-IV. Administrar los recursos del Fondo de la Vivienda para los miembros del activo del Ejército, Fuerza Aérea y Armada, a fin de establecer y operar un sistema de financiamiento que les permita obtener crédito barato y suficiente para:
+IV. Administrar los recursos del Fondo de la Vivienda para los miembros del activo del Ejército, Fuerza Aérea, Armada y Guardia Nacional, a fin de establecer y operar un sistema de financiamiento que les permita obtener crédito barato y suficiente para:
+
+*Párrafo reformado DOF 16-07-2025*
 
 a) La adquisición en propiedad de habitaciones cómodas e higiénicas, incluyendo las sujetas al régimen de condominio;
 
@@ -59,7 +62,9 @@ b) La construcción, reparación, ampliación o mejoramiento de sus habitaciones
 
 c) El pago de pasivos contraídos por los conceptos anteriores.
 
-V. Coordinar y financiar con recursos del Fondo de la Vivienda programas de construcción de habitaciones destinadas a ser adquiridas en propiedad por los miembros del Ejército, Fuerza Aérea y Armada;
+V. Coordinar y financiar con recursos del Fondo de la Vivienda programas de construcción de habitaciones destinadas a ser adquiridas en propiedad por los miembros del Ejército, Fuerza Aérea, Armada y Guardia Nacional;
+
+*Fracción reformada DOF 16-07-2025*
 
 VI. Adquirir todos los bienes muebles e inmuebles necesarios para la realización de sus cometidos;
 
@@ -103,9 +108,13 @@ II. Instituto, el Instituto de Seguridad Social para las Fuerzas Armadas Mexican
 
 III. Junta, la Junta Directiva, Órgano de Gobierno del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas;
 
-IV. Fuerzas Armadas, el Ejército, la Fuerza Aérea y la Armada mexicanos;
+IV. Fuerza Armada Permanente, el Ejército, la Fuerza Aérea, la Armada y la Guardia Nacional;
 
-V. Militares, a los miembros del Ejército, de la Fuerza Aérea y de la Armada de México; y, cuando se señalen jerarquías, las disposiciones son aplicables a los grados equivalentes en las Fuerzas Armadas;
+*Fracción reformada DOF 16-07-2025*
+
+V. Militares, los miembros del Ejército, Fuerza Aérea, Armada y Guardia Nacional; cuando se señalen jerarquías, las disposiciones son aplicables a los grados equivalentes en las Fuerzas Armadas;
+
+*Fracción reformada DOF 16-07-2025*
 
 VI. Derechohabiente, familiares en línea directa (esposa, esposo, concubina, concubinario, hijos, madre, padre y, en algunos casos hermanos) que tienen derecho a los beneficios estipulados en la Ley;
 
@@ -119,7 +128,9 @@ IX. Declaración de Procedencia de Retiro, el documento que le expide al militar
 
 X. Haber o haberes, la percepción base que se establece en el tabulador que expide la Secretaría de Hacienda y Crédito Público;
 
-XI. Prima de perseverancia, la percepción a que se refieren los artículos 51 de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Nacionales y 55 de la Ley de Recompensas de la Armada de México;
+XI. Prima de perseverancia, la percepción a que se refieren los artículos 51 de la Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Nacional y 55 de la Ley de Recompensas de la Armada de México;
+
+*Fracción reformada DOF 16-07-2025*
 
 XII. Asignación de técnico, la percepción que se cubre a los militares en activo por tener estudios a nivel licenciatura y estar desempeñando funciones específicas de su profesión;
 
@@ -127,9 +138,9 @@ XIII. Asignación de técnico especial, la percepción que se cubre a los milita
 
 *Fracción reformada DOF 20-11-2008*
 
-XIV. Asignación de vuelo y de salto, las remuneraciones que se cubren a los miembros del Ejército, Fuerza Aérea y Armada, que habitualmente desempeñan este tipo de actividades;
+XIV. Asignación de vuelo y de salto, las remuneraciones que se cubren a los miembros del Ejército, Fuerza Aérea, Armada y Guardia Nacional, que habitualmente desempeñan este tipo de actividades;
 
-*Fracción reformada DOF 20-11-2008*
+*Fracción reformada DOF 20-11-2008, 16-07-2025*
 
 XV. Sobrehaber, remuneración adicional que se cubre al personal militar en activo en atención al incremento en el costo de la vida o insalubridad del lugar donde preste sus servicios;
 
@@ -177,13 +188,13 @@ El Instituto cuenta con un órgano de vigilancia integrado por un comisario púb
 
 #### Artículo 9o.
 
-El Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas tiene un órgano interno de control, al frente del cual el titular del mismo, designado en los términos del artículo 37, fracción XII de la Ley Orgánica de la Administración Pública Federal, en el ejercicio de sus facultades se auxiliará de los titulares de las áreas de auditoría, quejas y responsabilidades designados en los mismos términos.
+El Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas tiene un órgano interno de control, al frente del cual el titular del mismo, designado en los términos del artículo 37, fracción XII de la Ley Orgánica de la Administración Pública Federal, en el ejercicio de sus facultades se auxiliará de los titulares de las áreas de auditoría interna, desarrollo y mejora de la gestión pública, quejas, denuncias e investigaciones y de responsabilidades, designados en los mismos términos.
 
-Los servidores públicos a que se refiere el párrafo anterior, en el ámbito de sus respectivas competencias, ejercen las facultades previstas en la Ley Orgánica de la Administración Pública Federal, la Ley Federal de las Entidades Paraestatales, la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos y en los demás ordenamientos legales y administrativos aplicables, conforme a lo previsto en los artículos 66 y 67 del Reglamento Interior de la Secretaría de la Función Pública.
+Los servidores públicos a que se refiere el párrafo anterior, en el ámbito de sus respectivas competencias, ejercen las facultades previstas en la Ley Orgánica de la Administración Pública Federal, la Ley Federal de las Entidades Paraestatales, la Ley General de Responsabilidades Administrativas y en los demás ordenamientos legales y administrativos aplicables, conforme a lo previsto en los artículos 66 y 67 del Reglamento Interior de la Secretaría Anticorrupción y Buen Gobierno.
 
-Las ausencias del contralor interno, así como la de los titulares de las áreas de responsabilidades, auditoría y quejas, serán suplidas conforme a lo dispuesto por el artículo 74 del Reglamento Interior de la Secretaría de la Función Pública.
+Las ausencias del contralor interno, así como la de los titulares de las áreas de responsabilidades, auditoría y quejas, serán suplidas conforme a lo dispuesto por el artículo 84 del Reglamento Interior de la Secretaría Anticorrupción y Buen Gobierno.
 
-*Artículo reformado DOF 08-05-2006*
+*Artículo reformado DOF 08-05-2006, 16-07-2025*
 
 #### Artículo 10.
 
@@ -209,7 +220,9 @@ IV. Conocer y resolver las propuestas para el otorgamiento de créditos hipoteca
 
 V. Conocer y determinar los montos máximos de los créditos que se otorguen, así como la protección de los préstamos y los precios máximos de venta de las habitaciones cuya adquisición o construcción pueda ser objeto de los créditos que se otorguen con cargo al Fondo de la Vivienda para los miembros del activo de las Fuerzas Armadas Mexicanas;
 
-VI. Autorizar créditos a plazo mayor de 10 y hasta 20 años con cargo al Fondo de la Vivienda para los miembros del activo del Ejército, Fuerza Aérea y Armada cuando se destinen a la adquisición o construcción de casas habitación. La Junta Directiva tendrá también facultad para autorizar créditos a plazo menor de 10 años cuando se destinen a la reparación, ampliación o mejoramiento de las casas habitación o al pago de los pasivos en los términos del inciso c) de la fracción II del artículo 100 de esta Ley;
+VI. Autorizar créditos a plazo mayor de 10 y hasta 20 años con cargo al Fondo de la Vivienda para los miembros del activo del Ejército, Fuerza Aérea, Armada y Guardia Nacional cuando se destinen a la adquisición o construcción de casas habitación. La Junta Directiva tendrá también facultad para autorizar créditos a plazo menor de 10 años cuando se destinen a la reparación, ampliación o mejoramiento de las casas habitación o al pago de los pasivos en los términos del inciso c) de la fracción II del artículo 100 de esta Ley;
+
+*Fracción reformada DOF 16-07-2025*
 
 VII. Aprobar y poner en vigor el Estatuto Orgánico y expedir los manuales, normas y procedimientos que se hagan necesarios para el adecuado funcionamiento del Instituto;
 
@@ -225,15 +238,17 @@ XI. Vigilar que las inversiones se hagan de acuerdo con las disposiciones de est
 
 XII. Analizar y aprobar, en su caso, los informes periódicos que rinda el Director General con la intervención que corresponda a los comisarios, en los términos del artículo 58, fracción XV, de la Ley Federal de las Entidades Paraestatales;
 
-XIII. Conceder licencias a los miembros de la Junta Directiva;
+XIII. Conceder licencias a los miembros de la Junta;
 
-XIV. Proponer al Ejecutivo Federal la expedición del Reglamento de la Ley, así como las reformas a ambos ordenamientos jurídicos;
+*Fracción reformada DOF 16-07-2025*
 
-*Fracción reformada DOF 20-11-2008*
+XIV. Proponer al Ejecutivo Federal la expedición del reglamento de la Ley, así como las reformas a ambos ordenamientos jurídicos;
 
-XV. Ordenar se practique auditoría, cuando lo estime conveniente, para determinar la exactitud de los estados financieros y comprobar los avalúos de los bienes materia de operaciones del Instituto. Dichas auditorías se practicarán con independencia de las que, en el ámbito de sus atribuciones, corresponde realizar a la Secretaría de la Función Pública, por sí o a través del órgano interno de control en el Instituto, de conformidad con lo dispuesto por las normas aplicables, y
+*Fracción reformada DOF 20-11-2008, 16-07-2025*
 
-*Fracción reformada DOF 08-05-2006*
+XV. Ordenar se practique auditoría, cuando lo estime conveniente para determinar la exactitud de los estados financieros y comprobar los avalúos de los bienes materia de operaciones del Instituto. Dichas auditorías se practicarán con independencia de las que, en el ámbito de sus atribuciones, corresponde realizar a la Secretaría Anticorrupción y Buen Gobierno, por sí o a través del órgano interno de control en el Instituto, de conformidad con lo dispuesto por las normas aplicables, y
+
+*Fracción reformada DOF 08-05-2006, 16-07-2025*
 
 XVI. En general, realizar todos aquellos actos y operaciones legalmente autorizados y los que fuesen necesarios para la mejor administración o gobierno del Instituto.
 
@@ -471,13 +486,17 @@ X. Para los Generales de Brigada 63
 
 XI. Para los Generales de División 65
 
-De las jerarquías del Ejército Mexicano contenidas de la fracción I a XI deberán tomarse los homólogos para la Fuerza Aérea Mexicana y la Armada de México, contenidas en las leyes orgánicas de dichas Fuerzas Armadas.
+De las jerarquías del Ejército Mexicano contenidas de la fracción I a XI deberán tomarse los homólogos para la Fuerza Aérea Mexicana, la Armada y la Guardia Nacional, contenidas en las leyes orgánicas de dichas Fuerzas Armadas y la Ley de la Guardia Nacional, respectivamente.
+
+*Párrafo reformado DOF 16-07-2025*
 
 #### Artículo 26.
 
-Los Diplomados de Estado Mayor, los que hayan obtenido un grado académico a nivel de licenciatura o superior, los especialistas, técnicos, mecánicos y los servidores domésticos de instalaciones militares que presten sus servicios en las Fuerzas Armadas Mexicanas, no obstante haber llegado a la edad límite que señala el artículo anterior, podrán continuar en el activo hasta por cinco años más, cuando las Secretarías de la Defensa Nacional o de Marina lo estimen necesario.
+Los de Estado Mayor, los que hayan obtenido un grado académico a nivel de licenciatura o superior, los especialistas, técnicos, mecánicos y los servidores domésticos de instalaciones militares que presten sus servicios en la Fuerza Armada Permanente, no obstante haber llegado a la edad límite que señala el artículo anterior, podrán continuar en el activo hasta por cinco años más, cuando las Secretarías de la Defensa Nacional o de Marina lo estimen necesario.
 
-Los Generales procedentes de las Armas del Ejército, de la Fuerza Aérea y los Almirantes de la Armada, también pueden ser retenidos en el activo por una sola vez, mediante acuerdo presidencial, no obstante existir alguna causa de retiro, cuando a juicio del titular del Poder Ejecutivo sean necesarios sus servicios.
+Los Generales procedentes de las Armas del Ejército, de la Fuerza Aérea, de la Guardia Nacional y los Almirantes de la Armada, también pueden ser retenidos en el activo por una sola vez, mediante acuerdo presidencial, no obstante existir alguna causa de retiro, cuando a juicio del titular del Poder Ejecutivo sean necesarios sus servicios.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 27.
 
@@ -505,7 +524,9 @@ Cuando fallezca el militar en situación de activo y hubiera satisfecho los requ
 
 #### Artículo 29.
 
-Los militares retirados y los pensionistas tendrán obligación de pasar revista de supervivencia en los términos de las disposiciones reglamentarias. Los Generales y Jefes del Ejército y la Fuerza Aérea, así como los Almirantes y Capitanes de la Armada de México retirados, quedan exceptuados de esta obligación.
+Los militares retirados y los pensionistas tendrán obligación de pasar revista de supervivencia en los términos de las disposiciones reglamentarias. Los Generales y Jefes del Ejército, Fuerza Aérea y Guardia Nacional, así como los Almirantes y Capitanes de la Armada de México retirados, quedan exceptuados de esta obligación.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 30.
 
@@ -777,19 +798,27 @@ El derecho para percibir pensión o compensación en favor de familiares de los 
 
 #### Artículo 50.
 
-La baja en el Ejército, Fuerza Aérea y Armada de México, salvo la que se ordene por muerte del militar y la señalada en la fracción V del artículo 36 de esta Ley, extingue todo derecho a reclamar haber de retiro, compensación o pensión que se hubiere generado durante la prestación de los servicios militares.
+La baja en el Ejército, Fuerza Aérea, Armada y Guardia Nacional, salvo la que se ordene por muerte del militar y la señalada en la fracción V del artículo 36 de esta Ley, extingue todo derecho a reclamar Haber de retiro, compensación o pensión que se hubiere generado durante la prestación de los servicios militares.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 51.
 
-Los derechos a percibir beneficios de retiro se pierden por alguna de las siguientes causas:
+El derecho a percibir beneficios de retiro se pierde por alguna de las siguientes causas:
 
-I. Baja del Ejército, Fuerza Aérea o Armada de México;
+*Párrafo reformado DOF 16-07-2025*
+
+I. Baja del Ejército, Fuerza Aérea, Armada de México o Guardia Nacional;
+
+*Fracción reformada DOF 16-07-2025*
 
 II. Sentencia ejecutoriada que origine la pérdida del beneficio;
 
 III. Por adquirir otra nacionalidad estando en activo, y
 
-IV. Por dejar de percibir haber de retiro o compensación ya otorgadas o sancionadas sin hacer gestiones de cobro en un lapso de tres años.
+IV. Por dejar de percibir Haber de retiro o compensación ya otorgadas o sancionadas sin hacer gestiones de cobro en un lapso de tres años.
+
+*Fracción reformada DOF 16-07-2025*
 
 #### Artículo 52.
 
@@ -893,7 +922,9 @@ V. Los militares procesados o sentenciados que no hayan perdido su personalidad 
 
 Es obligación del Instituto pagar por concepto de suma asegurada:
 
-I. El equivalente a cuarenta meses de haberes y sobrehaberes para las Fuerzas Armadas o del sueldo base de servidor público, autorizado conforme a los tabuladores correspondientes que los militares se encuentren disfrutando. En caso de que exista diferencia entre el sueldo base de servidor público y las percepciones anteriormente señaladas, se efectuará el cómputo conforme a la percepción mayor en los siguientes casos:
+I. El equivalente a cuarenta meses de haberes y sobrehaberes para la Fuerza Armada Permanente o del sueldo base de servidor público, autorizado conforme a los tabuladores correspondientes que los militares se encuentren disfrutando. En caso de que exista diferencia entre el sueldo base del servidor público y las percepciones anteriormente señaladas, se efectuará el cómputo conforme a la percepción mayor en los siguientes casos:
+
+*Párrafo reformado DOF 16-07-2025*
 
 a) Por fallecimiento del militar en servicio activo, siendo entregada la suma asegurada a sus beneficiarios, y
 
@@ -901,7 +932,9 @@ b) Por causar baja del activo y alta en situación de retiro por incapacidad cla
 
 *Inciso reformado DOF 20-11-2008*
 
-II. En caso de fallecimiento del militar en situación de retiro que estuviere percibiendo haber de retiro, el Instituto pagará por concepto de suma asegurada el equivalente a cuarenta meses de su haber de retiro, siendo entregado el importe respectivo directamente a sus beneficiarios;
+II. En caso de fallecimiento del militar en situación de retiro que estuviere percibiendo Haber de retiro, el Instituto pagará por concepto de suma asegurada el equivalente a cuarenta meses de su Haber de retiro, siendo entregado el importe respectivo directamente a sus beneficiarios;
+
+*Fracción reformada DOF 16-07-2025*
 
 III. En caso de fallecimiento o incapacidad en primera o en segunda categoría, de conformidad con las tablas contenidas en el artículo 226 de esta Ley, contraída en actos del servicio o como consecuencia de ellos, el Instituto pagará por concepto de suma asegurada el equivalente a cuarenta meses de haberes y sobrehaber mínimo vigente para las Fuerzas Armadas que corresponda a los siguientes miembros:
 
@@ -909,9 +942,13 @@ III. En caso de fallecimiento o incapacidad en primera o en segunda categoría, 
 
 a) Al personal militar que estudie en planteles militares y que no perciba haberes, el cómputo de la suma asegurada será con base en el haber y el sobrehaber mínimo vigente para las Fuerzas Armadas en la República que corresponda a un Sargento Primero en servicio activo o a su equivalente en la Armada, y
 
-b) Al personal de Defensas Rurales, así como a los soldados o marineros del Servicio Militar Nacional obligatorio que se encuentren bajo bandera encuadrados en las unidades del Servicio Militar Nacional de las Fuerzas Armadas Mexicanas, adscritos a los mandos territoriales, el cómputo de la suma asegurada será con base en el haber y sobrehaber mínimo vigente para las Fuerzas Armadas en la República Mexicana que corresponda a un soldado o su equivalente en la Armada.
+b) Al personal de Defensas Rurales, así como a los soldados o marineros del Servicio Militar Nacional obligatorio que se encuentren bajo bandera encuadrados en las unidades del Servicio Militar Nacional de la Fuerza Armada Permanente, adscritos a los mandos territoriales, el cómputo de la suma asegurada será con base en el Haber y sobrehaber mínimo vigente para las Fuerzas Armadas en la República Mexicana que corresponda a un soldado o su equivalente en la Armada.
 
-IV. No tendrán derecho al seguro de vida militar los militares que causen baja definitiva de las Fuerzas Armadas Mexicanas por haberla solicitado, por mala conducta, por haber permanecido prófugo de la justicia militar, o bien por efectos de sentencia ejecutoria que determine dicha baja o la destitución del empleo militar.
+*Inciso reformado DOF 16-07-2025*
+
+IV. No tendrán derecho al seguro de vida militar los militares que causen baja definitiva de la Fuerza Armada Permanente por haberla solicitado, por mala conducta, por haber permanecido prófugo de la justicia militar, o bien por efectos de sentencia ejecutoria que determine dicha baja o la destitución del empleo militar.
+
+*Fracción reformada DOF 16-07-2025*
 
 #### Artículo 64.
 
@@ -1091,7 +1128,9 @@ Conforme a lo dispuesto en el artículo 90 de esta Ley, es responsabilidad del I
 
 #### Artículo 86.
 
-El seguro colectivo de retiro protegerá a los integrantes del Ejército, Fuerza Aérea y Armada en servicio activo, que perciban haber y sobrehaber y estén aportando las primas correspondientes.
+El seguro colectivo de retiro protegerá a los integrantes del Ejército, Fuerza Aérea, Armada y Guardia Nacional en servicio activo, que perciban Haber y sobrehaber y estén aportando las primas correspondientes.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 87.
 
@@ -1129,9 +1168,9 @@ III. Por haber permanecido prófugos de la justicia militar, o bien por efectos 
 
 La suma asegurada se calculará conforme a las reglas siguientes:
 
-Su cuantía será equivalente a lo que resulte de la suma del haber y sobrehaber mensual mínimo vigente para las Fuerzas Armadas a que tengan derecho los militares conforme a la última jerarquía en que hayan aportado la prima, multiplicado por el factor que corresponda, según los años de servicios efectivos prestados al momento de producirse la baja del activo y alta en situación de retiro, de acuerdo con la tabla siguiente:
+Su cuantía será equivalente a lo que resulte de la suma del Haber y sobrehaber mensual mínimo vigente para la Fuerza Armada Permanente a que tengan derecho los militares conforme a la última jerarquía en que hayan aportado la prima, multiplicado por el factor que corresponda, según los años de servicios efectivos prestados al momento de producirse la baja del activo y alta en situación de retiro, de acuerdo con la tabla siguiente:
 
-*Párrafo reformado DOF 14-01-2013*
+*Párrafo reformado DOF 14-01-2013, 16-07-2025*
 
 Años de Servicios Factor (meses)
 
@@ -1197,13 +1236,13 @@ Años de Servicios Factor (meses)
 
 50 o más 50
 
-A los militares que se incapaciten en actos del servicio o como consecuencia de ellos en primera o segunda categoría, de conformidad con las tablas contenidas en el artículo 226 de esta Ley; así como a los beneficiarios de los militares que fallezcan en actos del servicio o como consecuencia de ellos, se les cubrirá como suma asegurada el equivalente a 50 meses del haber y sobrehaber mínimo vigente de su grado para las Fuerzas Armadas, independientemente de sus años de servicios efectivos prestados.
+A los militares que se incapaciten en actos del servicio o como consecuencia de ellos en primera o segunda categoría, de conformidad con las tablas contenidas en el artículo 226 de esta Ley; así como a los beneficiarios de los militares que fallezcan en actos del servicio o como consecuencia de ellos, se les cubrirá como suma asegurada el equivalente a 50 meses del Haber y sobrehaber mínimo vigente de su grado para la Fuerza Armada Permanente, independientemente de sus años de servicios efectivos prestados.
 
-*Párrafo reformado DOF 20-11-2008*
+*Párrafo reformado DOF 20-11-2008, 16-07-2025*
 
-A los militares que cuenten con menos de 20 años de servicios, que se incapaciten en actos del servicio o como consecuencia de ellos, en tercera categoría, de conformidad con las tablas contenidas en el artículo 226 de esta Ley, se les cubrirá como suma asegurada el equivalente a 16 meses del haber y sobrehaber mínimo vigente de su grado para las Fuerzas Armadas, independientemente de sus años de servicios efectivos prestados.
+A los militares que cuenten con menos de 20 años de servicios, que se incapaciten en actos del servicio o como consecuencia de ellos, en tercera categoría, de conformidad con las tablas contenidas en el artículo 226 de esta Ley, se les cubrirá como suma asegurada el equivalente a 16 meses del Haber y sobrehaber mínimo vigente de su grado para la Fuerza Armada Permanente, independientemente de sus años de servicios efectivos prestados.
 
-*Párrafo reformado DOF 20-11-2008*
+*Párrafo reformado DOF 20-11-2008, 16-07-2025*
 
 #### Artículo 90.
 
@@ -1215,11 +1254,15 @@ II. El 3.0% (tres punto cero por ciento) del total de los haberes y sobrehaber m
 
 III. El 3.0% (tres punto cero por ciento) a que se refiere la fracción I, será cubierto con cargo al presupuesto de las Secretarías de la Defensa Nacional y de Marina de acuerdo con el número de integrantes en servicio activo de cada Secretaría.
 
-Para integrar la parte de la prima mensual a que se refiere la fracción II, cada militar deberá aportar el 3.0% (el tres punto cero por ciento) del haber y sobrehaber mínimo vigente mensual, el cual será retenido por dichas Secretarías;
+Para integrar la parte de la prima mensual a que se refiere la fracción II, cada militar deberá aportar el 3.0% (el tres punto cero por ciento) del Haber y sobrehaber mínimo vigente mensual, el cual será retenido por dichas Secretarías;
+
+*Párrafo reformado DOF 16-07-2025*
 
 IV. Sólo en caso de que el personal de procesados o sentenciados que se mantengan en servicio activo aporten al Instituto la prima a que se refiere la fracción II de este artículo, la Secretaría correspondiente aportará el 3.0% (tres punto cero por ciento) a que se refiere la fracción I, el cual será cubierto con cargo al presupuesto de la Secretaría correspondiente. Las aportaciones de la prima mensual hechas por estos militares, les otorgarán el derecho de que el tiempo en que estén en dichas situaciones les sea considerado como tiempo de servicios efectivos prestados, únicamente para efectos de este seguro;
 
-V. En los casos de licencia ilimitada durante el tiempo que la normatividad del Ejército y Fuerza Aérea o de la Armada, les concede para solicitar su reingreso, así como en los casos de licencia especial, los militares podrán aportar directamente al Instituto las primas a que se refieren las fracciones I y II de este artículo, siempre y cuando lo manifiesten por escrito dentro de los 30 días siguientes a la fecha en que se les conceda la licencia, las aportaciones de la prima mensual hecha por estos militares durante la citada licencia, les otorgará el derecho de que el tiempo en que estén en dicha situación les sea considerado como tiempo de servicios prestados, únicamente para efectos de este seguro, y
+V. En los casos de licencia ilimitada durante el tiempo que la normatividad del Ejército, Fuerza Aérea, Armada y Guardia Nacional, les concede para solicitar su reingreso, así como en los casos de licencia especial, los militares podrán aportar directamente al Instituto las primas a que se refieren las fracciones I y II de este artículo, siempre y cuando lo manifiesten por escrito dentro de los 30 días siguientes a la fecha en que se les conceda la licencia, las aportaciones de la prima mensual hecha por estos militares durante la citada licencia, les otorgará el derecho de que el tiempo en que estén en dicha situación les sea considerado como tiempo de servicios prestados, únicamente para efectos de este seguro, y
+
+*Fracción reformada DOF 16-07-2025*
 
 VI. Todas las cantidades anteriores, deberán ser entregadas al Instituto dentro de los cinco días siguientes al pago de la primera quincena de cada mes.
 
@@ -1231,9 +1274,13 @@ La devolución de las aportaciones se realizará conforme a lo siguiente:
 
 I. Se devolverán las aportaciones que efectivamente hubieren realizado los militares, desde la entrada en vigor del presente seguro más un 20% de lo aportado, a las siguientes personas:
 
-a) A los militares que causen baja definitiva de las Fuerzas Armadas Mexicanas por haberla solicitado;
+a) A los militares que causen baja definitiva de la Fuerza Armada Permanente por haberla solicitado;
 
-b) Al personal de tropa del Ejército, Fuerza Aérea y clases y marinería de la Armada que causen baja por haber cumplido su contrato de servicios;
+*Inciso reformado DOF 16-07-2025*
+
+b) Al personal de tropa del Ejército, Fuerza Aérea, Guardia Nacional y clases y marinería de la Armada que causen baja por haber cumplido su contrato de servicios;
+
+*Inciso reformado DOF 16-07-2025*
 
 c) A los militares auxiliares que causen baja después de haber cumplido el contrato de servicios respectivo;
 
@@ -1251,9 +1298,13 @@ g) A los militares que causen baja del activo por haberse incapacitado en tercer
 
 II. A los militares o sus beneficiarios que tengan derecho a recibir la suma asegurada de conformidad con el artículo 87 de esta Ley, además de aquellas aportaciones mensuales que cada militar hubiere realizado entre el año cumplido y el subsecuente y no se hubieren considerado para efectos de dicha suma asegurada;
 
-III. A los militares que causen baja definitiva de las Fuerzas Armadas Mexicanas por mala conducta o por efectos de sentencia ejecutoria que determine dicha baja o la destitución del empleo militar, les serán devueltas únicamente las cantidades que por concepto de sus aportaciones hubieren realizado sin importar el tiempo de servicios efectivos prestados, y
+III. A los militares que causen baja definitiva de la Fuerza Armada Permanente por mala conducta o por efectos de sentencia ejecutoria que determine dicha baja o la destitución del empleo militar, les serán devueltas únicamente las cantidades que por concepto de sus aportaciones hubieren realizado sin importar el tiempo de servicios efectivos prestados, y
 
-IV. Quedan excluidos de la devolución señalada en este artículo los militares que causen baja definitiva de las Fuerzas Armadas por haber permanecido prófugos de la justicia militar.
+*Fracción reformada DOF 16-07-2025*
+
+IV. Quedan excluidos de la devolución señalada en este artículo los militares que causen baja definitiva de la Fuerza Armada Permanente por haber permanecido prófugos de la justicia militar.
+
+*Fracción reformada DOF 16-07-2025*
 
 #### Artículo 92.
 
@@ -1317,21 +1368,31 @@ b) Construir, reparar, ampliar o mejorar sus habitaciones.
 
 c) Pagar los pasivos que tengan por los conceptos anteriores.
 
-III. Coordinar y financiar con el propio fondo, programas de construcción de habitaciones destinadas a ser adquiridas en propiedad por los miembros del activo del Ejército, Fuerza Aérea y Armada;
+III. Coordinar y financiar con el propio fondo, programas de construcción de habitaciones destinadas a ser adquiridas en propiedad por los miembros del activo del Ejército, Fuerza Aérea, Armada y Guardia Nacional;
+
+*Fracción reformada DOF 16-07-2025*
 
 IV. Administrar, conservar, mejorar y, en su caso, ampliar con casas adicionales, las unidades habitacionales de su propiedad;
 
 V. Adquirir y construir con recursos diversos al fondo de la vivienda militar, casas habitación para ser vendidas a precios módicos a militares en situación de retiro;
 
-VI. Construir unidades habitacionales en plazas importantes del país, para su ocupación temporal mediante cuotas de recuperación, por personal de generales, jefes, oficiales y tropa y sus equivalentes en la Armada de México en situación de retiro, y
+VI. Construir unidades habitacionales en plazas importantes del país para su ocupación temporal mediante cuotas de recuperación por personal de Generales, Jefes, Oficiales, Tropa y sus equivalentes en la Armada en situación de retiro, y
 
-VII. Construir unidades habitacionales en lugares próximos a los campos militares, bases navales o aéreas y cuarteles de las Fuerzas Armadas, para ser ocupadas temporalmente mediante cuotas de recuperación, por personal de generales, jefes, oficiales y tropa y sus equivalentes en la Armada de México en servicio activo.
+*Fracción reformada DOF 16-07-2025*
+
+VII. Construir unidades habitacionales en lugares próximos a las instalaciones de la Fuerza Armada Permanente, para ser ocupadas temporalmente mediante cuotas de recuperación, por personal de Generales, Jefes, Oficiales, Tropa y sus equivalentes en la Armada en servicio activo.
+
+*Fracción reformada DOF 16-07-2025*
 
 #### Artículo 101.
 
-Los recursos del fondo de la vivienda para los miembros del Ejército, Fuerza Aérea y Armada, se integrarán:
+Los recursos del fondo de la vivienda para los miembros del Ejército, Fuerza Aérea, Armada y Guardia Nacional, se integrarán:
 
-I. Con las aportaciones del cinco por ciento proporcionadas por el Gobierno Federal, sobre los haberes y asignaciones de técnico, de vuelo, de salto o de técnico especial, de los militares en activo del Ejército, Fuerza Aérea y Armada que los estén percibiendo;
+*Párrafo reformado DOF 16-07-2025*
+
+I. Con las aportaciones del cinco por ciento proporcionadas por el Gobierno Federal, sobre los haberes y asignaciones de técnico, de vuelo, de salto o de técnico especial, de los militares en activo del Ejército, Fuerza Aérea, Armada y Guardia Nacional que los estén percibiendo;
+
+*Fracción reformada DOF 16-07-2025*
 
 II. Con los bienes y derechos adquiridos por cualquier título, y
 
@@ -1341,17 +1402,21 @@ III. Con los rendimientos que se obtengan de las inversiones de los recursos a q
 
 Los recursos del fondo se destinarán:
 
-I. Al otorgamiento de créditos a los militares en activo del Ejército, Fuerza Aérea y Armada que estén percibiendo haberes, que sean titulares de depósitos constituidos a su favor en el Instituto. El importe de estos créditos deberá aplicarse conforme al artículo 100, fracción II, de esta Ley;
+I. Al otorgamiento de créditos a los militares en activo del Ejército, Fuerza Aérea, Armada y Guardia Nacional que estén percibiendo haberes, que sean titulares de depósitos constituidos a su favor en el Instituto. El importe de estos créditos deberá aplicarse conforme al artículo 100, fracción II, de esta Ley;
 
-En caso de fallecimiento de un militar o de incapacidad en primera o segunda categorías, en acción de armas, sin importar el número de años de servicios y de los depósitos que haya constituido a su favor, a la viuda o viudo, concubina o concubinario con derecho a pensión o al militar incapacitado con haber de retiro, se les podrá otorgar un crédito hipotecario a juicio de la Junta Directiva del Instituto, en los mismos términos y condiciones que al resto de los militares en activo del Ejército, Fuerza Aérea y Armada.
+En caso de fallecimiento de un militar o de incapacidad en primera o segunda categorías, en acción de armas, sin importar el número de años de servicios y de los depósitos que haya constituido a su favor, a la viuda o viudo, concubina o concubinario con derecho a pensión o al militar incapacitado con Haber de retiro, se les podrá otorgar un crédito hipotecario a juicio de la Junta Directiva del Instituto, en los mismos términos y condiciones que al resto de los militares en activo del Ejército, Fuerza Aérea, Armada y Guardia Nacional.
 
-*Párrafo adicionado DOF 03-04-2012*
+*Fracción reformada DOF 03-04-2012, 16-07-2025*
 
-II. Al financiamiento de la construcción de conjuntos habitacionales para ser adquiridos por militares en activo del Ejército, Fuerza Aérea y Armada que estén percibiendo haberes mediante créditos que les otorgue el Instituto con cargo al fondo. Estos financiamientos sólo se concederán por concurso tratándose de programas habitacionales aprobados por el Instituto y que se ajusten a las disposiciones aplicables en materia de construcción.
+II. Al financiamiento de la construcción de conjuntos habitacionales para ser adquiridos por militares en activo del Ejército, Fuerza Aérea, Armada y Guardia Nacional que estén percibiendo haberes mediante créditos que les otorgue el Instituto con cargo al fondo. Estos financiamientos sólo se concederán por concurso tratándose de programas habitacionales aprobados por el Instituto y que se ajusten a las disposiciones aplicables en materia de construcción.
+
+*Párrafo reformado DOF 16-07-2025*
 
 El Instituto en todos los financiamientos que otorgue con cargo al fondo, para la realización de conjuntos habitacionales, establecerá la obligación para quienes los construyan, de adquirir con preferencia, los materiales que provengan de empresas ejidales, cuando se encuentren de igual o mejor calidad y precio a los que ofrezcan otros proveedores.
 
-Los miembros de las Fuerzas Armadas tienen derecho a ejercer el crédito que se les otorgue, en la localidad que designen;
+Los miembros de la Fuerza Armada Permanente tienen derecho a ejercer el crédito que se les otorgue, en la localidad que designen;
+
+*Párrafo reformado DOF 16-07-2025*
 
 III. Al pago de los depósitos que les corresponden a los militares en los términos de Ley;
 
@@ -1381,7 +1446,9 @@ V. En el caso de que los militares hubieren recibido crédito hipotecario con re
 
 #### Artículo 104.
 
-La aportación del cinco por ciento que deberá entregar el Gobierno Federal se computará sobre el haber presupuestal y asignaciones de técnico, de vuelo, de salto o técnico especial de los miembros del Ejército, Fuerza Aérea y Armada.
+La aportación del cinco por ciento que deberá entregar el Gobierno Federal se computará sobre el Haber presupuestal y asignaciones de técnico, de vuelo, de salto o técnico especial de los miembros del Ejército, Fuerza Aérea, Armada y Guardia Nacional.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 105.
 
@@ -1425,13 +1492,15 @@ III. Antecedentes militares;
 
 IV. En el caso de cónyuges militares que sean beneficiarios de esta Ley, se podrán otorgar individual o mancomunadamente;
 
-También podrán mancomunarse los créditos de cónyuges que no pertenezcan a las Fuerzas Armadas y que por su actividad laboral sean beneficiarios de créditos del Fondo de la Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, de la Comisión Nacional de Vivienda o de cualquier otra institución de seguridad social que otorgue esta prestación a cónyuges o concubinos de militares para adquirir vivienda; así como para la adquisición, construcción, reparación, ampliación o mejoramiento de sus habitaciones o al pago de los pasivos que tengan por los conceptos anteriores;
+También podrán mancomunarse los créditos de cónyuges que no pertenezcan a la Fuerza Armada Permanente y que por su actividad laboral sean beneficiarios de créditos del Fondo de la Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, de la Comisión Nacional de Vivienda o de cualquier otra institución de seguridad social que otorgue esta prestación a cónyuges o concubinos de militares para adquirir vivienda; así como para la adquisición, construcción, reparación, ampliación o mejoramiento de sus habitaciones o al pago de los pasivos que tengan por los conceptos anteriores;
 
-*Párrafo adicionado DOF 24-05-2017*
+*Párrafo adicionado DOF 24-05-2017. Reformado DOF 16-07-2025*
 
 V. Se podrán otorgar créditos por segunda ocasión sólo que exista disponibilidad en el fondo y no existan solicitudes de militares que no hayan tenido este beneficio, y
 
-VI. Los casos no previstos serán resueltos por la Junta Directiva del Instituto conforme a las facultades que le otorga esta Ley.
+VI. Los casos no previstos serán resueltos por la Junta conforme a las facultades que le otorga esta Ley.
+
+*Fracción reformada DOF 16-07-2025*
 
 #### Artículo 109.
 
@@ -1485,7 +1554,9 @@ Los créditos a los militares a que se refieren las fracciones I y II del artíc
 
 #### Artículo 114.
 
-Los depósitos que se hagan para constituir el fondo de la vivienda en favor de los militares en activo del Ejército, Fuerza Aérea y Armada que están percibiendo haberes, asignaciones de técnico de vuelo, de salto o técnico especial estarán exentos de toda clase de impuestos.
+Los depósitos que se hagan para constituir el fondo de la vivienda en favor de los militares en activo del Ejército, Fuerza Aérea, Armada y Guardia Nacional que están percibiendo haberes, asignaciones de técnico, de vuelo, de salto o técnico especial estarán exentos de toda clase de impuestos.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 115.
 
@@ -1493,7 +1564,9 @@ Los depósitos constituidos en favor de los militares para la integración del f
 
 #### Artículo 116.
 
-Los derechos de los miembros de las Fuerzas Armadas titulares de depósitos constituidos en el fondo de la vivienda o de sus causahabientes o beneficiarios, prescribirán en un plazo de cinco años.
+Los derechos de los miembros de la Fuerza Armada Permanente titulares de depósitos constituidos en el fondo de la vivienda o de sus causahabientes o beneficiarios, prescribirán en un plazo de cinco años.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 117.
 
@@ -1573,9 +1646,11 @@ El Banco Nacional del Ejército, Fuerza Aérea y Armada, SNC, podrá otorgar pr�
 
 #### Artículo 132.
 
-El Instituto establecerá para la venta a bajo precio, de artículos de consumo necesario, de acuerdo con un cuadro básico, tanto de alimentos como de vestido y de otros artículos necesarios para el hogar. Para este efecto, podrá celebrar convenios con instituciones públicas especializadas que puedan ofrecer estos artículos a precios más bajos que los que priven en el mercado. Cuando esto no sea posible, convocará a los particulares que puedan prestar satisfactoriamente dichos servicios, para que mediante concurso, de conformidad con la legislación aplicable; se celebre el contrato respectivo, previo el otorgamiento de las garantías adecuadas.
+El Instituto establecerá para la venta a bajo precio, de artículos de consumo necesario, de acuerdo con un cuadro básico, tanto de alimentos como de vestido y de otros artículos necesarios para el hogar. Para este efecto, podrá celebrar convenios con instituciones públicas especializadas que puedan ofrecer estos artículos a precios más bajos que los que priven en el mercado. Cuando esto no sea posible, convocará a los particulares que puedan prestar satisfactoriamente dichos servicios, para que mediante concurso, de conformidad con la legislación aplicable, se celebre el contrato respectivo, previo el otorgamiento de las garantías correspondientes.
 
-También establecerá sistemas para la explotación de granjas que tiendan a mejorar la alimentación del personal de las Fuerzas Armadas y la de sus familiares.
+También establecerá sistemas para la explotación de granjas que tiendan a mejorar la alimentación del personal de la Fuerza Armada Permanente y la de sus familiares.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 133.
 
@@ -1587,9 +1662,9 @@ Con la finalidad de proporcionar hospedaje a militares en tránsito con motivo d
 
 #### Artículo 135.
 
-El Instituto establecerá casas hogar en poblaciones adecuadas por sus medios de comunicación, buen clima y otros atractivos, en la medida de sus posibilidades económicas, para que los militares retirados que lo soliciten, las habiten por sí solos o con su cónyuge, concubina o concubinario previo al cumplimiento de los requisitos que se fijen y el pago de una cuota mensual por cada uno de los usuarios, cuyo monto satisfaga los gastos de administración y asistencia.
+El Instituto establecerá casas hogar en poblaciones adecuadas por sus medios de comunicación, buen clima y otros atractivos, en la medida de sus posibilidades económicas, para que los militares retirados que lo soliciten, las habiten por sí solos o con su cónyuge, concubina o concubinario o en su caso, el padre, la madre o ambos derechohabientes y los pensionistas, previo al cumplimiento de los requisitos que se fijen y el pago de una cuota mensual por cada uno de los usuarios, cuyo monto satisfaga los gastos de administración y asistencia.
 
-*Artículo reformado DOF 03-04-2012*
+*Artículo reformado DOF 03-04-2012, 16-07-2025*
 
 #### Artículo 136.
 
@@ -1795,13 +1870,23 @@ La incapacidad legal será probada con copia certificada de la sentencia ejecuto
 
 #### Artículo 159.
 
-La dependencia económica deberá ser probada con información testimonial, rendida bajo protesta de decir verdad, ante las Secretarías de la Defensa Nacional o de Marina, las cuales podrán completar la prueba, mandando practicar la investigación oficial del hecho. Las Secretarías de referencia podrán autorizar a los comandantes de regiones, zonas, sectores, guarniciones, unidades, directores, jefes de dependencias, para que practiquen las diligencias que procedan. Sólo en caso de controversia la dependencia económica será probada por los medios establecidos en el Código Federal de Procedimientos Civiles.
+La dependencia económica deberá ser probada con información testimonial, rendida bajo protesta de decir verdad, ante las Secretarías de la Defensa Nacional o de Marina, las cuales podrán completar la prueba, mandando practicar la investigación oficial del hecho. Las Secretarías de referencia podrán autorizar a los comandantes de regiones, zonas, sectores, guarniciones, unidades, directores, jefes de dependencias, para que practiquen las diligencias que procedan. Sólo en caso de controversia la dependencia económica será probada por los medios establecidos en el Código Nacional de Procedimientos Civiles y Familiares.
+
+*Artículo reformado DOF 14-11-2025*
 
 #### Artículo 160.
 
-La relación de concubinato será acreditada necesariamente, y en todo caso, con la designación que el militar haya hecho de la persona interesada, como concubina o concubinario, ante el Instituto o la Secretaría de la Defensa Nacional o de Marina, sin que sea admisible otro medio de prueba. La designación posterior anula la anterior, siempre que se haya formulado dentro del plazo establecido en el artículo 143 de esta Ley y acreditado las circunstancias de los incisos a) y b) de la fracción II del artículo 38 de esta Ley, se acreditarán con los medios de prueba establecidos por el Código Federal de Procedimientos Civiles.
+[La relación de concubinato será acreditada necesariamente, y en todo caso, con la designación que el militar haya hecho de la persona interesada, como concubina o concubinario, ante el Instituto o la Secretaría de la Defensa Nacional o de Marina. La designación posterior anula la anterior, siempre que se haya formulado dentro del plazo establecido en el artículo 143 de esta Ley y acreditado las circunstancias de los incisos a) y b) de la fracción II del artículo 38 de esta Ley, se acreditarán con los medios de prueba establecidos por el Código Nacional de Procedimientos Civiles y Familiares.]
 
-*Artículo reformado DOF 20-11-2008*
+*Artículo reformado DOF 20-11-2008, 14-11-2025*
+
+*Artículo declarado inválido por sentencia de la SCJN a Declaratoria General de Inconstitucionalidad publicada en el DOF 16-12-2025 y notificado el Engrose de la Sentencia para efectos legales el 15-01-2026*
+
+> Nota con relación a la Declaratoria General de Inconstitucionalidad:
+> El artículo 160 de esta Ley fue declarado inconstitucional en sesión del Tribunal Pleno de la SCJN del 18 de septiembre de 2025, al resolver la Declaratoria General de Inconstitucionalidad 1/2021.
+> El 14 de noviembre de 2025 fue publicado en el DOF reforma al mismo artículo 160 para el efecto de sustituir el término “Código Federal de Procedimientos Civiles” por el actual “Código Nacional de Procedimientos Civiles y Familiares”, sin modificar el resto del artículo declarado inconstitucional en sesión de la SCJN del 18-09-2025.
+> El 16 diciembre de 2025 fue publicada en el DOF la “Versión pública” de la Sentencia de la SCJN en la Declaratoria General de Inconstitucionalidad 1/2021 y, posteriormente, el jueves 15 de enero de 2026 se notificó a las Cámaras del Congreso de la Unión el Engrose correspondiente a dicha Sentencia “para que surta sus efectos legales”.
+> De conformidad con el resolutivo Segundo de la referida Sentencia, la declaratoria de inconstitucionalidad del artículo 160 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas “surtirá sus efectos generales a partir de la notificación de estos puntos resolutivos al Congreso de la Unión”.
 
 #### Artículo 161.
 
@@ -1809,7 +1894,9 @@ La muerte de un militar en acción de guerra, será probada con el parte que rin
 
 En dicho parte se hará constar si el militar falleció en la acción o con posterioridad, anexándose, de ser posible, copia certificada del acta de defunción.
 
-En defecto del parte, con las demás pruebas que establece el Código Federal de Procedimientos Civiles.
+En defecto del parte, con las demás pruebas que establece el Código Nacional de Procedimientos Civiles y Familiares.
+
+*Párrafo reformado DOF 14-11-2025*
 
 #### Artículo 162.
 
@@ -1817,7 +1904,9 @@ La muerte de un militar en acción de armas, cuando no se hubiere levantado el c
 
 I. Con el parte que rinda el Comandante de la fuerza, y
 
-II. En defecto del parte, con las demás pruebas que establece el Código Federal de Procedimientos Civiles.
+II. En defecto del parte, con las demás pruebas que establece el Código Nacional de Procedimientos Civiles y Familiares.
+
+*Fracción reformada DOF 14-11-2025*
 
 Para los efectos de esta Ley, se considerará como muerto al militar cuando desaparezca en una acción de armas o en actos del servicio, en los ámbitos marítimo, fluvial, lacustre, terrestre y aéreo. La declaración respectiva será hecha por la Secretaría de la Defensa Nacional o la de Marina, en su caso, después de sesenta días de acaecida la desaparición, con vista del acta que se levante sobre los hechos, y de la demás documentación que se acompañe.
 
@@ -1839,7 +1928,9 @@ III. La relación oficial de bajas.
 
 #### Artículo 164.
 
-La muerte de los militares ocurrida por caída al mar sin naufragio, encontrándose en embarcaciones dependientes del Ejército, Fuerza Aérea o la Armada de México, será probada con el acta que se levante, y cuando el accidente ocurra en embarcaciones nacionales que no formen parte de las Fuerzas Armadas Mexicanas o de una nación amiga o aliada, con los informes oficiales que se reciban sobre el particular.
+La muerte de los militares ocurrida por caída al mar sin naufragio, encontrándose en embarcaciones dependientes del Ejército, Fuerza Aérea, Armada y Guardia Nacional, será probada con el acta que se levante, y cuando el accidente ocurra en embarcaciones nacionales que no formen parte de las Fuerzas Armadas Mexicanas o de una nación amiga o aliada, con los informes oficiales que se reciban sobre el particular.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 165.
 
@@ -1861,7 +1952,9 @@ II. Con un certificado que el mismo Comandante deberá expedir dentro de los ses
 
 III. Con el acta de defunción, de ser posible su obtención;
 
-IV. A falta de los documentos a que se refieren las tres fracciones anteriores, con los medios de prueba que establece el Código Federal de Procedimientos Civiles, y
+IV. A falta de los documentos a que se refieren las tres fracciones anteriores, con los medios de prueba que establece el Código Nacional de Procedimientos Civiles y Familiares, y
+
+*Fracción reformada DOF 14-11-2025*
 
 V. En caso de que haya habido hospitalización después de recibidas las lesiones, se recabará, además el certificado médico del hospital.
 
@@ -1879,7 +1972,9 @@ III. Con certificado que acredite el servicio que desempeñaba el militar al rec
 
 IV. Con el acta de defunción expedida por el Registro Civil, y
 
-V. A falta de los documentos a que se refieren las cuatro fracciones anteriores, con las demás pruebas que establece el Código Federal de Procedimientos Civiles.
+V. A falta de los documentos a que se refieren las cuatro fracciones anteriores, con las demás pruebas que establece el Código Nacional de Procedimientos Civiles y Familiares.
+
+*Fracción reformada DOF 14-11-2025*
 
 #### Artículo 168.
 
@@ -1915,7 +2010,9 @@ II. Con un certificado que el mismo Comandante deberá expedir dentro de los 60 
 
 III. Con un certificado médico en el que se haga constar la inutilización, así como su relación de causalidad con las heridas, y
 
-IV. A falta de los documentos a que se refieren las tres fracciones anteriores, con los medios de prueba que establece el Código Federal de Procedimientos Civiles.
+IV. A falta de los documentos a que se refieren las tres fracciones anteriores, con los medios de prueba que establece el Código Nacional de Procedimientos Civiles y Familiares.
+
+*Fracción reformada DOF 14-11-2025*
 
 #### Artículo 172.
 
@@ -1953,9 +2050,13 @@ En los casos de retiro por haber cumplido la edad límite que fija esta Ley, se 
 
 I. Con copia certificada del acta de nacimiento expedida por el Registro Civil;
 
-II. A falta de la anterior, con copia certificada de la fe del bautismo del interesado, certificada por notario público o por la autoridad que legalmente lo substituya, y
+II. A falta de la anterior, con copia certificada de la fe del bautismo de la persona interesada, certificada por notario público o por la autoridad que legalmente lo substituya, y
 
-III. A falta de las anteriores, con prueba documental consistente en las constancias que obren en su expediente oficial relacionadas con la edad que manifestó el interesado al ingresar al Ejército, Fuerza Aérea o Armada, y en su defecto la pericial que determine la edad clínica.
+*Fracción reformada DOF 16-07-2025*
+
+III. A falta de las anteriores, con prueba documental consistente en las constancias que obren en su expediente oficial relacionadas con la edad que manifestó la persona interesada al ingresar al Ejército, Fuerza Aérea, Armada o Guardia Nacional y, en su defecto, la pericial que determine la edad clínica.
+
+*Fracción reformada DOF 16-07-2025*
 
 #### Artículo 176.
 
@@ -2795,7 +2896,9 @@ Lista reformada DOF 20-11-2008. Lista con sus numerales derogada DOF 27-01-2015
 
 #### Artículo 226 Bis.
 
-Lista de padecimientos que por producir trastornos funcionales de menos del 20% ameritan cambio de Arma o Servicio a petición de un Consejo Médico.
+Lista de padecimientos que por producir trastornos funcionales de menos del 20% ameritan cambio de Arma, Servicio o Guardia Nacional a petición de un Consejo Médico.
+
+*Párrafo reformado DOF 16-07-2025*
 
 1\. Las alteraciones orgánicas o funcionales irreparables que provoquen que la visión central en cada ojo, aún después de corregir los vicios de refracción, alcance a lo sumo 20/40.
 
@@ -3104,3 +3207,205 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 28 de marzo de 2019.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de la Guardia Nacional y se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal; Ley Orgánica del Ejército y Fuerza Aérea Mexicanos; Ley de Educación Militar del Ejército y Fuerza Aérea Mexicanos; Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos; Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas; Ley de Disciplina del Ejército y Fuerza Aérea Mexicanos; del Código de Justicia Militar y del Código Militar de Procedimientos Penales.
+
+*Publicado en el Diario Oficial de la Federación el 16 de julio de 2025*
+
+**Artículo Sexto.-** Se reforman los artículos 2o., fracciones IV, en su párrafo y V; 4o., fracciones IV, V, XI y XIV; 9o.; 12, fracciones VI, XIII, XIV y XV; 25, párrafo segundo; 26; 29; 50; 51, en su párrafo y fracciones I y IV; 63, fracciones I, II, III, inciso b) y IV; 86; 89, párrafos segundo, tercero y cuarto; 90, fracciones III, párrafo segundo y V; 91, fracciones I, incisos a) y b), III y IV; 100, fracciones III, VI y VII; 101, en su párrafo y fracción I; 102, fracciones I, II, párrafo primero y tercero; 104; 108, fracciones IV, párrafo segundo y VI; 114; 116; 132; 135; 164; 175, fracciones II y III, y 226 Bis, párrafo primero, de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se abroga la Ley de la Guardia Nacional, publicada en el Diario Oficial de la Federación el 27 de mayo de 2019.
+
+**Tercero.-** Las disposiciones legales, lineamientos, acuerdos y cualquier otra normativa de carácter general que se hayan emitido como consecuencia de la Ley a que se refiere el transitorio anterior seguirán vigentes hasta en tanto no se emita la normatividad que las sustituya o las deje sin efectos.
+
+**Cuarto.-** Se contará con 180 días, a partir de la entrada en vigor de este Decreto, para realizar las adecuaciones reglamentarias en materia de Guardia Nacional.
+
+**Quinto.-** Los asuntos que se encuentren en trámite al entrar en vigor el presente Decreto se resolverán conforme a las disposiciones legales vigentes al momento del inicio de su tramitación.
+
+**Sexto.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo al presupuesto autorizado para la Secretaría de la Defensa Nacional, por lo que no incrementará su presupuesto regularizable y no se autorizarán recursos adicionales para el presente ejercicio fiscal.
+
+**Séptimo.-** Por lo que hace a la reforma de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, el personal militar que pase de la clasificación de auxiliar a la de especialista y que no cuente con un Nombramiento o Patente, se les extenderá el correspondiente, respetando su antigüedad en el empleo y especialidad.
+
+**Octavo.-** Hasta en tanto la persona titular del Ejecutivo Federal expida el Reglamento de Reclutamiento de Personal para el Ejército, Fuerza Aérea y Guardia Nacional, se aplicará lo dispuesto en el Reglamento vigente en la materia.
+
+Ciudad de México, a 30 de junio de 2025.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. José Luis Montalvo Luna, Secretario.- Sen. Lizeth Sánchez García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de julio de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2025*
+
+**Artículo Vigésimo Octavo.-** Se reforman los artículos 159; 160; 161, tercer párrafo; 162, fracción II; 166, fracción IV; 167, fracción V, y 171, fracción IV, de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La aplicación de lo dispuesto en el presente Decreto entrará en vigor en cada una de las entidades federativas al mismo tiempo que la Declaratoria de aplicación gradual que expidan los Congresos Locales para efecto de la entrada en vigor del Código Nacional de Procedimientos Civiles y Familiares, de conformidad con el Artículo Segundo Transitorio del Decreto publicado en el Diario Oficial de la Federación el 7 de junio de 2023.
+
+En el orden federal, la aplicación de lo dispuesto en el presente Decreto entrará en vigor de conformidad con la Declaratoria de aplicación gradual que, indistinta y sucesivamente, realicen para el Código Nacional de Procedimientos Civiles y Familiares las Cámaras de Diputados y Senadores que integran el Congreso de la Unión.
+
+En todos los casos, vencido el plazo sin que se hubiera emitido la Declaratoria respectiva, la entrada en vigor de lo previsto en el presente Decreto será automática a partir del 1o. de abril de 2027.
+
+**Tercero.** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto conforme con lo dispuesto en el artículo anterior, continuarán su sustanciación con la legislación aplicable al momento del inicio de los mismos, salvo que las partes conjuntamente opten por la regulación del contenido del Código Nacional de Procedimientos Civiles y Familiares.
+
+No procederá la acumulación de procesos cuando alguno de ellos se tramite conforme con el Código Nacional de Procedimientos Civiles y Familiares y el otro proceso conforme a un Código abrogado.
+
+**Cuarto.** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el artículo Sexto Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
+
+Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
+
+### VERSIÓN pública de la Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Declaratoria General de Inconstitucionalidad 1/2021.
+
+*Publicada en el Diario Oficial de la Federación el 16 de diciembre de 2025*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+DECLARATORIA GENERAL DE INCONSTITUCIONALIDAD 1/2021
+
+SOLICITANTE: SEGUNDA SALA DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+VISTO BUENO
+
+SRA. MINISTRA
+
+MINISTRA PONENTE: LENIA BATRES GUADARRAMA
+
+COTEJÓ
+
+SECRETARIOS: NADIA IVETH PARTIDA MEJORADA
+
+HUMBERTO JARDÓN PÉREZ
+
+COLABORÓ: ITZEL ALEJANDRA MARTÍNEZ ARRIAGA
+
+Ciudad de México. El Tribunal Pleno de la Suprema Corte de Justicia de la Nación, en sesión correspondiente al dieciocho de septiembre de dos mil veinticinco, emite la siguiente:
+
+DECLARATORIA GENERAL DE INCONSTITUCIONALIDAD
+
+Derivado de lo resuelto por la extinta Segunda Sala de la Suprema Corte de Justicia de la Nación (SCJN) en el Amparo en Revisión 77/2021, por el que se declaró la inconstitucionalidad del artículo 160 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas.
+
+TRÁMITE
+
+………
+
+I. COMPETENCIA a V. ESTUDIO DE LOS REQUISITOS DE LA DECLARATORIA GENERAL DE INCONSTITUCIONALIDAD
+
+………
+
+VI. EFECTOS
+
+52\. Este Tribunal Pleno considera importante remarcar que el artículo 107, fracción II, párrafo tercero, de la CPEUM confiere a esta SCJN amplias facultades para fijar los efectos que deban imprimirse a una declaratoria general de inconstitucionalidad, con la finalidad de que se supere eficazmente el problema de inconstitucionalidad generado por las normas declaradas inconstitucionales en sus resoluciones. En este sentido, debe entenderse que la Suprema Corte tiene vastas facultades para apreciar e imponer, caso por caso, las medidas que considere necesarias para garantizar que la declaratoria general de inconstitucionalidad cumpla cabalmente su cometido.
+
+53\. Por su parte, el artículo 234 de la Ley de Amparo establece que:
+
+**Artículo 234.** La declaratoria en ningún caso podrá modificar el sentido de la resolución o jurisprudencia que le dio origen, será obligatoria, tendrá efectos generales y establecerá:
+
+I. La fecha a partir de la cual surtirá sus efectos; y
+
+II. Los alcances y las condiciones de la declaratoria de inconstitucionalidad.
+
+Los efectos de estas declaratorias no serán retroactivos salvo en materia penal, en términos del párrafo primero del artículo 14 de la Constitución Política de los Estados Unidos Mexicanos.
+
+54\. Así, para precisar adecuadamente los efectos de esta declaratoria general, se debe tener en cuenta que la resolución de la Segunda Sala declaró la inconstitucionalidad 160 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas.
+
+55\. Lo anterior, para el efecto de que el otorgamiento de los derechos correspondientes no deba de condicionarse a que el militar haya designado a la persona interesada como su concubina ni como su beneficiario ante el Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, sino que la relación de concubinato es susceptible de que pueda demostrarse con cualquiera de los medios de prueba que prevé el Código Federal de Procedimientos Civiles. Aunado a que el hecho de que el militar haya designado como beneficiaria a una persona diversa a la que se ostenta como concubina, no impide que se conceda a ésta la prestación solicitada, siempre que acredite la relación de concubinato.
+
+56\. En consecuencia, este Tribunal Pleno considera que el efecto de esta declaratoria general de inconstitucionalidad consiste en otorgar una interpretación más amplia, protectora y garantista para concubinas y concubinos beneficiarios de la seguridad social que les corresponda a las personas militares.
+
+57\. Por lo tanto, esta SCJN realiza la declaratoria general de inconstitucionalidad del artículo 160 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, eliminándolo del sistema normativo citado.
+
+58\. Esta declaratoria general de inconstitucionalidad surtirá sus efectos generales a partir de la notificación de los puntos resolutivos de esta sentencia al Congreso de la Unión y no tendrá efectos retroactivos, al no referirse a la materia penal.
+
+59\. Por lo expuesto y fundado,
+
+VII. DECISIÓN
+
+Por lo antes expuesto, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación:
+
+RESUELVE:
+
+**PRIMERO.** Es procedente y fundada la presente declaratoria general de inconstitucionalidad.
+
+**SEGUNDO.** Se declara la inconstitucionalidad del artículo 160 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, en los términos precisados en el apartado VI de la presente ejecutoria; la cual surtirá sus efectos generales a partir de la notificación de estos puntos resolutivos al Congreso de la Unión.
+
+**TERCERO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese y, en su oportunidad, archívese el expediente como asunto concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+En relación con el resolutivo primero:
+
+Se aprobó por unanimidad de nueve votos de las personas Ministras Herrerías Guerra, Espinosa Betanzo, Ríos González, Esquivel Mossa, Batres Guadarrama, Ortiz Ahlf, Figueroa Mejía, Guerrero García y Presidente Aguilar Ortiz, respecto de los apartados del I al IV relativos, respectivamente, a la competencia, a la legitimación, a la procedencia y a los antecedentes.
+
+En relación con el resolutivo segundo:
+
+Se aprobó por unanimidad de nueve votos de las personas Ministras Herrerías Guerra, Espinosa Betanzo, Ríos González, Esquivel Mossa, Batres Guadarrama, Ortiz Ahlf, Figueroa Mejía, Guerrero García y Presidente Aguilar Ortiz, respecto del apartado V, relativo al estudio de los requisitos de la declaratoria general de inconstitucionalidad, consistente en declarar la inconstitucionalidad con efectos generales del artículo 160 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas.
+
+Se aprobó por unanimidad de nueve votos de las personas Ministras Herrerías Guerra, Espinosa Betanzo, Ríos González, Esquivel Mossa, Batres Guadarrama, Ortiz Ahlf, Figueroa Mejía, Guerrero García con precisiones y Presidente Aguilar Ortiz, respecto del apartado VI, relativo a los efectos.
+
+En relación con el resolutivo tercero:
+
+Se aprobó por unanimidad de nueve votos de las personas Ministras Herrerías Guerra, Espinosa Betanzo, Ríos González, Esquivel Mossa, Batres Guadarrama, Ortiz Ahlf, Figueroa Mejía, Guerrero García y Presidente Aguilar Ortiz.
+
+El señor Ministro Presidente Aguilar Ortiz declaró que el asunto se resolvió en los términos precisados.
+
+Firman el señor Ministro Presidente y la señora Ministra Ponente, con el Secretario General de Acuerdos, quien da fe.
+
+Presidente, Ministro Hugo Aguilar Ortiz.- Ponente, Ministra Lenia Batres Guadarrama.- Secretario General de Acuerdos, Licenciado Rafael Coello Cetina.
+
+En términos de lo previsto en los artículos 113 y 116 de la Ley General de Transparencia y Acceso a la Información Pública; 110 y 113 de la Ley Federal de Transparencia y Acceso a la Información Pública y el acuerdo General 11/2017, del Pleno de la Suprema Corte de Justicia de la Nación, publicado el dieciocho de septiembre de dos mil diecisiete en el Diario Oficial de la Federación, en esta versión pública se suprime la información considerada legalmente como reservada o confidencial que se encuentra en esos supuestos normativos.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de doce fojas útiles, concuerda fiel y exactamente con la versión pública de la sentencia emitida en la declaratoria general de inconstitucionalidad 1/2021, solicitada por la Segunda Sala de la Suprema Corte de Justicia de la Nación, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión de dieciocho de septiembre de dos mil veinticinco. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a veintiséis de noviembre de dos mil veinticinco.- Rúbrica.
+
+ENGROSE de la Declaratoria General de Inconstitucionalidad 1/2021 relativa al artículo 160 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas.
+
+Notificado al Congreso de la Unión para efectos legales el 15 de enero de 2026
+
+Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+DECLARATORIA GENERAL DE INCONSTITUCIONALIDAD 1/2021
+
+RELATIVA AL ARTÍCULO 160 DE LA LEY DEL INSTITUTO DE SEGURIDAD SOCIAL PARA LAS FUERZAS ARMADAS MEXICANAS
+
+SOLICITANTE: SEGUNDA SALA DE ESTA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+OF. SGA/FAOT/27/2026.- CÁMARA DE DIPUTADOS DEL CONGRESO DE LA UNIÓN
+
+En el expediente que se menciona al margen, el Ministro Presidente de la Suprema Corte de Justicia de la Nación dictó el acuerdo siguiente:
+
+“En la Ciudad de México, a once de diciembre de dos mil veinticinco, se da cuenta al Presidente de la Suprema Corte de Justicia de la Nación con el oficio SGA/MAAS/1962/2025, acompañado del presente expediente, al que viene agregado el engrose correspondiente, registrado en la Oficina de Certificación Judicial y Correspondencia de este Tribunal con el folio 022905, el nueve de diciembre de dos mil veinticinco. Conste.-
+
+Ciudad de México, a once de diciembre de dos mil veinticinco.
+
+Agréguese para que surta sus efectos legales el oficio de cuenta, y con fundamento en el artículo 20, fracción XIV, de la Ley Orgánica del Poder Judicial de la Federación, notifíquese la sentencia al Congreso de la Unión, como autoridad emisora de la norma declarada inconstitucional, adjuntándole copia íntegra de la citada resolución.
+
+Notifíquese por lista electrónica, tomando en cuenta lo previsto en el artículo 34, párrafo segundo, del Acuerdo General Plenario 9/2020, y por medio de oficio al Congreso de la Unión, por conducto de las Cámaras de Diputados y Senadores.
+
+Lo proveyó y firma el Presidente de la Suprema Corte de Justicia de la Nación, Ministro Hugo Aguilar Ortiz, quien actúa con el Secretario General de Acuerdos que da fe, licenciado Rafael Coello Cetina”
+
+Lo anterior para los efectos legales consiguientes y en vía de notificación del auto inserto.
+
+Reitero a usted mi atenta y distinguida consideración.
+
+Ciudad de México, a 07 de enero de 2026
+
+LICENCIADO RAFAEL COELLO CETINA
+
+SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN.- Rúbrica.
+
+Notificado el engrose a la Cámara de Diputados del H. Congreso de la Unión el jueves 15 de enero de 2026 a las 11:46 hrs.- Oficialía de Partes.- Sello de Recibido.
