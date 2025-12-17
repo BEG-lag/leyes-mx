@@ -3,12 +3,11 @@ title: Ley de Ascensos de la Armada de México
 abbreviation: LAAM
 slug: laam
 published_dof: 2004-06-25
-last_reform_dof: 2011-06-01
+last_reform_dof: 2025-12-17
 articles: 57
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/21.doc
-archived: https://web.archive.org/web/20181105064112/http://www.diputados.gob.mx:80/LeyesBiblio/doc/21.doc
-source_sha256: 37948c6222040124b53846c5140bf54e8b09b20eec23b7d099784e8d8acf65c1
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LAAM.doc
+source_sha256: d7cfeb55846b364089ba78b9441b9cc200bbef73c4e612f5c3ac9cd1c8fff777
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/laam.htm
 history_since: 2004-06-25
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-06-2011
+Última reforma publicada DOF 17-12-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -39,15 +38,15 @@ LEY DE ASCENSOS DE LA ARMADA DE MEXICO
 
 #### ARTICULO 1o.
 
-La presente Ley tiene por objeto regular los ascensos del personal de la Armada de México y será aplicable en igualdad de oportunidades entre mujeres y hombres. Ascensos es el acto mediante el cual el Mando promueve al militar en servicio activo al grado superior en el orden jerárquico dentro de la escala que fija la Ley Orgánica de la Armada de México.
+La presente Ley tiene por objeto regular los ascensos del personal de la Armada de México y será aplicable en igualdad de oportunidades entre mujeres y hombres. Ascenso es el acto mediante el cual el Mando promueve al personal militar en servicio activo al grado superior en el orden jerárquico dentro de la escala que fija la Ley Orgánica de la Armada de México.
 
-*Artículo reformado DOF 26-01-2011*
+*Artículo reformado DOF 26-01-2011, 17-12-2025*
 
 #### ARTICULO 2o.
 
-Es facultad del Mando Supremo ascender a los Vicealmirantes, Contralmirantes, Capitanes de Navío y Capitanes de Fragata, de conformidad con lo dispuesto por el artículo 89, fracción IV de la Constitución Política de los Estados Unidos Mexicanos y la presente Ley.
+Es facultad del Mando Supremo ascender al personal de Vicealmirantes, Contralmirantes, Capitanes de Navío y Capitanes de Fragata, de conformidad con lo dispuesto por el artículo 89, fracción IV de la Constitución Política de los Estados Unidos Mexicanos y la presente Ley.
 
-*Artículo reformado DOF 27-08-2010*
+*Artículo reformado DOF 27-08-2010, 17-12-2025*
 
 #### ARTICULO 3o.
 
@@ -77,7 +76,9 @@ Los ascensos a que se refieren los artículos 3o. y 4o. de la presente Ley, ser�
 
 #### ARTICULO 6o.
 
-El personal de Oficiales de la milicia auxiliar solamente podrá ser ascendido por adecuación de grado en términos de lo dispuesto por la Ley Orgánica de la Armada de México, por méritos especiales o en los supuestos a que se refiere el artículo 37 de la presente Ley.
+El personal de Oficiales de la milicia auxiliar solamente podrá ser ascendido por adecuación de grado en términos de lo dispuesto por la Ley Orgánica de la Armada de México, por méritos especiales, de forma excepcional en tiempo de paz o en los supuestos a que se refiere el artículo 37 de la presente Ley.
+
+*Artículo reformado DOF 17-12-2025*
 
 #### ARTICULO 7o.
 
@@ -97,9 +98,9 @@ III.- Por méritos especiales.
 
 #### ARTICULO 9o.
 
-Cuando se obtenga un ascenso por méritos especiales o por las causas establecidas para tiempo de guerra, el ascendido deberá cumplir con lo previsto en esta Ley y demás disposiciones para ese grado, a efecto de poder tomar parte en promociones posteriores.
+Cuando se obtenga un ascenso por méritos especiales o por las causas establecidas para tiempo de guerra, el personal ascendido deberá cumplir con lo previsto en esta Ley y demás disposiciones para ese grado, a efecto de poder tomar parte en promociones posteriores.
 
-*Artículo reformado DOF 27-08-2010*
+*Artículo reformado DOF 27-08-2010, 17-12-2025*
 
 #### ARTICULO 10.
 
@@ -119,15 +120,17 @@ El personal naval que sea ascendido por haber obtenido alguna de las vacantes ex
 
 #### ARTICULO 13.
 
-El Alto Mando ordenará al Estado Mayor General de la Armada y a la unidad administrativa correspondiente, la formulación anual del escalafón de Almirantes, Capitanes y Oficiales de la milicia permanente, así como el del personal de la milicia auxiliar. Citados escalafones serán difundidos a todo el personal de la Institución.
+El Alto Mando ordenará a la Jefatura de Operaciones Navales y a la unidad administrativa correspondiente, la formulación anual del escalafón del personal de Almirantes, Capitanes y Oficiales de la milicia permanente, así como de la milicia auxiliar. Los citados escalafones serán difundidos a todo el personal de la Institución.
 
-*Artículo reformado DOF 27-08-2010*
+*Artículo reformado DOF 27-08-2010, 17-12-2025*
 
 #### ARTICULO 14.
 
 Los órganos asesores auxiliarán al Alto Mando en el proceso para calificar, seleccionar y proponer al personal naval para ascenso, de Marinero hasta Capitán de Corbeta. Para los ascensos de Capitán de Fragata hasta Vicealmirante, el Alto Mando se auxiliará de los órganos asesores designados para integrar el expediente y reunir los elementos de juicio relativos a los aspectos que determina el artículo 18 de esta Ley, los que serán sometidos a la consideración del Mando Supremo.
 
-Los órganos asesores para el proceso de ascensos serán el Estado Mayor General de la Armada y la Comisión Coordinadora para Ascensos en términos de las disposiciones aplicables.
+Los órganos asesores para el proceso de ascensos serán la Jefatura de Operaciones Navales y la Comisión Coordinadora para Ascensos en términos de las disposiciones aplicables.
+
+*Párrafo reformado DOF 17-12-2025*
 
 *Artículo reformado DOF 27-08-2010*
 
@@ -137,9 +140,9 @@ Los órganos asesores para el proceso de ascensos serán el Estado Mayor General
 
 #### ARTICULO 15.
 
-Los ascensos en tiempo de paz tienen por objeto cubrir las vacantes de la Armada de México con personal apto e idóneo para desempeñar las labores del grado inmediato superior.
+Los ascensos en tiempo de paz tienen por objeto cubrir las vacantes de la Armada de México con personal apto e idóneo para desempeñar las labores del grado inmediato superior, los cuales se determinarán en la promoción general regulada en el Reglamento de la presente Ley y en el Manual de Normas y Procedimientos de la Comisión Coordinadora correspondiente o de forma excepcional por el Alto Mando.
 
-*Artículo reformado DOF 27-08-2010*
+*Artículo reformado DOF 27-08-2010, 17-12-2025*
 
 #### ARTICULO 16.
 
@@ -163,15 +166,15 @@ Los ascensos a los grados de Capitán de Navío, Contralmirante, Vicealmirante y
 
 #### ARTICULO 19.
 
-Cuando un miembro de la Armada sea excluido por estar imposibilitado para participar en el concurso de selección por enfermedad u otras causas de fuerza mayor comprobadas, será convocado para determinar su derecho al ascenso, al desaparecer las causas que motivaron la exclusión, siempre y cuando pueda concursar dentro del periodo que al efecto se establezca.
+Cuando una persona militar de la Armada sea excluida por estar imposibilitada para participar en el concurso de selección por enfermedad u otras causas de fuerza mayor comprobadas, será convocada para determinar su derecho al ascenso, al desaparecer las causas que motivaron la exclusión, siempre y cuando pueda concursar dentro del periodo que al efecto se establezca.
 
-*Artículo reformado DOF 27-08-2010*
+*Artículo reformado DOF 27-08-2010, 17-12-2025*
 
 #### ARTICULO 20.
 
-Cuando un miembro de la Armada se encuentre en cualquiera de los supuestos siguientes, se considerará el grado que ostente como grado tope:
+Cuando una persona militar de la Armada se encuentre en cualquiera de los supuestos siguientes, se considerará el grado que ostente como grado tope:
 
-*Párrafo reformado DOF 27-08-2010*
+*Párrafo reformado DOF 27-08-2010, 17-12-2025*
 
 I.- Haber sido convocado por tres veces al concurso de selección para ascenso y renunciar a ellos;
 
@@ -181,15 +184,15 @@ III. Haber sido convocado y participado en tres concursos de selección para asc
 
 *Fracción reformada DOF 27-08-2010*
 
-IV. Cualquier combinación de las fracciones I, II y III anteriores que sumen tres de los supuestos indicados, ostentando el militar un mismo grado.
+IV.- Cualquier combinación de las fracciones I, II y III anteriores que sumen tres de los supuestos indicados y que la persona militar ostente un mismo grado.
 
-*Fracción reformada DOF 27-08-2010*
+*Fracción reformada DOF 27-08-2010, 17-12-2025*
 
 #### ARTICULO 21.
 
-El grado tope se comunicará por escrito, por el Estado Mayor General de la Armada al personal núcleo de los Cuerpos y por la Unidad Administrativa correspondiente al personal núcleo de los servicios y las escalas de los Cuerpos y Servicios.
+El grado tope se comunicará por escrito por la Jefatura de Operaciones Navales al personal núcleo de los Cuerpos y por la unidad administrativa correspondiente al personal núcleo de los servicios y las escalas de los Cuerpos y Servicios.
 
-*Artículo reformado DOF 27-08-2010*
+*Artículo reformado DOF 27-08-2010, 17-12-2025*
 
 ### CAPITULO II · De los ascensos de las clases y marinería
 
@@ -315,11 +318,11 @@ II. Personal de Capitanes de Fragata que no se encuentra en los supuestos que pr
 
 *Fracción reformada DOF 27-08-2010*
 
-III.- La lista de los Capitanes de Fragata se integrará conforme a los criterios establecidos en el artículo 18 de esta Ley.
+III.- La lista del personal de Capitanes de Fragata se integrará conforme a los criterios establecidos en el artículo 18 de esta Ley.
 
-Dicha lista será elaborada por el Estado Mayor General y los criterios establecidos corresponderán al grado del participante.
+Dicha lista será elaborada por la Jefatura de Operaciones Navales y los criterios establecidos corresponderán al grado de la persona participante.
 
-*Párrafo reformado DOF 27-08-2010*
+*Fracción reformada DOF 27-08-2010, 17-12-2025*
 
 ### CAPITULO V · De los ascensos de Almirantes
 
@@ -333,11 +336,11 @@ II. Personal de los grados de Capitán de Navío, Contralmirante y Vicealmirante
 
 *Fracción reformada DOF 27-08-2010*
 
-III.- La lista de los Capitanes de Navío, Contralmirantes y Vicealmirantes se integrará conforme a los criterios establecidos en el artículo 18 de esta Ley.
+III.- La lista del personal de Capitanes de Navío, Contralmirantes y Vicealmirantes se integrará conforme a los criterios establecidos en el artículo 18 de esta Ley.
 
-Dicha lista será elaborada por el Estado Mayor General y los criterios establecidos corresponderán al grado del participante.
+Dicha lista será elaborada por la Jefatura de Operaciones Navales y los criterios establecidos corresponderán al grado de la persona participante.
 
-*Párrafo reformado DOF 27-08-2010*
+*Fracción reformada DOF 27-08-2010, 17-12-2025*
 
 ### CAPITULO VI · Del concurso de selección para ascenso a Cabo hasta Capitán de Fragata
 
@@ -345,19 +348,17 @@ Dicha lista será elaborada por el Estado Mayor General y los criterios establec
 
 #### ARTICULO 34.
 
-El concurso de selección para ascenso tiene por objeto determinar el orden de prelación de los convocados, conforme a lo siguiente:
+El concurso de selección para ascenso tiene por objeto determinar el orden de prelación del personal convocado, conforme a lo siguiente:
 
-*Párrafo reformado DOF 27-08-2010*
+*Párrafo reformado DOF 27-08-2010, 17-12-2025*
 
 I. Para Clases y Marinería se determinará de acuerdo a los resultados de los exámenes que menciona el artículo 35 y conforme al Manual de Normas y Procedimientos de la Comisión Coordinadora correspondiente, y
 
 *Fracción reformada DOF 27-08-2010*
 
-II. Para Oficiales, incluyendo el ascenso de Capitán de Corbeta a Capitán de Fragata, se llevarán de acuerdo con el Manual de Normas y Procedimientos de la Comisión Coordinadora correspondiente. En el establecimiento del orden de prelación en cada grado, núcleo y escala, se atenderán los conceptos de mérito, aptitud, competencia profesional, conducta militar y civil, así como a los resultados de los exámenes que establece el artículo 35, correspondientes al grado que ostenta el convocado.
+II.- Para el personal de Oficiales y para el ascenso de Capitán de Corbeta a Capitán de Fragata, se llevará de acuerdo con el Manual de Normas y Procedimientos de la Comisión Coordinadora correspondiente. En el establecimiento del orden de prelación en cada grado, núcleo y escala, se atenderán los conceptos de mérito, aptitud, competencia profesional, conducta militar y civil, así como a los resultados de los exámenes que establece el artículo 35, correspondientes al grado que ostenta la persona convocada.
 
-*Fracción reformada DOF 27-08-2010*
-
-*Reforma DOF 27-08-2010: Derogó de la fracción II del artículo los entonces incisos a) a e)*
+*Fracción reformada DOF 27-08-2010, 17-12-2025*
 
 #### ARTICULO 35.
 
@@ -391,7 +392,9 @@ Las normas para el concurso de selección para ascenso se harán del conocimient
 
 #### ARTICULO 37.
 
-Los ascensos en tiempo de guerra se otorgarán a los miembros de la Armada de México, para:
+Los ascensos en tiempo de guerra se otorgarán al personal de la Armada de México, para:
+
+*Párrafo reformado DOF 17-12-2025*
 
 I.- Premiar actos de reconocido valor o de extraordinarios méritos en el desarrollo de operaciones de guerra;
 
@@ -433,7 +436,9 @@ Las propuestas para ascensos en los casos mencionados en el artículo anterior, 
 
 #### ARTICULO 43.
 
-El Estado Mayor General de la Armada efectuará el estudio para determinar si proceden o no la propuestas a que se refieren los artículos 38 y 42 de la presente Ley.
+La Jefatura de Operaciones Navales efectuará el estudio para determinar la procedencia de la propuesta a que se refieren los artículos 38 y 42 de la presente Ley.
+
+*Artículo reformado DOF 17-12-2025*
 
 #### ARTICULO 44.
 
@@ -441,13 +446,17 @@ Para ascender por méritos especiales, no se requiere que el personal reúna los
 
 #### ARTICULO 44 Bis.
 
-Cuando algún miembro del personal de la Armada de México pierda la vida como consecuencia de actos del servicio excepcionalmente meritorios, en condiciones de heroísmo, sobresaliente capacidad profesional o entrega total al servicio a la patria, el Consejo del Almirantazgo Reducido reunirá los elementos de juicio que acrediten las circunstancias extraordinarias y, de ser el caso, propondrá al Alto Mando el ascenso post mortem del militar.
+Cuando algún miembro del personal de la Armada de México pierda la vida como consecuencia de actos del servicio excepcionalmente meritorios, en condiciones de heroísmo, sobresaliente capacidad profesional o entrega total al servicio a la patria, el Consejo del Almirantazgo Reducido reunirá los elementos de juicio que acrediten las circunstancias extraordinarias y, de ser el caso, propondrá al Alto Mando el ascenso post mortem.
+
+*Párrafo reformado DOF 17-12-2025*
 
 De estimarlo procedente, el Alto Mando presentará a consideración del Mando Supremo el ascenso en cuestión.
 
 La Secretaría remitirá al Senado de la República, un informe que contenga las consideraciones y valoraciones para el otorgamiento de este tipo de ascensos, dentro de los tres meses siguientes al mismo.
 
-Los derechohabientes de los militares ascendidos en los términos del presente artículo, tendrán derecho a las prestaciones sociales correspondientes al grado inmediato superior concedido, independientemente de los años de servicio y años en el grado que haya cumplido.
+Las personas derechohabientes del personal militar ascendido en los términos del presente artículo, tendrán derecho a las prestaciones sociales correspondientes al grado inmediato superior concedido, independientemente de los años de servicio y años en el grado que haya cumplido.
+
+*Párrafo reformado DOF 17-12-2025*
 
 *Artículo adicionado DOF 01-06-2011*
 
@@ -479,15 +488,15 @@ V.- Pertenencia a la milicia permanente.
 
 #### ARTICULO 47.
 
-Los despachos de los Almirantes y Capitanes de Navío serán legalizados con las firmas del Mando Supremo y del Alto Mando y llevarán el gran sello de la Nación.
+Los despachos del personal de Almirantes y de Capitanes de Navío serán legalizados con las firmas del Mando Supremo y del Alto Mando y llevarán el gran sello de la Nación.
 
-*Artículo reformado DOF 27-08-2010*
+*Artículo reformado DOF 27-08-2010, 17-12-2025*
 
 #### ARTICULO 48.
 
-Los despachos de los Capitanes de Corbeta y Fragata, así como de los Oficiales, serán legalizados con las firmas del Alto Mando y de los servidores públicos de las Unidades Administrativas correspondientes.
+Los despachos del personal con el grado de Capitán de Corbeta y Fragata, así como de la categoría de Oficiales, serán legalizados con las firmas del Alto Mando y de las personas servidoras públicas de las unidades administrativas correspondientes.
 
-*Artículo reformado DOF 27-08-2010*
+*Artículo reformado DOF 27-08-2010, 17-12-2025*
 
 ### CAPITULO II · Nombramientos
 
@@ -553,7 +562,9 @@ X.- Suspenso en sus derechos escalafonarios para fines de ascenso determinado po
 
 #### ARTICULO 52.
 
-Inconformidad es la acción que ejerce el militar ante la Junta Naval por sentirse afectado en sus derechos por exclusión del concurso de selección para ascenso o por postergación.
+El personal naval podrá interponer el recurso de inconformidad ante la Junta Naval por sentirse afectado en sus derechos, por exclusión del concurso de selección para ascenso o por postergación.
+
+*Artículo reformado DOF 17-12-2025*
 
 #### ARTICULO 53.
 
@@ -561,17 +572,23 @@ El personal de la Armada de México tendrá un plazo de 30 días naturales sigui
 
 #### ARTICULO 54.
 
-En caso de procedencia de la inconformidad por exclusión, el Alto Mando ordenará la evaluación del interesado colocándolo en el orden de prelación que le corresponda. Si ya fue efectuada la promoción y hubiere obtenido un lugar con derecho a alguna de las vacantes existentes, la situación de exclusión del concurso de selección para ascenso, será considerada como postergación.
+En caso de procedencia del recurso de inconformidad por exclusión, el Alto Mando ordenará que se incluya al personal interesado en el proceso de selección, debiendo realizar las evaluaciones que correspondan, aun si ya finalizaron los periodos que se establezcan para tal fin, colocándolo en el orden de prelación que le corresponda.
 
-*Artículo reformado DOF 27-08-2010*
+En el caso de que haya concluido la promoción y derivado del resultado de las evaluaciones obtenga un lugar con derecho a alguna de las vacantes existentes, la situación de exclusión del concurso de selección para ascenso será considerada como postergación, con los efectos señalados en el artículo 55 de la presente Ley.
+
+*Artículo reformado DOF 27-08-2010, 17-12-2025*
 
 #### ARTICULO 55.
 
-En caso de procedencia de la inconformidad por postergación, se ordenará el ascenso del postergado conservando sus derechos de antigüedad y lugar escalafonario, debiendo retribuírsele las diferencias de haberes y demás percepciones que haya dejado de recibir.
+En caso de procedencia de la inconformidad por postergación, se ordenará el ascenso del personal postergado quien no perderá su antigüedad, ni su lugar escalafonario correspondiente en el nuevo grado y se le retribuirán las diferencias de haberes y demás percepciones que haya dejado de recibir.
+
+*Artículo reformado DOF 17-12-2025*
 
 #### ARTICULO 56.
 
-Cuando la Junta Naval emita dictamen de no procedencia, se le hará comunicación debidamente fundada y motivada al que se inconformó, si persistiera la inconformidad, la resolución emitida por la Junta Naval será analizada por el Consejo del Almirantazgo Reducido, sin que proceda en este caso, recurso posterior.
+Cuando la Junta Naval emita dictamen de no procedencia, se le hará comunicación debidamente fundada y motivada al personal que se inconformó, si persistiera la inconformidad, la resolución emitida por la Junta Naval será analizada por el Consejo del Almirantazgo Reducido, sin que proceda en este caso, recurso posterior.
+
+*Artículo reformado DOF 17-12-2025*
 
 ## TRANSITORIOS
 
@@ -672,3 +689,25 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D. F., a 27 de abril de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. María de Jesús Aguirre Maldonado, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta y uno de mayo de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Ascensos de la Armada de México.
+
+*Publicado en el Diario Oficial de la Federación el 17 de diciembre de 2025*
+
+**Artículo Único.-** Se reforman los artículos 1o; 2o; 6o; 9o; 13; 14, párrafo segundo; 15; 19; 20, párrafo primero y fracción IV; 21; 32, fracción III; 33, fracción III; 34, párrafo primero y fracción II; 37, párrafo primero; 43; 44 Bis, párrafos primero y cuarto; 47; 48; 52; 54; 55 y 56 y se adiciona al artículo 54, un párrafo segundo, de la Ley de Ascensos de la Armada de México, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Ejecutivo Federal expedirá las modificaciones del Reglamento de la presente Ley y demás disposiciones administrativas que resulten necesarias para el cumplimiento del presente Decreto, en un plazo que no excederá de 180 días naturales, contados a partir del día siguiente de su publicación.
+
+**Tercero.-** Las erogaciones que deriven por la implementación del presente Decreto se cubrirán con cargo al presupuesto aprobado de la Secretaría de Marina, por lo que no se autorizarán ampliaciones líquidas de recursos a su presupuesto en el presente ejercicio fiscal ni en años subsecuentes.
+
+**Cuarto.-** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto, relacionados con las modificaciones a los preceptos legales contemplados en la misma, se resolverán de conformidad con las disposiciones que les dieron origen.
+
+Ciudad de México, a 9 de diciembre de 2025.- Dip. Kenia López Rabadán, Presidenta.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Alan Sahir Márquez Becerra, Secretario.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de diciembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
