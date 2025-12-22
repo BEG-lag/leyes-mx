@@ -3,12 +3,11 @@ title: Ley del Impuesto Especial sobre Producción y Servicios
 abbreviation: LIEPS
 slug: lieps
 published_dof: 1980-12-30
-last_reform_dof: 2023-12-22
-articles: 67
+last_reform_dof: 2025-12-22
+articles: 70
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIEPS.doc
-archived: https://web.archive.org/web/20240405093802/https://www.diputados.gob.mx/LeyesBiblio/doc/LIEPS.doc
-source_sha256: 0979ff50f960ec78b50b074fd94f59405ffbf195924903c257f10166b4fdca58
-retrieved: 2024-04-05
+source_sha256: 44bca4ca1933490ab4ecf8e1196040ac5c75b460a0fe17b8ecf34c0109d2c576
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lieps.htm
 history_since: 2005-12-23
 ---
@@ -19,9 +18,11 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 12-11-2021
+Última reforma publicada DOF 07-11-2025
 
-Cuotas actualizadas por Acuerdo DOF 22-12-2023
+Cuotas actualizadas por Acuerdo DOF 22-12-2025
+
+> Nota de vigencia: La cuota establecida en el segundo párrafo del inciso C), de la fracción I, del artículo 2o. de esta Ley, publicada en el DOF 07-11-2025, entrará en vigor el 1 de enero de 2030.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -55,7 +56,9 @@ El impuesto se calculará aplicando a los valores a que se refiere este ordenami
 
 *Párrafo reformado DOF 23-12-2005*
 
-La Federación, el Distrito Federal, los Estados, los Municipios, los organismos descentralizados o cualquier otra persona, aunque conforme a otras leyes o decretos no causen impuestos federales o estén exentos de ellos, deberán aceptar la traslación del impuesto especial sobre producción y servicios y, en su caso, pagarlo y trasladarlo, de acuerdo con los preceptos de esta Ley.
+La Federación, la Ciudad de México, los Estados, los Municipios, los organismos descentralizados o cualquier otra persona, aunque conforme a otras leyes o decretos no causen impuestos federales o estén exentos de ellos, deberán aceptar la traslación del impuesto especial sobre producción y servicios y, en su caso, pagarlo y trasladarlo, de acuerdo con los preceptos de esta Ley.
+
+*Párrafo reformado DOF 07-11-2025*
 
 El impuesto a que hace referencia esta Ley no se considera violatorio de precios o tarifas, incluyendo los oficiales.
 
@@ -89,29 +92,29 @@ B) Alcohol, alcohol desnaturalizado y mieles incristalizables. 50%
 
 *Inciso reformado DOF 31-12-2003*
 
-C) Tabacos labrados:
+C) Tabacos labrados y otros:
 
-1\. Cigarros. 160%
+1\. Cigarros. 200%
 
-*Numeral reformado DOF 27-12-2006*
+2\. Puros y otros tabacos labrados. 200%
 
-2\. Puros y otros tabacos labrados. 160%
+3\. Puros y otros tabacos labrados hechos enteramente a mano. 32%
 
-*Numeral reformado DOF 27-12-2006*
+4\. Otros productos que contengan nicotina. 100%
 
-3\. Puros y otros tabacos labrados hechos enteramente a mano. 30.4%
+*Párrafo con numerales reformado DOF 27-12-2006, 07-11-2025*
 
-*Numeral adicionado DOF 27-12-2006*
-
-Adicionalmente a las tasas establecidas en este numeral, se pagará una cuota de \$0.6166 por cigarro enajenado o importado. Para los efectos de esta Ley se considera que el peso de un cigarro equivale a 0.75 gramos de tabaco, incluyendo el peso de otras sustancias con que esté mezclado el tabaco.
+Adicionalmente a las tasas establecidas en este numeral, se pagará una cuota de \$1.1584 por cigarro enajenado o importado. Para los efectos de esta Ley se considera que el peso de un cigarro equivale a 0.75 gramos de tabaco, incluyendo el peso de otras sustancias con que esté mezclado el tabaco. También se considera que un cigarro contiene 8 miligramos de nicotina.
 
 *Párrafo adicionado DOF 27-11-2009. Reformado DOF 19-11-2010*
 
-Cuota del párrafo actualizada por acuerdo DOF 24-12-2019, 24-12-2020, 23-12-2021, 28-12-2022, 22-12-2023
+Cuota del párrafo actualizada por acuerdo DOF 24-12-2019, 24-12-2020, 23-12-2021, 28-12-2022, 22-12-2023, 27-12-2024
 
-Tratándose de los tabacos labrados no considerados en el párrafo anterior, con excepción de puros y otros tabacos labrados hechos enteramente a mano, se aplicará la cuota mencionada en dicho párrafo al resultado de dividir el peso total de los tabacos labrados enajenados o importados, entre 0.75. Para tal efecto se deberá incluir el peso de otras sustancias con que esté mezclado el tabaco. No se deberá considerar el filtro ni el papel o cualquier otra sustancia que no contenga tabaco, con el que estén envueltos los referidos tabacos labrados.
+*Párrafo reformado DOF 07-11-2025*
 
-*Párrafo adicionado DOF 27-11-2009. Reformado DOF 11-12-2013*
+Tratándose de los tabacos labrados no considerados en el párrafo anterior, con excepción de puros y otros tabacos labrados hechos enteramente a mano, se aplicará la cuota mencionada en dicho párrafo al resultado de dividir el peso total de los tabacos labrados enajenados o importados, entre 0.75. Para tal efecto se deberá incluir el peso de otras sustancias con que esté mezclado el tabaco. No se deberá considerar el filtro ni el papel o cualquier otra sustancia que no contenga tabaco, con el que estén envueltos los referidos tabacos labrados. Tratándose de otros productos que contengan nicotina, se aplicará la referida cuota al resultado de dividir el contenido de nicotina que contengan dichos productos, entre 8, sin considerar cualquier otra sustancia que no contenga nicotina con la que estén elaborados.
+
+*Párrafo adicionado DOF 27-11-2009. Reformado DOF 11-12-2013, 07-11-2025*
 
 La cuota a que se refieren los párrafos anteriores, se actualizará anualmente y entrará en vigor a partir del 1 de enero de cada año, con el factor de actualización correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquél por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación durante el mes de diciembre de cada año, así como la cuota actualizada, misma que se expresará hasta el diezmilésimo.
 
@@ -121,33 +124,33 @@ D) Combustibles automotrices:
 
 1\. Combustibles fósiles Cuota Unidad de medida
 
-a. Gasolina menor a 91 octanos 6.1752 pesos por litro.
+a. Gasolina menor a 91 octanos 6.7001 pesos por litro.
 
 *Inciso reformado DOF 09-12-2019*
 
 Cuota del inciso actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021,
 
-28-12-2022, 22-12-2023
+28-12-2022, 22-12-2023, 27-12-2024, 22-12-2025
 
-b. Gasolina mayor o igual a 91 octanos 5.2146 pesos por litro.
+b. Gasolina mayor o igual a 91 octanos 5.6579 pesos por litro.
 
 *Inciso reformado DOF 09-12-2019*
 
 Cuota del inciso actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021,
 
-28-12-2022, 22-12-2023
+28-12-2022, 22-12-2023, 27-12-2024, 22-12-2025
 
-c. Diésel 6.7865 pesos por litro.
+c. Diésel 7.3634 pesos por litro.
 
 Cuota del inciso actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021,
 
-28-12-2022, 22-12-2023
+28-12-2022, 22-12-2023, 27-12-2024, 22-12-2025
 
-2\. Combustibles no fósiles 5.2146 pesos por litro.
+2\. Combustibles no fósiles 5.6579 pesos por litro.
 
 Cuota del numeral actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2020, 23-12-2021, 28-12-2022,
 
-22-12-2023
+22-12-2023, 27-12-2024, 22-12-2025
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción en que corresponda a dichas fracciones respecto de la unidad de medida.
 
@@ -173,36 +176,36 @@ F) Bebidas energetizantes, así como concentrados, polvos y jarabes para prepara
 
 *Inciso derogado DOF 30-12-2002. Adicionado DOF 19-11-2010*
 
-G) Bebidas saborizadas; concentrados, polvos, jarabes, esencias o extractos de sabores, que al diluirse permitan obtener bebidas saborizadas; y jarabes o concentrados para preparar bebidas saborizadas que se expendan en envases abiertos utilizando aparatos automáticos, eléctricos o mecánicos, siempre que los bienes a que se refiere este inciso contengan cualquier tipo de azúcares añadidos.
+G) Bebidas saborizadas; concentrados, polvos, jarabes, esencias o extractos de sabores, que al diluirse permitan obtener bebidas saborizadas; y jarabes o concentrados para preparar bebidas saborizadas que se expendan en envases abiertos utilizando aparatos automáticos, eléctricos o mecánicos, siempre que los bienes a que se refiere este inciso contengan cualquier tipo de azúcares o edulcorantes añadidos.
 
-La cuota aplicable será de \$1.5737 por litro. Tratándose de concentrados, polvos, jarabes, esencias o extractos de sabores, el impuesto se calculará tomando en cuenta el número de litros de bebidas saborizadas que, de conformidad con las especificaciones del fabricante, se puedan obtener.
+Las cuotas aplicables serán de \$3.0818 por litro cuando se trate de bebidas saborizadas que contengan cualquier tipo de azúcares añadidos y de \$1.5000 por litro cuando contengan cualquier tipo de edulcorantes añadidos. Tratándose de concentrados, polvos, jarabes, esencias o extractos de sabores, el impuesto se calculará tomando en cuenta el número de litros de bebidas saborizadas que, de conformidad con las especificaciones del fabricante, se puedan obtener.
 
-Cuota del párrafo actualizada por Resolución Miscelánea Fiscal DOF 29-12-2017. Cuota actualizada por acuerdo DOF 24-12-2019, 24-12-2020, 23-12-2021, 28-12-2022, 22-12-2023
+Lo dispuesto en este inciso también será aplicable a los bienes mencionados en el inciso F) de esta fracción, cuando contengan azúcares o edulcorantes añadidos, en adición al impuesto establecido en dicho inciso F).
 
-Lo dispuesto en este inciso también será aplicable a los bienes mencionados en el inciso F) de esta fracción, cuando contengan azúcares añadidos, en adición al impuesto establecido en dicho inciso F).
+Las cuotas a que se refiere este inciso se actualizarán anualmente y entrarán en vigor a partir del 1 de enero de cada año, con el factor de actualización correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquél por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación durante el mes de diciembre de cada año, así como las cuotas actualizadas, mismas que se expresarán hasta el diezmilésimo.
 
-La cuota a que se refiere este inciso se actualizará anualmente y entrará en vigor a partir del 1 de enero de cada año, con el factor de actualización correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquél por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación durante el mes de diciembre de cada año, así como la cuota actualizada, misma que se expresará hasta el diezmilésimo.
+*Inciso reformado DOF 30-12-2002, 31-12-2003. Derogado DOF 27-12-2006. Adicionado DOF 11-12-2013. Reformado DOF 09-12-2019*
 
-*Párrafo reformado DOF 09-12-2019*
+Cuota del inciso actualizada por Resolución Miscelánea Fiscal DOF 29-12-2017. Cuota actualizada por acuerdo DOF 24-12-2019, 24-12-2020, 23-12-2021, 28-12-2022, 22-12-2023, 27-12-2024
 
-*Inciso reformado DOF 30-12-2002, 31-12-2003. Derogado DOF 27-12-2006. Adicionado DOF 11-12-2013*
+*Inciso reformado DOF 07-11-2025*
 
 H) Combustibles Fósiles Cuota Unidad de medida
 
 |   |   |   |
 |---|---|---|
-| 1\. Propano | 9.3315 | centavos por litro. |
-| 2\. Butano | 12.0759 | centavos por litro. |
-| 3\. Gasolinas y gasavión | 16.3677 | centavos por litro. |
-| 4\. Turbosina y otros kerosenos | 19.5488 | centavos por litro. |
-| 5\. Diesel | 19.8607 | centavos por litro. |
-| 6\. Combustóleo | 21.1956 | centavos por litro. |
-| 7\. Coque de petróleo | 24.6014 | pesos por tonelada. |
-| 8\. Coque de carbón | 57.6738 | pesos por tonelada. |
-| 9\. Carbón mineral | 43.4269 | pesos por tonelada. |
-| 10\. Otros combustibles fósiles | 62.7762 | pesos por tonelada de carbono que contenga el combustible. |
+| 1\. Propano | 10.1248 | centavos por litro. |
+| 2\. Butano | 13.1025 | centavos por litro. |
+| 3\. Gasolinas y gasavión | 17.7591 | centavos por litro. |
+| 4\. Turbosina y otros kerosenos | 21.2108 | centavos por litro. |
+| 5\. Diesel | 21.5491 | centavos por litro. |
+| 6\. Combustóleo | 22.9975 | centavos por litro. |
+| 7\. Coque de petróleo | 26.6930 | pesos por tonelada. |
+| 8\. Coque de carbón | 62.5771 | pesos por tonelada. |
+| 9\. Carbón mineral | 47.1189 | pesos por tonelada. |
+| 10\. Otros combustibles fósiles | 68.1134 | pesos por tonelada de carbono que contenga el combustible. |
 
-Cuotas del inciso H) actualizadas por acuerdo DOF 22-12-2014, 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021, 28-12-2022, 22-12-2023
+Cuotas del inciso H) actualizadas por acuerdo DOF 22-12-2014, 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021, 28-12-2022, 22-12-2023, 27-12-2024, 22-12-2025
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción que corresponda a dichas fracciones respecto de la unidad de medida de que se trate.
 
@@ -267,19 +270,43 @@ El Servicio de Administración Tributaria, mediante reglas de carácter general,
 
 *Inciso adicionado DOF 11-12-2013*
 
+K) Videojuegos con contenido violento, extremo o para adulto, no apto para personas menores de 18 años, en formato físico, siempre que la enajenación se efectúe al público en general 8%
+
+Lo dispuesto en este inciso no será aplicable tratándose de la importación de los videojuegos mencionados.
+
+*Inciso adicionado DOF 07-11-2025*
+
 II. En la prestación de los siguientes servicios:
 
 A) Comisión, mediación, agencia, representación, correduría, consignación y distribución, con motivo de la enajenación de los bienes señalados en los incisos A), B), C), F), I) y J) de la fracción I de este artículo. En estos casos, la tasa aplicable será la que le corresponda a la enajenación en territorio nacional del bien de que se trate en los términos que para tal efecto dispone esta Ley. No se pagará el impuesto cuando los servicios a que se refiere este inciso, sean con motivo de las enajenaciones de bienes por los que no se esté obligado al pago de este impuesto en los términos del artículo 8o. de la propia Ley.
 
 *Inciso reformado DOF 27-12-2006, 19-11-2010, 11-12-2013*
 
-B) Realización de juegos con apuestas y sorteos, independientemente del nombre con el que se les designe, que requieran permiso de conformidad con lo dispuesto en la Ley Federal de Juegos y Sorteos y su Reglamento, los que realicen los organismos descentralizados, así como la realización de juegos o concursos en los que el premio se obtenga por la destreza del participante en el uso de máquinas, que en el desarrollo de aquéllos utilicen imágenes visuales electrónicas como números, símbolos, figuras u otras similares, que se efectúen en el territorio nacional. Quedan comprendidos en los juegos con apuestas, aquéllos en los que sólo se reciban, capten, crucen o exploten apuestas. Asimismo, quedan comprendidos en los sorteos, los concursos en los que se ofrezcan premios y en alguna etapa de su desarrollo intervenga directa o indirectamente el azar. 30%
+B) Realización de juegos con apuestas y sorteos, independientemente del nombre con el que se les designe, que requieran permiso de conformidad con lo dispuesto en la Ley Federal de Juegos y Sorteos y su Reglamento, los que realicen los organismos descentralizados, así como la realización de juegos o concursos en los que el premio se obtenga por la destreza del participante en el uso de máquinas, que en el desarrollo de aquéllos utilicen imágenes visuales electrónicas como números, símbolos, figuras u otras similares, que se efectúen en el territorio nacional. Quedan comprendidos en los juegos con apuestas, aquéllos en los que sólo se reciban, capten, crucen o exploten apuestas. Asimismo, quedan comprendidos en los sorteos, los concursos en los que se ofrezcan premios y en alguna etapa de su desarrollo intervenga directa o indirectamente el azar. . 50%
 
-*Inciso derogado DOF 31-12-2003. Adicionado DOF 01-10-2007. Reformado DOF 27-11-2009*
+También quedan comprendidos en este inciso, los juegos con apuestas y sorteos que se realicen a través de Internet o medios electrónicos por residentes en el extranjero sin establecimiento en México en términos del artículo 18-B, primer párrafo, fracciones I y II de la Ley del Impuesto al Valor Agregado. Para efectos de este párrafo, los residentes en el extranjero o, en su caso, las plataformas digitales de intermediación a que se refieren los artículos 1o.-A BIS y 18-B, fracción II de la Ley del Impuesto al Valor Agregado, deberán cumplir con las obligaciones establecidas en los artículos 5o.-A BIS y 20-A de esta Ley, según corresponda, por los servicios digitales a que se refiere este párrafo.
+
+La omisión en el pago del impuesto o del entero de las retenciones que, en su caso, deban efectuar y en la presentación de la declaración de pago y de la información, a que se refieren este inciso y el artículo 5o.-A BIS de esta Ley, se sancionará de conformidad con lo dispuesto en la presente Ley y en el Código Fiscal de la Federación.
+
+Asimismo, el incumplimiento a las obligaciones a que se refiere el párrafo anterior y las fracciones III, inciso a) y IV, inciso a) del artículo 20-A de esta Ley, dará lugar al bloqueo temporal del acceso al servicio digital del prestador de los servicios digitales, bloqueo que se realizará de conformidad con lo dispuesto en los artículos 18-H BIS a 18-H QUINTUS de la Ley del Impuesto al Valor Agregado.
+
+*Inciso derogado DOF 31-12-2003. Adicionado DOF 01-10-2007. Reformado DOF 27-11-2009, 07-11-2025*
 
 C) Los que se proporcionen en territorio nacional a través de una o más redes públicas de telecomunicaciones. 3%
 
 *Inciso adicionado DOF 27-11-2009*
+
+D) Los que se proporcionen en territorio nacional que permitan el acceso o descarga de videojuegos con contenido violento, extremo o para adulto, no apto para personas menores de 18 años, proporcionados por residentes en el extranjero sin establecimiento en México y residentes en el país, en términos del artículo 18-B, primer párrafo y fracción I de la Ley del Impuesto al Valor Agregado, en los siguientes supuestos: 8%
+
+1\. El acceso o descarga permitido directamente por el prestador del servicio digital.
+
+2\. El acceso o descarga permitido a través de plataformas digitales de intermediación a que se refieren los artículos 1o.-A BIS y 18-B, fracción II de la Ley del Impuesto al Valor Agregado.
+
+Quedan comprendidos en este inciso los videojuegos con contenido violento, extremo o para adulto, no apto para personas menores de 18 años, cuyo acceso o descarga se realice sin el pago de una contraprestación, pero que oferten cualquier contenido adicional dentro del videojuego. En este caso, la tasa se aplicará sobre el precio pagado por el contenido adicional.
+
+Cuando el acceso o descarga a que se refiere este inciso, se realice mediante el pago de una membresía o suscripción, periódica o no, que dé acceso a un catálogo de videojuegos que incluya videojuegos con contenido violento, extremo o para adulto, no apto para personas menores de 18 años, ya sea exclusivamente o conjuntamente con otro tipo de contenido o servicio digital, la tasa se aplicará únicamente al precio que corresponda por el acceso o descarga de cada videojuego por el que se deba pagar el impuesto en términos de este inciso, siempre que en el comprobante respectivo se haga la separación de cada uno de ellos. Cuando no se haga la separación mencionada, la contraprestación cobrada se entenderá que corresponde a un 70% del monto de los servicios a que se refiere este inciso, en cuyo caso dicho impuesto no podrá ser menor que el que corresponda al servicio digital de videojuegos que se hubiera pagado de manera separada al precio de la membresía o suscripción.
+
+*Inciso adicionado DOF 07-11-2025*
 
 III. En la exportación definitiva que realicen las empresas residentes en el país en los términos de la Ley Aduanera, de los bienes a que se refiere la fracción I, inciso J) de este artículo, siempre que sean fabricantes o productoras de dichos bienes y hayan utilizado insumos gravados de conformidad con el inciso J) citado, por los que hayan pagado el impuesto en la importación o les hayan trasladado el gravamen en la adquisición de los mismos 0%
 
@@ -295,27 +322,27 @@ Las exportaciones a las que se les aplica la tasa del 0%, producirán los mismos
 
 Sin perjuicio de lo dispuesto en el artículo 2o., fracción I, incisos D), y H), en la enajenación de gasolinas y diésel en el territorio nacional, se aplicarán las cuotas siguientes:
 
-I. Gasolina menor a 91 octanos 54.5050 centavos por litro.
+I. Gasolina menor a 91 octanos 59.1390 centavos por litro.
 
 *Fracción reformada DOF 09-12-2019*
 
 Cuota de la fracción actualizada por acuerdo DOF 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021,
 
-28-12-2022, 22-12-2023
+28-12-2022, 22-12-2023, 27-12-2024, 22-12-2025
 
-II. Gasolina mayor o igual a 91 octanos 66.5062 centavos por litro.
+II. Gasolina mayor o igual a 91 octanos 72.1605 centavos por litro.
 
 *Fracción reformada DOF 09-12-2019*
 
 Cuota de la fracción actualizada por acuerdo DOF 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021,
 
-28-12-2022, 22-12-2023
+28-12-2022, 22-12-2023, 27-12-2024, 22-12-2025
 
-III. Diésel 45.2358 centavos por litro.
+III. Diésel 49.0817 centavos por litro.
 
 Cuota de la fracción actualizada por acuerdo DOF 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019, 24-12-2020, 23-12-2021,
 
-28-12-2022, 22-12-2023
+28-12-2022, 22-12-2023, 27-12-2024, 22-12-2025
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción en que corresponda a dichas fracciones respecto de la unidad de medida.
 
@@ -486,13 +513,19 @@ VII. Alcohol desnaturalizado, la solución acuosa de etanol con las impurezas qu
 
 *Fracción reformada DOF 18-11-2015*
 
-VIII. Tabacos labrados:
+VIII. Tabacos labrados y otros:
+
+*Párrafo reformado DOF 07-11-2025*
 
 a) Cigarros, los cigarros con o sin filtro, elaborados con mezcla de tabacos rubios o de tabacos obscuros, envueltos con papel o cualquier otra sustancia que no contenga tabaco.
 
 b) Puros, los tabacos labrados confeccionados y enrollados al 100% con hojas de tabaco o cualquier otra sustancia que contenga tabaco.
 
 c) Otros tabacos labrados, los que no están comprendidos en los incisos anteriores. Se consideran tabacos labrados, entre otros, a los tabacos cernidos, picados, de hebra, de mascar, así como al rapé.
+
+d) Otros productos que contengan nicotina, los que contengan nicotina ya sea natural o artificial, cualquiera que sea su presentación, independientemente de que pudieran contener otras sustancias en su elaboración, que no contengan tabaco cortado, molido, en polvo o en hoja y no estén diseñados para calentarse o quemarse.
+
+*Inciso adicionado DOF 07-11-2025*
 
 IX. Para los efectos de lo dispuesto en los artículos 2o., fracción I, incisos D) y H), y 2o.-A de esta Ley se entenderá por:
 
@@ -552,9 +585,9 @@ Se consideran concentrados, polvos y jarabes para preparar bebidas energetizante
 
 *Fracción adicionada DOF 19-11-2010*
 
-XVIII. Bebidas saborizadas, las bebidas no alcohólicas elaboradas por la disolución en agua de cualquier tipo de azúcares y que pueden incluir ingredientes adicionales tales como saborizantes, naturales, artificiales o sintéticos, adicionados o no, de jugo, pulpa o néctar, de frutas o de verduras o de legumbres, de sus concentrados o extractos y otros aditivos para alimentos, y que pueden estar o no carbonatadas.
+XVIII. Bebidas saborizadas, las bebidas no alcohólicas elaboradas por la disolución en agua de cualquier tipo de azúcares o edulcorantes y que pueden incluir ingredientes adicionales tales como saborizantes naturales, artificiales o sintéticos, adicionados o no, de jugo, pulpa o néctar, de frutas o de verduras o de legumbres, de sus concentrados o extractos y otros aditivos para alimentos, y que pueden estar o no carbonatadas.
 
-*Fracción adicionada DOF 11-12-2013*
+*Fracción adicionada DOF 11-12-2013. Reformada DOF 07-11-2025*
 
 XIX. Concentrados, polvos y jarabes, esencias o extractos de sabores, que permitan obtener bebidas saborizadas, a los productos con o sin edulcorantes o saboreadores, naturales, artificiales o sintéticos, adicionados o no, de jugo, pulpa o néctar, de frutas, de verduras o legumbres y otros aditivos para alimentos.
 
@@ -563,6 +596,10 @@ XIX. Concentrados, polvos y jarabes, esencias o extractos de sabores, que permit
 XX. Azúcares, a los monosacáridos, disacáridos y polisacáridos, siempre que en este último caso se utilicen como edulcorantes con aporte calórico.
 
 *Fracción adicionada DOF 11-12-2013*
+
+XX BIS. Edulcorante, sustancia natural o artificial que se adiciona a las bebidas para impartir un sabor dulce a los productos, diferentes de los azúcares a que se refiere la fracción XX de este artículo.
+
+*Fracción adicionada DOF 07-11-2025*
 
 XXI. Suero oral, la preparación en agua que exclusivamente contenga todas y cada una de las siguientes substancias: glucosa anhidra, cloruro de potasio, cloruro de sodio y citrato trisódico.
 
@@ -660,6 +697,14 @@ XXXVII. Establecimientos de consumo final, a las cantinas, bares, cervecerías, 
 
 *Fracción adicionada DOF 12-11-2021*
 
+XXXVIII. Videojuego con contenido violento, extremo o para adulto, no apto para personas menores de 18 años, aquellos que se clasifiquen como tales por contener violencia intensa o escenas prolongadas de violencia intensa, derramamiento de sangre, contenido sexual o contenido sexual gráfico, lenguaje fuerte o apuestas con moneda real.
+
+*Fracción adicionada DOF 07-11-2025*
+
+XXXIX. Contenido adicional dentro del videojuego, todo contenido digital que complementa el videojuego por el que se paga una contraprestación, que pudiendo ser descargable o no, se utilice como elemento interactivo dentro del videojuego, como serían productos digitales o promocionales, que permitan mejorar la experiencia del adquirente, entre otros: nuevos escenarios, niveles, personajes, armas o modos de juegos.
+
+*Fracción adicionada DOF 07-11-2025*
+
 *Fe de erratas al artículo DOF 17-04-1981. Reformado DOF 31-12-1981, 31-12-1982, 31-12-1985, 28-12-1989, 26-12-1990, 20-12-1991,*
 
 20-07-1992, 03-12-1993, 28-12-1994, 29-12-1997, 29-05-1998, 31-12-1998, 31-12-1999, 01-01-2002
@@ -728,9 +773,9 @@ El derecho al acreditamiento es personal para los contribuyentes de este impuest
 
 El impuesto se calculará mensualmente y se pagará a más tardar el día 17 del mes siguiente a aquél al que corresponda el pago, excepto en el caso de importaciones de bienes en el que se estará a lo dispuesto en los artículos 15 y 16 de esta Ley, según se trate. Los pagos mensuales se realizarán en los términos que al efecto se establezcan en esta Ley y tendrán el carácter de definitivos.
 
-El pago mensual será la diferencia que resulte de restar a la cantidad que se obtenga de aplicar la tasa que corresponda en los términos del artículo 2o. de esta Ley a las contraprestaciones efectivamente percibidas en el mes de que se trate, por la enajenación de bienes o la prestación de servicios gravados por esta Ley, el impuesto pagado en el mismo mes por la importación de dichos bienes, así como el impuesto que resulte acreditable en el mes de que se trate de conformidad con el artículo 4o. de esta Ley. Tratándose de la cuota a que se refieren los párrafos segundo y tercero del inciso C), de la fracción I, del artículo 2o. de esta Ley, el pago mensual será la cantidad que se obtenga de aplicar la cuota que corresponda a los cigarros enajenados en el mes, o la que se obtenga de aplicar esa cuota al resultado de dividir el peso total de los otros tabacos labrados enajenados en el mes, entre 0.75, disminuidas dichas cantidades, en su caso, con el impuesto pagado en el mismo mes al aplicar la cuota correspondiente con motivo de la importación de los cigarros u otros tabacos labrados, en los términos del segundo párrafo del artículo 4o. de esta Ley. En el caso de la cuota a que se refiere el inciso G), de la fracción I, del artículo 2o. de esta Ley, el pago mensual será la cantidad que se obtenga de aplicar la cuota a los litros de bebidas saborizadas enajenadas en el mes o al total de litros que se puedan obtener por los concentrados, polvos, jarabes, esencias o extractos de sabores enajenados en el mes, según corresponda, disminuida con el impuesto pagado en el mismo mes con motivo de la importación de dichos bienes o el trasladado en la adquisición de los bienes citados. Tratándose de los bienes a que se refieren los incisos D) y H), de la fracción I, del artículo 2o. de esta Ley, el pago mensual será la cantidad que se obtenga de aplicar las cuotas que correspondan a las unidades de medida de dichos bienes, enajenados en el mes, disminuida con el impuesto pagado en el mismo mes al aplicar las cuotas correspondientes con motivo de la importación de esos bienes y, en el caso de los bienes a que se refiere el inciso D) antes citado, el impuesto trasladado en la adquisición de bienes de la misma clase, en términos del segundo párrafo del artículo 4o. de esta Ley. Tratándose de los bienes a que se refiere el artículo 2o.-A de esta Ley, el pago mensual será la cantidad que se obtenga de aplicar las cuotas que correspondan a los litros de combustible enajenados.
+El pago mensual será la diferencia que resulte de restar a la cantidad que se obtenga de aplicar la tasa que corresponda en los términos del artículo 2o. de esta Ley a las contraprestaciones efectivamente percibidas en el mes de que se trate, por la enajenación de bienes o la prestación de servicios gravados por esta Ley, el impuesto pagado en el mismo mes por la importación de dichos bienes, así como el impuesto que resulte acreditable en el mes de que se trate de conformidad con el artículo 4o. de esta Ley. Tratándose de la cuota a que se refieren los párrafos segundo y tercero del inciso C), de la fracción I, del artículo 2o. de esta Ley, el pago mensual será la cantidad que se obtenga de aplicar la cuota que corresponda a los cigarros enajenados en el mes, o la que se obtenga de aplicar esa cuota al resultado de dividir el peso total de los otros tabacos labrados enajenados en el mes, entre 0.75, o la que se obtenga de aplicar esa cuota al resultado de dividir el contenido de nicotina de otros productos que contengan nicotina enajenados en el mes, entre 8, disminuidas dichas cantidades, en su caso, con el impuesto pagado en el mismo mes al aplicar la cuota correspondiente con motivo de la importación de los cigarros, otros tabacos labrados o productos que contengan nicotina, en los términos del segundo párrafo del artículo 4o. de esta Ley. En el caso de las cuotas a que se refiere el inciso G), de la fracción I, del artículo 2o. de esta Ley, el pago mensual será la cantidad que se obtenga de aplicar la cuota que corresponda, a los litros de bebidas saborizadas enajenadas en el mes o al total de litros que se puedan obtener por los concentrados, polvos, jarabes, esencias o extractos de sabores enajenados en el mes, según corresponda, disminuida con el impuesto pagado en el mismo mes con motivo de la importación de dichos bienes o el trasladado en la adquisición de los bienes citados. Tratándose de los bienes a que se refieren los incisos D) y H), de la fracción I, del artículo 2o. de esta Ley, el pago mensual será la cantidad que se obtenga de aplicar las cuotas que correspondan a las unidades de medida de dichos bienes, enajenados en el mes, disminuida con el impuesto pagado en el mismo mes al aplicar las cuotas correspondientes con motivo de la importación de esos bienes y, en el caso de los bienes a que se refiere el inciso D) antes citado, el impuesto trasladado en la adquisición de bienes de la misma clase, en términos del segundo párrafo del artículo 4o. de esta Ley. Tratándose de los bienes a que se refiere el artículo 2o.-A de esta Ley, el pago mensual será la cantidad que se obtenga de aplicar las cuotas que correspondan a los litros de combustible enajenados.
 
-*Párrafo reformado DOF 27-11-2009, 11-12-2013, 18-11-2015*
+*Párrafo reformado DOF 27-11-2009, 11-12-2013, 18-11-2015, 07-11-2025*
 
 Cuando en la declaración de pago mensual resulte saldo a favor, el contribuyente únicamente podrá compensarlo contra el mismo impuesto a su cargo que le corresponda en los pagos mensuales siguientes hasta agotarlo. Para estos efectos, se consideran impuestos distintos cada uno de los gravámenes aplicables a las categorías de bienes y servicios a que se refieren los incisos de las fracciones I y II, del artículo 2o., así como el impuesto establecido en el artículo 2o.-A de esta Ley.
 
@@ -767,6 +812,16 @@ Los fabricantes, productores, envasadores o importadores, que a través de comis
 Los contribuyentes que únicamente realicen las actividades a que se refiere el párrafo anterior y que por dichas actividades les sea retenido el impuesto sobre las contraprestaciones que les correspondan en los términos del citado párrafo, no tendrán obligación de presentar declaraciones de pago mensual.
 
 *Artículo adicionado DOF 30-12-1983. Reformado DOF 31-12-1984, 31-12-1985, 30-04-1986, 28-12-1994, 30-12-1996, 31-12-2000, 01-01-2002*
+
+#### Artículo 5o.-A BIS.
+
+Las plataformas digitales de intermediación que proporcionen los servicios digitales a que se refiere el artículo 2o., fracción II, inciso D), numeral 2 de esta Ley, cuando cobren el precio y el impuesto especial sobre producción y servicios correspondiente a las operaciones de intermediación por cuenta del prestador del servicio digital, deberán:
+
+I. Retener a las personas físicas o morales residentes en el país o a los residentes en el extranjero sin establecimiento en México que presten los servicios digitales, el 100% del impuesto especial sobre producción y servicios cobrado. El retenedor sustituirá al prestador del servicio en la obligación de pago del impuesto. En este caso el prestador del servicio considerará el impuesto retenido como pago definitivo del impuesto.
+
+II. Cumplir con las obligaciones previstas en el artículo 18-J, fracción II, incisos b), c) y d) y último párrafo de dicha fracción de la Ley del Impuesto al Valor Agregado, respecto del impuesto especial sobre producción y servicios que se cause conforme al artículo 2o., fracción II, inciso D) de esta Ley.
+
+*Artículo adicionado DOF 07-11-2025*
 
 #### Artículo 5o.-B.
 
@@ -812,7 +867,9 @@ Para los efectos de esta Ley, se entiende por enajenación, además de lo señal
 
 Para los efectos de esta Ley, también se considera enajenación de los bienes a que hace referencia el inciso A) de la fracción I del artículo 2o. de esta Ley, el retiro del lugar en que se produjeron o envasaron o, en su caso, del almacén del contribuyente, cuando los mismos no se destinen a su comercialización y se encuentren envasados en recipientes de hasta 5,000 mililitros. En este caso, el impuesto se pagará a más tardar el día 17 del mes siguiente a aquél en el que sean retirados los bienes de los citados lugares, considerando como valor del acto, el precio promedio en que dichos bienes se enajenaron en los tres meses inmediatos anteriores a aquél en el que se efectúe el pago.
 
-Igualmente, se considera enajenación de los bienes a que hace referencia el inciso C) de la fracción I del artículo 2o. de esta Ley, el retiro del lugar en el que se fabricaron o, en su caso, del almacén del contribuyente, cuando los mismos no se destinen a su comercialización y se encuentren empaquetados en cajas o cajetillas. En este caso, el impuesto se pagará a más tardar el día 17 del mes siguiente a aquél en el que sean retirados los bienes de los citados lugares, considerando como contraprestación el precio promedio de venta al detallista, tratándose de cigarros, o el precio promedio de enajenación, en el caso de puros y otros tabacos labrados, de los tres meses inmediatos anteriores a aquél en el que se efectúe el pago.
+Igualmente, se considera enajenación de los bienes a que hace referencia el inciso C) de la fracción I del artículo 2o. de esta Ley, el retiro del lugar en el que se fabricaron o, en su caso, del almacén del contribuyente, cuando los mismos no se destinen a su comercialización y se encuentren empaquetados en cajas o cajetillas. En este caso, el impuesto se pagará a más tardar el día 17 del mes siguiente a aquél en el que sean retirados los bienes de los citados lugares, considerando como contraprestación, tratándose de cigarros u otros productos que contengan nicotina, el precio promedio de venta al detallista, o en el caso de puros y otros tabacos labrados, el precio promedio de enajenación, de los tres meses inmediatos anteriores a aquél en el que se efectúe el pago.
+
+*Párrafo reformado DOF 07-11-2025*
 
 También se considera enajenación el autoconsumo de los bienes que realicen los contribuyentes del impuesto a que se refieren los incisos D) y H), de la fracción I, del artículo 2o. de esta Ley.
 
@@ -850,17 +907,17 @@ c) Las que realicen personas diferentes de los fabricantes, productores o import
 
 *Inciso reformado DOF 31-12-2003, 11-12-2013, 18-11-2015*
 
-d) Las de cerveza, bebidas refrescantes, puros y otros tabacos labrados, así como las de los bienes a que se refiere el inciso F) de la fracción I del artículo 2o. de esta Ley, que se efectúen al público en general, salvo que el enajenante sea fabricante, productor, envasador, distribuidor o importador de los bienes que enajene. No gozarán del beneficio establecido en este inciso, las enajenaciones de los citados bienes efectuadas por comerciantes que obtengan la mayor parte del importe de sus ingresos de enajenaciones a personas que no forman parte del público en general. No se consideran enajenaciones efectuadas con el público en general cuando por las mismas se expidan comprobantes que cumplan con los requisitos a que se refiere el artículo 29-A del Código Fiscal de la Federación.
+d) Las de cerveza, bebidas refrescantes, cigarros, puros y otros tabacos labrados u otros productos que contengan nicotina, así como las de los bienes a que se refiere el inciso F) de la fracción I del artículo 2o. de esta Ley, que se efectúen al público en general, salvo que el enajenante sea fabricante, productor, envasador, distribuidor o importador de los bienes que enajene. No gozarán del beneficio establecido en este inciso, las enajenaciones de los citados bienes efectuadas por comerciantes que obtengan la mayor parte del importe de sus ingresos de enajenaciones a personas que no forman parte del público en general. No se consideran enajenaciones efectuadas con el público en general cuando por las mismas se expidan comprobantes que cumplan con los requisitos a que se refiere el artículo 29-A del Código Fiscal de la Federación.
 
-*Inciso reformado DOF 27-12-2006, 19-11-2010*
+*Inciso reformado DOF 27-12-2006, 19-11-2010, 07-11-2025*
 
 e) Alcohol, alcohol desnaturalizado y mieles incristalizables, siempre que por su enajenación se cumpla con las obligaciones establecidas en el artículo 19, fracciones I, II, primer párrafo, VI, VIII, X, XII y XIV de esta Ley y las demás obligaciones que establezcan las disposiciones fiscales.
 
 *Inciso reformado DOF 30-12-2002. Derogado DOF 31-12-2003. Adicionado DOF 28-04-2010*
 
-f) Las de bebidas saborizadas en restaurantes, bares y otros lugares en donde se proporcionen servicios de alimentos y bebidas, bebidas saborizadas que cuenten con registro sanitario como medicamentos emitido por la autoridad sanitaria, la leche en cualquier presentación, incluyendo la que esté mezclada con grasa vegetal y los sueros orales.
+f) Las de bebidas saborizadas en restaurantes, bares y otros lugares en donde se proporcionen servicios de alimentos y bebidas, bebidas saborizadas que cuenten con registro sanitario como medicamentos emitido por la autoridad sanitaria, la leche en cualquier presentación, incluyendo la que esté mezclada con grasa vegetal y los sueros orales que exclusivamente contengan todas y cada una de las substancias a que se refiere la fracción XXI del artículo 3o. de esta Ley.
 
-*Inciso derogado DOF 27-12-2006. Adicionado DOF 11-12-2013*
+*Inciso derogado DOF 27-12-2006. Adicionado DOF 11-12-2013. Reformado DOF 07-11-2025*
 
 g) (Se deroga).
 
@@ -873,6 +930,10 @@ h) Plaguicidas que conforme a la categoría de peligro de toxicidad aguda corres
 i) Petróleo crudo y gas natural.
 
 *Inciso adicionado DOF 11-12-2013*
+
+j) Las de otros productos que contengan nicotina que sean utilizados como terapia de reemplazo de nicotina que cuenten con registro sanitario como medicamentos emitido por la autoridad sanitaria.
+
+*Inciso adicionado DOF 07-11-2025*
 
 II. Por la exportación de los bienes a que se refiere esta Ley. En estos casos, los exportadores estarán a lo dispuesto en la fracción XI del artículo 19 de la misma.
 
@@ -934,9 +995,9 @@ Para los efectos de esta Ley, se entiende que la enajenación se efectúa en ter
 
 #### Artículo 10.
 
-En la enajenación de los bienes a que se refiere esta Ley, el impuesto se causa en el momento en el que se cobren las contraprestaciones y sobre el monto de lo cobrado. Cuando las contraprestaciones se cobren parcialmente, el impuesto se calculará aplicando a la parte de la contraprestación efectivamente percibida, la tasa que corresponda en términos del artículo 2o. de esta Ley. Tratándose de la cuota por enajenación de cigarros u otros tabacos labrados a que se refieren los párrafos segundo y tercero del inciso C) de la fracción I del artículo 2o. de esta Ley, se considerará la cantidad de cigarros efectivamente cobrados y, en el caso de otros tabacos labrados, la cantidad de gramos efectivamente cobrados. Por las enajenaciones de los bienes a que se refieren los incisos D), G) y H) de la fracción I del artículo 2o. y el artículo 2o.-A de esta Ley, el impuesto se causa en el momento en que se cobren las contraprestaciones.
+En la enajenación de los bienes a que se refiere esta Ley, el impuesto se causa en el momento en el que se cobren las contraprestaciones y sobre el monto de lo cobrado. Cuando las contraprestaciones se cobren parcialmente, el impuesto se calculará aplicando a la parte de la contraprestación efectivamente percibida, la tasa que corresponda en términos del artículo 2o. de esta Ley. Tratándose de la cuota por enajenación de cigarros, otros tabacos labrados u otros productos que contengan nicotina, a que se refieren los párrafos segundo y tercero del inciso C) de la fracción I del artículo 2o. de esta Ley, se considerará la cantidad de cigarros efectivamente cobrados, en el caso de otros tabacos labrados, la cantidad de gramos efectivamente cobrados y en el caso de otros productos que contengan nicotina, la cantidad de miligramos efectivamente cobrados. Por las enajenaciones de los bienes a que se refieren los incisos D), G) y H) de la fracción I del artículo 2o. y el artículo 2o.-A de esta Ley, el impuesto se causa en el momento en que se cobren las contraprestaciones.
 
-*Párrafo reformado DOF 18-11-2015, 09-12-2019*
+*Párrafo reformado DOF 18-11-2015, 09-12-2019, 07-11-2025*
 
 En el caso de faltante de bienes en los inventarios, consumo o autoconsumo, se considera que se efectúa la enajenación en el momento en el que el contribuyente o las autoridades fiscales conozcan que se realizaron los hechos mencionados, lo que ocurra primero.
 
@@ -948,13 +1009,15 @@ Tratándose de donaciones por las que se deba pagar el impuesto, en el momento e
 
 Para calcular el impuesto tratándose de enajenaciones, se considerará como valor la contraprestación.
 
-Los productores o importadores de cigarros, para calcular el impuesto por la enajenación de esos bienes en territorio nacional, considerarán como valor de los mismos el precio de venta al detallista. Los fabricantes, productores o importadores de puros y otros tabacos labrados, para calcular el impuesto por la enajenación de esos bienes en territorio nacional, considerarán como valor de los mismos la contraprestación pactada.
+Los productores o importadores de cigarros y otros productos que contengan nicotina, para calcular el impuesto por la enajenación de esos bienes en territorio nacional, considerarán como valor de los mismos el precio de venta al detallista. Los fabricantes, productores o importadores de puros y otros tabacos labrados, para calcular el impuesto por la enajenación de esos bienes en territorio nacional, considerarán como valor de los mismos la contraprestación pactada.
+
+*Párrafo reformado DOF 07-11-2025*
 
 El impuesto a que se refiere el párrafo anterior, no se pagará por las enajenaciones subsecuentes, no procediendo en ningún caso el acreditamiento o la devolución del impuesto por dichas enajenaciones.
 
-Tratándose de la cuota por enajenaciones de cigarros u otros tabacos labrados a que se refieren los párrafos segundo y tercero del inciso C) de la fracción I del artículo 2o. de esta Ley, se considerará la cantidad de cigarros enajenados y, en el caso de otros tabacos labrados, la cantidad de gramos enajenados. Por las enajenaciones de los bienes a que se refiere el inciso G) de la fracción I del artículo 2o. de esta Ley, los contribuyentes calcularán el impuesto sobre el total de litros enajenados de bebidas saborizadas con azúcares añadidos; tratándose de concentrados, polvos, jarabes, esencias o extractos de sabores, el impuesto se calculará tomando en cuenta el número de litros de bebidas saborizadas con azúcares añadidos que, de conformidad con las especificaciones del fabricante, se puedan obtener, del total de productos enajenados. Por las enajenaciones de los bienes a que se refieren los incisos D) y H) de la fracción I del artículo 2o. de esta Ley, los contribuyentes calcularán el impuesto sobre el total de las unidades de medida y, en su caso, fracciones de dichas unidades, según corresponda. Por las enajenaciones de los bienes a que se refiere el artículo 2o.-A de esta Ley, los contribuyentes calcularán el impuesto sobre el total de las unidades de medida, según corresponda.
+Tratándose de la cuota por enajenaciones de cigarros u otros tabacos labrados a que se refieren los párrafos segundo y tercero del inciso C) de la fracción I del artículo 2o. de esta Ley, se considerará la cantidad de cigarros enajenados, en el caso de otros tabacos labrados, la cantidad de gramos enajenados y en el caso de otros productos que contengan nicotina la cantidad de miligramos de nicotina enajenados. Por las enajenaciones de los bienes a que se refiere el inciso G) de la fracción I del artículo 2o. de esta Ley, los contribuyentes calcularán el impuesto sobre el total de litros enajenados de bebidas saborizadas con azúcares o edulcorantes añadidos; tratándose de concentrados, polvos, jarabes, esencias o extractos de sabores, el impuesto se calculará tomando en cuenta el número de litros de bebidas saborizadas con azúcares o edulcorantes añadidos que, de conformidad con las especificaciones del fabricante, se puedan obtener, del total de productos enajenados. Por las enajenaciones de los bienes a que se refieren los incisos D) y H) de la fracción I del artículo 2o. de esta Ley, los contribuyentes calcularán el impuesto sobre el total de las unidades de medida y, en su caso, fracciones de dichas unidades, según corresponda. Por las enajenaciones de los bienes a que se refiere el artículo 2o.-A de esta Ley, los contribuyentes calcularán el impuesto sobre el total de las unidades de medida, según corresponda.
 
-*Párrafo reformado DOF 09-12-2019*
+*Párrafo reformado DOF 09-12-2019, 07-11-2025*
 
 *Artículo reformado DOF 30-12-1983, 31-12-1987, 20-12-1991, 20-07-1992, 03-12-1993, 28-12-1994, 15-12-1995, 10-05-1996, 30-12-1996, 29-12-1997, 31-12-1998, 31-12-1999, 01-01-2002, 30-12-2002, 23-12-2005, 27-11-2009, 11-12-2013, 18-11-2015*
 
@@ -1006,9 +1069,9 @@ VI. Las importaciones definitivas de los bienes por los que se haya pagado el im
 
 *Fracción derogada DOF 31-12-1982. Adicionada DOF 11-12-2013*
 
-VII. Las de bebidas saborizadas que cuenten con registro sanitario como medicamentos emitido por la autoridad sanitaria, la leche en cualquier presentación, incluyendo la que esté mezclada con grasa vegetal y los sueros orales.
+VII. Las de bebidas saborizadas que cuenten con registro sanitario como medicamentos emitido por la autoridad sanitaria, la leche en cualquier presentación, incluyendo la que esté mezclada con grasa vegetal y los sueros orales que exclusivamente contengan todas y cada una de las substancias a que se refiere la fracción XXI del artículo 3o. de esta Ley.
 
-*Fracción adicionada DOF 11-12-2013*
+*Fracción adicionada DOF 11-12-2013. Reformada DOF 07-11-2025*
 
 VIII. Las de plaguicidas que de conformidad con la categoría de peligro de toxicidad aguda corresponda a la categoría 5.
 
@@ -1028,9 +1091,9 @@ Tratándose de bienes que se destinen a los regímenes aduaneros de importación
 
 *Párrafo adicionado DOF 11-12-2013*
 
-En las importaciones de cigarros u otros tabacos labrados en las que el impuesto se pague aplicando la cuota a que se refieren los párrafos segundo y tercero del inciso C) de la fracción I del artículo 2o. de esta Ley, se considerará la cantidad de cigarros importados y, en el caso de otros tabacos labrados, la cantidad de gramos importados. Tratándose de las importaciones de los bienes a que se refiere el inciso G) de la fracción I del artículo 2o. de esta Ley, los contribuyentes calcularán el impuesto por el total de litros importados de bebidas saborizadas o por el total de litros que se puedan obtener, de conformidad con las especificaciones del fabricante, por el total de concentrados, polvos, jarabes, esencias o extractos de sabores. Tratándose de las importaciones de los bienes a que se refieren los incisos D) y H) de la fracción I del artículo 2o. de esta Ley, los contribuyentes calcularán el impuesto sobre el total de las unidades de medida y, en su caso, fracciones de dichas unidades importadas, según corresponda.
+En las importaciones de cigarros, otros tabacos labrados u otros productos que contengan nicotina en las que el impuesto se pague aplicando la cuota a que se refieren los párrafos segundo y tercero del inciso C) de la fracción I del artículo 2o. de esta Ley, se considerará la cantidad de cigarros importados, en el caso de otros tabacos labrados, la cantidad de gramos importados y en el caso de otros productos que contengan nicotina, la cantidad de miligramos importados. Tratándose de las importaciones de los bienes a que se refiere el inciso G) de la fracción I del artículo 2o. de esta Ley, los contribuyentes calcularán el impuesto por el total de litros importados de bebidas saborizadas o por el total de litros que se puedan obtener, de conformidad con las especificaciones del fabricante, por el total de concentrados, polvos, jarabes, esencias o extractos de sabores. Respecto de las importaciones de los bienes a que se refieren los incisos D) y H) de la fracción I del artículo 2o. de esta Ley, los contribuyentes calcularán el impuesto sobre el total de las unidades de medida y, en su caso, fracciones de dichas unidades importadas, según corresponda.
 
-*Párrafo reformado DOF 26-12-1990, 31-12-1999, 01-01-2002, 23-12-2005, 27-11-2009, 11-12-2013, 18-11-2015, 09-12-2019*
+*Párrafo reformado DOF 26-12-1990, 31-12-1999, 01-01-2002, 23-12-2005, 27-11-2009, 11-12-2013, 18-11-2015, 09-12-2019, 07-11-2025*
 
 *Reforma DOF 31-12-1999: Derogó del artículo el entonces párrafo tercero (antes adicionado DOF 31-12-1998)*
 
@@ -1092,6 +1155,10 @@ II. Las cantidades efectivamente devueltas a los participantes, siempre que las 
 
 Cuando el monto de los conceptos mencionados en las fracciones anteriores sea superior a los valores de las actividades a que se refiere el artículo 2o., fracción II, inciso B) de esta Ley, correspondientes al mes de que se trate, la diferencia se podrá disminuir en los meses siguientes hasta agotarse.
 
+Cuando se trate de los servicios a que se refiere el artículo 2o., fracción II, inciso B), segundo párrafo de esta Ley, para calcular el impuesto se considerará como valor el total de las cantidades efectivamente percibidas de los participantes en la realización de los juegos o sorteos, independientemente de su denominación, sin disminución alguna.
+
+*Párrafo adicionado DOF 07-11-2025*
+
 *Artículo reformado DOF 01-01-2002, 30-12-2002. Derogado DOF 31-12-2003. Adicionado DOF 01-10-2007*
 
 #### Artículo 18-A.
@@ -1099,6 +1166,12 @@ Cuando el monto de los conceptos mencionados en las fracciones anteriores sea su
 Para los efectos de esta ley, se considera que se prestan los servicios en territorio nacional, a través de una o más redes públicas de telecomunicaciones a que se refiere el artículo 2o., fracción II, inciso C), de esta Ley, cuando éstos se lleven a cabo en el mismo, total o parcialmente.
 
 *Artículo adicionado DOF 27-11-2009*
+
+#### Artículo 18-B.
+
+Tratándose de los servicios digitales a que se refiere el artículo 2o., fracción II, incisos B), segundo párrafo y D) de esta Ley, prestados por residentes en el extranjero sin establecimiento en México, se considera que el servicio se presta en territorio nacional cuando el receptor del servicio se encuentre en dicho territorio, de conformidad con lo dispuesto en el artículo 18-C de la Ley del Impuesto al Valor Agregado.
+
+*Artículo adicionado DOF 07-11-2025*
 
 ### CAPITULO V · De las Obligaciones de los Contribuyentes
 
@@ -1126,13 +1199,15 @@ Los contribuyentes que enajenen vinos de mesa, deberán cumplir con la obligaci�
 
 *Párrafo adicionado DOF 31-12-2003*
 
-Tratándose de la enajenación de tabacos labrados, en los comprobantes fiscales que se expidan se deberá especificar el peso total de tabaco contenido en los tabacos labrados enajenados o, en su caso, la cantidad de cigarros enajenados.
+Tratándose de la enajenación de tabacos labrados y de otros productos que contengan nicotina, en los comprobantes fiscales que se expidan se deberá especificar el peso total de tabaco contenido en los tabacos labrados enajenados, la cantidad de cigarros enajenados o la cantidad de miligramos de nicotina contenida en los productos enajenados, según corresponda.
 
-*Párrafo adicionado DOF 27-11-2009. Reformado DOF 11-12-2013*
+*Párrafo adicionado DOF 27-11-2009. Reformado DOF 11-12-2013, 07-11-2025*
 
 III. Presentar las declaraciones e informes previstos en esta Ley, en los términos que al efecto se establezcan en el Código Fiscal de la Federación. Si un contribuyente tuviera varios establecimientos, presentará por todos ellos una sola declaración de pago ante las oficinas autorizadas correspondientes al domicilio fiscal del contribuyente.
 
-IV. Los productores e importadores de cigarros, deberán registrar ante las autoridades fiscales, dentro del primer mes de cada año, la lista de precios de venta por cada uno de los productos que enajenan, clasificados por marca y presentación, señalando los precios al mayorista, detallista y el precio sugerido de venta al público.
+IV. Los productores e importadores de cigarros y otros productos que contengan nicotina, deberán registrar ante las autoridades fiscales, conjuntamente con su declaración de pago correspondiente al primer mes de cada año, la lista de precios de venta por cada uno de los productos que enajenan, clasificados por marca y presentación, señalando los precios al mayorista, detallista y el precio sugerido de venta al público.
+
+*Párrafo reformado DOF 07-11-2025*
 
 Asimismo, se deberá informar a las autoridades fiscales cuando exista alguna modificación en los precios, debiendo presentar a las citadas autoridades, dentro de los 5 días siguientes a que esto ocurra, la lista de precios de venta que estará vigente a partir del momento de la modificación.
 
@@ -1168,13 +1243,13 @@ La información a que se refiere esta fracción y la fracción VI de este artíc
 
 *Párrafo reformado DOF 30-12-2002*
 
-IX. Los productores e importadores de tabacos labrados, deberán informar a la Secretaría de Hacienda y Crédito Público, conjuntamente con su declaración del mes, el precio de enajenación de cada producto y el valor y volumen de los mismos; así como especificar el peso total de tabacos labrados enajenados o, en su caso, la cantidad total de cigarros enajenados. Esta información se deberá proporcionar por cada una de las marcas que produzca o importe el contribuyente.
+IX. Los productores e importadores de tabacos labrados y de otros productos que contengan nicotina, deberán informar a la Secretaría de Hacienda y Crédito Público, conjuntamente con su declaración del mes, el precio de enajenación de cada producto y el valor y volumen de los mismos; así como especificar el peso total de tabacos labrados enajenados, la cantidad total de cigarros enajenados o la cantidad de miligramos de nicotina contenida en los productos enajenados, según corresponda. Esta información se deberá proporcionar por cada una de las marcas que produzca o importe el contribuyente.
 
-*Fracción reformada DOF 27-11-2009*
+*Fracción reformada DOF 27-11-2009, 07-11-2025*
 
-X. Los fabricantes, productores o envasadores, de alcohol, alcohol desnaturalizado y mieles incristalizables, de bebidas con contenido alcohólico, cerveza, tabacos labrados, combustibles automotrices, bebidas energetizantes, concentrados, polvos y jarabes para preparar bebidas energetizantes, bebidas saborizadas con azúcares añadidos, así como de concentrados, polvos, jarabes, esencias o extractos de sabores, que al diluirse permitan obtener bebidas saborizadas con azúcares añadidos, así como combustibles fósiles y plaguicidas, deberán llevar un control físico del volumen fabricado, producido o envasado, según corresponda, así como reportar trimestralmente, en los meses de abril, julio, octubre y enero, del año que corresponda, la lectura mensual de los registros de cada uno de los dispositivos que se utilicen para llevar el citado control, en el trimestre inmediato anterior al de su declaración.
+X. Los fabricantes, productores o envasadores, de alcohol, alcohol desnaturalizado y mieles incristalizables, de bebidas con contenido alcohólico, cerveza, tabacos labrados y otros productos que contengan nicotina, combustibles automotrices, bebidas energetizantes, concentrados, polvos y jarabes para preparar bebidas energetizantes, bebidas saborizadas con azúcares o edulcorantes añadidos, así como de concentrados, polvos, jarabes, esencias o extractos de sabores, que al diluirse permitan obtener bebidas saborizadas con azúcares o edulcorantes añadidos, así como combustibles fósiles y plaguicidas, deberán llevar un control físico del volumen fabricado, producido o envasado, según corresponda, así como reportar trimestralmente, en los meses de abril, julio, octubre y enero, del año que corresponda, la lectura mensual de los registros de cada uno de los dispositivos que se utilicen para llevar el citado control, en el trimestre inmediato anterior al de su declaración.
 
-*Párrafo reformado DOF 27-12-2006, 19-11-2010, 11-12-2013, 18-11-2015*
+*Párrafo reformado DOF 27-12-2006, 19-11-2010, 11-12-2013, 18-11-2015, 07-11-2025*
 
 La obligación a que se refiere esta fracción no será aplicable a los productores de vinos de mesa.
 
@@ -1256,9 +1331,9 @@ Cuando los productores, fabricantes e importadores de cigarros y otros tabacos l
 
 *Fracción adicionada DOF 27-11-2009. Reformada DOF 11-12-2013, 12-11-2021*
 
-XXIII. Los importadores de concentrados, polvos, jarabes, esencias o extractos de sabores, para los efectos de pagar el impuesto en la importación, deberán manifestar bajo protesta de decir verdad, el número de litros de bebidas saborizadas con azucares añadidos que, de conformidad con las especificaciones del fabricante, se puedan obtener. Las especificaciones no podrán ser menores a las que el importador manifieste en la enajenación que de dichos bienes haga en el mercado nacional.
+XXIII. Los importadores de concentrados, polvos, jarabes, esencias o extractos de sabores, para los efectos de pagar el impuesto en la importación, deberán manifestar bajo protesta de decir verdad, el número de litros de bebidas saborizadas con azúcares o edulcorantes añadidos que, de conformidad con las especificaciones del fabricante, se puedan obtener. Las especificaciones no podrán ser menores a las que el importador manifieste en la enajenación que de dichos bienes haga en el mercado nacional.
 
-*Fracción adicionada DOF 11-12-2013*
+*Fracción adicionada DOF 11-12-2013. Reformada DOF 07-11-2025*
 
 XXIV. Los establecimientos de consumo final tendrán la obligación de realizar, en presencia del consumidor, la lectura a través de un dispositivo móvil del código QR del marbete que se encuentra adherido a los envases o impreso en la etiqueta o contraetiqueta de los mismos.
 
@@ -1305,6 +1380,42 @@ La clausura del establecimiento o establecimientos, que en su caso se decrete, s
 *Párrafo adicionado DOF 11-12-2013*
 
 *Artículo derogado DOF 31-12-1982. Adicionado DOF 31-12-1998. Derogado DOF 31-12-1999. Adicionado DOF 27-11-2009*
+
+#### Artículo 20-A.
+
+Las personas a que se refiere el artículo 2o., fracción II, inciso D) de esta Ley, deberán estar a lo siguiente:
+
+I. Tratándose de personas físicas y morales residentes en el país que proporcionen los servicios digitales conforme al artículo 2o., fracción II, inciso D), numeral 1 de esta Ley, además de las obligaciones señaladas en otros artículos de esta Ley y en las demás disposiciones fiscales, deberán ofertar y cobrar, conjuntamente con el precio de sus servicios digitales, el impuesto especial sobre producción y servicios incluido en el precio.
+
+II. Tratándose de personas físicas y morales residentes en el país que proporcionen los servicios digitales conforme al artículo 2o., fracción II, inciso D), numeral 2 de esta Ley, deberán estar a lo dispuesto por esta Ley y, adicionalmente, deberán ofertar el precio de sus servicios con el impuesto especial sobre producción y servicios incluido en el mismo.
+
+III. Tratándose de residentes en el extranjero sin establecimiento en México que proporcionen los servicios digitales conforme al artículo 2o., fracción II, inciso D), numeral 1 de esta Ley, únicamente deberán:
+
+a) Cumplir las obligaciones previstas en el artículo 18-D, fracciones I, VI y VII de la Ley del Impuesto al Valor Agregado.
+
+b) Ofertar y cobrar, conjuntamente con el precio de sus servicios digitales, el impuesto especial sobre producción y servicios incluido en el precio.
+
+c) Proporcionar al Servicio de Administración Tributaria la información sobre el número de servicios prestados en cada mes de calendario a los receptores ubicados en territorio nacional que reciban sus servicios digitales gravados con el impuesto especial sobre producción y servicios, así como el número de los receptores mencionados, y mantener los registros base de la información presentada. Dicha información se deberá presentar de manera mensual, conjuntamente con la declaración de pago a que se refiere el siguiente inciso.
+
+d) Calcular en cada mes de calendario el impuesto especial sobre producción y servicios correspondiente, aplicando la tasa que corresponda a las contraprestaciones efectivamente cobradas en dicho mes y efectuar su pago mediante declaración electrónica que presentarán a más tardar el día 17 del mes siguiente de que se trate.
+
+e) Emitir y enviar vía electrónica a los receptores de los servicios digitales en territorio nacional los comprobantes correspondientes al pago de las contraprestaciones con el impuesto incluido en el precio, cuando lo solicite el receptor de los servicios, mismos que deberán reunir los requisitos que permitan identificar a los prestadores de los servicios y a los receptores de los mismos, de conformidad con las reglas de carácter general que para tal efecto emita el Servicio de Administración Tributaria.
+
+IV. Tratándose de las plataformas digitales de intermediación a que se refiere el artículo 2o., fracción II, inciso D), numeral 2 de esta Ley:
+
+a) Cumplir las obligaciones previstas en el artículo 18-D, fracciones I, VI y VII de la Ley del Impuesto al Valor Agregado, cuando se trate de residentes en el extranjero sin establecimiento en México.
+
+b) Publicar en su página de Internet, aplicación, plataforma o cualquier otro medio similar, el precio con el impuesto especial sobre producción y servicios incluido en que se ofertan los servicios digitales por los prestadores de servicios, en los que operan como intermediarios.
+
+c) Proporcionar al Servicio de Administración Tributaria, en el apartado correspondiente, la información a que se refiere el artículo 18-J, fracción III de la Ley del Impuesto al Valor Agregado, en cuyas operaciones hayan actuado como intermediarios.
+
+El cumplimiento de las obligaciones a que se refiere este artículo y el artículo 5o.-A BIS de esta Ley, no dará lugar a que se considere que el residente en el extranjero constituye un establecimiento permanente en México.
+
+La omisión en el pago del impuesto o del entero de las retenciones que, en su caso, deban efectuar y en la presentación de la declaración de pago y de la información, a que se refieren este artículo y el artículo 5o.-A BIS de esta Ley, se sancionará de conformidad con lo dispuesto en la presente Ley y en el Código Fiscal de la Federación.
+
+Asimismo, el incumplimiento de las obligaciones a que se refieren el párrafo anterior y las fracciones III, inciso a) y IV, inciso a) de este artículo, dará lugar al bloqueo temporal del acceso al servicio digital del prestador de los servicios digitales que incumplió con las obligaciones mencionadas, bloqueo que se realizará de conformidad con lo dispuesto en los artículos 18-H BIS a 18-H QUINTUS de la Ley del Impuesto al Valor Agregado.
+
+*Artículo adicionado DOF 07-11-2025*
 
 #### Artículo 21.
 
@@ -1542,7 +1653,9 @@ Los Estados adheridos al Sistema Nacional de Coordinación Fiscal no mantendrán
 
 I. Los actos o actividades por los que deba pagarse el impuesto que esta Ley establece o sobre las prestaciones o contraprestaciones que deriven de los mismos, ni sobre la producción, introducción, distribución o almacenamiento de bienes cuando por su enajenación deba pagarse dicho impuesto. [Se exceptúan de lo anterior los impuestos locales a la venta o consumo final de los bienes objeto del impuesto previsto en esta Ley, que en términos de lo establecido en el artículo 10-C de la Ley de Coordinación Fiscal establezcan las entidades federativas adheridas al Sistema Nacional de Coordinación Fiscal.]
 
-*Fracción reformada DOF 21-12-2007. Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 11-07-2008*
+*Fracción reformada DOF 21-12-2007*
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 11-07-2008*
 
 (En la porción normativa que señala “Se exceptúan de lo anterior los impuestos locales a la venta o consumo final de los bienes objeto del impuesto previsto en esta Ley, que en términos de lo establecido en el artículo 10-C de la Ley de Coordinación Fiscal establezcan las entidades federativas adheridas al Sistema Nacional de Coordinación Fiscal.”)
 
@@ -1550,7 +1663,9 @@ II.- Los actos de organización de los contribuyentes del impuesto establecido e
 
 III.- La expedición o emisión de títulos, acciones u obligaciones y las operaciones relativas a los mismos por los contribuyentes del impuesto que esta Ley establece.
 
-El Distrito Federal no establecerá ni mantendrá en vigor los gravámenes a que se refiere este artículo.
+La Ciudad de México no establecerá ni mantendrá en vigor los gravámenes a que se refiere este artículo.
+
+*Párrafo reformado DOF 07-11-2025*
 
 La prohibición a que se refiere el presente artículo no será aplicable respecto de los impuestos locales o municipales que establezcan las entidades federativas a las actividades a que se refiere el artículo 2o., fracción II, inciso B) de esta Ley. No se incluirá en la recaudación federal participable a que se refiere la Ley de Coordinación Fiscal, el impuesto especial sobre producción y servicios correspondiente a las actividades mencionadas.
 
@@ -4205,3 +4320,151 @@ Diésel 45.2358 centavos por litro.
 Atentamente.
 
 Ciudad de México, a 18 de diciembre de 2023.- En suplencia por ausencia del Secretario de Hacienda y Crédito Público y con fundamento en el artículo 50, párrafo primero del Reglamento Interior de la Secretaría de Hacienda y Crédito Público, el Subsecretario de Hacienda y Crédito Público, Gabriel Yorio González.- Rúbrica.
+
+### ACUERDO por el que se actualizan las cuotas que se especifican en materia del impuesto especial sobre producción y servicios para 2025.
+
+*Publicado en el Diario Oficial de la Federación el 27 de diciembre de 2024*
+
+**ARTÍCULO PRIMERO.-** El factor de actualización aplicable para el año de 2025 a las cuotas a las que se refieren los artículos 2o., fracción I, incisos C), segundo párrafo; D), G), segundo párrafo y H), y 2o.-A, fracciones I, II y III de la Ley del Impuesto Especial sobre Producción y Servicios, es de 1.0454, resultado de dividir el Índice Nacional de Precios al Consumidor del mes de noviembre de 2024, publicado en el Diario Oficial de la Federación el 10 de diciembre de 2024 que fue de 137.424 puntos, y el Índice Nacional de Precios al Consumidor correspondiente al mes de noviembre de 2023, publicado en el Diario Oficial de la Federación el 8 de diciembre de 2023 que fue de 131.445 puntos, procedimiento establecido conforme a lo dispuesto por el artículo 17-A del Código Fiscal de la Federación.
+
+**ARTÍCULO SEGUNDO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, la cuota por cigarro aplicable a tabacos labrados a que se refiere el artículo 2o., fracción I, inciso C), segundo párrafo de la Ley del Impuesto Especial sobre Producción y Servicios, que estará vigente a partir del 1 de enero de 2025, es de \$0.6445 por cigarro.
+
+**ARTÍCULO TERCERO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a los combustibles automotrices a que se refiere el artículo 2o., fracción I, inciso D) de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2025, son las siguientes:
+
+1\. Combustibles fósiles Cuota Unidad de medida
+
+a. Gasolina menor a 91 octanos 6.4555 pesos por litro.
+
+b. Gasolina mayor o igual a 91 octanos 5.4513 pesos por litro.
+
+c. Diésel 7.0946 pesos por litro.
+
+2\. Combustibles no fósiles 5.4513 pesos por litro.
+
+**ARTÍCULO CUARTO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, la cuota por litro aplicable a bebidas saborizadas a que se refiere el artículo 2o., fracción I, inciso G), segundo párrafo de la Ley del Impuesto Especial sobre Producción y Servicios, que estará vigente a partir del 1 de enero de 2025, es de \$1.6451 por litro.
+
+**ARTÍCULO QUINTO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a los combustibles fósiles a que se refiere el artículo 2o., fracción I, inciso H) de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2025, son las siguientes:
+
+|   |   |   |
+|---|---|---|
+| Combustibles Fósiles | Cuota | Unidad de medida |
+| 1\. Propano | 9.7551 | centavos por litro. |
+| 2\. Butano | 12.6241 | centavos por litro. |
+| 3\. Gasolinas y gasavión | 17.1107 | centavos por litro. |
+| 4\. Turbosina y otros kerosenos . | 20.4363 | centavos por litro. |
+| 5\. Diésel | 20.7623 | centavos por litro. |
+| 6\. Combustóleo | 22.1578 | centavos por litro. |
+| 7\. Coque de petróleo | 25.7183 | pesos por tonelada. |
+| 8\. Coque de carbón | 60.2921 | pesos por tonelada. |
+| 9\. Carbón mineral | 45.3984 | pesos por tonelada. |
+| 10\. Otros combustibles fósiles | 65.6262 | pesos por tonelada de carbono que contenga el combustible. |
+
+**ARTÍCULO SEXTO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a las gasolinas y el diésel previstas en el artículo 2o.-A, fracciones I, II y III de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2025, son las siguientes:
+
+Combustibles Cuota Unidad de medida
+
+Gasolina menor a 91 octanos 56.9795 centavos por litro.
+
+Gasolina mayor o igual a 91 octanos 69.5255 centavos por litro.
+
+Diésel 47.2895 centavos por litro.
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Acuerdo entrará en vigor el 1 de enero de 2025.
+
+Atentamente.
+
+Ciudad de México, a 18 de diciembre de 2024.- En suplencia por ausencia del Secretario de Hacienda y Crédito Público y con fundamento en el artículo 50, párrafo primero del Reglamento Interior de la Secretaría de Hacienda y Crédito Público, el Subsecretario de Hacienda y Crédito Público, Édgar Abraham Amador Zamora.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley del Impuesto Especial sobre Producción y Servicios.
+
+*Publicado en el Diario Oficial de la Federación el 7 de noviembre de 2025*
+
+**Artículo Único.-** Se reforman los artículos 1o., párrafo tercero; 2o., fracción I, inciso C), párrafos primero, segundo y tercero e inciso G), y fracción II, inciso B), párrafo primero; 3o., fracciones VIII, párrafo primero y XVIII; 5o., párrafo segundo; 7o., párrafo tercero; 8o., fracción I, incisos d) y f); 10, párrafo primero; 11, párrafos segundo y cuarto; 13, fracción VII; 14, párrafo tercero; 19, fracciones II, párrafo quinto, IV, párrafo primero, IX, X, párrafo primero, y XXIII, y 27, párrafo segundo, y se adicionan los artículos 2o., fracción I, un inciso K) y a la II, en su inciso B), los párrafos segundo, tercero y cuarto, y un inciso D); 3o., las fracciones VIII, con un inciso d), XX BIS, XXXVIII y XXXIX; 5o.-A BIS; 8o., fracción I, un inciso j); 18, un párrafo sexto; 18-B, y 20-A, de la Ley del Impuesto Especial sobre Producción y Servicios, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el 1 de enero de 2026.
+
+**Segundo.** La cuota prevista en el segundo párrafo del inciso C), de la fracción I, del artículo 2o. de la Ley del Impuesto Especial sobre Producción y Servicios del presente Decreto, entrará en vigor el 1 de enero de 2030.
+
+Durante los ejercicios fiscales de 2026, 2027, 2028 y 2029, las cuotas aplicables serán las siguientes:
+
+|   |   |
+|---|---|
+| Ejercicio Fiscal | Cuota |
+| 2026 | \$0.8516 |
+| 2027 | \$0.9197 |
+| 2028 | \$0.9932 |
+| 2029 | \$1.0726 |
+
+Las cuotas establecidas en el párrafo anterior, no estarán sujetas a lo dispuesto en el cuarto párrafo del inciso C), de la fracción I, del artículo 2o. de la Ley del Impuesto Especial sobre Producción y Servicios.
+
+**Tercero.** Tratándose de la enajenación de bienes o de la prestación de servicios, que se hayan celebrado con anterioridad a la fecha de la entrada en vigor del presente Decreto, las contraprestaciones correspondientes que se cobren con posterioridad a la fecha mencionada, estarán afectas al pago del impuesto especial sobre producción y servicios de conformidad con las disposiciones vigentes en el momento de su cobro.
+
+No obstante lo anterior, los contribuyentes podrán acogerse a lo siguiente:
+
+a) Tratándose de la enajenación de bienes o de la prestación de servicios que con anterioridad a la fecha de la entrada en vigor del presente Decreto hayan estado afectas a una tasa o cuota del impuesto especial sobre producción y servicios menor a la que deban aplicar con posterioridad a la fecha mencionada, se podrá calcular el impuesto especial sobre producción y servicios aplicando la tasa o cuota que corresponda conforme a las disposiciones vigentes con anterioridad a la fecha de entrada en vigor del presente Decreto, siempre que los bienes o los servicios se hayan entregado o proporcionado antes de la fecha mencionada y el pago de las contraprestaciones respectivas se realice dentro de los diez días naturales inmediatos posteriores a dicha fecha.
+
+b) En el caso de la enajenación de bienes o de la prestación de servicios que con anterioridad a la fecha de la entrada en vigor del presente Decreto no hayan estado afectas al pago del impuesto especial sobre producción y servicios y que con posterioridad a la fecha mencionada queden afectas al pago de dicho impuesto, no se estará obligado al pago del citado impuesto, siempre que los bienes o los servicios se hayan entregado o proporcionado antes de la fecha mencionada y el pago de las contraprestaciones respectivas se realice dentro de los diez días naturales inmediatos posteriores a dicha fecha.
+
+Se exceptúa del tratamiento establecido en los incisos anteriores a las actividades que se lleven a cabo entre contribuyentes que sean partes relacionadas, de conformidad con lo dispuesto por la Ley del Impuesto sobre la Renta, sean o no residentes en México.
+
+Ciudad de México, a 28 de octubre de 2025.- Dip. Kenia López Rabadán, Presidenta.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 05 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
+
+### ACUERDO por el que se actualizan las cuotas que se especifican en materia del impuesto especial sobre producción y servicios para 2026.
+
+*Publicado en el Diario Oficial de la Federación el 22 de diciembre de 2025*
+
+**ARTÍCULO PRIMERO.-** El factor de actualización aplicable para el año de 2026 a las cuotas a las que se refieren los artículos 2o., fracción I, incisos D) y H), y 2o.-A, fracciones I, II y III de la Ley del Impuesto Especial sobre Producción y Servicios, es de 1.0379, resultado de dividir el Índice Nacional de Precios al Consumidor del mes de noviembre de 2025, publicado en el Diario Oficial de la Federación el 10 de diciembre de 2025 que fue de 142.645 puntos, y el Índice Nacional de Precios al Consumidor correspondiente al mes de noviembre de 2024, publicado en el Diario Oficial de la Federación el 10 de diciembre de 2024 que fue de 137.424 puntos, procedimiento establecido conforme a lo dispuesto por el artículo 17-A del Código Fiscal de la Federación.
+
+**ARTÍCULO SEGUNDO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a los combustibles automotrices a que se refiere el artículo 2o., fracción I, inciso D) de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2026, son las siguientes:
+
+1\. Combustibles fósiles Cuota Unidad de medida
+
+a. Gasolina menor a 91 octanos 6.7001 pesos por litro.
+
+b. Gasolina mayor o igual a 91 octanos 5.6579 pesos por litro.
+
+c. Diésel 7.3634 pesos por litro.
+
+2\. Combustibles no fósiles 5.6579 pesos por litro.
+
+**ARTÍCULO TERCERO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a los combustibles fósiles a que se refiere el artículo 2o., fracción I, inciso H) de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2026, son las siguientes:
+
+|   |   |   |
+|---|---|---|
+| Combustibles Fósiles | Cuota | Unidad de medida |
+| 1\. Propano | 10.1248 | centavos por litro. |
+| 2\. Butano | 13.1025 | centavos por litro. |
+| 3\. Gasolinas y gasavión | 17.7591 | centavos por litro. |
+| 4\. Turbosina y otros kerosenos . | 21.2108 | centavos por litro. |
+| 5\. Diésel | 21.5491 | centavos por litro. |
+| 6\. Combustóleo | 22.9975 | centavos por litro. |
+| 7\. Coque de petróleo | 26.6930 | pesos por tonelada. |
+| 8\. Coque de carbón | 62.5771 | pesos por tonelada. |
+| 9\. Carbón mineral | 47.1189 | pesos por tonelada. |
+| 10\. Otros combustibles fósiles | 68.1134 | pesos por tonelada de carbono que contenga el combustible. |
+
+**ARTÍCULO CUARTO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a las gasolinas y al diésel previstas en el artículo 2o.-A, fracciones I, II y III de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2026, son las siguientes:
+
+Combustibles Cuota Unidad de medida
+
+Gasolina menor a 91 octanos 59.1390 centavos por litro.
+
+Gasolina mayor o igual a 91 octanos 72.1605 centavos por litro.
+
+Diésel 49.0817 centavos por litro.
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Acuerdo entrará en vigor el 1 de enero de 2026.
+
+Atentamente.
+
+Ciudad de México, a 16 de diciembre de 2025.- En suplencia por ausencia del Secretario de Hacienda y Crédito Público y de la Subsecretaria de Hacienda y Crédito Público, con fundamento en el artículo 50, primer párrafo del Reglamento Interior de la Secretaría de Hacienda y Crédito Público, el Subsecretario de Ingresos, Carlos Gabriel Lerma Cotera.- Rúbrica.
