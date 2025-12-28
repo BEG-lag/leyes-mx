@@ -3,12 +3,11 @@ title: Ley Federal del Impuesto sobre Automóviles Nuevos
 abbreviation: LFISAN
 slug: lfisan
 published_dof: 1996-12-30
-last_reform_dof: 2023-12-29
+last_reform_dof: 2025-12-28
 articles: 14
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFISAN.doc
-archived: https://web.archive.org/web/20240405093604/https://www.diputados.gob.mx/LeyesBiblio/doc/LFISAN.doc
-source_sha256: a783d555f485fd2d38eb2285b5d863c3d747987c3a60b01866dfec48cc7d8af4
-retrieved: 2024-04-05
+source_sha256: 54d51f015f5b6dfb9d3c003bd28325ebdd633fca3a859b345d244551dd46a6ef
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan.htm
 history_since: 2006-12-27
 ---
@@ -21,7 +20,7 @@ TEXTO VIGENTE
 
 Última reforma publicada DOF 12-11-2021
 
-Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 29-12-2023
+Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 28-12-2025
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -93,21 +92,23 @@ TARIFA
 |---|---|---|---|
 | Límite Inferior | Límite Superior | Cuota fija | Por ciento para aplicarse sobre el excedente del Límite inferior |
 | \$ | \$ | \$ | % |
-| 0.01 | 353,896.47 | 0.00 | 2 |
-| 353,896.48 | 424,675.70 | 7,077.81 | 5 |
-| 424,675.71 | 495,455.19 | 10,616.93 | 10 |
-| 495,455.20 | 637,013.37 | 17,694.85 | 15 |
-| 637,013.38 | En adelante | 38,928.53 | 17 |
+| 0.01 | 383,940.35 | 0.00 | 2.0 |
+| 383,940.36 | 460,728.35 | 7,678.67 | 5.0 |
+| 460,728.36 | 537,516.64 | 11,518.25 | 10.0 |
+| 537,516.65 | 691,092.34 | 19,197.04 | 15.0 |
+| 691,092.35 | En adelante | 42,233.35 | 17.0 |
 
 Cantidades de la Tabla actualizadas por resolución miscelánea fiscal DOF 13-01-2016, 12-01-2017, 19-01-2018, 26-12-2018, 06-05-2019,
 
-14-01-2020, 19-01-2021, 28-12-2021, 27-12-2022, 29-12-2023
+14-01-2020, 19-01-2021, 28-12-2021, 27-12-2022, 29-12-2023, 30-12-2024. Fe de erratas DOF 10-01-2025. Cantidades actualizadas DOF
 
-Si el precio del automóvil es superior a \$977,228.54, se reducirá del monto del impuesto determinado, la cantidad que resulte de aplicar el 7% sobre la diferencia entre el precio de la unidad y \$977,228.54.
+28-12-2025
+
+Si el precio del automóvil es superior a \$1,060,189.93, se reducirá del monto del impuesto determinado, la cantidad que resulte de aplicar el 7% sobre la diferencia entre el precio de la unidad y \$1,060,189.93.
 
 Cantidades del párrafo actualizadas por resolución miscelánea fiscal DOF 13-01-2016, 12-01-2017, 19-01-2018, 26-12-2018, 06-05-2019,
 
-14-01-2020, 19-01-2021, 28-12-2021, 27-12-2022, 29-12-2023
+14-01-2020, 19-01-2021, 28-12-2021, 27-12-2022, 29-12-2023, 30-12-2024, 28-12-2025
 
 Las cantidades que correspondan a cada uno de los tramos de la tarifa de este artículo, así como las contenidas en el párrafo que antecede, se actualizarán en el mes de enero de cada año, con el factor de actualización correspondiente al periodo comprendido desde el mes de noviembre del penúltimo año hasta el mes de noviembre inmediato anterior a aquél por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación durante el mes de diciembre de cada año.
 
@@ -163,21 +164,25 @@ No se pagará el impuesto establecido en esta Ley, en los siguientes casos:
 
 I.- En la exportación de automóviles con carácter definitivo, en los términos de la legislación aduanera.
 
-II. En la enajenación al consumidor por el fabricante, ensamblador, distribuidor autorizado o comerciante en el ramo de vehículos, cuyo precio de enajenación, incluyendo materiales o equipo opcional, especial, común o de lujo, sin disminuir el monto de descuentos, rebajas o bonificaciones no exceda de la cantidad de \$328,965.21. En el precio mencionado no se considerará el impuesto al valor agregado.
+II. En la enajenación al consumidor por el fabricante, ensamblador, distribuidor autorizado o comerciante en el ramo de vehículos, cuyo precio de enajenación, incluyendo materiales o equipo opcional, especial, común o de lujo, sin disminuir el monto de descuentos, rebajas o bonificaciones no exceda de la cantidad de \$356,934.05. En el precio mencionado no se considerará el impuesto al valor agregado.
 
 *Párrafo reformado DOF 26-12-2005, 12-11-2021*
 
 Cantidad del párrafo actualizada por resolución miscelánea fiscal DOF 27-12-2006, 07-11-2007, 09-01-2008, 02-07-2008, 26-12-2008, 17-08-2009, 28-12-2009, 09-12-2010, 31-12-2010, 15-07-2011, 05-01-2012, 03-01-2013, 09-01-2014, 13-01-2015, 13-01-2016,
 
-12-01-2017, 19-01-2018, 26-12-2018, 06-05-2019, 14-01-2020, 19-01-2021, 28-12-2021, 27-12-2022, 29-12-2023
+12-01-2017, 19-01-2018, 26-12-2018, 06-05-2019, 14-01-2020, 19-01-2021, 28-12-2021, 27-12-2022, 29-12-2023, 30-12-2024,
 
-Tratándose de automóviles cuyo precio de enajenación se encuentre comprendido entre \$328,965.22 y hasta \$416,689.29, la exención será del cincuenta por ciento del pago del impuesto que establece esta Ley. Lo dispuesto en este párrafo y en el anterior, también se aplicará a la importación de automóviles.
+28-12-2025
+
+Tratándose de automóviles cuyo precio de enajenación se encuentre comprendido entre \$356,934.06 y hasta \$452,116.48, la exención será del cincuenta por ciento del pago del impuesto que establece esta Ley. Lo dispuesto en este párrafo y en el anterior, también se aplicará a la importación de automóviles.
 
 *Párrafo reformado DOF 26-12-2005, 12-11-2021*
 
 Cantidad del párrafo actualizada por resolución miscelánea fiscal DOF 27-12-2006, 07-11-2007, 09-01-2008, 02-07-2008, 26-12-2008, 17-08-2009, 28-12-2009, 09-12-2010, 31-12-2010, 15-07-2011, 05-01-2012, 03-01-2013, 09-01-2014, 13-01-2015, 13-01-2016,
 
-12-01-2017, 19-01-2018, 26-12-2018, 06-05-2019, 14-01-2020, 19-01-2021, 28-12-2021, 27-12-2022, 29-12-2023
+12-01-2017, 19-01-2018, 26-12-2018, 06-05-2019, 14-01-2020, 19-01-2021, 28-12-2021, 27-12-2022, 29-12-2023, 30-12-2024,
+
+28-12-2025
 
 El precio a que se refiere el párrafo anterior, se actualizará en el mes de enero de cada año, aplicando el factor correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquel por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el articulo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación dentro de los tres primeros días de enero de cada año.
 
@@ -1086,3 +1091,113 @@ B. Cantidades correspondientes al artículo 8o., fracción II de la Ley Federal 
 Atentamente.
 
 Ciudad de México, a 15 de diciembre de 2023.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria, con fundamento en el artículo 4, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria, firma el Administrador General Jurídico, Lic. Ricardo Carrasco Varona.- Rúbrica.
+
+### RESOLUCIÓN Miscelánea Fiscal para 2025, y sus Anexos 1, 5, 6, 8, 15, 19 y 27.
+
+*Publicada en el Diario Oficial de la Federación el 30 de diciembre de 2024*
+
+NOVENA MODIFICACIÓN AL ANEXO 15 DE LA RESOLUCIÓN MISCELÁNEA FISCAL PARA 2022
+
+A. Tarifa para determinar el ISAN para el año 2025.
+
+TARIFA
+
+|   |   |   |   |
+|---|---|---|---|
+| Límite inferior<br>\$ | Límite superior<br>\$ | Cuota fija<br>\$ | Tasa para aplicarse sobre el excedente del límite inferior<br>% |
+| 0.01 | 370,741.94 | 0.00 | 2.0 |
+| 370,741.95 | 444,890.26 | 7,414.71 | 5.0 |
+| 444,890.27 | 519,038.86 | 11,122.30 | 10.0 |
+| 519,038.87 | 667,335.21 | 18,537.12 | 15.0 |
+| 667,335.22 | En adelante | 40,718.53 | 17.0 |
+
+Si el precio del automóvil es superior a \$1,023,744.62 se reducirá del monto del impuesto determinado la cantidad que resulte de aplicar el 7% sobre la diferencia entre el precio de la unidad y los \$1,023,744.62.
+
+B. Cantidades correspondientes al artículo 8o., fracción II de la Ley Federal del ISAN para el año 2025.
+
+**Artículo 8o.** fracción II primer párrafo: \$343,900.23
+
+**Artículo 8o.** fracción II segundo párrafo: \$343,900.24 y hasta \$435,606.98
+
+…….
+
+Atentamente.
+
+Ciudad de México, a 20 de diciembre de 2024.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria, con fundamento en el artículo 4, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria, firma el Administrador General Jurídico, Lic. Ricardo Carrasco Varona.- Rúbrica.
+
+### ACLARACIÓN a la Novena Modificación al Anexo 15 de la Resolución Miscelánea Fiscal para 2022, publicada el 30 de diciembre de 2024.
+
+*Publicada en el Diario Oficial de la Federación el 10 de enero de 2025*
+
+ACLARACIÓN A LA NOVENA MODIFICACIÓN AL ANEXO 15 DE LA RESOLUCIÓN MISCELÁNEA FISCAL PARA 2022, PUBLICADA EL 30 DE DICIEMBRE DE 2024
+
+Dice:
+
+A. Tarifa para determinar el ISAN para el año 2025.
+
+TARIFA
+
+|   |   |   |   |
+|---|---|---|---|
+| Límite inferior<br>\$ | Límite superior<br>\$ | Cuota fija<br>\$ | Tasa para aplicarse sobre el excedente del límite inferior<br>% |
+| ............... | ............... | ............... | ............... |
+| ............... | ............... | ............... | ............... |
+| ............... | ............... | ............... | ............... |
+| ............... | ............... | ............... | ............... |
+| 667,335.22 | En adelante | 40,718.53 | 17.0 |
+
+...
+
+Debe decir:
+
+A. Tarifa para determinar el ISAN para el año 2025.
+
+TARIFA
+
+|   |   |   |   |
+|---|---|---|---|
+| Límite inferior<br>\$ | Límite superior<br>\$ | Cuota fija<br>\$ | Tasa para aplicarse sobre el excedente del límite inferior<br>% |
+| ............... | ............... | ............... | ............... |
+| ............... | ............... | ............... | ............... |
+| ............... | ............... | ............... | ............... |
+| ............... | ............... | ............... | ............... |
+| 667,335.22 | En adelante | 40,781.53 | 17.0 |
+
+...
+
+Atentamente.
+
+Ciudad de México, a 09 de enero de 2025.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria, con fundamento en el artículo 4, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria, firma el Administrador General Jurídico, Lic. Ricardo Carrasco Varona.- Rúbrica.
+
+### ANEXOS 4, 5, 6, 8, 15 y 25 de la Resolución Miscelánea Fiscal para 2026.
+
+*Publicados en el Diario Oficial de la Federación el 28 de diciembre de 2025*
+
+DÉCIMA SEGUNDA MODIFICACIÓN AL ANEXO 15 DE LA RESOLUCIÓN MISCELÁNEA FISCAL PARA 2022
+
+A. Tarifa para determinar el ISAN para el año 2026.
+
+TARIFA
+
+|   |   |   |   |
+|---|---|---|---|
+| Límite inferior<br>\$ | Límite superior<br>\$ | Cuota fija<br>\$ | Tasa para aplicarse sobre el excedente del límite inferior<br>% |
+| 0.01 | 383,940.35 | 0.00 | 2.0 |
+| 383,940.36 | 460,728.35 | 7,678.67 | 5.0 |
+| 460,728.36 | 537,516.64 | 11,518.25 | 10.0 |
+| 537,516.65 | 691,092.34 | 19,197.04 | 15.0 |
+| 691,092.35 | En adelante | 42,233.35 | 17.0 |
+
+Si el precio del automóvil es superior a \$1,060,189.93 se reducirá del monto del impuesto determinado la cantidad que resulte de aplicar el 7% sobre la diferencia entre el precio de la unidad y los \$1,060,189.93
+
+B. Cantidades correspondientes al artículo 8o., fracción II de la Ley Federal del ISAN para el año 2026.
+
+**Artículo 8o.** fracción II primer párrafo: \$356,934.05
+
+**Artículo 8o.** fracción II segundo párrafo: \$356,934.06 y hasta \$452,116.48
+
+…….
+
+Atentamente.
+
+Ciudad de México, a 17 de diciembre de 2025.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria, con fundamento en el artículo 4, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria, firma el Administrador General Jurídico, Lic. Ricardo Carrasco Varona.- Rúbrica.
