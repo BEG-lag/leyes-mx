@@ -1,0 +1,63 @@
+{
+  "slug": "lfisan",
+  "title": "Ley Federal del Impuesto sobre Automóviles Nuevos",
+  "abbreviation": "LFISAN",
+  "published_dof": "1996-12-30",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan.htm",
+  "original": {
+    "dof_date": "1996-12-30",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan/LFISAN_orig_30dic96.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "LEY que modifica al Código Fiscal de la Federación y a las leyes del Impuesto sobre la Renta, Impuesto al Valor Agregado, Impuesto Especial sobre Producción y Servicios, Impuesto sobre Tenencia o Uso de Vehículos, Federal del Impuesto sobre Automóviles Nuevos y Federal de Derechos.",
+      "dof_date": "1997-12-29",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan/LFISAN_ref01_29dic97.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto al Valor Agregado, de la Ley del Impuesto Sobre la Renta, de la Ley del Impuesto Especial sobre Producción y Servicios, de la Ley del Impuesto sobre Tenencia o Uso de Vehículos, de la Ley Federal del Impuesto sobre Automóviles Nuevos y de la Ley Federal de Derechos.",
+      "dof_date": "2003-12-31",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan/LFISAN_ref02_31dic03.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan/LFISAN_ref02_31dic03.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones fiscales.",
+      "dof_date": "2005-12-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan/LFISAN_ref03_23dic05.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan/LFISAN_ref03_23dic05.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Impuesto sobre Automóviles Nuevos.",
+      "dof_date": "2005-12-26",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan/LFISAN_ref04_26dic05.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan/LFISAN_ref04_26dic05.doc"
+    },
+    {
+      "number": 5,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Código Fiscal de la Federación; de las leyes de los Impuestos sobre la Renta, al Activo y Especial sobre Producción y Servicios; de la Ley Federal del Impuesto sobre Automóviles Nuevos y de la Ley Federal de Procedimiento Contencioso Administrativo.",
+      "dof_date": "2006-12-27",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan/LFISAN_ref05_27dic06.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan/LFISAN_ref05_27dic06.doc"
+    },
+    {
+      "number": 6,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto al Valor Agregado, del Código Fiscal de la Federación y de la Ley Federal del Impuesto sobre Automóviles Nuevos.",
+      "dof_date": "2016-11-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan/LFISAN_ref06_30nov16.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan/LFISAN_ref06_30nov16.doc"
+    },
+    {
+      "number": 7,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto al Valor Agregado, de la Ley del Impuesto Especial sobre Producción y Servicios, de la Ley Federal del Impuesto sobre Automóviles Nuevos, del Código Fiscal de la Federación y otros ordenamientos.",
+      "dof_date": "2021-11-12",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan/LFISAN_ref07_12nov21.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan/LFISAN_ref07_12nov21.doc"
+    }
+  ]
+}
