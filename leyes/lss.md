@@ -3,12 +3,11 @@ title: Ley del Seguro Social
 abbreviation: LSS
 slug: lss
 published_dof: 1995-12-21
-last_reform_dof: 2024-05-21
+last_reform_dof: 2026-01-15
 articles: 385
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSS.doc
-archived: https://web.archive.org/web/20240630103415/http://www.diputados.gob.mx/LeyesBiblio/doc/LSS.doc
-source_sha256: 76e6f849ae889e8f7b965b8ba4565fcd6a61549d3c0f89f3e02e82cc513353bf
-retrieved: 2024-06-30
+source_sha256: 43ef26b2113f4ff0c9212e11edd11cb8fb866a652465e7fa156f1948c47ecc80
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lss.htm
 history_since: 2006-08-11
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 21 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 21-05-2024
+Última reforma publicada DOF 15-01-2026
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -43,11 +42,15 @@ La presente Ley es de observancia general en toda la República, en la forma y t
 
 ##### Artículo 2.
 
-La seguridad social tiene por finalidad garantizar el derecho a la salud, la asistencia médica, la protección de los medios de subsistencia y los servicios sociales necesarios para el bienestar individual y colectivo, así como el otorgamiento de una pensión que, en su caso y previo cumplimiento de los requisitos legales, será garantizada por el Estado.
+La seguridad social tiene por finalidad garantizar el derecho a la salud, la asistencia médica, la protección de los medios de subsistencia y los servicios sociales necesarios para el bienestar individual y colectivo, así como el otorgamiento de una pensión que, en su caso y previo cumplimiento de los requisitos legales, será garantizada por el Estado, asegurando la igualdad de derechos y trato sin discriminación por razones de género.
+
+*Artículo reformado DOF 15-01-2026*
 
 ##### Artículo 3.
 
-La realización de la seguridad social está a cargo de entidades o dependencias públicas, federales o locales y de organismos descentralizados, conforme a lo dispuesto por esta Ley y demás ordenamientos legales sobre la materia.
+La realización de la seguridad social deberá estar alineada con el derecho a la igualdad sustantiva entre mujeres y hombres, mediante la incorporación de la perspectiva de género y de derechos humanos. Estará a cargo de entidades o dependencias públicas, federales o locales y de organismos descentralizados, conforme a lo dispuesto por esta Ley y demás ordenamientos legales sobre la materia.
+
+*Artículo reformado DOF 15-01-2026*
 
 ##### Artículo 4.
 
@@ -123,9 +126,19 @@ XXI. Unión civil: es el acto jurídico bilateral que se constituye cuando las p
 
 XXII. Servicio de guardería: derecho de las madres y padres trabajadores asegurados, viudas y viudos o divorciados con la custodia de sus hijos, durante su jornada laboral.
 
+*Fracción adicionada DOF 20-01-2023. Recorrida DOF 01-12-2023*
+
+XXIII. Buzón IMSS: el sistema de comunicación electrónico implementado, administrado por el Instituto Mexicano del Seguro Social y establecido en su página de Internet, a través del cual podrá realizar la notificación de cualquier acto, requerimiento o resolución administrativa que emita en documentos digitales, e informar sobre aspectos de interés; mediante el cual, los particulares podrán presentar promociones, solicitudes, avisos o dar cumplimiento a sus obligaciones y requerimientos efectuados por el Instituto; ello, mediante documentos digitales, así como realizar consultas sobre su situación fiscal y administrativa ante el Instituto, y
+
+*Fracción adicionada DOF 07-06-2024*
+
+XXIV. Personas Particulares: las y los derechohabientes, patrones, sujetos obligados, contadores públicos, contadores públicos autorizados, responsables solidarios, terceros relacionados, sean personas físicas o morales y representantes legales que realicen actuaciones ante el Instituto mediante el Buzón IMSS.
+
+*Fracción adicionada DOF 07-06-2024*
+
 Por lo que respecta a los matrimonios celebrados entre personas del mismo sexo, esta ley reconoce tales uniones con los mismos derechos y obligaciones que los celebrados entre hombre y mujer.
 
-*Fracción adicionada DOF 20-01-2023. Recorrida DOF 01-12-2023*
+*Párrafo adicionado DOF 20-01-2023*
 
 *Artículo adicionado DOF 20-12-2001*
 
@@ -1150,13 +1163,25 @@ IV. La esposa o esposo del pensionado o pensionada en los términos de los incis
 
 *Fracción reformada DOF 20-01-2023*
 
-V. Los hijos menores de dieciséis años del asegurado y de los pensionados, en los términos consignados en las fracciones anteriores;
+V. Los hijos menores de dieciséis años del asegurado y de los pensionados.
+
+Del mismo derecho gozarán las y los menores de dieciséis años, sobre quienes el asegurado o pensionado ejerza la patria potestad o guarda y custodia o tutela, acreditada por resolución judicial, en los términos consignados en las fracciones anteriores;
+
+*Fracción reformada DOF 07-06-2024*
 
 VI. Los hijos del asegurado cuando no puedan mantenerse por su propio trabajo debido a una enfermedad crónica o discapacidad por deficiencias físicas, mentales, intelectuales o sensoriales, hasta en tanto no desaparezca la incapacidad que padecen o hasta la edad de veinticinco años cuando realicen estudios en planteles del sistema educativo nacional;
+
+Del mismo derecho gozarán las y los menores sobre quienes el asegurado o pensionado ejerza la patria potestad o guarda y custodia o tutela, acreditada por resolución judicial y reúnan, en su caso, los requisitos del párrafo anterior;
+
+*Párrafo adicionado DOF 07-06-2024*
 
 *Fracción reformada DOF 27-05-2011*
 
 VII. Los hijos mayores de dieciséis años de los pensionados por invalidez, cesantía en edad avanzada y vejez, que se encuentren disfrutando de asignaciones familiares, así como los de los pensionados por incapacidad permanente, en los mismos casos y condiciones establecidos en el artículo 136;
+
+Del mismo derecho gozarán las y los mayores de dieciséis años, sobre quienes el pensionado por invalidez, cesantía en edad avanzada y vejez, ejerza la patria potestad o guarda y custodia o tutela, acreditada por resolución judicial y reúnan, en su caso, los requisitos del párrafo anterior;
+
+*Párrafo adicionado DOF 07-06-2024*
 
 VIII. El padre y la madre del asegurado que vivan en el hogar de éste, y
 
@@ -1411,6 +1436,10 @@ Al personal autorizado para el manejo de la información contenida en el expedie
 Los datos y registros que consten en el expediente clínico electrónico a que se refiere este artículo serán confidenciales y la revelación de los mismos a terceros ajenos al Instituto sin autorización expresa de las autoridades del Instituto y del derechohabiente o de quien tenga facultad legal para decidir por él, o sin causa legal que lo justifique, será sancionada en términos de la legislación penal federal como revelación de secretos, con independencia del pago de la indemnización que, en su caso, corresponda.
 
 De las consultas que se hagan a dichos expedientes deberá dejarse una constancia en el propio expediente de la persona, que lo consulte, la fecha de la consulta y la justificación de la misma.
+
+Las capturas de datos deberán efectuarse de manera que sea posible su desagregación al menos por sexo, género, edad, pertenencia étnica o afrodescendiente, discapacidad o cualquier categoría necesaria para generar una estadística que permita evaluar el impacto diferenciado en mujeres y hombres en los servicios que presta el Instituto y realizar las mejoras necesarias. Todo ello, considerando las leyes aplicables en materia de protección de datos personales en posesión de sujetos obligados.
+
+*Párrafo adicionado DOF 15-01-2026*
 
 *Artículo adicionado DOF 20-12-2001*
 
@@ -2375,7 +2404,9 @@ El servicio de guardería se proporcionará en el turno matutino y vespertino pu
 
 ##### Artículo 202.
 
-Estas prestaciones deben proporcionarse atendiendo a cuidar y fortalecer la salud del niño y su buen desarrollo futuro, así como a la formación de sentimientos de adhesión familiar y social, a la adquisición de conocimientos que promuevan la comprensión, el empleo de la razón y de la imaginación y a constituir hábitos higiénicos y de sana convivencia y cooperación en el esfuerzo común con propósitos y metas comunes, todo ello de manera sencilla y acorde a su edad y a la realidad social y con absoluto respeto a los elementos formativos de estricta incumbencia familiar.
+Estas prestaciones deben proporcionarse atendiendo a cuidar y fortalecer la salud de niñas y niños y su buen desarrollo futuro, así como a la formación de sentimientos de cohesión familiar y social, a la adquisición de conocimientos que promuevan la comprensión, el empleo de la razón y de la imaginación y a constituir hábitos higiénicos y de sana convivencia y cooperación en el esfuerzo común con propósitos y metas comunes, todo ello de manera sencilla y acorde a su edad y a la realidad social y con absoluto respeto a los elementos formativos de estricta incumbencia familiar.
+
+*Artículo reformado DOF 15-01-2026*
 
 ##### Artículo 203.
 
@@ -3815,7 +3846,9 @@ II. Especialización y profesionalización para el desempeño de las funciones y
 
 III. Retribuciones y prestaciones vinculadas a la productividad, acordes al mercado de trabajo, que sean suficientes para asegurar al Instituto la contratación y permanencia de los mejores servidores públicos de mando y trabajadores;
 
-IV. Capacitación y desarrollo integral relacionados con las actividades sustantivas del Instituto y vinculados a la mejora de los servicios que se presten, a fin de garantizar la eficiencia en la prestación de los servicios, y
+IV. Capacitación y desarrollo integral relacionados con las actividades sustantivas del Instituto, la igualdad sustantiva y respeto a los derechos humanos, vinculados a la mejora de los servicios que se presten, a fin de garantizar un trato digno e igualitario, así como la eficiencia en la prestación de los servicios, y
+
+*Fracción reformada DOF 15-01-2026*
 
 V. Integridad, responsabilidad y conducta adecuada de este personal.
 
@@ -3837,21 +3870,33 @@ El Instituto, en su carácter de patrón, no podrá destinar a este Fondo, para 
 
 ##### Artículo 286 L.
 
-El Instituto, para lograr la mejor aplicación de las facultades contenidas en esta Ley, así como de las facultades que las demás leyes o reglamentos le confieran, recibirá las promociones o solicitudes que los particulares presenten por escrito, sin perjuicio de que dichos documentos puedan presentarse a través de medios de comunicación electrónicos, magnéticos, digitales, ópticos, magneto ópticos o de cualquier otra naturaleza, para lo cual emplearán los medios de identificación correspondientes.
+Las personas particulares podrán presentar ante el Instituto, las promociones o solicitudes relacionadas con el ejercicio de las facultades de éste, establecidas en la Ley y sus Reglamentos a través del Buzón IMSS, para lo cual emplearán los medios de identificación correspondientes.
 
-El uso de dichos medios de comunicación, será optativo para cualquier interesado, pero al momento de hacer uso de los mismos en una promoción deberá continuar en esta forma la presentación de cualquier tipo de documento relacionado con dicha promoción.
+*Párrafo reformado DOF 07-06-2024*
 
-Los documentos presentados por los medios a que se refiere este Capítulo producirán los mismos efectos legales que los documentos firmados autógrafamente y, en consecuencia, tendrán el mismo valor probatorio que las disposiciones aplicables les otorguen a éstos.
+Las actuaciones realizadas a través del Buzón IMSS producirán los mismos efectos legales que los documentos firmados autógrafamente y, en consecuencia, tendrán el mismo valor probatorio que las disposiciones aplicables les otorguen a éstos.
+
+*Párrafo reformado DOF 07-06-2024*
 
 Asimismo, la clave de identificación personal correspondiente a los registros efectuados en el expediente clínico, que se señala en el artículo 111 A de esta Ley, producirá los mismos efectos legales a que se refiere el párrafo anterior. En estos casos, el Instituto al recibir una promoción o solicitud dará por acreditada la identidad o existencia del promovente y, en su caso, las facultades de su representante, siempre y cuando la documentación requerida para este fin corresponda con la que se hubiere presentado por el particular para obtener su certificado de firma electrónica, por lo que se abstendrá, en su caso, de solicitar dicha documentación como requisito en el procedimiento administrativo de que se trate.
+
+*Reforma DOF 07-06-2024: Derogó del artículo el entonces párrafo segundo*
 
 *Artículo adicionado DOF 20-12-2001*
 
 ##### Artículo 286 M.
 
-El Instituto podrá efectuar notificaciones, citatorios, emplazamientos; requerir o solicitar informes o documentación, así como emitir resoluciones a través de medios de comunicación electrónica, siempre que los particulares manifiesten previamente y de manera expresa su conformidad de recibir las actuaciones mencionadas en esta disposición, respecto de cada promoción o solicitud que realicen.
+El Instituto realizará notificaciones, citatorios, emplazamientos; requerir o solicitar informes o documentación, o emitir resoluciones e informar sobre aspectos de interés a las personas particulares, a través del Buzón IMSS.
 
-*Artículo adicionado DOF 20-12-2001*
+Para efectos del párrafo anterior, las personas particulares deberán registrar y mantener actualizados los medios de contacto con el Instituto, de acuerdo con los lineamientos que para tal efecto apruebe el Consejo Técnico.
+
+Para el caso específico de los patrones o sujetos obligados, lo establecido en el presente artículo, se llevará a cabo, sin perjuicio de que el Instituto pueda efectuar las notificaciones de sus actos en los términos y con las formalidades establecidas en la ley, el Código y demás disposiciones aplicables.
+
+Cuando las personas particulares, no habiliten, señalen datos erróneos, no registren o no actualicen sus medios de contacto, el Instituto podrá efectuar sus notificaciones de conformidad con lo dispuesto en el artículo 134, fracción III del Código.
+
+Para la utilización de medios electrónicos, será aplicable lo dispuesto en el Código en todas aquellas disposiciones que lo complemente y no contravenga la regulación prevista en la presente Ley.
+
+*Artículo adicionado DOF 20-12-2001. Reformado DOF 07-06-2024*
 
 ##### Artículo 286 N.
 
@@ -4061,7 +4106,9 @@ La Secretaría de Hacienda y Crédito Público aprobará la metodología para de
 
 ##### Artículo 303.
 
-Los servidores públicos del Instituto, están obligados a observar en el cumplimiento de sus obligaciones, los principios de responsabilidad, ética profesional, excelencia, honradez, lealtad, imparcialidad, eficiencia, calidez, buen trato y calidad en la prestación de los servicios y en la atención a los derechohabientes y estarán sujetos a las responsabilidades civiles o penales en que pudieran incurrir como encargados de un servicio público.
+Los servidores públicos del Instituto están obligados a observar en el cumplimiento de sus obligaciones, los principios de igualdad y no discriminación, responsabilidad, ética profesional, excelencia, honradez, lealtad, imparcialidad, eficiencia, calidez, buen trato, respeto a los derechos humanos y calidad en la prestación de los servicios y en la atención a las y los derechohabientes y estarán sujetos a las responsabilidades civiles o penales en que pudieran incurrir como encargados de un servicio público.
+
+*Párrafo reformado DOF 15-01-2026*
 
 Por lo que el Instituto, implementará de forma periódica y programada las estrategias de capacitación y actualización entre otras: en materia de ética y protocolos que aseguren una atención digna y eficiente a los derechohabientes, con observancia del respeto a los derechos humanos, no discriminación e igualdad de género.
 
@@ -5693,3 +5740,73 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 9 de abril de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Vania Roxana Ávila García, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de mayo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley del Seguro Social y de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 7 de junio de 2024*
+
+**Artículo Primero.-** Se reforman y adicionan las fracciones V, VI, con un segundo párrafo y VII, con un segundo párrafo, del artículo 84 de la Ley del Seguro Social, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Instituto Mexicano del Seguro Social y el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado deberán considerar el presente Decreto a fin de realizar los ajustes necesarios a sus disposiciones normativas.
+
+Ciudad de México, a 25 de abril de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 7 de junio de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Seguro Social, en materia de herramientas digitales para trámites.
+
+*Publicado en el Diario Oficial de la Federación el 7 de junio de 2024*
+
+**Artículo Único.-** Se reforman los artículos 286 L, párrafos primero y tercero; 286 M, primer párrafo; se adicionan las fracciones XXIII y XXIV al artículo 5 A y los párrafos segundo, tercero, cuarto y quinto al artículo 286 M y, se deroga el segundo párrafo del artículo 286 L de la Ley del Seguro Social, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Instituto Mexicano del Seguro Social publicará en el Diario Oficial de la Federación dentro de un plazo de 60 días, los trámites y servicios disponibles en el Buzón IMSS, así como sus reglas de carácter general para su operación.
+
+Cualquier adición o modificación a lo señalado en el párrafo anterior, deberá ser publicado en el mismo medio de difusión oficial y en las páginas de Internet del Instituto Mexicano del Seguro Social.
+
+**Tercero.-** Hasta en tanto no se publiquen las nuevas reglas de carácter general, seguirán vigentes los "Lineamientos Generales para el Uso del Buzón IMSS".
+
+Una vez que se emitan las reglas de carácter general, se tendrán por derogadas las disposiciones legales, administrativas y reglamentarias que se opongan a las contenidas en el presente Decreto.
+
+Ciudad de México, a 25 de abril de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Vania Roxana Ávila García, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 7 de junio de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; del Código Nacional de Procedimientos Civiles y Familiares; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley General de Desarrollo Social; de la Ley General de Salud; de la Ley General de Educación; de la Ley del Seguro Social; de la Ley de Migración; de la Ley General de los Derechos de Niñas, Niños y Adolescentes; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley de Planeación; de la Ley de Vivienda; de la Ley Federal del Trabajo; de la Ley Federal del Derecho de Autor; de la Ley Federal de Protección a la Propiedad Industrial y de la Ley General de Cultura y Derechos Culturales.
+
+*Publicado en el Diario Oficial de la Federación el 15 de enero de 2026*
+
+**Artículo Octavo.-** Se reforman los artículos 2; 3; 202; 286 J, fracción IV y 303, primer párrafo; y se adiciona un séptimo párrafo al artículo 111 A, de la Ley del Seguro Social, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día hábil siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se abroga la Ley del Instituto Nacional de las Mujeres, publicada en el Diario Oficial de la Federación el 12 de enero de 2001, así como todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+**Tercero.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, se entenderán referidas a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias.
+
+**Cuarto.** Las autoridades competentes de la Federación, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, deberán llevar a cabo las adecuaciones legislativas y reglamentarias correspondientes y, en su caso, suscribir los instrumentos necesarios para dar cumplimiento a lo dispuesto en el presente Decreto, en un plazo no mayor a 180 días hábiles.
+
+**Quinto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a los presupuestos aprobados de los ejecutores de gasto correspondientes, por lo que no se autorizarán ampliaciones para el presente ejercicio fiscal o subsecuentes.
+
+**Sexto.** Las reformas al Código Nacional de Procedimientos Civiles y Familiares dispuestas en este Decreto, entrarán en vigor de conformidad con lo dispuesto en el artículo Segundo transitorio del Decreto publicado el 7 de junio de 2023 en el Diario Oficial de la Federación.
+
+**Séptimo.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General para la Igualdad entre Mujeres y Hombres, se entenderán referidas a la Ley General para la Igualdad Sustantiva entre Mujeres y Hombres.
+
+Ciudad de México, a 9 de diciembre de 2025.- Dip. Kenia López Rabadán, Presidenta.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Julieta Villalpando Riquelme, Secretaria.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
