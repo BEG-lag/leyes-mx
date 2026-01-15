@@ -3,12 +3,11 @@ title: Ley de Migración
 abbreviation: LMigra
 slug: lmigra
 published_dof: 2011-05-25
-last_reform_dof: 2022-04-29
+last_reform_dof: 2026-01-15
 articles: 162
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMigra.doc
-archived: https://web.archive.org/web/20220715143225/http://www.diputados.gob.mx/LeyesBiblio/doc/LMigra.doc
-source_sha256: 11deb2cbab64b816841e030981dcf1221ccc5d0b5d2252896d6133cec7a264f9
-retrieved: 2022-07-15
+source_sha256: d81710dc7b2343c90ca70b792fbc7318bbdd782236aa505304d08ba4fceaa9a9
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmigra.htm
 history_since: 2011-05-25
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de mayo de 2011
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 29-04-2022
+Última reforma publicada DOF 15-01-2026
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -77,9 +76,13 @@ Integración social y cultural entre nacionales y extranjeros residentes en el p
 
 Facilitar el retorno al territorio nacional y la reinserción social de los emigrantes mexicanos y sus familias, a través de programas interinstitucionales y de reforzar los vínculos entre las comunidades de origen y destino de la emigración mexicana, en provecho del bienestar familiar y del desarrollo regional y nacional.
 
-Interés superior de la niña, niño o adolescente y la perspectiva de género.
+Interés superior de la niña, niño o adolescente.
 
-*Párrafo adicionado DOF 04-05-2021*
+*Párrafo adicionado DOF 04-05-2021. Reformado DOF 15-01-2026*
+
+Perspectiva de género, igualdad sustantiva entre mujeres y hombres y deberes reforzados de protección del Estado con las mujeres, adolescentes, niñas y niños, de conformidad con lo dispuesto en la Constitución Política de los Estados Unidos Mexicanos y la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias.
+
+*Párrafo adicionado DOF 15-01-2026*
 
 Convencionalidad, en términos de lo dispuesto por el párrafo tercero del artículo 1o. de la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -129,55 +132,55 @@ XI. Estación Migratoria: a la instalación física que establece el Instituto p
 
 *Fracción recorrida DOF 11-11-2020*
 
-XII. Extranjero: a la persona que no pasea la calidad de mexicano, conforme a lo previsto en el artículo 30 de la Constitución;
+XII. Filtro de revisión migratoria: al espacio ubicado en el lugar destinado al tránsito internacional de personas, donde el Instituto autoriza o rechaza la internación regular de personas al territorio de los Estados Unidos Mexicanos;
 
-*Fracción recorrida DOF 11-11-2020*
+*Fracción recorrida DOF 11-11-2020, 27-05-2024 (antes fracción XIII)*
 
-XIII. Filtro de revisión migratoria: al espacio ubicado en el lugar destinado al tránsito internacional de personas, donde el Instituto autoriza o rechaza la internación regular de personas al territorio de los Estados Unidos Mexicanos;
+XIII. Instituto: al Instituto Nacional de Migración;
 
-*Fracción recorrida DOF 11-11-2020*
+*Fracción recorrida DOF 11-11-2020, 27-05-2024 (antes fracción XIV)*
 
-XIV. Instituto: al Instituto Nacional de Migración;
+XIV. Ley: a la presente Ley;
 
-*Fracción recorrida DOF 11-11-2020*
+*Fracción recorrida DOF 11-11-2020, 27-05-2024 (antes fracción XV)*
 
-XV. Ley: a la presente Ley;
+XV. Lugar destinado al tránsito internacional de personas: al espacio físico fijado por la Secretaría para el paso de personas de un país a otro;
 
-*Fracción recorrida DOF 11-11-2020*
+*Fracción recorrida DOF 11-11-2020, 27-05-2024 (antes fracción XVI)*
 
-XVI. Lugar destinado al tránsito internacional de personas: al espacio físico fijado por la Secretaría para el paso de personas de un país a otro;
-
-*Fracción recorrida DOF 11-11-2020*
-
-XVII. Mexicano: a la persona que posea las calidades determinadas en el artículo 30 de la Constitución;
-
-*Fracción recorrida DOF 11-11-2020*
-
-XVIII. Migrante: al individuo que sale, transita o llega al territorio de un Estado distinto al de su residencia por cualquier tipo de motivación.
-
-*Fracción recorrida DOF 11-11-2020*
-
-XIX. Niña, niño o adolescente migrante: cualquier persona migrante, nacional o extranjera, menor de dieciocho años de edad. Son niñas y niños los menores de doce años, y adolescentes las personas entre doce años cumplidos y menos de dieciocho años de edad.
+XVI. Niña, niño o adolescente migrante: cualquier persona migrante, nacional o extranjera, menor de dieciocho años de edad. Son niñas y niños los menores de doce años, y adolescentes las personas entre doce años cumplidos y menos de dieciocho años de edad.
 
 Cuando exista la duda de si se trata de una persona mayor de dieciocho años de edad, se presumirá que es adolescente. Cuando exista la duda de si se trata de una persona mayor o menor a doce años, se presumirá que es niña o niño;
 
-*Fracción reformada y recorrida DOF 11-11-2020*
+*Fracción reformada y recorrida DOF 11-11-2020. Recorrida DOF 27-05-2024 (antes fracción XIX)*
 
-XX. Niña, niño o adolescente migrante no acompañado: cualquier persona migrante menor de dieciocho años de edad que no se encuentra acompañada por la persona adulta que ejerce la patria potestad, que la tenga bajo su guarda y custodia, por su tutor o persona adulta bajo cuyos cuidados se encuentre habitualmente por costumbre;
+XVII. Niña, niño o adolescente migrante no acompañado: cualquier persona migrante menor de dieciocho años de edad que no se encuentra acompañada por la persona adulta que ejerce la patria potestad, que la tenga bajo su guarda y custodia, por su tutor o persona adulta bajo cuyos cuidados se encuentre habitualmente por costumbre;
 
-*Fracción adicionada DOF 11-11-2020*
+*Fracción adicionada DOF 11-11-2020. Recorrida DOF 27-05-2024 (antes fracción XX)*
 
-XXI. Niña, niño o adolescente migrante acompañado: cualquier persona migrante menor de dieciocho años de edad que se encuentra acompañada por la persona adulta que ejerce la patria potestad, la tenga bajo su guarda y custodia o por su tutor;
+XVIII. Niña, niño o adolescente migrante acompañado: cualquier persona migrante menor de dieciocho años de edad que se encuentra acompañada por la persona adulta que ejerce la patria potestad, la tenga bajo su guarda y custodia o por su tutor;
 
-*Fracción adicionada DOF 11-11-2020*
+*Fracción adicionada DOF 11-11-2020. Recorrida DOF 27-05-2024 (antes fracción XXI)*
 
-XXII. Niña, niño o adolescente migrante separado: cualquier persona migrante menor de dieciocho años de edad que se encuentra acompañada de una persona adulta bajo cuyos cuidados se encuentra habitualmente por costumbre y no en virtud de ley;
+XIX. Niña, niño o adolescente migrante separado: cualquier persona migrante menor de dieciocho años de edad que se encuentra acompañada de una persona adulta bajo cuyos cuidados se encuentra habitualmente por costumbre y no en virtud de ley;
 
-*Fracción adicionada DOF 11-11-2020*
+*Fracción adicionada DOF 11-11-2020. Recorrida DOF 27-05-2024 (antes fracción XXII)*
 
-XXIII. Oficina consular: a las representaciones del Estado mexicano ante el gobierno de otro país en las que se realizan de carácter permanente las siguientes funciones: proteger a los mexicanos que se localizan en su circunscripción, fomentar las relaciones comerciales, económicas, culturales y científicas entre ambos países y expedir la documentación a mexicanos y extranjeros en términos de la Ley del Servicio Exterior Mexicano y su Reglamento;
+XX. Oficina consular: a las representaciones del Estado mexicano ante el gobierno de otro país en las que se realizan de carácter permanente las siguientes funciones: proteger a los mexicanos que se localizan en su circunscripción, fomentar las relaciones comerciales, económicas, culturales y científicas entre ambos países y expedir la documentación a mexicanos y extranjeros en términos de la Ley del Servicio Exterior Mexicano y su Reglamento;
 
-*Fracción recorrida DOF 11-11-2020*
+*Fracción recorrida DOF 11-11-2020, 27-05-2024 (antes fracción XXIII)*
+
+XXI. Persona extranjera: a la persona que no posea la nacionalidad mexicana, conforme a lo previsto en el artículo 30 de la Constitución;
+
+*Fracción recorrida DOF 11-11-2020. Reformada y reubicada DOF 27-05-2024 (antes fracción XII)*
+
+XXII. Persona mexicana: a la persona que posea los requisitos exigidos en el artículo 30 de la Constitución;
+
+*Fracción recorrida DOF 11-11-2020. Reformada y reubicada DOF 27-05-2024 (antes fracción XVII)*
+
+XXIII. Persona migrante: a la persona que sale, transita o llega al territorio de un Estado distinto al de su residencia por cualquier tipo de motivación;
+
+*Fracción recorrida DOF 11-11-2020. Reformada y reubicada DOF 27-05-2024 (antes fracción XVIII)*
 
 XXIV. Presentación: a la medida dictada por el Instituto mediante la cual se acuerda el alojamiento temporal de un extranjero que no acredita su situación migratoria para la regularización de su estancia o la asistencia para el retorno.
 
@@ -389,13 +392,17 @@ X. Gestionar ante la autoridad correspondiente la asignación de la clave única
 
 *Fracción adicionada DOF 11-11-2020*
 
-XI. Recibir a niñas, niños y adolescentes mexicanos repatriados y de manera inmediata notificar a la Procuraduría de Protección y canalizar a la niña, niño o adolescente al Sistema DIF correspondiente, y
+XI. Recibir a niñas, niños y adolescentes mexicanos repatriados y de manera inmediata notificar a la Procuraduría de Protección y canalizar a la niña, niño o adolescente al Sistema DIF correspondiente;
 
-*Fracción adicionada DOF 11-11-2020*
+*Fracción adicionada DOF 11-11-2020. Reformada DOF 15-01-2026*
 
-XII. Las demás que le señale esta Ley, su Reglamento y demás disposiciones jurídicas aplicables.
+XII. Garantizar los deberes reforzados del Estado de protección con las mujeres, adolescentes, niñas y niños en materia migratoria, y
 
-*Fracción recorrida DOF 11-11-2020*
+*Fracción adicionada DOF 15-01-2026*
+
+XIII. Las demás que le señale esta Ley, su Reglamento y las disposiciones jurídicas aplicables.
+
+*Fracción recorrida DOF 11-11-2020. Reformada y recorrida DOF 15-01-2026*
 
 #### Artículo 21.
 
@@ -525,15 +532,21 @@ VII. Las demás que señale esta Ley, su Reglamento, la Ley General de los Derec
 
 #### Artículo 30.
 
-Corresponde al Instituto Nacional de las Mujeres:
+Corresponde a la Secretaría de las Mujeres:
 
-I. Realizar acciones interinstitucionales, de manera coordinada con el Instituto, que permitan atender la problemática, así como la prevención de la violencia contra las mujeres migrantes, y avanzar en el cumplimiento de los tratados y convenios internacionales de los cuales sea parte el Estado Mexicano.
+*Párrafo reformado DOF 15-01-2026*
 
-*Fracción reformada DOF 25-06-2018*
+I. Realizar acciones interinstitucionales, de manera coordinada con el Instituto, que permitan atender las necesidades de la población migrante con perspectiva de género, así como la prevención de las violencias contra las mujeres, adolescentes, niñas y niños migrantes, y avanzar en el cumplimiento de los tratados y convenios internacionales de los cuales sea parte el Estado Mexicano;
 
-II. Promover acciones dirigidas a mejorar la condición social de la población femenina migrante y la erradicación de todas las formas de discriminación en su contra;
+*Fracción reformada DOF 25-06-2018, 15-01-2026*
 
-III. Proporcionar a las autoridades migratorias capacitación en materia de igualdad de género, con énfasis en el respeto y protección de los derechos humanos de las migrantes, y
+II. Promover acciones dirigidas a mejorar la condición social de las mujeres, adolescentes, niñas y niños migrantes, para garantizar su derecho a una vida libre de violencias y la erradicación de todas las formas de discriminación en su contra;
+
+*Fracción reformada DOF 15-01-2026*
+
+III. Proporcionar a las autoridades migratorias capacitación en materia de igualdad de género, con énfasis en la atención con perspectiva de género, prevención y erradicación de violencias de género, así como respeto y protección de los derechos humanos de las migrantes, y
+
+*Fracción reformada DOF 15-01-2026*
 
 IV. Las demás que señale esta Ley, su Reglamento y demás disposiciones jurídicas aplicables.
 
@@ -593,7 +606,17 @@ En su caso, podrá identificarse con credencial para votar con fotografía, expe
 
 A falta de los documentos probatorios mencionados en las fracciones anteriores, para los efectos de lo dispuesto en este artículo, se podrá acreditar la nacionalidad mexicana mediante cualquier otro elemento objetivo de convicción que permita al Instituto determinar que se cumplen con los supuestos de acreditación de la nacionalidad mexicana.
 
-En los casos en que el Instituto cuente con elementos suficientes para presumir la falta de autenticidad de los documentos o de veracidad de los elementos aportados para acreditar la nacionalidad mexicana, determinará el ingreso o rechazo de la persona de que se trate, después de realizar la investigación respectiva. Este procedimiento deberá ser racional y en ningún caso excederá de 4 horas.
+En los casos en que el Instituto cuente con elementos suficientes para presumir la falta de autenticidad de los documentos o de veracidad de los elementos aportados para acreditar la nacionalidad mexicana, determinará el ingreso o rechazo de la persona de que se trate, después de realizar la investigación respectiva. Este procedimiento deberá ser racional y en ningún caso excederá de 4 horas, mismo que sólo podrá ampliarse a solicitud expresa de la persona que se ostenta como de nacionalidad mexicana. En ningún caso el plazo podrá ser mayor a veinticuatro horas.
+
+*Párrafo reformado DOF 26-03-2024*
+
+Durante el tiempo que dure el proceso de revisión, la autoridad migratoria deberá brindar todas las facilidades de comunicación que tenga al alcance en sus instalaciones, para que las personas que al momento de solicitar su internación al territorio nacional se ostenten como mexicanos, puedan aportar elementos objetivos de convicción que permitan al Instituto determinar que se cumplen con los supuestos de acreditación de la nacionalidad mexicana.
+
+*Párrafo adicionado DOF 26-03-2024*
+
+Durante el tiempo que perduren los procedimientos de revisión, el Instituto está obligado a preservar la seguridad e integridad física de los solicitantes, mismos que pueden permanecer en las instalaciones del Instituto.
+
+*Párrafo adicionado DOF 26-03-2024*
 
 De igual forma, al ingresar al país, los mexicanos estarán obligados a proporcionar la información y los datos personales que, en el ámbito de sus atribuciones, les sea solicitada por las autoridades competentes y tendrán derecho a ser informados sobre los requerimientos legales establecidos para su ingreso y salida del territorio nacional.
 
@@ -979,7 +1002,9 @@ El Estado mexicano garantizará el derecho a la seguridad personal de los migran
 
 #### Artículo 67.
 
-Todos los migrantes en situación migratoria irregular tienen derecho a ser tratados sin discriminación alguna y con el debido respeto a sus derechos humanos.
+Todos los migrantes en situación migratoria irregular tienen derecho a ser tratados en condiciones de igualdad, sin discriminación alguna y con el debido respeto a sus derechos humanos. Las autoridades migratorias tendrán deberes reforzados de protección con las mujeres, adolescentes, niñas y niños.
+
+*Artículo reformado DOF 15-01-2026*
 
 #### Artículo 68.
 
@@ -1011,9 +1036,15 @@ Todo migrante tiene derecho a ser asistido o representado legalmente por la pers
 
 Durante el procedimiento administrativo migratorio los migrantes tendrán derecho al debido proceso que consiste en que el procedimiento sea sustanciado por autoridad competente; el derecho a ofrecer pruebas y alegar lo que a su derecho convenga, a tener acceso a las constancias del expediente administrativo migratorio; a contar con un traductor o intérprete para facilitar la comunicación, en caso de que no hable o no entienda el español y a que las resoluciones de la autoridad estén debidamente fundadas y motivadas.
 
+El Instituto deberá incorporar la perspectiva de género en el procedimiento administrativo migratorio, así como en sus resoluciones.
+
+*Párrafo adicionado DOF 15-01-2026*
+
 #### Artículo 71.
 
-La Secretaría creará grupos de protección a migrantes que se encuentren en territorio nacional, los que tendrán por objeto la promoción, protección y defensa de sus derechos, con independencia de su nacionalidad o situación migratoria.
+La Secretaría creará grupos de protección a migrantes que se encuentren en territorio nacional, los que tendrán por objeto la promoción, protección y defensa de sus derechos con enfoque diferenciado y perspectiva de género, con independencia de su nacionalidad o situación migratoria.
+
+*Párrafo reformado DOF 15-01-2026*
 
 La Secretaría celebrará convenios de colaboración y concertación con las dependencias y entidades de la Administración Pública Federal, de las entidades federativas o municipios, con las organizaciones de la sociedad civil o con los particulares, con el objeto de que participen en la instalación y funcionamiento de los grupos de protección a migrantes.
 
@@ -1027,7 +1058,9 @@ La Secretaría celebrará convenios con las dependencias y entidades del Gobiern
 
 #### Artículo 73.
 
-La Secretaría deberá implementar acciones que permitan brindar una atención adecuada a los migrantes que por diferentes factores o la combinación de ellos, enfrentan situaciones de vulnerabilidad como son las niñas, niños y adolescentes, las mujeres, las víctimas de delitos, las personas con discapacidad y las adultas mayores.
+La Secretaría deberá implementar acciones con perspectiva de género y de derechos humanos, que permitan brindar atención adecuada y protección reforzada a las personas migrantes que, por diferentes factores o la combinación de ellos, enfrentan situaciones de vulnerabilidad como son las niñas, niños y adolescentes, las mujeres, los grupos y comunidades indígenas y afrodescendientes, las víctimas de delitos, las personas con discapacidad y las adultas mayores.
+
+*Párrafo reformado DOF 15-01-2026*
 
 Para tal efecto, la Secretaría podrá establecer convenios de coordinación con dependencias y entidades de la Administración Pública Federal, de las entidades federativas, municipios o demarcaciones territoriales y con las organizaciones de la sociedad civil especializadas en la atención de personas en situación de vulnerabilidad.
 
@@ -1047,7 +1080,11 @@ En ningún caso la autoridad migratoria podrá devolver, expulsar, deportar, ret
 
 #### Artículo 75.
 
-La Secretaría celebrará convenios de colaboración con dependencias y entidades del Gobierno Federal, de las entidades federativas y de los municipios para el efecto de establecer acciones de coordinación en materia de prevención, persecución, combate y atención a los migrantes que son víctimas del delito.
+La Secretaría celebrará convenios de colaboración con dependencias y entidades del Gobierno Federal, de las entidades federativas, de los municipios y de las demarcaciones territoriales de la Ciudad de México, para el efecto de establecer acciones de coordinación en materia de prevención, persecución, combate y atención a los migrantes que son víctimas del delito.
+
+Cuando se trate de mujeres, adolescentes, niñas y niños víctimas de violencias, deberán otorgarse las medidas u órdenes de protección necesarias, de acuerdo con lo establecido en la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias y demás disposiciones aplicables.
+
+*Artículo reformado DOF 15-01-2026*
 
 #### Artículo 76.
 
@@ -1297,7 +1334,9 @@ El Instituto facilitará la verificación de la Comisión Nacional de los Derech
 
 #### Artículo 108.
 
-A fin de lograr una convivencia armónica y preservar la seguridad de los extranjeros alojados en las estaciones migratorias, el orden y la disciplina se mantendrán con apego a las disposiciones administrativas que emita la Secretaría y respetando en todo momento sus derechos humanos.
+A fin de lograr una convivencia armónica y preservar la seguridad de las personas extranjeras alojadas en las estaciones migratorias, el orden y la disciplina se mantendrán con apego a las disposiciones administrativas que emita la Secretaría, respetando en todo momento sus derechos humanos con perspectiva de género.
+
+*Artículo reformado DOF 15-01-2026*
 
 #### Artículo 109.
 
@@ -1339,7 +1378,9 @@ XIV. Las demás que se establezcan en disposiciones de carácter general que exp
 
 #### Artículo 110.
 
-El personal de seguridad, vigilancia y custodia que realice sus funciones en los dormitorios de mujeres, será exclusivamente del sexo femenino.
+El personal de seguridad, vigilancia y custodia que realice sus funciones en los dormitorios de mujeres, será exclusivamente del sexo femenino, deberá recibir capacitación continua en igualdad sustantiva, derechos humanos de las mujeres y perspectiva de género, así como acreditar su cumplimiento.
+
+*Artículo reformado DOF 15-01-2026*
 
 #### Artículo 111.
 
@@ -1405,7 +1446,9 @@ Un representante de la Comisión Nacional de los Derechos Humanos podrá estar p
 
 #### Artículo 113.
 
-En el caso de que los extranjeros sean mujeres embarazadas, adultos mayores, personas con discapacidad, e indígenas. O bien, víctimas o testigos de delitos graves cometidos en territorio nacional cuyo estado emocional no les permita tomar una decisión respecto a si desean retornar a su país de origen o permanecer en territorio nacional, el Instituto tomará las medidas pertinentes a fin de que si así lo requieren se privilegie su estancia en instituciones públicas o privadas especializadas que puedan brindarles la atención que requieren.
+En el caso de que los extranjeros sean mujeres embarazadas, adultos mayores, personas con discapacidad, e indígenas. O bien, víctimas o testigos de delitos graves cometidos en territorio nacional cuyo estado emocional no les permita tomar una decisión respecto a si desean retornar a su país de origen o permanecer en territorio nacional, el Instituto tomará las medidas pertinentes a fin de que si así lo requieren se privilegie su estancia en instituciones públicas o privadas especializadas que puedan brindarles la atención integral con enfoque diferenciado, con perspectiva de género y de derechos humanos que requieran, salvaguardando en todo momento su integridad.
+
+*Párrafo reformado DOF 15-01-2026*
 
 En el caso de que los extranjeros víctimas de delito tengan situación migratoria regular en el país o hayan sido regularizados por el Instituto en términos de lo dispuesto por la presente Ley, el Instituto podrá canalizarlos a las instancias especializadas para su debida atención.
 
@@ -1465,9 +1508,17 @@ En el procedimiento de retorno asistido se privilegiarán los principios de pres
 
 En el caso de niñas, niños y adolescentes, mujeres embarazadas, víctimas o testigos de delitos cometidos en territorio nacional, personas con discapacidad y adultos mayores, se aplicará el procedimiento de retorno asistido con la intervención de los funcionarios consulares o migratorios del país receptor. Asimismo, se deberán tomar en consideración:
 
-I. El interés superior de niñas, niños y adolescentes para garantizar su mayor protección, y
+I. El interés superior de niñas, niños y adolescentes para garantizar su mayor protección;
 
-II. Su situación de vulnerabilidad para establecer la forma y términos en que serán trasladados a su país de origen.
+*Fracción reformada DOF 15-01-2026*
+
+II. Su situación de vulnerabilidad para establecer la forma y términos en que serán trasladados a su país de origen, y
+
+*Fracción reformada DOF 15-01-2026*
+
+III. La perspectiva de género y el derecho a una vida libre de violencias.
+
+*Fracción adicionada DOF 15-01-2026*
 
 En el caso de niñas, niños y adolescentes y el de víctimas o testigos de delitos cometidos en territorio nacional, no serán deportados y atendiendo a su voluntad o al interés superior para garantizar su mayor protección, podrán sujetarse al procedimiento de retorno asistido o de regularización de su situación migratoria.
 
@@ -2170,3 +2221,63 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 24 de marzo de 2022.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Olga Sánchez Cordero Dávila, Presidenta.- Dip. Jessica María Guadalupe Ortega De la Cruz, Secretaria.- Sen. Verónica Delgadillo García, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de abril de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforma y adiciona el artículo 36 de la Ley de Migración.
+
+*Publicado en el Diario Oficial de la Federación el 26 de marzo de 2024*
+
+**Artículo Único.-** Se reforma el párrafo quinto, y se adicionan los párrafos sexto y séptimo, recorriéndose el subsecuente, del artículo 36 de la Ley de Migración, para quedar como sigue:
+
+.......
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 8 de febrero de 2024.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Pedro Vázquez González, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 25 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 3 de la Ley de Migración.
+
+*Publicado en el Diario Oficial de la Federación el 27 de mayo de 2024*
+
+**Artículo Único.-** Se reforman las actuales fracciones XII, XVII y XVIII, pasando a ser XXI, XXII y XXIII, recorriéndose las subsecuentes en su orden, del artículo 3 de la Ley de Migración, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 10 de abril de 2024.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ricardo Velázquez Meza, Secretario.- Dip. Pedro Vázquez González, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 23 de mayo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; del Código Nacional de Procedimientos Civiles y Familiares; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley General de Desarrollo Social; de la Ley General de Salud; de la Ley General de Educación; de la Ley del Seguro Social; de la Ley de Migración; de la Ley General de los Derechos de Niñas, Niños y Adolescentes; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley de Planeación; de la Ley de Vivienda; de la Ley Federal del Trabajo; de la Ley Federal del Derecho de Autor; de la Ley Federal de Protección a la Propiedad Industrial y de la Ley General de Cultura y Derechos Culturales.
+
+*Publicado en el Diario Oficial de la Federación el 15 de enero de 2026*
+
+**Artículo Noveno.-** Se reforman los artículos 2, párrafo décimo quinto; 20, actual fracción XII; 30, en su párrafo y fracciones I, II y III; 67; 71, párrafo primero; 73, párrafo primero; 75; 108; 110; 113, párrafo primero, y se adicionan un párrafo décimo sexto, y se recorren en su orden los subsecuentes para quedar como décimo séptimo y décimo octavo, al artículo 2; una fracción XII al artículo 20; un párrafo tercero al artículo 70 y la fracción III al artículo 120, de la Ley de Migración, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día hábil siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se abroga la Ley del Instituto Nacional de las Mujeres, publicada en el Diario Oficial de la Federación el 12 de enero de 2001, así como todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+**Tercero.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, se entenderán referidas a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias.
+
+**Cuarto.** Las autoridades competentes de la Federación, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, deberán llevar a cabo las adecuaciones legislativas y reglamentarias correspondientes y, en su caso, suscribir los instrumentos necesarios para dar cumplimiento a lo dispuesto en el presente Decreto, en un plazo no mayor a 180 días hábiles.
+
+**Quinto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a los presupuestos aprobados de los ejecutores de gasto correspondientes, por lo que no se autorizarán ampliaciones para el presente ejercicio fiscal o subsecuentes.
+
+**Sexto.** Las reformas al Código Nacional de Procedimientos Civiles y Familiares dispuestas en este Decreto, entrarán en vigor de conformidad con lo dispuesto en el artículo Segundo transitorio del Decreto publicado el 7 de junio de 2023 en el Diario Oficial de la Federación.
+
+**Séptimo.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General para la Igualdad entre Mujeres y Hombres, se entenderán referidas a la Ley General para la Igualdad Sustantiva entre Mujeres y Hombres.
+
+Ciudad de México, a 9 de diciembre de 2025.- Dip. Kenia López Rabadán, Presidenta.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Julieta Villalpando Riquelme, Secretaria.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
