@@ -3,23 +3,24 @@ title: Ley General de Acceso de las Mujeres a una Vida Libre de Violencias
 abbreviation: LGAMVLV
 slug: lgamvlv
 published_dof: 2007-02-01
-last_reform_dof: 2024-01-26
-articles: 100
+last_reform_dof: 2026-01-15
+articles: 107
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc
-archived: https://web.archive.org/web/20240405093507/https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc
-source_sha256: f185951d4953d8bf1ee9cef8d1ce238d528fff406568154094dd76eaef53e54d
-retrieved: 2024-04-05
+source_sha256: 02828978553252b63cd943b89778a87a810772a0f8379f00e8740f9f4087431c
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgamvlv.htm
 history_since: 2007-02-01
 ---
 
-# LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA
+# LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIAS
+
+(Antes “Ley General de Acceso de las Mujeres a una Vida Libre de Violencia”)
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 1 de febrero de 2007
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 26-01-2024
+Última reforma publicada DOF 15-01-2026
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -31,11 +32,17 @@ DECRETO
 
 "EL CONGRESO GENERAL DE LOS ESTADOS UNIDOS MEXICANOS, DECRETA:
 
-SE EXPIDE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA.
+SE EXPIDE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIAS.
 
-Artículo Único.- Se expide la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.
+*Denominación de la Ley reformada DOF 15-01-2026*
 
-LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA.
+Artículo Único.- Se expide la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias.
+
+*Denominación de la Ley reformada DOF 15-01-2026*
+
+LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIAS.
+
+*Denominación de la Ley reformada DOF 15-01-2026*
 
 ## TITULO PRIMERO
 
@@ -43,27 +50,35 @@ LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA.
 
 ##### ARTÍCULO 1.
 
-La presente ley tiene por objeto establecer la coordinación entre la Federación, las entidades federativas, las demarcaciones territoriales de la Ciudad de México y los municipios para prevenir, sancionar y erradicar las violencias contra las mujeres, adolescentes y niñas, así como los principios y mecanismos para el pleno acceso a una vida libre de violencias, así como para garantizar el goce y ejercicio de sus derechos humanos y fortalecer el régimen democrático establecido en la Constitución Política de los Estados Unidos Mexicanos.
+La presente ley es reglamentaria del artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos, en materia de protección del derecho de las mujeres, adolescentes y niñas a una vida libre de violencias y los deberes reforzados del Estado, sus disposiciones son de orden público y de observancia general en toda la República, y tiene por objeto establecer la coordinación entre la Federación, las entidades federativas, las demarcaciones territoriales de la Ciudad de México y los municipios para prevenir, atender, sancionar y erradicar las violencias contra las mujeres, adolescentes y niñas, así como los principios y mecanismos para el pleno acceso a una vida libre de violencias, así como para garantizar el goce y ejercicio de sus derechos humanos y fortalecer el régimen democrático establecido en la Constitución Política de los Estados Unidos Mexicanos.
 
-*Párrafo reformado DOF 20-01-2009, 11-01-2021, 29-04-2022*
+*Párrafo reformado DOF 20-01-2009, 11-01-2021, 29-04-2022, 16-12-2024*
 
 Las disposiciones de esta ley son de orden público, interés social y de observancia general en la República Mexicana.
 
 ##### ARTÍCULO 2.
 
-La Federación, las entidades federativas, las demarcaciones territoriales de la Ciudad de México y los municipios, en el ámbito de sus respectivas competencias expedirán las normas legales y tomarán las medidas presupuestales y administrativas correspondientes, para garantizar el derecho de las mujeres a una vida libre de violencia, de conformidad con los Tratados Internacionales en Materia de Derechos Humanos de las Mujeres, ratificados por el Estado mexicano.
+La Federación, las entidades federativas, las demarcaciones territoriales de la Ciudad de México y los municipios, en el ámbito de sus respectivas competencias expedirán las normas legales y tomarán las medidas presupuestales y administrativas correspondientes, para garantizar el derecho de las mujeres a una vida libre de violencias, a través de acciones reforzadas de protección de conformidad con los Tratados Internacionales en Materia de Derechos Humanos de las Mujeres, ratificados por el Estado mexicano.
+
+*Párrafo reformado DOF 15-01-2026*
 
 La Federación, las entidades federativas, las demarcaciones territoriales de la Ciudad de México y los municipios deberán instrumentar las medidas presupuestales y administrativas necesarias y suficientes de carácter extraordinario para hacer frente a la Alerta de Violencia de Género contra las mujeres.
 
-La Federación y las entidades federativas deberán contar con fiscalías especializadas para atender los delitos contra las mujeres y Centros de Justicia para las Mujeres.
+La Federación y las entidades federativas deberán contar con fiscalías especializadas para atender los delitos relacionados con las violencias de género en contra de las mujeres y Centros de Justicia para las Mujeres.
 
-*Párrafo adicionado DOF 25-04-2023*
+*Párrafo adicionado DOF 25-04-2023. Reformado DOF 16-12-2024*
+
+Para garantizar el derecho a una vida libre de violencias se crea el Registro Nacional de Medidas u Órdenes de Protección de las Mujeres, Adolescentes, Niñas y Niños; como un instrumento de política pública tendiente a la erradicación de las violencias en contra de las mujeres, adolescentes, niñas y niños.
+
+*Párrafo adicionado DOF 16-12-2024*
 
 *Artículo reformado DOF 20-01-2009, 11-01-2021, 29-04-2022*
 
 ##### ARTÍCULO 3.
 
-Todas las medidas que se deriven de la presente ley, garantizarán la prevención, la atención, la sanción y la erradicación de todos los tipos de violencia contra las mujeres durante su ciclo de vida y para promover su desarrollo integral y su plena participación en todas las esferas de la vida.
+Todas las medidas que se deriven de la presente ley, garantizarán la prevención, la atención, la sanción y la erradicación de todos los tipos y modalidades de violencias contra las mujeres durante su ciclo de vida y para promover su desarrollo integral y su plena participación en todas las esferas de la vida.
+
+*Artículo reformado DOF 15-01-2026*
 
 ##### ARTÍCULO 4.
 
@@ -113,15 +128,25 @@ X. El enfoque diferencial.
 
 Para los efectos de la presente ley se entenderá por:
 
-I. Ley: La Ley General de Acceso de las Mujeres a una Vida Libre de Violencia;
+I. Ley: La Ley General de Acceso de las Mujeres a una Vida Libre de Violencias;
 
-II. Programa: El Programa Integral para Prevenir, Atender, Sancionar y Erradicar la Violencia contra las Mujeres;
+*Fracción reformada DOF 15-01-2026*
 
-III. Sistema: El Sistema Nacional de Prevención, Atención, Sanción y Erradicación de la Violencia contra las Mujeres;
+II. Programa: El Programa Integral para Prevenir, Atender, Sancionar y Erradicar las Violencias contra las Mujeres;
 
-IV. Violencia contra las Mujeres: Cualquier acción u omisión, basada en su género, que les cause daño o sufrimiento psicológico, físico, patrimonial, económico, sexual o la muerte tanto en el ámbito privado como en el público;
+*Fracción reformada DOF 15-01-2026*
 
-V. Modalidades de Violencia: Las formas, manifestaciones o los ámbitos de ocurrencia en que se presenta la violencia contra las mujeres;
+III. Sistema Nacional: El Sistema Nacional de Prevención, Atención, Sanción y Erradicación de las Violencias contra las Mujeres;
+
+*Fracción reformada DOF 15-01-2026*
+
+IV. Violencia y/o violencias contra las Mujeres: Cualquier acción u omisión o el conjunto de estas, basadas en su género, que les cause o pretenda causarles daño o sufrimiento psicológico, físico, patrimonial, económico, sexual o la muerte tanto en el ámbito privado como en el público;
+
+*Fracción reformada DOF 15-01-2026*
+
+V. Modalidades de las violencias: Las formas, manifestaciones o los ámbitos de ocurrencia en que se presentan las violencias contra las mujeres;
+
+*Fracción reformada DOF 15-01-2026*
 
 VI. Víctima: La mujer de cualquier edad a quien se le inflige cualquier tipo de violencia;
 
@@ -131,7 +156,9 @@ VIII. Derechos Humanos de las Mujeres: Refiere a los derechos que son parte inal
 
 *Fracción reformada DOF 29-04-2022*
 
-IX. Perspectiva de Género: Es una visión científica, analítica y política sobre las mujeres y los hombres. Se propone eliminar las causas de la opresión de género como la desigualdad, la injusticia y la jerarquización de las personas basada en el género. Promueve la igualdad entre los géneros a través de la equidad, el adelanto y el bienestar de las mujeres; contribuye a construir una sociedad en donde las mujeres y los hombres tengan el mismo valor, la igualdad de derechos y oportunidades para acceder a los recursos económicos y a la representación política y social en los ámbitos de toma de decisiones;
+IX. Perspectiva de Género: Es una visión científica, analítica y política sobre las mujeres y los hombres. Se propone eliminar las causas de la opresión de género como la desigualdad, la injusticia y la jerarquización de las personas basada en el género. Promueve la igualdad sustantiva, el derecho a una vida libre de violencias, el adelanto y el bienestar de las mujeres; contribuye a construir una sociedad en donde las mujeres y los hombres tengan el mismo valor, la igualdad de derechos y oportunidades para acceder a los recursos económicos y a la representación política y social en los ámbitos de toma de decisiones;
+
+*Fracción reformada DOF 15-01-2026*
 
 X. Empoderamiento de las Mujeres: Es un proceso por medio del cual las mujeres transitan de cualquier situación de opresión, desigualdad, discriminación, explotación o exclusión a un estadio de conciencia, inclusión, autodeterminación y autonomía, el cual se manifiesta en el ejercicio del poder democrático que emana del goce pleno de sus derechos y libertades;
 
@@ -169,11 +196,23 @@ XVIII. Espacio Público: Áreas, espacios abiertos o predios de los asentamiento
 
 *Fracción adicionada DOF 26-01-2024*
 
+XIX. Registro Nacional: El Registro Nacional de Medidas u Órdenes de Protección de las Mujeres, Adolescentes, Niñas y Niños;
+
+*Fracción adicionada DOF 16-12-2024*
+
+XX. Medidas u Órdenes de Protección: A las medidas y órdenes de protección a que se refiere la presente ley y el Código Nacional de Procedimientos Penales;
+
+*Fracción adicionada DOF 16-12-2024. Reformada DOF 15-01-2026*
+
+XXI. Deberes reforzados de protección del Estado hacia mujeres, adolescentes, niñas y niños: Obligación constitucional prevista en el penúltimo párrafo del artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos, que establece el deber de todas las autoridades de adoptar acciones reforzadas para garantizar el derecho de las mujeres, adolescentes, niñas y niños a una vida libre de violencias. Esta obligación implica la aplicación más amplia de medidas orientadas a salvaguardar la vida, integridad, libertad y seguridad personales, bienestar físico y mental, así como el respeto a su dignidad y autonomía.
+
+*Fracción adicionada DOF 15-01-2026*
+
 ##### ARTÍCULO 6.
 
-Los tipos de violencia contra las mujeres son:
+Los tipos de violencias contra las mujeres son:
 
-*Párrafo reformado DOF 20-01-2009*
+*Párrafo reformado DOF 20-01-2009, 15-01-2026*
 
 I. La violencia psicológica. Es cualquier acto u omisión que dañe la estabilidad psicológica, que puede consistir en: negligencia, abandono, descuido reiterado, celotipia, insultos, humillaciones, devaluación, marginación, indiferencia, infidelidad, comparaciones destructivas, rechazo, restricción a la autodeterminación y amenazas, las cuales conllevan a la víctima a la depresión, al aislamiento, a la devaluación de su autoestima e incluso al suicidio;
 
@@ -217,7 +256,9 @@ VII. Cualesquiera otras formas análogas que lesionen o sean susceptibles de da�
 
 *Fracción recorrida DOF 17-01-2024*
 
-## TITULO II · MODALIDADES DE LA VIOLENCIA
+## TITULO II · MODALIDADES DE LAS VIOLENCIAS
+
+*Denominación del Título reformada DOF 15-01-2026*
 
 ### CAPÍTULO I · DE LA VIOLENCIA EN EL ÁMBITO FAMILIAR
 
@@ -231,13 +272,13 @@ También se considera violencia familiar cuando la persona agresora tenga respon
 
 ##### ARTÍCULO 8.
 
-Los modelos de atención, prevención y sanción que establezcan la Federación, las entidades federativas, las demarcaciones territoriales de la Ciudad de México y los municipios son el conjunto de medidas y acciones para proteger a las víctimas de violencia familiar y violencia a través de interpósita persona como parte de la obligación del Estado, de garantizar a las mujeres su seguridad y el ejercicio pleno de sus derechos humanos considerando la interseccionalidad, la interculturalidad y el enfoque diferenciado. Para ello, deberán tomar en consideración:
+Los modelos de atención, prevención y sanción que establezcan la Federación, las entidades federativas, las demarcaciones territoriales de la Ciudad de México y los municipios son el conjunto de medidas y acciones para proteger a las víctimas de violencia familiar y violencia a través de interpósita persona como parte de los deberes reforzados de protección con las mujeres, adolescentes, niñas y niños, considerando la perspectiva de género, respeto a los derechos humanos, interés superior de la niñez, la interseccionalidad, la interculturalidad y el enfoque diferenciado. Para ello, deberán tomar en consideración:
 
-*Párrafo reformado DOF 20-01-2009, 11-01-2021, 08-05-2023, 17-01-2024*
+*Párrafo reformado DOF 20-01-2009, 11-01-2021, 08-05-2023, 17-01-2024, 15-01-2026*
 
-I. Proporcionar atención, asesoría jurídica y tratamiento psicológico especializados y gratuitos a las víctimas, que favorezcan su empoderamiento y reparen el daño causado por dichas violencias;
+I. Proporcionar atención, asesoría jurídica y tratamiento psicológico especializados y gratuitos a las víctimas, que favorezcan, en su caso, su autonomía, empoderamiento y reparen el daño causado por dichas violencias;
 
-*Fracción reformada DOF 17-01-2024*
+*Fracción reformada DOF 17-01-2024, 15-01-2026*
 
 II. Brindar servicios reeducativos integrales, especializados y gratuitos al Agresor para erradicar las conductas violentas a través de una educación que elimine los estereotipos de supremacía masculina, y los patrones machistas que generaron su violencia;
 
@@ -249,7 +290,9 @@ IV. Evitar procedimientos de mediación o conciliación, por ser inviables en un
 
 *Fracción reformada DOF 17-01-2024*
 
-V. Favorecer la separación y alejamiento del Agresor con respecto a la Víctima, y
+V. Garantizar la separación y alejamiento del Agresor con respecto a la Víctima o víctimas directas e indirectas, atendiendo lo dispuesto en las fracciones IX y IX Bis del artículo 34 Ter de la presente ley, y
+
+*Fracción reformada DOF 15-01-2026*
 
 VI. Favorecer la instalación y el mantenimiento de refugios para las víctimas y sus hijas e hijos; la información sobre su ubicación será secreta y proporcionarán apoyo psicológico y legal especializados y gratuitos. Las personas que laboren en los refugios deberán contar con la cédula profesional correspondiente a la especialidad en que desarrollen su trabajo. En ningún caso podrán laborar en los refugios personas que hayan sido sancionadas por ejercer algún tipo violencia.
 
@@ -311,17 +354,27 @@ El acoso sexual es una forma de violencia en la que, si bien no existe la subord
 
 ##### ARTÍCULO 14.
 
-Las entidades federativas y la Ciudad de México, en función de sus atribuciones, tomarán en consideración:
+Las entidades federativas, en función de sus atribuciones, tomarán en consideración:
 
-*Párrafo reformado DOF 20-01-2009, 11-01-2021*
+*Párrafo reformado DOF 20-01-2009, 11-01-2021, 15-01-2026*
 
-I. Establecer las políticas públicas que garanticen el derecho de las mujeres a una vida libre de violencia en sus relaciones laborales y/o de docencia;
+I. Establecer las políticas públicas que garanticen el derecho de las mujeres a una vida libre de violencias en sus relaciones laborales y/o de docencia;
+
+*Fracción reformada DOF 15-01-2026*
 
 II. Fortalecer el marco penal y civil para asegurar la sanción a quienes hostigan y acosan;
 
-III. Promover y difundir en la sociedad que el hostigamiento sexual y el acoso sexual son delitos, y
+III. Promover y difundir en la sociedad que el hostigamiento sexual y el acoso sexual son expresiones de violencia y delitos, y pueden constituir causas de rescisión laboral y faltas administrativas;
 
-IV. Diseñar programas que brinden servicios reeducativos integrales para víctimas y agresores.
+*Fracción reformada DOF 15-01-2026*
+
+IV. Diseñar programas que brinden servicios reeducativos integrales para víctimas y agresores, y
+
+*Fracción reformada DOF 15-01-2026*
+
+V. Promover acciones de cambio cultural en la sociedad para identificar, promover la denuncia y combatir el hostigamiento sexual y acoso sexual en todos los ámbitos y promover relaciones respetuosas, igualitarias y no sexistas entre mujeres y hombres.
+
+*Fracción adicionada DOF 15-01-2026*
 
 ##### ARTÍCULO 15.
 
@@ -393,7 +446,9 @@ Los tres órdenes de gobierno, a través de los cuales se manifiesta el ejercici
 
 ##### ARTÍCULO 20.
 
-Para cumplir con su obligación de garantizar el derecho de las mujeres a una vida libre de violencia, los tres órdenes de gobierno deben prevenir, atender, investigar, sancionar y reparar el daño que les inflige.
+Para cumplir con su obligación de garantizar el derecho de las mujeres a una vida libre de violencias, los tres órdenes de gobierno deben reforzar las acciones de prevención, atención, investigación, sanción y reparación del daño respecto a mujeres, adolescentes, niñas y niños.
+
+*Artículo reformado DOF 15-01-2026*
 
 ### CAPÍTULO IV BIS · DE LA VIOLENCIA POLÍTICA
 
@@ -541,7 +596,9 @@ b) Las acciones que deberán desempeñar para hacer frente a la violencia femini
 
 c) Los indicadores de seguimiento y cumplimiento de las acciones que deben realizar las autoridades federales, de las entidades federativas, municipios o demarcaciones territoriales de la Ciudad de México;
 
-D. Elaborar informes por lo menos cada seis meses para dar cuenta de los avances en el cumplimiento de las medidas establecidas en la Declaratoria, y
+D. Elaborar informes, con la temporalidad que en su caso determine el Sistema Nacional, para dar cuenta de los avances en el cumplimiento de las medidas establecidas en la Declaratoria, y
+
+*Apartado reformado DOF 15-01-2026*
 
 E. Asignar los recursos presupuestales necesarios y suficientes para hacer frente a la Declaratoria de Alerta de Violencia de Género contra las mujeres; para tal efecto la Cámara de Diputados y los Congresos Estatales deberán aprobar una partida presupuestal para este fin y darán seguimiento a su ejercicio efectivo.
 
@@ -569,7 +626,9 @@ I. A solicitud de organismos públicos autónomos de derechos humanos u organism
 
 II. A solicitud de organizaciones de la sociedad civil legalmente constituidas o por colectivos o grupos de familiares de víctimas a través de una persona representante, o
 
-III. A partir de la identificación por parte de la Comisión Nacional para Prevenir, Atender y Erradicar la Violencia contra las Mujeres del incremento persistente de hechos o delitos que involucren violaciones a los derechos a la vida, libertad, integridad y seguridad de las mujeres, las adolescentes y las niñas en un territorio determinado o la existencia de un agravio comparado.
+III. A partir de la identificación por parte de la Secretaría de las Mujeres, del incremento persistente de hechos o delitos que involucren violaciones a los derechos a la vida, libertad, integridad y seguridad de las mujeres, las adolescentes y las niñas en un territorio determinado o la existencia de un agravio comparado.
+
+*Fracción reformada DOF 15-01-2026*
 
 A fin de garantizar el análisis expedito y la tramitación oportuna, cuando se presenten diversas solicitudes de Alerta de Violencia de Género contra las mujeres y exista identidad en las autoridades o hechos constitutivos de violencia contra las mujeres, las adolescentes y las niñas, se podrán acumular tanto el trámite, como las medidas que deberán ser adoptadas.
 
@@ -591,11 +650,15 @@ IV. Los demás requisitos de forma que se establezcan en el Reglamento.
 
 ##### ARTÍCULO 24 Quáter.
 
-Una vez admitida la solicitud de Alerta de Violencia de Género contra las mujeres, se conformará un Grupo Interinstitucional y Multidisciplinario integrado por la Comisión Nacional para Prevenir y Erradicar la Violencia contra las Mujeres, el Instituto Nacional de las Mujeres, el Mecanismo para el adelanto de las mujeres de la entidad federativa sobre la cual se presenta la solicitud de Alerta de Violencia de Género contra las mujeres, la Comisión Nacional de los Derechos Humanos, las organizaciones de la sociedad civil, incluidas las solicitantes, así como personas e instituciones que se consideren especialistas en derechos humanos de las mujeres.
+Una vez admitida la solicitud de Alerta de Violencia de Género contra las mujeres, se conformará un Grupo Interinstitucional y Multidisciplinario integrado por la Secretaría de las Mujeres, el Mecanismo para el adelanto de las mujeres de la entidad federativa sobre la cual se presenta la solicitud de Alerta de Violencia de Género contra las mujeres, la Comisión Nacional de los Derechos Humanos, las organizaciones de la sociedad civil, incluidas las solicitantes, así como personas e instituciones que se consideren especialistas en derechos humanos de las mujeres.
+
+*Párrafo reformado DOF 15-01-2026*
 
 El Grupo Interinstitucional y Multidisciplinario tendrá como objetivo fundamental analizar, valorar y emitir recomendaciones que mejoren la implementación de acciones que se generen con motivo de la Alerta de Violencia de Género contra las mujeres, a través de las siguientes acciones:
 
-a) Proponer a la Secretaría de Gobernación las acciones y medidas preventivas, correctivas, de seguridad, de procuración e impartición de justicia, de reparación del daño y legislativas que correspondan, para ser establecidas en la Alerta de Violencia de Género contra las mujeres;
+a) Proponer a la Secretaría de las Mujeres las acciones y medidas preventivas, correctivas, de seguridad, de procuración e impartición de justicia, de reparación del daño y legislativas que correspondan, para ser establecidas en la Alerta de Violencia de Género contra las mujeres;
+
+*Inciso reformado DOF 15-01-2026*
 
 b) Brindar asesoría técnica a las autoridades encargadas de instrumentar las medidas señaladas en la Alerta de Violencia de Género contra las mujeres;
 
@@ -603,7 +666,9 @@ c) Analizar y dictaminar los informes periódicos presentados por las autoridade
 
 d) Realizar reuniones de trabajo con las autoridades responsables de la implementación de las medidas establecidas en la Alerta de Violencia de Género contra las mujeres;
 
-e) Solicitar, cuando existe un incumplimiento a las medidas de la Alerta de Violencia de Género contra las mujeres por parte de las autoridades, a la Secretaría de Gobernación emita un extrañamiento y se presenten las denuncias ante las instancias correspondientes a fin de que se determine la responsabilidad de las personas servidoras públicas, y
+e) Solicitar, cuando existe un incumplimiento a las medidas de la Alerta de Violencia de Género contra las mujeres por parte de las autoridades, a la Secretaría de las Mujeres emita un extrañamiento y se presenten las denuncias ante las instancias correspondientes a fin de que se determine la responsabilidad de las personas servidoras públicas, y
+
+*Inciso reformado DOF 15-01-2026*
 
 f) Proponer la modificación, actualización y levantamiento parcial o total de medidas establecidas en la Alerta de Violencia de Género contra las mujeres.
 
@@ -625,11 +690,11 @@ El tiempo entre la admisión de la solicitud de la Alerta de Violencia de Géner
 
 ##### ARTÍCULO 24 Sexies.
 
-En los casos donde la Secretaría de Gobernación, a través de la Comisión Nacional para Prevenir y Erradicar la Violencia contra las Mujeres, identifique y documente alguna circunstancia de procedencia de la Alerta de Violencia de Género contra las mujeres, se podrá emitir sin que se requiera la conformación del Grupo Interinstitucional y Multidisciplinario.
+En los casos donde la Secretaría de las Mujeres identifique y documente alguna circunstancia de procedencia de la Alerta de Violencia de Género contra las mujeres, se podrá emitir sin que se requiera la conformación del Grupo Interinstitucional y Multidisciplinario.
 
-En aquellos casos, donde el Grupo Interinstitucional y Multidisciplinario no culmine el Informe de conclusiones en el periodo establecido, la Secretaría de Gobernación a través de la Comisión Nacional para Prevenir y Erradicar la Violencia contra las Mujeres, realizará el informe correspondiente y, en su caso, podrá emitir la Alerta de Violencia de Género contra las mujeres.
+En aquellos casos, donde el Grupo Interinstitucional y Multidisciplinario no culmine el Informe de conclusiones en el periodo establecido, la Secretaría de las Mujeres realizará el informe correspondiente y, en su caso, podrá emitir la Alerta de Violencia de Género contra las mujeres.
 
-*Artículo adicionado DOF 29-04-2022*
+*Artículo adicionado DOF 29-04-2022. Reformado DOF 15-01-2026*
 
 ##### ARTÍCULO 24 Septies.
 
@@ -649,9 +714,13 @@ V. El territorio que abarcan las medidas a implementar y, en su caso, las autori
 
 ##### ARTÍCULO 25.
 
-Corresponderá al gobierno federal, a través de la Secretaría de Gobernación, declarar la Alerta de Violencia de Género contra las mujeres.
+Corresponderá al gobierno federal, a través de la Secretaría de las Mujeres, declarar la Alerta de Violencia de Género contra las mujeres.
 
-La persona titular de la Secretaría de Gobernación notificará a las personas titulares de los poderes Ejecutivo, Legislativo y Judicial, así como a la instancia de procuración de justicia de las demarcaciones territoriales de la Ciudad de México, o de los municipios de la entidad federativa en que se emita la Alerta de Violencia de Género contra las mujeres.
+*Párrafo reformado DOF 15-01-2026*
+
+La persona titular de la Secretaría de las Mujeres notificará a las personas titulares de los poderes Ejecutivo, Legislativo y Judicial, así como a la instancia de procuración de justicia de las demarcaciones territoriales de la Ciudad de México, o de los municipios de la entidad federativa en que se emita la Alerta de Violencia de Género contra las mujeres.
+
+*Párrafo reformado DOF 15-01-2026*
 
 Una vez notificada la Alerta, las autoridades federales, de las entidades federativas, municipios o demarcaciones territoriales de la Ciudad de México, deberán, de manera inmediata y coordinada con el Grupo Interinstitucional y Multidisciplinario, implementar el Programa de Acciones Estratégicas de cumplimiento.
 
@@ -675,9 +744,13 @@ VII. La estrategia de difusión en la entidad federativa de los resultados alcan
 
 ##### ARTÍCULO 25 Bis.
 
-La Comisión Nacional para Prevenir y Erradicar la Violencia contra las Mujeres dará acompañamiento y seguimiento a la Alerta de Violencia de Género contra las mujeres.
+La Secretaría de las Mujeres dará acompañamiento y seguimiento a la Alerta de Violencia de Género contra las mujeres.
 
-Para el levantamiento de medidas, atendiendo a la naturaleza de las mismas, se tendrá que acreditar fehacientemente su cumplimento, a través de la incorporación en las políticas públicas o legislación, y/o de la disminución sostenida de la violencia identificada en la Declaratoria de la Alerta de Violencia de Género contra las mujeres.
+*Párrafo reformado DOF 15-01-2026*
+
+Para el levantamiento de medidas, atendiendo a la naturaleza de las mismas, se tendrá que acreditar fehacientemente su cumplimento, a través de la incorporación en las políticas públicas o legislación, y/o de la disminución sostenida de las violencias identificadas en la Declaratoria de la Alerta de Violencia de Género contra las mujeres, de acuerdo a lo establecido en el Reglamento de la presente ley.
+
+*Párrafo reformado DOF 16-12-2024*
 
 *Artículo adicionado DOF 29-04-2022*
 
@@ -713,13 +786,19 @@ Toda medida reparatoria deberá tener un enfoque transformador del contexto y cu
 
 *Párrafo adicionado DOF 29-04-2022*
 
-### CAPÍTULO VI · DE LAS ÓRDENES DE PROTECCIÓN
+### CAPÍTULO VI · DE LAS MEDIDAS U ÓRDENES DE PROTECCIÓN
+
+*Denominación del Capítulo reformada DOF 16-12-2024*
 
 ##### ARTÍCULO 27.
 
-Las órdenes de protección: Son actos de urgente aplicación en función del interés superior de la víctima, son fundamentalmente precautorias y cautelares, deberán otorgarse de oficio o a petición de parte, por las autoridades administrativas, el Ministerio Público o por los órganos jurisdiccionales competentes, en el momento en que tengan conocimiento del hecho de violencia presuntamente constitutivo de un delito o infracción, que ponga en riesgo la integridad, la libertad o la vida de las mujeres o niñas, evitando en todo momento que la persona agresora, directamente o a través de algún tercero, tenga contacto de cualquier tipo o medio con la víctima.
+Las medidas u órdenes de protección, son actos de urgente aplicación, en función del interés superior de la víctima; son fundamentalmente precautorias y cautelares, deberán otorgarse de oficio o a petición de parte, por las autoridades administrativas, el Ministerio Público o por los órganos jurisdiccionales competentes, en el momento en que tengan conocimiento del hecho de violencia presuntamente constitutivo de un delito o infracción, que ponga en riesgo la integridad, la libertad o la vida de las mujeres, adolescentes, niñas y niños, evitando en todo momento que la persona agresora, directamente o a través de algún tercero, tenga contacto de cualquier tipo o medio con la víctima.
 
-*Párrafo reformado DOF 18-03-2021*
+*Párrafo reformado DOF 18-03-2021, 16-12-2024*
+
+Tienen como propósito prevenir o hacer cesar un acto de violencia, o impedir la comisión de un nuevo acto de violencia o delito.
+
+*Párrafo adicionado DOF 16-12-2024*
 
 En materia de violencia política contra las mujeres en razón de género, el Tribunal Electoral del Poder Judicial de la Federación, el Instituto Nacional Electoral, los Organismos Públicos Locales Electorales y los órganos jurisdiccionales electorales locales podrán solicitar a las autoridades competentes el otorgamiento de las medidas a que se refiere el presente Capítulo.
 
@@ -729,7 +808,9 @@ En materia de violencia política contra las mujeres en razón de género, el Tr
 
 Las órdenes de protección que consagra la presente ley son personalísimas e intransferibles y podrán ser:
 
-I. Administrativas: que son emitidas por el Ministerio Público y las autoridades administrativas, y
+I. De naturaleza administrativa: Aquéllas implementadas, otorgadas y ordenadas por el Ministerio Público y autoridades administrativas. Tendrán esta misma naturaleza las medidas u órdenes de protección proporcionadas y/o dictadas de forma directa por cualquier autoridad policial, y
+
+*Fracción reformada DOF 16-12-2024*
 
 II. De naturaleza jurisdiccional: que son las emitidas por los órganos encargados de la administración de justicia.
 
@@ -749,7 +830,9 @@ Quien tenga el deber jurídico de denunciar y no lo haga, será acreedor a las s
 
 ##### ARTÍCULO 30.
 
-Las órdenes de protección se deberán dictar e implementar con base en los siguientes principios:
+Las medidas u órdenes de protección se deberán dictar e implementar con base en los siguientes principios:
+
+*Párrafo reformado DOF 16-12-2024*
 
 I. Principio de protección: Considera primordial la vida, la integridad física, la libertad y la seguridad de las personas;
 
@@ -769,7 +852,9 @@ VII. Principio pro persona: Para interpretar lo referente al otorgamiento de las
 
 ##### ARTÍCULO 31.
 
-Cuando una mujer o una niña víctima de violencia soliciten una orden de protección a la autoridad administrativa, ministerial y/o judicial, se le deberá brindar toda la información disponible sobre el procedimiento relacionado con la propia orden.
+Cuando una mujer, una adolescente o una niña víctima de violencia soliciten una orden de protección a la autoridad administrativa, ministerial y/o judicial, se le deberá brindar de inmediato toda la información disponible sobre el procedimiento relacionado con la propia orden.
+
+*Párrafo reformado DOF 15-01-2026*
 
 La autoridad deberá informar con un lenguaje claro, sencillo y empático a la mujer víctima de violencia sobre su derecho a solicitar las órdenes de protección, y evitará cualquier información tendiente a inhibir o desincentivar la solicitud.
 
@@ -823,9 +908,13 @@ Las autoridades administrativas, el Ministerio Público o el órgano jurisdiccio
 
 ##### ARTÍCULO 34 Bis.
 
-Las órdenes de protección podrán solicitarse en cualquier entidad federativa distinta a donde ocurrieron los hechos, sin que la competencia en razón del territorio pueda ser usada como excusa para no recibir la solicitud.
+Las medidas u órdenes de protección podrán solicitarse en cualquier entidad federativa distinta a donde ocurrieron los hechos, sin que la competencia en razón del territorio pueda ser usada como excusa para no recibir la solicitud.
 
-Para efectos del párrafo anterior, las autoridades administrativas, las fiscalías, los poderes judiciales federales y locales celebrarán convenios de colaboración con las entidades públicas para garantizar la efectiva protección de las mujeres y las niñas conforme a los principios rectores de las órdenes de protección.
+*Párrafo reformado DOF 16-12-2024*
+
+Para efectos del párrafo anterior, las autoridades administrativas, las fiscalías, los poderes judiciales federales y locales celebrarán convenios de colaboración con las entidades públicas para garantizar la efectiva protección de las mujeres, adolescentes, niñas y niños conforme a los principios rectores de las medidas u órdenes de protección.
+
+*Párrafo reformado DOF 16-12-2024*
 
 Durante los primeros seis días posteriores a la implementación de las órdenes, la autoridad que la emitió mantendrá contacto directo con la mujer víctima de violencia cada 24 horas. A partir del séptimo día, se establecerá un plan de seguimiento personalizado, de acuerdo a las circunstancias, la valoración del riesgo y el avance en la carpeta de investigación.
 
@@ -833,7 +922,9 @@ Durante los primeros seis días posteriores a la implementación de las órdenes
 
 ##### ARTÍCULO 34 Ter.
 
-Las órdenes de protección administrativas, además de las previstas en otros ordenamientos, podrán consistir en una o varias de las siguientes:
+Las medidas u órdenes de protección administrativas, además de las previstas en otros ordenamientos, podrán consistir en una o varias de las siguientes:
+
+*Párrafo reformado DOF 16-12-2024*
 
 I. El traslado de las víctimas a donde se requiera, cuantas veces sea necesario en las diferentes diligencias para garantizar su seguridad y protección;
 
@@ -861,6 +952,10 @@ VIII. Facilitar a la mujer o la niña, y en su caso a sus hijas e hijos en situa
 
 IX. Prohibición inmediata a la persona agresora de acercarse al domicilio y al de familiares y amistades, al lugar de trabajo, de estudios, o cualquier otro que frecuente la víctima directa o víctimas indirectas;
 
+IX Bis. En casos de peligro inminente o extrema urgencia, el Ministerio Público bajo su más estricta responsabilidad, podrá determinar la desocupación inmediata por la persona agresora, del domicilio conyugal o de pareja, independientemente de la acreditación de propiedad o posesión del inmueble, aun en los casos de arrendamiento del mismo;
+
+*Fracción adicionada DOF 16-12-2024*
+
 X. Reingreso de la mujer y en su caso a sus hijas e hijos en situación de violencia al domicilio, una vez que se salvaguarde su seguridad, en caso de que así lo desee.
 
 Para el cumplimiento de esta orden se garantizará el acompañamiento, del Ministerio Público y del personal de la policía ministerial, a la mujer en situación de violencia para acceder al domicilio, lugar de trabajo u otro, con el propósito de recuperar sus pertenencias personales y las de sus hijas e hijos, en cualquier caso, podrá ser acompañada de una persona de su confianza.
@@ -873,7 +968,9 @@ XII. Protección por seguridad privada, en los casos que sea necesario;
 
 XIII. Utilización de herramientas tecnológicas que permitan brindar seguridad a las mujeres, o niñas, en situación de violencia; así como a las víctimas indirectas y testigos. Entre las que pueden encontrarse proporcionar un teléfono móvil con contacto directo para brindar auxilio policial, entre otros;
 
-XIV. Solicitud a la autoridad judicial competente, la suspensión temporal a la persona agresora del régimen de visitas y convivencia con sus descendientes;
+XIV. Solicitud a la autoridad judicial competente, la suspensión temporal a la persona agresora del régimen de visitas y convivencia con sus descendientes y si fuera el caso la imposición del régimen de visitas supervisadas;
+
+*Fracción reformada DOF 15-01-2026*
 
 XV. Ordenar la entrega inmediata de objetos de uso personal y documentos de identidad a la mujer en situación de violencia, o niña, y en su caso, a sus hijas e hijos;
 
@@ -881,7 +978,9 @@ XVI. La prohibición a la persona agresora de comunicarse por cualquier medio o 
 
 XVII. Prohibición a la persona agresora de intimidar o molestar por si, por cualquier medio o interpósita persona, a la mujer en situación de violencia y en su caso sus hijas e hijos u otras víctimas indirectas o testigos de los hechos o cualquier otra persona con quien la mujer tenga una relación familiar, afectiva, de confianza o de hecho;
 
-XVIII. Resguardar las armas de fuego u objetos utilizados para amenazar o agredir a la mujer, o niña, en situación de violencia;
+XVIII. Resguardar las armas de fuego u objetos utilizados para amenazar o agredir a la mujer, o niña, en situación de violencia y, en su caso, solicitar a la autoridad competente que se realice el procedimiento de revocación de la licencia de armas de fuego, si existiere;
+
+*Fracción reformada DOF 15-01-2026*
 
 XIX. Solicitar a la autoridad jurisdiccional competente, para garantizar las obligaciones alimentarias, la elaboración de un inventario de los bienes de la persona agresora y su embargo precautorio, el cual deberá inscribirse con carácter temporal en el Registro Público de la Propiedad;
 
@@ -1005,9 +1104,9 @@ A ninguna mujer o niña y sus hijas e hijos en situación de violencia, que soli
 
 ##### ARTÍCULO 34 Duodecies.
 
-Las órdenes de protección deberán ser registradas en el Banco Nacional de Datos e Información sobre Casos de Violencia contra las Mujeres.
+La información contenida en el Registro Nacional deberá ser integrada y compartida con la Secretaría de las Mujeres, para su incorporación en el Banco Nacional de Datos e Información sobre Casos de Violencia contra las Mujeres.
 
-*Artículo adicionado DOF 18-03-2021*
+*Artículo adicionado DOF 18-03-2021. Reformado DOF 15-01-2026*
 
 ##### ARTÍCULO 34 Terdecies.
 
@@ -1023,9 +1122,79 @@ Asimismo, se reforzarán las acciones que se contemplaron en un primer momento c
 
 *Artículo adicionado DOF 18-03-2021*
 
+### CAPÍTULO VII · DEL REGISTRO NACIONAL DE MEDIDAS U ÓRDENES DE PROTECCIÓN DE LAS MUJERES, ADOLESCENTES, NIÑAS Y NIÑOS
+
+*Capítulo adicionado DOF 16-12-2024*
+
+##### ARTÍCULO 34 A.
+
+El Registro Nacional es un mecanismo institucional de coordinación y colaboración entre los tres órdenes de gobierno de la Federación, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, en materia de seguridad, procuración y administración de justicia. Tiene por objeto garantizar la trazabilidad, estado y efectividad de las medidas u órdenes de protección ordenadas por las autoridades administrativas y jurisdiccionales; en éste se organiza y concentra la información sobre las medidas u órdenes de protección ordenadas por las autoridades competentes de los tres órdenes de gobierno.
+
+El Registro Nacional se conforma con los datos e información que se genera e integra a partir de las medidas u órdenes de protección, ordenadas, implementadas o ejecutadas por las autoridades competentes de forma originaria o en colaboración, previstas en el Código Nacional de Procedimientos Penales y la presente Ley General que aportan las autoridades administrativas y jurisdiccionales competentes de los tres órdenes de gobierno.
+
+*Artículo adicionado DOF 16-12-2024*
+
+##### ARTÍCULO 34 B.
+
+Corresponde a la Secretaría de Seguridad y Protección Ciudadana administrar y coordinar la operación del Registro Nacional. Es obligación de las autoridades de las entidades federativas y de la Federación integrar, procesar y actualizar la información para el Registro Nacional, en términos que establezcan los lineamientos correspondientes.
+
+*Artículo adicionado DOF 16-12-2024*
+
+##### ARTÍCULO 34 C.
+
+Corresponde a la Secretaría de las Mujeres crear indicadores, dar seguimiento y evaluar el Registro Nacional.
+
+*Artículo adicionado DOF 16-12-2024*
+
+##### ARTÍCULO 34 D.
+
+La integración y funcionamiento del Registro Nacional deberá garantizar el acceso a las autoridades competentes que ordenen, soliciten, verifiquen o den seguimiento al cumplimiento de las medidas u órdenes de protección determinadas.
+
+*Artículo adicionado DOF 16-12-2024*
+
+##### ARTÍCULO 34 E.
+
+La base de datos del Registro Nacional, formará parte del Sistema Nacional de Información a que se refiere la Ley General del Sistema Nacional de Seguridad Pública.
+
+*Artículo adicionado DOF 16-12-2024*
+
+##### ARTÍCULO 34 F.
+
+Las autoridades administrativas, las fiscalías, los poderes judiciales federales y locales tendrán acceso a la plataforma del Registro Nacional, para garantizar la continuidad, efectividad y no interrupción de las medidas u órdenes de protección con independencia del lugar en que hayan sido ordenadas.
+
+*Artículo adicionado DOF 16-12-2024*
+
+##### ARTÍCULO 34 G.
+
+El Registro Nacional contendrá al menos, los siguientes rubros:
+
+I. Datos de la autoridad que ordena las medidas u órdenes de protección y de la autoridad o autoridades destinatarias;
+
+II. Datos de la o las víctimas, y en su caso de los padres o tutores;
+
+III. Datos de la persona agresora y en su caso, relación de parentesco o afinidad con la víctima;
+
+IV. Descripción o síntesis de la medida u orden de protección otorgada;
+
+V. Fecha de inicio y terminación;
+
+VI. Conductas por las que se impusieron las medidas u órdenes, en su caso si fueron modificadas;
+
+VII. Nivel de riesgo, y
+
+VIII. Plazo o término para que la autoridad o autoridades requeridas cumplimenten y den contestación a la autoridad emisora, el cual no podrá exceder de 48 horas.
+
+La información contenida en el Registro Nacional permitirá entre otras acciones, la verificación de antecedentes de violencia a víctimas por el mismo agresor.
+
+La información y datos contenidos en el Registro Nacional se clasifica como reservada para todos los efectos legales, su posesión, uso y transmisión tendrá como único objetivo, el plasmado en la presente ley y las autoridades deberán dar cumplimiento a las responsabilidades establecidas en la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados.
+
+*Artículo adicionado DOF 16-12-2024*
+
 ## TITULO III
 
-### CAPÍTULO I · DEL SISTEMA NACIONAL PARA PREVENIR, ATENDER, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES
+### CAPÍTULO I · DEL SISTEMA NACIONAL PARA PREVENIR, ATENDER, SANCIONAR Y ERRADICAR LAS VIOLENCIAS CONTRA LAS MUJERES
+
+*Denominación del Capítulo reformada DOF 15-01-2026*
 
 ##### ARTÍCULO 35.
 
@@ -1039,65 +1208,59 @@ Todas las medidas que lleve a cabo el Estado deberán ser realizadas sin discrim
 
 ##### ARTÍCULO 36.
 
-El Sistema se conformará por las personas titulares o representantes legales de:
+El Sistema Nacional se conformará por las personas titulares de:
 
-*Párrafo reformado DOF 17-12-2015, 13-04-2020*
+I. El Ejecutivo Federal, quien lo presidirá;
 
-I. La Secretaría de Gobernación, quien lo presidirá;
+II. La Secretaría de las Mujeres, quien ocupará la Secretaría Ejecutiva del Sistema Nacional;
 
-II. La Secretaría de Desarrollo Social;
+III. La Secretaría de Gobernación;
 
-III. La Secretaría de Seguridad Pública;
+IV. La Secretaría de Bienestar;
 
-IV. La Fiscalía General de la República, quien participará dentro del sistema con pleno respeto a la autonomía constitucional que le confiere el artículo 102, Apartado A, de la Constitución Política de los Estados Unidos Mexicanos;
+V. La Secretaría de Seguridad y Protección Ciudadana;
 
-*Fracción reformada DOF 20-05-2021*
+VI. La Fiscalía General de la República;
 
-V. La Secretaría de Educación Pública;
+VII. La Secretaría de Educación Pública;
 
-V Bis. La Secretaría de Cultura;
+VIII. La Secretaría de Cultura;
 
-*Fracción adicionada DOF 17-12-2015*
+IX. La Secretaría de Salud;
 
-VI. La Secretaría de Salud;
+X. La Secretaría del Trabajo y Previsión Social;
 
-VII. La Secretaría del Trabajo y Previsión Social;
+XI. La Secretaría de Desarrollo Agrario, Territorial y Urbano;
 
-*Fracción adicionada DOF 18-05-2012*
+XII. El Consejo Nacional para Prevenir la Discriminación;
 
-VIII. Secretaría de Desarrollo Agrario, Territorial y Urbano;
+XIII. El Sistema Nacional para el Desarrollo Integral de la Familia;
 
-*Fracción adicionada DOF 04-06-2015*
+XIV. El Instituto Nacional de los Pueblos Indígenas;
 
-IX. El Instituto Nacional de las Mujeres, quien ocupará la Secretaría Ejecutiva del Sistema;
+XV. La Agencia de Transformación Digital y Telecomunicaciones;
 
-*Fracción recorrida DOF 18-05-2012, 04-06-2015*
+XVI. Los Gobiernos de las entidades federativas, y
 
-X. El Consejo Nacional para Prevenir la Discriminación;
+XVII. El Instituto Nacional Electoral.
 
-*Fracción recorrida DOF 18-05-2012, 04-06-2015*
+En caso de ausencia de la persona titular del Ejecutivo Federal, la persona titular de la Secretaría de las Mujeres presidirá la sesión y designará a la persona servidora pública de nivel jerárquico inferior que fungirá como Secretaria Ejecutiva del Sistema Nacional.
 
-XI. El Sistema Nacional para el Desarrollo Integral de la Familia;
+En caso de ausencia de la persona titular del Gobierno de la entidad federativa que corresponda, ésta será suplida por la persona titular del Mecanismo para el Adelanto de las Mujeres respectiva.
 
-*Fracción recorrida DOF 18-05-2012, 04-06-2015. Reformada DOF 22-06-2017*
+Las demás personas titulares integrantes del Sistema Nacional deberán ser suplidas en sus ausencias por la persona servidora pública que para tal efecto designen, la cual deberá tener un nivel jerárquico inmediato inferior a éstas.
 
-XII. La Comisión Nacional para el Desarrollo de los Pueblos Indígenas;
-
-*Fracción adicionada DOF 22-06-2017. Reformada DOF 13-04-2020*
-
-XIII. Los mecanismos para el adelanto de las mujeres en las entidades federativas, y
-
-*Fracción recorrida DOF 18-05-2012, 04-06-2015, 22-06-2017. Reformada DOF 13-04-2020*
-
-XIV. El Instituto Nacional Electoral.
-
-*Fracción adicionada DOF 13-04-2020*
+*Artículo reformado DOF 18-05-2012, 04-06-2015, 17-12-2015, 22-06-2017, 13-04-2020, 20-05-2021, 15-01-2026*
 
 ##### ARTÍCULO 37.
 
-La Secretaría Ejecutiva del Sistema elaborará el proyecto de reglamento para el funcionamiento del mismo y lo presentará a sus integrantes para su consideración y aprobación en su caso.
+La Secretaría Ejecutiva del Sistema Nacional, elaborará el proyecto de reglamento para el funcionamiento del mismo y lo presentará a sus integrantes para su consideración y aprobación en su caso.
 
-### CAPÍTULO II · DEL PROGRAMA INTEGRAL PARA PREVENIR, ATENDER, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES
+*Artículo reformado DOF 15-01-2026*
+
+### CAPÍTULO II · DEL PROGRAMA INTEGRAL PARA PREVENIR, ATENDER, SANCIONAR Y ERRADICAR LAS VIOLENCIAS CONTRA LAS MUJERES
+
+*Denominación del Capítulo reformada DOF 15-01-2026*
 
 ##### ARTÍCULO 38.
 
@@ -1105,11 +1268,13 @@ El Programa contendrá las acciones con perspectiva de género para:
 
 I. Impulsar y fomentar el conocimiento y el respeto a los derechos humanos de las mujeres;
 
-II. Transformar los modelos socioculturales de conducta de mujeres y hombres, incluyendo la formulación de programas y acciones de educación formales y no formales, en todos los niveles educativos y de instrucción, con la finalidad de prevenir, atender y erradicar las conductas estereotipadas que permiten, fomentan y toleran la violencia contra las mujeres;
+II. Transformar los modelos socioculturales de conducta de mujeres y hombres, incluyendo la formulación de programas y acciones de educación formales y no formales, en todos los niveles educativos y de instrucción, con la finalidad de prevenir, atender y erradicar las conductas estereotipadas que permiten, fomentan y toleran las violencias contra las mujeres;
 
-III. La coordinación con las instituciones responsables de la procuración de justicia, para que éstas brinden educación y capacitación a su personal, al personal encargado de la procuración de justicia, policías y demás funcionarios encargados de las políticas de prevención, atención, sanción y eliminación de la violencia contra las mujeres;
+*Fracción reformada DOF 15-01-2026*
 
-*Fracción reformada DOF 20-05-2021*
+III. La coordinación con las instituciones responsables de la procuración de justicia federales y en las entidades federativas, para impulsar la creación de fiscalías especializadas de investigación de delitos relacionados con las violencias de género contra las mujeres, adolescentes y niñas, las cuales deberán contar con personal capacitado en procuración de justicia con perspectiva de género, derechos humanos y de infancia y adolescencia;
+
+*Fracción reformada DOF 20-05-2021, 15-01-2026*
 
 IV. Educar y capacitar en materia de derechos humanos de las mujeres al personal encargado de la impartición de justicia, a fin de dotarles de instrumentos que les permita juzgar con perspectiva de género;
 
@@ -1121,15 +1286,19 @@ VII. Diseñar programas de atención y capacitación a víctimas que les permita
 
 *Fracción reformada DOF 29-12-2023*
 
-VIII. Vigilar que los medios de comunicación no fomenten la violencia contra las mujeres y que favorezcan la erradicación de todos los tipos de violencia, para fortalecer el respeto a los derechos humanos y la dignidad de las mujeres;
+VIII. Vigilar que los medios de comunicación no fomenten la violencia contra las mujeres en toda su diversidad y etapas de vida, para impulsar un cambio cultural en favor de la igualdad sustantiva, el derecho a una vida libre de violencias, el respeto a los derechos humanos y la dignidad de las mujeres;
+
+*Fracción reformada DOF 15-01-2026*
 
 IX. Garantizar la investigación y la elaboración de diagnósticos estadísticos, con enfoque diferenciado, sobre las causas, la frecuencia y las consecuencias de la violencia contra las mujeres, con el fin de evaluar la eficacia de las medidas desarrolladas para prevenir, atender, sancionar y erradicar todo tipo de violencia;
 
 *Fracción reformada DOF 08-05-2023*
 
-X. Publicar semestralmente la información general y estadística desagregada y con enfoque diferenciado, sobre los casos de violencia contra las mujeres para integrar el Banco Nacional de Datos e Información sobre Casos de Violencia contra las Mujeres;
+X. Integrar y difundir información estadística desagregada y con enfoque diferenciado, sobre los casos de violencia contra las mujeres para integrar el Banco Nacional de Datos e Información sobre Casos de Violencia contra las Mujeres.
 
-*Fracción reformada DOF 08-05-2023*
+Para cumplir con este propósito, se establecerán mecanismos eficaces de coordinación y captura, que permita el análisis de tendencias e identificación de áreas críticas y recomendaciones para mejorar la prevención, atención, sanción y erradicación de las violencias contra las mujeres;
+
+*Fracción reformada DOF 08-05-2023, 15-01-2026*
 
 XI. Promover la inclusión prioritaria en el Plan Nacional de Desarrollo de las medidas y las políticas de gobierno para erradicar la violencia contra las mujeres;
 
@@ -1157,11 +1326,17 @@ XVI. Difundir la oferta institucional de servicios especializados que brinden lo
 
 El Ejecutivo Federal propondrá en el Proyecto de Presupuesto de Egresos de la Federación asignar una partida presupuestaria para garantizar el cumplimiento de los objetivos del Sistema y del Programa previstos en la presente ley.
 
-### CAPÍTULO III · DE LA DISTRIBUCIÓN DE COMPETENCIAS EN MATERIA DE PREVENCIÓN, ATENCIÓN, SANCIÓN Y ERRADICACIÓN DE LA VIOLENCIA CONTRA LAS MUJERES
+### CAPÍTULO III · DE LA DISTRIBUCIÓN DE COMPETENCIAS EN MATERIA DE PREVENCIÓN, ATENCIÓN, SANCIÓN Y ERRADICACIÓN DE LAS VIOLENCIAS CONTRA LAS MUJERES
+
+*Denominación del Capítulo reformada DOF 15-01-2026*
 
 ##### ARTÍCULO 40.
 
 La Federación, las entidades federativas, la Ciudad de México y los municipios, coadyuvarán para el cumplimiento de los objetivos de esta ley de conformidad con las competencias previstas en el presente ordenamiento y demás instrumentos legales aplicables.
+
+De conformidad con lo dispuesto en el artículo 73, fracción XXI de la Constitución Política de los Estados Unidos Mexicanos, las autoridades federales podrán conocer de las medidas u órdenes de protección que deriven de violencias de género en contra de las mujeres o de delitos de fuero común relacionados con las violencias de género contra las mujeres, en los términos que establezcan las leyes aplicables en la materia.
+
+*Párrafo adicionado DOF 15-01-2026*
 
 *Artículo reformado DOF 20-01-2009, 11-01-2021*
 
@@ -1171,9 +1346,13 @@ La Federación, las entidades federativas, la Ciudad de México y los municipios
 
 Son facultades y obligaciones de la Federación:
 
-I. Garantizar el ejercicio pleno del derecho de las mujeres a una vida libre de violencia;
+I. Garantizar el ejercicio pleno del derecho de las mujeres a una vida libre de violencias;
 
-II. Formular y conducir la política nacional integral desde la perspectiva de género para prevenir, atender, sancionar y erradicar la violencia contra las mujeres;
+*Fracción reformada DOF 15-01-2026*
+
+II. Formular y conducir la política nacional integral desde la perspectiva de género para prevenir, atender, sancionar y erradicar las violencias contra las mujeres;
+
+*Fracción reformada DOF 15-01-2026*
 
 III. Vigilar el cabal cumplimiento de la presente ley y de los instrumentos internacionales aplicables;
 
@@ -1193,7 +1372,9 @@ IX. Garantizar una adecuada coordinación entre la Federación, las entidades fe
 
 *Fracción reformada DOF 20-01-2009, 11-01-2021*
 
-X. Realizar a través del Instituto Nacional de las Mujeres y con el apoyo de las instancias locales, campañas de información, con énfasis en la doctrina de la protección integral de los derechos humanos de las mujeres, en el conocimiento de las leyes y las medidas y los programas que las protegen, así como de los recursos jurídicos que las asisten;
+X. Realizar, a través de la Secretaría de las Mujeres y con el apoyo de las instancias locales, campañas de información y de cambio cultural, con énfasis en la doctrina de la protección integral de los derechos humanos de las mujeres, en el conocimiento de las leyes y las medidas y los programas que las protegen, así como de los recursos jurídicos que las asisten;
+
+*Fracción reformada DOF 15-01-2026*
 
 XI. Impulsar la formación y actualización de acuerdos interinstitucionales de coordinación entre las diferentes instancias de gobierno, de manera que sirvan de cauce para lograr la atención integral de las víctimas;
 
@@ -1223,135 +1404,111 @@ XXI. Las demás que le confieran esta ley u otros ordenamientos aplicables.
 
 *Fracción recorrida DOF 08-05-2023*
 
-#### Sección Segunda · De la Secretaría de Gobernación
+#### Sección Segunda · De la Secretaría de las Mujeres
+
+*Denominación de la Sección reformada DOF 15-01-2026*
 
 ##### ARTÍCULO 42.
 
-Corresponde a la Secretaría de Gobernación:
+Corresponde a la Secretaría de las Mujeres:
 
-I. Presidir el Sistema y declarar la alerta de violencia de género contra las mujeres;
+I. Fungir como Secretaria Ejecutiva del Sistema Nacional;
 
-II. Diseñar la política integral con perspectiva de género para promover la cultura del respeto a los derechos humanos de las mujeres;
+II. Declarar la Alerta de Violencia de Género contra las Mujeres;
 
-III. Elaborar el Programa en coordinación con las demás autoridades integrantes del Sistema;
+III. Impulsar la incorporación de la perspectiva de género en la política nacional;
 
-IV. Formular las bases para la coordinación entre las autoridades federales, locales, municipales y de las demarcaciones territoriales de la Ciudad de México para la prevención, atención, sanción y erradicación de la violencia contra las mujeres;
+IV. Elaborar el Programa en coordinación con las demás autoridades integrantes del Sistema Nacional;
 
-*Fracción reformada DOF 20-01-2009, 11-01-2021, 29-04-2022*
+V. Formular las bases para la coordinación entre las autoridades federales, locales, municipales y de las demarcaciones territoriales de la Ciudad de México para la prevención, atención, sanción y erradicación de las violencias hacia las mujeres;
 
-V. Coordinar y dar seguimiento a las acciones de los tres órdenes de gobierno en materia de protección, atención, sanción y erradicación de la violencia contra las mujeres;
+VI. Coordinar y monitorear las acciones de los tres órdenes de gobierno en materia de protección, atención, sanción y erradicación de las violencias contra las mujeres;
 
-VI. Coordinar y dar seguimiento a los trabajos de promoción y defensa de los derechos humanos de las mujeres, que lleven a cabo las dependencias y entidades de la Administración Pública Federal;
+VII. Coordinar y monitorear los trabajos de promoción de los derechos humanos de las mujeres, las adolescentes y las niñas, que lleven a cabo las dependencias y entidades de la Administración Pública Federal;
 
-VII. Establecer, utilizar, supervisar y mantener todos los instrumentos y acciones encaminados al mejoramiento del Sistema y del Programa;
+VIII. Ejecutar y dar seguimiento a las acciones del Programa, con la finalidad de evaluar su eficacia y rediseñar las acciones y medidas para avanzar en la eliminación de las violencias contra las mujeres;
 
-VIII. Ejecutar y dar seguimiento a las acciones del Programa, con la finalidad de evaluar su eficacia y rediseñar las acciones y medidas para avanzar en la eliminación de la violencia contra las mujeres;
+IX. Coadyuvar, con la Secretaría de Gobernación, en la elaboración y promoción de directrices para que los medios de comunicación promuevan la erradicación de todos los tipos de discriminación y violencias contra las mujeres y fortalezcan su dignidad y respeto;
 
-IX. Diseñar, con una visión transversal, la política integral orientada a la prevención, atención, sanción y erradicación de los delitos violentos contra las mujeres;
+X. Realizar un Diagnóstico Nacional y otros estudios complementarios de manera periódica con perspectiva de género sobre todas las formas de violencias contra las mujeres, adolescentes y niñas en todos los ámbitos, que proporcione información objetiva para la elaboración de políticas gubernamentales en materia de prevención, atención, sanción y erradicación de las violencias contra las mujeres;
 
-X. Vigilar y promover directrices para que los medios de comunicación favorezcan la erradicación de todos los tipos de violencia y se fortalezca la dignidad y el respeto hacia las mujeres;
+XI. Difundir a través de diversos medios y en coadyuvancia con la Secretaría de Gobernación, los resultados del Sistema Nacional y del Programa a los que se refiere esta ley;
 
-*Fracción reformada DOF 28-01-2011*
+XII. Promover, concertar y suscribir instrumentos de cooperación, colaboración y concertación, así como demás instrumentos jurídicos para el cabal cumplimiento de la presente ley;
 
-XI. Sancionar conforme a la ley a los medios de comunicación que no cumplan con lo estipulado en la fracción anterior;
+XIII. Coordinar, integrar, administrar y operar el Banco Nacional de Datos e Información de Casos de Violencia contra las Mujeres;
 
-XII. Realizar un Diagnóstico Nacional y otros estudios complementarios de manera periódica con perspectiva de género sobre todas las formas de violencia contra las mujeres y las niñas, en todos los ámbitos, que proporcione información objetiva para la elaboración de políticas gubernamentales en materia de prevención, atención, sanción y erradicación de la violencia contra las mujeres.
+XIV. Diseñar y mantener actualizado el Modelo de Gestión Operativa de los Centros de Justicia para las Mujeres, así como los protocolos de atención especializados, desde las perspectivas de género, derechos humanos, interseccional, diferencial e intercultural;
 
-XIII. Difundir a través de diversos medios, los resultados del Sistema y del Programa a los que se refiere esta ley;
+XV. Impulsar y coordinar con las entidades federativas la creación, equipamiento o fortalecimiento de los Centros de Justicia para las Mujeres en todo el territorio nacional, así como las acciones encaminadas al seguimiento y evaluación de los mismos;
 
-XIV. Celebrar convenios de cooperación, coordinación y concertación en la materia;
+XVI. Certificar a los Centros de Justicia para las Mujeres;
 
-*Fracción reformada DOF 08-05-2023*
+XVII. Promover la elaboración de estudios complementarios sobre la violencia contra las mujeres, las adolescentes y las niñas;
 
-XV. Integrar, administrar y operar el Banco Nacional de Datos e Información de Casos de Violencia contra las Mujeres;
+XVIII. Promover e instalar Unidades de Atención a víctimas de violencias de género contra las mujeres, adolescentes y niñas en cualquier parte del territorio nacional;
 
-*Fracción adicionada DOF 08-05-2023*
+XIX. Auxiliar a la persona titular del Ejecutivo Federal en la supervisión del Sistema Nacional y someter a su consideración el proyecto de informe a que se refiere el artículo 41, fracción XVII;
 
-XVI. Diseñar y actualizar el Modelo de Gestión Operativa de los Centros de Justicia para las Mujeres, así como los protocolos de atención especializados, desde las perspectivas de género, derechos humanos, interseccional, diferencial e intercultural;
+XX. Coordinarse con las autoridades competentes para atender los asuntos de carácter internacional relacionados con la política en materia del derecho a una vida libre de violencias de las mujeres, adolescentes y niñas;
 
-*Fracción adicionada DOF 08-05-2023*
+XXI. Promover la observancia de los principios del Derecho Internacional de los Derechos Humanos de las mujeres, adolescentes y niñas, así como el cumplimiento de las obligaciones del Estado mexicano derivadas de los Tratados Internacionales de los que forma parte;
 
-XVII. Promover y coordinar con las entidades federativas la creación y el fortalecimiento de los Centros de Justicia para las Mujeres, así como las acciones encaminadas al seguimiento y evaluación de los mismos;
+XXII. Analizar y sistematizar la información sobre las condiciones políticas, jurídicas, económicas, sociales y culturales que han dado lugar a las violencias contra las mujeres, las adolescentes y las niñas en el país;
 
-*Fracción adicionada DOF 08-05-2023*
+XXIII. Establecer mecanismos de coordinación con la Fiscalía General de la República y con las fiscalías de las entidades federativas, a fin de garantizar la recepción de denuncias y la atención sin revictimización; el otorgamiento inmediato de medidas y órdenes de protección para mujeres, adolescentes, niñas y niños víctimas de violencia; la implementación de modelos integrales de atención a víctimas, así como acciones que aseguren el acceso efectivo a la justicia de las mujeres, adolescentes y niñas con perspectiva de género;
 
-XVIII. Impulsar la creación y equipamiento de los Centros de Justicia para las Mujeres;
+XXIV. Impulsar en los Poderes Judiciales de la Federación y las entidades federativas acciones que favorezcan el acceso a la justicia para las mujeres, las adolescentes y las niñas, con perspectiva de género;
 
-*Fracción adicionada DOF 08-05-2023*
+XXV. Promover la justicia y atención especializada, con perspectiva de género, de las mujeres, adolescentes y niñas víctimas de violencias de género, por parte de las instituciones federales y locales, a fin de que sus derechos sean respetados y garantizados;
 
-XIX. Certificar a los Centros de Justicia para las Mujeres, y
+XXVI. Promover, a través de los poderes legislativos, reformas en materia del derecho de las mujeres, las adolescentes y las niñas a una vida libre de violencias;
 
-*Fracción adicionada DOF 08-05-2023*
+XXVII. Coordinar el mecanismo de seguimiento de casos de tortura sexual cometida contra las mujeres, adolescentes y niñas;
 
-XX. Las demás previstas para el cumplimiento de la presente ley.
+XXVIII. Instrumentar un mecanismo de alerta temprana en casos de violencias contra las mujeres, las adolescentes y las niñas;
 
-*Fracción recorrida DOF 08-05-2023*
+XXIX. Establecer y coordinar el modelo de atención que se implementará en los Centros de Justicia para las Mujeres;
+
+XXX. Integrar, en el marco del Sistema Nacional, las investigaciones promovidas por las dependencias de la Administración Pública Federal sobre las causas, características y consecuencias de las violencias en contra de las mujeres adolescentes y niñas, así como la evaluación de las medidas de prevención, atención y erradicación, y la información derivada a cada una de las instituciones encargadas de promover los derechos humanos de las mujeres en las entidades federativas, municipios o demarcaciones territoriales de la Ciudad de México. Los resultados de dichas investigaciones serán dados a conocer públicamente para tomar las medidas pertinentes para la erradicación de las violencias;
+
+XXXI. Proponer a las autoridades encargadas de la aplicación de la presente Ley, los programas, las medidas y las acciones que consideren pertinentes, con la finalidad de erradicar las violencias contra las mujeres, las adolescentes y las niñas;
+
+XXXII. Coordinar con las instituciones del Sistema Nacional en el diseño y evaluación del modelo de atención a víctimas en los refugios;
+
+XXXIII. Canalizar a las víctimas a programas reeducativos integrales que les permitan participar activamente en la vida pública, privada y social;
+
+XXXIV. Promover y vigilar que la atención que se brinde a mujeres víctimas de violencia en las diversas instituciones públicas o privadas sea proporcionada por especialistas en la materia, sin prejuicios ni discriminación alguna;
+
+XXXV. Difundir la cultura de respeto a los derechos humanos de las mujeres, adolescentes y niñas y promover que las instancias de procuración de justicia garanticen la integridad personal y autonomía en la toma de decisiones de quienes denuncian;
+
+XXXVI. Participar en conjunto con la Secretaría de Seguridad y Protección Ciudadana, en la elaboración de los Lineamientos para la operación y funcionamiento del Registro Nacional;
+
+XXXVII. Establecer indicadores respecto al funcionamiento, eficiencia y efectividad del Registro Nacional, considerando especialmente la trazabilidad de las medidas u órdenes de protección ordenadas por las autoridades administrativas y jurisdiccionales;
+
+XXXVIII. Coadyuvar con la Secretaría de Seguridad y Protección Ciudadana, en el cumplimiento de las funciones relacionadas con el Registro Nacional;
+
+XXXIX. Llevar a cabo la Evaluación del Registro Nacional;
+
+XL. Difundir información sobre el funcionamiento y aprovechamiento del Registro Nacional;
+
+XLI. Establecer, utilizar, supervisar y mantener todos los instrumentos y acciones encaminados al mejoramiento del Sistema Nacional y del Programa, y
+
+XLII. Las demás previstas para el cumplimiento de la Ley.
+
+*Artículo reformado DOF 20-01-2009, 28-01-2011, 11-01-2021, 29-04-2022, 08-05-2023, 15-01-2026*
 
 #### Sección Segunda Bis · De la Comisión Nacional Para Prevenir y Erradicar la Violencia Contra las Mujeres
 
-*Sección adicionada DOF 29-04-2022*
+Derogada
+
+*Sección adicionada DOF 29-04-2022. Derogada DOF 15-01-2026*
 
 ##### ARTÍCULO 42 Bis.
 
-Corresponde a la Comisión Nacional para Prevenir y Erradicar la Violencia contra las Mujeres:
+Derogado.
 
-I. Dar seguimiento al Programa, en coordinación con las demás autoridades que integran el Sistema Nacional;
-
-II. Proponer las bases para la coordinación entre las autoridades federales, locales, municipales y de las demarcaciones territoriales de la Ciudad de México, para la prevención, atención, sanción y erradicación de la violencia contra las mujeres, las adolescentes y las niñas;
-
-III. Auxiliar a la persona titular de la Secretaría de Gobernación a coordinar, con pleno respeto a los ámbitos de competencia, las acciones de los tres órdenes de gobierno en materia de protección, atención, sanción y erradicación de la violencia contra las mujeres, las adolescentes y las niñas, y dar seguimiento a las mismas;
-
-IV. Proponer la política integral con perspectiva de género para promover la cultura de respeto a los derechos humanos de las mujeres, las adolescentes y las niñas;
-
-V. Coordinar y dar seguimiento, a través de la Secretaría Ejecutiva del Sistema, a los trabajos de promoción y defensa de los derechos humanos de las mujeres, que lleven a cabo las dependencias y entidades de la Administración Pública Federal;
-
-VI. Establecer, utilizar, supervisar y mantener, en coordinación con la Secretaría Ejecutiva, todos los instrumentos y acciones encaminados al mejoramiento del Sistema y del Programa;
-
-VII. Evaluar la eficacia de las acciones del Programa y, en su caso, proponer el rediseño de las acciones y medidas para avanzar en la eliminación de las violencias contra las mujeres, las adolescentes y las niñas;
-
-VIII. Proponer la política integral de prevención, atención, sanción y erradicación de los delitos violentos contra las mujeres, las adolescentes y las niñas;
-
-IX. Coordinar, a través de la Secretaría Ejecutiva del Sistema, la realización del Diagnóstico Nacional sobre todas las formas de violencia de género contra las mujeres, las adolescentes y las niñas;
-
-X. Promover la elaboración de estudios complementarios sobre la violencia contra las mujeres, las adolescentes y las niñas;
-
-XI. Acordar con la Dirección General de Comunicación Social de la Secretaría de Gobernación, la política de difusión del Sistema y el Programa que se refieren en esta ley;
-
-XII. Celebrar convenios, que se relacionen con el ejercicio de sus atribuciones, previo dictamen de la Unidad de Asuntos Jurídicos de la Secretaría de Gobernación;
-
-XIII. Instalar Unidades de Atención a víctimas de violencia de género contra las mujeres, adolescentes y niñas en cualquier parte del territorio nacional;
-
-XIV. Auxiliar a la persona titular de la Secretaría de Gobernación en la supervisión del Sistema; y someter a su consideración el proyecto de informe a que se refiere el artículo 54, fracción II;
-
-XV. Coordinarse con las autoridades competentes para atender los asuntos de carácter internacional relacionados con la política en materia del derecho a una vida libre de violencias;
-
-XVI. Promover la observancia de los principios del Derecho Internacional de los Derechos Humanos de las mujeres, así como el cumplimiento de las obligaciones del Estado mexicano derivadas de los Tratados Internacionales de los que forma parte;
-
-XVII. Analizar y sistematizar la información sobre las condiciones políticas, jurídicas, económicas, sociales y culturales que han dado lugar a la violencia contra las mujeres, las adolescentes y las niñas en el país;
-
-XVIII. Establecer mecanismos de coordinación con las Fiscalías Federal y de las entidades federativas a fin de promover acciones para favorecer el acceso a la justicia de las mujeres;
-
-XIX. Impulsar en los Poderes Judiciales de la Federación y las entidades federativas acciones que favorezcan el acceso a la justicia para las mujeres, las adolescentes y las niñas;
-
-XX. Promover una justicia especializada para las mujeres, adolescentes y niñas víctimas de violencia de género;
-
-XXI. Promover, a través de los poderes legislativos, reformas en materia del derecho de las mujeres, las adolescentes y las niñas a una vida libre de violencias;
-
-XXII. Promover la atención y escucha a las mujeres y niñas víctimas de violencia de género, por parte de las instituciones federales y locales, a fin de que sus derechos sean respetados y garantizados;
-
-XXIII. Coordinar el mecanismo para la tortura sexual en contra de mujeres;
-
-XXIV. Coordinar el Banco Nacional de casos de violencia contra las mujeres;
-
-XXV. Instrumentar un mecanismo de alerta temprana en casos de violencia contra las mujeres, las adolescentes y las niñas;
-
-XXVI. Impulsar, en coordinación con las entidades federativas, los Centros de Justicia para las Mujeres en todo el territorio nacional;
-
-XXVII. Establecer y coordinar el modelo de atención que se implementará en los Centros de Justicia para las Mujeres, y
-
-XXVIII. Las demás que le confieran otras disposiciones aplicables.
-
-*Artículo adicionado DOF 29-04-2022*
+*Artículo adicionado DOF 29-04-2022. Derogado DOF 15-01-2026*
 
 #### Sección Tercera · De la Secretaría de Desarrollo Social
 
@@ -1423,13 +1580,47 @@ XII. Aplicar ajustes de procedimiento, en su caso, para recabar las denuncias y 
 
 *Fracción adicionada DOF 08-05-2023*
 
-XIII. Proponer al Consejo Nacional de Seguridad Pública que los Centros de Justicia para las Mujeres sean considerados como Ejes Estratégicos, Programas y Subprogramas con Prioridad Nacional, y
+XIII. Proponer al Consejo Nacional de Seguridad Pública que los Centros de Justicia para las Mujeres sean considerados como Ejes Estratégicos, Programas y Subprogramas con Prioridad Nacional;
 
-*Fracción adicionada DOF 08-05-2023*
+*Fracción adicionada DOF 08-05-2023. Reformada DOF 16-12-2024*
 
-XIV. Las demás previstas para el cumplimiento de la presente ley.
+XIV. Implementar de manera directa e inmediata las medidas u órdenes de protección necesarias para salvaguardar la vida, integridad, libertad y seguridad de las víctimas, sin condicionarlas a la presentación de una denuncia o querella.
 
-*Fracción recorrida DOF 14-06-2012, 08-05-2023*
+Tratándose de delitos relacionados con violencias de género contra las mujeres, la información deberá incorporarse al Registro Nacional;
+
+*Fracción adicionada DOF 16-12-2024*
+
+XV. Implementar el Registro Nacional en términos del artículo 34 A de esta ley;
+
+*Fracción adicionada DOF 16-12-2024*
+
+XVI. Verificar la trazabilidad, estado y efectividad de las medidas y órdenes de protección impuestas por las autoridades competentes de los tres órdenes de gobierno;
+
+*Fracción adicionada DOF 16-12-2024*
+
+XVII. Garantizar la incorporación de los datos de las medidas u órdenes de protección en el Registro Nacional;
+
+*Fracción adicionada DOF 16-12-2024*
+
+XVIII. Determinar la forma de coordinación entre las autoridades administrativas y jurisdiccionales competentes de los tres órdenes de gobierno, para dar seguimiento a las medidas u órdenes de protección emitidas con independencia del lugar en que hayan sido ordenadas;
+
+*Fracción adicionada DOF 16-12-2024*
+
+XIX. Verificar la atención de la solicitud de medidas u órdenes de protección, con independencia del lugar en que hayan sido ordenadas;
+
+*Fracción adicionada DOF 16-12-2024*
+
+XX. Solicitar información a las autoridades administrativas y jurisdiccionales competentes sobre la atención, seguimiento y ejecución de las medidas u órdenes de protección que forman parte del Registro Nacional;
+
+*Fracción adicionada DOF 16-12-2024*
+
+XXI. Coadyuvar con la Secretaría de las Mujeres para el cumplimiento de las funciones previstas con relación al Registro Nacional, y
+
+*Fracción adicionada DOF 16-12-2024*
+
+XXII. Las demás previstas para el cumplimiento de la presente ley.
+
+*Fracción recorrida DOF 14-06-2012, 08-05-2023, 16-12-2024*
 
 #### Sección Quinta · De la Secretaría de Educación Pública
 
@@ -1483,7 +1674,9 @@ XVI. Las demás previstas para el cumplimiento de la presente ley.
 
 Corresponde a la Secretaría de Salud:
 
-I. En el marco de la política de salud integral de las mujeres, diseñar con perspectiva de género, la política de prevención, atención y erradicación de la violencia en su contra;
+I. En el marco de la política de salud integral de las mujeres, diseñar con perspectiva de género, la política de prevención, atención y erradicación de las violencias en su contra, para lo cual tomará en cuenta la información contenida en el Registro Nacional;
+
+*Fracción reformada DOF 16-12-2024*
 
 II. Brindar por medio de las instituciones del sector salud de manera integral e interdisciplinaria atención médica y psicológica con perspectiva de género a las víctimas;
 
@@ -1533,7 +1726,9 @@ Corresponde a la Secretaría del Trabajo y Previsión Social:
 
 I. Impulsar acciones que propicien la igualdad de oportunidades y la no discriminación de mujeres y de hombres en materia de trabajo y previsión social;
 
-II. Diseñar, con una visión transversal, la política integral con perspectiva de género orientada a la prevención, atención, sanción y erradicación de la violencia laboral contra las mujeres;
+II. Diseñar, con una visión transversal, la política integral con perspectiva de género orientada a la prevención, atención, sanción y erradicación de la violencia laboral contra las mujeres, así como para reducir y erradicar la brecha salarial de género;
+
+*Fracción reformada DOF 16-12-2024*
 
 III. Promover la cultura de respeto a los derechos humanos de las mujeres en el ámbito laboral;
 
@@ -1623,41 +1818,45 @@ XI. Crear una base nacional de información genética que contenga la informaci�
 
 La información integrada en esta base deberá ser resguardada y únicamente podrá ser utilizada para la confrontación de información genética entre cuerpos no identificados y personas desaparecidas, y
 
-XII. Las demás previstas para el cumplimiento de la presente ley.
+XII. Cumplir con las facultades y responsabilidades que le corresponden y que se derivan de la operación del Registro Nacional, en términos de lo dispuesto en la presente ley y en la Ley General del Sistema Nacional de Seguridad Pública, y
+
+*Fracción adicionada DOF 16-12-2024*
+
+XIII. Las demás previstas para el cumplimiento de la presente ley.
+
+*Fracción recorrida DOF 16-12-2024*
 
 *Artículo reformado DOF 14-06-2012. Publicado íntegro DOF 04-06-2015*
 
-#### Sección Décima · Del Instituto Nacional de las Mujeres
+#### Sección Décima · De la Secretaría de Gobernación
 
-*Sección recorrida (antes Sección Octava) DOF 04-06-2015*
+*Sección recorrida (antes Sección Octava) DOF 04-06-2015. Denominación reformada DOF 15-01-2026*
 
 ##### ARTÍCULO 48.
 
-Corresponde al Instituto Nacional de las Mujeres:
+Corresponde a la Secretaría de Gobernación:
 
-I. Fungir como Secretaría Ejecutiva del Sistema, a través de su titular;
+I. Establecer, utilizar, supervisar y mantener todos los instrumentos y acciones encaminados al mejoramiento del Sistema Nacional y del Programa;
 
-II. Integrar las investigaciones promovidas por las dependencias de la Administración Pública Federal sobre las causas, características y consecuencias de la violencia en contra de las mujeres, así como la evaluación de las medidas de prevención, atención y erradicación, y la información derivada a cada una de las instituciones encargadas de promover los derechos humanos de las mujeres en las entidades federativas, y a la Ciudad de México o municipios. Los resultados de dichas investigaciones serán dados a conocer públicamente para tomar las medidas pertinentes hacia la erradicación de la violencia;
+II. Diseñar y promover, en el ámbito de su competencia, una política integral con perspectiva de género para promover la cultura de respeto a los derechos humanos de las mujeres;
 
-*Fracción reformada DOF 11-01-2021*
+III. Formular y coordinar políticas de prevención social del delito, cultura de paz y legalidad con perspectiva de género;
 
-III. Proponer a las autoridades encargadas de la aplicación de la presente ley, los programas, las medidas y las acciones que consideren pertinentes, con la finalidad de erradicar la violencia contra las mujeres;
+IV. Coordinar y dar seguimiento a los trabajos de defensa de los derechos humanos de las mujeres, que lleven a cabo las dependencias y entidades de la Administración Pública Federal;
 
-IV. Colaborar con las instituciones del Sistema en el diseño y evaluación del modelo de atención a víctimas en los refugios;
+V. Elaborar y promover, en colaboración con la Secretaría de las Mujeres, directrices para que los medios de comunicación promuevan la erradicación de todos los tipos de violencias contra las mujeres y se fortalezca la dignidad y el respeto hacia las mujeres, las adolescentes y las niñas;
 
-V. Impulsar la creación de unidades de atención y protección a las víctimas de violencia prevista en la ley;
+VI. Vigilar y sancionar conforme a la Ley en la materia, a los medios de comunicación que incumplan las directrices señaladas en la fracción anterior;
 
-VI. Canalizar a las víctimas a programas reeducativos integrales que les permitan participar activamente en la vida pública, privada y social;
+VII. Desarrollar e implementar acciones y estrategias con perspectiva de género para la protección de las niñas, niños y adolescentes víctimas del delito, en coordinación con la Comisión Ejecutiva de Atención a Víctimas;
 
-VII. Promover y vigilar que la atención ofrecida en las diversas instituciones públicas o privadas, sea proporcionada por especialistas en la materia, sin prejuicios ni discriminación alguna;
-
-VIII. Difundir la cultura de respeto a los derechos humanos de las mujeres y promover que las instancias de procuración de justicia garanticen la integridad física de quienes denuncian;
+VIII. Coadyuvar en la difusión a través de diversos medios de comunicación, de los resultados del Sistema Nacional y del Programa que proporcione la Secretaría de las Mujeres;
 
 IX. Celebrar convenios de cooperación, coordinación y concertación en la materia, y
 
-X. Las demás previstas para el cumplimiento de la ley.
+X. Las demás previstas para el cumplimiento de la presente ley, en el ámbito de su competencia.
 
-*Artículo reformado DOF 20-01-2009. Publicado íntegro DOF 04-06-2015*
+*Artículo reformado DOF 20-01-2009. Publicado íntegro DOF 04-06-2015. Reformado DOF 11-01-2021, 16-12-2024, 15-01-2026*
 
 #### Sección Décima Bis · Del Instituto Nacional Electoral y los Organismos Públicos Locales Electorales
 
@@ -1755,13 +1954,17 @@ XXIV. Elaborar y aplicar protocolos especializados con perspectiva de género en
 
 *Fracción reformada DOF 29-04-2022, 08-05-2023*
 
-XXV. Crear, operar y fortalecer los Centros de Justicia para las Mujeres, conforme al Modelo de Gestión Operativa que para tal efecto emita la Secretaría de Gobernación, y
+XXV. Crear, operar y fortalecer los Centros de Justicia para las Mujeres, conforme al Modelo de Gestión Operativa que para tal efecto emita la Secretaría de las Mujeres;
 
-*Fracción adicionada DOF 29-04-2022. Reformada DOF 08-05-2023*
+*Fracción adicionada DOF 29-04-2022. Reformada DOF 08-05-2023, 16-12-2024, 15-01-2026*
 
-XXVI. Las demás aplicables a la materia, que les conceda la ley u otros ordenamientos legales.
+XXVI. Cumplir con las facultades y responsabilidades que le corresponden y que se derivan de la operación del Registro Nacional, en términos de lo dispuesto en la presente ley y en la Ley General del Sistema Nacional de Seguridad Pública, y
 
-*Fracción recorrida DOF 29-04-2022. Publicada íntegra sin cambios DOF 08-05-2023*
+*Fracción adicionada DOF 16-12-2024*
+
+XXVII. Las demás aplicables a la materia, que les conceda la ley u otros ordenamientos legales.
+
+*Fracción recorrida DOF 29-04-2022. Publicada íntegra sin cambios DOF 08-05-2023. Recorrida DOF 16-12-2024*
 
 Las autoridades federales, harán las gestiones necesarias para propiciar que las autoridades locales reformen su legislación, para considerar como agravantes los delitos contra la vida y la integridad corporal cometidos contra mujeres.
 
@@ -1805,13 +2008,17 @@ X. Celebrar convenios de cooperación, coordinación y concertación en la mater
 
 *Fracción reformada DOF 29-04-2022*
 
-XI. Realizar las acciones necesarias para implementar las medidas establecidas en la Alerta de Violencia de Género contra las mujeres, y
+XI. Realizar las acciones necesarias para implementar las medidas establecidas en la Alerta de Violencia de Género contra las mujeres;
 
-*Fracción adicionada DOF 29-04-2022*
+*Fracción adicionada DOF 29-04-2022. Reformada DOF 16-12-2024*
 
-XII. La atención de los demás asuntos que en materia de violencia contra las mujeres les conceda esta ley u otros ordenamientos legales.
+XII. Cumplir con las facultades y responsabilidades que le corresponden y que se derivan de la operación del Registro Nacional, en términos de lo dispuesto en la presente ley y en la Ley General del Sistema Nacional de Seguridad Pública, y
 
-*Fracción recorrida DOF 29-04-2022*
+*Fracción adicionada DOF 16-12-2024*
+
+XIII. La atención de los demás asuntos que en materia de violencia contra las mujeres les conceda esta ley u otros ordenamientos legales.
+
+*Fracción recorrida DOF 29-04-2022, 16-12-2024*
 
 *Artículo publicado íntegro DOF 04-06-2015*
 
@@ -1971,7 +2178,9 @@ VIII. Facilitar a las mujeres víctimas de violencia, así como a sus hijas e hi
 
 IX. Solicitar los mecanismos de financiamiento con recursos federales a través de los programas, estatales y municipales para mejorar el funcionamiento y equipamiento de sus instalaciones;
 
-X. Para su debido funcionamiento, los Centros de Justicia para las Mujeres deben contar con la certificación que determina la Secretaría de Gobernación;
+X. Para su debido funcionamiento, los Centros de Justicia para las Mujeres deberán contar con la certificación que para tales efectos determine la Secretaría de las Mujeres;
+
+*Fracción reformada DOF 15-01-2026*
 
 XI. Asegurar la aplicación de los ajustes de procedimiento para que las mujeres con discapacidad puedan ejercer efectivamente sus derechos;
 
@@ -2101,7 +2310,9 @@ VI. Elaborar la propuesta del ejercicio del presupuesto del Centro de Justicia p
 
 VII. Rendir a la persona titular del Poder Ejecutivo estatal y al Congreso de la entidad federativa, un informe anual sobre las actividades realizadas en el Centro de Justicia para las Mujeres, y
 
-VIII. Elaborar los protocolos o manuales para la operación del Centro de Justicia para las Mujeres, que deberá cumplir con los modelos de gestión operativa y atención emitidos por la Secretaría de Gobernación.
+VIII. Elaborar los protocolos o manuales para la operación del Centro de Justicia para las Mujeres, que deberá cumplir con los modelos de gestión operativa y atención emitidos por la Secretaría de las Mujeres.
+
+*Fracción reformada DOF 15-01-2026*
 
 *Artículo adicionado DOF 08-05-2023*
 
@@ -2680,3 +2891,51 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 06 de diciembre de 2023.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Olga Luz Espinosa Morales, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 24 de enero de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres, de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia y del Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 16 de diciembre de 2024*
+
+**Artículo Segundo.-** Se reforman los artículos 1, primer párrafo; 2, tercer párrafo; 25 Bis, segundo párrafo; la denominación del Capítulo VI del Título II, “De las Medidas u Órdenes de Protección”; 27, primer párrafo; 28, fracción I; 30, primer párrafo; 34 Bis, primer y segundo párrafos; 34 Ter, primer párrafo; 46, fracción I; 46 Bis, fracción II; 48, primer párrafo, y se adicionan un cuarto párrafo al artículo 2; las fracciones XIX y XX al artículo 5; un segundo párrafo, recorriéndose el actual segundo párrafo en su orden, al artículo 27; una fracción IX Bis al artículo 34 Ter; un Capítulo VII, al Título II, denominado “Del Registro Nacional de Medidas u Órdenes de Protección de las Mujeres, Adolescentes, Niñas y Niños”, que comprende los artículos 34 A; 34 B; 34 C; 34 D; 34 E; 34 F; 34 G; las fracciones XIV, XV, XVI, XVII, XVIII, XIX, XX y XXI, recorriéndose la actual fracción XIV en su orden, al artículo 44; una fracción XII, recorriéndose la actual fracción XII en su orden, al artículo 47; las fracciones X, XI, XII, XIII y XIV, recorriéndose la actual fracción X en su orden, al artículo 48; una fracción XXVI, recorriéndose la actual fracción XXVI en su orden, al artículo 49; una fracción XII, recorriéndose la actual fracción XII en su orden, al artículo 50, de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Las atribuciones señaladas en el presente Decreto conferidas a la Secretaría de las Mujeres entrarán en vigor hasta que la reforma a la Ley Orgánica de la Administración Pública Federal que crea dicha Secretaría surtan sus efectos legales y cobren vigencia.
+
+**Tercero.-** Las reformas al Código Nacional de Procedimientos Civiles y Familiares dispuestas en este Decreto entrarán en vigor de conformidad con lo dispuesto en el artículo Segundo transitorio del Decreto publicado el 7 de junio de 2023 en el Diario Oficial de la Federación.
+
+Ciudad de México, a 11 de diciembre de 2024.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. José Luis Montalvo Luna, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de diciembre de 2024.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; del Código Nacional de Procedimientos Civiles y Familiares; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley General de Desarrollo Social; de la Ley General de Salud; de la Ley General de Educación; de la Ley del Seguro Social; de la Ley de Migración; de la Ley General de los Derechos de Niñas, Niños y Adolescentes; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley de Planeación; de la Ley de Vivienda; de la Ley Federal del Trabajo; de la Ley Federal del Derecho de Autor; de la Ley Federal de Protección a la Propiedad Industrial y de la Ley General de Cultura y Derechos Culturales.
+
+*Publicado en el Diario Oficial de la Federación el 15 de enero de 2026*
+
+**Artículo Segundo.-** Se reforman la denominación de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; los artículos 2, primer párrafo; 3; 5, fracciones I, II, III, IV, V, IX y XX; 6, en su párrafo; la denominación del Título II; 8, primer párrafo, fracciones I y V; 14, en su párrafo, fracciones I, III y IV; 20; 23, párrafo segundo, apartado D; 24 Bis, fracción III; 24 Quáter, primer párrafo e incisos a) y e) del segundo párrafo; 24 Sexies; 25, primer y segundo párrafos; 25 Bis, primer párrafo; 31, primer párrafo; 34 Ter, fracciones XIV y XVIII; 34 Duodecies; la denominación del Capítulo I del Título III; 36; 37; la denominación del Capítulo II del Título III; 38, fracciones II, III, VIII y X; la denominación del Capítulo III del Título III; 41, fracción I, II y X; la denominación de la Sección Segunda del Título III; 42; la denominación de la Sección Décima del Capítulo III del Título III; 48; 49, fracción XXV; 59 Bis, fracción X, y 59 Septies, fracción VIII; se adicionan la fracción XXI al artículo 5; la fracción V al artículo 14; un segundo párrafo al artículo 40; y se derogan la Sección Segunda Bis del Capítulo III del Título III y el artículo 42 Bis, de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día hábil siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se abroga la Ley del Instituto Nacional de las Mujeres, publicada en el Diario Oficial de la Federación el 12 de enero de 2001, así como todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+**Tercero.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, se entenderán referidas a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias.
+
+**Cuarto.** Las autoridades competentes de la Federación, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, deberán llevar a cabo las adecuaciones legislativas y reglamentarias correspondientes y, en su caso, suscribir los instrumentos necesarios para dar cumplimiento a lo dispuesto en el presente Decreto, en un plazo no mayor a 180 días hábiles.
+
+**Quinto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a los presupuestos aprobados de los ejecutores de gasto correspondientes, por lo que no se autorizarán ampliaciones para el presente ejercicio fiscal o subsecuentes.
+
+**Sexto.** Las reformas al Código Nacional de Procedimientos Civiles y Familiares dispuestas en este Decreto, entrarán en vigor de conformidad con lo dispuesto en el artículo Segundo transitorio del Decreto publicado el 7 de junio de 2023 en el Diario Oficial de la Federación.
+
+**Séptimo.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General para la Igualdad entre Mujeres y Hombres, se entenderán referidas a la Ley General para la Igualdad Sustantiva entre Mujeres y Hombres.
+
+Ciudad de México, a 9 de diciembre de 2025.- Dip. Kenia López Rabadán, Presidenta.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Julieta Villalpando Riquelme, Secretaria.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
