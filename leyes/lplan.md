@@ -3,12 +3,11 @@ title: Ley de Planeación
 abbreviation: LPlan
 slug: lplan
 published_dof: 1983-01-05
-last_reform_dof: 2023-05-08
+last_reform_dof: 2026-01-15
 articles: 48
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LPlan.doc
-archived: https://web.archive.org/web/20260228095204/https://www.diputados.gob.mx/LeyesBiblio/doc/LPlan.doc
-source_sha256: 1e20409dd8cc4279b52ef39de54ed235838cf2327006c83f0a83ced6569204c1
-retrieved: 2026-02-28
+source_sha256: 4ac906a43098f3379a6e7de6f3ddc450fab97e8abff43732c02dae3f3b8f64b3
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lplan.htm
 history_since: 2003-06-13
 ---
@@ -19,9 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 5 de enero de 1983
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 08-05-2023
-
-> Nota de vigencia: La reforma al primer párrafo del artículo 21, publicada en el DOF 16-02-2018, entrará en vigor el 1o. de octubre de 2024.
+Última reforma publicada DOF 15-01-2026
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -89,9 +86,9 @@ VI.- El equilibrio de los factores de la producción, que proteja y promueva el 
 
 *Fracción reformada DOF 20-06-2011, 27-01-2012*
 
-VII.- La perspectiva de género, para garantizar la igualdad de oportunidades entre mujeres y hombres, y promover el adelanto de las mujeres mediante el acceso equitativo a los bienes, recursos y beneficios del desarrollo, y
+VII.- La perspectiva de género, para garantizar la igualdad sustantiva entre mujeres y hombres, y promover el adelanto de las mujeres mediante el acceso equitativo a los bienes, recursos y beneficios del desarrollo, y
 
-*Fracción adicionada DOF 20-06-2011. Reformada DOF 27-01-2012*
+*Fracción adicionada DOF 20-06-2011. Reformada DOF 27-01-2012, 15-01-2026*
 
 VIII.- La factibilidad cultural de las políticas públicas nacionales.
 
@@ -137,13 +134,13 @@ El Presidente de la República, al enviar a la Cámara de Diputados las iniciati
 
 ### Artículo 8o.
 
-Los Secretarios de Estado al dar cuenta anualmente al Congreso de la Unión del estado que guardan sus respectivos ramos, informarán del avance y grado de cumplimiento de los objetivos y prioridades fijados en la planeación nacional que, por razón de su competencia, les correspondan y de los resultados de las acciones previstas.
+Las personas titulares de las Secretarías de Estado al dar cuenta anualmente al Congreso de la Unión del estado que guardan sus respectivos ramos, informarán del avance y grado de cumplimiento de los objetivos y prioridades fijados en la planeación nacional que, por razón de su competencia, les correspondan y de los resultados de las acciones previstas.
 
-*Párrafo reformado DOF 23-05-2002, 09-04-2012*
+*Párrafo reformado DOF 23-05-2002, 09-04-2012, 15-01-2026*
 
-Informarán también sobre el desarrollo y los resultados de la aplicación de los instrumentos de política económica, social, ambiental y cultural en función de dichos objetivos y prioridades, precisando el impacto específico y diferencial que generen en mujeres y hombres.
+Informarán también sobre el desarrollo y los resultados de la aplicación de los instrumentos de política económica, social, ambiental y cultural en función de dichos objetivos y prioridades, precisando el impacto específico y diferencial que generen en mujeres, hombres y grupos en situación de vulnerabilidad.
 
-*Párrafo adicionado DOF 23-05-2002. Reformado DOF 20-06-2011, 27-01-2012*
+*Párrafo adicionado DOF 23-05-2002. Reformado DOF 20-06-2011, 27-01-2012, 15-01-2026*
 
 En su caso, explicarán las desviaciones ocurridas y las medidas que se adopten para corregirlas.
 
@@ -151,7 +148,9 @@ Los funcionarios a que alude el primer párrafo de este artículo y los Director
 
 ### Artículo 9o.
 
-Las dependencias y entidades de la Administración Pública Federal deberán planear y conducir sus actividades con perspectiva intercultural y de género y con sujeción a los objetivos y prioridades de la planeación nacional de desarrollo, a fin de cumplir con la obligación del Estado de garantizar que éste sea equitativo, incluyente, integral, sustentable y sostenible.
+Las dependencias y entidades de la Administración Pública Federal deberán planear y conducir sus actividades con perspectiva intercultural, de género y de respeto a los derechos humanos, con la finalidad de impulsar la igualdad sustantiva y la inclusión de grupos en situación de vulnerabilidad, así como con sujeción a los objetivos y prioridades de la planeación nacional de desarrollo, a fin de cumplir con la obligación del Estado de garantizar que éste sea equitativo, incluyente, integral, sustentable y sostenible.
+
+*Párrafo reformado DOF 15-01-2026*
 
 Para el caso de las entidades, los titulares de las Secretarías de Estado proveerán lo conducente en el ejercicio de las atribuciones que como coordinadores de sector les confiere la ley. Las entidades que no estuvieran agrupadas en un sector específico, se sujetarán a lo previsto por el artículo 7 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
 
@@ -425,7 +424,9 @@ III.- Las estrategias para ejecutar las acciones que permitan lograr los objetiv
 
 IV.- Las líneas de acción que apoyen la implementación de las estrategias planteadas en cada programa indicando la dependencia o entidad responsable de su ejecución;
 
-V.- Los indicadores estratégicos que permitan dar seguimiento al logro de los objetivos del programa, y
+V.- Los indicadores estratégicos que permitan dar seguimiento al logro de los objetivos del Programa, incluyendo aquellos que midan avances en la igualdad sustantiva entre mujeres y hombres, y
+
+*Fracción reformada DOF 15-01-2026*
 
 VI.- Los demás que se establezcan en las disposiciones jurídicas aplicables.
 
@@ -531,7 +532,9 @@ El Ejecutivo Federal ordenará la publicación, en el Diario Oficial de la Feder
 
 ### Artículo 37.
 
-El Ejecutivo Federal, por sí o a través de sus dependencias, y las entidades paraestatales, podrán concertar la realización de las acciones previstas en el Plan y los programas, con las representaciones de los grupos sociales o con los particulares interesados.
+El Ejecutivo Federal, por sí o a través de sus dependencias, y las entidades paraestatales, podrán concertar la realización de las acciones previstas en el Plan y los programas, con las representaciones de los grupos sociales o con los particulares interesados, promoviendo la participación equilibrada de mujeres y hombres.
+
+*Párrafo reformado DOF 15-01-2026*
 
 El Ejecutivo Federal podrá signar convenios de concertación de acciones con las comunidades indígenas, en todos aquellos asuntos que se consideren pertinentes y de conformidad con lo establecido en las leyes que rijan en la materia de que se trate.
 
@@ -884,3 +887,31 @@ Asimismo, en un plazo igual, los Centros Públicos realizarán las gestiones nec
 Ciudad de México, a 28 de abril de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. María del Carmen Pinete Vargas, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 8 de mayo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; del Código Nacional de Procedimientos Civiles y Familiares; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley General de Desarrollo Social; de la Ley General de Salud; de la Ley General de Educación; de la Ley del Seguro Social; de la Ley de Migración; de la Ley General de los Derechos de Niñas, Niños y Adolescentes; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley de Planeación; de la Ley de Vivienda; de la Ley Federal del Trabajo; de la Ley Federal del Derecho de Autor; de la Ley Federal de Protección a la Propiedad Industrial y de la Ley General de Cultura y Derechos Culturales.
+
+*Publicado en el Diario Oficial de la Federación el 15 de enero de 2026*
+
+**Artículo Décimo Segundo.-** Se reforman los artículos 2o., fracción VII; 8o., primer y segundo párrafos; 9o., primer párrafo; 26 Bis, fracción V y 37, primer párrafo, de la Ley de Planeación, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día hábil siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se abroga la Ley del Instituto Nacional de las Mujeres, publicada en el Diario Oficial de la Federación el 12 de enero de 2001, así como todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+**Tercero.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, se entenderán referidas a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias.
+
+**Cuarto.** Las autoridades competentes de la Federación, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, deberán llevar a cabo las adecuaciones legislativas y reglamentarias correspondientes y, en su caso, suscribir los instrumentos necesarios para dar cumplimiento a lo dispuesto en el presente Decreto, en un plazo no mayor a 180 días hábiles.
+
+**Quinto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a los presupuestos aprobados de los ejecutores de gasto correspondientes, por lo que no se autorizarán ampliaciones para el presente ejercicio fiscal o subsecuentes.
+
+**Sexto.** Las reformas al Código Nacional de Procedimientos Civiles y Familiares dispuestas en este Decreto, entrarán en vigor de conformidad con lo dispuesto en el artículo Segundo transitorio del Decreto publicado el 7 de junio de 2023 en el Diario Oficial de la Federación.
+
+**Séptimo.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General para la Igualdad entre Mujeres y Hombres, se entenderán referidas a la Ley General para la Igualdad Sustantiva entre Mujeres y Hombres.
+
+Ciudad de México, a 9 de diciembre de 2025.- Dip. Kenia López Rabadán, Presidenta.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Julieta Villalpando Riquelme, Secretaria.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
