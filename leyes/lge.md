@@ -3,12 +3,11 @@ title: Ley General de Educación
 abbreviation: LGE
 slug: lge
 published_dof: 2019-09-30
-last_reform_dof: 2023-12-20
-articles: 182
+last_reform_dof: 2026-01-15
+articles: 183
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGE.doc
-archived: https://web.archive.org/web/20240306200315/https://www.diputados.gob.mx/LeyesBiblio/doc/LGE.doc
-source_sha256: 2b4630ad2ec486466a9f9787eeafb30896fec7e2e70b6386fd52f4b54ac5b1bd
-retrieved: 2024-03-06
+source_sha256: e632d9e8ebbd05c18b486269cc20bbf6d20798ae8c24d69bcaf7b5d91d72c954
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lge.htm
 history_since: 2019-09-30
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de septiembre d
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-12-2023
+Última reforma publicada DOF 15-01-2026
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -55,7 +54,9 @@ El Estado priorizará el interés superior de niñas, niños, adolescentes y jó
 
 #### Artículo 3.
 
-El Estado fomentará la participación activa de los educandos, madres y padres de familia o tutores, maestras y maestros, así como de los distintos actores involucrados en el proceso educativo y, en general, de todo el Sistema Educativo Nacional, para asegurar que éste extienda sus beneficios a todos los sectores sociales y regiones del país, a fin de contribuir al desarrollo económico, social y cultural de sus habitantes.
+El Estado fomentará la participación activa de los educandos, madres y padres de familia o tutores, maestras y maestros, los pueblos indígenas y afromexicanos, así como de los distintos actores involucrados en el proceso educativo y, en general, de todo el Sistema Educativo Nacional, para asegurar que éste extienda sus beneficios a todos los sectores sociales y regiones del país, a fin de contribuir al desarrollo económico, social y cultural de sus habitantes.
+
+*Artículo reformado DOF 07-06-2024*
 
 #### Artículo 4.
 
@@ -107,7 +108,9 @@ a) Extenderá sus beneficios sin discriminación alguna, de conformidad con lo d
 
 b) Tendrá especial énfasis en el estudio de la realidad y las culturas nacionales;
 
-II. Inclusiva, eliminando toda forma de discriminación y exclusión, así como las demás condiciones estructurales que se convierten en barreras al aprendizaje y la participación, por lo que:
+II. Inclusiva, con perspectiva de género y de derechos humanos, eliminando toda forma de discriminación, exclusión y violencias, así como las demás condiciones estructurales que puedan implicar barreras para el aprendizaje y la participación, por lo que:
+
+*Párrafo reformado DOF 15-01-2026*
 
 a) Atenderá las capacidades, circunstancias, necesidades, estilos y ritmos de aprendizaje de los educandos;
 
@@ -141,13 +144,21 @@ La educación impartida por los particulares con autorización o con reconocimie
 
 El Estado está obligado a prestar servicios educativos con equidad y excelencia.
 
-Las medidas que adopte para tal efecto estarán dirigidas, de manera prioritaria, a quienes pertenezcan a grupos y regiones con mayor rezago educativo, dispersos o que enfrentan situaciones de vulnerabilidad por circunstancias específicas de carácter socioeconómico, físico, mental, de identidad cultural, origen étnico o nacional, situación migratoria o bien, relacionadas con aspectos de género, preferencia sexual o prácticas culturales.
+Las medidas que adopte para tal efecto estarán dirigidas, de manera prioritaria, a quienes pertenezcan a grupos y regiones con mayor rezago educativo, dispersos o que enfrentan situaciones de vulnerabilidad por circunstancias específicas de carácter socioeconómico, físico, mental, de identidad cultural, origen étnico o nacional, situación migratoria o bien, relacionadas con estereotipos de género, orientación sexual o prácticas culturales que constituyan barreras para acceder a servicios educativos.
+
+*Párrafo reformado DOF 15-01-2026*
 
 #### Artículo 9.
 
-Las autoridades educativas, en el ámbito de sus respectivas competencias y con la finalidad de establecer condiciones que permitan el ejercicio pleno del derecho a la educación de cada persona, con equidad y excelencia, realizarán entre otras, las siguientes acciones:
+Las autoridades educativas, en el ámbito de sus respectivas competencias y con la finalidad de establecer condiciones que permitan el ejercicio pleno del derecho a la educación de cada persona, favoreciendo la igualdad sustantiva entre mujeres y hombres y excelencia, realizarán entre otras, las siguientes acciones:
 
-I. Establecer políticas incluyentes, transversales y con perspectiva de género, para otorgar becas y demás apoyos económicos que prioricen a los educandos que enfrenten condiciones socioeconómicas que les impidan ejercer su derecho a la educación;
+*Párrafo reformado DOF 15-01-2026*
+
+I. Establecer políticas incluyentes, transversales y con perspectiva de género, para otorgar becas y demás apoyos económicos que prioricen a las y los educandos que enfrenten condiciones socioeconómicas que les impidan ejercer su derecho a la educación.
+
+Las autoridades educativas deberán implementar políticas educativas con enfoque diferenciado, con perspectiva de género y de derechos humanos para la prevención y atención de la deserción escolar de las mujeres, adolescentes, niñas y niños;
+
+*Fracción reformada DOF 15-01-2026*
 
 II. Impulsar, en coordinación con las autoridades en la materia, programas de acceso gratuito a eventos culturales para educandos en vulnerabilidad social;
 
@@ -199,7 +210,9 @@ II. Propiciar un diálogo continuo entre las humanidades, las artes, la ciencia,
 
 III. Fortalecer el tejido social para evitar la corrupción, a través del fomento de la honestidad y la integridad, además de proteger la naturaleza, impulsar el desarrollo en lo social, ambiental, económico, así como favorecer la generación de capacidades productivas y fomentar una justa distribución del ingreso;
 
-IV. Combatir las causas de discriminación y violencia en las diferentes regiones del país, especialmente la que se ejerce contra la niñez y las mujeres, y
+IV. Combatir las causas de discriminación y violencias en las diferentes regiones del país, especialmente las que se ejercen contra las niñas, niños, adolescentes y las mujeres, de conformidad con los deberes reforzados del Estado de protección de este sector de la población, y
+
+*Fracción reformada DOF 15-01-2026*
 
 V. Alentar la construcción de relaciones sociales, económicas y culturales con base en el respeto de los derechos humanos.
 
@@ -211,15 +224,25 @@ I. La identidad, el sentido de pertenencia y el respeto desde la interculturalid
 
 II. La responsabilidad ciudadana, sustentada en valores como la honestidad, la justicia, la solidaridad, la reciprocidad, la lealtad, la libertad, entre otros;
 
-III. La participación activa en la transformación de la sociedad, al emplear el pensamiento crítico a partir del análisis, la reflexión, el diálogo, la conciencia histórica, el humanismo y la argumentación para el mejoramiento de los ámbitos social, cultural y político, y
+III. La participación activa en la transformación de la sociedad, al emplear el pensamiento crítico a partir del análisis, la reflexión, el diálogo, la conciencia histórica, el humanismo y la argumentación para el mejoramiento de los ámbitos social, cultural y político;
 
-IV. El respeto y cuidado al medio ambiente, con la constante orientación hacia la sostenibilidad, con el fin de comprender y asimilar la interrelación con la naturaleza y de los temas sociales, ambientales y económicos, así como su responsabilidad para la ejecución de acciones que garanticen su preservación y promuevan estilos de vida sostenibles.
+*Fracción reformada DOF 15-01-2026*
+
+IV. El respeto y cuidado al medio ambiente, con la constante orientación hacia la sostenibilidad, con el fin de comprender y asimilar la interrelación de las personas con la naturaleza y de los temas sociales, ambientales y económicos, así como su responsabilidad y participación para la ejecución de acciones que garanticen su preservación y restauración, y que adopten y promuevan estilos de vida sostenibles, y
+
+*Fracción reformada DOF 15-01-2026*
+
+V. La igualdad sustantiva entre mujeres y hombres, a través de la incorporación transversal de la perspectiva de género.
+
+*Fracción adicionada DOF 15-01-2026*
 
 #### Artículo 14.
 
 Para el cumplimiento de los fines y criterios de la educación conforme a lo dispuesto en este Capítulo, la Secretaría promoverá un Acuerdo Educativo Nacional que considerará las siguientes acciones:
 
-I. Concebir a la escuela como un centro de aprendizaje comunitario en el que se construyen y convergen saberes, se intercambian valores, normas, culturas y formas de convivencia en la comunidad y en la Nación;
+I. Concebir a la escuela como un centro de aprendizaje comunitario, seguro y libre de violencias en el que se construyen y convergen saberes, se intercambian valores, normas, culturas y formas de convivencia en la comunidad y en la Nación;
+
+*Fracción reformada DOF 15-01-2026*
 
 II. Reconocer a las niñas, niños, adolescentes, jóvenes y adultos como sujetos de la educación, prioridad del Sistema Educativo Nacional y destinatarios finales de las acciones del Estado en la materia;
 
@@ -227,7 +250,9 @@ III. Revalorizar a las maestras y los maestros como agentes fundamentales del pr
 
 IV. Dimensionar la prioridad de los planes y programas de estudio en la orientación integral del educando y la necesidad de reflejar los contextos locales y regionales, y
 
-V. Promover la participación de pueblos y comunidades indígenas en la construcción de los modelos educativos para reconocer la composición pluricultural de la Nación.
+V. Promover la participación de los pueblos y comunidades indígenas y afromexicanas en la construcción de los modelos educativos para reconocer la composición pluricultural de la Nación.
+
+*Fracción reformada DOF 01-04-2024*
 
 La Secretaría, en coordinación con las autoridades educativas de los Estados y de la Ciudad México, realizarán las revisiones del Acuerdo al que se refiere este artículo, con la finalidad de adecuarlo con las realidades y contextos en los que se imparta la educación.
 
@@ -425,7 +450,9 @@ VII. El fomento de la activación física, la práctica del deporte y la educaci
 
 VIII. La promoción de estilos de vida saludables, la educación para la salud, la importancia de la donación de órganos, tejidos y sangre;
 
-IX. El fomento de la igualdad de género para la construcción de una sociedad justa e igualitaria;
+IX. El fomento de la igualdad sustantiva para la construcción de una sociedad justa, igualitaria y libre de violencias;
+
+*Fracción reformada DOF 15-01-2026*
 
 X. La educación sexual integral y reproductiva que implica el ejercicio responsable de la sexualidad, la planeación familiar, la maternidad y la paternidad responsable, la prevención de los embarazos adolescentes y de las infecciones de transmisión sexual;
 
@@ -449,7 +476,9 @@ XIX. La promoción de actitudes solidarias y positivas hacia el trabajo, el ahor
 
 XX. El fomento de la lectura y el uso de los libros, materiales diversos y dispositivos digitales;
 
-XXI. La promoción del valor de la justicia, de la observancia de la ley y de la igualdad de las personas ante ésta, la cultura de la legalidad, de la inclusión y la no discriminación, de la paz y la no violencia en cualquier tipo de sus manifestaciones, así como la práctica de los valores y el conocimiento de los derechos humanos para garantizar el respeto a los mismos;
+XXI. La promoción del valor de la justicia, de la observancia de la ley y de la igualdad sustantiva entre mujeres y hombres, la cultura de la legalidad, de la inclusión y la no discriminación, de la paz y la no violencia en cualquier tipo de sus manifestaciones, así como la práctica de los valores y el conocimiento de los derechos humanos para garantizar el respeto a los mismos;
+
+*Fracción reformada DOF 15-01-2026*
 
 XXII. El conocimiento de las artes, la valoración, la apreciación, preservación y respeto del patrimonio musical, cultural y artístico, así como el desarrollo de la creatividad artística por medio de los procesos tecnológicos y tradicionales;
 
@@ -647,7 +676,9 @@ La obligatoriedad de la educación superior corresponde al Estado, el cual la ga
 
 Para tal efecto, las políticas de educación superior estarán basadas en el principio de equidad entre las personas, tendrán como objetivo disminuir las brechas de cobertura educativa entre las regiones, entidades y territorios del país, así como fomentar acciones institucionales de carácter afirmativo para compensar las desigualdades y la inequidad en el acceso y permanencia en los estudios por razones económicas, de género, origen étnico o discapacidad.
 
-En el ámbito de su competencia, las autoridades educativas federal, de las entidades federativas y de los municipios concurrirán para garantizar la gratuidad de la educación en este tipo educativo de manera gradual, comenzando con el nivel de licenciatura y, progresivamente, con los demás niveles de este tipo educativo, en los términos que establezca la ley de la materia, priorizando la inclusión de los pueblos indígenas y los grupos sociales más desfavorecidos para proporcionar la prestación de este servicio educativo en todo el territorio nacional. En todo momento se respetará el carácter de las instituciones a las que la ley otorga autonomía.
+En el ámbito de su competencia, las autoridades educativas federal, de las entidades federativas y de los municipios concurrirán para garantizar la gratuidad de la educación en este tipo educativo de manera gradual, comenzando con el nivel de licenciatura y, progresivamente, con los demás niveles de este tipo educativo, en los términos que establezca la ley de la materia, priorizando la inclusión de los pueblos y comunidades indígenas y afromexicanas y los grupos sociales más desfavorecidos para proporcionar la prestación de este servicio educativo en todo el territorio nacional. En todo momento se respetará el carácter de las instituciones a las que la ley otorga autonomía.
+
+*Párrafo reformado DOF 01-04-2024*
 
 #### Artículo 49.
 
@@ -693,47 +724,85 @@ El Estado apoyará la difusión e investigación científica, humanística y tec
 
 La Secretaría, en coordinación con los organismos y autoridades correspondientes, y de acuerdo con lo dispuesto en las leyes en la materia, establecerá los mecanismos de colaboración para impulsar programas de investigación e innovación tecnológica en las distintas instituciones públicas de educación superior.
 
-[Capítulo VI
-
-De la educación indígena]
+### Capítulo VI · De la educación indígena, intercultural y plurilingüe
 
 *Capítulo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
 
+*Capítulo y denominación reformados DOF 07-06-2024*
+
 #### Artículo 56.
 
-[El Estado garantizará el ejercicio de los derechos educativos, culturales y lingüísticos a todas las personas, pueblos y comunidades indígenas o afromexicanas, migrantes y jornaleros agrícolas. Contribuirá al conocimiento, aprendizaje, reconocimiento, valoración, preservación y desarrollo tanto de la tradición oral y escrita indígena, como de las lenguas indígenas nacionales como medio de comunicación, de enseñanza, objeto y fuente de conocimiento.
+El Estado garantizará el derecho de los pueblos y comunidades indígenas y afromexicanas, migrantes y jornaleros agrícolas a recibir educación inclusiva, humanista, equitativa, en igualdad de oportunidades, con la garantía de pertinencia y de no discriminación.
 
-La educación indígena debe atender las necesidades educativas de las personas, pueblos y comunidades indígenas con pertinencia cultural y lingüística; además de basarse en el respeto, promoción y preservación del patrimonio histórico y de nuestras culturas.]
+Promoverá que la educación indígena contribuya a la generación del conocimiento, aprendizaje, reconocimiento, valoración, preservación y desarrollo tanto de la tradición oral y escrita indígena, como de las lenguas indígenas nacionales como medio de comunicación, de enseñanza, objeto y fuente de conocimiento.
+
+Para dar cumplimiento a lo establecido en el párrafo anterior el Estado realizará de forma enunciativa más no limitativa, las siguientes acciones:
+
+I. Fortalecer las escuelas de educación indígena y afromexicana, los centros educativos integrales y las Casas y Comedores de la Niñez Indígena u homólogas, para que cumplan con las condiciones de infraestructura escolar en términos de la presente Ley y de las demás disposiciones aplicables.
+
+II. Desarrollar programas educativos que reconozcan la herencia cultural de los pueblos y las comunidades indígenas y afromexicanas y promover la valoración de distintas formas de generar, interpretar y transmitir los conocimientos culturales, saberes, lenguas y tecnologías.
+
+III. Elaborar, editar, mantener actualizados, distribuir y utilizar materiales educativos, entre ellos libros de textos gratuitos en las lenguas del territorio nacional, garantizando la pertinencia de los mismos.
+
+IV. Fortalecer las instituciones públicas de formación docente en especial las normales bilingües interculturales, la adscripción de los docentes en las localidades y regiones lingüísticas a las que pertenecen. Así como impulsar programas de formación, actualización y certificación de maestras y maestros en las lenguas de las regiones correspondientes.
+
+V. Tomar en consideración en la elaboración del contenido de los planes y programas de estudio los sistemas de conocimientos de los pueblos y comunidades indígenas y afromexicanas para favorecer la recuperación cotidiana de las expresiones y prácticas culturales de cada pueblo en la vida escolar.
+
+VI. Crear mecanismos, estrategias y programas para incentivar el acceso, permanencia, tránsito, formación y desarrollo de los educandos con enfoque intercultural y plurilingüe.
+
+VII. Promover la conectividad y el acceso a las tecnologías de la información y comunicación de las escuelas de educación indígena y afromexicana, a través del acceso y la capacitación en su uso.
+
+VIII. Integrar y actualizar la información de la estadística educativa y el padrón de migración indígena, a fin de garantizar la pertinencia de la misma.
+
+IX. Establecer esquemas de coordinación entre las diferentes instancias de los tres niveles de gobierno para asegurar que existan programas de movilidad nacional e internacional, dando especial apoyo a estudiantes de los pueblos y comunidades indígenas y afromexicanas en un marco de inclusión y enriquecimiento de las culturas.
 
 *Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
+
+*Artículo reformado DOF 07-06-2024*
 
 #### Artículo 57.
 
-[Las autoridades educativas consultarán de buena fe y de manera previa, libre e informada, de acuerdo con las disposiciones legales nacionales e internacionales en la materia, cada vez que prevea medidas en materia educativa, relacionadas con los pueblos y comunidades indígenas o afromexicanas, respetando su autodeterminación en los términos del artículo 2o. de la Constitución Política de los Estados Unidos Mexicanos.
+El Estado garantizará y promoverá el uso de las lenguas indígenas en el sistema de educación indígena, intercultural y plurilingüe. Nunca podrá justificarse la eliminación de esta garantía por motivo del bajo número de hablantes. Para lograr lo anterior se deberá cumplir con lo siguiente:
 
-La Secretaría deberá coordinarse con el Instituto Nacional de los Pueblos Indígenas y el Instituto Nacional de Lenguas Indígenas para el reconocimiento e implementación de la educación indígena en todos sus tipos y niveles, así como para la elaboración de planes y programas de estudio y materiales educativos dirigidos a pueblos y comunidades indígenas.]
+I. Emplear las lenguas indígenas en la formación docente, así como en la instauración de unidades de enseñanza aprendizaje, currícula de estudio, contenidos y materiales didácticos.
+
+II. Establecer propósitos de enseñanza aprendizaje de carácter lingüístico en el plan curricular que contenga la lengua del pueblo o comunidad en la cual se localiza la escuela y se establezca una estrecha vinculación con la comunidad para fortalecer los conocimientos.
+
+III. Garantizar la participación de personas con conocimiento pedagógico y dominio didáctico de la lengua indígena para que formen parte del proceso educativo, de preferencia de su comunidad de adscripción.
+
+IV. Promover que las autoridades escolares, personal docente, técnico y de servicios de apoyo de las escuelas en comunidades indígenas deba ser hablante de la lengua indígena del lugar, zona o región donde presta sus servicios.
+
+V. Promover la interculturalidad a través del intercambio de conocimientos culturales y saberes de las diversas variantes lingüísticas.
+
+VI. Diseñar contenido multimedia que podrá vincularse con los contenidos en papel que se encuentren en los libros de textos. Esta vinculación se puede hacer de acuerdo con la planeación correspondiente y recurriendo a recursos y herramientas como los códigos de respuesta rápida, páginas de Internet y aplicaciones móviles.
+
+Para las lenguas indígenas que no cuenten con ningún tipo de presencia, se deben realizar acciones afirmativas para incluirlas en los programas de estudio. Las lenguas indígenas que ya tengan presencia en el sistema actual de educación, se deben fortalecer y consolidar su uso.
+
+La educación indígena, intercultural y plurilingüe deberá ser considerada prioritaria en el Plan Nacional de Desarrollo como parte de las obligaciones establecidas por el artículo 20 Bis de la Ley de Planeación.
 
 *Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
+
+*Artículo reformado DOF 07-06-2024*
+
+#### Artículo 57 Bis.
+
+El Estado está obligado a documentar, investigar y difundir la tradición oral, escrita y los conocimientos ancestrales de cada comunidad indígena y afromexicana. En el cumplimiento de dicho deber, la comunidad participará y tendrá un papel central en la identificación de dichas tradiciones orales, escritas y de conocimientos ancestrales. Estas tradiciones no deberán estar limitadas a una lengua indígena.
+
+Una vez identificadas las tradiciones orales, escritas, conocimientos culturales y saberes, se deberán incluir como parte de los contenidos centrales de la educación pública dentro de cada comunidad indígena o afromexicana.
+
+*Artículo adicionado DOF 07-06-2024*
 
 #### Artículo 58.
 
-[Para efectos de dar cumplimiento a lo dispuesto en este Capítulo, las autoridades educativas realizarán lo siguiente:
+Las autoridades educativas consultarán de manera previa, libre, informada, culturalmente adecuada y de buena fe, de acuerdo con las disposiciones legales nacionales e internacionales vigentes en la materia, cada vez que se adopten medidas susceptibles de afectar a los pueblos y comunidades indígenas y afromexicanas, en materia educativa, respetando su autodeterminación en los términos del artículo 2o. de la Constitución Política de los Estados Unidos Mexicanos.
 
-I. Fortalecer las escuelas de educación indígena, los centros educativos integrales y albergues escolares indígenas, en especial en lo concerniente a la infraestructura escolar, los servicios básicos y la conectividad;
+Para el cumplimiento de lo establecido en el párrafo anterior, la Secretaría se coordinará con el Instituto Nacional de los Pueblos Indígenas, el Instituto Nacional de las Lenguas Indígenas, la Comisión para la Mejora Continua de la Educación, así como sus homólogas en las entidades federativas para coadyuvar en los procesos de consulta relativas a las acciones que afecten a los pueblos y comunidades indígenas y afromexicanas.
 
-II. Desarrollar programas educativos que reconozcan la herencia cultural de los pueblos indígenas y comunidades indígenas o afromexicanas, y promover la valoración de distintas formas de producir, interpretar y transmitir el conocimiento, las culturas, saberes, lenguajes y tecnologías;
-
-III. Elaborar, editar, mantener actualizados, distribuir y utilizar materiales educativos, entre ellos libros de texto gratuitos, en las diversas lenguas del territorio nacional;
-
-IV. Fortalecer las instituciones públicas de formación docente, en especial las normales bilingües interculturales, la adscripción de los docentes en las localidades y regiones lingüísticas a las que pertenecen, así como impulsar programas de formación, actualización y certificación de maestras y maestros en las lenguas de las regiones correspondientes;
-
-V. Tomar en consideración, en la elaboración de los planes y programas de estudio, los sistemas de conocimientos de los pueblos y comunidades indígenas y afromexicanas, para favorecer la recuperación cotidiana de las diferentes expresiones y prácticas culturales de cada pueblo en la vida escolar;
-
-VI. Crear mecanismos y estrategias para incentivar el acceso, permanencia, tránsito, formación y desarrollo de los educandos con un enfoque intercultural y plurilingüe, y
-
-VII. Establecer esquemas de coordinación entre las diferentes instancias de gobierno para asegurar que existan programas de movilidad e intercambio, nacional e internacional, dando especial apoyo a estudiantes de los pueblos y comunidades indígenas o afromexicanas, en un marco de inclusión y enriquecimiento de las diferentes culturas.]
+Será obligación del Estado, constituir un comité de seguimiento de la Consulta, conformado por los 68 pueblos indígenas y uno afromexicano.
 
 *Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
+
+*Artículo reformado DOF 07-06-2024*
 
 ### Capítulo VII · De la educación humanista
 
@@ -751,101 +820,121 @@ El Estado generará mecanismos para apoyar y promover la creación y difusión a
 
 Se adoptarán medidas para que, dentro de la orientación integral del educando, se promuevan métodos de enseñanza aprendizaje, con la finalidad de que exprese sus emociones a través de manifestaciones artísticas y se contribuya al desarrollo cultural y cognoscitivo de las personas.
 
-[Capítulo VIII
-
-De la educación inclusiva]
+### Capítulo VIII · De la educación inclusiva
 
 *Capítulo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
 
+*Capítulo reformado DOF 07-06-2024*
+
 #### Artículo 61.
 
-[La educación inclusiva se refiere al conjunto de acciones orientadas a identificar, prevenir y reducir las barreras que limitan el acceso, permanencia, participación y aprendizaje de todos los educandos, al eliminar prácticas de discriminación, exclusión y segregación.
+La educación inclusiva se refiere al conjunto de acciones orientadas a identificar, prevenir, reducir y eliminar las barreras que limitan el acceso, permanencia, participación y aprendizaje de todas las y los educandos, al eliminar prácticas de discriminación, exclusión y segregación.
 
-La educación inclusiva se basa en la valoración de la diversidad, adaptando el sistema para responder con equidad a las características, necesidades, intereses, capacidades, habilidades y estilos de aprendizaje de todos y cada uno de los educandos.]
+La educación inclusiva se basa en el reconocimiento y la valoración de la diversidad, adaptando el Sistema Educativo Nacional para responder con equidad a las características, necesidades, intereses, capacidades, habilidades, ritmos y estilos de aprendizaje de todos y cada uno de las y los educandos.
 
 *Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
+
+*Artículo reformado DOF 07-06-2024*
 
 #### Artículo 62.
 
-[El Estado asegurará la educación inclusiva en todos los tipos y niveles, con el fin de favorecer el aprendizaje de todos los estudiantes, con énfasis en los que están excluidos, marginados o en riesgo de estarlo, para lo cual buscará:
+El Estado asegurará la educación inclusiva en todos los tipos, niveles, modalidades y opciones del Sistema Educativo Nacional, con el fin de favorecer el aprendizaje de todas las y los estudiantes, con énfasis en los que están excluidos, marginados o en riesgo de estarlo, para lo cual buscará:
 
-I. Favorecer el máximo logro de aprendizaje de los educandos con respeto a su dignidad, derechos humanos y libertades fundamentales, reforzando su autoestima y aprecio por la diversidad humana;
+I. Favorecer el máximo logro de aprendizaje de las y los educandos con respeto a su dignidad, derechos humanos y libertades fundamentales, reforzando su autoestima y aprecio por la diversidad humana;
 
-II. Desarrollar al máximo la personalidad, los talentos y la creatividad de los educandos;
+II. Desarrollar al máximo la personalidad, los talentos y la creatividad de las y los educandos;
 
-III. Favorecer la plena participación de los educandos, su educación y facilitar la continuidad de sus estudios en la educación obligatoria;
+III. Favorecer la plena participación de las y los educandos, su educación, el ingreso, la permanencia, el tránsito y la continuidad de sus estudios en la educación obligatoria;
 
-IV. Instrumentar acciones para que ninguna persona quede excluida del Sistema Educativo Nacional por motivos de origen étnico o nacional, creencias religiosas, convicciones éticas o de conciencia, sexo, orientación sexual o de género, así como por sus características, necesidades, intereses, capacidades, habilidades y estilos de aprendizaje, entre otras, y
+IV. Instrumentar acciones para que ninguna persona quede excluida del Sistema Educativo Nacional por motivos de origen étnico o nacional, creencias religiosas, convicciones éticas o de conciencia, lengua, sexo, orientación sexual o de género, así como por sus características, circunstancias, necesidades, intereses, capacidades, habilidades, estilos y ritmos de aprendizaje, entre otras;
 
-V. Realizar los ajustes razonables en función de las necesidades de las personas y otorgar los apoyos necesarios para facilitar su formación.]
+V. Realizar los ajustes razonables en función de las necesidades de las personas y otorgar los apoyos necesarios para facilitar su formación integral, y
+
+VI. Supervisar periódicamente las acciones implementadas en favor de la educación inclusiva, con la intervención de todos los actores que conforman el Sistema Educativo Nacional, de acuerdo con los lineamientos que emita la Secretaría.
 
 *Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
+
+*Artículo reformado DOF 07-06-2024*
 
 #### Artículo 63.
 
-[El Estado proporcionará a las personas con discapacidad la posibilidad de aprender y desarrollar habilidades para la vida que favorezcan su inclusión laboral, a fin de propiciar su participación plena y en igualdad de condiciones en la educación y en la sociedad.]
+El Estado proporcionará a las personas con discapacidad la posibilidad de aprender y desarrollar habilidades para la vida que favorezcan su inclusión laboral, reconociendo las características, circunstancias, necesidades, intereses, capacidades, habilidades, estilos y ritmos de aprendizaje de las y los educandos, a fin de propiciar su participación plena y en igualdad de condiciones en la educación y en la sociedad.
 
 *Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
+
+*Artículo reformado DOF 07-06-2024*
 
 #### Artículo 64.
 
-[En la aplicación de esta Ley, se garantizará el derecho a la educación a los educandos con condiciones especiales o que enfrenten barreras para el aprendizaje y la participación.
+En la aplicación de esta Ley, se garantizará el derecho a la educación de las y los educandos con condiciones especiales o que enfrenten barreras para el aprendizaje y la participación.
 
-Las autoridades educativas, en el ámbito de su competencia, para atender a los educandos con capacidades, circunstancias, necesidades, estilos y ritmo de aprendizaje diversos, realizarán lo siguiente:
+Las autoridades educativas, en el ámbito de su competencia, para atender a los educandos con características, circunstancias, necesidades, intereses, capacidades, habilidades, estilos y ritmo de aprendizaje diversos, realizarán lo siguiente:
 
-I. Prestar educación especial en condiciones necesarias, previa decisión y valoración por parte de los educandos, madres y padres de familia o tutores, personal docente y, en su caso, derivados por una condición de salud, para garantizar el derecho a la educación de los educandos que enfrentan barreras para el aprendizaje y la participación;
+I. Prestar educación especial en condiciones necesarias, previa decisión y valoración por parte de las y los educandos, madres y padres de familia o tutores, personal docente y, en su caso, derivados por una condición de salud, para garantizar el derecho a la educación de las y los educandos que enfrentan barreras para el aprendizaje y la participación;
 
-II. Ofrecer formatos accesibles para prestar educación especial, procurando en la medida de lo posible su incorporación a todos los servicios educativos, sin que esto cancele su posibilidad de acceder al servicio escolarizado;
+II. Ofrecer formatos accesibles a cada educando con discapacidad visual, auditiva, intelectual, psicosocial, de lenguaje o motriz, en la medida de lo posible para su incorporación a todos los servicios educativos, así como la posibilidad de acceder al servicio escolarizado;
 
-III. Prestar educación especial para apoyar a los educandos con alguna discapacidad o aptitudes sobresalientes en los niveles de educación obligatoria;
+III. Prestar y fortalecer la educación especial para apoyar a las y los educandos con alguna discapacidad, aptitudes sobresalientes y/o trastornos en los niveles de educación obligatoria, y brindar las opciones educativas pertinentes;
 
 IV. Establecer un sistema de diagnóstico temprano y atención especializada para la eliminación de barreras para el aprendizaje y la participación;
 
-V. Garantizar la formación de todo el personal docente para que, en el ámbito de sus competencias, contribuyan a identificar y eliminar las barreras para el aprendizaje y la participación, y preste los apoyos que los educandos requieran;
+V. Garantizar la formación de todo el personal docente para que, en el ámbito de sus competencias, contribuyan a identificar y eliminar las barreras para el aprendizaje y la participación, y brinden los apoyos que las y los educandos requieran;
 
-VI. Garantizar la satisfacción de las necesidades básicas de aprendizaje de los educandos con alguna discapacidad, su bienestar y máximo desarrollo para la autónoma inclusión a la vida social y productiva, y
+VI. Garantizar la satisfacción de las necesidades básicas de aprendizaje de las y los educandos con discapacidad, su bienestar y máximo desarrollo para la autónoma inclusión a la vida social y productiva, y
 
-VII. Promover actitudes, prácticas y políticas incluyentes para la eliminación de las barreras del aprendizaje en todos los actores sociales involucrados en educación.
+VII. Promover actitudes, prácticas y políticas incluyentes para la eliminación de las barreras para el aprendizaje y la participación en todos los actores sociales involucrados en educación.
 
-La Secretaría emitirá lineamientos en los cuales se determinen los criterios orientadores para la prestación de los servicios de educación especial a los que se refiere el presente artículo y se cumpla con el principio de inclusión.]
+La Secretaría emitirá lineamientos en los cuales se determinen los criterios orientadores para la prestación de los servicios de educación especial a los que se refiere el presente artículo y se cumpla con el principio de inclusión.
 
 *Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
+
+*Artículo reformado DOF 07-06-2024*
 
 #### Artículo 65.
 
-[Para garantizar la educación inclusiva, las autoridades educativas, en el ámbito de su competencia, ofrecerán las medidas pertinentes, entre ellas:
+Para garantizar la educación inclusiva, las autoridades educativas, en el ámbito de su competencia, ofrecerán las medidas pertinentes, entre ellas:
 
 I. Facilitar el aprendizaje del sistema Braille, otros modos, medios y formatos de comunicación aumentativos o alternativos y habilidades de orientación y de movilidad, así como la tutoría y el apoyo necesario;
 
-II. Facilitar la adquisición y el aprendizaje de la Lengua de Señas dependiendo de las capacidades del educando y la enseñanza del español para las personas sordas;
+II. Garantizar la adquisición y aprendizaje de la Lengua de Señas Mexicana y el español como segunda lengua para las personas con discapacidad auditiva;
 
-III. Asegurar que los educandos ciegos, sordos o sordociegos reciban educación en los lenguajes y los modos y medios de comunicación más apropiados a las necesidades de cada persona y en entornos que permitan alcanzar su máximo desarrollo académico, productivo y social;
+III. Asegurar que las y los educandos con discapacidad visual, auditiva, intelectual, psicosocial, de lenguaje o motriz reciban educación en los lenguajes y los modos y medios de comunicación más apropiados a las necesidades de cada persona y en entornos que permitan alcanzar su máximo desarrollo académico, productivo y social;
 
-IV. Asegurar que se realicen ajustes razonables para las personas con discapacidad, y
+IV. Asegurar que se realicen ajustes razonables para las personas que lo requieran, en especial para aquellas con discapacidad, aptitudes sobresalientes y/o trastornos;
 
-V. Proporcionar a los educandos con aptitudes sobresalientes la atención que requieran de acuerdo con sus capacidades, intereses y necesidades.]
+V. Fortalecer los aprendizajes de las y los educandos con aptitudes sobresalientes con estrategias diversas de acuerdo con sus necesidades, capacidades, ritmos e intereses, y
+
+VI. Fomentar la enseñanza de modelos pedagógicos en la formación docente, para brindar la educación que las y los educandos requieran.
 
 *Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
+
+*Artículo reformado DOF 07-06-2024*
 
 #### Artículo 66.
 
-[La autoridad educativa federal, con base en sus facultades, establecerá los lineamientos necesarios que orienten la toma de decisiones relacionadas con los mecanismos de acreditación, promoción y certificación en los casos del personal que preste educación especial.]
+La autoridad educativa federal, con base en sus facultades, establecerá los lineamientos necesarios para la acreditación, promoción y certificación del personal que preste educación especial.
 
 *Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
+
+*Artículo reformado DOF 07-06-2024*
 
 #### Artículo 67.
 
-[Para la identificación y atención educativa de los estudiantes con aptitudes sobresalientes, la autoridad educativa federal, con base en sus facultades y la disponibilidad presupuestal, establecerá los lineamientos para la evaluación diagnóstica, los modelos pedagógicos y los mecanismos de acreditación y certificación necesarios en los tipos de educación básica, así como la educación media superior y superior en el ámbito de su competencia. Las instituciones que integran el Sistema Educativo Nacional se sujetarán a dichos lineamientos.
+Para la identificación y atención educativa de las y los educandos con aptitudes sobresalientes, la autoridad educativa federal, con base en sus facultades y la disponibilidad presupuestal, establecerá los lineamientos para la evaluación diagnóstica, los modelos pedagógicos y los mecanismos de acreditación y certificación necesarios en los tipos de educación básica, así como la educación media superior y superior en el ámbito de su competencia. Las instituciones que integran el Sistema Educativo Nacional se sujetarán a dichos lineamientos.
 
-Las instituciones de educación superior autónomas por ley podrán establecer convenios con la autoridad educativa federal a fin de homologar criterios para la atención, evaluación, acreditación y certificación, dirigidos a educandos con aptitudes sobresalientes.]
+Las instituciones de educación superior autónomas por ley podrán establecer convenios con la autoridad educativa federal a fin de homologar criterios para la atención, evaluación, acreditación y certificación, dirigidos a las y los educandos con aptitudes sobresalientes.
 
 *Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
+
+*Artículo reformado DOF 07-06-2024*
 
 #### Artículo 68.
 
-[En el Sistema Educativo Nacional, se atenderán las disposiciones en materia de accesibilidad señaladas en la presente Ley, la Ley General para la Inclusión de las Personas con Discapacidad, la Ley Federal para Prevenir y Eliminar la Discriminación y en las demás normas aplicables.]
+En el Sistema Educativo Nacional, se atenderán las disposiciones en materia de accesibilidad señaladas en la presente Ley, la Ley General para la Inclusión de las Personas con Discapacidad, la Ley Federal para Prevenir y Eliminar la Discriminación y en las demás normas aplicables.
 
 *Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 30-06-2021 y publicada DOF 13-03-2023*
+
+*Artículo reformado DOF 07-06-2024*
 
 ### Capítulo IX · De la educación para personas adultas
 
@@ -901,7 +990,9 @@ El Estado establecerá los mecanismos que contribuyan a su formación integral, 
 
 #### Artículo 73.
 
-En la impartición de educación para menores de dieciocho años se tomarán medidas que aseguren al educando la protección y el cuidado necesarios para preservar su integridad física, psicológica y social sobre la base del respeto a su dignidad y derechos, y que la aplicación de la disciplina escolar sea compatible con su edad, de conformidad con los lineamientos que para tal efecto se establezcan.
+En la impartición de educación para menores de dieciocho años se tomarán medidas reforzadas de protección para las y los educandos que aseguren el cuidado necesario para preservar su integridad física, psicológica y social sobre la base del respeto a su dignidad, la igualdad sustantiva entre mujeres y hombres y el respeto a su derecho a una vida libre de violencias, y que la aplicación de la disciplina escolar sea compatible con su edad, de conformidad con los lineamientos que para tal efecto se establezcan.
+
+*Párrafo reformado DOF 15-01-2026*
 
 Los docentes y el personal que labora en los planteles de educación deberán estar capacitados para tomar las medidas que aseguren la protección, el cuidado de los educandos y la corresponsabilidad que tienen al estar encargados de su custodia, así como protegerlos contra toda forma de maltrato, violencia, perjuicio, daño, agresión, abuso, trata o explotación sexual o laboral.
 
@@ -909,7 +1000,9 @@ En caso de que los docentes, el personal que labora en los planteles educativos,
 
 #### Artículo 74.
 
-Las autoridades educativas, en el ámbito de su competencia, promoverán la cultura de la paz y no violencia para generar una convivencia democrática basada en el respeto a la dignidad de las personas y de los derechos humanos. Realizarán acciones que favorezcan el sentido de comunidad y solidaridad, donde se involucren los educandos, los docentes, madres y padres de familia o tutores, así como el personal de apoyo y asistencia a la educación, y con funciones directivas o de supervisión para prevenir y atender la violencia que se ejerza en el entorno escolar.
+Las autoridades educativas, en el ámbito de su competencia, promoverán la cultura de la paz y el derecho a una vida libre de violencias, para generar una convivencia democrática basada en el respeto a la dignidad de las personas, con perspectiva de género y de derechos humanos. Realizarán acciones que favorezcan el sentido de comunidad y solidaridad, donde se involucren los educandos, los docentes, madres y padres de familia o tutores, así como el personal de apoyo y asistencia a la educación, y con funciones directivas o de supervisión para prevenir y atender la violencia que se ejerza en el entorno escolar.
+
+*Párrafo reformado DOF 15-01-2026*
 
 Para cumplir con lo establecido en este artículo, se llevarán a cabo, entre otras, las siguientes acciones:
 
@@ -925,13 +1018,19 @@ V. Solicitar a la Comisión Nacional para la Mejora Continua de la Educación es
 
 VI. Celebrar convenios de cooperación, coordinación y concertación con los sectores públicos, privados y sociales, para promover los derechos de las niñas, niños, adolescentes y jóvenes, y el fomento de la cultura de la paz, resolución no violenta de conflictos, fortalecimiento de la cohesión comunitaria y convivencia armónica dentro de las escuelas;
 
-VII. Hacer del conocimiento de las autoridades competentes las conductas que pueden resultar constitutivas de infracciones o delitos cometidos en contra de las niñas, los niños, adolescentes y jóvenes por el ejercicio de cualquier maltrato o tipo de violencia en el entorno escolar, familiar o comunitario, así como promover su defensa en las instancias administrativas o judiciales;
+VII. Hacer del conocimiento de las autoridades competentes las conductas que pueden resultar constitutivas de infracciones o delitos cometidos en contra de las niñas, los niños, adolescentes y jóvenes por el ejercicio de cualquier maltrato o tipo de violencias en el entorno escolar, familiar o comunitario, así como promover su defensa en las instancias administrativas o judiciales;
 
-VIII. Realizar campañas, mediante el uso de las tecnologías de la información, comunicación, conocimiento y aprendizaje digital, que concienticen sobre la importancia de una convivencia libre de violencia o maltrato, ya sea psicológico, físico o cibernético, en los ámbitos familiar, comunitario, escolar y social, y
+*Fracción reformada DOF 15-01-2026*
+
+VIII. Realizar campañas, mediante el uso de las tecnologías de la información, comunicación, conocimiento y aprendizaje digital, que concienticen sobre la importancia de una convivencia libre de violencias o maltrato, ya sea psicológico, físico o cibernético, en los ámbitos familiar, comunitario, escolar y social, y
+
+*Fracción reformada DOF 15-01-2026*
 
 IX. Elaborar y difundir materiales educativos para la prevención y atención de los tipos y modalidades de maltrato escolar, así como coordinar campañas de información sobre las mismas.
 
-Las autoridades educativas, en el ámbito de sus respectivas competencias, emitirán los lineamientos para los protocolos de actuación que sean necesarios para el cumplimiento de este artículo, entre otros, para la prevención y atención de la violencia que se genere en el entorno escolar, familiar o comunitario contra cualquier integrante de la comunidad educativa, para su detección oportuna y para la atención de accidentes que se presenten en el plantel educativo. A su vez, determinarán los mecanismos para la mediación y resolución pacífica de controversias que se presenten entre los integrantes de la comunidad educativa.
+Las autoridades educativas, en el ámbito de sus respectivas competencias y, en observancia de sus deberes reforzados de protección con las mujeres, adolescentes, niñas y niños emitirán los lineamientos para los protocolos de actuación que sean necesarios para el cumplimiento de este artículo, entre otros, para la prevención y atención de la violencia que se genere en el entorno escolar, familiar o comunitario contra cualquier integrante de la comunidad educativa, para su detección oportuna y para la atención de accidentes que se presenten en el plantel educativo, con énfasis en la prevención, atención y sanción de casos de hostigamiento sexual y acoso sexual. A su vez, determinarán los mecanismos para la mediación y resolución pacífica de controversias que se presenten entre los integrantes de la comunidad educativa.
+
+*Párrafo reformado DOF 15-01-2026*
 
 #### Artículo 75.
 
@@ -1191,7 +1290,9 @@ En la educación que impartan los particulares con autorización o con reconocim
 
 #### Artículo 102.
 
-Las autoridades educativas atenderán de manera prioritaria las escuelas que, por estar en localidades aisladas, zonas urbanas marginadas, rurales y en pueblos y comunidades indígenas, tengan mayor posibilidad de rezago o abandono escolar, estableciendo condiciones físicas y de equipamiento que permitan proporcionar educación con equidad e inclusión en dichas localidades.
+Las autoridades educativas atenderán de manera prioritaria las escuelas que, por estar en localidades aisladas, zonas urbanas marginadas, rurales y en pueblos y comunidades indígenas y afromexicanas, tengan mayor posibilidad de rezago o abandono escolar, estableciendo condiciones físicas y de equipamiento que permitan proporcionar educación con equidad e inclusión en dichas localidades.
+
+*Párrafo reformado DOF 01-04-2024*
 
 En materia de inclusión se realizarán acciones, de manera gradual, orientadas a identificar, prevenir y reducir las barreras que limitan el acceso, permanencia, participación y aprendizaje de todos los educandos que mejoren las condiciones para la infraestructura educativa.
 
@@ -1525,6 +1626,10 @@ En el ejercicio de su función compensatoria, y sólo tratándose de actividades
 
 Las autoridades educativas, fomentarán la participación de los actores sociales involucrados en el proceso de enseñanza aprendizaje, para el logro de una educación democrática, de alcance nacional, inclusiva, intercultural, integral y plurilingüe que propicie el máximo logro de aprendizaje de los educandos, para el desarrollo de su pensamiento crítico, el fortalecimiento de los lazos entre escuela y comunidad.
 
+En municipios o demarcaciones territoriales con población indígena y/o afromexicana, las autoridades educativas procurarán que en las escuelas públicas de educación básica y media superior se garantice su representación en los consejos de participación escolar previstos en esta Ley.
+
+*Párrafo adicionado DOF 07-06-2024*
+
 #### Artículo 127.
 
 Los particulares, ya sea personas físicas o morales, podrán coadyuvar en el mantenimiento de las escuelas públicas, previo acuerdo con la autoridad educativa competente. La Secretaría emitirá los lineamientos para cumplir con lo establecido en este artículo.
@@ -1610,6 +1715,10 @@ La organización y el funcionamiento de las asociaciones de madres y padres de f
 #### Artículo 131.
 
 Las autoridades educativas podrán promover, de conformidad con los lineamientos que establezca la autoridad educativa federal, la participación de la sociedad en actividades que tengan por objeto garantizar el derecho a la educación.
+
+En las escuelas públicas de educación básica y media superior que se ubiquen en municipios o demarcaciones territoriales con población indígena y/o afromexicana, se deberá procurar la representación de los hablantes de lengua indígena o de personas afromexicanas en estas actividades.
+
+*Párrafo adicionado DOF 07-06-2024*
 
 #### Artículo 132.
 
@@ -2368,3 +2477,91 @@ EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA
 Ciudad de México, a 8 de noviembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Jessica María Guadalupe Ortega de la Cruz, Secretaria.- Sen. Claudia Esther Balderas Espinoza, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Primero.-** Se reforman la fracción V del artículo 14; el tercer párrafo del artículo 48, y el primer párrafo del artículo 102 de la Ley General de Educación, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley General de Educación, en materia de educación inclusiva para personas con discapacidad.
+
+*Publicado en el Diario Oficial de la Federación el 7 de junio de 2024*
+
+**Artículo Único.-** Se reforma el Capítulo VIII, denominado "De la educación inclusiva", y los artículos 61; 62; 63; 64; 65; 66; 67 y 68 de la Ley General de Educación, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Los Congresos de las entidades federativas deberán legislar en materia de educación inclusiva en un plazo no mayor a 365 días a partir de la publicación del presente Decreto, realizando el respectivo proceso de consulta a personas con discapacidad.
+
+**Tercero.** La Secretaría de Educación Pública deberá emitir los lineamientos correspondientes establecidos en el presente Decreto, en un plazo no mayor a 180 días a partir de su publicación en el Diario Oficial de la Federación.
+
+**Cuarto.** Las obligaciones que en su caso se generen con motivo de la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos.
+
+Ciudad de México, a 25 de abril de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 7 de junio de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Educación, en materia de educación inclusiva y humanista a pueblos y comunidades indígenas y afromexicanas, migrantes y jornaleros agrícolas.
+
+*Publicado en el Diario Oficial de la Federación el 7 de junio de 2024*
+
+**Artículo Único.** Se reforman los artículos 3; el Capítulo VI, denominado "De la educación indígena" para denominarse "De la educación indígena, intercultural y plurilingüe"; 56; 57; 58; y se adicionan los artículos 57 Bis; 126, segundo párrafo y 131, segundo párrafo, de la Ley General de Educación, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Los Congresos de las entidades federativas deberán legislar en materia de educación indígena, intercultural y plurilingüe en un plazo no mayor a 365 días a partir de la publicación del presente Decreto, realizando el respectivo proceso de consulta a pueblos y comunidades indígenas y afromexicanas.
+
+**Tercero.** La autoridad educativa federal deberá, previa consulta a pueblos y comunidades indígenas y afromexicanas, actualizar los lineamientos relativos a los Consejos de Participación Escolar en un plazo no mayor a 365 días a partir de la publicación del presente Decreto.
+
+**Cuarto.** Las obligaciones que en su caso se generen con motivo de la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto responsables para el ejercicio fiscal en curso y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos.
+
+Ciudad de México, a 25 de abril de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Vania Roxana Ávila García, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 7 de junio de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; del Código Nacional de Procedimientos Civiles y Familiares; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley General de Desarrollo Social; de la Ley General de Salud; de la Ley General de Educación; de la Ley del Seguro Social; de la Ley de Migración; de la Ley General de los Derechos de Niñas, Niños y Adolescentes; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley de Planeación; de la Ley de Vivienda; de la Ley Federal del Trabajo; de la Ley Federal del Derecho de Autor; de la Ley Federal de Protección a la Propiedad Industrial y de la Ley General de Cultura y Derechos Culturales.
+
+*Publicado en el Diario Oficial de la Federación el 15 de enero de 2026*
+
+**Artículo Séptimo.-** Se reforman los artículos 7, fracción II; 8 segundo párrafo; 9, primer párrafo y fracción I; 12, fracción IV; 13, fracciones III y IV; 14, fracción I; 30, fracciones IX y XXI; 73, primer párrafo y 74, primer párrafo, las fracciones VII, VIII y el último párrafo y se adiciona una fracción V al artículo 13, de la Ley General de Educación, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día hábil siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se abroga la Ley del Instituto Nacional de las Mujeres, publicada en el Diario Oficial de la Federación el 12 de enero de 2001, así como todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+**Tercero.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, se entenderán referidas a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias.
+
+**Cuarto.** Las autoridades competentes de la Federación, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, deberán llevar a cabo las adecuaciones legislativas y reglamentarias correspondientes y, en su caso, suscribir los instrumentos necesarios para dar cumplimiento a lo dispuesto en el presente Decreto, en un plazo no mayor a 180 días hábiles.
+
+**Quinto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a los presupuestos aprobados de los ejecutores de gasto correspondientes, por lo que no se autorizarán ampliaciones para el presente ejercicio fiscal o subsecuentes.
+
+**Sexto.** Las reformas al Código Nacional de Procedimientos Civiles y Familiares dispuestas en este Decreto, entrarán en vigor de conformidad con lo dispuesto en el artículo Segundo transitorio del Decreto publicado el 7 de junio de 2023 en el Diario Oficial de la Federación.
+
+**Séptimo.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General para la Igualdad entre Mujeres y Hombres, se entenderán referidas a la Ley General para la Igualdad Sustantiva entre Mujeres y Hombres.
+
+Ciudad de México, a 9 de diciembre de 2025.- Dip. Kenia López Rabadán, Presidenta.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Julieta Villalpando Riquelme, Secretaria.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
