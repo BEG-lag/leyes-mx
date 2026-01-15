@@ -3,12 +3,11 @@ title: Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores d
 abbreviation: LISSSTE
 slug: lissste
 published_dof: 2007-03-31
-last_reform_dof: 2023-11-29
+last_reform_dof: 2026-01-15
 articles: 259
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc
-archived: https://web.archive.org/web/20240405093433/https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc
-source_sha256: d30cf5e4d5534129d9058ad7b4daffa964f4afba30d20801657cf3f3e03004a8
-retrieved: 2024-04-05
+source_sha256: 1aafdf8532a4cb947776b20d3c846a59adc48cb372496767aff21887d9c5e62c
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissste.htm
 history_since: 2007-03-31
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de marzo de 200
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 29-11-2023
+Última reforma publicada DOF 15-01-2026
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -269,7 +268,9 @@ El Instituto definirá los medios para integrar un expediente electrónico únic
 
 El expediente integrará todo lo relativo a vigencia de derechos, historial de cotización, situación jurídica, historia clínica, historia crediticia institucional, así como otros conceptos que se definan en el reglamento respectivo.
 
-Los datos y registros que se asienten en el expediente electrónico serán confidenciales y la revelación de los mismos a terceros, sin autorización expresa de las autoridades del Instituto y del Derechohabiente respectivo o sin causa legal que lo justifique, será sancionada en los términos de la legislación penal federal vigente.
+Los datos y registros que se asienten en el expediente electrónico se harán de forma que puedan ser desagregados al menos por sexo, edad, pertenencia étnica, discapacidad o cualquier otra condición protegida, con el fin de poder generar una estadística para evaluar las brechas de género en los servicios que presta el Instituto y realizar las mejoras que permitan la consecución de la igualdad sustantiva, considerando las leyes aplicables en materia de protección de datos personales en posesión de sujetos obligados. Los datos recabados serán confidenciales y la revelación de los mismos a terceros, sin autorización expresa de las autoridades del Instituto y del Derechohabiente respectivo o sin causa legal que lo justifique, será sancionada en los términos de la legislación penal federal vigente.
+
+*Párrafo reformado DOF 15-01-2026*
 
 El personal autorizado para el manejo de la información contenida en el expediente electrónico, así como los Derechohabientes tendrán acceso a la información de sus expedientes mediante los mecanismos y normas que establezca el Instituto.
 
@@ -463,9 +464,9 @@ El Instituto desarrollará una función prestadora de servicios de salud, median
 
 El Instituto desarrollará también una función financiera de servicios de salud, que administrará este seguro, con base en un sistema de evaluación y seguimiento que calificará lo mencionado en el párrafo anterior, propondrá asignaciones presupuestarias por resultados y procurará su equilibrio financiero.
 
-Por lo que para lograr lo descrito en el primer párrafo de este artículo el Instituto, implementará de forma periódica y programada las estrategias de capacitación y actualización entre otras: en materia de ética y protocolos que aseguren una atención digna y eficiente a los derechohabientes, con observancia del respeto a los derechos humanos, no discriminación e igualdad de género.
+Por lo que para lograr lo descrito en el primer párrafo de este artículo el Instituto, implementará de forma periódica y programada las estrategias de capacitación y actualización entre otras: en materia de ética y protocolos que aseguren una atención digna y eficiente a los derechohabientes, con observancia del respeto a los derechos humanos y la igualdad sustantiva entre mujeres y hombres.
 
-*Párrafo adicionado DOF 29-11-2023*
+*Párrafo adicionado DOF 29-11-2023. Reformado DOF 15-01-2026*
 
 ##### Artículo 30.
 
@@ -637,6 +638,10 @@ IV. Con cargo al seguro de salud, una canastilla de maternidad, al nacer el hijo
 
 *Fracción recorrida DOF 02-04-2014*
 
+Las prestaciones a las que se refiere este artículo deberán brindarse en condiciones de igualdad y sin discriminación de ningún tipo.
+
+*Párrafo adicionado DOF 15-01-2026*
+
 ##### Artículo 40.
 
 Para que la Trabajadora, Pensionada, cónyuge, concubina o la mujer con quien la o el Trabajador o la o el Pensionado haya suscrito una unión civil, así como la hija menor de dieciocho años y soltera, según sea el caso, tengan derecho a las prestaciones que establece el artículo previo, será necesario que, durante los seis meses anteriores al parto, se hayan mantenido vigentes sus derechos o los de la o el Trabajador o la o el Pensionado del que se deriven estas prestaciones.
@@ -657,9 +662,21 @@ I. La o el cónyuge del Trabajador o Pensionado, o a falta de éstos la concubin
 
 II. Los hijos menores de dieciocho años de ambos o de sólo uno de los cónyuges, siempre que dependan económicamente de alguno de ellos;
 
+Del mismo derecho gozarán las y los menores de dieciocho años, sobre quienes el asegurado o pensionado ejerza la patria potestad o guarda y custodia o tutela, acreditada por resolución judicial;
+
+*Párrafo adicionado DOF 07-06-2024*
+
 III. Los hijos solteros mayores de dieciocho años, hasta la edad de veinticinco, previa comprobación de que están realizando estudios de nivel medio superior o superior, de cualquier rama del conocimiento en planteles oficiales o reconocidos, y que no tengan un trabajo;
 
-IV. Los hijos mayores de dieciocho años incapacitados física o psíquicamente, que no puedan trabajar para obtener su subsistencia, lo que se comprobará mediante certificado médico expedido por el Instituto y por los medios legales procedentes, y
+Del mismo derecho gozarán las y los mayores de dieciocho años, sobre quienes el asegurado o pensionado ejerza la patria potestad o guarda y custodia o tutela, acreditada por resolución judicial y reúnan, en su caso, los requisitos del párrafo anterior;
+
+*Párrafo adicionado DOF 07-06-2024*
+
+IV. Los hijos mayores de dieciocho años incapacitados física o psíquicamente, que no puedan trabajar para obtener su subsistencia, lo que se comprobará mediante certificado médico expedido por el Instituto y por los medios legales procedentes.
+
+Del mismo derecho gozarán las y los mayores de dieciocho años, sobre quienes el asegurado o pensionado ejerza la patria potestad o guarda y custodia o tutela, acreditada por resolución judicial y reúnan, en su caso, los requisitos del párrafo anterior, y
+
+*Fracción reformada DOF 07-06-2024*
 
 V. Los ascendientes que dependan económicamente del Trabajador o Pensionado.
 
@@ -1865,7 +1882,9 @@ III. Tres vocales nombrados por la Secretaría de Hacienda y Crédito Público, 
 
 IV. Nueve vocales nombrados por las organizaciones de Trabajadores.
 
-Por cada vocal propietario se designará un suplente que actuará en caso de faltas temporales del propietario, debiendo tratarse de un funcionario con el rango inmediato inferior al del vocal propietario. En el caso de los representantes de las organizaciones de Trabajadores, la designación del suplente se hará en los términos de las disposiciones estatutarias aplicables.
+Todos los nombramientos se harán observando el principio de paridad de género. Por cada vocal propietario se designará un suplente que actuará en caso de faltas temporales del propietario, debiendo tratarse de un funcionario con el rango inmediato inferior al del vocal propietario. En el caso de los representantes de las organizaciones de Trabajadores, la designación del suplente se hará en los términos de las disposiciones estatutarias aplicables.
+
+*Párrafo reformado DOF 01-04-2024*
 
 ##### Artículo 171.
 
@@ -2081,9 +2100,15 @@ Los servidores públicos de las Dependencias o Entidades responsables de enterar
 
 ##### Artículo 192.
 
-Los recursos de la Subcuenta del Fondo de la Vivienda que no hubiesen sido aplicados para otorgar créditos a favor de los Trabajadores de acuerdo a lo dispuesto en esta Sección, serán transferidos al PENSIONISSSTE, las Administradoras o Aseguradoras para la contratación de la Pensión correspondiente o su entrega en una sola exhibición, según proceda, en los términos de lo dispuesto por esta Ley.
+Los recursos de la Subcuenta del Fondo de la Vivienda son propiedad imprescriptible de los trabajadores. En caso de que dichos recursos no hubiesen sido aplicados para otorgar créditos a favor de los Trabajadores de acuerdo con lo dispuesto en esta Sección, serán transferidos al PENSIONISSSTE, las Administradoras o Aseguradoras para la contratación de la Pensión correspondiente o su entrega en una sola exhibición, según proceda, en los términos de lo dispuesto por esta Ley.
+
+*Párrafo reformado DOF 30-04-2024*
 
 A efecto de lo anterior, el Instituto deberá transferir los recursos de la Subcuenta del Fondo de la Vivienda al PENSIONISSSTE, las Administradoras o Aseguradoras a más tardar el segundo día hábil siguiente a que le sean requeridos.
+
+En caso de que el trabajador cumpla setenta y cinco años sin que éste y, en su caso, sus beneficiarios hubieren ejercido su derecho a recibir los recursos descritos en este artículo, el Fondo de la Vivienda deberá transferirlos al Fondo de Pensiones para el Bienestar. Lo anterior no será aplicable a los recursos de las cuentas individuales de aquellos trabajadores que cuenten con una relación laboral activa ante el Instituto.
+
+*Párrafo adicionado DOF 30-04-2024*
 
 #### Sección III · Régimen Financiero
 
@@ -2175,6 +2200,10 @@ II. Dejar de pagar las Cuotas y Aportaciones en los plazos a que se refiere el a
 
 III. Ingresar nuevamente al régimen obligatorio de esta Ley.
 
+La persona trabajadora podrá solicitar por escrito su reingreso al régimen obligatorio a través de la continuación voluntaria, cuando hubiese causado baja por la falta de pago de las cuotas y aportaciones a que se refiere el artículo 200 de esta Ley. La solicitud deberá formularse dentro de los doce meses siguientes a la fecha de su baja en la continuación voluntaria.
+
+*Párrafo adicionado DOF 27-03-2024*
+
 ##### Artículo 203.
 
 El registro de Familiares Derechohabientes y las demás reglas de los seguros contratados se ajustarán a las disposiciones aplicables previstas en esta Ley.
@@ -2235,7 +2264,9 @@ El Instituto tendrá las siguientes funciones:
 
 I. Cumplir con los programas aprobados para otorgar los seguros, prestaciones y servicios a su cargo;
 
-II. Emitir las resoluciones que reconozcan el derecho a las Pensiones;
+II. Emitir las resoluciones con perspectiva de género que reconozcan el derecho a las Pensiones;
+
+*Fracción reformada DOF 15-01-2026*
 
 III. Determinar, vigilar, recaudar y cobrar el importe de las Cuotas y Aportaciones, así como los demás recursos del Instituto, por lo que se refiere al seguro de retiro, cesantía en edad avanzada y vejez, el entero de las Cuotas y Aportaciones correspondientes, se realizará mediante los sistemas o programas informáticos que determine la Comisión Nacional del Sistema de Ahorro para el Retiro;
 
@@ -2251,9 +2282,17 @@ VIII. Difundir conocimientos y prácticas de previsión social;
 
 IX. Expedir los reglamentos para la debida prestación de los servicios y de organización interna;
 
-X. Realizar toda clase de actos jurídicos y celebrar los contratos que requieran los seguros, prestaciones y servicios previstos en esta Ley, y
+X. Realizar toda clase de actos jurídicos y celebrar los contratos que requieran los seguros, prestaciones y servicios previstos en esta Ley;
 
-XI. Las demás funciones que le confieran esta Ley y sus reglamentos.
+*Fracción reformada DOF 23-04-2024*
+
+XI. Promover la incorporación, uso y aprovechamiento de las Tecnologías de la Información y de las Comunicaciones en la prestación de los servicios y el otorgamiento de seguros y prestaciones a su cargo, en beneficio de su población derechohabiente, y
+
+*Fracción adicionada DOF 23-04-2024*
+
+XII. Las demás funciones que le confieran esta Ley y sus reglamentos.
+
+*Fracción recorrida DOF 23-04-2024*
 
 El financiamiento de los gastos generales de administración del Instituto que no estén estrictamente relacionados con la prestación de algún seguro, prestación o servicio no deberá rebasar del equivalente a la cantidad que resultaría de la aplicación de una Aportación de uno punto cinco por ciento del Sueldo Básico al total de los Trabajadores.
 
@@ -2279,11 +2318,15 @@ La Junta Directiva se compondrá de diecinueve miembros como a continuación se 
 
 I. El Director General del Instituto, el cual presidirá la Junta Directiva;
 
-II. El titular y dos subsecretarios de la Secretaría de Hacienda y Crédito Público, así como el titular de las Secretarías de Salud, de Desarrollo Social, del Trabajo y Previsión Social, de Medio Ambiente y Recursos Naturales y de la Función Pública y el Director General del IMSS, y
+II. La persona titular y dos subsecretarías de la Secretaría de Hacienda y Crédito Público, así como la persona titular de las Secretarías de Salud, de Bienestar, del Trabajo y Previsión Social, de Medio Ambiente y Recursos Naturales y de la Función Pública y la persona titular de la Dirección General del IMSS, y
+
+*Fracción reformada DOF 27-03-2024*
 
 III. Nueve representantes de las organizaciones de Trabajadores.
 
-Por cada miembro de la Junta Directiva, se nombrará un suplente que actuará en caso de faltas temporales del propietario, debiendo tratarse de un funcionario con el rango inmediato inferior al del miembro propietario.
+En todo caso, para la integración de este órgano de gobierno, deberá observarse en lo máximo posible el principio de paridad de género. Por cada miembro de la Junta Directiva, se nombrará un suplente que actuará en caso de faltas temporales del propietario, debiendo tratarse de un funcionario con el rango inmediato inferior al del miembro propietario.
+
+*Párrafo reformado DOF 01-04-2024*
 
 ##### Artículo 211.
 
@@ -2713,7 +2756,23 @@ Las obligaciones que en favor del Instituto señala la presente Ley, prescribir�
 
 ##### Artículo 251.
 
-El derecho del Trabajador y, en su caso, de los beneficiarios, a recibir los recursos de su Cuenta Individual del seguro de retiro, cesantía en edad avanzada y vejez en los términos de la presente Ley, prescribe en favor del Instituto a los diez años de que sean exigibles.
+El derecho del Trabajador y, en su caso, de los beneficiarios, a recibir los recursos de su Cuenta Individual del seguro de retiro, cesantía en edad avanzada y vejez son imprescriptibles, en los términos de la presente Ley.
+
+Sin perjuicio de lo anterior, el PENSIONISSSTE o las Administradoras, así como las administradoras prestadoras de servicio, deberán transferir dichos recursos, al momento en que los trabajadores cumplan setenta y cinco años, sin necesidad de resolución judicial, al Fondo de Pensiones para el Bienestar. El Instituto deberá notificar al fiduciario del Fondo la subcuenta a la que deberá aplicarse dicho recurso en términos de las reglas de operación del mismo y demás disposiciones aplicables. Lo anterior no será aplicable a los recursos de las cuentas individuales de aquellos trabajadores que cuenten con una relación laboral activa ante el Instituto.
+
+El Fondo de Pensiones para el Bienestar contará con un Comité Técnico que deberá emitir las reglas de operación sobre la recepción, administración, inversión, entregas y rendimientos de recursos al Instituto.
+
+Dentro del año previo a que el trabajador cumpla setenta y cinco años, el Instituto hará del conocimiento del trabajador y, en su caso, de sus beneficiarios, y la empresa operadora de la Base de Datos Nacional del Sistema de Ahorro para el Retiro un aviso sobre el tiempo que ha transcurrido desde que el derecho era exigible, de tal forma que pueda acudir al Instituto a reclamar los recursos que le correspondan. Este aviso podrá notificarse disponiendo de cualquier medio que determine el Instituto mediante disposiciones de carácter general que deberán ser publicadas en el Diario Oficial de la Federación y en el portal de Internet del Instituto.
+
+Para garantizar la imprescriptibilidad establecida en el párrafo primero del presente artículo, el Fondo contará con una reserva constituida con cargo a los recursos a que se refiere este artículo y en los términos que establezca su contrato constitutivo a fin de garantizar la suficiencia financiera para que el Instituto pueda llevar a cabo, en su caso, la devolución de los recursos de los trabajadores, pensionados o beneficiarios.
+
+La suficiencia financiera de la reserva será determinada cada dos años por el Instituto, debiendo comunicarlo al Comité Técnico del Fondo en términos de sus reglas de operación.
+
+Los trabajadores y, en su caso, sus beneficiarios, podrán acudir ante el Instituto para acceder al mecanismo de devolución de forma permanente para recibir la pensión a que tengan derecho conforme a esta Ley o, en su caso, la devolución de los recursos, así como los intereses que les correspondan en los términos de las disposiciones que resulten aplicables.
+
+El ahorro de los trabajadores que sea transferido al Fondo generará intereses conforme al rendimiento neto derivado de las inversiones efectivamente realizadas por dicho Fondo en apego al régimen de inversión que determine el Comité Técnico. El Instituto realizará la individualización correspondiente con base en el rendimiento que el propio Fondo le reporte.
+
+*Artículo reformado DOF 30-04-2024*
 
 ## TÍTULO SEXTO · DE LAS RESPONSABILIDADES Y SANCIONES
 
@@ -3333,6 +3392,18 @@ Asimismo, se les incorporará con los Tabuladores aplicables en la Dependencia o
 
 **CUADRAGÉSIMO SÉPTIMO.** El Instituto, el PENSIONISSSTE y el Fondo de la Vivienda estarán sujetos a lo dispuesto por la Ley Federal de Transparencia y Acceso a la Información Pública Gubernamental, así como a su Reglamento y demás disposiciones emitidas con fundamento en dicha Ley.
 
+**CUADRAGÉSIMO OCTAVO.** Durante los ejercicios fiscales 2024 y 2025, el Instituto podrá reducir, hasta el cien por ciento del monto correspondiente a intereses moratorios, actualización y recargos previstos en el artículo 22 de esta Ley, derivados de los adeudos por concepto de cuotas y aportaciones no enteradas al Instituto que se mantengan registrados al cierre de los ejercicios fiscales 2023 y 2024, que se paguen durante los ejercicios fiscales 2024 y 2025, salvo a las aportaciones del dos por ciento de retiro a que se refiere el Transitorio Décimo Primero de esta Ley, a las del Fondo de la Vivienda y aquellos que correspondan al seguro de retiro, cesantía en edad avanzada y vejez en favor del Trabajador, excepto tratándose de los que corresponden a trabajadores que optaron por el régimen previsto en el artículo Décimo Transitorio de esta misma Ley.
+
+Lo dispuesto en el párrafo anterior, se establece sin perjuicio de otros beneficios previstos en las leyes fiscales, que se apliquen o se encuentren vigentes durante los ejercicios fiscales 2024 y 2025. No obstante, en el caso de las entidades federativas y, en su caso, los municipios, dependencias y entidades de los gobiernos locales que hayan celebrado convenios para la regularización de los adeudos conforme a la Ley de Ingresos de la Federación del ejercicio fiscal que corresponda, y opten por aplicar el beneficio previsto en este Transitorio, el Instituto podrá modificar y, en su caso, cancelar los convenios celebrados con el mismo a fin de tomar en cuenta el pago de los adeudos en la proporción que corresponda.
+
+La Junta Directiva autorizará los términos y condiciones bajo los cuales procederá la reducción de adeudos.
+
+Los ingresos que obtenga el Instituto, durante los ejercicios fiscales 2024 y 2025, por el pago de adeudos por concepto de cuotas y aportaciones registrados al cierre de los ejercicios fiscales 2023 y 2024, en términos del párrafo primero de este Transitorio, se destinarán al Fondo de Pensiones para el Bienestar o al fortalecimiento de los seguros, prestaciones y servicios del Instituto a que se refiere esta Ley, en los términos de las disposiciones aplicables y, en su caso, de los acuerdos que determine la Junta Directiva.
+
+Durante los ejercicios fiscales 2024 y 2025, los ingresos netos provenientes de la enajenación de los inmuebles propiedad del Instituto que determine la Junta Directiva, en términos de las disposiciones jurídicas aplicables, serán destinados al Fondo de Pensiones para el Bienestar o al fortalecimiento de los seguros, prestaciones y servicios del Instituto a que se refiere esta Ley y, en su caso, de los acuerdos que determine la Junta Directiva.
+
+*Artículo adicionado DOF 30-04-2024*
+
 México, D.F., 28 de marzo de 2007.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Lilia Gpe. Merodio Reza, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta días del mes de marzo de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
@@ -3732,3 +3803,171 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 17 de octubre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Claudia Esther Balderas Espinoza, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 29 de noviembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción II del artículo 210 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, en materia de actualización de la denominación de la Secretaría de Bienestar.
+
+*Publicado en el Diario Oficial de la Federación el 27 de marzo de 2024*
+
+**Artículo Único.-** Se reforma la fracción II del artículo 210 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 8 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se adiciona el artículo 202 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 27 de marzo de 2024*
+
+**Artículo Único.-** Se adiciona un último párrafo al artículo 202 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las personas trabajadoras que hayan sido dadas de baja dentro del año anterior a la entrada en vigor del presente Decreto, podrán solicitar su continuación voluntaria en el régimen obligatorio.
+
+Ciudad de México, a 8 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 170 y 210 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Único.-** Se reforman los artículos 170, segundo párrafo y 210, segundo párrafo de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+…….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se adicionan los artículos 251 de la Ley del Seguro Social y 208 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 23 de abril de 2024*
+
+**Artículo Segundo.-** Se adiciona una fracción XI, recorriéndose la actual para pasar a ser fracción XII, del artículo 208 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Las acciones que, en cumplimiento a lo dispuesto en este Decreto y en razón de su competencia, corresponda ejecutar a los institutos de seguridad social referidos, se sujetarán a la disponibilidad presupuestaria que se apruebe para dichos fines en el Presupuesto de Egresos de la Federación de cada ejercicio fiscal, y a las disposiciones de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, por lo que no se autorizarán recursos adicionales para tales efectos, para el presente ejercicio fiscal ni subsecuentes.
+
+Ciudad de México, a 06 de marzo de 2024.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Karla Yuritzi Almazán Burgos, Vicepresidenta en funciones de Presidenta.- Sen. Ricardo Velázquez Meza, Secretario.- Dip. Karina Isabel Garivo Sánchez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 22 de abril de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Seguro Social, de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, de la Ley de los Sistemas de Ahorro para el Retiro, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, y del Decreto por el que se extingue el organismo público descentralizado denominado Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, y se abroga su Ley Orgánica, publicado en el Diario Oficial de la Federación el 29 de mayo de 2023, para la creación del Fondo de Pensiones para el Bienestar.
+
+*Publicado en el Diario Oficial de la Federación el 30 de abril de 2024*
+
+**TERCERO.** Se reforman el primer párrafo del artículo 192 y el artículo 251; y se adicionan un último párrafo al artículo 192; un segundo, tercer, cuarto, quinto, sexto, séptimo y octavo párrafos al artículo 251, y el artículo transitorio CUADRAGÉSIMO OCTAVO, a la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+…….
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación, excepto por la reforma al artículo 39 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, la cual entrará en vigor el primer día hábil del ejercicio fiscal posterior a la publicación del presente Decreto.
+
+**SEGUNDO.** El Banco de México actuará como fiduciario en el fideicomiso público no considerado entidad paraestatal denominado Fondo de Pensiones para el Bienestar a que se refiere el artículo 19 Quater, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria. Para tal efecto, será constituido por la Secretaría de Hacienda y Crédito Público en el Banco de México, por lo que únicamente le serán aplicables las disposiciones que regulan a dicho instituto central en su carácter de órgano autónomo, así como en la realización de la encomienda fiduciaria, y en términos de lo que establezca el Decreto que el Ejecutivo Federal emita dentro de los 60 días posteriores a la entrada en vigor de este Decreto.
+
+El Decreto que el Ejecutivo Federal emita deberá prever, entre otros, lo siguiente:
+
+a) El Fondo de Pensiones para el Bienestar tendrá entre sus fines recibir, administrar, invertir y entregar los recursos que le sean aportados conforme a las disposiciones aplicables, pudiendo establecerse aportaciones adicionales a su patrimonio.
+
+b) Los recursos del patrimonio del Fondo de Pensiones para el Bienestar deberán permanecer afectos al fideicomiso e invertirse en el mismo hasta que sean destinados a sus fines, por lo que no podrán utilizarse para contribuir al equilibrio presupuestario.
+
+c) El Fondo de Pensiones para el Bienestar brindará a los institutos de seguridad social los recursos necesarios para procurar que los trabajadores que alcancen los sesenta y cinco años de edad y cuya pensión sea igual o menor a dieciséis mil setecientos setenta y siete pesos con sesenta y ocho centavos, que equivale al salario mensual promedio registrado en 2023 en el Instituto Mexicano del Seguro Social actualizado por la inflación estimada para el año 2024, reciban un complemento a las obligaciones del Gobierno Federal en relación con la pensión que se obtenga conforme a las disposiciones aplicables para que sea igual a su último salario hasta por el monto descrito en este párrafo. Dicho monto deberá actualizarse el primero de enero de cada año, de acuerdo con la inflación estimada para el año correspondiente. Lo anterior, siempre y cuando hayan iniciado la cotización en términos de la Ley del Seguro Social a partir del día primero de julio de mil novecientos noventa y siete, así como para aquellos trabajadores que se encuentren bajo el régimen de cuentas individuales que cotizan en el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado. El complemento a que se refiere este inciso es intransferible y será exigible por los trabajadores que obtengan su dictamen o concesión de pensión, según corresponda, a partir de que transcurran 60 días de la constitución del Fondo de Pensiones para el Bienestar. Dicho complemento estará sujeto a la suficiencia del Fondo, así como a las reglas que determine la Secretaría de Hacienda y Crédito Público.
+
+d) El Fondo de Pensiones para el Bienestar contará con un Comité Técnico que deberá emitir las reglas de operación sobre la recepción, administración, inversión, entregas y rendimientos de recursos a los institutos de seguridad social.
+
+**TERCERO.** Los ingresos por los conceptos a que se refiere el artículo 19 Quater, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria que se hayan recibido durante el ejercicio fiscal 2024 con anterioridad a la entrada en vigor de este Decreto, se destinarán en los términos de la disposición antes señalada.
+
+**CUARTO.** A partir de la constitución del Fondo de Pensiones para el Bienestar, el Instituto para Devolver al Pueblo lo Robado deberá concentrar al final de cada bimestre en la Tesorería de la Federación bajo la naturaleza de aprovechamientos el 75% de los remanente netos que obtenga derivados de la enajenación que lleve a cabo de bienes provenientes de entidades transferentes en materia aduanera y fiscal, durante el ejercicio fiscal de 2024 y los ejercicios fiscales subsecuentes, los cuales tendrán el carácter de ingresos excedentes y serán destinados por la Secretaría de Hacienda y Crédito Público, a través de la unidad competente en materia de seguros, pensiones y seguridad social al Fondo de Pensiones para el Bienestar. El 25% restante será administrado de conformidad con las disposiciones aplicables.
+
+**QUINTO.** A partir de la fecha de entrada en vigor este Decreto, queda sin efecto lo previsto en el transitorio Vigésimo Segundo de la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2024, exclusivamente por lo que se refiere al destino de los recursos que obtenga el Instituto para Devolver al Pueblo lo Robado en cumplimiento de su objeto, así como las demás disposiciones que contravengan o se opongan a lo previsto en el presente Decreto.
+
+**SEXTO.** El dictamen a que se refiere el Artículo Séptimo del Decreto por el que se extingue el organismo público descentralizado denominado Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, y se abroga su Ley Orgánica, deberá ser emitido por el Instituto para Devolver al Pueblo lo Robado en un plazo máximo de 15 días posteriores a la entrada en vigor de este Decreto.
+
+**SÉPTIMO.** A partir de la fecha de entrada en vigor de este Decreto, queda sin efecto lo previsto en el transitorio Vigésimo Cuarto de la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2024, exclusivamente por lo que se refiere al destino de los ingresos propios de las entidades paraestatales sectorizadas en las secretarías de la Defensa Nacional y de Marina, mismos que serán destinados por la Secretaría de Hacienda y Crédito Público en un 75 por ciento al Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas y en un 25 por ciento a través de la unidad competente en materia de seguros, pensiones y seguridad social al Fondo de Pensiones para el Bienestar.
+
+**OCTAVO.** El Consejo de Administración del Instituto del Fondo Nacional de la Vivienda para los Trabajadores emitirá las disposiciones de carácter general a que se refiere el artículo 39 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores dentro de los 90 días naturales siguientes a la entrada en vigor del presente Decreto.
+
+Los intereses correspondientes al ejercicio fiscal 2024 que deberán pagarse a las subcuentas de vivienda se calcularán, aprobarán y abonarán conforme a las disposiciones vigentes con anterioridad a la aprobación del presente Decreto.
+
+**NOVENO.** El Instituto Mexicano del Seguro Social, el Instituto del Fondo Nacional de la Vivienda para los Trabajadores, las Administradoras de Fondos para el Retiro, las administradoras prestadoras de servicio, el Fondo de la Vivienda a que hace referencia la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, y las instituciones que realicen funciones similares de naturaleza pública deberán transferir al Fondo de Pensiones para el Bienestar, en un plazo de hasta 60 días naturales contados a partir de su constitución, los recursos correspondientes a las Subcuentas de Retiro, Cesantía en Edad Avanzada y Vejez, subcuenta de Vivienda conforme a lo establecido en las leyes de seguridad social que correspondan, o aquellos recursos que formen parte de sus respectivas reservas relacionados con las subcuentas referidas y que hayan sido constituidas previo a la entrada en vigor de este Decreto, según corresponda.
+
+Para lo anterior, una vez que alguno de los Institutos transfiera al Fondo de Pensiones para el Bienestar los recursos de la subcuenta bajo su administración, incluyendo la de los trabajadores a que se refiere este Decreto que hubieran llegado a cumplir setenta o setenta y cinco años, según corresponda, lo deberá comunicar al resto de participantes del Sistema de Ahorro para el Retiro para que, en su caso, transfieran la otra subcuenta, a efecto de consolidar el ahorro de los titulares de las cuentas individuales en el referido fideicomiso.
+
+**DÉCIMO.** El Instituto Mexicano del Seguro Social, el Instituto del Fondo Nacional de la Vivienda para los Trabajadores y el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, en el ámbito de sus competencias, deberán garantizar el establecimiento de una ventanilla única para el cálculo y pago de los recursos provenientes del Fondo de Pensiones para el Bienestar en los términos del Decreto que para tales efectos emita el Ejecutivo Federal.
+
+Dichos recursos serán transferidos por el Fondo de Pensiones para el Bienestar al Instituto Mexicano del Seguro Social, al Instituto del Fondo Nacional de la Vivienda para los Trabajadores o al Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, a efecto de que éstos realicen los pagos correspondientes en términos de la normativa aplicable, por lo que el Fondo no responderá ni se subrogará en las obligaciones a cargo de dichos institutos, ni respecto del destino que los mismos den a los recursos.
+
+**DÉCIMO PRIMERO.** Dentro de los 30 días hábiles siguientes de la entrada en vigor del presente Decreto, la Comisión Nacional del Sistema de Ahorro para el Retiro deberá modificar las disposiciones de carácter general a las que se refiere el artículo 37 A de la Ley de los Sistemas de Ahorro para el Retiro a fin de que se incluya permanentemente en los estados de cuenta que emiten las administradoras de fondo para el retiro, el saldo relacionado con los recursos de las Subcuentas de Retiro, Cesantía en Edad Avanzada y Vejez, así como los recursos de vivienda que, en su caso, sean transferidos al Fondo de Pensiones para el Bienestar.
+
+En el mismo plazo señalado en el párrafo anterior, el Instituto Nacional de la Vivienda para los Trabajadores deberá modificar sus canales de atención digital para dar a conocer permanentemente a los derechohabientes el saldo de su subcuenta de vivienda que, en su caso, sea transferido al Fondo de Pensiones para el Bienestar.
+
+Ciudad de México, a 25 de abril de 2024.- Dip. Karla Yuritzi Almazán Burgos, Vicepresidenta en funciones de Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Fuensanta Guadalupe Guerrero Esquivel, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de abril de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley del Seguro Social y de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 7 de junio de 2024*
+
+**Artículo Segundo.-** Se reforman y adicionan las fracciones II, con un segundo párrafo, III, con un segundo párrafo y IV del artículo 41 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+………..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Instituto Mexicano del Seguro Social y el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado deberán considerar el presente Decreto a fin de realizar los ajustes necesarios a sus disposiciones normativas.
+
+Ciudad de México, a 25 de abril de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 7 de junio de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; del Código Nacional de Procedimientos Civiles y Familiares; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley General de Desarrollo Social; de la Ley General de Salud; de la Ley General de Educación; de la Ley del Seguro Social; de la Ley de Migración; de la Ley General de los Derechos de Niñas, Niños y Adolescentes; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley de Planeación; de la Ley de Vivienda; de la Ley Federal del Trabajo; de la Ley Federal del Derecho de Autor; de la Ley Federal de Protección a la Propiedad Industrial y de la Ley General de Cultura y Derechos Culturales.
+
+*Publicado en el Diario Oficial de la Federación el 15 de enero de 2026*
+
+**Artículo Décimo Primero.-** Se reforman los artículos 10, tercer párrafo; 29, tercer párrafo y 208, fracción II y se adiciona un segundo párrafo al artículo 39, de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día hábil siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se abroga la Ley del Instituto Nacional de las Mujeres, publicada en el Diario Oficial de la Federación el 12 de enero de 2001, así como todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+**Tercero.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, se entenderán referidas a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias.
+
+**Cuarto.** Las autoridades competentes de la Federación, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, deberán llevar a cabo las adecuaciones legislativas y reglamentarias correspondientes y, en su caso, suscribir los instrumentos necesarios para dar cumplimiento a lo dispuesto en el presente Decreto, en un plazo no mayor a 180 días hábiles.
+
+**Quinto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a los presupuestos aprobados de los ejecutores de gasto correspondientes, por lo que no se autorizarán ampliaciones para el presente ejercicio fiscal o subsecuentes.
+
+**Sexto.** Las reformas al Código Nacional de Procedimientos Civiles y Familiares dispuestas en este Decreto, entrarán en vigor de conformidad con lo dispuesto en el artículo Segundo transitorio del Decreto publicado el 7 de junio de 2023 en el Diario Oficial de la Federación.
+
+**Séptimo.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General para la Igualdad entre Mujeres y Hombres, se entenderán referidas a la Ley General para la Igualdad Sustantiva entre Mujeres y Hombres.
+
+Ciudad de México, a 9 de diciembre de 2025.- Dip. Kenia López Rabadán, Presidenta.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Julieta Villalpando Riquelme, Secretaria.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
