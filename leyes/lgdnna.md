@@ -3,12 +3,11 @@ title: Ley General de los Derechos de Niñas, Niños y Adolescentes
 abbreviation: LGDNNA
 slug: lgdnna
 published_dof: 2014-12-04
-last_reform_dof: 2023-12-11
-articles: 181
+last_reform_dof: 2026-01-15
+articles: 182
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA.doc
-archived: https://web.archive.org/web/20240405093558/https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA.doc
-source_sha256: e4dbd2823cb7deaa9a5a5d0d4e9d227f7061a336fe4360bcbadb04a47c5abb6c
-retrieved: 2024-04-05
+source_sha256: 2fdc6ea7548bcb6483cac7e62d04ba3379f78e82c6049fa9150313e29224bf98
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdnna.htm
 history_since: 2014-12-04
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de diciembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 11-12-2023
+Última reforma publicada DOF 15-01-2026
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -49,7 +48,9 @@ I. Reconocer a niñas, niños y adolescentes como titulares de derechos, con cap
 
 II. Garantizar el pleno ejercicio, respeto, protección y promoción de los derechos humanos de niñas, niños y adolescentes conforme a lo establecido en la Constitución Política de los Estados Unidos Mexicanos y en los tratados internacionales de los que el Estado mexicano forma parte;
 
-III. Crear y regular la integración, organización y funcionamiento del Sistema Nacional de Protección Integral de los Derechos de Niñas, Niños y Adolescentes, a efecto de que el Estado cumpla con su responsabilidad de garantizar la protección, prevención y restitución integrales de los derechos de niñas, niños y adolescentes que hayan sido vulnerados;
+III. Crear y regular la integración, organización y funcionamiento del Sistema Nacional de Protección Integral de los Derechos de Niñas, Niños y Adolescentes, a efecto de que el Estado cumpla con su responsabilidad de aplicar medidas orientadas a salvaguardar la vida, integridad, libertad y seguridad personales, bienestar físico y mental, así como el respeto a la dignidad y autonomía progresiva mediante acciones orientadas a la protección, prevención y restitución integrales de los derechos de niñas, niños y adolescentes que hayan sido vulnerados;
+
+*Fracción reformada DOF 15-01-2026*
 
 IV. Establecer los principios rectores y criterios que orientarán la política nacional en materia de derechos de niñas, niños y adolescentes, así como las facultades, competencias, concurrencia y bases de coordinación entre la Federación, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México; y la actuación de los Poderes Legislativo y Judicial, y los organismos constitucionales autónomos, y
 
@@ -61,11 +62,21 @@ V. Establecer las bases generales para la participación de los sectores privado
 
 Para garantizar la protección de los derechos de niñas, niños y adolescentes, las autoridades realizarán las acciones y tomarán medidas, de conformidad con los principios establecidos en la presente Ley. Para tal efecto, deberán:
 
-I. Garantizar un enfoque integral, transversal y con perspectiva de derechos humanos en el diseño y la instrumentación de políticas y programas de gobierno;
+I. Garantizar un enfoque integral, transversal, con perspectiva de género y de derechos humanos en el diseño y la instrumentación de políticas y programas de gobierno;
 
-II. Promover la participación, tomar en cuenta la opinión y considerar los aspectos culturales, éticos, afectivos, educativos y de salud de niñas, niños y adolescentes, en todos aquellos asuntos de su incumbencia, de acuerdo a su edad, desarrollo evolutivo, cognoscitivo y madurez, y
+*Fracción reformada DOF 15-01-2026*
 
-III. Establecer mecanismos transparentes de seguimiento y evaluación de la implementación de políticas, programas gubernamentales, legislación y compromisos derivados de tratados internacionales en la materia.
+II. Promover la participación, tomar en cuenta la opinión y considerar los aspectos culturales, éticos, afectivos, educativos y de salud de niñas, niños y adolescentes, en todos aquellos asuntos de su incumbencia, de acuerdo a su edad, desarrollo evolutivo, cognoscitivo y madurez;
+
+*Fracción reformada DOF 15-01-2026*
+
+III. Establecer mecanismos transparentes de seguimiento y evaluación de la implementación de políticas, programas gubernamentales, legislación y compromisos derivados de tratados internacionales en la materia, en los que se incorporen datos desagregados al menos por sexo, edad, discapacidad, condición económica y origen étnico, para evaluar el impacto diferenciado de sus acciones en estos grupos de atención prioritaria, y
+
+*Fracción reformada DOF 15-01-2026*
+
+IV. Todas las autoridades competentes en la materia, deberán cursar y aprobar los programas de formación y capacitación con perspectiva de género y derechos humanos.
+
+*Fracción adicionada DOF 15-01-2026*
 
 El interés superior de la niñez deberá ser considerado de manera primordial en la toma de decisiones sobre una cuestión debatida que involucre niñas, niños y adolescentes. Cuando se presenten diferentes interpretaciones, se atenderá a lo establecido en la Constitución y en los tratados internacionales de que México forma parte.
 
@@ -83,9 +94,9 @@ La Cámara de Diputados del Congreso de la Unión, los Congresos locales y la Le
 
 ##### Artículo 3.
 
-La Federación, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, concurrirán en el cumplimiento del objeto de esta Ley, para el diseño, ejecución, seguimiento y evaluación de políticas públicas en materia de ejercicio, respeto, protección y promoción de los derechos de niñas, niños y adolescentes, así como para garantizar su máximo bienestar posible privilegiando su interés superior a través de medidas estructurales, legales, administrativas y presupuestales.
+La Federación, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, concurrirán en el cumplimiento del objeto de esta Ley, para el diseño, ejecución, seguimiento y evaluación de políticas públicas en materia de ejercicio, respeto, protección y promoción de los derechos de niñas, niños y adolescentes con perspectiva de género, así como para garantizar su máximo bienestar posible privilegiando su interés superior a través de medidas estructurales, legales, administrativas y presupuestales.
 
-*Párrafo reformado DOF 23-06-2017*
+*Párrafo reformado DOF 23-06-2017, 15-01-2026*
 
 Las políticas públicas deberán contribuir a la formación física, psicológica, económica, social, cultural, ambiental y cívica de niñas, niños y adolescentes.
 
@@ -106,6 +117,10 @@ V. Centro de Asistencia Social: El establecimiento, lugar o espacio de cuidado a
 VI. Certificado de Idoneidad: El documento expedido por el Sistema Nacional DIF y los Sistemas de las Entidades, o por la autoridad central del país de origen de los adoptantes en los casos de adopciones internacionales, en virtud del cual se determina que los solicitantes de adopción son aptos para ello;
 
 VII. CONEVAL: Consejo Nacional de Evaluación de la Política de Desarrollo Social;
+
+VII Bis. Crianza positiva: Conjunto de prácticas de cuidado, protección, formación y guía que ayudan al desarrollo, bienestar y crecimiento saludable y armonioso de las niñas, niños y adolescentes, tomando en cuenta su edad, facultades, características, cualidades, intereses, motivaciones, límites y aspiraciones, sin recurrir a castigos corporales ni tratos humillantes y crueles, salvaguardando el interés superior de la niñez con un enfoque de derechos humanos;
+
+*Artículo adicionado DOF 26-03-2024*
 
 VIII. Cultura de la Paz: Conjunto de valores, actitudes, tradiciones, comportamientos y estilos de vida que rechazan la violencia y previenen los conflictos a través del diálogo y la negociación entre las personas, los grupos y las naciones;
 
@@ -143,65 +158,73 @@ XVI. Informe de Adoptabilidad: El documento expedido por el Sistema Nacional DIF
 
 *Fracción recorrida DOF 11-12-2023*
 
-XVII. Órgano Jurisdiccional: Los juzgados o tribunales federales o de las entidades federativas;
+XVII. Mínima intervención cuando intervienen en procedimientos judiciales como víctimas o testigos: Consiste en que, cuando se solicite a niñas, niños y adolescentes quienes sean llamados a juicio, a ejercer su derecho a emitir su opinión en todo lo que les concierne, el menor número de veces posible, siempre y cuando se haga fuera del horario escolar;
 
-*Fracción recorrida DOF 11-12-2023*
+*Fracción adicionada DOF 17-04-2024*
 
-XVIII. Procuradurías de Protección: La Procuraduría Federal de Protección de Niñas, Niños y Adolescentes y las procuradurías de protección de niñas, niños y adolescentes de cada entidad federativa;
+XVIII. No revictimización cuando intervienen en procedimientos judiciales como víctimas o testigos: Implica que en el ámbito de la función jurisdiccional, las personas juzgadoras deben tomar las medidas necesarias para evitar la revictimización de niñas, niños y adolescentes, las cuales se deben guiar por el criterio de más beneficio y atender sus necesidades, el contexto y la propia naturaleza del acto criminal sufrido;
 
-*Fracción recorrida DOF 11-12-2023*
+*Fracción adicionada DOF 17-04-2024*
 
-XIX. Programa Local: El Programa de Protección de Niñas, Niños y Adolescentes de cada entidad federativa;
+XIX. Órgano Jurisdiccional: Los juzgados o tribunales federales o de las entidades federativas;
 
-*Fracción recorrida DOF 11-12-2023*
+*Fracción recorrida DOF 11-12-2023, 17-04-2024*
 
-XX. Programa Nacional: El Programa Nacional de Protección de Niñas, Niños y Adolescentes;
+XX. Procuradurías de Protección: La Procuraduría Federal de Protección de Niñas, Niños y Adolescentes y las procuradurías de protección de niñas, niños y adolescentes de cada entidad federativa;
 
-*Fracción recorrida DOF 11-12-2023*
+*Fracción recorrida DOF 11-12-2023, 17-04-2024*
 
-XXI. Protección Integral: Conjunto de mecanismos que se ejecuten en los tres órdenes de gobierno con el fin de garantizar de manera universal y especializada en cada una de las materias relacionadas con los derechos humanos de niñas, niños y adolescentes de conformidad con los principios rectores de esta Ley, la Constitución Política de los Estados Unidos Mexicanos y los tratados internacionales de los que el Estado mexicano forma parte;
+XXI. Programa Local: El Programa de Protección de Niñas, Niños y Adolescentes de cada entidad federativa;
 
-*Fracción recorrida DOF 11-12-2023*
+*Fracción recorrida DOF 11-12-2023, 17-04-2024*
 
-XXII. Representación Coadyuvante: El acompañamiento de niñas, niños y adolescentes en los procedimientos jurisdiccionales y administrativos, que de manera oficiosa, quedará a cargo de las Procuradurías de Protección, conforme a sus respectivos ámbitos de competencia, sin perjuicio de la intervención que corresponda al Ministerio Público;
+XXII. Programa Nacional: El Programa Nacional de Protección de Niñas, Niños y Adolescentes;
 
-*Fracción recorrida DOF 11-12-2023*
+*Fracción recorrida DOF 11-12-2023, 17-04-2024*
 
-XXIII. Representación Originaria: La representación de niñas, niños y adolescentes a cargo de quienes ejerzan la patria potestad o tutela, de conformidad con lo dispuesto en esta Ley y demás disposiciones aplicables;
+XXIII. Protección Integral: Conjunto de mecanismos que se ejecuten en los tres órdenes de gobierno con el fin de garantizar de manera universal y especializada en cada una de las materias relacionadas con los derechos humanos de niñas, niños y adolescentes de conformidad con los principios rectores de esta Ley, la Constitución Política de los Estados Unidos Mexicanos y los tratados internacionales de los que el Estado mexicano forma parte;
 
-*Fracción recorrida DOF 11-12-2023*
+*Fracción recorrida DOF 11-12-2023, 17-04-2024*
 
-XXIV. Representación en Suplencia: La representación de niñas, niños y adolescentes a cargo de las Procuradurías de Protección, conforme a sus respectivos ámbitos de competencia, sin perjuicio de la intervención que corresponda al Ministerio Público;
+XXIV. Representación Coadyuvante: El acompañamiento de niñas, niños y adolescentes en los procedimientos jurisdiccionales y administrativos, que de manera oficiosa, quedará a cargo de las Procuradurías de Protección, conforme a sus respectivos ámbitos de competencia, sin perjuicio de la intervención que corresponda al Ministerio Público;
 
-*Fracción recorrida DOF 11-12-2023*
+*Fracción recorrida DOF 11-12-2023, 17-04-2024*
 
-XXV. Sistemas de las Entidades: Los Sistemas para el Desarrollo Integral de la Familia de cada entidad federativa;
+XXV. Representación Originaria: La representación de niñas, niños y adolescentes a cargo de quienes ejerzan la patria potestad o tutela, de conformidad con lo dispuesto en esta Ley y demás disposiciones aplicables;
 
-*Fracción recorrida DOF 11-12-2023*
+*Fracción recorrida DOF 11-12-2023, 17-04-2024*
 
-XXVI. Sistema Local de Protección: El Sistema de Protección de Niñas, Niños y Adolescentes de cada entidad federativa;
+XXVI. Representación en Suplencia: La representación de niñas, niños y adolescentes a cargo de las Procuradurías de Protección, conforme a sus respectivos ámbitos de competencia, sin perjuicio de la intervención que corresponda al Ministerio Público;
 
-*Fracción recorrida DOF 11-12-2023*
+*Fracción recorrida DOF 11-12-2023, 17-04-2024*
 
-XXVII. Sistemas Municipales: Los Sistemas Municipales para el Desarrollo Integral de la Familia;
+XXVII. Sistemas de las Entidades: Los Sistemas para el Desarrollo Integral de la Familia de cada entidad federativa;
 
-*Fracción recorrida DOF 11-12-2023*
+*Fracción recorrida DOF 11-12-2023, 17-04-2024*
 
-XXVIII. Sistema Municipal de Protección: El Sistema de Protección de niñas, niños y adolescentes de cada municipio;
+XXVIII. Sistema Local de Protección: El Sistema de Protección de Niñas, Niños y Adolescentes de cada entidad federativa;
 
-*Fracción adicionada DOF 17-10-2019. Recorrida DOF 11-12-2023*
+*Fracción recorrida DOF 11-12-2023, 17-04-2024*
 
-XXIX. Sistema Nacional DIF: El Sistema Nacional para el Desarrollo Integral de la Familia;
+XXIX. Sistemas Municipales: Los Sistemas Municipales para el Desarrollo Integral de la Familia;
 
-*Fracción recorrida DOF 17-10-2019, 11-12-2023*
+*Fracción recorrida DOF 11-12-2023, 17-04-2024*
 
-XXX. Sistema Nacional de Protección Integral: El Sistema Nacional de Protección Integral de Niñas, Niños y Adolescentes, y
+XXX. Sistema Municipal de Protección: El Sistema de Protección de niñas, niños y adolescentes de cada municipio;
 
-*Fracción recorrida DOF 17-10-2019, 11-12-2023*
+*Fracción adicionada DOF 17-10-2019. Recorrida DOF 11-12-2023, 17-04-2024*
 
-XXXI. Tratados Internacionales: Los tratados internacionales vigentes en materia de derechos de niñas, niños y adolescentes de los que el Estado mexicano sea parte.
+XXXI. Sistema Nacional DIF: El Sistema Nacional para el Desarrollo Integral de la Familia;
 
-*Fracción recorrida DOF 17-10-2019, 11-12-2023*
+*Fracción recorrida DOF 17-10-2019, 11-12-2023, 17-04-2024*
+
+XXXII. Sistema Nacional de Protección Integral: El Sistema Nacional de Protección Integral de Niñas, Niños y Adolescentes, y
+
+*Fracción recorrida DOF 17-10-2019, 11-12-2023, 17-04-2024*
+
+XXXIII. Tratados Internacionales: Los tratados internacionales vigentes en materia de derechos de niñas, niños y adolescentes de los que el Estado mexicano sea parte.
+
+*Fracción recorrida DOF 17-10-2019, 11-12-2023, 17-04-2024*
 
 ##### Artículo 5.
 
@@ -243,13 +266,21 @@ XIII. El acceso a una vida libre de violencia;
 
 *Fracción reformada DOF 03-06-2019*
 
-XIV. La accesibilidad, y
+XIV. La accesibilidad;
 
-*Fracción reformada DOF 03-06-2019*
+*Fracción reformada DOF 03-06-2019, 17-04-2024*
 
-XV. El derecho al adecuado desarrollo evolutivo de la personalidad.
+XV. El derecho al adecuado desarrollo evolutivo de la personalidad;
 
-*Fracción adicionada DOF 03-06-2019*
+*Fracción adicionada DOF 03-06-2019. Reformada DOF 17-04-2024*
+
+XVI. Mínima intervención en juicios cuando intervienen en procedimientos judiciales como víctimas o testigos, y
+
+*Fracción adicionada DOF 17-04-2024*
+
+XVII. No revictimización en juicios cuando intervienen en procedimientos judiciales como víctimas o testigos.
+
+*Fracción adicionada DOF 17-04-2024*
 
 ##### Artículo 7.
 
@@ -273,13 +304,19 @@ Las autoridades federales de las entidades federativas, municipales y de las dem
 
 *Párrafo reformado DOF 23-06-2017*
 
+Tratándose de medidas y órdenes de protección para casos de violencias en contra de adolescentes, niñas y niños, se observará lo dispuesto por la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias, para su debida integración y seguimiento en el Registro Nacional de Medidas u Órdenes de Protección de las Mujeres, Adolescentes, Niñas y Niños.
+
+*Párrafo adicionado DOF 15-01-2026*
+
 ##### Artículo 11.
 
 Es deber de la familia, la comunidad a la que pertenecen, del Estado y, en general, de todos los integrantes de la sociedad, el respeto y el auxilio para la protección de derechos de niñas, niños y adolescentes, así como garantizarles un nivel adecuado de vida.
 
 ##### Artículo 12.
 
-Es obligación de toda persona que tenga conocimiento de casos de niñas, niños y adolescentes que sufran o hayan sufrido, en cualquier forma, violación de sus derechos, hacerlo del conocimiento inmediato de las autoridades competentes, de manera que pueda seguirse la investigación correspondiente y, en su caso, instrumentar las medidas cautelares, de protección y de restitución integrales procedentes en términos de las disposiciones aplicables.
+Es obligación de toda persona que tenga conocimiento de casos de niñas, niños y adolescentes que sufran o hayan sufrido, en cualquier forma, violación de sus derechos, o hayan sido víctimas de cualquiera de las violencias señaladas en la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias, hacerlo del conocimiento inmediato de las autoridades competentes, de manera que pueda seguirse la investigación correspondiente y, en su caso, instrumentar las medidas cautelares, de protección y de restitución integrales procedentes en términos de las disposiciones aplicables.
+
+*Artículo reformado DOF 15-01-2026*
 
 ## TÍTULO SEGUNDO · De los Derechos de Niñas, Niños y Adolescentes
 
@@ -331,9 +368,9 @@ XX. Derecho de acceso a las Tecnologías de la Información y Comunicación.
 
 *Fracción reformada DOF 20-06-2018*
 
-Las autoridades federales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, adoptarán las medidas necesarias para garantizar estos derechos a todas las niñas, niños y adolescentes sin discriminación de ningún tipo o condición.
+Las autoridades federales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, adoptarán las medidas necesarias de conformidad con los deberes reforzados de protección del Estado con las niñas, niños y adolescentes, para garantizar sus derechos sin discriminación de ningún tipo o condición.
 
-*Párrafo reformado DOF 23-06-2017*
+*Párrafo reformado DOF 23-06-2017, 15-01-2026*
 
 ### Capítulo Primero · Del Derecho a la Vida, a la Paz, a la Supervivencia y al Desarrollo
 
@@ -847,9 +884,9 @@ Niñas, niños y adolescentes tienen derecho a vivir en un medio ambiente sano y
 
 ##### Artículo 44.
 
-Corresponde a quienes ejerzan la patria potestad, tutela o guarda y custodia de niñas, niños y adolescentes, la obligación primordial de proporcionar, dentro de sus posibilidades y medios económicos, las condiciones de vida suficientes para su sano desarrollo. Las autoridades federales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, coadyuvarán a dicho fin mediante la adopción de las medidas apropiadas.
+Corresponde a quienes ejerzan la patria potestad, tutela o guarda y custodia de niñas, niños y adolescentes, así como a quienes los tengan bajo su atención y cuidado, la obligación primordial de adoptar prácticas de crianza positiva y de proporcionar, dentro de sus posibilidades y medios económicos, las condiciones de vida suficientes para su sano desarrollo. Las autoridades federales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, coadyuvarán a dicho fin mediante la adopción de las medidas apropiadas.
 
-*Artículo reformado DOF 23-06-2017*
+*Artículo reformado DOF 23-06-2017, 26-03-2024*
 
 ##### Artículo 45.
 
@@ -1073,9 +1110,9 @@ IX. Implementar mecanismos para la atención, canalización y seguimiento de los
 
 X. Fomentar la convivencia escolar armónica y la generación de mecanismos para la discusión, debate y resolución pacífica de conflictos;
 
-XI. Conformar una instancia multidisciplinaria responsable que establezca mecanismos para la prevención, atención y canalización de los casos de maltrato, perjuicio, daño, agresión, abuso o cualquier otra forma de violencia que se suscite hacia niñas, niños y adolescentes en los centros educativos del país;
+XI. Conformar una instancia multidisciplinaria responsable que establezca mecanismos para la prevención, atención y canalización de los casos de maltrato, perjuicio, daño, agresión, abuso, violencia sexual, así como de cualquier otra forma de violencia en contra de niñas, niños y adolescentes que se suscite o detecte en los centros educativos;
 
-*Fracción reformada DOF 15-03-2022*
+*Fracción reformada DOF 15-03-2022, 27-03-2024*
 
 XII. Se elaboren protocolos de actuación sobre situaciones de acoso o violencia escolar para el personal y para quienes ejerzan la patria potestad, tutela o guarda y custodia;
 
@@ -1093,7 +1130,7 @@ XVIII. Erradicar las prácticas pedagógicas discriminatorias o excluyentes que 
 
 XIX. Educar a niñas, niños y adolescentes en el respeto al medio ambiente, inculcando en ellos la adopción de estilos de vida sustentables, así como concientizarlos sobre las causas-efectos del cambio climático;
 
-*Fracción reformada DOF 15-03-2022*
+*Fracción reformada DOF 15-03-2022, 27-05-2024*
 
 XX. Inculcar en niñas, niños y adolescentes la cultura de la paz y la educación cívica;
 
@@ -1139,11 +1176,17 @@ VII. Emprender, en cooperación con quienes ejerzan la patria potestad, tutela o
 
 VIII. Promover la educación sexual integral conforme a su edad, el desarrollo evolutivo, cognoscitivo y madurez, de las niñas, niños y adolescentes que le permitan a niñas, niños y adolescentes ejercer de manera informada y responsable sus derechos consagrados en la Constitución Política de los Estados Unidos Mexicanos, en las leyes y los Tratados Internacionales de los que el Estado mexicano sea parte;
 
-IX. Promover el valor de la justicia, de la observancia de la ley y de la igualdad de las personas ante ésta, propiciar la cultura de la legalidad, de la paz, la educación cívica y la no violencia en cualquier tipo de sus manifestaciones, así como el conocimiento de los derechos humanos y el respeto a los mismos, y
+IX. Promover el valor de la justicia, de la observancia de la ley y de la igualdad de las personas ante ésta, propiciar la cultura de la legalidad, de la paz, la educación cívica y la no violencia en cualquier tipo de sus manifestaciones, así como el conocimiento de los derechos humanos y el respeto a los mismos;
 
-*Fracción reformada DOF 11-12-2023*
+*Fracción reformada DOF 11-12-2023, 27-05-2024*
 
-X. Difundir los derechos humanos de niñas, niños y adolescentes y las formas de protección con que cuentan para ejercerlos.
+X. Difundir los derechos humanos de niñas, niños y adolescentes y las formas de protección con que cuentan para ejercerlos, e
+
+*Fracción reformada DOF 27-05-2024*
+
+XI. Inculcar en niñas, niños y adolescentes el respeto al medio ambiente; así como el respeto, cuidado y procuración del bienestar de los animales.
+
+*Fracción adicionada DOF 27-05-2024*
 
 ##### Artículo 59.
 
@@ -1357,9 +1400,9 @@ Niñas, niños y adolescentes gozan de los derechos y garantías de seguridad ju
 
 ##### Artículo 83.
 
-Las autoridades federales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México, que sustancien procedimientos de carácter jurisdiccional o administrativo o que realicen cualquier acto de autoridad en los que estén relacionados niñas, niños o adolescentes, de conformidad con su edad, desarrollo evolutivo, cognoscitivo y grado de madurez estarán obligadas a observar, cuando menos a:
+Las autoridades federales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México, que sustancien procedimientos de carácter jurisdiccional o administrativo o que realicen cualquier acto de autoridad en los que estén relacionados niñas, niños o adolescentes, de conformidad con su edad, desarrollo evolutivo, cognitivo y grado de madurez y con base en el deber reforzado de protección para asegurar la igualdad sustantiva y su derecho a una vida libre de violencias, estarán obligadas a observar, cuando menos a:
 
-*Párrafo reformado DOF 23-06-2017*
+*Párrafo reformado DOF 23-06-2017, 15-01-2026*
 
 I. Garantizar la protección y prevalencia del interés superior de la niñez a que se refiere el artículo 2 de la presente Ley;
 
@@ -1447,7 +1490,9 @@ El principio del interés superior de la niñez será una consideración primord
 
 ##### Artículo 90.
 
-Las autoridades competentes deberán observar los procedimientos de atención y protección especial de derechos de niñas, niños y adolescentes migrantes, previstos en la Ley de Migración, su Reglamento y demás disposiciones jurídicas aplicables, debiendo observar en todo momento el principio del interés superior de la niñez y los estándares internacionales en la materia.
+Las autoridades competentes deberán observar los procedimientos de atención y protección especial de derechos de niñas, niños y adolescentes migrantes, previstos en la Ley de Migración, su Reglamento y demás disposiciones jurídicas aplicables, debiendo observar en todo momento el principio del interés superior de la niñez, la perspectiva de género y de derechos humanos, así como los estándares internacionales en ambas materias.
+
+*Artículo reformado DOF 15-01-2026*
 
 ##### Artículo 91.
 
@@ -1553,6 +1598,12 @@ Niñas, niños y adolescentes tienen derecho al acceso y uso seguro del Internet
 
 *Artículo adicionado DOF 20-06-2018*
 
+##### Artículo 101 Bis 3.
+
+El Estado garantizará el acceso y uso seguro del Internet promoviendo políticas de prevención, protección, atención y sanción del ciberacoso y de todas las formas de violencia que causen daño a su intimidad, privacidad, seguridad y/o dignidad realizada mediante el uso de tecnologías de la información y la comunicación, sin afectar los derechos previstos en esta Ley.
+
+*Artículo adicionado DOF 24-12-2024*
+
 ## TÍTULO TERCERO · De las Obligaciones
 
 ### Capítulo Único · De quienes ejercen la Patria Potestad, Tutela o Guarda y Custodia de Niñas, Niños y Adolescentes
@@ -1585,7 +1636,9 @@ III. Asegurar que cursen la educación obligatoria, participar en su proceso edu
 
 IV. Impartir en consonancia con la evolución de sus facultades, dirección y orientación apropiada a niñas, niños y adolescentes, sin que ello pueda justificar limitación, vulneración o restricción alguna en el ejercicio de sus derechos;
 
-V. Asegurar un entorno afectivo, comprensivo y sin violencia para el pleno, armonioso y libre desarrollo de su personalidad;
+V. Asegurar un entorno afectivo, comprensivo y sin violencia para el pleno, armonioso y libre desarrollo de su personalidad, a través de la crianza positiva;
+
+*Fracción reformada DOF 26-03-2024*
 
 VI. Fomentar en niñas, niños y adolescentes la cultura de la paz, la educación cívica, el respeto a todas las personas, así como el cuidado de los bienes propios, de la familia y de la comunidad, y el aprovechamiento de los recursos que se dispongan para su desarrollo integral;
 
@@ -1691,7 +1744,9 @@ V. Orientación y educación apropiada a su edad, encaminadas a lograr un desarr
 
 VI. Disfrutar en su vida cotidiana, del descanso, recreación, juego, esparcimiento y actividades que favorezcan su desarrollo integral;
 
-VII. Servicios de calidad y calidez, por parte de personal capacitado, calificado, apto y suficiente, con formación enfocada en los derechos de la niñez;
+VII. Servicios de calidad y calidez, por parte de personal capacitado, calificado, apto y suficiente, con formación enfocada en los derechos de la niñez y en la crianza positiva;
+
+*Fracción reformada DOF 26-03-2024*
 
 VIII. Las personas responsables y el personal de los centros de asistencia social se abstendrán de realizar actividades que afecten la integridad física y psicológica de niñas, niños y adolescentes. De igual manera, los responsables evitarán que el personal que realice actividades diversas al cuidado de niñas, niños y adolescentes, tenga contacto con éstos;
 
@@ -1787,7 +1842,9 @@ Las autoridades federales, de las entidades federativas, municipales, de las dem
 
 *Párrafo reformado DOF 23-06-2017*
 
-Las políticas públicas emprendidas por dichas autoridades garantizarán el ejercicio de los derechos de niñas, niños y adolescentes, para lo cual deberán observar el interés superior de la niñez y asegurar la asignación prioritaria de recursos en términos de las disposiciones aplicables.
+Las políticas públicas emprendidas por dichas autoridades garantizarán el ejercicio de los derechos de niñas, niños y adolescentes, para lo cual deberán observar el interés superior de la niñez, la perspectiva de género y de derechos humanos, conforme a los estándares internacionales para su protección y asegurar la asignación prioritaria de recursos en términos de las disposiciones aplicables.
+
+*Párrafo reformado DOF 15-01-2026*
 
 #### Sección Primera · De la Distribución de Competencias
 
@@ -1847,9 +1904,17 @@ XXII. Coadyuvar con las instituciones públicas o privadas dedicadas a la atenci
 
 XXIII. Garantizar la protección de los derechos de niñas, niños y adolescentes y asegurar que las violaciones a los mismos sean atendidas de forma preferente por todas las autoridades, en el ámbito de sus respectivas competencias;
 
-XXIV. Desarrollar todos los mecanismos necesarios para el cumplimiento de la presente Ley, y
+XXIV. Desarrollar todos los mecanismos necesarios para el cumplimiento de la presente Ley;
 
-XXV. Garantizar que niñas, niños y adolescentes tengan acceso a agua potable para su consumo e higiene.
+*Fracción reformada DOF 26-03-2024*
+
+XXV. Garantizar que niñas, niños y adolescentes tengan acceso a agua potable para su consumo e higiene, y
+
+*Fracción reformada DOF 26-03-2024*
+
+XXVI. Impulsar acciones para fomentar la crianza positiva dirigidas a quienes ejercen la patria potestad, tutela, guarda, custodia o cualquier persona que incida en el cuidado y atención de niñas, niños y adolescentes.
+
+*Fracción adicionada DOF 26-03-2024*
 
 ##### Artículo 117.
 
@@ -2517,7 +2582,9 @@ En el ámbito federal, constituyen infracciones a la presente Ley:
 
 I. Respecto de servidores públicos federales, personal de instituciones de salud, educación, deportivas o culturales, empleados o trabajadores de establecimientos sujetos al control, administración o coordinación de aquéllas, así como centros de asistencia social o de cualquier otra índole de jurisdicción federal, cuando en el ejercicio de sus funciones o actividades o con motivo de ellas conozcan de la violación de algún derecho a alguna niña, niño o adolescente e indebidamente se abstengan de hacerlo del conocimiento de la autoridad competente en contravención a lo dispuesto en el artículo 12 de esta Ley y demás ordenamientos aplicables;
 
-II. Respecto de servidores públicos federales, personal de instituciones de salud, educación, deportivas o culturales, empleados o trabajadores de establecimientos sujetos al control, administración o coordinación de aquéllas, así como centros de asistencia social o de cualquier otra índole de jurisdicción federal, propicien, toleren o se abstengan de impedir, cualquier tipo de abuso, acoso, agresión, daño, intimidación, violencia, maltrato o perjuicio de que tengan conocimiento, en contra de niñas, niños y adolescentes;
+II. Respecto de servidores públicos federales, personal de instituciones de salud, educación, deportivas o culturales, empleados o trabajadores de establecimientos sujetos al control, administración o coordinación de aquéllas, así como centros de asistencia social o de cualquier otra índole de jurisdicción federal, ejerzan, permitan, propicien, toleren o se abstengan de impedir, cualquier tipo de abuso, acoso, agresión, daño, intimidación, violencia, maltrato o perjuicio de que tengan conocimiento, en contra de niñas, niños y adolescentes;
+
+*Fracción reformada DOF 26-03-2024*
 
 III. Respecto de los concesionarios de radio, televisión, la difusión o transmisión de imágenes, voz o datos que afecten o impidan objetivamente el desarrollo integral de niñas, niños o adolescentes, o que hagan apología del delito, en contravención al artículo 68 de esta Ley y a las disposiciones específicas que regulen la difusión y transmisión de contenidos;
 
@@ -2952,3 +3019,115 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 30 de octubre de 2023.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Pedro Vázquez González, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 5 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de crianza positiva.
+
+*Publicado en el Diario Oficial de la Federación 26 de marzo de 2024*
+
+**Artículo Único.-** Se reforman los artículos 44; 103, fracción V; 109, fracción VII y 148, fracción II; y se adicionan una fracción VII Bis al artículo 4 y una fracción XXVI al artículo 116 de la Ley General de los Derechos de Niñas, Niños y Adolescentes, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Los Congresos de las Entidades Federativas tendrán un plazo de 180 días, contados a partir de la publicación del presente Decreto para realizar las adecuaciones normativas correspondientes de conformidad con lo previsto en el presente Decreto.
+
+**Tercero.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto autorizado para los ejecutores del gasto responsables para el presente ejercicio fiscal y subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos.
+
+Ciudad de México, a 08 de febrero de 2024.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Pedro Vázquez González, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 25 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman la fracción XI del artículo 57 de la Ley General de los Derechos de Niñas, Niños y Adolescentes; y la fracción III del artículo 266 Bis del Código Penal Federal.
+
+*Publicado en el Diario Oficial de la Federación 27 de marzo de 2024*
+
+**Artículo Primero.-** Se reforma el artículo 57, fracción XI de la Ley General de los Derechos de Niñas, Niños y Adolescentes, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 8 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Karina Isabel Garivo Sánchez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se adicionan los artículos 4 y 6 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+*Publicado en el Diario Oficial de la Federación 17 de abril de 2024*
+
+**Artículo Único.-** Se adicionan las fracciones XVII y XVIII, recorriéndose el orden de las subsecuentes, al artículo 4, y las fracciones XVI y XVII al artículo 6 de la Ley General de los Derechos de Niñas, Niños y Adolescentes, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 12 de marzo de 2024.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Karina Isabel Garivo Sánchez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de abril de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan los artículos 57 y 58 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+*Publicado en el Diario Oficial de la Federación 27 de mayo de 2024*
+
+**Artículo Único.-** Se reforma la fracción XIX del artículo 57 y se adiciona una fracción XI al artículo 58 de la Ley General de los Derechos de Niñas, Niños y Adolescentes, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 10 de abril de 2024.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ricardo Velázquez Meza, Secretario.- Dip. Vania Roxana Ávila García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 23 de mayo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 101 Bis 3 a la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de acceso a Internet libre de violencia contra niñas, niños y adolescentes.
+
+*Publicado en el Diario Oficial de la Federación 24 de diciembre de 2024*
+
+**Artículo Único.-** Se adiciona un artículo 101 Bis 3 a la Ley General de los Derechos de Niñas, Niños y Adolescentes, para quedar como sigue:
+
+…….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 12 de diciembre de 2024.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. José Luis Montalvo Luna, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 23 de diciembre de 2024.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; del Código Nacional de Procedimientos Civiles y Familiares; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley General de Desarrollo Social; de la Ley General de Salud; de la Ley General de Educación; de la Ley del Seguro Social; de la Ley de Migración; de la Ley General de los Derechos de Niñas, Niños y Adolescentes; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley de Planeación; de la Ley de Vivienda; de la Ley Federal del Trabajo; de la Ley Federal del Derecho de Autor; de la Ley Federal de Protección a la Propiedad Industrial y de la Ley General de Cultura y Derechos Culturales.
+
+*Publicado en el Diario Oficial de la Federación 15 de enero de 2026*
+
+**Artículo Décimo.-** Se reforman los artículos 1, fracción III; 2, fracciones I y III; 3, primer párrafo; 12; 13, segundo párrafo; 83, primer párrafo; 90 y 114, segundo párrafo y se adicionan una fracción IV al artículo 2; un párrafo tercero al artículo 10, de la Ley General de los Derechos de Niñas, Niños y Adolescentes, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día hábil siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se abroga la Ley del Instituto Nacional de las Mujeres, publicada en el Diario Oficial de la Federación el 12 de enero de 2001, así como todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+**Tercero.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, se entenderán referidas a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias.
+
+**Cuarto.** Las autoridades competentes de la Federación, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, deberán llevar a cabo las adecuaciones legislativas y reglamentarias correspondientes y, en su caso, suscribir los instrumentos necesarios para dar cumplimiento a lo dispuesto en el presente Decreto, en un plazo no mayor a 180 días hábiles.
+
+**Quinto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a los presupuestos aprobados de los ejecutores de gasto correspondientes, por lo que no se autorizarán ampliaciones para el presente ejercicio fiscal o subsecuentes.
+
+**Sexto.** Las reformas al Código Nacional de Procedimientos Civiles y Familiares dispuestas en este Decreto, entrarán en vigor de conformidad con lo dispuesto en el artículo Segundo transitorio del Decreto publicado el 7 de junio de 2023 en el Diario Oficial de la Federación.
+
+**Séptimo.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General para la Igualdad entre Mujeres y Hombres, se entenderán referidas a la Ley General para la Igualdad Sustantiva entre Mujeres y Hombres.
+
+Ciudad de México, a 9 de diciembre de 2025.- Dip. Kenia López Rabadán, Presidenta.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Julieta Villalpando Riquelme, Secretaria.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
