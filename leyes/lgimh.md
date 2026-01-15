@@ -3,23 +3,24 @@ title: Ley General para la Igualdad Sustantiva entre Mujeres y Hombres
 abbreviation: LGIMH
 slug: lgimh
 published_dof: 2006-08-02
-last_reform_dof: 2023-12-29
-articles: 49
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
-archived: https://web.archive.org/web/20240405093752/https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
-source_sha256: 07c49338708159c1aeef014780bccf9f8e0902697f634cbe5ac1f0ca7e72633e
-retrieved: 2024-04-05
+last_reform_dof: 2026-01-15
+articles: 52
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGISMH.doc
+source_sha256: bd8816e24fd0c0a0b9256014ce83886370d5e8d0181013f3fe7906b4b12447b1
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgimh.htm
 history_since: 2006-08-02
 ---
 
-# LEY GENERAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES
+# LEY GENERAL PARA LA IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES
+
+(Antes “Ley General para la Igualdad entre Mujeres y Hombres”)
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 2 de agosto de 2006
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 29-12-2023
+Última reforma publicada DOF 15-01-2026
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -31,7 +32,9 @@ DECRETO
 
 "EL CONGRESO GENERAL DE LOS ESTADOS UNIDOS MEXICANOS, DECRETA:
 
-SE EXPIDE LA LEY GENERAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES.
+SE EXPIDE LA LEY GENERAL PARA LA IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES.
+
+*Denominación de la Ley reformada DOF 15-01-2026*
 
 ## TÍTULO I
 
@@ -39,13 +42,15 @@ SE EXPIDE LA LEY GENERAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES.
 
 #### Artículo 1.
 
-La presente Ley tiene por objeto regular y garantizar la igualdad de oportunidades y de trato entre mujeres y hombres, proponer los lineamientos y mecanismos institucionales que orienten a la Nación hacia el cumplimiento de la igualdad sustantiva en los ámbitos público y privado, promoviendo el empoderamiento de las mujeres, la paridad de género y la lucha contra toda discriminación basada en el sexo. Sus disposiciones son de orden público e interés social y de observancia general en todo el Territorio Nacional.
+La presente Ley tiene por objeto regular y garantizar la igualdad de oportunidades y de trato entre mujeres y hombres, proponer los lineamientos y mecanismos institucionales que orienten a la Nación hacia el cumplimiento de la igualdad sustantiva en los ámbitos público y privado, promoviendo el empoderamiento de las mujeres, la paridad de género y la lucha contra toda discriminación basada en el sexo o género. Sus disposiciones son de orden público e interés social y de observancia general en todo el Territorio Nacional.
 
-*Artículo reformado DOF 14-11-2013, 28-04-2022*
+*Artículo reformado DOF 14-11-2013, 28-04-2022, 15-01-2026*
 
 #### Artículo 2.
 
-Son principios rectores de la presente Ley: la igualdad, la no discriminación, la equidad y todos aquellos contenidos en la Constitución Política de los Estados Unidos Mexicanos.
+Son principios rectores de la presente Ley: la igualdad sustantiva entre mujeres y hombres, la no discriminación, la equidad y todos aquellos contenidos en la Constitución Política de los Estados Unidos Mexicanos.
+
+*Artículo reformado DOF 15-01-2026*
 
 #### Artículo 3.
 
@@ -57,9 +62,9 @@ La trasgresión a los principios y programas que la misma prevé será sancionad
 
 #### Artículo 4.
 
-En lo no previsto en esta Ley, se aplicará en forma supletoria y en lo conducente, las disposiciones de la Ley Federal para Prevenir y Eliminar la Discriminación, la Ley de la Comisión Nacional de los Derechos Humanos, la Ley del Instituto Nacional de las Mujeres, la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, la Ley General de los Derechos de Niñas, Niños y Adolescentes, los instrumentos internacionales ratificados por el Estado mexicano y los demás ordenamientos aplicables en la materia.
+En lo no previsto en esta Ley, se aplicará en forma supletoria y en lo conducente, las disposiciones de la Ley Federal para Prevenir y Eliminar la Discriminación, la Ley de la Comisión Nacional de los Derechos Humanos, la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias, la Ley General de los Derechos de Niñas, Niños y Adolescentes, los instrumentos internacionales ratificados por el Estado mexicano y los demás ordenamientos aplicables en la materia.
 
-*Artículo reformado DOF 21-10-2021*
+*Artículo reformado DOF 21-10-2021, 15-01-2026*
 
 #### Artículo 5.
 
@@ -69,9 +74,15 @@ I. Acciones Afirmativas. Es el conjunto de medidas de carácter temporal correct
 
 *Fracción reformada DOF 14-11-2013*
 
-II. Discriminación. Toda distinción, exclusión o restricción que, basada en el origen étnico o nacional, sexo, edad, discapacidad, condición social o económica, condiciones de salud, embarazo, lengua, religión, opiniones, preferencias sexuales, estado civil o cualquier otra, tenga por efecto impedir o anular el reconocimiento o el ejercicio de los derechos y la igualdad real de oportunidades de las personas;
+I Bis. Brecha salarial de género. Es la diferencia de retribución salarial entre mujeres y hombres por razones de género, respecto a la realización de un trabajo remunerado de igual valor;
 
-*Fracción adicionada DOF 14-11-2013*
+*Fracción adicionada DOF 16-12-2024*
+
+II. Discriminación. Toda distinción, exclusión, restricción o preferencia que por acción u omisión, con intención o sin ella, tenga por objeto o resultado obstaculizar, restringir, impedir, menoscabar o anular el reconocimiento, goce o ejercicio de los derechos humanos, las libertades y la igualdad sustantiva de oportunidades en las esferas social, cultural, educativa, política, institucional, laboral o cualquier otra, incluyendo cualquier acción u omisión que directa o indirectamente provoque o perpetúe la brecha de género en cualquier ámbito. Lo anterior, cuando la distinción, exclusión, restricción o preferencia en esos términos se base en uno o más de los siguientes motivos: el origen étnico o nacional, el color de piel, la cultura, el sexo, el género, la edad, las discapacidades, la condición social, económica, de salud o jurídica, el embarazo, la lengua o el idioma, las creencias religiosas o espirituales, la apariencia y/o condición física, las características genéticas, la situación migratoria, las opiniones, la identidad de género, la orientación sexual, la identidad o filiación política, el estado civil, la situación familiar, las responsabilidades familiares, profesión o actividad laboral, los antecedentes penales o cualquier otro motivo análogo.
+
+También se entenderá como discriminación la homofobia, misoginia, cualquier manifestación de xenofobia, segregación racial, antisemitismo, así como la discriminación racial y otras formas conexas de intolerancia;
+
+*Fracción adicionada DOF 14-11-2013. Reformada DOF 16-12-2024*
 
 III. Discriminación contra la Mujer. Toda distinción, exclusión o restricción basada en el sexo que tenga por objeto o por resultado menoscabar o anular el reconocimiento, goce o ejercicio por la mujer, independientemente de su estado civil, sobre la base de la igualdad del hombre y la mujer, de los derechos humanos y las libertades fundamentales en las esferas política, económica, social, cultural y civil o en cualquier otra esfera;
 
@@ -80,6 +91,10 @@ III. Discriminación contra la Mujer. Toda distinción, exclusión o restricció
 IV. Igualdad de Género. Situación en la cual mujeres y hombres acceden con las mismas posibilidades y oportunidades al uso, control y beneficio de bienes, servicios y recursos de la sociedad, así como a la toma de decisiones en todos los ámbitos de la vida social, económica, política, saludable, cultural y familiar;
 
 *Fracción adicionada DOF 14-11-2013. Reformada DOF 30-03-2022*
+
+IV Bis. Igualdad salarial. Remuneración igual por un trabajo de igual valor, sin distinguir el sexo, el género, la identidad de género, el origen étnico, la orientación sexual, la edad, las discapacidades, la condición social, económica, de salud o jurídica, entre otras;
+
+*Fracción adicionada DOF 16-12-2024*
 
 V. Igualdad Sustantiva. Es el acceso al mismo trato y oportunidades para el reconocimiento, goce o ejercicio de los derechos humanos y las libertades fundamentales;
 
@@ -93,13 +108,17 @@ VII. Transversalidad. Es el proceso que permite garantizar la incorporación de 
 
 *Fracción reformada y recorrida DOF 14-11-2013*
 
-VIII. Sistema Nacional. Sistema Nacional para la Igualdad entre Mujeres y Hombres, y
+VIII. Sistema Nacional. Sistema Nacional para la Igualdad Sustantiva entre Mujeres y Hombres;
 
-*Fracción reformada y recorrida DOF 14-11-2013*
+*Fracción reformada y recorrida DOF 14-11-2013. Reformada DOF 15-01-2026*
 
-IX. Programa Nacional. Programa Nacional para la Igualdad entre Mujeres y Hombres.
+IX. Política Nacional. Política Nacional en Materia de Igualdad Sustantiva entre Mujeres y Hombres;
 
-*Fracción reformada y recorrida DOF 14-11-2013*
+*Fracción reformada y recorrida DOF 14-11-2013. Reformada DOF 15-01-2026*
+
+X. Programa Nacional. Programa Nacional de Proyectos Estratégicos para la Igualdad Sustantiva entre Mujeres y Hombres.
+
+*Fracción adicionada DOF 15-01-2026*
 
 #### Artículo 6.
 
@@ -111,27 +130,39 @@ La igualdad entre mujeres y hombres implica la eliminación de toda forma de dis
 
 #### Artículo 7.
 
-La Federación, los Estados, el Distrito Federal y los Municipios ejercerán sus atribuciones en materia de esta Ley de conformidad con la distribución de competencias previstas en la misma y en otros ordenamientos aplicables a los tres órdenes de gobierno.
+La Federación, las Entidades Federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México, ejercerán sus atribuciones en materia de esta Ley de conformidad con la distribución de competencias previstas en la misma y en otros ordenamientos aplicables a los tres órdenes de gobierno.
+
+*Artículo reformado DOF 15-01-2026*
 
 #### Artículo 8.
 
-La Federación, los Estados, el Distrito Federal y los Municipios establecerán las bases de coordinación para la integración y funcionamiento del Sistema Nacional para la Igualdad entre Mujeres y Hombres.
+La Federación, las Entidades Federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México, establecerán las bases de coordinación para la integración y funcionamiento del Sistema Nacional.
+
+*Artículo reformado DOF 15-01-2026*
 
 #### Artículo 9.
 
-La Federación, a través de la Secretaría que corresponda según la materia de que se trate, o de las instancias administrativas que se ocupen del adelanto de las mujeres, podrá suscribir convenios o acuerdos de coordinación con la coparticipación del Instituto Nacional de las Mujeres, a fin de:
+La Federación, a través de la Secretaría que corresponda según la materia de que se trate, o de las instancias administrativas que se ocupen del adelanto de las mujeres, podrá suscribir convenios o acuerdos de coordinación con la coparticipación de la Secretaría de las Mujeres, a fin de:
 
-I. Fortalecer sus funciones y atribuciones en materia de igualdad;
+*Párrafo reformado DOF 15-01-2026*
+
+I. Fortalecer sus funciones y atribuciones en materia de igualdad sustantiva entre mujeres y hombres;
+
+*Fracción reformada DOF 15-01-2026*
 
 II. Establecer mecanismos de coordinación para lograr la transversalidad de la perspectiva de género en la función pública nacional;
 
-III. Impulsar la vinculación interinstitucional en el marco del Sistema;
+III. Impulsar la vinculación interinstitucional en el marco del Sistema Nacional;
 
-IV. Coordinar las tareas en materia de igualdad mediante acciones especificas y, en su caso, afirmativas que contribuyan a una estrategia nacional, y
+*Fracción reformada DOF 15-01-2026*
 
-V.- Proponer iniciativas y políticas de cooperación para el desarrollo de mecanismos de participación igualitaria de mujeres y hombres, en los ámbitos de la economía, toma de decisiones y en la vida social, deportiva, cultural y civil.
+IV. Coordinar las tareas en materia de igualdad sustantiva entre mujeres y hombres mediante acciones específicas y, en su caso, afirmativas que contribuyan a una estrategia nacional, y
 
-*Fracción reformada DOF 23-04-2018*
+*Fracción reformada DOF 15-01-2026*
+
+V. Proponer iniciativas y políticas de cooperación para el desarrollo de mecanismos de participación igualitaria de mujeres y hombres, en los ámbitos de la economía, toma de decisiones y en la vida familiar, de salud, de cuidados, social, laboral, política, deportiva, cultural y civil.
+
+*Fracción reformada DOF 23-04-2018, 16-12-2024, 15-01-2026*
 
 #### Artículo 10.
 
@@ -147,19 +178,29 @@ Se preverá que en el seguimiento y evaluación de los resultados que se obtenga
 
 Corresponde al Gobierno Federal:
 
-I. Conducir la Política Nacional en Materia de Igualdad entre mujeres y hombres;
+I. Conducir la Política Nacional;
 
-II. Elaborar la Política Nacional en Materia de Igualdad, a fin de cumplir con lo establecido en la presente Ley;
+*Fracción reformada DOF 15-01-2026*
 
-III. Diseñar y aplicar los instrumentos de la Política Nacional en Materia de Igualdad garantizada en esta Ley;
+II. Elaborar la Política Nacional, a fin de cumplir con lo establecido en la presente Ley;
 
-IV. Coordinar las acciones para la transversalidad de la perspectiva de género, así como crear y aplicar el Programa, con los principios que la ley señala;
+*Fracción reformada DOF 15-01-2026*
+
+III. Diseñar y aplicar los instrumentos de la Política Nacional garantizada en esta Ley;
+
+*Fracción reformada DOF 15-01-2026*
+
+IV. Coordinar las acciones para la transversalidad de la perspectiva de género, así como crear y aplicar el Programa Nacional, con los principios que la ley señala;
+
+*Fracción reformada DOF 15-01-2026*
 
 V. Garantizar la igualdad de oportunidades, mediante la adopción de políticas, programas, proyectos e instrumentos compensatorios como acciones afirmativas;
 
 VI. Celebrar acuerdos nacionales e internacionales de coordinación, cooperación y concertación en materia de igualdad de género;
 
-VII. Incorporar en los Presupuestos de Egresos de la Federación la asignación de recursos para el cumplimiento de la Política Nacional en Materia de Igualdad, y
+VII. Incorporar en los Presupuestos de Egresos de la Federación la asignación de recursos para el cumplimiento de la Política Nacional, y
+
+*Fracción reformada DOF 15-01-2026*
 
 VIII. Los demás que esta Ley y otros ordenamientos aplicables le confieren.
 
@@ -167,33 +208,47 @@ VIII. Los demás que esta Ley y otros ordenamientos aplicables le confieren.
 
 Las autoridades de los tres órdenes de gobierno tendrán a su cargo la aplicación de la presente Ley, sin perjuicio de las atribuciones que les correspondan.
 
-### CAPÍTULO TERCERO · DE LOS ESTADOS Y EL DISTRITO FEDERAL
+### CAPÍTULO TERCERO · DE LAS ENTIDADES FEDERATIVAS
+
+*Denominación del Capítulo reformada DOF 15-01-2026*
 
 #### Artículo 14.
 
-Los Congresos de los Estados, con base en sus respectivas Constituciones, y la Asamblea Legislativa del Distrito Federal, con arreglo a su Estatuto de Gobierno, expedirán las disposiciones legales necesarias para promover los principios, políticas y objetivos que sobre la igualdad entre mujeres y hombres prevén la Constitución Política de los Estados Unidos Mexicanos y esta Ley.
+Los Congresos de las Entidades Federativas, con base en sus respectivas Constituciones, expedirán las disposiciones legales necesarias para promover los principios, políticas y objetivos que sobre la igualdad sustantiva entre mujeres y hombres prevén la Constitución Política de los Estados Unidos Mexicanos y esta Ley.
+
+*Artículo reformado DOF 15-01-2026*
 
 #### Artículo 15.
 
-Corresponde a las y los titulares de los Gobiernos Estatales y del Distrito Federal:
+Corresponde a las personas titulares de los Gobiernos de las Entidades Federativas:
 
-I. Conducir la política local en materia de igualdad entre mujeres y hombres;
+*Párrafo reformado DOF 15-01-2026*
 
-I Bis. Incorporar en los presupuestos de egresos de la entidad federativa y del Distrito Federal, la asignación de recursos para el cumplimiento de la política local en materia de igualdad;
+I. Conducir la política local en materia de igualdad sustantiva entre mujeres y hombres;
 
-*Fracción adicionada DOF 06-03-2012*
+*Fracción reformada DOF 15-01-2026*
 
-II. Crear y fortalecer los mecanismos institucionales de promoción y procuración de la igualdad entre mujeres y hombres, mediante las instancias administrativas que, se ocupen del adelanto de las mujeres en los Estados y el Distrito Federal;
+I Bis. Incorporar en los presupuestos de egresos de las Entidades Federativas, la asignación de recursos para el cumplimiento de la política local en materia de igualdad;
+
+*Fracción adicionada DOF 06-03-2012. Reformada DOF 15-01-2026*
+
+II. Crear y fortalecer los mecanismos institucionales de promoción y procuración de la igualdad sustantiva entre mujeres y hombres, mediante las instancias administrativas que se ocupen del adelanto de las mujeres en las Entidades Federativas;
+
+*Fracción reformada DOF 15-01-2026*
 
 III. Elaborar las políticas públicas locales, con una proyección de mediano y largo alcance, debidamente armonizadas con los programas nacionales, dando cabal cumplimiento a la presente Ley, y
 
 IV. Promover, en coordinación con las dependencias de la Administración Pública Federal la aplicación de la presente Ley.
 
-### CAPÍTULO CUARTO · DE LOS MUNICIPIOS
+### CAPÍTULO CUARTO · DE LOS MUNICIPIOS Y DE LAS DEMARCACIONES TERRITORIALES DE LA CIUDAD DE MÉXICO
+
+*Denominación del Capítulo reformada DOF 15-01-2026*
 
 #### Artículo 16.
 
-De conformidad con lo dispuesto en la presente Ley y las leyes locales de la materia, corresponde a los Municipios:
+De conformidad con lo dispuesto en la presente Ley y las leyes locales de la materia, corresponde a los Municipios y a las demarcaciones territoriales de la Ciudad de México:
+
+*Párrafo reformado DOF 15-01-2026*
 
 I. Implementar la política municipal en materia de igualdad entre mujeres y hombres, en concordancia con las políticas Nacional y locales correspondientes;
 
@@ -211,19 +266,21 @@ V. Fomentar la participación social, política y ciudadana dirigida a lograr la
 
 ## TÍTULO III
 
-### CAPÍTULO PRIMERO · DE LA POLÍTICA NACIONAL EN MATERIA DE IGUALDAD
+### CAPÍTULO PRIMERO · DE LA POLÍTICA NACIONAL EN MATERIA DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES
+
+*Denominación del Capítulo reformada DOF 15-01-2026*
 
 #### Artículo 17.
 
-La Política Nacional en Materia de Igualdad entre mujeres y hombres deberá establecer las acciones conducentes a lograr la igualdad sustantiva en el ámbito, económico, político, saludable, social y cultural.
+La Política Nacional deberá establecer las acciones conducentes para lograr la igualdad sustantiva entre mujeres y hombres en los ámbitos familiar, de cuidados, económico, político, de salud, social, laboral y cultural, entre otros.
 
-*Párrafo reformado DOF 30-03-2022*
+*Párrafo reformado DOF 30-03-2022, 16-12-2024, 15-01-2026*
 
 La Política Nacional que desarrolle el Ejecutivo Federal deberá considerar los siguientes lineamientos:
 
-I. Fomentar la igualdad entre mujeres y hombres en todos los ámbitos de la vida; económico, político, saludable, social y cultural;
+I. Fomentar la igualdad entre mujeres y hombres en todos los ámbitos de la vida: familiar, de cuidados, económico, político, de salud, social, laboral y cultural;
 
-*Fracción reformada DOF 30-03-2022*
+*Fracción reformada DOF 30-03-2022, 16-12-2024*
 
 II. Asegurar que la planeación presupuestal incorpore la perspectiva de género, apoye la transversalidad y prevea el cumplimiento de los programas, proyectos y acciones para la igualdad y la paridad entre mujeres y hombres;
 
@@ -243,13 +300,17 @@ VI. Promover la eliminación de estereotipos establecidos en función del sexo;
 
 *Fracción reformada DOF 14-11-2013*
 
-VII. Adoptar las medidas necesarias para la erradicación de la violencia contra las mujeres;
+VII. Adoptar las medidas necesarias para la erradicación de las violencias contra las mujeres;
 
-*Fracción adicionada DOF 14-11-2013*
+*Fracción adicionada DOF 14-11-2013. Reformada DOF 15-01-2026*
 
 VIII. El establecimiento de medidas que aseguren la corresponsabilidad en el trabajo y la vida personal y familiar de las mujeres y hombres;
 
 *Fracción adicionada DOF 14-11-2013*
+
+VIII Bis. El establecimiento de medidas tendientes a erradicar en todos los ámbitos de la vida profesional y laboral la brecha salarial de género;
+
+*Fracción adicionada DOF 16-12-2024*
 
 IX. La utilización de un lenguaje no sexista en el ámbito administrativo y su fomento en la totalidad de las relaciones sociales;
 
@@ -259,33 +320,49 @@ X. En el sistema educativo, la inclusión entre sus fines de la formación en el
 
 *Fracción adicionada DOF 14-11-2013. Reformada DOF 05-12-2014*
 
-XI. Incluir en la formulación, desarrollo y evaluación de políticas, estrategias y programas de salud, los mecanismos para dar atención a las necesidades de mujeres y hombres en materia de salud;
+XI. Incorporar las perspectivas de género, derechos humanos e interseccionalidad en la formulación, desarrollo y evaluación de políticas, estrategias y programas de salud, orientados a atender las necesidades específicas de las mujeres y los hombres, con especial énfasis en la garantía de los derechos sexuales y reproductivos de las mujeres;
 
-*Fracción adicionada DOF 14-11-2013. Reformada DOF 05-12-2014, 23-04-2018*
+*Fracción adicionada DOF 14-11-2013. Reformada DOF 05-12-2014, 23-04-2018, 15-01-2026*
 
 XII. Promover que en las prácticas de comunicación social de las dependencias de la Administración Pública Federal, así como en los medios masivos de comunicación electrónicos e impresos, se eliminen el uso de estereotipos sexistas y discriminatorios e incorporen un lenguaje incluyente;
 
 *Fracción adicionada DOF 05-12-2014. Reformada DOF 23-04-2018, 29-04-2022*
 
-XIII. Fomentar el desarrollo, participación y reconocimiento de las mujeres en las diferentes disciplinas deportivas, así como en la vida deportiva, y
+XIII. Fomentar el desarrollo, participación y reconocimiento de las mujeres en la vida deportiva, así como en las diferentes disciplinas que la integran;
 
-*Fracción adicionada DOF 23-04-2018. Reformada DOF 29-04-2022*
+*Fracción adicionada DOF 23-04-2018. Reformada DOF 29-04-2022, 15-01-2026*
 
-XIV. Fomentar el desarrollo, participación y reconocimiento de las mujeres en la ciencia y la tecnología, así como el desarrollo de investigadoras profesionales.
+XIV. Fomentar el desarrollo, participación y reconocimiento de las mujeres en la ciencia y en la tecnología, así como el desarrollo de investigadoras y científicas;
 
-*Fracción adicionada DOF 29-04-2022*
+*Fracción adicionada DOF 29-04-2022. Reformada DOF 15-01-2026*
 
-### CAPÍTULO SEGUNDO · DE LOS INSTRUMENTOS DE POLÍTICA EN MATERIA DE IGUALDAD ENTRE MUJERES Y HOMBRES
+XV. Fomentar el desarrollo, participación y reconocimiento de las mujeres en las artes y la cultura;
+
+*Fracción adicionada DOF 15-01-2026*
+
+XVI. Fortalecer la participación de las mujeres en el desarrollo sostenible de las comunidades rurales, potenciando el ejercicio pleno de sus derechos en materia agraria y de acceso a los recursos naturales, reconociéndolas como actoras estratégicas en los procesos de planeación, organización y toma de decisiones comunitarias, y
+
+*Fracción adicionada DOF 15-01-2026*
+
+XVII. Fomentar, en coordinación con los tres órdenes de gobierno, mecanismos que garanticen el derecho a un medio ambiente sano para el desarrollo y bienestar de las mujeres, adolescentes, niñas, niños, con especial atención en el acceso al agua y saneamiento.
+
+*Fracción adicionada DOF 15-01-2026*
+
+### CAPÍTULO SEGUNDO · DE LOS INSTRUMENTOS DE POLÍTICA EN MATERIA DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES
+
+*Denominación del Capítulo reformada DOF 15-01-2026*
 
 #### Artículo 18.
 
-Son instrumentos de la Política Nacional en Materia de Igualdad entre mujeres y hombres, los siguientes:
+Son instrumentos de la Política Nacional en Materia de Igualdad Sustantiva entre Mujeres y Hombres, los siguientes:
 
-I. El Sistema Nacional para la Igualdad entre Mujeres y Hombres;
+I. El Sistema Nacional para la Igualdad Sustantiva entre Mujeres y Hombres;
 
-II. El Programa Nacional para la Igualdad entre Mujeres y Hombres, y
+II. Programa Nacional de Proyectos Estratégicos para la Igualdad Sustantiva entre Mujeres y Hombres, y
 
-III. La Observancia en materia de Igualdad entre Mujeres y Hombres.
+III. La Observancia en materia de Igualdad Sustantiva entre Mujeres y Hombres.
+
+*Artículo reformado DOF 15-01-2026*
 
 #### Artículo 19.
 
@@ -297,31 +374,97 @@ El Ejecutivo Federal es el encargado de la aplicación del Sistema y el Programa
 
 #### Artículo 21.
 
-El Instituto Nacional de las Mujeres, a través de su Junta de Gobierno, sin menoscabo de las atribuciones que le confiere la Ley especifica que lo rige, tendrá a su cargo la coordinación del Sistema, así como la determinación de lineamientos para el establecimiento de políticas públicas en materia de igualdad, y las demás que sean necesarias para cumplir con los objetivos de la presente Ley.
+La Secretaría de las Mujeres, sin menoscabo de las atribuciones que le confieren la Ley Orgánica de la Administración Pública Federal, su reglamento interior y demás normativa aplicable, tendrá a su cargo la coordinación del Sistema Nacional, así como la determinación de acciones y estrategias para el establecimiento de políticas públicas en materia de igualdad sustantiva entre mujeres y hombres y de género, y las demás que sean necesarias para cumplir con los objetivos de la presente Ley.
+
+*Artículo reformado DOF 15-01-2026*
 
 #### Artículo 22.
 
 De acuerdo con lo establecido por el Artículo 6, Fracción XIV Bis de la Ley de la Comisión Nacional de los Derechos Humanos, ésta es la encargada de la observancia en el seguimiento, evaluación y monitoreo de la Política Nacional en Materia de Igualdad entre mujeres y hombres.
 
-### CAPÍTULO TERCERO · DEL SISTEMA NACIONAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES
+### CAPÍTULO TERCERO · DEL SISTEMA NACIONAL PARA LA IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES
+
+*Denominación del Capítulo reformada DOF 15-01-2026*
 
 #### Artículo 23.
 
-El Sistema Nacional para la Igualdad entre Mujeres y Hombres, es el conjunto orgánico y articulado de estructuras, relaciones funcionales, métodos y procedimientos que establecen las dependencias y las entidades de la Administración Pública Federal entre sí, con las organizaciones de los diversos grupos sociales y con las autoridades de los Estados, el Distrito Federal y los Municipios, a fin de efectuar acciones de común acuerdo destinadas a la promoción y procuración de la igualdad entre mujeres y hombres.
+El Sistema Nacional es el conjunto orgánico y articulado de estructuras, relaciones funcionales, métodos y procedimientos que establecen las dependencias y las entidades de la Administración Pública Federal entre sí, con las organizaciones de los diversos grupos sociales y con las autoridades de las Entidades Federativas, los Municipios, y las demarcaciones territoriales de la Ciudad de México, a fin de efectuar acciones de común acuerdo orientadas a la promoción, respeto, protección y garantía de la igualdad sustantiva entre mujeres y hombres.
+
+*Artículo reformado DOF 15-01-2026*
 
 #### Artículo 24.
 
-El Instituto Nacional de las Mujeres coordinará, a través de su Junta de Gobierno, las acciones que el Sistema Nacional genere, sin perjuicio de las atribuciones y funciones contenidas en su ordenamiento, y expedirá las reglas para la organización y el funcionamiento del mismo, así como las medidas para vincularlo con otros de carácter nacional o local.
+La Secretaría de las Mujeres coordinará y promoverá la ejecución de las acciones que deriven de los acuerdos del Sistema Nacional, sin perjuicio de las atribuciones y funciones contenidas en su ordenamiento, y expedirá las reglas para su organización y funcionamiento, así mismo adoptará las medidas para vincularlo con otros sistemas de carácter nacional o local.
+
+*Artículo reformado DOF 15-01-2026*
+
+#### Artículo 24 Bis.
+
+El Sistema Nacional contará con un Pleno integrado por las siguientes autoridades, quienes tendrán derecho de voz y voto:
+
+I. La persona titular de la Secretaría de las Mujeres, en quien recaerá la Presidencia del Sistema Nacional;
+
+II. Las personas titulares de las Secretarías de Estado, la Oficina de la Presidencia de la República y de la Consejería Jurídica del Ejecutivo Federal;
+
+III. Las personas titulares del Instituto Mexicano del Seguro Social, del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, de Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar, del Sistema Nacional para el Desarrollo Integral de la Familia, del Instituto Mexicano de la Juventud, del Consejo Nacional para el Desarrollo y la Inclusión de las Personas con Discapacidad, del Consejo Nacional para Prevenir la Discriminación, del Instituto Nacional de las Personas Adultas Mayores, del Instituto para Devolverle al Pueblo lo Robado y del Instituto Nacional de los Pueblos Indígenas, y
+
+IV. Las personas titulares de los poderes ejecutivos de las Entidades Federativas, como representantes de cada Sistema Estatal para la Igualdad Sustantiva entre Mujeres y Hombres.
+
+La persona titular de la Secretaría de las Mujeres propondrá al pleno la designación de la persona que fungirá como encargada de la Secretaria Ejecutiva del Sistema Nacional.
+
+En caso de ausencia de las personas titulares del Poder Ejecutivo de las Entidades Federativas, la suplencia corresponderá a las personas titulares de las instancias administrativas que se ocupen del adelanto de las mujeres en la entidad federativa respectiva.
+
+Las demás personas titulares integrantes del Sistema Nacional deberán ser suplidas en sus ausencias por la persona servidora pública que para tal efecto designen, la cual deberá tener un nivel jerárquico inmediato inferior a estas.
+
+*Artículo adicionado DOF 15-01-2026*
+
+#### Artículo 24 Ter.
+
+Con la finalidad de coadyuvar e instrumentar estrategias para la implementación integral de la Política Nacional, se incorporan como invitadas permanentes del Sistema Nacional, únicamente con derecho de voz, a las siguientes personas:
+
+I. Una persona representante de la Comisión Nacional de los Derechos Humanos;
+
+II. Una persona representante de la Suprema Corte de Justicia de la Nación;
+
+III. Una persona representante del Tribunal Federal de Justicia Administrativa;
+
+IV. La persona diputada que presida la Comisión de Igualdad de Género de la Cámara de Diputados;
+
+V. La persona senadora que presida la Comisión para la Igualdad de Género del Senado de la República;
+
+VI. Una persona representante del Instituto Nacional Electoral;
+
+VII. Una persona representante de la Fiscalía General de la República, y
+
+VIII. Una persona representante del Instituto Nacional de Estadística y Geografía.
+
+Las personas invitadas permanentes del Sistema Nacional deberán ser suplidas en sus ausencias por la persona servidora pública que para tal efecto designen, la cual deberá tener un nivel jerárquico inmediato inferior a éstas.
+
+Deberá notificarse por escrito y mediante oficio suscrito por las personas titulares de las instituciones citadas en el presente artículo y especificar el nombre y cargo de quien representará a su institución en calidad de persona invitada permanente del Sistema Nacional, quien deberá estar facultada para participar, opinar y generar acuerdos a nombre de la institución que representa en el Sistema Nacional. Dicha notificación, deberá efectuarse a través de los medios de comunicación oficiales que determine la Secretaría Ejecutiva.
+
+*Artículo adicionado DOF 15-01-2026*
+
+#### Artículo 24 Quáter.
+
+La persona titular de la Secretaría de las Mujeres podrá proponer al pleno del Sistema Nacional, entre otras cosas, la creación de comisiones temáticas a partir de proyectos estratégicos alineados al Plan Nacional de Desarrollo y al Programa Nacional.
+
+*Artículo adicionado DOF 15-01-2026*
 
 #### Artículo 25.
 
-A la Junta de Gobierno del Instituto Nacional de las Mujeres corresponderá:
+A la Secretaría de las Mujeres corresponderá:
 
-I. Proponer los lineamientos para la Política Nacional en los términos de las leyes aplicables y de conformidad con lo dispuesto por el Ejecutivo Federal;
+*Párrafo reformado DOF 15-01-2026*
+
+I. Establecer, conducir y supervisar la implementación y seguimiento de la Política Nacional en los términos de las leyes aplicables y de conformidad con lo dispuesto por el Ejecutivo Federal en el Plan Nacional de Desarrollo;
+
+*Fracción reformada DOF 15-01-2026*
 
 II. Coordinar los programas de igualdad entre mujeres y hombres de las dependencias y entidades de la Administración Pública Federal, así como los agrupamientos por funciones y programas afines que, en su caso, se determinen;
 
-III. Promover, coordinar y realizar la revisión de programas y servicios en materia de igualdad;
+III. Promover, coordinar y realizar la revisión de programas y servicios en materia de igualdad sustantiva entre mujeres y hombres;
+
+*Fracción reformada DOF 15-01-2026*
 
 IV. Determinar la periodicidad y características de la información que deberán proporcionar las dependencias y entidades de la Administración Pública Federal, con sujeción a las disposiciones generales aplicables;
 
@@ -337,9 +480,9 @@ VIII. Las demás, que se requieran para el cumplimiento de los objetivos del Sis
 
 El Sistema Nacional tiene los siguientes objetivos:
 
-I. Promover la igualdad entre mujeres y hombres y contribuir a la erradicación de todo tipo de discriminación; sin distinción de ningún tipo, en los términos del último párrafo del artículo 1o. de la Constitución Política de los Estados Unidos Mexicanos;
+I. Promover la igualdad sustantiva entre mujeres y hombres y contribuir a la erradicación de todo tipo de discriminación; sin distinción de ningún tipo, en los términos del último párrafo del artículo 1o. y artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos;
 
-*Fracción reformada DOF 30-03-2022*
+*Fracción reformada DOF 30-03-2022, 16-12-2024, 15-01-2026*
 
 II. Contribuir al adelanto de las mujeres;
 
@@ -347,9 +490,9 @@ III. Coadyuvar a la modificación de estereotipos que discriminan y fomentan la 
 
 *Fracción reformada DOF 28-04-2022*
 
-IV. Promover el desarrollo de programas y servicios que fomenten la igualdad entre mujeres y hombres, y
+IV. Promover el desarrollo de programas y servicios que fomenten la igualdad sustantiva entre mujeres y hombres, y
 
-*Fracción reformada DOF 28-04-2022*
+*Fracción reformada DOF 28-04-2022, 15-01-2026*
 
 V. Dar seguimiento a la implementación del principio constitucional de paridad de género; y en tal virtud deberá presentar un informe anual de los avances en la materia.
 
@@ -357,9 +500,11 @@ V. Dar seguimiento a la implementación del principio constitucional de paridad 
 
 #### Artículo 27.
 
-Los gobiernos de los Estados y del Distrito Federal coadyuvarán, en el ámbito de sus respectivas competencias y en los términos de los acuerdos de coordinación que celebren con el Instituto o, en su caso, con las dependencias o entidades de la Administración Pública Federal, a la consolidación y funcionamiento del Sistema Nacional.
+Los gobiernos de las Entidades Federativas coadyuvarán, en el ámbito de sus respectivas competencias y en los términos de los acuerdos de coordinación que celebren con la Secretaría de las Mujeres o, en su caso, con las dependencias o entidades de la Administración Pública Federal, a la consolidación y funcionamiento del Sistema Nacional.
 
-Así mismo, planearán, organizarán y desarrollarán en sus respectivas circunscripciones territoriales, sistemas estatales de igualdad entre mujeres y hombres, procurando su participación programática en el Sistema Nacional.
+Así mismo, planearán, organizarán y desarrollarán en sus respectivas circunscripciones territoriales, sistemas estatales de igualdad sustantiva entre mujeres y hombres, procurando su participación programática en el Sistema Nacional.
+
+*Artículo reformado DOF 15-01-2026*
 
 #### Artículo 28.
 
@@ -369,17 +514,23 @@ I. Definición de las responsabilidades que asuman las y los integrantes de los 
 
 II. Determinación de las acciones de orientación, estímulo y apoyo que dichos sectores llevarán a cabo en coordinación con las instituciones correspondientes.
 
-### CAPÍTULO CUARTO · DEL PROGRAMA NACIONAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES
+### CAPÍTULO CUARTO · DEL PROGRAMA NACIONAL DE PROYECTOS ESTRATÉGICOS PARA LA IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES
+
+*Denominación del Capítulo reformada DOF 15-01-2026*
 
 #### Artículo 29.
 
-El Programa Nacional para la Igualdad entre Mujeres y Hombres será propuesto por el Instituto Nacional de las Mujeres y tomará en cuenta las necesidades de los Estados, el Distrito Federal y los Municipios, así como las particularidades de la desigualdad en cada región. Este Programa deberá integrarse al Plan Nacional de Desarrollo así como a los programas sectoriales, institucionales y especiales a que se refiere la Ley de Planeación.
+El Programa Nacional de Proyectos Estratégicos para la Igualdad Sustantiva entre Mujeres y Hombres será propuesto por la Secretaría de las Mujeres y tomará en cuenta las necesidades de las mujeres, las adolescentes y las niñas; así mismo considerará las brechas de desigualdad entre mujeres y hombres en las Entidades Federativas, en los Municipios, y en las demarcaciones territoriales de la Ciudad de México, incorporando las particularidades territoriales y culturales, con énfasis en los grupos de población con mayor rezago social y económico. Este Programa Nacional deberá estar alineado al Plan Nacional de Desarrollo, así como a los programas sectoriales, institucionales y especiales a que se refiere la Ley de Planeación.
 
-Los programas que elaboren los gobiernos de los Estados y del Distrito Federal, con visión de mediano y largo alcance, indicarán los objetivos, estrategias y líneas de acción prioritarias, tomando en cuenta los criterios e instrumentos de la Política Nacional de igualdad en congruencia con los programas nacionales.
+Los programas que elaboren los gobiernos de las Entidades Federativas, con visión de mediano y largo alcance, indicarán los objetivos, estrategias y líneas de acción prioritarias, tomando en cuenta los criterios e instrumentos de la Política Nacional en congruencia con los programas nacionales.
+
+*Artículo reformado DOF 15-01-2026*
 
 #### Artículo 30.
 
-El Instituto Nacional de las Mujeres deberá revisar el Programa Nacional cada tres años.
+La Secretaría de las Mujeres deberá revisar el avance y el impacto del Programa Nacional cada dos años, para ajustar, ampliar y reformular el mismo.
+
+*Artículo reformado DOF 15-01-2026*
 
 #### Artículo 31.
 
@@ -387,11 +538,15 @@ Los informes anuales del Ejecutivo Federal deberán contener el estado que guard
 
 ## TÍTULO IV
 
-### CAPÍTULO PRIMERO · DE LOS OBJETIVOS Y ACCIONES DE LA POLÍTICA NACIONAL DE IGUALDAD ENTRE MUJERES Y HOMBRES
+### CAPÍTULO PRIMERO · DE LOS OBJETIVOS Y ACCIONES DE LA POLÍTICA NACIONAL DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES
+
+*Denominación del Capítulo reformada DOF 15-01-2026*
 
 #### Artículo 32.
 
-La Política Nacional a que se refiere el Título III de la presente Ley, definida en el Programa Nacional y encauzada a través del Sistema Nacional, deberá desarrollar acciones interrelacionadas para alcanzar los objetivos que deben marcar el rumbo de la igualdad entre mujeres y hombres, conforme a los objetivos operativos y acciones especificas a que se refiere este título.
+La Política Nacional a que se refiere el Título III de la presente Ley, definida en el Programa Nacional y encauzada a través del Sistema Nacional, deberá desarrollar acciones interrelacionadas para alcanzar los objetivos que deben marcar el rumbo de la igualdad sustantiva entre mujeres y hombres, conforme a los objetivos operativos y acciones específicas a que se refiere este Título.
+
+*Artículo reformado DOF 15-01-2026*
 
 ### CAPÍTULO SEGUNDO · DE LA IGUALDAD ENTRE MUJERES Y HOMBRES EN LA VIDA ECONÓMICA NACIONAL
 
@@ -409,9 +564,9 @@ III. Impulsar liderazgos igualitarios;
 
 *Fracción reformada DOF 14-11-2013, 14-06-2018*
 
-IV. Establecimiento de medidas para fortalecer el acceso de las mujeres al empleo y la aplicación efectiva del principio de igualdad de trato y no discriminación en las condiciones de trabajo entre mujeres y hombres, y
+IV. Diseño, implementación, ejecución y evaluación de políticas públicas y medidas para fortalecer el acceso de las mujeres al empleo y la aplicación efectiva del principio de igualdad de trato y no discriminación en las condiciones de trabajo entre mujeres y hombres, para eliminar la brecha de género, en especial la salarial en los sectores público, privado y social, y
 
-*Fracción adicionada DOF 14-11-2013. Reformada DOF 14-06-2018*
+*Fracción adicionada DOF 14-11-2013. Reformada DOF 14-06-2018, 16-12-2024*
 
 V. Promover la igualdad de oportunidades entre mujeres y hombres en el uso y aprovechamiento de los derechos reales de propiedad, así como el uso, goce y disfrute de la tierra, su participación en el desarrollo rural y en sus beneficios.
 
@@ -419,15 +574,19 @@ V. Promover la igualdad de oportunidades entre mujeres y hombres en el uso y apr
 
 #### Artículo 34.
 
-Para los efectos de lo previsto en el artículo anterior, las autoridades correspondientes garantizarán el principio de igualdad sustantiva entre mujeres y hombres en el ámbito del empleo, así como el derecho fundamental a la no discriminación de aquellas en las ofertas laborales, en la formación y promoción profesional, en las condiciones de trabajo, incluidas las retributivas, y en la afiliación y participación en las organizaciones sindicales, empresariales o en cualquier organización cuyos miembros ejerzan una profesión concreta, para lo cual desarrollarán las siguientes acciones:
+Para los efectos de lo previsto en el artículo anterior, las autoridades correspondientes en coordinación con la Secretaría de las Mujeres garantizarán el principio de igualdad sustantiva entre mujeres y hombres en el ámbito del empleo, así como el derecho fundamental a la no discriminación de aquellas en las ofertas laborales, en la formación y promoción profesional, en las condiciones de trabajo, incluidas las retributivas, y en la afiliación y participación en las organizaciones sindicales, empresariales o en cualquier organización cuyos miembros ejerzan una profesión concreta, para lo cual desarrollarán las siguientes acciones:
 
-*Párrafo reformado DOF 14-11-2013*
+*Párrafo reformado DOF 14-11-2013, 16-12-2024*
 
-I. Promover la revisión de los sistemas fiscales para reducir los factores que relegan la incorporación de las personas al mercado de trabajo, en razón de su sexo;
+I. Promover la revisión de los sistemas fiscales para reducir los factores que relegan la incorporación de las personas al mercado de trabajo, en razón de su sexo o género y la brecha salarial de género;
+
+*Fracción reformada DOF 16-12-2024*
 
 II. Fomentar la incorporación a la educación y formación de las personas que en razón de su sexo están relegadas;
 
-III. Fomentar el acceso al trabajo de las personas que en razón de su sexo están relegadas de puestos directivos, especialmente;
+III. Fomentar el acceso al trabajo de las personas que debido a su sexo o género están relegadas de puestos directivos, para contribuir a disminuir y erradicar la brecha salarial de género;
+
+*Fracción reformada DOF 16-12-2024*
 
 IV. Apoyar el perfeccionamiento y la coordinación de los sistemas estadísticos nacionales, para un mejor conocimiento de las cuestiones relativas a la igualdad entre mujeres y hombres en la estrategia nacional laboral;
 
@@ -437,7 +596,9 @@ VI. Financiar las acciones de información y concientización destinadas a fomen
 
 VII. Vincular todas las acciones financiadas para el adelanto de las mujeres;
 
-VIII. Evitar la segregación de las personas por razón de su sexo, del mercado de trabajo;
+VIII. Reducir y erradicar la brecha salarial y la segregación de las personas por razón de su sexo o género, del mercado de trabajo;
+
+*Fracción reformada DOF 16-12-2024*
 
 IX. Diseñar y aplicar lineamientos que aseguren la igualdad en la contratación del personal en la administración pública;
 
@@ -462,6 +623,10 @@ d) Las demás consideraciones en materia de salubridad, protección y prevenció
 *Inciso reformado DOF 14-06-2018*
 
 *Fracción reformada DOF 14-11-2013, 10-11-2014*
+
+XI Bis. Expedir Certificados de Igualdad Laboral de Género y No Discriminación y operar un padrón nacional de centros de trabajo certificados en materia de igualdad laboral y no discriminación, en los términos de la normatividad aplicable;
+
+*Fracción adicionada DOF 16-12-2024*
 
 XII. Promover condiciones de trabajo que eviten el acoso sexual y su prevención por medio de la elaboración y difusión de códigos de buenas prácticas, campañas informativas o acciones de formación, y
 
@@ -541,11 +706,11 @@ IV. Integrar el principio de igualdad en el ámbito de la protección social;
 
 VI (sic DOF 02-08-2006). Impulsar acciones que aseguren la igualdad de acceso de mujeres y de hombres a la alimentación, la educación y la salud, y
 
-VII (sic DOF 04-06-2015). Promover campañas nacionales permanentes de concientización para mujeres y hombres sobre su participación equitativa en la atención de las personas dependientes de ellos.
+VII (sic DOF 15-01-2026). Promover campañas nacionales, estrategias y programas culturales que difundan los beneficios de la corresponsabilidad entre mujeres y hombres en las labores domésticas y en el cuidado de las personas dependientes de ellos.
 
-El contenido de la publicidad gubernamental o institucional a través de la cual se difundan las campañas a que se refiere esta fracción, deberá estar desprovisto de estereotipos establecidos en función del sexo de las personas.
+El contenido de la publicidad gubernamental o institucional a través de la cual se difundan las campañas a que se refiere esta fracción, deberá estar desprovisto de estereotipos de género.
 
-*Fracción reformada DOF 04-06-2015*
+*Fracción reformada DOF 04-06-2015, 15-01-2026*
 
 ### CAPÍTULO QUINTO · DE LA IGUALDAD ENTRE MUJERES Y HOMBRES EN LA VIDA CIVIL
 
@@ -591,7 +756,9 @@ XI (sic DOF 24-03-2016). Contribuir a un reparto más equilibrado de las respons
 
 #### Artículo 41.
 
-Será objetivo de la Política Nacional la eliminación de los estereotipos que fomentan la discriminación y la violencia contra las mujeres.
+Será objetivo de la Política Nacional la eliminación de los estereotipos de género que fomentan la discriminación y las violencias hacia las mujeres.
+
+*Artículo reformado DOF 15-01-2026*
 
 #### Artículo 42.
 
@@ -615,9 +782,9 @@ V. Velar por que los medios de comunicación transmitan una imagen igualitaria p
 
 *Fracción adicionada DOF 14-11-2013. Reformada DOF 04-06-2015*
 
-VI. Vigilar que el contenido de la publicidad gubernamental o institucional a través de la cual se difundan las campañas a que se refiere esta Ley esté desprovisto de estereotipos establecidos en función del sexo de las personas.
+VI. Vigilar que el contenido de la publicidad gubernamental o institucional a través de la cual se difundan las campañas a que se refiere esta Ley esté desprovisto de estereotipos de género que refuercen o naturalicen la distinción, exclusión o restricción de derechos o libertades.
 
-*Fracción adicionada DOF 04-06-2015*
+*Fracción adicionada DOF 04-06-2015. Reformada DOF 15-01-2026*
 
 ### CAPÍTULO SÉPTIMO · DEL DERECHO A LA INFORMACIÓN Y LA PARTICIPACIÓN SOCIAL EN MATERIA DE IGUALDAD ENTRE MUJERES Y HOMBRES
 
@@ -627,7 +794,9 @@ Toda persona tendrá derecho a que las autoridades y organismos públicos pongan
 
 #### Artículo 44.
 
-El Ejecutivo Federal, por conducto del Sistema, de acuerdo a sus atribuciones, promoverá la participación de la sociedad en la planeación, diseño, aplicación y evaluación de los programas e instrumentos de la política de igualdad entre mujeres y hombres a que se refiere esta Ley.
+El Ejecutivo Federal, por conducto del Sistema Nacional, de acuerdo a sus atribuciones, promoverá la participación de la sociedad en la planeación, diseño, aplicación y evaluación de los programas e instrumentos de la Política Nacional a que se refiere esta Ley.
+
+*Artículo reformado DOF 15-01-2026*
 
 #### Artículo 45.
 
@@ -635,13 +804,17 @@ Los acuerdos y convenios que en materia de igualdad celebren el Ejecutivo y sus 
 
 ## TÍTULO V
 
-### CAPÍTULO PRIMERO · DE LA OBSERVANCIA EN MATERIA DE IGUALDAD ENTRE MUJERES Y HOMBRES
+### CAPÍTULO PRIMERO · DE LA OBSERVANCIA EN MATERIA DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES
+
+*Denominación del Capítulo reformada DOF 15-01-2026*
 
 #### Artículo 46.
 
-De acuerdo con lo establecido en el artículo 22 de esta ley, la Comisión Nacional de los Derechos Humanos es la encargada de la observancia en el seguimiento, evaluación y monitoreo de la política nacional en materia de igualdad entre mujeres y hombres.
+De acuerdo con lo establecido en el artículo 22 de esta Ley, la Comisión Nacional de los Derechos Humanos es la encargada de la observancia en el seguimiento, evaluación y monitoreo de la Política Nacional.
 
-Tiene por objeto la construcción de un sistema de información con capacidad para conocer la situación que guarda la igualdad entre hombres y mujeres, y el efecto de las políticas públicas aplicadas en esta materia.
+Tiene por objeto la construcción de un sistema de información con capacidad para conocer la situación que guarda la igualdad sustantiva entre hombres y mujeres, y el efecto de las políticas públicas aplicadas en esta materia.
+
+*Artículo reformado DOF 15-01-2026*
 
 #### Artículo 47.
 
@@ -649,15 +822,25 @@ La observancia deberá ser realizada por personas de reconocida trayectoria y es
 
 #### Artículo 48.
 
-La Observancia en materia de igualdad entre Mujeres y Hombres consistirá en:
+La Observancia en materia de igualdad sustantiva entre Mujeres y Hombres consistirá en:
 
-I. Recibir información sobre medidas y actividades que ponga en marcha la administración pública en materia de igualdad entre mujeres y hombres;
+*Párrafo reformado DOF 15-01-2026*
 
-II. Evaluar el impacto en la sociedad de las políticas y medidas que afecten a los hombres y a las mujeres en materia de igualdad;
+I. Recibir información sobre medidas y actividades que ponga en marcha la administración pública en materia de igualdad sustantiva entre mujeres y hombres;
 
-III. Proponer la realización de estudios e informes técnicos de diagnóstico sobre la situación de las mujeres y hombres en materia de igualdad;
+*Fracción reformada DOF 15-01-2026*
 
-IV. Difundir información sobre los diversos aspectos relacionados con la igualdad entre mujeres y hombres, y
+II. Evaluar el impacto en la sociedad de las políticas y medidas que afecten a los hombres y a las mujeres en materia de igualdad sustantiva;
+
+*Fracción reformada DOF 15-01-2026*
+
+III. Proponer la realización de estudios e informes técnicos de diagnóstico sobre la situación de las mujeres y hombres en materia de igualdad sustantiva;
+
+*Fracción reformada DOF 15-01-2026*
+
+IV. Difundir información sobre los diversos aspectos relacionados con la igualdad sustantiva entre mujeres y hombres, y
+
+*Fracción reformada DOF 15-01-2026*
 
 V. Las demás que sean necesarias para cumplir los objetivos de esta Ley.
 
@@ -944,3 +1127,51 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 14 de noviembre de 2023.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 27 de diciembre de 2023.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres, de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia y del Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 16 de diciembre de 2024*
+
+**Artículo Primero.-** Se reforman los artículos 5, fracción II; 9, fracción V; 17, párrafo primero y fracción I; 26, fracción I; 33, fracción IV; 34, párrafo primero, fracciones I, III y VIII, y se adicionan las fracciones I Bis y IV Bis al artículo 5; la fracción VIII Bis al artículo 17 y, la fracción XI Bis al artículo 34 de la Ley General para la Igualdad entre Mujeres y Hombres, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Las atribuciones señaladas en el presente Decreto conferidas a la Secretaría de las Mujeres entrarán en vigor hasta que la reforma a la Ley Orgánica de la Administración Pública Federal que crea dicha Secretaría surtan sus efectos legales y cobren vigencia.
+
+**Tercero.-** Las reformas al Código Nacional de Procedimientos Civiles y Familiares dispuestas en este Decreto entrarán en vigor de conformidad con lo dispuesto en el artículo Segundo transitorio del Decreto publicado el 7 de junio de 2023 en el Diario Oficial de la Federación.
+
+Ciudad de México, a 11 de diciembre de 2024.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. José Luis Montalvo Luna, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 16 de diciembre de 2024.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; del Código Nacional de Procedimientos Civiles y Familiares; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley General de Desarrollo Social; de la Ley General de Salud; de la Ley General de Educación; de la Ley del Seguro Social; de la Ley de Migración; de la Ley General de los Derechos de Niñas, Niños y Adolescentes; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley de Planeación; de la Ley de Vivienda; de la Ley Federal del Trabajo; de la Ley Federal del Derecho de Autor; de la Ley Federal de Protección a la Propiedad Industrial y de la Ley General de Cultura y Derechos Culturales.
+
+*Publicado en el Diario Oficial de la Federación el 15 de enero de 2026*
+
+**Artículo Primero.-** Se reforman la denominación de la Ley General para la Igualdad entre Mujeres y Hombres, los artículos 1; 2; 4; 5, fracciones VIII y actual IX; 7; 8; 9, primer párrafo y fracciones I, III, IV y V; 12, fracciones I, II, III, IV y VII; la denominación del Capítulo Tercero del Título II; 14; 15, primer párrafo y fracciones I, I Bis y II; la denominación del Capítulo Cuarto del Título II; 16, primer párrafo; la denominación del Capítulo Primero del Título III; 17, primer párrafo y, segundo párrafo, fracciones VII, XI, XIII y XIV; la denominación del Capítulo Segundo del Título III; 18; 21; la denominación del Capítulo Tercero del Título III; 23; 24; 25, en su párrafo y fracciones I y III; 26, fracciones I y IV; 27; la denominación del Capítulo Cuarto del Título III; 29; 30; la denominación del Capítulo Primero del Título IV; 32; 38, fracción VII y último párrafo; 41; 42, fracción VI; 44; la denominación del Capítulo Primero del Título V; 46 y 48, párrafo primero y fracciones I, II, III y IV; y se adicionan una fracción X al artículo 5; las fracciones XV, XVI y XVII al artículo 17 y los artículos 24 Bis; 24 Ter y 24 Quáter, de la Ley General para la Igualdad entre Mujeres y Hombres, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día hábil siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se abroga la Ley del Instituto Nacional de las Mujeres, publicada en el Diario Oficial de la Federación el 12 de enero de 2001, así como todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+**Tercero.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, se entenderán referidas a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias.
+
+**Cuarto.** Las autoridades competentes de la Federación, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, deberán llevar a cabo las adecuaciones legislativas y reglamentarias correspondientes y, en su caso, suscribir los instrumentos necesarios para dar cumplimiento a lo dispuesto en el presente Decreto, en un plazo no mayor a 180 días hábiles.
+
+**Quinto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a los presupuestos aprobados de los ejecutores de gasto correspondientes, por lo que no se autorizarán ampliaciones para el presente ejercicio fiscal o subsecuentes.
+
+**Sexto.** Las reformas al Código Nacional de Procedimientos Civiles y Familiares dispuestas en este Decreto, entrarán en vigor de conformidad con lo dispuesto en el artículo Segundo transitorio del Decreto publicado el 7 de junio de 2023 en el Diario Oficial de la Federación.
+
+**Séptimo.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General para la Igualdad entre Mujeres y Hombres, se entenderán referidas a la Ley General para la Igualdad Sustantiva entre Mujeres y Hombres.
+
+Ciudad de México, a 9 de diciembre de 2025.- Dip. Kenia López Rabadán, Presidenta.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Julieta Villalpando Riquelme, Secretaria.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
