@@ -3,12 +3,11 @@ title: Ley General de Desarrollo Social
 abbreviation: LGDS
 slug: lgds
 published_dof: 2004-01-20
-last_reform_dof: 2024-04-01
-articles: 85
+last_reform_dof: 2026-01-15
+articles: 87
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDS.doc
-archived: https://web.archive.org/web/20240529065229/http://www.diputados.gob.mx/LeyesBiblio/doc/LGDS.doc
-source_sha256: 8fe3b5e9ac212013ceacb6e95652ad55ad4e95862251b86fe5061f7c5d8bb949
-retrieved: 2024-05-29
+source_sha256: 33b2d5bd598d8175388a2ae9fda4ff25c37a10972adca1ad3532008a3c270c7f
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgds.htm
 history_since: 2004-01-20
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 20 de enero de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-04-2024
+Última reforma publicada DOF 15-01-2026
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -43,7 +42,9 @@ LEY GENERAL DE DESARROLLO SOCIAL
 
 La presente Ley es de orden público e interés social y de observancia general en todo el territorio nacional, y tiene por objeto:
 
-I. Garantizar el pleno ejercicio de los derechos sociales consagrados en la Constitución Política de los Estados Unidos Mexicanos, asegurando el acceso de toda la población al desarrollo social;
+I. Garantizar el pleno ejercicio de los derechos sociales y la igualdad sustantiva entre mujeres y hombres consagrados en la Constitución Política de los Estados Unidos Mexicanos, asegurando el acceso de toda la población al desarrollo social;
+
+*Fracción reformada DOF 15-01-2026*
 
 II. Señalar las obligaciones del Gobierno, establecer las instituciones responsables del desarrollo social y definir los principios y lineamientos generales a los que debe sujetarse la Política Nacional de Desarrollo Social;
 
@@ -81,9 +82,11 @@ V. Participación social: Derecho de las personas y organizaciones a intervenir 
 
 VI. Sustentabilidad: Preservación del equilibrio ecológico, protección del ambiente y aprovechamiento de recursos naturales, para mejorar la calidad de vida y la productividad de las personas, sin comprometer la satisfacción de las necesidades de las generaciones futuras;
 
-VII. Respeto a la diversidad: Reconocimiento en términos de origen étnico, género, edad, discapacidad, condición social, condiciones de salud, religión, las opiniones, preferencias, estado civil o cualquier otra, para superar toda condición de discriminación y promover un desarrollo con equidad y respeto a las diferencias;
+VII. Respeto a la diversidad: Reconocimiento en términos de origen étnico, género, edad, discapacidad, condición social, condiciones de salud, religión, las opiniones, orientación sexual, estado civil o cualquier otra para superar toda condición de discriminación y promover la igualdad sustantiva, un desarrollo con equidad y respeto a las diferencias.
 
-*Fracción reformada DOF 01-06-2016*
+Para garantizar la igualdad sustantiva entre mujeres y hombres, el Estado adoptará las medidas necesarias para prevenir y erradicar cualquier forma de discriminación.
+
+*Fracción reformada DOF 01-06-2016, 15-01-2026*
 
 VIII. Libre determinación y autonomía de los pueblos y comunidades indígenas y afromexicanas: Reconocimiento en el marco constitucional, según el caso, a las formas internas de convivencia y de organización; ámbito de aplicación de sus propios sistemas normativos; elección de sus autoridades o representantes; medios para preservar y enriquecer sus lenguas, conocimientos y todos los elementos que constituyan su cultura e identidad; medios para conservar y mejorar su hábitat; acceso preferente a sus recursos naturales; elección de representantes ante los ayuntamientos y acceso pleno a la jurisdicción del Estado;
 
@@ -105,15 +108,23 @@ XI. Interés superior de la niñez: De conformidad con lo establecido en la Cons
 
 La aplicación de la presente Ley corresponde al Ejecutivo Federal por conducto de sus dependencias y organismos, a los poderes ejecutivos de las entidades federativas y a los municipios en el ámbito de sus respectivas competencias; así como las que les competen, de acuerdo a sus atribuciones, al Poder Legislativo.
 
+La medición de la pobreza y la evaluación integral de la Política de Desarrollo Social, así como la emisión de recomendaciones corresponde al Instituto Nacional de Estadística y Geografía, de conformidad con el párrafo tercero del apartado B del artículo 26 de la Constitución Política de los Estados Unidos Mexicanos.
+
+*Párrafo adicionado DOF 16-07-2025*
+
 #### Artículo 5.
 
 Para los efectos de esta Ley se entiende por:
 
-I. Beneficiarios: Aquellas personas que forman parte de la población atendida por los programas de desarrollo social que cumplen los requisitos de la normatividad correspondiente;
+I. Beneficiarias: Aquellas personas que forman parte de la población atendida por los programas de desarrollo social que cumplen los requisitos de la normativa correspondiente;
+
+*Fracción reformada DOF 16-07-2025*
 
 II. Consejo Consultivo: Consejo Consultivo de Desarrollo Social;
 
-III. Consejo Nacional de Evaluación: Consejo Nacional de Evaluación de la Política de Desarrollo Social;
+III. Derogada
+
+*Fracción derogada DOF 16-07-2025*
 
 IV. Comisión Intersecretarial: Comisión Intersecretarial de Desarrollo Social;
 
@@ -121,13 +132,27 @@ V. Comisión Nacional: Comisión Nacional de Desarrollo Social;
 
 VI. Grupos sociales en situación de vulnerabilidad: Aquellos núcleos de población y personas que por diferentes factores o la combinación de ellos, enfrentan situaciones de riesgo o discriminación que les impiden alcanzar mejores niveles de vida y, por lo tanto, requieren de la atención e inversión del Gobierno para lograr su bienestar;
 
-VII. Secretaría: Secretaría de Desarrollo Social del Gobierno Federal;
+VI Bis. Instituto: Instituto Nacional de Estadística y Geografía;
+
+*Fracción adicionada DOF 16-07-2025*
+
+VII. Secretaría: Secretaría de Bienestar del Gobierno Federal;
+
+*Fracción reformada DOF 16-07-2025*
 
 VIII. Sistema Nacional: Sistema Nacional de Desarrollo Social;
 
-IX. Organizaciones: Agrupaciones civiles y sociales, legalmente constituidas, en las que participan personas o grupos sociales con el propósito de realizar actividades relacionadas con el desarrollo social, y
+IX. Organizaciones: Agrupaciones civiles y sociales, legalmente constituidas, en las que participan personas o grupos sociales con el propósito de realizar actividades relacionadas con el desarrollo social;
 
-X. Padrón: Relación oficial de beneficiarios que incluye a las personas atendidas por los programas federales de Desarrollo Social cuyo perfil socioeconómico se establece en la normatividad correspondiente.
+*Fracción reformada DOF 16-07-2025*
+
+X. Padrón: Relación oficial de personas beneficiarias que incluye a las personas atendidas por los programas federales de desarrollo social cuyo perfil socioeconómico se establece en la normativa correspondiente, y
+
+*Fracción reformada DOF 16-07-2025*
+
+XI. Política de Desarrollo Social: Conjunto de programas, proyectos y acciones tendientes a reducir las brechas de desigualdad, pobreza, rezago social y exclusión social, que potencian y garantizan el desarrollo sostenible y con equidad.
+
+*Fracción adicionada DOF 16-07-2025*
 
 ## TÍTULO SEGUNDO · DE LOS DERECHOS Y LAS OBLIGACIONES DE LOS SUJETOS DEL DESARROLLO SOCIAL
 
@@ -135,9 +160,9 @@ X. Padrón: Relación oficial de beneficiarios que incluye a las personas atendi
 
 #### Artículo 6.
 
-Son derechos para el desarrollo social la educación, la salud, la alimentación nutritiva y de calidad, la vivienda digna y decorosa, el disfrute de un medio ambiente sano, el trabajo y la seguridad social y los relativos a la no discriminación en los términos de la Constitución Política de los Estados Unidos Mexicanos.
+Son derechos para el desarrollo social la educación, la salud, la alimentación nutritiva y de calidad, la vivienda digna y decorosa, el disfrute de un medio ambiente sano, el trabajo y la seguridad social y los relativos a la no discriminación y la igualdad sustantiva entre mujeres y hombres, en los términos de la Constitución Política de los Estados Unidos Mexicanos.
 
-*Artículo reformado DOF 01-06-2016, 22-06-2018*
+*Artículo reformado DOF 01-06-2016, 22-06-2018, 15-01-2026*
 
 #### Artículo 7.
 
@@ -149,15 +174,19 @@ Toda persona o grupo social en situación de vulnerabilidad tiene derecho a reci
 
 #### Artículo 9.
 
-Los municipios, los gobiernos de las entidades federativas y el Poder Ejecutivo Federal, en sus respectivos ámbitos, formularán y aplicarán políticas compensatorias y asistenciales, así con oportunidades de desarrollo productivo e ingreso en beneficio de las personas, familias, grupos sociales y, en su caso, pueblos y comunidades indígenas y afromexicanas, en situación de vulnerabilidad, destinando los recursos presupuestales necesarios y estableciendo metas cuantificables.
+Los municipios, las demarcaciones territoriales de la Ciudad de México, los gobiernos de las entidades federativas y el Poder Ejecutivo Federal, en sus respectivos ámbitos, formularán y aplicarán políticas compensatorias y asistenciales, así como oportunidades de desarrollo productivo e ingreso en beneficio de las personas, familias, grupos sociales y, en su caso, pueblos y comunidades indígenas y afromexicanas, en situación de vulnerabilidad, destinando los recursos presupuestales necesarios y estableciendo metas cuantificables.
 
-*Artículo reformado DOF 01-04-2024*
+*Artículo reformado DOF 01-04-2024, 15-01-2026*
 
 #### Artículo 10.
 
-Los beneficiarios de los programas de desarrollo social tienen los siguientes derechos y obligaciones:
+Las personas beneficiarias de los programas de desarrollo social tienen los siguientes derechos y obligaciones:
 
-I. Recibir un trato respetuoso, oportuno y con calidad;
+*Párrafo reformado DOF 16-07-2025*
+
+I. Recibir un trato respetuoso, oportuno, con calidad y libre de cualquier forma de discriminación o violencias;
+
+*Fracción reformada DOF 15-01-2026*
 
 II. Acceder a la información necesaria de dichos programas, sus reglas de operación, recursos y cobertura;
 
@@ -183,9 +212,13 @@ IX. Cumplir la normatividad de los programas de desarrollo social.
 
 La Política Nacional de Desarrollo Social tiene los siguientes objetivos:
 
-I. Propiciar las condiciones que aseguren el disfrute de los derechos sociales, individuales o colectivos, garantizando el acceso a los programas de desarrollo social y la igualdad de oportunidades, así como la superación de la discriminación y la exclusión social;
+I. Propiciar las condiciones que aseguren el disfrute de los derechos sociales, individuales o colectivos, garantizando el acceso a los programas de desarrollo social y la igualdad de oportunidades, así como la superación de la discriminación, la exclusión social y la eliminación de las brechas de desigualdad entre mujeres y hombres;
 
-II. Promover un desarrollo económico con sentido social que propicie y conserve el empleo, eleve el nivel de ingreso y mejore su distribución;
+*Fracción reformada DOF 15-01-2026*
+
+II. Promover un desarrollo económico con sentido social que propicie y conserve el empleo, eleve el nivel de ingreso, mejore su distribución y fomente la igualdad salarial entre mujeres y hombres;
+
+*Fracción reformada DOF 15-01-2026*
 
 III. Fortalecer el desarrollo regional equilibrado;
 
@@ -195,9 +228,13 @@ IV. Garantizar formas de participación social en la formulación, ejecución, i
 
 *Fracción reformada DOF 26-01-2018*
 
-V. Promover el desarrollo sostenible y sustentable en el ejercicio de los derechos sociales.
+V. Promover el desarrollo sostenible y sustentable en el ejercicio de los derechos sociales, y
 
-*Fracción adicionada DOF 26-01-2018*
+*Fracción adicionada DOF 26-01-2018. Reformada DOF 15-01-2026*
+
+VI. Garantizar la transversalidad de la perspectiva de género y de derechos humanos en el diseño, implementación y evaluación de los programas de desarrollo social.
+
+*Fracción adicionada DOF 15-01-2026*
 
 ### Capítulo II · De la Planeación y la Programación
 
@@ -241,11 +278,15 @@ Los municipios serán los principales ejecutores de los programas, recursos y ac
 
 #### Artículo 18.
 
-Los programas, fondos y recursos destinados al desarrollo social son prioritarios y de interés público, por lo cual serán objeto de seguimiento y evaluación de acuerdo con esta Ley; y no podrán sufrir disminuciones en sus montos presupuestales, excepto en los casos y términos que establezca la Cámara de Diputados al aprobar el Presupuesto de Egresos de la Federación.
+Los programas, proyectos y acciones, incluidos los recursos, que conforman la Política de Desarrollo Social son prioritarios y de interés público, por lo cual serán objeto de seguimiento y evaluación de acuerdo con esta Ley y la Ley Federal de Presupuesto y Responsabilidad Hacendaria, y no podrán sufrir disminuciones en sus montos presupuestales.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 19.
 
-Son prioritarios y de interés público:
+La Política de Desarrollo Social está conformada por:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I. Los programas de educación obligatoria;
 
@@ -268,6 +309,10 @@ VII. Los programas de vivienda, los instrumentos y apoyos para que toda familia 
 VIII. Los programas y fondos públicos destinados a la generación y conservación del empleo, a las actividades productivas sociales y a las empresas del sector social de la economía, y
 
 IX. Los programas y obras de infraestructura para agua potable, drenaje, electrificación, caminos y otras vías de comunicación, saneamiento ambiental y equipamiento urbano.
+
+Los programas que se refieren al presente artículo deberán incorporar la perspectiva de género y de derechos humanos en su diseño, implementación y evaluación, a fin de mejorar las condiciones de vida de las mujeres y eliminar las brechas de desigualdad entre mujeres y hombres.
+
+*Párrafo adicionado DOF 15-01-2026*
 
 #### Artículo 20.
 
@@ -317,13 +362,15 @@ La publicidad y la información relativa a los programas de desarrollo social de
 
 #### Artículo 29.
 
-Se consideran zonas de atención prioritaria las áreas o regiones, sean de carácter predominantemente rural o urbano, cuya población registra índices de pobreza, marginación indicativos de la existencia de marcadas insuficiencias y rezagos en el ejercicio de los derechos para el desarrollo social establecidos en esta Ley. Su determinación se orientará por los criterios de resultados que para el efecto defina el Consejo Nacional de Evaluación de la Política de Desarrollo Social que esta Ley señala y deberá, en todo tiempo, promover la eficacia cuantitativa y cualitativa de los ejecutores de la Política Social.
+Se consideran zonas de atención prioritaria las áreas o regiones, sean de carácter predominantemente rural o urbano, cuya población registra índices de pobreza y marginación, indicativos de la existencia de marcadas insuficiencias y rezagos en el ejercicio de los derechos para el desarrollo social establecidos en esta Ley. Su determinación se orientará por los criterios técnicos que para tal efecto defina el Instituto y deberá, en todo tiempo, promover la eficacia cuantitativa y cualitativa de los ejecutores de la Política de Desarrollo Social.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 30.
 
-El Ejecutivo Federal revisará anualmente las zonas de atención prioritaria, teniendo como referente las evaluaciones de resultados de los estudios de medición de la pobreza, que emita el Consejo Nacional de Evaluación de la Política de Desarrollo Social e informará a la Cámara de Diputados sobre su modificación, desagregado a nivel de localidades en las zonas rurales y a nivel de manzanas en las zonas urbanas, para los efectos de asignaciones del Presupuesto de Egresos de la Federación. La Cámara de Diputados, al aprobar el presupuesto, hará la declaratoria de zonas de atención prioritaria, la cual deberá publicarse en el Diario Oficial de la Federación, junto con el decreto del Presupuesto de Egresos de la Federación.
+El Ejecutivo Federal revisará anualmente las zonas de atención prioritaria, con base en los resultados de la evaluación integral de la Política de Desarrollo Social y de la medición de la pobreza emitida por el Instituto, e informará a la Cámara de Diputados sobre su modificación, desagregado a nivel de localidades en las zonas rurales y a nivel de manzanas en las zonas urbanas, para los efectos de asignaciones del Presupuesto de Egresos de la Federación. La Cámara de Diputados, al aprobar el presupuesto, hará la declaratoria de zonas de atención prioritaria, la cual debe publicarse en el Diario Oficial de la Federación, junto con el decreto del Presupuesto de Egresos de la Federación.
 
-*Artículo reformado DOF 08-04-2013*
+*Artículo reformado DOF 08-04-2013, 16-07-2025*
 
 #### Artículo 31.
 
@@ -361,7 +408,9 @@ El Gobierno Federal y los gobiernos de las entidades federativas podrán aportar
 
 #### Artículo 36.
 
-Los lineamientos y criterios que establezca el Consejo Nacional de Evaluación de la Política de Desarrollo Social para la definición, identificación y medición de la pobreza son de aplicación obligatoria para las entidades y dependencias públicas que participen en la ejecución de los programas de desarrollo social, y deberá utilizar la información que genere el Instituto Nacional de Estadística, Geografía e Informática, independientemente de otros datos que se estime conveniente, al menos sobre los siguientes indicadores:
+Los lineamientos y criterios técnicos que establezca el Instituto para la definición, identificación y medición de la pobreza son de aplicación obligatoria para las entidades y dependencias públicas que participen en la ejecución de los programas de desarrollo social. Asimismo, el Instituto debe procurar la generación de información de al menos los siguientes indicadores:
+
+*Párrafo reformado DOF 16-07-2025*
 
 I. Ingreso corriente per cápita;
 
@@ -393,7 +442,15 @@ IX. Grado de Accesibilidad a carretera pavimentada.
 
 #### Artículo 37.
 
-Los estudios del Consejo Nacional de Evaluación de la Política de Desarrollo Social deberán hacerse con una periodicidad mínima de cada dos años para cada entidad federativa y con información desagregada a nivel municipal cada cinco años, para lo cual deberán hacerse las previsiones presupuestarias correspondientes en el Presupuesto de Egresos de la Federación, para que el Instituto Nacional de Estadística, Geografía e Informática pueda llevar a cabo los censos, conteos y encuestas correspondientes.
+Las mediciones de pobreza que realice el Instituto deberán hacerse con una periodicidad mínima de cada dos años para cada entidad federativa y con información desagregada a nivel municipal cada cinco años, para lo cual deberá utilizar la información que estime conveniente, así como la información estadística y geográfica de los censos, conteos y encuestas correspondientes, por lo que, la Cámara de Diputados, en términos de las disposiciones jurídicas aplicables, autorizará las previsiones presupuestarias correspondientes en el Presupuesto de Egresos de la Federación, con la finalidad de llevar a cabo estas mediciones.
+
+*Artículo reformado DOF 16-07-2025*
+
+#### Artículo 37 Bis.
+
+El Instituto llevará a cabo la actualización de los lineamientos y criterios técnicos para la definición, identificación y medición de la pobreza, procurando la homogeneidad y comparabilidad de la información. La actualización de los lineamientos y criterios técnicos deberá mejorar la medición y garantizar que los indicadores de mediciones anteriores puedan seguir siendo estimados en el tiempo y espacio.
+
+*Artículo adicionado DOF 16-07-2025*
 
 ## TÍTULO CUARTO · DEL SISTEMA NACIONAL DE DESARROLLO SOCIAL
 
@@ -453,11 +510,15 @@ V. Promover la celebración de convenios con dependencias del Ejecutivo Federal,
 
 VI. Diseñar los criterios de ejecución anual del Programa en el ámbito de su competencia;
 
-VII. Promover y fomentar la participación de la sociedad, en la elaboración, ejecución y evaluación de las Políticas Públicas de Desarrollo Social;
+VII. Promover y fomentar la participación de la sociedad, en la elaboración y ejecución de la Política de Desarrollo Social;
+
+*Fracción reformada DOF 16-07-2025*
 
 VIII. Promover y apoyar instrumentos de financiamiento en materia de desarrollo social;
 
-IX. Realizar evaluaciones de la Política Nacional de Desarrollo Social e informar a la sociedad sobre las acciones en torno al desarrollo social;
+IX. Informar a la sociedad sobre las acciones en torno al desarrollo social;
+
+*Fracción reformada DOF 16-07-2025*
 
 X. Promover, con la intervención de los gobiernos de los estados respectivos, la participación de los municipios en el diseño y ejecución de los programas de desarrollo social, y
 
@@ -521,21 +582,27 @@ La Comisión Nacional tiene por objeto consolidar la integralidad y el federalis
 
 #### Artículo 49.
 
-La Comisión Nacional será presidida por el titular de la Secretaría y además estará integrada por:
+La Comisión Nacional será presidida por la persona titular de la Secretaría y además estará integrada por:
 
-I. Los titulares de las Secretarías de Educación Pública; Salud; Trabajo y Previsión Social; Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación; así como Medio Ambiente y Recursos Naturales. Además de los titulares de los organismos sectorizados de la Secretaría podrán ser invitados a participar en reuniones específicas los titulares de otras dependencias y entidades de la Administración Pública Federal.
+I. Las personas titulares de las secretarías de Educación Pública; de Salud; del Trabajo y Previsión Social; de Agricultura y Desarrollo Rural; de las Mujeres; así como de Medio Ambiente y Recursos Naturales. Además de las personas titulares de los organismos sectorizados de la Secretaría podrán invitarse a participar en reuniones específicas a las personas titulares de otras dependencias y entidades de la Administración Pública Federal;
 
-II. El titular de la dependencia responsable del desarrollo social en cada gobierno de las entidades federativas. Podrán ser invitados a participar en reuniones específicas, los titulares de otras dependencias de dichos gobiernos;
+*Fracción reformada DOF 15-01-2026*
 
-III. Un representante de cada una de las asociaciones nacionales de autoridades municipales, legalmente reconocidas, y
+II. La persona titular de la dependencia responsable del desarrollo social en cada gobierno de las entidades federativas. Podrá invitarse a participar en reuniones específicas, a las personas titulares de otras dependencias de dichos gobiernos;
 
-IV. Los presidentes de las comisiones de Desarrollo Social de las Cámaras de Diputados y de Senadores.
+III. Una persona representante de cada una de las asociaciones nacionales de autoridades municipales, legalmente reconocidas, y
+
+IV. Las personas que presidan las comisiones de Desarrollo Social de las Cámaras de Diputados y de Senadores.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 50.
 
 La Comisión Nacional estará facultada para atender la solicitud de colaboración de los sectores social y privado cuando se traten asuntos de su interés o competencia, y sus funciones son las siguientes:
 
-I. Proponer Políticas Públicas de Desarrollo Social bajo los criterios de integralidad y transversalidad;
+I. Proponer Políticas Públicas de Desarrollo Social bajo los criterios de integralidad y transversalidad, con perspectiva de género y de derechos humanos;
+
+*Fracción reformada DOF 15-01-2026*
 
 II. Proponer criterios para la planeación y ejecución de las políticas y programas de desarrollo social en los ámbitos regional, estatal y municipal;
 
@@ -565,9 +632,9 @@ XIII. Las demás que le señale esta Ley.
 
 #### Artículo 51.
 
-La Comisión Intersecretarial será el instrumento de coordinación de las acciones del Ejecutivo Federal para garantizar la integralidad en el diseño y ejecución de la Política Nacional de Desarrollo Social. Estará integrada por los titulares de las secretarías de Bienestar, quien lo presidirá; Gobernación; Hacienda y Crédito Público; Educación Pública; Salud; Medio Ambiente y Recursos Naturales; Energía; Economía; Agricultura y Desarrollo Rural; Infraestructura, Comunicaciones y Transportes; la Función Pública; Trabajo y Previsión Social; Desarrollo Agrario, Territorial y Urbano y Turismo, así como del Instituto Nacional de los Pueblos Indígenas. Podrán ser invitados a participar, con derecho a voz los titulares de otras dependencias y entidades de la Administración Pública Federal. El subsecretario que designe el Titular de la Secretaría será el Secretario Técnico. La Comisión Intersecretarial sesionará cuando menos una vez por bimestre.
+La Comisión Intersecretarial será el instrumento de coordinación de las acciones del Ejecutivo Federal para garantizar la integralidad en el diseño y ejecución de la Política Nacional de Desarrollo Social. Estará integrada por las personas titulares de las secretarías de Bienestar, quien la presidirá; de Gobernación; de Hacienda y Crédito Público; de Educación Pública; de Salud; de Medio Ambiente y Recursos Naturales; de Energía; de Economía; de Agricultura y Desarrollo Rural; de Infraestructura, Comunicaciones y Transportes; Anticorrupción y Buen Gobierno; del Trabajo y Previsión Social; de Desarrollo Agrario, Territorial y Urbano, y de Turismo, así como del Instituto Nacional de los Pueblos Indígenas. Podrá invitarse a participar, con derecho a voz, a las personas titulares de otras dependencias y entidades de la Administración Pública Federal. La subsecretaría que designe la persona titular de la Secretaría será la Secretaría Técnica. La Comisión Intersecretarial sesionará cuando menos una vez por bimestre.
 
-*Artículo reformado DOF 25-06-2018, 01-04-2024*
+*Artículo reformado DOF 25-06-2018, 01-04-2024, 16-07-2025*
 
 #### Artículo 52.
 
@@ -629,11 +696,15 @@ XIII. Las demás que sean necesarias para el cumplimiento de su objeto.
 
 #### Artículo 57.
 
-El Consejo estará integrado por un Presidente que será el titular de la Secretaría; un Secretario Ejecutivo que designará éste, así como por los consejeros invitados por la Secretaría. El Presidente del Consejo será suplido en sus ausencias por el Secretario Ejecutivo.
+El Consejo estará integrado por una Presidencia a cargo de la persona titular de la Secretaría; una Secretaría Ejecutiva cuya persona titular será designada por la Presidencia, así como por las personas consejeras invitadas por la Secretaría. La Presidencia del Consejo será suplida en sus ausencias por la Secretaría Ejecutiva.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 58.
 
-Los consejeros deberán ser ciudadanos mexicanos de reconocido prestigio en los sectores privado y social, así como de los ámbitos académico, profesional, científico y cultural vinculados con el desarrollo social.
+Las personas consejeras deberán contar con ciudadanía mexicana y con un reconocido prestigio en los sectores privado y social, así como de los ámbitos académico, profesional, científico y cultural vinculados con el desarrollo social.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 59.
 
@@ -647,7 +718,9 @@ El Consejo podrá recibir la colaboración de otras dependencias y entidades de 
 
 #### Artículo 61.
 
-El Gobierno Federal, los de las entidades federativas y los municipios garantizarán el derecho de los beneficiarios y de la sociedad a participar de manera activa y corresponsable en la planeación, ejecución, evaluación y supervisión de la política social.
+El Gobierno Federal, los de las entidades federativas y los municipios garantizarán el derecho de las personas beneficiarias y de la sociedad a participar de manera activa y corresponsable en la planeación, ejecución, evaluación y supervisión de la política social.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 62.
 
@@ -659,11 +732,15 @@ El Gobierno Federal deberá invitar a las organizaciones, mediante convocatorias
 
 #### Artículo 64.
 
-Las organizaciones podrán recibir fondos públicos para operar programas sociales propios, a excepción de aquéllas en las que formen parte de sus órganos directivos servidores públicos, sus cónyuges o parientes consanguíneos hasta el cuarto grado, por afinidad o civiles.
+Las organizaciones podrán recibir fondos públicos para operar programas sociales propios, a excepción de aquellas en las que formen parte de sus órganos directivos personas servidoras públicas, sus cónyuges o parientes consanguíneos hasta el cuarto grado, por afinidad o civiles.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 65.
 
-Para efectos del artículo anterior, las organizaciones deberán estar formalmente constituidas ante autoridad competente o fedatario público, además de cumplir con lo que establezca el reglamento respectivo.
+Para efectos del artículo anterior, las organizaciones deberán estar formalmente constituidas ante autoridad competente o persona fedataria pública, además de cumplir con lo que establezca el reglamento respectivo.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 66.
 
@@ -679,13 +756,17 @@ Toda persona u organización podrá presentar denuncia ante la autoridad compete
 
 La denuncia popular podrá ejercitarse por cualquier persona, bastando que se presente por escrito y contenga:
 
-I. El nombre o razón social, domicilio y demás datos que permitan la identificación del denunciante y, en su caso, de su representante legal;
+I. El nombre, denominación o razón social, domicilio y demás datos que permitan la identificación de quien denuncia y, en su caso, de su representante legal;
+
+*Fracción reformada DOF 16-07-2025*
 
 II. Los actos, hechos u omisiones denunciados;
 
 III. Los datos que permitan identificar a la presunta autoridad infractora, y
 
-IV. Las pruebas que en su caso ofrezca el denunciante.
+IV. Las pruebas que en su caso ofrezca quien denuncia.
+
+*Fracción reformada DOF 16-07-2025*
 
 La denuncia popular podrá ser anónima, y se sujetará únicamente a lo dispuesto en la legislación aplicable en materia de responsabilidades administrativas.
 
@@ -695,7 +776,9 @@ La denuncia popular podrá ser anónima, y se sujetará únicamente a lo dispues
 
 #### Artículo 69.
 
-Se reconoce a la Contraloría Social como el mecanismo de los beneficiarios, de manera organizada, para verificar el cumplimiento de las metas y la correcta aplicación de los recursos públicos asignados a los programas de desarrollo social.
+Se reconoce a la Contraloría Social como el mecanismo de las personas beneficiarias, de manera organizada, para verificar el cumplimiento de las metas y la correcta aplicación de los recursos públicos asignados a los programas de desarrollo social.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 70.
 
@@ -721,27 +804,45 @@ V. Presentar ante la autoridad competente las quejas y denuncias que puedan dar 
 
 #### Artículo 72.
 
-La evaluación de la Política de Desarrollo Social estará a cargo del Consejo Nacional de Evaluación de la Política de Desarrollo Social, que podrá realizarla por sí mismo o a través de uno o varios organismos independientes del ejecutor del programa, y tiene por objeto, revisar periódicamente el cumplimiento del objetivo social de los programas, metas y acciones de la Política de Desarrollo Social, para corregirlos, modificarlos, adicionarlos, reorientarlos o suspenderlos total o parcialmente.
+La evaluación integral de la Política de Desarrollo Social está a cargo del Instituto que podrá realizarla por sí mismo o a través de uno o varios organismos independientes del ejecutor del programa, y tiene por objeto, revisar periódicamente el cumplimiento del objetivo social de los programas, proyectos y acciones, incluidos los recursos, que se requieren para la implementación de la Política de Desarrollo Social.
+
+*Artículo reformado DOF 16-07-2025*
+
+#### Artículo 72 Bis.
+
+El Instituto deberá establecer los lineamientos y criterios técnicos para las metodologías de evaluación integral de la Política de Desarrollo Social.
+
+*Artículo adicionado DOF 16-07-2025*
 
 #### Artículo 73.
 
-Los organismos evaluadores independientes que podrán participar serán instituciones de educación superior, de investigación científica u organizaciones no lucrativas. Cuando las evaluaciones se lleven a cabo por un organismo distinto del Consejo, éste emitirá la convocatoria correspondiente y designará al adjudicado.
+Los organismos evaluadores independientes que podrán participar serán instituciones de educación superior, de investigación científica u organizaciones no lucrativas.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 74.
 
-Para la evaluación de resultados, los programas sociales de manera invariable deberán incluir los indicadores de resultados, gestión y servicios para medir su cobertura, calidad e impacto. Las dependencias del Ejecutivo Federal, estatales o municipales, ejecutoras de los programas a evaluar, proporcionarán toda la información y las facilidades necesarias para la realización de la evaluación.
+Para la evaluación integral de la Política de Desarrollo Social, las dependencias de los tres órdenes de gobierno ejecutoras de los programas, proyectos y acciones, incluidos los recursos, de dicha Política proporcionarán al Instituto toda la información y las facilidades necesarias para la realización de la evaluación.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 75.
 
-Los indicadores de resultados que se establezcan deberán reflejar el cumplimiento de los objetivos sociales de los programas, metas y acciones de la Política Nacional de Desarrollo Social.
+Derogado
+
+*Artículo derogado DOF 16-07-2025*
 
 #### Artículo 76.
 
-Los indicadores de gestión y servicios que se establezcan deberán reflejar los procedimientos y la calidad de los servicios de los programas, metas y acciones de la Política Nacional de Desarrollo Social.
+Derogado
+
+*Artículo derogado DOF 16-07-2025*
 
 #### Artículo 77.
 
-El Consejo Nacional de Evaluación, antes de aprobar los indicadores a que se refiere este artículo, los someterá a la consideración de la Secretaría de Hacienda y Crédito Público y a la Cámara de Diputados por conducto de la Auditoría Superior de la Federación, para que emitan las recomendaciones que en su caso estime pertinentes.
+Derogado
+
+*Artículo derogado DOF 16-07-2025*
 
 #### Artículo 78.
 
@@ -753,37 +854,73 @@ Los resultados de las evaluaciones serán publicados en el Diario Oficial de la 
 
 #### Artículo 80.
 
-De acuerdo con los resultados de las evaluaciones, el Consejo Nacional de Evaluación de la Política de Desarrollo Social podrá emitir las sugerencias y recomendaciones que considere pertinentes al Ejecutivo Federal y hacerlas del conocimiento público.
+De acuerdo con los resultados de las evaluaciones, el Instituto podrá emitir las sugerencias y recomendaciones que considere pertinentes al Ejecutivo Federal y hacerlas del conocimiento público.
 
-### Capítulo II · De Consejo Nacional de Evaluación de la Política de Desarrollo Social
+El Instituto pondrá a disposición del público la evaluación integral de la Política de Desarrollo Social y el informe general sobre el resultado de dicha evaluación, a través del portal institucional y en términos de lo previsto en la legislación en materia de transparencia.
+
+*Artículo reformado DOF 16-07-2025*
+
+### Capítulo II · Del Instituto Nacional de Estadística y Geografía
+
+*Denominación del Capítulo reformada DOF 16-07-2025*
 
 #### Artículo 81.
 
-El Consejo Nacional de Evaluación de la Política de Desarrollo Social es un organismo público descentralizado, con personalidad jurídica, patrimonio propio, autonomía técnica y de gestión de conformidad con la Ley Federal de las Entidades Paraestatales. Tiene por objeto normar y coordinar la evaluación de las Políticas y Programas de Desarrollo Social, que ejecuten las dependencias públicas, y establecer los lineamientos y criterios para la definición, identificación y medición de la pobreza, garantizando la transparencia, objetividad y rigor técnico en dicha actividad.
+El Instituto, en su carácter de evaluador de la Política de Desarrollo Social y medición de pobreza, se regirá por los principios de independencia, objetividad, transparencia y rigor técnico y tendrá las atribuciones siguientes:
+
+I. Normar y coordinar la evaluación integral de la Política de Desarrollo Social y medición de la pobreza;
+
+II. Promover una estrecha comunicación con las personas responsables de los programas de desarrollo social de los tres órdenes de gobierno;
+
+III. Emitir los lineamientos y criterios técnicos para la evaluación integral de la Política de Desarrollo Social y medición de la pobreza con base en indicadores objetivos y cuantificables;
+
+IV. Realizar estudios e investigaciones en materia de pobreza;
+
+V. Someter a consulta las propuestas temáticas y metodológicas de evaluación integral de la Política de Desarrollo Social a los sectores público, social y privado, y analizar la procedencia de sus propuestas;
+
+VI. Celebrar los actos jurídicos necesarios con las autoridades de desarrollo social de los tres órdenes de gobierno y, en su caso, con organizaciones de los sectores social y privado, para promover y realizar la evaluación integral de la Política de Desarrollo Social;
+
+VII. Establecer los mecanismos que permitan que los resultados de las evaluaciones sean comparables, y
+
+VIII. Las demás que le confieran esta Ley y otras disposiciones aplicables.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 82.
 
-El Consejo estará integrado de la siguiente forma:
+El Instituto promoverá estrategias para el intercambio de información y experiencias con las autoridades de los tres órdenes de gobierno, que permitan retroalimentarse sobre la evaluación de los programas, proyectos y acciones de la Política de Desarrollo Social.
 
-I. El titular de la Secretaría de Desarrollo Social, o la persona que éste designe;
+Las autoridades de los tres órdenes de gobierno deberán proporcionar toda la información y elementos requeridos por el Instituto, que sean necesarios para la evaluación integral de la Política de Desarrollo Social y medición de la pobreza.
 
-II. Seis investigadores académicos, que sean o hayan sido miembros del Sistema Nacional de Investigadores, con amplia experiencia en la materia y que colaboren en instituciones de educación superior y de investigación inscritas en el Padrón de Excelencia del Consejo Nacional de Ciencia y Tecnología, y
-
-III. Un Secretario Ejecutivo designado por el Ejecutivo Federal.
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 83.
 
-Las personas investigadoras académicas a que se refiere el artículo anterior, se nombrarán observando el principio de paridad de género y durarán cuatro años en el cargo y podrán ser reelectas la mitad de ellas. Se designarán por la Comisión Nacional de Desarrollo Social a través de una convocatoria pública cuya responsabilidad será de la Secretaría Ejecutiva.
+Corresponde a la persona titular de la Presidencia del Instituto en materia de medición de la pobreza y de la evaluación integral de la Política de Desarrollo Social, coordinar la integración del informe anual a que se refiere la fracción III del artículo 84 de esta Ley, así como presentarlo ante el Congreso de la Unión, además de aquellas atribuciones que le confieran esta Ley y otras disposiciones aplicables.
 
-*Artículo reformado DOF 11-05-2022*
+*Artículo reformado DOF 11-05-2022, 16-07-2025*
 
 #### Artículo 84.
 
-El Consejo tendrá su sede en la ciudad de México y su patrimonio se integrará con los recursos que le sean asignados en el Presupuesto de Egresos de la Federación, a través de la Secretaría, y con los bienes muebles e inmuebles que adquiera por cualquier título.
+Corresponde a la Junta de Gobierno del Instituto, en materia de medición de la pobreza y la evaluación integral de la Política de Desarrollo Social, la emisión de recomendaciones, así como el despacho de los asuntos siguientes:
+
+I. Aprobar los instrumentos, lineamientos, directrices y criterios técnicos a los que se refiere esta Ley, a propuesta de la Presidencia del Instituto;
+
+II. Establecer los criterios técnicos para procesar, interpretar y difundir de manera oportuna y transparente la información que se obtenga de la medición de la pobreza y la evaluación integral de la Política de Desarrollo Social;
+
+III. Aprobar el contenido del informe anual sobre los componentes, procesos y resultados de la medición de la pobreza y la evaluación integral de la Política de Desarrollo Social;
+
+IV. Aprobar, a propuesta de la Presidencia del Instituto, el programa anual para la medición de la pobreza y la evaluación integral de la Política de Desarrollo Social, así como el desarrollo de estudios y diagnósticos al respecto que vaya a realizar el Instituto por sí mismo o a través de evaluadores externos, y
+
+V. Las demás que le confiera esta Ley y otras disposiciones aplicables.
+
+*Artículo reformado DOF 16-07-2025*
 
 #### Artículo 85.
 
-La administración del Consejo estará a cargo de un Comité Directivo, que presidirá el titular de la Secretaría, o la persona que éste designe; además estará integrado por las personas a que se refiere la fracción II, del artículo 82 de esta Ley. Sus decisiones se tomarán por mayoría.
+Derogado
+
+*Artículo derogado DOF 16-07-2025*
 
 ## TRANSITORIOS
 
@@ -1018,3 +1155,87 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Desarrollo Social, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y de la Ley General de Contabilidad Gubernamental.
+
+*Publicado en el Diario Oficial de la Federación el 16 de julio de 2025*
+
+**Artículo Primero.-** Se reforman los artículos 5, fracciones I, VII y X; 10, en su párrafo; 18; 19, en su párrafo; 29; 30; 36, en su párrafo; 37; 43, fracciones VII y IX; 49; 51; 57; 58; 61; 64; 65; 68, párrafo primero, fracciones I y IV; 69; 72; 73; 74; 80; 81; 82; 83 y 84, así como la denominación del Capítulo II del Título Quinto; se adicionan los artículos 4, con un segundo párrafo; 5, con las fracciones VI Bis y XI; 37 Bis y 72 Bis, y se derogan los artículos 5, la fracción III; 75; 76; 77 y 85, de la Ley General de Desarrollo Social, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+A la entrada en vigor del presente Decreto se extingue el organismo descentralizado de la Administración Pública Federal, sectorizado a la Secretaría de Bienestar, denominado Consejo Nacional de Evaluación de la Política de Desarrollo Social, conservando su personalidad jurídica para llevar a cabo los actos a que se refiere éste.
+
+**Segundo.-** Las disposiciones y demás ordenamientos jurídicos relacionados con el objeto del presente Decreto seguirán vigentes en lo que no se opongan al mismo, hasta en tanto se emitan las disposiciones que los sustituyan.
+
+**Tercero.-** El Consejo Nacional de Evaluación de la Política de Desarrollo Social transferirá los recursos presupuestarios, financieros y materiales, además de los inmuebles, derechos y obligaciones sobre dichos recursos al Instituto Nacional de Estadística y Geografía, en los términos que determinen ambas instituciones, sin perjuicio de lo dispuesto en el Artículo Tercero Transitorio del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de simplificación orgánica, publicado en el Diario Oficial de la Federación el 20 de diciembre de 2024, a más tardar a los 20 días naturales contados a partir de la entrada en vigor del presente Decreto.
+
+El Consejo Nacional de Evaluación de la Política de Desarrollo Social deberá entregar a la Secretaría de Hacienda y Crédito Público la información necesaria para integrar la Cuenta Pública y demás informes correspondientes al primer trimestre del presente año, de conformidad con las disposiciones jurídicas aplicables, dentro de los 10 días hábiles siguientes a la entrada en vigor del presente Decreto.
+
+**Cuarto.-** El Instituto Nacional de Estadística y Geografía en la implementación del presente Decreto, deberá dar cumplimiento con lo establecido en el artículo 134, párrafo tercero, de la Constitución Política de los Estados Unidos Mexicanos, para ajustar su estructura orgánica de conformidad con los principios de racionalidad y austeridad republicana, y evitar todo tipo de duplicidad de funciones, con base en las necesidades de mejora y modernización de la gestión pública.
+
+**Quinto.-** Se llevarán a cabo las gestiones a fin de que el Consejo Nacional de Evaluación de la Política de Desarrollo Social, en coordinación con la Secretaría de Bienestar, concluya la relación laboral con todo su personal en los términos legales que correspondan. Los pagos correspondientes se realizarán con cargo al patrimonio del Consejo Nacional de Evaluación de la Política de Desarrollo Social.
+
+Las personas servidoras públicas del Consejo Nacional de Evaluación de la Política de Desarrollo Social que dejen de prestar sus servicios en dicho Consejo y que estén obligadas a presentar declaración patrimonial y de intereses, de conformidad con las disposiciones jurídicas aplicables, lo realizarán en los sistemas que la Secretaría Anticorrupción y Buen Gobierno tenga habilitados para tales efectos y conforme a la normativa aplicable a la Administración Pública Federal.
+
+El Instituto Nacional de Estadística y Geografía, conforme a su estructura orgánica y ocupacional, así como a su disponibilidad presupuestaria, contratará al personal que requiera bajo el régimen laboral previsto en el artículo 123, Apartado B, de la Constitución Política de los Estados Unidos Mexicanos, en concordancia con la normativa del Instituto.
+
+**Sexto.-** A partir de la fecha de entrada en vigor de este Decreto, las referencias y atribuciones que, en los ordenamientos jurídicos se hagan o le confieran al Consejo Nacional de Evaluación de la Política de Desarrollo Social, deberán entenderse hechas o conferidas al Instituto Nacional de Estadística y Geografía cuando se refieran a la medición de la pobreza y evaluación integral de la Política de Desarrollo Social.
+
+Asimismo, las referencias y atribuciones que se hagan o le confieran al Consejo Nacional de Evaluación de la Política de Desarrollo Social, deberán entenderse hechas o conferidas a la Secretaría de Hacienda y Crédito Público cuando se refieran al Presupuesto basado en Resultados y al Sistema de Evaluación del Desempeño.
+
+**Séptimo.-** Los instrumentos jurídicos celebrados por el Consejo Nacional de Evaluación de la Política de Desarrollo Social seguirán vigentes y surtiendo sus efectos, hasta en tanto se determine su modificación, terminación o celebración de nuevos instrumentos jurídicos.
+
+**Octavo.-** Los asuntos relacionados con el ejercicio de las atribuciones objeto del presente Decreto, que se encuentren en trámite, continuarán a cargo de las instituciones que asuman las atribuciones en términos del presente Decreto, y serán resueltas conforme a las disposiciones jurídicas vigentes al momento de su inicio.
+
+Las obligaciones a cargo del Consejo Nacional de Evaluación de la Política de Desarrollo Social al momento de su extinción estarán a cargo del Instituto Nacional de Estadística y Geografía, incluyendo la defensa legal ante cualquier autoridad administrativa, laboral o jurisdiccional.
+
+**Noveno.-** El acervo de información estadística, indicadores, estudios, bases de datos, informes y cualquier otro documento publicado o por publicar elaborado o en posesión del Consejo Nacional de Evaluación de la Política de Desarrollo Social deberá ser puesto a disposición del Instituto Nacional de Estadística y Geografía y, una vez revisado, será puesto a disposición de la ciudadanía en un portal electrónico público.
+
+**Décimo.-** Para efectos de lo dispuesto en los transitorios tercero, séptimo, octavo y noveno del presente Decreto, el Consejo Nacional de Evaluación de la Política de Desarrollo Social deberá integrar, en la fecha de publicación de este instrumento, un Comité de Transferencia conformado por las personas titulares de la Dirección General de Administración del Instituto Nacional de Estadística y Geografía, de la Secretaría Ejecutiva y de la Coordinación General de Administración del Consejo Nacional de Evaluación de la Política de Desarrollo Social, así como cuatro personas servidoras públicas quienes deberán de tener al menos el nivel de Dirección de área o equivalente, así como tener conocimiento o estar a cargo de los asuntos que se mencionan en dichos transitorios.
+
+El Comité de Transferencia estará vigente por un periodo de 20 días naturales contados a partir de la entrada en vigor del presente Decreto, en el que sus integrantes participarán con las diversas autoridades competentes para recibir los asuntos que se señalan en los transitorios antes citados y realizar las demás acciones que se consideren necesarias para dichos efectos.
+
+Una vez concluido el plazo que se refiere el párrafo anterior, y en caso de existir acciones pendientes, se estará a lo previsto en el segundo párrafo del transitorio octavo de este Decreto.
+
+**Décimo Primero.-** El Instituto Nacional de Estadística y Geografía deberá realizar las reformas necesarias a su Reglamento Interior para atender lo dispuesto en el presente Decreto, a más tardar dentro de los 20 días naturales siguientes, contados a partir de la entrada en vigor del presente Decreto.
+
+**Décimo Segundo.-** El Instituto Nacional de Estadística y Geografía no formará parte del Consejo Intersectorial a que se refiere el artículo 61 de la Ley General de la Alimentación Adecuada y Sostenible.
+
+**Décimo Tercero.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, deberán cubrirse con cargo al presupuesto aprobado para el presente ejercicio fiscal y subsecuentes de los ejecutores de gasto competentes, debiendo realizarse mediante movimientos compensados conforme a las disposiciones jurídicas aplicables, toda vez que no se autorizarán ampliaciones al presupuesto regularizable de dichos ejecutores de gasto.
+
+Ciudad de México, a 26 de junio de 2025.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. José Luis Montalvo Luna, Secretario.- Sen. Lizeth Sánchez García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de julio de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; del Código Nacional de Procedimientos Civiles y Familiares; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley General de Desarrollo Social; de la Ley General de Salud; de la Ley General de Educación; de la Ley del Seguro Social; de la Ley de Migración; de la Ley General de los Derechos de Niñas, Niños y Adolescentes; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley de Planeación; de la Ley de Vivienda; de la Ley Federal del Trabajo; de la Ley Federal del Derecho de Autor; de la Ley Federal de Protección a la Propiedad Industrial y de la Ley General de Cultura y Derechos Culturales.
+
+*Publicado en el Diario Oficial de la Federación el 15 de enero de 2026*
+
+**Artículo Quinto.-** Se reforman los artículos 1, fracción I; 3, fracción VII; 6; 9; 10, fracción I; 11, fracciones I y II; 49, fracción I, y 50 fracción I; y se adiciona la fracción VI al artículo 11 y un segundo párrafo al artículo 19, de la Ley General de Desarrollo Social, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día hábil siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se abroga la Ley del Instituto Nacional de las Mujeres, publicada en el Diario Oficial de la Federación el 12 de enero de 2001, así como todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+**Tercero.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, se entenderán referidas a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias.
+
+**Cuarto.** Las autoridades competentes de la Federación, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, deberán llevar a cabo las adecuaciones legislativas y reglamentarias correspondientes y, en su caso, suscribir los instrumentos necesarios para dar cumplimiento a lo dispuesto en el presente Decreto, en un plazo no mayor a 180 días hábiles.
+
+**Quinto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a los presupuestos aprobados de los ejecutores de gasto correspondientes, por lo que no se autorizarán ampliaciones para el presente ejercicio fiscal o subsecuentes.
+
+**Sexto.** Las reformas al Código Nacional de Procedimientos Civiles y Familiares dispuestas en este Decreto, entrarán en vigor de conformidad con lo dispuesto en el artículo Segundo transitorio del Decreto publicado el 7 de junio de 2023 en el Diario Oficial de la Federación.
+
+**Séptimo.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General para la Igualdad entre Mujeres y Hombres, se entenderán referidas a la Ley General para la Igualdad Sustantiva entre Mujeres y Hombres.
+
+Ciudad de México, a 9 de diciembre de 2025.- Dip. Kenia López Rabadán, Presidenta.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Julieta Villalpando Riquelme, Secretaria.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
