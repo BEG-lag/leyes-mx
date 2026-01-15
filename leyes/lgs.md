@@ -3,12 +3,11 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2024-06-07
-articles: 706
+last_reform_dof: 2026-01-15
+articles: 733
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGS.doc
-archived: https://web.archive.org/web/20260210163818/https://www.diputados.gob.mx/LeyesBiblio/doc/LGS.doc
-source_sha256: 4de596d7f8a52387d30c00188ca446071270ec6f998f8c915e21ce9d1deccfe0
-retrieved: 2026-02-10
+source_sha256: 130641da82c19e7cb77cd4975d7b7c1855e54831f5113e963c6b54483ef94c0b
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-06-2024
+Últimas reformas publicadas DOF 15-01-2026
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -81,6 +80,10 @@ VIII. La promoción de la salud y la prevención de las enfermedades.
 
 *Fracción adicionada DOF 08-11-2019*
 
+En la observancia del presente artículo, se deberá garantizar el derecho a la protección de la salud con enfoque diferenciado, perspectiva de género e interculturalidad.
+
+*Párrafo adicionado DOF 15-01-2026*
+
 #### Artículo 3o.
 
 En los términos de esta Ley, es materia de salubridad general:
@@ -98,6 +101,10 @@ II bis. La prestación gratuita de los servicios de salud, medicamentos y demás
 *Fracción adicionada DOF 15-05-2003. Reformada DOF 29-11-2019*
 
 III. La coordinación, evaluación y seguimiento de los servicios de salud a los que se refiere el artículo 34, fracción II;
+
+III Bis. La planeación de la creación, la sustitución y la ampliación de infraestructura para la prestación de servicios de salud;
+
+*Fracción adicionada DOF 15-01-2026*
 
 IV. La atención materno-infantil;
 
@@ -227,13 +234,17 @@ XXVII. La sanidad internacional;
 
 *Fracción recorrida DOF 24-02-2005. Reformada DOF 05-01-2009. Recorrida (antes fracción XXIX) DOF 10-06-2011*
 
-XXVII Bis. El tratamiento integral del dolor, y
+XXVII Bis. El tratamiento integral del dolor;
 
-*Fracción adicionada DOF 05-01-2009. Reenumerada (antes fracción XXX) DOF 10-06-2011*
+*Fracción adicionada DOF 05-01-2009. Reenumerada (antes fracción XXX) DOF 10-06-2011. Reformada DOF 15-01-2026*
 
-XXVIII. Las demás materias que establezca esta Ley y otros ordenamientos legales, de conformidad con el párrafo tercero del Artículo 4o. Constitucional.
+XXVIII. La salud digital, y
 
-*Fracción recorrida DOF 24-02-2005, 05-01-2009. Recorrida (antes fracción XXXI) DOF 10-06-2011*
+*Fracción adicionada DOF 15-01-2026*
+
+XXIX. Las demás materias que establezca esta Ley y otros ordenamientos legales, de conformidad con el párrafo tercero del artículo 4o. Constitucional.
+
+*Fracción recorrida DOF 24-02-2005, 05-01-2009. Recorrida (antes fracción XXXI) DOF 10-06-2011. Reformada y recorrida DOF 15-01-2026*
 
 #### Artículo 4o.
 
@@ -307,13 +318,17 @@ X. Proporcionar orientación a la población respecto de la importancia de la al
 
 *Fracción adicionada DOF 14-10-2015. Reformada DOF 01-06-2016*
 
-XI. Diseñar y ejecutar políticas públicas que propicien la alimentación nutritiva, suficiente y de calidad, que contrarreste eficientemente la desnutrición, el sobrepeso, la obesidad y otros trastornos de la conducta alimentaria, y
+XI. Diseñar y ejecutar políticas públicas que propicien la alimentación nutritiva, suficiente y de calidad, que contrarreste eficientemente la desnutrición, el sobrepeso, la obesidad y otros trastornos de la conducta alimentaria;
 
-*Fracción adicionada DOF 14-10-2015. Reformada DOF 01-06-2016*
+*Fracción adicionada DOF 14-10-2015. Reformada DOF 01-06-2016, 15-01-2026*
 
-XII. Acorde a las demás disposiciones legales aplicables, promover la creación de programas de atención integral para la atención de las víctimas y victimarios de acoso y violencia escolar, en coordinación con las autoridades educativas.
+XII. Promover la creación de programas de atención integral para la atención de las víctimas y victimarios de acoso y violencia escolar, en coordinación con las autoridades educativas y de conformidad con otras disposiciones legales aplicables, y
 
-*Fracción adicionada DOF 01-06-2016*
+*Fracción adicionada DOF 01-06-2016. Reformada DOF 15-01-2026, 15-01-2026*
+
+XIII. Impulsar el acceso universal a la atención médica a través del intercambio de servicios entre instituciones públicas de salud, para garantizar el acceso efectivo a la atención oportuna y de calidad, para todas las personas.
+
+*Fracción adicionada DOF 15-01-2026*
 
 #### Artículo 7o.
 
@@ -329,13 +344,15 @@ Para efectos de lo previsto en el párrafo anterior, Servicios de Salud del Inst
 
 *Párrafo adicionado DOF 29-11-2019. Reformado DOF 29-05-2023*
 
-Asimismo, Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR) participará en los procedimientos de contratación consolidada que instrumente, en su caso, la Secretaría de Salud, en los términos previstos en la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público y demás disposiciones aplicables, en los que intervengan las dependencias y entidades de la Administración Pública Federal que presten servicios de salud, así como las correspondientes a las entidades federativas que ejerzan recursos federales para dicho fin, que tengan por objeto la adquisición y distribución de los medicamentos y demás insumos asociados para la salud que se requieran para la prestación de los referidos servicios, con la finalidad de garantizar el abasto de los mismos;
-
-*Párrafo adicionado DOF 29-05-2023*
+*Reforma DOF 15-01-2026: Derogó de la fracción el entonces párrafo tercero (antes adicionado DOF 29-05-2023)*
 
 II Bis. Promover e impulsar que las instituciones del Sistema Nacional de Salud implementen programas cuyo objeto consista en brindar atención médica integrada de carácter preventivo, acorde con la edad, sexo y factores de riesgo de las personas;
 
 *Fracción adicionada DOF 13-01-2014*
+
+II Ter. Planear e integrar la demanda de medicamentos, equipo médico de alta tecnología que haya determinado y demás insumos para la salud, así como dar seguimiento y, asesoría durante los procedimientos de contratación consolidada y su ejecución, en los que intervengan las dependencias y entidades de la Administración Pública Federal que presten servicios de atención médica, salud pública y asistencia social, de conformidad con la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público y demás disposiciones aplicables;
+
+*Fracción adicionada DOF 15-01-2026*
 
 III. Se deroga.
 
@@ -351,13 +368,19 @@ VII. Formular recomendaciones a las dependencias competentes sobre la asignació
 
 VIII. Impulsar las actividades científicas y tecnológicas en el campo de la salud;
 
-VIII bis.- Promover la incorporación, uso y aprovechamiento de las Tecnologías de la Información y de las Comunicaciones en los servicios de Salud;
+VIII Bis. Promover la incorporación, uso y aprovechamiento de las tecnologías de la información y de las comunicaciones en los servicios de salud, como es el caso, entre otros, de la telesalud, la telemedicina, la salud móvil, los registros médicos o de salud electrónicos y dispositivos portátiles;
 
-*Fracción adicionada DOF 15-01-2013*
+*Fracción adicionada DOF 15-01-2013. Reformada DOF 15-01-2026*
 
 IX. Coadyuvar con las dependencias competentes a la regulación y control de la transferencia de tecnología en el área de salud;
 
-X. Promover el establecimiento de un sistema nacional de información básica en materia de salud;
+IX Bis. Promover el establecimiento del Sistema Nacional de Información Básica en Materia de Salud y el Sistema Nacional de Información en Salud como mecanismos de reporte y acopio de información estadística y nominal generada por los integrantes del Sistema Nacional de Salud, para la consolidación de la base nacional a que se refiere la fracción X de este artículo;
+
+*Fracción reformada y renumerada (antes fracción X) DOF 15-01-2026*
+
+X. Integrar y administrar una base nacional de información en salud con información de la prestación de los servicios, la infraestructura y el equipo médico, que permita la evaluación del desempeño de los integrantes del Sistema Nacional de Salud, el intercambio de servicios y la planeación estratégica de las políticas, los criterios y las directrices en materia de salud;
+
+*Fracción adicionada DOF 15-01-2026*
 
 X Bis. Establecer, promover y coordinar el Registro Nacional de Cáncer.
 
@@ -377,11 +400,25 @@ XIV. Impulsar la permanente actualización de las disposiciones legales en mater
 
 *Fracción reformada DOF 30-03-2022*
 
-XIV Bis. Promover e incorporar enfoques con perspectiva de género a las estrategias, campañas de información, y demás programas en el marco de sus atribuciones para contribuir a la igualdad entre mujeres y hombres en el acceso al derecho a la protección de la salud. Incluyendo neoplasias que afectan la salud sexual y reproductiva del hombre y de la mujer, y
+XIV Bis. Promover e incorporar enfoques con perspectiva de género a las estrategias, las campañas de información, y demás programas en el marco de sus atribuciones para contribuir a la igualdad entre mujeres y hombres en el acceso al derecho a la protección de la salud, incluidas las neoplasias que afectan la salud sexual y reproductiva del hombre y de la mujer;
 
-*Fracción adicionada DOF 30-03-2022*
+*Fracción adicionada DOF 30-03-2022. Reformada DOF 15-01-2026, 15-01-2026*
 
-XV. Las demás atribuciones, afines a las anteriores, que se requieran para el cumplimiento de los objetivos del Sistema Nacional de Salud, y las que determinen las disposiciones generales aplicables.
+XIV Ter. Coordinar la planeación de la creación, la sustitución y la ampliación de unidades médicas, así como para el equipamiento médico de alta tecnología, mediante la implementación del Plan Maestro Nacional de Infraestructura en Salud y Equipamiento Médico de Alta Tecnología;
+
+*Fracción adicionada DOF 15-01-2026*
+
+XV. Coordinar la elaboración del diagnóstico de necesidades de medicamentos, equipo médico de alta tecnología y demás insumos para la salud que se requieran para la prestación de los servicios de salud, con base en la información que le proporcionen las unidades médicas del sector salud;
+
+*Fracción adicionada DOF 15-01-2026. Reformada DOF 15-01-2026*
+
+XVI. Llevar a cabo el control respecto de la preparación, aplicación, posesión, uso, suministro, importación, exportación y distribución de medicamentos, productos biológicos, vacunas, insumos y dispositivos médicos, a excepción de los de uso veterinario, y
+
+*Fracción adicionada DOF 15-01-2026*
+
+XVII. Las demás atribuciones que se requieran para el cumplimiento de los objetivos del Sistema Nacional de Salud, y las que determinen las disposiciones jurídicas aplicables.
+
+*Fracción recorrida DOF 15-01-2026. Reformada y recorrida DOF 15-01-2026*
 
 #### Artículo 8o.
 
@@ -395,13 +432,23 @@ La Secretaría de Salud coordinará la concordancia de los programas federales e
 
 *Artículo reformado DOF 27-05-1987, 29-05-2023*
 
+#### Artículo 9o. Bis.
+
+El Sistema Federal Sanitario se constituye por la Comisión Federal para la Protección contra Riesgos Sanitarios y las autoridades de protección sanitaria de las entidades federativas con las que se haya suscrito un acuerdo de coordinación para el ejercicio de atribuciones en materia de regulación, control, vigilancia y fomento sanitarios, así como por los laboratorios de las entidades federativas en su componente de regulación sanitaria.
+
+*Artículo adicionado DOF 15-01-2026*
+
 #### Artículo 10.
 
-La Secretaría de Salud promoverá la participación, en el sistema nacional de salud, de los prestadores de servicios de salud, de los sectores público, social y privado, de sus trabajadores y de los usuarios de los mismos, así como de las autoridades o representantes de los pueblos y comunidades indígenas y afromexicanas, en los términos de las disposiciones que al efecto se expidan.
+La Secretaría de Salud promoverá la participación, en el Sistema Nacional de Salud, de los prestadores de servicios de salud, de los sectores público, social y privado, de sus trabajadores y de las personas usuarias de dichos servicios, así como de las autoridades o representantes de los pueblos y comunidades indígenas y afromexicanas, en los términos de las disposiciones que al efecto se expidan.
 
-*Párrafo reformado DOF 27-05-1987, 19-09-2006, 01-04-2024*
+Con base en la información sobre la planeación y los procedimientos de contratación consolidada de medicamentos, equipo médico de alta tecnología y demás insumos para la salud, la Secretaría de Salud definirá planes, proyectos y mecanismos que permitan optimizar de manera oportuna y con calidad el abasto de medicamentos, equipo médico de alta tecnología y demás insumos para la salud en las instituciones públicas del Sistema Nacional de Salud, sin perjuicio de las atribuciones que en la materia correspondan a las Secretarías de Hacienda y Crédito Público y Anticorrupción y Buen Gobierno.
 
-Asimismo, fomentará la coordinación con los proveedores de insumos para la salud, a fin de racionalizar y procurar la disponibilidad de estos últimos.
+Asimismo, fomentará la coordinación con las personas proveedoras de medicamentos, equipo médico de alta tecnología y demás insumos para la salud, a fin de racionalizar y procurar la disponibilidad de éstos.
+
+En los procedimientos de contratación consolidada de medicamentos, dispositivos médicos y demás insumos para la salud, en términos de las disposiciones jurídicas aplicables, incluidos los instrumentos internacionales, la Secretaría de Salud deberá promover la participación de personas físicas o morales que acrediten contar, en territorio nacional, con inversión en la cadena de producción de medicamentos, dispositivos médicos y demás insumos para la salud, o con el inicio de instalación de fábricas, laboratorios o almacenes que formen parte de dicha cadena, o bien, de aquellas que desarrollen investigación científica, o cuando se trate de adquisiciones de productos innovadores en materia de salud. Lo anterior sin perjuicio de lo previsto en los capítulos de compras públicas de los tratados comerciales celebrados por el Estado Mexicano.
+
+*Artículo reformado DOF 27-05-1987, 19-09-2006, 01-04-2024, 15-01-2026*
 
 #### Artículo 10 Bis.
 
@@ -461,6 +508,10 @@ III. Organizar y operar, por sí o en coordinación con las entidades de su sect
 
 *Fracción reformada DOF 29-11-2019*
 
+III Bis. La coordinación de las acciones de planeación de la creación, la sustitución y la ampliación de la infraestructura para la prestación de servicios de salud;
+
+*Fracción adicionada DOF 15-01-2026*
+
 IV. Promover, orientar, fomentar y apoyar las acciones en materia de salubridad general a cargo de los gobiernos de las entidades federativas, con sujeción a las políticas nacionales en la materia;
 
 V. Ejercer la acción extraordinaria en materia de salubridad general;
@@ -497,11 +548,21 @@ III. Formular y desarrollar programas locales de salud, en el marco de los siste
 
 IV. Llevar a cabo los programas y acciones que en materia de salubridad local les competan;
 
-V. Elaborar información estadística local y proporcionarla a las autoridades federales competentes;
+V. Integrar una base de datos con información estadística local alimentada por los prestadores de servicios de atención a la salud, tanto públicos como privados, con información nominal de la prestación de sus servicios, que permita la evaluación del desempeño de los integrantes del Sistema Nacional de Salud, el intercambio de servicios y la planeación estratégica de las políticas, los criterios y las directrices en materia de salud;
 
-VI. Vigilar, en la esfera de su competencia, el cumplimiento de esta Ley y demás disposiciones aplicables, y
+*Fracción reformada DOF 15-01-2026*
 
-VII. Las demás atribuciones específicas que se establezcan en esta Ley y demás disposiciones generales aplicables.
+VI. Vigilar, en la esfera de su competencia, el cumplimiento de esta Ley y demás disposiciones aplicables;
+
+*Fracción reformada DOF 15-01-2026*
+
+VII. Promover la implementación y operación del intercambio de servicios de atención médica en sus entidades federativas, y
+
+*Fracción adicionada DOF 15-01-2026*
+
+VIII. Las demás atribuciones específicas que se establezcan en esta Ley y demás disposiciones jurídicas aplicables.
+
+*Fracción reformada y recorrida DOF 15-01-2026*
 
 C. Corresponde a la Federación y a las entidades federativas la prevención del consumo de narcóticos, atención a las adicciones y persecución de los delitos contra la salud, en los términos del artículo 474 de esta Ley.
 
@@ -597,17 +658,19 @@ XVII. Las demás que le correspondan conforme a esta Ley y demás disposiciones 
 
 *Fracción reformada DOF 15-05-2003. Reformada y recorrida DOF 29-05-2023*
 
-#### Artículo 17 bis.
+#### Artículo 17 Bis.
 
-La Secretaría de Salud ejercerá las atribuciones de regulación, control y fomento sanitarios que conforme a la presente Ley, a la Ley Orgánica de la Administración Pública Federal, y los demás ordenamientos aplicables le corresponden a dicha dependencia en las materias a que se refiere el artículo 3o. de esta Ley en sus fracciones I, en lo relativo al control y vigilancia de los establecimientos de salud a los que se refieren los artículos 34 y 35 de esta Ley: XIII, XIV, XXII, XXIII, XXIV, XXV, XXVI, ésta salvo por lo que se refiere a cadáveres y XXVII, esta última salvo por lo que se refiere a personas, a través de un órgano desconcentrado que se denominará Comisión Federal para la Protección contra Riesgos Sanitarios.
+La Secretaría de Salud ejercerá las atribuciones de regulación, control, vigilancia y fomento sanitarios que conforme a la presente Ley, a la Ley Orgánica de la Administración Pública Federal y demás ordenamientos aplicables le corresponden a dicha dependencia en las materias a que se refiere el artículo 3o. de esta Ley, en sus fracciones I, en lo relativo al control y vigilancia de los establecimientos de salud a los que se refieren los artículos 34 y 35 de esta Ley, XIII, XIV, XXII, XXIII, XXIV, XXV, XXVI, salvo por lo que se refiere a cadáveres, y XXVII, salvo por lo que se refiere a personas, a través de un órgano administrativo desconcentrado que se denominará Comisión Federal para la Protección contra Riesgos Sanitarios.
+
+*Párrafo reformado DOF 15-01-2026*
 
 Para efectos de lo dispuesto en el párrafo anterior compete a la Comisión Federal para la Protección contra Riesgos Sanitarios:
 
 I. Efectuar la evaluación de riesgos a la salud en las materias de su competencia, así como identificar y evaluar los riesgos para la salud humana que generen los sitios en donde se manejen residuos peligrosos;
 
-II. Proponer al Secretario de Salud la política nacional de protección contra riesgos sanitarios así como su instrumentación en materia de: establecimientos de salud; medicamentos, dispositivos médicos y otros insumos para la salud; disposición de órganos, tejidos, células de seres humanos y sus componentes; alimentos y bebidas, productos cosméticos; productos de aseo; tabaco, plaguicidas, nutrientes vegetales, sustancias tóxicas o peligrosas para la salud; productos biotecnológicos, suplementos alimenticios, materias primas y aditivos que intervengan en la elaboración de los productos anteriores; así como de prevención y control de los efectos nocivos de los factores ambientales en la salud de la persona, salud ocupacional y saneamiento básico;
+II. Proponer a la persona titular de la Secretaría de Salud la política nacional de protección contra riesgos sanitarios, así como su instrumentación en materia de: establecimientos de salud; insumos para la salud, incluso de aquellos que contienen estupefacientes y psicotrópicos; disposición de órganos, tejidos, células de seres humanos y sus componentes; embriones, células germinales; alimentos y bebidas; productos cosméticos; productos de aseo; tabaco; plaguicidas, nutrientes vegetales, sustancias tóxicas o peligrosas para la salud; productos biotecnológicos; suplementos alimenticios, materias primas, aditivos que intervengan en la elaboración de los productos anteriores o cualquier producto de uso y consumo humano que represente un riesgo para la salud, así como de prevención y control de los efectos nocivos de los factores ambientales en la salud de la persona, salud ocupacional, saneamiento básico y terceros autorizados;
 
-*Fracción reformada DOF 07-06-2011, 16-03-2022, 10-05-2023*
+*Fracción reformada DOF 07-06-2011, 16-03-2022, 10-05-2023, 15-01-2026*
 
 III. Elaborar y expedir las normas oficiales mexicanas relativas a los productos, actividades, servicios y establecimientos materia de su competencia, salvo en las materias a que se refieren las fracciones I y XXVI del artículo 3o. de esta Ley;
 
@@ -615,9 +678,9 @@ IV. Evaluar, expedir o revocar las autorizaciones que en las materias de su comp
 
 V. Expedir certificados oficiales de condición sanitaria de procesos, productos, métodos, instalaciones, servicios o actividades relacionadas con las materias de su competencia;
 
-VI. Ejercer el control y vigilancia sanitarios de los productos señalados en la fracción II de este artículo, de las actividades relacionadas con los primeros, de su importación y exportación, así como de los establecimientos destinados al proceso de dichos productos y los establecimientos de salud, con independencia de las facultades que en materia de procesos y prácticas aplicables en los establecimientos dedicados al sacrificio de animales y procesamiento primario de bienes de origen animal para consumo humano, tenga la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación en términos de lo dispuesto por la Ley Federal de Sanidad Animal;
+VI. Ejercer el control y vigilancia sanitaria de los productos, sustancias y productos que los contienen, respecto de los señalados en la fracción II de este artículo, de las actividades relacionadas con los primeros, de su importación y exportación, así como de los establecimientos destinados al proceso de dichos productos y sustancias y los establecimientos de salud, con independencia de las facultades que en materia de procesos y prácticas aplicables en los establecimientos dedicados al sacrificio de animales y procesamiento primario de bienes de origen animal para consumo humano, tenga la Secretaría de Agricultura y Desarrollo Rural en términos de la Ley Federal de Sanidad Animal;
 
-*Fracción reformada DOF 07-06-2012*
+*Fracción reformada DOF 07-06-2012, 15-01-2026*
 
 VII. Ejercer el control y vigilancia sanitarios de la publicidad de las actividades, productos y servicios a los que se refiere esta Ley y sus reglamentos;
 
@@ -627,11 +690,33 @@ VIII. Ejercer el control y la vigilancia sanitarios de la disposición y traspla
 
 IX. Ejercer las atribuciones que esta Ley y sus reglamentos le confieren a la Secretaría de Salud en materia de sanidad internacional, con excepción de lo relativo a personas;
 
-X. Imponer sanciones y aplicar medidas de seguridad en el ámbito de su competencia;
+X. Imponer sanciones, aplicar y retirar medidas de seguridad en el ámbito de su competencia;
 
-XI. Ejercer las atribuciones que la presente Ley, la Ley Orgánica de la Administración Pública Federal, y los demás ordenamientos aplicables le confieren a la Secretaría de Salud en materia de efectos del ambiente en la salud, salud ocupacional, residuos peligrosos, saneamiento básico y accidentes que involucren sustancias tóxicas, peligrosas o radiaciones;
+*Fracción reformada DOF 15-01-2026*
 
-XII. Participar, en coordinación con las unidades administrativas competentes de la Secretaría de Salud, en la instrumentación de las acciones de prevención y control de enfermedades, así como de vigilancia epidemiológica, especialmente cuando éstas se relacionen con los riesgos sanitarios derivados de los productos, actividades o establecimientos materia de su competencia, y
+XI. Ejercer las atribuciones que la presente Ley, la Ley Orgánica de la Administración Pública Federal y demás ordenamientos aplicables le confieren a la Secretaría de Salud en materia de efectos del ambiente en la salud, salud ocupacional, residuos peligrosos, saneamiento básico, plaguicidas, nutrientes vegetales y sustancias tóxicas, peligrosas o radiaciones;
+
+*Fracción reformada DOF 15-01-2026*
+
+XII. Participar, en coordinación con las unidades administrativas competentes de la Secretaría de Salud, en la instrumentación de las acciones de prevención y control de enfermedades, así como de vigilancia epidemiológica, especialmente cuando estas se relacionen con los riesgos sanitarios derivados de los productos, actividades o establecimientos materia de su competencia;
+
+*Fracción reformada DOF 15-01-2026*
+
+XII Bis. Proponer a la persona titular de la Secretaría de Salud la regulación de protección contra riesgos sanitarios en los casos de emergencia sanitaria para instrumentar, supervisar y garantizar la calidad, seguridad y eficacia de los insumos para la salud;
+
+*Fracción adicionada DOF 15-01-2026*
+
+XII Ter. Emitir autorizaciones temporales del uso de insumos para la salud durante emergencias de salud pública;
+
+*Fracción adicionada DOF 15-01-2026*
+
+XII Quater. Coordinar el Sistema Federal Sanitario, en colaboración con los gobiernos de las entidades federativas, de conformidad con las disposiciones aplicables y en los términos de los acuerdos de coordinación o colaboración que se celebren;
+
+*Fracción adicionada DOF 15-01-2026*
+
+XII Quinquies. Coordinar y reportar las actividades de farmacovigilancia y tecnovigilancia en el país, a través de su Centro Nacional de Farmacovigilancia y Tecnovigilancia, con base en la normativa aplicable, y
+
+*Fracción adicionada DOF 15-01-2026*
 
 XIII. Las demás facultades que otras disposiciones legales le confieren a la Secretaría de Salud en las materias que conforme a lo dispuesto en este artículo sean competencia de la Comisión.
 
@@ -657,9 +742,9 @@ Al frente de la Comisión Federal para la Protección contra Riesgos Sanitarios 
 
 #### Artículo 18.
 
-Las bases y modalidades de ejercicio coordinado de las atribuciones de la Federación y de las entidades federativas en la prestación de servicios de salubridad general, deberán sujetarse al contenido de la presente Ley, acuerdos y convenios de coordinación que en su caso se suscriban, así como de las demás disposiciones y normatividad aplicable en la materia.
+Las bases y modalidades de ejercicio coordinado de las atribuciones de la Federación y de las entidades federativas en la prestación de servicios de salubridad general, así como para el ejercicio de atribuciones de control, vigilancia y fomento sanitarios, deberán sujetarse al contenido de la presente Ley, acuerdos y convenios de coordinación que en su caso se suscriban, así como de las demás disposiciones aplicables.
 
-*Párrafo reformado DOF 29-05-2023*
+*Párrafo reformado DOF 29-05-2023, 15-01-2026*
 
 La Secretaría de Salud propondrá la celebración de acuerdos de coordinación con los gobiernos de las entidades federativas para la participación de éstos en la prestación de los servicios a que se refieren las fracciones I, III, XXI, XXII, XXIII, XXIV, XXV, XXVI y XXVII del artículo 3o. de esta Ley.
 
@@ -673,7 +758,9 @@ La Federación a través de los Servicios de Salud del Instituto Mexicano del Se
 
 #### Artículo 19.
 
-La Federación y los gobiernos de las entidades federativas, de conformidad con las disposiciones legales aplicables, aportarán los recursos materiales, humanos y financieros que sean necesarios para la operación de los servicios de salubridad general, que queden comprendidos en los acuerdos y convenios de coordinación que al efecto se celebren, de conformidad con el artículo anterior.
+La Federación y los gobiernos de las entidades federativas, de conformidad con las disposiciones legales aplicables, aportarán los recursos materiales, humanos y financieros que sean necesarios para la operación de los servicios de salubridad general, así como para el ejercicio de atribuciones de control, vigilancia y fomento sanitarios, que queden comprendidos en los acuerdos y convenios de coordinación que al efecto se celebren, de conformidad con el artículo anterior.
+
+*Párrafo reformado DOF 15-01-2026*
 
 Los recursos que aporten las partes quedarán expresamente afectos a los fines del acuerdo o convenio respectivo y sujetos al régimen legal que les corresponda. La gestión de los mismos será definida en el instrumento legal al que refiere este artículo.
 
@@ -861,7 +948,9 @@ La Secretaría de Salud proporcionará los elementos técnicos a la Secretaría 
 
 Se entiende por atención médica el conjunto de servicios que se proporcionan al individuo, con el fin de proteger, promover y restaurar su salud.
 
-Para efectos del párrafo anterior los prestadores de servicios de salud podrán apoyarse en las Guías de Práctica Clínica y los medios electrónicos de acuerdo con las normas oficiales mexicanas que al efecto emita la Secretaría de Salud.
+Para efectos del párrafo anterior, los prestadores de servicios de salud podrán apoyarse de las herramientas metodológicas generadas con medicina basada en evidencia, como son las Guías de Práctica Clínica, Protocolos y los medios electrónicos de acuerdo con las normas oficiales mexicanas que al efecto emita la Secretaría de Salud.
+
+*Párrafo reformado DOF 15-01-2026*
 
 *Artículo reformado DOF 28-05-2012, 01-06-2016*
 
@@ -899,13 +988,19 @@ IV. Otros que se presten de conformidad con lo que establezca la autoridad sanit
 
 #### Artículo 35.
 
-Son servicios públicos a la población en general los que se presten en establecimientos públicos de salud a las personas que se encuentren en el país que así lo requieran, regidos por criterios de universalidad, igualdad e inclusión y de gratuidad al momento de requerir los servicios de salud, medicamentos y demás insumos asociados.
+Son servicios públicos a la población en general los que se presten en establecimientos públicos de salud a las personas que se encuentren en el país que así lo requieran, regidos por criterios de universalidad, igualdad sustantiva e inclusión y de gratuidad al momento de requerir los servicios de salud, medicamentos y demás insumos asociados.
 
-*Párrafo reformado DOF 27-01-2017, 29-11-2019*
+*Párrafo reformado DOF 27-01-2017, 29-11-2019, 15-01-2026*
 
 Los derechohabientes de las instituciones de seguridad social podrán acceder a los servicios a que se refiere el párrafo anterior en los términos de los convenios que al efecto se suscriban con dichas instituciones, de conformidad con las disposiciones aplicables.
 
 *Artículo reformado DOF 15-05-2003*
+
+#### Artículo 35 Bis.
+
+Todo proyecto para la creación, la sustitución o la ampliación de unidades médicas, que planeen llevar a cabo las instituciones públicas que conforman el Sistema Nacional de Salud, así como la adquisición de equipo médico de alta tecnología, deberán contar con un folio de registro en el Plan Maestro Nacional de Infraestructura en Salud y Equipamiento Médico de Alta Tecnología, mediante el cual se dará constancia de su necesidad y justificación, y permitirá el seguimiento desde su inicio hasta su puesta en operación, independientemente de la fuente de financiamiento.
+
+*Artículo adicionado DOF 15-01-2026*
 
 #### Artículo 36.
 
@@ -917,9 +1012,9 @@ Queda prohibido el cobro de cuotas de recuperación por la prestación de servic
 
 Para la determinación de las cuotas de recuperación se tomará en cuenta el costo de los servicios y las condiciones socioeconómicas del usuario.
 
-Las cuotas de recuperación se fundarán en principios de solidaridad social y guardarán relación con los ingresos de los usuarios, debiéndose eximir del cobro cuando el usuario carezca de recursos para cubrirlas, o en las zonas de menor desarrollo económico y social conforme a las disposiciones de la Secretaría de Salud.
+Las cuotas de recuperación se fundarán en principios de solidaridad social y guardarán relación con los ingresos de los usuarios, debiéndose eximir del pago cuando el usuario carezca de recursos para cubrirlas, o cuando residan en las zonas de menor desarrollo económico y social, con énfasis en mujeres, adolescentes, niñas y niños en situación de pobreza, conforme a las disposiciones de la Secretaría de Salud y demás leyes aplicables.
 
-*Párrafo reformado DOF 27-05-1987*
+*Párrafo reformado DOF 27-05-1987, 15-01-2026*
 
 A los extranjeros que ingresen al país con el propósito predominante de hacer uso de los servicios de salud, se cobrará íntegramente el costo de los mismos, excepto en los casos de urgencias.
 
@@ -959,15 +1054,27 @@ Los servicios de salud que presten las entidades públicas o empresas privadas a
 
 #### Artículo 41 Bis.
 
-Los establecimientos para la atención médica del sector público, social o privado del sistema nacional de salud, además de los señalados en los artículos 98 y 316 de la presente Ley, y de acuerdo con su grado de complejidad y nivel de resolución, contarán con los siguientes comités:
+Los establecimientos para la atención médica del sector público, social o privado del Sistema Nacional de Salud, de acuerdo con sus funciones, grado de complejidad y nivel de resolución, contarán con los siguientes comités:
 
-I. Un Comité Hospitalario de Bioética para la resolución de los problemas derivados de la atención médica a que se refiere el artículo 33 de esta Ley; así como para el análisis, discusión y apoyo en la toma de decisiones respecto a los problemas bioéticos que se presenten en la práctica clínica o en la docencia que se imparte en el área de salud, así como promover la elaboración de lineamientos y guías éticas institucionales para la atención y la docencia médica. Asimismo, promoverá la educación bioética permanentemente de sus miembros y del personal del establecimiento, y
+I. Un Comité de Bioética para la Atención de la Salud, el cual le corresponde la resolución de los problemas derivados de la atención médica a que se refiere el artículo 33 de esta Ley, así como el análisis, discusión y apoyo en la toma de decisiones respecto de los problemas bioéticos que se presenten en la práctica clínica o en la docencia que se imparte en el área de salud y la promoción para elaborar lineamientos y guías éticas institucionales para la atención y la docencia médica. Asimismo, la promoción de la educación bioética permanentemente de sus integrantes y del personal del establecimiento.
 
-II. En los casos de establecimientos de atención médica que lleven a cabo actividades de investigación en seres humanos, un Comité de Ética en Investigación que será responsable de evaluar y dictaminar los protocolos de investigación en seres humanos, formulando las recomendaciones de carácter ético que correspondan, así como de elaborar lineamientos y guías éticas institucionales para la investigación en salud, debiendo dar seguimiento a sus recomendaciones.
+El Comité de Bioética para la Atención de la Salud será multidisciplinario e interdisciplinario, y deberá estar integrado por profesionales de la salud y otras profesiones afines que cuenten con capacitación en bioética, siendo imprescindible contar con personas representantes no científicas, hasta el número convenido de sus integrantes, guardando equilibrio de género y edad;
 
-Los Comités Hospitalarios de Bioética y de Ética en la Investigación se sujetarán a la legislación vigente y a los criterios que establezca la Comisión Nacional de Bioética. Serán interdisciplinarios y deberán estar integrados por personal médico de distintas especialidades y por personas de las profesiones de psicología, enfermería, trabajo social, sociología, antropología, filosofía o derecho que cuenten con capacitación en bioética, siendo imprescindible contar con representantes del núcleo afectado o de personas usuarias de los servicios de salud, hasta el número convenido de sus miembros, guardando equilibrio de género, quienes podrán estar adscritos o no a la unidad de salud o establecimiento.
+II. Un Comité de Ética e Investigación cuando los establecimientos para la atención médica que lleven a cabo actividades de investigación para la salud con participantes humanos, o utilicen datos o muestras biológicas provenientes de seres humanos, o en modelos animales no humanos, con la responsabilidad de registrar, evaluar y dictaminar los protocolos de investigación para la salud en cuanto a su contenido científico-metodológico, ético y regulatorio. Asimismo, le corresponde formular las recomendaciones que correspondan; supervisar la conducción de los protocolos de investigación aprobados hasta su conclusión, y elaborar lineamientos, guías éticas y técnicas institucionales para el desarrollo de la investigación para la salud.
 
-*Artículo adicionado DOF 14-12-2011*
+Este Comité será responsable, además, en conjunto con el Comité de Bioseguridad, de revisar los aspectos de bioseguridad e impacto ambiental de los protocolos sometidos.
+
+El Comité de Ética e Investigación será interdisciplinario y multidisciplinario, el cual deberá estar integrado por profesionales de la salud y otras profesiones afines que demuestren experiencia y capacitación en bioética, metodología de la investigación, ética de la investigación, y atención médica clínica según la disciplina, especialidad o área de la investigación que evalúan, así como de los aspectos de bioseguridad e impacto ambiental en la medida del caso, siendo imprescindible contar con personas representantes no científicas, hasta el número convenido de sus integrantes, guardando equilibrio de género y edad;
+
+III. Un Comité de Bioseguridad, encargado de determinar y normar al interior del establecimiento el uso de radiaciones ionizantes o de técnicas de ingeniería genética, con base en las disposiciones jurídicas aplicables, así como de dictaminar sobre la bioseguridad y el impacto ambiental de protocolos de investigación para la salud en conjunto con el Comité de Ética e Investigación, o
+
+IV. Los comités a que se refiere el artículo 316 de esta Ley.
+
+El Comité de Bioética para la Atención de la Salud y el Comité de Ética e Investigación se sujetarán a la legislación aplicable, a los criterios para su integración y a los requisitos para su acreditación que establezca la Comisión Nacional de Bioética.
+
+La Comisión Nacional de Bioética definirá la clasificación de los Comités de Ética e Investigación con base en el nivel de riesgo de la investigación, el tipo de investigación para la salud que evalúan, así como el nivel de complejidad y poder de resolución de la institución que solicita su acreditación.
+
+*Artículo adicionado DOF 14-12-2011. Reformado DOF 15-01-2026*
 
 #### Artículo 42.
 
@@ -1087,9 +1194,15 @@ No se entenderá que la persona no puede dar su consentimiento cuando se estime 
 
 #### Artículo 51 Bis 3.
 
-Las quejas que los usuarios presenten por la atención médica recibida, deberán ser atendidas y resueltas en forma oportuna y efectiva por los prestadores de servicios de salud o por las instancias que las instituciones de salud tengan definidas para tal fin, cuando la solución corresponda a su ámbito de competencia.
+Las quejas que las personas usuarias presenten por la atención médica recibida deberán ser atendidas y resueltas en forma oportuna y efectiva por:
 
-*Artículo adicionado DOF 17-04-2009*
+I. Los prestadores de servicios de salud;
+
+II. La Comisión Nacional de Arbitraje Médico, o
+
+III. Las instancias que las instituciones de salud de las entidades federativas tengan definidas para tal fin, cuando la solución corresponda a su ámbito de competencia.
+
+*Artículo adicionado DOF 17-04-2009. Reformado DOF 15-01-2026*
 
 #### Artículo 52.
 
@@ -1158,6 +1271,84 @@ Las dependencias y entidades del sector salud y los gobiernos de las entidades f
 Se concede acción popular para denunciar ante las autoridades sanitarias todo hecho, acto u omisión que represente un riesgo o provoque un daño a la salud de la población.
 
 La acción popular podrá ejercitarse por cualquier persona, bastando para darle curso el señalamiento de los datos que permitan localizar la causa del riesgo.
+
+### CAPÍTULO IV BIS · De la Comisión Nacional de Arbitraje Médico
+
+*Capítulo adicionado DOF 15-01-2026*
+
+#### Artículo 60 Bis.
+
+La Comisión Nacional de Arbitraje Médico es el órgano administrativo desconcentrado de la Secretaría de Salud, con plena autonomía técnica, operativa, administrativa y de gestión, con atribuciones para emitir opiniones, recomendaciones, acuerdos, dictámenes y laudos arbitrales, en el ámbito de su competencia, de conformidad con la normativa aplicable.
+
+Tiene por objeto contribuir a resolver los conflictos suscitados entre las personas usuarias y los prestadores de servicios de salud, a través de los mecanismos alternativos de solución de controversias en materia de servicios de salud establecidos en esta Ley.
+
+*Artículo adicionado DOF 15-01-2026*
+
+#### Artículo 60 Ter.
+
+Son mecanismos alternativos de solución de controversias en materia de servicios de salud, entre otros, los siguientes:
+
+I. Gestión inmediata;
+
+II. Conciliación;
+
+III. Mediación, y
+
+IV. Arbitraje.
+
+*Artículo adicionado DOF 15-01-2026*
+
+#### Artículo 60 Quater.
+
+Los mecanismos alternativos de solución de controversias en materia de servicios de salud contemplados en el presente Capítulo, se rigen de manera supletoria por los principios establecidos en la Ley General de Mecanismos Alternativos de Solución de Controversias y demás normativa aplicable.
+
+*Artículo adicionado DOF 15-01-2026*
+
+#### Artículo 60 Quinquies.
+
+Los integrantes del Sistema Nacional de Salud podrán suscribir los instrumentos jurídicos que permitan reconocer la competencia, procedimientos y determinaciones emitidas por la Comisión Nacional de Arbitraje Médico.
+
+*Artículo adicionado DOF 15-01-2026*
+
+#### Artículo 60 Sexies.
+
+La Comisión Nacional de Arbitraje Médico tendrá la facultad de convenir con instituciones, organismos y organizaciones públicas y privadas, acciones de coordinación y concertación que le permitan cumplir con sus funciones.
+
+Asimismo, podrá celebrar instrumentos de coordinación con los gobiernos de las entidades federativas, las comisiones estatales de arbitraje médico y con el organismo de Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR), con el objeto de establecer los lineamientos, criterios y acciones bajo los cuales se atenderán las quejas médicas interpuestas en contra de los servicios de salud que preste dicho organismo.
+
+*Artículo adicionado DOF 15-01-2026*
+
+### CAPÍTULO IV TER · De la inversión y fortalecimiento de la infraestructura para la prestación de servicios de salud
+
+*Capítulo adicionado DOF 15-01-2026*
+
+#### Artículo 60 Septies.
+
+La Secretaría de Salud y los gobiernos de las entidades federativas, en el ámbito de sus competencias y en coordinación con sus respectivas instituciones públicas del Sistema Nacional de Salud, llevarán a cabo las acciones necesarias para que sus unidades médicas cuenten con infraestructura adecuada, a fin de fortalecer la prestación de servicios de atención médica, mediante la planeación, la proyección y la programación de los recursos que les sean asignados para el desarrollo y equipamiento de la infraestructura para la prestación de servicios de salud, con independencia de la fuente de financiamiento, conforme a las prioridades que se determinen, y en congruencia con el Plan Maestro Nacional de Infraestructura en Salud y Equipamiento Médico de Alta Tecnología.
+
+*Artículo adicionado DOF 15-01-2026*
+
+#### Artículo 60 Octies.
+
+Las instituciones públicas federales del Sistema Nacional de Salud llevarán a cabo las acciones necesarias para solicitar a la Secretaría de Salud el registro de sus proyectos de creación, sustitución o ampliación de unidades médicas, o de adquisición de equipo médico de alta tecnología, en el Plan Maestro Nacional de Infraestructura en Salud y Equipamiento Médico de Alta Tecnología, de conformidad con los lineamientos que emita la Secretaría de Salud, quien deberá resolver respecto de dicho registro en un plazo de dos días hábiles.
+
+El registro en el Plan Maestro Nacional de Infraestructura en Salud y Equipamiento Médico de Alta Tecnología tendrá una vigencia máxima de seis años contados a partir de que la Secretaría de Salud otorgue el folio de registro correspondiente, el cual podrá ser renovado conforme a los lineamientos que emita la citada Secretaría.
+
+*Artículo adicionado DOF 15-01-2026*
+
+#### Artículo 60 Nonies.
+
+El Plan Maestro Nacional de Infraestructura en Salud y Equipamiento Médico de Alta Tecnología estará disponible para su consulta de manera permanente, para las verificaciones que se requieran por las autoridades competentes sobre los folios de registro otorgados por la Secretaría de Salud.
+
+*Artículo adicionado DOF 15-01-2026*
+
+#### Artículo 60 Decies.
+
+La Secretaría de Salud en la planeación de la creación, la sustitución y la ampliación de unidades médicas, así como el equipamiento médico de alta tecnología, promoverá el incremento de la cobertura de los servicios de salud de manera sistemática y ordenada.
+
+Las instituciones públicas federales del Sistema Nacional de Salud deberán identificar las necesidades sobre infraestructura para la prestación de servicios de salud a que se refiere el párrafo anterior tomando en consideración los programas y proyectos de inversión en proceso de realización, así como aquellos susceptibles de ejecutarse en el corto, mediano y largo plazo, con la finalidad de que dichos proyectos se integren al mecanismo de planeación correspondiente.
+
+*Artículo adicionado DOF 15-01-2026*
 
 ### CAPITULO V · Atención Materno-Infantil
 
@@ -1329,9 +1520,9 @@ La Secretaría de Salud, con base en las políticas establecidas por el Consejo 
 
 La Secretaría de Salud coordinará las actividades de las dependencias y entidades del sector salud para instrumentar y operar las acciones del programa nacional de planificación familiar que formule el Consejo Nacional de Población, de conformidad con las disposiciones de la Ley General de Población y de su Reglamento, y cuidará que se incorporen al programa sectorial.
 
-Para efectos del párrafo anterior, la Secretaría de Salud en coordinación con los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, impulsarán, entre otras, acciones en materia de educación sexual y planificación familiar dirigidas a la población adolescente.
+Para efectos del párrafo anterior, la Secretaría de Salud en coordinación con los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, impulsarán, entre otras, acciones en materia de educación sexual, planificación familiar y promoción de los derechos sexuales y reproductivos dirigidas a la población en general, con énfasis en la población adolescente, con el objetivo de prevenir el embarazo adolescente.
 
-*Párrafo adicionado DOF 01-06-2016*
+*Párrafo adicionado DOF 01-06-2016. Reformado DOF 15-01-2026*
 
 *Artículo reformado DOF 27-05-1987*
 
@@ -1340,6 +1531,94 @@ Para efectos del párrafo anterior, la Secretaría de Salud en coordinación con
 La Secretaría de Salud prestará, a través del Consejo Nacional de Población, el asesoramiento que para la elaboración de programas educativos en materia de planificación familiar y educación sexual le requiera el sistema educativo nacional.
 
 *Artículo reformado DOF 27-05-1987*
+
+### CAPÍTULO VI BIS · Salud Digital
+
+*Capítulo adicionado DOF 15-01-2026*
+
+#### Artículo 71 Bis.
+
+La salud digital se refiere a la aplicación de las tecnologías de la información y la comunicación en los servicios de salud, como es el caso, entre otros, de la telesalud, la telemedicina, la salud móvil, los registros médicos o de salud electrónicos y dispositivos portátiles.
+
+*Artículo adicionado DOF 15-01-2026*
+
+#### Artículo 71 Ter.
+
+La salud digital tiene como finalidades:
+
+I. Facilitar la prestación de servicios médicos a distancia, para permitir la atención de la población sin necesidad de desplazamiento;
+
+II. Optimizar el uso de recursos humanos y tecnológicos en la atención sanitaria;
+
+III. Ampliar la cobertura de los servicios de salud, especialmente en comunidades con acceso limitado a la infraestructura médica;
+
+IV. Brindar apoyo y asesoría a profesionales de la salud mediante interconsultas con especialistas;
+
+V. Implementar programas de educación mediante herramientas digitales dirigidos a personal de salud y población en general para la prevención de enfermedades;
+
+VI. Digitalizar la información médica del paciente para facilitar el acceso, la actualización y el intercambio seguro de datos entre profesionales y establecimientos de salud, para dar continuidad a la atención médica, y
+
+VII. Analizar grandes volúmenes de datos para identificar patrones, optimizar diagnósticos, personalizar tratamientos y mejorar la gestión hospitalaria.
+
+*Artículo adicionado DOF 15-01-2026*
+
+#### Artículo 71 Quater.
+
+La Secretaría de Salud será la responsable de emitir las disposiciones para la implementación, supervisión y mejora continua de los servicios de salud digital en todas las instituciones públicas del Sistema Nacional de Salud. Para efectos de lo anterior, se deberá considerar los siguientes aspectos:
+
+I. Asesoría para integrar la infraestructura tecnológica, según las necesidades, condiciones e infraestructura existente;
+
+II. Formación continua a los profesionales de salud en el uso adecuado de las herramientas de salud digital;
+
+III. Elaboración de guías y criterios de atención médica mediante sistemas de salud digital, incluida la telemedicina, para garantizar la seguridad y calidad de la atención;
+
+IV. Elaboración de protocolos de seguridad para la confidencialidad de la información y protección de datos personales de los pacientes, y
+
+V. Implementación de mecanismos de seguimiento y evaluación para medir el impacto y eficacia de los servicios de salud digital.
+
+*Artículo adicionado DOF 15-01-2026*
+
+#### Artículo 71 Quinquies.
+
+Las instituciones públicas prestadoras de servicios de salud, para garantizar una implementación efectiva de la salud digital, deberán considerar los siguientes aspectos:
+
+I. Evaluación de la infraestructura tecnológica disponible para la correcta operación de los servicios;
+
+II. Capacitación continua del personal de salud en herramientas digitales y protocolos de atención a distancia;
+
+III. Coordinación entre instituciones del sector salud para la integración de sistemas y plataformas de telesalud;
+
+IV. Medición y evaluación de indicadores de desempeño para la mejora continua de los servicios de telesalud, y
+
+V. Promoción de la inclusión digital para reducir la brecha tecnológica en la población.
+
+*Artículo adicionado DOF 15-01-2026*
+
+#### Artículo 71 Sexies.
+
+La telesalud se refiere al uso de tecnologías de la información para ofrecer servicios de salud a distancia centrados en la persona, lo cual puede incluir, entre otros, orientación médica, atención médica, educación en salud o investigación para la salud.
+
+*Artículo adicionado DOF 15-01-2026*
+
+#### Artículo 71 Septies.
+
+Los servicios de telesalud deberán cumplir con las siguientes condiciones:
+
+I. Ser proporcionados por personal designado y capacitado para este fin;
+
+II. Utilizar sistemas seguros y confiables que garanticen la confidencialidad, la protección de datos personales, integridad y disponibilidad de la información médica por el personal autorizado para ello, en términos de las disposiciones jurídicas aplicables en materia de transparencia, acceso a la información y protección de datos personales;
+
+III. Incorporar mecanismos para la obtención del consentimiento informado en la prestación de servicios de salud a distancia, garantizando comprensión y voluntariedad, y
+
+IV. Asegurar la adecuada documentación y registro de las atenciones médicas brindadas mediante plataformas digitales.
+
+*Artículo adicionado DOF 15-01-2026*
+
+#### Artículo 71 Octies.
+
+La Secretaría de Salud, en coordinación con las instituciones del sector público, social y privado, promoverá el desarrollo, la investigación y la adopción de tecnologías emergentes en salud digital.
+
+*Artículo adicionado DOF 15-01-2026*
 
 ### CAPITULO VII · Salud Mental
 
@@ -1371,9 +1650,9 @@ La atención de la salud mental y las adicciones del comportamiento comprende to
 
 #### Artículo 73.
 
-Los servicios y programas en materia de salud mental y adicciones deberán privilegiar la atención comunitaria, integral, interdisciplinaria, intercultural, intersectorial, con perspectiva de género y participativa de las personas desde el primer nivel de atención y los hospitales generales.
+Los servicios y programas en materia de salud mental y adicciones, deberán privilegiar la atención comunitaria, integral, interdisciplinaria, intercultural, participativa, intersectorial, libre de violencias y con perspectivas de género y de derechos humanos desde el primer nivel de atención y los hospitales generales.
 
-*Párrafo adicionado DOF 16-05-2022*
+*Párrafo adicionado DOF 16-05-2022. Reformado DOF 15-01-2026*
 
 La Secretaría de Salud, las instituciones de salud y los gobiernos de las entidades federativas, en coordinación con las autoridades competentes en cada materia, fomentarán y apoyarán:
 
@@ -1623,9 +1902,9 @@ V. Impulsar el marco jurídico en el que se defina la progresividad y la cobertu
 
 *Fracción reformada DOF 29-11-2019, 29-05-2023*
 
-VI. Impulsar la suscripción de acuerdos o convenios que contribuyan en la consolidación de la operación del Sistema de Salud para el Bienestar, a fin de ampliar la cobertura de la prestación gratuita de los servicios de salud, medicamentos y demás insumos asociados para las personas sin seguridad social;
+VI. Impulsar la suscripción de acuerdos o convenios que contribuyan en la implementación efectiva de la operación del Sistema de Salud para el Bienestar, así como en el intercambio de bienes y servicios, a fin de ampliar la cobertura de la prestación gratuita de los servicios de salud, medicamentos y demás insumos para la salud asociados y la unificación de redes integradas de servicios entre los diferentes prestadores de servicios;
 
-*Fracción derogada DOF 29-11-2019. Adicionada DOF 29-05-2023*
+*Fracción derogada DOF 29-11-2019. Adicionada DOF 29-05-2023. Reformada DOF 15-01-2026*
 
 VII. Diseñar y elaborar los materiales de sensibilización, difusión, promoción y metodología de la capacitación en materias de salud pública que se utilicen en el Sistema de Salud para el Bienestar;
 
@@ -1697,13 +1976,13 @@ Una vez transferidos por la Federación los recursos que corresponda entregar di
 
 *Fracción reformada DOF 29-05-2023*
 
-V. Programar, de los recursos a que se refiere el Capítulo III de este Título, aquellos que sean necesarios para el mantenimiento, desarrollo de infraestructura y equipamiento conforme a las prioridades que se determinen en cada entidad federativa, en congruencia con el plan maestro que se elabore a nivel nacional por la Secretaría de Salud;
+V. Programar, de los recursos a que se refiere el Capítulo III de este Título, aquellos que sean necesarios para el mantenimiento, desarrollo de infraestructura y equipamiento conforme a las prioridades que se determinen en cada entidad federativa y, en su caso, en congruencia con el Plan Maestro Nacional de Infraestructura en Salud y Equipamiento Médico de Alta Tecnología;
 
-*Fracción derogada DOF 29-11-2019. Adicionada DOF 29-05-2023*
+*Fracción derogada DOF 29-11-2019. Adicionada DOF 29-05-2023. Reformada DOF 15-01-2026*
 
-VI. Adoptar esquemas de operación que mejoren la atención, modernicen la administración de servicios y registros clínicos, alienten la certificación de su personal y promuevan la certificación y acreditación de establecimientos de atención médica; para tal efecto podrán celebrar convenios entre sí y con instituciones públicas del Sistema Nacional de Salud con la finalidad de optimizar la utilización de sus instalaciones y compartir la prestación de servicios, en términos de las disposiciones y lineamientos aplicables;
+VI. Adoptar esquemas de operación que mejoren la atención médica, modernicen la administración de los servicios de salud y los registros clínicos, promuevan la certificación de su personal y la certificación de establecimientos de atención médica. Para tal efecto, se podrán celebrar convenios entre sí y con instituciones públicas del Sistema Nacional de Salud con la finalidad de optimizar la utilización de sus instalaciones y compartir la prestación de servicios, en términos de los lineamientos y demás disposiciones aplicables;
 
-*Fracción derogada DOF 29-11-2019. Adicionada DOF 29-05-2023*
+*Fracción derogada DOF 29-11-2019. Adicionada DOF 29-05-2023. Reformada DOF 15-01-2026*
 
 VII. Recabar, custodiar y conservar la documentación justificante y comprobatoria original de las erogaciones de los recursos en numerario que le sean transferidos, en términos del presente Título, la Ley General de Contabilidad Gubernamental y demás disposiciones aplicables, y proporcionar a la Secretaría de Salud, a Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR) según corresponda, y a los órganos de fiscalización competentes, la información que les sea solicitada, incluyendo los montos y conceptos de gasto;
 
@@ -1807,17 +2086,19 @@ V. Se deroga.
 
 #### Artículo 77 bis 8.
 
-Las personas derechohabientes de las instituciones de seguridad social, podrán acceder a los servicios prestados por Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR) ya sea por accesibilidad geográfica o por urgencia médica, en la operación de convenios para el intercambio de servicios, en cuyo caso la institución de seguridad social deberá compensar los gastos correspondientes.
+Todas las personas con o sin afiliación a instituciones de seguridad social, podrán acceder a los servicios de salud prestados por cualquier institución del sector público acorde al padecimiento de que se trate por accesibilidad geográfica o por urgencia médica, conforme a la operación de los convenios para el intercambio de servicios de salud, en cuyo caso la institución a la que pertenece la persona que recibe el servicio médico deberá compensar los gastos correspondientes a la institución que lo otorga.
 
-Los convenios de intercambio de servicios a que se refiere el párrafo anterior garantizarán la continuidad de la prestación de los servicios de atención médica y farmacéutica para las personas beneficiarias del Sistema de Salud Para el Bienestar en las instituciones públicas del Sistema Nacional de Salud que suscriban los referidos convenios con Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR) a cambio de las contraprestaciones que acuerden, bajo un principio de reciprocidad.
+Los convenios de intercambio de servicios de salud a que se refiere el párrafo anterior garantizarán la continuidad de la prestación de los servicios de atención médica y el otorgamiento de medicamentos y demás insumos para la salud para las personas en instituciones públicas que suscriban los referidos convenios a cambio de las contraprestaciones que se acuerden bajo un principio de reciprocidad.
 
-*Artículo adicionado DOF 15-05-2003. Derogado DOF 29-11-2019. Adicionado DOF 29-05-2023*
+*Artículo adicionado DOF 15-05-2003. Derogado DOF 29-11-2019. Adicionado DOF 29-05-2023. Reformado DOF 15-01-2026*
 
 #### Artículo 77 bis 9.
 
 Para incrementar la calidad de los servicios de salud, medicamentos y demás insumos asociados a que se refiere el presente Título, el Sistema de Salud para el Bienestar contará con un Modelo de Atención a la Salud para el Bienestar, el cual establecerá la base para la atención de las personas beneficiarias de la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados, cumpliendo en todo momento con las obligaciones establecidas en la presente Ley, y las demás disposiciones jurídicas aplicables en la materia.
 
-Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR) llevará a cabo las acciones necesarias para que sus unidades médicas obtengan la certificación correspondiente del Consejo de Salubridad General y provean de forma integral, obligatoria y con calidad, los servicios de consulta externa y hospitalización para las especialidades básicas de medicina interna, cirugía general, ginecoobstetricia, pediatría y geriatría, de acuerdo con el nivel de atención, mismos que deberán operar como sistema de redes integradas de atención de acuerdo con las necesidades en salud de las personas beneficiarias. El acceso de las personas beneficiarias a los servicios de salud se ampliará en forma progresiva en función de las necesidades de aquéllos, de conformidad con las disposiciones reglamentarias de este Título.
+Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR) podrá llevar a cabo las acciones necesarias para que sus unidades médicas obtengan la certificación correspondiente del Consejo de Salubridad General y para que provean de forma integral, obligatoria y con calidad, los servicios de consulta externa y hospitalización para las especialidades básicas de medicina interna, cirugía general, ginecoobstetricia, pediatría y geriatría, de acuerdo con el nivel de atención, mismos que deberán operar como sistema de redes integradas de atención de acuerdo con las necesidades en salud de las personas beneficiarias. El acceso de las personas beneficiarias a los servicios de salud se ampliará en forma progresiva en función de las necesidades de aquellos, de conformidad con las disposiciones reglamentarias de este Título.
+
+*Párrafo reformado DOF 15-01-2026*
 
 La Secretaría de Salud promoverá que las unidades médicas de las dependencias y entidades de la administración pública federal y local que provean servicios de atención médica a las personas sin seguridad social se apeguen a los mismos criterios.
 
@@ -1837,9 +2118,17 @@ II. Garantizarán y verificarán que se provean de manera integral los servicios
 
 *Fracción reformada DOF 29-11-2019*
 
-III. Fortalecerán el mantenimiento y desarrollo de infraestructura en salud, a partir de los recursos que reciban en los términos de este Título, destinando los recursos necesarios para la inversión en infraestructura médica, de conformidad con el plan maestro que para el efecto elabore la Secretaría de Salud;
+III. Fortalecerán el desarrollo de la infraestructura para la prestación de servicios de salud y ejecutarán las acciones de conservación y mantenimiento, a partir de los recursos que reciban en los términos de este Título, destinando los recursos necesarios para la inversión en infraestructura y equipamiento, de conformidad con el Plan Maestro Nacional de Infraestructura en Salud y Equipamiento Médico de Alta Tecnología;
 
-IV. Deberán rendir cuentas y proporcionar la información establecida respecto a los recursos que reciban, en los términos de esta ley y las demás aplicables, y
+*Fracción reformada DOF 15-01-2026*
+
+IV. Deberán rendir cuentas y proporcionar la información establecida respecto a los recursos que reciban, en los términos de esta Ley y las demás aplicables;
+
+*Fracción reformada DOF 15-01-2026*
+
+IV Bis. Darán prioridad a las acciones de mantenimiento sobre la creación, la sustitución y la ampliación de unidades médicas, a partir de los recursos que reciban en los términos de este Título, destinando los recursos necesarios para la inversión en acciones de infraestructura para la prestación de servicios de salud, de conformidad con el Plan Maestro Nacional de Infraestructura en Salud y Equipamiento Médico de Alta Tecnología, y
+
+*Fracción adicionada DOF 15-01-2026*
 
 V. Las demás que se incluyan en los acuerdos de coordinación que se celebren.
 
@@ -1993,15 +2282,11 @@ Las entidades federativas serán responsables de llevar a cabo todos los actos n
 
 #### Artículo 77 bis 17.
 
-Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR) con cargo a los recursos a que se refiere el artículo 77 bis 12 de esta Ley, canalizará anualmente al Fondo a que hace referencia el Capítulo VI de este Título, el equivalente al 11% de la suma de los recursos señalados en los artículos 77 bis 12 y 77 bis 13 de esta Ley, Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR) asignará de estos recursos el 8% a la fracción I del artículo 77 bis 29, el 2% a la fracción II del artículo 77 bis 29, y el 1% a la fracción III del artículo 77 bis 29.
+Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR) con cargo a los recursos a que se refiere el artículo 77 bis 12 de esta Ley, canalizará anualmente al Fondo a que hace referencia el Capítulo VI de este Título, el equivalente al 11% de la suma de los recursos señalados en los artículos 77 bis 12 y 77 bis 13 de esta Ley, Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR) asignará estos recursos a los conceptos que señalan las fracciones I, II y III del artículo 77 bis 29, previa aprobación del Comité Técnico del Fondo de Salud para el Bienestar.
 
-*Párrafo reformado DOF 29-05-2023*
+Cuando el Fondo acumule recursos en un monto superior a dos veces la suma aprobada en el Presupuesto de Egresos de la Federación para el ejercicio fiscal 2020 como aportaciones al Fideicomiso del Fondo de Salud para el Bienestar, el remanente podrá destinarse a fortalecer acciones en materia de salud a través del reintegro de recursos correspondiente a la Tesorería de la Federación o mediante el Fondo de Salud para el Bienestar. Los recursos acumulados en el Fondo seguirán destinándose al cumplimiento de lo establecido en las fracciones I, II y III del artículo 77 bis 29 de esta Ley.
 
-Cuando el Fondo acumule recursos en un monto superior a dos veces la suma aprobada en el Presupuesto de Egresos de la Federación para el ejercicio fiscal 2020 como aportaciones al Fideicomiso del Fondo de Salud para el Bienestar, el remanente podrá destinarse a fortalecer acciones en materia de salud a través del reintegro de recursos correspondiente a la Tesorería de la Federación o mediante el Fondo de Salud para el Bienestar. Los recursos acumulados en el Fondo seguirán garantizando la atención de enfermedades que provocan gastos catastróficos, la atención de necesidades de infraestructura, el abasto y distribución de medicamentos y otros insumos y el acceso a exámenes clínicos, conforme lo establece el artículo 77 bis 29 de esta Ley.
-
-*Párrafo adicionado DOF 04-12-2020*
-
-*Artículo adicionado DOF 15-05-2003. Reformado DOF 29-11-2019*
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 29-11-2019, 04-12-2020, 29-05-2023, 15-01-2026*
 
 #### Artículo 77 bis 18.
 
@@ -2101,7 +2386,9 @@ I. La atención de enfermedades que impliquen un alto costo en los tratamientos 
 
 *Fracción reformada DOF 29-05-2023*
 
-II. La atención de necesidades de infraestructura preferentemente en las entidades federativas con mayor marginación social, y
+II. La atención de necesidades de infraestructura y equipamiento, inclusive de acciones de mantenimiento urgente y conservación, preferentemente en las entidades federativas con mayor marginación social, y
+
+*Fracción reformada DOF 15-01-2026*
 
 III. Complementar los recursos destinados al abasto y distribución de medicamentos y demás insumos, así como del acceso a exámenes clínicos, asociados a personas sin seguridad social.
 
@@ -2111,7 +2398,9 @@ Asimismo, formarán parte del patrimonio del Fideicomiso los recursos que reciba
 
 Para efectos de lo anterior y mayor transparencia de los recursos, el Fideicomiso contará con una subcuenta para cada uno de los fines señalados.
 
-Para efectos de este Título, se considerarán gastos catastróficos a los que se derivan de aquellos tratamientos y medicamentos asociados, definidos por el Consejo de Salubridad General, que satisfagan las necesidades de salud mediante la combinación de intervenciones de tipo preventivo, diagnóstico, terapéutico, paliativo y de rehabilitación, con criterios explícitos de carácter clínico y epidemiológico, seleccionadas con base en su seguridad, eficacia, pago, efectividad, adherencia a normas éticas profesionales y aceptabilidad social, que impliquen un alto costo en virtud de su grado de complejidad o especialidad y el nivel o frecuencia con la que ocurren.
+Para efectos de este Título, se considerará alto costo al que se deriva de aquellos tratamientos y medicamentos asociados, definidos por el Consejo de Salubridad General, que satisfagan las necesidades de salud mediante la combinación de intervenciones de tipo preventivo, diagnóstico, terapéutico, paliativo y de rehabilitación, con criterios explícitos de carácter clínico y epidemiológico, seleccionadas con base en su seguridad, eficacia, pago, efectividad, adherencia a normas éticas profesionales y aceptabilidad social, en virtud de su grado de complejidad o especialidad y el nivel o frecuencia con la que ocurren.
+
+*Párrafo reformado DOF 15-01-2026*
 
 Para efectos de la fracción I del presente artículo, la subcuenta de atención de enfermedades que impliquen un alto costo en los tratamientos y medicamentos asociados deberán ser determinadas en las reglas de operación del Fondo en virtud de su grado de complejidad o especialidad y el nivel o frecuencia con la que ocurren.
 
@@ -2135,13 +2424,13 @@ Los centros regionales y demás prestadores públicos de servicios de salud de a
 
 *Párrafo reformado DOF 04-06-2014*
 
-Con la finalidad de racionalizar la inversión en infraestructura de salud, considerando tanto obra como equipamiento y garantizar la disponibilidad de recursos para la operación sustentable de los servicios, la Secretaría de Salud emitirá un plan maestro nacional al cual se sujetarán las instituciones públicas de salud que brinden servicios gratuitos de salud, medicamentos y demás insumos para las personas sin seguridad social, cuando la fuente de financiamiento sean recursos federales.
+Con la finalidad de racionalizar la inversión en infraestructura para la prestación de servicios de salud y garantizar la disponibilidad de recursos para la operación sustentable de los servicios, la Secretaría de Salud integrará el Plan Maestro Nacional de Infraestructura en Salud y Equipamiento de Alta Tecnología, que considere tanto obra como equipamiento médico de alta tecnología en términos de lo previsto en el artículo 35 Bis de esta Ley, al cual se sujetarán las instituciones públicas del Sistema Nacional de Salud para garantizar el acceso oportuno a los servicios de salud, independientemente de la fuente de financiamiento.
 
-*Párrafo reformado DOF 29-11-2019, 29-05-2023*
+*Párrafo reformado DOF 29-11-2019, 29-05-2023, 15-01-2026*
 
-No se considerarán elegibles para la participación en los recursos del fondo que se establezca en los términos del presente Capítulo los establecimientos de salud que no cuenten con los documentos de planeación que para el efecto expida la Secretaría de Salud, en congruencia con el plan maestro nacional a que se refiere el párrafo anterior.
+No se considerarán elegibles para la participación en los recursos del fondo que se establezca en los términos del presente Capítulo los establecimientos de salud que no guarden congruencia con el Plan Maestro Nacional de Infraestructura en Salud y Equipamiento de Alta Especialidad.
 
-*Párrafo reformado DOF 04-06-2014, 29-11-2019, 29-05-2023*
+*Párrafo reformado DOF 04-06-2014, 29-11-2019, 29-05-2023, 15-01-2026*
 
 *Artículo adicionado DOF 15-05-2003*
 
@@ -2283,9 +2572,9 @@ XI. Formular y mantener actualizada la plantilla ocupada de los trabajadores que
 
 *Fracción reformada DOF 29-05-2023*
 
-XII. Participar, en los procedimientos de contratación consolidada que instrumente, en su caso, la Secretaría de Salud, en los términos previstos en la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público y demás disposiciones aplicables, en los que intervengan las dependencias y entidades de la Administración Pública Federal que presten servicios de salud, así como las correspondientes a las entidades federativas que ejerzan recursos federales para dicho fin, que tengan por objeto la adquisición y distribución de los medicamentos y demás insumos asociados para la salud que se requieran para la prestación de los referidos servicios, con la finalidad de garantizar el abasto de los mismos;
+XII. Participar, en los procedimientos de contratación consolidada que la Secretaría de Salud planee y que tengan por objeto la adquisición y distribución de los medicamentos, equipo médico de alta tecnología que dicha Secretaría haya determinado y demás insumos para la salud en los que intervengan las dependencias y entidades de la Administración Pública Federal que presten servicios de salud, de conformidad con la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público y demás disposiciones aplicables;
 
-*Fracción reformada DOF 29-05-2023*
+*Fracción reformada DOF 29-05-2023, 15-01-2026*
 
 XIII. En los casos en que no haya concurrencia con los gobiernos de las entidades federativas, transferirá a las entidades federativas correspondientes con oportunidad y cuando así sea procedente, los recursos que les correspondan para la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados para las personas sin seguridad social, de conformidad con los lineamientos o las reglas de operación que para el efecto se expidan;
 
@@ -2719,17 +3008,17 @@ La Secretaría de Salud y los gobiernos de las entidades federativas, en el ámb
 
 #### Artículo 98.
 
-En las instituciones de salud, bajo la responsabilidad de los directores o titulares respectivos y de conformidad con las disposiciones aplicables, se constituirán:
+Las personas titulares de las direcciones de los hospitales e instituciones de salud son responsables, de conformidad con las disposiciones legales aplicables, de constituir, de acuerdo con su grado de complejidad y nivel de resolución, los siguientes comités:
 
-I. Un Comité de Investigación;
+I. Un Comité de Ética e Investigación, que cumpla con lo establecido en el artículo 41 Bis de la presente Ley, y
 
-II. En el caso de que se realicen investigaciones en seres humanos, un Comité de Ética en Investigación, que cumpla con lo establecido en el artículo 41 Bis de la presente Ley, y
-
-III. Un Comité de Bioseguridad, encargado de determinar y normar al interior del establecimiento el uso de radiaciones ionizantes o de técnicas de ingeniería genética, con base en las disposiciones jurídicas aplicables.
+II. Un Comité de Bioseguridad a que se refiere el artículo 41 Bis, fracción III, de la presente Ley.
 
 El Consejo de Salubridad General emitirá las disposiciones complementarias sobre áreas o modalidades de la investigación en las que considere que es necesario.
 
-*Artículo reformado DOF 14-12-2011*
+Las instituciones de educación superior y centros públicos de investigación, así como instituciones de salud que cuenten con servicios de atención primaria de la salud y salud pública, que realicen investigaciones para la salud podrán integrar y acreditar un Comité de Ética e Investigación ante la Comisión Nacional de Bioética, de conformidad con el artículo 41 Bis de esta Ley y demás disposiciones jurídicas aplicables.
+
+*Artículo reformado DOF 14-12-2011, 15-01-2026*
 
 #### Artículo 99.
 
@@ -2875,9 +3164,9 @@ Quien infrinja los preceptos de este Capítulo, se hará acreedor a las sancione
 
 #### Artículo 104.
 
-La Secretaría de Salud y los gobiernos de las entidades federativas, en el ámbito de sus respectivas competencias, y de conformidad con la Ley del Sistema Nacional de Información Estadística y Geográfica, captarán, producirán y procesarán la información necesaria para el proceso de planeación, programación, presupuestación y control del Sistema Nacional de Salud, así como sobre el estado y evolución de la salud pública.
+La Secretaría de Salud y los gobiernos de las entidades federativas, en el ámbito de sus respectivas competencias, y en términos de las disposiciones jurídicas aplicables, captarán, producirán y procesarán la información necesaria para el proceso de planeación, programación, presupuestación y control del Sistema Nacional de Salud, así como sobre el estado y evolución de la salud pública.
 
-*Párrafo reformado DOF 27-05-1987, 09-04-2012*
+*Párrafo reformado DOF 27-05-1987, 09-04-2012, 15-01-2026*
 
 La información se referirá, fundamentalmente, a los siguientes aspectos:
 
@@ -2891,9 +3180,9 @@ III. Recursos físicos, humanos y financieros disponibles para la protección de
 
 #### Artículo 105.
 
-En coordinación con la Secretaría de Hacienda y Crédito Público y de conformidad con las bases, normas y principios que ésta fije, la Secretaría de Salud integrará la información a que se refiere el artículo anterior, para elaborar las estadísticas nacionales en salud que contribuyan a la consolidación de un sistema nacional de información en salud.
+La Secretaría de Salud integrará la información a que se refiere el artículo 104 de la presente Ley, para elaborar las estadísticas nacionales en salud que contribuyan a la consolidación de un Sistema Nacional de Información en Salud, para la generación de productos de inteligencia en salud y que sirvan de insumo para mejorar la atención médica, la gestión de los servicios de salud y la toma de decisiones en salud pública, así como para la orientación y creación de políticas públicas en salud.
 
-*Artículo reformado DOF 27-05-1987, 09-04-2012*
+*Artículo reformado DOF 27-05-1987, 09-04-2012, 15-01-2026*
 
 #### Artículo 106.
 
@@ -2909,9 +3198,9 @@ Los establecimientos que presten servicios de salud, los profesionales, técnico
 
 #### Artículo 108.
 
-La Secretaría de Salud orientará la capacitación, producción, procesamiento, sistematización y divulgación de la información para la salud, con sujeción a los criterios generales que establezca la Secretaría de Hacienda y Crédito Público, a los cuales deberán ajustarse las dependencias y entidades del sector público y las personas físicas y morales de los sectores social y privado.
+Derogado
 
-*Artículo reformado DOF 27-05-1987, 09-04-2012*
+*Artículo reformado DOF 27-05-1987, 09-04-2012. Derogado DOF 15-01-2026*
 
 #### Artículo 109.
 
@@ -4435,15 +4724,15 @@ Al tercer reporte del Ministerio Público el tratamiento del farmacodependiente 
 
 #### Artículo 194.
 
-Para efectos de este título, se entiende por control sanitario, el conjunto de acciones de orientación, educación, muestreo, verificación y en su caso, aplicación de medidas de seguridad y sanciones, que ejerce la Secretaría de Salud con la participación de los productores, comercializadores y consumidores, en base a lo que establecen las normas oficiales mexicanas y otras disposiciones aplicables.
+Para efectos de este Título, se entiende por control sanitario, el conjunto de acciones de orientación, educación, muestreo, verificación y, en su caso, aplicación de medidas de seguridad y sanciones, que ejerce la Secretaría de Salud con la participación de las personas productoras, comercializadoras y consumidoras, con base en lo que establecen las normas oficiales mexicanas y otras disposiciones aplicables.
 
-*Párrafo reformado DOF 07-05-1997*
+*Párrafo reformado DOF 07-05-1997, 15-01-2026*
 
 El ejercicio del control sanitario será aplicable al:
 
-I. Proceso, importación y exportación de alimentos, bebidas no alcohólicas, bebidas alcohólicas, productos cosméticos, productos de aseo, tabaco, así como de las materias primas y, en su caso, aditivos que intervengan en su elaboración;
+I. Proceso, importación y exportación de alimentos, bebidas no alcohólicas, bebidas alcohólicas, suplementos alimenticios, productos cosméticos, productos de aseo, tabaco, así como de las materias primas y, en su caso, aditivos que intervengan en su elaboración o cualquier otro producto de uso o consumo humano que represente un riesgo sanitario para la población;
 
-*Fracción reformada DOF 07-06-2011*
+*Fracción reformada DOF 07-06-2011, 15-01-2026*
 
 II. Proceso, uso, mantenimiento, importación, exportación y disposición final de dispositivos médicos, y
 
@@ -4805,7 +5094,13 @@ V. Materiales: los insumos necesarios para el envase y empaque de los medicament
 
 La Secretaría de Salud sólo concederá la autorización correspondiente a los medicamentos, cuando se demuestre que éstos, sus procesos de producción y las sustancias que contengan reúnan las características de seguridad, eficacia y calidad exigidas, que cumple con lo establecido en esta Ley y demás disposiciones generales, y tomará en cuenta, en su caso, lo dispuesto por el artículo 428 de esta Ley.
 
-Para el otorgamiento de registro sanitario a cualquier medicamento, se verificará previamente el cumplimiento de las buenas prácticas de fabricación y del proceso de producción del medicamento así como la certificación de sus principios activos. Las verificaciones se llevarán a cabo por la Secretaría o sus terceros autorizados o, de ser el caso, se dará reconocimiento al certificado respectivo expedido por la autoridad competente del país de origen, siempre y cuando existan acuerdos de reconocimiento en esta materia entre las autoridades competentes de ambos países.
+Para el otorgamiento de registro sanitario a cualquier medicamento, se verificará previamente el cumplimiento de las buenas prácticas de fabricación y del proceso de producción del medicamento, así como la certificación de sus principios activos. Las verificaciones no podrán realizarse por terceros autorizados y solo podrán ser llevadas a cabo por la Secretaría de Salud. De ser el caso, se dará reconocimiento al certificado respectivo expedido por la autoridad competente del país de origen, siempre y cuando existan acuerdos de reconocimiento en esta materia entre las autoridades competentes de ambos países.
+
+*Párrafo reformado DOF 15-01-2026*
+
+Una vez que se otorgue el registro sanitario, se deberá realizar la farmacovigilancia conforme a las disposiciones jurídicas aplicables.
+
+*Párrafo adicionado DOF 15-01-2026*
 
 *Artículo reformado DOF 27-05-1987, 27-04-2010*
 
@@ -5007,11 +5302,17 @@ Quedan prohibidos la venta y suministro de medicamentos con fecha de caducidad v
 
 Para los efectos de esta Ley, se consideran estupefacientes:
 
+ACETIL-ALFA-METILFENTANILO.
+
 ACETILDIHIDROCODEINA.
 
-ACETILMETADOL (3-acetoxi-6-dimetilamino-4,4-difenilheptano)
+ACETILFENTANILO.
 
-ACETORFINA (3-0-acetiltetrahidro-7(-(1-hidroxi-1-etilbutil)-6, 14-endoeteno-oripavina) denominada también 3-0-acetil-tetrahidro-7( (1-hidroxi-1-metilbutil)-6, 14-endoeteno-oripavina y, 5 acetoxil-1,2,3, 3(, 8 9-hexahidro-2( (1-(R) hidroxi-1-metilbutil)3-metoxi-12-metil-3; 9(-eteno-9,9-B-iminoctanofenantreno (4(,5 bed) furano.
+ACETILMETADOL (3-acetoxi-6-dimetilamino-4,4-difenilheptano).
+
+ACETORFINA (3-0-acetiltetrahidro-7-(1-hidroxi-1-etilbutil)-6, 14-endoeteno-oripavina) denominada también 3-0-acetil-tetrahidro-7 (1-hidroxi-1-metilbutil)-6, 14-endoeteno-oripavina y, 5 acetoxil-1,2,3, 3, 8 9-hexahidro-2 (1-(R) hidroxi-1-metilbutil)3-metoxi-12-metil-3; 9-eteno-9,9-B-iminoctanofenantreno (4,5 bed) furano.
+
+ACRILFENTANILO.
 
 ALFACETILMETADOL (alfa-3-acetoxi-6-dimetilamino-4, 4-difenilheptano).
 
@@ -5019,13 +5320,19 @@ ALFAMEPRODINA (alfa-3-etil-1-metil-4-fenil-4- propionoxipiperidina).
 
 ALFAMETADOL (alfa-6-dimetilamino-4,4 difenil-3-heptanol).
 
+ALFA-METILFENTANILO.
+
+ALFA-METILTIOFENTANILO.
+
 ALFAPRODINA (alfa-1,3-dimetil-4-fenil-4-propionoxipiperidina).
 
-ALFENTANIL (monoclorhidrato de N-[1-[2-(4-etil-4,5-dihidro-5-oxo-1H-tetrazol-1-il) etil]-4-(metoximetil)-4-piperidinil]-N fenilpropanamida).
+ALFENTANIL (monoclorhidrato de N-[1-[2-(4-etil-4,5-dihidro-5-oxo-1H-tetrazol-1-il) etil]-4- (metoximetil)-4-piperidinil]-N fenilpropanamida).
 
 ALILPRODINA (3-alil-1-metil-4-fenil-4-propionoxipiperidina).
 
 ANILERIDINA (éster etílico del ácido 1-para-aminofenetil-4-fenilpiperidin-4-carboxilíco).
+
+BENCIL-FENTANILO.
 
 BECITRAMIDA (1-(3-ciano-3,3-difenilpropil)-4- (2-oxo-3-propionil-1-bencimidazolinil)-piperidina).
 
@@ -5035,19 +5342,35 @@ BENCILMORFINA (3-bencilmorfina).
 
 BETACETILMETADOL (beta-3-acetoxi-6-dimetilamino-4,4-difenilheptano).
 
+BETA-HIDROXIFENTANILO.
+
+BETA-3-HIDROXI-3-METILFENTANILO.
+
 BETAMEPRODINA (beta-3-etil-1-metil-4-fenil-4-propionoxipiperidina).
 
 BETAMETADOL (beta-6-dimetilamino-4,4-difenil-3-heptanol).
 
 BETAPRODINA (beta-1,3,dimetil-4-fenil-4-propionoxipiperidina).
 
+BROMURO DE BENCILFETANILO.
+
+BROMURO DE FENTANILO.
+
 BUPRENORFINA.
 
 BUTIRATO DE DIOXAFETILO (etil 4-morfolín-2,2-difenilbutirato).
 
+BUTIRFENTANILO.
+
+BUTIRILFENTANILO.
+
 CANNABIS sativa, índica y americana o mariguana, su resina, preparados y semillas.
 
-CETOBEMIDONA (4-meta-hidroxifenil-1-metil-4-propionilpiperidina) ó 1-metil-4-metahidroxifenil-4-propionilpiperidina).
+CARFENTANILO.
+
+CETOBEMIDONA (4-meta-hidroxifenil-1-metil-4-propionilpiperidina) ó 1-metil-4-metahidroxifenil-4- propionilpiperidina).
+
+CICLOPROPILFENTANILO.
 
 CLONITACENO (2-para-clorobencil-1-dietilaminoetil-5- nitrobencimidazol).
 
@@ -5063,9 +5386,11 @@ CONCENTRADO DE PAJA DE ADORMIDERA (el material que se obtiene cuando la paja de 
 
 DESOMORFINA (dihidrodeoximorfina).
 
-DEXTROMORAMIDA ((+)-4-[2-metil-4-oxo-3,3-difenil-4-(1-pirrolidinil)-butil] morfolina) ó [+]-3-metil-2,2-difenil-4-morfolinobutirilpirrolidina).
+DESPROPIONILFENTANILO.
 
-DEXTROPROPOXIFENO (( -(+)-4 dimetilamino-1,2-difenil-3-metil-2 butanol propionato) y sus sales.
+DEXTROMORAMIDA ((+)-4-[2-metil-4-oxo-3,3-difenil-4-(1-pirrolidinil)-butil] morfolina) ó [+]-3-metil-2,2- difenil-4-morfolinobutirilpirrolidina).
+
+DEXTROPROPOXIFENO ( -(+)-4 dimetilamino-1,2-difenil-3-metil-2 butanol propionato) y sus sales.
 
 DIAMPROMIDA (n-[2-(metilfenetilamino)-propil]-propionanilida).
 
@@ -5075,7 +5400,7 @@ DIFENOXILATO (éster etílico del ácido 1-(3-ciano-3,3-difenilpropil)-4-fenilpi
 
 DIFENOXINA (ácido 1-(3-ciano-3,3-difenilpropil)-4-fenilisonipecótico).
 
-DIHIDROCODEINA.
+DIHIDROCODEIN.
 
 DIHIDROMORFINA.
 
@@ -5087,7 +5412,7 @@ DIMETILTIAMBUTENO (3-dimetilamino-1,1-di-(2'-tienil)-1-buteno).
 
 DIPIPANONA (4,4-difenil-6-piperidín-3-heptanona).
 
-DROTEBANOL (3,4-dimetoxi-17-metilmorfinán-6 (,14-diol).
+DROTEBANOL (3,4-dimetoxi-17-metilmorfinán-6 ,14-diol).
 
 ECGONINA sus ésteres y derivados que sean convertibles en ecgonina y cocaína.
 
@@ -5097,17 +5422,17 @@ ETILMORFINA (3-etilmorfina) ó dionina.
 
 ETONITACENO (1-dietilaminoetil-2-para-etoxibencil-5-nitrobencimidazol).
 
-ETORFINA (7,8-dihidro-7 (,1 (R)-hidroxi-1-metilbutil 06-metil-6-14-endoeteno-morfina, denominada también (tetrahidro-7 (;-(1-hidroxi-1-metilbutil)-6,14 endoeteno-oripavina).
+ETORFINA (7,8-dihidro-7 ,1 (R)-hidroxi-1-metilbutil 06 -metil-6-14-endoeteno-morfina, denominada también (tetrahidro-7 ;-(1-hidroxi-1-metilbutil)-6,14 endoeteno-oripavina).
 
 ETOXERIDINA (éster etílico del ácido 1-[2-(2-hidroxietoxi) etil]-4-fenilpiperidín-4-carboxílico.
 
 FENADOXONA (6-morfolín-4,4-difenil-3-heptanona).
 
-FENAMPROMIDA (n-(1-metil-2-piperidinoetil)-propionanilida) ó n-[1-metil-2- (1-piperidinil)-etil] -n-fenilpropanamida.
+FENAMPROMIDA (n-(1-metil-2-piperidinoetil)-propionanilida) ó n-[1-metil-2- (1-piperidinil)-etil] -nfenilpropanamida.
 
 FENAZOCINA (2'-hidroxi-5,9-dimetil-2-fenetil-6,7-benzomorfán).
 
-FENMETRAZINA (3-metil-2-fenilmorfolina 7-benzomorfán ó 1,2,3,4,5,6-hexahidro-8-hidroxi 6-11-dimetil-3-fenetil-2,6,-metano-3-benzazocina).
+FENMETRAZINA (3-metil-2-fenilmorfolina 7-benzomorfán ó 1,2,3,4,5,6-hexahidro-8-hidroxi 6-11- dimetil-3-fenetil-2,6,-metano-3-benzazocina).
 
 FENOMORFAN (3-hidroxi-n-fenetilmorfinán).
 
@@ -5116,6 +5441,10 @@ FENOPERIDINA (éster etílico del ácido 1-(3-hidroxi-3- fenilpropil) 4-fenilpip
 FENTANIL (1-fenetil-4-n-propionilanilinopiperidina).
 
 FOLCODINA (morfoliniletilmorfina ó beta-4- morfoliniletilmorfina).
+
+FURAFENTANILO.
+
+FURANILFENTANILO.
 
 FURETIDINA (éster etílico del ácido 1-(2-tetrahidrofurfuriloxietil)- 4-fenilpiperidín-4-carboxílico).
 
@@ -5141,9 +5470,9 @@ LEVORFANOL ( (-)-3-hidroxi-n-metilmorfinán).
 
 METADONA (6-dimetilamino-4,4-difenil-3-heptanona).
 
-METADONA, intermediario de la (4-ciano-2-dimetilamino-4, 4- difenilbutano) ó 2-dimetilamino-4,4-difenil-4-cianobutano).
+METADONA, intermediario de la (4-ciano-2-dimetilamino-4, 4- difenilbutano) ó 2-dimetilamino-4,4- difenil-4-cianobutano).
 
-METAZOCINA (2'-hidroxi-2,5,9-trimetil-6,7-benzomorfán ó 1,2,3,4,5,6, hexahidro-8-hidroxi-3,6,11,trimetil-2,6-metano-3-benzazocina).
+METAZOCINA (2'-hidroxi-2,5,9-trimetil-6,7-benzomorfán ó 1,2,3,4,5,6, hexahidro-8-hidroxi3,6,11,trimetil-2,6-metano-3-benzazocina).
 
 METILDESORFINA (6-metil-delta-6-deoximorfina).
 
@@ -5151,11 +5480,15 @@ METILDIHIDROMORFINA (6-metildihidromorfina).
 
 METILFENIDATO (éster metílico del ácido alfafenil-2-piperidín acético).
 
+3-METILFENTANILO.
+
+3-METILOTIOFENTANILO.
+
 METOPON (5-metildihidromorfinona).
 
 MIROFINA (miristilbencilmorfina).
 
-MORAMIDA, intermediario del (ácido 2-metil-3-morfolín-1, 1-difenilpropano carboxílico) ó (ácido 1-difenil-2-metil-3-morfolín propano carboxílico).
+MORAMIDA, intermediario del (ácido 2-metil-3-morfolín-1, 1-difenilpropano carboxílico) ó (ácido 1- difenil-2-metil-3-morfolín propano carboxílico).
 
 MORFERIDINA (éster etílico del ácido 1-(2-morfolinoetil)-4- fenilpiperidín-4-carboxílico).
 
@@ -5169,9 +5502,13 @@ NICODICODINA (6-nicotinildihidrocodeína o éster nicotínico de dihidrocodeína
 
 NICOMORFINA (3,6-dinicotinilmorfina) ó di-éster-nicotínico de morfina).
 
+NITAZENO.
+
 NORACIMETADOL ((+)-alfa-3-acetoxi-6-metilamino-4,4- difenilbeptano).
 
 NORCODEINA (n-demetilcodeína).
+
+NORFENTANILO.
 
 NORLEVORFANOL ( (-)-3-hidroximorfinan).
 
@@ -5181,9 +5518,11 @@ NORMORFINA (demetilmorfina ó morfina-n-demetilada).
 
 NORPIPANONA (4,4-difenil-6-piperidín-3hexanona).
 
-N-OXIMORFINA
+N-OXIMORFINA.
 
-OPIO
+OCFENTANILO.
+
+OPIO.
 
 OXICODONA (14-hidroxidihidrocodeinona ó dihidrohidroxicodeinona).
 
@@ -5191,13 +5530,17 @@ OXIMORFONA (14-hidroxidihidromorfinona) ó dihidroxidroximorfinona).
 
 PAJA DE ADORMIDERA, (Papaver Somniferum, Papaver Bracteatum, sus pajas y sus semillas).
 
+PARA-FLUOROFENTANILO.
+
+PARA-FLUOROISOBUTIRFENTANILO.
+
 PENTAZOCINA y sus sales.
 
 PETIDINA (éster etílico del ácido 1-metil-4-fenil-piperidin-4- carboxílico), o meperidina.
 
 PETIDINA intermediario A de la (4-ciano-1 metil-4- fenilpiperidina ó 1-metil-4-fenil-4-cianopiperidina).
 
-PETIDINA intermediario B de la (éster etílico del ácido -4-fenilpiperidín-4-carboxílico o etil 4-fenil-4-piperidín-carboxílico).
+PETIDINA intermediario B de la (éster etílico del ácido -4-fenilpiperidín-4-carboxílico o etil 4-fenil-4- piperidín-carboxílico).
 
 PETIDINA intermediario C de la (ácido 1-metil-4-fenilpiperidín- 4-carboxílico).
 
@@ -5205,17 +5548,15 @@ PIMINODINA (éster etílico del ácido 4-fenil-1-(3-fenilaminopropil)-piperidín
 
 PIRITRAMIDA (amida del ácido 1-(3-ciano-3,3-difenilpropil)-4-(1- piperidín) -piperidín-4-carboxílico) ó 2,2-difenil-4-1 (carbamoil-4- piperidín)butironitrilo).
 
-PROHEPTACINA (1,3-dimetil-4-fenil-4-propionoxiazacicloheptano) ó 1,3-dimetil-4-fenil-4-propionoxihexametilenimina).
+PROHEPTACINA (1,3-dimetil-4-fenil-4-propionoxiazacicloheptano) ó 1,3-dimetil-4-fenil-4- propionoxihexametilenimina).
 
 PROPERIDINA (éster isopropílico del ácido 1-metil-4- fenilpiperidín-4-carboxílico).
 
-PROPIRAMO (1-metil-2-piperidino-etil-n-2-piridil-propionamida)
+PROPIRAMO (1-metil-2-piperidino-etil-n-2-piridil-propionamida).
 
 RACEMETORFAN ( (+)-3-metoxi-N-metilmorfinán).
 
-*Fe de erratas a la sustancia DOF 18-02-1988*
-
-RACEMORAMIDA ((+)-4-[2-metil-4-oxo-3,3-difenil-4-(1-pirrolidinil)-butil] morfolina) ó ((+)-3-metil-2,2-difenil-4-morfolinobutirilpirrolidina).
+RACEMORAMIDA ((+)-4-[2-metil-4-oxo-3,3-difenil-4-(1-pirrolidinil)-butil] morfolina) ó ((+)-3-metil-2,2- difenil-4-morfolinobutirilpirrolidina).
 
 RACEMORFAN ((+)-3-hidroxi-n-metilmorfinán).
 
@@ -5223,17 +5564,21 @@ SUFENTANIL (n-[4-(metoximetil)-1-[2-(2-tienil) etil]-4- piperidil] propionanilid
 
 TEBACON (acetildihidrocodeinona ó acetildemetilodihidrotebaína).
 
-TEBAINA
+TEBAINA.
 
 TILIDINA ((+)-etil-trans-2-(dimetilamino)-1-fenil-3- ciclohexeno-1-carboxilato).
 
-TRIMEPERIDINA (1,2,5-trimetil-4-fenil-4-propionoxipiperidina); y
+TIOFENTANILO.
+
+TRIMEPERIDINA (1,2,5-trimetil-4-fenil-4-propionoxipiperidina), y
 
 Los isómeros de los estupefacientes de la lista anterior, a menos que estén expresamente exceptuados.
 
-Cualquier otro producto derivado o preparado que contenga substancias señaladas en la lista anterior, sus precursores químicos y, en general, los de naturaleza análoga y cualquier otra substancia que determine la Secretaría de Salud o el Consejo de Salubridad General. Las listas correspondientes se publicarán en el Diario Oficial de la Federación.
+Cualquier otro producto derivado o preparado que contenga substancias señaladas en la lista anterior, sus precursores químicos y, en general, los de naturaleza análoga y cualquier otra substancia que determine la Secretaría de Salud, a través de la Comisión Federal para la Protección contra Riesgos Sanitarios o el Consejo de Salubridad General. Las listas correspondientes se publicarán en el Diario Oficial de la Federación.
 
-*Fe de erratas al artículo DOF 23-07-1986. Artículo reformado DOF 27-05-1987, 23-12-1987*
+*Fe de erratas al artículo DOF 23-07-1986. Reformado DOF 27-05-1987, 23-12-1987. Fe de erratas DOF 18-02-1988. Reformado DOF*
+
+15-01-2026
 
 #### Artículo 235.
 
@@ -5425,45 +5770,57 @@ I. Las que tienen valor terapéutico escaso o nulo y que, por ser susceptibles d
 
 *Párrafo con Tabla reformado DOF 19-06-2017*
 
-Cualquier otro producto, derivado o preparado que contenga las sustancias señaladas en la relación anterior y cuando expresamente lo determine la Secretaría de Salud o el Consejo de Salubridad General, sus precursores químicos y en general los de naturaleza análoga.
+Cualquier otro producto, derivado o preparado que contenga las sustancias señaladas en la relación anterior y cuando expresamente lo determine la Secretaría de Salud, a través de la Comisión Federal para la Protección contra Riesgos Sanitarios o el Consejo de Salubridad General, sus precursores químicos y en general los de naturaleza análoga.
+
+*Párrafo reformado DOF 15-01-2026*
 
 *Fe de erratas a la fracción DOF 18-02-1988. Reformada por Listado DOF 09-07-1996. Fracción reformada DOF 07-01-2014*
 
-II.- Las que tienen algún valor terapéutico, pero constituyen un problema grave para la salud pública, y que son:
+II. Las que tienen algún valor terapéutico, pero constituyen un problema grave para la salud pública, y que son:
 
-AMOBARBITAL
+AMOBARBITAL.
 
-ANFETAMINA
+ANFETAMINA.
 
-BUTORFANOL
+BUTORFANOL.
 
-CICLOBARBITAL
+CATINA.
 
-DEXTROANFETAMINA (DEXANFETAMINA)
+CICLOBARBITAL.
 
-FENETILINA
+DEXTROANFETAMINA (DEXANFETAMINA).
 
-FENCICLIDINA
+DIHIDROERGOCRISTINA.
 
-HEPTABARBITAL
+FENETILINA.
 
-MECLOCUALONA
+FENCICLIDINA.
 
-METACUALONA
+HEPTABARBITAL.
 
-METANFETAMINA
+MECLOCUALONA.
 
-NALBUFINA
+METACUALONA.
 
-PENTOBARBITAL
+METANFETAMINA.
+
+NALBUFINA.
+
+NICERGOLINA.
+
+NORPSEUDOEFEDRINA.
+
+PENTOBARBITAL.
+
+PSEUDOEFEDRINA.
 
 SECOBARBITAL.
 
-TETRAHIDROCANNABINOL, las que sean o contengan en concentraciones mayores al 1%, los siguientes isómeros: ∆6a (10a), ∆6a (7), ∆7, ∆8, ∆9, ∆10, ∆9 (11) y sus variantes estereoquímicas.
+TETRAHIDROCANNABINOL, las que sean o contengan en concentraciones mayores al 1%, los siguientes isómeros: (6a (10a), (6a (7), (7, (8, (9, (10, (9 (11) y sus variantes estereoquímicas.
 
 Y sus sales, precursores y derivados químicos.
 
-*Fracción reformada por Listado DOF 24-10-1994. Fracción reformada DOF 19-06-2017*
+*Fracción reformada por Listado DOF 24-10-1994. Fracción reformada DOF 19-06-2017, 15-01-2026*
 
 III.- Las que tienen valor terapéutico, pero constituyen un problema para la salud pública, y que son:
 
@@ -5553,8 +5910,6 @@ PINAZEPAM
 
 PRAZEPAM
 
-PSEUDOEFEDRINA
-
 QUAZEPAM
 
 RISPERIDONA
@@ -5574,6 +5929,10 @@ Y sus sales, precursores y derivados químicos.
 Otros:
 
 ANFEPRAMONA (DIETILPROPION)
+
+ANFEBUTAMONA (BUPROPIÓN)
+
+*Párrafo adicionado DOF 15-01-2026*
 
 CARISOPRODOL
 
@@ -5599,151 +5958,145 @@ MEPROBAMATO
 
 TRIHEXIFENIDILO.
 
-*Fe de erratas a la fracción DOF 18-02-1988. Reformada por Listado DOF 24-10-1994, 26-07-1995. Fracción reformada DOF 07-01-2014*
-
-IV.- Las que tienen amplios usos terapéuticos y constituyen un problema menor para la salud pública, y son:
-
-GABOB (ACIDO GAMMA AMINO BETA HIDROXIBUTIRICO)
-
-ALOBARBITAL
-
-AMITRIPTILINA
-
-APROBARBITAL
-
-BARBITAL
-
-BENZOFETAMINA
-
-BENZQUINAMINA
-
-BIPERIDENO
-
-BUSPIRONA
-
-BUTABARBITAL
-
-BUTALBITAL
-
-BUTAPERAZINA
-
-BUTETAL
-
-BUTRIPTILINA
-
-CAFEINA
-
-CARBAMAZEPINA
-
-CARBIDOPA
-
-CARBROMAL
-
-CLORIMIPRAMINA
-
-CLORHIDRATO (sic DOF 19-06-2017)
-
-CLOROMEZANONA
-
-CLOROPROMAZINA
-
-CLORPROTIXENO
-
-DEANOL
-
-DESIPRAMINA
-
-ECTILUREA
-
-ETINAMATO
-
-FENELCINA
-
-FENFLURAMINA
-
-FENOBARBITAL
-
-FLUFENAZINA
-
-FLUMAZENIL
-
-HALOPERIDOL
-
-HEXOBARBITAL
-
-HIDROXICINA
-
-IMIPRAMINA
-
-ISOCARBOXAZIDA
-
-LEFETAMINA
-
-LEVODOPA
-
-LITIO-CARBONATO
-
-MAPROTILINA
-
-MAZINDOL
-
-MEPAZINA
-
-METILFENOBARBITAL
-
-METILPARAFINOL
-
-METIPRILONA
-
-NALOXONA NOR-PSEUDOEFEDRINA (+) CATINA (sic DOF 19-06-2017)
-
-NORTRIPTILINA
-
-PARALDEHIDO
-
-PENFLURIDOL
-
-PENTOTAL SODICO
-
-PERFENAZINA
-
-PIPRADROL
-
-PROMAZINA
-
-PROPILHEXEDRINA
-
-SERTRALINA
-
-SULPIRIDE
-
-TETRABENAZINA
-
-TETRAHIDROCANNABINOL, las que sean o contengan en concentraciones iguales o menores al 1%, los siguientes isómeros: ∆6a (10a), ∆6a (7), ∆7, ∆8, ∆9, ∆10, ∆9 (11) y sus variantes estereoquímicas.
-
-TIALBARBITAL
-
-TIOPENTAL
-
-TIOPROPERAZINA
-
-TIORIDAZINA
-
 TRAMADOL
 
-TRAZODONE
+*Párrafo adicionado DOF 15-01-2026*
 
-TRAZOLIDONA
+*Reforma DOF 15-01-2026: Derogó de la fracción el entonces párrafo cuadragésimo quinto*
 
-TRIFLUOPERAZINA
+*Fe de erratas a la fracción DOF 18-02-1988. Reformada por Listado DOF 24-10-1994, 26-07-1995. Reformada DOF 07-01-2014*
 
-VALPROICO (ACIDO)
+IV. Las que tienen amplios usos terapéuticos y constituyen un problema menor para la salud pública, y son:
+
+GABOB (ACIDO GAMMA AMINO BETA HIDROXIBUTIRICO).
+
+ACIDO GAMMA HIDROXIBUTIRICO (GHB).
+
+ALOBARBITAL.
+
+AMITRIPTILINA.
+
+APROBARBITAL.
+
+BARBITAL.
+
+BENZOFETAMINA.
+
+BENZQUINAMIDA.
+
+BIPERIDENO.
+
+BUSPIRONA.
+
+BUTABARBITAL.
+
+BUTALBITAL.
+
+BUTAPERAZINA.
+
+BUTETAL.
+
+BUTRIPTILINA.
+
+CARBROMAL.
+
+CLORIMIPRAMINA.
+
+CLOROMEZANONA.
+
+CLOROPROMAZINA.
+
+CLORPROTIXENO.
+
+DEANOL.
+
+DESIPRAMINA.
+
+ECTILUREA.
+
+ETINAMATO.
+
+FENELCINA.
+
+FENFLURAMINA.
+
+FENOBARBITAL.
+
+FLUFENAZINA.
+
+FLUMAZENIL.
+
+GAMMA BUTIROLACTONA (GBL).
+
+HALOPERIDOL.
+
+HEXOBARBITAL.
+
+HIDROXICINA.
+
+IMIPRAMINA.
+
+ISOCARBOXAZIDA.
+
+LEFETAMINA.
+
+LITIO-CARBONATO.
+
+MAPROTILINA.
+
+MAZINDOL.
+
+MEPAZINA.
+
+METILFENOBARBITAL.
+
+METILPARAFINOL.
+
+METIPRILONA.
+
+NALOXONA.
+
+NORTRIPTILINA.
+
+PARALDEHIDO.
+
+PENFLURIDOL.
+
+PENTOTAL SODICO.
+
+PERFENAZINA.
+
+PIPRADROL.
+
+PROMAZINA.
+
+PROPILHEXEDRINA.
+
+SULPIRIDE.
+
+TETRABENAZINA.
+
+TETRAHIDROCANNABINOL, las que sean o contengan en concentraciones iguales o menores al 1%, los siguientes isómeros: (6a (10a), (6a (7), (7, (8, (9, (10, (9 (11) y sus variantes estereoquímicas.
+
+TIALBARBITAL.
+
+TIOPENTAL.
+
+TIOPROPERAZINA.
+
+TIORIDAZINA.
+
+TRAZODONE.
+
+TRAZOLIDONA.
+
+TRIFLUOPERAZINA.
 
 VINILBITAL.
 
 Y sus sales, precursores y derivados químicos.
 
-*Fe de erratas a la fracción DOF 18-02-1988. Reformada por Listado DOF 24-10-1994, 26-07-1995. Fracción reformada DOF 19-06-2017*
+*Fe de erratas a la fracción DOF 18-02-1988. Reformada por Listado DOF 24-10-1994, 26-07-1995. Reformada DOF 19-06-2017, 15-01-2026*
 
 V.- Las que carecen de valor terapéutico y se utilizan corrientemente en la industria, mismas que se determinarán en las disposiciones reglamentarias correspondientes.
 
@@ -5905,7 +6258,9 @@ Los establecimientos a que se refieren las fracciones I, II, IV y XI, del artíc
 
 #### Artículo 259.
 
-Los establecimientos citados en el artículo 257 de esta ley deberán contar con un responsable de la identidad, pureza y seguridad de los productos.
+Los establecimientos previstos en el artículo 257 de esta Ley deberán contar con una persona responsable de la identidad, pureza, seguridad y llevar a cabo la farmacovigilancia de los productos.
+
+*Párrafo reformado DOF 15-01-2026*
 
 Los responsables deberán reunir los requisitos establecidos en las disposiciones aplicables y serán designados por los titulares de las licencias o propietarios de los establecimientos, quienes darán el aviso correspondiente a la Secretaría de Salud.
 
@@ -5968,6 +6323,12 @@ VII. Los demás insumos que sean considerados para este uso y sean evaluados y r
 La Secretaría clasificará estos productos con base en sus características y el nivel de riesgo que representa su uso de conformidad con el Reglamento de Insumos para la Salud.
 
 *Párrafo adicionado DOF 10-05-2023*
+
+#### Artículo 262 Bis.
+
+Una vez que se otorgue el registro sanitario de los dispositivos médicos, se deberá realizar la tecnovigilancia, que consiste en la vigilancia de la seguridad de los dispositivos médicos, por medio del conjunto de actividades que tienen por objeto la identificación y la evaluación de incidentes e incidentes adversos, producidos por los dispositivos médicos en uso, así como la identificación de los factores de riesgo asociados a estos, conforme a las disposiciones jurídicas aplicables.
+
+*Artículo adicionado DOF 15-01-2026*
 
 #### Artículo 263.
 
@@ -6296,6 +6657,34 @@ Se deberá notificar a la Secretaría de Salud, de todos aquellos productos biot
 Las disposiciones y especificaciones relacionadas con el proceso, características y etiquetas de los productos objeto de este capítulo, se establecerán en las normas oficiales mexicanas correspondientes.
 
 *Artículo adicionado DOF 07-05-1997*
+
+### CAPÍTULO XII TER · Cigarrillos electrónicos, vapeadores y otros sistemas o dispositivos análogos
+
+*Capítulo adicionado DOF 15-01-2026*
+
+#### Artículo 282 Ter.
+
+Para efectos de esta Ley se entiende por: cigarrillos electrónicos, vapeadores y demás sistemas o dispositivos análogos, todo aparato o sistema mecánico, electrónico o de cualquier tecnología, que se utilice para calentar, vaporizar o atomizar sustancias tóxicas líquidas, geles, sales, ceras, aerosoles secos, resinas, aceites cerosos u otra nueva formulación sintética, con o sin nicotina, susceptibles de ser inhaladas por la persona consumidora.
+
+*Artículo adicionado DOF 15-01-2026*
+
+#### Artículo 282 Quater.
+
+Queda prohibido en todo el territorio nacional la adquisición con fines de comercialización, preparación, producción, fabricación, mezclado, acondicionamiento, envasado, transporte con fines comerciales, almacenamiento, importación, exportación, comercio, distribución, venta y suministro de cigarrillos electrónicos, vapeadores y demás sistemas o dispositivos análogos, incluidos aquellos que son desechables o de un solo uso.
+
+Se exceptúa de la prohibición, su consumo y posesión cuando no se destine a las actividades o fines señalados en el párrafo anterior.
+
+Quedan prohibidos todos los actos de comercialización, publicidad o propaganda, para que se consuman cigarrillos electrónicos, vapeadores y demás sistemas o dispositivos análogos, a través de cualquier medio impreso, digital, televisivo, radial o cualquier otro medio de comunicación.
+
+*Artículo adicionado DOF 15-01-2026*
+
+#### Artículo 282 Quinquies.
+
+La autoridad sanitaria podrá llevar a cabo la verificación, la aplicación de medidas de seguridad y la disposición sanitaria de cigarrillos electrónicos, vapeadores y demás sistemas o dispositivos análogos.
+
+Lo anterior, con independencia de las acciones que correspondan a otras autoridades en su respectivo ámbito de competencia.
+
+*Artículo adicionado DOF 15-01-2026*
 
 ### CAPITULO XIII · Importación y Exportación
 
@@ -6631,13 +7020,15 @@ I. El control y la vigilancia sanitarios de la disposición y trasplantes de ór
 
 II. La regulación sobre cadáveres, en los términos de esta Ley;
 
-III. Establecer y dirigir las políticas en salud en materia de donación, procuración y trasplantes de órganos, tejidos y células, para lo cual se apoyará en el Centro Nacional de Trasplantes, y en el Centro Nacional de la Transfusión Sanguínea;
+III. Establecer y dirigir las políticas en salud en materia de donación, procuración y trasplantes de órganos, tejidos, células troncales, así como de la disposición de sangre, productos sanguíneos y hemoderivados, para lo cual se apoyará en el Centro Nacional de Trasplantes, y en el Centro Nacional de la Transfusión Sanguínea;
+
+*Fracción reformada DOF 15-01-2026*
 
 IV. Emitir las disposiciones de carácter general que permitan la homologación de los criterios de atención médica integral en la materia, y
 
-V. Elaborar y llevar a cabo, en coordinación con las instituciones públicas del Sistema Nacional de Salud y con los gobiernos de las entidades federativas, campañas permanentes de concientización sobre la importancia de la donación de órganos, tejidos y células para fines de trasplantes, así como de sangre y sus componentes para efectos de transfusiones y otros usos terapéuticos.
+V. Elaborar y llevar a cabo, en coordinación con las instituciones públicas del Sistema Nacional de Salud y con los gobiernos de las entidades federativas, campañas permanentes de concientización sobre la importancia de la donación de órganos, tejidos y células troncales para fines de trasplantes, así como de sangre y productos sanguíneos para efectos de transfusiones y otros usos terapéuticos.
 
-*Fracción reformada DOF 20-04-2015*
+*Fracción reformada DOF 20-04-2015, 15-01-2026*
 
 *Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997, 26-05-2000, 30-06-2003, 14-07-2008, 11-06-2009, 12-12-2011*
 
@@ -6657,7 +7048,9 @@ II. Cadáver, el cuerpo humano en el que se haya comprobado la pérdida de la vi
 
 III. Componentes, a los órganos, los tejidos, las células y sustancias que forman el cuerpo humano, con excepción de los productos;
 
-IV. Componentes sanguíneos, a los elementos de la sangre y demás sustancias que la conforman;
+IV. Derogada
+
+*Fracción derogada DOF 15-01-2026*
 
 V. Destino final, a la conservación permanente, inhumación, incineración, cremación, desintegración e inactivación de órganos, tejidos, células y derivados, productos y cadáveres de seres humanos, incluyendo los de embriones y fetos, mediante prácticas reconocidas y en condiciones sanitarias reguladas y autorizadas por la autoridad sanitaria;
 
@@ -6681,6 +7074,10 @@ X. Órgano, a la entidad morfológica compuesta por la agrupación de tejidos di
 
 XI. Producto, a todo tejido o sustancia extruida, excretada o expelida por el cuerpo humano como resultante de procesos fisiológicos normales. Serán considerados productos, para efectos de este Título, la placenta y los anexos de la piel;
 
+XI Bis. Productos sanguíneos, a los diversos preparados de la sangre que tienen utilidad terapéutica, incluyen las unidades de sangre total, de sus componentes y mezclas de estos;
+
+*Fracción adicionada DOF 15-01-2026*
+
 XII. Receptor, a la persona que recibe para su uso terapéutico un órgano, tejido, células o productos;
 
 XII Bis. Sangre, es el tejido hemático con todos sus componentes;
@@ -6699,9 +7096,9 @@ XIV. Trasplante, a la transferencia de un órgano, tejido o células de una part
 
 *Fracción reformada DOF 11-06-2009*
 
-XIV Bis. Transfusión, procedimiento terapéutico consistente en la aplicación de sangre o de componentes sanguíneos a un ser humano;
+XIV Bis. Transfusión, al procedimiento terapéutico consistente en la aplicación de sangre o de productos sanguíneos a un ser humano;
 
-*Fracción adicionada DOF 20-04-2015*
+*Fracción adicionada DOF 20-04-2015. Reformada DOF 15-01-2026*
 
 XV. Banco de tejidos con fines de trasplante, establecimiento autorizado que tenga como finalidad primordial mantener el depósito temporal de tejidos para su preservación y suministro terapéutico;
 
@@ -6711,9 +7108,9 @@ XVI. Disponente secundario, alguna de las siguientes personas; él o la cónyuge
 
 *Fracción adicionada DOF 11-06-2009. Reformada DOF 12-12-2011*
 
-XVII. Disposición, el conjunto de actividades relativas a la obtención, extracción, análisis, conservación, preparación, suministro, utilización y destino final de órganos, tejidos, componentes de tejidos, células, productos y cadáveres de seres humanos, con fines terapéuticos, de docencia o investigación;
+XVII. Disposición, el conjunto de actividades relativas a la obtención, extracción, análisis, conservación, preparación, suministro, utilización y destino final de órganos, tejidos, productos sanguíneos, células troncales, productos y cadáveres de seres humanos, con fines terapéuticos, de docencia o investigación;
 
-*Fracción adicionada DOF 11-06-2009. Reformada DOF 12-12-2011*
+*Fracción adicionada DOF 11-06-2009. Reformada DOF 12-12-2011, 15-01-2026*
 
 XVIII. Asignación, el proceso mediante el cual el Comité Interno de Trasplantes selecciona los receptores de órganos y tejidos, obtenidos de un donador que haya perdido la vida;
 
@@ -6743,21 +7140,37 @@ XXIV. Institución de salud, a la agrupación de establecimientos de salud bajo 
 
 *Fracción adicionada DOF 12-12-2011*
 
-XXV. Preservación, a la utilización de agentes químicos y/o modificación de las condiciones del medioambiente durante la extracción, envase, traslado o trasplante de órganos, tejidos o células, con el propósito de impedir o retrasar su deterioro;
+XXV. Preservación, a la utilización de agentes químicos y, en su caso, a la modificación de las condiciones del medio ambiente durante la extracción, envase, traslado o trasplante de órganos, tejidos, productos sanguíneos o células, con el propósito de impedir o retrasar su deterioro;
 
-*Fracción adicionada DOF 12-12-2011*
+*Fracción adicionada DOF 12-12-2011. Reformada DOF 15-01-2026*
 
 XXVI. Procuración, al proceso y las actividades dirigidas a promover la obtención oportuna de órganos, tejidos y células donados para su trasplante;
 
 *Fracción adicionada DOF 12-12-2011. Reformada DOF 20-04-2015*
 
-XXVII. Trazabilidad, a la capacidad de localizar e identificar los órganos, tejidos, sus componentes y células, en cualquier momento desde la donación y, en su caso, hasta el uso terapéutico, procesamiento o destino final, y
+XXVII. Trazabilidad, a la capacidad de localizar e identificar los órganos, tejidos, productos sanguíneos y células, en cualquier momento desde la donación y, en su caso, hasta el uso terapéutico, procesamiento o destino final;
 
-*Fracción adicionada DOF 12-12-2011. Reformada DOF 24-01-2013, 20-04-2015*
+*Fracción adicionada DOF 12-12-2011. Reformada DOF 24-01-2013, 20-04-2015, 15-01-2026*
 
-XXVIII. Hemoderivados, los productos obtenidos de algunos componentes sanguíneos, especialmente el plasma, mediante procesos fisicoquímicos o biológicos, para aplicación terapéutica, diagnóstica, preventiva o en investigación.
+XXVIII. Hemoderivados, a los productos obtenidos de algunos productos sanguíneos, especialmente el plasma, mediante procesos fisicoquímicos o biológicos, para aplicación terapéutica, diagnóstica, preventiva o en investigación;
 
-*Fracción adicionada DOF 20-04-2015*
+*Fracción adicionada DOF 20-04-2015. Reformada DOF 15-01-2026*
+
+XXIX. Banco de células troncales, al establecimiento autorizado para obtener, recolectar, analizar, procesar, conservar, aplicar, transfundir y proveer células troncales;
+
+*Fracción adicionada DOF 15-01-2026*
+
+XXX. Centro de colecta de células troncales, al establecimiento autorizado para la obtención y recolección de células troncales, contemplando la atención al donador, resguardo y envío de células troncales obtenidas para su análisis a un banco de células troncales;
+
+*Fracción adicionada DOF 15-01-2026*
+
+XXXI. Establecimiento de medicina regenerativa, al enfocado en la reparación, reposición o regeneración de células, tejidos u órganos para restaurar la función dañada resultante de cualquier causa, incluyendo los defectos congénitos, enfermedad adquirida y trauma. Utiliza una combinación de abordajes tecnológicos que van desde la ingeniería en tejidos hasta la aplicación terapéutica basada en la evidencia científica que asegure el más alto grado de recomendación terapéutica, y que va más allá del tradicional trasplante y terapias de reemplazo, y
+
+*Fracción adicionada DOF 15-01-2026*
+
+XXXII. Plasma residual, a todo aquel que, basado en la evidencia científica y avances tecnológicos, carece de las características para ser empleado para uso clínico en transfusión por la red de sangre, el cual puede ser plasma fresco, congelado y plasma desprovisto de factores lábiles.
+
+*Fracción adicionada DOF 15-01-2026*
 
 *Artículo reformado DOF 14-06-1991, 07-05-1997, 26-05-2000*
 
@@ -6823,25 +7236,29 @@ Para el caso de los establecimientos de salud a que se refiere la fracción IV d
 
 #### Artículo 316.
 
-Los establecimientos a que se refiere el artículo anterior contarán con un responsable sanitario, de quien deberán dar aviso ante la Secretaría de Salud.
+Los establecimientos a que se refiere el artículo anterior contarán con una persona responsable sanitaria, de quien deberán dar aviso de su alta, modificación y baja ante la Secretaría de Salud.
 
-Los establecimientos en los que se extraigan órganos, tejidos y células, deberán de contar con un Comité Interno de Coordinación para la donación de órganos y tejidos, que será presidido por el Director General o su inmediato inferior que sea médico con un alto nivel de conocimientos académicos y profesionales en la materia. Este comité será responsable de hacer la selección del establecimiento de salud que cuente con un programa de trasplante autorizado, al que enviará los órganos, tejidos o células, de conformidad con lo que establece la presente Ley y demás disposiciones jurídicas aplicables.
+*Párrafo reformado DOF 15-01-2026*
 
-*Párrafo reformado DOF 12-12-2011*
+Los establecimientos en los que se extraigan órganos, tejidos y células troncales deberán contar con un Comité Interno de Coordinación para la donación de órganos y tejidos, que será presidido por la persona titular de la Dirección General o su inmediato inferior que sea médica con un alto nivel de conocimientos académicos y profesionales en la materia. Este comité será responsable de hacer la selección del establecimiento de salud que cuente con un programa de trasplante autorizado, al que enviará los órganos, tejidos y células troncales, de conformidad con lo que establece la presente Ley y demás disposiciones jurídicas aplicables.
+
+*Párrafo reformado DOF 12-12-2011, 15-01-2026*
 
 A su vez, los establecimientos que realicen actos de trasplantes, deberán contar con un Comité Interno de Trasplantes que será presidido por el Director General o su inmediato inferior que cuente con un alto nivel de conocimientos médicos académicos y profesionales, y será responsable de hacer la selección de disponentes y receptores para trasplante, de conformidad con lo que establece la presente Ley y demás disposiciones jurídicas aplicables. Los establecimientos en los que se extraigan órganos y tejidos y se realicen trasplantes, únicamente deberán contar con un Comité Interno de Trasplantes.
 
 El Comité Interno de Trasplantes deberá coordinarse con el comité de bioética de la institución en los asuntos de su competencia.
 
-Los establecimientos que realicen actos de disposición de sangre, componentes sanguíneos y células progenitoras hematopoyéticas, deberán contar con un Comité de Medicina Transfusional, el cual se sujetará a las disposiciones que para tal efecto emita la Secretaría de Salud.
+Los establecimientos que realicen actos de transfusión, disposición de sangre, productos sanguíneos y células troncales, deberán contar con un Comité de Medicina Transfusional, y, en su caso, un Comité o subcomité de trasplante de células troncales, según corresponda, los cuales sesionarán de manera ordinaria trimestral y de manera extraordinaria cuando así se requiera, en las que se reportarán el total de eventos y reacciones adversas a la donación, transfusión y trasplantes, sujetándose a las disposiciones que para tal efecto emita la Secretaría de Salud.
 
-Los establecimientos de atención médica que transfundan sangre y sus componentes deberán contar con un Comité de Medicina Transfusional.
+*Párrafo reformado DOF 15-01-2026*
 
-*Párrafo adicionado DOF 24-01-2013*
+Los establecimientos de atención médica que transfundan sangre y sus productos sanguíneos deberán contar con un Comité de Medicina Transfusional.
 
-Los establecimientos de atención médica que utilicen células progenitoras o troncales para regeneración de tejidos deberán contar con el Comité Interno de Trasplantes a que se refiere el artículo 316 de esta Ley.
+*Párrafo adicionado DOF 24-01-2013. Reformado DOF 15-01-2026*
 
-*Párrafo adicionado DOF 24-01-2013*
+Los establecimientos de atención médica que realicen actos de trasplante, infusión y disposición de células troncales, deberán contar con un Comité de Trasplante de Células Troncales, el cual sesionará de manera ordinaria trimestral y de manera extraordinaria cuando así se requiera, y reportará el total de reacciones adversas al trasplante y, en su caso, de la infusión sujetándose a las disposiciones que para tal efecto emita la Secretaría de Salud.
+
+*Párrafo adicionado DOF 24-01-2013. Reformado DOF 15-01-2026*
 
 En caso de que el establecimiento cuente con la autorización sanitaria para hacer trasplante de órganos y tejidos a que se refiere el artículo 315, fracción I de esta Ley, se deberá conformar un subcomité que deberá presentar los casos al Comité Interno de Trasplantes.
 
@@ -6885,9 +7302,9 @@ X. Lo que le atribuya esta Ley y las demás disposiciones aplicables.
 
 #### Artículo 316 Bis 1.
 
-Para garantizar la disponibilidad oportuna de sangre o sus componentes, los establecimientos a los que se refieren las fracciones I y II del artículo 315 de esta Ley que no cuenten con bancos de sangre o centros de procesamiento, deberán tener convenio con algún establecimiento de banco de sangre, un centro de procesamiento o un centro de distribución de sangre y componentes sanguíneos.
+Para garantizar la disponibilidad oportuna de sangre, productos sanguíneos y células troncales, los establecimientos a los que se refiere el artículo 315 de esta Ley que no cuenten con bancos de sangre, centros de procesamiento y banco de células troncales, deberán celebrar un convenio con algún establecimiento de banco de sangre, centro de procesamiento o un banco de células troncales respectivamente.
 
-*Artículo adicionado DOF 12-12-2011. Reformado DOF 20-04-2015*
+*Artículo adicionado DOF 12-12-2011. Reformado DOF 20-04-2015, 15-01-2026*
 
 #### Artículo 317.
 
@@ -6931,9 +7348,9 @@ Para el control sanitario de los productos y de la disposición del embrión y d
 
 #### Artículo 319.
 
-Se considerará disposición ilícita de órganos, tejidos, células y cadáveres de seres humanos, aquella que se efectúe sin estar autorizada por la Ley.
+Se considerará disposición ilícita de órganos, tejidos, células troncales, cadáveres, sangre y productos sanguíneos aquella que se efectúe sin estar autorizada por la ley.
 
-*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997, 26-05-2000*
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997, 26-05-2000, 15-01-2026*
 
 ### CAPITULO II · Donación
 
@@ -6953,9 +7370,9 @@ La donación en materia de órganos, tejidos, células y cadáveres, consiste en
 
 #### Artículo 321 Bis.
 
-La Secretaría de Salud promoverá que en todo establecimiento de atención obstétrica, se solicite sistemáticamente a toda mujer embarazada su consentimiento para donar de manera voluntaria y altruista la sangre placentaria para obtener de ella células troncales o progenitoras para usos terapéuticos o de investigación, por medio de una carta de consentimiento informado, garantizándole en todo momento su plena voluntad, libertad y confidencialidad, de conformidad con las demás disposiciones jurídicas aplicables.
+La donación de células troncales obtenidas de sangre placentaria y de cordón umbilical, deberá en todo momento contar con una carta de consentimiento informado de la mujer embarazada, garantizando la plena voluntad, libertad y confidencialidad, de conformidad con las disposiciones jurídicas aplicables.
 
-*Artículo adicionado DOF 24-01-2013*
+*Artículo adicionado DOF 24-01-2013. Reformado DOF 15-01-2026*
 
 #### Artículo 322.
 
@@ -6971,9 +7388,9 @@ Los disponentes secundarios, podrán otorgar el consentimiento a que se refieren
 
 La donación expresa, cuando corresponda a mayores de edad con capacidad jurídica, no podrá ser revocada por terceros, pero el donante podrá revocar su consentimiento en cualquier momento, sin responsabilidad de su parte.
 
-En todos los casos se deberá cuidar que la donación se rija por los principios de altruismo, ausencia de ánimo de lucro y factibilidad, condiciones que se deberán manifestar en el acta elaborada para tales efectos por el comité interno respectivo. En el caso de sangre, componentes sanguíneos y células troncales se estará a lo dispuesto en las disposiciones jurídicas que al efecto emita la Secretaría de Salud.
+En todos los casos se deberá cuidar que la donación se rija por los principios de altruismo, ausencia de ánimo de lucro y factibilidad, condiciones que se deberán manifestar en el acta elaborada para tales efectos por el comité interno respectivo. En el caso de sangre, productos sanguíneos y células troncales se estará a lo dispuesto en las disposiciones jurídicas que al efecto emita la Secretaría de Salud.
 
-*Párrafo adicionado DOF 11-06-2009. Reformado DOF 20-04-2015*
+*Párrafo adicionado DOF 11-06-2009. Reformado DOF 20-04-2015, 15-01-2026*
 
 *Artículo reformado DOF 14-06-1991. Fe de erratas DOF 12-07-1991. Reformado DOF 07-05-1997, 26-05-2000*
 
@@ -6985,9 +7402,9 @@ Se requerirá que el consentimiento expreso conste por escrito:
 
 I. Para la donación de órganos y tejidos en vida, y
 
-II. Para la donación de sangre, componentes sanguíneos y células troncales en vida.
+II. Para la donación de sangre, productos sanguíneos y células troncales en vida.
 
-*Fracción reformada DOF 12-12-2011, 20-04-2015*
+*Fracción reformada DOF 12-12-2011, 20-04-2015, 15-01-2026*
 
 *Artículo reformado DOF 27-05-1987, 07-05-1997, 26-05-2000*
 
@@ -7023,7 +7440,9 @@ II. El expreso otorgado por una mujer embarazada sólo será admisible si el rec
 
 #### Artículo 327.
 
-Está prohibido el comercio de órganos, tejidos y células. La donación de éstos se regirá por principios de altruismo, ausencia de ánimo de lucro y confidencialidad, por lo que su obtención y utilización serán estrictamente a título gratuito.
+Está prohibido el comercio de órganos, tejidos, células troncales, sangre y productos sanguíneos, salvo las actividades a que se refiere el Capítulo III BIS del Título Décimo Cuarto de esta Ley. La donación de estos se regirá por principios de altruismo, ausencia de ánimo de lucro y confidencialidad, por lo que su obtención y utilización serán estrictamente a título gratuito.
+
+*Párrafo reformado DOF 15-01-2026*
 
 No se considerarán actos de comercio la recuperación de los costos derivados de la obtención o extracción, análisis, conservación, preparación, distribución, transportación y suministro de órganos, tejidos y células, incluyendo la sangre y sus componentes.
 
@@ -7081,7 +7500,9 @@ La procuración y extracción de órganos o tejidos para trasplantes se hará pr
 
 La selección del donante y del receptor se hará siempre por prescripción y bajo control médico, en los términos que fije la Secretaría de Salud.
 
-No se podrán tomar órganos y tejidos para trasplantes de menores de edad vivos, excepto cuando se trate de trasplantes de médula ósea, para lo cual se requerirá el consentimiento expreso de los representantes legales del menor.
+No se podrán tomar órganos y tejidos para trasplantes de menores de edad vivos, excepto cuando se trate de trasplantes de células troncales o médula ósea, para lo cual se requerirá el consentimiento expreso de los representantes legales del menor.
+
+*Párrafo reformado DOF 15-01-2026*
 
 Tratándose de menores que han perdido la vida, sólo se podrán tomar sus órganos y tejidos para trasplantes con el consentimiento expreso de los representantes legales del menor.
 
@@ -7247,9 +7668,9 @@ El Centro Nacional de Trasplantes impulsará, junto con las Organizaciones de la
 
 *Artículo reformado DOF 26-05-2000, 11-06-2009, 12-12-2011*
 
-### CAPÍTULO III BIS · Disposición de sangre, componentes sanguíneos, hemoderivados y células troncales de seres humanos.
+### CAPÍTULO III BIS · Disposición de sangre, productos sanguíneos, hemoderivados y células troncales
 
-*Capítulo adicionado DOF 20-04-2015*
+*Capítulo adicionado DOF 20-04-2015. Denominación reformada DOF 15-01-2026*
 
 #### Artículo 340.
 
@@ -7257,9 +7678,45 @@ El control sanitario de la disposición de sangre lo ejercerá la Secretaría de
 
 *Artículo reformado DOF 27-05-1987, 26-05-2000, 30-06-2003*
 
+#### Artículo 340 Bis.
+
+La donación de sangre, productos sanguíneos y células troncales es un acto libre, de disposición voluntaria, altruista, orientado hacia la repetición, que se realiza sin que medie la comercialización y el lucro, esta se regirá por los siguientes principios:
+
+I. Valor humano y responsabilidad social;
+
+II. Necesidad permanente;
+
+III. Aprendizaje en edad temprana;
+
+IV. Carácter de repetición;
+
+V. Proceso no sustentado en diferencias de género y no discriminatorio;
+
+VI. Garantía de seguridad, calidad y calidez para los donantes;
+
+VII. Confianza en el manejo adecuado de la sangre y de los productos sanguíneos resultantes del fraccionamiento, y
+
+VIII. Mayor bien para la población mexicana.
+
+*Artículo adicionado DOF 15-01-2026*
+
+#### Artículo 340 Ter.
+
+La Secretaría de Salud determinará la disposición del plasma residual existente en el país, con fines de industrialización para obtener hemoderivados en beneficio de la población.
+
+*Artículo adicionado DOF 15-01-2026*
+
+#### Artículo 340 Quater.
+
+La Secretaría de Salud fijará las bases y modalidades a las que se sujetará el Sistema Nacional de Salud, sobre la disposición de la sangre y productos sanguíneos para atender contingencias, emergencias y situaciones extraordinarias.
+
+*Artículo adicionado DOF 15-01-2026*
+
 #### Artículo 341.
 
-La disposición de sangre, componentes sanguíneos y células troncales, con fines terapéuticos estará a cargo de los establecimientos siguientes:
+La disposición de sangre, productos sanguíneos y células troncales, con fines terapéuticos estará a cargo de los establecimientos siguientes:
+
+*Párrafo reformado DOF 15-01-2026*
 
 A) Los servicios de sangre que son:
 
@@ -7269,7 +7726,9 @@ II. Centro de procesamiento de sangre;
 
 III. Centro de colecta;
 
-IV. Centro de distribución de sangre y componentes sanguíneos;
+IV. Centro de distribución de sangre y productos sanguíneos;
+
+*Fracción reformada DOF 15-01-2026*
 
 V. Servicio de transfusión hospitalario, y
 
@@ -7283,13 +7742,21 @@ II. Banco de células troncales.
 
 C) Los establecimientos de medicina regenerativa.
 
-Los establecimientos que lleven a cabo la transfusión sanguínea, serán los responsables de la seguridad transfusional.
+Los establecimientos que lleven a cabo la transfusión sanguínea, así como el uso de células troncales con fines terapéuticos, deberán implementar un sistema de hemovigilancia, así como formar parte del sistema de biovigilancia que implemente la Secretaría de Salud.
+
+*Párrafo reformado DOF 15-01-2026*
+
+Los establecimientos señalados en los apartados A), B) y C) del presente artículo, en el ámbito de las actividades autorizadas, informarán a la Secretaría de Salud sobre los actos de uso y disposición de sangre, productos sanguíneos y células troncales, a través de los formatos o medios oficiales y en los plazos que disponga dicha Secretaría para tal fin.
+
+*Párrafo adicionado DOF 15-01-2026*
 
 *Artículo reformado DOF 26-05-2000, 20-04-2015*
 
 #### Artículo 341 Bis.
 
-La Secretaría de Salud y los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, deberán impulsar la donación de sangre, componentes sanguíneos y células troncales, para coadyuvar en el tratamiento o curación de los pacientes que las requieran; asimismo, la Secretaría de Salud fijará las bases y modalidades a las que se sujetará el Sistema Nacional de Salud al respecto.
+La Secretaría de Salud y los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, deberán impulsar la donación de sangre, productos sanguíneos y células troncales, para coadyuvar en el tratamiento o curación de los pacientes que las requieran; asimismo, la Secretaría de Salud fijará las bases y modalidades a las que se sujetará el Sistema Nacional de Salud al respecto.
+
+*Párrafo reformado DOF 15-01-2026*
 
 La Secretaría de Salud emitirá las disposiciones que regulen tanto la infraestructura con que deberán contar los bancos de sangre que lleven a cabo actos de disposición y distribución de células troncales, como la obtención, procesamiento y distribución de dichas células.
 
@@ -7315,7 +7782,9 @@ Las disposiciones que emita la Secretaría de Salud contemplarán, al menos, los
 
 #### Artículo 342 Bis 1.
 
-El plasma residual podrá destinarse a procedimientos de fraccionamiento para obtener hemoderivados. Tanto los establecimientos de salud que suministren el plasma residual, como los establecimientos que lo reciban para elaborar hemoderivados, deberán estar autorizados conforme a los artículos 198 fracción I y 315 de esta Ley. Asimismo, se sujetarán a las disposiciones que dicte la Secretaría de Salud.
+El plasma residual podrá destinarse por la Secretaría de Salud a procedimientos de industrialización para obtener hemoderivados, por lo que los establecimientos de salud que suministren el plasma residual, así como los establecimientos que lo reciban para elaborar hemoderivados, deberán estar autorizados conforme a los artículos 198, fracción I, y 315 de esta Ley. Asimismo, se sujetarán a las disposiciones que dicte la mencionada Secretaría.
+
+*Párrafo reformado DOF 15-01-2026*
 
 Las disposiciones que emita la Secretaría de Salud contemplarán, al menos, los mecanismos de aprovechamiento, procesamiento o utilización bajo condiciones que garanticen calidad, seguridad y eficacia.
 
@@ -7331,6 +7800,14 @@ Se deberán realizar las pruebas necesarias que determine la Secretaría de Salu
 
 *Párrafo adicionado DOF 20-04-2015*
 
+La exportación de plasma residual para procesamiento industrial solo podrá realizarse cuando se haya garantizado el suministro nacional y de acuerdo con lo que establezca la Secretaría de Salud y las disposiciones jurídicas aplicables.
+
+*Párrafo adicionado DOF 15-01-2026*
+
+La importación de plasma solo podrá realizarse cuando las unidades hayan cumplido en el país de origen con todos los requisitos establecidos en esta Ley, para garantizar la ausencia de marcadores de agentes infecciosos transmitidos por transfusión y las disposiciones jurídicas aplicables.
+
+*Párrafo adicionado DOF 15-01-2026*
+
 *Artículo adicionado DOF 12-12-2011*
 
 #### Artículo 342 Bis 2.
@@ -7345,13 +7822,17 @@ Las disposiciones que emita la Secretaría de Salud para garantizar la trazabili
 
 #### Artículo 342 Bis 3.
 
-El Centro Nacional de la Transfusión Sanguínea tendrá a su cargo el Registro Nacional de Sangre y de Células Troncales, el cual integrará y mantendrá actualizada la información relativa a la disposición de sangre, componentes sanguíneos y células troncales e incluirá lo siguiente:
+El Centro Nacional de la Transfusión Sanguínea tendrá a su cargo el Registro Nacional de Sangre y de Células Troncales, la cual integrará y mantendrá actualizada la información relativa a la disposición de sangre, productos sanguíneos y células troncales e incluirá lo siguiente:
+
+*Párrafo reformado DOF 15-01-2026*
 
 I. El registro de establecimientos a que se refiere el artículo 341 de esta Ley, así como de sus respectivos responsables sanitarios, en coordinación con la Comisión Federal para la Protección contra Riesgos Sanitarios;
 
 II. El registro de los comités de medicina transfusional, así como de los comités o subcomités de trasplantes de células troncales;
 
-III. Información relativa a la disposición de sangre, componentes sanguíneos y células troncales que se lleven a cabo en el país;
+III. Información relativa a la disposición de sangre, productos sanguíneos y células troncales que se lleven a cabo en el país;
+
+*Fracción reformada DOF 15-01-2026*
 
 IV. El Sistema Nacional de Biovigilancia;
 
@@ -7360,6 +7841,12 @@ V. El registro único de unidades de células troncales que se tengan en existen
 VI. Los demás que prevean las disposiciones reglamentarias.
 
 *Artículo adicionado DOF 20-04-2015*
+
+#### Artículo 342 Bis 4.
+
+La Secretaría de Salud emitirá y supervisará el cumplimiento de los criterios de selección que sean necesarios para garantizar la protección del donante autólogo y alogénico, tanto de sangre total, productos sanguíneos y células troncales, y del receptor, teniendo en cuenta las características epidemiológicas y demográficas existentes, y las condiciones técnicas y científicas aplicables.
+
+*Artículo adicionado DOF 15-01-2026*
 
 ### CAPITULO IV · Pérdida de la Vida
 
@@ -7673,9 +8160,15 @@ Artículo reformado DOF14-06-1991, 07-05-1997, 14-02-2006
 
 #### Artículo 371.
 
-Las autoridades sanitarias competentes expedirán las autorizaciones respectivas cuando el solicitante hubiere satisfecho los requisitos que señalen las normas aplicables y cubierto, en su caso, los derechos que establezca la legislación fiscal.
+Las autoridades sanitarias competentes expedirán las autorizaciones respectivas cuando la persona solicitante hubiere satisfecho los requisitos que señalen las disposiciones y especificaciones correspondientes y cubierto, en su caso, los derechos que establezca la legislación fiscal.
 
-*Reforma DOF 14-06-1991: Derogó del artículo el entonces párrafo segundo*
+Lo anterior, sin perjuicio de que la autoridad sanitaria, al tener conocimiento de que los productos o servicios generan peligro, riesgos o daños a la salud podrá negar la autorización correspondiente.
+
+Para efectos de lo dispuesto en el párrafo anterior, la Secretaría de Salud podrá analizar y emitir el dictamen correspondiente para cada producto, para lo cual podrá apoyarse en la opinión de personas expertas reconocidas por las instituciones competentes.
+
+El dictamen a que se refiere el párrafo anterior no impide que si posterior a su emisión la Secretaría de Salud tiene conocimiento de que un producto representa riesgo para la salud puede prohibir su elaboración, almacenamiento, importación, distribución o venta e iniciar la revocación de la autorización que corresponda en caso de que esta se haya dado.
+
+*Artículo reformado DOF 14-06-1991, 15-01-2026*
 
 #### Artículo 372.
 
@@ -7723,9 +8216,9 @@ V. La internación de cadáveres de seres humanos en el territorio nacional y su
 
 *Fracción reformada DOF 26-05-2000*
 
-VI. La internación en el territorio nacional o la salida de él, de tejidos de seres humanos, incluyendo la sangre, componentes sanguíneos y células progenitoras hematopoyéticas y hemoderivados;
+VI. La internación en el territorio nacional o la salida de él, de tejidos de seres humanos, incluyendo la sangre, productos sanguíneos, células troncales y hemoderivados;
 
-*Fracción reformada DOF 27-05-1987, 07-05-1997, 26-05-2000*
+*Fracción reformada DOF 27-05-1987, 07-05-1997, 26-05-2000, 15-01-2026*
 
 VII. La publicidad relativa a los productos y servicios comprendidos en esta Ley;
 
@@ -7749,13 +8242,13 @@ Los permisos a que se refiere este artículo sólo podrán ser expedidos por la 
 
 Requieren registro sanitario los medicamentos, estupefacientes, substancias psicotrópicas y productos que los contengan; los dispositivos médicos con excepción de aquellos determinados como de bajo riesgo y que no requieran registro sanitario por la autoridad sanitaria, así como los plaguicidas, nutrientes vegetales y substancias tóxicas o peligrosas.
 
-*Párrafo reformado DOF 10-05-2023*
+El registro sólo podrá ser otorgado por la Secretaría de Salud, este tendrá una vigencia de 5 años, sin perjuicio de lo establecido en el artículo 378 de esta Ley. Dicho registro podrá prorrogarse por plazos de 10 años, a solicitud de la persona interesada, en los términos que establezcan las disposiciones reglamentarias. Si la persona interesada no solicitara la prórroga dentro del plazo establecido para ello o bien, cambiara o modificara el producto o fabricante de materia prima, sin previa autorización de la autoridad sanitaria, esta procederá a la cancelación del registro correspondiente.
 
-El registro sólo podrá ser otorgado por la Secretaría de Salud, éste tendrá una vigencia de 5 años, sin perjuicio de lo establecido en el artículo 378 de esta Ley, dicho registro podrá prorrogarse por plazos iguales, a solicitud del interesado, en los términos que establezcan las disposiciones reglamentarias. Si el interesado no solicitara la prórroga dentro del plazo establecido para ello o bien, cambiara o modificara el producto o fabricante de materia prima, sin previa autorización de la autoridad sanitaria; ésta procederá a cancelar o revocar el registro correspondiente.
+Para efectos de lo señalado en el párrafo anterior, se entenderá por cancelación del registro al procedimiento administrativo que realiza la Comisión Federal para la Protección contra Riesgos Sanitarios, derivado de no solicitar la prórroga dentro del plazo establecido o del incumplimiento a las disposiciones aplicables al otorgamiento de una prórroga del registro sanitario.
 
-Para los efectos a que se refieren los párrafos anteriores, el Ejecutivo a través de la Secretaría, mediante disposiciones de carácter general, establecerá los requisitos, pruebas y demás requerimientos que deberán cumplir los medicamentos, insumos para la salud y demás productos y substancias que se mencionan en dichos párrafos.
+Para los efectos del presente artículo, el Ejecutivo, a través de la Secretaría de Salud, mediante disposiciones de carácter general, establecerá los requisitos, pruebas y demás requerimientos que deberán cumplir los medicamentos, insumos para la salud y demás productos y substancias que se mencionan en este artículo.
 
-*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997, 24-02-2005*
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997, 24-02-2005, 10-05-2023, 15-01-2026*
 
 #### Artículo 376 Bis.
 
@@ -7989,9 +8482,9 @@ El acto u omisión contrario a los preceptos de esta Ley y a las disposiciones q
 
 La vigilancia sanitaria se llevará a cabo a través de las siguientes diligencias:
 
-I. Visitas de verificación a cargo del personal expresamente autorizado por la autoridad sanitaria competente para llevar a cabo la verificación física del cumplimiento de la ley y demás disposiciones aplicables, y
+I. Visitas de verificación a cargo del personal expresamente autorizado por la autoridad sanitaria competente para llevar a cabo la verificación física, documental o por cualquier medio electrónico, del cumplimiento de la ley y demás disposiciones aplicables, y
 
-*Fracción reformada DOF 14-06-1991*
+*Fracción reformada DOF 14-06-1991, 15-01-2026*
 
 II. Tratándose de publicidad de las actividades, productos y servicios a que se refiere esta Ley, a través de las visitas a que se refiere la fracción anterior o de informes de verificación que reúnan los requisitos señalados por el artículo siguiente.
 
@@ -8269,9 +8762,17 @@ Los productos perecederos que no se reclamen por los interesados dentro de las v
 
 Será procedente la acción de aseguramiento prevista en el artículo 414 de esta Ley como medida de seguridad, para el caso de que se comercialicen:
 
-a) Remedios herbolarios, suplementos alimenticios o productos cosméticos que indebidamente hubieren sido publicitados o promovidos como medicamentos o a los cuales se les hubiera atribuido cualidades o efectos terapéuticos, presentándolos como una solución definitiva en el tratamiento preventivo o rehabilitatorio de un determinado padecimiento, no siendo medicamentos y sin que los mismos cuenten con registro sanitario para ser considerados como tales, y
+a) Remedios herbolarios, suplementos alimenticios o productos cosméticos que indebidamente hubieren sido publicitados o promovidos como medicamentos o a los cuales se les hubiera atribuido cualidades o efectos terapéuticos, presentándolos como una solución definitiva en el tratamiento preventivo o rehabilitatorio de un determinado padecimiento, no siendo medicamentos y sin que estos cuenten con registro sanitario para ser considerados como tales;
 
-b) Los productos cosméticos a los que se refiere el artículo 271 Bis de esta Ley.
+*Inciso reformado DOF 15-01-2026*
+
+b) Los productos cosméticos a los que se refiere el artículo 271 Bis de esta Ley, y
+
+*Inciso reformado DOF 15-01-2026*
+
+c) Los cigarrillos electrónicos, vapeadores y demás sistemas o dispositivos análogos, así como substancias tóxicas, incluidas las soluciones y mezclas y aditivos utilizados con ese propósito.
+
+*Inciso adicionado DOF 15-01-2026*
 
 *Párrafo reformado DOF 07-06-2011. Reformado con incisos DOF 14-10-2021*
 
@@ -8461,7 +8962,9 @@ Las autoridades sanitarias con base en los resultados de la visita o del informe
 
 #### Artículo 431.
 
-Las autoridades sanitarias competentes harán uso de las medidas legales necesarias, incluyendo el auxilio de la fuerza pública, para lograr la ejecución de las sanciones y medidas de seguridad que procedan.
+Las autoridades sanitarias competentes podrán hacer uso de las medidas legales necesarias, incluyendo el auxilio de las instituciones de seguridad pública de los tres órdenes de gobierno en el ámbito de sus competencias, para lograr la ejecución de las sanciones y medidas de seguridad que procedan.
+
+*Artículo reformado DOF 15-01-2026*
 
 #### Artículo 432.
 
@@ -8610,6 +9113,12 @@ Al que sin autorización de las autoridades sanitarias competentes o contravinie
 Al que sin autorización de la Secretaría de Salud o contraviniendo los términos en que ésta haya sido concedida, elabore, introduzca a territorio nacional, transporte, distribuya, comercie, almacene, posea, deseche o en general, realice actos con las substancias tóxicas o peligrosas a que se refiere el artículo 278 de esta Ley, con inminente riesgo a la salud de las personas, se le impondrá de uno a ocho años de prisión y multa equivalente de cien a dos mil días de salario mínimo general vigente en la zona económica de que se trate.
 
 *Artículo reformado DOF 27-05-1987*
+
+#### Artículo 456 Bis.
+
+Al que realice por cualquier medio alguna de las conductas a que se refiere el artículo 282 Quater de esta Ley, se le impondrá de uno a ocho años de prisión y multa equivalente de cien a dos mil veces el valor diario de la Unidad de Medida y Actualización.
+
+*Artículo adicionado DOF 15-01-2026*
 
 #### Artículo 457.
 
@@ -9321,7 +9830,9 @@ El Consejo de Salubridad General actualizará periódicamente estas categorías 
 
 **DÉCIMO QUINTO.** El Ejecutivo Federal deberá emitir el Reglamento del Consejo Nacional de Protección Social en Salud a que se refiere el artículo 77 Bis 33, en un plazo que no excederá de noventa días contados a partir de la entrada en vigor del presente Decreto.
 
-**DÉCIMO SEXTO.** El programa IMSS-Oportunidades continuará proporcionando servicios de salud a la población no asegurada, con el mismo modelo de atención con el que opera en la actualidad, para lo cual deberá contar con los recursos presupuestales suficientes, provenientes del Presupuesto de Egresos de la Federación, mismos que se canalizarán directamente a través del Instituto Mexicano del Seguro Social. Las familias actualmente atendidas por el programa IMSS-Oportunidades podrán incorporarse al Sistema de Protección Social en Salud. En este caso deberá cubrirse al Programa, a través del Instituto Mexicano del Seguro Social, por cada familia que decida su incorporación a dicho Sistema, la cuota social y la aportación solidaria a cargo del Gobierno Federal; la aportación solidaria a cargo de los estados y la cuota familiar en los términos de la presente Ley. En cualquier caso, el programa IMSS-Oportunidades seguirá siendo administrado por el Instituto Mexicano del Seguro Social y los bienes muebles e inmuebles con que cuenta, más aquellos que en lo sucesivo adquiera, quedan incorporados al patrimonio del Instituto Mexicano del Seguro Social, conforme a la legislación aplicable.
+**DÉCIMO SEXTO.** Derogado
+
+*Artículo derogado DOF 15-01-2026*
 
 **DÉCIMO SÉPTIMO.** Para los efectos de la primera integración del Consejo Nacional de Protección Social en Salud a que se refiere el artículo 77 Bis 33, se invitará a los titulares de los servicios estatales de salud de las cinco primeras entidades federativas en suscribir el acuerdo de coordinación para su integración al Sistema de Protección Social en Salud, a que se refiere el artículo 77 Bis 6 de la Ley.
 
@@ -12202,3 +12713,81 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 25 de abril de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 7 de junio de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; del Código Nacional de Procedimientos Civiles y Familiares; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley General de Desarrollo Social; de la Ley General de Salud; de la Ley General de Educación; de la Ley del Seguro Social; de la Ley de Migración; de la Ley General de los Derechos de Niñas, Niños y Adolescentes; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley de Planeación; de la Ley de Vivienda; de la Ley Federal del Trabajo; de la Ley Federal del Derecho de Autor; de la Ley Federal de Protección a la Propiedad Industrial y de la Ley General de Cultura y Derechos Culturales.
+
+*Publicado en el Diario Oficial de la Federación el 15 de enero de 2026*
+
+**Artículo Sexto.-** Se reforman los artículos 6o., fracción XII; 7o., actual fracción XV; 35, primer párrafo; 36, cuarto párrafo; 70, segundo párrafo; 73, primer párrafo; y se adicionan un segundo párrafo al artículo 2o. y una fracción XV al artículo 7o., de la Ley General de Salud, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día hábil siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se abroga la Ley del Instituto Nacional de las Mujeres, publicada en el Diario Oficial de la Federación el 12 de enero de 2001, así como todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+**Tercero.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, se entenderán referidas a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias.
+
+**Cuarto.** Las autoridades competentes de la Federación, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, deberán llevar a cabo las adecuaciones legislativas y reglamentarias correspondientes y, en su caso, suscribir los instrumentos necesarios para dar cumplimiento a lo dispuesto en el presente Decreto, en un plazo no mayor a 180 días hábiles.
+
+**Quinto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a los presupuestos aprobados de los ejecutores de gasto correspondientes, por lo que no se autorizarán ampliaciones para el presente ejercicio fiscal o subsecuentes.
+
+**Sexto.** Las reformas al Código Nacional de Procedimientos Civiles y Familiares dispuestas en este Decreto, entrarán en vigor de conformidad con lo dispuesto en el artículo Segundo transitorio del Decreto publicado el 7 de junio de 2023 en el Diario Oficial de la Federación.
+
+**Séptimo.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General para la Igualdad entre Mujeres y Hombres, se entenderán referidas a la Ley General para la Igualdad Sustantiva entre Mujeres y Hombres.
+
+Ciudad de México, a 9 de diciembre de 2025.- Dip. Kenia López Rabadán, Presidenta.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Julieta Villalpando Riquelme, Secretaria.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 15 de enero de 2026*
+
+**Artículo Único.-** Se reforman los artículos 3o., actual fracción XXVIII; 6o., fracción XII; 7o., fracciones VIII Bis, actual X, que pasa a ser IX Bis, XIV Bis y actual XV; 10, párrafo primero y actual párrafo segundo; 13, apartado B, fracciones V, VI y actual VII; 17 Bis, párrafos primero y segundo, fracciones II, VI, X y XI; 18, párrafo primero; 19, párrafo primero; 32, párrafo segundo; 41 Bis; 51 Bis 3; 77 bis 5, inciso A), fracción VI, e inciso B), fracciones V y VI; 77 bis 8; 77 bis 9, párrafo segundo; 77 bis 10, fracción III; 77 bis 17; 77 bis 29, párrafo primero, fracción II, y párrafo cuarto; 77 bis 30, párrafos cuarto y quinto; 77 bis 35, párrafo tercero, fracción XII; 98; 104, primer párrafo; 105; 194, párrafos primero y segundo, fracción I; 222, párrafo segundo; 234; 245, fracciones I, párrafo segundo, II y IV; 259, párrafo primero; 313, fracciones III y V; 314, fracciones XIV Bis, XVII, XXV, XXVII y XXVIII; 316, párrafos primero, segundo, quinto, sexto y séptimo; 316 Bis 1; 319; 321 Bis; 322, párrafo quinto; 323, fracción II; 327, párrafo primero; 332, párrafo segundo; la denominación del Capítulo III Bis del Título Décimo Cuarto; 341, párrafo primero, inciso A), fracción IV, y párrafo segundo; 341 Bis, párrafo primero; 342 Bis 1, párrafo primero; 342 Bis 3, párrafo primero y fracción III; 371; 375, fracción VI; 376; 396, fracción I; 414 Bis, párrafo primero, incisos a) y b), y 431; se adicionan los artículos 3o., con las fracciones III Bis, XXVIII y XXIX; 6o., con la fracción XIII; 7o., con las fracciones II Ter, X, XIV Ter, XV y XVI, recorriéndose en su orden la subsecuente; 9 Bis; 10, con los párrafos segundo, pasando el actual a ser párrafo tercero y último; 13, apartado A, con la fracción III Bis, y apartado B, con la fracción VII, recorriéndose en su orden la subsecuente; 17 Bis, párrafo segundo, con las fracciones XII Bis, XII Ter, XII Quater y XII Quinquies; 35 Bis; el Capítulo IV Bis al Título Tercero, que comprende los artículos 60 Bis, 60 Ter, 60 Quater, 60 Quinquies y 60 Sexies; el Capítulo IV Ter al Título Tercero, que comprende los artículos 60 Septies, 60 Octies, 60 Nonies, 60 Decies; el Capítulo VI Bis al Título Tercero, que comprende los artículos 71 Bis, 71 Ter, 71 Quater, 71 Quinquies, 71 Sexies, 71 Septies y 71 Octies; 77 bis 10, con la fracción IV Bis; 222, párrafo tercero; 245, fracción III, los párrafos quincuagésimo sexto, recorriéndose los subsecuentes en su orden, y último; 262 Bis; el Capítulo XII Ter al Título Décimo Segundo, que comprende los artículos 282 Ter, 282 Quater y 282 Quinquies; 314, con las fracciones XI Bis, XXIX, XXX, XXXI y XXXII; 340 Bis; 340 Ter; 340 Quater; 341, con un párrafo tercero; 342 Bis 1, con los párrafos sexto y séptimo; 342 Bis 4; 414 Bis, párrafo primero, con un inciso c), y 456 Bis, y se derogan los artículos 7o., fracción II, el párrafo tercero; 108; 245, fracción III, párrafo cuadragésimo quinto, y 314, fracción IV, de la Ley General de Salud, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** La inclusión en las clasificaciones previstas en el artículo 245 de esta Ley de las siguientes substancias: CATINA, DIHIDROERGOCRISTINA, NICERGOLINA, NORPSEUDOEFEDRINA, PSEUDOEFEDRINA, ANFEBUTAMONA (BUPROPIÓN), TRAMADOL, ACIDO GAMMA HIDROXIBUTIRICO (GHB), BENZQUINAMIDA, GAMMA BUTIROLACTONA (GBL), entrará en vigor a los ciento ochenta días naturales siguientes a la publicación en el Diario Oficial de la Federación del presente Decreto.
+
+**Tercero.-** Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+Se abroga el Reglamento de la Ley General de Salud en Materia de Protección Social en Salud publicado en el Diario Oficial de la Federación el 5 de abril de 2004.
+
+**Cuarto.-** La Secretaría de Salud integrará la información del Plan Maestro Nacional de Infraestructura en Salud y Equipamiento de Alta Tecnología en un plazo no mayor a ciento ochenta días naturales posteriores a la entrada en vigor del presente Decreto. La integración por primera vez de este Plan no afectará las obras en trámite, ni las asociadas a programas prioritarios o proyectos estratégicos.
+
+**Quinto.-** La Secretaría de Salud deberá emitir los lineamientos a que se refiere el artículo 60 Octies de este ordenamiento en un plazo no mayor a noventa días naturales posteriores a la entrada en vigor del presente Decreto.
+
+A la entrada en vigor del presente Decreto queda sin efectos el Acuerdo por el que se establecen los Criterios Generales para el Desarrollo de Infraestructura en Salud, publicado en el Diario Oficial de la Federación el 4 de mayo de 2022.
+
+**Sexto.-** Los certificados de necesidades emitidos a la fecha de entrada en vigor del presente Decreto conservarán la vigencia con la que fueron emitidos. La Secretaría de Salud integrará la información contenida en dichos certificados en la integración del Plan Maestro Nacional de Infraestructura en Salud y Equipamiento de Alta Tecnología.
+
+Los trámites de certificados de necesidades pendientes de conclusión a la fecha de entrada en vigor del presente Decreto deben ser resueltos en un plazo no mayor a quince días hábiles a la entrada en vigor del presente instrumento, de conformidad con las disposiciones jurídicas aplicables al momento de su inicio, e integrarse en el Plan Maestro Nacional de Infraestructura en Salud y Equipamiento de Alta Tecnología.
+
+**Séptimo.-** La Comisión Nacional de Arbitraje Médico deberá llevar a cabo las gestiones necesarias para la emisión y en su caso modificación de la normativa interna que regule la implementación de los mecanismos alternativos de solución de controversias en materia de servicios de salud contemplados en el presente ordenamiento en un plazo no mayor a ciento ochenta días naturales posteriores a la entrada en vigor del presente Decreto.
+
+**Octavo.-** Las autorizaciones sanitarias relacionadas con cigarrillos electrónicos, vapeadores y demás sistemas o dispositivos análogos, que se hayan otorgado con anterioridad a la entrada en vigor de este Decreto, quedarán sin efectos.
+
+La Comisión Federal para la Protección contra Riesgos Sanitarios notificará a las personas titulares de dichas autorizaciones para que, de manera inmediata, cesen todas las actividades vinculadas a dichos dispositivos.
+
+**Noveno.-** La disposición prevista en el artículo 10, párrafo último, de este ordenamiento, para promover la participación de personas físicas o morales que acrediten contar, en territorio nacional, con inversión en la cadena de producción de medicamentos, dispositivos médicos y demás insumos para la salud, o con el inicio de instalación de fábricas, laboratorios o almacenes que formen parte de dicha cadena, o bien, de aquellas que desarrollen investigación científica o cuando se trate de adquisiciones de productos innovadores en materia de salud en los procedimientos de contratación consolidada de medicamentos, dispositivos médicos y demás insumos para la salud, será aplicable a los procedimientos de contratación que se realicen a partir del ejercicio fiscal 2026 y cuyos medicamentos, dispositivos médicos y demás insumos para la salud sean programados para su entrega a partir del 2027.
+
+**Décimo.-** Se deroga el Transitorio Décimo Sexto del Decreto por el que se reforma y adiciona la Ley General de Salud publicado en el Diario Oficial de la Federación el 15 de mayo de 2003.
+
+**Décimo Primero.-** Las erogaciones que se generen por la implementación del presente Decreto se cubrirán con cargo a los presupuestos de los ejecutores de gasto que intervengan en este, por lo que no se autorizarán ampliaciones de recursos en el presente ejercicio fiscal ni en años subsecuentes para tales efectos.
+
+Para ejercicios fiscales subsecuentes se deberán realizar las previsiones de recursos respectivas en los anteproyectos de presupuesto de los ejecutores de gasto que correspondan sin que se incremente su presupuesto regularizable de gasto de operación ni de servicios personales.
+
+**Décimo Segundo.-** Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR) en un plazo máximo de treinta días hábiles, contado a partir de la entrada en vigor del presente Decreto, realizará las acciones necesarias para modificar, en términos de las disposiciones jurídicas aplicables, el contrato del fideicomiso público denominado “Fondo de Salud para el Bienestar”, conforme a lo previsto en el presente Decreto.
+
+Formalizada la modificación al contrato dentro de los treinta días hábiles siguientes, el Comité Técnico deberá aprobar las reglas de operación del Fondo de Salud para el Bienestar, conforme a lo previsto en el presente Decreto.
+
+Ciudad de México, a 10 de diciembre de 2025.- Dip. Kenia López Rabadán, Presidenta.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
