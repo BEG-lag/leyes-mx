@@ -3,12 +3,11 @@ title: Ley General de Cultura y Derechos Culturales
 abbreviation: LGCDC
 slug: lgcdc
 published_dof: 2017-06-19
-last_reform_dof: 2024-04-01
+last_reform_dof: 2026-01-15
 articles: 42
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC.doc
-archived: https://web.archive.org/web/20240702014926/https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC.doc
-source_sha256: 543322e3c14f049ae74ed8ebc2fa0488af318f18a9ad3a08ee785e01ba75abf8
-retrieved: 2024-07-02
+source_sha256: cb310647ba0e796668322301f4e43100aeb1cae9b13b32d6e48d49dd19f9a5cf
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcdc.htm
 history_since: 2017-06-19
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 19 de junio de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-04-2024
+Última reforma publicada DOF 15-01-2026
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -73,9 +72,9 @@ Para el cumplimiento de esta Ley la Secretaría de Cultura conducirá la políti
 
 #### Artículo 5.
 
-La política cultural del Estado deberá contener acciones para promover la cooperación solidaria de todos aquellos que participen en las actividades culturales incluidos, el conocimiento, desarrollo y difusión de las culturas de los pueblos y comunidades indígenas y afromexicanas del país, y la erradicación de estereotipos socioculturales de género que propician la violencia contra las mujeres y niñas; mediante el establecimiento de acciones que permitan vincular al sector cultural con el sector educativo, turístico, de desarrollo social, del medio ambiente, económico, las tecnologías de la información y las comunicaciones y demás sectores de la sociedad.
+La política cultural del Estado deberá contener acciones para promover la cooperación solidaria de todos aquellos que participen en las actividades culturales incluidos, el conocimiento, desarrollo y difusión de las culturas de los pueblos y comunidades indígenas y afromexicanas del país, la igualdad sustantiva entre mujeres y hombres y la erradicación de estereotipos socioculturales de género que propician las violencias contra las mujeres y niñas; mediante el establecimiento de acciones que permitan vincular al sector cultural con el sector educativo, turístico, de desarrollo social, del medio ambiente, económico, las tecnologías de la información y las comunicaciones y demás sectores de la sociedad.
 
-*Artículo reformado DOF 29-11-2023, 01-04-2024*
+*Artículo reformado DOF 29-11-2023, 01-04-2024, 15-01-2026*
 
 #### Artículo 6.
 
@@ -99,9 +98,9 @@ V. Libre determinación y autonomía de los pueblos y comunidades indígenas y a
 
 *Fracción reformada DOF 29-11-2023, 01-04-2024*
 
-VI. Igualdad de género, y
+VI. Igualdad de género y la igualdad sustantiva, en términos de lo dispuesto en la Ley General para la Igualdad Sustantiva entre Mujeres y Hombres, y
 
-*Fracción reformada DOF 29-11-2023*
+*Fracción reformada DOF 29-11-2023, 15-01-2026*
 
 VII. El goce efectivo de los derechos culturales de la persona adulta mayor.
 
@@ -177,7 +176,9 @@ XI. La inclusión de personas y grupos en situación de discapacidad, en condici
 
 #### Artículo 13.
 
-Las acciones señaladas en el artículo anterior tendrán el propósito de conferirle a la política pública, sustentabilidad, inclusión y cohesión social con base en criterios de pertinencia, oportunidad, calidad y disponibilidad.
+Las acciones señaladas en el artículo anterior tendrán el propósito de conferir a la política pública, sustentabilidad, inclusión, cohesión social y perspectiva de género, con base en criterios de pertinencia, oportunidad, calidad y disponibilidad.
+
+*Artículo reformado DOF 15-01-2026*
 
 #### Artículo 14.
 
@@ -239,13 +240,21 @@ VII. Apoyar la coordinación entre las instituciones de cultura y las educativas
 
 *Fracción reformada DOF 29-11-2023*
 
-VIII. Promover e impulsar la participación de la comunidad en la preservación de su cultura, y
+VIII. Promover e impulsar la participación de la comunidad en la preservación de su cultura con perspectiva de género, la cohesión social, la igualdad sustantiva entre mujeres y hombres y el derecho a una vida libre de violencias;
 
-*Fracción reformada DOF 29-11-2023*
+*Fracción reformada DOF 29-11-2023, 15-01-2026*
 
-IX. Formular, impulsar y fortalecer programas de educación e investigación artística y cultural.
+IX. Formular, impulsar y fortalecer programas de educación e investigación artística y cultural con perspectiva de género;
 
-*Fracción adicionada DOF 29-11-2023*
+*Fracción adicionada DOF 29-11-2023. Reformada DOF 15-01-2026*
+
+X. Coordinar la implementación de actividades culturales para niñas, niños y adolescentes que potencie su participación en su comunidad sin estereotipos de género, y
+
+*Fracción adicionada DOF 15-01-2026*
+
+XI. Promover proyectos culturales comunitarios para reforzar el reconocimiento y valía de las capacidades artísticas y culturales de las mujeres, desde una perspectiva de diversidad.
+
+*Fracción adicionada DOF 15-01-2026*
 
 #### Artículo 20.
 
@@ -526,3 +535,31 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; del Código Nacional de Procedimientos Civiles y Familiares; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley General de Desarrollo Social; de la Ley General de Salud; de la Ley General de Educación; de la Ley del Seguro Social; de la Ley de Migración; de la Ley General de los Derechos de Niñas, Niños y Adolescentes; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley de Planeación; de la Ley de Vivienda; de la Ley Federal del Trabajo; de la Ley Federal del Derecho de Autor; de la Ley Federal de Protección a la Propiedad Industrial y de la Ley General de Cultura y Derechos Culturales.
+
+*Publicado en el Diario Oficial de la Federación el 15 de enero de 2026*
+
+**Artículo Décimo Séptimo.-** Se reforman los artículos 5; 7, fracción VI; 13; 19, fracciones VIII y IX; y se adicionan las fracciones X y XI al artículo 19, de la Ley General de Cultura y Derechos Culturales, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día hábil siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se abroga la Ley del Instituto Nacional de las Mujeres, publicada en el Diario Oficial de la Federación el 12 de enero de 2001, así como todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+**Tercero.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, se entenderán referidas a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias.
+
+**Cuarto.** Las autoridades competentes de la Federación, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, deberán llevar a cabo las adecuaciones legislativas y reglamentarias correspondientes y, en su caso, suscribir los instrumentos necesarios para dar cumplimiento a lo dispuesto en el presente Decreto, en un plazo no mayor a 180 días hábiles.
+
+**Quinto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a los presupuestos aprobados de los ejecutores de gasto correspondientes, por lo que no se autorizarán ampliaciones para el presente ejercicio fiscal o subsecuentes.
+
+**Sexto.** Las reformas al Código Nacional de Procedimientos Civiles y Familiares dispuestas en este Decreto, entrarán en vigor de conformidad con lo dispuesto en el artículo Segundo transitorio del Decreto publicado el 7 de junio de 2023 en el Diario Oficial de la Federación.
+
+**Séptimo.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General para la Igualdad entre Mujeres y Hombres, se entenderán referidas a la Ley General para la Igualdad Sustantiva entre Mujeres y Hombres.
+
+Ciudad de México, a 9 de diciembre de 2025.- Dip. Kenia López Rabadán, Presidenta.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Julieta Villalpando Riquelme, Secretaria.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
