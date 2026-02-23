@@ -1,0 +1,70 @@
+{
+  "slug": "reg_ladua",
+  "title": "Reglamento de la Ley Aduanera",
+  "abbreviation": "RLAdua",
+  "published_dof": "2015-04-20",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2015-04-20",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAdua_orig_20abr15.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "ANEXO 2 de las Reglas Generales de Comercio Exterior para 2018, publicadas el 18 de diciembre de 2017.",
+      "dof_date": "2017-12-22",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAdua_cant01_22dic17.doc"
+    },
+    {
+      "number": 2,
+      "title": "Actualización de cantidades",
+      "dof_date": "2020-12-24",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAdua_cant02_24dic20.doc"
+    },
+    {
+      "number": 3,
+      "title": "Actualización de cantidades",
+      "dof_date": "2021-12-24",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAdua_cant03_24dic21.doc"
+    },
+    {
+      "number": 4,
+      "title": "Actualización de cantidades",
+      "dof_date": "2022-12-27",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAdua_cant04_27dic22.doc"
+    },
+    {
+      "number": 5,
+      "title": "Actualización de cantidades",
+      "dof_date": "2023-12-28",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAdua_cant05_28dic23.doc"
+    },
+    {
+      "number": 6,
+      "title": "Actualización de cantidades",
+      "dof_date": "2024-12-30",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAdua_cant06_30dic24.doc"
+    },
+    {
+      "number": 7,
+      "title": "Actualización de cantidades",
+      "dof_date": "2025-12-27",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAdua_cant07_27dic25.doc"
+    },
+    {
+      "number": 8,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley Aduanera.",
+      "dof_date": "2026-02-23",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAdua_ref01_23feb26.doc"
+    }
+  ]
+}
