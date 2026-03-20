@@ -1,0 +1,42 @@
+{
+  "slug": "reg_lemefagn",
+  "title": "Reglamento de la Ley de Educación Militar del Ejército, Fuerza Aérea y Guardia Nacional",
+  "abbreviation": "RLEMEFAGN",
+  "published_dof": "2006-08-14",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2006-08-14",
+    "url": null
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento de la Ley de Educación Militar del Ejército y Fuerza Aérea Mexicanos.",
+      "dof_date": "2012-01-27",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LEMEFAM_ref01_27ene12.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley de Educación Militar del Ejército y Fuerza Aérea Mexicanos y por el que se expide el Reglamento del Instituto Mexicano de Estudios Estratégicos en Seguridad y Defensa Nacionales.",
+      "dof_date": "2023-02-01",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LEMEFAM_ref02_01feb23.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento de la Ley de Educación Militar del Ejército y Fuerza Aérea Mexicanos.",
+      "dof_date": "2024-08-05",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LEMEFAM_ref03_05ago24.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley de Educación Militar del Ejército y Fuerza Aérea Mexicanos.",
+      "dof_date": "2026-03-20",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LEMEFAM_ref04_20mar26.doc"
+    }
+  ]
+}
