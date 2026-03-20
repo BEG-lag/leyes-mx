@@ -1,0 +1,56 @@
+{
+  "slug": "reg_larefagn",
+  "title": "Reglamento de la Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Nacional",
+  "abbreviation": "RLAREFAGN",
+  "published_dof": "2004-07-19",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2004-07-19",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAREFAM_orig_19jul04.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO que reforma y deroga diversas disposiciones del Reglamento de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos.",
+      "dof_date": "2009-06-08",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAREFAM_ref01_08jun09.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de los reglamentos de la Escuela Médico Militar, de la Escuela Militar de Odontología, de la Escuela Militar de Ingenieros y de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos.",
+      "dof_date": "2011-08-19",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAREFAM_ref02_19ago11.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman y derogan diversas disposiciones del Reglamento de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos.",
+      "dof_date": "2019-06-03",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAREFAM_ref03_03jun19.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforman los artículos 36 y 95 del Reglamento de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos.",
+      "dof_date": "2021-07-22",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAREFAM_ref04_22jul21.doc"
+    },
+    {
+      "number": 5,
+      "title": "DECRETO por el que se reforman los artículos 36 y 95 del Reglamento de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos.",
+      "dof_date": "2023-05-03",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAREFAM_ref05_03may23.doc"
+    },
+    {
+      "number": 6,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos.",
+      "dof_date": "2026-03-20",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAREFAGN_ref06_20mar26.doc"
+    }
+  ]
+}
