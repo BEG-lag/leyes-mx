@@ -1,0 +1,42 @@
+{
+  "slug": "reg_laam",
+  "title": "Reglamento de la Ley de Ascensos de la Armada de México",
+  "abbreviation": "RLAAM",
+  "published_dof": "2006-11-09",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2006-11-09",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAAM_orig_09nov06.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley de Ascensos de la Armada de México.",
+      "dof_date": "2010-09-22",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAAM_ref01_22sep10.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley de Ascensos de la Armada de México.",
+      "dof_date": "2016-03-11",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAAM_ref02_11mar16.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley de Ascensos de la Armada de México.",
+      "dof_date": "2020-03-06",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAAM_ref03_06mar20.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley de Ascensos de la Armada de México.",
+      "dof_date": "2026-04-02",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAAM_ref04_02abr26.doc"
+    }
+  ]
+}
