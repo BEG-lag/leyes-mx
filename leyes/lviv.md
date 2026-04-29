@@ -3,12 +3,11 @@ title: Ley de Vivienda
 abbreviation: LViv
 slug: lviv
 published_dof: 2006-06-27
-last_reform_dof: 2019-05-14
+last_reform_dof: 2026-04-29
 articles: 97
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LViv_140519.doc
-archived: https://web.archive.org/web/20190711032931/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LViv_140519.doc
-source_sha256: f00de8e4ff03c59ec4ac6316c6c73397deb7a28e9efb759e385cced1215c8882
-retrieved: 2019-07-11
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc
+source_sha256: 751a2e1d9ecd63f3aade83e2ed6a31400ace5e97510f1eade2b653d192154233
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lviv.htm
 history_since: 2006-06-27
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 27 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 14-05-2019
+Última reforma publicada DOF 29-04-2026
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -43,7 +42,9 @@ LEY DE VIVIENDA
 
 #### ARTÍCULO 1.
 
-La presente Ley es reglamentaria del artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos en materia de vivienda. Sus disposiciones son de orden público e interés social y tienen por objeto establecer y regular la política nacional, los programas, los instrumentos y apoyos para que toda familia pueda disfrutar de vivienda digna y decorosa.
+La presente Ley es reglamentaria del artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos en materia de vivienda. Sus disposiciones son de orden público e interés social y tienen por objeto establecer y regular la política nacional, los programas, los instrumentos y apoyos para que toda persona pueda disfrutar de vivienda adecuada.
+
+*Párrafo reformado DOF 29-04-2026*
 
 La vivienda es un área prioritaria para el desarrollo nacional. El Estado impulsará y organizará las actividades inherentes a la materia, por sí y con la participación de los sectores social y privado, de acuerdo con las disposiciones de esta Ley.
 
@@ -51,17 +52,35 @@ La política nacional y los programas, así como el conjunto de instrumentos y a
 
 *Párrafo reformado DOF 24-03-2014*
 
+Los programas, instrumentos y apoyos de vivienda se diseñarán, implementarán y evaluarán con perspectiva de género y de derechos humanos.
+
+*Párrafo adicionado DOF 15-01-2026*
+
 #### ARTÍCULO 2.
 
-Se considerará vivienda digna y decorosa la que cumpla con las disposiciones jurídicas aplicables en materia de asentamientos humanos y construcción, salubridad, cuente con espacios habitables y auxiliares, así como con los servicios básicos y brinde a sus ocupantes seguridad jurídica en cuanto a su propiedad o legítima posesión, y contemple criterios para la prevención de desastres y la protección física de sus ocupantes ante los elementos naturales potencialmente agresivos.
+Se considerará vivienda adecuada la que cuente con los siguientes elementos:
 
-*Artículo reformado DOF 20-04-2015*
+I. Accesibilidad: Es la condición mediante la cual se garantiza que los grupos desfavorecidos, marginados o en cualquier situación de desventaja tengan acceso pleno y sostenible a la vivienda adecuada;
+
+II. Adecuación Cultural: Es la forma en que se construye la vivienda, sus materiales y las políticas que la sustentan, de modo que permita el respeto a las expresiones de la identidad cultural de las personas;
+
+III. Asequibilidad: Es la condición en la que los costos financieros personales o del hogar asociados con la vivienda son de un nivel tal que no amenazan ni comprometen la obtención y satisfacción de otras necesidades básicas;
+
+IV. Disponibilidad de servicios, materiales, instalaciones e infraestructura: Son características de la vivienda que garantizan contar con acceso a agua potable, instalaciones sanitarias, así como ciertos servicios básicos indispensables para la salud, la seguridad, la comodidad y la nutrición;
+
+V. Habitabilidad: Son condiciones que garantizan la seguridad física de sus habitantes y que la vivienda tenga un espacio adecuado para evitar hacinamientos, que proteja a sus ocupantes del frío, la humedad, el calor, la lluvia, el viento u otras amenazas para la salud, así como de riesgos estructurales;
+
+VI. Seguridad en la tenencia: Es la condición que garantiza que los ocupantes de la vivienda tengan protección legal contra desalojos forzosos, hostigamiento u otras amenazas, sea cual fuere el tipo de tenencia, y
+
+VII. Ubicación: Es la condición que establece que la vivienda debe encontrarse en un lugar cercano a oportunidades de empleo, servicios de salud, escuelas, centros de cuidado infantil y otras instalaciones sociales, además de estar fuera de zonas de riesgo.
+
+*Artículo reformado DOF 20-04-2015, 29-04-2026*
 
 #### ARTÍCULO 3.
 
-Las disposiciones de esta Ley deberán aplicarse bajo principios de equidad e inclusión social de manera que toda persona, sin importar su origen étnico o nacional, el género, la edad, la discapacidad, la condición social o económica, las condiciones de salud, la religión, las opiniones, las preferencias o el estado civil pueda ejercer su derecho constitucional a la vivienda.
+Las disposiciones de esta Ley deberán aplicarse bajo principios de equidad e inclusión social y con perspectiva de género de manera que toda persona, sin importar su origen étnico o nacional, el género, la edad, la discapacidad, la condición social o económica, las condiciones de salud, la religión, las opiniones, las preferencias sexuales o el estado civil, pueda ejercer su derecho constitucional a la vivienda adecuada. Se priorizará la atención a grupos en situación de vulnerabilidad y marginación, con énfasis en las mujeres jefas de familia o víctimas de violencias de género.
 
-*Párrafo reformado DOF 16-06-2011*
+*Párrafo reformado DOF 16-06-2011, 15-01-2026, 29-04-2026*
 
 Las políticas y programas, así como los instrumentos y apoyos a la vivienda a que se refiere este ordenamiento, se regirán bajo los principios de respeto a la legalidad y protección jurídica a la legítima tenencia, así como el combate a la invasión de predios y al crecimiento irregular de las ciudades.
 
@@ -101,9 +120,9 @@ VIII. Consejo: el Consejo Nacional de Vivienda;
 
 *Fracción recorrida DOF 20-04-2015*
 
-IX. Mejoramiento de vivienda: la acción tendiente a consolidar o renovar las viviendas deterioradas física o funcionalmente, mediante actividades de ampliación, reparación, reforzamiento estructural o rehabilitación que propicien una vivienda digna y decorosa;
+IX. Mejoramiento de vivienda: la acción tendiente a consolidar o renovar las viviendas deterioradas física o funcionalmente, mediante actividades de ampliación, reparación, reforzamiento estructural o rehabilitación que propicien una vivienda adecuada;
 
-*Fracción recorrida DOF 20-04-2015*
+*Fracción recorrida DOF 20-04-2015. Reformada DOF 29-04-2026*
 
 X. Producción social de vivienda: aquella que se realiza bajo el control de autoproductores y autoconstructores que operan sin fines de lucro y que se orienta prioritariamente a atender las necesidades habitacionales de la población de bajos ingresos, incluye aquella que se realiza por procedimientos autogestivos y solidarios que dan prioridad al valor de uso de la vivienda por sobre la definición mercantil, mezclando recursos, procedimientos constructivos y tecnologías con base en sus propias necesidades y su capacidad de gestión y toma de decisiones;
 
@@ -113,13 +132,13 @@ XI. Productor social de vivienda: la persona física o moral que en forma indivi
 
 *Fracción recorrida DOF 20-04-2015*
 
-XII. Política Nacional de Vivienda: el conjunto de disposiciones, criterios, lineamientos y medidas de carácter general que se establecen para coordinar las acciones de vivienda que realicen las autoridades federales, de las entidades federativas y municipales, así como su concertación con los sectores privado y social, con la finalidad de cumplir con el mandato constitucional del derecho a la vivienda digna y decorosa;
+XII. Política Nacional de Vivienda: el conjunto de disposiciones, criterios, lineamientos y medidas de carácter general que se establecen para coordinar las acciones de vivienda que realicen las autoridades federales, de las entidades federativas y municipales, así como su concertación con los sectores privado y social, con la finalidad de cumplir con el mandato constitucional del derecho a la vivienda adecuada;
 
-*Fracción recorrida DOF 20-04-2015*
+*Fracción recorrida DOF 20-04-2015. Reformada DOF 29-04-2026*
 
-XIII. Sistema de Información: el Sistema Nacional de Información e Indicadores de Vivienda, como el conjunto de datos producidos por los sectores público, social y privado, organizados bajo una estructura conceptual predeterminada, que permita mostrar la situación de la vivienda y el mercado habitacional, así como los efectos de las políticas públicas en la materia, y
+XIII. Sistema de Información: el Sistema Nacional de Información e Indicadores de Vivienda, como el conjunto de datos producidos por los sectores público, social y privado, organizados bajo una estructura conceptual predeterminada, que permita mostrar la situación de la vivienda y el mercado habitacional, así como los efectos de las políticas públicas en la materia;
 
-*Fracción recorrida DOF 20-04-2015*
+*Fracción recorrida DOF 20-04-2015. Reformada DOF 29-04-2026*
 
 XIV. Suelo: los terrenos física y legalmente susceptibles de ser destinados predominantemente al uso habitacional conforme a las disposiciones aplicables, y
 
@@ -131,7 +150,9 @@ XV. Secretaría: La Secretaría de Desarrollo Agrario, Territorial y Urbano.
 
 #### ARTÍCULO 5.
 
-Las políticas y los programas públicos de vivienda, así como los instrumentos y apoyos a la vivienda deberán considerar los distintos tipos y modalidades de producción habitacional, entre otras: la promovida empresarialmente y la autoproducida o autoconstruida, en propiedad, arrendamiento o en otras formas legítimas de tenencia; así como para las diversas necesidades habitacionales: adquisición o habilitación de suelo; lotes con servicios mínimos; parques de materiales; mejoramiento de vivienda; sustitución de vivienda; vivienda nueva; y, capacitación, asistencia integral e investigación de vivienda y suelo, propiciando que la oferta de vivienda digna refleje los costos de suelo, de infraestructura, servicios, edificación, financiamiento y titulación más bajos de los mercados respectivos, para lo cual incorporarán medidas de información, competencia, transparencia y las demás que sean convenientes para lograr este propósito.
+Las políticas y los programas públicos de vivienda, así como los instrumentos y apoyos a la vivienda deberán considerar los distintos tipos y modalidades de producción habitacional, entre otras: la promovida empresarialmente y la autoproducida o autoconstruida, en propiedad, arrendamiento o en otras formas legítimas de tenencia; así como para las diversas necesidades habitacionales: adquisición o habilitación de suelo; lotes con servicios mínimos; parques de materiales; mejoramiento de vivienda; sustitución de vivienda; vivienda nueva; y, capacitación, asistencia integral e investigación de vivienda y suelo, propiciando que la oferta de vivienda adecuada refleje los costos de suelo, de infraestructura, servicios, edificación, financiamiento y titulación más bajos de los mercados respectivos, para lo cual incorporarán medidas de información, competencia, transparencia y las demás que sean convenientes para lograr este propósito.
+
+*Artículo reformado DOF 29-04-2026*
 
 ## TÍTULO SEGUNDO · DE LA POLÍTICA NACIONAL DE VIVIENDA
 
@@ -141,9 +162,13 @@ Las políticas y los programas públicos de vivienda, así como los instrumentos
 
 La Política Nacional de Vivienda tiene por objeto cumplir los fines de esta Ley y deberá considerar los siguientes lineamientos:
 
-I. Promover oportunidades de acceso a la vivienda para la población, preferentemente para aquella que se encuentre en situación de pobreza, marginación o vulnerabilidad;
+I. Promover oportunidades de acceso a la vivienda adecuada para la población, preferentemente para aquella que se encuentre en situación de pobreza, marginación, vulnerabilidad, con especial énfasis en mujeres jefas de familia o víctimas de violencias de género;
 
-II. Incorporar estrategias que fomenten la concurrencia de los sectores público, social y privado para satisfacer las necesidades de vivienda, en sus diferentes tipos y modalidades;
+*Fracción reformada DOF 15-01-2026, 29-04-2026*
+
+II. Incorporar estrategias que fomenten la concurrencia de los sectores público, social y privado, así como de los organismos e instituciones que otorguen crédito, financien, ya sea por sí o por terceras personas, o construyan vivienda para las personas trabajadoras o para cualquier persona que busque resolver sus necesidades de vivienda, en cumplimiento a lo establecido en los artículos 4o., y 123 de la Constitución Política de los Estados Unidos Mexicanos, para satisfacer las necesidades de vivienda, en sus diferentes tipos y modalidades.
+
+*Fracción reformada DOF 29-04-2026*
 
 III. Promover medidas de mejora regulatoria encaminadas a fortalecer la seguridad jurídica y disminuir los costos de la vivienda;
 
@@ -157,9 +182,9 @@ VI. Propiciar que las acciones de vivienda constituyan un factor de sustentabili
 
 VII. Promover que los proyectos urbanos y arquitectónicos de vivienda, así como sus procesos productivos y la utilización de materiales se adecuen a los rasgos culturales y locales para procurar su identidad y diversidad;
 
-VIII. Promover una distribución y atención equilibrada de las acciones de vivienda en todo el territorio nacional, considerando las necesidades y condiciones locales y regionales, así como los distintos tipos y modalidades del proceso habitacional;
+VIII. Promover una distribución y atención equilibrada de las acciones de vivienda en todo el territorio nacional, considerando las necesidades y condiciones locales y regionales, así como los distintos tipos y modalidades del proceso habitacional, garantizando que estas acciones incorporen un enfoque diferenciado que atienda las necesidades específicas de mujeres en situación de vulnerabilidad;
 
-*Fracción reformada DOF 24-03-2014*
+*Fracción reformada DOF 24-03-2014, 15-01-2026*
 
 IX. Promover medidas que proporcionen a la población información suficiente para la toma de decisiones sobre las tendencias del desarrollo urbano en su localidad y acerca de las opciones que ofrecen los programas institucionales y el mercado, de acuerdo con sus necesidades, posibilidades y preferencias;
 
@@ -169,19 +194,21 @@ X. Establecer esquemas y mecanismos institucionales de coordinación intergubern
 
 *Fracción adicionada DOF 24-03-2014*
 
-XI. Proveer esquemas que permitan la participación de las comunidades de las diversas regiones del país, principalmente las situadas en zonas en alta y muy alta marginación, de acuerdo con los indicadores del Consejo Nacional de Evaluación de la Política de Desarrollo Social, con la finalidad del mejoramiento continúo de sus viviendas e infraestructura pública, y
+XI. Proveer esquemas que permitan la participación de las comunidades de diversas regiones del país, incluidos los pueblos y comunidades indígenas y afromexicanas, principalmente situadas en zonas en alta y muy alta marginación, de acuerdo con los indicadores del Consejo Nacional de Evaluación de la Política de Desarrollo Social, con la finalidad del mejoramiento continuo de sus viviendas e infraestructura pública, y
 
-*Fracción adicionada DOF 24-03-2014*
+*Fracción adicionada DOF 24-03-2014. Reformada DOF 01-04-2024*
 
-XII. Vigilar la correcta aplicación de los indicadores de marginación, que emite el Consejo Nacional de Evaluación de la Política de Desarrollo Social, para atender el direccionamiento de los programas federales, estatales y municipales en materia de vivienda.
+XII. Vigilar la correcta aplicación de los indicadores de marginación, que emite el Consejo Nacional de Evaluación de la Política de Desarrollo Social, para atender el direccionamiento de los programas federales, estatales y municipales en materia de vivienda, observando que dichos indicadores incluyan criterios con perspectiva de género y de derechos humanos.
 
-*Fracción adicionada DOF 24-03-2014*
+*Fracción adicionada DOF 24-03-2014. Reformada DOF 15-01-2026*
 
 ### CAPÍTULO II · De la programación
 
 #### ARTÍCULO 7.
 
-La programación del sector público en materia de vivienda se establecerá en:
+La programación del sector público en materia de vivienda adecuada se establecerá en:
+
+*Párrafo reformado DOF 29-04-2026*
 
 I. El Programa Nacional de Vivienda;
 
@@ -195,9 +222,9 @@ V. Los programas de las entidades federativas, municipios y alcaldías.
 
 *Fracción reformada DOF 14-05-2019*
 
-Los programas federales a que se refiere este artículo se elaborarán de conformidad con las disposiciones de esta Ley y demás ordenamientos aplicables. En el caso de los programas de las entidades federativas, municipios y alcaldías se observará la legislación local correspondiente.
+Los programas federales a que se refiere este artículo se elaborarán con perspectiva de género y de derechos humanos, de conformidad con las disposiciones de esta Ley y demás ordenamientos aplicables. En el caso de los programas de las entidades federativas, municipios y alcaldías se observará la legislación local.
 
-*Párrafo reformado DOF 14-05-2019*
+*Párrafo reformado DOF 14-05-2019, 15-01-2026*
 
 Los programas, proyectos, estímulos, apoyos, instrumentos económicos, así como las acciones que se lleven a cabo por la aplicación de la presente Ley y demás disposiciones en la materia, en los que se ejerzan recursos de carácter federal, se sujetarán a la disponibilidad que para tal fin se contemple en el Presupuesto de Egresos de la Federación del ejercicio fiscal correspondiente y deberán observar las disposiciones de la Ley de Presupuesto, Contabilidad y Gasto Público Federal, la Ley de Ingresos de la Federación y del Presupuesto de Egresos de la Federación para el ejercicio fiscal de que se trate.
 
@@ -229,7 +256,9 @@ XI. La identificación de las necesidades de suelo y la estimación de los recur
 
 XII. Los instrumentos y apoyos a la producción social de vivienda, a la vivienda de construcción progresiva y a la vivienda rural;
 
-XIII. Las estrategias y líneas de acción para facilitar el acceso al financiamiento público y privado para la construcción y mejoramiento de vivienda para los pueblos y comunidades rurales e indígenas;
+XIII. Las estrategias y líneas de acción para facilitar el acceso al financiamiento público y privado para la construcción y mejoramiento de vivienda para los pueblos y comunidades rurales, indígenas y afromexicanas;
+
+*Fracción reformada DOF 01-04-2024*
 
 XIV. La tipología y modalidades de producción habitacional que oriente las acciones en la materia;
 
@@ -335,7 +364,9 @@ II. Realizar las acciones necesarias para que la política y programas de vivien
 
 III. Coordinar el Sistema Nacional de Vivienda, con la participación que corresponda a los gobiernos de las entidades federativas, a los municipios, alcaldías y a los sectores social y privado;
 
-IV. Coordinar, concertar y promover programas y acciones de vivienda y suelo con la participación de los sectores público, social y privado;
+IV. Coordinar, concertar y promover programas y acciones de vivienda y suelo con la participación de los sectores público, social y privado, así como de los organismos e instituciones que financien o construyan vivienda para las personas trabajadoras, en cumplimiento a lo establecido en el artículo 123 de la Constitución Política de los Estados Unidos Mexicanos;
+
+*Fracción reformada DOF 29-04-2026*
 
 V. Promover que las entidades y dependencias de la Administración Pública Federal que realizan acciones de vivienda, conduzcan sus actividades y programas en la materia conforme a las disposiciones de la presente Ley y en congruencia con el Programa Nacional de Vivienda;
 
@@ -343,7 +374,9 @@ VI. Impulsar la disposición y aprovechamiento de terrenos ejidales o comunales,
 
 VII. Evaluar y dar seguimiento a la aplicación de fondos federales en favor de estados, municipios y alcaldías, y de los sectores social y privado que se deriven de las acciones e inversiones convenidas, en los términos de las fracciones anteriores;
 
-VIII. Promover e impulsar las acciones de las diferentes instituciones de los sectores público, social y privado, en sus respectivos ámbitos de competencia, para el desarrollo de la vivienda en los aspectos normativos, tecnológicos, productivos y sociales;
+VIII. Promover e impulsar las acciones de las diferentes instituciones de los sectores público, social y privado, así como de los organismos e instituciones que financien o construyan vivienda para las personas trabajadoras, en cumplimiento a lo establecido en el artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, en sus respectivos ámbitos de competencia, para el desarrollo de la vivienda adecuada en los aspectos normativos, tecnológicos, productivos y sociales;
+
+*Fracción reformada DOF 29-04-2026*
 
 IX. Expedir normas oficiales mexicanas en materia de vivienda, considerando los procesos de generación, edificación, comercialización y mantenimiento, así como las diversas modalidades productivas, en los términos de la Ley Federal sobre Metrología y Normalización;
 
@@ -373,9 +406,9 @@ XIX. Las demás que le otorguen la presente Ley u otros ordenamientos.
 
 #### ARTÍCULO 17.
 
-La Secretaría promoverá que los gobiernos de las entidades federativas expidan sus respectivas leyes de vivienda, en donde establezcan la responsabilidad y compromiso de los gobiernos de las entidades federativas, municipales y, en su caso alcaldías, en el ámbito de sus atribuciones para la solución de los problemas habitacionales de sus comunidades. Entre otras tareas y responsabilidades, deberá promoverse que:
+La Secretaría promoverá que los gobiernos de las entidades federativas expidan sus respectivas leyes de vivienda en donde establezcan la responsabilidad y compromiso de los gobiernos de las entidades federativas, municipales y, en su caso alcaldías, en el ámbito de sus atribuciones para la solución de los problemas habitacionales de sus comunidades, con perspectiva de género y de derechos humanos. Entre otras tareas y responsabilidades, deberá promoverse que:
 
-*Párrafo reformado DOF 14-05-2019*
+*Párrafo reformado DOF 14-05-2019, 15-01-2026*
 
 A.- Los gobiernos de las entidades federativas asuman las siguientes atribuciones:
 
@@ -437,9 +470,9 @@ La Ley Federal de las Entidades Paraestatales se aplicará a la Comisión en lo 
 
 Corresponde a la Comisión:
 
-I. Formular y ejecutar su programa institucional, así como las disposiciones y reglas de operación necesarias para llevar a cabo las acciones de vivienda del gobierno federal orientadas a proteger y garantizar el derecho de las personas a disfrutar de una vivienda digna y decorosa, principalmente de la población de menores ingresos o en situación de pobreza;
+I. Formular y ejecutar su programa institucional, así como las disposiciones y reglas de operación necesarias para llevar a cabo las acciones de vivienda del gobierno federal orientadas a proteger y garantizar el derecho de las personas a disfrutar de una vivienda adecuada, principalmente de la población de menores ingresos o en situación de pobreza;
 
-*Fracción reformada DOF 14-05-2019*
+*Fracción reformada DOF 14-05-2019, 29-04-2026*
 
 II. Observar en su programa institucional, y en sus reglas de operación, las disposiciones aplicables en materia de desarrollo urbano, ordenamiento territorial y desarrollo sustentable;
 
@@ -461,9 +494,13 @@ VI. Se deroga.
 
 *Fracción derogada DOF 14-05-2019*
 
-VII. Desarrollar, ejecutar y promover esquemas, mecanismos y programas de financiamiento, subsidio y ahorro previo para la vivienda, en sus diferentes tipos y modalidades, priorizando la atención a la población en situación de pobreza, coordinando su ejecución con las instancias correspondientes;
+VII. Desarrollar, ejecutar y promover esquemas, mecanismos y programas de financiamiento, subsidio y ahorro previo para la vivienda, en sus diferentes tipos y modalidades, priorizando la atención a la población en situación de pobreza, vulnerabilidad y marginación, con énfasis en mujeres jefas de familia o víctimas de violencias de género coordinando su ejecución con las instancias correspondientes;
 
-VIII. Promover y fomentar las acciones que faciliten el acceso a los recursos y al financiamiento público y privado para la construcción y mejoramiento de vivienda de los pueblos y comunidades rurales e indígenas, así como coordinar, concertar y ejecutar los programas que permitan mejorar sus espacios de convivencia;
+*Fracción reformada DOF 15-01-2026*
+
+VIII. Promover y fomentar las acciones que faciliten el acceso a los recursos y al financiamiento público y privado para la construcción y mejoramiento de vivienda de las comunidades rurales y de los pueblos y comunidades indígenas y afromexicanas, así como coordinar, concertar y ejecutar los programas que permitan mejorar sus espacios de convivencia;
+
+*Fracción reformada DOF 01-04-2024*
 
 IX. Se deroga.
 
@@ -513,7 +550,9 @@ XX. Realizar y promover investigaciones y estudios en materia de vivienda, y dif
 
 *Fracción reformada DOF 14-05-2019*
 
-XXI. Establecer vínculos institucionales, convenios de asistencia técnica e intercambio de información con gobiernos nacionales y organismos nacionales e internacionales, en coordinación con las autoridades competentes;
+XXI. Establecer vínculos institucionales, convenios de asistencia técnica, innovación arquitectónica y/o tecnológica, además de intercambio de información con gobiernos nacionales y organismos nacionales e internacionales, en coordinación con las autoridades competentes;
+
+*Fracción reformada DOF 14-06-2024*
 
 XXII. Fomentar y apoyar programas y proyectos de formación profesional, actualización y capacitación integral para profesionistas, técnicos y servidores públicos relacionados con la generación de vivienda, así como para autoproductores, autoconstructores y autogestores de vivienda;
 
@@ -597,7 +636,9 @@ VII. Formular los lineamientos de operación de los programas que impliquen subs
 
 VIII. Autorizar el establecimiento, reubicación y cierre de coordinaciones, delegaciones y agencias de la Comisión en el territorio nacional, a propuesta del Director General;
 
-IX. Autorizar, con sujeción a las disposiciones que emita la Secretaría de Hacienda, los elementos siguientes: la estructura orgánica básica, los niveles de puestos, las bases para la elaboración de tabuladores de sueldos, política salarial y para el otorgamiento de incentivos; las políticas de ascensos y promociones; los lineamientos de selección, reclutamiento y capacitación; los criterios de separación; los indicadores de evaluación de desempeño para la determinación de compensaciones; y, las demás prestaciones económicas establecidas en beneficio de los trabajadores de la Comisión, a propuesta del Director General;
+IX. Autorizar, con sujeción a las disposiciones que emita la Secretaría de Hacienda, los elementos siguientes: la estructura orgánica básica, los niveles de puestos, las bases para la elaboración de tabuladores de sueldos, política salarial y para el otorgamiento de incentivos; las políticas de ascensos y promociones; los lineamientos de selección, reclutamiento y capacitación; los criterios de separación; los indicadores de evaluación de desempeño para la determinación de compensaciones; y, las demás prestaciones económicas establecidas en beneficio de las personas trabajadoras de la Comisión, a propuesta del Director General;
+
+*Fracción reformada DOF 29-04-2026*
 
 X. Aprobar los programas anuales de adquisición, arrendamiento y enajenación de bienes muebles e inmuebles, de realización de obras y prestación de servicios, que la Comisión requiera para el cumplimiento de su objeto, así como las políticas, bases y programas generales que regulen los convenios, contratos, pedidos o acuerdos que la Comisión deba celebrar con terceros en estas materias, de conformidad con las normas aplicables;
 
@@ -773,11 +814,15 @@ Para cumplir con su objeto, la Comisión Intersecretarial tendrá las siguientes
 
 I. Vincular las acciones de fomento al crecimiento económico, de desarrollo social, desarrollo urbano, desarrollo rural, ordenación del territorio, mejoramiento ambiental y aprovechamiento óptimo de los recursos naturales, con la Política Nacional de Vivienda;
 
-II. Acordar inversiones y mecanismos de financiamiento y coordinación para ampliar la oferta habitacional; facilitar el crédito a toda la población; consolidar la producción social de vivienda y lograr una mayor transparencia y equidad en la asignación de los apoyos, estímulos y subsidios federales para la adquisición, construcción y mejoramiento de viviendas, particularmente los dirigidos a la población en situación de pobreza;
+II. Acordar inversiones y mecanismos de financiamiento y coordinación para ampliar la oferta habitacional; facilitar el crédito a toda la población; consolidar la producción social de vivienda y lograr una mayor transparencia y equidad en la asignación de los apoyos, estímulos y subsidios federales para la adquisición, construcción y mejoramiento de viviendas, particularmente los dirigidos a la población en situación de pobreza, vulnerabilidad o marginación, con énfasis en las mujeres jefas de familia o víctimas de violencias de género;
+
+*Fracción reformada DOF 15-01-2026*
 
 III. Proponer mecanismos para la planeación, desarrollo y ejecución de los programas de vivienda;
 
-IV. Conocer las evaluaciones de los programas de vivienda y de la aplicación de las acciones e inversiones intersectoriales para el logro de una vivienda digna y decorosa, en su caso, formular las propuestas correspondientes;
+IV. Conocer las evaluaciones de los programas de vivienda y de la aplicación de las acciones e inversiones intersectoriales para el logro de una vivienda adecuada, en su caso, formular las propuestas correspondientes;
+
+*Fracción reformada DOF 29-04-2026*
 
 V. Conocer las opiniones y recomendaciones del Consejo;
 
@@ -817,7 +862,9 @@ II. Aplicar recursos para la ejecución de las acciones previstas en los program
 
 III. Fomentar una oferta competitiva de suelo;
 
-IV. Fomentar y apoyar los procesos de producción social de vivienda, de vivienda rural e indígena;
+IV. Fomentar y apoyar los procesos de producción social de vivienda, de vivienda rural, de vivienda de los pueblos y comunidades indígenas y afromexicanas;
+
+*Fracción reformada DOF 01-04-2024*
 
 V. Organizar y promover la producción y distribución de materiales de construcción que satisfagan las normas oficiales mexicanas;
 
@@ -939,13 +986,17 @@ Los gobiernos de las entidades federativas y de los municipios, las organizacion
 
 Los instrumentos y apoyos en materia de financiamiento para la realización de las acciones de vivienda serán el crédito, los subsidios que para tal efecto destinen el Gobierno Federal y los gobiernos de las entidades federativas, los municipios y en su caso las alcaldías, así como el ahorro de los particulares y otras aportaciones de los sectores público, social y privado.
 
-La Secretaría fomentará esquemas financieros y programas que combinen recursos provenientes del crédito, ahorro, subsidio y otras aportaciones, para generar opciones que respondan a las necesidades de vivienda de los distintos sectores de la población, preferentemente de los que se encuentren en situación de pobreza y a los productores sociales.
+La Secretaría fomentará, esquemas financieros y programas que combinen recursos provenientes del crédito, ahorro, subsidio y otras aportaciones con perspectiva de género, para generar opciones que respondan a las necesidades de vivienda de los distintos sectores de la población, preferentemente de los que se encuentren en situación de pobreza, vulnerabilidad o marginación, con énfasis en las mujeres jefas de familia o víctimas de violencias de género y a los productores sociales.
+
+*Párrafo reformado DOF 15-01-2026*
 
 *Artículo reformado DOF 14-05-2019*
 
 #### ARTÍCULO 48.
 
-Las inversiones que realicen las dependencias y entidades de la Administración Pública Federal, así como las entidades y organismos encargados de ejecutar o financiar programas de vivienda para los trabajadores conforme a lo previsto en el artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, deberán ser congruentes con las necesidades de mejoramiento del parque habitacional y los requerimientos de vivienda en sus distintos tipos y modalidades, de acuerdo al diagnóstico que se establezca en el Programa Nacional de Vivienda.
+Las inversiones y aportaciones que realicen las dependencias y entidades de la Administración Pública Federal, así como las entidades y organismos encargados de ejecutar o financiar programas de vivienda para las personas trabajadoras, conforme a lo previsto en el artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, así como las filiales que en su caso tengan éstos, deberán ser congruentes con las necesidades de mejoramiento del parque habitacional y los requerimientos de vivienda en sus distintos tipos y modalidades, de acuerdo al diagnóstico que se establezca en el Programa Nacional de Vivienda.
+
+*Párrafo reformado DOF 29-04-2026*
 
 Las inversiones a que se refiere el párrafo anterior deberán guardar proporcionalidad y equidad entre las diferentes regiones y grupos de ingreso, atendiendo a las diversas necesidades de la población y a sus distintas modalidades de atención.
 
@@ -965,9 +1016,11 @@ Los programas, fondos y recursos federales destinados a satisfacer las necesidad
 
 #### ARTÍCULO 52.
 
-El Ejecutivo Federal, por conducto de sus dependencias y entidades competentes, se coordinará con las entidades federativas donde se ubiquen pueblos y comunidades indígenas, para orientar las acciones y los montos de inversión pública federal destinados a programas de vivienda, en los términos que establece la fracción IV del apartado B del artículo 2o. de la Constitución Política de los Estados Unidos Mexicanos.
+El Ejecutivo Federal, por conducto de sus dependencias y entidades competentes, se coordinará con las entidades federativas donde se ubiquen pueblos y comunidades indígenas y afromexicanas, para orientar las acciones y los montos de inversión pública federal destinados a programas de vivienda, en los términos que establece la fracción IV del apartado B del artículo 2o. de la Constitución Política de los Estados Unidos Mexicanos.
 
-En todos los casos, deberá considerarse la participación de los propios pueblos y comunidades indígenas, y en su caso, de los municipios, así como la concertación de acciones con los sectores privado y social.
+En todos los casos, deberá considerarse la participación de los propios pueblos y comunidades indígenas y afromexicanas, y en su caso, de los municipios, así como la concertación de acciones con los sectores privado y social.
+
+*Artículo reformado DOF 01-04-2024*
 
 #### ARTÍCULO 53.
 
@@ -993,7 +1046,15 @@ Las dependencias y entidades que otorguen créditos para vivienda con recursos f
 
 #### ARTÍCULO 56.
 
-Los organismos que financien vivienda para los trabajadores, en cumplimiento a la obligación que consigna el artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, se regirán por lo previsto en sus respectivas leyes orgánicas y observarán, en lo conducente, la aplicación de las normas a que se refiere este capítulo.
+Los organismos e instituciones que financien vivienda para las personas trabajadoras, en cumplimiento a la obligación que consigna el artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, se regirán por lo previsto en sus respectivas leyes orgánicas y observarán, en lo conducente, la aplicación de las normas a que se refiere este capítulo.
+
+Para hacer efectivo el derecho a la vivienda adecuada de las personas trabajadoras, dichos organismos e instituciones, para la consecución de su objeto previsto en las disposiciones legales aplicables, previa autorización de sus respectivos órganos de gobierno y acorde con los programas en materia de vivienda, podrán adquirir, rehabilitar y construir viviendas, realizar demoliciones y financiar la autoproducción de vivienda, así como adquirir o urbanizar terrenos destinados a formar unidades habitacionales, con los recursos de sus fondos, para enajenar o arrendar viviendas, generando las condiciones adecuadas que permita a las personas trabajadoras obtener un crédito barato y suficiente.
+
+Asimismo, podrán transmitir bienes inmuebles y las unidades privativas con uso distinto a vivienda, de su propiedad, conforme a las disposiciones que al efecto se establezcan. Los conjuntos habitacionales que, en su caso, se construyan, rehabiliten o adquieran podrán incluir unidades privativas destinadas a servicios complementarios.
+
+Las acciones previstas en el presente artículo se realizarán salvaguardando en todo momento el patrimonio de los fondos de vivienda y los derechos de las personas trabajadoras. En ningún caso dichas acciones podrán comprometer la solvencia y sostenibilidad financiera de los fondos, ni los derechos adquiridos por las personas trabajadoras conforme a las leyes aplicables.
+
+*Artículo reformado DOF 29-04-2026*
 
 #### ARTÍCULO 57.
 
@@ -1031,11 +1092,17 @@ Dicha estimación se presentará conjuntamente con el Proyecto de Presupuesto de
 
 #### ARTÍCULO 62.
 
-Los programas federales que otorguen subsidios para la vivienda se sujetarán a lo que determine el Presupuesto de Egresos de la Federación para el ejercicio fiscal correspondiente. Para el otorgamiento de los subsidios, las dependencias y entidades competentes deberán observar los siguientes criterios:
+Los programas federales que otorguen subsidios para la vivienda adecuada se sujetarán a lo que determine el Presupuesto de Egresos de la Federación para el ejercicio fiscal correspondiente. Para el otorgamiento de los subsidios, las dependencias y entidades competentes deberán observar los siguientes criterios:
 
-I. Atender a la población en situación de pobreza;
+*Párrafo reformado DOF 29-04-2026*
 
-II. Los montos de los subsidios deberán diferenciarse según los niveles de ingreso de sus destinatarios, dando atención preferente a las familias con los más bajos ingresos;
+I. Atender a la población en situación de pobreza o vulnerabilidad;
+
+*Fracción reformada DOF 29-04-2026*
+
+II. Los montos de los subsidios deberán diferenciarse según los niveles de ingreso de sus destinatarios, dando atención preferente a las personas con los más bajos ingresos o en situación de vulnerabilidad;
+
+*Fracción reformada DOF 29-04-2026*
 
 III. Los subsidios deberán ser objetivos, identificarse y cuantificarse claramente, estableciendo los requisitos y criterios de selección que deben satisfacer los destinatarios;
 
@@ -1099,9 +1166,9 @@ El Gobierno Federal promoverá e impulsará proyectos inmobiliarios en los que s
 
 #### ARTÍCULO 71.
 
-Con el propósito de ofrecer calidad de vida a los ocupantes de las viviendas, la Secretaría promoverá, en coordinación con las autoridades competentes tanto federales como locales, que en el desarrollo de las acciones habitacionales en sus distintas modalidades y en la utilización de recursos y servicios asociados, se considere que las viviendas cuenten con los espacios habitables y espacios auxiliares suficientes en función al número de usuarios, provea de los servicios de agua potable, desalojo de aguas residuales y energía eléctrica que contribuyan a disminuir los vectores de enfermedad, así como garantizar la seguridad estructural y la adecuación al clima con criterios de sustentabilidad, eficiencia energética y prevención de desastres, utilizando preferentemente bienes y servicios normalizados.
+Con el propósito de ofrecer calidad de vida a los ocupantes de las viviendas, la Secretaría promoverá, en coordinación con las autoridades competentes tanto federales como locales, que en el desarrollo de las acciones habitacionales en sus distintas modalidades y en la utilización de recursos y servicios asociados, se considere que las viviendas cuenten con los espacios habitables y espacios auxiliares suficientes en función al número de usuarios, provea de los servicios de agua potable, desalojo de aguas residuales y energía eléctrica que contribuyan a disminuir los vectores de enfermedad, así como garantizar la seguridad estructural, la accesibilidad, y la adecuación al clima con criterios de sustentabilidad, eficiencia energética y prevención de desastres, utilizando preferentemente bienes y servicios normalizados.
 
-*Párrafo reformado DOF 20-04-2015, 14-05-2019*
+*Párrafo reformado DOF 20-04-2015, 14-05-2019, 14-06-2024*
 
 Asimismo, promoverá el uso de energías renovables mediante las nuevas ecotecnologías aplicables a la vivienda, de acuerdo a las regiones bioclimáticas del país, utilizando equipos y sistemas normalizados en cualquiera de sus modalidades.
 
@@ -1121,9 +1188,9 @@ Aquellas localidades que no cuenten con las disposiciones previstas en el párra
 
 #### ARTÍCULO 73.
 
-Las acciones de suelo y vivienda financiadas con recursos federales, así como las de los organismos que financien vivienda para los trabajadores en cumplimiento a la obligación que consigna el artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, deberán observar los lineamientos que en materia de equipamiento, infraestructura y vinculación con el entorno establezca la Secretaría, escuchando la opinión de la Comisión para cada grupo objetivo de la población, a fin de considerar los impactos de las mismas, de conformidad con lo establecido en la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano y demás disposiciones aplicables.
+Las acciones de suelo y vivienda financiadas con recursos federales, así como las de los organismos que financien vivienda para las personas trabajadoras en cumplimiento a la obligación que consigna el artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, deberán observar los lineamientos que en materia de equipamiento, infraestructura y vinculación con el entorno establezca la Secretaría, escuchando la opinión de la Comisión para cada grupo objetivo de la población, a fin de considerar los impactos de las mismas, de conformidad con lo establecido en la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano y demás disposiciones aplicables.
 
-*Artículo reformado DOF 14-05-2019*
+*Artículo reformado DOF 14-05-2019, 29-04-2026*
 
 #### ARTÍCULO 74.
 
@@ -1147,15 +1214,17 @@ La Secretaría y la Comisión promoverán que las autoridades de las entidades f
 
 #### ARTÍCULO 77.
 
-La Secretaría y la Comisión fomentarán la participación de los sectores público, social y privado en esquemas de financiamiento dirigidos al desarrollo y aplicación de ecotécnicas y de nuevas tecnologías en vivienda y saneamiento, principalmente de bajo costo y alta productividad, que cumplan con parámetros de certificación y cumplan con los principios de una vivienda digna y decorosa.
+La Secretaría y la Comisión fomentarán la participación de los sectores público, social y privado en esquemas de financiamiento dirigidos al desarrollo y aplicación de ecotecnias y de nuevas tecnologías en vivienda y saneamiento, principalmente de bajo costo y alta productividad, que cumplan con parámetros de certificación y cumplan con los principios de una vivienda adecuada.
 
-*Párrafo reformado DOF 14-05-2019*
+*Párrafo reformado DOF 14-05-2019, 29-04-2026*
 
 Asimismo, promoverá que las tecnologías, sean acordes con los requerimientos sociales, regionales y a las características propias de la población, estableciendo mecanismos de investigación y experimentación tecnológicas.
 
 #### ARTÍCULO 78.
 
-El modelo normativo, las normas mexicanas aplicables al diseño arquitectónico de la vivienda y los prototipos constructivos deberán considerar los espacios interiores y exteriores; la eficiencia de los sistemas funcionales, constructivos y de servicio; la tipificación y modulación de sus elementos y componentes, respetando las distintas zonas del país, los recursos naturales, el ahorro de energía y las modalidades habitacionales.
+El modelo normativo, las normas mexicanas aplicables al diseño arquitectónico de la vivienda y los prototipos constructivos deberán considerar los espacios interiores y exteriores que faciliten la accesibilidad de sus habitantes; la eficiencia de los sistemas funcionales, constructivos y de servicio; la tipificación y modulación de sus elementos y componentes, respetando las distintas zonas del país, los recursos naturales, el ahorro de energía y las modalidades habitacionales.
+
+*Párrafo reformado DOF 14-06-2024*
 
 En este tipo de normas se deberá considerar las condiciones y características de los espacios habitables y auxiliares y seguridad para los diferentes tipos de vivienda y de sus etapas de construcción.
 
@@ -1185,9 +1254,13 @@ La Comisión promoverá la celebración de acuerdos y convenios con productores 
 
 I. La atención a programas de vivienda emergente para atención a damnificados, derivados de desastres;
 
-II. Apoyar programas de producción social de vivienda, particularmente aquéllos de autoproducción, autoconstrucción y mejoramiento de vivienda para familias en situación de pobreza, y
+II. Apoyar programas de producción social de vivienda, particularmente aquéllos de autoproducción, autoconstrucción y mejoramiento de vivienda para personas en situación de pobreza, y
 
-III. La conformación de paquetes de materiales para las familias en situación de pobreza.
+*Fracción reformada DOF 29-04-2026*
+
+III. La conformación de paquetes de materiales para las personas en situación de pobreza.
+
+*Fracción reformada DOF 29-04-2026*
 
 Asimismo, promoverá la celebración de convenios para el otorgamiento de asesoría y capacitación a los adquirentes de materiales para el uso adecuado de los productos, sobre sistemas constructivos y prototipos arquitectónicos, así como para la obtención de licencias y permisos de construcción necesarios.
 
@@ -1219,7 +1292,9 @@ II. Otros productores y agentes técnicos especializados que operen sin fines de
 
 #### ARTÍCULO 87.
 
-Las políticas y programas dirigidos al estímulo y apoyo de la producción social de vivienda y a la vivienda de las comunidades rurales e indígenas deberán:
+Las políticas y programas dirigidos al estímulo y apoyo de la producción social de vivienda y a la vivienda de las comunidades rurales y de los pueblos y comunidades indígenas y afromexicanas deberán:
+
+*Párrafo reformado DOF 01-04-2024*
 
 I. Contemplar todo el proceso de producción habitacional, incluyendo los distintos tipos, modalidades y necesidades de vivienda;
 
@@ -1233,7 +1308,9 @@ V. Focalizar preferentemente a la mujer sostén de la familia, las acciones de f
 
 VI. Atender las distintas formas legales de propiedad y posesión de la tierra, así como de tenencia individual o colectiva, en propiedad privada o no, adecuando los diversos instrumentos y productos financieros al efecto.
 
-Tratándose de las comunidades rurales e indígenas deberán ser reconocidas y atendidas sus características culturales, respetando sus formas de asentamiento territorial y favoreciendo los sistemas constructivos acordes con el entorno bioclimático de las regiones, así como sus modos de producción de vivienda;
+Tratándose de las comunidades rurales, pueblos y comunidades indígenas y afromexicanas deberán ser reconocidas y atendidas sus características culturales, respetando sus formas de asentamiento territorial y favoreciendo los sistemas constructivos acordes con el entorno bioclimático de las regiones, así como sus modos de producción de vivienda, sin menoscabo de gozar los beneficios de la tecnología y el adelanto científico.
+
+*Párrafo reformado DOF 01-04-2024*
 
 #### ARTÍCULO 88.
 
@@ -1442,3 +1519,81 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 30 de abril de 2019.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a catorce de mayo de dos mil diecinueve.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 1 de abril de 2024*
+
+**Artículo Décimo Noveno.-** Se reforman los artículos 6, fracción XI; 8, fracción XIII; 19, fracción VIII; 38, fracción IV; 52 y 87, primer y último párrafo, de la Ley de Vivienda, para quedar como sigue:
+
+…….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Vivienda, de la Ley de los Derechos de las Personas Adultas Mayores y de la Ley General para la Inclusión de las Personas con Discapacidad.
+
+*Publicado en el Diario Oficial de la Federación el 14 de junio de 2024*
+
+**Artículo Primero.-** Se reforman los artículos 19, fracción XXI; 71, primer párrafo; y 78, primer párrafo, de la Ley de Vivienda, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 29 de abril de 2024.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Navor Alberto Rojas Mancera, Secretario.- Dip. Pedro Vázquez González, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 14 de junio de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; del Código Nacional de Procedimientos Civiles y Familiares; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley General de Desarrollo Social; de la Ley General de Salud; de la Ley General de Educación; de la Ley del Seguro Social; de la Ley de Migración; de la Ley General de los Derechos de Niñas, Niños y Adolescentes; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley de Planeación; de la Ley de Vivienda; de la Ley Federal del Trabajo; de la Ley Federal del Derecho de Autor; de la Ley Federal de Protección a la Propiedad Industrial y de la Ley General de Cultura y Derechos Culturales.
+
+*Publicado en el Diario Oficial de la Federación el 15 de enero de 2026*
+
+**Artículo Décimo Tercero.-** Se reforman los artículos 3, primer párrafo; 6, fracciones I, VIII y XII; 7, segundo párrafo; 17, primer párrafo; 19, fracción VII; 34, fracción II y 47, segundo párrafo y se adiciona un cuarto párrafo al artículo 1, de la Ley de Vivienda, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día hábil siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se abroga la Ley del Instituto Nacional de las Mujeres, publicada en el Diario Oficial de la Federación el 12 de enero de 2001, así como todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+**Tercero.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, se entenderán referidas a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias.
+
+**Cuarto.** Las autoridades competentes de la Federación, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, deberán llevar a cabo las adecuaciones legislativas y reglamentarias correspondientes y, en su caso, suscribir los instrumentos necesarios para dar cumplimiento a lo dispuesto en el presente Decreto, en un plazo no mayor a 180 días hábiles.
+
+**Quinto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a los presupuestos aprobados de los ejecutores de gasto correspondientes, por lo que no se autorizarán ampliaciones para el presente ejercicio fiscal o subsecuentes.
+
+**Sexto.** Las reformas al Código Nacional de Procedimientos Civiles y Familiares dispuestas en este Decreto, entrarán en vigor de conformidad con lo dispuesto en el artículo Segundo transitorio del Decreto publicado el 7 de junio de 2023 en el Diario Oficial de la Federación.
+
+**Séptimo.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General para la Igualdad entre Mujeres y Hombres, se entenderán referidas a la Ley General para la Igualdad Sustantiva entre Mujeres y Hombres.
+
+Ciudad de México, a 9 de diciembre de 2025.- Dip. Kenia López Rabadán, Presidenta.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Julieta Villalpando Riquelme, Secretaria.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Vivienda, en materia de vivienda adecuada.
+
+*Publicado en el Diario Oficial de la Federación el 29 de abril de 2026*
+
+**ARTÍCULO ÚNICO.** SE REFORMAN los artículos 1, párrafo primero; 2; 3, párrafo primero; 4, fracciones IX, XII y XIII; 5; 6, fracciones I y II; 7, párrafo primero; 16, fracciones IV y VIII; 19, fracción I; 23, fracción IX; 34, fracción IV; 48, párrafo primero; 56, párrafo primero; 62, párrafo primero, y fracciones I y II; 73; 77, párrafo primero; y 82, fracciones II y III; SE ADICIONAN las fracciones I a VII al artículo 2, y un segundo, tercer y cuarto párrafos al artículo 56, de la Ley de Vivienda, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Las erogaciones que, en su caso, se generen con motivo de la entrada en vigor del presente Decreto se cubrirán con cargo a los presupuestos aprobados a los ejecutores de gasto que intervienen en su aplicación, por lo que no se autorizarán ampliaciones de recursos a dichos ejecutores de gasto en el presente ejercicio fiscal ni en años subsecuentes y tampoco podrán incrementar su presupuesto regularizable en servicios personales ni de gasto de operación.
+
+Ciudad de México, a 21 de abril de 2026.- Dip. Kenia López Rabadán, Presidenta.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Julieta Villalpando Riquelme, Secretaria.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 28 de abril de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
