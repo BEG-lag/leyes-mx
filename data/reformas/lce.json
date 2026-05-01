@@ -1,0 +1,61 @@
+{
+  "slug": "lce",
+  "title": "Ley de Comercio Exterior",
+  "abbreviation": "LCE",
+  "published_dof": "1993-07-27",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lce.htm",
+  "original": {
+    "dof_date": null,
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lce/LCE_orig_27jul93_ima.pdf"
+  },
+  "errata": [
+    {
+      "dof_date": "1993-08-25",
+      "url": null
+    }
+  ],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO que reforma, adiciona y deroga disposiciones de diversas leyes relacionadas con el Tratado de Libre Comercio de América del Norte.",
+      "dof_date": "1993-12-22",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lce/LCE_ref01_22dic93.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman diversas disposiciones fiscales.",
+      "dof_date": "2000-12-31",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lce/LCE_ref02_31dic00.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lce/LCE_ref02_31dic00.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Comercio Exterior.",
+      "dof_date": "2003-03-13",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lce/LCE_ref03_13mar03.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lce/LCE_ref03_13mar03.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Comercio Exterior.",
+      "dof_date": "2006-01-24",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lce/LCE_ref04_24ene06.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lce/LCE_ref04_24ene06.doc"
+    },
+    {
+      "number": 5,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Comercio Exterior.",
+      "dof_date": "2006-12-21",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lce/LCE_ref05_21dic06.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lce/LCE_ref05_21dic06.doc"
+    },
+    {
+      "number": 6,
+      "title": "DECRETO por el que se reforman los artículos 40, fracción I, de la Ley Orgánica de la Administración Pública Federal; 15, fracciones IV y VI, de la Ley de Comercio Exterior y se adiciona el artículo 283 Quáter a la Ley Federal del Trabajo, en materia de certificación laboral para la agroexportación y protección de los ecosistemas forestales.",
+      "dof_date": "2026-05-01",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lce/LCE_ref06_01may26.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lce/LCE_ref06_01may26.doc"
+    }
+  ]
+}
