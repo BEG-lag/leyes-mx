@@ -3,12 +3,11 @@ title: Ley General de Contabilidad Gubernamental
 abbreviation: LGCG
 slug: lgcg
 published_dof: 2008-12-31
-last_reform_dof: 2024-04-01
+last_reform_dof: 2026-05-14
 articles: 87
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc
-archived: https://web.archive.org/web/20240628104358/https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc
-source_sha256: d81bc9042a027195756538e51dc4135478d664d323092a5c48950552da517525
-retrieved: 2024-06-28
+source_sha256: 70e31d20432a1b293d4082f696d2b87cd11ddd801ec6760c1325faf7bec7c63d
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcg.htm
 history_since: 2008-12-31
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-04-2024
+Última reforma publicada DOF 14-05-2026
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -843,6 +842,10 @@ Las secretarías de finanzas o sus equivalentes de las entidades federativas, as
 
 Los entes públicos deberán registrar en los sistemas respectivos, los documentos justificativos y comprobatorios que correspondan y demás información asociada a los momentos contables del gasto comprometido y devengado, en términos de las disposiciones que emita el consejo.
 
+Los entes públicos tendrán la obligatoriedad de requisitar los formularios respecto a los datos identificativos, así como de los diversos momentos contables y de beneficiarios respecto al uso de los recursos de origen federal, incluyendo las participaciones federales, en el registro de información y datos relacionados en los términos que para tal efecto, establezca la Auditoría Superior de la Federación, de conformidad con las disposiciones aplicables en materia de contabilidad gubernamental y armonización contable.
+
+*Párrafo adicionado DOF 14-05-2026*
+
 Los entes públicos implementarán programas para que los pagos se hagan directamente en forma electrónica, mediante abono en cuenta de los beneficiarios, salvo en las localidades donde no haya disponibilidad de servicios bancarios.
 
 Los entes públicos publicarán en Internet la información sobre los montos pagados durante el periodo por concepto de ayudas y subsidios a los sectores económicos y sociales, identificando el nombre del beneficiario, y en lo posible la Clave Única de Registro de Población cuando el beneficiario sea persona física o el Registro Federal de Contribuyentes con Homoclave cuando sea persona moral o persona física con actividad empresarial y profesional, y el monto recibido.
@@ -1099,13 +1102,15 @@ Los datos de producto interno bruto y los ingresos propios de los estados y muni
 
 #### Artículo 79.
 
-Los entes públicos deberán publicar en sus páginas de Internet a más tardar el último día hábil de abril su programa anual de evaluaciones, así como las metodologías e indicadores de desempeño.
+Los entes públicos deberán publicar en sus páginas de Internet a más tardar el último día hábil de abril su programa anual de evaluaciones, así como las metodologías e indicadores de desempeño, de conformidad con el artículo 78 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
+
+*Párrafo reformado DOF 16-07-2025*
 
 Los entes públicos deberán publicar a más tardar a los 30 días posteriores a la conclusión de las evaluaciones, los resultados de las mismas e informar sobre las personas que realizaron dichas evaluaciones.
 
-La Secretaría de Hacienda y el Consejo Nacional de Evaluación de la Política de Desarrollo Social, en el ámbito de su competencia y de conformidad con el artículo 110 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, enviarán al Consejo los criterios de evaluación de los recursos federales ministrados a las entidades federativas, los municipios y los órganos político-administrativos de las demarcaciones territoriales de la Ciudad de México, así como los lineamientos de evaluación que permitan homologar y estandarizar tanto las evaluaciones como los indicadores para que dicho Consejo, en el ámbito de sus atribuciones, proceda a determinar los formatos para la difusión de los resultados de las evaluaciones, conforme a lo establecido en el artículo 56 de esta Ley.
+La Secretaría de Hacienda, de conformidad con el artículo 110 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, enviará al Consejo los criterios de evaluación de los recursos federales ministrados a las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, así como los lineamientos de evaluación que permitan homologar y estandarizar tanto las evaluaciones como los indicadores para que dicho Consejo, en el ámbito de sus atribuciones, proceda a determinar los formatos para la difusión de los resultados de las evaluaciones, conforme a lo establecido en el artículo 56 de esta Ley.
 
-*Párrafo reformado DOF 30-12-2015, 19-01-2018*
+*Párrafo reformado DOF 30-12-2015, 19-01-2018, 16-07-2025*
 
 *Artículo adicionado DOF 12-11-2012*
 
@@ -1113,15 +1118,17 @@ La Secretaría de Hacienda y el Consejo Nacional de Evaluación de la Política 
 
 A más tardar el último día hábil de marzo, en los términos del artículo anterior y demás disposiciones aplicables, se revisarán y, en su caso, se actualizarán los indicadores de los fondos de aportaciones federales y de los programas y convenios a través de los cuales se transfieran recursos federales, con base en los cuales se evaluarán los resultados que se obtengan con dichos recursos. Los indicadores actualizados deberán incluirse en los informes trimestrales y en las cuentas públicas, en los términos de los artículos 48 de la Ley de Coordinación Fiscal y 85 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
 
-La Secretaría de Hacienda, con el apoyo técnico del Consejo Nacional de Evaluación de la Política de Desarrollo Social, entregará conjuntamente con las dependencias coordinadoras de los fondos, programas y convenios, el último día hábil del mes de abril de cada año a la Cámara de Diputados del Congreso de la Unión, un informe sobre las adecuaciones efectuadas, en su caso, a los indicadores del desempeño, así como su justificación.
+La Secretaría de Hacienda entregará conjuntamente con las dependencias coordinadoras de los fondos, programas y convenios, el último día hábil del mes de abril de cada año, a la Cámara de Diputados del Congreso de la Unión, un informe sobre las adecuaciones efectuadas, en su caso, a los indicadores del desempeño, así como su justificación.
 
-*Párrafo reformado DOF 30-12-2015*
+*Párrafo reformado DOF 30-12-2015, 16-07-2025*
 
 En ese mismo plazo, la Secretaría de Hacienda entregará a la Cámara de Diputados del Congreso de la Unión, un informe del avance alcanzado por las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, en la implantación y operación del Presupuesto Basado en Resultados y del Sistema de Evaluación del Desempeño, en lo que corresponde a los recursos federales transferidos y, en su caso, las medidas que se aplicarán coordinadamente entre estos órdenes de gobierno para el logro de los objetivos definidos en las disposiciones aplicables.
 
 *Párrafo reformado DOF 19-01-2018*
 
-El consejo establecerá las normas, metodologías, clasificadores y los formatos con la estructura y contenido de la información para armonizar la elaboración y presentación de la información a que se refiere este artículo. Asimismo, tratándose de programas sociales, el Consejo desarrollará lo anterior a partir de los indicadores que prevé la Ley General de Desarrollo Social y en coordinación con el Consejo Nacional de Evaluación de la Política de Desarrollo Social.
+El Consejo establecerá las normas, metodologías, clasificadores y los formatos con la estructura y contenido de la información para armonizar la elaboración y presentación de la información a que se refiere este artículo. Asimismo, tratándose de programas sociales, el Consejo desarrollará lo anterior a partir de los indicadores que prevé la Ley General de Desarrollo Social.
+
+*Párrafo reformado DOF 16-07-2025*
 
 *Artículo adicionado DOF 12-11-2012*
 
@@ -1587,3 +1594,81 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Desarrollo Social, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y de la Ley General de Contabilidad Gubernamental.
+
+*Publicado en el Diario Oficial de la Federación el 16 de julio de 2025*
+
+**Artículo Tercero.-** Se reforman los artículos 79, párrafos primero y tercero y 80, párrafos segundo y cuarto, de la Ley General de Contabilidad Gubernamental, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+A la entrada en vigor del presente Decreto se extingue el organismo descentralizado de la Administración Pública Federal, sectorizado a la Secretaría de Bienestar, denominado Consejo Nacional de Evaluación de la Política de Desarrollo Social, conservando su personalidad jurídica para llevar a cabo los actos a que se refiere éste.
+
+**Segundo.-** Las disposiciones y demás ordenamientos jurídicos relacionados con el objeto del presente Decreto seguirán vigentes en lo que no se opongan al mismo, hasta en tanto se emitan las disposiciones que los sustituyan.
+
+**Tercero.-** El Consejo Nacional de Evaluación de la Política de Desarrollo Social transferirá los recursos presupuestarios, financieros y materiales, además de los inmuebles, derechos y obligaciones sobre dichos recursos al Instituto Nacional de Estadística y Geografía, en los términos que determinen ambas instituciones, sin perjuicio de lo dispuesto en el Artículo Tercero Transitorio del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de simplificación orgánica, publicado en el Diario Oficial de la Federación el 20 de diciembre de 2024, a más tardar a los 20 días naturales contados a partir de la entrada en vigor del presente Decreto.
+
+El Consejo Nacional de Evaluación de la Política de Desarrollo Social deberá entregar a la Secretaría de Hacienda y Crédito Público la información necesaria para integrar la Cuenta Pública y demás informes correspondientes al primer trimestre del presente año, de conformidad con las disposiciones jurídicas aplicables, dentro de los 10 días hábiles siguientes a la entrada en vigor del presente Decreto.
+
+**Cuarto.-** El Instituto Nacional de Estadística y Geografía en la implementación del presente Decreto, deberá dar cumplimiento con lo establecido en el artículo 134, párrafo tercero, de la Constitución Política de los Estados Unidos Mexicanos, para ajustar su estructura orgánica de conformidad con los principios de racionalidad y austeridad republicana, y evitar todo tipo de duplicidad de funciones, con base en las necesidades de mejora y modernización de la gestión pública.
+
+**Quinto.-** Se llevarán a cabo las gestiones a fin de que el Consejo Nacional de Evaluación de la Política de Desarrollo Social, en coordinación con la Secretaría de Bienestar, concluya la relación laboral con todo su personal en los términos legales que correspondan. Los pagos correspondientes se realizarán con cargo al patrimonio del Consejo Nacional de Evaluación de la Política de Desarrollo Social.
+
+Las personas servidoras públicas del Consejo Nacional de Evaluación de la Política de Desarrollo Social que dejen de prestar sus servicios en dicho Consejo y que estén obligadas a presentar declaración patrimonial y de intereses, de conformidad con las disposiciones jurídicas aplicables, lo realizarán en los sistemas que la Secretaría Anticorrupción y Buen Gobierno tenga habilitados para tales efectos y conforme a la normativa aplicable a la Administración Pública Federal.
+
+El Instituto Nacional de Estadística y Geografía, conforme a su estructura orgánica y ocupacional, así como a su disponibilidad presupuestaria, contratará al personal que requiera bajo el régimen laboral previsto en el artículo 123, Apartado B, de la Constitución Política de los Estados Unidos Mexicanos, en concordancia con la normativa del Instituto.
+
+**Sexto.-** A partir de la fecha de entrada en vigor de este Decreto, las referencias y atribuciones que, en los ordenamientos jurídicos se hagan o le confieran al Consejo Nacional de Evaluación de la Política de Desarrollo Social, deberán entenderse hechas o conferidas al Instituto Nacional de Estadística y Geografía cuando se refieran a la medición de la pobreza y evaluación integral de la Política de Desarrollo Social.
+
+Asimismo, las referencias y atribuciones que se hagan o le confieran al Consejo Nacional de Evaluación de la Política de Desarrollo Social, deberán entenderse hechas o conferidas a la Secretaría de Hacienda y Crédito Público cuando se refieran al Presupuesto basado en Resultados y al Sistema de Evaluación del Desempeño.
+
+**Séptimo.-** Los instrumentos jurídicos celebrados por el Consejo Nacional de Evaluación de la Política de Desarrollo Social seguirán vigentes y surtiendo sus efectos, hasta en tanto se determine su modificación, terminación o celebración de nuevos instrumentos jurídicos.
+
+**Octavo.-** Los asuntos relacionados con el ejercicio de las atribuciones objeto del presente Decreto, que se encuentren en trámite, continuarán a cargo de las instituciones que asuman las atribuciones en términos del presente Decreto, y serán resueltas conforme a las disposiciones jurídicas vigentes al momento de su inicio.
+
+Las obligaciones a cargo del Consejo Nacional de Evaluación de la Política de Desarrollo Social al momento de su extinción estarán a cargo del Instituto Nacional de Estadística y Geografía, incluyendo la defensa legal ante cualquier autoridad administrativa, laboral o jurisdiccional.
+
+**Noveno.-** El acervo de información estadística, indicadores, estudios, bases de datos, informes y cualquier otro documento publicado o por publicar elaborado o en posesión del Consejo Nacional de Evaluación de la Política de Desarrollo Social deberá ser puesto a disposición del Instituto Nacional de Estadística y Geografía y, una vez revisado, será puesto a disposición de la ciudadanía en un portal electrónico público.
+
+**Décimo.-** Para efectos de lo dispuesto en los transitorios tercero, séptimo, octavo y noveno del presente Decreto, el Consejo Nacional de Evaluación de la Política de Desarrollo Social deberá integrar, en la fecha de publicación de este instrumento, un Comité de Transferencia conformado por las personas titulares de la Dirección General de Administración del Instituto Nacional de Estadística y Geografía, de la Secretaría Ejecutiva y de la Coordinación General de Administración del Consejo Nacional de Evaluación de la Política de Desarrollo Social, así como cuatro personas servidoras públicas quienes deberán de tener al menos el nivel de Dirección de área o equivalente, así como tener conocimiento o estar a cargo de los asuntos que se mencionan en dichos transitorios.
+
+El Comité de Transferencia estará vigente por un periodo de 20 días naturales contados a partir de la entrada en vigor del presente Decreto, en el que sus integrantes participarán con las diversas autoridades competentes para recibir los asuntos que se señalan en los transitorios antes citados y realizar las demás acciones que se consideren necesarias para dichos efectos.
+
+Una vez concluido el plazo que se refiere el párrafo anterior, y en caso de existir acciones pendientes, se estará a lo previsto en el segundo párrafo del transitorio octavo de este Decreto.
+
+**Décimo Primero.-** El Instituto Nacional de Estadística y Geografía deberá realizar las reformas necesarias a su Reglamento Interior para atender lo dispuesto en el presente Decreto, a más tardar dentro de los 20 días naturales siguientes, contados a partir de la entrada en vigor del presente Decreto.
+
+**Décimo Segundo.-** El Instituto Nacional de Estadística y Geografía no formará parte del Consejo Intersectorial a que se refiere el artículo 61 de la Ley General de la Alimentación Adecuada y Sostenible.
+
+**Décimo Tercero.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, deberán cubrirse con cargo al presupuesto aprobado para el presente ejercicio fiscal y subsecuentes de los ejecutores de gasto competentes, debiendo realizarse mediante movimientos compensados conforme a las disposiciones jurídicas aplicables, toda vez que no se autorizarán ampliaciones al presupuesto regularizable de dichos ejecutores de gasto.
+
+Ciudad de México, a 26 de junio de 2025.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. José Luis Montalvo Luna, Secretario.- Sen. Lizeth Sánchez García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de julio de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Fiscalización y Rendición de Cuentas de la Federación y de la Ley General de Contabilidad Gubernamental.
+
+*Publicado en el Diario Oficial de la Federación el 14 de mayo de 2026*
+
+**Artículo Segundo.-** Se adiciona un párrafo segundo, recorriéndose los subsecuentes, al artículo 67 de la Ley General de Contabilidad Gubernamental, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La Auditoría Superior de la Federación realizará y adecuará las disposiciones reglamentarias correspondientes dentro del plazo de noventa días naturales, contados a partir de la entrada en vigor del presente Decreto.
+
+**Tercero.** La Auditoría Superior de la Federación emitirá los lineamientos e instruirá la implementación y operación del Registro de Información y Datos Relacionados con los Recursos Federales en un plazo no mayor a ciento ochenta días naturales, a partir de la entrada en vigor del presente Decreto. Para su funcionamiento deberá establecer los mecanismos de identificación y control de acceso que observarán los entes públicos.
+
+**Cuarto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto aprobado a los ejecutores de gasto correspondientes para el presente ejercicio fiscal y los subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos.
+
+Ciudad de México, a 21 de abril de 2026.- Dip. Kenia López Rabadán, Presidenta.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Laura Irais Ballesteros Mancilla, Secretaria.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 11 de mayo de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
