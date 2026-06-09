@@ -1,0 +1,56 @@
+{
+  "slug": "lfpca",
+  "title": "Ley Federal de Procedimiento Contencioso Administrativo",
+  "abbreviation": "LFPCA",
+  "published_dof": "2005-12-01",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca.htm",
+  "original": {
+    "dof_date": "2005-12-01",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_orig_01dic05.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Código Fiscal de la Federación; de las leyes de los Impuestos sobre la Renta, al Activo y Especial sobre Producción y Servicios; de la Ley Federal del Impuesto sobre Automóviles Nuevos y de la Ley Federal de Procedimiento Contencioso Administrativo.",
+      "dof_date": "2006-12-27",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref01_27dic06.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref01_27dic06.doc"
+    },
+    {
+      "number": 8,
+      "title": "DECRETO por el que se reforma el artículo 13, fracción I, inciso a) de la Ley Federal de Procedimiento Contencioso Administrativo.",
+      "dof_date": "2013-12-24",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref08_24dic13.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref08_24dic13.doc"
+    },
+    {
+      "number": 9,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Procedimiento Contencioso Administrativo.",
+      "dof_date": "2016-06-13",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref09_13jun16.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref09_13jun16.doc"
+    },
+    {
+      "number": 10,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Procedimiento Contencioso Administrativo y al Código Fiscal de la Federación.",
+      "dof_date": "2017-01-27",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref10_27ene17.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref10_27ene17.doc"
+    },
+    {
+      "number": 11,
+      "title": "DECRETO por el que se deroga un párrafo del artículo 58 de la Ley Federal de Procedimiento Contencioso Administrativo.",
+      "dof_date": "2024-05-21",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref11_21may24.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref11_21may24.doc"
+    },
+    {
+      "number": 13,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Procedimiento Contencioso Administrativo.",
+      "dof_date": "2026-06-09",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref13_09jun26.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref13_09jun26.doc"
+    }
+  ]
+}
