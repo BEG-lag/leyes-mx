@@ -1,0 +1,56 @@
+{
+  "slug": "reg_laero",
+  "title": "Reglamento de la Ley de Aeropuertos",
+  "abbreviation": "RLAero",
+  "published_dof": "2000-02-17",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2000-02-17",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAero_orig_17feb00.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman diversos reglamentos del sector de comunicaciones y transportes.",
+      "dof_date": "2000-08-08",
+      "pdf_url": null,
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforma el párrafo cuarto del artículo 21 del Reglamento de la Ley de Aeropuertos.",
+      "dof_date": "2003-09-09",
+      "pdf_url": null,
+      "doc_url": null
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley de Aeropuertos.",
+      "dof_date": "2017-09-29",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAero_ref03_29sep17.doc"
+    },
+    {
+      "number": 4,
+      "title": "AVISO General relacionado con el artículo Noveno transitorio del Reglamento de la Ley de Aeropuertos.",
+      "dof_date": "2018-06-21",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAero_ref04_21jun18.doc"
+    },
+    {
+      "number": 5,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley de Aeropuertos.",
+      "dof_date": "2025-08-29",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAero_ref05_29ago25.doc"
+    },
+    {
+      "number": 6,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento de la Ley de Aeropuertos.",
+      "dof_date": "2026-06-09",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LAero_ref06_09jun26.doc"
+    }
+  ]
+}
