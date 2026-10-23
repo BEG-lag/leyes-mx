@@ -3,12 +3,11 @@ title: Ley Aduanera
 abbreviation: LAdua
 slug: ladua
 published_dof: 1995-12-15
-last_reform_dof: 2023-12-28
-articles: 271
+last_reform_dof: 2026-10-23
+articles: 277
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LAdua.doc
-archived: https://web.archive.org/web/20240405093424/https://www.diputados.gob.mx/LeyesBiblio/doc/LAdua.doc
-source_sha256: 356781d7c92b2db8b2c63527f4839c102b085c324a30746abd83a574903b3943
-retrieved: 2024-04-05
+source_sha256: ce2f9954ec5d8e43638c513cc5ac449af1da224d2a67c5fa20075dcf441c125d
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ladua.htm
 history_since: 2006-04-10
 ---
@@ -19,9 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 15 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 12-11-2021
-
-Cantidades actualizadas por Reglas Generales de Comercio Exterior DOF 28-12-2023
+Última reforma publicada DOF 23-10-2026
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -49,9 +46,9 @@ Ley Aduanera
 
 ##### ARTICULO 1o.
 
-Esta Ley, las de los Impuestos Generales de Importación y Exportación y las demás leyes y ordenamientos aplicables, regulan la entrada al territorio nacional y la salida del mismo de mercancías y de los medios en que se transportan o conducen, el despacho aduanero y los hechos o actos que deriven de éste o de dicha entrada o salida de mercancías. El Código Fiscal de la Federación se aplicará supletoriamente a lo dispuesto en esta Ley.
+Esta Ley, la de los Impuestos Generales de Importación y de Exportación y las demás leyes y ordenamientos aplicables, regulan la entrada al territorio nacional y la salida del mismo de mercancías y de los medios en que se transportan o conducen, el despacho aduanero y los hechos o actos que deriven de éste o de dicha entrada o salida de mercancías. El Código Fiscal de la Federación se aplicará supletoriamente a lo dispuesto en esta Ley.
 
-*Párrafo reformado DOF 30-12-1996*
+*Párrafo reformado DOF 30-12-1996, 19-11-2025*
 
 Están obligados al cumplimiento de las citadas disposiciones quienes introducen mercancías al territorio nacional o las extraen del mismo, ya sean sus propietarios, poseedores, tenedores, consignatarios, destinatarios, remitentes, apoderados, agentes aduanales, agencias aduanales o cualesquiera personas que tengan intervención en la introducción, extracción, custodia, almacenaje, manejo y tenencia de las mercancías o en los hechos o actos mencionados en el párrafo anterior.
 
@@ -75,7 +72,9 @@ IV. Residentes en territorio nacional, además de los señalados en el Código F
 
 *Fracción reformada DOF 25-06-2018*
 
-V. Impuestos al comercio exterior, los impuestos generales de importación y de exportación conforme a las tarifas de las leyes respectivas.
+V. Impuestos al comercio exterior, los impuestos generales de importación y de exportación conforme a la Tarifa de la ley respectiva.
+
+*Fracción reformada DOF 19-11-2025*
 
 VI. Reglamento, el Reglamento de esta Ley.
 
@@ -91,9 +90,9 @@ IX. Programa de devolución de aranceles, el régimen de importación definitiva
 
 *Fracción adicionada DOF 31-12-2000*
 
-X. Programas de diferimiento de aranceles, los regímenes de importación temporal para elaboración, transformación o reparación en programas de maquila o de exportación; de depósito fiscal; y de elaboración, transformación o reparación en recinto fiscalizado.
+X. Programas de diferimiento de aranceles, los regímenes de importación temporal para elaboración, transformación o reparación en programas de maquila o de exportación; de depósito fiscal; de recinto fiscalizado estratégico; y de elaboración, transformación o reparación en recinto fiscalizado.
 
-*Fracción adicionada DOF 31-12-2000*
+*Fracción adicionada DOF 31-12-2000. Reformada DOF 19-11-2025*
 
 XI. Mermas, los efectos que se consumen o pierden en el desarrollo de los procesos productivos y cuya integración al producto no pueda comprobarse.
 
@@ -123,9 +122,9 @@ XVII. Aviso consolidado, la declaración en documento electrónico, generada y t
 
 *Fracción adicionada DOF 09-12-2013*
 
-XVIII. Documento equivalente, el documento de carácter fiscal emitido en el extranjero, que ampare el precio pagado o por pagar de las mercancías introducidas al territorio nacional o el valor de las mismas, según corresponda.
+XVIII. Documento equivalente, el documento de carácter fiscal emitido en el extranjero, que ampare el precio pagado o por pagar de las mercancías introducidas al territorio nacional o el valor de las mismas, según corresponda, así como los demás datos relativos a la comercialización de dichas mercancías.
 
-*Fracción adicionada DOF 25-06-2018*
+*Fracción adicionada DOF 25-06-2018. Reformada DOF 19-11-2025*
 
 XIX. Retiro voluntario, la renuncia definitiva e irrevocable de los derechos que concede la patente de agente aduanal.
 
@@ -138,6 +137,10 @@ XX. Agencia aduanal, persona moral autorizada en términos del artículo 167-D d
 XXI. Agente aduanal, persona física autorizada en términos del artículo 159 de esta Ley mediante una patente, para promover por cuenta ajena el despacho aduanero de las mercancías, en los diferentes regímenes aduaneros previstos en esta Ley.
 
 *Fracción adicionada DOF 25-06-2018*
+
+XXII. Régimen Aduanero, el destino que de conformidad con el Título Cuarto de esta Ley, determina el tratamiento jurídico que se dará a las mercancías sujetas a despacho, control y fiscalización de las autoridades aduaneras, incluyendo las obligaciones o restricciones aplicables, actos y formalidades inherentes al mismo.
+
+*Fracción adicionada DOF 19-11-2025*
 
 ##### ARTICULO 3o.
 
@@ -192,6 +195,10 @@ Cuando en esta Ley se señalen multas con base en el monto de las contribuciones
 ##### ARTICULO 6o.
 
 Cuando las disposiciones de esta Ley obliguen a transmitir, presentar información o realizar algún trámite ante la autoridad aduanera, éstos deberán efectuarse a través del sistema electrónico aduanero mediante documento electrónico o digital, según se exija, empleando la firma electrónica avanzada, el sello digital u otro medio tecnológico de identificación, en los términos y condiciones que establezca el Servicio de Administración Tributaria mediante reglas, en las que además se podrán determinar los casos en que la información o el trámite deban presentarse a través de medios distintos al electrónico o digital. El Servicio de Administración Tributaria, señalará mediante reglas los medios tecnológicos de identificación a que se refiere el presente artículo.
+
+Las autoridades aduaneras celebrarán convenios con la Agencia de Transformación Digital y Telecomunicaciones en materia informática y de tecnologías de la información para la gestión tecnológica, o para el análisis de datos.
+
+*Párrafo adicionado DOF 19-11-2025*
 
 La firma electrónica avanzada o el sello digital amparados por un certificado vigente o cualquier otro medio tecnológico de identificación, que se utilice en la transmisión o presentación de un documento electrónico o digital, producirá los mismos efectos que las leyes otorgan a la información que se presente con firma autógrafa. La firma electrónica avanzada, los sellos digitales y sus respectivos certificados deberán tramitarse y quedan sujetos, en lo aplicable, a lo dispuesto en el Código Fiscal de la Federación.
 
@@ -283,7 +290,9 @@ Los trámites que se realicen en el sistema electrónico aduanero deberán efect
 
 La entrada o la salida de mercancías del territorio nacional, las maniobras de carga, descarga, transbordo y almacenamiento de las mismas, el embarque o desembarque de pasajeros y la revisión de sus equipajes, deberá efectuarse por lugar autorizado, en día y hora hábil.
 
-El Servicio de Administración Tributaria podrá autorizar la entrada al territorio nacional o la salida del mismo por lugar distinto al autorizado, de mercancías que por su naturaleza o volumen no puedan despacharse conforme a lo establecido en el párrafo anterior, o bien, por eficiencia y facilitación en el despacho de las mercancías.
+El Servicio de Administración Tributaria podrá autorizar la entrada al territorio nacional o la salida del mismo por lugar distinto al autorizado, de mercancías que por su naturaleza o volumen no puedan despacharse conforme a lo establecido en el párrafo anterior, o bien, por eficiencia y facilitación en el despacho de las mercancías. Para obtener la autorización, deberá contar con el sistema tecnológico que integre los sistemas electrónicos de control de inventarios o volumétricos, cuando corresponda; de vigilancia, seguridad, trazabilidad y monitoreo en tiempo real de las mercancías que ingresen, permanezcan o salgan del lugar, que interoperen con el sistema electrónico aduanero y con acceso remoto continuo a las autoridades aduaneras; así como cumplir con los demás requisitos que se establezcan mediante reglas.
+
+*Párrafo reformado DOF 19-11-2025*
 
 *Artículo reformado DOF 09-12-2013*
 
@@ -309,9 +318,9 @@ El manejo, almacenaje y custodia de las mercancías de comercio exterior compete
 
 Los recintos fiscales son aquellos lugares en donde las autoridades aduaneras realizan indistintamente las funciones de manejo, almacenaje, custodia, carga y descarga de las mercancías de comercio exterior, fiscalización, así como el despacho aduanero de las mismas.
 
-El Servicio de Administración Tributaria podrá otorgar concesión para que los particulares presten los servicios de manejo, almacenaje y custodia de mercancías, en inmuebles ubicados dentro de los recintos fiscales, en cuyo caso se denominarán recintos fiscalizados concesionados. La concesión se otorgará mediante licitación conforme a lo establecido en el Reglamento e incluirá el uso, goce o aprovechamiento del inmueble donde se prestarán los servicios.
+El Servicio de Administración Tributaria podrá otorgar concesión para que los particulares presten los servicios de manejo, almacenaje y custodia de mercancías, en inmuebles ubicados dentro de los recintos fiscales, en cuyo caso se denominarán recintos fiscalizados concesionados. La concesión se otorgará mediante licitación conforme a lo establecido en el Reglamento e incluirá el uso, goce o aprovechamiento del inmueble donde se prestarán los servicios. Además, deberá contar con el sistema tecnológico que integre los sistemas electrónicos de control de inventarios, videovigilancia, seguridad, trazabilidad y monitoreo en tiempo real de las mercancías que ingresen, permanezcan o salgan del recinto, que puedan interoperar con el sistema electrónico aduanero y con acceso remoto continuo a las autoridades aduaneras; así como cumplir con los demás requisitos que se establezcan mediante reglas.
 
-*Párrafo reformado DOF 09-12-2013*
+*Párrafo reformado DOF 09-12-2013, 19-11-2025*
 
 Para obtener la concesión a que se refiere el párrafo anterior, se deberá acreditar ser persona moral constituida de conformidad con las leyes mexicanas, su solvencia moral y económica, su capacidad técnica, administrativa y financiera, así como la de sus accionistas, contar con experiencia en la prestación de los servicios de manejo, almacenaje y custodia de mercancías y estar al corriente en el cumplimiento de sus obligaciones fiscales, para lo cual deberán anexar a su solicitud el programa de inversión y demás documentos que establezca el Reglamento, para acreditar que el solicitante cumple con las condiciones requeridas.
 
@@ -329,9 +338,9 @@ Los particulares que tengan el uso o goce de un inmueble colindante con un recin
 
 *Párrafo reformado DOF 30-12-2002, 09-12-2013, 25-06-2018*
 
-Para obtener las autorizaciones a que se refiere el párrafo anterior, se deberá acreditar ser persona moral constituida de conformidad con las leyes mexicanas, su solvencia económica, su capacidad técnica, administrativa y financiera en la prestación de los servicios de manejo y almacenaje de mercancías, así como la de sus accionistas y estar al corriente en sus obligaciones fiscales, y anexar a su solicitud, copia de la documentación con la que acrediten el legal uso o goce del inmueble en el que se prestarán los servicios, el programa de inversión y demás documentos que establezca el Servicio de Administración Tributaria mediante reglas para acreditar que el solicitante cumple las condiciones requeridas.
+Para obtener las autorizaciones a que se refiere el párrafo anterior, se deberá acreditar ser persona moral constituida de conformidad con las leyes mexicanas, su solvencia económica, su capacidad técnica, administrativa y financiera en la prestación de los servicios de manejo y almacenaje de mercancías, así como la de sus accionistas y estar al corriente en sus obligaciones fiscales, y anexar a su solicitud, copia de la documentación con la que acrediten el legal uso o goce del inmueble en el que se prestarán los servicios y el programa de inversión. Además, deberá contar con el sistema tecnológico que integre los sistemas electrónicos de control de inventarios, videovigilancia, seguridad, trazabilidad y monitoreo en tiempo real de las mercancías que ingresen, permanezcan o salgan del recinto, que puedan interoperar con el sistema electrónico aduanero y con acceso remoto continuo a las autoridades aduaneras; así como cumplir con los demás requisitos que se establezcan mediante reglas.
 
-*Párrafo reformado DOF 30-12-2002*
+*Párrafo reformado DOF 30-12-2002, 19-11-2025*
 
 Las autorizaciones se podrán otorgar hasta por un plazo de veinte años, el cual podrá prorrogarse a solicitud del interesado hasta por un plazo igual, siempre que la solicitud se presente durante los últimos tres años de la autorización y se sigan cumpliendo los requisitos previstos para su otorgamiento, así como de las obligaciones derivadas de la misma. En ningún caso, el plazo original de vigencia o de la prórroga de la autorización, será mayor a aquel por el que el autorizado tenga el legal uso o goce del inmueble en el que se prestará el servicio.
 
@@ -361,15 +370,17 @@ Las personas que tengan el uso o goce de un inmueble, dentro de la circunscripci
 
 *Párrafo reformado DOF 09-12-2013*
 
-Para que proceda la autorización a que se refiere este artículo, se deberá acreditar ser persona moral constituida de conformidad con las leyes mexicanas, su solvencia económica, su capacidad técnica, administrativa y financiera, así como la de sus accionistas, estar al corriente en el cumplimiento de sus obligaciones fiscales, y cumplir con los requisitos que señale el Servicio de Administración Tributaria mediante reglas. A la solicitud deberán anexar el programa de inversión, la documentación con la que acredite el legal uso o goce del inmueble, que el inmueble cumple con requisitos de seguridad, control, vías de acceso y demás condiciones que determine el Servicio de Administración Tributaria mediante reglas.
+Para que proceda la autorización a que se refiere este artículo, se deberá acreditar ser persona moral constituida de conformidad con las leyes mexicanas, su solvencia económica, su capacidad técnica, administrativa y financiera, así como la de sus accionistas, estar al corriente en el cumplimiento de sus obligaciones fiscales, y cumplir con los requisitos que señale el Servicio de Administración Tributaria mediante reglas. A la solicitud deberán anexar el programa de inversión, la documentación con la que acredite el legal uso o goce del inmueble, que el inmueble cumple con requisitos de seguridad, control y vías de acceso. Además, deberá contar con el sistema tecnológico que integre los sistemas electrónicos de control de inventarios, videovigilancia, seguridad, trazabilidad y monitoreo en tiempo real de las mercancías que ingresen, permanezcan o salgan del recinto, que puedan interoperar con el sistema electrónico aduanero y con acceso remoto continuo a las autoridades aduaneras; control de accesos y esclusas; así como cumplir con los demás requisitos que se establezcan mediante reglas.
+
+*Párrafo reformado DOF 19-11-2025*
 
 La autorización se podrá otorgar hasta por un plazo de veinte años, el cual podrá prorrogarse a solicitud del interesado hasta por un plazo igual, siempre que la solicitud se presente durante los últimos dos años de la autorización y se sigan cumpliendo los requisitos previstos para su otorgamiento, así como de las obligaciones derivadas de la misma. En ningún caso, el plazo original de vigencia o de la prórroga de la autorización será mayor a aquél por el que el autorizado tenga el legal uso o goce del inmueble.
 
 Las personas que obtengan la autorización a que se refiere este artículo, serán responsables de administrar, supervisar y controlar dicho recinto fiscalizado, cumpliendo con los lineamientos que determine el Servicio de Administración Tributaria mediante reglas, para el control, vigilancia y seguridad del recinto fiscalizado y de las mercancías de comercio exterior, sin perjuicio del ejercicio de facultades de la autoridad aduanera; poner a disposición de las autoridades aduaneras las instalaciones previamente aprobadas por dichas autoridades para las funciones propias del despacho de mercancías, y las demás que deriven de esta Ley, así como cubrir los gastos que implique el mantenimiento de dichas instalaciones; adquirir, instalar y poner a disposición de las autoridades aduaneras el equipo que se requiera para agilizar el despacho aduanero y los sistemas automatizados para el control de las mercancías, personas y vehículos que ingresen o se retiren del recinto fiscalizado.
 
-Las personas que obtengan la autorización a que se refiere este artículo, no estarán sujetas al pago del aprovechamiento a que se refiere el artículo 15, fracción VII de esta Ley.
-
 El Servicio de Administración Tributaria cancelará la autorización a que se refiere este artículo conforme al procedimiento previsto en el artículo 144-A de esta Ley, a quienes dejen de cumplir los requisitos previstos para el otorgamiento de la autorización, incumplan con las obligaciones previstas en esta Ley o la autorización o incurran en alguna causal de cancelación establecida en esta Ley o en la autorización, tomando las medidas necesarias en relación con la operación de los particulares que cuenten con autorización para destinar mercancías al régimen de recinto fiscalizado estratégico.
+
+*Reforma DOF 19-11-2025: Derogó del artículo el entonces párrafo quinto*
 
 *Artículo adicionado DOF 30-12-2002*
 
@@ -401,21 +412,25 @@ Cuando las mercancías no sean retiradas por causas imputables a las autoridades
 
 La compensación señalada en esta fracción aplicará a partir de la fecha en que la autoridad aduanera haga del conocimiento al recinto fiscalizado que la mercancía queda bajo su custodia y hasta que le notifique su liberación al propietario, donatario o consignatario, en los supuestos siguientes:
 
-a) Tratándose de mercancía que haya pasado a propiedad del Fisco Federal, hasta que deba ser retirada por el Servicio de Administración y Enajenación de Bienes.
+a) Tratándose de mercancía que haya pasado a propiedad del Fisco Federal, hasta que deba ser retirada por la autoridad competente para administrar y dar destino a dichas mercancías de conformidad con la Ley Federal para la Administración y Enajenación de Bienes del Sector Público.
 
-b) Cuando las mercancías sean retiradas por los asignatarios o donatarios, quienes contarán para tales efectos con un plazo de hasta diez días, contado a partir de la firma del acta de asignación o donación, tratándose de las mercancías de las que disponga el Servicio de Administración Tributaria.
+*Inciso reformado DOF 19-11-2025*
+
+b) Cuando las mercancías sean retiradas por los asignatarios o donatarios, quienes contarán para tales efectos con un plazo de hasta diez días, contado a partir de la firma del acta de asignación o donación, tratándose de las mercancías de las que dispongan las autoridades aduaneras.
+
+*Inciso reformado DOF 19-11-2025*
 
 c) En la fecha que se instruya al recinto fiscalizado la destrucción de las mercancías.
 
 *Párrafo con incisos adicionado DOF 25-06-2018*
 
-En los casos anteriores, los servicios generados a partir de que las mercancías se encuentren a disposición del propietario, donatario o consignatario, o a partir de la fecha en que deban ser retiradas por el Servicio de Administración y Enajenación de Bienes, serán a cargo de éstos, cuya cuota se cobrará conforme a lo dispuesto en el primer párrafo de esta fracción, sin que sean objeto de compensación.
+En los casos anteriores, los servicios generados a partir de que las mercancías se encuentren a disposición del propietario, donatario o consignatario, o a partir de la fecha en que deban ser retiradas por la autoridad competente para administrar y dar destino a dichas mercancías de conformidad con la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, serán a cargo de éstos, cuya cuota se cobrará conforme a lo dispuesto en el primer párrafo de esta fracción, sin que sean objeto de compensación.
 
-*Párrafo adicionado DOF 25-06-2018*
+*Párrafo adicionado DOF 25-06-2018. Reformado DOF 19-11-2025*
 
-Para efectos de esta fracción, se entiende que las mercancías se encuentran a disposición del Servicio de Administración y Enajenación de Bienes, una vez transcurridos sesenta días a partir de que las autoridades aduaneras soliciten la transferencia de las mercancías de conformidad con lo establecido en la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, debiendo hacer del conocimiento al recinto fiscalizado de la fecha en que se realizó dicha solicitud, plazo en el cual deberá efectuarse su retiro acorde a lo previsto en la mencionada Ley, por lo que la compensación no podrá extenderse del referido plazo de tres meses, debiendo cesar en la fecha en que se realice el retiro de la mercancía o concluido dicho plazo, lo que suceda primero.
+Para efectos de esta fracción, se entiende que las mercancías se encuentran a disposición de la autoridad competente para administrar y dar destino a dichas mercancías de conformidad con la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, una vez transcurridos sesenta días a partir de que las autoridades aduaneras soliciten la transferencia de las mercancías de conformidad con lo establecido en dicha Ley, debiendo hacer del conocimiento al recinto fiscalizado de la fecha en que se realizó dicha solicitud, plazo en el cual deberá efectuarse su retiro acorde a lo previsto en la mencionada Ley, por lo que la compensación no podrá extenderse del referido plazo de tres meses, debiendo cesar en la fecha en que se realice el retiro de la mercancía o concluido dicho plazo, lo que suceda primero.
 
-*Párrafo adicionado DOF 25-06-2018*
+*Párrafo adicionado DOF 25-06-2018. Reformado DOF 19-11-2025*
 
 No podrá ser objeto de compensación el almacenamiento, manejo y custodia de mercancías objeto de procedimientos competencia de autoridades distintas de la aduanera.
 
@@ -481,15 +496,17 @@ El Servicio de Administración Tributaria podrá autorizar a los particulares pa
 
 I. Tener dos años de experiencia, prestando los servicios que se vayan a autorizar.
 
-II. Tener un capital social pagado de por lo menos \$3,209,000.00.
+II. Tener un capital social pagado de por lo menos \$3,632,910.00.
 
-Cantidad de la fracción actualizada DOF 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Cantidad de la fracción actualizada DOF 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
 III. Cumplir con los requisitos de procedimiento que el Servicio de Administración Tributaria establezca en la convocatoria que para estos efectos se publique en el Diario Oficial de la Federación.
 
 El Servicio de Administración Tributaria podrá autorizar a los particulares a prestar otros servicios que faciliten el reconocimiento aduanero de las mercancías.
 
-El Servicio de Administración Tributaria determinará las cantidades que como contraprestación pagarán las personas que realicen las operaciones aduaneras a quienes presten estos servicios. Este pago, incluyendo el impuesto al valor agregado trasladado con motivo de la contraprestación, se acreditará contra el monto de los derechos de trámite aduanero a que se refieren los artículos 49 y 50 de la Ley Federal de Derechos y no podrá ser superior a los mencionados derechos. El acreditamiento a que se refiere este párrafo en ningún caso dará lugar a un saldo a favor acreditable contra otras operaciones, ni a devolución.
+El Servicio de Administración Tributaria determinará las cantidades que como contraprestación pagarán las personas que realicen las operaciones aduaneras a quienes presten estos servicios. Este pago, incluyendo el impuesto al valor agregado trasladado con motivo de la contraprestación, se acreditará contra el monto de los derechos de trámite aduanero a que se refiere el artículo 49 de la Ley Federal de Derechos y no podrá ser superior a los mencionados derechos. El acreditamiento a que se refiere este párrafo en ningún caso dará lugar a un saldo a favor acreditable contra otras operaciones, ni a devolución.
+
+*Párrafo reformado DOF 19-11-2025*
 
 Los derechos y las contraprestaciones a que se refiere el párrafo anterior se enterarán conjuntamente ante las oficinas autorizadas. El Servicio de Administración Tributaria determinará mediante reglas el por ciento que del total corresponde a los derechos, a los particulares y el impuesto al valor agregado trasladado con motivo de la contraprestación.
 
@@ -511,11 +528,11 @@ Para obtener la autorización prevista en el primer párrafo de este artículo, 
 
 Las autorizaciones se podrán otorgar hasta por un plazo de veinte años, mismo que podrá ser prorrogado por un plazo igual, previa solicitud del interesado presentada ante el Servicio de Administración Tributaria un año antes de su vencimiento, siempre que se sigan cumpliendo con los requisitos previstos para su otorgamiento y las obligaciones derivadas de la misma.
 
-Las personas que obtengan la autorización en los términos de este artículo, estarán obligadas a pagar en las oficinas autorizadas, mensualmente, en los primeros doce días del mes siguiente a aquél al que corresponda el pago, un aprovechamiento de \$290.00 por cada pedimento que prevaliden y que posteriormente sea presentado ante la autoridad aduanera para su despacho. Dicho aprovechamiento será destinado al Servicio de Administración Tributaria para mejorar la infraestructura aduanera del país.
+Las personas que obtengan la autorización en los términos de este artículo, estarán obligadas a pagar en las oficinas autorizadas, mensualmente, en los primeros doce días del mes siguiente a aquél al que corresponda el pago, un aprovechamiento de \$330.00 por cada pedimento que prevaliden y que posteriormente sea presentado ante la autoridad aduanera para su despacho. Dicho aprovechamiento será destinado al Servicio de Administración Tributaria para mejorar la infraestructura aduanera del país.
 
 *Párrafo reformado DOF 06-11-2020*
 
-Cantidad del párrafo actualizada DOF 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2021, 27-12-2022, 28-12-2023
+Cantidad del párrafo actualizada DOF 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
 Quienes introduzcan o extraigan del territorio nacional mercancías deberán, previo a la transmisión del pedimento en el sistema electrónico aduanero, al pago de las contribuciones y al despacho de las mercancías ante la autoridad aduanera, prevalidar dichos pedimentos, con las personas autorizadas conforme a este artículo.
 
@@ -537,11 +554,11 @@ II. Contar con los medios de cómputo y de transmisión de datos enlazado con el
 
 Las autorizaciones previstas en este artículo, se podrán otorgar hasta por un plazo de diez años, mismo que podrá ser prorrogado por un plazo igual, previa solicitud del interesado presentada ante el Servicio de Administración Tributaria un año antes de su vencimiento, siempre que se sigan cumpliendo los requisitos previstos para su otorgamiento y las obligaciones derivadas de la misma.
 
-Las personas que obtengan la autorización en los términos de este artículo, estarán obligadas a pagar en las oficinas autorizadas, mensualmente, en los primeros doce días del mes siguiente a aquél al que corresponda el pago, un aprovechamiento de \$230.00 por la prevalidación del pedimento para la importación temporal de cada remolque, semiremolque y portacontenedor, misma que amparará su legal estancia por el plazo que establece el artículo 106, fracción I de esta Ley. El aprovechamiento será destinado al Servicio de Administración Tributaria para mejorar la infraestructura aduanera del país.
+Las personas que obtengan la autorización en los términos de este artículo, estarán obligadas a pagar en las oficinas autorizadas, mensualmente, en los primeros doce días del mes siguiente a aquél al que corresponda el pago, un aprovechamiento de \$260.00 por la prevalidación del pedimento para la importación temporal de cada remolque, semiremolque y portacontenedor, misma que amparará su legal estancia por el plazo que establece el artículo 106, fracción I de esta Ley. El aprovechamiento será destinado al Servicio de Administración Tributaria para mejorar la infraestructura aduanera del país.
 
 *Párrafo reformado DOF 30-12-2002, 06-11-2020*
 
-Cantidad del párrafo actualizada DOF 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2021, 27-12-2022, 28-12-2023
+Cantidad del párrafo actualizada DOF 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
 *Artículo adicionado DOF 01-01-2002*
 
@@ -573,11 +590,13 @@ Las personas que presten sus servicios o que realicen actividades dentro de los 
 
 Sólo podrán ingresar a los recintos fiscales o fiscalizados las personas autorizadas por las autoridades aduaneras. En caso de inobservancia a lo dispuesto en este párrafo, dichas autoridades procederán a realizar los actos a que se refiere el artículo 40 del Código Fiscal de la Federación.
 
-El Servicio de Administración Tributaria podrá expedir un gafete electrónico de identificación a través del sistema electrónico aduanero, por el cual los interesados pagarán un aprovechamiento de \$240.00, mismo que será destinado al Servicio de Administración Tributaria para el mejoramiento de la infraestructura aduanera del país.
+La Agencia Nacional de Aduanas de México podrá expedir un gafete electrónico de identificación a través del sistema electrónico aduanero, por el cual los interesados pagarán un aprovechamiento de \$270.00, mismo que será destinado a la Agencia Nacional de Aduanas de México para el mejoramiento de la infraestructura aduanera del país.
 
 *Párrafo adicionado DOF 25-06-2018. Reformado DOF 06-11-2020*
 
-Cantidad del párrafo actualizada DOF 27-12-2022, 28-12-2023
+Cantidad del párrafo actualizada DOF 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
+
+*Párrafo reformado DOF 19-11-2025*
 
 ##### ARTICULO 18.
 
@@ -817,17 +836,21 @@ Durante ese lapso este equipo podrá permanecer en el puerto sin el pago de los 
 
 ##### ARTICULO 32.
 
-Cuando hubiera transcurrido el plazo, que corresponda al supuesto de que se trate, a que se refiere el artículo 29 de esta Ley, las autoridades aduaneras, notificarán personalmente a los propietarios o consignatarios de las mercancías, en el domicilio que aparezca en el documento de transporte, que ha transcurrido el plazo de abandono y que cuentan con quince días para retirar las mercancías, previa la comprobación del cumplimiento de las obligaciones en materia de regulaciones y restricciones no arancelarias, así como del pago de los créditos fiscales causados y que, de no hacerlo, se entenderá que han pasado a ser propiedad del Fisco Federal. En los casos en que no pueda realizarse la notificación en forma personal; no se hubiera señalado domicilio o el señalado no corresponda a la persona, la notificación se efectuará por estrados en la aduana.
+Cuando hubiera transcurrido el plazo, que corresponda al supuesto de que se trate, a que se refiere el artículo 29 de esta Ley, las autoridades aduaneras, notificarán personalmente a los propietarios, consignatarios o destinatarios de las mercancías, en el domicilio que aparezca en el documento de transporte, que ha transcurrido el plazo de abandono y que cuentan con quince días para retirar las mercancías, previa la comprobación del cumplimiento de las obligaciones en materia de regulaciones y restricciones no arancelarias, así como del pago de los créditos fiscales causados y que, de no hacerlo, se entenderá que han pasado a ser propiedad del Fisco Federal.
 
-*Párrafo reformado DOF 31-12-1998, 09-12-2013*
+*Párrafo reformado DOF 31-12-1998, 09-12-2013, 19-11-2025*
+
+En los casos en que la información contenida en el documento de transporte no sea suficiente para realizar la respectiva notificación al no contener el nombre, denominación o razón social completo del propietario, consignatario o destinatario de las mercancías o carecer de los datos que permitan su identificación; al no señalar domicilio completo o carecer de los datos que permitan su ubicación; o bien, cuando el domicilio señalado no corresponda a la persona o en el mismo no se le pueda localizar, la notificación se efectuará por estrados en la aduana.
+
+*Párrafo adicionado DOF 19-11-2025*
 
 Tratándose de mercancías explosivas, inflamables, contaminantes o corrosivas, así como de mercancías perecederas o de fácil descomposición y de animales vivos, el plazo para retirar las mercancías a que se refiere el párrafo anterior será de tres días.
 
 *Párrafo reformado DOF 30-12-1996. Derogado DOF 31-12-1998. Adicionado DOF 30-12-2002*
 
-Una vez que el Servicio de Administración Tributaria determine el destino de las mercancías que hubieran pasado a propiedad del Fisco Federal y de las que se pueda disponer de conformidad con lo establecido en el artículo 145 de esta Ley, las personas que presten los servicios señalados en los artículos 14 y 14-A de la propia Ley, deberán destruir aquellas mercancías de las cuales no disponga dicho órgano administrativo desconcentrado, para lo cual se deberá cumplir con el procedimiento que el Servicio de Administración Tributaria establezca mediante reglas. El costo de la destrucción será a cargo de las personas que la lleven a cabo.
+Una vez que las autoridades aduaneras determinen el destino de las mercancías que hubieran pasado a propiedad del Fisco Federal y de las que se pueda disponer de conformidad con lo establecido en el artículo 145 de esta Ley, las personas que presten los servicios señalados en los artículos 14 y 14-A de la propia Ley, deberán destruir aquellas mercancías de las cuales no dispongan las autoridades aduaneras, para lo cual se deberá cumplir con el procedimiento que se establezca mediante reglas. El costo de la destrucción será a cargo de las personas que la lleven a cabo.
 
-*Párrafo reformado DOF 30-12-1996, 09-12-2013, 25-06-2018*
+*Párrafo reformado DOF 30-12-1996, 09-12-2013, 25-06-2018, 19-11-2025*
 
 *Reforma DOF 25-06-2018: Derogó del artículo el entonces párrafo cuarto*
 
@@ -887,15 +910,19 @@ b) La contenida en el conocimiento de embarque, lista de empaque, guía o demás
 
 c) La que compruebe el cumplimiento de las regulaciones y restricciones no arancelarias a la importación, que se hubieran expedido de acuerdo con la Ley de Comercio Exterior, siempre que las mismas se publiquen en el Diario Oficial de la Federación y se identifiquen en términos de la fracción arancelaria y de la nomenclatura que les corresponda conforme a la Tarifa de la Ley de los Impuestos Generales de Importación y de Exportación.
 
-d) La que determine la procedencia y el origen de las mercancías para efectos de la aplicación de preferencias arancelarias, cuotas compensatorias, cupos, marcado de país de origen y otras medidas que al efecto se establezcan, de conformidad con las disposiciones aplicables.
+d) La que determine la procedencia y el origen de las mercancías para efectos de la aplicación de preferencias arancelarias de conformidad con los tratados internacionales de los que México sea Parte, así como para las cuotas compensatorias, cupos, marcado de país de origen y otras medidas que al efecto se establezcan, de conformidad con las disposiciones aplicables.
+
+Para efectos de la aplicación de preferencias arancelarias, cuando las mercancías originarias hubieran estado en tránsito por el territorio de países no Parte del Tratado que corresponda, la que acredite que dichas mercancías permanecieron bajo control de las autoridades aduaneras, de conformidad con las reglas.
+
+*Inciso reformado DOF 19-11-2025*
 
 e) La del documento digital en el que conste la garantía efectuada en la cuenta aduanera de garantía a que se refiere el artículo 84-A de esta Ley, cuando el valor declarado sea inferior al precio estimado que establezca la Secretaría.
 
-f) El dictamen emitido por las personas morales autorizadas conforme al artículo 16-C, segundo párrafo, fracción I de esta Ley, que avale el peso, volumen u otras características inherentes a las mercancías o, en su caso, el certificado vigente que avale que los mecanismos de medición con los que cuente el importador, están debidamente calibrados en los términos del segundo párrafo, fracción II del citado artículo.
+f) El dictamen que avale el peso, volumen u otras características inherentes a las mercancías o, en su caso, el certificado vigente que avale que los mecanismos de medición con los que cuente el importador, están debidamente calibrados, cumpliendo con los requisitos que se establezcan mediante reglas.
 
-La información a que se refiere este inciso únicamente será aplicable tratándose del despacho de mercancías que establezca el Servicio de Administración Tributaria mediante reglas, que por su naturaleza requiera de equipos, sistemas o instrumentos especializados en términos del artículo 16-C de esta Ley.
+La información a que se refiere este inciso únicamente será aplicable tratándose del despacho de mercancías que establezca el Servicio de Administración Tributaria mediante reglas, que por su naturaleza requiera de equipos, sistemas o instrumentos especializados.
 
-*Inciso adicionado DOF 25-06-2018*
+*Inciso adicionado DOF 25-06-2018. Reformado DOF 19-11-2025*
 
 En el caso de mercancías susceptibles de ser identificadas individualmente, la información relativa a los números de serie, parte, marca, modelo o, en su defecto, las especificaciones técnicas o comerciales necesarias para identificar las mercancías y distinguirlas de otras similares, cuando dichos datos existan. Esta información deberá consignarse en la información transmitida relativa al valor y demás datos de comercialización de las mercancías. No obstante lo anterior, las empresas con programas de exportación autorizados por la Secretaría de Economía, no estarán obligadas a identificar las mercancías cuando realicen importaciones temporales, siempre que los productos importados sean componentes, insumos y artículos semiterminados, previstos en el programa que corresponda; cuando estas empresas opten por cambiar al régimen de importación definitiva deberán cumplir con la obligación de transmitir los números de serie de las mercancías que hubieren importado temporalmente.
 
@@ -955,9 +982,9 @@ II. Someter las mercancías al mecanismo de selección automatizada y, en lugar 
 
 III. Activar por cada vehículo el mecanismo de selección automatizado.
 
-IV. Transmitir en documento electrónico el pedimento consolidado el día martes de cada semana, en el que se hagan constar todas las operaciones realizadas durante la semana anterior, misma que comprenderá de lunes a domingo, cumpliendo con lo señalado en los artículos 36 y 36-A de esta Ley, así como en los plazos, supuestos y condiciones que establezca el Servicio de Administración Tributaria mediante reglas.
+IV. Transmitir en documento electrónico el pedimento consolidado a más tardar el día viernes de cada semana, en el que se hagan constar todas las operaciones realizadas durante la semana anterior, misma que comprenderá de lunes a domingo, cumpliendo con lo señalado en los artículos 36 y 36-A de esta Ley, así como en los plazos, supuestos y condiciones que establezca el Servicio de Administración Tributaria mediante reglas.
 
-*Fracción reformada DOF 25-06-2018*
+*Fracción reformada DOF 25-06-2018, 19-11-2025*
 
 V. Anexar al pedimento y a la transmisión electrónica a que se refiere la fracción I de este artículo y, en su caso, al aviso consolidado, en documento electrónico o digital, la información que compruebe el cumplimiento de las regulaciones y restricciones no arancelarias, en los términos de los artículos 36 y 36-A de la Ley, debiendo declarar en el pedimento, en la transmisión electrónica y, en su caso en el aviso consolidado, los acuses correspondientes conforme a los cuales se tendrán por transmitidos y presentados los anexos.
 
@@ -1089,13 +1116,17 @@ Cuando las autoridades aduaneras con motivo de la revisión de las declaraciones
 
 ##### ARTICULO 47.
 
-Los importadores, exportadores, agentes aduanales, agencias aduanales, confederaciones, cámaras o asociaciones, previo a la operación de comercio exterior que pretendan realizar, podrán formular consulta ante las autoridades aduaneras, sobre la clasificación arancelaria y el número de identificación comercial, de las mercancías objeto de la operación de comercio exterior, cuando consideren que se pueden clasificar en más de una fracción arancelaria o en número de identificación comercial distintos.
+Los importadores, exportadores, agentes aduanales, agencias aduanales, confederaciones, cámaras o asociaciones, previo a la operación de comercio exterior que pretendan realizar, podrán formular consulta ante el Servicio de Administración Tributaria, sobre la clasificación arancelaria y el número de identificación comercial, de las mercancías objeto de la operación de comercio exterior, cuando:
 
-*Párrafo reformado DOF 09-12-2013, 25-06-2018, 01-07-2020*
+I. Consideren que se pueden clasificar en más de una fracción arancelaria o en más de un número de identificación comercial distintos.
 
-Dicha consulta podrá presentarse directamente por el interesado ante las autoridades aduaneras o por las confederaciones, cámaras o asociaciones, siempre que cumplan los requisitos establecidos en el artículo 18 del Código Fiscal de la Federación, señalen la fracción arancelaria y el número de identificación comercial que consideren aplicable, las razones que sustenten su apreciación y la fracción o fracciones arancelarias, o el o los números de identificación comercial con los que exista duda y anexen, en su caso, las muestras, catálogos y demás elementos que permitan identificar la mercancía para su correcta clasificación arancelaria y determinación del número de identificación comercial.
+II. Desconozcan la clasificación arancelaria y el número de identificación comercial.
 
-*Párrafo reformado DOF 01-07-2020*
+*Párrafo reformado DOF 09-12-2013, 25-06-2018, 01-07-2020, 19-11-2025*
+
+La consulta deberá presentarse directamente por los interesados, cumpliendo con los requisitos establecidos en los artículos 18, 18-A y 34 del Código Fiscal de la Federación, además de anexar, en su caso, las muestras, catálogos y demás elementos que permitan identificar la mercancía para su correcta clasificación arancelaria y determinación del número de identificación comercial. Para efectos de la fracción I de este artículo, los interesados deberán señalar la fracción arancelaria y el número de identificación comercial que consideren aplicable, las razones que sustenten su apreciación y la fracción o fracciones arancelarias, o el o los números de identificación comercial con los que exista duda.
+
+*Párrafo reformado DOF 01-07-2020, 19-11-2025*
 
 Quienes hubieran formulado consulta en los términos del párrafo anterior, podrán realizar el despacho de las mercancías materia de la consulta, anexando al pedimento copia de la consulta en la que conste su recepción por parte de las autoridades aduaneras. Para ejercer esta opción se efectuará el pago de las contribuciones de conformidad con la fracción arancelaria cuya tasa sea la más alta de entre las que considere que se pueden clasificar, así como, en su caso, pagar las cuotas compensatorias y cumplir con las demás regulaciones y restricciones no arancelarias aplicables a las distintas fracciones arancelarias motivo de la consulta.
 
@@ -1109,9 +1140,7 @@ Cuando de la resolución que emitan las autoridades aduaneras resulten diferenci
 
 *Párrafo reformado DOF 30-12-1996*
 
-En cualquier momento se podrá presentar consulta a las autoridades aduaneras para conocer la clasificación arancelaria y el número de identificación comercial, de las mercancías, que pretendan importar o exportar, en los términos del artículo 34 del Código Fiscal de la Federación, incluso cuando consideren que se pueden clasificar en más de una fracción arancelaria, anexando, en su caso, las muestras, catálogos y demás elementos que permitan identificar la mercancía para su correcta clasificación arancelaria y determinación del número de identificación comercial.
-
-*Párrafo reformado DOF 25-06-2018, 01-07-2020*
+*Reforma DOF 19-11-2025: Derogó del artículo el entonces párrafo sexto (antes reformado DOF 25-06-2018, 01-07-2020)*
 
 ##### ARTICULO 48.
 
@@ -1132,6 +1161,12 @@ Cuando las autoridades aduaneras modifiquen los criterios de clasificación aran
 (Se deroga).
 
 *Artículo derogado DOF 31-12-1998*
+
+##### ARTICULO 49 bis.
+
+Las resoluciones o criterios anticipados previstos en los tratados internacionales de los que México sea Parte, se tramitarán ante el Servicio de Administración Tributaria, cumpliendo con los requisitos y condiciones que se establezcan mediante reglas.
+
+*Artículo adicionado DOF 19-11-2025*
 
 ##### ARTICULO 50.
 
@@ -1159,9 +1194,13 @@ II. General de exportación, conforme a la tarifa de la ley respectiva.
 
 ##### ARTICULO 52.
 
-Están obligadas al pago de los impuestos al comercio exterior y al cumplimiento de las regulaciones y restricciones no arancelarias y otras medidas de regulación al comercio exterior, las personas que introduzcan mercancías al territorio nacional o las extraigan del mismo, incluyendo las que estén bajo algún programa de devolución o diferimiento de aranceles en los casos previstos en los artículos 63-A, 108, fracción III y 110 de esta Ley.
+Están obligadas al pago de los impuestos al comercio exterior y al cumplimiento de las regulaciones y restricciones no arancelarias y otras medidas de regulación al comercio exterior, las personas que introduzcan mercancías al territorio nacional o las extraigan del mismo, incluyendo las que estén bajo algún programa de devolución o diferimiento de aranceles en los casos previstos en los artículos 63-A, 108, fracción III, 110 y 135-B, fracción I de esta Ley.
 
-La Federación, entidades federativas, municipios, demarcaciones territoriales de la Ciudad de México, entidades paraestatales de la Administración Pública Federal, empresas productivas del Estado, instituciones de beneficencia privada y sociedades cooperativas, deberán pagar los impuestos al comercio exterior no obstante que conforme a otras leyes o decretos no causen impuestos federales o estén exentos de ellos.
+*Párrafo reformado DOF 19-11-2025*
+
+La Federación, entidades federativas, municipios, demarcaciones territoriales de la Ciudad de México, entidades paraestatales de la Administración Pública Federal, empresas públicas del Estado, instituciones de beneficencia privada y sociedades cooperativas, deberán pagar los impuestos al comercio exterior, no obstante que conforme a otras leyes o decretos no causen impuestos federales o estén exentos de ellos.
+
+*Párrafo reformado DOF 19-11-2025*
 
 Las personas y entidades a que se refieren los dos párrafos anteriores también estarán obligadas a pagar las cuotas compensatorias en aquellos regímenes aduaneros que determine la Secretaría de Economía, de conformidad con la Ley de Comercio Exterior, a través de las disposiciones que para tales efectos se publiquen en el Diario Oficial de la Federación.
 
@@ -1185,9 +1224,13 @@ Son responsables solidarios del pago de los impuestos al comercio exterior y de 
 
 I. Los mandatarios, por los actos que personalmente realicen conforme al mandato.
 
-II. Los agentes aduanales y las agencias aduanales, así como los mandatarios autorizados por éstos, por los que se originen con motivo de las importaciones o exportaciones en cuyo despacho aduanero intervengan personalmente o por conducto de sus mandatarios o empleados autorizados.
+II. Los agentes aduanales y las agencias aduanales, así como los mandatarios autorizados por éstos, por los que se originen con motivo de las operaciones aduaneras en las que intervengan personalmente o por conducto de sus mandatarios o empleados autorizados.
 
-El agente aduanal que hubiere intervenido en la operación aduanera de la que derive la responsabilidad de la agencia aduanal, será responsable subsidiario de ésta, respecto del pago de los impuestos al comercio exterior, las demás contribuciones que correspondan y de las cuotas compensatorias, que se adeuden.
+*Párrafo reformado DOF 19-11-2025*
+
+Los agentes aduanales socios de la agencia aduanal serán responsables solidarios por el pago de los impuestos al comercio exterior, las demás contribuciones que correspondan y de las cuotas compensatorias, en relación con las operaciones aduaneras realizadas por la agencia aduanal.
+
+*Párrafo reformado DOF 19-11-2025*
 
 Los socios de la agencia aduanal, son responsables solidarios respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas por la agencia aduanal, en la parte del interés fiscal que no alcance a ser garantizada con los bienes de la misma, sin que dicha responsabilidad exceda de la participación que tengan en el capital social de la agencia durante el periodo o a la fecha de que se trate. Esa responsabilidad solidaria se calculará multiplicando el porcentaje de participación que haya tenido el socio en el capital social suscrito al momento de la causación, por la contribución omitida.
 
@@ -1199,9 +1242,9 @@ IV. Los remitentes de mercancías de la franja o región fronteriza al resto del
 
 V. Los que enajenen las mercancías materia de importación o exportación, en los casos de subrogación establecidos por esta Ley, por los causados por las citadas mercancías.
 
-VI. Los almacenes generales de depósito o el titular del local destinado a exposiciones internacionales por las mercancías no arribadas o por las mercancías faltantes o sobrantes, cuando no presenten los avisos a que se refiere el artículo 119 de esta Ley.
+VI. Los almacenes generales de depósito o el titular del local destinado a exposiciones internacionales por las mercancías no arribadas o faltantes, excepto cuando el no arribo de la mercancía o los faltantes se originen por caso fortuito o fuerza mayor, o bien, por las mercancías sobrantes, cuando no presenten los avisos a que se refiere el artículo 119 de esta Ley.
 
-*Fracción reformada DOF 25-06-2018*
+*Fracción reformada DOF 25-06-2018, 19-11-2025*
 
 VII. Las personas que hayan obtenido concesión o autorización para prestar los servicios de manejo, almacenaje y custodia de las mercancías de comercio exterior, cuando no cumplan con las obligaciones señaladas en las fracciones VII y VIII del artículo 26 de esta Ley.
 
@@ -1215,45 +1258,19 @@ IX. Los poseedores y tenedores de mercancías importadas temporalmente por resid
 
 *Fracción adicionada DOF 25-06-2018*
 
-X. Los que transfieran mercancías de conformidad con lo previsto en esta Ley y en las demás disposiciones jurídicas aplicables, por los causados por las citadas mercancías.
+X. Los que transfieran mercancías importadas temporalmente de conformidad con lo previsto en esta Ley y en las demás disposiciones jurídicas aplicables, por los causados por las citadas mercancías, sin importar que éstas se transfieran una o más veces.
 
-*Fracción adicionada DOF 25-06-2018*
+*Fracción adicionada DOF 25-06-2018. Reformada DOF 19-11-2025*
 
-La responsabilidad solidaria comprenderá los accesorios, con excepción de las multas.
+La responsabilidad solidaria comprenderá los accesorios, con excepción de las multas. Lo dispuesto en este párrafo no impide que los responsables solidarios puedan ser sancionados por los actos u omisiones propios.
+
+*Párrafo reformado DOF 19-11-2025*
 
 ##### ARTICULO 54.
 
-El agente aduanal y la agencia aduanal serán responsables de la veracidad y exactitud de los datos e información suministrados, de la determinación del régimen aduanero de las mercancías, de su correcta clasificación arancelaria y de la exacta determinación del número de identificación comercial, así como de asegurarse que el importador o exportador cuenta con los documentos que acrediten el cumplimiento de las demás obligaciones que en materia de regulaciones y restricciones no arancelarias rijan para dichas mercancías, de conformidad con lo previsto por esta Ley y por las demás leyes y disposiciones jurídicas aplicables.
+El agente aduanal y la agencia aduanal serán responsables de la veracidad y exactitud de los datos e información suministrados, de la correcta determinación del pago de las contribuciones, de la determinación del régimen aduanero de las mercancías, de su correcta clasificación arancelaria y de la exacta determinación del número de identificación comercial, así como de asegurarse que el importador o exportador cuenta con los documentos que acrediten fehacientemente el cumplimiento de sus obligaciones en materia de comercio exterior y en materia de regulaciones y restricciones no arancelarias que rijan para dichas mercancías, de conformidad con lo previsto por esta Ley y por las demás leyes y disposiciones jurídicas aplicables.
 
-*Párrafo reformado DOF 01-01-2002, 25-06-2018, 01-07-2020*
-
-El agente aduanal y la agencia aduanal no serán responsables en los casos siguientes:
-
-*Párrafo reformado DOF 25-06-2018*
-
-I. Por el pago de las diferencias de contribuciones, cuotas compensatorias, multas y recargos que se determinen, así como por el incumplimiento de regulaciones y restricciones no arancelarias, si éstos provienen de la inexactitud o falsedad de los datos y documentos que el contribuyente le hubiera proporcionado, siempre que no hubieran podido conocer dicha inexactitud o falsedad al examinar las mercancías, por requerir para su identificación de análisis químico o de laboratorio, tratándose de las mercancías que mediante reglas determine el Servicio de Administración Tributaria.
-
-*Fracción reformada DOF 25-06-2018*
-
-II. De las contribuciones y, en su caso, cuotas compensatorias omitidas por la diferencia entre el valor declarado y el valor en aduana determinado por la autoridad, cuando se dé alguno de los supuestos siguientes:
-
-*Párrafo reformado DOF 25-06-2018*
-
-a) Cuando el valor declarado en el pedimento sea inferior al valor de transacción de mercancías idénticas o similares determinado conforme a los artículos 72 y 73 de esta Ley, en menos de 40%.
-
-b) Cuando las mercancías se encuentren sujetas a precios estimados por la Secretaría, siempre que el valor declarado sea igual o mayor al precio estimado o se haya otorgado la garantía a que se refiere el artículo 86-A, fracción I, de esta Ley.
-
-*Fracción reformada DOF 31-12-1998*
-
-III. De las contribuciones omitidas que se deriven de la aplicación de un arancel preferencial cuando de conformidad con algún tratado o acuerdo internacional del que México sea parte, se requiera de un certificado de origen para gozar de trato arancelario preferencial, siempre que conserve copia del certificado de origen que ampare las mercancías y se asegure que el certificado se encuentra en el formato oficial aprobado para tales efectos, que ha sido llenado en su totalidad conforme a su instructivo y que se encuentra vigente a la fecha de la importación.
-
-*Fracción reformada DOF 01-01-2002*
-
-IV. De las cuotas compensatorias omitidas cuando se importen mercancías idénticas o similares a aquellas que se encuentren sujetas a dichas cuotas, siempre que conserve copia del certificado de país de origen válido, expedido de conformidad con las disposiciones aplicables y cumpla con lo que establezca el Reglamento.
-
-Las excluyentes de responsabilidad señaladas en este artículo no serán aplicables cuando las agencias aduanales o el agente aduanal manifiesten el nombre, domicilio o la clave del registro federal de contribuyentes de una persona que no les hubiera encargado la operación o el despacho de las mercancías.
-
-*Párrafo reformado DOF 25-06-2018*
+*Artículo reformado DOF 31-12-1998, 01-01-2002, 25-06-2018, 01-07-2020, 19-11-2025*
 
 ##### ARTICULO 55.
 
@@ -1323,9 +1340,9 @@ Quienes introduzcan o extraigan mercancías del territorio nacional deberán cum
 
 *Párrafo reformado DOF 25-06-2018*
 
-I. Llevar los sistemas de control de inventarios en forma automatizada, que mantengan en todo momento el registro actualizado de los datos de control de las mercancías de comercio exterior, mismos que deberán estar a disposición de la autoridad aduanera.
+I. Llevar los sistemas de control de inventarios en forma automatizada y permanente, que mantengan en todo momento el registro actualizado de los datos de control de las mercancías de comercio exterior, mismos que deberán estar a disposición de la autoridad aduanera.
 
-*Párrafo reformado DOF 30-12-2002*
+*Párrafo reformado DOF 30-12-2002, 19-11-2025*
 
 Quienes introduzcan mercancías bajo los regímenes de importación temporal para elaboración, transformación o reparación en programas de maquila o de exportación; de depósito fiscal; de recinto fiscalizado estratégico, o de elaboración, transformación o reparación en recinto fiscalizado, deberán llevar, en forma automatizada, el sistema de control de inventarios a que se refiere el párrafo anterior.
 
@@ -1355,11 +1372,31 @@ IV. Estar inscritos en el Padrón de Importadores y, en su caso, en el Padrón d
 
 V. Formar un expediente electrónico de cada uno de los pedimentos, avisos consolidados o documento aduanero de que se trate, el cual deberá contener el propio pedimento en el formato en que se haya transmitido, así como sus anexos, junto con sus acuses electrónicos, y deberá conservarse como parte de la contabilidad por los plazos establecidos en el Código Fiscal de la Federación.
 
+Adicionalmente, el expediente electrónico deberá contener la información y documentación que acredite los recursos empleados para efectuar la operación de comercio exterior. Entre dicha documentación se incluirán, de manera enunciativa mas no limitativa:
+
+a) La garantía a que se refiere el artículo 36-A, fracción I, inciso e) de esta Ley;
+
+b) Los comprobantes fiscales digitales por Internet;
+
+c) Las facturas comerciales o documentos equivalentes;
+
+d) Las transferencias electrónicas del pago o cartas de crédito;
+
+e) Los gastos de transporte, seguros y servicios conexos;
+
+f) Los contratos relacionados con la transacción de la mercancía;
+
+g) La documentación que sustente los conceptos que se suman al valor de transacción de las mercancías importadas y aquellos que no se comprendan en dicho valor, conforme a los artículos 65 y 66 de esta Ley, y
+
+h) Cualquier otro documento o registro, que se señale mediante reglas, que demuestre la efectiva realización de la operación de comercio exterior.
+
+*Párrafo con incisos adicionado DOF 19-11-2025*
+
 *Fracción adicionada DOF 25-06-2018*
 
-Lo dispuesto en este artículo no será aplicable a las importaciones y exportaciones efectuadas por pasajeros, por empresas de mensajería y paquetería y por vía postal, cuando se efectúe el despacho de las mismas conforme al procedimiento que se establece en el artículo 88 de esta Ley.
+Lo dispuesto en este artículo no será aplicable a las importaciones y exportaciones efectuadas por pasajeros, por empresas de mensajería y paquetería y por vía postal, cuando se efectúe el despacho de las mismas conforme a los procedimientos que se establecen en los artículos 88 y 88 bis de esta Ley.
 
-*Párrafo adicionado DOF 01-01-2002. Reformado DOF 25-06-2018*
+*Párrafo adicionado DOF 01-01-2002. Reformado DOF 25-06-2018, 19-11-2025*
 
 ##### ARTICULO 59-A.
 
@@ -1417,7 +1454,9 @@ Los medios de transporte quedan afectos al pago de las contribuciones causadas p
 
 No se pagarán los impuestos al comercio exterior por la entrada al territorio nacional o la salida del mismo de las siguientes mercancías:
 
-I. Las exentas conforme a las leyes de los impuestos generales de importación y de exportación y a los tratados internacionales, así como las mercancías que se importen con objeto de destinarlas a finalidades de defensa nacional o seguridad pública.
+I. Las exentas conforme a la Ley de los Impuestos Generales de Importación y de Exportación y a los tratados internacionales, así como las mercancías que se importen con objeto de destinarlas a finalidades de defensa nacional o seguridad pública.
+
+*Fracción reformada DOF 19-11-2025*
 
 II. Los metales, aleaciones, monedas y las demás materias primas que se requieran para el ejercicio por las autoridades competentes, de las facultades constitucionales de emisión de monedas y billetes.
 
@@ -1835,11 +1874,11 @@ No obstante lo dispuesto en el párrafo anterior, el interesado podrá designar 
 
 ##### ARTICULO 79.
 
-La base gravable del impuesto general de exportación es el valor comercial de las mercancías en el lugar de venta, y deberá consignarse en el comprobante fiscal digital o en el documento equivalente y, en su defecto, en cualquier otro documento comercial, sin inclusión de fletes y seguros.
+La base gravable del impuesto general de exportación es el valor comercial de las mercancías en el lugar de venta, y deberá consignarse en el comprobante fiscal digital por Internet o en el documento equivalente y, en su defecto, en cualquier otro documento comercial, sin inclusión de fletes y seguros.
 
-Cuando las autoridades aduaneras cuenten con elementos para suponer que los valores consignados en el comprobante fiscal digital o documentos equivalentes, incluidos los electrónicos o digitales a que se refieren los artículos 36-A, fracciones I, inciso a) y II, inciso a) y 59-A de esta Ley, no constituyen los valores comerciales de las mercancías, harán la comprobación conducente para la imposición de las sanciones que procedan.
+Cuando las autoridades aduaneras cuenten con elementos para suponer que los valores consignados en el comprobante fiscal digital por Internet o documentos equivalentes, incluidos los electrónicos o digitales a que se refieren los artículos 36-A, fracción II, inciso a) y 59-A de esta Ley, no constituyen los valores comerciales de las mercancías, harán la comprobación conducente para la imposición de las sanciones que procedan.
 
-*Artículo reformado DOF 09-12-2013, 25-06-2018*
+*Artículo reformado DOF 09-12-2013, 25-06-2018, 19-11-2025*
 
 ### Capítulo IV · Determinación y pago
 
@@ -1925,31 +1964,35 @@ En el supuesto de que el contribuyente no vaya a exportar la mercancía importad
 
 Estarán obligados a garantizar mediante depósitos en las cuentas aduaneras de garantía, quienes:
 
-*Párrafo reformado DOF 25-06-2018*
-
 I. Efectúen la importación definitiva de mercancías y declaren en el pedimento un valor inferior al precio estimado que dé a conocer la Secretaría, por las contribuciones y cuotas compensatorias que correspondan a la diferencia entre el valor declarado y el precio estimado.
 
-*Párrafo reformado DOF 09-12-2013*
-
-La garantía se cancelará a los seis meses de haberse efectuado la importación, salvo que las autoridades aduaneras hubieran iniciado el ejercicio de sus facultades de comprobación, en cuyo caso el plazo se ampliará hasta que se dicte resolución definitiva, así como cuando se determinen contribuciones o cuotas compensatorias omitidas, las que se harán efectivas contra la garantía otorgada, o se ordene su cancelación por las autoridades aduaneras en los términos que señale el Servicio de Administración Tributaria, mediante reglas de carácter general.
+La garantía se cancelará a los doce meses de haberse efectuado la importación, salvo que las autoridades aduaneras hubieran iniciado el ejercicio de sus facultades de comprobación, en cuyo caso el plazo se ampliará hasta que se dicte resolución definitiva, así como cuando se determinen contribuciones o cuotas compensatorias omitidas, las que se harán efectivas contra la garantía otorgada, o se ordene su cancelación por las autoridades aduaneras en los términos que señale el Servicio de Administración Tributaria, mediante reglas de carácter general.
 
 II. Efectúen el tránsito interno o internacional de mercancías, por el monto que corresponda a las contribuciones y cuotas compensatorias que se determinen provisionalmente en el pedimento o las que correspondan tomando en cuenta el valor de transacción de mercancías idénticas o similares conforme a los artículos 72 y 73 de esta Ley, en los casos que señale el Servicio de Administración Tributaria, mediante reglas de carácter general. Lo dispuesto en esta fracción no será aplicable a las importaciones temporales que efectúen las maquiladoras y empresas con programas de exportación autorizados por la Secretaría de Economía, siempre que las mercancías se encuentren previstas en los programas respectivos.
 
 La garantía se cancelará cuando se tramite el pedimento correspondiente en la aduana de despacho o de salida, según se trate de tránsito interno o internacional y se paguen las contribuciones y cuotas compensatorias.
 
-Cuando se cancele la garantía, el importador podrá recuperar las cantidades depositadas, con los rendimientos que se hayan generado a partir de la fecha en que se haya efectuado su depósito y hasta que se autorice su cancelación.
+III. Efectúen la introducción de mercancías extranjeras para destinarlas al régimen de recinto fiscalizado estratégico para el manejo, almacenaje, custodia, exhibición, venta o distribución; por el monto que corresponda a las contribuciones y cuotas compensatorias que se determinen provisionalmente en el pedimento, o las que correspondan tomando en cuenta el valor de transacción de mercancías idénticas o similares conforme a los artículos 72 y 73 de esta Ley en los casos que se señalen mediante reglas.
+
+La autoridad aduanera podrá utilizar, entre otros, bases de datos estadísticas, mecanismos de cooperación internacional y consultas anticipadas como herramientas de referencia para la determinación o validación de los valores declarados, sin perjuicio de lo previsto en los tratados internacionales de los que México sea Parte.
+
+La garantía se cancelará cuando se tramite el pedimento correspondiente para retirar las mercancías extranjeras del recinto fiscalizado estratégico de conformidad con lo señalado en el artículo 135-D de esta Ley, y se paguen las contribuciones y cuotas compensatorias.
+
+Cuando se cancele la garantía, el importador podrá recuperar las cantidades depositadas, así como los rendimientos generados a partir de la fecha de su depósito, conforme a los procedimientos establecidos mediante reglas.
 
 Se podrá garantizar mediante depósitos en las cuentas aduaneras de garantía en los casos que establezca el Servicio de Administración Tributaria mediante reglas.
 
-*Párrafo adicionado DOF 25-06-2018*
+Los sujetos obligados a garantizar mediante depósitos en las cuentas aduaneras de garantía en los términos del presente artículo, podrán optar por garantizar las contribuciones y cuotas compensatorias correspondientes, mediante carta de crédito emitida por alguna de las instituciones autorizadas por la Comisión Nacional Bancaria y de Valores y registradas para tal efecto ante el Servicio de Administración Tributaria, conforme a los plazos y condiciones señalados en las fracciones anteriores.
 
-*Artículo adicionado DOF 31-12-1998. Reformado DOF 01-01-2002*
+*Artículo adicionado DOF 31-12-1998. Reformado DOF 01-01-2002, 09-12-2013, 25-06-2018, 19-11-2025*
 
 ##### ARTICULO 87.
 
 Las instituciones de crédito o casas de bolsa autorizadas para operar cuentas aduaneras tendrán las siguientes obligaciones:
 
-I. Presentar declaración semestral en la que manifiesten el nombre y Registro Federal de Contribuyentes de los usuarios de las cuentas aduaneras, así como las cantidades transferidas a la cuenta del importador y de la Tesorería de la Federación. La declaración a que se refiere esta fracción deberá presentarse durante los meses de julio del año de calendario de que se trate y de enero del siguiente año, por el semestre inmediato anterior, en los medios que señale la Secretaría mediante reglas.
+I. Presentar declaración mensual en la que manifiesten el nombre y Registro Federal de Contribuyentes de los usuarios de las cuentas aduaneras, así como las cantidades transferidas a la cuenta del importador y de la Tesorería de la Federación. La declaración a que se refiere esta fracción deberá presentarse por el mes inmediato anterior, en los términos que se señalen mediante reglas.
+
+*Fracción reformada DOF 19-11-2025*
 
 II. Transferir el importe de los títulos depositados, más sus rendimientos a la cuenta de la Tesorería de la Federación, al día siguiente a aquél en que el importador hubiera dado el aviso de que no va a retornar las mercancías al extranjero o dentro de los cinco días hábiles siguientes a aquél en que se venzan los plazos a que se refieren los artículos 85 y 86 de esta Ley, en su caso.
 
@@ -1965,7 +2008,9 @@ En caso de incumplimiento de las obligaciones previstas en las fracciones II o I
 
 ##### ARTICULO 88.
 
-Los pasajeros podrán optar por determinar y pagar las contribuciones por la importación o exportación de mercancías distintas de su equipaje, mediante el procedimiento simplificado, caso en el que aplicarán el factor que publique la Secretaría, sobre el valor en aduana de las mercancías o sobre el valor comercial, según corresponda, utilizando la forma oficial aprobada por dicha dependencia. Este factor se calculará considerando la tasa prevista en el artículo 1o. de la Ley del Impuesto al Valor Agregado; la correspondiente a los derechos de trámite aduanero y la mayor de las cuotas de las tarifas de las leyes de los impuestos generales de importación o de exportación, según se trate, sobre las bases gravables de las contribuciones mencionadas.
+Los pasajeros podrán optar por determinar y pagar las contribuciones por la importación o exportación de mercancías distintas de su equipaje, mediante el procedimiento simplificado, caso en el que aplicarán el factor que publique la Secretaría, sobre el valor en aduana de las mercancías o sobre el valor comercial, según corresponda, utilizando la forma oficial aprobada por dicha dependencia. Este factor se calculará considerando la tasa prevista en el artículo 1o. de la Ley del Impuesto al Valor Agregado; la correspondiente a los derechos de trámite aduanero y la mayor de las cuotas de la Tarifa de la Ley de los Impuestos Generales de Importación y de Exportación, sobre las bases gravables de las contribuciones mencionadas.
+
+*Párrafo reformado DOF 19-11-2025*
 
 No se podrá ejercer la opción a que se refiere el párrafo anterior, tratándose de mercancías que estén sujetas a regulaciones y restricciones no arancelarias, con excepción de las que señale la Secretaría mediante reglas o que por su importación o exportación se causen además de las contribuciones antes citadas, otras distintas. El pasajero pagará las contribuciones correspondientes antes de accionar el mecanismo de selección automatizado.
 
@@ -1975,15 +2020,55 @@ Las personas que realicen exportaciones o importaciones de mercancías cuyo valo
 
 *Párrafo reformado DOF 09-12-2013*
 
-Las importaciones o exportaciones de los pasajeros a que se refiere el artículo 50 de esta Ley, no serán deducibles para los efectos de la Ley del Impuesto sobre la Renta, cuando gocen de la franquicia a que se refiere el artículo 61, fracción VI de esta Ley o cuando se opte por el procedimiento simplificado a que se refiere el primer párrafo de este artículo. Tampoco serán deducibles las importaciones y exportaciones que realicen las empresas de mensajería en aquellos pedimentos que utilicen el procedimiento simplificado que establezca la Secretaría.
+Las importaciones o exportaciones de los pasajeros a que se refiere el artículo 50 de esta Ley, no serán deducibles para los efectos de la Ley del Impuesto sobre la Renta, cuando gocen de la franquicia a que se refiere el artículo 61, fracción VI de esta Ley o cuando se opte por el procedimiento simplificado a que se refiere el primer párrafo de este artículo.
 
-*Párrafo reformado DOF 30-12-1996, 09-12-2013*
+*Párrafo reformado DOF 30-12-1996, 09-12-2013, 19-11-2025*
+
+##### ARTICULO 88 bis.
+
+La Agencia Nacional de Aduanas de México podrá otorgar autorización a las empresas de mensajería y paquetería para realizar el despacho aduanero de mercancías mediante procedimiento simplificado, siempre que cumplan con los requisitos y condiciones que se establezcan mediante reglas.
+
+Las empresas de mensajería y paquetería interesadas en efectuar el despacho aduanero a través del procedimiento simplificado a que se refiere el párrafo anterior, deberán:
+
+I. Solicitar la autorización;
+
+II. Llevar un sistema de análisis de riesgo que permita verificar el cumplimiento de las obligaciones aduaneras y de comercio exterior de las mercancías, conservando la documentación e información relativa al valor, descripción, naturaleza y origen de las mismas;
+
+III. Proporcionar a la autoridad aduanera acceso en línea al referido sistema;
+
+IV. Cumplir con las formalidades para efectuar el despacho aduanero mediante el procedimiento simplificado, y
+
+V. Cumplir con las obligaciones correspondientes durante la vigencia de la misma.
+
+Lo anterior, de conformidad con las reglas que para tales efectos se emitan.
+
+La autorización se podrá otorgar hasta por un plazo de dos años, la cual podrá ser prorrogada por un plazo igual, previa solicitud del interesado, presentada ante la Agencia Nacional de Aduanas de México cuatro meses antes de su vencimiento, siempre que se sigan cumpliendo con los requisitos previstos para su otorgamiento y las obligaciones derivadas de la misma.
+
+Las empresas de mensajería y paquetería determinarán y enterarán las contribuciones que se causen por el despacho aduanero aplicando el factor que publique la Secretaría, sobre el valor en aduana de las mercancías o sobre el valor comercial, según corresponda, utilizando la forma oficial aprobada por dicha dependencia. Este factor se calculará considerando la tasa prevista en el artículo 1o. de la Ley del Impuesto al Valor Agregado; la correspondiente al derecho de trámite aduanero, la mayor de las cuotas previstas en cada Capítulo de la Tarifa de la Ley de los Impuestos Generales de Importación y de Exportación, sobre las bases gravables de las contribuciones mencionadas, de conformidad con las mercancías de que se trate.
+
+No serán deducibles para efectos de la Ley del Impuesto sobre la Renta, las importaciones y exportaciones que realicen las empresas de mensajería y paquetería en aquellos pedimentos que utilicen el procedimiento simplificado a que se refiere el primer párrafo de este artículo.
+
+*Artículo adicionado DOF 19-11-2025*
+
+##### ARTICULO 88 ter.
+
+La Agencia Nacional de Aduanas de México podrá cancelar la autorización a que se refiere el artículo anterior por cualquiera de las siguientes causas, aplicando el procedimiento previsto en el artículo 144-A de esta Ley:
+
+I. Cuando se dejen de cumplir los requisitos y condiciones previstos para el otorgamiento de la autorización.
+
+II. Cuando se incumpla con las obligaciones inherentes a la autorización.
+
+III. Las demás que se establezcan en esta Ley o en la autorización.
+
+*Artículo adicionado DOF 19-11-2025*
 
 ##### ARTICULO 89.
 
 Los datos contenidos en el pedimento se podrán modificar mediante la rectificación a dicho pedimento.
 
-Los contribuyentes podrán rectificar los datos contenidos en el pedimento el número de veces que sea necesario, siempre que lo realicen antes de activar el mecanismo de selección automatizado.
+Los contribuyentes podrán rectificar los datos contenidos en el pedimento, antes de activar el mecanismo de selección automatizado, salvo en los supuestos que para ello requieran autorización de la autoridad aduanera, establecidos mediante reglas.
+
+*Párrafo reformado DOF 19-11-2025*
 
 Una vez activado el mecanismo de selección automatizado, se podrá efectuar la rectificación del pedimento, salvo en aquellos supuestos que requieran autorización del Servicio de Administración Tributaria, establecidos mediante reglas.
 
@@ -1994,6 +2079,12 @@ Si el mecanismo de selección automatizado determina que debe practicarse el rec
 No se impondrán multas cuando la rectificación se efectué de forma espontánea. La rectificación no prejuzga sobre la veracidad de lo declarado ni limita las facultades de comprobación de las autoridades.
 
 *Artículo reformado DOF 30-12-1996, 31-12-1998, 09-04-2012, 09-12-2013*
+
+##### ARTICULO 89 bis.
+
+En la importación de mercancías originarias de conformidad con los tratados internacionales de que México sea Parte, en las que no se haya aplicado la tasa arancelaria preferencial a la que se tenga derecho, el importador podrá solicitar con posterioridad la aplicación de dicha tasa dentro de los plazos previstos en los tratados correspondientes, de conformidad con lo que se establezca en las reglas.
+
+*Artículo adicionado DOF 19-11-2025*
 
 ## Título Cuarto · Regímenes aduaneros
 
@@ -2055,6 +2146,10 @@ II. De armas o de substancias nocivas para la salud.
 
 III. Existan créditos fiscales insolutos.
 
+El retorno a que se refiere el presente artículo se realizará conforme a lo establecido en reglas.
+
+*Párrafo adicionado DOF 19-11-2025*
+
 ##### ARTICULO 93.
 
 El desistimiento de un régimen aduanero procederá hasta antes de que se active el mecanismo de selección automatizado y en los casos a que se refiere la fracción III del artículo 120 de esta Ley.
@@ -2071,11 +2166,13 @@ El cambio de régimen aduanero procederá siempre que se paguen las contribucion
 
 ##### ARTICULO 94.
 
-Si por accidente se destruyen mercancías sometidas a alguno de los regímenes temporales de importación o de exportación, depósito fiscal o tránsito, no se exigirá el pago de los impuestos al comercio exterior, ni de las cuotas compensatorias, pero los restos seguirán destinados al régimen inicial, salvo que las autoridades aduaneras autoricen su destrucción o cambio de régimen. Asimismo, las personas que hubieran importado temporalmente mercancías que no puedan retornar al extranjero por haber sufrido algún daño, podrán considerar como retornadas dichas mercancías, siempre que cumplan con los requisitos de control que establezca la Secretaría mediante reglas.
+Cuando las mercancías sometidas a un régimen temporal de importación o exportación, depósito fiscal, tránsito o recinto fiscalizado estratégico, sean destruidas por accidente, no se exigirá el pago de los impuestos al comercio exterior ni de las cuotas compensatorias. Los residuos generados deberán permanecer bajo el régimen inicial, salvo que las autoridades aduaneras autoricen su destrucción o cambio de régimen.
 
-*Párrafo reformado DOF 30-12-1996*
+Asimismo, las personas que hubieran importado temporalmente mercancías que no puedan retornar al extranjero porque sufrieron algún daño irreparable que impida que lleven a cabo su función y que no puedan ser aprovechables, podrán considerarse como retornadas, de conformidad con el procedimiento que se establezca mediante reglas. Para efectos de este párrafo, no podrá considerarse como mercancía dañada aquella que, conforme a su objeto y características, haya concluido el periodo en el que pueda realizar su función.
 
-Los contribuyentes a que se refieren los artículos 85 y 109 de esta Ley, deberán presentar el aviso señalado en el Reglamento, manifestando los desperdicios de las mercancías correspondientes que vayan a ser destruidos.
+Los contribuyentes a que se refiere el artículo 109 de esta Ley, deberán presentar el aviso correspondiente en términos del Reglamento, manifestando los desperdicios de las mercancías correspondientes que vayan a ser destruidos.
+
+*Artículo reformado DOF 30-12-1996, 19-11-2025*
 
 ### Capítulo II · Definitivos de importación y de exportación
 
@@ -2137,9 +2234,15 @@ por DOF 30-12-2002)
 
 Los importadores que realicen operaciones al amparo del procedimiento de revisión en origen calcularán, durante el mes de enero, las contribuciones y cuotas compensatorias que en los términos de este artículo deberán pagar por las importaciones efectuadas durante el ejercicio inmediato anterior, de acuerdo con lo siguiente:
 
-I. Se determinará el margen de error en las importaciones a que tendrá derecho cada importador, dividiendo el monto total de las contribuciones y cuotas compensatorias pagadas por el importador mediante pago espontáneo que se efectúe con posterioridad al despacho de las mercancías durante el ejercicio inmediato anterior, entre el monto que resulte de sumar a dichas contribuciones y cuotas compensatorias el total que por dichos conceptos se declaró en los pedimentos de importación efectuados en el mismo periodo y que no fueron objeto del reconocimiento aduanero, verificación de mercancías en transporte o visitas domiciliarias.
+I. Se determinará el margen de error en las importaciones a que tendrá derecho cada importador, dividiendo el monto total de las contribuciones y cuotas compensatorias pagadas por el importador mediante pago espontáneo que se efectúe con posterioridad al despacho de las mercancías durante el ejercicio inmediato anterior, entre el monto que resulte de sumar a dichas contribuciones y cuotas compensatorias el total que por dichos conceptos se declaró en los pedimentos de importación efectuados en el mismo periodo y que no fueron objeto del reconocimiento aduanero, verificación de mercancías en transporte o cualquier otro tipo de revisión realizada por la autoridad de conformidad con el Código Fiscal de la Federación y la presente Ley.
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:b0a7392cdb6e5782 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+ME = (CE / (CE + CDV)) × 100
+
+<!-- /imagen -->
 
 donde
 
@@ -2153,11 +2256,19 @@ CE
 
 CDV
 
-\= Monto total de contribuciones y cuotas compensatorias declaradas por el importador en los pedimentos que no fueron objeto de reconocimiento aduanero, verificación de mercancías en transporte o visitas domiciliarias, en el ejercicio inmediato anterior.
+\= Monto total de contribuciones y cuotas compensatorias declaradas por el importador en los pedimentos que no fueron objeto de reconocimiento aduanero, verificación de mercancías en transporte o cualquier otro tipo de revisión realizada por la autoridad de conformidad con el Código Fiscal de la Federación y la presente Ley, en el ejercicio inmediato anterior.
 
-II. Se determinará el porcentaje de contribuciones y cuotas compensatorias omitidas, dividiendo el monto total de las contribuciones y cuotas compensatorias omitidas detectadas con motivo del reconocimiento aduanero, verificación de mercancías en transporte o visitas domiciliarias, efectuadas en el ejercicio inmediato anterior, entre el monto que se obtenga de sumar a dichas contribuciones y cuotas compensatorias el total que por dichos conceptos se hubiera declarado en los pedimentos de importación que fueron objeto del reconocimiento aduanero, verificación de mercancías en transporte o visitas domiciliarias.
+*Fracción reformada DOF 19-11-2025*
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+II. Se determinará el porcentaje de contribuciones y cuotas compensatorias omitidas, dividiendo el monto total de las contribuciones y cuotas compensatorias omitidas detectadas con motivo del reconocimiento aduanero, verificación de mercancías en transporte o visitas domiciliarias, efectuadas en el ejercicio inmediato anterior, entre el monto que se obtenga de sumar a dichas contribuciones y cuotas compensatorias el total que por dichos conceptos se hubiera declarado en los pedimentos de importación que fueron objeto del reconocimiento aduanero, verificación de mercancías en transporte o cualquier otro tipo de revisión realizada por la autoridad de conformidad con el Código Fiscal de la Federación y la presente Ley.
+
+<!-- imagen:a4bcc297461345e0 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+PCO = (CO / (CO + CDR)) × 100
+
+<!-- /imagen -->
 
 donde
 
@@ -2167,15 +2278,19 @@ PCO
 
 CO
 
-\= Monto total de las contribuciones y cuotas compensatorias omitidas detectadas con motivo del reconocimiento aduanero, verificación de mercancías en transporte o visitas domiciliarias, en el ejercicio inmediato anterior.
+\= Monto total de las contribuciones y cuotas compensatorias omitidas detectadas con motivo del reconocimiento aduanero, verificación de mercancías en transporte o cualquier otro tipo de revisión realizada por la autoridad de conformidad con el Código Fiscal de la Federación y la presente Ley, en el ejercicio inmediato anterior.
 
 CDR
 
-\= Monto total de contribuciones y cuotas compensatorias declaradas por el importador en los pedimentos que fueron objeto de reconocimiento aduanero, verificación de mercancías en transporte o visitas domiciliarias, en el ejercicio inmediato anterior.
+\= Monto total de contribuciones y cuotas compensatorias declaradas por el importador en los pedimentos que fueron objeto de reconocimiento aduanero, verificación de mercancías en transporte o cualquier otro tipo de revisión realizada por la autoridad de conformidad con el Código Fiscal de la Federación y la presente Ley, en el ejercicio inmediato anterior.
 
 Las cantidades que resulten de realizar las operaciones a que se refieren las fracciones anteriores se expresarán en porcientos.
 
-III. Si el porcentaje obtenido del cálculo de la fracción II es mayor que el margen de error obtenido conforme a la fracción I de este artículo, el porcentaje excedente se aplicará al total de contribuciones y cuotas compensatorias pagadas con motivo de la importación de mercancías efectuadas en el ejercicio inmediato anterior que no fueron objeto del reconocimiento aduanero, verificación de mercancías en transporte o visitas domiciliarias, incluyendo las contribuciones y cuotas compensatorias pagadas espontáneamente.
+*Fracción reformada DOF 19-11-2025*
+
+III. Si el porcentaje obtenido del cálculo de la fracción II es mayor que el margen de error obtenido conforme a la fracción I de este artículo, el porcentaje excedente se aplicará al total de contribuciones y cuotas compensatorias pagadas con motivo de la importación de mercancías efectuadas en el ejercicio inmediato anterior que no fueron objeto del reconocimiento aduanero, verificación de mercancías en transporte o cualquier otro tipo de revisión realizada por la autoridad de conformidad con el Código Fiscal de la Federación y la presente Ley, incluyendo las contribuciones y cuotas compensatorias pagadas espontáneamente.
+
+*Párrafo reformado DOF 19-11-2025*
 
 El resultado será el total de contribuciones y cuotas compensatorias que en los términos de este artículo deberán pagar las empresas a que se refiere el artículo 98 de esta Ley. Es decir si PCO > ME, entonces el monto total por concepto de contribuciones y cuotas compensatorias a pagar por el importador será igual a.
 
@@ -2249,9 +2364,17 @@ VI. Que designen a las empresas transportistas autorizadas para efectuar el tras
 
 *Fracción reformada DOF 25-06-2018*
 
-VII. En su caso, que cumplan con los estándares mínimos de seguridad y demás requisitos que el Servicio de Administración Tributaria establezca mediante reglas.
+VII. Que ninguno de sus socios haya sido condenado por la comisión de delitos que ameriten pena corporal.
 
-*Fracción adicionada DOF 09-12-2013. Reformada DOF 25-06-2018*
+*Fracción adicionada DOF 19-11-2025*
+
+VIII. Que no tengan sanciones administrativas por la importación o exportación de mercancías.
+
+*Fracción adicionada DOF 19-11-2025*
+
+IX. En su caso, que cumplan con los estándares mínimos de seguridad y demás requisitos que el Servicio de Administración Tributaria establezca mediante reglas.
+
+*Fracción adicionada DOF 09-12-2013. Reformada DOF 25-06-2018. Recorrida DOF 19-11-2025*
 
 La inscripción en el registro de empresas certificadas también podrá autorizarse a las personas físicas o morales que intervienen en la cadena logística como prestadores de servicios para la entrada y salida de mercancías del territorio nacional, siempre que cumplan con los requisitos que se señalan en este artículo y los que establezca el Servicio de Administración Tributaria mediante reglas.
 
@@ -2312,6 +2435,10 @@ a) Cuando se dejen de cumplir los requisitos previstos para el otorgamiento de l
 b) Cuando se incumpla con las obligaciones previstas en esta Ley o en la autorización.
 
 c) Cuando incurran en alguna causal de cancelación establecida en esta Ley o en la autorización.
+
+Cuando la cancelación de la autorización a que se refiere el artículo 100-A derive de alguna condena en sentencia definitiva por haber participado en la comisión de delitos fiscales, o por la imposición de sanciones que correspondan a infracciones relacionadas con la entrada y la salida de mercancías del territorio nacional en perjuicio del Fisco Federal; en ningún caso procederá la autorización de una nueva inscripción.
+
+*Párrafo adicionado DOF 19-11-2025*
 
 La autorización podrá ser cancelada a petición de la empresa autorizada, sin que sea necesario llevar a cabo el procedimiento previsto en el artículo 144-A de esta Ley.
 
@@ -2441,33 +2568,37 @@ b) Los menajes de casa de mercancía usada propiedad de residente temporal y res
 
 *Fracción reformada DOF 30-12-1996, 31-12-1998, 01-01-2002, 09-12-2013*
 
-V. Hasta por diez años, en los siguientes casos:
+V. Hasta por cinco años, en los siguientes casos:
 
-*Párrafo reformado DOF 31-12-1998*
-
-a) Contenedores.
-
-b) Aviones, avionetas y helicópteros, destinados a ser utilizados en las líneas aéreas con concesión o permiso para operar en el país, así como aquéllos de transporte público de pasajeros siempre que, en este último caso, proporcionen, en febrero de cada año y en medios electrónicos, la información que señale mediante reglas el Servicio de Administración Tributaria.
-
-*Inciso reformado DOF 09-12-2013*
-
-c) Embarcaciones dedicadas al transporte de pasajeros, de carga y a la pesca comercial, las embarcaciones especiales y los artefactos navales, así como las de recreo y deportivas que sean lanchas, yates o veleros turísticos de más de cuatro y medio metros de eslora, incluyendo los remolques para su transporte, siempre que cumplan con los requisitos que establezca el Reglamento.
+a) Embarcaciones dedicadas al transporte de pasajeros, de carga y a la pesca comercial, así como las de recreo y deportivas que sean lanchas, yates o veleros turísticos de más de cuatro y medio metros de eslora, incluyendo los remolques para su transporte, siempre que cumplan con los requisitos que establezca el Reglamento.
 
 Las lanchas, yates o veleros turísticos a que se refiere este inciso, podrán ser objeto de explotación comercial, siempre que se registren ante una marina turística.
 
-*Inciso reformado DOF 31-12-1998, 01-01-2002*
+b) Las casas rodantes importadas temporalmente por residentes permanentes en el extranjero, siempre y cuando cumplan con los requisitos y condiciones que establezca el Reglamento. Las casas rodantes podrán ser conducidas o transportadas en territorio nacional por el importador, su cónyuge, sus ascendientes, descendientes o hermanos, siempre que sean residentes permanentes en el extranjero o por cualquier otra persona cuando viaje a bordo el importador.
 
-d) Las casas rodantes importadas temporalmente por residentes permanentes en el extranjero, siempre y cuando cumplan con los requisitos y condiciones que establezca el Reglamento. Las casas rodantes podrán ser conducidas o transportadas en territorio nacional por el importador, su cónyuge, sus ascendientes, descendientes o hermanos, siempre que sean residentes permanentes en el extranjero o por cualquier otra persona cuando viaje a bordo el importador.
+Tratándose de las mercancías señaladas en el inciso a), de esta fracción se deberá acreditar que, al momento de solicitar la autorización de prórroga, cuenten con un documento vigente emitido por la autoridad competente, en el que se certifique que cumple con las disposiciones jurídicas nacionales e internacionales para llevar a cabo el servicio para el que está destinada.
 
-*Inciso reformado DOF 30-12-1996, 31-12-1998*
+*Fracción reformada DOF 30-12-1996, 31-12-1998, 01-01-2002, 09-12-2013, 19-11-2025*
 
-e) Locomotoras, carros de ferrocarril y equipo especializado relacionado con la industria ferroviaria que establezca el Servicio de Administración Tributaria mediante reglas.
+VI. Hasta por diez años, en los siguientes casos:
 
-*Inciso reformado DOF 09-12-2013*
+a) Aviones, avionetas y helicópteros, destinados a ser utilizados en las líneas aéreas con concesión o permiso para operar en el país, así como aquéllos de transporte público de pasajeros siempre que, en este último caso, proporcionen, en febrero de cada año y en medios electrónicos, la información que señale mediante reglas el Servicio de Administración Tributaria.
 
-La forma oficial que se utilice para efectuar importaciones temporales de las mercancías señaladas en esta fracción, amparará su permanencia en territorio nacional por el plazo autorizado, así como las entradas y salidas múltiples que efectúen durante dicho plazo. Los plazos a que se refiere esta fracción podrán prorrogarse mediante autorización, cuando existan causas debidamente justificadas.
+b) Contenedores.
 
-*Párrafo adicionado DOF 31-12-1998. Reformado DOF 01-01-2002*
+c) Locomotoras, carros de ferrocarril y equipo especializado relacionado con la industria ferroviaria que establezca el Servicio de Administración Tributaria mediante reglas.
+
+d) Embarcaciones especiales y los artefactos navales.
+
+*Fracción adicionada DOF 19-11-2025*
+
+El pedimento o el documento aduanero que se utilice para efectuar importaciones temporales de las mercancías señaladas en las fracciones V y VI, amparará su permanencia en territorio nacional por el plazo autorizado, así como las entradas y salidas múltiples que efectúen durante dicho plazo. Los plazos a que se refieren dichas fracciones podrán prorrogarse hasta por un plazo igual mediante autorización de las autoridades aduaneras, cuando existan causas debidamente justificadas.
+
+*Párrafo adicionado DOF 19-11-2025*
+
+Para los efectos de este artículo, se establecerán mediante reglas, los requisitos y condiciones para el ingreso de la mercancía que se destinará al régimen de importación temporal, los relativos a las prórrogas solicitadas, así como las mercancías que no podrán ser objeto de este régimen.
+
+*Párrafo adicionado DOF 19-11-2025*
 
 Se podrá permitir la importación temporal de mercancías destinadas al mantenimiento y reparación de los bienes importados temporalmente conforme a este artículo, siempre que se incorporen a los mismos y no sean para automóviles o camiones, de conformidad con lo que establezca el Reglamento.
 
@@ -2481,7 +2612,9 @@ Las mercancías que hubieran sido importadas temporalmente de conformidad con es
 
 ##### ARTICULO 107.
 
-Tratándose de las importaciones temporales a que se refieren los incisos a), b) y d) de la fracción II, la fracción III, el inciso b) de la fracción IV y los incisos a), b), c) y e) de la fracción V del artículo 106 de esta Ley, en el pedimento se señalará la finalidad a la que se destinarán las mercancías y, en su caso, el lugar en donde cumplirán la citada finalidad y se mantendrán las propias mercancías.
+Tratándose de las importaciones temporales a que se refieren los incisos a), b) y d) de la fracción II, la fracción III, el inciso b) de la fracción IV, el inciso a) de la fracción V y los incisos a), b), c) y d) de la fracción VI del artículo 106 de esta Ley, en el pedimento se señalará la finalidad a la que se destinarán las mercancías y, en su caso, el lugar en donde cumplirán la citada finalidad y se mantendrán las propias mercancías.
+
+*Párrafo reformado DOF 19-11-2025*
 
 El Servicio de Administración Tributaria podrá, mediante reglas, determinar los casos en que no se requerirá pedimento para la importación temporal de mercancías ni para su retorno, y establecerá en las mismas la forma oficial que deberá presentarse.
 
@@ -2537,9 +2670,13 @@ En los casos en que residentes en el país les enajenen productos a las maquilad
 
 Las mercancías que hubieran sido importadas temporalmente de conformidad con este artículo deberán retornar al extranjero o destinarse a otro régimen aduanero en los plazos previstos. En caso contrario, se entenderá que las mismas se encuentran ilegalmente en el país, por haber concluido el régimen de importación temporal al que fueron destinadas.
 
-Los petrolíferos son mercancías que no podrán ser objeto de este régimen.
+Cuando se notifique la cancelación de un programa, la empresa deberá cambiar al régimen de importación definitiva o retornar en los términos de Ley, las mercancías importadas temporalmente al amparo de su programa, en un plazo que no exceda de sesenta días naturales contados a partir de la fecha en que le sea notificada dicha cancelación.
 
-*Párrafo adicionado DOF 01-06-2018*
+*Párrafo adicionado DOF 19-11-2025*
+
+Los petrolíferos son mercancías que no podrán ser objeto de este régimen, así como las que se determinen mediante reglas.
+
+*Párrafo adicionado DOF 01-06-2018. Reformado DOF 19-11-2025*
 
 *Artículo reformado DOF 31-12-1998*
 
@@ -2588,6 +2725,10 @@ Cuando la empresa que recibe las mercancías presente conjuntamente con el pedim
 *Párrafo adicionado DOF 31-12-2000. Reformado DOF 09-04-2012*
 
 Los procesos de transformación, elaboración o reparación de las mercancías podrán llevarse a cabo por persona distinta de las señaladas en el primer párrafo de este artículo, cuando cumplan con las condiciones de control que establezca el Reglamento.
+
+Para los efectos del presente artículo, quienes intervengan en la operación deberán solicitar, proporcionar y conservar, la información y documentación establecida en el artículo 59, fracción V de esta Ley, desde que la mercancía se destinó al régimen de importación temporal y hasta su transferencia, incluyendo toda aquella información o documentación con la que se acredite el proceso productivo al que se sometió la mercancía transferida, conforme a lo dispuesto en las reglas.
+
+*Párrafo adicionado DOF 19-11-2025*
 
 #### Sección Segunda · Exportaciones temporales
 
@@ -2683,7 +2824,9 @@ Las mermas y los desperdicios no gozarán de estímulos fiscales.
 
 El régimen de depósito fiscal consiste en el almacenamiento de mercancías de procedencia extranjera o nacional en almacenes generales de depósito que puedan prestar este servicio en los términos de la Ley General de Organizaciones y Actividades Auxiliares del Crédito y además sean autorizados para ello, por las autoridades aduaneras. El régimen de depósito fiscal se efectúa una vez determinados los impuestos al comercio exterior y, en su caso, las cuotas compensatorias.
 
-Los almacenes generales de depósito que cuenten con la autorización a que se refiere el párrafo anterior, deberán cumplir en cada local en que mantengan las mercancías en depósito fiscal, con los siguientes requisitos:
+Los almacenes generales de depósito que cuenten con la autorización a que se refiere el párrafo anterior, deberán cumplir con las obligaciones que se señalen mediante reglas. Adicionalmente, en cada local en que mantengan las mercancías en depósito fiscal, se deberá cumplir con los siguientes requisitos:
+
+*Párrafo reformado DOF 19-11-2025*
 
 I. Deberán destinar, dentro del almacén, instalaciones que reúnan las especificaciones que señale el Servicio de Administración Tributaria para mantener aisladas las mercancías destinadas al régimen de depósito fiscal, de las mercancías nacionales o extranjeras que se encuentren en dicho almacén.
 
@@ -2691,19 +2834,43 @@ II. Deberán contar con equipo de cómputo y de transmisión de datos que permit
 
 El incumplimiento a lo dispuesto en las fracciones I y II de este artículo dará lugar a que el Servicio de Administración Tributaria, previa audiencia, suspenda temporalmente la autorización al local de que se trate, hasta que se cumplan los requisitos que correspondan. En caso de reincidencia, el Servicio de Administración Tributaria cancelará la autorización a que se refiere este artículo.
 
+Las mercancías destinadas al régimen de depósito fiscal, deberán arribar al almacén general de depósito dentro del plazo máximo de veinte días naturales, contados a partir de la fecha en que se transmita el aviso de conclusión del despacho aduanero.
+
+*Párrafo adicionado DOF 19-11-2025*
+
+Los únicos supuestos en los que se podrá justificar el no arribo de las mercancías al almacén general de depósito en el plazo a que se refiere el párrafo anterior, será por caso fortuito o fuerza mayor debidamente acreditados. Para tal efecto, se deberá dar aviso a las autoridades aduaneras de conformidad con lo establecido en las reglas emitidas por el Servicio de Administración Tributaria.
+
+*Párrafo adicionado DOF 19-11-2025*
+
+El cambio de régimen aduanero o la transferencia de las mercancías destinadas al régimen aduanero de depósito fiscal, únicamente procederá cuando la mercancía efectivamente haya arribado al almacén general de depósito en el plazo establecido para ello.
+
+*Párrafo adicionado DOF 19-11-2025*
+
 Para destinar las mercancías al régimen de depósito fiscal será necesario cumplir en la aduana de despacho con las regulaciones y restricciones no arancelarias aplicables a este régimen, así como acompañar el pedimento con la carta de cupo. Dicha carta se expedirá por el almacén general de depósito o por el titular del local destinado a exposiciones internacionales a que se refiere la fracción III del artículo 121 de esta Ley, según corresponda, y en ella se consignarán los datos del importador, exportador, agente aduanal o agencia aduanal, que promoverá el despacho.
 
-Se entenderá que las mercancías se encuentran bajo la custodia, conservación y responsabilidad del almacén general de depósito en el que quedarán almacenadas bajo el régimen de depósito fiscal, desde el momento en que éste expida la carta de cupo mediante la cual acepta almacenar la mercancía, debiendo transmitir la carta de cupo mediante su sistema electrónico al del Servicio de Administración Tributaria, informando los datos del importador, exportador, agente aduanal o agencia aduanal, que promoverá el despacho.
+Se entenderá que las mercancías se encuentran bajo la custodia, conservación y responsabilidad del almacén general de depósito en el que quedarán almacenadas bajo el régimen de depósito fiscal, desde el momento en que éste expida la carta de cupo mediante la cual acepta almacenar la mercancía, debiendo transmitir la carta de cupo mediante su sistema electrónico al del Servicio de Administración Tributaria, informando los datos del importador, exportador o agente aduanal o agencia aduanal que promoverá el despacho, la información de las mercancías que se destinan al régimen y la fecha estimada de llegada de las mismas al almacén general de depósito.
+
+*Párrafo reformado DOF 19-11-2025*
 
 Las mercancías que estén en depósito fiscal, siempre que no se altere o modifique su naturaleza o las bases gravables para fines aduaneros, podrán ser motivo de actos de conservación, exhibición, colocación de signos de identificación comercial, empaquetado, examen, demostración y toma de muestras. En este último caso, se pagarán las contribuciones y cuotas compensatorias que correspondan a las muestras.
 
-El almacén general de depósito o el titular del local destinado a exposiciones internacionales que haya expedido la carta de cupo, informará al Servicio de Administración Tributaria dentro del plazo de veinte días naturales siguientes al de la expedición de dicha carta, los sobrantes o faltantes de las mercancías manifestadas en el pedimento respecto de las efectivamente recibidas en sus instalaciones procedentes de la aduana del despacho. En caso de que dichas mercancías no arriben en el plazo señalado, se deberá informar a más tardar al día siguiente en que venza el mismo. De no rendir dicho aviso se entenderá que recibió de conformidad las mercancías descritas en el pedimento respectivo.
+Cuando las mercancías no arriben al almacén general de depósito en el plazo establecido en este artículo, o bien, no se acredite el caso fortuito o de fuerza mayor, se deberá efectuar el cambio de régimen aduanero al de importación definitiva, realizar el pago de las contribuciones y de las cuotas compensatorias que correspondan, así como, en su caso, cumplir con las regulaciones y restricciones no arancelarias.
+
+*Párrafo adicionado DOF 19-11-2025*
+
+El almacén general de depósito o el titular del local destinado a exposiciones internacionales que haya expedido la carta de cupo, informará al Servicio de Administración Tributaria dentro de las veinticuatro horas siguientes al arribo de las mercancías, los sobrantes o faltantes de las mercancías manifestadas en el pedimento respecto de las efectivamente recibidas en sus instalaciones procedentes de la aduana del despacho. De no rendir dichos avisos se entenderá que recibió de conformidad las mercancías descritas en el pedimento respectivo.
+
+*Párrafo reformado DOF 19-11-2025*
 
 Las personas físicas o morales residentes en el extranjero, podrán promover el régimen de depósito fiscal por conducto de agente aduanal o agencia aduanal, conforme a los requisitos de llenado del pedimento que establezca el Servicio de Administración Tributaria mediante reglas.
 
 En caso de cancelación de la carta de cupo, ésta deberá realizarse por el almacén general de depósito o por el titular del local destinado a exposiciones internacionales que la hubiera expedido, mismo que deberá de comunicarlo a la autoridad aduanera dentro de los cinco días siguientes al de su cancelación.
 
 A partir de la fecha en que las mercancías nacionales queden en depósito fiscal para su exportación, se entenderán exportadas definitivamente.
+
+Los almacenes generales de depósito o los titulares de los locales destinados a exposiciones internacionales a que se refiere la fracción III del artículo 121 de esta Ley, no podrán emitir cartas de cupo en caso de incumplir con lo establecido en esta Ley, en su Reglamento y en las reglas emitidas por el Servicio de Administración Tributaria.
+
+*Párrafo adicionado DOF 19-11-2025*
 
 *Artículo reformado DOF 30-12-1996, 01-01-2002, 09-12-2013, 25-06-2018*
 
@@ -2879,6 +3046,10 @@ e) Efectuar el traslado de las mercancías utilizando los servicios de las empre
 
 El tránsito interno para el retorno de mercancías importadas temporalmente en programas de maquila o de exportación, se efectuará de conformidad con el procedimiento que establezca el Servicio de Administración Tributaria mediante reglas.
 
+El tránsito interno de mercancías por territorio nacional procederá conforme a lo dispuesto en esta Ley y bajo las condiciones que señale el Servicio de Administración Tributaria mediante reglas.
+
+*Párrafo adicionado DOF 19-11-2025*
+
 *Artículo reformado DOF 31-12-1998, 01-01-2002, 09-12-2013*
 
 ##### ARTICULO 128.
@@ -2908,6 +3079,18 @@ II. El agente aduanal o la agencia aduanal en los casos siguientes:
 a) Cuando señale en el pedimento el nombre, domicilio fiscal o la clave del registro federal de contribuyentes de alguna persona que no hubiere solicitado la operación, o cuando estos datos resulten falsos o inexistentes.
 
 b) Cuando no pueda ser localizado en el domicilio que señaló para oír y recibir notificaciones.
+
+c) Cuando determine provisionalmente las contribuciones, sin aplicar la tasa máxima señalada en la tarifa de la Ley de los Impuestos Generales de Importación y de Exportación, y la que corresponda tratándose de las demás contribuciones o cuotas compensatorias, conforme a lo dispuesto en las disposiciones jurídicas aplicables.
+
+*Inciso adicionado DOF 19-11-2025*
+
+d) Cuando formule el pedimento para destinar al régimen de tránsito interno mercancías que no están permitidas para destinarse a dicho régimen, conforme a las disposiciones jurídicas aplicables.
+
+*Inciso adicionado DOF 19-11-2025*
+
+e) Cuando no declare la fracción arancelaria o número de identificación comercial de la mercancía o la declare de manera incorrecta.
+
+*Inciso adicionado DOF 19-11-2025*
 
 La empresa transportista inscrita en el registro que establezca el Reglamento que realice el traslado de las mercancías, será responsable solidaria ante el Fisco Federal del pago de las contribuciones y cuotas compensatorias omitidas, de sus accesorios y de las infracciones que se cometan durante el traslado de las mercancías. El registro de la empresa será cancelado por el Servicio de Administración Tributaria, procediendo a la suspensión provisional del registro hasta en tanto no exista una resolución firme que determine dicha cancelación, cuando con motivo del ejercicio de las facultades de comprobación, las autoridades aduaneras detecten cualquier maniobra tendiente a eludir el cumplimiento de las obligaciones fiscales, de conformidad con lo señalado en el artículo 144-A de la presente Ley.
 
@@ -2967,9 +3150,9 @@ La persona física o moral que efectúe el tránsito internacional de mercancía
 
 Serán responsables solidarios ante el Fisco Federal del pago de las contribuciones y cuotas compensatorias omitidas, de sus accesorios y de las infracciones que se cometan durante el traslado de las mercancías, cualesquiera de las siguientes personas:
 
-I. El agente aduanal o la agencia aduanal, cuando acepte expresamente dicha responsabilidad.
+I. El agente aduanal o la agencia aduanal.
 
-*Fracción reformada DOF 25-06-2018*
+*Fracción reformada DOF 25-06-2018, 19-11-2025*
 
 II. La empresa transportista inscrita en el registro que establezca el Reglamento cuando realice el traslado de las mercancías. Dicho registro podrá ser cancelado por el Servicio de Administración Tributaria, cuando con motivo del ejercicio de las facultades de comprobación, las autoridades aduaneras detecten cualquier maniobra tendiente a eludir el cumplimiento de las obligaciones fiscales.
 
@@ -3013,9 +3196,9 @@ Podrán introducirse al país a través del régimen previsto en este artículo,
 
 *Párrafo reformado DOF 31-12-2000*
 
-Los petrolíferos son mercancías que no podrán ser objeto de este régimen.
+Los petrolíferos son mercancías que no podrán ser objeto de este régimen, así como las que se determinen mediante reglas.
 
-*Párrafo adicionado DOF 01-06-2018*
+*Párrafo adicionado DOF 01-06-2018. Reformado DOF 19-11-2025*
 
 ### Capítulo VII · Recinto Fiscalizado Estratégico
 
@@ -3023,7 +3206,9 @@ Los petrolíferos son mercancías que no podrán ser objeto de este régimen.
 
 ##### ARTICULO 135-A.
 
-Las personas que tengan el uso o goce de inmuebles ubicados dentro del recinto fiscalizado estratégico habilitado en los términos del artículo 14-D de esta Ley, podrán solicitar la autorización para destinar mercancías al régimen de recinto fiscalizado estratégico. No podrán obtener la autorización a que se refiere este artículo, las personas que cuenten con la autorización para administrar el recinto fiscalizado estratégico.
+Las personas que tengan el uso o goce de inmuebles ubicados dentro del recinto fiscalizado estratégico habilitado en los términos del artículo 14-D de esta Ley, podrán solicitar la autorización para destinar mercancías al régimen de recinto fiscalizado estratégico. No podrán obtener la autorización a que se refiere este artículo, las personas que cuenten con la autorización para administrar el recinto fiscalizado estratégico, ni las que tengan vinculación con éste en términos del artículo 68 de esta Ley.
+
+*Párrafo reformado DOF 19-11-2025*
 
 También podrán obtener la autorización a que se refiere este artículo, las personas que cuenten con la concesión o la autorización para prestar los servicios de manejo, almacenaje y custodia de mercancías de comercio exterior. El Servicio de Administración Tributaria señalará en la autorización respectiva las medidas de control para distinguir las mercancías sujetas a este régimen, de las que se encuentren en depósito ante la aduana.
 
@@ -3035,6 +3220,10 @@ La autorización se podrá otorgar hasta por un plazo de veinte años, el cual p
 
 Las personas que obtengan la autorización a que se refiere este artículo, deberán adoptar las medidas necesarias y cumplir con los lineamientos que determine el Servicio de Administración Tributaria mediante reglas, para el control, vigilancia y seguridad del recinto fiscalizado y de las mercancías de comercio exterior y deberán contar con los sistemas que permitan el enlace y la transmisión automatizada de la información relativa a las mercancías. La transmisión de la información se deberá efectuar en los términos que señale el Servicio de Administración Tributaria mediante reglas.
 
+Las personas que obtengan la autorización a que se refiere este artículo para destinar mercancías en un recinto fiscalizado estratégico que no sea colindante con un recinto fiscal o fiscalizado, deberán efectuar el traslado de las mercancías que se destinen al régimen de recinto fiscalizado estratégico o cuando se desistan del mismo, utilizando los servicios de las empresas inscritas en el registro de empresas transportistas que disponga el Reglamento.
+
+*Párrafo adicionado DOF 19-11-2025*
+
 Quienes obtengan la autorización a que se refiere este artículo, deberán cumplir con las obligaciones y tendrán las mismas responsabilidades que las previstas en los artículos 15, 26 y demás relativos de esta Ley para quienes cuenten con autorización o concesión para el manejo, almacenaje y custodia de mercancías en depósito ante la aduana. El Servicio de Administración Tributaria mediante reglas podrá otorgar las facilidades necesarias.
 
 El Servicio de Administración Tributaria cancelará la autorización a que se refiere este artículo conforme al procedimiento previsto en el artículo 144-A de esta Ley, a quienes dejen de cumplir los requisitos previstos para el otorgamiento de la autorización, incumplan con las obligaciones previstas en esta Ley o la autorización o incurran en alguna causal de cancelación establecida en esta Ley o en la autorización.
@@ -3045,9 +3234,9 @@ El Servicio de Administración Tributaria cancelará la autorización a que se r
 
 El régimen de recinto fiscalizado estratégico consiste en la introducción, por tiempo limitado, de mercancías extranjeras, nacionales o nacionalizadas, a los recintos fiscalizados estratégicos, para ser objeto de manejo, almacenaje, custodia, exhibición, venta, distribución, elaboración, transformación o reparación y se sujetará a lo siguiente:
 
-I. No se pagarán los impuestos al comercio exterior, salvo tratándose de mercancías extranjeras, en los casos previstos en el artículo 63-A de esta Ley.
+I. No se pagarán los impuestos al comercio exterior, salvo tratándose de mercancías extranjeras en los casos previstos en el artículo 63-A de esta Ley o cuando se introduzcan con la declaración de ser objeto de elaboración, transformación o reparación.
 
-*Fracción reformada DOF 25-06-2018*
+*Fracción reformada DOF 25-06-2018, 19-11-2025*
 
 II. Estarán sujetas al cumplimiento de las regulaciones y restricciones no arancelarias que señale la Secretaría de Economía y que se expidan en términos de la Ley de Comercio Exterior.
 
@@ -3059,15 +3248,27 @@ III. Las mermas resultantes de los procesos de elaboración, transformación o r
 
 IV. Los desperdicios no retornados no causarán contribuciones siempre que se demuestre que han sido destruidos cumpliendo con las disposiciones de control que para tales efectos establezca el Servicio de Administración Tributaria mediante reglas.
 
-Para destinar las mercancías al régimen de recinto fiscalizado estratégico, se deberá tramitar el pedimento respectivo o efectuar el registro a través de medios electrónicos que señale el Servicio de Administración Tributaria mediante reglas, determinando las contribuciones y, en su caso, las cuotas compensatorias que correspondan.
+V. Presentar el pedimento y la mercancía ante la aduana de salida, en términos del artículo 43 de esta Ley.
 
-*Párrafo reformado DOF 25-06-2018*
+*Fracción adicionada DOF 19-11-2025*
+
+VI. Acreditar mediante documentación técnica y contable, que las mercancías introducidas bajo el presente régimen fueron efectivamente objeto de los procesos de elaboración, transformación o reparación declarados en términos de las reglas que se emitan.
+
+*Fracción adicionada DOF 19-11-2025*
+
+Para destinar las mercancías al régimen de recinto fiscalizado estratégico, se deberá tramitar el pedimento respectivo o efectuar el registro a través de medios electrónicos que señale el Servicio de Administración Tributaria mediante reglas, determinando las contribuciones y, en su caso, las cuotas compensatorias que correspondan. El despacho de las mercancías que se destinen al régimen de recinto fiscalizado estratégico, así como la conclusión del mismo y el retiro de las mercancías del recinto para destinarse conforme a lo establecido en el artículo 135-D de esta Ley y demás disposiciones aplicables, se deberá realizar por conducto de agente aduanal o agencia aduanal que cuenten con inscripción vigente en el registro de empresas certificadas en términos del artículo 100-A de esta Ley.
+
+*Párrafo reformado DOF 25-06-2018, 19-11-2025*
 
 A partir de la fecha en que las mercancías nacionales o nacionalizadas queden bajo este régimen, se entenderán exportadas definitivamente.
 
-Los petrolíferos son mercancías que no podrán ser objeto de este régimen.
+En el caso de mercancías de comercio exterior que se introduzcan para ser objeto de elaboración, transformación o reparación y no se compruebe el destino declarado, se considerará que se omitieron las contribuciones correspondientes.
 
-*Párrafo adicionado DOF 01-06-2018*
+*Párrafo adicionado DOF 19-11-2025*
+
+Los petrolíferos son mercancías que no podrán ser objeto de este régimen, así como las que se determinen mediante reglas.
+
+*Párrafo adicionado DOF 01-06-2018. Reformado DOF 19-11-2025*
 
 *Artículo adicionado DOF 30-12-2002*
 
@@ -3207,9 +3408,9 @@ La internación al resto del territorio nacional de los vehículos importados al
 
 ##### ARTICULO 137 bis 8.
 
-A partir del año 2009, la importación de autos usados a las franjas y regiones fronterizas a que se refieren los artículos anteriores, se realizará de conformidad con lo establecido en el apéndice 300-A.2 del Tratado de Libre Comercio de América del Norte.
+(Derogado).
 
-*Artículo adicionado DOF 25-06-2002*
+*Artículo adicionado DOF 25-06-2002. Derogado DOF 19-11-2025*
 
 ##### ARTICULO 137 bis 9.
 
@@ -3321,6 +3522,10 @@ XI. Verificar en forma exclusiva durante su transporte, la legal importación o 
 
 XII. Corregir y determinar el valor en aduana de las mercancías declarado en el pedimento, u otro documento que para tales efectos autorice la Secretaría, utilizando el método de valoración correspondiente en los términos de la Sección Primera del Capítulo III del Título Tercero de esta Ley, cuando el importador no determine correctamente el valor en términos de la sección mencionada, o cuando no hubiera proporcionado, previo requerimiento, los elementos que haya tomado en consideración para determinar dicho valor, o lo hubiera determinado con base en documentación o información falsa o inexacta.
 
+Cuando el valor declarado en el pedimento sea inferior al valor de transacción de mercancías idénticas o similares determinado conforme a los artículos 72 y 73 de esta Ley, las autoridades aduaneras iniciarán de oficio el ejercicio de las facultades de comprobación.
+
+*Párrafo adicionado DOF 23-10-2026*
+
 *Fracción reformada DOF 30-12-1996*
 
 XIII. Establecer precios estimados para mercancías que se importen y retenerlas hasta que se presente la garantía a que se refiere el artículo 36-A, fracción I, inciso e) de esta Ley.
@@ -3328,6 +3533,10 @@ XIII. Establecer precios estimados para mercancías que se importen y retenerlas
 *Fracción reformada DOF 31-12-1998, 09-12-2013*
 
 XIV. Establecer la naturaleza, características, clasificación arancelaria y clasificación de número de identificación comercial, origen y valor de las mercancías de importación y exportación.
+
+Para ejercer las facultades a que se refiere el párrafo anterior, podrá solicitar el dictamen que requiera al agente aduanal, a la agencia aduanal, a la autoridad especializada en la materia según la mercancía de que se trate o a cualquier otro perito.
+
+*Párrafo adicionado DOF 19-11-2025*
 
 *Fracción reformada DOF 09-12-2013, 25-06-2018, 01-07-2020*
 
@@ -3337,23 +3546,25 @@ XV. Determinar las contribuciones y aprovechamientos omitidos por los contribuye
 
 XVI. Comprobar la comisión de infracciones e imponer las sanciones que correspondan.
 
-XVII. Exigir el pago de las cuotas compensatorias y aplicar el procedimiento administrativo de ejecución para hacer efectivas dichas cuotas, los impuestos al comercio exterior y los derechos causados.
+XVII. Exigir el pago de las cuotas compensatorias y aplicar el procedimiento administrativo de ejecución para hacer efectivas dichas cuotas, y las contribuciones que se causen.
 
-XVIII. Custodiar y transferir al Servicio de Administración y Enajenación de Bienes las mercancías que hayan pasado a ser propiedad del Fisco Federal, o de las que pueda disponer legalmente. Tratándose de las mercancías que no puedan ser transferidas al Servicio de Administración y Enajenación de Bienes, el Servicio de Administración Tributaria mantendrá la custodia de las mismas, y podrá proceder a la asignación, donación o destrucción de las mismas en términos de las disposiciones aplicables.
+*Fracción reformada DOF 19-11-2025*
 
-*Fracción reformada DOF 31-12-1998, 09-12-2013*
+XVIII. Custodiar y transferir a la autoridad competente para administrar y dar destino a las mercancías de conformidad con la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, las mercancías que hayan pasado a ser propiedad del Fisco Federal, o de las que pueda disponer legalmente. Tratándose de las mercancías que no puedan ser transferidas a la autoridad competente para administrar y dar destino a dichas mercancías de conformidad con la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, la autoridad aduanera mantendrá la custodia de las mismas, y podrá proceder a la asignación, donación o destrucción de las mismas en términos de las disposiciones aplicables.
+
+*Fracción reformada DOF 31-12-1998, 09-12-2013, 19-11-2025*
 
 XIX. Dictar, en caso fortuito o fuerza mayor, naufragio, o cualquiera otra causa que impida el cumplimiento de alguna de las prevenciones de esta Ley, las medidas administrativas que se requieran para subsanar la situación.
 
 XX. Establecer marbetes o sellos especiales para las mercancías o sus envases, destinados a la franja o región fronteriza, que determine la propia Secretaría, siempre que hayan sido gravados con un impuesto general de importación inferior al del resto del país, así como establecer sellos con el objeto de determinar el origen de las mercancías.
 
-XXI. Otorgar, inhabilitar, suspender, cancelar y extinguir las patentes de los agentes aduanales.
+XXI. Otorgar, inhabilitar, suspender, cancelar y extinguir las patentes de los agentes aduanales, previa determinación del Consejo a que se refiere el artículo 159 bis de esta Ley.
 
-*Fracción reformada DOF 25-06-2018*
+*Fracción reformada DOF 25-06-2018, 19-11-2025*
 
-XXII. Otorgar, inhabilitar y cancelar las autorizaciones de las agencias aduanales.
+XXII. Otorgar, inhabilitar y cancelar las autorizaciones de las agencias aduanales, previa determinación del Consejo a que se refiere el artículo 159 bis de esta Ley.
 
-*Fracción derogada DOF 09-12-2013. Adicionada DOF 25-06-2018*
+*Fracción derogada DOF 09-12-2013. Adicionada DOF 25-06-2018. Reformada DOF 19-11-2025*
 
 XXIII. Expedir, previa opinión de la Secretaría de Economía, reglas para la aplicación de las disposiciones en materia aduanera de los tratados o acuerdos internacionales de los que México sea parte.
 
@@ -3369,7 +3580,9 @@ XXVI. Dar a conocer la información contenida en los pedimentos, a las Cámaras 
 
 *Fracción reformada DOF 30-12-2002*
 
-XXVII. Establecer, para efectos de la información que deben manifestar los importadores o exportadores en el pedimento que corresponda, unidades de medida diferentes a las señaladas en las leyes de los impuestos generales de importación y exportación.
+XXVII. Establecer, para efectos de la información que deben manifestar los importadores o exportadores en el pedimento que corresponda, unidades de medida diferentes a las señaladas en la Ley de los Impuestos Generales de Importación y de Exportación.
+
+*Fracción reformada DOF 19-11-2025*
 
 XXVIII. Suspender la libre circulación de las mercancías de procedencia extranjera dentro del recinto fiscal, una vez activado el mecanismo de selección automatizado, previa resolución que emita la autoridad administrativa o judicial competente en materia de propiedad intelectual, y ponerla de inmediato a su disposición en el lugar que las citadas autoridades señalen.
 
@@ -3419,11 +3632,15 @@ XXXIX. Las demás que sean necesarias para cumplir con las facultades a que se r
 
 *Fracción adicionada DOF 09-12-2013. Reformada y recorrida DOF 25-06-2018*
 
+Para el ejercicio de las facultades a que refiere este artículo, las autoridades aduaneras podrán apoyarse de los sistemas, equipos tecnológicos, equipos de videograbación, o cualquier otro medio o servicio con que se cuente.
+
+*Párrafo adicionado DOF 19-11-2025*
+
 ##### ARTICULO 144-A.
 
-El Servicio de Administración Tributaria podrá revocar las concesiones o cancelar las autorizaciones otorgadas en los términos de esta Ley, por cualquiera de las siguientes causas:
+Las autoridades aduaneras podrán revocar las concesiones o cancelar las autorizaciones otorgadas en los términos de esta Ley, por cualquiera de las siguientes causas:
 
-*Párrafo reformado DOF 30-12-2002*
+*Párrafo reformado DOF 30-12-2002, 19-11-2025*
 
 I. Cuando el titular no cubra o entere las contribuciones o aprovechamientos correspondientes, no esté al corriente en el cumplimiento de sus obligaciones fiscales o no otorgue la garantía a que esté obligado.
 
@@ -3442,6 +3659,32 @@ V. Cuando sin causa justificada se dejen de prestar los servicios concesionados 
 VI. Las demás que establezca esta Ley y las que se señalen en la concesión o autorización.
 
 *Fracción recorrida DOF 25-06-2018*
+
+VII. Cuando los concesionarios o autorizados, sus socios o accionistas, según corresponda, cuenten con créditos fiscales determinados, firmes, que no se encuentren pagados o garantizados en alguna de las formas permitidas por el Código Fiscal de la Federación.
+
+*Fracción adicionada DOF 19-11-2025*
+
+VIII. Cuando los concesionarios o autorizados, sus socios o accionistas, según corresponda, se encuentren en los listados de contribuyentes publicados por el Servicio de Administración Tributaria a que se refieren los artículos:
+
+a) 69 del Código Fiscal de la Federación, con excepción de la fracción VI;
+
+b) 69-B, cuarto párrafo del Código Fiscal de la Federación, o
+
+c) 69-B Bis, noveno párrafo del Código Fiscal de la Federación.
+
+*Fracción adicionada DOF 19-11-2025*
+
+IX. Cuando los concesionarios o autorizados, sus socios o accionistas, según corresponda, tengan suspendido o cancelado su certificado de sello digital vigente o no cuenten con los mismos, o se ubiquen en alguno de los supuestos señalados en los artículos 17-H o 17-H Bis del Código Fiscal de la Federación.
+
+*Fracción adicionada DOF 19-11-2025*
+
+X. Cuando los concesionarios o autorizados, sus socios o accionistas, según corresponda, se encuentren como no localizados en su domicilio fiscal o el estatus de este sea inexistente.
+
+*Fracción adicionada DOF 19-11-2025*
+
+XI. Cuando acredite que los concesionarios o autorizados cometieron alguna irregularidad inherente a su autorización o concesión, o a las disposiciones jurídicas aplicables en materia fiscal, aduanera y de comercio exterior.
+
+*Fracción adicionada DOF 19-11-2025*
 
 Para tales efectos, la autoridad aduanera emitirá una resolución en la que determine el inicio del procedimiento, señalando las causas que lo motivan, ordene la suspensión de operaciones del concesionario o de la persona autorizada y le otorgue un plazo de diez días para ofrecer las pruebas y alegatos que a su derecho convengan. Las autoridades aduaneras deberán dictar la resolución que corresponda en un plazo que no excederá de cuatro meses a partir de la notificación del inicio del procedimiento. Transcurrido dicho plazo sin que se notifique la resolución, el interesado podrá considerar que la autoridad aduanera puso fin a dicho procedimiento resolviendo en el sentido de revocar la concesión o cancelar la autorización y podrá interponer los medios de defensa en cualquier tiempo posterior a dicho plazo o esperar a que se dicte la resolución.
 
@@ -3487,9 +3730,13 @@ Cuando las autoridades practiquen auditorías en materia de comercio exterior, d
 
 ##### ARTICULO 145.
 
-El Servicio de Administración Tributaria contará con un Consejo Asesor quien emitirá su postura respecto a la determinación de las políticas, procedimientos y criterios en materia de destino de las mercancías provenientes de comercio exterior que pasen a propiedad del Fisco Federal y de las que se pueda disponer, que no sean transferibles al Servicio de Administración y Enajenación de Bienes, en términos de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público.
+El Servicio de Administración Tributaria y la Agencia Nacional de Aduanas de México contarán con un Consejo Asesor, respectivamente, quien emitirá su postura respecto a la determinación de las políticas, procedimientos y criterios en materia de destino de las mercancías provenientes de comercio exterior que pasen a propiedad del Fisco Federal y de las que se pueda disponer, que no sean transferibles a la autoridad competente para administrar y dar destino a dichas mercancías de conformidad con la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, en términos de dicha Ley.
 
-El Consejo Asesor tendrá funciones sólo de asesoría y opinión; estará integrado cuando menos por un representante de cada una de las unidades administrativas centrales del Servicio de Administración Tributaria con facultades vinculadas al embargo precautorio y destino de mercancías, y contará con representación de instituciones filantrópicas y del sector privado, interesados en la producción y comercialización de mercancías idénticas o similares a aquéllas. La integración, operación y funcionamiento del Consejo Asesor será conforme a lo establecido en el Reglamento.
+*Párrafo reformado DOF 19-11-2025*
+
+El Consejo Asesor de cada órgano desconcentrado tendrá funciones sólo de asesoría y opinión; estará integrado cuando menos por un representante de cada una de las unidades administrativas centrales o su equivalente del Servicio de Administración Tributaria y de la Agencia Nacional de Aduanas de México, respectivamente, con facultades vinculadas al embargo precautorio y destino de mercancías, y contará con representación de instituciones filantrópicas y del sector privado, interesados en la producción y comercialización de mercancías idénticas o similares a aquéllas. La integración, operación y funcionamiento del Consejo Asesor será conforme a lo establecido en el Reglamento.
+
+*Párrafo reformado DOF 19-11-2025*
 
 La autoridad aduanera al señalar el destino a las mercancías de comercio exterior no transferibles, observará lo siguiente:
 
@@ -3499,17 +3746,17 @@ II. Para proceder a la asignación o donación de las mercancías, deberá conta
 
 III. En caso de que la mercancía se dictamine como no apta, conforme a la fracción anterior, o sea manifiesto su estado de descomposición que impida su uso o aprovechamiento, se procederá a su destrucción.
 
-El Servicio de Administración Tributaria podrá asignar las mercancías a que se refiere este artículo para su uso, o bien para otras dependencias y entidades paraestatales de la Administración Pública Federal, empresas productivas del Estado, entidades federativas, municipios y demarcaciones territoriales de la Ciudad de México, así como a los poderes Legislativo y Judicial. En este caso no se requerirá la opinión previa del Consejo. El Servicio de Administración Tributaria deberá enviar mensualmente un reporte de las asignaciones al Consejo y a la Cámara de Diputados del Honorable Congreso de la Unión y en periodo de receso a la Comisión Permanente. También podrá donarlas a las personas morales con fines no lucrativos autorizadas para recibir donativos deducibles en los términos de la Ley del Impuesto sobre la Renta, previa opinión del Consejo establecido en este artículo.
+El Servicio de Administración Tributaria y la Agencia Nacional de Aduanas de México, respectivamente, podrán asignar las mercancías a que se refiere este artículo para su uso, o bien para otras dependencias y entidades paraestatales de la Administración Pública Federal, empresas públicas del Estado, entidades federativas, municipios y demarcaciones territoriales de la Ciudad de México, así como a los poderes Legislativo y Judicial. En este caso no se requerirá la opinión previa del Consejo. El Servicio de Administración Tributaria y la Agencia Nacional de Aduanas de México, respectivamente, deberán enviar mensualmente un reporte de las asignaciones al Consejo y a la Cámara de Diputados del Honorable Congreso de la Unión y en periodo de receso a la Comisión Permanente. También podrá donarlas a las personas morales con fines no lucrativos autorizadas para recibir donativos deducibles en los términos de la Ley del Impuesto sobre la Renta, previa opinión de los Consejos establecidos en este artículo.
 
-*Párrafo reformado DOF 25-06-2018*
+*Párrafo reformado DOF 25-06-2018, 19-11-2025*
 
 Para efectos del párrafo anterior, dichas personas morales con fines no lucrativos autorizadas que reciban en donación mercancías, podrán cobrar cuotas de recuperación por el suministro o la distribución de las mismas, en los términos que establezca la Ley del Impuesto sobre la Renta y su Reglamento.
 
 *Párrafo adicionado DOF 25-06-2018*
 
-Tratándose de mercancías que hayan pasado a propiedad del Fisco Federal como consecuencia de excedentes detectados a maquiladoras o empresas con programas de exportación autorizados por la Secretaría de Economía, la autoridad aduanera podrá transferirlas de inmediato al Servicio de Administración y Enajenación de Bienes, quien, en su caso, podrá enajenar estas mercancías a la propia empresa objeto del embargo, siempre que se encuentren comprendidas dentro de su programa autorizado.
+Tratándose de mercancías que hayan pasado a propiedad del Fisco Federal como consecuencia de excedentes detectados a maquiladoras o empresas con programas de exportación autorizados por la Secretaría de Economía, la autoridad aduanera podrá transferirlas de inmediato a la autoridad competente para administrar y dar destino a dichas mercancías de conformidad con la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, quien, en su caso, podrá enajenar estas mercancías a la propia empresa objeto del embargo, siempre que se encuentren comprendidas dentro de su programa autorizado.
 
-*Párrafo reformado DOF 25-06-2018*
+*Párrafo reformado DOF 25-06-2018, 19-11-2025*
 
 *Artículo reformado DOF 30-12-1996, 30-12-2002, 09-04-2012, 09-12-2013*
 
@@ -3527,9 +3774,11 @@ II. Nota de venta expedida por autoridad fiscal federal o institución autorizad
 
 *Fracción reformada DOF 30-12-1996, 31-12-1998*
 
-III. Comprobante fiscal digital que deberá reunir los requisitos que señale el Código Fiscal de la Federación.
+III. Comprobante fiscal digital por Internet que deberá reunir los requisitos que señale el Código Fiscal de la Federación.
 
-*Fracción reformada DOF 09-12-2013, 25-06-2018*
+Tratándose de mercancías en transporte el comprobante fiscal digital por Internet deberá contar con complemento carta porte emitido conforme a las disposiciones del Código Fiscal de la Federación, que acredite el traslado legal de las mercancías.
+
+*Fracción reformada DOF 09-12-2013, 25-06-2018, 19-11-2025*
 
 Las empresas porteadoras legalmente autorizadas, cuando transporten las mercancías de procedencia extranjera fuera de la franja o región fronteriza, podrán comprobar la legal tenencia de las mismas con la carta de porte y los documentos que establezca mediante reglas el Servicio de Administración Tributaria.
 
@@ -3603,9 +3852,9 @@ IV. La toma de muestras de las mercancías, en su caso, y otros elementos probat
 
 Deberá requerirse al interesado para que designe dos testigos y señale domicilio para oír y recibir notificaciones dentro de la circunscripción territorial de la autoridad competente para tramitar y resolver el procedimiento correspondiente, salvo que se trate de pasajeros, en cuyo caso, podrán señalar un domicilio fuera de dicha circunscripción.
 
-Se apercibirá al interesado de que si los testigos no son designados o los designados no aceptan fungir como tales, quien practique la diligencia los designará; que de no señalar el domicilio, de señalar uno que no le corresponda a él o a su representante, de desocupar el domicilio señalado sin aviso a la autoridad competente o señalando un nuevo domicilio que no le corresponda a él o a su representante, de desaparecer después de iniciadas las facultades de comprobación o de oponerse a las diligencias de notificación de los actos relacionados con el procedimiento, negándose a firmar las actas que al efecto se levanten, las notificaciones que fueren personales se efectuarán por estrados, siempre que, en este último caso y tratándose del reconocimiento aduanero, se cuente con visto bueno del administrador de la aduana.
+Se apercibirá al interesado de que si los testigos no son designados o los designados no aceptan fungir como tales, quien practique la diligencia los designará; que de no señalar el domicilio, de señalar uno que no le corresponda a él o a su representante, de desocupar el domicilio señalado sin aviso a la autoridad competente o señalando un nuevo domicilio que no le corresponda a él o a su representante, de desaparecer después de iniciadas las facultades de comprobación o de oponerse a las diligencias de notificación de los actos relacionados con el procedimiento, negándose a firmar las actas que al efecto se levanten, las notificaciones se efectuarán conforme a lo dispuesto en el Código Fiscal de la Federación.
 
-*Párrafo reformado DOF 09-12-2013, 25-06-2018*
+*Párrafo reformado DOF 09-12-2013, 25-06-2018, 19-11-2025*
 
 Dicha acta deberá señalar que el interesado cuenta con un plazo de diez días hábiles, contados a partir del día siguiente a aquel en que surta efectos la notificación, a fin de ofrecer las pruebas y formular los alegatos que a su derecho convenga.
 
@@ -3623,9 +3872,9 @@ I. Cuando las mercancías se introduzcan a territorio nacional por lugar no auto
 
 *Fracción reformada DOF 31-12-1998*
 
-II. Cuando se trate de mercancías de importación o exportación prohibida o sujeta a las regulaciones y restricciones no arancelarias a que se refiere la fracción II, del artículo 176 de esta Ley y no se acredite su cumplimiento o, en su caso, se omita el pago de cuotas compensatorias. Tratándose de las normas oficiales mexicanas de información comercial, sólo procederá el embargo cuando el incumplimiento se detecte en el ejercicio de visitas domiciliarias o verificación de mercancías en transporte.
+II. Cuando se trate de mercancías de importación o exportación prohibida o sujeta a las regulaciones y restricciones no arancelarias a que se refiere la fracción II, del artículo 176 de esta Ley y no se acredite su cumplimiento o, en su caso, se omita el pago de cuotas compensatorias. Tratándose de las normas oficiales mexicanas de información comercial, también procederá el embargo cuando se detecten incumplimientos.
 
-*Fracción reformada DOF 30-12-1996, 01-01-2002, 30-12-2002, 25-06-2018*
+*Fracción reformada DOF 30-12-1996, 01-01-2002, 30-12-2002, 25-06-2018, 19-11-2025*
 
 III.- Cuando no se acredite con la documentación aduanera correspondiente, que las mercancías se sometieron a los trámites previstos en esta Ley para su introducción al territorio nacional o para su internación de la franja o región fronteriza al resto del país y cuando no se acredite su legal estancia o tenencia, o se trate de vehículos conducidos por personas no autorizadas. En el caso de pasajeros, el embargo precautorio procederá sólo respecto de las mercancías no declaradas, así como del medio de transporte, siempre que se trate de vehículo de servicio particular, o si se trata de servicio público, cuando esté destinado a uso exclusivo del pasajero o no preste el servicio normal de ruta.
 
@@ -3641,13 +3890,17 @@ VI. Cuando el nombre, denominación o razón social o domicilio del proveedor en
 
 *Fracción adicionada DOF 31-12-1998. Reformada DOF 01-01-2002, 09-12-2013, 25-06-2018*
 
-VII. Cuando el valor declarado en el pedimento sea inferior en un 50% o más al valor de transacción de mercancías idénticas o similares determinado conforme a los artículos 72 y 73 de esta Ley, salvo que se haya otorgado la garantía a que se refiere el artículo 86-A de esta Ley.
+VII. Cuando el valor declarado en el pedimento sea inferior al valor de transacción de mercancías idénticas o similares determinado conforme a los artículos 72 y 73 de esta Ley.
 
-*Fracción adicionada DOF 31-12-1998. Reformada DOF 25-06-2018*
+*Fracción adicionada DOF 31-12-1998. Reformada DOF 25-06-2018, 23-10-2026*
 
-En los casos a que se refieren las fracciones VI y VII se requerirá una orden emitida por la autoridad aduanera competente en términos del Reglamento Interior del Servicio de Administración Tributaria, para que proceda el embargo precautorio durante el reconocimiento aduanero, o verificación de mercancías en transporte.
+VIII. Cuando se trate de mercancías importadas temporalmente y éstas no se dirijan a los domicilios registrados, o a los declarados en los pedimentos, o bien, no se localicen en dichos domicilios.
 
-*Párrafo adicionado DOF 31-12-1998. Reformado DOF 01-01-2002, 09-12-2013*
+*Fracción adicionada DOF 19-11-2025*
+
+En los casos a que se refieren las fracciones VI y VII se requerirá una orden emitida por la autoridad aduanera competente, para que proceda el embargo precautorio durante el reconocimiento aduanero, o verificación de mercancías en transporte.
+
+*Párrafo adicionado DOF 31-12-1998. Reformado DOF 01-01-2002, 09-12-2013, 19-11-2025*
 
 En los casos a que se refieren las fracciones I, II, III, IV, VI y VII el medio de transporte quedará como garantía del interés fiscal, salvo que se cumpla con los requisitos y las condiciones que establezca el Reglamento.
 
@@ -3683,17 +3936,23 @@ Dentro del escrito o acta circunstanciada levantada en los términos de los pár
 
 El ofrecimiento, desahogo y valoración de las pruebas se hará de conformidad con lo dispuesto en los Artículos 123 y 130 del Código Fiscal de la Federación.
 
-Las autoridades aduaneras emitirán resolución en un plazo que no excederá de cuatro meses, contados a partir del día siguiente a aquél en que se encuentre debidamente integrado el expediente. En caso de no emitirla, deberá poner de inmediato a disposición del interesado la mercancía de su propiedad.
+Dentro del plazo de diez días siguientes a aquél en el que se recibieron las pruebas aportadas por el contribuyente, si la autoridad identifica elementos adicionales que deban ser verificados, podrá efectuarle un requerimiento de información y documentación adicional, así como a terceros, el cual deberá ser atendido dentro del plazo de diez días siguientes a aquél en el que se notificó.
 
-*Párrafo reformado DOF 27-01-2012*
+*Párrafo adicionado DOF 19-11-2025*
 
-Se entiende que el expediente se encuentra debidamente integrado cuando hayan vencido los plazos para la presentación de todos los escritos de pruebas y alegatos o, en caso de resultar procedente, la autoridad encargada de emitir la resolución haya llevado a cabo las diligencias necesarias para el desahogo de las pruebas ofrecidas por los promoventes.
+Las autoridades aduaneras emitirán resolución en un plazo que no excederá de cuatro meses, contados a partir del día siguiente a aquél en que se encuentre debidamente integrado el expediente. En caso de no emitirla, deberá poner de inmediato a disposición del interesado la mercancía de su propiedad. Dicho plazo se suspenderá cuando se actualice alguno de los supuestos establecidos en el artículo 46-A, segundo párrafo del Código Fiscal de la Federación, en cuyo caso la autoridad aduanera deberá notificar al contribuyente la fecha de suspensión y reactivación del plazo.
+
+*Párrafo reformado DOF 27-01-2012, 19-11-2025*
+
+Se entiende que el expediente se encuentra debidamente integrado una vez que haya vencido el plazo de diez días hábiles para la presentación de los escritos de pruebas y alegatos de todas las partes involucradas o, en caso de resultar procedente, la autoridad encargada de emitir la resolución haya llevado a cabo las diligencias necesarias para el desahogo de las pruebas ofrecidas por los promoventes.
+
+*Párrafo reformado DOF 19-11-2025*
 
 En los demás casos la determinación del crédito fiscal se hará por la autoridad aduanera.
 
-En el escrito o acta de inicio del procedimiento se deberá requerir al interesado para que señale domicilio para oír y recibir notificaciones, apercibido que de no señalar el domicilio, de señalar uno que no le corresponda a él o a su representante, de desocupar el domicilio señalado sin aviso a la autoridad competente o señalando un nuevo domicilio que no le corresponda a él o a su representante, de desaparecer después de iniciadas las facultades de comprobación o de oponerse a las diligencias de notificación de los actos relacionados con el procedimiento, negándose a firmar las actas que al efecto se levanten, las notificaciones que fueren personales se efectuarán por estrados, siempre que, en este último caso y tratándose del reconocimiento aduanero, se cuente con visto bueno del administrador de la aduana.
+En el escrito o acta de inicio del procedimiento se deberá requerir al interesado para que señale domicilio para oír y recibir notificaciones, apercibido que de no señalar el domicilio, de señalar uno que no le corresponda a él o a su representante, de desocupar el domicilio señalado sin aviso a la autoridad competente o señalando un nuevo domicilio que no le corresponda a él o a su representante, de desaparecer después de iniciadas las facultades de comprobación o de oponerse a las diligencias de notificación de los actos relacionados con el procedimiento, negándose a firmar las actas que al efecto se levanten, las notificaciones se efectuarán conforme a lo establecido en el Código Fiscal de la Federación.
 
-*Párrafo reformado DOF 09-12-2013, 25-06-2018*
+*Párrafo reformado DOF 09-12-2013, 25-06-2018, 19-11-2025*
 
 Cuando proceda la imposición de sanciones sin la determinación de contribuciones o cuotas compensatorias omitidas ni el embargo precautorio de mercancías, la autoridad aduanera determinará el crédito fiscal sin necesidad de sustanciar el procedimiento establecido en este artículo y en el artículo 150 de esta Ley, quedando a salvo sus derechos para interponer los medios de defensa. Al efecto, la autoridad aduanera emitirá y notificará el acto administrativo en el que se funde y motive la sanción aplicable.
 
@@ -3707,7 +3966,13 @@ El interesado deberá ofrecer por escrito, las pruebas y alegatos que a su derec
 
 *Párrafo reformado DOF 09-12-2013*
 
-Cuando el interesado presente pruebas documentales que acrediten la legal estancia o tenencia de las mercancías en el país; desvirtúen los supuestos por los cuales fueron objeto de embargo precautorio o acrediten que el valor declarado fue determinado de conformidad con el Título III, Capítulo III, Sección Primera de esta Ley en los casos a que se refiere el artículo 151, fracción VII de esta Ley, la autoridad que levantó el acta a que se refiere el artículo 150 de esta Ley, dictará de inmediato la resolución, sin que en estos casos se impongan sanciones; de existir mercancías embargadas se ordenará su devolución. Cuando el interesado no presente las pruebas o éstas no desvirtúen los supuestos por los cuales se embargó precautoriamente la mercancía, las autoridades aduaneras deberán de dictar resolución definitiva, en un plazo que no excederá de cuatro meses, contados a partir del día siguiente a aquél en que se encuentre debidamente integrado el expediente. Se entiende que el expediente se encuentra debidamente integrado cuando hayan vencido los plazos para la presentación de todos los escritos de pruebas y alegatos o, en caso de resultar procedente, la autoridad encargada de emitir la resolución haya llevado a cabo las diligencias necesarias para el desahogo de las pruebas ofrecidas por los promoventes. De no emitirse la resolución definitiva en el término de referencia, quedarán sin efectos las actuaciones de la autoridad que dieron inicio al procedimiento.
+Cuando la persona interesada presente pruebas documentales que acrediten la legal estancia o tenencia de las mercancías en el país; desvirtúen los supuestos por los cuales fueron objeto de embargo precautorio o acrediten que el valor declarado fue determinado de conformidad con el Título III, Capítulo III, Sección Primera, de esta Ley en los casos a que se refiere el artículo 151, fracción VII, de este ordenamiento, la autoridad que levantó el acta a que se refiere el artículo 150 de esta Ley, dictará de inmediato la resolución, sin que en estos casos se impongan sanciones; de existir mercancías embargadas se ordenará su devolución; liberará la garantía, o bien, llevará a cabo la devolución del depósito en efectivo, presentados en términos del artículo 154, párrafo segundo, de esta Ley, conforme a las disposiciones que para tal efecto emitan las autoridades aduaneras competentes. Cuando la persona interesada no presente las pruebas o éstas no desvirtúen los supuestos por los cuales se embargó precautoriamente la mercancía, las autoridades aduaneras deberán de dictar resolución definitiva, en un plazo que no excederá de cuatro meses, contados a partir del día siguiente a aquél en que se encuentre debidamente integrado el expediente. Se entiende que el expediente se encuentra debidamente integrado cuando hayan vencido los plazos para la presentación de todos los escritos de pruebas y alegatos o, en caso de resultar procedente, la autoridad encargada de emitir la resolución haya llevado a cabo las diligencias necesarias para el desahogo de las pruebas ofrecidas por las personas promoventes. De no emitirse la resolución definitiva en el término de referencia, quedarán sin efectos las actuaciones de la autoridad que dieron inicio al procedimiento.
+
+*Párrafo reformado DOF 23-10-2026*
+
+El plazo a que se refiere el párrafo anterior, se suspenderá cuando se actualice alguno de los supuestos establecidos en el artículo 46-A, segundo párrafo del Código Fiscal de la Federación, en cuyo caso la autoridad aduanera deberá notificar al contribuyente la fecha de suspensión y reactivación del plazo.
+
+*Párrafo adicionado DOF 19-11-2025*
 
 Tratándose de mercancías excedentes o no declaradas embargadas a maquiladoras y empresas con programas de exportación autorizados por la Secretaría de Economía, cuando dentro de los diez días siguientes a la notificación del acta a que se refiere este artículo, el interesado presente escrito en el que manifieste su consentimiento con el contenido del acta, la autoridad aduanera que hubiera iniciado el procedimiento podrá emitir una resolución provisional en la que determine las contribuciones y cuotas compensatorias omitidas y las sanciones que procedan. Cuando el interesado en un plazo de cinco días a partir de que surta efectos la notificación de la resolución provisional acredite el pago de las contribuciones, accesorios y multas correspondientes y, en su caso, el cumplimiento de las regulaciones y restricciones no arancelarias, la autoridad aduanera ordenará la devolución de las mercancías.
 
@@ -3727,7 +3992,13 @@ Cuando en el reconocimiento aduanero o verificación de mercancías en transport
 
 El embargo precautorio de las mercancías podrá ser sustituido por las garantías que establece el Código Fiscal de la Federación, excepto en los casos señalados en el artículo 183-A de esta Ley.
 
-En los casos a que se refiere el artículo 151, fracción VII de esta Ley, el embargo precautorio sólo podrá ser sustituido mediante depósito efectuado en las cuentas aduaneras de garantía en los términos del artículo 86-A, fracción I de esta Ley. Cuando las mercancías embargadas no se encuentren sujetas a precios estimados por la Secretaría de Hacienda y Crédito Público, el embargo precautorio podrá ser sustituido por depósito efectuado en las cuentas aduaneras de garantía, por un monto igual a las contribuciones y cuotas compensatorias que se causarían por la diferencia entre el valor declarado y el valor de transacción de las mercancías idénticas o similares determinado conforme a los artículos 72 y 73 de esta Ley, que se haya considerado para practicar el embargo precautorio.
+En los casos a que se refiere el artículo 151, fracción VII de esta Ley, cuando las mercancías embargadas no se encuentren sujetas a precios estimados por la Secretaría se estará a lo siguiente:
+
+I. Cuando el valor declarado en el pedimento sea inferior en menos de un 20%, al valor de transacción de mercancías idénticas o similares determinado conforme a los artículos 72 y 73 de esta Ley, las personas interesadas podrán, dentro de los diez días hábiles siguientes a la notificación del inicio del procedimiento administrativo, solicitar la sustitución del embargo precautorio mediante la presentación de un depósito en efectivo o efectuado en las cuentas aduaneras de garantía, conforme a las disposiciones que para tal efecto emitan las autoridades aduaneras competentes, por un monto equivalente a las contribuciones y cuotas compensatorias que se causarían por la diferencia entre el valor declarado y el valor de transacción de las mercancías idénticas o similares referido en los citados artículos, o
+
+II. Cuando el valor declarado en el pedimento sea inferior en un 20% o más al valor de transacción de mercancías idénticas o similares determinado conforme a los artículos 72 y 73 de esta Ley, las personas interesadas podrán, dentro de los diez días hábiles siguientes a la notificación del inicio del procedimiento administrativo, solicitar la sustitución del embargo precautorio mediante la presentación de un depósito en efectivo, conforme a las disposiciones que para tal efecto emitan las autoridades aduaneras competentes, por un monto equivalente a las contribuciones y cuotas compensatorias que se causarían por la diferencia entre el valor declarado y el valor de transacción de las mercancías idénticas o similares referido en los citados artículos.
+
+*Párrafo con fracciones reformado DOF 23-10-2026*
 
 En los casos en que el infractor cumpla con las regulaciones y restricciones no arancelarias en un plazo de treinta días a partir de la notificación del acta de inicio del procedimiento administrativo en materia aduanera, podrá autorizarse la sustitución del embargo precautorio de las mercancías embargadas, conforme a lo señalado en el primer párrafo de este artículo.
 
@@ -3739,6 +4010,10 @@ Si durante la práctica de una visita domiciliaria se encuentra mercancía extra
 
 *Párrafo reformado DOF 31-12-1998, 09-12-2013*
 
+El plazo a que se refiere el párrafo anterior, se suspenderá cuando se actualice alguno de los supuestos establecidos en el artículo 46-A, segundo párrafo del Código Fiscal de la Federación, en cuyo caso la autoridad aduanera deberá notificar al contribuyente la fecha de suspensión y reactivación del plazo.
+
+*Párrafo adicionado DOF 19-11-2025*
+
 En los casos de visita domiciliaria, no serán aplicables las disposiciones de los artículos 152 y 153 de esta Ley.
 
 ##### ARTICULO 156.
@@ -3747,9 +4022,9 @@ Se entregarán a las autoridades correspondientes las mercancías cuya importaci
 
 ##### ARTICULO 157.
 
-Tratándose de mercancías perecederas, de fácil descomposición o deterioro, de animales vivos, explosivas, inflamables, corrosivas, contaminantes, radiactivas o radioactivas, que sean objeto de embargo precautorio y que, dentro de los diez días siguientes a su embargo, no se hubiere comprobado su legal estancia o tenencia en el país, el Servicio de Administración Tributaria podrá proceder a su destrucción, donación o asignación. Tratándose de vehículos automotores, aeronaves y embarcaciones serán transferidos para su venta al Servicio de Administración y Enajenación de Bienes, una vez emitida la resolución que ponga fin al procedimiento administrativo de que se trate, siempre que no se hubiere comprobado su legal estancia o tenencia en el país.
+Tratándose de mercancías perecederas, de fácil descomposición o deterioro, de animales vivos, explosivas, inflamables, corrosivas, contaminantes, radiactivas o radioactivas, que sean objeto de embargo precautorio y que, dentro de los diez días siguientes a su embargo, no se hubiere comprobado su legal estancia o tenencia en el país, las autoridades aduaneras podrán proceder a su destrucción, donación o asignación. Tratándose de vehículos automotores, aeronaves y embarcaciones serán transferidos para su venta a la autoridad competente para su administración y destino conforme a lo previsto en la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, una vez emitida la resolución que ponga fin al procedimiento administrativo de que se trate, siempre que no se hubiere comprobado su legal estancia o tenencia en el país.
 
-*Párrafo reformado DOF 25-06-2018*
+*Párrafo reformado DOF 25-06-2018, 19-11-2025*
 
 Respecto de las mercancías embargadas conforme al artículo 151, fracciones VI y VII de esta Ley, si dentro de los diez días siguientes a su embargo, no se hubieran desvirtuado los supuestos que hayan dado lugar al embargo precautorio o no se hubiera acreditado que el valor declarado fue determinado de conformidad con el Título Tercero, Capítulo III, Sección Primera de esta Ley, según sea el caso, se procederá a su destrucción, donación, asignación o transferencia para venta.
 
@@ -3757,9 +4032,13 @@ Cuando una resolución definitiva ordene la devolución de las mercancías y la 
 
 *Párrafo reformado DOF 25-06-2018*
 
-En el caso de que el Servicio de Administración Tributaria o el Servicio de Administración y Enajenación de Bienes hayan procedido a la destrucción, donación o asignación de mercancías, la resolución definitiva que ordene la devolución de las mismas, considerará el valor determinado en el dictamen de clasificación arancelaria y de valor en aduana, practicado por la autoridad aduanera competente con motivo del procedimiento administrativo en materia aduanera, actualizándolo en los términos establecidos en el artículo 17-A del Código Fiscal de la Federación. Tratándose de mercancías enajenadas por el Servicio de Administración y Enajenación de Bienes, el valor será aquél que se obtenga por la venta, de conformidad con lo establecido en la Ley Federal para la Administración y Enajenación de Bienes del Sector Público. El cálculo para la determinación del pago, deberá efectuarse hasta que se dicte la resolución correspondiente.
+En el caso de que las autoridades aduaneras o la autoridad competente para administrar y dar destino a dichas mercancías de conformidad con la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, hayan procedido a la destrucción, donación o asignación de mercancías, la resolución definitiva que ordene la devolución de las mismas, considerará el valor determinado en el dictamen de clasificación arancelaria y de valor en aduana, practicado por la autoridad aduanera competente con motivo del procedimiento administrativo en materia aduanera, actualizándolo en los términos establecidos en el artículo 17-A del Código Fiscal de la Federación, a partir de la fecha en la que el particular haya obtenido una resolución administrativa o judicial firme, donde se le reconozca el derecho a obtener el pago del valor de las mercancías embargadas, hasta que se dicte la resolución correspondiente. El cálculo para la determinación del pago, deberá efectuarse hasta que se dicte la resolución correspondiente.
 
-*Párrafo reformado DOF 25-06-2018*
+*Párrafo reformado DOF 25-06-2018, 19-11-2025*
+
+Tratándose de mercancías enajenadas por la autoridad competente para administrar y dar destino a dichas mercancías de conformidad con la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, la resolución definitiva que ordene la devolución de las mismas, considerará el valor obtenido por la venta, de conformidad con lo establecido en la Ley Federal para la Administración y Enajenación de Bienes del Sector Público. El cálculo para la determinación del pago, deberá efectuarse hasta que se dicte la resolución correspondiente.
+
+*Párrafo adicionado DOF 19-11-2025*
 
 El particular que obtenga una resolución administrativa o judicial firme, que ordene la devolución o el pago del valor de la mercancía o, en su caso, que declare la nulidad de la resolución que determinó que la mercancía pasó a propiedad del Fisco Federal, y acredite mediante documento idóneo tener un derecho subjetivo legítimamente reconocido sobre los bienes, podrá solicitar al Servicio de Administración Tributaria la devolución de la mercancía, o en su caso, el pago del valor de la mercancía, dentro del plazo de dos años, contados a partir de que la resolución o sentencia haya causado ejecutoria.
 
@@ -3779,15 +4058,15 @@ I. Cuando con motivo del reconocimiento aduanero, o verificación de mercancía 
 
 *Fracción reformada DOF 09-12-2013*
 
-II. Cuando con motivo del reconocimiento aduanero no se acredite el cumplimiento de normas oficiales mexicanas de información comercial.
+II. (Derogada).
 
-*Fracción reformada DOF 09-12-2013*
+*Fracción reformada DOF 09-12-2013. Derogada DOF 19-11-2025*
 
 Asimismo, procederá la retención de los medios de transporte de las mercancías que hubieran ocasionado daños en los recintos fiscales, en este supuesto las mercancías no serán objeto de retención.
 
-Las autoridades aduaneras en el acta de retención que para tal efecto se levante, harán constar la fundamentación y motivación que dan lugar a la retención de la mercancía o de los medios de transporte, debiendo señalarse al interesado que tiene un plazo de quince días, para que presente la garantía a que se refiere el artículo 36-A, fracción I, inciso e) de esta Ley, o de treinta días para que dé cumplimiento a las normas oficiales mexicanas de información comercial o se garanticen o paguen los daños causados al recinto fiscal por el medio de transporte, apercibiéndolo que de no hacerlo, la mercancía o el medio de transporte, según corresponda, pasarán a propiedad del Fisco Federal, sin que para ello se requiera notificación de resolución alguna. Los plazos señalados en este párrafo se computarán a partir del día siguiente a aquél en que surta efectos la notificación del acta de retención.
+Las autoridades aduaneras en el acta de retención que para tal efecto se levante, harán constar la fundamentación y motivación que dan lugar a la retención de la mercancía o de los medios de transporte, debiendo señalarse al interesado que tiene un plazo de quince días, para que presente la garantía a que se refiere el artículo 36-A, fracción I, inciso e) de esta Ley, o se garanticen o paguen los daños causados al recinto fiscal por el medio de transporte, apercibiéndolo que de no hacerlo, la mercancía o el medio de transporte, según corresponda, pasarán a propiedad del Fisco Federal, sin que para ello se requiera notificación de resolución alguna. Los plazos señalados en este párrafo se computarán a partir del día siguiente a aquél en que surta efectos la notificación del acta de retención.
 
-*Párrafo reformado DOF 09-12-2013*
+*Párrafo reformado DOF 09-12-2013, 19-11-2025*
 
 *Artículo reformado DOF 31-12-1998, 01-01-2002, 30-12-2002*
 
@@ -3803,9 +4082,9 @@ Las autoridades aduaneras en el acta de retención que para tal efecto se levant
 
 ##### ARTICULO 159.
 
-Agente aduanal es la persona física autorizada por el Servicio de Administración Tributaria, mediante una patente, para promover por cuenta ajena el despacho de las mercancías, en los diferentes regímenes aduaneros previstos en esta Ley.
+Agente aduanal es la persona física autorizada por la Secretaría, mediante una patente, para promover por cuenta ajena el despacho de las mercancías, en los diferentes regímenes aduaneros previstos en esta Ley.
 
-*Párrafo reformado DOF 09-12-2013*
+*Párrafo reformado DOF 09-12-2013, 19-11-2025*
 
 Para obtener la patente de agente aduanal los interesados deberán cumplir con los lineamientos indicados en la Convocatoria que al efecto se publique en el Diario Oficial de la Federación, así como con los siguientes requisitos:
 
@@ -3823,11 +4102,13 @@ III. (Se deroga).
 
 *Fracción derogada DOF 09-12-2013*
 
-IV. No ser servidor público, excepto tratándose de cargos de elección popular, ni militar en servicio activo.
+IV. No ser persona servidora pública, incluidas aquellas con licencia, ni encontrarse inhabilitada para serlo.
 
-*Fracción reformada DOF 30-12-1996*
+*Fracción reformada DOF 30-12-1996, 19-11-2025*
 
-V. No tener parentesco por consanguinidad en línea recta sin limitación de grado y colateral hasta el cuarto grado, ni por afinidad, con el administrador de la aduana de adscripción de la patente.
+V. No tener parentesco por consanguinidad en línea recta sin limitación de grado y colateral hasta el cuarto grado, ni por afinidad, con el administrador y subadministradores o su equivalente, de la aduana de adscripción de la patente, así como con los administradores y los subadministradores o su equivalente, de cualquiera de las aduanas en las que ejerza la patente, o bien, con los socios o accionistas de cualquier agencia aduanal.
+
+*Fracción reformada DOF 19-11-2025*
 
 VI. Tener título profesional o su equivalente en los términos de la ley de la materia.
 
@@ -3839,13 +4120,53 @@ VIII. Estar inscrito en el registro federal de contribuyentes, y demostrar estar
 
 *Fracción reformada DOF 09-12-2013*
 
-IX. Aprobar el examen de conocimientos que practique la autoridad aduanera y un examen psicotécnico.
+IX. Aprobar el examen de conocimientos que practique la autoridad aduanera y un examen psicotécnico, que constará de dos etapas, la de confiabilidad y la psicológica, conforme a los lineamientos que al efecto emita la autoridad aduanera.
 
-*Fracción reformada DOF 31-12-1998*
+*Fracción reformada DOF 31-12-1998, 19-11-2025*
 
-Cubiertos los requisitos, la Secretaría otorgará la patente al interesado en un plazo no mayor de cuatro meses. La patente es personal e intransferible.
+Terminadas las etapas de inscripción y evaluación de candidatos, los resultados de las mismas se deberán someter al Consejo a que se refiere el artículo 159 bis de esta Ley, quien debe emitir la determinación correspondiente dentro de los quince días hábiles siguientes. El fallo de la convocatoria se debe notificar a los participantes dentro de los treinta días hábiles siguientes a tal determinación.
+
+*Párrafo adicionado DOF 19-11-2025*
+
+La Secretaría otorgará la patente al interesado en un plazo no mayor de dos meses contados a partir de la emisión del fallo.
+
+*Párrafo reformado DOF 19-11-2025*
+
+La patente es personal e intransferible y tendrá una vigencia de veinte años, la cual podrá prorrogarse por un plazo igual, siempre que la solicitud se presente durante el último año de vigencia de la patente y antes de los últimos cuatro meses de la conclusión de su vigencia, se cumplan los requisitos vigentes previstos para su otorgamiento y el agente aduanal no haya sido inhabilitado o suspendido en más de tres ocasiones conforme a lo previsto en los artículos 160 y 164 de esta Ley. Dicha prórroga deberá contar con la determinación del Consejo a que se refiere el artículo 159 bis de esta Ley.
+
+*Párrafo adicionado DOF 19-11-2025*
+
+La Secretaría podrá expedir patentes de agente aduanal para promover únicamente el despacho de mercancías cuyas fracciones arancelarias se autoricen en forma expresa. Para obtener dicha patente se deberá cumplir con los requisitos y procedimientos a que se refiere este artículo.
+
+*Párrafo adicionado DOF 19-11-2025*
+
+Los agentes aduanales deberán certificarse cada tres años para mantener su patente de agente aduanal activa, conforme al procedimiento que se establezca mediante reglas.
+
+*Párrafo adicionado DOF 19-11-2025*
 
 *Reforma DOF 09-12-2013: Derogó del artículo el entonces párrafo cuarto*
+
+##### ARTICULO 159 bis.
+
+El Consejo Aduanero conocerá y resolverá respecto al otorgamiento, suspensión, cancelación y extinción de la patente, así como de la inhabilitación de agente aduanal y de la autorización, inhabilitación y cancelación de agencia aduanal, así como de sus prórrogas.
+
+Dicho Consejo estará encargado de emitir la determinación conducente respecto de los asuntos referidos en el párrafo anterior. Asimismo, podrá solicitar a la Secretaría el inicio del procedimiento de suspensión, cancelación o extinción de patente, así como de la inhabilitación de agente aduanal o de autorización, inhabilitación y cancelación de agencia aduanal.
+
+El Consejo se integra por una persona servidora pública de:
+
+I. La Secretaría, quien lo presidirá;
+
+II. El Servicio de Administración Tributaria;
+
+III. La Agencia Nacional de Aduanas de México, y
+
+IV. La Secretaría Anticorrupción y Buen Gobierno.
+
+Las personas integrantes del Consejo cuentan con voz y voto y pueden ser suplidas por la persona servidora pública que designen, quien debe ocupar la titularidad al menos de nivel dirección de área o su equivalente. En caso de empate, la persona que preside el Consejo tendrá voto de calidad. En el Consejo podrán participar como invitados con derecho a voz pero sin voto, representantes de otras dependencias y entidades de la Administración Pública Federal.
+
+El Consejo Aduanero también conocerá y resolverá de la autorización, otorgamiento, prórroga, suspensión, cancelación o extinción de las demás autorizaciones y concesiones previstas en esta Ley, conforme a los lineamientos que establezca la Secretaría. Para estos efectos, las autoridades aduaneras deberán someter para determinación del Consejo, en forma previa, los proyectos de resolución correspondientes.
+
+*Artículo adicionado DOF 19-11-2025*
 
 ##### ARTICULO 160.
 
@@ -3875,9 +4196,9 @@ Las autoridades aduaneras podrán autorizar la suspensión voluntaria de activid
 
 VI. Dar a conocer a la aduana en que actúe, los nombres de los empleados o dependientes autorizados para auxiliarlo en los trámites de todos los actos del despacho, así como los nombres de los mandatarios que lo representen al promover y tramitar el despacho. El agente aduanal será ilimitadamente responsable por los actos de sus empleados o dependientes autorizados y de sus mandatarios.
 
-Para ser mandatario aduanal autorizado de agente aduanal se requiere contar con poder notarial para actos de administración y demostrar experiencia aduanera mayor a tres años, aprobar los exámenes de conocimientos y psicotécnico, y cumplir los demás requisitos que determine el Servicio de Administración Tributaria mediante reglas. Cada mandatario aduanal promoverá solamente el despacho en representación de un agente aduanal y ante una sola aduana, salvo uno de los mandatarios, que podrá actuar indistintamente en cualquiera de las aduanas autorizadas.
+Para ser mandatario aduanal autorizado de agente aduanal se requiere contar con poder notarial para actos de administración y demostrar experiencia aduanera mayor a tres años; aprobar los exámenes de conocimientos y psicotécnico, éste constará de dos etapas, la de confiabilidad y la psicológica, conforme a los lineamientos que al efecto emita la autoridad aduanera; así como cumplir los demás requisitos que determine el Servicio de Administración Tributaria mediante reglas. Cada mandatario aduanal promoverá solamente el despacho en representación de un agente aduanal y ante una sola aduana, salvo uno de los mandatarios, que podrá actuar indistintamente en cualquiera de las aduanas autorizadas.
 
-*Párrafo reformado DOF 31-12-2000, 30-12-2002, 09-12-2013, 25-06-2018*
+*Párrafo reformado DOF 31-12-2000, 30-12-2002, 09-12-2013, 25-06-2018, 19-11-2025*
 
 Se entenderá que el agente aduanal es notificado personalmente cuando la notificación de los actos derivados del reconocimiento aduanero, así como de la inspección o verificación de las mercancías, durante su permanencia en el recinto fiscal por virtud de su despacho, se efectúe con cualquiera de sus empleados, dependientes autorizados o de sus mandatarios.
 
@@ -3909,13 +4230,15 @@ El Servicio de Administración Tributaria podrá cambiar la obligación a que se
 
 *Párrafo reformado DOF 25-06-2018*
 
-En los casos a que se refiere esta fracción, el agente aduanal tendrá derecho a una contraprestación de \$450.00 por cada operación.
+En los casos a que se refiere esta fracción, el agente aduanal tendrá derecho a una contraprestación de \$510.00 por cada operación.
 
 *Párrafo reformado DOF 25-06-2018*
 
 Cantidad del párrafo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024,
+
+27-12-2025
 
 X. Utilizar los candados oficiales o electrónicos en los vehículos y contenedores que transporten las mercancías cuyo despacho promueva, de conformidad con lo que establezca el Servicio de Administración Tributaria mediante reglas, así como evitar que los candados fiscales que adquiera de los importadores o fabricantes autorizados, se utilicen en contenedores o vehículos que transporten mercancías cuyo despacho no hubiere promovido.
 
@@ -3925,13 +4248,21 @@ XI. Cumplir con el requisito establecido en la fracción V del artículo 159 de 
 
 *Fracción adicionada DOF 09-12-2013*
 
+XII. Presentar anualmente la información relativa a su evolución patrimonial a más tardar los primeros diez días del mes de marzo del año siguiente al que se trate dicha información, de conformidad con las reglas.
+
+*Fracción adicionada DOF 19-11-2025*
+
+XIII. No ser socio, accionista, representante legal, tener una relación laboral o vinculación en términos del artículo 68 de esta Ley con alguna persona para la cual tramite operaciones de comercio exterior.
+
+*Fracción adicionada DOF 19-11-2025*
+
 La inobservancia a lo dispuesto en las fracciones V, IX y X de este artículo inhabilita al agente aduanal para operar hasta por un mes. La inhabilitación se inicia a partir de que se notifique la resolución que concluya el procedimiento.
 
 *Párrafo reformado DOF 25-06-2018*
 
-La inobservancia a lo dispuesto en las fracciones I, II, III, IV, VI, VII, VIII y XI de este artículo inhabilita al agente aduanal para operar, desde la notificación del inicio del procedimiento hasta en tanto no se cumpla con el requisito correspondiente.
+La inobservancia a lo dispuesto en las fracciones I, II, III, IV, VI, VII, VIII, XI, XII y XIII de este artículo inhabilita al agente aduanal para operar, desde la notificación del inicio del procedimiento hasta en tanto no se cumpla con el requisito correspondiente.
 
-*Párrafo reformado DOF 09-12-2013, 25-06-2018*
+*Párrafo reformado DOF 09-12-2013, 25-06-2018, 19-11-2025*
 
 Las autoridades aduaneras darán a conocer al agente aduanal en forma circunstanciada los hechos u omisiones que configuren la inobservancia a las fracciones señaladas en el presente artículo, y le concederán un plazo de diez días hábiles, contados a partir del día siguiente en que surta efectos la notificación, para que exprese lo que a su derecho convenga y ofrezca pruebas. Las autoridades aduaneras deberán dictar la resolución que corresponda, en un plazo que no excederá de tres meses, contado a partir de la notificación del inicio del procedimiento; la notificación de la resolución se realizará conforme a lo que establezca el Reglamento. Transcurrido el plazo mencionado sin que la autoridad emita resolución, se entenderá caducado el procedimiento respectivo, sin perjuicio del ejercicio posterior de las facultades de las autoridades aduaneras.
 
@@ -3939,7 +4270,9 @@ Las autoridades aduaneras darán a conocer al agente aduanal en forma circunstan
 
 ##### ARTICULO 161.
 
-La patente de agente aduanal le da derecho al titular para actuar ante una aduana de adscripción; sin embargo, el agente aduanal podrá solicitar autorización del Servicio de Administración Tributaria para actuar en una aduana adicional a la de adscripción por la que se le otorgó la patente. Las autoridades aduaneras deberán otorgar la autorización en un plazo no mayor de dos meses, siempre que el agente aduanal demuestre que se encuentra al corriente en el cumplimiento de sus obligaciones fiscales.
+La patente de agente aduanal le da derecho al titular para actuar ante una aduana de adscripción; sin embargo, el agente aduanal podrá solicitar autorización del Servicio de Administración Tributaria para actuar en una aduana adicional a la de adscripción por la que se le otorgó la patente. Las autoridades aduaneras deberán otorgar la autorización en un plazo no mayor de dos meses, siempre que el agente aduanal demuestre que se encuentra al corriente en el cumplimiento de sus obligaciones fiscales, así como del pago de los derechos correspondientes.
+
+*Párrafo reformado DOF 19-11-2025*
 
 En ningún caso se podrá autorizar a un agente aduanal a efectuar despachos en más de tres aduanas adicionales a la de su adscripción. Cuando el agente aduanal expresamente renuncie a una aduana que le hubiera sido autorizada conforme al párrafo anterior de este artículo, podrá presentar solicitud para que se le autorice actuar en otra aduana.
 
@@ -3957,6 +4290,10 @@ I. En los trámites o gestiones aduanales, actuar siempre con su carácter de ag
 
 II. En los casos de las mercancías sujetas a regulaciones y restricciones no arancelarias cuyo cumplimiento se realice mediante documento electrónico o digital, anotar en el pedimento el acuse correspondiente.
 
+Para efectos del párrafo anterior, de conformidad con el artículo 54 de esta Ley, deberá asegurarse que el importador o exportador cuenta con los documentos que acrediten el cumplimiento de las obligaciones que en materia de regulaciones y restricciones no arancelarias son aplicables a las mercancías, de conformidad con lo previsto por esta Ley y por las demás leyes y disposiciones jurídicas aplicables.
+
+*Párrafo adicionado DOF 19-11-2025*
+
 *Fracción reformada DOF 09-04-2012, 09-12-2013*
 
 III. Rendir el dictamen técnico cuando se lo solicite la autoridad competente.
@@ -3969,7 +4306,17 @@ V. (Se deroga).
 
 VI. Declarar, bajo protesta de decir verdad, el nombre y domicilio fiscal del destinatario o del remitente de las mercancías, la clave del Registro Federal de Contribuyentes de aquéllos y el propio, la naturaleza y características de las mercancías y los demás datos relativos a la operación de comercio exterior en que intervenga, en las formas oficiales y documentos en que se requieran o, en su caso, en el sistema mecanizado.
 
-VII. Formar un expediente electrónico de cada uno de los pedimentos o documentos aduaneros que correspondan, con la información transmitida y presentada en mensaje o documento electrónico o digital como parte de sus anexos, conforme a los artículos 6o., 36, 36-A, 37 y 37-A de la presente Ley y demás disposiciones jurídicas aplicables.
+Asimismo, tiene la obligación de cerciorarse de que los usuarios que le soliciten operaciones de comercio exterior se encuentren plenamente identificados, que cuenten con infraestructura, que no tengan vinculación, en términos de lo previsto en el artículo 68 de esta Ley con contribuyentes que se encuentren en el listado a que refiere el artículo 69-B, cuarto párrafo del Código Fiscal de la Federación, así como que cumplen con sus obligaciones fiscales, aduaneras y de comercio exterior.
+
+*Párrafo adicionado DOF 19-11-2025*
+
+Para efectos del párrafo anterior, deberán integrar y conservar un expediente con la información y documentación que acredite el cumplimiento de la obligación anterior y ponerlo a disposición de las autoridades aduaneras cuando sea requerido. El Servicio de Administración Tributaria establecerá mediante reglas los requisitos, términos y características, con los que deberá cumplir dicho expediente.
+
+*Párrafo adicionado DOF 19-11-2025*
+
+VII. Formar un expediente electrónico de cada uno de los pedimentos o documentos aduaneros que correspondan, con la información transmitida y presentada en mensaje o documento electrónico o digital como parte de sus anexos, conforme a los artículos 6o., 36, 36-A, 37 y 37-A de la presente Ley y demás disposiciones jurídicas aplicables, respecto de la cual tienen la obligación de cerciorarse que es acorde a la operación que se pretende realizar.
+
+*Párrafo reformado DOF 19-11-2025*
 
 El expediente electrónico deberá contener el pedimento o documento aduanero en el formato en que se haya transmitido, así como sus anexos y acuses, debiendo conservarse como parte de la contabilidad, por los plazos establecidos en el Código Fiscal de la Federación.
 
@@ -3979,7 +4326,9 @@ Los expedientes electrónicos que se generen en términos de esta fracción, deb
 
 *Fracción reformada DOF 31-12-1998, 01-01-2002, 09-12-2013, 25-06-2018*
 
-VIII. Presentar la garantía por cuenta de los importadores de la posible diferencia de contribuciones y sus accesorios, en los términos previstos en esta Ley, a que pudiera dar lugar por declarar en el pedimento un valor inferior al precio estimado que establezca la Secretaría para mercancías que sean objeto de subvaluación.
+VIII. Presentar la garantía por cuenta de los importadores de la posible diferencia de contribuciones y sus accesorios, en los términos previstos en esta Ley, a que pudiera dar lugar por declarar en el pedimento un valor inferior al precio estimado que establezca la Secretaría y verificar que dicha garantía sea suficiente.
+
+*Fracción reformada DOF 19-11-2025*
 
 IX. Aceptar las visitas que ordenen las autoridades aduaneras, para comprobar que cumple sus obligaciones o para investigaciones determinadas.
 
@@ -4001,6 +4350,14 @@ XIV. Someterse a los exámenes a los que podrá convocar anualmente de manera ge
 
 *Fracción adicionada DOF 09-12-2013*
 
+XV. Informar a la autoridad aduanera por escrito si la operación de comercio exterior realizada por los importadores y exportadores, es contraria a los criterios normativos o no vinculativos, establecidos por el Servicio de Administración Tributaria.
+
+*Fracción adicionada DOF 19-11-2025*
+
+XVI. Emitir el comprobante fiscal digital por Internet en términos del Código Fiscal de la Federación, por todos los servicios prestados.
+
+*Fracción adicionada DOF 19-11-2025*
+
 ##### ARTICULO 163.
 
 Son derechos del agente aduanal:
@@ -4011,7 +4368,9 @@ II. Derogada.
 
 *Fracción derogada DOF 25-06-2018*
 
-III. Solicitar el cambio de adscripción a aduana distinta, siempre que la autorización que se le hubiera otorgado para actuar en su aduana de adscripción, tenga una antigüedad mayor a dos años, y compruebe haber concluido el trámite de los despachos iniciados.
+III. Solicitar el cambio de adscripción a aduana distinta, siempre que la autorización que se le hubiera otorgado para actuar en su aduana de adscripción, tenga una antigüedad mayor a dos años, y compruebe haber concluido el trámite de los despachos iniciados. El cambio de adscripción sólo podrá autorizarse por única ocasión, durante la vigencia de cada periodo autorizado, en términos del artículo 159 de esta Ley.
+
+*Párrafo reformado DOF 19-11-2025*
 
 No será necesario comprobar la conclusión de los despachos iniciados, cuando al agente aduanal le sea autorizada la aduana de adscripción como adicional.
 
@@ -4037,11 +4396,13 @@ VII. (Se deroga).
 
 ##### ARTICULO 164.
 
-El agente aduanal será suspendido en el ejercicio de sus funciones hasta por noventa días, o por el plazo que resulte en los términos de las fracciones I y V de este artículo, por las siguientes causas:
+El agente aduanal será suspendido en el ejercicio de sus funciones hasta por noventa días, o por el plazo que resulte en los términos de las fracciones I, V, X y XI de este artículo, por las siguientes causas:
 
-*Párrafo reformado DOF 09-12-2013*
+*Párrafo reformado DOF 09-12-2013, 19-11-2025*
 
-I. Encontrarse sujeto a un procedimiento penal por haber participado en la comisión de delitos fiscales o privado de su libertad cuando esté sujeto a un procedimiento penal por la comisión de otro delito que amerite pena corporal. La suspensión durará el tiempo que el agente aduanal esté sujeto al procedimiento penal por la comisión de delitos fiscales o privado de su libertad.
+I. Encontrarse investigado penalmente o vinculado a proceso por haber participado en la comisión de delitos fiscales o la comisión de otro delito cuya media aritmética de la pena de prisión exceda de cinco años, o privado de su libertad cuando esté sujeto a un procedimiento penal por la comisión de otro delito que amerite pena corporal. La suspensión durará el tiempo que el agente aduanal se encuentre investigado penalmente o esté vinculado a proceso penal por la comisión de delitos fiscales o privado de su libertad.
+
+*Fracción reformada DOF 19-11-2025*
 
 II. Dejar de cumplir con el encargo que se le hubiere conferido, así como transferir o endosar documentos a su consignación, sin autorización escrita de su mandante, salvo en el caso de corresponsalías entre agentes aduanales.
 
@@ -4055,21 +4416,53 @@ IV. (Se deroga).
 
 V. Asumir los cargos a que se refiere el artículo 159, fracción IV, salvo que haya obtenido con anterioridad la autorización de suspensión de actividades. En este caso, la suspensión será por el tiempo que subsista la causa que la motivó.
 
-VI. Cuando en el despacho aduanero que promueva se omita el pago de impuestos al comercio exterior, derechos y cuotas compensatorias, siempre que no sean aplicables las causales de cancelación establecidas en la fracción II del artículo 165 de esta Ley. No se suspenderá al agente aduanal por el primer error que cometa durante cada año de calendario, siempre que el error no exceda del monto y porcentaje señalado en el inciso a) de la fracción II del artículo 165 de esta Ley.
+VI. Cuando en la operación aduanera que promueva se omita el pago de las contribuciones que se causen o cuotas compensatorias, siempre que no sean aplicables las causales de cancelación establecidas en la fracción II del artículo 165 de esta Ley.
 
-No procederá la suspensión a que se refiere esta fracción, cuando la omisión de contribuciones y cuotas compensatorias, en su caso, se deba a la inexacta clasificación arancelaria derivada de alguna diferencia entre los criterios publicados, con motivo de la interpretación de la Ley de los Impuestos Generales de Importación y de Exportación, siempre que la descripción, naturaleza y demás características necesarias para la clasificación de las mercancías hayan sido correctamente manifestadas a la autoridad.
+*Fracción reformada DOF 30-12-1996, 25-06-2018, 19-11-2025*
 
-*Fracción reformada DOF 30-12-1996, 25-06-2018*
-
-VII. Tratándose de los regímenes aduaneros temporales, de depósito fiscal y de tránsito de mercancías, declarar con inexactitud algún dato, siempre que con los datos aportados, excluida la liquidación provisional a que se refieren los artículos 127, fracción II y 131, fracción II de esta Ley, de haberse destinado la mercancía de que se trate al régimen de importación definitiva, la omisión no exceda de \$231,610.00.
+VII. Tratándose de los regímenes aduaneros temporales, de depósito fiscal, de tránsito de mercancías y recinto fiscalizado estratégico, declarar con inexactitud algún dato, siempre que con los datos aportados, excluida la liquidación provisional a que se refieren los artículos 127, fracción II y 131, fracción II de esta Ley, de haberse destinado la mercancía de que se trate al régimen de importación definitiva, la omisión no exceda de \$262,210.00.
 
 *Fracción reformada DOF 31-12-1998, 25-06-2018*
 
-Cantidad de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Cantidad de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-VIII. (Se deroga).
+01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024,
 
-*Fracción derogada DOF 09-12-2013*
+27-12-2025
+
+*Fracción reformada DOF 19-11-2025*
+
+VIII. Cuando se incumpla con las disposiciones que regulen el régimen aduanero que determine, relacionadas con sus obligaciones y responsabilidades.
+
+*Fracción derogada DOF 09-12-2013. Adicionada DOF 19-11-2025*
+
+IX. No cumplir con las obligaciones previstas en el artículo 162 de esta Ley.
+
+*Fracción adicionada DOF 19-11-2025*
+
+X. Se encuentre en los listados de contribuyentes publicados por el Servicio de Administración Tributaria a que se refieren los artículos:
+
+a) 69 del Código Fiscal de la Federación, con excepción de la fracción VI;
+
+b) 69-B, cuarto párrafo del Código Fiscal de la Federación, o
+
+c) 69-B Bis, noveno párrafo del Código Fiscal de la Federación.
+
+La suspensión durará el tiempo que el agente aduanal se encuentre en los referidos listados.
+
+*Fracción adicionada DOF 19-11-2025*
+
+XI. No cuente con certificados de sellos digitales vigentes, o se ubique en alguno de los supuestos señalados en los artículos 17-H o 17-H Bis del Código Fiscal de la Federación. La suspensión durará hasta en tanto el agente aduanal cuente con los referidos certificados, o bien, deje de ubicarse en los referidos supuestos.
+
+*Fracción adicionada DOF 19-11-2025*
+
+XII. Cuando en el despacho aduanero que promueva, no exista omisión en el pago de contribuciones y cuotas compensatorias, y se determine el pago de multas que sean equivalentes o excedan al 70% del valor comercial de la mercancía.
+
+*Fracción adicionada DOF 19-11-2025*
+
+XIII. Cuente con créditos fiscales determinados no firmes, que no se encuentren pagados o garantizados en alguna de las formas permitidas por el Código Fiscal de la Federación.
+
+*Fracción adicionada DOF 19-11-2025*
 
 En todo caso de suspensión, el afectado no podrá iniciar nuevas operaciones, sino solamente concluir las que tuviera ya iniciadas a la fecha en que le sea notificado el acuerdo respectivo.
 
@@ -4085,67 +4478,69 @@ II. Cuando con motivo del reconocimiento aduanero, de la verificación de mercan
 
 *Párrafo reformado DOF 31-12-1998, 09-12-2013, 25-06-2018*
 
-a) La omisión en el pago de impuestos al comercio exterior, derechos y cuotas compensatorias, en su caso, exceda de \$330,900.00 y dicha omisión represente más del 10% del total de los que debieron pagarse.
+a) La omisión en el pago de impuestos al comercio exterior, las demás contribuciones y cuotas compensatorias, en su caso, exceda de \$374,610.00 y dicha omisión represente más del 10% del total de los que debieron pagarse.
 
 *Inciso reformado DOF 31-12-1998, 25-06-2018*
 
 Cantidad del inciso actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024,
 
-b) Efectuar los trámites del despacho aduanero sin el permiso de las autoridades competentes o sin contar con la asignación del cupo de las mismas, cuando se requiera, o sin realizar el descargo total o parcial sobre el permiso o cupo antes de activar el mecanismo de selección automatizado.
+27-12-2025
 
-*Inciso reformado DOF 31-12-1998, 09-12-2013*
+*Inciso reformado DOF 19-11-2025*
+
+b) Efectuar los trámites del despacho aduanero sin el permiso de las autoridades competentes, sin contar con la asignación del cupo de las mismas, o sin cumplir cualquier otra regulación o restricción no arancelaria emitidas conforme a la Ley de Comercio Exterior, cuando se requiera, o sin realizar el descargo total o parcial sobre el permiso o cupo antes de activar el mecanismo de selección automatizado.
+
+*Inciso reformado DOF 31-12-1998, 09-12-2013, 19-11-2025*
 
 c) Se trate de mercancía de importación o exportación prohibida.
 
-No procederá la cancelación a que se refiere esta fracción, cuando la omisión de contribuciones y cuotas compensatorias se deba a la inexacta clasificación arancelaria derivada de alguna diferencia entre los criterios publicados, con motivo de la interpretación de la Ley de los Impuestos Generales de Importación y de Exportación, siempre que la descripción, naturaleza y demás características necesarias para la clasificación de las mercancías hayan sido correctamente manifestadas a la autoridad.
+*Reforma DOF 19-11-2025: Derogó de la fracción el entonces párrafo segundo (antes reformado DOF 30-12-1996, 25-06-2018)*
 
-*Párrafo reformado DOF 30-12-1996, 25-06-2018*
+III. Cuando el agente aduanal, al tramitar las operaciones de comercio exterior, declare datos del importador o exportador o de las operaciones y éstos resulten falsos o inexistentes.
 
-III. Cuando el agente aduanal, al tramitar las operaciones de comercio exterior, declare cualquiera de los siguientes datos del importador o exportador y éstos resulten falsos o inexistentes:
+De igual forma, será cancelada la patente si el agente aduanal efectúa el trámite de las operaciones de comercio exterior y declara los datos a que se refiere el párrafo anterior de una persona de la cual no cuente con el encargo conferido en términos del artículo 59, fracción III de esta Ley.
 
-a) Nombre, denominación o razón social.
-
-b) Domicilio fiscal.
-
-c) Clave del registro federal de contribuyentes.
-
-De igual forma, será cancelada la patente si el agente aduanal efectúa el trámite de las operaciones de comercio exterior y declara cualquiera de los datos a que se refiere esta fracción de una persona de la cual no cuente con el encargo conferido en términos del artículo 59, fracción III de esta Ley.
-
-*Fracción reformada DOF 30-12-1996, 25-06-2018*
+*Fracción reformada DOF 30-12-1996, 25-06-2018, 19-11-2025*
 
 IV. (Se deroga).
 
 *Fracción derogada DOF 09-12-2013*
 
-V. Ser condenado en sentencia definitiva por haber participado en la comisión de delitos fiscales o de otros delitos intencionales que ameriten pena corporal.
+V. Ser condenado en sentencia definitiva por haber participado en la comisión de delitos fiscales o de otros delitos que ameriten pena corporal. En este caso no se podrá solicitar nuevamente la autorización para obtener una patente de agente aduanal.
+
+*Fracción reformada DOF 19-11-2025*
 
 VI. Permitir el uso de cualesquiera de los derechos consignados en la patente o de la patente misma, por un tercero, salvo que se trate de la agencia aduanal a la que se encuentre adscrito.
 
 *Fracción reformada DOF 09-12-2013, 25-06-2018*
 
-VII. Tratándose de los regímenes aduaneros temporales, de depósito fiscal y de tránsito de mercancías, declarar con inexactitud algún dato, siempre que con los datos aportados, excluida la liquidación provisional a que se refieren los artículos 127, fracción II y 131, fracción II de esta Ley, de haberse destinado la mercancía de que se trate al régimen de importación definitiva, se dé alguno de los siguientes supuestos:
+VII. Tratándose de los regímenes aduaneros temporales, de depósito fiscal, de tránsito de mercancías y recinto fiscalizado estratégico, declarar con inexactitud algún dato, siempre que con los datos aportados, excluida la liquidación provisional a que se refieren los artículos 127, fracción II y 131, fracción II de esta Ley, de haberse destinado la mercancía de que se trate al régimen de importación definitiva, se dé alguno de los siguientes supuestos:
 
-*Párrafo reformado DOF 25-06-2018*
+*Párrafo reformado DOF 25-06-2018, 19-11-2025*
 
-a) La omisión exceda de \$330,900.00 y del 10% de los impuestos al comercio exterior, derechos y, en su caso, cuotas compensatorias causadas.
+a) La omisión exceda de \$374,610.00 y del 10% de los impuestos al comercio exterior, las demás contribuciones y, en su caso, cuotas compensatorias causadas.
 
 *Inciso reformado DOF 31-12-1998, 25-06-2018*
 
 Cantidad del inciso actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024,
 
-b) Efectuar los trámites del despacho sin el permiso o sin contar con la asignación del cupo de las autoridades competentes, cuando se requieran, o sin realizar el descargo total o parcial sobre el permiso o cupo antes de activar el mecanismo de selección automatizado.
+27-12-2025
 
-*Inciso reformado DOF 31-12-1998*
+*Inciso reformado DOF 19-11-2025*
+
+b) Efectuar los trámites del despacho sin el permiso de las autoridades competentes, sin contar con la asignación del cupo de las mismas o sin cumplir cualquier otra regulación o restricción no arancelaria emitidas conforme a la Ley de Comercio Exterior, cuando se requieran, o sin realizar el descargo total o parcial sobre el permiso o cupo antes de activar el mecanismo de selección automatizado.
+
+*Inciso reformado DOF 31-12-1998, 19-11-2025*
 
 c) Se trate de mercancías de importación o exportación prohibida.
 
-VIII. Cuente con créditos fiscales firmes y la autoridad competente haya declarado, para su cobro, su insolvencia o no localización.
+VIII. Cuente con créditos fiscales determinados, firmes, que no se encuentren pagados o garantizados en alguna de las formas permitidas por el Código Fiscal de la Federación.
 
-*Fracción reformada DOF 25-06-2018*
+*Fracción reformada DOF 25-06-2018, 19-11-2025*
 
 IX. Transmitir bajo cualquier título, el uso o goce de la patente o de los derechos consignados en la misma, salvo lo previsto para las agencias aduanales.
 
@@ -4163,6 +4558,34 @@ XII. Encontrarse dentro de los supuestos de cancelación a que se refiere la Ley
 
 *Fracción adicionada DOF 25-06-2018*
 
+XIII. Cuando promuevan el despacho de mercancías manifestando el nombre, domicilio o la clave del registro federal de contribuyentes de una persona que no le hubiera encargado la operación o el despacho de las mercancías.
+
+*Fracción adicionada DOF 19-11-2025*
+
+XIV. Cuando se actualice el supuesto establecido en el artículo 104, último párrafo del Código Fiscal de la Federación. En este supuesto, no se podrá solicitar nuevamente la autorización para obtener una patente de agente aduanal.
+
+*Fracción adicionada DOF 19-11-2025*
+
+XV. Tratándose de los regímenes aduaneros de importación temporal de depósito fiscal, de tránsito, de recinto fiscalizado y de recinto fiscalizado estratégico, cuando efectúe los trámites del despacho aduanero de mercancías no permitidas para destinarse a dichos regímenes.
+
+*Fracción adicionada DOF 19-11-2025*
+
+XVI. Tratándose de los regímenes aduaneros de importación temporal de mercancías para retornar al extranjero después de haberse destinado a un proceso de elaboración, transformación o reparación, cuando efectúe los trámites del despacho aduanero y dichas mercancías no correspondan a insumos para llevar a cabo los referidos procesos, o bien, cuando corresponda a mercancía terminada que no se someterá a dichos procesos.
+
+*Fracción adicionada DOF 19-11-2025*
+
+XVII. Efectuar, en más de dos ocasiones en un mismo ejercicio fiscal, los trámites del despacho aduanero de mercancías que no correspondan al programa de exportación autorizado por la Secretaría de Economía y, en su caso, al registro otorgado al importador, en términos de los artículos 28-A, primer párrafo de la Ley del Impuesto al Valor Agregado, 15-A, primer párrafo de la Ley del Impuesto Especial sobre Producción y Servicios y 100-A de esta Ley, así como de las reglas emitidas por el Servicio de Administración Tributaria.
+
+*Fracción adicionada DOF 19-11-2025*
+
+XVIII. Cuando se encuentre como no localizado en su domicilio fiscal o el estatus de este sea inexistente.
+
+*Fracción adicionada DOF 19-11-2025*
+
+XIX. Cuando haya sido suspendida su patente más de dos veces en el plazo de tres años.
+
+*Fracción adicionada DOF 19-11-2025*
+
 A partir de la fecha en que se notifique a los clientes de asuntos inconclusos la cancelación de la patente, se interrumpirán por treinta días los plazos legales que estuvieren corriendo.
 
 ##### ARTICULO 166.
@@ -4171,9 +4594,11 @@ El derecho de ejercer la patente de agente aduanal se extinguirá cuando:
 
 a) Se deje de satisfacer alguno de los requisitos señalados en el artículo 159 de esta Ley, por más de noventa días hábiles, sin causa justificada, contados a partir de que la autoridad tenga conocimiento de los hechos u omisiones que la configuren.
 
-b) El agente aduanal deje de ejercer la patente por más de un año, salvo en el caso de suspensión de actividades que haya sido autorizada por la autoridad aduanera.
+b) El agente aduanal deje de ejercer la patente por más de seis meses. Se entenderá que deja de ejercer la patente cuando el agente aduanal no realice más de diez despachos aduaneros en dicho periodo, salvo en el caso de suspensión de actividades que haya sido autorizada por la autoridad aduanera.
 
-*Párrafo reformado DOF 09-12-2013*
+*Inciso reformado DOF 19-11-2025*
+
+*Párrafo con incisos reformado DOF 09-12-2013*
 
 Para efectos de lo anterior, la autoridad competente deberá sujetarse al procedimiento referido en el artículo 167 de esta Ley, así como a lo establecido en sus artículos 167-A, 167-B y 167-C.
 
@@ -4189,11 +4614,13 @@ El agente aduanal que se incorpore a una agencia aduanal en términos de lo disp
 
 ##### ARTICULO 167.
 
-En los casos de las fracciones I y V del artículo 164 de esta Ley, las autoridades aduaneras, una vez comprobados los hechos establecidos en dichas fracciones, ordenarán la suspensión provisional por el tiempo que subsista la causa que la motivó. Decretada la medida provisional antes mencionada, el agente aduanal podrá, en cualquier momento, desvirtuar la causal de suspensión o acreditar que la misma ya no subsiste, exhibiendo ante la autoridad que ordenó su suspensión las pruebas documentales que estime pertinentes y manifestando por escrito lo que a su derecho convenga; la autoridad resolverá en definitiva en un plazo no mayor de quince días posteriores a la presentación de las pruebas y escritos señalados.
+En los casos de las fracciones I, V, X y XI del artículo 164 de esta Ley, las autoridades aduaneras, una vez comprobados los hechos establecidos en dichas fracciones, ordenarán la suspensión provisional por el tiempo que subsista la causa que la motivó. Decretada la medida provisional antes mencionada, el agente aduanal podrá, en cualquier momento, desvirtuar la causal de suspensión o acreditar que la misma ya no subsiste, exhibiendo ante la autoridad que ordenó su suspensión las pruebas documentales que estime pertinentes y manifestando por escrito lo que a su derecho convenga; la autoridad resolverá en definitiva en un plazo no mayor de quince días posteriores a la presentación de las pruebas y escritos señalados.
 
-Cuando se trate de las causales de suspensión, de cancelación o de extinción de la patente, la autoridad aduanera competente para tramitar y resolver estos procedimientos, contará con un plazo de dos años posteriores a la fecha de conocimiento de la realización de los hechos u omisiones que las configuren, para darlos a conocer en forma circunstanciada al agente aduanal y le concederá un plazo de diez días hábiles, contados a partir de la fecha en que surta efectos la notificación del acuerdo de inicio del procedimiento de suspensión, cancelación o extinción de patente, para que exprese lo que a su derecho convenga y ofrezca pruebas. Por ningún motivo la autoridad aduanera podrá iniciar un procedimiento de los señalados en este párrafo, cuando los hechos que constituyan alguna de las causales de suspensión, cancelación o extinción del derecho a ejercer la patente, hayan ocurrido con más de cinco años de antigüedad, a menos que la conducta infractora del agente aduanal, por su naturaleza, no sea instantánea y se prolongue en el tiempo, caso en el cual los cinco años se computarán a partir de que dicha conducta haya cesado.
+*Párrafo reformado DOF 19-11-2025*
 
-*Párrafo reformado DOF 25-06-2018*
+Cuando se trate de las causales de suspensión, de cancelación o de extinción de la patente, una vez que la autoridad aduanera competente para tramitar y resolver estos procedimientos tenga conocimiento de los hechos u omisiones, en atención a la causal que lo origina, los dará a conocer en forma circunstanciada al agente aduanal mediante un acuerdo de inicio del procedimiento respectivo, y le concederá un plazo de diez días hábiles, contados a partir de la fecha en que surta efectos su notificación para que exprese lo que a su derecho convenga y ofrezca pruebas.
+
+*Párrafo reformado DOF 25-06-2018, 19-11-2025*
 
 Cuando se trate de causales de cancelación, las autoridades aduaneras ordenarán desde el inicio del procedimiento la suspensión provisional en tanto se dicte la resolución correspondiente.
 
@@ -4237,13 +4664,19 @@ Tanto el acto de inicio como la resolución que ponga fin a los procedimientos d
 
 ##### ARTICULO 167-D.
 
-La agencia aduanal es la persona moral autorizada por el Servicio de Administración Tributaria para promover por cuenta ajena el despacho aduanero de mercancías, en los diferentes regímenes aduaneros previstos en esta Ley.
+La agencia aduanal es la persona moral autorizada por la Secretaría para promover por cuenta ajena el despacho aduanero de mercancías, en los diferentes regímenes aduaneros previstos en esta Ley.
+
+*Párrafo reformado DOF 19-11-2025*
 
 Para obtener la autorización a que se refiere el párrafo anterior, la persona moral deberá cumplir con los siguientes requisitos:
 
-I. Estar constituida como sociedad civil, conforme a las leyes mexicanas y con cláusula de exclusión de extranjeros, debiendo acreditar que el valor de su activo fijo registrado en su contabilidad sea permanentemente superior a \$672,680.00.
+I. Estar constituida conforme a las leyes mexicanas y con cláusula de exclusión de extranjeros, debiendo acreditar que el valor de su activo fijo registrado en su contabilidad sea permanentemente superior a \$672,680.00.
 
-Cantidad de la fracción actualizada DOF 24-12-2021, 27-12-2022, 28-12-2023
+Cantidad de la fracción actualizada DOF 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024
+
+*Fracción reformada DOF 19-11-2025*
+
+Cantidad de la fracción actualizada DOF 27-12-2025
 
 II. Señalar en su acta constitutiva como objeto social la prestación de los servicios del despacho aduanero de mercancías en los diferentes regímenes aduaneros previstos en esta Ley.
 
@@ -4277,7 +4710,9 @@ II. Contar con solvencia económica.
 
 III. Encontrarse al corriente en el cumplimiento de sus obligaciones fiscales.
 
-El administrador o la persona o personas que tengan conferida la dirección general, la gerencia o la administración de la persona moral, cualquiera que sea el nombre con el que se les designe, así como el apoderado legal de la misma, deberán cumplir con los requisitos establecidos en el párrafo anterior.
+El administrador o la persona o personas que tengan conferida la dirección general, la gerencia o la administración de la persona moral, cualquiera que sea el nombre con el que se les designe, así como el apoderado legal de la misma, deberán cumplir con los requisitos establecidos en el párrafo anterior. Los agentes aduanales socios deberán formar parte del consejo de administración de la agencia aduanal.
+
+*Párrafo reformado DOF 19-11-2025*
 
 La patente del agente aduanal que integre una agencia aduanal, quedará desactivada del sistema electrónico aduanero en términos del artículo 167-E de esta Ley, por lo que sólo podrá ser utilizada para realizar operaciones que deriven del encargo conferido a la agencia aduanal de que se trate, en tanto sea parte integrante de la misma.
 
@@ -4287,19 +4722,35 @@ La autorización de la agencia aduanal no se podrá utilizar cuando la patente d
 
 En el supuesto previsto en el párrafo anterior, se permitirá a la agencia aduanal concluir las operaciones amparadas con los pedimentos que hubieran sido validados y pagados antes de la fecha de inhabilitación, suspensión, cancelación o extinción del o los agentes aduanales que integran la agencia aduanal.
 
+La Secretaría contará con un plazo de un mes para analizar la documentación presentada, debiendo someter al Consejo a que se refiere el artículo 159 bis de esta Ley la resolución correspondiente, quien deberá emitir su determinación dentro de los quince días hábiles siguientes.
+
+*Párrafo adicionado DOF 19-11-2025*
+
+La resolución sobre la autorización se otorgará al interesado en un plazo no mayor de dos meses contados a partir de la determinación del Consejo.
+
+*Párrafo adicionado DOF 19-11-2025*
+
+La autorización de agencia aduanal tendrá una vigencia igual a la de la patente con mayor vigencia de los agentes aduanales que formen parte de ella y podrá prorrogarse hasta por veinte años más, conforme al mismo procedimiento para su expedición, siempre que al momento de la solicitud al menos uno de los agentes aduanales cuente con una patente vigente, que dicha solicitud se presente durante el último año de vigencia de la autorización y antes de los últimos cuatro meses de la conclusión de su vigencia, y se cumplan los requisitos vigentes previstos para su otorgamiento.
+
+*Párrafo adicionado DOF 19-11-2025*
+
 *Artículo adicionado DOF 25-06-2018*
 
 ##### ARTICULO 167-E.
 
-Para obtener la autorización de agencia aduanal, las sociedades civiles constituidas para tales efectos, integradas cuando menos por un agente aduanal deberán presentar solicitud al Servicio de Administración Tributaria, cumpliendo con los requisitos establecidos en el artículo anterior.
+Para obtener la autorización de agencia aduanal, las personas morales constituidas para tales efectos, integradas cuando menos por un agente aduanal deberán presentar solicitud a la Secretaría, cumpliendo con los requisitos establecidos en el artículo anterior.
 
-El Servicio de Administración Tributaria resolverá la solicitud de autorización dentro de los tres meses siguientes a la fecha de su presentación.
+*Párrafo reformado DOF 19-11-2025*
 
 Emitida la autorización de la agencia aduanal, los agentes aduanales que la integran, aceptan tácitamente que la patente de la que son titulares se incorpora a la agencia aduanal, procediendo la desactivación de su patente del sistema electrónico aduanero a partir de la fecha en que la agencia aduanal obtenga la autorización o, en su caso, a partir de la autorización de la incorporación de un agente aduanal en una agencia aduanal ya constituida, sin perjuicio del ejercicio de las facultades de comprobación de las autoridades aduaneras respecto de la patente de dicho agente aduanal, o la imposición de las sanciones que correspondan para el caso de infracción a esta Ley, incluso la extinción, cancelación, suspensión o inhabilitación de la respectiva patente.
 
-Cuando la agencia aduanal que ya se encuentre operando requiera incorporar un agente aduanal, siempre que no se encuentre sujeto a algún procedimiento de inhabilitación, suspensión, cancelación o extinción de la patente de la que sea titular, solicitará al Servicio de Administración Tributaria la autorización correspondiente.
+Cuando la agencia aduanal que ya se encuentre operando requiera incorporar un agente aduanal, siempre que no se encuentre sujeto a algún procedimiento de inhabilitación, suspensión, cancelación o extinción de la patente de la que sea titular, solicitará la autorización correspondiente, misma que se resolverá previa determinación del Consejo a que se refiere el artículo 159 bis de esta Ley.
+
+*Párrafo reformado DOF 19-11-2025*
 
 El agente aduanal que se integre o constituya una agencia aduanal deberá someterse a los exámenes a los que podrá convocar anualmente de manera general el Servicio de Administración Tributaria conforme a lo previsto en el artículo 162, fracción XIV de esta Ley.
+
+*Reforma DOF 19-11-2025: Derogó del artículo el entonces párrafo segundo*
 
 *Artículo adicionado DOF 25-06-2018*
 
@@ -4339,17 +4790,39 @@ I. Se incumpla lo previsto en las fracciones VI, VII y VIII del artículo 167-F 
 
 II. Se incumpla con lo dispuesto en las fracciones I, II, III, IV, V, IX y X del artículo 167-F de esta Ley, en cuyo caso la inhabilitación aplicará desde el inicio del procedimiento hasta en tanto no se cumpla con el requisito correspondiente.
 
-III. Se omita el pago de impuestos al comercio exterior, derechos y cuotas compensatorias, en el despacho aduanero que promueva, siempre que no sea aplicable la causal de cancelación establecida en la fracción VI del artículo 167-J, en relación con la fracción II del artículo 165 de esta Ley.
+III. Se omita el pago de las contribuciones o cuotas compensatorias, en el despacho aduanero que promueva, siempre que no sea aplicable la causal de cancelación establecida en la fracción VI del artículo 167-J, en relación con la fracción II del artículo 165 de esta Ley.
 
-No procederá la inhabilitación a que se refiere esta fracción, cuando la omisión de contribuciones y cuotas compensatorias, en su caso, se deba a la inexacta clasificación arancelaria derivada de alguna diferencia entre los criterios publicados, con motivo de la interpretación de la Ley de los Impuestos Generales de Importación y de Exportación, siempre que la descripción, naturaleza y demás características necesarias para la clasificación de las mercancías hayan sido correctamente manifestadas a la autoridad.
+*Fracción reformada DOF 19-11-2025*
 
-IV. Tratándose de los regímenes aduaneros temporales, de depósito fiscal y de tránsito de mercancías, declarar con inexactitud algún dato, siempre que, con los datos aportados, excluida la liquidación provisional a que se refieren los artículos 127, fracción II y 131, fracción II de esta Ley, de haberse destinado la mercancía de que se trate al régimen de importación definitiva, la omisión no exceda de \$241,620.00.
+IV. Tratándose de los regímenes aduaneros temporales, de depósito fiscal, de tránsito de mercancías y de recinto fiscalizado estratégico, declarar con inexactitud algún dato, siempre que, con los datos aportados, excluida la liquidación provisional a que se refieren los artículos 127, fracción II y 131, fracción II de esta Ley, de haberse destinado la mercancía de que se trate al régimen de importación definitiva, la omisión no exceda de \$241,620.00.
 
-Cantidad de la fracción actualizada DOF 24-12-2021, 27-12-2022, 28-12-2023
+Cantidad de la fracción actualizada DOF 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024
+
+*Fracción reformada DOF 19-11-2025*
+
+Cantidad de la fracción actualizada DOF 27-12-2025
+
+V. La agencia, sus socios o accionistas, se encuentren en los listados de contribuyentes publicados por el Servicio de Administración Tributaria a que se refieren los artículos:
+
+a) 69 del Código Fiscal de la Federación, con excepción de la fracción VI;
+
+b) 69-B, cuarto párrafo del Código Fiscal de la Federación, o
+
+c) 69-B Bis, noveno párrafo del Código Fiscal de la Federación.
+
+*Fracción adicionada DOF 19-11-2025*
+
+VI. La agencia, sus socios o accionistas, no cuenten con certificados de sellos digitales vigentes, o se ubiquen en alguno de los supuestos señalados en los artículos 17-H o 17-H Bis del Código Fiscal de la Federación.
+
+*Fracción adicionada DOF 19-11-2025*
 
 Para efectos de las fracciones I, III y IV del presente artículo, se inhabilitará a la agencia aduanal para operar desde el inicio del procedimiento, hasta por un mes.
 
 Para efectos de lo dispuesto en las fracciones III y IV del presente artículo, cuando la agencia aduanal se integre con diversos agentes aduanales, sólo procederá la inhabilitación de la patente del agente aduanal que hubiere intervenido en el despacho de la operación aduanera de la que deriva la causal, debiendo señalarse esta circunstancia en el inicio y resolución del procedimiento de inhabilitación, por lo que durante el tiempo que dure la misma, el agente aduanal se encontrará impedido para intervenir en las operaciones encargadas a la agencia aduanal, desde el inicio del procedimiento, hasta por un mes.
+
+Para efectos de las fracciones V y VI del presente artículo, se inhabilitará a la agencia aduanal para operar durante el tiempo que prevalezcan los supuestos señalados en las fracciones referidas.
+
+*Párrafo adicionado DOF 19-11-2025*
 
 Una vez conocidos por las autoridades aduaneras los hechos u omisiones que las configuren, éstas los darán a conocer en forma circunstanciada a la agencia aduanal y le concederán un plazo de diez días hábiles, contados a partir del día siguiente en que surta efectos la notificación, para que exprese lo que a su derecho convenga y ofrezca pruebas. Las autoridades aduaneras deberán dictar la resolución que corresponda, en un plazo que no excederá de tres meses, contado a partir de la notificación del inicio del procedimiento. Transcurrido el plazo mencionado sin que la autoridad emita resolución, se entenderá caducado el procedimiento respectivo, sin perjuicio del ejercicio posterior de las facultades de las autoridades aduaneras.
 
@@ -4411,7 +4884,9 @@ El Servicio de Administración Tributaria cancelará la autorización a la agenc
 
 ##### ARTICULO 167-J.
 
-El Servicio de Administración Tributaria, independientemente de las sanciones que procedan por las infracciones cometidas, cancelará la autorización de la agencia aduanal por cualquiera de las siguientes causas:
+La Secretaría, independientemente de las sanciones que procedan por las infracciones cometidas, cancelará la autorización de la agencia aduanal por cualquiera de las siguientes causas:
+
+*Párrafo reformado DOF 19-11-2025*
 
 I. Deje de cumplir con alguno de los requisitos exigidos para obtener la autorización de la agencia aduanal.
 
@@ -4419,13 +4894,27 @@ II. Incumpla alguna de las obligaciones inherentes al ejercicio de la autorizaci
 
 III. Deje de ejercer la autorización de la agencia aduanal por más de seis meses, salvo en los casos en que dicha suspensión haya sido autorizada por la autoridad aduanera.
 
-IV. Se cancele o extinga la patente de agente aduanal que integra la agencia aduanal. En el caso de que la agencia aduanal se integre con diversos agentes aduanales, sólo procederá cuando las patentes de todos los agentes aduanales que la conforman, se encuentren canceladas o extinguidas.
+IV. Se cancele o extinga la patente de agente aduanal que integra la agencia aduanal. En el caso de que la agencia aduanal se integre con patentes de diversos agentes aduanales, procederá cuando alguna de las patentes, se encuentren canceladas o extinguidas.
 
-V. Se actualice alguno de los supuestos previstos en las fracciones II, III, VII, X y XI del artículo 165 de esta Ley en una operación de comercio exterior despachada por la agencia aduanal, siempre que el agente aduanal sea el único que integra la agencia aduanal.
+*Fracción reformada DOF 19-11-2025*
 
-VI. Cuente con créditos fiscales firmes la agencia aduanal y la autoridad competente declare insolvencia para su cobro, o bien, la no localización de la agencia aduanal.
+V. Se actualice alguno de los supuestos previstos en las fracciones II, III, VII, X, XI, XIII, XV, XVI y XVII del artículo 165 de esta Ley en una operación de comercio exterior despachada por la agencia aduanal.
+
+*Fracción reformada DOF 19-11-2025*
+
+VI. La agencia, sus socios o accionistas, cuenten con créditos fiscales determinados, firmes, que no se encuentren pagados o garantizados en alguna de las formas permitidas por el Código Fiscal de la Federación.
+
+*Fracción reformada DOF 19-11-2025*
 
 VII. No esté al corriente en el cumplimiento de sus obligaciones fiscales.
+
+VIII. La agencia, sus socios o accionistas, se encuentren como no localizados en su domicilio fiscal o el estatus de éste sea inexistente.
+
+*Fracción adicionada DOF 19-11-2025*
+
+IX. Cuando haya sido inhabilitada su autorización más de dos veces en el plazo de tres años.
+
+*Fracción adicionada DOF 19-11-2025*
 
 La autoridad aduanera deberá sujetarse, en lo conducente, al procedimiento de cancelación referido en los artículos 167, 167-A, 167-B y 167-C de esta Ley.
 
@@ -4611,9 +5100,9 @@ Comete las infracciones relacionadas con la importación o exportación, quien i
 
 I. Omitiendo el pago total o parcial de los impuestos al comercio exterior y, en su caso, de las cuotas compensatorias, que deban cubrirse.
 
-II. Sin permiso de las autoridades competentes o sin la firma electrónica en el pedimento que demuestre el descargo total o parcial del permiso antes de realizar los trámites del despacho aduanero o sin cumplir cualesquiera otras regulaciones o restricciones no arancelarias emitidas conforme a la Ley de Comercio Exterior, excepto tratándose de las Normas Oficiales Mexicanas de información comercial, compromisos internacionales, requerimientos de orden público o cualquiera otra regulación.
+II. Sin permiso de las autoridades competentes o sin la firma electrónica en el pedimento que demuestre el descargo total o parcial del permiso antes de realizar los trámites del despacho aduanero o sin cumplir cualesquiera otras regulaciones o restricciones no arancelarias emitidas conforme a la Ley de Comercio Exterior, compromisos internacionales, requerimientos de orden público o cualquiera otra regulación.
 
-*Fracción reformada DOF 01-01-2002, 25-06-2018*
+*Fracción reformada DOF 01-01-2002, 25-06-2018, 19-11-2025*
 
 III. Cuando su importación o exportación esté prohibida o cuando las maquiladoras y empresas con programa autorizado por la Secretaría de Economía realicen importaciones temporales de conformidad con el artículo 108 de esta Ley, de mercancías que no se encuentren amparadas por su programa.
 
@@ -4647,6 +5136,18 @@ XI. Cuando el nombre, denominación o razón social o domicilio del proveedor en
 
 *Fracción adicionada DOF 01-01-2002. Reformada DOF 09-12-2013, 25-06-2018*
 
+XII. Cuando omitan cumplir con las obligaciones que establezca el Servicio de Administración Tributaria mediante reglas, relacionadas con la autorización para la entrada o la salida del territorio nacional por lugar distinto al autorizado.
+
+*Fracción adicionada DOF 19-11-2025*
+
+XIII. Cuando omitan cumplir con las obligaciones establecidas en el artículo 59 de esta Ley, excepto la establecida en la fracción I.
+
+*Fracción adicionada DOF 19-11-2025*
+
+XIV. Cuando omitan cumplir con las obligaciones que establezca el Servicio de Administración Tributaria mediante reglas, relacionadas con el procedimiento simplificado a que se refiere el artículo 88 bis de esta Ley que realizan las empresas de mensajería y paquetería autorizadas.
+
+*Fracción adicionada DOF 19-11-2025*
+
 ##### ARTICULO 177.
 
 Se presumen cometidas las infracciones establecidas por el artículo 176 de esta Ley, cuando:
@@ -4679,9 +5180,9 @@ XI.- (Se deroga).
 
 *Fracción adicionada DOF 30-12-1996. Derogada DOF 31-12-1998*
 
-XII. Con motivo del ejercicio de facultades de comprobación, se detecte que quien introduzca al país mercancías bajo un régimen aduanero que le permita la determinación de contribuciones sin su pago, declare en el pedimento o documento aduanero de que se trate, un valor que sea inferior en un 50% o más al valor de transacción de mercancías idénticas o similares, determinado conforme a los artículos 72 y 73 de esta Ley, siempre que con los datos aportados, de haberse destinado la mercancía de que se trate al régimen de importación definitiva, se hubiere omitido el pago total o parcial de los impuestos al comercio exterior y, en su caso, de las cuotas compensatorias.
+XII. Con motivo del ejercicio de facultades de comprobación, se detecte que quien introduzca al país mercancías bajo un régimen aduanero que le permita la determinación de contribuciones sin su pago, declare en el pedimento o documento aduanero de que se trate, un valor que sea inferior en un 20% o más al valor de transacción de mercancías idénticas o similares, determinado conforme a los artículos 72 y 73 de esta Ley, siempre que con los datos aportados, de haberse destinado la mercancía de que se trate al régimen de importación definitiva, se hubiere omitido el pago total o parcial de los impuestos al comercio exterior y, en su caso, de las cuotas compensatorias.
 
-*Fracción adicionada DOF 25-06-2018*
+*Fracción adicionada DOF 25-06-2018. Reformada DOF 23-10-2026*
 
 ##### ARTICULO 178.
 
@@ -4695,25 +5196,29 @@ Cuando la infracción a que se refiere esta fracción sea cometida por pasajeros
 
 *Párrafo reformado DOF 31-12-1998, 09-12-2013*
 
-II. Multa de \$6,640.00 a \$16,570.00 cuando no se compruebe el cumplimiento de las regulaciones y restricciones no arancelarias, tratándose de vehículos.
+II. Multa de \$7,520.00 a \$18,760.00 cuando no se compruebe el cumplimiento de las regulaciones y restricciones no arancelarias, tratándose de vehículos.
 
 *Fracción reformada DOF 31-12-1998, 25-06-2018*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-III. Multa del 70% al 100% del valor comercial de las mercancías, cuando su importación o exportación esté prohibida o cuando las maquiladoras y empresas con programa autorizado por la Secretaría de Economía realicen las importaciones temporales a que se refiere la fracción III.
+01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
-*Fracción reformada DOF 31-12-1998, 30-12-2002*
+III. Multa del 250% al 300% del valor comercial de las mercancías, cuando su importación o exportación esté prohibida o cuando las maquiladoras y empresas con programa autorizado por la Secretaría de Economía realicen las importaciones temporales a que se refiere la fracción III.
 
-IV. Siempre que no se trate de vehículos, multa del 70% al 100% del valor comercial de las mercancías cuando no se compruebe el cumplimiento de las regulaciones y restricciones no arancelarias o cuotas compensatorias correspondientes, con excepción de las normas oficiales mexicanas de información comercial.
+*Fracción reformada DOF 31-12-1998, 30-12-2002, 19-11-2025*
 
-*Fracción reformada DOF 30-12-1996, 31-12-1998, 01-01-2002, 25-06-2018*
+IV. Siempre que no se trate de vehículos, multa del 250% al 300% del valor comercial de las mercancías cuando no se compruebe el cumplimiento de las regulaciones y restricciones no arancelarias o cuotas compensatorias correspondientes.
 
-V. Multa del 100% al 150% del valor comercial de las mercancías declaradas, a la mencionada en la fracción VI del artículo 176 de esta Ley.
+*Fracción reformada DOF 30-12-1996, 31-12-1998, 01-01-2002, 25-06-2018, 19-11-2025*
 
-VI.- Multa equivalente del 5% al 10% del valor declarado de las mercancías cuando se trate de los supuestos a que se refiere la fracción VII.
+V. Multa del 250% al 300% del valor comercial de las mercancías declaradas, a la mencionada en la fracción VI del artículo 176 de esta Ley.
 
-*Fracción adicionada DOF 30-12-1996. Reformada DOF 31-12-1998*
+*Fracción reformada DOF 19-11-2025*
+
+VI. Multa equivalente del 250% al 300% del valor declarado de las mercancías cuando se trate de los supuestos a que se refiere la fracción VII.
+
+*Fracción adicionada DOF 30-12-1996. Reformada DOF 31-12-1998, 19-11-2025*
 
 VII. Multa del 70% al 100% del valor declarado o del valor comercial de las mercancías, el que sea mayor, a la mencionada en la fracción VIII.
 
@@ -4727,13 +5232,25 @@ IX. Multa equivalente a la señalada en las fracciones I, II, III o IV de este a
 
 *Fracción adicionada DOF 31-12-1998*
 
-X. Multa del 70% al 100% del valor en aduana de las mercancías en los casos a que se refiere la fracción XI del artículo 176 de esta Ley.
+X. Multa del 250% al 300% del valor en aduana de las mercancías en los casos a que se refiere la fracción XI del artículo 176 de esta Ley.
 
-*Fracción adicionada DOF 01-01-2002*
+*Fracción adicionada DOF 01-01-2002. Reformada DOF 19-11-2025*
 
 XI. En los casos a que se refiere la fracción XII del artículo 177 de esta Ley, multa del 130% al 150% de los impuestos al comercio exterior y, en su caso, de las cuotas compensatorias correspondientes que se hubieran omitido de haberse destinado la mercancía de que se trate al régimen de importación definitiva.
 
 *Fracción adicionada DOF 25-06-2018*
+
+XII. Multa de \$1,500,000.00 a \$2,000,000.00, cuando no se compruebe el cumplimiento de las obligaciones a las que se encuentran sujetos los autorizados para realizar la entrada o la salida del territorio nacional por lugar distinto al autorizado.
+
+*Fracción adicionada DOF 19-11-2025*
+
+Multa de la fracción actualizada DOF 27-12-2025
+
+XIII. Multa de \$800,000.00 a \$1,000,000.00, cuando la empresa de mensajería y paquetería autorizada no cumpla con las obligaciones que establezca el Servicio de Administración Tributaria mediante reglas para realizar el procedimiento simplificado a que se refiere el artículo 88 bis de esta Ley.
+
+*Fracción adicionada DOF 19-11-2025*
+
+Multa de la fracción actualizada DOF 27-12-2025
 
 *Reforma DOF 31-12-1998: Derogó del artículo los entonces párrafos segundo (antes reformado por DOF 30-12-1996) y tercero*
 
@@ -4765,7 +5282,7 @@ Se impondrá una multa de \$1,000.00 a \$1,500.00, sin actualización, a quien c
 
 *Párrafo reformado DOF 30-12-2002*
 
-Multa del párrafo actualizada DOF 01-03-2002, 28-04-2003, 22-12-2017, 24-12-2021, 27-12-2022, 28-12-2023
+Multa del párrafo actualizada DOF 01-03-2002, 28-04-2003, 22-12-2017, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
 A los infractores que aporten a los fondos a que se refiere el artículo 202 de esta Ley, una cantidad equivalente a la multa que se les imponga en los términos de este artículo, se les tendrá por liberados de la obligación de pagar dicha multa.
 
@@ -4807,6 +5324,10 @@ VII. Realicen la exportación, el retorno de mercancías o el desistimiento de r
 
 *Fracción adicionada DOF 01-01-2002. Reformada DOF 09-12-2013, 25-06-2018*
 
+VIII. No presenten las mercancías en el plazo concedido para el arribo de las mismas al almacén general de depósito, tratándose del régimen de depósito fiscal.
+
+*Fracción adicionada DOF 19-11-2025*
+
 ##### ARTICULO 183.
 
 Se aplicarán las siguientes sanciones a quien cometa las infracciones relacionadas con el destino de las mercancías, previstas en el artículo 182 de esta Ley:
@@ -4817,31 +5338,33 @@ Multa equivalente del 30% al 50% del impuesto general de importación que habrí
 
 *Párrafo reformado DOF 31-12-1998*
 
-II. Si la infracción consistió en exceder los plazos concedidos para el retorno de las mercancías de importación o internación, según el caso, multa de \$2,670.00 a \$4,030.00 si el retorno se verifica en forma espontánea, por cada periodo de quince días o fracción que transcurra desde la fecha de vencimiento del plazo hasta que se efectúe el retorno. El monto de la multa no excederá del valor de las mercancías.
+II. Si la infracción consistió en exceder los plazos concedidos para el retorno de las mercancías de importación o internación, según el caso, multa de \$3,020.00 a \$4,560.00 si el retorno se verifica en forma espontánea, por cada periodo de quince días o fracción que transcurra desde la fecha de vencimiento del plazo hasta que se efectúe el retorno. El monto de la multa no excederá del valor de las mercancías.
 
-Multa del párrafo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa del párrafo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010,
+
+03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
 No se aplicará la multa a que se refiere el párrafo anterior, a las personas que retornen en forma espontánea los vehículos importados o internados temporalmente.
 
-III. Multa equivalente a la señalada por el artículo 178, fracciones I, II, III o IV, según se trate, o del 30% al 50% del valor comercial de las mercancías cuando estén exentas, si la omisión en el retorno de las mercancías importadas o internadas temporalmente es descubierta por la autoridad.
+III. Multa equivalente a la señalada por el artículo 178, fracciones I, II, III o IV, según se trate, o del 30% al 50% del valor comercial de las mercancías cuando estén exentas, inclusive cuando se aplique un trato arancelario preferencial de conformidad con algún tratado o acuerdo internacional de los que México sea Parte, o cuando ya se haya pagado el impuesto general de importación en importaciones temporales, si la omisión en el retorno de las mercancías importadas o internadas temporalmente es descubierta por la autoridad.
 
-*Párrafo reformado DOF 31-12-1998*
-
-*Reforma DOF 31-12-1998: Derogó de esta fracción el entonces párrafo segundo*
+*Fracción reformada DOF 31-12-1998, 19-11-2025*
 
 IV. Multa equivalente del 30% al 50% del valor comercial de las mercancías correspondientes, en los demás casos.
 
 *Fracción reformada DOF 31-12-1998*
 
-V. Multa de \$99,440.00 a \$132,580.00 en el supuesto a que se refiere la fracción IV.
+V. Multa de \$112,580.00 a \$150,090.00 en el supuesto a que se refiere la fracción IV.
 
 *Fracción reformada DOF 31-12-1998*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010,
 
-VI. Multa equivalente del 70% al 100% del valor en aduana de las mercancías en los supuestos a que se refieren las fracciones V, VI y VII.
+03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
-*Fracción adicionada DOF 01-01-2002*
+VI. Multa equivalente del 70% al 100% del valor en aduana de las mercancías en los supuestos a que se refieren las fracciones V, VI, VII y VIII.
+
+*Fracción adicionada DOF 01-01-2002. Reformada DOF 19-11-2025*
 
 ##### ARTICULO 183-A.
 
@@ -4866,6 +5389,10 @@ V. Los vehículos, cuando no se haya cumplido con las regulaciones y restriccion
 VI. En los casos a que se refiere el artículo 182, fracciones I, incisos d) y e), III, excepto yates y veleros turísticos y IV de esta Ley.
 
 VII. En el supuesto a que se refiere el artículo 183, fracción III de esta Ley.
+
+El importador, propietario o poseedor de la mercancía que pasará a propiedad del Fisco Federal deberá ponerla a disposición de la autoridad aduanera, en la fecha, hora y lugar que dicha autoridad le señale.
+
+*Párrafo adicionado DOF 19-11-2025*
 
 Cuando existiere imposibilidad material para que las mercancías pasen a propiedad del Fisco Federal, el infractor deberá pagar el importe de su valor comercial en el territorio nacional al momento de la aplicación de las sanciones que correspondan.
 
@@ -4971,13 +5498,19 @@ III. Transmitir información relacionada con la transportación de la mercancía
 
 Con independencia de las demás sanciones que procedan, se aplicarán las siguientes multas a quienes cometan las infracciones relacionadas con la obligación de transmitir la información referente al valor de la mercancía y los demás datos relativos a su comercialización, así como los relativos a su transportación a que se refiere el artículo 184-A de la Ley:
 
-I. Multa de \$29,420.00 a \$49,050.00 a la señalada en las fracciones I y II.
+I. Multa de \$53,500.00 a \$106,970.00 a la señalada en las fracciones I y II.
 
-Multa de la fracción actualizada DOF 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024
+
+*Fracción reformada DOF 19-11-2025*
+
+Multa de la fracción actualizada DOF 27-12-2025
 
 II. Multa de \$2,330.00 a \$3,320.00 a la señalada en la fracción III.
 
-Multa de la fracción actualizada DOF 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024,
+
+27-12-2025
 
 *Artículo adicionado DOF 09-12-2013*
 
@@ -4991,89 +5524,117 @@ Dicha suspensión quedará sin efectos, una vez que el interesado desvirtúe la 
 
 *Artículo adicionado DOF 01-07-2020*
 
+##### ARTICULO 184-D.
+
+Con independencia de las demás sanciones que procedan, se impondrá al agente aduanal una multa de \$69,900.00 a \$109,870.00 cuando no se cumpla con la obligación establecida en el artículo 162, fracción XVI de esta Ley.
+
+*Artículo adicionado DOF 19-11-2025*
+
+Multa del artículo actualizada DOF 27-12-2025
+
 ##### ARTICULO 185.
 
 Se aplicarán las siguientes multas a quienes cometan las infracciones relacionadas con las obligaciones de presentar documentación y declaraciones, así como de transmisión electrónica de la información, previstas en el artículo 184 de esta Ley:
 
 *Párrafo reformado DOF 30-12-2002*
 
-I. Multa de \$4,790.00 a \$7,190.00, en caso de omisión a las mencionadas en las fracciones I y II. Las multas se reducirán al 50% cuando la presentación sea extemporánea.
+I. Multa de \$4,790.00 a \$7,190.00, en caso de omisión a la mencionada en la fracción I. La multa se reducirá al 50% cuando la presentación sea extemporánea.
 
-*Fracción reformada DOF 30-12-2002, 09-12-2013*
+Multa del párrafo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021, 27-12-2022, 28-12-2023
+Tratándose de hidrocarburos y petrolíferos, se aplicará una multa del 50% al 100% del valor comercial de las mercancías.
 
-II. Multa de \$2,330.00 a \$3,310.00 a la señalada en la fracción III, por cada documento.
+*Párrafo adicionado DOF 23-10-2026*
+
+*Fracción reformada DOF 30-12-2002, 09-12-2013, 19-11-2025*
+
+II. Multa de \$2,640.00 a \$3,750.00 a la señalada en la fracción III, por cada documento.
+
+Multa del párrafo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
+
+Tratándose de hidrocarburos y petrolíferos, se aplicará una multa del 50% al 100% del valor comercial de las mercancías.
+
+*Párrafo adicionado DOF 23-10-2026*
 
 *Fracción reformada DOF 31-12-1998*
 
 *Reforma DOF 09-12-2013: Derogó de la fracción el entonces párrafo segundo (antes adicionado DOF 01-01-2002)*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+III. Multa de \$4,520.00 a \$7,560.00 tratándose de la fracción IV.
 
-III. Multa de \$3,990.00 a \$6,680.00 tratándose de la fracción IV.
+Multa del párrafo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
+
+Tratándose de hidrocarburos y petrolíferos, se aplicará una multa del 50% al 100% del valor comercial de las mercancías.
+
+*Párrafo adicionado DOF 23-10-2026*
 
 *Fracción reformada DOF 31-12-1998, 31-12-2000*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+IV. Multa de \$6,060.00 a \$9,070.00 a la señalada en la fracción V, por cada medio magnético que contenga información inexacta, incompleta o falsa.
 
-IV. Multa de \$5,350.00 a \$8,010.00 a la señalada en la fracción V, por cada medio magnético que contenga información inexacta, incompleta o falsa.
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
-
-V. Multa de \$4,980.00 a \$8,290.00 a la señalada en la fracción VI.
+V. Multa de \$5,640.00 a \$9,390.00 a la señalada en la fracción VI.
 
 *Fracción reformada DOF 31-12-1998*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
-VI. Multa de \$4,970.00 a \$8,250.00, en el caso señalado en la fracción VII, por cada pedimento o por cada aviso consolidado o documento aduanero que corresponda.
+VI. Multa de \$5,630.00 a \$9,340.00, en el caso señalado en la fracción VII, por cada pedimento o por cada aviso consolidado o documento aduanero que corresponda.
 
 *Fracción reformada DOF 31-12-1998, 09-12-2013, 25-06-2018*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 27-01-2017, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 27-01-2017, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
 VII. Multa equivalente de 20% al 40% de la cantidad que exceda al equivalente en la moneda o monedas de que se trate a diez mil dólares de los Estados Unidos de América, a las infracciones establecidas en las fracciones VIII, XV y XVI.
 
 *Fracción reformada DOF 01-01-2002*
 
-VIII. Multa de \$95,550.00 a \$143,400.00, en el caso de la transmisión electrónica señalada en la fracción IX, por la omisión de cada pasajero, tripulante o medio de transporte que arribe a territorio nacional, a que se refiere el inciso a) y por la omisión relativa a la mercancía por cada medio de transporte a que se refiere el inciso b). La multa se reducirá en un 50%, en el caso de que la transmisión electrónica sea extemporánea, incompleta o contenga información incorrecta. En los casos en que se incurra en más de una infracción asociada al arribo de un mismo medio de transporte, la autoridad establecerá hasta un máximo de seis multas por evento.
+VIII. Multa de \$108,170.00 a \$162,340.00, en el caso de la transmisión electrónica señalada en la fracción IX, por la omisión de cada pasajero, tripulante o medio de transporte que arribe a territorio nacional, a que se refiere el inciso a) y por la omisión relativa a la mercancía por cada medio de transporte a que se refiere el inciso b). La multa se reducirá en un 50%, en el caso de que la transmisión electrónica sea extemporánea, incompleta o contenga información incorrecta. En los casos en que se incurra en más de una infracción asociada al arribo de un mismo medio de transporte, la autoridad establecerá hasta un máximo de seis multas por evento.
 
 *Fracción reformada DOF 30-12-2002, 25-06-2018*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
-IX. Multa de \$267,420.00 a \$401,120.00, en los casos señalados en la fracción X, por cada aeronave que arribe al territorio nacional.
+IX. Multa de \$302,750.00 a \$454,110.00, en los casos señalados en la fracción X, por cada aeronave que arribe al territorio nacional.
 
-Multa DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
-X. Multa de \$3,310.00 a \$4,980.00, en el caso señalado en la fracción XI, por cada pedimento.
-
-*Fracción adicionada DOF 31-12-1998*
-
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
-
-XI. Multa de \$9,940.00 a \$13,250.00 en caso de omisión y de \$4,980.00 a \$8,290.00 por la presentación extemporánea, en el caso señalado en la fracción XII.
+X. Multa de \$3,750.00 a \$5,640.00, en el caso señalado en la fracción XI, por cada pedimento.
 
 *Fracción adicionada DOF 31-12-1998*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
-XII. Multa de \$1,670.00 a \$3,310.00, en el caso señalado en la fracción XIII, por cada documento.
+XI. Multa de \$11,250.00 a \$15,000.00 en caso de omisión y de \$5,640.00 a \$9,390.00 por la presentación extemporánea, en el caso señalado en la fracción XII.
 
 *Fracción adicionada DOF 31-12-1998*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
+
+XII. Multa de \$1,890.00 a \$3,750.00, en el caso señalado en la fracción XIII, por cada documento.
+
+*Fracción adicionada DOF 31-12-1998*
+
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
 XIII. Multa equivalente del 2% al 10% del valor comercial de las mercancías, a la señalada en la fracción XIV.
 
 *Fracción adicionada DOF 31-12-1998*
 
-XIV. Multa de \$23,960.00 a \$35,940.00, a la señalada en la fracción XVII, en caso de no presentar el aviso dentro del plazo establecido.
+XIV. (Derogada).
 
 *Fracción adicionada DOF 30-12-2002. Reformada DOF 09-12-2013*
 
-Multa de la fracción actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024
+
+*Fracción derogada DOF 19-11-2025*
+
+XV. Multa de \$5,000.00 a \$8,000.00 tratándose de la fracción II, por cada periodo de diez días subsecuentes hasta el momento de la presentación de los documentos o informes requeridos por las autoridades aduaneras del pedimento. El monto de la multa no excederá del valor de las mercancías.
+
+*Fracción adicionada DOF 19-11-2025*
+
+Multa de la fracción actualizada DOF 27-12-2025
 
 ##### ARTICULO 185-A.
 
@@ -5083,11 +5644,11 @@ Comete la infracción relacionada con la obligación de llevar los sistemas de c
 
 ##### ARTICULO 185-B.
 
-Se aplicará una multa de \$23,910.00 a \$47,860.00 a quienes cometan la infracción relacionada con la obligación de llevar los sistemas de control de inventarios prevista en el artículo 185-A de esta Ley.
+Se aplicará una multa de \$27,070.00 a \$54,180.00 a quienes cometan la infracción relacionada con la obligación de llevar los sistemas de control de inventarios prevista en el artículo 185-A de esta Ley.
 
 *Artículo adicionado DOF 31-12-2000. Reformado DOF 30-12-2002*
 
-Multa del artículo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa del artículo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
 ##### ARTICULO 186.
 
@@ -5105,9 +5666,9 @@ IV. Los capitanes, pilotos, conductores, propietarios de medios de transporte y 
 
 V. Los capitanes o pilotos que toleren la venta de mercancías de procedencia extranjera en las embarcaciones o aeronaves, una vez que se encuentren en el territorio nacional.
 
-VI. Los almacenes generales de depósito que permitan el retiro de las mercancías sujetas al régimen de depósito fiscal sin cumplir con las formalidades para su retorno al extranjero o sin que se hayan pagado las contribuciones y, en su caso, cuotas compensatorias causadas con motivo de su importación o exportación definitivas.
+VI. Los almacenes generales de depósito y recintos fiscalizados estratégicos que permitan el retiro de las mercancías sujetas al régimen de depósito fiscal y recinto fiscalizado estratégico, según corresponda, sin cumplir con las formalidades para su retorno al extranjero o sin que se hayan pagado las contribuciones y, en su caso, cuotas compensatorias causadas con motivo de su importación o exportación definitivas.
 
-*Fracción reformada DOF 31-12-1998*
+*Fracción reformada DOF 31-12-1998, 19-11-2025*
 
 VII. Las personas que hubieren obtenido concesión o autorización para almacenar mercancías cuando las entreguen sin cumplir con las obligaciones establecidas en las fracciones VI y VII del artículo 26 de esta Ley.
 
@@ -5173,79 +5734,99 @@ XXIII. Las personas que hubieran obtenido la autorización a que se refiere el a
 
 Se aplicarán las siguientes sanciones a quien cometa las infracciones relacionadas con el control, seguridad y manejo de las mercancías previstas en el artículo 186 de esta Ley:
 
-I. Multa de \$9,570.00 a \$13,150.00, a las señaladas en las fracciones I, II, IV, V, Xl, XXI y XXII.
+I. Multa de \$10,830.00 a \$14,890.00, a las señaladas en las fracciones I, II, IV, V, Xl, XXI y XXII.
 
 *Fracción reformada DOF 30-12-2002*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010,
 
-II. Multa de \$2,670.00 a \$4,030.00, a la señalada en la fracción III.
+03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+II. Multa de \$3,020.00 a \$4,560.00, a la señalada en la fracción III.
 
-III. Multa equivalente del 70% al 100% de las contribuciones y cuotas compensatorias omitidas, cuando no se haya cubierto lo que correspondía pagar o del 30% al 50% del valor comercial de las mercancías si están exentas o se trata de retorno al extranjero, a la señalada en la fracción VI.
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010,
 
-*Fracción reformada DOF 31-12-1998*
+03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
+
+III. Multa equivalente del 250% al 300% de las contribuciones y cuotas compensatorias omitidas, cuando no se haya cubierto lo que correspondía pagar o del 250% al 300% del valor comercial de las mercancías si están exentas o se trata de retorno al extranjero, a la señalada en la fracción VI.
+
+*Fracción reformada DOF 31-12-1998, 19-11-2025*
 
 IV. Multa de \$26,790.00 a \$40,160.00 a las señaladas en la fracción IX.
 
 *Fracción reformada DOF 09-12-2013*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010,
 
-V. Multa de \$16,040.00 a \$21,380.00 a las señaladas en las fracciones Xll y Xlll.
+03-08-2011, 27-12-2011, 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+V. Multa de \$18,160.00 a \$24,200.00 a las señaladas en las fracciones Xll y Xlll.
 
-VI. Multa de \$95,680.00 a \$143,540.00, a la señalada en la fracción VIII.
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010,
+
+03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
+
+VI. Multa de \$108,320.00 a \$162,500.00, a la señalada en la fracción VIII.
 
 *Fracción reformada DOF 31-12-1998, 30-12-2002*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010,
+
+03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
 VII. Clausura del establecimiento por una semana en la primera ocasión, por dos semanas en la segunda ocasión, por tres semanas en la tercera y siguientes ocasiones dentro de cada año de calendario, a la señalada en la fracción XV del artículo 186 de esta Ley.
 
-VIII. Multa de \$53,500.00 a \$106,970.00 a la señalada en la fracción XVl.
+VIII. Multa de \$60,570.00 a \$121,100.00 a la señalada en la fracción XVl.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010,
+
+03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
 IX. Multa del 3% al 5% del importe total que no se hubiera transferido, a la señalada en la fracción XVIII.
 
 *Fracción adicionada DOF 31-12-1998*
 
-X. Multa de \$132,580.00 a \$182,290.00, a la señalada en la fracción XIX.
+X. Multa de \$150,090.00 a \$206,370.00, a la señalada en la fracción XIX.
 
 *Fracción adicionada DOF 31-12-1998*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010,
 
-XI. Multa de \$1,670.00 a \$3,310.00, a la señalada en la fracción XVII.
+03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
+
+XI. Multa de \$1,890.00 a \$3,750.00, a la señalada en la fracción XVII.
 
 *Fracción adicionada DOF 31-12-1998*
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010,
 
-XII. Multa de \$598,060.00 a \$956,920.00, a la señalada en la fracción XX, por cada periodo de 20 días o fracción que transcurra desde la fecha en que se debió dar cumplimiento a la obligación y hasta que la misma se cumpla.
+03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
+
+XII. Multa de \$677,060.00 a \$1,083,330.00, a la señalada en la fracción XX, por cada periodo de 20 días o fracción que transcurra desde la fecha en que se debió dar cumplimiento a la obligación y hasta que la misma se cumpla.
 
 *Fracción adicionada DOF 01-01-2002. Reformada DOF 30-12-2002*
 
-Multa de la fracción actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011,
 
-XIII. Multa equivalente del 80% al 100% de las contribuciones y cuotas compensatorias que se hubieran omitido, cuando no se haya cubierto lo que correspondía pagar o del 30% al 50% del valor comercial de las mercancías si están exentas o se trata de retorno al extranjero, a la señalada en la fracción VII. En el caso de reincidencia, la sanción consistirá en la suspensión provisional del recinto fiscalizado por un plazo de dos a treinta días.
+27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
-*Fracción adicionada DOF 30-12-2002*
+XIII. Multa equivalente del 250% al 300% de las contribuciones y cuotas compensatorias que se hubieran omitido, cuando no se haya cubierto lo que correspondía pagar o del 250% al 300% del valor comercial de las mercancías si están exentas o se trata de retorno al extranjero, a la señalada en la fracción VII. En el caso de reincidencia, la sanción consistirá en la suspensión provisional del recinto fiscalizado por un plazo de dos a treinta días.
 
-XIV. Multa de \$95,680.00 a \$143,540.00, a la señalada en la fracción XIV. En el caso de reincidencia, la sanción consistirá en la suspensión provisional del recinto fiscalizado por un plazo de dos a treinta días.
+*Fracción adicionada DOF 30-12-2002. Reformada DOF 19-11-2025*
 
-*Fracción adicionada DOF 30-12-2002*
-
-Multa de la fracción actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
-
-XV. Multa de \$1,196,120.00 a \$2,392,260.00 a la señalada en la fracción XXIII.
+XIV. Multa de \$108,320.00 a \$162,500.00, a la señalada en la fracción XIV. En el caso de reincidencia, la sanción consistirá en la suspensión provisional del recinto fiscalizado por un plazo de dos a treinta días.
 
 *Fracción adicionada DOF 30-12-2002*
 
-Multa de la fracción actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011,
+
+27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
+
+XV. Multa de \$1,354,130.00 a \$2,708,280.00 a la señalada en la fracción XXIII.
+
+*Fracción adicionada DOF 30-12-2002*
+
+Multa de la fracción actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
 Tratándose de los plazos de suspensión provisional a que se refieren las fracciones XIII y XIV de este artículo, el titular del recinto fiscalizado únicamente podrá concluir las operaciones que tuviera iniciadas a la fecha en que le sea notificada la orden de suspensión, sin que durante dicho plazo pueda iniciar nuevas operaciones.
 
@@ -5263,13 +5844,13 @@ II. Utilice una clave confidencial que haya sido revocada o cancelada.
 
 Se aplicarán las siguientes sanciones a quien cometa las infracciones a que se refiere el artículo 188 de esta Ley:
 
-I. Multa de \$53,500.00 a \$80,220.00, a quien cometa la infracción señalada en la fracción I.
+I. Multa de \$60,570.00 a \$90,820.00, a quien cometa la infracción señalada en la fracción I.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
-II. Multa de \$106,970.00 a \$160,450.00, a quien cometa la infracción señalada en la fracción II.
+II. Multa de \$121,100.00 a \$181,650.00, a quien cometa la infracción señalada en la fracción II.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
 ##### ARTICULO 190.
 
@@ -5289,21 +5870,21 @@ V. Falsifique o altere el contenido de algún gafete de identificación.
 
 Se aplicarán las siguientes sanciones a quien cometa las infracciones establecidas en el artículo 190 de esta Ley:
 
-I. Multa de \$26,750.00 a \$40,120.00, tratándose de las señaladas en las fracciones l y Il.
+I. Multa de \$30,280.00 a \$45,420.00, tratándose de las señaladas en las fracciones l y Il.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
-II. Multa de \$53,500.00 a \$80,220.00, tratándose de la señalada en la fracción III.
+II. Multa de \$60,570.00 a \$90,820.00, tratándose de la señalada en la fracción III.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
-III. Multa de \$5,350.00 a \$8,010.00, tratándose de la señalada en la fracción IV.
+III. Multa de \$6,060.00 a \$9,070.00, tratándose de la señalada en la fracción IV.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
-IV. Multa de \$106,970.00 a \$160,450.00, tratándose de la señalada en la fracción V, independientemente de las sanciones a que haya lugar por la comisión de delitos.
+IV. Multa de \$121,100.00 a \$181,650.00, tratándose de la señalada en la fracción V, independientemente de las sanciones a que haya lugar por la comisión de delitos.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
 A los infractores que aporten a los fondos a que se refiere el artículo 202 de esta Ley, una cantidad equivalente a la multa que se les imponga en los términos de este artículo, se les tendrá por liberados de la obligación de pagar dicha multa.
 
@@ -5321,17 +5902,17 @@ III. Introduzca al recinto fiscal vehículos que transporten mercancías cuyo pe
 
 Se aplicarán las siguientes sanciones a quien cometa las infracciones relacionadas con la seguridad o integridad de las instalaciones aduaneras previstas en el artículo 192 de esta Ley:
 
-I. Multa de \$16,040.00 a \$21,380.00, a la señalada en la fracción I.
+I. Multa de \$18,160.00 a \$24,200.00, a la señalada en la fracción I.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
-II. Multa de \$21,380.00 a \$26,750.00, a la señalada en la fracción II, así como reparación del daño causado.
+II. Multa de \$24,200.00 a \$30,280.00, a la señalada en la fracción II, así como reparación del daño causado.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
-III. Multa de \$21,380.00 a \$26,750.00, si se trata de la señalada en la fracción III.
+III. Multa de \$24,200.00 a \$30,280.00, si se trata de la señalada en la fracción III.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
 A los infractores que aporten a los fondos a que se refiere el artículo 202 de esta Ley, una cantidad equivalente a la multa que se les imponga en los términos de este artículo, se les tendrá por liberados de la obligación de pagar dicha multa.
 
@@ -5343,9 +5924,9 @@ A quienes omitan enterar las contribuciones y aprovechamientos a que se refieren
 
 ##### ARTICULO 195.
 
-Tratándose de infracciones derivadas de la actuación del agente aduanal o de la agencia aduanal en el despacho aduanero, la multa será a cargo de los mismos, excepto en los casos establecidos en el segundo párrafo del artículo 54 de esta Ley.
+Tratándose de infracciones derivadas de la actuación del agente aduanal o de la agencia aduanal, en términos del artículo 54 de esta Ley, la multa será a cargo de los mismos.
 
-*Artículo reformado DOF 25-06-2018*
+*Artículo reformado DOF 25-06-2018, 19-11-2025*
 
 ##### ARTICULO 196.
 
@@ -5379,7 +5960,9 @@ III. El hecho que el infractor sea reincidente en los términos del Código Fisc
 
 Las sanciones establecidas en esta Ley se disminuirán en los siguientes supuestos:
 
-I. En un 66% cuando la omisión de los impuestos al comercio exterior se deba a inexacta clasificación arancelaria, se trate de la misma partida de las tarifas de las leyes de los impuestos general de importación y exportación y la descripción, naturaleza y demás características necesarias para la clasificación de las mercancías hayan sido correctamente manifestadas a la autoridad. Esta disminución no será aplicable cuando exista criterio de clasificación arancelaria de la autoridad aduanera, en los términos del artículo 48 de esta Ley, o cuando las mercancías estén sujetas a regulaciones y restricciones no arancelarias.
+I. En un 66% cuando la omisión de los impuestos al comercio exterior se deba a inexacta clasificación arancelaria, se trate de la misma partida de la Tarifa de la Ley de los Impuestos Generales de Importación y de Exportación y la descripción, naturaleza y demás características necesarias para la clasificación de las mercancías hayan sido correctamente manifestadas a la autoridad. Esta disminución no será aplicable cuando exista criterio de clasificación arancelaria de la autoridad aduanera, en los términos del artículo 48 de esta Ley, o cuando las mercancías estén sujetas a regulaciones y restricciones no arancelarias.
+
+*Fracción reformada DOF 19-11-2025*
 
 II. En un 20% en el caso de que la multa se pague dentro de los treinta días siguientes a la fecha en que se notifique al infractor la resolución por la cual se le imponga la sanción, sin necesidad de que la autoridad que la impuso dicte nueva resolución.
 
@@ -5405,9 +5988,9 @@ La disminución de las sanciones establecidas en este artículo no será acumula
 
 ##### ARTICULO 200.
 
-Cuando el monto de las multas que establece esta Ley esté relacionado con el de los impuestos al comercio exterior omitidos, con el valor en aduana de las mercancías y éstos no pueden determinarse, se aplicará a los infractores una multa de \$80,220.00 a \$106,970.00.
+Cuando el monto de las multas que establece esta Ley esté relacionado con el de los impuestos al comercio exterior omitidos, con el valor en aduana de las mercancías y éstos no pueden determinarse, se aplicará a los infractores una multa de \$90,820.00 a \$121,100.00.
 
-Multa del artículo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023
+Multa del artículo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025
 
 ##### ARTICULO 201.
 
@@ -6388,3 +6971,175 @@ I. Cantidades actualizadas establecidas en la Ley, conforme a la regla 1.1.6.:
 Atentamente.
 
 Ciudad de México, a 15 de diciembre de 2023.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria, con fundamento en el artículo 4, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria, firma el Administrador General Jurídico, Lic. Ricardo Carrasco Varona.- Rúbrica.
+
+### REGLAS Generales de Comercio Exterior para 2025 y su Anexo 13.
+
+*Publicadas en el Diario Oficial de la Federación el 30 de diciembre de 2024*
+
+ANEXO 13 DE LAS REGLAS GENERALES DE COMERCIO EXTERIOR PARA 2025
+
+Multas y cantidades actualizadas que establece la Ley y su Reglamento
+
+Para los efectos de los artículos 5o., primer párrafo de la Ley, 2 del Reglamento y 17-A, sexto párrafo y 70, sexto párrafo del CFF, en relación con la regla 1.1.6., se dan a conocer las multas y cantidades actualizadas establecidas en la Ley y su Reglamento, conforme a lo siguiente:
+
+I. Cantidades actualizadas establecidas en la Ley, conforme a la regla 1.1.6.:
+
+> Nota: Se actualizan las cantidades establecidas en los artículos 16 fracción II; 16-A; 16-B; 17; 160 fracción IX; 164 fracción VII; 165 fracciones II, inciso a) y VII, inciso a); 167-D, fracción I; 167-G, fracción IV; 178 fracción II; 181; 183 fracciones II y V; 184-B, fracciones I y II; 185 fracciones I a VI, VIII a XII y XIV; 185-B; 187 fracciones I, II, IV, V, VI, VIII, X, XI, XII, XIV y XV; 189 fracciones I y II; 191 fracciones I a IV; 193 fracciones I, II y III; y 200, de la Ley Aduanera.
+
+……..
+
+Atentamente.
+
+Ciudad de México, a 20 de diciembre de 2024.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria, con fundamento en el artículo 4, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria, firma el Administrador General Jurídico, Lic. Ricardo Carrasco Varona.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Aduanera.
+
+*Publicado en el Diario Oficial de la Federación el 19 de noviembre de 2025*
+
+**ARTÍCULO ÚNICO.** Se reforman los artículos 1o., primer párrafo; 2o., fracciones V, X y XVIII; 10, segundo párrafo; 14, tercer párrafo; 14-A, segundo párrafo; 14-D, segundo párrafo; 15, fracción IV, tercer párrafo, incisos a) y b) y cuarto y quinto párrafos de dicha fracción; 16, tercer párrafo; 17, último párrafo; 32, primer y último párrafos; 36-A, fracción I, incisos d) y f); 37-A, fracción IV; 47, primer y segundo párrafos; 52, primer y segundo párrafos; 53, fracciones II, primer y segundo párrafos, VI, X y último párrafo; 54; 59, fracción I, primer párrafo, y último párrafo del artículo; 61, fracción I; 79; 86-A; 87, fracción I; 88, primer y último párrafos; 89, segundo párrafo; 94; 99, fracciones I, II y III, primer párrafo; 106, fracción V; 107, primer párrafo; 108, último párrafo; 119, segundo, quinto y séptimo actuales párrafos; 133, fracción I; 135, último párrafo; 135-A, primer párrafo; 135-B, fracción I y segundo y último párrafos del artículo; 144, fracciones XVII, XVIII, XXI, XXII y XXVII; 144-A, primer párrafo; 145, primero, segundo, cuarto y último párrafos; 146, fracción III; 150, cuarto párrafo; 151, fracción II y segundo párrafo del artículo; 152, séptimo, octavo y décimo actuales párrafos; 157, primer y cuarto párrafos; 158, último párrafo; 159, primer párrafo, fracciones IV, V, IX del segundo párrafo y tercer actual párrafo del artículo; 160, fracción VI, segundo párrafo y tercer párrafo del artículo; 161, primer párrafo; 162, fracciones VII, primer párrafo y VIII; 163, fracción III, primer párrafo; 164, primer párrafo y fracciones I, VI, primer párrafo y VII; 165, fracciones II, incisos a) y b), III, V, VII, primer párrafo e incisos a) y b) y VIII; 166, inciso b); 167, primer y segundo párrafos; 167-D, primer párrafo y segundo párrafo, fracción I y cuarto párrafo del artículo; 167-E, primer y cuarto párrafos; 167-G, fracciones III y IV; 167-J, primer párrafo y fracciones IV, V y VI; 176, fracción II; 178, fracciones III, IV, V, VI y X; 183, fracciones III y VI; 184-B, fracción I; 185, fracción I; 186, fracción VI; 187, fracciones III y XIII; 195; 199, fracción I; se adicionan los artículos 2o., con una fracción XXII; 6o., con un segundo párrafo, recorriéndose los subsecuentes en su orden; 32, con un segundo párrafo, recorriéndose los subsecuentes en su orden; 36-A, fracción I, inciso d) con un segundo párrafo; 47, con las fracciones I y II al primer párrafo; 49 bis; 59, fracción V, con un segundo párrafo y los incisos a), b), c), d), e), f), g) y h); 88 bis; 88 ter; 89 bis; 92, con un segundo párrafo; 100-A, con las fracciones VII y VIII, pasando la actual VII a ser IX; 100-C, con un segundo párrafo, recorriéndose el subsecuente en su orden; 106, con una fracción VI, y un segundo y tercer párrafos al artículo, recorriéndose los subsecuentes en su orden; 108, con un sexto párrafo, recorriéndose el subsecuente en su orden; 112, con un cuarto párrafo; 119, con un cuarto, quinto, sexto, décimo y décimo quinto párrafos, recorriéndose los subsecuentes en su orden; 127, con un tercer párrafo; 129, fracción II, con los incisos c), d) y e); 135-A, con un sexto párrafo, recorriéndose los subsecuentes en su orden; 135-B, con las fracciones V y VI y un cuarto párrafo al artículo, recorriéndose el subsecuente en su orden; 144, fracción XIV, con un segundo párrafo y un segundo párrafo al artículo; 144-A, con las fracciones VII, VIII, IX, X y XI; 146, fracción III, con un segundo párrafo; 151, con una fracción VIII; 152, con un séptimo párrafo, recorriéndose los subsecuentes en su orden; 153, con un tercer párrafo, recorriéndose los subsecuentes en su orden; 155, con un segundo párrafo recorriéndose el subsecuente en su orden; 157, con un quinto párrafo, recorriéndose los subsecuentes en su orden; 159, con un tercer párrafo, recorriéndose el subsecuente en su orden y con un quinto, sexto y séptimo párrafos; 159 bis; 160, con las fracciones XII y XIII; 162, las fracciones II, con un segundo párrafo y VI, con un segundo y tercer párrafos, XV y XVI; 164, con las fracciones VIII, IX, X, XI, XII y XIII; 165, con las fracciones XIII, XIV, XV, XVI, XVII, XVIII y XIX; 167-D, con un noveno, décimo y décimo primero párrafos; 167-G, con las fracciones V y VI y con un cuarto párrafo al artículo, recorriéndose el subsecuente en su orden; 167-J, con las fracciones VIII y IX; 176, con las fracciones XII, XIII y XIV; 178, con las fracciones XII y XIII; 182, con una fracción VIII; 183-A, con un segundo párrafo, recorriéndose el subsecuente en su orden; 184-D; 185, con una fracción XV; y se derogan los artículos 14-D, quinto párrafo; 47, sexto párrafo; 137 bis 8; 158, fracción II; 164, fracción VI, segundo párrafo; 165, fracción II, segundo párrafo; 167-E, segundo párrafo; 167-G, fracción III, segundo párrafo; 185, fracción XIV, de la Ley Aduanera, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día 1 de enero de 2026, salvo:
+
+I. La modificación al artículo 86-A, fracción I, segundo párrafo, que entra en vigor al mes siguiente del inicio de la vigencia del presente Decreto.
+
+II. Los artículos 86-A, fracción III, 106, fracciones V y VI, 107 y 145, que entran en vigor a los tres meses siguientes del inicio de la vigencia del presente Decreto.
+
+**Segundo.** Los convenios a que refiere el artículo 6o., segundo párrafo, deberán suscribirse a más tardar a los ciento ochenta días naturales contados a partir de la entrada en vigor del presente Decreto.
+
+**Tercero.** Los plazos de permanencia de las importaciones realizadas en términos del artículo 106, fracción V antes de la entrada en vigor del presente Decreto, continuarán vigentes conforme a las disposiciones aplicables en la fecha de importación.
+
+**Cuarto.** A partir de la entrada en vigor del presente Decreto, las patentes de agente aduanal y las autorizaciones de agencia aduanal otorgadas con anterioridad a la publicación del mismo, tendrán una vigencia de veinte años; pudiendo prorrogarse por un plazo igual siempre que la respectiva solicitud se presente durante el último año de su vigencia y antes de los últimos cuatro meses de su conclusión se cumplan los requisitos de conformidad con el procedimiento que establezca el Servicio de Administración Tributaria mediante reglas y, en caso de la prórroga, se cuente con la determinación del Consejo Aduanero.
+
+**Quinto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto deberán cubrirse con cargo a los presupuestos aprobados a los ejecutores de gasto que intervienen en el mismo, por lo que no se autorizarán ampliaciones líquidas a los presupuestos de dichos ejecutores de gasto.
+
+**Sexto.** El Ejecutivo Federal dentro de los ciento veinte días naturales a partir de la entrada en vigor del presente Decreto, reformará el Reglamento de la Ley Aduanera.
+
+**Séptimo.** La Secretaría de Hacienda y Crédito Público, dentro de los noventa días naturales a partir de la entrada en vigor del presente Decreto, emitirá los lineamientos a que se refiere el artículo 159 bis del presente Decreto.
+
+**Octavo.** Cuando de conformidad con el artículo 86-A de la Ley, los sujetos obligados opten por garantizar las contribuciones y cuotas compensatorias mediante carta de crédito, les serán aplicables las obligaciones y sanciones establecidas en la propia Ley en relación con las cuentas aduaneras de garantía.
+
+Ciudad de México, a 21 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 17 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
+
+### REGLAS Generales de Comercio Exterior para 2026 y Anexo 13.
+
+*Publicadas en el Diario Oficial de la Federación el 27 de diciembre de 2025*
+
+ANEXO 13 DE LAS REGLAS GENERALES DE COMERCIO EXTERIOR PARA 2026
+
+Multas y cantidades actualizadas que establece la Ley y su Reglamento
+
+Para los efectos de los artículos 5o., primer párrafo de la Ley, 2 del Reglamento y 17-A, sexto párrafo y 70, sexto párrafo del CFF, en relación con la regla 1.1.6., se dan a conocer las multas y cantidades actualizadas establecidas en la Ley y su Reglamento, conforme a lo siguiente:
+
+……..
+
+I. Cantidades actualizadas establecidas en la Ley:
+
+|   |   |
+|---|---|
+| Artículo | Cantidad |
+| Artículo 16. |  |
+| II. | \$3,632,910.00 |
+| Artículo 16-A. |  |
+| Quinto párrafo. | \$330.00 |
+| Artículo 16-B. |  |
+| Último párrafo. | \$260.00 |
+| Artículo 17. |  |
+| Último párrafo. | \$270.00 |
+| Artículo 160. |  |
+| IX. | \$510.00 |
+| Artículo 164. |  |
+| VII. | \$262,210.00 |
+| Artículo 165. |  |
+| II. a). | \$374,610.00 |
+| VII. a). | \$374,610.00 |
+| Artículo 167-D. |  |
+| I. | \$672,680.00 |
+| Artículo 167-G. |  |
+| IV. | \$241,620.00 |
+| Artículo 178. |  |
+| II. | \$7,520.00 a \$18,760.00 |
+| XII. | \$1,500,000.00 a \$2,000,000.00 |
+| XIII. | \$800,000.00 a \$1,000,000.00 |
+| Artículo 181. |  |
+| Primer párrafo. | \$1,000.00 a \$1,500.00 |
+| Artículo 183. |  |
+| II. | \$3,020.00 a \$4,560.00 |
+| V. | \$112,580.00 a \$150,090.00 |
+| Artículo 184-B. |  |
+| I. | \$53,500.00 a \$106,970.00 |
+| II. | \$2,330.00 a \$3,320.00 |
+| Artículo 184-D. | \$69,900.00 a \$109,870.00 |
+| Artículo 185. |  |
+| I. | \$4,790.00 a \$7,190.00 |
+| II. | \$2,640.00 a \$3,750.00 |
+| III. | \$4,520.00 a \$7,560.00 |
+| IV. | \$6,060.00 a \$9,070.00 |
+| V. | \$5,640.00 a \$9,390.00 |
+| VI. | \$5,630.00 a \$9,340.00 |
+| VIII. | \$108,170.00 a \$162,340.00 |
+| IX. | \$302,750.00 a \$454,110.00 |
+| X. | \$3,750.00 a \$5,640.00 |
+| XI. | \$11,250.00 a \$15,000.00 |
+|  | \$5,640.00 a \$9,390.00 |
+| XII. | \$1,890.00 a \$3,750.00 |
+| XV. | \$5,000.00 a \$8,000.00 |
+| Artículo 185-B. | \$27,070.00 a \$54,180.00 |
+| Artículo 187. |  |
+| I. | \$10,830.00 a \$14,890.00 |
+| II. | \$3,020.00 a \$4,560.00 |
+| IV. | \$26,790.00 a \$40,160.00 |
+| V. | \$18,160.00 a \$24,200.00 |
+| VI. | \$108,320.00 a \$162,500.00 |
+| VIII. | \$60,570.00 a \$121,100.00 |
+| X. | \$150,090.00 a \$206,370.00 |
+| XI. | \$1,890.00 a \$3,750.00 |
+| XII. | \$677,060.00 a \$1,083,330.00 |
+| XIV. | \$108,320.00 a \$162,500.00 |
+| XV. | \$1,354,130.00 a \$2,708,280.00 |
+| Artículo 189. |  |
+| I. | \$60,570.00 a \$90,820.00 |
+| II. | \$121,100.00 a \$181,650.00 |
+| Artículo 191. |  |
+| I. | \$30,280.00 a \$45,420.00 |
+| II. | \$60,570.00 a \$90,820.00 |
+| III. | \$6,060.00 a \$9,070.00 |
+| IV. | \$121,100.00 a \$181,650.00 |
+| Artículo 193. |  |
+| I. | \$18,160.00 a \$24,200.00 |
+| II. | \$24,200.00 a \$30,280.00 |
+| III. | \$24,200.00 a \$30,280.00 |
+| Artículo 200. | \$90,820.00 a \$121,100.00 |
+
+……..
+
+Atentamente.
+
+Ciudad de México, a 17 de diciembre de 2025.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria, con fundamento en el artículo 4, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria, firma el Administrador General Jurídico, Lic. Ricardo Carrasco Varona.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Aduanera.
+
+*Publicado en el Diario Oficial de la Federación el 23 de octubre de 2026*
+
+**Artículo Único.-** Se reforman los artículos 151, párrafo primero, fracción VII; 153, párrafo segundo; 154, párrafo segundo, y 177, fracción XII, y se adicionan a los artículos 144, fracción XII, un párrafo segundo, y al 185, fracciones I, un párrafo segundo, II, un párrafo segundo y III, un párrafo segundo, de la Ley Aduanera, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el 1 de enero de 2027.
+
+**Segundo.-** Lo dispuesto en el artículo 151, fracción VII del presente Decreto, será aplicable a las mercancías y conforme al procedimiento que se determinen en las disposiciones que para tal efecto emitan las autoridades aduaneras competentes.
+
+Tratándose de mercancías distintas a las señaladas en el párrafo anterior, las autoridades aduaneras competentes, mediante las disposiciones que para tal efecto emitan, podrán determinar el porcentaje del valor declarado en el pedimento respecto del valor de transacción de mercancías idénticas o similares determinado conforme los artículos 72 y 73 de esta Ley, que deberá considerarse para llevar a cabo el embargo precautorio de dichas mercancías.
+
+Las disposiciones a que se refiere el presente artículo deberán publicarse en el Diario Oficial de la Federación a más tardar el 31 de diciembre de 2026.
+
+Ciudad de México, a 13 de octubre de 2026.- Dip. Raúl Bolaños-Cacho Cué, Presidente.- Sen. Higinio Martínez Miranda, Presidente.- Dip. Julieta Villalpando Riquelme, Secretaria.- Sen. Alejandra Berenice Arias Trevilla, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 23 de octubre de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
