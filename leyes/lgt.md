@@ -3,12 +3,11 @@ title: Ley General de Turismo
 abbreviation: LGT
 slug: lgt
 published_dof: 2009-06-17
-last_reform_dof: 2024-04-01
+last_reform_dof: 2026-11-13
 articles: 73
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGT.doc
-archived: https://web.archive.org/web/20240630125940/https://www.diputados.gob.mx/LeyesBiblio/doc/LGT.doc
-source_sha256: e08d3628eeab54c3e8a3e09963a8c9adc591d62282fc1b9d1cb0374a5ea28c44
-retrieved: 2024-06-30
+source_sha256: abbe40fdc161403cbda41133dcedfb8f3dd0b6079614dbed095fbae5c3819031
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgt.htm
 history_since: 2009-06-17
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 17 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-04-2024
+Última reforma publicada DOF 13-11-2026
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -849,6 +848,14 @@ IX. Disponer de lo necesario para que los inmuebles, edificaciones y servicios t
 
 X. Cumplir con las características y requisitos exigidos, de acuerdo a su clasificación en los términos de la presente Ley;
 
+X Bis. Efectuar los protocolos y acciones preventivas definidas por las autoridades competentes que, priorizando el interés superior de la niñez, permitan detectar la posible comisión de delitos contra la integridad de niñas, niños y adolescentes;
+
+*Fracción adicionada DOF 13-11-2026*
+
+X Ter. Llevar a cabo medidas de seguridad para salvaguardar la integridad y la vida de niñas, niños y adolescentes, previo a la prestación del servicio ya sea de manera física o a través de medios electrónicos. Para ello deberán requerir a los turistas que sean acompañados por menores de edad, acreditar el parentesco, la patria potestad, tutela o guarda y custodia que tengan con los menores, o en su caso, acreditar su mayoría de edad a través de documentos oficiales, de lo contrario, se les deberá negar el servicio y se dará aviso a las autoridades investigadoras correspondientes sobre la posible comisión de algún delito;
+
+*Fracción adicionada DOF 13-11-2026*
+
 XI. Prestar sus servicios en español como primera lengua, lo que no impide que se puedan prestar los servicios en otros idiomas o lenguas, y
 
 XII. Las demás que establezca la legislación aplicable en la materia.
@@ -991,7 +998,9 @@ En caso de reincidencia se aplicará multa de hasta seis veces la suma correspon
 
 Contra las resoluciones dictadas por la Secretaría, con fundamento en esta Ley se podrá interponer el recurso de revisión previsto por la Ley Federal de Procedimiento Administrativo.
 
-Serán supletorias de la presente Ley, la Ley Federal de Procedimiento Administrativo y a falta de disposición expresa en la misma se aplicará, el Código Federal de Procedimientos Civiles.
+Serán supletorias de la presente Ley, la Ley Federal de Procedimiento Administrativo y a falta de disposición expresa en la misma se aplicará el Código Nacional de Procedimientos Civiles y Familiares.
+
+*Párrafo reformado DOF 14-11-2025*
 
 La Secretaría deberá dar a conocer al público en general, los resultados de las acciones de verificación y sanciones que se realicen anualmente, a través de los medios que se determinen en el reglamento.
 
@@ -1412,3 +1421,47 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 13 de febrero de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Pedro Vázquez González, Secretario.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2025*
+
+**Artículo Quincuagésimo Primero.-** Se reforma el segundo párrafo del artículo 73 de la Ley General de Turismo, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La aplicación de lo dispuesto en el presente Decreto entrará en vigor en cada una de las entidades federativas al mismo tiempo que la Declaratoria de aplicación gradual que expidan los Congresos Locales para efecto de la entrada en vigor del Código Nacional de Procedimientos Civiles y Familiares, de conformidad con el Artículo Segundo Transitorio del Decreto publicado en el Diario Oficial de la Federación el 7 de junio de 2023.
+
+En el orden federal, la aplicación de lo dispuesto en el presente Decreto entrará en vigor de conformidad con la Declaratoria de aplicación gradual que, indistinta y sucesivamente, realicen para el Código Nacional de Procedimientos Civiles y Familiares las Cámaras de Diputados y Senadores que integran el Congreso de la Unión.
+
+En todos los casos, vencido el plazo sin que se hubiera emitido la Declaratoria respectiva, la entrada en vigor de lo previsto en el presente Decreto será automática a partir del 1o. de abril de 2027.
+
+**Tercero.** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto conforme con lo dispuesto en el artículo anterior, continuarán su sustanciación con la legislación aplicable al momento del inicio de los mismos, salvo que las partes conjuntamente opten por la regulación del contenido del Código Nacional de Procedimientos Civiles y Familiares.
+
+No procederá la acumulación de procesos cuando alguno de ellos se tramite conforme con el Código Nacional de Procedimientos Civiles y Familiares y el otro proceso conforme a un Código abrogado.
+
+**Cuarto.** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el artículo Sexto Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
+
+Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
+
+### DECRETO por el que se adicionan las fracciones X Bis y X Ter al artículo 58 de la Ley General de Turismo.
+
+*Publicado en el Diario Oficial de la Federación el 13 de noviembre de 2026*
+
+**Artículo Único.-** Se adicionan las fracciones X Bis y X Ter al artículo 58 de la Ley General de Turismo, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 7 de octubre de 2026.- Dip. Raúl Bolaños-Cacho Cué, Presidente.- Sen. Higinio Martínez Miranda, Presidente.- Dip. Laura Iraís Ballesteros Mancilla, Secretaria.- Sen. Juanita Guerra Mena, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de noviembre de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
