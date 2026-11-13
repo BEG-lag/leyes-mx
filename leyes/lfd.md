@@ -3,12 +3,11 @@ title: Ley Federal de Derechos
 abbreviation: LFD
 slug: lfd
 published_dof: 1981-12-31
-last_reform_dof: 2025-12-28
-articles: 787
+last_reform_dof: 2026-11-13
+articles: 789
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFD.doc
-archived: https://web.archive.org/web/20261109161911/https://www.diputados.gob.mx/LeyesBiblio/doc/LFD.doc
-source_sha256: 3c2e6bde9f799c00913427b14497ff946d0a03fc4722f17a210b2970111348fd
-retrieved: 2026-11-09
+source_sha256: abb00174a6a156ae6aa5ce65307c4c8332eec47b2c41579291087f4910ef6b58
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfd.htm
 history_since: 2006-02-03
 ---
@@ -19,9 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-11-2025
-
-Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 28-12-2025
+Última reforma publicada DOF 13-11-2026
 
 > Nota sobre las cantidades de la Ley establecidas para el año 2026:
 > Todas las cantidades de esta Ley establecidas para el año 2026, han sido actualizadas con base en la “cuota sin ajuste” del Anexo 4 de la Resolución Miscelánea Fiscal para 2026, contenido en los “Anexos 4, 5, 6, 8, 15 y 25 de la Resolución Miscelánea Fiscal para 2026”, publicados en el DOF 28-12-2025.
@@ -310,9 +307,9 @@ Por la recepción, estudio de la solicitud y, en su caso, la expedición del doc
 
 *Párrafo reformado DOF 18-11-2015*
 
-I. Visitante sin permiso para realizar actividades remuneradas \$983.00
+I. Visitante sin permiso para realizar actividades remuneradas . \$1,158.00
 
-*Fracción reformada DOF 18-11-2015, 07-12-2016, 19-12-2024, 07-11-2025*
+*Fracción reformada DOF 18-11-2015, 07-12-2016, 19-12-2024, 07-11-2025, 13-11-2026*
 
 II. Visitante con permiso para realizar actividades remuneradas \$4,340.77
 
@@ -568,7 +565,9 @@ No se pagarán derechos por servicios migratorios por el cotejo de documentos pa
 
 ##### Artículo 18-A.
 
-El 67% de los ingresos que se obtengan por la recaudación del derecho relativo al visitante sin permiso para realizar actividades remuneradas que ingresen al país con fines turísticos a que se refiere el artículo 8o., fracción I, de esta Ley, se destinarán a la Secretaría de la Defensa Nacional para el pago de la operación, prestación de servicios, administración, explotación, construcción, planeación, adquisición, proyectos o programas, arrendamiento, obra complementaria, equipamiento, instalación, estudio, proyecto e inversión en infraestructura, entre otros, relacionados con los objetos sociales de las empresas de participación estatal mayoritaria, sectorizadas a la Secretaría de la Defensa Nacional. Dichos recursos deberán aportarse por la citada dependencia al fideicomiso público federal sin estructura previsto en el artículo 220-A, párrafo segundo, de esta Ley, en el que esa Secretaría funge como unidad responsable para que, por conducto de dicho fideicomiso se realicen los pagos referidos. La recaudación del 33% restante deberá concentrarse en la Tesorería de la Federación y no tendrá destino específico en los términos de la Ley Federal de Derechos.
+El 57% de los ingresos que se obtengan por la recaudación del derecho relativo al visitante sin permiso para realizar actividades remuneradas que ingresen al país con fines turísticos a que se refiere el artículo 8o., fracción I, de esta Ley, se destinarán a la Secretaría de la Defensa Nacional para el pago de la operación, prestación de servicios, administración, explotación, construcción, planeación, adquisición, proyectos o programas, arrendamiento, obra complementaria, equipamiento, instalación, estudio, proyecto e inversión en infraestructura, entre otros, relacionados con los objetos sociales de las empresas de participación estatal mayoritaria, sectorizadas a la Secretaría de la Defensa Nacional. Dichos recursos deberán aportarse por la citada dependencia al fideicomiso público federal sin estructura previsto en el artículo 220-A, párrafo segundo, de esta Ley, en el que esa Secretaría funge como unidad responsable para que, por conducto de dicho fideicomiso se realicen los pagos referidos. El otro 15% de los ingresos que se obtengan por la recaudación de este derecho, se destinará al Instituto Nacional de Migración para financiar proyectos de infraestructura tecnológica, en materia de seguridad fronteriza y control migratorio. La recaudación del 28% restante deberá concentrarse en la Tesorería de la Federación y no tendrá destino específico en los términos de la Ley Federal de Derechos.
+
+*Párrafo reformado DOF 13-11-2026*
 
 El 83% de los ingresos que se obtengan por la recaudación del derecho relativo a la prestación de servicios migratorios en aeropuertos a pasajeros de vuelos internacionales que abandonen el territorio nacional a que se refiere el artículo 12 de esta Ley, se deberá destinar a programas de modernización, equipamiento e infraestructura para mejorar el control fronterizo en la línea divisoria internacional del sur del país, así como a mejorar las instalaciones, equipos, mobiliario, sistemas y la calidad integral de los servicios en materia migratoria que presta el Instituto Nacional de Migración. La recaudación del 17% restante deberá concentrarse en la Tesorería de la Federación y no tendrá destino específico en los términos de la Ley Federal de Derechos.
 
@@ -960,19 +959,19 @@ c).- (Se deroga).
 
 *Inciso derogado DOF 29-12-1997*
 
-d). Por la recepción, estudio de la solicitud y, en su caso, la autorización y expedición de las visas ordinarias en pasaportes extranjeros \$990.79
+d) Por la recepción, estudio de la solicitud y, en su caso, la autorización y expedición de las visas ordinarias en pasaportes extranjeros \$1,639.80
 
-*Inciso reformado DOF 01-12-2004, 07-12-2016, 14-11-2022*
+*Inciso reformado DOF 01-12-2004, 07-12-2016, 14-11-2022, 13-11-2026*
 
 e). (Se deroga).
 
 *Inciso derogado DOF 01-12-2004*
 
-f). Por la recepción, estudio de la solicitud y, en su caso, la autorización y expedición de la visa de visitante sin permiso para realizar actividades remuneradas de
+f) Por la recepción, estudio de la solicitud y, en su caso, la autorización y expedición de la visa de visitante sin permiso para realizar actividades remuneradas de
 
-larga duración \$647.96
+larga duración \$1,639.80
 
-*Inciso adicionado DOF 12-11-2021. Reformado DOF 14-11-2022*
+*Inciso adicionado DOF 12-11-2021. Reformado DOF 14-11-2022, 13-11-2026*
 
 g). Cuando las visas a que se refiere la presente fracción sean solicitadas a través de medios electrónicos \$197.65
 
@@ -1212,7 +1211,9 @@ b).- Obtención de concesiones del Gobierno Federal o de los gobiernos de las En
 
 V. Por la expedición de permisos para la constitución de fideicomisos:
 
-a). Por los permisos para constituir fideicomisos a que se refiere el artículo 11 de la Ley de Inversión Extranjera \$21,648.83
+a) Por los permisos para constituir fideicomisos a que se refiere el artículo 11 de la Ley de Inversión Extranjera \$27,000.00
+
+*Inciso reformado DOF 13-11-2026*
 
 b). Para la modificación de los permisos para la constitución de los fideicomisos a que se refiere el inciso anterior \$9,740.31
 
@@ -1242,31 +1243,13 @@ IX. (Se deroga).
 
 *Fracción reformada DOF 31-12-1998. Derogada DOF 27-11-2009*
 
-X.- Por la presentación de cada aviso de adquisición de bienes inmuebles por sociedades mexicanas con cláusula de admisión de extranjeros en zona restringida, destinados a fines no residenciales \$1,473.64
+X. Por la presentación de cada aviso de adquisición de bienes inmuebles por sociedades mexicanas con cláusula de admisión de extranjeros en zona restringida, destinados a fines no residenciales \$13,000.00
 
-*Fracción derogada DOF 31-12-1998. Adicionada DOF 01-01-2002*
+*Fracción derogada DOF 31-12-1998. Adicionada DOF 01-01-2002. Reformada DOF 13-11-2026*
 
-XI.- Por la presentación extemporánea de los siguientes avisos:
+XI. Por la presentación extemporánea del aviso de adquisición de bienes inmuebles por sociedades mexicanas con cláusula de admisión de extranjeros en zona restringida, destinados a fines no residenciales \$13,000.00
 
-a) (Se deroga)
-
-*Inciso derogado DOF 13-06-2014*
-
-b) (Se deroga)
-
-*Inciso derogado DOF 13-06-2014*
-
-c) (Se deroga)
-
-*Inciso derogado DOF 13-06-2014*
-
-d).- De aviso de adquisición de bienes inmuebles por sociedades mexicanas con cláusula de admisión de extranjeros en zona restringida, destinados a fines no
-
-residenciales \$11,329.03
-
-*Inciso adicionado DOF 01-01-2002*
-
-*Fracción reformada DOF 18-12-1992, 15-12-1995, 31-12-1998*
+*Fracción reformada DOF 18-12-1992, 15-12-1995, 31-12-1998, 01-01-2002, 13-06-2014, 13-11-2026*
 
 XII.- (Se deroga).
 
@@ -1280,9 +1263,9 @@ XIV.- Los no especificados en las fracciones anteriores \$715.27
 
 *Fracción adicionada DOF 15-12-1995*
 
-XV.- Por la recepción, estudio y, en su caso, aprobación del escrito de convenio de renuncia para la adquisición, por parte de extranjeros, de bienes inmuebles fuera de la zona restringida en el territorio nacional \$5,252.02
+XV. Por la recepción, estudio y, en su caso, aprobación del escrito de convenio de renuncia para la adquisición, por parte de extranjeros, de bienes inmuebles fuera de la zona restringida en el territorio nacional \$8,000.00
 
-*Fracción adicionada DOF 14-11-2022*
+*Fracción adicionada DOF 14-11-2022. Reformada DOF 13-11-2026*
 
 *Artículo reformado DOF 26-12-1990, 20-12-1991*
 
@@ -1540,21 +1523,21 @@ a). Tratándose de acciones:
 
 1\. Emitidas por Sociedades Anónimas Bursátiles:
 
-0.7 al millar del capital contable de la emisora sin que los derechos a pagar por este concepto excedan de: \$5,177,036.24
+0.7 al millar del capital contable de la emisora sin que los derechos a pagar por este concepto excedan de: \$6,005,362.04
 
-*Párrafo reformado DOF 01-12-2004, 24-12-2007, 13-11-2008*
+*Párrafo reformado DOF 01-12-2004, 24-12-2007, 13-11-2008, 13-11-2026*
 
 2\. Emitidas por Sociedades Anónimas Promotoras de Inversión Bursátil:
 
-0.35 al millar del capital contable de la emisora sin que los derechos a pagar por este concepto excedan de: \$2,588,518.12
+0.35 al millar del capital contable de la emisora sin que los derechos a pagar por este concepto excedan de: \$3,002,681.02
 
-*Párrafo reformado DOF 13-11-2008*
+*Párrafo reformado DOF 13-11-2008, 13-11-2026*
 
 3\. Emitidas por sociedades controladoras de grupos financieros, instituciones de crédito, casas de bolsa, casas de cambio, almacenes generales de depósito, arrendadoras financieras, empresas de factoraje financiero, sociedades financieras de objeto limitado, sociedades financieras de objeto múltiple y demás entidades financieras autorizadas:
 
-0.7 al millar del capital contable de la emisora sin que los derechos a pagar por este concepto excedan de: \$5,177,036.24
+0.7 al millar del capital contable de la emisora sin que los derechos a pagar por este concepto excedan de: \$6,005,362.04
 
-*Párrafo reformado DOF 13-11-2008*
+*Párrafo reformado DOF 13-11-2008, 13-11-2026*
 
 *Numeral adicionado DOF 24-12-2007*
 
@@ -1566,17 +1549,17 @@ b). Tratándose de títulos de crédito o valores inscritos que otorguen a sus t
 
 1\. Con vigencia mayor a un año:
 
-0.7 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$5,177,036.24
+0.7 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$6,005,362.04
 
-*Párrafo reformado DOF 21-12-2005, 24-12-2007, 13-11-2008*
+*Párrafo reformado DOF 21-12-2005, 24-12-2007, 13-11-2008, 13-11-2026*
 
 2\. Con vigencia igual o menor a un año, distintos a los señalados en el numeral 3 de este inciso:
 
 0.5 al millar del monto emitido sin que los derechos a pagar en el primer año contado a partir de la obtención de la autorización por programa
 
-excedan de: \$1,449,570.15
+excedan de: \$1,681,501.37
 
-*Párrafo reformado DOF 21-12-2005, 24-12-2007, 13-11-2008*
+*Párrafo reformado DOF 21-12-2005, 24-12-2007, 13-11-2008, 13-11-2026*
 
 *Numeral reformado DOF 01-12-2004*
 
@@ -1586,9 +1569,9 @@ excedan de: \$1,449,570.15
 
 0.27 al millar del monto emitido por tipo de valor y en proporción a su plazo sin que los derechos a pagar por este concepto en un ejercicio
 
-excedan de: \$1,449,570.15
+excedan de: \$1,681,501.37
 
-*Párrafo reformado DOF 24-12-2007, 13-11-2008*
+*Párrafo reformado DOF 24-12-2007, 13-11-2008, 13-11-2026*
 
 c). Tratándose de acciones de sociedades de inversión:
 
@@ -1600,23 +1583,23 @@ d). Tratándose de títulos opcionales emitidos por sociedades anónimas incluye
 
 *Párrafo reformado DOF 27-12-2006*
 
-0.5 al millar respecto al monto total de las primas de emisión sin que los derechos a pagar excedan de: .... \$5,177,036.24
+0.5 al millar respecto al monto total de las primas de emisión sin que los derechos a pagar excedan de: \$6,005,362.04
 
-*Párrafo reformado DOF 24-12-2007, 13-11-2008*
+*Párrafo reformado DOF 24-12-2007, 13-11-2008, 13-11-2026*
 
 e). Tratándose de valores con plazo mayor a un año emitidos por entidades paraestatales de la Administración Pública Federal y/o valores fiduciarios en los que dichas entidades actúen exclusivamente en su carácter de fideicomitentes o fideicomisarios:
 
-0.7 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: .... \$5,177,036.24
+0.7 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$6,005,362.04
 
-*Párrafo reformado DOF 21-12-2005, 27-12-2006, 24-12-2007, 13-11-2008*
+*Párrafo reformado DOF 21-12-2005, 27-12-2006, 24-12-2007, 13-11-2008, 13-11-2026*
 
 *Inciso reformado DOF 01-12-2004*
 
 f). Tratándose de valores emitidos por las entidades federativas y municipios, así como por los organismos descentralizados de las entidades federativas o municipios o valores fiduciarios en los que dichas personas morales actúen exclusivamente en su carácter de fideicomitentes o fideicomisarios:
 
-0.7 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: .... \$5,177,036.24
+0.7 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$6,005,362.04
 
-*Párrafo reformado DOF 24-12-2007, 13-11-2008*
+*Párrafo reformado DOF 24-12-2007, 13-11-2008, 13-11-2026*
 
 *Inciso reformado DOF 01-12-2004, 21-12-2005*
 
@@ -1624,19 +1607,19 @@ g). Tratándose de certificados, pagarés y otros valores emitidos o garantizado
 
 *Párrafo reformado DOF 27-12-2006*
 
-0.27 al millar del monto emitido por tipo de valor y en proporción a su plazo sin que los derechos a pagar por este concepto en un ejercicio excedan
+0.27 al millar del monto emitido por tipo de valor y en proporción a su plazo sin que los derechos a pagar por este concepto en un ejercicio
 
-de: \$1,449,570.15
+excedan de: \$1,681,501.37
 
-*Párrafo reformado DOF 24-12-2007, 13-11-2008*
+*Párrafo reformado DOF 24-12-2007, 13-11-2008, 13-11-2026*
 
 h). Tratándose de bonos de regulación monetaria emitidos por el Banco de México:
 
-0.27 al millar del monto emitido por tipo de valor y en proporción a su plazo sin que los derechos a pagar por este concepto en un ejercicio excedan
+0.27 al millar del monto emitido por tipo de valor y en proporción a su plazo sin que los derechos a pagar por este concepto en un ejercicio
 
-de: \$1,449,570.15
+excedan de: \$1,681,501.37
 
-*Párrafo reformado DOF 24-12-2007, 13-11-2008*
+*Párrafo reformado DOF 24-12-2007, 13-11-2008, 13-11-2026*
 
 i). Tratándose de emisores de valores que mantengan inscritos valores de los señalados en los incisos a), b) numeral 1, e) y f), de esta fracción, en sustitución de la cuota de inscripción inicial o ampliación señalada en los incisos b), numerales 1 y 2, e) y f), anteriores:
 
@@ -1644,39 +1627,49 @@ i). Tratándose de emisores de valores que mantengan inscritos valores de los se
 
 1\. Con vigencia mayor a un año:
 
-0.35 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de \$5,177,036.24
+0.35 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$6,005,362.04
 
-*Párrafo reformado DOF 01-12-2004, 24-12-2007, 13-11-2008*
+*Párrafo reformado DOF 01-12-2004, 24-12-2007, 13-11-2008, 13-11-2026*
 
 2\. En el caso de programas de emisión o emisiones con vigencia igual o menor a un año, efectuadas o no al amparo de cada programa:
 
 *Párrafo reformado DOF 01-12-2004*
 
-0.27 al millar del monto emitido sin que los derechos a pagar por año excedan de: . \$1,449,570.15
+0.27 al millar del monto emitido sin que los derechos a pagar por año
 
-*Párrafo reformado DOF 21-12-2005, 24-12-2007, 13-11-2008*
+excedan de: \$1,681,501.37
 
-j). Tratándose de emisoras de valores que al momento de obtener la autorización del programa de emisiones de corto plazo mantengan inscritos exclusivamente valores de los señalados en el inciso b), numeral 2, de esta fracción en sustitución de la cuota de inscripción o ampliación señalada en dicho inciso, por las emisiones con vigencia igual o menor a un año efectuadas o no al amparo de cada programa, 0.27 al millar del monto emitido sin que los derechos a pagar por este concepto excedan de: \$1,449,570.15
+*Párrafo reformado DOF 21-12-2005, 24-12-2007, 13-11-2008, 13-11-2026*
 
-*Inciso reformado DOF 01-12-2004, 27-12-2006, 24-12-2007, 13-11-2008*
+j) Tratándose de emisoras de valores que al momento de obtener la autorización del programa de emisiones de corto plazo mantengan inscritos exclusivamente valores de los señalados en el inciso b), numeral 2, de esta fracción en sustitución de la cuota de inscripción o ampliación señalada en dicho inciso, por las emisiones con vigencia igual o menor a un año efectuadas o no al amparo de cada programa, 0.27 al millar del monto emitido sin que los derechos a pagar por este concepto
 
-k). Tratándose de la inscripción o ampliación de títulos de crédito que representen acciones inscritas en el Registro Nacional de Valores, se pagará una cuota de 0.3 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$5,177,036.24
+excedan de: \$1,681,501.37
 
-*Inciso adicionado DOF 01-12-2004. Reformado DOF 21-12-2005, 27-12-2006, 24-12-2007, 13-11-2008*
+*Inciso reformado DOF 01-12-2004, 27-12-2006, 24-12-2007, 13-11-2008, 13-11-2026*
 
-l). Tratándose de la inscripción o ampliación de valores fiduciarios sobre bienes distintos de acciones, cuyo activo principal se encuentre respaldado por valores inscritos en el Registro Nacional de Valores, se pagará una cuota de 0.27 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$1,449,570.15
+k) Tratándose de la inscripción o ampliación de títulos de crédito que representen acciones inscritas en el Registro Nacional de Valores, se pagará una cuota de 0.3 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$6,005,362.04
 
-*Inciso adicionado DOF 24-12-2007. Reformado DOF 13-11-2008*
+*Inciso adicionado DOF 01-12-2004. Reformado DOF 21-12-2005, 27-12-2006, 24-12-2007, 13-11-2008, 13-11-2026*
+
+l) Tratándose de la inscripción o ampliación de valores fiduciarios sobre bienes distintos de acciones, cuyo activo principal se encuentre respaldado por valores inscritos en el Registro Nacional de Valores, se pagará una cuota de 0.27 al millar sobre el monto emitido sin que los derechos a pagar por este concepto
+
+excedan de: \$1,681,501.37
+
+*Inciso adicionado DOF 24-12-2007. Reformado DOF 13-11-2008, 13-11-2026*
 
 m). Tratándose de títulos fiduciarios y demás valores emitidos al amparo de fideicomisos sobre bienes distintos de acciones:
 
 1\. Con vigencia mayor a un año:
 
-0.9 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$5,177,036.24
+0.9 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$6,005,362.04
+
+*Párrafo reformado DOF 13-11-2026*
 
 2\. En el caso de programas de emisión o emisiones con vigencia igual o menor a un año, efectuadas o no, al amparo de cada programa:
 
-0.65 al millar sobre el monto emitido sin que los derechos a pagar por año excedan de: \$1,449,570.15
+0.65 al millar sobre el monto emitido sin que los derechos a pagar por año excedan de: \$1,681,501.37
+
+*Párrafo reformado DOF 13-11-2026*
 
 *Inciso con numerales adicionado DOF 13-11-2008*
 
@@ -1684,19 +1677,25 @@ n). Tratándose de títulos fiduciarios y demás valores emitidos al amparo de f
 
 1\. Con vigencia mayor a un año:
 
-0.45 al millar del monto emitido sin que los derechos a pagar por este concepto excedan de: \$5,177,036.24
+0.45 al millar del monto emitido sin que los derechos a pagar por este concepto excedan de: \$6,005,362.04
+
+*Párrafo reformado DOF 13-11-2026*
 
 2\. En el caso de programas de emisión o emisiones con vigencia igual o menor a un año, efectuados o no, al amparo de cada programa:
 
-0.35 al millar del monto emitido, sin que los derechos a pagar por año excedan de: \$1,449,570.15
+0.35 al millar del monto emitido sin que los derechos a pagar por año
+
+excedan de: \$1,681,501.37
+
+*Párrafo reformado DOF 13-11-2026*
 
 *Inciso con numerales adicionado DOF 13-11-2008*
 
-ñ). Tratándose de títulos fiduciarios y demás valores emitidos al amparo de fideicomisos sobre bienes distintos de acciones, de corto plazo, en los que el fideicomitente o fideicomisario al momento de obtener la autorización del programa de emisión de corto plazo mantenga inscritos exclusivamente valores de los señalados en el inciso b), numeral 2, de esta fracción, por las emisiones con vigencia igual o menor a un año efectuadas o no al amparo de cada programa, 0.35 al millar del monto emitido sin que los derechos a pagar por año
+ñ) Tratándose de títulos fiduciarios y demás valores emitidos al amparo de fideicomisos sobre bienes distintos de acciones, de corto plazo, en los que el fideicomitente o fideicomisario al momento de obtener la autorización del programa de emisión de corto plazo mantenga inscritos exclusivamente valores de los señalados en el inciso b), numeral 2, de esta fracción, por las emisiones con vigencia igual o menor a un año efectuadas o no al amparo de cada programa, 0.35 al millar del monto emitido sin que los derechos a pagar por año
 
-excedan de: \$1,449,570.15
+excedan de: \$1,681,501.37
 
-*Inciso adicionado DOF 13-11-2008*
+*Inciso adicionado DOF 13-11-2008. Reformado DOF 13-11-2026*
 
 *Reforma DOF 13-11-2008: Derogó de la fracción el entonces párrafo segundo (antes adicionado DOF 01-12-2004)*
 
@@ -1706,9 +1705,9 @@ II. (Se deroga).
 
 III. Cualquier canje de acciones que no implique un aumento en el monto de capital social inscrito, o de títulos de deuda con objeto de actualizar o modificar los datos de inscripción por concepto de capitalización de intereses, el otorgamiento o liberación de garantías, así como la sustitución de fiduciario en el caso de certificados de participación, no causarán derecho alguno por concepto de registro.
 
-IV. Inscripción preventiva de acciones en el Registro Nacional de Valores: \$20,708.15
+IV. Inscripción preventiva de acciones en el Registro Nacional de Valores: \$24,021.45
 
-*Párrafo reformado DOF 24-12-2007, 13-11-2008*
+*Párrafo reformado DOF 24-12-2007, 13-11-2008, 13-11-2026*
 
 La cuota señalada en esta fracción, se bonificará al 100% contra la cuota que corresponde a la inscripción inicial en el Registro Nacional de Valores, una vez que se sustituya la inscripción preventiva por la inicial.
 
@@ -2234,29 +2233,29 @@ a). Con sólo acciones inscritas:
 
 1\. Emitidas por sociedades Anónimas Bursátiles:
 
-0.3 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$828,325.81
+0.3 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$960,857.94
 
-*Párrafo reformado DOF 24-12-2007, 13-11-2008*
+*Párrafo reformado DOF 24-12-2007, 13-11-2008, 13-11-2026*
 
 2\. Emitidas por sociedades Anónimas Promotoras de Inversión Bursátil:
 
 i). Que se encuentren en cumplimiento del programa de adopción progresiva del régimen aplicable a las Sociedades Anónimas Bursátiles:
 
-0.1 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$248,497.76
+0.1 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$288,257.40
 
-*Párrafo reformado DOF 13-11-2008*
+*Párrafo reformado DOF 13-11-2008, 13-11-2026*
 
 ii). Que no hayan dado cumplimiento a su programa de adopción progresiva del régimen aplicable a las Sociedades Anónimas Bursátiles:
 
-0.2 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$496,995.47
+0.2 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$576,514.75
 
-*Párrafo reformado DOF 13-11-2008*
+*Párrafo reformado DOF 13-11-2008, 13-11-2026*
 
 3\. Emitidas por sociedades controladoras de grupos financieros, instituciones de crédito, casas de bolsa, casas de cambio, almacenes generales de depósito, arrendadoras financieras, empresas de factoraje financiero, sociedades financieras de objeto limitado, sociedades financieras de objeto múltiple y demás entidades financieras autorizadas:
 
-0.3 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$828,325.81
+0.3 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$960,857.94
 
-*Párrafo reformado DOF 13-11-2008*
+*Párrafo reformado DOF 13-11-2008, 13-11-2026*
 
 *Numeral adicionado DOF 24-12-2007*
 
@@ -2266,45 +2265,43 @@ b). Con sólo títulos de crédito o valores inscritos que otorguen a sus titula
 
 *Párrafo reformado DOF 27-12-2006*
 
-0.9595 al millar respecto al monto en circulación de cada emisión, sin que los derechos a pagar por este concepto excedan de: \$621,244.33
+0.9595 al millar respecto al monto en circulación de cada emisión, sin que los derechos a pagar por este concepto excedan de: \$720,643.42
 
-*Párrafo reformado DOF 13-11-2008*
+*Párrafo reformado DOF 13-11-2008, 13-11-2026*
 
 c). Co n acciones y títulos de crédito o valores inscritos que otorguen a sus titulares derechos de crédito, de propiedad o de participación, sobre bienes o derechos muebles o inmuebles:
 
-Por acciones, la cuota señalada en la fracción I, inciso a), numerales 1 a 3, de este artículo, según corresponda y 0.6396 al millar respecto al monto en circulación de cada emisión de títulos de crédito o valores inscritos que otorguen a sus titulares derechos de crédito, de propiedad o de participación, sobre bienes o derechos muebles o inmuebles sin que los derechos a pagar por este concepto excedan
+Por acciones, la cuota señalada en la fracción I, inciso a), numerales 1 a 3, de este artículo, según corresponda y 0.6396 al millar respecto al monto en circulación de cada emisión de títulos de crédito o valores inscritos que otorguen a sus titulares derechos de crédito, de propiedad o de participación, sobre bienes o derechos muebles o inmuebles sin que los derechos a pagar por este concepto excedan de: \$288,257.40
 
-de: \$248,497.76
-
-*Párrafo reformado DOF 24-12-2007, 13-11-2008*
+*Párrafo reformado DOF 24-12-2007, 13-11-2008, 13-11-2026*
 
 *Inciso reformado DOF 27-12-2006*
 
 d). Valores emitidos por organismos descentralizados del Gobierno Federal, Gobiernos de los Estados y Municipios, así como de los organismos y empresas en que estos últimos participen:
 
-0.9595 al millar, respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de: \$621,244.33
+0.9595 al millar respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de: \$720,643.42
 
-*Párrafo reformado DOF 13-11-2008*
+*Párrafo reformado DOF 13-11-2008, 13-11-2026*
 
 e). Títulos de crédito que representen acciones:
 
 *Párrafo reformado DOF 27-12-2006*
 
-0.5116 al millar, respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de: \$165,665.18
+0.5116 al millar respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de: \$192,171.61
 
-*Párrafo reformado DOF 24-12-2007, 13-11-2008*
+*Párrafo reformado DOF 24-12-2007, 13-11-2008, 13-11-2026*
 
-f). Otros títulos o valores inscritos distintos a los señalados en los incisos
+f) Otros títulos o valores inscritos distintos a los señalados en los incisos
 
-anteriores: \$165,665.18, por cada emisión.
+anteriores: \$192,171.61, por cada emisión.
 
-*Inciso reformado DOF 13-11-2008*
+*Inciso reformado DOF 13-11-2008, 13-11-2026*
 
 g). Títulos fiduciarios cuyo activo principal se encuentre respaldado por valores inscritos en el Registro Nacional de Valores:
 
-0.5116 al millar respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de: \$165,665.18
+0.5116 al millar respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de: \$192,171.61
 
-*Párrafo reformado DOF 13-11-2008*
+*Párrafo reformado DOF 13-11-2008, 13-11-2026*
 
 *Inciso adicionado DOF 24-12-2007*
 
@@ -2312,9 +2309,9 @@ II. (Se deroga).
 
 *Fracción derogada DOF 27-12-2006*
 
-III. Las personas morales que mantengan sus acciones inscritas con carácter preventivo bajo la modalidad de listado previo pagarán \$20,708.15 por inscripción preventiva.
+III. Las personas morales que mantengan sus acciones inscritas con carácter preventivo bajo la modalidad de listado previo pagarán \$24,021.45 por inscripción preventiva.
 
-*Fracción reformada DOF 27-12-2006, 24-12-2007, 13-11-2008*
+*Fracción reformada DOF 27-12-2006, 24-12-2007, 13-11-2008, 13-11-2026*
 
 No computarán para los efectos de la cuota de inspección y vigilancia a que se refiere este artículo, los valores que hayan sido inscritos en el mismo ejercicio fiscal en el cual se paguen dichos derechos, excepto cuando se otorgue la inscripción para la ampliación de plazos, montos de emisión o de capital social.
 
@@ -2804,7 +2801,9 @@ Los ingresos que se obtengan por los derechos a que se refieren los artículos 3
 
 Las Administradoras de Fondos para el Retiro, las instituciones públicas que realicen funciones similares a éstas, las Empresas Operadoras de la Base de Datos Nacional SAR y las Sociedades de Inversión Especializadas de Fondos para el Retiro pagarán el derecho de inspección y vigilancia que se efectúa en éstas, conforme a las siguientes cuotas:
 
-I. Las Administradoras de Fondos para el Retiro y las instituciones públicas que realicen funciones similares, por el capital suscrito y pagado por los trabajadores en las Sociedades de Inversión Especializadas de Fondos para el Retiro que inviertan las cuotas y aportaciones de los seguros de retiro, cesantía en edad avanzada y vejez establecidos en la Ley del Seguro Social y en la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, \$125,765.38 por concepto de cuota anual y adicionalmente \$0.2877 anuales por cada \$1,000.00 del saldo total de dicho capital.
+I. Las Administradoras de Fondos para el Retiro y las instituciones públicas que realicen funciones similares, por el capital suscrito y pagado por los trabajadores en las Sociedades de Inversión Especializadas de Fondos para el Retiro que inviertan las cuotas y aportaciones de los seguros de retiro, cesantía en edad avanzada y vejez establecidos en la Ley del Seguro Social y en la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, deberán pagar una cuota anual de \$125,765.38 y adicionalmente una cantidad anual que resulte de multiplicar 0.1750 al millar por el saldo total de dicho capital.
+
+*Fracción reformada DOF 13-11-2026*
 
 II. Las Sociedades de Inversión Especializadas de Fondos para el
 
@@ -2814,9 +2813,13 @@ El pago de las cuotas anuales a que se refieren las fracciones I y II anteriores
 
 Las Administradoras de Fondos para el Retiro o Sociedades de Inversión Especializadas de Fondos para el Retiro que obtengan autorización para organizarse y operar como tales o las instituciones públicas que realicen funciones similares que inicien operaciones, durante el año calendario deberán cubrir la cuota anual de \$125,765.38 o de \$119,295.94, según corresponda, a que se refieren las fracciones I y II del presente artículo, a más tardar el último día hábil del mes inmediato posterior al mes en que obtengan dicha autorización o, en su caso, inicien operaciones. El monto de dicha cuota anual será proporcional al número de meses que resten al año calendario de que se trate.
 
-Para los efectos de la cuota anual adicional de \$0.2877 a que se refiere la fracción I anterior, se realizarán pagos provisionales trimestrales en los meses de abril, julio y octubre del ejercicio fiscal de que se trate y enero del siguiente, a más tardar el día 20 del mes respectivo.
+Para los efectos del pago adicional a que se refiere la fracción I anterior, se realizarán pagos provisionales trimestrales en los meses de abril, julio y octubre del ejercicio fiscal de que se trate y enero del siguiente, a más tardar el día 20 del mes respectivo.
 
-Para determinar el monto de cada pago trimestral a que se refiere el párrafo anterior se deberá multiplicar cada \$1,000.00 del saldo total del capital suscrito y pagado por los trabajadores invertido en las Sociedades de Inversión Especializadas de Fondos para el Retiro a que se refiere el primer párrafo de la fracción I de este artículo por la cuota anual de \$0.2877, dividida entre cuatro, tomando como total de recursos el valor de dicho capital que resulte al último día hábil del mes inmediato anterior al mes en que deba efectuarse el pago de este derecho.
+*Párrafo reformado DOF 13-11-2026*
+
+Para determinar el monto de cada pago trimestral a que se refiere el párrafo anterior se deberá multiplicar 0.1750 al millar por el saldo total del capital suscrito y pagado por los trabajadores invertido en las Sociedades de Inversión Especializadas de Fondos para el Retiro a que se refiere el primer párrafo de la fracción I de este artículo, dividido entre cuatro, tomando como total de recursos el valor de dicho capital que resulte al último día hábil del mes inmediato anterior al mes en que deba efectuarse el pago de este derecho.
+
+*Párrafo reformado DOF 13-11-2026*
 
 III. Las Empresas Operadoras de la Base de Datos Nacional SAR \$3,673,432.74 por cada Administradora de Fondos para el Retiro y por cada institución pública que realice funciones similares.
 
@@ -4259,13 +4262,15 @@ IV.- Por cada certificado zoosanitario para la exportación de animales vivos, s
 
 *Fracción reformada DOF 07-11-2025*
 
-V. Por cada certificado fitosanitario internacional para la importación de vegetales, sus productos y subproductos \$3,355.55
+V. Por cada certificado fitosanitario, zoosanitario, y de sanidad acuícola, para
 
-*Fracción reformada DOF 30-12-2002*
+la importación \$3,503.30
 
-VI. Por cada certificado zoosanitario internacional para la importación de animales vivos, sus productos y subproductos, así como productos químicos, farmacéuticos, biológicos y alimenticios para uso en animales y consumo por éstos \$3,355.55
+*Fracción reformada DOF 30-12-2002, 13-11-2026*
 
-*Fracción reformada DOF 30-12-2002*
+VI. Derogada.
+
+*Fracción reformada DOF 30-12-2002. Derogada DOF 13-11-2026*
 
 VII. Por cada autorización de la certificación como establecimiento Tipo Inspección Federal
 
@@ -4277,9 +4282,9 @@ VIII.- Por la certificación fitosanitaria de viveros, invernaderos, industriali
 
 *Fracción reformada DOF 31-12-1998*
 
-IX. Por cada certificado de sanidad acuícola de importación de especies acuícolas, sus productos y subproductos, así como de productos biológicos, químicos, farmacéuticos o alimenticios para uso o consumo de dichas especies \$3,386.14
+IX. Derogada.
 
-*Fracción adicionada DOF 07-12-2016*
+*Fracción adicionada DOF 07-12-2016. Derogada DOF 13-11-2026*
 
 Por renovación o modificación de cada certificado a que se refiere este artículo se pagará el 50% de la cuota correspondiente.
 
@@ -4293,9 +4298,9 @@ Tampoco se pagarán los derechos a que se refiere este artículo, cuando las imp
 
 *Párrafo adicionado DOF 11-12-2013*
 
-En caso de que la expedición de los certificados señalados en las fracciones V y VI de este artículo esté precedida por una cancelación de la solicitud de importación originada por el rechazo parcial de la mercancía a importarse, únicamente se pagará el 50% de los derechos para certificar la mercancía no rechazada.
+En caso de que la expedición de los certificados señalados en la fracción V de este artículo esté precedida por una cancelación de la solicitud de importación originada por el rechazo parcial de la mercancía a importarse, únicamente se pagará el 50% de los derechos para certificar la mercancía no rechazada.
 
-*Párrafo adicionado DOF 11-12-2013*
+*Párrafo adicionado DOF 11-12-2013. Reformado DOF 13-11-2026*
 
 *Artículo adicionado DOF 28-12-1989. Reformado DOF 26-12-1990, 20-12-1991, 18-12-1992, 03-12-1993, 15-12-1995, 10-05-1996, 30-12-1996*
 
@@ -6389,13 +6394,17 @@ Por el estudio de la solicitud y, en su caso, la autorización para la compartic
 
 ##### Artículo 173-C.
 
-Por el estudio y, en su caso, la expedición de la autorización para el uso y aprovechamiento de bandas de frecuencias del espectro radioeléctrico para uso secundario, así como por la autorización de las modificaciones técnicas, se pagarán derechos conforme a las siguientes cuotas:
+Por el estudio de la solicitud y, en su caso, la expedición de la autorización o prórroga para el uso y aprovechamiento de bandas de frecuencias del espectro radioeléctrico para uso secundario, así como por la autorización de las modificaciones técnicas, se pagarán derechos conforme a las siguientes cuotas:
 
-*Párrafo reformado DOF 07-11-2025*
+*Párrafo reformado DOF 07-11-2025, 13-11-2026*
 
 I. Por el otorgamiento \$19,103.49
 
 II. Por aquellas modificaciones técnicas que no impliquen la ampliación de cobertura o cambio de ubicación geográfica \$9,919.71
+
+III. Por la prórroga \$9,035.16
+
+*Fracción adicionada DOF 13-11-2026*
 
 *Artículo adicionado DOF 09-12-2019*
 
@@ -6679,6 +6688,28 @@ Los estudios de las solicitudes y, en su caso, las autorizaciones o prórrogas d
 
 *Artículo adicionado DOF 07-11-2025*
 
+##### Artículo 174-M-2.
+
+Por el estudio de la solicitud y, en su caso, expedición de la autorización o prórroga para el uso, aprovechamiento o explotación de bandas de frecuencia del espectro radioeléctrico con fines de experimentación, comprobación de viabilidad técnica y económica de tecnologías en desarrollo o pruebas temporales de equipo, así como por la modificación, se pagarán derechos conforme a las siguientes cuotas:
+
+I. Por la expedición de la autorización \$20,843.65
+
+II. Por la prórroga \$9,035.16
+
+III. Por la modificación de la autorización \$8,103.54
+
+*Artículo adicionado DOF 13-11-2026*
+
+##### Artículo 174-M-3.
+
+Por el estudio de la solicitud y, en su caso, expedición de la autorización o prórroga de uso temporal del espectro para entornos de prueba y experimentación controlados; para habilitar el acceso dinámico y el uso compartido del espectro radioeléctrico; o para proteger y salvaguardar los derechos de los usuarios o suscriptores, se pagarán derechos conforme a las siguientes cuotas:
+
+I. Por la expedición de la autorización \$20,843.65
+
+II. Por la prórroga \$9,035.16
+
+*Artículo adicionado DOF 13-11-2026*
+
 ##### Artículo 174-N.
 
 (Se deroga).
@@ -6893,31 +6924,29 @@ XIII. (Se deroga).
 
 *Fracción reformada DOF 31-12-1999. Derogada DOF 12-12-2011*
 
-XIV. Solicitud y dictamen de reservas de derechos al uso exclusivo de títulos de publicaciones o difusiones periódicas \$2,905.73
+XIV. Por la recepción, estudio de la solicitud y, en su caso, expedición del certificado de reservas de derechos al uso exclusivo de publicaciones o difusiones periódicas y de eventos artísticos y culturales \$2,905.73
 
-*Fracción reformada DOF 31-12-1999*
+*Fracción reformada DOF 31-12-1999, 13-11-2026*
 
-XV. Solicitud y dictamen de la renovación de reservas de derechos al uso exclusivo de títulos de publicaciones o difusiones periódicas \$1,525.27
+XV. Por la recepción, estudio de la solicitud y, en su caso, el otorgamiento de la constancia de renovación del certificado de reservas de derechos al uso exclusivo de publicaciones o difusiones periódicas y de eventos artísticos y culturales \$1,525.27
 
-*Fracción reformada DOF 31-12-1999*
+*Fracción reformada DOF 31-12-1999, 13-11-2026*
 
-XVI. Solicitud y dictamen de reservas de derechos al uso exclusivo de personajes ficticios o simbólicos, personajes humanos de caracterización, nombres artísticos, denominaciones de grupos artísticos o promociones publicitarias \$5,739.09
+XVI. Por la recepción, estudio de la solicitud y, en su caso, expedición del certificado de reservas de derechos al uso exclusivo de personajes ficticios o simbólicos, personajes humanos de caracterización, nombres artísticos, denominaciones de grupos artísticos o promociones publicitarias \$5,739.09
 
-*Fracción reformada DOF 31-12-1999*
+*Fracción reformada DOF 31-12-1999, 13-11-2026*
 
-XVII. Solicitud y dictamen de la renovación de reservas de derechos al uso exclusivo de personajes ficticios o simbólicos, personajes humanos de caracterización, nombres artísticos y denominaciones de grupos artísticos \$3,001.27
+XVII. Por la recepción, estudio de la solicitud y, en su caso, el otorgamiento de la constancia de renovación del certificado de reservas de derechos al uso exclusivo de personajes ficticios o simbólicos, personajes humanos de caracterización, nombres artísticos y denominaciones de grupos artísticos \$3,001.27
 
-*Fracción reformada DOF 31-12-1999*
+*Fracción reformada DOF 31-12-1999, 13-11-2026*
 
-XVIII. Solicitud de análisis y búsqueda de antecedentes de títulos, nombres o denominaciones de publicaciones o difusiones periódicas, nombres artísticos o denominaciones de grupos artísticos \$306.47
+XVIII. Por la recepción, estudio de la solicitud, búsqueda y, en su caso, la expedición del dictamen de antecedentes de títulos, nombres o denominaciones de publicaciones o difusiones periódicas, nombres artísticos o denominaciones de grupos artísticos y, de eventos artísticos y culturales \$306.47
 
-*Fracción reformada DOF 31-12-1999, 13-11-2008*
+*Fracción reformada DOF 31-12-1999, 13-11-2008, 13-11-2026*
 
-XIX. Solicitud de análisis y búsqueda de antecedentes de nombres y características de personajes humanos de caracterización, personajes ficticios o simbólicos, o promociones
+XIX. Por la recepción, estudio de la solicitud, búsqueda y, en su caso, la expedición del dictamen de antecedentes de nombres y características de personajes humanos de caracterización, personajes ficticios o simbólicos, o promociones publicitarias . . \$494.14
 
-publicitarias \$494.14
-
-*Fracción reformada DOF 31-12-1999*
+*Fracción reformada DOF 31-12-1999, 13-11-2026*
 
 XX. Solicitud y dictamen de anotaciones marginales en los expedientes de reservas de derechos al uso exclusivo \$1,525.27
 
@@ -7669,7 +7698,9 @@ I. Por cada título de asignación o concesión para explotar, usar o aprovechar
 
 *Fracción reformada DOF 30-12-2002, 12-11-2021*
 
-II. Por cada permiso de descarga de aguas residuales a un cuerpo receptor, incluyendo su registro \$8,970.86
+II. Por cada permiso de descarga de aguas residuales a un cuerpo receptor, incluyendo
+
+su registro \$8,970.86
 
 *Fracción reformada DOF 30-12-2002, 09-12-2019, 12-11-2021*
 
@@ -7677,13 +7708,13 @@ III. (Se deroga).
 
 *Fracción reformada DOF 30-12-2002. Derogada DOF 09-12-2019*
 
-IV. Por la prórroga o modificación, a petición de parte interesada, de los títulos o permisos a que se refieren las fracciones I y II de este artículo \$2,906.45
+IV. Por la prórroga o modificación, a petición de parte interesada, de los títulos o permisos a que se refieren las fracciones I y II de este artículo \$3,656.00
 
-*Fracción reformada DOF 31-12-2000, 21-12-2005, 09-12-2019*
+*Fracción reformada DOF 31-12-2000, 21-12-2005, 09-12-2019, 13-11-2026*
 
-V. Por cada transmisión de títulos de concesión y permisos de descarga \$5,238.63
+V. Derogada.
 
-*Fracción adicionada DOF 21-12-2005. Reformada DOF 09-12-2019*
+*Fracción adicionada DOF 21-12-2005. Reformada DOF 09-12-2019. Derogada DOF 13-11-2026*
 
 *Reforma DOF 09-12-2019: Derogó del artículo el entonces párrafo segundo (antes adicionado DOF 27-11-2009)*
 
@@ -7743,9 +7774,9 @@ VI. Por la prórroga o modificación, a petición de parte interesada, de los t�
 
 *Fracción adicionada DOF 09-12-2019*
 
-VII. Por cada transmisión de títulos de concesión a que se refieren las fracciones I, II y V de este artículo \$5,270.68
+VII. Derogada.
 
-*Fracción adicionada DOF 09-12-2019*
+*Fracción adicionada DOF 09-12-2019. Derogada DOF 13-11-2026*
 
 Los derechos a que se refiere este artículo, se pagarán independientemente de los que corresponden por el uso o goce de inmuebles, conforme al Título II de esta Ley.
 
@@ -7810,6 +7841,10 @@ V.- Dar a conocer criterios de aplicación.
 VI.- Requerir la presentación de declaraciones.
 
 VII.- Comprobar el cumplimiento de obligaciones, incluyendo la práctica de visitas domiciliarias y el requerimiento de información a los contribuyentes, responsables solidarios o terceros con ellos relacionados.
+
+Para efectos de lo dispuesto en esta fracción, la Comisión Nacional del Agua podrá requerir a los contribuyentes, responsables solidarios o terceros con ellos relacionados, información relativa al uso, explotación o aprovechamiento de aguas nacionales y sus bienes públicos inherentes, debiendo mantener la reserva o confidencialidad, en términos de la legislación aplicable; asimismo, podrá emplear el uso de nuevas tecnologías en el ejercicio de sus atribuciones.
+
+*Párrafo adicionado DOF 13-11-2026*
 
 VIII. Determinar contribuciones omitidas mediante la liquidación del crédito a pagar y sus accesorios.
 
@@ -8043,9 +8078,11 @@ Las personas que realicen colecta científica en el país, bajo algún convenio 
 
 *Párrafo reformado DOF 29-12-1997, 31-12-1998, 31-12-2000*
 
-II. Por la recepción y trámite de cada solicitud de certificados o autorizaciones relacionados con la exportación, importación o reexportación de ejemplares, productos y subproductos de especies silvestres, incluyendo las contenidas en los listados de los apéndices II y III de la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres de la que México forma parte, cualquiera que sea su resolución \$880.20
+II. Por la recepción y trámite de cada solicitud de certificados o autorizaciones relacionados con la exportación, importación o reexportación de ejemplares, productos y subproductos de especies silvestres, incluyendo las contenidas en los listados de los apéndices II y III de la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres de la que México forma parte, cualquiera que sea
 
-*Fracción reformada DOF 31-12-1998, 30-12-2002*
+su resolución \$1,185.35
+
+*Fracción reformada DOF 31-12-1998, 30-12-2002, 13-11-2026*
 
 III. Para colecta de material parental de especies amenazadas o en peligro de extinción y las contenidas en los listados de los apéndices I, II y III de la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres, de la que México forma parte, para su reproducción o propagación \$1,047.51
 
@@ -8227,17 +8264,17 @@ Por la recepción, evaluación y dictamen del programa de manejo forestal y, en 
 
 I. Hasta 500 metros cúbicos Exento
 
-II. De más de 500 metros cúbicos hasta 1,000 metros cúbicos \$7,745.33
+II. De más de 500 metros cúbicos hasta 1,000 metros cúbicos \$10,241.23
 
-*Fracción reformada DOF 31-12-2003*
+*Fracción reformada DOF 31-12-2003, 13-11-2026*
 
-III. De más de 1,000 metros cúbicos hasta 5,000 metros cúbicos \$10,585.30
+III. De más de 1,000 metros cúbicos hasta 5,000 metros cúbicos \$13,513.22
 
-*Fracción reformada DOF 31-12-2003*
+*Fracción reformada DOF 31-12-2003, 13-11-2026*
 
-IV. De más de 5,000 metros cúbicos en adelante \$13,554.36
+IV. De más de 5,000 metros cúbicos en adelante \$17,314.34
 
-*Fracción reformada DOF 31-12-2003*
+*Fracción reformada DOF 31-12-2003, 13-11-2026*
 
 Por la solicitud y, en su caso, autorización de la modificación de los programas de manejo a que se refiere este artículo se pagará el 35% de la cuota según corresponda, tomando como base el total de los volúmenes autorizados pendientes de aprovechar.
 
@@ -8277,17 +8314,17 @@ Por la recepción, evaluación y dictamen del programa de manejo forestal y, en 
 
 I. Hasta 500 metros cúbicos Exento
 
-II. De más de 500 metros cúbicos hasta 1,500 metros cúbicos \$4,897.93
+II. De más de 500 metros cúbicos hasta 1,500 metros cúbicos \$6,592.63
 
-*Fracción reformada DOF 31-12-2003, 01-12-2004*
+*Fracción reformada DOF 31-12-2003, 01-12-2004, 13-11-2026*
 
-III. De más de 1,500 metros cúbicos hasta 3,000 metros cúbicos \$6,612.18
+III. De más de 1,500 metros cúbicos hasta 3,000 metros cúbicos \$8,563.85
 
-*Fracción reformada DOF 31-12-2003, 01-12-2004*
+*Fracción reformada DOF 31-12-2003, 01-12-2004, 13-11-2026*
 
-IV. De más de 3,000 metros cúbicos \$8,571.37
+IV. De más de 3,000 metros cúbicos \$10,965.25
 
-*Fracción reformada DOF 31-12-2003, 01-12-2004*
+*Fracción reformada DOF 31-12-2003, 01-12-2004, 13-11-2026*
 
 Por la solicitud y, en su caso, autorización de la modificación de los programas de manejo a que se refiere este artículo se pagará el 35% de la cuota según corresponda, tomando como base el total de los volúmenes autorizados pendientes de aprovechar.
 
@@ -8323,17 +8360,25 @@ f). La solicitud de modificación sea exclusivamente para el aprovechamiento de 
 
 Por la recepción, evaluación y dictamen de los estudios técnicos justificativos y, en su caso, la autorización de cambio de uso de suelo en terrenos forestales, se pagará el derecho de cambio de uso de suelo de terrenos forestales, conforme a las siguientes cuotas:
 
-I. Hasta 1 hectárea \$1,678.17
+I. Hasta 1 hectárea \$2,184.79
 
-II. De más de 1 hectárea hasta 10 hectáreas \$2,323.60
+*Fracción reformada DOF 13-11-2026*
 
-III. De más de 10 hectáreas hasta 50 hectáreas \$4,905.39
+II. De más de 1 hectárea hasta 10 hectáreas . \$2,987.02
 
-*Fracción reformada DOF 19-11-2004*
+*Fracción reformada DOF 13-11-2026*
 
-IV. De más de 50 hectáreas hasta 200 hectáreas \$9,810.77
+III. De más de 10 hectáreas hasta 50 hectáreas \$6,217.49
 
-V. De más de 200 hectáreas \$14,974.32
+*Fracción reformada DOF 19-11-2004, 13-11-2026*
+
+IV. De más de 50 hectáreas hasta 200 hectáreas \$12,309.32
+
+*Fracción reformada DOF 13-11-2026*
+
+V. De más de 200 hectáreas \$18,804.47
+
+*Fracción reformada DOF 13-11-2026*
 
 Cuando la solicitud se refiera a terrenos incendiados que requieran de un dictamen especial, se pagará adicionalmente el 20% de las cuotas establecidas en las fracciones anteriores.
 
@@ -8351,17 +8396,17 @@ Cuando la solicitud se refiera a terrenos incendiados que requieran de un dictam
 
 ##### Artículo 194-N-1.
 
-Por la expedición de los certificados de inscripción o de constancias del Registro Forestal Nacional, se pagarán derechos, por cada uno, conforme a la cuota de \$645.44
+Por la expedición de los certificados de inscripción o de constancias del Registro Forestal Nacional, se pagarán derechos, por cada uno, conforme a la cuota de \$896.62
 
-*Artículo adicionado DOF 30-12-1996. Reformado DOF 31-12-2003, 08-12-2020*
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 31-12-2003, 08-12-2020, 13-11-2026*
 
 ##### Artículo 194-N-2.
 
 Por los servicios que presta la Secretaría de Medio Ambiente y Recursos Naturales, en materia de sanidad forestal, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por la recepción, evaluación de la solicitud y, en su caso, la expedición de cada hoja de requisitos fitosanitarios para la importación de materias primas, productos y subproductos forestales \$1,936.34
+I. Por la recepción, evaluación de la solicitud y, en su caso, la expedición de cada hoja de requisitos fitosanitarios para la importación de materias primas, productos y subproductos forestales \$2,482.40
 
-*Fracción reformada DOF 08-12-2020, 12-11-2021*
+*Fracción reformada DOF 08-12-2020, 12-11-2021, 13-11-2026*
 
 II. Por la recepción, evaluación de la solicitud, verificación de la calidad fitosanitaria de los embarques y, en su caso, la expedición de cada certificado fitosanitario internacional para la exportación o la reexportación de materias primas o productos forestales \$1,549.09
 
@@ -8421,13 +8466,13 @@ Por el otorgamiento de la licencia ambiental única para la prevención y contro
 
 *Párrafo reformado DOF 31-12-1999*
 
-I. Por la recepción y evaluación de solicitud de licencia \$3,872.69
+I. Por la recepción y evaluación de solicitud de licencia \$4,886.32
 
-*Fracción reformada DOF 31-12-2003*
+*Fracción reformada DOF 31-12-2003, 13-11-2026*
 
-II. Actualización de la licencia de funcionamiento o de la licencia ambiental \$1,936.34
+II. Actualización de la licencia de funcionamiento o de la licencia ambiental \$2,539.87
 
-*Fracción reformada DOF 31-12-1999, 31-12-2003*
+*Fracción reformada DOF 31-12-1999, 31-12-2003, 13-11-2026*
 
 III. (Se deroga).
 
@@ -8687,21 +8732,27 @@ a). Televisión e Internet \$44,252.23
 
 *Inciso reformado DOF 13-11-2008, 07-11-2025*
 
-b). Cine, video en lugares públicos cerrados y en medios de transporte
+b) Cine, video en lugares públicos cerrados y en medios de transporte
 
-público \$4,905.39
+público \$9,803.40
 
-*Inciso reformado DOF 13-11-2008*
+*Inciso reformado DOF 13-11-2008, 13-11-2026*
 
-c). Radio \$3,485.40
+c) Radio \$7,352.30
 
-d). Prensa \$1,161.80
+*Inciso reformado DOF 13-11-2026*
 
-e). Folletos, catálogos, carteles y otros medios similares \$800.35
+d) Prensa \$5,641.00
 
-*Inciso reformado DOF 13-11-2008*
+*Inciso reformado DOF 13-11-2026*
 
-f). Anuncios en exteriores \$6,196.26
+e) Folletos, catálogos, carteles y otros medios similares \$3,285.70
+
+*Inciso reformado DOF 13-11-2008, 13-11-2026*
+
+f) Anuncios en exteriores \$11,386.90
+
+*Inciso reformado DOF 13-11-2026*
 
 Los derechos que se establecen en esta fracción, se pagarán por cada tipo de mensaje que comprenda la autorización que se otorgue, según el medio publicitario que se utilice de los señalados en los incisos de esta fracción.
 
@@ -8729,9 +8780,9 @@ Tratándose de centros de mezcla para la preparación de mezclas parenterales nu
 
 *Inciso reformado DOF 13-11-2008*
 
-b). Por almacén de depósito y distribución, o de acondicionamiento \$53,128.44
+b) Por almacén de depósito y distribución, o de acondicionamiento \$77,058.30
 
-*Inciso reformado DOF 13-11-2008, 07-11-2025*
+*Inciso reformado DOF 13-11-2008, 07-11-2025, 13-11-2026*
 
 c). Por farmacia o botica \$2,065.44
 
@@ -8785,23 +8836,23 @@ b). Medicamento molécula nueva \$198,495.86
 
 *Fracción reformada DOF 24-12-2007. Reformada con incisos DOF 13-11-2008*
 
-II. Por la solicitud y, en su caso, el registro de medicamentos homeopáticos, herbolarios y vitamínicos, se pagará por cada uno el derecho conforme a la cuota de \$26,397.93
+II. Por la solicitud y, en su caso, el registro de medicamentos homeopáticos, herbolarios y vitamínicos, se pagará por cada uno el derecho conforme a la cuota de \$49,762.10
 
-*Fracción reformada DOF 24-12-2007*
+*Fracción reformada DOF 24-12-2007, 13-11-2026*
 
 III. Por la solicitud y, en su caso, el registro de equipos médicos, prótesis, órtesis, ayudas funcionales, agentes de diagnóstico, materiales quirúrgicos, de curación, productos higiénicos e insumos de uso odontológico que no sean medicamentos, se pagará por cada uno, el derecho conforme a las siguientes cuotas:
 
-a). Clase I \$16,498.70
+a) Clase I \$28,334.20
 
-*Inciso reformado DOF 24-12-2007*
+*Inciso reformado DOF 24-12-2007, 13-11-2026*
 
-b). Clase II \$24,198.08
+b) Clase II \$42,233.80
 
-*Inciso reformado DOF 24-12-2007*
+*Inciso reformado DOF 24-12-2007, 13-11-2026*
 
-c). Clase III \$30,797.57
+c) Clase III \$63,516.60
 
-*Inciso reformado DOF 24-12-2007*
+*Inciso reformado DOF 24-12-2007, 13-11-2026*
 
 IV. Por la solicitud y, en su caso, el registro de plaguicidas, según la categoría toxicológica que le corresponda, y nutrientes vegetales, se pagará el derecho de registro por cada producto, conforme a las siguientes cuotas:
 
@@ -8931,21 +8982,21 @@ III. Por cada solicitud de visita de verificación para materias primas o medica
 
 *Párrafo reformado DOF 12-11-2021*
 
-a). Constatación de destrucción . \$4,396.55
+a). Constatación de destrucción \$4,396.55
 
 *Inciso reformado DOF 30-12-2002, 18-11-2010, 07-11-2025*
 
-b). Enfajillamiento, sello y lacre con fines de exportación \$4,396.55
+b) Enfajillamiento, sello y lacre con fines de exportación \$5,220.30
 
-*Inciso reformado DOF 30-12-2002, 07-11-2025*
+*Inciso reformado DOF 30-12-2002, 07-11-2025, 13-11-2026*
 
 c). De balance de medicamentos \$8,618.31
 
 *Inciso adicionado DOF 12-11-2021. Reformado DOF 07-11-2025*
 
-d). Toma de muestra y liberación \$3,393.72
+d) Toma de muestra y liberación \$8,203.40
 
-*Inciso adicionado DOF 12-11-2021. Reformado DOF 07-11-2025*
+*Inciso adicionado DOF 12-11-2021. Reformado DOF 07-11-2025, 13-11-2026*
 
 *Fracción adicionada DOF 31-12-1998*
 
@@ -9037,9 +9088,9 @@ I. De alimentos, bebidas, tabaco, productos de aseo, limpieza, perfumería y bel
 
 *Párrafo reformado DOF 15-12-1995*
 
-a). Por cada solicitud de permiso de importación \$7,040.75
+a) Por cada solicitud de permiso de importación \$9,848.20
 
-*Inciso reformado DOF 15-12-1995, 30-12-2002, 13-11-2008*
+*Inciso reformado DOF 15-12-1995, 30-12-2002, 13-11-2008, 13-11-2026*
 
 b) Por cada solicitud de prórroga, corrección o de cualquier otra modificación relacionada con el permiso sanitario previo de importación \$1,317.74
 
@@ -9059,17 +9110,17 @@ II. De materias primas y productos terminados de medicamentos que no sean o cont
 
 *Párrafo reformado DOF 13-11-2008*
 
-a). Por cada solicitud del permiso sanitario de importación de materia
+a) Por cada solicitud del permiso sanitario de importación de materia
 
-prima \$7,299.64
+prima \$13,985.60
 
-*Inciso reformado DOF 31-12-1999, 30-12-2002, 13-11-2008*
+*Inciso reformado DOF 31-12-1999, 30-12-2002, 13-11-2008, 13-11-2026*
 
-b). Por cada solicitud del permiso sanitario de importación de producto
+b) Por cada solicitud del permiso sanitario de importación de producto
 
-terminado \$7,299.64
+terminado \$13,820.40
 
-*Inciso reformado DOF 31-12-1999, 30-12-2002, 13-11-2008*
+*Inciso reformado DOF 31-12-1999, 30-12-2002, 13-11-2008, 13-11-2026*
 
 c). (Se deroga).
 
@@ -9077,23 +9128,25 @@ c). (Se deroga).
 
 d) Por la modificación, corrección o prórroga en el permiso sanitario de
 
-importación \$440.45
+importación \$1,345.00
+
+*Inciso reformado DOF 13-11-2026*
 
 *Fracción con incisos reformada DOF 29-12-1997*
 
 III.- De materias primas y productos terminados de equipos médicos, prótesis, órtesis, ayudas funcionales, agentes de diagnóstico, materiales quirúrgicos, de curación, y productos higiénicos:
 
-a). Por cada solicitud del permiso sanitario de importación en materia
+a) Por cada solicitud del permiso sanitario de importación de materia
 
-prima \$3,116.65
+prima . \$7,349.40
 
-*Inciso reformado DOF 31-12-1999, 30-12-2002*
+*Inciso reformado DOF 31-12-1999, 30-12-2002, 13-11-2026*
 
-b). Por cada solicitud del permiso sanitario de importación de producto
+b) Por cada solicitud del permiso sanitario de importación de producto
 
-terminado \$3,116.65
+terminado \$7,083.20
 
-*Inciso reformado DOF 31-12-1999, 30-12-2002*
+*Inciso reformado DOF 31-12-1999, 30-12-2002, 13-11-2026*
 
 c). Por cada solicitud del permiso sanitario de importación para donación \$440.45
 
@@ -9107,9 +9160,9 @@ importación \$440.45
 
 IV.- Por cada solicitud del permiso sanitario previo de exportación de insumos para la salud:
 
-a). De materia prima y producto terminado de medicamentos que sean o contengan estupefacientes o sustancias psicotrópicas \$3,918.27
+a) De materia prima y producto terminado de medicamentos que sean o contengan estupefacientes o sustancias psicotrópicas \$4,620.70
 
-*Inciso reformado DOF 31-12-1999, 30-12-2002, 07-11-2025*
+*Inciso reformado DOF 31-12-1999, 30-12-2002, 07-11-2025, 13-11-2026*
 
 b). (Se deroga).
 
@@ -9125,27 +9178,27 @@ exportación \$552.41
 
 V. De materias primas y productos terminados de medicamentos que sean o contengan estupefacientes o psicotrópicos:
 
-a). Por cada solicitud del permiso sanitario de importación de
+a) Por cada solicitud del permiso sanitario de importación de materia
 
-materia prima \$17,880.09
+prima \$20,071.30
 
-*Inciso reformado DOF 07-11-2025*
+*Inciso reformado DOF 07-11-2025, 13-11-2026*
 
-b). Por cada solicitud del permiso sanitario de importación de producto
+b) Por cada solicitud del permiso sanitario de importación de producto
 
-terminado \$17,880.09
+terminado \$20,029.10
 
-*Inciso reformado DOF 07-11-2025*
+*Inciso reformado DOF 07-11-2025, 13-11-2026*
 
-c). Por cada solicitud del permiso sanitario de importación para
+c) Por cada solicitud del permiso sanitario de importación para uso
 
-uso personal \$576.48
+personal \$1,049.90
 
-*Inciso reformado DOF 07-11-2025*
+*Inciso reformado DOF 07-11-2025, 13-11-2026*
 
-d). Por la modificación o prórroga en el permiso sanitario de importación \$576.48
+d) Por la modificación o prórroga en el permiso sanitario de importación \$1,011.40
 
-*Inciso reformado DOF 07-11-2025*
+*Inciso reformado DOF 07-11-2025, 13-11-2026*
 
 *Fracción con incisos adicionada DOF 13-11-2008*
 
@@ -9177,9 +9230,9 @@ Por otros servicios en materia sanitaria se pagarán los siguientes derechos:
 
 *Párrafo reformado DOF 31-12-1998, 31-12-2003, 11-12-2013*
 
-I. Por los servicios de trámite de solicitudes de los permisos sanitarios de adquisición en plaza, muestreo y liberación de materia prima, fármacos o medicamentos que contengan estupefacientes o psicotrópicos \$3,526.55
+I. Por los servicios de trámite de solicitudes de los permisos sanitarios de adquisición en plaza, muestreo y liberación de materia prima, fármacos o medicamentos que contengan estupefacientes o psicotrópicos \$4,145.40
 
-*Fracción reformada DOF 30-12-2002, 07-11-2025*
+*Fracción reformada DOF 30-12-2002, 07-11-2025, 13-11-2026*
 
 II. Por la solicitud de liberación para la venta o distribución de materia prima y producto terminado por cada lote o partida de productos biológicos, biotecnológicos, hemoderivados o antibióticos, se pagará por cada solicitud de liberación \$2,816.01
 
@@ -9205,9 +9258,9 @@ V. (Se deroga).
 
 *Fracción reformada DOF 30-12-2002. Derogada DOF 31-12-2003*
 
-VI. Por el servicio de trámite de solicitudes de autorización de protocolos de investigación de cada medicamento o dispositivo médico con fines de registro sanitario, se pagará por cada solicitud de protocolo de investigación \$8,195.58
+VI. Por el servicio de trámite de solicitudes de autorización de protocolos de investigación de cada medicamento o dispositivo médico con fines de registro sanitario, se pagará por cada solicitud de protocolo de investigación \$43,209.00
 
-*Fracción reformada DOF 13-11-2008*
+*Fracción reformada DOF 13-11-2008, 13-11-2026*
 
 VII. Por cada solicitud de autorización de la clave alfanumérica de remedios herbolarios, se
 
@@ -9273,9 +9326,9 @@ Por los servicios de trámites relacionados con el Centro Nacional de la Transfu
 
 I. Por cada solicitud y, en su caso, la expedición de licencia sanitaria de Servicios de
 
-Transfusión \$1,482.03
+Transfusión \$17,349.70
 
-*Fracción reformada DOF 31-12-2003*
+*Fracción reformada DOF 31-12-2003, 13-11-2026*
 
 II. Por la solicitud de permiso de internación o salida de unidades de sangre, componentes y células progenitoras hematopoyéticas \$899.29
 
@@ -9341,9 +9394,9 @@ III. Por la licencia sanitaria para establecimientos que fabrican, formulan, mez
 
 ##### Artículo 195-K-9.
 
-Por la solicitud y, en su caso, expedición de licencia sanitaria para establecimientos que utilicen fuentes de radiación para fines médicos o de diagnóstico, se pagarán derechos conforme
+Por la solicitud y, en su caso, expedición de licencia sanitaria para establecimientos que utilicen fuentes de radiación para fines médicos o de diagnóstico, se pagarán derechos conforme a la cuota de \$19,845.50
 
-a la cuota de \$9,476.16
+*Párrafo reformado DOF 13-11-2026*
 
 Por la solicitud de modificación a las condiciones de la licencia sanitaria señalada en este artículo se pagará el 75% del derecho que corresponda.
 
@@ -9355,9 +9408,13 @@ Por la expedición y modificación de permiso de responsable de la operación y 
 
 *Párrafo reformado DOF 18-11-2010*
 
-I. Por la expedición \$4,040.13
+I. Por la expedición \$11,788.50
 
-II. Por la modificación \$2,214.65
+*Fracción reformada DOF 13-11-2026*
+
+II. Por la modificación \$4,799.50
+
+*Fracción reformada DOF 13-11-2026*
 
 *Artículo adicionado DOF 30-12-2002*
 
@@ -9553,7 +9610,9 @@ a). Por su revalidación \$20,372.69
 
 II. Anual para club o asociación de deportistas de tiro y cacería \$29,464.65
 
-III. Por el registro de un arma de fuego \$201.30
+III. Por el registro de un arma de fuego o su modificación \$201.30
+
+*Fracción reformada DOF 13-11-2026*
 
 IV. Por la expedición de cada constancia de registro \$622.24
 
@@ -10391,9 +10450,17 @@ II. Por la evaluación de protección \$36,654.64
 
 III. Por la revisión y, en su caso, aprobación del plan de protección \$13,727.87
 
+Por la modificación del plan de protección \$1,336.92
+
+*Párrafo adicionado DOF 13-11-2026*
+
 IV. Por la verificación inicial o anual de la implantación del plan de
 
 protección \$27,048.34
+
+V. Por la revisión de la documentación y, en su caso, expedición del Certificado de Competencia Especial como Oficial de Protección de la Instalación Portuaria \$1,987.19
+
+*Fracción adicionada DOF 13-11-2026*
 
 *Artículo adicionado DOF 12-11-2021*
 
@@ -10734,6 +10801,16 @@ I. Concesión de bienes sujetos al régimen de dominio público de la Federació
 II. Permiso para la prestación de servicios portuarios o para la construcción y uso de embarcaderos, atracaderos, botaderos y demás similares en las vías generales de comunicación por agua \$22,646.00
 
 III. Autorización para la construcción de obras marítimas y de dragado \$71,036.93
+
+IV. Por la autorización del Programa Maestro de Desarrollo Portuario \$9,816.35
+
+*Fracción adicionada DOF 13-11-2026*
+
+V. Por la autorización de las reglas de operación de cada puerto, así como por cada
+
+modificación \$11,642.86
+
+*Fracción adicionada DOF 13-11-2026*
 
 No pagarán los derechos a que se refiere este artículo:
 
@@ -11077,9 +11154,9 @@ No pagarán los derechos a que se refieren las fracciones I, I Bis, I Ter, I Qu�
 
 *Párrafo reformado DOF 12-11-2021*
 
-Estarán exentos del pago de los derechos a que se refieren las fracciones I, I Bis, I Ter, I Quáter y II de este artículo, los menores de 12 años, las personas con discapacidad, las personas adultas mayores con credencial del Instituto Nacional de las Personas Adultas Mayores, los pensionados y los jubilados. Los estudiantes y profesores con credencial vigente, así como los habitantes de los municipios que se ubiquen en las zonas de alta y muy alta marginación, identificados en el listado de la Declaratoria de las Zonas de Atención Prioritaria, siempre que se acredite con una identificación oficial con domicilio en dichos municipios, tendrán un 75% de descuento. Los visitantes nacionales y los extranjeros residentes en el país, que acrediten su nacionalidad y residencia, respectivamente, tendrán un 50% de descuento.
+Estarán exentos del pago de los derechos a que se refieren las fracciones I, I Bis, I Ter, I Quáter y II de este artículo, los menores de 13 años, las personas con discapacidad, las personas adultas mayores que cuenten con 60 años o más de edad, los pensionados y los jubilados, los estudiantes y profesores con credencial vigente, así como las personas que pertenezcan a las comunidades indígenas ubicadas en municipios colindantes a las Áreas Naturales Protegidas a que se refiere el presente artículo, siempre que acrediten su domicilio en dichos municipios mediante identificación oficial vigente. Asimismo, estarán exentos del pago de dichos derechos, los visitantes nacionales y los extranjeros residentes en el país que accedan a las Áreas Naturales Protegidas, a que se refieren las fracciones señaladas en este párrafo, los domingos, cuando dentro de éstas se ubiquen museos, monumentos, sitios o zonas arqueológicas a que se refiere el artículo 288 de esta Ley. Los habitantes de los municipios que se ubiquen en las zonas de alta y muy alta marginación, identificados en el listado de la Declaratoria de las Zonas de Atención Prioritaria, siempre que se acredite con una identificación oficial con domicilio en dichos municipios, tendrán un 75% de descuento. Los visitantes nacionales y los extranjeros residentes en el país, que acrediten su nacionalidad y residencia, respectivamente, tendrán un 50% de descuento.
 
-*Párrafo reformado DOF 12-11-2021, 19-12-2024*
+*Párrafo reformado DOF 12-11-2021, 19-12-2024, 13-11-2026*
 
 Los ingresos que se obtengan por la recaudación de los derechos a que se refiere este artículo, se destinarán a la Comisión Nacional de Áreas Naturales Protegidas, para el manejo sustentable de las Áreas Naturales Protegidas.
 
@@ -11864,6 +11941,10 @@ Para los efectos del primer párrafo de este artículo, sin perjuicio de la cons
 
 Las personas físicas y morales que usen, exploten o aprovechen aguas nacionales, estarán obligadas a llevar un registro de las lecturas de su medidor en el formato que para tal efecto autorice el Servicio de Administración Tributaria. Dicho registro deberá conservarse en términos de lo dispuesto en el artículo 30 del Código Fiscal de la Federación.
 
+Los contribuyentes deberán contar, en cada uno de sus aprovechamientos, con aparatos de medición que cumplan con los requerimientos y características que establezca la Comisión Nacional del Agua mediante reglas de carácter general publicadas en el Diario Oficial de la Federación.
+
+*Párrafo adicionado DOF 13-11-2026*
+
 *Artículo reformado DOF 18-12-1992, 01-01-2002, 12-12-2011*
 
 ##### Artículo 226.
@@ -12206,7 +12287,9 @@ Por el uso, goce o aprovechamiento de los bienes del dominio público a que se r
 
 I.- Del primero al décimo quinto año de vigencia de la concesión, anualmente, el monto equivalente al 0.5% del total de ingresos brutos que obtengan por esos conceptos.
 
-II.- Del décimo sexto año en adelante, se pagará anualmente un monto equivalente al 1.25% del total de ingresos brutos que obtengan por esos conceptos.
+II. Del décimo sexto año en adelante, se pagará anualmente un monto equivalente al 3.00% del total de ingresos brutos que obtengan por esos conceptos.
+
+*Fracción reformada DOF 13-11-2026*
 
 Los derechos a que se refiere este artículo se enterarán mediante pagos definitivos bimestrales dentro de los primeros diez días naturales de los meses de marzo, mayo, julio, septiembre, noviembre del mismo ejercicio fiscal y enero del siguiente.
 
@@ -12218,24 +12301,25 @@ Los bienes a que se refiere este artículo en ningún caso serán objeto de los 
 
 Están obligadas a pagar el derecho por el uso, goce o aprovechamiento de inmuebles, las personas físicas y las morales que usen, gocen o aprovechen las playas, la zona federal marítimo terrestre, y los terrenos ganados al mar o a cualquier otro depósito de aguas marítimas. El monto del derecho a pagar se determinará con los siguientes valores y las zonas a que se refiere el artículo 232-D de esta Ley:
 
-|   |   |   |   |   |   |   |
-|---|---|---|---|---|---|---|
-| Zonas | Usos |  |  |  |  |  |
-|  | Protección u Ornato<br>(\$/m2) | Agricultura, ganadería, pesca, acuacultura y la extracción artesanal de piedra bola (\$/m2) | General<br>(\$/m2) |  |  |  |
-| ZONA I | \$0.53 | \$0.216 | \$2.00 |  |  |  |
-| ZONA II | \$1.30 | \$0.216 | \$4.22 |  |  |  |
-| ZONA III | \$2.81 | \$0.216 | \$8.61 |  |  |  |
-| ZONA IV | \$4.34 | \$0.216 | \$12.98 |  |  |  |
-| ZONA V | \$5.82 | \$0.216 | \$17.42 |  |  |  |
-| ZONA VI | \$9.08 | \$0.216 | \$26.23 |  |  |  |
-| ZONA VII | \$12.12 | \$0.216 | \$35.00 |  |  |  |
-| ZONA VIII | \$22.90 | \$0.216 | \$65.91 |  |  |  |
-| ZONA IX | \$30.59 | \$0.216 | \$87.88 |  |  |  |
-| ZONA X | \$61.39 | \$0.216 | \$176.00 |  |  |  |
-| ZONA XI | Subzona A | \$27.70 | Subzona A | \$0.197 | Subzona A | \$99.53 |
-|  | Subzona B | \$55.60 | Subzona B | \$0.197 | Subzona B | \$199.25 |
+|   |   |   |   |
+|---|---|---|---|
+| Zonas | Usos |  |  |
+|  | Protección u Ornato<br>(\$/m2) | Agricultura, ganadería, pesca, acuacultura y la extracción artesanal de piedra bola (\$/m2) | General<br>(\$/m2) |
+| ZONA I | \$0.53 | \$0.216 | \$2.00 |
+| ZONA II | \$1.30 | \$0.216 | \$4.22 |
+| ZONA III | \$2.81 | \$0.216 | \$8.61 |
+| ZONA IV | \$4.34 | \$0.216 | \$12.98 |
+| ZONA V | \$5.82 | \$0.216 | \$17.42 |
+| ZONA VI | \$9.08 | \$0.216 | \$26.23 |
+| ZONA VII | \$12.12 | \$0.216 | \$35.00 |
+| ZONA VIII | \$22.90 | \$0.216 | \$65.91 |
+| ZONA IX | \$30.59 | \$0.216 | \$87.88 |
+| ZONA X | \$61.39 | \$0.216 | \$176.00 |
+| ZONA XI | \$55.60 | \$0.197 | \$199.25 |
 
-*Tabla reformada DOF 31-12-1998, 01-01-2002, 01-12-2004, 21-12-2005. Zona XI adicionada a la Tabla DOF 13-11-2008*
+*Tabla reformada DOF 31-12-1998, 01-01-2002, 01-12-2004, 21-12-2005. Zona XI adicionada DOF 13-11-2008. Zona XI reformada*
+
+DOF 13-11-2026
 
 Se considerará como uso de protección, el que se dé a aquellas superficies ocupadas que mantengan el estado natural de la superficie concesionada, no realizando construcción alguna y donde no se realicen actividades de lucro.
 
@@ -12269,47 +12353,49 @@ Tratándose de la zona XI de la tabla contenida en este artículo, previo a la c
 
 Las zonas a que se refiere el artículo 232-C de esta Ley, son las siguientes:
 
-ZONA I. Estado de Campeche: Calkiní, Escárcega, Hecelchakán, Palizada y Tenabo; Estado de Chiapas: Acapetahua, Arriaga, Huixtla, Mapastepec, Mazatán, Pijijiapan, Suchiate y Villa Comaltitlán; Estado de Guerrero: Cuajinicuilapa, Coyuca de Benítez, Florencio Villarreal y San Marcos; Estado de Oaxaca: San Dionisio del Mar, San Francisco del Mar, San Francisco lxhuatán, San Mateo del Mar, San Miguel del Puerto, San Pedro Huamelula, San Pedro Huilotepec, San Pedro Tapanatepec, San Pedro Tututepec, Santa María Huazolotitlán, Santa María Tonameca, Santa María Xadani, Santiago Astata, Santiago Jamiltepec, Santiago Pinotepa Nacional, Santiago Tapextla, Santo Domingo Armenta, Santos Reyes Nopala, Santo Domingo Tehuantepec y Santo Domingo Zanatepec; Estado de Sinaloa: Angostura, Elota, Escuinapa de Hidalgo, Guasave, Rosario y San Ignacio; Estado de Sonora: Bacum, Benito Juárez, Cajeme, Empalme, Etchojoa, Pitiquito, San Ignacio Río Muerto, y San Luis Río Colorado; Estado de Tabasco: Cárdenas, Centla y Paraíso.
+ZONA I. Estado de Campeche: Calkiní, Escárcega, Hecelchakán, Palizada y Tenabo; Estado de Chiapas: Acapetahua, Arriaga, Huixtla, Mapastepec, Mazatán, Pijijiapan, Suchiate y Villa Comaltitlán; Estado de Guerrero: Cuajinicuilapa, Coyuca de Benítez, Florencio Villarreal, San Marcos y San Nicolás; Estado de Oaxaca: San Dionisio del Mar, San Francisco del Mar, San Francisco Ixhuatán, San Mateo del Mar, San Miguel del Puerto, San Pedro Huamelula, San Pedro Huilotepec, San Pedro Tapanatepec, San Pedro Tututepec, Santa María Huazolotitlán, Santa María Tonameca, Santa María Xadani, Santiago Astata, Santiago Jamiltepec, Santiago Pinotepa Nacional, Santiago Tapextla, Santo Domingo Armenta, Santos Reyes Nopala, Santo Domingo Tehuantepec y Santo Domingo Zanatepec; Estado de Sinaloa: Angostura, Elota, Escuinapa de Hidalgo, Guasave, Rosario y San Ignacio; Estado de Sonora: Bacum, Benito Juárez, Cajeme, Empalme, Etchojoa, Pitiquito, San Ignacio Río Muerto y San Luis Río Colorado; Estado de Tabasco: Cárdenas, Centla y Paraíso.
 
-ZONA II. Estado de Guerrero: Marquelia, Copala, Benito Juárez y Tecpan de Galeana; Estado de Jalisco: Cabo Corrientes y Tomatlán; Estado de Michoacán: Aquila; Estado de Nayarit: Santiago Ixcuintla; Estado de Oaxaca: Juchitán de Zaragoza y Santa María Colotepec; Estado de Quintana Roo: Felipe Carrillo Puerto; Estado de Sinaloa: Culiacán, Eldorado y Juan José Ríos; Estado de Tamaulipas: Aldama, Matamoros, San Fernando y Soto la Marina; Estado de Veracruz: Tamalín y Tantima.
+*Párrafo de zona reformado DOF 13-11-2026*
 
-*Párrafo de zona reformado DOF 31-12-1999, 19-12-2024, 07-11-2025*
+ZONA II. Estado de Guerrero: Marquelia, Copala, Benito Juárez y Tecpan de Galeana; Estado de Jalisco: Cabo Corrientes y Tomatlán; Estado de Michoacán: Aquila; Estado de Nayarit: Santiago Ixcuintla; Estado de Oaxaca: Juchitán de Zaragoza; Estado de Sinaloa: Culiacán, Eldorado y Juan José Ríos; Estado de Tamaulipas: Aldama, Matamoros, San Fernando y Soto la Marina; Estado de Veracruz: Tamalín y Tantima.
 
-ZONA III. Estado de Campeche: Champotón y Seybaplaya; Estado de Colima: Armería y Tecomán; Estado de Chiapas: Tapachula y Tonalá; Estado de Guerrero: Petatlán y La Unión; Estado de Jalisco: La Huerta; Estado de Michoacán: Coahuayana y Lázaro Cárdenas; Estado de Oaxaca: Salina Cruz y San Pedro Pochutla; Estado de Sinaloa: Ahome; Estado de Sonora: Caborca, Hermosillo y Huatabampo; Estado de Tamaulipas: Altamira, Cd. Madero; Estado de Veracruz: Medellín de Bravo y Pueblo Viejo; Estado de Yucatán: Hunucma, Sinanche, Yobain, Dzidzantún, Dzilam de Bravo y Tizimín.
+*Párrafo de zona reformado DOF 31-12-1999, 19-12-2024, 07-11-2025, 13-11-2026*
 
-*Párrafo de zona reformado DOF 08-12-2020, 14-11-2022, 19-12-2024*
+ZONA III. Estado de Campeche: Champotón y Seybaplaya; Estado de Colima: Armería y Tecomán; Estado de Chiapas: Tapachula y Tonalá; Estado de Guerrero: Petatlán y La Unión; Estado de Michoacán: Coahuayana y Lázaro Cárdenas; Estado de Oaxaca: Salina Cruz y San Pedro Pochutla; Estado de Sinaloa: Ahome; Estado de Sonora: Caborca, Hermosillo y Huatabampo; Estado de Tamaulipas: Altamira, Cd. Madero; Estado de Veracruz: Medellín de Bravo y Pueblo Viejo; Estado de Yucatán: Hunucma, Sinanche, Yobain, Dzidzantún, Dzilam de Bravo y Tizimín.
 
-ZONA IV. Estado de Campeche: El Carmen; Estado de Nayarit: Tecuala y Rosamorada; Estado de Quintana Roo: Lázaro Cárdenas y Othón P. Blanco; Estado de Veracruz: Ángel R. Cabada, La Antigua, Lerdo de Tejada, Mecayapan, Ozuluama, Pajapan, Papantla, Tatahuicapan, Tampico Alto; Estado de Yucatán: Telchac Puerto, Río Lagartos y San Felipe.
+*Párrafo de zona reformado DOF 08-12-2020, 14-11-2022, 19-12-2024, 13-11-2026*
 
-*Párrafo de zona reformado DOF 09-12-2019, 08-12-2020, 19-12-2024*
+ZONA IV. Estado de Campeche: El Carmen; Estado de Nayarit: Tecuala y Rosamorada; Estado de Veracruz: Ángel R. Cabada, La Antigua, Lerdo de Tejada, Mecayapan, Ozuluama, Pajapan, Papantla, Tatahuicapan, Tampico Alto; Estado de Yucatán: Telchac Puerto, Río Lagartos y San Felipe.
 
-ZONA V. Estado de Baja California: Mexicali y San Felipe; Estado de Campeche: Campeche; Estado de Nayarit: San Blas; Estado de Sinaloa: Navolato; Estado de Veracruz: Vega de Alatorre, Tamiahua, Nautla, Alto Lucero, Cazones de Herrera, San Andrés Tuxtla, Catemaco, Actopan, Úrsulo Galván, Agua Dulce y Tuxpan; Estado de Yucatán: Celestum, Dzemul e Ixil.
+*Párrafo de zona reformado DOF 09-12-2019, 08-12-2020, 19-12-2024, 13-11-2026*
 
-*Párrafo de zona reformado DOF 14-11-2022, 19-12-2024*
+ZONA V. Estado de Baja California: Mexicali y San Felipe; Estado de Campeche: Campeche; Estado de Jalisco: La Huerta; Estado de Nayarit: San Blas; Estado de Sinaloa: Navolato; Estado de Veracruz: Vega de Alatorre, Tamiahua, Nautla, Alto Lucero, Cazones de Herrera, San Andrés Tuxtla, Catemaco, Actopan, Úrsulo Galván, Agua Dulce y Tuxpan; Estado de Yucatán: Celestum, Dzemul e Ixil.
 
-ZONA VI. Estado de Baja California: Ensenada y San Quintín; Estado de Baja California Sur: Comondú; Estado de Veracruz: Alvarado y Tecolutla; Estado de Yucatán: Progreso.
+*Párrafo de zona reformado DOF 14-11-2022, 19-12-2024, 13-11-2026*
 
-*Párrafo de zona reformado DOF 14-11-2022*
+ZONA VI. Estado de Baja California: Ensenada y San Quintín; Estado de Baja California Sur: Comondú; Estado de Quintana Roo: Felipe Carrillo Puerto y Lázaro Cárdenas; Estado de Veracruz: Alvarado y Tecolutla.
+
+*Párrafo de zona reformado DOF 14-11-2022, 13-11-2026*
 
 ZONA VII. Estado de Baja California; Tijuana; Estado de Baja California Sur; Mulegé; Estado de Jalisco: Cihuatlan; Estado de Nayarit: Compostela; Estado de Sonora: Guaymas; Estado de Veracruz: Coatzacoalcos.
 
 *Párrafo de zona reformado DOF 21-12-2005*
 
-ZONA VIII. Estado de Baja California: Playas de Rosarito; Estado de Baja California Sur: Loreto; Estado de Colima: Manzanillo; Estado de Oaxaca: San Pedro Mixtepec; Estado de Quintana Roo: Isla Mujeres y Bacalar; Estado de Nayarit: Bahía de Banderas; Estado de Sinaloa: Mazatlán; Estado de Sonora: Puerto Peñasco; Estado de Veracruz: Boca del Río y Veracruz.
+ZONA VIII. Estado de Baja California: Playas de Rosarito; Estado de Baja California Sur: Loreto; Estado de Colima: Manzanillo; Estado de Oaxaca: San Pedro Mixtepec y Santa María Colotepec; Estado de Quintana Roo: Bacalar y Othón P. Blanco; Estado de Nayarit: Bahía de Banderas; Estado de Sonora: Puerto Peñasco; Estado de Veracruz: Boca del Río y Veracruz; Estado de Yucatán: Progreso.
 
-*Párrafo de zona reformado DOF 21-12-2005, 08-12-2020*
+*Párrafo de zona reformado DOF 21-12-2005, 08-12-2020, 13-11-2026*
 
 ZONA IX. Estado de Baja California Sur: La Paz; Estado de Guerrero: José Azueta; Estado de Oaxaca: Santa María Huatulco.
 
 *Párrafo de zona reformado DOF 21-12-2005, 13-11-2008*
 
-ZONA X. Estado de Baja California Sur: Los Cabos; Estado de Guerrero: Acapulco de Juárez; Estado de Jalisco: Puerto Vallarta.
+ZONA X. Estado de Baja California Sur: Los Cabos; Estado de Guerrero: Acapulco de Juárez; Estado de Jalisco: Puerto Vallarta; Estado de Quintana Roo: Isla Mujeres.
 
-*Párrafo de zona reformado DOF 21-12-2005, 13-11-2008*
+*Párrafo de zona reformado DOF 21-12-2005, 13-11-2008, 13-11-2026*
 
-ZONA XI. Subzona A. Estado de Quintana Roo: Cozumel. Subzona B. Estado de Quintana Roo: Benito Juárez, Puerto Morelos, Playa del Carmen y Tulum.
+ZONA XI. Estado de Sinaloa: Mazatlán; Estado de Quintana Roo: Benito Juárez, Puerto Morelos, Playa del Carmen, Tulum y Cozumel.
 
-*Párrafo de zona adicionado DOF 13-11-2008. Reformado DOF 07-12-2016, 09-12-2019, 08-12-2020, 07-11-2025*
+*Párrafo de zona adicionado DOF 13-11-2008. Reformado DOF 07-12-2016, 09-12-2019, 08-12-2020, 07-11-2025, 13-11-2026*
 
 *Artículo adicionado DOF 29-12-1997. Reformado DOF 31-12-1998*
 
@@ -12465,39 +12551,17 @@ Cuando las autoridades fiscales hagan las valuaciones a que se refiere este art�
 
 Están obligadas a pagar el derecho por extracción de materiales, las personas físicas y morales que extraigan de los cauces, vasos y zonas de corrientes, así como de los depósitos de propiedad nacional, por cada metro cúbico, conforme a las siguientes cuotas:
 
-I. Zona 1
+I. Grava \$37.41
 
-Estados de Baja California, Guanajuato, Sinaloa, Sonora, Tabasco, Veracruz y Zacatecas:
+II. Arena \$37.41
 
-Grava \$36.14
+III. Arcillas y limos \$29.38
 
-Arena \$36.14
+IV. Materiales en greña \$29.38
 
-Arcillas y limos \$28.38
+V. Piedra \$32.08
 
-Materiales en greña \$28.38
-
-Piedra \$30.99
-
-Otros \$12.94
-
-*Fracción reformada DOF 01-12-2004*
-
-II. Zona 2
-
-Los Estados no comprendidos en la fracción anterior y el Distrito Federal:
-
-Grava \$23.24
-
-Arena \$23.24
-
-Arcillas y limos \$18.06
-
-Materiales en greña \$18.06
-
-Piedra \$20.64
-
-Otros \$7.71
+VI. Otros \$13.39
 
 El derecho por extracción de materiales se pagará previamente, mediante declaración que se presente en las oficinas que autorice el Servicio de Administración Tributaria.
 
@@ -12507,7 +12571,7 @@ Las personas físicas y morales que extraigan materiales pétreos, estarán obli
 
 No se pagará el derecho a que se refiere este artículo cuando el material se extraiga por actividades de desazolve, siempre que estas actividades hayan sido aprobadas previamente por la Comisión Nacional del Agua y se cuente con el título de concesión o asignación respectivo.
 
-*Artículo reformado DOF 15-12-1995, 30-12-1996, 29-12-1997, 31-12-1998, 01-01-2002, 31-12-2003*
+*Artículo reformado DOF 15-12-1995, 30-12-1996, 29-12-1997, 31-12-1998, 01-01-2002, 31-12-2003, 01-12-2004, 13-11-2026*
 
 ##### Artículo 236-A.
 
@@ -12725,9 +12789,9 @@ En el caso de autorizaciones para uso temporal de bandas de frecuencias del espe
 
 *Párrafo adicionado DOF 13-11-2023. Reformado DOF 07-11-2025*
 
-Los concesionarios de bandas de frecuencias del espectro radioeléctrico a que se refiere la Ley en Materia de Telecomunicaciones y Radiodifusión, podrán acceder a descuentos sobre el pago de los derechos por el uso, goce, aprovechamiento o explotación del espectro radioeléctrico a que se refiere este Capítulo, a cambio de obligaciones de cobertura en zonas geográficas, carreteras o caminos. Dichos descuentos se establecerán en forma conjunta por la Agencia de Transformación Digital y Telecomunicaciones y la Secretaría de Hacienda y Crédito Público, conforme a las disposiciones de carácter general que emita y publique en el Diario Oficial de la Federación la Comisión Reguladora de Telecomunicaciones. Lo dispuesto en este párrafo también será aplicable a los pequeños operadores en términos de la Ley en Materia de Telecomunicaciones y Radiodifusión.
+Los concesionarios de bandas de frecuencias del espectro radioeléctrico a que se refiere la Ley en Materia de Telecomunicaciones y Radiodifusión, podrán acceder a descuentos, de hasta el 100%, sobre el pago de los derechos por el uso, goce, aprovechamiento o explotación del espectro radioeléctrico a que se refiere este Capítulo, a cambio de obligaciones de cobertura en zonas geográficas, carreteras o caminos. Dichos descuentos se establecerán en forma conjunta por la Agencia de Transformación Digital y Telecomunicaciones y la Secretaría de Hacienda y Crédito Público, conforme a las disposiciones de carácter general que emita y publique en el Diario Oficial de la Federación la Comisión Reguladora de Telecomunicaciones. Lo dispuesto en este párrafo también será aplicable a los pequeños operadores en términos de la Ley en Materia de Telecomunicaciones y Radiodifusión.
 
-*Párrafo adicionado DOF 07-11-2025*
+*Párrafo adicionado DOF 07-11-2025. Reformado DOF 13-11-2026*
 
 No pagarán el derecho que se establece en este Capítulo las empresas de radio y televisión que estén obligadas a retener el impuesto por servicios expresamente declarados de interés público por Ley, en los que intervengan empresas concesionarias de bienes del dominio directo de la nación.
 
@@ -12993,15 +13057,17 @@ Tabla B
 |   |   |
 |---|---|
 | Cobertura | Cuota por cada kilohertz concesionado o permisionado<br>1 MHz=1000 KHz |
-| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$1,953.25 |
-| Todos los municipios de Sinaloa y todos los de Sonora, excepto el municipio de San Luis Río Colorado. | \$289.54 |
-| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$1,229.83 |
-| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca. | \$6,116.98 |
-| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$2,375.70 |
-| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$991.16 |
-| Todos los municipios de los estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$169.32 |
-| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$114.47 |
-| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las delegaciones del Distrito Federal. | \$8,896.94 |
+| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$1,718.86 |
+| Todos los municipios de Sinaloa y todos los de Sonora, excepto el municipio de San Luis Río Colorado. | \$254.80 |
+| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$1,082.25 |
+| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca. | \$5,382.94 |
+| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$2,090.62 |
+| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$872.22 |
+| Todos los municipios de los estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$149.00 |
+| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$100.73 |
+| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las demarcaciones territoriales de la Ciudad de México. | \$7,829.31 |
+
+*Tabla B reformada DOF 13-11-2026*
 
 Para las concesiones y permisos cuya área de cobertura sea menor que el área de la región en la que se ubique de acuerdo con la tabla B, la cuota del derecho que se deberá pagar será la que se obtenga de multiplicar la cuota que de conformidad con la tabla señalada corresponda a la región en la que se ubique la concesión o permiso, por la proporción que represente la población total del área concesionada o permisionada entre la población total del área en la que se ubique según la tabla mencionada. Para estos cálculos se deberá utilizar la población indicada en los resultados definitivos del ejercicio inmediato anterior, referidos exclusivamente a población provenientes de los conteos de Población y Vivienda publicados por el Instituto Nacional de Estadística y Geografía o, en su defecto provenientes del último Censo General de Población y Vivienda publicado por dicho Instituto.
 
@@ -13065,16 +13131,18 @@ Tabla B
 
 |   |   |
 |---|---|
-| Cobertura | Cuota por cada kilohertz concesionado permisionado<br>1MHz=1000 KHz |
-| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$4,764.53 |
-| Todos los municipios de Sinaloa y todos los de Sonora, excepto el municipio de San Luis Río Colorado. | \$706.29 |
-| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$2,999.90 |
-| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, Torreón, San Pedro y Viesca. | \$14,921.04 |
-| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Angeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$5,795.01 |
-| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Angeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$2,417.71 |
-| Todos los municipios de los Estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$413.03 |
-| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$279.17 |
-| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las delegaciones del Distrito Federal. | \$21,702.14 |
+| Cobertura | Cuota por cada kilohertz concesionado o permisionado<br>1 MHz=1000 KHz |
+| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$4,192.79 |
+| Todos los municipios de Sinaloa y todos los de Sonora, excepto el municipio de San Luis Río Colorado. | \$621.54 |
+| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$2,639.91 |
+| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, Torreón, San Pedro y Viesca. | \$13,130.52 |
+| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$5,099.61 |
+| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$2,127.58 |
+| Todos los municipios de los estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$363.47 |
+| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$245.67 |
+| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las demarcaciones territoriales de la Ciudad de México. | \$19,097.88 |
+
+*Tabla B reformada DOF 13-11-2026*
 
 Para las concesiones y permisos cuya área de cobertura sea menor que el área de la región en la que se ubique de acuerdo con la tabla B, la cuota del derecho que se deberá pagar será la que se obtenga de multiplicar la cuota que de conformidad con la tabla señalada corresponda a la región en la que se ubique la concesión o permiso, por la proporción que represente la población total del área concesionada o permisionada entre la población total del área en la que se ubique según la tabla mencionada. Para estos cálculos se deberá utilizar la población indicada en los resultados definitivos del ejercicio inmediato anterior, referidos exclusivamente a población provenientes de los conteos de Población y Vivienda publicados por el Instituto Nacional de Estadística, Geografía e Informática, o en su defecto provenientes del último Censo General de Población y Vivienda publicado por dicho Instituto.
 
@@ -13176,23 +13244,27 @@ Tabla A
 |   |   |
 |---|---|
 | Rango de frecuencias en Megahertz |  |
-| De 1710 MHz | a 1770 MHz |
-| De 2110 MHz | a 2170 MHz |
+| De 1710 MHz | a 1780 MHz |
+| De 2110 MHz | a 2180 MHz |
+
+*Tabla A reformada DOF 13-11-2026*
 
 Tabla B
 
 |   |   |
 |---|---|
-| Cobertura | Cuota por cada kilohertz concesionado permisionado 1MHz=1000 KHz |
-| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$4,764.53 |
-| Todos los municipios de Sinaloa y todos los de Sonora, excepto el municipio de San Luis Río Colorado. | \$706.29 |
-| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$2,999.90 |
-| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, Torreón, San Pedro y Viesca. | \$14,921.04 |
-| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Angeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$5,795.01 |
-| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Angeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$2,417.71 |
-| Todos los municipios de los Estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$413.03 |
-| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$279.17 |
-| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las delegaciones del Distrito Federal. | \$21,702.14 |
+| Cobertura | Cuota por cada kilohertz concesionado o permisionado<br>1 MHz=1000 KHz |
+| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$4,192.79 |
+| Todos los municipios de Sinaloa y todos los de Sonora, excepto el municipio de San Luis Río Colorado. | \$621.54 |
+| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$2,639.91 |
+| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, Torreón, San Pedro y Viesca. | \$13,130.52 |
+| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$5,099.61 |
+| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$2,127.58 |
+| Todos los municipios de los estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$363.47 |
+| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$245.67 |
+| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las demarcaciones territoriales de la Ciudad de México. | \$19,097.88 |
+
+*Tabla B reformada DOF 13-11-2026*
 
 Para las concesiones y permisos cuya área de cobertura sea menor que el área de la región en la que se ubique de acuerdo con la tabla B, la cuota del derecho que se deberá pagar será la que se obtenga de multiplicar la cuota que de conformidad con la tabla señalada corresponda a la región en la que se ubique la concesión o permiso, por la proporción que represente la población total del área concesionada o permisionada entre la población total del área en la que se ubique según la tabla mencionada. Para estos cálculos se deberá utilizar la población indicada en los resultados definitivos del ejercicio inmediato anterior, referidos exclusivamente a población provenientes de los conteos de Población y Vivienda publicados por el Instituto Nacional de Estadística y Geografía, o en su defecto provenientes del último Censo General de Población y Vivienda publicado por dicho Instituto.
 
@@ -13204,21 +13276,9 @@ Para los casos en que el área de cobertura de una concesión o permiso cubra m�
 
 ##### Artículo 244-E-1.
 
-Los concesionarios y permisionarios de bandas de frecuencias del espectro radioeléctrico comprendidas en los rangos de frecuencias en megahertz señalados en la tabla de Rango de frecuencias en megahertz que a continuación se indica, pagarán anualmente el derecho por el uso, goce, aprovechamiento o explotación de bandas de frecuencia del espectro radioeléctrico, por cada región en la que operen y por cada kilohertz concesionado o permisionado, conforme a las cuotas y coberturas señaladas en la tabla B del artículo 244-E de esta Ley, según corresponda.
+Derogado.
 
-|   |   |
-|---|---|
-| Rango de frecuencias en Megahertz |  |
-| De 1770 MHz | A 1780 MHz |
-| De 2170 MHz | A 2180 MHz |
-
-Para las concesiones y permisos cuya área de cobertura sea menor que el área de la región en la que se ubique de acuerdo con la tabla B del artículo 244-E de esta Ley, la cuota del derecho que se deberá pagar será la que se obtenga de multiplicar la cuota que de conformidad con la tabla señalada corresponda a la región en la que se ubique la concesión o permiso, por la proporción que represente la población total del área concesionada o permisionada entre la población total del área en la que se ubique según la tabla mencionada. Para estos cálculos se deberá utilizar la población indicada en los resultados definitivos del ejercicio inmediato anterior, referidos exclusivamente a población, provenientes de los conteos de Población y Vivienda publicados por el Instituto Nacional de Estadística y Geografía o, en su defecto, provenientes del último Censo General de Población y Vivienda publicado por dicho Instituto.
-
-Para los casos en que el área de cobertura de una concesión o permiso cubra más de una región de las que se señalan en la tabla B del artículo 244-E de esta Ley, se deberá realizar para cada región, en su caso, las operaciones descritas en el párrafo anterior y el monto del derecho a pagar será la suma de las cuotas que correspondan.
-
-*Reforma DOF 07-11-2025: Derogó del artículo el entonces párrafo cuarto*
-
-*Artículo adicionado DOF 18-11-2015*
+*Artículo adicionado DOF 18-11-2015. Reformado DOF 07-11-2025. Derogado DOF 13-11-2026*
 
 ##### Artículo 244-F.
 
@@ -13272,16 +13332,18 @@ Tabla B
 
 |   |   |
 |---|---|
-| Cobertura | Cuota por cada kilohertz concesionado<br>1MHz=1000 KHz |
-| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$4,772.37 |
-| Todos los municipios de Sinaloa y todos los de Sonora, excepto el municipio de San Luis Río Colorado. | \$707.45 |
-| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$3,004.84 |
-| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, Torreón, San Pedro y Viesca. | \$14,945.58 |
-| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$5,804.54 |
-| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$2,421.69 |
-| Todos los municipios de los Estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$413.71 |
-| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$279.63 |
-| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las demarcaciones territoriales de la Ciudad de México. | \$21,737.85 |
+| Cobertura | Cuota por cada kilohertz concesionado<br>1 MHz=1000 KHz |
+| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$4,199.69 |
+| Todos los municipios de Sinaloa y todos los de Sonora, excepto el municipio de San Luis Río Colorado. | \$622.56 |
+| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$2,644.26 |
+| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, Torreón, San Pedro y Viesca. | \$13,152.11 |
+| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$5,108.00 |
+| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$2,131.09 |
+| Todos los municipios de los estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$364.06 |
+| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$246.07 |
+| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las demarcaciones territoriales de la Ciudad de México. | \$19,129.31 |
+
+*Tabla B reformada DOF 13-11-2026*
 
 Para las concesiones cuya área de cobertura sea menor que el área de la región en la que se ubique de acuerdo con la tabla B, la cuota del derecho que se deberá pagar será la que se obtenga de multiplicar la cuota que de conformidad con la tabla señalada corresponda a la región en la que se ubique la concesión, por la proporción que represente la población total del área concesionada entre la población total del área en la que se ubique según la tabla mencionada. Para estos cálculos se deberá utilizar la población indicada en los resultados definitivos del ejercicio inmediato anterior, referidos exclusivamente a población provenientes de los conteos de Población y Vivienda publicados por el Instituto Nacional de Estadística y Geografía o, en su defecto provenientes del último Censo General de Población y Vivienda publicado por dicho Instituto.
 
@@ -13340,16 +13402,18 @@ Tabla B
 
 |   |   |
 |---|---|
-| Cobertura | Cuota por cada kilohertz concesionado<br>1MHz = 1000 KHz |
-| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$1,786.54 |
-| Todos los municipios de Sinaloa y todos los de Sonora, excepto el municipio de San Luis Río Colorado. | \$264.84 |
-| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$1,124.86 |
-| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca. | \$5,594.91 |
-| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$2,172.94 |
-| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$906.57 |
-| Todos los municipios de los estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$154.87 |
-| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$104.69 |
-| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las demarcaciones territoriales de la Ciudad de México. | \$8,137.60 |
+| Cobertura | Cuota por cada kilohertz concesionado<br>1 MHz=1000 KHz |
+| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$1,572.16 |
+| Todos los municipios de Sinaloa y todos los de Sonora, excepto el municipio de San Luis Río Colorado. | \$233.06 |
+| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$989.88 |
+| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca. | \$4,923.52 |
+| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$1,912.19 |
+| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$797.78 |
+| Todos los municipios de los estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$136.29 |
+| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$92.13 |
+| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las demarcaciones territoriales de la Ciudad de México. | \$7,161.09 |
+
+*Tabla B reformada DOF 13-11-2026*
 
 Para las concesiones cuya área de cobertura sea menor que el área de la región en la que se ubique de acuerdo con la tabla B, la cuota del derecho que se deberá pagar será la que se obtenga de multiplicar la cuota que de conformidad con la tabla señalada corresponda a la región en la que se ubique la concesión, por la proporción que represente la población total del área concesionada entre la población total del área en la que se ubique según la tabla mencionada. Para estos cálculos se deberá utilizar la población indicada en los resultados definitivos del ejercicio inmediato anterior, referidos exclusivamente a población provenientes de los conteos de Población y Vivienda publicados por el Instituto Nacional de Estadística y Geografía o, en su defecto provenientes del último Censo General de Población y Vivienda publicado por dicho Instituto.
 
@@ -13375,16 +13439,18 @@ Tabla B
 
 |   |   |
 |---|---|
-| Cobertura | Cuota por cada kilohertz concesionado<br>1 MHz = 1000 KHz |
-| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$802.21 |
-| Todos los municipios de Sinaloa y todos los de Sonora, excepto el municipio de San Luis Río Colorado. | \$118.92 |
-| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$505.10 |
-| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca. | \$2,512.29 |
-| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$975.71 |
-| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$407.07 |
-| Todos los municipios de los estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$69.54 |
-| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$47.01 |
-| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las demarcaciones territoriales de la Ciudad de México. | \$3,654.03 |
+| Cobertura | Cuota por cada kilohertz concesionado<br>1 MHz=1000 KHz |
+| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$705.94 |
+| Todos los municipios de Sinaloa y todos los de Sonora, excepto el municipio de San Luis Río Colorado. | \$104.65 |
+| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$444.49 |
+| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca. | \$2,210.82 |
+| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$858.62 |
+| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$358.22 |
+| Todos los municipios de los estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$61.20 |
+| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$41.37 |
+| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las demarcaciones territoriales de la Ciudad de México. | \$3,215.55 |
+
+*Tabla B reformada DOF 13-11-2026*
 
 Para las concesiones cuya área de cobertura sea menor que el área de la región en la que se ubique de acuerdo con la tabla B, la cuota del derecho que se deberá pagar será la que se obtenga de multiplicar la cuota que de conformidad con la tabla señalada corresponda a la región en la que se ubique la concesión, por la proporción que represente la población total del área concesionada entre la población total del área en la que se ubique según la tabla mencionada. Para estos cálculos se deberá utilizar la población indicada en los resultados definitivos del ejercicio inmediato anterior, referidos exclusivamente a población provenientes de los conteos de Población y Vivienda publicados por el Instituto Nacional de Estadística y Geografía o, en su defecto provenientes del último Censo General de Población y Vivienda publicado por dicho Instituto.
 
@@ -14011,9 +14077,9 @@ CUERPOS RECEPTORES TIPO "A":
 
 *Rubro adicionado DOF 24-12-2007*
 
-Todos los que no se señalan como tipos B o C; así como los suelos y terrenos referidos en el artículo 276 de esta Ley.
+Todos los que no se señalan como tipos B o C.
 
-*Párrafo reformado DOF 24-12-2007*
+*Párrafo reformado DOF 24-12-2007, 13-11-2026*
 
 Tratándose de las descargas efectuadas desde plataformas marinas o fuentes móviles se aplicarán las cuotas establecidas para los cuerpos receptores tipo A.
 
@@ -14716,17 +14782,21 @@ Para efectos de este artículo se consideran:
 
 Categoría I:
 
-Zona Arqueológica de Palenque (con museo); Museo y Zona Arqueológica de Templo Mayor; Museo Nacional de Antropología; Museo Nacional de Historia; Zona Arqueológica de Teotihuacán (con museos); Zona Arqueológica de Monte Albán (con museo); Museo de las Culturas de Oaxaca; Zona Arqueológica de Tulum; Zona Arqueológica de Cobá; Zona Arqueológica El Tajín (con museo); Zona Arqueológica de Xochicalco (con museo); Museo Maya de Cancún y Sitio Arqueológico de San Miguelito; Zona Arqueológica Paquime; Sitio Arqueológico Calakmul; Monumento Inmueble Histórico Templo San Francisco Javier (Museo Nacional del Virreinato); Monumento Inmueble Histórico Ex Convento San Diego (Museo Nacional de las Intervenciones); Zona Arqueológica Cholula (con museo); Sitio Arqueológico San Gervasio; Galería de Historia; Zona Arqueológica Kohunlich; Zona Arqueológica de Cacaxtla y Xochitécatl (con museo); Sitio Arqueológico de Ek-Balam; Sitio Arqueológico de Xcambó; Sitio Arqueológico Bonampak; Zona Arqueológica Tula (con museo); Zona Arqueológica de Mitla; Zona Arqueológica Xelhá; Sitio Arqueológico Xcaret; Zona Arqueológica Yagul; Sitio Arqueológico Sierra de San Francisco; Zona Arqueológica de Edzná; Museo Regional de Guadalajara; Museo Regional Cuauhnáhuac; Museo Regional de Nuevo León Ex-Obispado; Zona Arqueológica Cantoná; Museo Regional de Querétaro; Museo Fuerte San Juan de Ulúa; Museo Regional de Yucatán "Palacio Cantón"; Museo de Guadalupe; Zona Arqueológica Tzin Tzun Tzan (con museo); Zona Arqueológica las Labradas; Zona Arqueológica Teopanzolco; y Zona Arqueológica El Tepoxteco (Tepoztlán).
+Zona Arqueológica de Palenque (con museo); Museo y Zona Arqueológica de Templo Mayor; Museo Nacional de Antropología; Museo Nacional de Historia; Zona Arqueológica de Teotihuacán (con museos); Zona Arqueológica de Monte Albán (con museo); Museo de las Culturas de Oaxaca; Zona Arqueológica de Tulum; Zona Arqueológica de Cobá; Zona Arqueológica El Tajín (con museo); Zona Arqueológica de Xochicalco (con museo); Museo Maya de Cancún y Sitio Arqueológico de San Miguelito; Zona Arqueológica Paquime; Sitio Arqueológico Calakmul; Monumento Inmueble Histórico Templo San Francisco Javier (Museo Nacional del Virreinato); Monumento Inmueble Histórico Ex Convento San Diego (Museo Nacional de las Intervenciones); Zona Arqueológica Cholula (con museo); Sitio Arqueológico San Gervasio; Galería de Historia; Zona Arqueológica Kohunlich; Zona Arqueológica de Cacaxtla y Xochitécatl (con museo); Sitio Arqueológico de Ek-Balam; Sitio Arqueológico de Xcambó; Zona Arqueológica Tula (con museo); Zona Arqueológica de Mitla; Zona Arqueológica Xelhá; Sitio Arqueológico Xcaret; Zona Arqueológica Yagul; Sitio Arqueológico Sierra de San Francisco; Zona Arqueológica de Edzná; Museo Regional de Guadalajara; Museo Regional Cuauhnáhuac; Museo Regional de Nuevo León Ex-Obispado; Zona Arqueológica Cantoná; Museo Regional de Querétaro; Museo Fuerte San Juan de Ulúa; Museo Regional de Yucatán "Palacio Cantón"; Museo de Guadalupe; Zona Arqueológica Tzin Tzun Tzan (con museo); Zona Arqueológica Teopanzolco; Zona Arqueológica El Tepoxteco (Tepoztlán); Sitio Arqueológico Ichkabal y Monumento Inmueble Histórico Ex Ateneo Peninsular.
 
-Categoría I reformada DOF 07-11-2025
+Categoría I reformada DOF 07-11-2025, 13-11-2026
 
 Categoría II:
 
-Zona Arqueológica Becan; Zona Arqueológica de Tonina (con museo); Museo Regional de Chiapas; Museo de El Carmen; Museo Histórico de Acapulco Fuerte de San Diego; Zona Arqueológica de Malinalco; Museo Regional de Puebla; Zona Arqueológica Dzibanché; Zona Arqueológica de Kinichna; Zona Arqueológica Chacchobén; Zona Arqueológica Comalcalco (con museo); Museo Regional de Tlaxcala; Museo Local Baluarte de Santiago; Zona Arqueológica Vega de la Peña; Zona Arqueológica de Cuajilote; Zona Arqueológica de la Quemada (con museo); Museo Regional de la Laguna; Museo Regional de Colima; Museo de la Cultura Huasteca; Zona Arqueológica de Kabah; Sitio Arqueológico Tlatelolco; Sitio Arqueológico Pañhú; y Sitio Arqueológico La Mesa Tehuacán Viejo.
+Zona Arqueológica Becan; Zona Arqueológica de Tonina (con museo); Museo Regional de Chiapas; Museo de El Carmen; Museo Histórico de Acapulco Fuerte de San Diego; Zona Arqueológica de Malinalco; Museo Regional de Puebla; Zona Arqueológica Dzibanché; Zona Arqueológica de Kinichna; Zona Arqueológica Chacchobén; Zona Arqueológica Comalcalco (con museo); Museo Regional de Tlaxcala; Zona Arqueológica de la Quemada (con museo); Museo Regional de Colima; Zona Arqueológica de Kabah; Sitio Arqueológico Tlatelolco; Sitio Arqueológico Pañhú; Sitio Arqueológico La Mesa Tehuacán Viejo; Sitio Arqueológico de Hormiguero y Sitio Arqueológico de Xcalumkin.
+
+Categoría II reformada DOF 13-11-2026
 
 Categoría III:
 
-Museo Regional Histórico de Aguascalientes; Museo de las Misiones Jesuitas; Zona Arqueológica Chicanná; Zona Arqueológica Xpuhil; Museo Casa Carranza; Ex-Convento de Actopan; Zona Arqueológica Calixtlahuaca; Museo Virreinal de Acolman; Zona Arqueológica Santa Cecilia Acatitlán (con museo); Zona Arqueológica de San Bartolo Tenayuca (con museo); Zona Arqueológica Tingambato; Museo Casa de Juárez; Museo Histórico de la No Intervención; Museo del Valle de Tehuacán; Museo de la Evangelización; Fuerte de Guadalupe; Zona Arqueológica El Rey; Zona Arqueológica Oxtankah; Museo Regional de Sonora; Zona Arqueológica de Cempoala (con museo); Museo de Artes e Industrias Populares; Museo Tuxteco; Zona Arqueológica de Labná; Zona Arqueológica de Sayil; Zona Arqueológica Gruta de Balankanché; Zona Arqueológica de Chacmultún; Zona Arqueológica Gruta de Loltún; Zona Arqueológica de Oxkintok; Museo Regional de Nayarit; Museo Arqueológico de Campeche; Museo Regional Potosino; Museo Casa de Allende; Museo Regional Michoacano; Zona Arqueológica La Venta (con museo); Zona Arqueológica la Campana; Zona Arqueológica San Felipe Los Alzati; Zona Arqueológica Chalcatzingo; Zona Arqueológica Ixtlán del Río-Los Toriles; Zona Arqueológica el Meco; Zona Arqueológica el Vallecito; Museo Regional Baja California Sur; Museo Arqueológico Camino Real Hecelchacán; Museo de las Estelas Mayas Baluarte de la Soledad; Museo Histórico Reducto San José El Alto "Armas y Marinería"; Zona Arqueológica de Balamkú; Zona Arqueológica de Hochob; Zona Arqueológica de Santa Rosa Xtampak; Zona Arqueológica El Tigre; Zona Arqueológica el Chanal; Museo Arqueológico del Soconusco; Museo Ex-Convento Agustino de San Pablo; Museo de Guillermo Spratling; Ex-Convento de San Andrés Epazoyucan; Museo Arqueológico de Ciudad Guzmán; Zona Arqueológica Los Melones; Monumento Histórico Capilla de Tlalmanalco; Ex-Convento de Oxtotipac; Museo de Sitio Casa de Morelos; Zona Arqueológica de Ihuatzio; Zona Arqueológica Huandacareo La Nopalera; Zona Arqueológica Tres Cerritos; Museo Histórico del Oriente de Morelos; Zona Arqueológica Las Pilas; Zona Arqueológica Coatetelco (con museo); Ex-Convento y Templo de Santiago, Cuilapan; Zona Arqueológica de Dainzu; Zona Arqueológica Lambityeco; Capilla de Teposcolula; Ex-Convento de Yanhuitlán; Zona Arqueológica de Zaachila Ex-Convento de Tecali; Museo del Arte Religioso de Santa Mónica; Zona Arqueológica de Yohualichan; Casa del Dean; Ex-Convento de San Francisco, Tecamachalco; Ex-Convento de San Francisco Huaquechula; Zona Arqueológica de Toluquilla; Zona Arqueológica de Malpasito; Zona Arqueológica Tizatlán (con museo); Zona Arqueológica de Tres Zapotes (con museo); Sitio Arqueológico Quiahuiztlan; Zona Arqueológica Mayapán; Zona Arqueológica de Acanceh; Zona Arqueológica Ruinas de Ake; Zona Arqueológica Chalchihuites; Museo Arqueológico de Mazatlán; Museo de la Estampa Ex Convento de Santa María Magdalena Cuitzeo; Casa de Hidalgo, Dolores Hidalgo, Gto.; Pinacoteca del Estado Juan Gamboa Guzmán; Zona Arqueológica de Tenam Puente; Zona Arqueológica Las Ranas; Zona Arqueológica de Muyil; Sitio Arqueológico de Tamtoc; Sitio Arqueológico Lagartero; Sitio Arqueológico La Ferrería; Sitio Arqueológico Boca de Potrerillos; Zona de Monumentos Arqueológicos El Cerrito; Sitio Arqueológico de Pomoná; Sitio Arqueológico de Cuyuxquihui; Sitio Arqueológico de Izapa; Sitio Arqueológico de Tehuacalco; Sitio Arqueológico de Xlapak; y Monumento Inmueble Histórico Museo Nacional de las Culturas del Mundo.
+Museo Regional Histórico de Aguascalientes; Museo de las Misiones Jesuitas; Zona Arqueológica Chicanná; Zona Arqueológica Xpuhil; Museo Casa Carranza; Ex-Convento de Actopan; Museo Virreinal de Acolman; Zona Arqueológica de San Bartolo Tenayuca (con museo); Zona Arqueológica Tingambato; Museo Casa de Juárez; Museo Histórico de la No Intervención; Museo de la Evangelización; Fuerte de Guadalupe; Zona Arqueológica El Rey; Zona Arqueológica Oxtankah; Museo Regional de Sonora; Zona Arqueológica de Cempoala (con museo); Museo de Artes e Industrias Populares; Zona Arqueológica de Labná; Zona Arqueológica de Sayil; Zona Arqueológica Gruta de Balankanché; Zona Arqueológica Gruta de Loltún; Zona Arqueológica de Oxkintok; Museo Regional de Nayarit; Museo Arqueológico de Campeche; Museo Regional Potosino; Museo Casa de Allende; Museo Regional Michoacano; Zona Arqueológica Chalcatzingo; Zona Arqueológica Ixtlán del Río-Los Toriles; Zona Arqueológica el Meco; Zona Arqueológica el Vallecito; Museo Regional Baja California Sur; Museo de las Estelas Mayas Baluarte de la Soledad; Museo Histórico Reducto San José El Alto "Armas y Marinería"; Zona Arqueológica de Balamkú; Zona Arqueológica El Tigre; Museo Ex-Convento Agustino de San Pablo; Museo de Sitio Casa de Morelos; Ex-Convento y Templo de Santiago, Cuilapan; Ex-Convento de Yanhuitlán; Zona Arqueológica de Zaachila Ex-Convento de Tecali; Museo del Arte Religioso de Santa Mónica; Zona Arqueológica de Yohualichan; Sitio Arqueológico Quiahuiztlan; Zona Arqueológica Mayapán; Zona Arqueológica de Acanceh; Zona Arqueológica Ruinas de Ake; Museo Arqueológico de Mazatlán; Casa de Hidalgo, Dolores Hidalgo, Gto.; Zona Arqueológica de Tenam Puente; Zona Arqueológica Las Ranas; Zona Arqueológica de Muyil; Zona de Monumentos Arqueológicos El Cerrito; Sitio Arqueológico de Xlapak; Monumento Inmueble Histórico Museo Nacional de las Culturas del Mundo; Sitio Arqueológico Moral Reforma (con museo) y Museo de los Altos de Chiapas.
+
+Categoría III reformada DOF 13-11-2026
 
 Categoría IV:
 
@@ -14740,9 +14810,9 @@ El pago de este derecho deberá hacerse previamente al ingreso a los museos, mon
 
 Las cuotas de los derechos señalados en el presente artículo, se ajustarán para su pago a múltiplos de \$5.00. Para efectuar este ajuste, las cuotas aumentarán o disminuirán, según sea el caso, a la unidad de ajuste más próxima. Cuando la cuota se encuentre a la misma distancia de dos unidades de ajuste, se disminuirá a la unidad inmediata anterior.
 
-No pagarán el derecho a que se refiere este artículo, las personas mayores de 60 años, menores de 13 años, jubiladas, pensionadas, con discapacidad, docentes y estudiantes en activo, así como pasantes o dedicadas a la investigación que cuenten con permiso del Instituto Nacional de Antropología e Historia, para realizar estudios afines a los museos, monumentos, sitios y zonas arqueológicas a que se refiere este artículo. Asimismo, estarán exentos del pago de este derecho, los visitantes nacionales y extranjeros residentes en México que accedan a los museos, monumentos, sitios y zonas arqueológicas los domingos.
+No pagarán el derecho a que se refiere este artículo, las personas adultas mayores que cuenten con 60 años o más de edad, menores de 13 años, jubiladas, pensionadas, con discapacidad, docentes y estudiantes en activo, así como pasantes o dedicadas a la investigación que cuenten con permiso del Instituto Nacional de Antropología e Historia, para realizar estudios afines a los museos, monumentos, sitios y zonas arqueológicas a que se refiere este artículo. Asimismo, estarán exentos del pago de este derecho, los visitantes nacionales y extranjeros residentes en México que accedan a los museos, monumentos, sitios y zonas arqueológicas los domingos.
 
-*Párrafo reformado DOF 14-11-2022, 13-11-2023*
+*Párrafo reformado DOF 14-11-2022, 13-11-2023, 13-11-2026*
 
 Las personas nacionales y las extranjeras residentes en el país, que acrediten su nacionalidad y residencia, respectivamente, tendrán una reducción de derechos, de conformidad con lo siguiente:
 
@@ -14826,15 +14896,17 @@ El pago del derecho a que se refiere este precepto deberá hacerse previo al ing
 
 Las cuotas de los derechos señalados en el presente artículo, se ajustarán para su pago a múltiplos de \$5.00. Para efectuar este ajuste, las cuotas aumentarán o disminuirán, según sea el caso, a la unidad de ajuste más próxima. Cuando la cuota se encuentre a la misma distancia de dos unidades de ajuste, se disminuirá a la unidad inmediata anterior.
 
-No pagarán el derecho a que se refiere este artículo, las personas mayores de 60 años, menores de 13 años, jubiladas, pensionadas, personas con discapacidad, profesores y estudiantes en activo, así como los pasantes o investigadores que cuenten con permiso del Instituto Nacional de Bellas Artes y Literatura, para realizar estudios afines a los museos, a que se refiere este artículo. Asimismo, estarán exentos del pago de este derecho, los visitantes nacionales y extranjeros residentes en México que accedan a los museos los domingos. Las personas integrantes del Consejo Internacional de Museos pagarán el 50% de la cuota a que se refiere el presente artículo.
+No pagarán el derecho a que se refiere este artículo, las personas adultas mayores que cuenten con 60 años o más de edad, menores de 13 años, jubiladas, pensionadas, personas con discapacidad, profesores y estudiantes en activo, así como los pasantes o investigadores que cuenten con permiso del Instituto Nacional de Bellas Artes y Literatura, para realizar estudios afines a los museos, a que se refiere este artículo. Asimismo, estarán exentos del pago de este derecho, los visitantes nacionales y extranjeros residentes en México que accedan a los museos los domingos. Las personas integrantes del Consejo Internacional de Museos pagarán el 50% de la cuota a que se refiere el presente artículo.
 
-*Párrafo reformado DOF 14-11-2022*
+*Párrafo reformado DOF 14-11-2022, 13-11-2026*
 
 *Artículo adicionado DOF 27-12-2006. Reformado DOF 18-11-2015*
 
 ##### Artículo 288-A-2.
 
-Están obligadas al pago del derecho por el acceso a los museos propiedad de la Federación y administrados por el Consejo Nacional para la Cultura y las Artes, las personas que tengan acceso a los mismos, conforme a las siguientes cuotas:
+Están obligadas al pago del derecho por el acceso a los museos propiedad de la Federación y administrados por la Secretaría de Cultura, las personas que tengan acceso a los mismos, conforme a las siguientes cuotas:
+
+*Párrafo reformado DOF 13-11-2026*
 
 I. Museo Nacional de Culturas Populares \$22.01
 
@@ -14842,9 +14914,9 @@ II. Museo Nacional de los Ferrocarriles Mexicanos \$22.01
 
 El pago del derecho a que se refiere este precepto deberá hacerse previo al ingreso a los recintos correspondientes.
 
-De las 9:00 horas a las 17:00 horas, no pagarán el derecho a que se refiere este artículo las personas mayores de 60 años, menores de 13 años, jubiladas, pensionadas, personas con discapacidad, profesores y estudiantes en activo, así como los pasantes o investigadores que cuenten con permiso del Consejo Nacional para la Cultura y las Artes para realizar estudios afines a los museos a que se refiere este artículo. Asimismo, estarán exentos del pago de este derecho quienes accedan a los museos los domingos.
+De las 9:00 horas a las 17:00 horas, no pagarán el derecho a que se refiere este artículo las personas adultas mayores que cuenten con 60 años o más de edad, menores de 13 años, jubiladas, pensionadas, personas con discapacidad, profesores y estudiantes en activo, así como los pasantes o investigadores que cuenten con permiso de la Secretaría de Cultura para realizar estudios afines a los museos a que se refiere este artículo. Asimismo, estarán exentos del pago de este derecho quienes accedan a los museos los domingos.
 
-*Párrafo reformado DOF 14-11-2022*
+*Párrafo reformado DOF 14-11-2022, 13-11-2026*
 
 *Artículo adicionado DOF 24-12-2007*
 
@@ -15000,10 +15072,12 @@ I. Por el uso, goce o aprovechamiento del espacio aéreo mexicano que por el des
 |---|---|
 | Cuotas por kilómetro volado |  |
 | Aeronaves según envergadura | Cuota |
-| Grandes | \$12.85 |
-| Medianas | \$8.60 |
-| Pequeñas Tipo B | \$2.97 |
-| Pequeñas Tipo A | \$0.38 |
+| Grandes | \$14.14 |
+| Medianas | \$9.46 |
+| Pequeñas Tipo B | \$3.27 |
+| Pequeñas Tipo A | \$0.42 |
+
+*Tabla reformada DOF 13-11-2026*
 
 El cálculo de los kilómetros volados se realizará de acuerdo a la distancia ortodrómica, conforme a lo siguiente:
 
@@ -15028,9 +15102,11 @@ II. Los contribuyentes podrán optar por pagar el derecho previsto en la fracci�
 |   |   |
 |---|---|
 | Tipo de aeronaves | Cuota |
-| Con envergadura de hasta 10.0 metros y helicópteros | \$171.40 |
-| Con envergadura de más de 10.0 metros y hasta 11.1 metros | \$244.90 |
-| Con envergadura de más de 11.1 metros y hasta 16.7 metros | \$367.33 |
+| Con envergadura de hasta 10.0 metros y helicópteros | \$188.54 |
+| Con envergadura de más de 10.0 metros y hasta 11.1 metros | \$269.39 |
+| Con envergadura de más de 11.1 metros y hasta 16.7 metros | \$404.06 |
+
+*Tabla reformada DOF 13-11-2026*
 
 *Fracción con Tabla reformada DOF 13-05-2005*
 
@@ -15039,9 +15115,11 @@ III. Tratándose de las siguientes aeronaves se podrá optar por pagar el derech
 |   |   |
 |---|---|
 | Aeronaves según envergadura | Cuota |
-| Grandes | \$29,600.51 |
-| Medianas | \$19,750.83 |
-| Pequeñas Tipo B | \$6,808.13 |
+| Grandes | \$32,560.56 |
+| Medianas | \$21,725.91 |
+| Pequeñas Tipo B | \$7,488.94 |
+
+*Tabla reformada DOF 13-11-2026*
 
 Lo dispuesto en este artículo, es independiente del pago por los servicios de extensión de horario a que se refiere el artículo 150-C de esta Ley.
 
@@ -20846,3 +20924,25 @@ Para los efectos de los artículos 1o., cuarto y sexto párrafos, 6o., primer p�
 Atentamente.
 
 Ciudad de México, a 17 de diciembre de 2025.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria, con fundamento en el artículo 4, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria, firma el Administrador General Jurídico, Lic. Ricardo Carrasco Varona.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Derechos.
+
+*Publicado en el Diario Oficial de la Federación el 13 de noviembre de 2026*
+
+**Artículo Único.-** Se reforman los artículos 8o., párrafo primero, fracción I; 18-A, párrafo primero; 22, párrafo primero, fracción III, incisos d) y f); 25, fracciones V, inciso a), X, XI y XV; 29-B, párrafo primero, fracciones I, incisos a), numerales 1, párrafo segundo, 2, párrafo segundo, y 3, párrafo segundo, b), numerales 1, párrafo segundo, 2, párrafo segundo, y 3, párrafo segundo, d), párrafo segundo, e), párrafo segundo, f), párrafo segundo, g), párrafo segundo, h), párrafo segundo, i), numerales 1, párrafo segundo, y 2, párrafo segundo, j), k), l), m), numerales 1, párrafo segundo, y 2, párrafo segundo, n), numerales 1, párrafo segundo, y 2, párrafo segundo y ñ), y IV, párrafo primero; 29-F, párrafo primero, fracciones I, incisos a), numerales 1, párrafo segundo, 2, incisos i), párrafo segundo, y ii), párrafo segundo, y 3, párrafo segundo, b), párrafo segundo, c), párrafo segundo, d), párrafo segundo, e), párrafo segundo, f) y g), párrafo segundo, y III; 31-B, fracciones I y II, párrafos cuarto y quinto; 86-A, párrafos primero, fracción V, y quinto; 173-C, párrafo primero; 184, párrafo primero, fracciones XIV, XV, XVI, XVII, XVIII y XIX; 192, fracción IV; 194-F, Apartado B, fracción II; 194-K, párrafo primero, fracciones II, III y IV; 194-L, párrafo primero, fracciones II, III y IV; 194-M, párrafo primero, fracciones I, II, III, IV y V; 194-N-1; 194-N-2, fracción I; 194-O, fracciones I y II; 195, fracciones I, incisos b), c), d), e) y f), y III, inciso b); 195-A, fracciones II y III, incisos a), b) y c); 195-C, fracción III, incisos b) y d); 195-G, fracciones I, inciso a), II, incisos a), b) y d), III, incisos a) y b), IV, inciso a), y V, incisos a), b), c) y d); 195-I, párrafo primero, fracciones I y VI; 195-K-2, párrafo primero, fracción I; 195-K-9, párrafo primero; 195-K-10, fracciones I y II; 195-T, Apartado E, fracción III; 198, párrafo cuarto; 232-B, párrafo primero, fracción II; 232-C, párrafo primero, Tabla, correspondiente a la ZONA XI; 232-D, ZONAS I, II, III, IV, V, VI, VIII, X y XI; 236; 239, párrafo cuarto; 244, párrafo primero, Tabla B; 244-B, párrafo primero, Tabla B; 244-E, párrafo primero, Tablas A y B; 244-G, párrafo primero Tabla B; 244-I, párrafo primero Tabla B; 244-J, párrafo primero Tabla B; 278-A, CUERPOS RECEPTORES TIPO “A”, párrafo primero; 288, párrafos tercero, Categorías I, II y III y sexto; 288-A-1, párrafo quinto y 288-A-2, párrafos primero y tercero; 289, párrafo segundo, fracciones I, Tabla de Cuotas por kilómetro volado, II, Tabla de Tipo de aeronaves, y III, Tabla de Aeronaves según envergadura; se adicionan los artículos 173-C, fracción III; 174-M-2; 174-M-3; 192-E, párrafo primero, fracción VII, párrafo segundo; 195-Z-11 Bis, fracción III, párrafo segundo, y fracción V; 195-Z-32, párrafo primero, fracciones IV y V, y 225, párrafo sexto, y se derogan los artículos 86-A, párrafo primero, fracciones VI y IX; 192, fracción V; 192-A, párrafo primero, fracción VII, y 244-E-1, de la Ley Federal de Derechos, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor a partir del 1 de enero de 2027.
+
+**Segundo.** Para los efectos de lo dispuesto en el artículo 31-B, fracción I, de la Ley Federal de Derechos, el monto total del derecho por concepto de inspección y vigilancia que corresponda pagar en cada ejercicio fiscal a las Administradoras de Fondos para el Retiro y a las instituciones públicas que realicen funciones similares, no podrá ser inferior al monto total pagado por dicho concepto en el ejercicio fiscal inmediato anterior.
+
+**Tercero.** Durante el ejercicio fiscal de 2027, para los efectos de lo dispuesto en los artículos 244-A y 244-H de la Ley Federal de Derechos, las cuotas previstas en dichas disposiciones no se actualizarán de conformidad con el párrafo cuarto del artículo 1o. de la citada Ley.
+
+Las personas concesionarias de las bandas de frecuencias del espectro radioeléctrico sujetas al pago de los derechos mencionados en el párrafo anterior, deberán pagar durante el ejercicio fiscal de 2027, los derechos vigentes correspondientes al ejercicio fiscal de 2026.
+
+Ciudad de México, a 27 de octubre de 2026.- Dip. Raúl Bolaños-Cacho Cué, Presidente.- Sen. Higinio Martínez Miranda, Presidente.- Dip. Julieta Villalpando Riquelme, Secretaria.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de noviembre de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
