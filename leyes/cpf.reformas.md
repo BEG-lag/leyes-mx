@@ -2,10 +2,11 @@
 
 Texto vigente: [`cpf.md`](cpf.md) · Fuente: [LeyesBiblio, Cámara de Diputados](https://www.diputados.gob.mx/LeyesBiblio/ref/cpf.htm)
 
-Publicación original en el DOF: **14-08-1931** · Decretos de reforma: **128**
+Publicación original en el DOF: **14-08-1931** · Decretos de reforma: **129**
 
 | # | DOF | Decreto |
 |---:|---|---|
+| 167 | [13-11-2026](https://www.diputados.gob.mx/LeyesBiblio/ref/cpf/CPF_ref167_13nov26.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Código Penal Federal y de la Ley Federal de Protección a la Propiedad Industrial. |
 | 166 | [13-03-2026](https://www.diputados.gob.mx/LeyesBiblio/ref/cpf/CPF_ref166_13mar26.pdf) | DECRETO por el que se reforman los artículos 260 y 266 Bis del Código Penal Federal, en materia de abuso sexual. |
 | 165 | [28-11-2025](https://www.diputados.gob.mx/LeyesBiblio/ref/cpf/CPF_ref165_28nov25.pdf) | DECRETO por el que se expide la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos y, se reforman, adicionan y derogan diversas disposiciones del Código Penal Federal, del Código Nacional de Procedimientos Penales, de la Ley Federal contra la Delincuencia Organizada, de la Ley Nacional de Extinción de Dominio y de la Ley Orgánica del Poder Judicial de la Federación. |
 | 164 | [16-07-2025](https://www.diputados.gob.mx/LeyesBiblio/ref/cpf/CPF_ref164_16jul25.pdf) | DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita, y se reforma el artículo 400 Bis del Código Penal Federal. |

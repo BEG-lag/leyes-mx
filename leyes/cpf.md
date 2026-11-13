@@ -3,11 +3,11 @@ title: Código Penal Federal
 abbreviation: CPF
 slug: cpf
 published_dof: 1931-08-14
-last_reform_dof: 2026-03-13
-articles: 556
+last_reform_dof: 2026-11-13
+articles: 563
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/CPF.doc
-source_sha256: f4ec5aaa63b94bbd2832dccc2cfdcfeb8a72b992e7d68fd37aefc7b4948cbe65
-retrieved: 2026-11-17
+source_sha256: 346be4c7828732e5ab3ca2dea26c7a05850e19e9b861305d1fc6331bfb1efcff
+retrieved: 2026-12-14
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cpf.htm
 ---
 
@@ -17,7 +17,7 @@ Nuevo Código Publicado en el Diario Oficial de la Federación el 14 de agosto d
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 13-03-2026
+Última reforma publicada DOF 13-11-2026
 
 > Disposición derogatoria: De conformidad con el párrafo primero del artículo Cuarto Transitorio de la Ley Nacional de Ejecución Penal, publicada en el DOF 16-06-2016, “se derogan las normas contenidas en el Código Penal Federal y leyes especiales de la federación relativas a la remisión parcial de la pena, libertad preparatoria y sustitución de la pena durante la ejecución”.
 
@@ -183,7 +183,9 @@ XIV. Operaciones con recursos de procedencia ilícita, previsto en el artículo 
 
 XV. Contra el ambiente, previsto en los artículos 414, 415, 416, 418, 419 y 420;
 
-XVI. En materia de derechos de autor, previsto en el artículo 424 Bis;
+XVI. En materia de derechos de autor, los delitos previstos en los artículos 424 Bis, 424 Ter, segundo párrafo, 424 Quáter, 425, 426, 427 Bis, 427 Ter y 427 Quáter;
+
+*Fracción reformada DOF 13-11-2026*
 
 B. De los delitos establecidos en los siguientes ordenamientos:
 
@@ -207,7 +209,9 @@ VIII Bis. Del Código Fiscal de la Federación, el delito previsto en el artícu
 
 *Fracción adicionada DOF 08-11-2019*
 
-IX. De la Ley de la Propiedad Industrial, los delitos previstos en el artículo 223;
+IX. De la Ley Federal de Protección a la Propiedad Industrial, los delitos previstos en los artículos 402, 403 Bis y 404, segundo párrafo;
+
+*Fracción reformada DOF 13-11-2026*
 
 X. De la Ley de Instituciones de Crédito, los previstos en los artículos 111; 111 Bis; 112; 112 Bis; 112 Ter; 112 Quáter; 112 Quintus; 113 Bis y 113 Bis 3;
 
@@ -6913,69 +6917,69 @@ De los Delitos en Materia de Derechos de Autor
 
 *Título adicionado DOF 24-12-1996*
 
+#### CAPITULO I · Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos
+
+*Capítulo adicionado DOF 13-11-2026*
+
 ##### Artículo 424.
 
-Se impondrá prisión de seis meses a seis años y de trescientos a tres mil días multa:
+Se impondrá prisión de tres a siete años y de mil a diez mil días multa:
 
-I. Al que especule en cualquier forma con los libros de texto gratuitos que distribuye la Secretaría de Educación Pública;
+I. A quien venda u ofrezca en venta los libros de texto gratuitos que distribuye la Secretaría de Educación Pública;
 
-II. Al editor, productor o grabador que a sabiendas produzca más números de ejemplares de una obra protegida por la Ley Federal del Derecho de Autor, que los autorizados por el titular de los derechos;
+II. Al editor, productor o grabador que produzca más ejemplares de una obra protegida por la Ley Federal del Derecho de Autor, que los autorizados por el titular de los derechos, o
 
-III. A quien use en forma dolosa, con fin de lucro y sin la autorización correspondiente obras protegidas por la Ley Federal del Derecho de Autor.
+III. A quien use, a escala comercial y sin la autorización correspondiente, obras protegidas por la Ley Federal del Derecho de Autor.
 
-*Fracción reformada DOF 19-05-1997, 17-05-1999*
+*Artículo adicionado DOF 24-12-1996. Reformado DOF 19-05-1997, 17-05-1999, 13-11-2026*
 
-IV. Derogada.
+##### Artículo 424 Bis.
 
-*Fracción derogada DOF 17-05-1999*
+Se impondrá prisión de cuatro a diez años y de dos mil a veinte mil días multa:
 
-*Artículo adicionado DOF 24-12-1996*
+I. A quien produzca, reproduzca, introduzca al país, exporte, almacene, transporte, distribuya, venda o arriende, a escala comercial, copias de obras, fonogramas, videogramas o libros, protegidos por la Ley Federal del Derecho de Autor, sin la autorización que en los términos de la citada Ley deba otorgar el titular del derecho de autor o de los derechos conexos.
 
-##### Artículo 424 bis.
+Igual pena se impondrá a quienes, a sabiendas y de cualquier forma, aporten o provean materias primas o insumos destinados a la producción o reproducción de dichas obras, o suministren recursos económicos o de cualquier especie, para financiar la realización de las conductas descritas en esta fracción;
 
-Se impondrá prisión de tres a diez años y de dos mil a veinte mil días multa:
+II. A quien fabrique, a escala comercial, un dispositivo o sistema cuya finalidad sea desactivar los dispositivos electrónicos de protección de un programa de computación, sin perjuicio de la pena que corresponda por otros delitos, o
 
-I. A quien produzca, reproduzca, introduzca al país, almacene, transporte, distribuya, venda o arriende copias de obras, fonogramas, videogramas o libros, protegidos por la Ley Federal del Derecho de Autor, en forma dolosa, con fin de especulación comercial y sin la autorización que en los términos de la citada Ley deba otorgar el titular de los derechos de autor o de los derechos conexos.
+III. A quien grabe, transmita o realice una copia total o parcial de una obra cinematográfica protegida, exhibida en una sala de cine o lugar que haga sus veces, sin la autorización del titular del derecho de autor o derechos conexos.
 
-Igual pena se impondrá a quienes, a sabiendas, aporten o provean de cualquier forma, materias primas o insumos destinados a la producción o reproducción de obras, fonogramas, videogramas o libros a que se refiere el párrafo anterior;
+*Artículo adicionado DOF 17-05-1999. Reformado DOF 01-07-2020, 13-11-2026*
 
-*Párrafo reformado DOF 01-07-2020*
+##### Artículo 424 Ter.
 
-II. A quien fabrique con fin de lucro un dispositivo o sistema cuya finalidad sea desactivar los dispositivos electrónicos de protección de un programa de computación, o
+Se impondrá prisión de dos a seis años y de mil a cien mil días multa, a quien venda u ofrezca en venta, a escala comercial, a cualquier consumidor final en vías o en lugares públicos copias de obras, fonogramas, videogramas o libros a que se refiere la fracción I del artículo 424 Bis de este Código.
 
-*Fracción reformada DOF 01-07-2020*
+Si la venta o la oferta en venta, a escala comercial, se realiza en establecimientos comerciales, locales fijos, puestos temporales o semifijos, de forma física o empleando medios electrónicos; o si dicha actividad se ejecuta de manera organizada, sistemática o reiterada, se impondrá la pena de cuatro a diez años de prisión y de dos mil a veinte mil días multa.
 
-III. A quien grabe, transmita o realice una copia total o parcial de una obra cinematográfica protegida, exhibida en una sala de cine o lugares que hagan sus veces, sin la autorización del titular del derecho de autor o derechos conexos.
+*Artículo adicionado DOF 17-05-1999. Reformado DOF 13-11-2026*
 
-*Fracción adicionada DOF 01-07-2020*
+##### Artículo 424 Quáter.
 
-*Artículo adicionado DOF 17-05-1999*
+Se impondrá prisión de cuatro a diez años y de dos mil a veinte mil días multa, a quien divulgue, publique, comunique o distribuya, sin la autorización de la persona titular del derecho de autor o derecho conexo, obras, fonogramas, videogramas o libros, protegidos por la Ley Federal del Derecho de Autor, con anterioridad a su lanzamiento oficial o primera puesta a disposición autorizada en territorio nacional.
 
-##### Artículo 424 ter.
-
-Se impondrá prisión de seis meses a seis años y de cinco mil a treinta mil días multa, a quien venda a cualquier consumidor final en vías o en lugares públicos, en forma dolosa, con fines de especulación comercial, copias de obras, fonogramas, videogramas o libros, a que se refiere la fracción I del artículo anterior.
-
-Si la venta se realiza en establecimientos comerciales, o de manera organizada o permanente, se estará a lo dispuesto en el artículo 424 Bis de este Código.
-
-*Artículo adicionado DOF 17-05-1999*
+*Artículo adicionado DOF 13-11-2026*
 
 ##### Artículo 425.
 
-Se impondrá prisión de seis meses a dos años o de trescientos a tres mil días multa, al que a sabiendas y sin derecho explote con fines de lucro una interpretación o una ejecución.
+Se impondrá prisión de tres a siete años y de mil a diez mil días multa, al que explote una interpretación o una ejecución, sin derecho y a escala comercial.
 
-*Artículo adicionado DOF 24-12-1996*
+*Artículo adicionado DOF 24-12-1996. Reformado DOF 13-11-2026*
 
 ##### Artículo 426.
 
-Se impondrá prisión de seis meses a cuatro años y de trescientos a tres mil días multa, en los casos siguientes:
+Se impondrá prisión de tres a siete años y de mil a diez mil días multa, en los casos siguientes:
 
-I. A quien fabrique, modifique, importe, distribuya, venda o arriende un dispositivo o sistema para descifrar una señal de satélite cifrada, portadora de programas, sin autorización del distribuidor legítimo de dicha señal;
+*Párrafo reformado DOF 13-11-2026*
 
-*Fracción reformada DOF 01-07-2020*
+I. A quien fabrique, modifique, introduzca al país, exporte, distribuya, venda o arriende un dispositivo o sistema para descifrar una señal de satélite cifrada, portadora de programas, sin autorización del distribuidor legítimo de dicha señal;
 
-II. A quien realice con fines de lucro cualquier acto con la finalidad de descifrar una señal de satélite cifrada, portadora de programas, sin autorización del distribuidor legítimo de dicha señal;
+*Fracción reformada DOF 01-07-2020, 13-11-2026*
 
-*Fracción reformada DOF 01-07-2020*
+II. A quien realice cualquier acto, a escala comercial, con la finalidad de descifrar una señal de satélite cifrada, portadora de programas, sin autorización del distribuidor legítimo de dicha señal;
+
+*Fracción reformada DOF 01-07-2020, 13-11-2026*
 
 III. A quien fabrique o distribuya equipo destinado a la recepción de una señal de cable encriptada portadora de programas, sin autorización del distribuidor legítimo de dicha señal, o
 
@@ -6989,51 +6993,115 @@ IV. A quien reciba o asista a otro a recibir una señal de cable encriptada port
 
 ##### Artículo 427.
 
-Se impondrá prisión de seis meses a seis años y de trescientos a tres mil días multa, a quien publique a sabiendas una obra substituyendo el nombre del autor por otro nombre.
+Se impondrá prisión de tres a siete años y de mil a diez mil días multa, a quien publique una obra substituyendo el nombre del autor por otro nombre.
 
-*Artículo adicionado DOF 24-12-1996*
+*Artículo adicionado DOF 24-12-1996. Reformado DOF 13-11-2026*
 
 ##### Artículo 427 Bis.
 
-A quien, a sabiendas y con fines de lucro eluda sin autorización cualquier medida tecnológica de protección efectiva que utilicen los productores de fonogramas, artistas, intérpretes o ejecutantes, así como autores de cualquier obra protegida por derechos de autor o derechos conexos, será sancionado con una pena de prisión de seis meses a seis años y de quinientos a mil días multa.
+Se impondrá prisión de tres a siete años y de mil a diez mil días multa, a quien, a sabiendas, eluda, a escala comercial y sin autorización, cualquier medida tecnológica de protección efectiva que utilicen los productores de fonogramas, artistas, intérpretes o ejecutantes, así como autores de cualquier obra protegida por derechos de autor o derechos conexos, sin perjuicio de la pena que corresponda por otros delitos.
 
-*Artículo adicionado DOF 01-07-2020*
+*Artículo adicionado DOF 01-07-2020. Reformado DOF 13-11-2026*
 
 ##### Artículo 427 Ter.
 
-A quien, con fines de lucro, fabrique, importe, distribuya, rente o de cualquier manera comercialice dispositivos, productos o componentes destinados a eludir una medida tecnológica de protección efectiva que utilicen los productores de fonogramas, artistas, intérpretes o ejecutantes, así como los autores de cualquier obra protegida por el derecho de autor o derecho conexo, se le impondrá de seis meses a seis años de prisión y de quinientos a mil días multa.
+A quien fabrique, introduzca al país, exporte, distribuya, rente o de cualquier manera comercialice, a escala comercial, dispositivos, productos o componentes destinados a eludir una medida tecnológica de protección efectiva que utilicen los productores de fonogramas, artistas, intérpretes o ejecutantes, así como los autores de cualquier obra protegida por el derecho de autor o derecho conexo, se le impondrá de tres a siete años de prisión y de mil a diez mil días multa.
 
-*Artículo adicionado DOF 01-07-2020*
+*Artículo adicionado DOF 01-07-2020. Reformado DOF 13-11-2026*
 
 ##### Artículo 427 Quáter.
 
-A quien, con fines de lucro, brinde u ofrezca servicios al público destinados principalmente a eludir una medida tecnológica de protección efectiva que utilicen los productores de fonogramas, artistas, intérpretes o ejecutantes, así como los autores de cualquier obra protegida por derecho de autor o derecho conexo, se le impondrá de seis meses a seis años de prisión y de quinientos a mil días multa.
+A quien, a escala comercial, brinde u ofrezca servicios al público destinados principalmente a eludir una medida tecnológica de protección efectiva que utilicen los productores de fonogramas, artistas, intérpretes o ejecutantes, así como los autores de cualquier obra protegida por derecho de autor o derecho conexo, se le impondrá de tres a siete años de prisión y de mil a diez mil días multa.
 
-*Artículo adicionado DOF 01-07-2020*
+*Artículo adicionado DOF 01-07-2020. Reformado DOF 13-11-2026*
 
 ##### Artículo 427 Quinquies.
 
-A quien, a sabiendas, sin autorización y con fines de lucro, suprima o altere, por sí o por medio de otro, cualquier información sobre gestión de derechos, se le impondrá de seis meses a seis años de prisión y de quinientos a mil días multa.
+Se impondrá de tres a siete años de prisión y de mil a diez mil días multa, a quien a escala comercial y sin autorización:
 
-La misma pena será impuesta a quien con fines de lucro:
+I. Suprima o altere, a sabiendas, por sí o por medio de otro, cualquier información sobre gestión de derechos;
 
-I. Distribuya o importe para su distribución información sobre gestión de derechos, a sabiendas de que ésta ha sido suprimida o alterada sin autorización, o
+II. Distribuya o introduzca al país para su distribución, información sobre gestión de derechos, a sabiendas de que ésta ha sido suprimida o alterada sin autorización, o
 
-II. Distribuya, importe para su distribución, transmita, comunique o ponga a disposición del público copias de las obras, interpretaciones, ejecuciones o fonogramas, a sabiendas de que la información sobre gestión de derechos ha sido suprimida o alterada sin autorización.
+III. Distribuya, introduzca al país para su distribución, transmita, comunique o ponga a disposición del público copias de obras, interpretaciones, ejecuciones o fonogramas, a sabiendas de que la información sobre la gestión de derechos ha sido suprimida o alterada sin autorización.
 
-*Artículo adicionado DOF 01-07-2020*
+Para efectos del presente artículo, se entenderá por información sobre la gestión de derechos lo dispuesto en la Ley Federal del Derecho de Autor.
+
+*Artículo adicionado DOF 01-07-2020. Reformado DOF 13-11-2026*
+
+#### CAPITULO II · Disposiciones Generales
+
+*Capítulo adicionado DOF 13-11-2026*
 
 ##### Artículo 428.
 
-Las sanciones pecuniarias previstas en el presente título se aplicarán sin perjuicio de la reparación del daño, cuyo monto no podrá ser menor al cuarenta por ciento del precio de venta al público de cada producto o de la prestación de servicios que impliquen violación a alguno o algunos de los derechos tutelados por la Ley Federal del Derecho de Autor.
+El monto de la reparación del daño a la que se refiere el artículo 30 de este Código, en ningún caso podrá ser inferior al cuarenta por ciento del precio de venta al público de cada producto o servicio legítimo correspondiente a aquellos que sean objeto de la conducta.
 
-*Artículo adicionado DOF 24-12-1996*
+*Artículo adicionado DOF 24-12-1996. Reformado DOF 13-11-2026*
+
+##### Artículo 428 Bis.
+
+Para efectos de la reparación del daño, la víctima u ofendido podrá optar por recibir una cantidad resarcitoria.
+
+El monto de la cantidad resarcitoria a que refiere el párrafo anterior se fijará independientemente del valor o cantidad de los productos o servicios involucrados y no podrá ser menor a trescientas cuarenta ni mayor a cincuenta mil Unidades de Medida y Actualización, considerando:
+
+I. Los medios empleados y las circunstancias de modo, tiempo y lugar de la comisión de la conducta;
+
+II. El alcance de la difusión y el impacto en la explotación normal del derecho afectado, y
+
+III. La magnitud del perjuicio causado o el beneficio económico probable que se pretendía obtener mediante la comisión del hecho delictuoso.
+
+*Artículo adicionado DOF 13-11-2026*
 
 ##### Artículo 429.
 
-Los delitos previstos en este Título se perseguirán de oficio, excepto lo previsto en los artículos 424, fracción II, 424 Bis, fracción III y 427.
+Los delitos previstos en este Título se considerarán de comisión dolosa y se perseguirán de oficio, excepto los previstos en los artículos 424, fracción II y 427.
 
-*Artículo adicionado DOF 24-12-1996. Reformado DOF 28-06-2010, 01-07-2020*
+*Artículo adicionado DOF 24-12-1996. Reformado DOF 28-06-2010, 01-07-2020, 13-11-2026*
+
+##### Artículo 430.
+
+Para efectos de este Título, la escala comercial incluye:
+
+I. Los actos de comercio o actividades que busquen un beneficio económico o ganancia financiera, cuando sean:
+
+a) Una consecuencia directa o inmediata de la explotación de las obras o derechos protegidos por la Ley Federal del Derecho de Autor, o
+
+b) Una ventaja competitiva o un valor agregado para la actividad preponderante que el agente desarrolle en un establecimiento industrial, comercial o de servicios, incluida la obtención, uso o disposición de datos personales, o
+
+II. Los actos que causen un impacto perjudicial significativo en el interés de la persona titular del derecho de autor o derechos conexos en relación con su posición en el mercado, aunque no se realicen para obtener un beneficio comercial o ganancia financiera.
+
+Para determinar la escala comercial a que se refiere este Título se requerirá que el umbral económico de la conducta sea igual o superior a ciento setenta Unidades de Medida y Actualización, calculado conforme al precio de venta al público del producto o servicio legítimo.
+
+En el caso de envíos en cantidades que individualmente no superen dicho monto, su valor se acumulará cuando se realicen en un periodo de hasta noventa días naturales y exista coincidencia o vinculación entre el remitente, destinatario, domicilio de entrega o red de distribución.
+
+*Artículo adicionado DOF 13-11-2026*
+
+##### Artículo 431.
+
+Quedarán exceptuadas de lo previsto en este Título las mercancías que formen parte del equipaje personal de los viajeros, conforme a las disposiciones fiscales.
+
+*Artículo adicionado DOF 13-11-2026*
+
+##### Artículo 432.
+
+Lo dispuesto en el presente Título será aplicable a los objetos introducidos al país que se encuentren bajo control aduanero, incluyendo aquellos en tránsito o transbordo, las ubicadas en una zona de libre comercio o bajo el régimen de depósito fiscal en almacenes generales de depósito.
+
+*Artículo adicionado DOF 13-11-2026*
+
+##### Artículo 433.
+
+Cuando derivado del ejercicio de las actividades inherentes de una autoridad competente, se ubiquen mercancías en establecimientos comerciales, locales fijos, puestos temporales o semifijos o en vías o lugares públicos, cuya procedencia tenga que verificarse, las diligencias se entenderán con la persona que sea encontrada en posesión de las mercancías quien fungirá como responsable de estas.
+
+*Artículo adicionado DOF 13-11-2026*
+
+##### Artículo 434.
+
+Para los efectos de los artículos 427 Bis, 427 Ter y 427 Quáter del presente Título, se entenderá por medida tecnológica de protección efectiva lo previsto por la Ley Federal del Derecho de Autor.
+
+No se considerará medida tecnológica de protección efectiva aquella que, en el curso ordinario de su operación, pueda ser eludida de manera accidental.
+
+*Artículo adicionado DOF 13-11-2026*
 
 ## ARTICULOS TRANSITORIOS:
 
@@ -10593,3 +10661,27 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 18 de febrero de 2026.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de marzo de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Código Penal Federal y de la Ley Federal de Protección a la Propiedad Industrial.
+
+*Publicado en el Diario Oficial de la Federación el 13 de noviembre de 2026*
+
+**Artículo Primero.-** Se reforman los artículos 11 Bis, apartados A, fracción XVI, y B, fracción IX; 424; 424 Bis; 424 Ter; 425; 426, párrafo primero y las fracciones I y II; 427; 427 Bis; 427 Ter; 427 Quáter; 427 Quinquies; 428, y 429; se adicionan al Título Vigésimo Sexto "De los Delitos en Materia de Derechos de Autor", del Libro Segundo, el Capítulo I de los "Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos", integrado por los artículos 424; 424 Bis; 424 Ter; 425; 426; 427; 427 Bis; 427 Ter; 427 Quáter y 427 Quinquies, así como por el adicionado 424 Quáter y, el Capítulo II de las "Disposiciones Generales", integrado por los artículos 428 y 429, así como por los adicionados 428 Bis; 430; 431; 432; 433 y 434, del Código Penal Federal, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Los procedimientos penales que se encuentren en trámite a la entrada en vigor del presente Decreto continuarán sustanciándose y se resolverán conforme a las disposiciones vigentes al momento de su comisión, salvo que las nuevas disposiciones resulten más favorables a la persona imputada, acusada o sentenciada, en cuyo caso se aplicará la ley más beneficiosa.
+
+**Tercero.-** Los procedimientos penales iniciados en contra de personas jurídicas con anterioridad a la entrada en vigor del presente Decreto, por los delitos previstos en el artículo 223 de la Ley de la Propiedad Industrial abrogada mediante el Decreto por el que se expide la Ley Federal de Protección a la Propiedad Industrial y se abroga la Ley de la Propiedad Industrial, publicado en el Diario Oficial de la Federación el 1 de julio de 2020, continuarán su trámite y se resolverán conforme a las disposiciones sustantivas y adjetivas vigentes al momento de la comisión de los hechos, salvo que las nuevas disposiciones resulten más favorables a la persona imputada, acusada o sentenciada, en cuyo caso se aplicará la ley más beneficiosa.
+
+**Cuarto.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo al presupuesto autorizado para las personas ejecutoras de gasto correspondientes, por lo que no se incrementará su presupuesto regularizable, y no se autorizarán recursos adicionales para el ejercicio fiscal de que se trate y subsecuentes.
+
+**Quinto.-** Se derogan todas las disposiciones legales que se opongan al presente Decreto.
+
+Ciudad de México, a 21 de octubre de 2026.- Sen. Higinio Martínez Miranda, Presidente.- Dip. Raúl Bolaños-Cacho Cué, Presidente.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de noviembre de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
