@@ -35,6 +35,13 @@
   header { padding: 56px 0 28px; border-bottom: 1px solid var(--line); }
   .kicker { font: 500 12px/1 var(--mono); letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
   .kicker b { color: var(--lime); font-weight: 500; }
+  /* Logo de PIVOTEK junto al nombre del sitio (naranja sobre tinta; isotipo en pantallas angostas) */
+  .kicker { display: flex; flex-wrap: wrap; align-items: center; row-gap: 14px; }
+  .pvk { display: flex; align-items: center; flex: none; height: 22px; margin: -5px 9px -5px 16px; padding-left: 16px; border-left: 1px solid var(--line); text-decoration: none; }
+  .pvk:hover { text-decoration: none; opacity: .85; }
+  .pvk img { display: block; transform: translateY(2px); }
+  .pvk-iso { display: none !important; }
+  @media (max-width: 360px) { .pvk-logo { display: none !important; } .pvk-iso { display: block !important; } }
   h1 { font: 700 clamp(40px, 8vw, 84px)/1 var(--mono); letter-spacing: -.04em; margin: 18px 0 10px; }
   h1 span { color: var(--lime); }
   .tag { font: italic 500 clamp(22px, 3.2vw, 32px)/1.2 var(--serif); color: var(--paper); margin: 0 0 22px; }
@@ -134,7 +141,7 @@
 <body>
 <header>
   <div class="wrap">
-    <div class="kicker"><b>leyes-mx</b> · derecho federal mexicano como código</div>
+    <div class="kicker"><b>leyes-mx</b><a class="pvk" href="https://pivotek.mx" title="PIVOTEK"><img class="pvk-logo" src="assets/pivotek-logotipo-naranja.svg" alt="PIVOTEK" width="90" height="34"><img class="pvk-iso" src="assets/pivotek-isotipo-naranja.svg" alt="PIVOTEK" width="21" height="24"></a><span>· derecho federal mexicano como código</span></div>
     <h1>leyes<span>-</span>mx</h1>
     <p class="tag">La ley mexicana, versionada.</p>
     <p class="lede">Cada ley federal es un archivo Markdown en git. Cada reforma publicada en el Diario Oficial es un commit, fechado con su publicación. Así, <code>git log</code>, <code>git diff</code> y <code>git blame</code> funcionan sobre la ley.</p>
