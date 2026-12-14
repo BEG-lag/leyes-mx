@@ -164,6 +164,55 @@ def test_transitorios_of_reform_decrees():
     assert parsed.article_count == 1
 
 
+def test_untitled_decree_articles_end_the_body():
+    # LISR: articles Octavo to Décimo of the decree of 11-12-2013 come right
+    # after the last article (215), with no "TRANSITORIOS" heading of their own.
+    parsed = law(
+        *HEADER,
+        "Artículo 1.- Las personas morales aplicarán lo dispuesto en el artículo 12.",
+        "Artículo adicionado DOF 12-11-2021",
+        "DISPOSICIONES DE VIGENCIA TEMPORAL DE LA LEY DEL IMPUESTO SOBRE LA RENTA",
+        "ARTÍCULO OCTAVO. Durante el ejercicio fiscal de 2014, los intereses.",
+        "DISPOSICIONES TRANSITORIAS DE LA LEY DEL IMPUESTO SOBRE LA RENTA",
+        "ARTÍCULO NOVENO. Se estará a lo siguiente:",
+        "I. La Ley entrará en vigor el 1 de enero de 2014.",
+        "TRANSITORIOS",
+        "Primero. El presente Decreto entrará en vigor el 1 de enero de 2014.",
+        "ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA",
+        "DECRETO por el que se reforma la Ley del Impuesto sobre la Renta.",
+        "Publicado en el Diario Oficial de la Federación el 18 de noviembre de 2015",
+        "DISPOSICIONES TRANSITORIAS DE LA LEY DEL IMPUESTO SOBRE LA RENTA",
+        "Artículo Segundo. Se estará a lo siguiente.",
+    )
+    md = parsed.markdown_body
+    article = md.split("## Artículo 1.\n", 1)[1].split("\n## ", 1)[0]
+    assert article.rstrip().endswith("*Artículo adicionado DOF 12-11-2021*")
+    assert "OCTAVO" not in article
+    assert "\n## DISPOSICIONES DE VIGENCIA TEMPORAL DE LA LEY DEL IMPUESTO SOBRE LA RENTA\n" in md
+    assert "\n**DISPOSICIONES TRANSITORIAS DE LA LEY DEL IMPUESTO SOBRE LA RENTA**\n" in md
+    assert "**ARTÍCULO OCTAVO.** Durante el ejercicio" in md
+    # The decree's own transitorios keep their heading; the titles are not counted.
+    assert "\n## TRANSITORIOS\n" in md
+    assert parsed.transitorio_blocks == 1
+    # Inside reform decrees the same title stays plain text.
+    assert "\nDISPOSICIONES TRANSITORIAS DE LA LEY DEL IMPUESTO SOBRE LA RENTA\n\n**Artículo Segundo.**" in md
+    assert parsed.article_count == 1
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Disposiciones transitorias de la Ley del Impuesto sobre la Renta establecen el plazo.",
+        "DISPOSICIONES TRANSITORIAS DE LA LEY DEL IMPUESTO SOBRE LA RENTA. Se estará a lo siguiente",
+    ],
+)
+def test_prose_about_transitorias_stays_in_the_article(text):
+    parsed = law(*HEADER, "Artículo 1.- Uno.", text, "Artículo 2.- Dos.")
+    assert parsed.article_count == 2
+    assert "## Disposiciones" not in parsed.markdown_body
+    assert "## DISPOSICIONES" not in parsed.markdown_body
+
+
 def test_one_cell_tables_are_quotes_and_others_are_tables():
     assert render_table([["Nota: texto\n\nsegundo párrafo"]]) == "> Nota: texto\n>\n> segundo párrafo"
     table = render_table([["1", "Pérdida | total", "85%"]])

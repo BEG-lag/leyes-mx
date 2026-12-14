@@ -6321,13 +6321,13 @@ Las personas morales a que se refiere este Capítulo aplicarán lo dispuesto en 
 
 *Artículo adicionado DOF 12-11-2021*
 
-DISPOSICIONES DE VIGENCIA TEMPORAL DE LA LEY DEL IMPUESTO SOBRE LA RENTA
+## DISPOSICIONES DE VIGENCIA TEMPORAL DE LA LEY DEL IMPUESTO SOBRE LA RENTA
 
-ARTÍCULO OCTAVO. Para los efectos de lo dispuesto en la fracción I, inciso a), numeral 2 del artículo 166 de la Ley del Impuesto sobre la Renta, durante el ejercicio fiscal de 2014, los intereses a que hace referencia dicha disposición podrán estar sujetos a una tasa del 4.9 por ciento, siempre que el beneficiario efectivo de esos intereses sea residente de un país con el que se encuentre en vigor un tratado para evitar la doble tributación celebrado con México y se cumplan los requisitos previstos en dicho tratado para aplicar las tasas que en el mismo se prevean para este tipo de intereses.
+**ARTÍCULO OCTAVO.** Para los efectos de lo dispuesto en la fracción I, inciso a), numeral 2 del artículo 166 de la Ley del Impuesto sobre la Renta, durante el ejercicio fiscal de 2014, los intereses a que hace referencia dicha disposición podrán estar sujetos a una tasa del 4.9 por ciento, siempre que el beneficiario efectivo de esos intereses sea residente de un país con el que se encuentre en vigor un tratado para evitar la doble tributación celebrado con México y se cumplan los requisitos previstos en dicho tratado para aplicar las tasas que en el mismo se prevean para este tipo de intereses.
 
-DISPOSICIONES TRANSITORIAS DE LA LEY DEL IMPUESTO SOBRE LA RENTA
+**DISPOSICIONES TRANSITORIAS DE LA LEY DEL IMPUESTO SOBRE LA RENTA**
 
-ARTÍCULO NOVENO. En relación con la Ley del Impuesto sobre la Renta a que se refiere el Artículo Séptimo de este Decreto, se estará a lo siguiente:
+**ARTÍCULO NOVENO.** En relación con la Ley del Impuesto sobre la Renta a que se refiere el Artículo Séptimo de este Decreto, se estará a lo siguiente:
 
 I. La Ley del Impuesto sobre la Renta a que se refiere el Artículo Primero del presente Decreto entrará en vigor el 1 de enero de 2014, salvo que en otros artículos del mismo se establezcan fechas de entrada en vigor diferentes.
 
@@ -6773,7 +6773,7 @@ Los incentivos deberán contemplar esquemas de financiamiento a través de la ba
 
 SUBSIDIO PARA EL EMPLEO
 
-ARTÍCULO DÉCIMO. Se otorga el subsidio para el empleo en los términos siguientes:
+**ARTÍCULO DÉCIMO.** Se otorga el subsidio para el empleo en los términos siguientes:
 
 I. Los contribuyentes que perciban ingresos de los previstos en el primer párrafo o la fracción I del artículo 94 de la Ley del Impuesto sobre la Renta, excepto los percibidos por concepto de primas de antigüedad, retiro e indemnizaciones u otros pagos por separación, gozarán del subsidio para el empleo que se aplicará contra el impuesto que resulte a su cargo en los términos del artículo 96 de la misma Ley. El subsidio para el empleo se calculará aplicando a los ingresos que sirvan de base para calcular el impuesto sobre la renta que correspondan al mes de calendario de que se trate, la siguiente:
 

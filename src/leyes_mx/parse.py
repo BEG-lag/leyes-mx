@@ -144,6 +144,22 @@ TRANSITORIOS_RE = re.compile(
     r"^(?:art[ií]culos?\s+)?(?:transitorios?|disposiciones\s+transitorias)\s*[.:]?$",
     re.IGNORECASE,
 )
+# Titles of the articles of the issuing decree that follow the law itself, such
+# as "DISPOSICIONES DE VIGENCIA TEMPORAL DE LA LEY DEL IMPUESTO SOBRE LA RENTA"
+# (Artículo Octavo of the decree of 11-12-2013) or "DISPOSICIONES TRANSITORIAS
+# DEL CÓDIGO FISCAL DE LA FEDERACIÓN". The .doc gives them no "TRANSITORIOS"
+# heading, so without this they would be read as part of the last article.
+# Only all-caps lines count: in prose the same words start a sentence.
+DECREE_TRANSITORIOS_RE = re.compile(
+    r"^DISPOSICIONES\s+(?:TRANSITORIAS|DE\s+VIGENCIA\s+(?:TEMPORAL|TRANSITORIA))\s+DE(?:L|\s+LA|\s+LAS|\s+LOS)\s+\S[^.;:]*$"
+)
+
+
+def is_decree_transitorios(text: str) -> bool:
+    """True for an all-caps title such as ``DISPOSICIONES TRANSITORIAS DE LA LEY ...``."""
+    return len(text) < 200 and text == text.upper() and bool(DECREE_TRANSITORIOS_RE.match(text))
+
+
 REFORM_TRANSITORIOS_RE = re.compile(r"^art[ií]culos\s+transitorios\s+de\s+decretos\s+de\s+reforma", re.IGNORECASE)
 PUBLISHED_RE = re.compile(r"^publicad[oa]s?\s+en\s+el\s+diario\s+oficial", re.IGNORECASE)
 LAST_REFORM_RE = re.compile(
@@ -445,7 +461,11 @@ def parse_law(blocks: list[Block]) -> ParsedLaw:
         warnings.append("no article 1 or division heading found; whole text kept as preamble")
         body_start = len(items)
     trans_start = next(
-        (i for i in range(body_start, len(items)) if items[i].rows is None and TRANSITORIOS_RE.match(items[i].text)),
+        (
+            i
+            for i in range(body_start, len(items))
+            if items[i].rows is None and (TRANSITORIOS_RE.match(items[i].text) or is_decree_transitorios(items[i].text))
+        ),
         len(items),
     )
 
@@ -573,6 +593,13 @@ def parse_law(blocks: list[Block]) -> ParsedLaw:
         if REFORM_TRANSITORIOS_RE.match(text):
             in_reforms = True
             emit(f"## {escape_md(text)}")
+            continue
+        if not in_reforms and is_decree_transitorios(text):
+            # When it opens the section it is a heading, so the last article
+            # ends there; later titles of the same decree are bold. Neither
+            # counts as a block of transitorios: the decree's own
+            # "TRANSITORIOS" that follows keeps its ## heading.
+            emit(f"## {escape_md(text)}" if i - 1 == trans_start else f"**{escape_md(text)}**")
             continue
         if nxt is not None and PUBLISHED_RE.match(nxt.text) and len(text) > 15 and not PUBLISHED_RE.match(text):
             reform_decrees += 1
