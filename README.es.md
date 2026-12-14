@@ -34,7 +34,7 @@ la Federación* (DOF) es un commit fechado el día de su publicación. Así,
 qué hizo una reforma y `git blame` te dice qué reforma redactó cada párrafo.
 
 <!-- leyes:stats:start -->
-**36 leyes** · **13,370 artículos** · **816 decretos de reforma** catalogados · **375 versiones** en git, de 27 leyes con historia desde 1993 · datos al DOF 07-10-2026
+**36 leyes** · **13,394 artículos** · **819 decretos de reforma** catalogados · **379 versiones** en git, de 27 leyes con historia desde 1993 · datos al DOF 19-11-2026
 <!-- leyes:stats:end -->
 
 - **Para abogados:** ve exactamente qué cambió una reforma, liga a un artículo en
@@ -218,7 +218,7 @@ flowchart LR
 | [Código de Comercio](leyes/ccom.md) | CCom | 07-10-1889 | 18-02-2026 | 1,641 | [49](leyes/ccom.reformas.md) | 20 |
 | [Ley General de Sociedades Mercantiles](leyes/lgsm.md) | LGSM | 04-08-1934 | 26-12-2025 | 277 | [12](leyes/lgsm.reformas.md) | 10 |
 | [Ley General de Títulos y Operaciones de Crédito](leyes/lgtoc.md) | LGTOC | 27-08-1932 | 26-03-2024 | 463 | [21](leyes/lgtoc.reformas.md) | 8 |
-| [Ley de Inversión Extranjera](leyes/lie.md) | LIE | 27-12-1993 | 27-05-2024 | 42 | [8](leyes/lie.reformas.md) | 10 |
+| [Ley de Inversión Extranjera](leyes/lie.md) | LIE | 27-12-1993 | 19-11-2026 | 47 | [9](leyes/lie.reformas.md) | 11 |
 | [Ley Federal de Competencia Económica](leyes/lfce.md) | LFCE | 23-05-2014 | 14-11-2025 | 153 | [1](leyes/lfce.reformas.md) | 4 |
 | [Ley Federal de Protección al Consumidor](leyes/lfpc.md) | LFPC | 24-12-1992 | 23-12-2025 | 190 | [24](leyes/lfpc.reformas.md) | 27 |
 
@@ -227,7 +227,7 @@ flowchart LR
 | Ley | Abrev. | Publicación (DOF) | Última reforma (DOF) | Artículos | Decretos de reforma | Versiones en git |
 |---|---|---|---|---:|---:|---:|
 | [Ley Federal del Derecho de Autor](leyes/lfda.md) | LFDA | 24-12-1996 | 14-05-2026 | 259 | [6](leyes/lfda.reformas.md) | 10 |
-| [Ley Federal de Protección a la Propiedad Industrial](leyes/lfppi.md) | LFPPI | 01-07-2020 | 03-04-2026 | 421 | [2](leyes/lfppi.reformas.md) | 2 |
+| [Ley Federal de Protección a la Propiedad Industrial](leyes/lfppi.md) | LFPPI | 01-07-2020 | 13-11-2026 | 427 | [3](leyes/lfppi.reformas.md) | 3 |
 | [Ley Federal de Protección de Datos Personales en Posesión de los Particulares](leyes/lfpdppp.md) | LFPDPPP | 20-03-2025 | 14-11-2025 | 64 | [0](leyes/lfpdppp.reformas.md) | 2 |
 
 **Trabajo, civil, amparo y procedimiento**
@@ -247,8 +247,8 @@ flowchart LR
 | [Ley Federal de Procedimiento Administrativo](leyes/lfpa.md) | LFPA | 04-08-1994 | 14-11-2025 | 119 | [2](leyes/lfpa.reformas.md) | 5 |
 | [Ley General de Responsabilidades Administrativas](leyes/lgra.md) | LGRA | 18-07-2016 | 15-12-2025 | 235 | [4](leyes/lgra.reformas.md) | 9 |
 | [Código Fiscal de la Federación](leyes/cff.md) | CFF | 31-12-1981 | 09-04-2026 | 421 | [56](leyes/cff.reformas.md) | 27 |
-| [Ley del Impuesto sobre la Renta](leyes/lisr.md) | LISR | 11-12-2013 | 01-04-2024 | 236 | [2](leyes/lisr.reformas.md) | 7 |
-| [Código Penal Federal](leyes/cpf.md) | CPF | 14-08-1931 | 13-03-2026 | 556 | [128](leyes/cpf.reformas.md) | 36 |
+| [Ley del Impuesto sobre la Renta](leyes/lisr.md) | LISR | 11-12-2013 | 13-11-2026 | 242 | [2](leyes/lisr.reformas.md) | 8 |
+| [Código Penal Federal](leyes/cpf.md) | CPF | 14-08-1931 | 13-11-2026 | 563 | [129](leyes/cpf.reformas.md) | 37 |
 | [Código Nacional de Procedimientos Penales](leyes/cnpp.md) | CNPP | 05-03-2014 | 28-11-2025 | 490 | [8](leyes/cnpp.reformas.md) | 13 |
 <!-- leyes:table:end -->
 
@@ -272,12 +272,12 @@ vez años antes (la Ley Agraria capturada en 2006 no cambiaba desde 1993, así q
 su historia empieza ahí).
 
 <!-- history:start -->
-Resultado: **375 versiones** en git. 27 de 36 leyes tienen más de una versión; la más antigua es de 1993. Detalle por ley en [`data/historia/`](data/historia/).
+Resultado: **379 versiones** en git. 27 de 36 leyes tienen más de una versión; la más antigua es de 1993. Detalle por ley en [`data/historia/`](data/historia/).
 
 | Ley | Versiones | Desde |
 |---|---:|---|
 | [CPEUM](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/cpeum.md) · Constitución Política de los Estados Unidos Mexicanos | 44 | 2006-04-07 |
-| [CPF](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/cpf.md) · Código Penal Federal | 36 | 2006-06-30 |
+| [CPF](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/cpf.md) · Código Penal Federal | 37 | 2006-06-30 |
 | [LOAPF](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/loapf.md) · Ley Orgánica de la Administración Pública Federal | 30 | 2006-06-02 |
 | [CFF](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/cff.md) · Código Fiscal de la Federación | 27 | 2006-05-12 |
 | [LFPC](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfpc.md) · Ley Federal de Protección al Consumidor | 27 | 2006-06-06 |
@@ -288,21 +288,21 @@ Resultado: **375 versiones** en git. 27 de 36 leyes tienen más de una versión;
 | [CNPP](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/cnpp.md) · Código Nacional de Procedimientos Penales | 13 | 2014-03-05 |
 | [LAmp](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lamp.md) · Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos | 11 | 2013-04-02 |
 | [LAN](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lan.md) · Ley de Aguas Nacionales | 11 | 2004-04-29 |
+| [LIE](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lie.md) · Ley de Inversión Extranjera | 11 | 2006-07-18 |
 | [LAgra](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lagra.md) · Ley Agraria | 10 | 1993-07-09 |
 | [LFDA](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfda.md) · Ley Federal del Derecho de Autor | 10 | 2003-07-23 |
 | [LGSM](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lgsm.md) · Ley General de Sociedades Mercantiles | 10 | 2006-07-28 |
-| [LIE](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lie.md) · Ley de Inversión Extranjera | 10 | 2006-07-18 |
 | [LIH](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lih.md) · Ley de Ingresos sobre Hidrocarburos | 10 | 2014-08-11 |
 | [LGRA](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lgra.md) · Ley General de Responsabilidades Administrativas | 9 | 2016-07-18 |
 | [LGTOC](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lgtoc.md) · Ley General de Títulos y Operaciones de Crédito | 8 | 2006-07-18 |
-| [LISR](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lisr.md) · Ley del Impuesto sobre la Renta | 7 | 2013-12-11 |
+| [LISR](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lisr.md) · Ley del Impuesto sobre la Renta | 8 | 2013-12-11 |
 | [LFPA](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfpa.md) · Ley Federal de Procedimiento Administrativo | 5 | 2000-05-30 |
 | [CNPCF](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/cnpcf.md) · Código Nacional de Procedimientos Civiles y Familiares | 4 | 2023-06-07 |
 | [LFCE](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfce.md) · Ley Federal de Competencia Económica | 4 | 2014-05-23 |
 | [LMin](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lmin.md) · Ley de Minería | 4 | 2006-06-26 |
 | [LANSI](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lansi.md) · Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos | 3 | 2014-08-11 |
+| [LFPPI](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfppi.md) · Ley Federal de Protección a la Propiedad Industrial | 3 | 2020-07-01 |
 | [LFPDPPP](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfpdppp.md) · Ley Federal de Protección de Datos Personales en Posesión de los Particulares | 2 | 2025-03-20 |
-| [LFPPI](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfppi.md) · Ley Federal de Protección a la Propiedad Industrial | 2 | 2020-07-01 |
 <!-- history:end -->
 
 **Quién registra qué.** Todo commit que registra una versión de una ley lo
