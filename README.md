@@ -34,7 +34,7 @@ changed, `git diff` shows exactly what a reform did, and `git blame` tells you
 which reform wrote each paragraph.
 
 <!-- leyes:stats:start -->
-**36 laws** · **13,394 articles** · **819 reform decrees** catalogued · **379 versions** in git across 27 laws with history back to 1993 · data as of DOF 19-11-2026
+**36 laws** · **13,394 articles** · **819 reform decrees** catalogued · **380 versions** in git across 27 laws with history back to 1993 · data as of DOF 19-11-2026
 <!-- leyes:stats:end -->
 
 - **For lawyers:** see exactly what a reform changed, link to a single article,
@@ -244,7 +244,7 @@ flowchart LR
 | [Ley Federal de Procedimiento Administrativo](leyes/lfpa.md) | LFPA | 04-08-1994 | 14-11-2025 | 119 | [2](leyes/lfpa.reformas.md) | 5 |
 | [Ley General de Responsabilidades Administrativas](leyes/lgra.md) | LGRA | 18-07-2016 | 15-12-2025 | 235 | [4](leyes/lgra.reformas.md) | 9 |
 | [Código Fiscal de la Federación](leyes/cff.md) | CFF | 31-12-1981 | 09-04-2026 | 421 | [56](leyes/cff.reformas.md) | 27 |
-| [Ley del Impuesto sobre la Renta](leyes/lisr.md) | LISR | 11-12-2013 | 13-11-2026 | 242 | [2](leyes/lisr.reformas.md) | 8 |
+| [Ley del Impuesto sobre la Renta](leyes/lisr.md) | LISR | 11-12-2013 | 13-11-2026 | 242 | [2](leyes/lisr.reformas.md) | 9 |
 | [Código Penal Federal](leyes/cpf.md) | CPF | 14-08-1931 | 13-11-2026 | 563 | [129](leyes/cpf.reformas.md) | 37 |
 | [Código Nacional de Procedimientos Penales](leyes/cnpp.md) | CNPP | 05-03-2014 | 28-11-2025 | 490 | [8](leyes/cnpp.reformas.md) | 13 |
 <!-- leyes:table:end -->
@@ -268,7 +268,7 @@ them hold texts last reformed years earlier (the Ley Agraria captured in 2006
 had not changed since 1993, so its history starts there).
 
 <!-- history:start -->
-Result: **379 versions** in git. 27 of 36 laws have more than one version; the oldest dates from 1993. Per-law detail in [`data/historia/`](data/historia/).
+Result: **380 versions** in git. 27 of 36 laws have more than one version; the oldest dates from 1993. Per-law detail in [`data/historia/`](data/historia/).
 
 | Law | Versions | Since |
 |---|---:|---|
@@ -290,8 +290,8 @@ Result: **379 versions** in git. 27 of 36 laws have more than one version; the o
 | [LGSM](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lgsm.md) · Ley General de Sociedades Mercantiles | 10 | 2006-07-28 |
 | [LIH](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lih.md) · Ley de Ingresos sobre Hidrocarburos | 10 | 2014-08-11 |
 | [LGRA](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lgra.md) · Ley General de Responsabilidades Administrativas | 9 | 2016-07-18 |
+| [LISR](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lisr.md) · Ley del Impuesto sobre la Renta | 9 | 2013-12-11 |
 | [LGTOC](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lgtoc.md) · Ley General de Títulos y Operaciones de Crédito | 8 | 2006-07-18 |
-| [LISR](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lisr.md) · Ley del Impuesto sobre la Renta | 8 | 2013-12-11 |
 | [LFPA](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfpa.md) · Ley Federal de Procedimiento Administrativo | 5 | 2000-05-30 |
 | [CNPCF](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/cnpcf.md) · Código Nacional de Procedimientos Civiles y Familiares | 4 | 2023-06-07 |
 | [LFCE](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfce.md) · Ley Federal de Competencia Económica | 4 | 2014-05-23 |

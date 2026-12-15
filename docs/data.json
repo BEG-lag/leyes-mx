@@ -548,7 +548,7 @@
    "last_reform": "2026-11-13",
    "articles": 242,
    "decrees": 2,
-   "versions": 8,
+   "versions": 9,
    "history_since": "2013-12-11",
    "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lisr.md",
    "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lisr.reformas.md",
@@ -1153,7 +1153,7 @@
   "laws": 36,
   "articles": 13394,
   "decrees": 819,
-  "versions": 379,
+  "versions": 380,
   "laws_with_history": 27,
   "earliest_version": "1993-07-09"
  }
