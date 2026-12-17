@@ -10290,7 +10290,7 @@ h) Establecer coordinación con la Secretaría de Educación Pública para suger
 
 i) En general, realizar todas aquéllas que las leyes y reglamentos encomienden a la Secretaría del Trabajo y Previsión Social en esta materia.
 
-lV. En materia de registro de constancias de habilidades laborales:
+IV. En materia de registro de constancias de habilidades laborales:
 
 a) Establecer registros de constancias relativas a trabajadores capacitados o adiestrados, dentro de cada una de las ramas industriales o actividades; y
 
