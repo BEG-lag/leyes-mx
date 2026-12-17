@@ -337,6 +337,10 @@ imports of more laws can be merged the same way without rewriting anything.
   Códigos de Comercio type article 291 as `29l`, and the 2014 copy of the Ley
   Federal de Competencia Económica bundles articles of another law from the
   same decree. Every current text passes `leyes validate --strict`.
+- **One capture fix.** The Cámara's `.doc` writes fraction IV of article 539 of the
+  LFT as `lV.` (with a lowercase L). At the start of a paragraph the parser normalizes
+  fraction labels captured that way (`lV.` becomes `IV.`), and only when the result is
+  a valid Roman numeral. It is the only place where the text departs from the source.
 - **Formatting.** Bold and italics from Word are not preserved (editorial
   notes are rendered in italics on purpose); images, scanned annexes and
   formulas are not included; tables are kept as Markdown tables.

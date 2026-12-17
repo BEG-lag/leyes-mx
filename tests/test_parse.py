@@ -7,6 +7,7 @@ from leyes_mx.parse import (
     ARTICLE_RE,
     ArticleRef,
     escape_md,
+    fix_roman_label,
     is_note,
     match_division,
     parse_law,
@@ -301,3 +302,27 @@ def test_label_alone_and_lowercase_prose():
     assert "## Artículo 2.\n\nEl texto del artículo dos" in md
     assert [a.number for a in parsed.articles] == [1, 2, 3]
     assert "artículo 3. no es una etiqueta" in md
+
+
+@pytest.mark.parametrize(
+    ("raw", "fixed"),
+    [
+        ("lV. En materia de registro de constancias:", "IV. En materia de registro de constancias:"),
+        ("Xl.- Cuando se trate de partes de vehículos;", "XI.- Cuando se trate de partes de vehículos;"),
+        ("Vll) Lo demás", "VII) Lo demás"),
+        ("IV. Sin errata", "IV. Sin errata"),
+        ("la fracción lV. citada", "la fracción lV. citada"),  # only at the start
+        ("ll. no lleva romano en mayúscula", "ll. no lleva romano en mayúscula"),
+        ("lVl. no es romano válido", "lVl. no es romano válido"),
+        ("VIl. alias", "VII. alias"),
+        ("Lic. Pérez", "Lic. Pérez"),
+    ],
+)
+def test_fraction_label_with_lowercase_l(raw, fixed):
+    assert fix_roman_label(raw) == fixed
+
+
+def test_fraction_label_fixed_inside_an_article():
+    parsed = law(*HEADER, "Artículo 1.- Corresponden:", "I. Una;", "II. Dos;", "III. Tres;", "lV. Cuatro.")
+    assert "\nIV. Cuatro." in parsed.markdown_body
+    assert "lV." not in parsed.markdown_body

@@ -346,6 +346,11 @@ fusionar igual sin reescribir nada.
   de 2014 de la Ley Federal de Competencia Económica incluye artículos de otra
   ley del mismo decreto. Todos los textos vigentes pasan
   `leyes validate --strict`.
+- **Una corrección de captura.** El `.doc` de la Cámara escribe la fracción IV del
+  artículo 539 de la LFT como `lV.` (con L minúscula). El parser normaliza al inicio de
+  un párrafo las etiquetas de fracción capturadas así (`lV.` pasa a `IV.`) y sólo si el
+  resultado es un número romano válido. Es el único punto en que el texto se aparta de la
+  fuente.
 - **Formato.** No se conservan negritas ni cursivas de Word (las notas
   editoriales van en cursivas a propósito); no se incluyen imágenes, anexos
   escaneados ni fórmulas; las tablas se conservan como tablas de Markdown.

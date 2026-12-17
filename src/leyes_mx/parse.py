@@ -1,7 +1,9 @@
 """Turn the paragraphs of a consolidated law into structured Markdown.
 
 The input is the list of :class:`~leyes_mx.doc.Block` read from a LeyesBiblio
-``.doc``. The output keeps every word of the source and only adds structure:
+``.doc``. The output keeps every word of the source and only adds structure (the
+one exception is :func:`fix_roman_label`, for fraction labels typed with a
+lowercase "l"):
 
 * the divisions (Libro, Título, Capítulo, Sección) become headings whose
   level depends on which divisions the law actually uses;
@@ -236,6 +238,26 @@ def normalize_space(text: str) -> str:
     return re.sub(r"[ \t]+", " ", text).strip()
 
 
+# Fraction labels captured with a lowercase "l" instead of "I" in the source .doc
+# ("lV." for "IV." in art. 539 of the LFT). Only at the start of a paragraph, with at
+# least one uppercase numeral, followed by ".", "-" or ")", and only when the result
+# is a valid Roman numeral. This is the one place where the text departs from the
+# source; the README lists it under Limitations.
+_ROMAN_TYPO_RE = re.compile(r"^(?=[IVXLl]*l)(?=[IVXLl]*[IVX])(?P<label>[IVXLl]{1,7})(?=\s*(?:\.|[-–]|\)))")
+_ROMAN_RE = re.compile(r"^(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})$")
+
+
+def fix_roman_label(text: str) -> str:
+    """``lV. En materia...`` -> ``IV. En materia...``; anything else is returned as is."""
+    m = _ROMAN_TYPO_RE.match(text)
+    if not m:
+        return text
+    fixed = m.group("label").replace("l", "I")
+    if not fixed or not _ROMAN_RE.match(fixed):
+        return text
+    return fixed + text[m.end("label") :]
+
+
 def is_note(text: str) -> bool:
     """True for the Cámara's editorial notes, e.g. ``Párrafo reformado DOF 15-01-2026``."""
     if len(text) > 600 or "(sic" in text or not _NOTE_DATE.search(text):
@@ -342,7 +364,7 @@ def _flatten(blocks: list[Block]) -> list[_Item]:
                 items.append(_Item(rows=rows))
             continue
         text = block.text.replace("\r", "\n")
-        lines = [normalize_space(x) for x in text.split("\n")]
+        lines = [fix_roman_label(normalize_space(x)) for x in text.split("\n")]
         lines = [x for x in lines if x]
         if not lines:
             continue
