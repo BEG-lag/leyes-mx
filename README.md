@@ -654,7 +654,7 @@ imports of more laws can be merged the same way without rewriting anything.
   of this snapshot the index lists a reform of the Ley del Impuesto sobre la
   Renta of 13-11-2026 that the downloadable file does not include yet. The
   Monday full check (hash comparison) picks such changes up when they land.
-- **Source quirks in old versions.** 14 of the 375 versions in git show
+- **Source quirks in old versions.** 14 of the 375 versions recovered from the archive show
   article-numbering anomalies that come from the archived files: 13 old
   Códigos de Comercio type article 291 as `29l`, and the 2014 copy of the Ley
   Federal de Competencia Económica bundles articles of another law from the
