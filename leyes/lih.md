@@ -1111,7 +1111,7 @@ Los ingresos por sueldos, salarios y remuneraciones similares que obtengan resid
 
 *Párrafo reformado DOF 18-03-2025*
 
-ARTÍCULO SEGUNDO. Se establecen las siguientes disposiciones transitorias de la Ley de Ingresos sobre Hidrocarburos:
+## ARTÍCULO SEGUNDO. Se establecen las siguientes disposiciones transitorias de la Ley de Ingresos sobre Hidrocarburos:
 
 I. La presente Ley entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación, salvo lo dispuesto en el Título Tercero de la Ley de Ingresos sobre Hidrocarburos, y demás disposiciones relacionadas con dicho Título, que entrarán en vigor el 1 de enero de 2015.
 

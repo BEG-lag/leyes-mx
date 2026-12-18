@@ -157,9 +157,27 @@ DECREE_TRANSITORIOS_RE = re.compile(
 )
 
 
+# The same thing written as a sentence: "ARTÍCULO SEGUNDO. Se establecen las siguientes
+# disposiciones transitorias de la Ley de Ingresos sobre Hidrocarburos:" (decree of
+# 11-08-2014). An ordinal article of the decree, never a numbered article of the law.
+DECREE_TRANSITORIOS_SENTENCE_RE = re.compile(
+    r"^art[ií]culo\s+"
+    + _ORDINAL_WORD
+    + r"(?:\s+"
+    + _ORDINAL_WORD
+    + r")*\s*\.?\s*[-–]?\s*se\s+establecen\s+las\s+siguientes\s+disposiciones\s+transitorias\s+de(?:l|\s+la)\s+[^.;]*:$",
+    re.IGNORECASE,
+)
+
+
 def is_decree_transitorios(text: str) -> bool:
-    """True for an all-caps title such as ``DISPOSICIONES TRANSITORIAS DE LA LEY ...``."""
-    return len(text) < 200 and text == text.upper() and bool(DECREE_TRANSITORIOS_RE.match(text))
+    """True for a title such as ``DISPOSICIONES TRANSITORIAS DE LA LEY ...`` or for the
+    decree article that introduces them ("ARTÍCULO SEGUNDO. Se establecen las...")."""
+    if len(text) >= 200:
+        return False
+    if DECREE_TRANSITORIOS_SENTENCE_RE.match(text):
+        return True
+    return text == text.upper() and bool(DECREE_TRANSITORIOS_RE.match(text))
 
 
 REFORM_TRANSITORIOS_RE = re.compile(r"^art[ií]culos\s+transitorios\s+de\s+decretos\s+de\s+reforma", re.IGNORECASE)
