@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import logging
+import os
 import re
 import subprocess
 import sys
@@ -91,7 +92,9 @@ def cmd_update(args: argparse.Namespace) -> int:
     changed = 0
     for r in results:
         if r.status != "unchanged" or args.verbose:
-            print(f"{r.slug:10} {r.status:9} {r.last_reform or ''} {r.detail}")
+            # GitHub Actions shows "::warning::" lines on the summary of the run.
+            mark = "::warning::" if r.status in ("gone", "untracked") and os.environ.get("GITHUB_ACTIONS") else ""
+            print(f"{mark}{r.slug:10} {r.status:9} {r.last_reform or ''} {r.detail}")
         changed += r.status in ("updated", "new")
     errors = sum(r.status == "error" for r in results)
     print(f"{changed} changed, {errors} errors, {len(results)} checked")

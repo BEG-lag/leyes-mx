@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import logging
 import re
 from dataclasses import dataclass, field
 from datetime import date
@@ -11,6 +12,7 @@ import yaml
 
 from .sources import IndexEntry
 
+log = logging.getLogger(__name__)
 ROOT = Path(__file__).resolve().parents[2]
 CATALOG_PATH = ROOT / "catalog.yml"
 
@@ -47,7 +49,7 @@ class Law:
             stem = self.index.doc_url.rsplit("/", 1)[-1].removesuffix(".doc")
             if re.fullmatch(r"[A-Za-z]+", stem) and stem.upper() == self.entry.key.upper():
                 return stem
-        return self.entry.key.upper()
+        return self.entry.key.upper().replace("_", " ")
 
     @property
     def ref_url(self) -> str:
@@ -89,6 +91,18 @@ def resolve(entries: list[CatalogEntry], index: list[IndexEntry]) -> list[Law]:
             missing.append(entry.key)
             continue
         laws.append(Law(entry, found))
-    if missing:
+    # A law leaves the index when it is abrogated (and a budget, every year). That must
+    # not stop the update of the rest; many at once mean that the page changed.
+    if len(missing) > max(3, len(entries) // 20) or (missing and not laws):
         raise LookupError(f"not in LeyesBiblio index: {', '.join(missing)}")
+    if missing:
+        log.warning("not in LeyesBiblio index, kept as they are: %s", ", ".join(missing))
     return laws
+
+
+def compare_with_index(entries: list[CatalogEntry], index: list[IndexEntry]) -> tuple[list[str], list[str]]:
+    """Slugs that left the index, and keys of the index that the catalog does not have."""
+    in_index = {e.abbr.lower(): e for e in index if e.abbr}
+    in_catalog = {e.key.lower() for e in entries}
+    gone = [e.slug for e in entries if e.key.lower() not in in_index]
+    return gone, [key for key in in_index if key not in in_catalog]

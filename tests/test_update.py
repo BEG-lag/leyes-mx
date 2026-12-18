@@ -3,10 +3,13 @@
 import subprocess
 from pathlib import Path
 
+import pytest
+
 from leyes_mx.build import Workspace, update
+from leyes_mx.catalog import compare_with_index
 from leyes_mx.gitutil import BOT_EMAIL, BOT_NAME
 from leyes_mx.render import read_front_matter
-from leyes_mx.sources import INDEX_URL
+from leyes_mx.sources import INDEX_URL, parse_index
 
 FIXTURE = Path(__file__).parent / "fixtures" / "mini-ley.doc"
 BASE = "https://www.diputados.gob.mx/LeyesBiblio/"
@@ -91,3 +94,27 @@ def test_reform_of_a_tracked_law_cites_the_decree(tmp_path: Path):
     subject, _, body = git(tmp_path, "log", "-1", "--format=%s%n%n%b", "--", "leyes/lp.md").partition("\n\n")
     assert subject == "LP: reforma DOF 15-03-2024"
     assert "DECRETO por el que se reforma la Ley de Prueba. (DOF 15-03-2024)" in body
+
+
+def test_a_law_that_leaves_the_index_does_not_stop_the_rest(tmp_path: Path):
+    git(tmp_path, "init", "-q", "-b", "main")
+    (tmp_path / "catalog.yml").write_text(
+        "groups: {general: General}\nlaws:\n"
+        "  - {key: lp, slug: lp, group: general}\n"
+        "  - {key: pef_2027, slug: pef-2027, group: general}\n"
+    )
+    results = update(FakeClient("15/03/2024"), Workspace(tmp_path))
+    assert [(r.slug, r.status) for r in results] == [("pef-2027", "gone"), ("lp", "new")]
+
+
+def test_an_index_without_our_laws_is_an_error(tmp_path: Path):
+    (tmp_path / "catalog.yml").write_text(
+        "groups: {general: General}\nlaws:\n  - {key: otra, slug: otra, group: general}\n"
+    )
+    with pytest.raises(LookupError):
+        update(FakeClient("15/03/2024"), Workspace(tmp_path))
+
+
+def test_new_laws_of_the_index_are_reported():
+    index = parse_index(INDEX.format(last="15/03/2024"))
+    assert compare_with_index([], index) == ([], ["lp"])

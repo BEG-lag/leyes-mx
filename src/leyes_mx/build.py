@@ -9,7 +9,7 @@ from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 
-from .catalog import Law, load_catalog, resolve
+from .catalog import Law, compare_with_index, load_catalog, resolve
 from .doc import read_blocks
 from .gitutil import commit_as_bot, git, header_notes, reform_message
 from .net import PoliteClient
@@ -173,6 +173,11 @@ def update(
     state = load_index_dates(ws)
     before = dict(state)
     results: list[UpdateResult] = []
+    if not slugs:
+        _, entries = load_catalog(ws.root / "catalog.yml")
+        gone, untracked = compare_with_index(entries, fetch_index(client, ws, offline=True))
+        results += [UpdateResult(slug, "gone", detail="not in the index any more; last text kept") for slug in gone]
+        results += [UpdateResult(key, "untracked", detail="in the index, missing in catalog.yml") for key in untracked]
     pending: list[tuple[Law, Path, ParsedLaw, ReformHistory | None, date | None]] = []
     for law in laws:
         path = ws.law_path(law.slug)
