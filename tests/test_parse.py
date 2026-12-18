@@ -165,6 +165,32 @@ def test_transitorios_of_reform_decrees():
     assert parsed.article_count == 1
 
 
+def test_decree_article_that_introduces_transitorios_ends_the_body():
+    # LIH: "ARTÍCULO SEGUNDO" of the decree of 11-08-2014 comes right after the last
+    # article (64) and opens the transitorios with a sentence, not with a title.
+    parsed = law(
+        *HEADER,
+        "Artículo 1.- Pagará el impuesto que se cause.",
+        "ARTÍCULO SEGUNDO. Se establecen las siguientes disposiciones transitorias de la Ley de Ingresos "
+        "sobre Hidrocarburos:",
+        "I. La presente Ley entrará en vigor al día siguiente de su publicación.",
+        "Transitorios",
+        "Primero. El presente Decreto entrará en vigor al día siguiente.",
+    )
+    md = parsed.markdown_body
+    article = md.split("## Artículo 1.\n", 1)[1].split("\n## ", 1)[0]
+    assert article.strip() == "Pagará el impuesto que se cause."
+    assert "\n## ARTÍCULO SEGUNDO. Se establecen las siguientes disposiciones transitorias" in md
+    assert parsed.article_count == 1
+    # A numbered article of the law that talks about transitorios is still an article.
+    same = law(
+        *HEADER,
+        "Artículo 1.- Uno.",
+        "Artículo 2.- Se establecen las siguientes disposiciones transitorias de la Ley de Prueba:",
+    )
+    assert same.article_count == 2
+
+
 def test_untitled_decree_articles_end_the_body():
     # LISR: articles Octavo to Décimo of the decree of 11-12-2013 come right
     # after the last article (215), with no "TRANSITORIOS" heading of their own.
