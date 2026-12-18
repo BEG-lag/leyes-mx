@@ -690,7 +690,7 @@ src/leyes_mx/           doc.py, parse.py, sources.py, wayback.py, history.py, cl
 tests/                  pytest suite (parser, sources, git history)
 docs/                   static index page (GitHub Pages ready)
 CHANGES.md              recent reforms across all tracked laws
-catalog.yml             the curated list of laws
+catalog.yml             the list of laws, by subject
 ```
 
 ## Politeness

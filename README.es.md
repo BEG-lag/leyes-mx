@@ -699,7 +699,7 @@ src/leyes_mx/           doc.py, parse.py, sources.py, wayback.py, history.py, cl
 tests/                  pruebas con pytest (parser, fuentes, historia en git)
 docs/                   página estática de índice (lista para GitHub Pages)
 CHANGES.md              reformas recientes de todas las leyes
-catalog.yml             la lista curada de leyes
+catalog.yml             la lista de leyes, por materia
 ```
 
 ## Cortesía con los servidores
