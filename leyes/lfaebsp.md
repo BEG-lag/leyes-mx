@@ -497,9 +497,7 @@ Los frutos y productos de los Bienes, activos o empresas serán enajenados por e
 
 *Artículo derogado DOF 23-02-2005*
 
-## TÍTULO · CUARTO
-
-De los Procedimientos de Enajenación
+## TÍTULO CUARTO · De los Procedimientos de Enajenación
 
 ### CAPÍTULO I · Generalidades
 
@@ -1525,7 +1523,7 @@ De los recursos obtenidos de la venta de Bienes, activos o empresas, el Institut
 
 *Artículo adicionado DOF 09-08-2019*
 
-ARTÍCULO SEGUNDO. ..........
+## ARTÍCULO SEGUNDO. ..........
 
 ## Transitorios
 

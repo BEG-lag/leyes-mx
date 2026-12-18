@@ -749,7 +749,7 @@ La Procuraduría General de la República realizará las acciones administrativa
 
 **CUARTO.** Se derogan todas aquellas disposiciones contrarias al objeto de esta Ley.
 
-**Artículo Segundo.-** ……….
+**Artículo Segundo.- ……….**
 
 **TRANSITORIO**
 

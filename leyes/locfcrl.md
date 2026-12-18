@@ -295,9 +295,7 @@ VII. Definir las políticas de instrumentación de los sistemas de control que f
 
 VIII. Todas las que se deriven de la Ley Federal del Trabajo, de esta Ley, del estatuto orgánico del Centro y demás disposiciones legales aplicables.
 
-## Título · Cuarto
-
-De la Vigilancia, Control y Evaluación del Centro
+## Título Cuarto · De la Vigilancia, Control y Evaluación del Centro
 
 ##### Artículo 23.
 

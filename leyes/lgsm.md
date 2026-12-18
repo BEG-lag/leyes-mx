@@ -1241,9 +1241,7 @@ II.- Que, en su caso, los actores no hayan aprobado la resolución tomada por la
 
 Los bienes que se obtengan como resultado de la reclamación serán percibidos por la sociedad.
 
-### SECCION · CUARTA
-
-De la vigilancia de la sociedad
+### SECCION CUARTA · De la vigilancia de la sociedad
 
 #### Artículo 164.
 

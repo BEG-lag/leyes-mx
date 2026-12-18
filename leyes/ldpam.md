@@ -293,9 +293,7 @@ IV. Atender sus necesidades psicoemocionales cuando el adulto mayor se encuentre
 
 *Fracción adicionada DOF 24-01-2020*
 
-## TÍTULO · CUARTO
-
-DE LA POLÍTICA PÚBLICA NACIONAL DE LAS PERSONAS ADULTAS MAYORES
+## TÍTULO CUARTO · DE LA POLÍTICA PÚBLICA NACIONAL DE LAS PERSONAS ADULTAS MAYORES
 
 ### CAPÍTULO I · DE LOS OBJETIVOS
 

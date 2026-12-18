@@ -1947,9 +1947,7 @@ Quedan incluidos en el supuesto anterior, además de las partes, sus representan
 
 *Artículo reformado DOF 03-04-2026*
 
-## TÍTULO · CUARTO
-
-De las Marcas, Avisos y Nombres Comerciales
+## TÍTULO CUARTO · De las Marcas, Avisos y Nombres Comerciales
 
 ### Capítulo I · De las Marcas
 

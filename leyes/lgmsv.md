@@ -1071,9 +1071,7 @@ Las autoridades competentes, en coordinación con la Secretaría de Infraestruct
 
 Las autoridades federales y de las entidades federativas, en el ámbito de sus competencias, deberán verificar la seguridad de los vehículos nuevos y en circulación, de acuerdo con las disposiciones normativas vigentes y aplicables.
 
-#### Sección · Cuarta
-
-De los Instrumentos en materia de Movilidad y Seguridad Vial en la Gestión de la Demanda
+#### Sección Cuarta · De los Instrumentos en materia de Movilidad y Seguridad Vial en la Gestión de la Demanda
 
 ##### Artículo 55.
 

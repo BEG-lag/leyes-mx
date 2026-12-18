@@ -1119,9 +1119,7 @@ De igual forma, deberán rendir a la CONADE un informe anual sobre las actividad
 
 La CONADE presentará a las Cámaras de Diputados y de Senadores del Congreso de la Unión un informe semestral de los resultados alcanzados en la materia.
 
-#### Sección · Cuarta
-
-Del Comité Olímpico Mexicano
+#### Sección Cuarta · Del Comité Olímpico Mexicano
 
 ##### Artículo 67.
 
@@ -1279,9 +1277,7 @@ VIII. En todo lo no previsto en esta Ley y su Reglamento para la substanciación
 
 *Fracción reformada DOF 14-11-2025*
 
-## Título · Cuarto
-
-Del Deporte Profesional
+## Título Cuarto · Del Deporte Profesional
 
 ##### Artículo 84.
 

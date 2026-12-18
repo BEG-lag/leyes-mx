@@ -821,9 +821,7 @@ La Secretaría elaborará reportes de información específicos, mismos que tend
 
 Para mantener actualizado el Registro Público Único, las Entidades Federativas deberán enviar trimestralmente a la Secretaría, dentro del plazo de 30 días naturales posteriores al término de los meses de marzo, junio, septiembre y diciembre, la información correspondiente a cada Financiamiento y Obligación de la Entidad Federativa y de cada uno de sus Entes Públicos.
 
-## TÍTULO · CUARTO
-
-De la Información y Rendición de Cuentas
+## TÍTULO CUARTO · De la Información y Rendición de Cuentas
 
 ### CAPÍTULO ÚNICO
 
@@ -871,11 +869,11 @@ Los funcionarios de las Entidades Federativas y los Municipios informarán a la 
 
 Las sanciones e indemnizaciones a que se refiere esta Ley se impondrán y exigirán con independencia de las responsabilidades de carácter político, penal, administrativo o civil que, en su caso, lleguen a determinarse por las autoridades competentes.
 
-ARTÍCULO SEGUNDO.- …
+## ARTÍCULO SEGUNDO.- …
 
-ARTÍCULO TERCERO.- …
+**ARTÍCULO TERCERO.- …**
 
-ARTÍCULO CUARTO.- …
+**ARTÍCULO CUARTO.- …**
 
 ## TRANSITORIOS
 

@@ -287,9 +287,7 @@ La solicitud que provenga de las ciudadanas y los ciudadanos se presentará ante
 
 *Artículo reformado DOF 19-05-2021*
 
-### SECCIÓN · CUARTA
-
-DE LOS REQUISITOS
+### SECCIÓN CUARTA · DE LOS REQUISITOS
 
 #### Artículo 21.
 
@@ -569,9 +567,7 @@ Ninguna otra persona física o moral, sea a título propio o por cuenta de terce
 
 Durante los tres días naturales anteriores a la jornada de consulta y hasta el cierre oficial de las casillas que se encuentren en las zonas de husos horarios más occidentales del territorio nacional, queda prohibida la publicación o difusión de encuestas, total o parcial, que tenga por objeto dar a conocer las preferencias de los ciudadanos o cualquier otro acto de difusión.
 
-### SECCIÓN · CUARTA
-
-DE LOS ACTOS PREVIOS A LA JORNADA DE CONSULTA POPULAR
+### SECCIÓN CUARTA · DE LOS ACTOS PREVIOS A LA JORNADA DE CONSULTA POPULAR
 
 #### Artículo 43.
 

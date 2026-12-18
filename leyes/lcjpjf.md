@@ -193,9 +193,7 @@ X. Capacidad para aplicar el método de juzgar con perspectiva de género, así 
 
 XI. La observancia irrestricta de la prohibición de ejercer cualquier tipo de violencia institucional en el Poder Judicial de la Federación.
 
-### CAPÍTULO · CUARTO
-
-CATEGORÍAS DE LA CARRERA JUDICIAL
+### CAPÍTULO CUARTO · CATEGORÍAS DE LA CARRERA JUDICIAL
 
 ##### Artículo 11.
 
@@ -487,9 +485,7 @@ Los resultados observarán el principio de publicidad para la satisfacción del 
 
 El Órgano podrá remitir al Comité de Evaluación del Poder Judicial de la Federación los resultados de la evaluación de desempeño de las personas de Carrera Judicial que se postulen a un cargo de elección judicial. El Órgano definirá los términos y procedimientos para el desahogo de esta atribución mediante acuerdo general.
 
-#### SECCIÓN · CUARTA
-
-PERMANENCIA
+#### SECCIÓN CUARTA · PERMANENCIA
 
 ##### Artículo 36.
 
@@ -611,9 +607,7 @@ Instancias
 
 Serán en lo conducente, instancias competentes para aplicar las disposiciones previstas en esta Ley, el Pleno de la Suprema Corte, el Órgano, el Pleno del Tribunal Electoral y el Pleno del Tribunal de Disciplina Judicial, en sus respectivos ámbitos de competencia, así como la Escuela Judicial y las correspondientes comisiones, secretarías ejecutivas, unidades administrativas y direcciones generales de dichas instancias, según corresponda, en los términos que establezca esta Ley y los acuerdos generales aplicables.
 
-### CAPÍTULO · DÉCIMO
-
-REGISTRO ÚNICO DE PERSONAS SERVIDORAS PÚBLICAS DE LA CARRERA JUDICIAL
+### CAPÍTULO DÉCIMO · REGISTRO ÚNICO DE PERSONAS SERVIDORAS PÚBLICAS DE LA CARRERA JUDICIAL
 
 ##### Artículo 45.
 
@@ -643,9 +637,7 @@ El Poder Judicial de la Federación, para efectos del Registro, podrá recabar i
 
 La información contenida en el Registro deberá ser resguardada por el Poder Judicial de la Federación conforme a las leyes y disposiciones administrativas de la materia.
 
-### CAPÍTULO · DÉCIMO PRIMERO
-
-RECONOCIMIENTOS
+### CAPÍTULO DÉCIMO PRIMERO · RECONOCIMIENTOS
 
 ##### Artículo 49.
 
@@ -653,9 +645,7 @@ Reconocimientos
 
 El Órgano establecerá, de acuerdo con su presupuesto y mediante disposiciones generales, un sistema de reconocimientos para aquellas personas comprendidas en las categorías señaladas en el artículo 11 de esta Ley. Dicho sistema tomará en cuenta el desempeño en el ejercicio de su función, los cursos realizados dentro de la Escuela Judicial, la antigüedad, grado académico, y los demás que mediante acuerdos generales estime necesarios el propio Órgano.
 
-### CAPÍTULO · DÉCIMO SEGUNDO
-
-SUSTITUCIONES Y LICENCIAS
+### CAPÍTULO DÉCIMO SEGUNDO · SUSTITUCIONES Y LICENCIAS
 
 ##### Artículo 50.
 
@@ -763,9 +753,7 @@ En adición a las responsabilidades administrativas que pudieran surgir, el incu
 
 Para efectos de lo anterior, dentro de los treinta días siguientes a cada período de refrendo, las y los Titulares recibirán un aviso con los nombres de las personas adscritas a los órganos jurisdiccionales a su cargo que hayan incurrido en dicha omisión.
 
-## TÍTULO · CUARTO
-
-HOSTIGAMIENTO Y ACOSO SEXUAL
+## TÍTULO CUARTO · HOSTIGAMIENTO Y ACOSO SEXUAL
 
 ### CAPÍTULO ÚNICO · PREVENCIÓN, SANCIÓN Y PROHIBICIÓN DEL HOSTIGAMIENTO Y ACOSO SEXUAL
 

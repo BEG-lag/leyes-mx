@@ -1823,9 +1823,7 @@ Los procedimientos de inspección, suspensión y clausura a que se refiere este 
 
 *Artículo reformado DOF 03-01-1990, 27-12-1991, 15-07-1993, 03-08-2011*
 
-## TITULO · CUARTO
-
-De las Facultades de las Autoridades
+## TITULO CUARTO · De las Facultades de las Autoridades
 
 ### CAPITULO I · Disposiciones generales
 

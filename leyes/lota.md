@@ -201,9 +201,7 @@ El retiro de los magistrados se producirá al cumplir setenta y cinco años de e
 
 Los emolumentos de los magistrados no podrán ser reducidos durante el ejercicio de su cargo.
 
-## CAPITULO · CUARTO
-
-De la Designación de los Magistrados
+## CAPITULO CUARTO · De la Designación de los Magistrados
 
 ### Artículo 15.
 

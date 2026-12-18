@@ -883,7 +883,7 @@ Corresponderá a la Secretaría de la Función Pública el ejercicio de las atri
 
 Las relaciones de trabajo del Consejo y su personal se regirán por la Ley Federal del Trabajo, reglamentaria del Apartado A del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.
 
-## Título · Cuarto
+## Título Cuarto
 
 ### Capítulo I · Responsabilidades y Sanciones
 

@@ -479,9 +479,7 @@ XIII. Las demás que proponga el Pleno de la Comisión Intersecretarial del Sist
 
 La Secretaría Ejecutiva de la Comisión Intersecretarial del Sistema de Protección podrá convocar a reuniones extraordinarias para la atención de asuntos específicos a solicitud de los pueblos y comunidades indígenas y afromexicanas o cuando la mitad más uno de las instituciones que la integran así lo soliciten.
 
-## TÍTULO · CUARTO
-
-DEL REGISTRO NACIONAL DEL PATRIMONIO CULTURAL DE LOS PUEBLOS Y COMUNIDADES INDÍGENAS Y AFROMEXICANAS
+## TÍTULO CUARTO · DEL REGISTRO NACIONAL DEL PATRIMONIO CULTURAL DE LOS PUEBLOS Y COMUNIDADES INDÍGENAS Y AFROMEXICANAS
 
 ### Capítulo Único · Del Registro
 

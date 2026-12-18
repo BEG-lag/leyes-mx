@@ -269,9 +269,7 @@ III. Los actos que se realicen en locales cerrados o en aquellos en que el públ
 
 Quien abra un templo o local destinando al culto público deberá dar aviso a la Secretaría de Gobernación en un plazo no mayor a treinta días hábiles a partir de la fecha de apertura. La observancia de esta norma, no exime de la obligación de cumplir con las disposiciones aplicables en otras materias.
 
-## TITULO · CUARTO
-
-DE LAS AUTORIDADES
+## TITULO CUARTO · DE LAS AUTORIDADES
 
 #### ARTICULO 25.
 

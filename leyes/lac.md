@@ -845,9 +845,7 @@ Las permisionarias extranjeras que presten servicios aéreos a terceros tienen p
 
 *Artículo reformado DOF 26-01-2015, 03-05-2023*
 
-### Sección · Cuarta
-
-De las operaciones de aeronaves para uso particular
+### Sección Cuarta · De las operaciones de aeronaves para uso particular
 
 *Denominación de la Sección reformada DOF 03-05-2023*
 

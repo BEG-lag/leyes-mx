@@ -475,9 +475,7 @@ Los acervos cinematográficos y audiovisuales de las personas y comunidades que 
 
 La Secretaría de Cultura, a través del subsector cinematográfico, podrá promover políticas públicas diseñadas para impulsar la conformación y preservación de materiales y archivos cinematográficos y audiovisuales, para hacer posible el rescate, organización, investigación, catalogación, difusión, preservación, restauración, exhibición y acceso a los acervos del patrimonio cultural mexicano, en apego a los principios de la presente Ley.
 
-## TÍTULO · CUARTO
-
-De las Facultades de las Autoridades Competentes
+## TÍTULO CUARTO · De las Facultades de las Autoridades Competentes
 
 ### Capítulo I · Disposiciones Generales
 

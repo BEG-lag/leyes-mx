@@ -557,9 +557,7 @@ Los servidores públicos de la Agencia podrán contar con un seguro de responsab
 
 Para tal fin, la Agencia creará anualmente las provisiones presupuestarias correspondientes en su presupuesto de gasto de operación.
 
-## TÍTULO · CUARTO
-
-Ingresos y Presupuesto
+## TÍTULO CUARTO · Ingresos y Presupuesto
 
 ### Capítulo Único
 

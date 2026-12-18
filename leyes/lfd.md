@@ -638,9 +638,7 @@ Los Poderes Legislativo y Judicial, así como las dependencias y entidades de la
 
 *Artículo reformado DOF 18-12-1992, 03-12-1993, 15-12-1995, 31-12-1999, 30-12-2002*
 
-#### Sección · Cuarta
-
-Servicios de Cinematografía Televisión y Radio
+#### Sección Cuarta · Servicios de Cinematografía Televisión y Radio
 
 *Denominación de la Sección reformada DOF 26-12-1990, 30-12-1996*
 
@@ -3290,9 +3288,7 @@ Por los servicios de análisis de laboratorios derivados del cumplimiento de las
 
 *Artículo reformado DOF 01-01-2002, 01-12-2004*
 
-#### Sección · Cuarta
-
-Registro Federal de Vehículos
+#### Sección Cuarta · Registro Federal de Vehículos
 
 ##### Artículo 53.
 
@@ -3945,9 +3941,7 @@ XIII.- (Se deroga).
 
 *Artículo reformado DOF 26-12-1990. Derogado DOF 20-12-1991*
 
-#### Sección · Cuarta
-
-Normas Oficiales y Control de Calidad
+#### Sección Cuarta · Normas Oficiales y Control de Calidad
 
 ##### Artículo 73-A.
 
@@ -4509,9 +4503,7 @@ no certificada \$598.14
 
 *Artículo derogado DOF 03-12-1993. Adicionado DOF 15-12-1995*
 
-#### SECCIÓN · CUARTA
-
-Sanidad Acuícola
+#### SECCIÓN CUARTA · Sanidad Acuícola
 
 *Sección adicionada DOF 26-12-1990. Derogada DOF 31-12-1999. Adicionada con denominación reformada DOF 27-11-2009*
 
@@ -5209,9 +5201,7 @@ DOF 18-11-2015
 
 *Artículo adicionado DOF 28-12-1989. Reformado DOF 29-12-1997, 31-12-1999. Derogado DOF 18-11-2015*
 
-#### Sección · Cuarta
-
-Servicio de Correos
+#### Sección Cuarta · Servicio de Correos
 
 ##### Artículo 142.
 
@@ -7101,9 +7091,7 @@ Por el registro del título de técnico o profesional técnico expedido por inst
 
 *Artículo adicionado DOF 01-01-2002. Derogado DOF 18-11-2010*
 
-#### Sección · Cuarta
-
-Servicios de Educación
+#### Sección Cuarta · Servicios de Educación
 
 ##### Artículo 186.
 
@@ -7909,9 +7897,7 @@ residuales \$10,962.96
 
 *Artículo reformado DOF 18-12-1992, 30-12-1996. Derogado DOF 29-12-1997*
 
-#### Sección · Cuarta
-
-De las Areas Naturales Protegidas
+#### Sección Cuarta · De las Areas Naturales Protegidas
 
 *Sección reubicada con denominación reformada DOF 15-12-1995*
 
@@ -8649,9 +8635,7 @@ la cuota de \$6,599.47
 
 *Artículo adicionado DOF 24-12-2007*
 
-#### Sección · Décima
-
-De la Inspección y Vigilancia
+#### Sección Décima · De la Inspección y Vigilancia
 
 *Sección adicionada DOF 29-12-1997. Reubicada con denominación reformada DOF 31-12-1999*
 
@@ -9043,9 +9027,7 @@ c).- De riesgo bajo sanitario \$1,636.34
 
 *Artículo adicionado DOF 28-12-1994. Reformado DOF 15-12-1995. Derogado DOF 30-12-1996*
 
-#### Sección · Cuarta
-
-Otros Servicios
+#### Sección Cuarta · Otros Servicios
 
 ##### Artículo 195-E.
 

@@ -851,9 +851,7 @@ Cuando el país importador requiera que la empresa exportadora cuente con la aut
 
 En el caso de la exportación de productos para uso o consumo animal, la Secretaría a solicitud de los interesados, expedirá los certificados de libre venta, de origen y de registro vigente de empresas y productos.
 
-## TÍTULO · CUARTO
-
-DE LAS CAMPAÑAS, CUARENTENAS Y MOVILIZACIÓN
+## TÍTULO CUARTO · DE LAS CAMPAÑAS, CUARENTENAS Y MOVILIZACIÓN
 
 ### Capítulo I · De las Campañas Zoosanitarias
 
@@ -1613,9 +1611,7 @@ VIII. Coadyuvar en el servicio de vigilancia e investigación epidemiológica en
 
 IX. Cumplir con las demás obligaciones a su cargo, reguladas en esta Ley y en las disposiciones que de ella deriven.
 
-## TÍTULO · DÉCIMO
-
-DE LOS INCENTIVOS, CONTRASEÑAS, SISTEMA DE VIGILANCIA DE SANIDAD ANIMAL, DE LA VIGILANCIA EPIDEMIOLÓGICA Y ANÁLISIS DE RIESGO
+## TÍTULO DÉCIMO · DE LOS INCENTIVOS, CONTRASEÑAS, SISTEMA DE VIGILANCIA DE SANIDAD ANIMAL, DE LA VIGILANCIA EPIDEMIOLÓGICA Y ANÁLISIS DE RIESGO
 
 ### Capítulo I · De los Incentivos
 
@@ -1703,9 +1699,7 @@ La Secretaría, mediante disposiciones de salud animal o de buenas prácticas pe
 
 El análisis de riesgo deberá ser presentado con la documentación del proceso o fuentes de información utilizadas.
 
-## TÍTULO · DÉCIMO PRIMERO
-
-DE LA DENUNCIA CIUDADANA, RECURSO DE REVISIÓN, INFRACCIONES Y DELITOS
+## TÍTULO DÉCIMO PRIMERO · DE LA DENUNCIA CIUDADANA, RECURSO DE REVISIÓN, INFRACCIONES Y DELITOS
 
 ### Capítulo I · De la Denuncia Ciudadana
 

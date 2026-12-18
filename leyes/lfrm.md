@@ -179,9 +179,7 @@ Si durante el plazo señalado en el párrafo anterior, las personas peticionaria
 
 La persona titular de la Secretaría Ejecutiva del Instituto informará sobre las solicitudes presentadas y que no hayan reunido los requisitos necesarios para el inicio de su trámite, las cuales serán archivadas como asuntos total y definitivamente concluidos.
 
-### SECCIÓN · CUARTA
-
-DE LA CONVOCATORIA
+### SECCIÓN CUARTA · DE LA CONVOCATORIA
 
 #### Artículo 19.
 
@@ -327,9 +325,7 @@ El Instituto deberá organizar al menos dos foros de discusión en medios electr
 
 Las ciudadanas y los ciudadanos podrán dar a conocer su posicionamiento sobre la revocación de mandato por todos los medios a su alcance, de forma individual o colectiva, salvo las restricciones establecidas en el párrafo cuarto del artículo 33 de la presente Ley.
 
-### SECCIÓN · CUARTA
-
-DE LOS ACTOS PREVIOS A LA JORNADA DE REVOCACIÓN DE MANDATO
+### SECCIÓN CUARTA · DE LOS ACTOS PREVIOS A LA JORNADA DE REVOCACIÓN DE MANDATO
 
 #### Artículo 36.
 

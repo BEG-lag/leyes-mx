@@ -399,9 +399,7 @@ XXVI. Atender las consultas que realicen los municipios sobre la apropiada congr
 
 XXVII. Las demás que les señalen esta Ley y otras disposiciones jurídicas federales y locales.
 
-### Capítulo · Cuarto
-
-Atribuciones de los Municipios
+### Capítulo Cuarto · Atribuciones de los Municipios
 
 #### Artículo 11.
 
@@ -595,9 +593,7 @@ XIV. Las demás que sean necesarias para el cumplimiento de su objeto.
 
 En todo momento será responsabilidad de la Secretaría y de los gobiernos de las entidades federativas proveer de información oportuna y veraz a los consejos para el ejercicio de sus funciones. Todas las opiniones y recomendaciones de los consejos estatales serán públicas y deberán estar disponibles en medios de comunicación electrónica.
 
-## TÍTULO · CUARTO
-
-SISTEMA DE PLANEACIÓN DEL ORDENAMIENTO TERRITORIAL, DESARROLLO URBANO Y METROPOLITANO
+## TÍTULO CUARTO · SISTEMA DE PLANEACIÓN DEL ORDENAMIENTO TERRITORIAL, DESARROLLO URBANO Y METROPOLITANO
 
 ### Capítulo Primero · Sistema General de Planeación Territorial
 
@@ -697,9 +693,7 @@ La Secretaría promoverá la participación social en la elaboración, actualiza
 
 La Secretaría, anualmente, presentará al Consejo Nacional un informe de ejecución y seguimiento del Programa Nacional de Ordenamiento Territorial y Desarrollo Urbano.
 
-### Capítulo · Cuarto
-
-Programas Estatales de Ordenamiento Territorial y Desarrollo Urbano
+### Capítulo Cuarto · Programas Estatales de Ordenamiento Territorial y Desarrollo Urbano
 
 #### Artículo 28.
 
@@ -1369,9 +1363,7 @@ III. Ninguna persona podrá resultar beneficiada por la regularización con más
 
 La Federación, las entidades federativas, los municipios y las Demarcaciones Territoriales, instrumentarán coordinadamente programas de desarrollo social, para que las y los titulares de derechos ejidales o comunales cuyas tierras sean incorporadas al Desarrollo Urbano y la vivienda, se integren a las actividades económicas y sociales urbanas, promoviendo su capacitación para la producción y comercialización de bienes y servicios y apoyando la constitución y operación de empresas en las que participen los ejidatarios y comuneros.
 
-### Capítulo · Cuarto
-
-Del Derecho de Preferencia
+### Capítulo Cuarto · Del Derecho de Preferencia
 
 #### Artículo 84.
 
@@ -1411,9 +1403,7 @@ IV. Sólo podrán enajenarse los predios resultantes una vez que hayan sido cons
 
 V. La distribución de cargas y beneficios económicos entre los participantes se realizará con base en un estudio de factibilidad financiera, que formulará el promovente del reagrupamiento de predios.
 
-## TÍTULO · DÉCIMO
-
-INSTRUMENTOS PARA EL FINANCIAMIENTO DEL DESARROLLO URBANO
+## TÍTULO DÉCIMO · INSTRUMENTOS PARA EL FINANCIAMIENTO DEL DESARROLLO URBANO
 
 ### Capítulo Primero · Disposición General
 
@@ -1449,9 +1439,7 @@ III. Dar un seguimiento, evaluación y retroalimentación efectivos a estos prog
 
 Estos programas que serán formulados por la Secretaría, en coordinación con otras dependencias y entidades de la Administración Pública Federal, así como con las autoridades de las entidades federativas y de los municipios correspondientes al territorio determinado, serán la guía para la concentración de acciones e inversiones intersectoriales de los tres órdenes de gobierno.
 
-## TÍTULO · DÉCIMO PRIMERO
-
-INSTRUMENTOS DE PARTICIPACIÓN DEMOCRÁTICA Y TRANSPARENCIA
+## TÍTULO DÉCIMO PRIMERO · INSTRUMENTOS DE PARTICIPACIÓN DEMOCRÁTICA Y TRANSPARENCIA
 
 ### Capítulo Primero · De la Participación Ciudadana y Social
 
@@ -1509,9 +1497,7 @@ La Secretaría establecerá los lineamientos para la certificación de especiali
 
 Se impulsarán programas y apoyos para la mejora regulatoria en la administración y gestión del Desarrollo Urbano que propicien la uniformidad en trámites, permisos y autorizaciones en la materia, para disminuir sus costos, tiempos e incrementar la transparencia. Igualmente fomentará la adopción de tecnologías de la información y comunicación en los procesos administrativos que se relacionen con la gestión y administración territorial y los servicios urbanos.
 
-### Capítulo · Cuarto
-
-Sistema de Información Territorial y Urbano
+### Capítulo Cuarto · Sistema de Información Territorial y Urbano
 
 #### Artículo 97.
 
@@ -1557,9 +1543,7 @@ VIII. Garantizar la interoperabilidad y la consulta pública remota de los siste
 
 Las entidades federativas establecerán las regulaciones específicas a que se sujetará la creación y operación de observatorios urbanos y para el ordenamiento territorial con base en esta Ley.
 
-## TÍTULO · DÉCIMO SEGUNDO
-
-INSTRUMENTOS DE FOMENTO
+## TÍTULO DÉCIMO SEGUNDO · INSTRUMENTOS DE FOMENTO
 
 ### Capítulo Único · Del Fomento al Desarrollo Urbano
 
@@ -1605,9 +1589,7 @@ Asimismo, las secretarías de Hacienda y Crédito Público y de Desarrollo Agrar
 
 La planeación de las obras públicas y de los servicios relacionados con las mismas deberá ajustarse a lo dispuesto en el presente ordenamiento, así como a los planes y programas de ordenamiento territorial, de Desarrollo Urbano y Desarrollo Metropolitano.
 
-## TÍTULO · DÉCIMO TERCERO
-
-DE LA DENUNCIA CIUDADANA Y LAS SANCIONES
+## TÍTULO DÉCIMO TERCERO · DE LA DENUNCIA CIUDADANA Y LAS SANCIONES
 
 ### Capítulo Primero · De la Denuncia Ciudadana
 
@@ -1707,7 +1689,7 @@ Quienes propicien o permitan la ocupación irregular de áreas y predios en los 
 
 Las autoridades de los tres órdenes de gobierno tendrán la obligación de resguardar los expedientes de las autorizaciones y procedimientos administrativos donde intervengan en materia del Desarrollo Urbano, así como proporcionar la información correspondiente a cualquier solicitante, con las reglas y salvaguardas de la legislación de transparencia y acceso a la información pública gubernamental.
 
-ARTÍCULO SEGUNDO.- ………
+## ARTÍCULO SEGUNDO.- ………
 
 ## TRANSITORIOS
 

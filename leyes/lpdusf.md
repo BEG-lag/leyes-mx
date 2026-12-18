@@ -665,9 +665,7 @@ VI. Cualquier otro ingreso respecto del cual la Comisión Nacional resulte benef
 
 La Comisión Nacional se considera de acreditada solvencia y, por lo tanto, no estará obligado a constituir depósitos o fianza legal de ninguna clase, o cualquiera otra garantía, ni aun tratándose del juicio de amparo.
 
-## TÍTULO · CUARTO
-
-DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS Y DE LA INFORMACIÓN A LOS USUARIOS
+## TÍTULO CUARTO · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS Y DE LA INFORMACIÓN A LOS USUARIOS
 
 ### CAPÍTULO I · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS
 

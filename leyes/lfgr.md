@@ -1731,7 +1731,7 @@ Cualquier intromisión en aspectos sustantivos de la función fiscal tendrá com
 
 Para el ejercicio de sus funciones, las personas integrantes del Consejo Ciudadano se auxiliarán con una persona Secretaria Técnica, así como con el personal que se requiera para el desempeño de sus funciones. Las personas integrantes de la Secretaría Técnica se seleccionarán por el Consejo Ciudadano, de conformidad con lo dispuesto por el Estatuto orgánico.
 
-Artículos Segundo a Sexagésimo Sexto.- ………
+## Artículos Segundo a Sexagésimo Sexto.- ………
 
 ## Transitorios
 

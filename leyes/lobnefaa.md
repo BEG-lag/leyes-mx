@@ -297,9 +297,7 @@ Las personas que contravengan lo dispuesto por este artículo, perderán en favo
 
 La Secretaría de Hacienda y Crédito Público establecerá la forma, proporciones y demás condiciones aplicables a la suscripción, tenencia y circulación de los certificados de la serie "B".
 
-## TITULO · CUARTO
-
-Administración y Vigilancia
+## TITULO CUARTO · Administración y Vigilancia
 
 #### ARTICULO 38.
 

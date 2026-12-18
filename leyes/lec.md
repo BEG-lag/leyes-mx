@@ -127,9 +127,7 @@ Los sujetos beneficiarios del Programa, deberán cumplir las condiciones, trámi
 
 El beneficiario deberá dar de baja el saldo a su favor de la cuota de energéticos que no haya sido utilizado al final de los trabajos del ciclo productivo, en los términos del Reglamento de la presente Ley.
 
-## CAPÍTULO · CUARTO
-
-DE LAS INFRACCIONES Y SANCIONES
+## CAPÍTULO CUARTO · DE LAS INFRACCIONES Y SANCIONES
 
 ### Artículo 13.
 

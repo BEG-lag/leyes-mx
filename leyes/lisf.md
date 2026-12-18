@@ -1439,9 +1439,7 @@ Las Instituciones deberán elaborar y entregar a la Comisión, durante el primer
 
 Cuando se realicen operaciones que impliquen una transferencia de riesgos o responsabilidades con importancia relativa en el patrimonio de la Institución de que se trate, por parte de algún integrante del Consorcio o Grupo Empresarial al que ésta pertenezca, el director general deberá elaborar un informe al respecto y presentarlo a la Comisión dentro de los veinte días hábiles siguientes a la fecha de celebración de dichas operaciones.
 
-## TÍTULO · CUARTO
-
-DE LOS DEMÁS PARTICIPANTES EN LOS SISTEMAS ASEGURADOR Y AFIANZADOR
+## TÍTULO CUARTO · DE LOS DEMÁS PARTICIPANTES EN LOS SISTEMAS ASEGURADOR Y AFIANZADOR
 
 ### CAPÍTULO PRIMERO · DE LOS CONSORCIOS DE SEGUROS Y DE FIANZAS
 
@@ -1617,9 +1615,7 @@ Las actividades que realicen las oficinas de representación de Reaseguradoras E
 
 La Comisión, con la aprobación de su Junta de Gobierno, podrá declarar la revocación de las autorizaciones correspondientes, previa audiencia de la parte interesada, cuando las referidas oficinas no se ajusten a las disposiciones a que se refiere este artículo, sin perjuicio de la aplicación de las sanciones establecidas en la presente Ley y en los demás ordenamientos legales, y de las responsabilidades civiles y penales que resulten en su caso.
 
-### CAPÍTULO · CUARTO
-
-DE LOS AJUSTADORES DE SEGUROS
+### CAPÍTULO CUARTO · DE LOS AJUSTADORES DE SEGUROS
 
 ##### ARTÍCULO 109.
 
@@ -3061,9 +3057,7 @@ VII. Los importes recuperables procedentes de los contratos de reaseguro o reafi
 
 Las Instituciones deberán constituir, valuar y registrar sus reservas técnicas en los términos previstos en esta Ley, y contar, en todo momento, con activos e inversiones suficientes para la cobertura de su Base de Inversión, invertidos de conformidad con lo señalado por los artículos 247 a 255 de este ordenamiento.
 
-### CAPÍTULO · CUARTO
-
-DEL REQUERIMIENTO DE CAPITAL DE SOLVENCIA
+### CAPÍTULO CUARTO · DEL REQUERIMIENTO DE CAPITAL DE SOLVENCIA
 
 ##### ARTÍCULO 232.
 
@@ -3529,9 +3523,7 @@ La contratación de los servicios a que se refiere el artículo 268 de esta Ley 
 
 La Comisión podrá solicitar a los prestadores de los servicios a que se refiere el artículo 268 de este ordenamiento, por conducto de las Instituciones, información, incluyendo libros, registros y documentos, respecto de los servicios que les provean, así como realizar visitas de inspección y decretar las medidas que las Instituciones deberán observar para asegurar la continuidad de los servicios que éstas proporcionan a sus clientes, la integridad de la información y el apego a lo establecido en esta Ley.
 
-### CAPÍTULO · DÉCIMO
-
-DE LA CESIÓN DE CARTERA, LA FUSIÓN Y LA ESCISIÓN DE LAS INSTITUCIONES
+### CAPÍTULO DÉCIMO · DE LA CESIÓN DE CARTERA, LA FUSIÓN Y LA ESCISIÓN DE LAS INSTITUCIONES
 
 ##### ARTÍCULO 270.
 
@@ -3595,9 +3587,7 @@ El proceso de escisión a que se refiere este artículo, de ninguna manera modif
 
 En lo no previsto en este artículo, se observará lo establecido en el artículo 228 Bis de la Ley General de Sociedades Mercantiles.
 
-### CAPÍTULO · DÉCIMO PRIMERO
-
-DE LOS FONDOS ESPECIALES DE SEGUROS
+### CAPÍTULO DÉCIMO PRIMERO · DE LOS FONDOS ESPECIALES DE SEGUROS
 
 ##### ARTÍCULO 273.
 
@@ -4701,9 +4691,7 @@ En el caso del interventor gerente, éste percibirá su remuneración con cargo 
 
 Cuando la Comisión, con el acuerdo de su Junta de Gobierno, acuerde levantar la intervención con el carácter de gerencia, lo comunicará así al encargado del Registro Público de Comercio que haya hecho la anotación a que se refiere el artículo 328 de esta Ley, a efecto de que se cancele la inscripción respectiva.
 
-### CAPÍTULO · CUARTO
-
-DE LA REVOCACIÓN
+### CAPÍTULO CUARTO · DE LA REVOCACIÓN
 
 #### SECCIÓN I · DE LAS INSTITUCIONES DE SEGUROS
 
@@ -4815,9 +4803,7 @@ Al día hábil siguiente al vencimiento del plazo para formular alegatos, se ten
 
 En cualquiera de los supuestos establecidos en este artículo, deberán adoptarse las medidas necesarias para proteger los intereses de los contratantes, asegurados, fiados y beneficiarios.
 
-## TÍTULO · DÉCIMO
-
-DE LAS SOCIEDADES MUTUALISTAS DE SEGUROS
+## TÍTULO DÉCIMO · DE LAS SOCIEDADES MUTUALISTAS DE SEGUROS
 
 ### CAPÍTULO PRIMERO · DE LA AUTORIZACIÓN Y ORGANIZACIÓN
 
@@ -5121,9 +5107,7 @@ Tampoco podrán repartir remanentes, sin haber constituido debidamente tales res
 
 XV. Proporcionar, para fines distintos a la prestación del servicio a que se haya obligado la Sociedad Mutualista, incluyendo entre otros la comercialización de productos o servicios, la información que obtengan con motivo de la celebración de operaciones con sus socios mutualizados, salvo que cuenten con el consentimiento expreso del mutualizado respectivo, el cual deberá constar en una sección especial dentro de la documentación que deba firmar el mutualizado para contratar una operación o servicio con la Sociedad Mutualista, y siempre que la firma autógrafa de aquél relativa al texto de dicho consentimiento sea adicional a la normalmente requerida por la sociedad para la celebración de la operación o servicio de que se trate. En ningún caso, el otorgamiento de dicho consentimiento será condición para la contratación de dicha operación o servicio.
 
-### CAPÍTULO · CUARTO
-
-DE LA REVOCACIÓN, LA LIQUIDACIÓN Y EL CONCURSO MERCANTIL
+### CAPÍTULO CUARTO · DE LA REVOCACIÓN, LA LIQUIDACIÓN Y EL CONCURSO MERCANTIL
 
 ##### ARTÍCULO 362.
 
@@ -5175,9 +5159,7 @@ Es aplicable a las Sociedades Mutualistas, lo dispuesto por el Título Décimo T
 
 En caso de reclamaciones de los mutualizados contra la Sociedad Mutualista con motivo del contrato de seguro, deberán observarse las disposiciones del Capítulo Primero del Título Sexto de este ordenamiento.
 
-## TÍTULO · DÉCIMO PRIMERO
-
-DE LA COMISIÓN NACIONAL DE SEGUROS Y FIANZAS
+## TÍTULO DÉCIMO PRIMERO · DE LA COMISIÓN NACIONAL DE SEGUROS Y FIANZAS
 
 ### CAPÍTULO PRIMERO · DE SUS FACULTADES Y ORGANIZACIÓN
 
@@ -5673,9 +5655,7 @@ La Comisión, en cualquier momento, podrá solicitar certificados respecto de lo
 
 Las Instituciones y Sociedades Mutualistas, así como las demás personas y entidades sujetas conforme a esta Ley a la inspección y vigilancia de la Comisión, deberán cubrir las cuotas correspondientes a esos servicios en los términos de las disposiciones legales aplicables. Las cuotas correspondientes a los servicios de inspección y vigilancia a que se refiere este artículo, se destinarán a cubrir el presupuesto de la Comisión.
 
-## TÍTULO · DÉCIMO SEGUNDO
-
-DE LA LIQUIDACIÓN Y EL CONCURSO MERCANTIL
+## TÍTULO DÉCIMO SEGUNDO · DE LA LIQUIDACIÓN Y EL CONCURSO MERCANTIL
 
 ### CAPÍTULO PRIMERO · DE LA LIQUIDACIÓN ADMINISTRATIVA
 
@@ -6371,9 +6351,7 @@ Los acreedores que opten por ejercitar los derechos que les concede este artícu
 
 La cuota concursal correspondiente a los acreedores por fianzas y reafianzamientos, se fijará de conformidad con lo establecido en el artículo 441 de esta Ley. Las funciones previstas para el liquidador administrativo, corresponderán al síndico.
 
-## TÍTULO · DÉCIMO TERCERO
-
-DE LAS NOTIFICACIONES, MEDIDAS DE APREMIO Y SANCIONES
+## TÍTULO DÉCIMO TERCERO · DE LAS NOTIFICACIONES, MEDIDAS DE APREMIO Y SANCIONES
 
 ### CAPÍTULO PRIMERO · DE LAS NOTIFICACIONES
 
@@ -7173,7 +7151,7 @@ Los procedimientos sancionadores, incluyendo lo relacionado con los recursos de 
 
 **Vigésima Sexta.-** A las personas que hubieren cometido infracciones o delitos con anterioridad a la entrada en vigor de la Ley de Instituciones de Seguros y de Fianzas, les serán aplicables las disposiciones vigentes al momento en que se hubieren realizado dichas conductas, salvo que las disposiciones de este Decreto les resulten favorables, en cuyo caso se aplicarán éstas. Lo dispuesto en el artículo 482 de la Ley de Instituciones de Seguros y de Fianzas, sólo será aplicable a las infracciones que se cometan a partir de su entrada en vigor.
 
-**ARTÍCULO SEGUNDO.-** ……….
+**ARTÍCULO SEGUNDO.- ……….**
 
 **ARTÍCULOS TRANSITORIOS**
 

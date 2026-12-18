@@ -195,9 +195,7 @@ Sin perjuicio de lo que establece el artículo 9o. de esta Ley, la vigilancia de
 
 Las acciones de vigilancia se ajustarán al procedimiento administrativo establecido en las leyes sustantivas aplicables en materia sanitaria y laboral y, de forma supletoria a éstas, a lo que prescriben la Ley Federal de Procedimiento Administrativo o equivalentes en las entidades federativas, según corresponda.
 
-## TÍTULO · CUARTO
-
-SANCIONES
+## TÍTULO CUARTO · SANCIONES
 
 ### Capítulo Único
 

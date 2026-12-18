@@ -387,7 +387,7 @@ La Secretaría, en coordinación con las dependencias y entidades, analizará la
 
 La interpretación de esta Ley para efectos administrativos corresponde a la Secretaría, sin perjuicio de las atribuciones que correspondan a otras dependencias.
 
-ARTÍCULO SEGUNDO.- ……….
+## ARTÍCULO SEGUNDO.- ……….
 
 ## TRANSITORIOS
 

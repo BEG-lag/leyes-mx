@@ -1243,9 +1243,7 @@ Toda persona física o moral que ocasione directa o indirectamente un daño a lo
 
 *Artículo adicionado DOF 07-06-2013*
 
-## TITULO · CUARTO
-
-DE LA PROPIEDAD DE LAS EMBARCACIONES
+## TITULO CUARTO · DE LA PROPIEDAD DE LAS EMBARCACIONES
 
 ### CAPITULO I · DISPOSICIONES GENERALES
 
@@ -2927,9 +2925,7 @@ Podrán asistir a la audiencia, los acreedores cuyas demandas de reconocimiento 
 
 Concluida la audiencia final el Juez citará a las partes para oír sentencia definitiva, la cual deberá ser pronunciada dentro de los quince días hábiles siguientes. En contra de dicha resolución procede el recurso de apelación en ambos efectos.
 
-## TÍTULO · DÉCIMO
-
-SANCIONES
+## TÍTULO DÉCIMO · SANCIONES
 
 ### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES
 

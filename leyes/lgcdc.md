@@ -383,9 +383,7 @@ En la Reunión Nacional de Cultura podrán participar representantes de agrupaci
 
 En el marco de la Reunión Nacional de Cultura, la Secretaría de Cultura, como coordinadora de sector, dará seguimiento a los convenios y acuerdos alcanzados de conformidad con los lineamientos de operación que se emitan para tal efecto.
 
-## TÍTULO · CUARTO
-
-DE LA PARTICIPACIÓN SOCIAL Y PRIVADA
+## TÍTULO CUARTO · DE LA PARTICIPACIÓN SOCIAL Y PRIVADA
 
 ### Capítulo I · De la participación social
 

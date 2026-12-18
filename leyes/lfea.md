@@ -395,9 +395,7 @@ Los convenios de coordinación que se suscriban deberán darse a conocer a las d
 
 Los certificados digitales expedidos fuera de la República Mexicana tendrán la misma validez y producirán los mismos efectos jurídicos reconocidos en la presente Ley, siempre y cuando tales certificados sean reconocidos por las autoridades certificadoras a que se refiere el artículo 23 de la propia Ley y se garanticen, en la misma forma que lo hacen con sus propios certificados, el cumplimiento de los requisitos, el procedimiento, así como la validez y vigencia del certificado.
 
-## TÍTULO · CUARTO
-
-DE LAS RESPONSABILIDADES Y SANCIONES
+## TÍTULO CUARTO · DE LAS RESPONSABILIDADES Y SANCIONES
 
 ### CAPÍTULO ÚNICO
 

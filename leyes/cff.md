@@ -3708,9 +3708,7 @@ En contra de los acuerdos conclusivos alcanzados y suscritos por el contribuyent
 
 Las autoridades fiscales no podrán desconocer los hechos u omisiones sobre los que versó el acuerdo conclusivo, ni procederá el juicio a que se refiere el artículo 36, primer párrafo de este Código, salvo que se compruebe que se trate de hechos falsos.
 
-## TITULO · CUARTO
-
-De las Infracciones y Delitos Fiscales
+## TITULO CUARTO · De las Infracciones y Delitos Fiscales
 
 ### CAPITULO I · De las infracciones
 
@@ -6016,9 +6014,7 @@ Cuando se interponga un medio de impugnación, se suspenderá el efecto de la re
 
 Los plazos para cumplimiento de la resolución que establece este artículo empezarán a correr a partir de que hayan transcurrido los treinta días para impugnarla, salvo que el contribuyente demuestre haber interpuesto medio de defensa.
 
-#### Sección · Cuarta
-
-Del Trámite y Resolución del Recurso de Revocación Exclusivo de Fondo
+#### Sección Cuarta · Del Trámite y Resolución del Recurso de Revocación Exclusivo de Fondo
 
 ##### Artículo 133-B.
 
@@ -6812,9 +6808,7 @@ La intervención se levantará cuando el crédito fiscal se hubiera satisfecho o
 
 Las autoridades fiscales podrán proceder a la enajenación de la negociación intervenida o a la enajenación de los bienes o derechos que componen la misma de forma separada, cuando lo recaudado en tres meses no alcance a cubrir por lo menos el 24% del crédito fiscal, salvo que se trate de negociaciones que obtengan sus ingresos en un determinado período del año, en cuyo caso el porciento será el que corresponda al número de meses transcurridos a razón del 8% mensual y siempre que lo recaudado no alcance para cubrir el porciento del crédito que resulte.
 
-#### Sección · Cuarta
-
-Del Remate
+#### Sección Cuarta · Del Remate
 
 ##### Artículo 173.
 

@@ -2155,9 +2155,7 @@ La resolución confirmará, modificará o revocará la resolución impugnada, o 
 
 En caso de que la apelación verse sobre exclusiones probatorias, el Tribunal de Alzada se pronunciará indicando si la prueba es o no admisible, y así lo comunicará al Juez de Control para lo que corresponda.
 
-## LIBRO · CUARTO
-
-EJECUCIÓN DE LAS MEDIDAS
+## LIBRO CUARTO · EJECUCIÓN DE LAS MEDIDAS
 
 ### TÍTULO I · DISPOSICIONES GENERALES
 
@@ -3247,7 +3245,7 @@ Normas igualitarias
 
 Las autoridades directivas de los planteles de educación deberán fomentar la adopción de políticas y normas igualitarias y justas. Las y los estudiantes estarán representados en los órganos encargados de formular la política escolar, incluida la política disciplinaria. Asimismo participarán en los órganos escolares de toma de decisiones.
 
-### TÍTULO · CUARTO
+### TÍTULO CUARTO
 
 #### CAPÍTULO ÚNICO · DEL RECONOCIMIENTO DE LA FUNCIÓN PREVENTIVA DE LA COMUNIDAD
 

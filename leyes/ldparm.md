@@ -507,9 +507,7 @@ VI. Tomar por sí mismo la iniciativa de implementar las acciones para reparar l
 
 VII. Cualquier otra circunstancia que a juicio del superior disminuya la gravedad de la falta o haga presumir la no intencionalidad del infractor.
 
-### Sección · Cuarta
-
-De las Circunstancias Agravantes
+### Sección Cuarta · De las Circunstancias Agravantes
 
 #### Artículo 73.
 

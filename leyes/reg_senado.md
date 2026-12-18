@@ -269,9 +269,7 @@ V. Resolución firme que lo destituya del cargo, en términos del artículo 110 
 
 VI. Cualquier otra situación jurídica que implique la pérdida del cargo.
 
-### CAPITULO · CUARTO
-
-DE LOS IMPEDIMENTOS Y LAS INCOMPATIBILIDADES
+### CAPITULO CUARTO · DE LOS IMPEDIMENTOS Y LAS INCOMPATIBILIDADES
 
 ##### Artículo 18.
 
@@ -385,9 +383,7 @@ IX. La organización y funcionamiento de sus servicios técnicos de apoyo parlam
 
 X. El procedimiento para la reforma estatutaria.
 
-## TITULO · CUARTO
-
-DE LOS ORGANOS DIRECTIVOS
+## TITULO CUARTO · DE LOS ORGANOS DIRECTIVOS
 
 ### CAPITULO PRIMERO · DE LA MESA DIRECTIVA
 
@@ -487,9 +483,7 @@ IX. Realizar las acciones de su competencia en materia de disciplina parlamentar
 
 3\. El trámite y desahogo de la moción de procedimiento se establece en el artículo 111 de este Reglamento.
 
-#### SECCION · CUARTA
-
-DE SU SECRETARIA
+#### SECCION CUARTA · DE SU SECRETARIA
 
 ##### Artículo 41.
 
@@ -819,9 +813,7 @@ III. Los nombres de quienes previamente justificaron su inasistencia u obtuviero
 
 1\. Conforme a lo dispuesto en el artículo 64 de la Constitución, el Presidente ordena el descuento en la dieta correspondiente de quien no haya justificado su inasistencia, lo que no es materia de deliberación ni votación en el Pleno.
 
-### CAPITULO · CUARTO
-
-DEL ORDEN DEL DIA
+### CAPITULO CUARTO · DEL ORDEN DEL DIA
 
 ##### Artículo 69.
 
@@ -1523,9 +1515,7 @@ V. Las demás que se derivan de la Ley, este Reglamento y otras disposiciones ap
 
 2\. Para cada ausencia, el Presidente de la comisión designa al Secretario que lo sustituye; de no hacerlo, se hace cargo el Secretario que forma parte del grupo parlamentario con mayor número de integrantes.
 
-### CAPITULO · CUARTO
-
-DE SUS ATRIBUCIONES
+### CAPITULO CUARTO · DE SUS ATRIBUCIONES
 
 ##### Artículo 133.
 
@@ -1803,9 +1793,7 @@ III. Controlan y evalúan.
 
 1\. Las disposiciones establecidas en la Ley y este Reglamento para las comisiones, en lo que se refiere a creación, integración, funcionamiento y participación de sus integrantes son aplicables, en lo procedente, a los comités.
 
-### CAPITULO · DECIMO
-
-DE LOS SECRETARIOS TECNICOS, ASESORES Y PERSONAL DE APOYO
+### CAPITULO DECIMO · DE LOS SECRETARIOS TECNICOS, ASESORES Y PERSONAL DE APOYO
 
 ##### Artículo 157.
 
@@ -1849,9 +1837,7 @@ XI. Elabora, previamente al término de la Legislatura, la Memoria de Labores y 
 
 2\. Los secretarios técnicos de las comisiones de Estudios Legislativos, Justicia, Puntos Constitucionales, Reglamentos y Prácticas Parlamentarias, así como de la Jurisdiccional, deben ser licenciados en Derecho, preferentemente con maestría o doctorado.
 
-### CAPITULO · DECIMO PRIMERO
-
-DE LA REPRESENTACION ANTE LA COMISION PERMANENTE Y OTROS ORGANOS BICAMARALES
+### CAPITULO DECIMO PRIMERO · DE LA REPRESENTACION ANTE LA COMISION PERMANENTE Y OTROS ORGANOS BICAMARALES
 
 ##### Artículo 160.
 
@@ -2069,9 +2055,7 @@ II. La Secretaría hace constar por escrito el trámite y lo cumple a más tarda
 
 5\. Cuando algún senador considera procedente la rectificación o ampliación de un turno, lo solicita por escrito a más tardar en la siguiente sesión. La Mesa resuelve sobre la solicitud y se informa al Pleno.
 
-### CAPITULO · CUARTO
-
-DE LOS DICTAMENES
+### CAPITULO CUARTO · DE LOS DICTAMENES
 
 ##### Artículo 182.
 
@@ -2545,9 +2529,7 @@ V. Hecho lo anterior, emite de inmediato la declaración de haber sido aprobadas
 
 2\. En los recesos, las notificaciones que recibe el Presidente del Senado, en el supuesto señalado en el párrafo anterior, las remite de inmediato al Presidente de la Comisión Permanente para los efectos que corresponde.
 
-### CAPITULO · DECIMO
-
-DE LA EXPEDICION DE LAS LEYES Y DECRETOS
+### CAPITULO DECIMO · DE LA EXPEDICION DE LAS LEYES Y DECRETOS
 
 ##### Artículo 226.
 
@@ -2735,9 +2717,7 @@ VI. Coroneles y demás jefes superiores del Ejército y Fuerza Aérea Nacionales
 
 1\. Cuando la Constitución o las leyes prevén la intervención del Senado para aprobar o resolver sobre la remoción de un servidor público de los que se refieren en el artículo 239 de este Reglamento, el procedimiento se sujeta, en lo conducente, a lo que establece este Capítulo.
 
-#### SECCION · CUARTA
-
-DE LAS AUTORIZACIONES Y CONSENTIMIENTOS
+#### SECCION CUARTA · DE LAS AUTORIZACIONES Y CONSENTIMIENTOS
 
 ##### Artículo 247.
 
@@ -2887,9 +2867,7 @@ Derogado
 
 *Numeral derogado DOF 23-05-2018*
 
-#### SECCIÓN · DÉCIMA
-
-DE LAS COMPARECENCIAS DE AUTORIDADES O SERVIDORES PÚBLICOS A SOLICITUD DE LA COMISIÓN NACIONAL DE LOS DERECHOS HUMANOS
+#### SECCIÓN DÉCIMA · DE LAS COMPARECENCIAS DE AUTORIDADES O SERVIDORES PÚBLICOS A SOLICITUD DE LA COMISIÓN NACIONAL DE LOS DERECHOS HUMANOS
 
 *Sección adicionada DOF 18-12-2014*
 
@@ -2997,9 +2975,7 @@ VI. Una vez finalizados los cuestionamientos el servidor público compareciente 
 
 3\. Si del análisis de un informe las comisiones determinan la necesidad de contar con mayores elementos de juicio, solicitan lo complemente o aclare el ente público emisor.
 
-### CAPITULO · CUARTO
-
-DE LAS PROPOSICIONES DE ACUERDOS PARLAMENTARIOS
+### CAPITULO CUARTO · DE LAS PROPOSICIONES DE ACUERDOS PARLAMENTARIOS
 
 ##### Artículo 275.
 
@@ -3259,9 +3235,7 @@ VI. Elaborar el informe de actividades de la representación o delegación para 
 
 3\. El personal del Senado está obligado a dar el uso que corresponde a los recursos e información de que disponen o tienen acceso. El desacato a esta disposición da lugar a la aplicación de las sanciones señaladas en las leyes.
 
-### CAPITULO · CUARTO
-
-DEL CABILDEO
+### CAPITULO CUARTO · DEL CABILDEO
 
 ##### Artículo 298.
 
@@ -3275,9 +3249,7 @@ DEL CABILDEO
 
 2\. Toda infracción a esta norma será castigada en términos de las leyes de responsabilidades o la legislación penal, según corresponda.
 
-## TITULO · DECIMO
-
-DE LOS SERVICIOS PARLAMENTARIOS, ADMINISTRATIVOS Y TECNICOS
+## TITULO DECIMO · DE LOS SERVICIOS PARLAMENTARIOS, ADMINISTRATIVOS Y TECNICOS
 
 ### CAPITULO PRIMERO · DISPOSICIONES GENERALES
 

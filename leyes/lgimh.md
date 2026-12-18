@@ -239,9 +239,7 @@ III. Elaborar las políticas públicas locales, con una proyección de mediano y
 
 IV. Promover, en coordinación con las dependencias de la Administración Pública Federal la aplicación de la presente Ley.
 
-### CAPÍTULO · CUARTO
-
-DE LOS MUNICIPIOS Y DE LAS DEMARCACIONES TERRITORIALES DE LA CIUDAD DE MÉXICO
+### CAPÍTULO CUARTO · DE LOS MUNICIPIOS Y DE LAS DEMARCACIONES TERRITORIALES DE LA CIUDAD DE MÉXICO
 
 *Denominación del Capítulo reformada DOF 15-01-2026*
 
@@ -515,9 +513,7 @@ I. Definición de las responsabilidades que asuman las y los integrantes de los 
 
 II. Determinación de las acciones de orientación, estímulo y apoyo que dichos sectores llevarán a cabo en coordinación con las instituciones correspondientes.
 
-### CAPÍTULO · CUARTO
-
-DEL PROGRAMA NACIONAL DE PROYECTOS ESTRATÉGICOS PARA LA IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES
+### CAPÍTULO CUARTO · DEL PROGRAMA NACIONAL DE PROYECTOS ESTRATÉGICOS PARA LA IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES
 
 *Denominación del Capítulo reformada DOF 15-01-2026*
 
@@ -675,9 +671,7 @@ VII. Fomentar la participación paritaria y sin discriminación de mujeres y hom
 
 *Fracción reformada DOF 18-05-2022*
 
-### CAPÍTULO · CUARTO
-
-DE LA IGUALDAD DE ACCESO Y EL PLENO DISFRUTE DE LOS DERECHOS SOCIALES PARA LAS MUJERES Y LOS HOMBRES
+### CAPÍTULO CUARTO · DE LA IGUALDAD DE ACCESO Y EL PLENO DISFRUTE DE LOS DERECHOS SOCIALES PARA LAS MUJERES Y LOS HOMBRES
 
 #### Artículo 37.
 

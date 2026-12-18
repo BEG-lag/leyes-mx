@@ -2335,9 +2335,7 @@ Artículo derogado DOF19-07-1993, 04-01-1994
 
 *Artículo derogado DOF 04-01-1994*
 
-## LIBRO · CUARTO
-
-Comunicaciones Aeronáuticas
+## LIBRO CUARTO · Comunicaciones Aeronáuticas
 
 *Libro reformado DOF 23-01-1950*
 
@@ -2705,9 +2703,7 @@ Comunicaciones Aeronáuticas
 
 *Artículo reformado DOF 23-01-1950, 23-12-1974. Derogado DOF 12-05-1995*
 
-##### SECCION · CUARTA
-
-Disposiciones varias
+##### SECCION CUARTA · Disposiciones varias
 
 *Sección adicionada DOF 23-01-1950*
 
@@ -3801,9 +3797,7 @@ Ojetos (sic DOF 05-01-1951) prohibidos
 
 *Artículo reformado DOF 05-01-1951. Derogado DOF 24-12-1986*
 
-### TITULO · CUARTO
-
-Derecho de los Remitentes y Destinatarios
+### TITULO CUARTO · Derecho de los Remitentes y Destinatarios
 
 *Título adicionado DOF 05-01-1951. Derogado DOF 24-12-1986*
 

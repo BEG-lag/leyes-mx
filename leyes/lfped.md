@@ -663,9 +663,7 @@ I. La Junta de Gobierno, y
 
 II. La Presidencia del Consejo.
 
-### Sección · Cuarta
-
-De la Junta de Gobierno
+### Sección Cuarta · De la Junta de Gobierno
 
 *Sección adicionada DOF 20-03-2014*
 
@@ -1199,9 +1197,7 @@ Los particulares que consideren haber sido discriminados por actos de autoridade
 
 *Artículo adicionado DOF 20-03-2014*
 
-### Sección · Cuarta
-
-De la Conciliación
+### Sección Cuarta · De la Conciliación
 
 *Sección recorrida (antes Sección Tercera) DOF 20-03-2014*
 
@@ -1517,9 +1513,7 @@ No obstante, los costos que se generen por esos conceptos deberán ser asumidos 
 
 *Artículo adicionado DOF 20-03-2014*
 
-### Sección · Cuarta
-
-Del Recurso de Revisión
+### Sección Cuarta · Del Recurso de Revisión
 
 *Sección adicionada DOF 20-03-2014*
 

@@ -419,9 +419,7 @@ II. La propuesta para realizar cualquiera de las actividades reguladas cuya desc
 
 III. La desaparición o merma inusual de precursores químicos o productos químicos esenciales.
 
-### Sección · Cuarta
-
-De la importación y exportación
+### Sección Cuarta · De la importación y exportación
 
 #### Artículo 15.
 
@@ -457,9 +455,7 @@ El informe a que se refiere este artículo se presentará dentro de los sesenta 
 
 *Párrafo reformado DOF 09-04-2012*
 
-## CAPÍTULO · CUARTO
-
-De las facultades de las Dependencias
+## CAPÍTULO CUARTO · De las facultades de las Dependencias
 
 ### Sección Primera · De la verificación
 

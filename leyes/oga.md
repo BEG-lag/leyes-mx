@@ -761,9 +761,7 @@ La aprehensión de desertores y modo de hacer su reclamación y entrega, se suje
 
 En el extranjero se pedirá la aprehensión de los desertores a las autoridades locales, por conducto de los Agentes diplomáticos o consulares de los Estados Unidos Mexicanos, y con los requisitos que establezcan los tratados especiales.
 
-## TITULO · CUARTO
-
-Sueltos y Sentenciados que vuelvan al Servicio
+## TITULO CUARTO · Sueltos y Sentenciados que vuelvan al Servicio
 
 ### Artículo 42.
 
@@ -1653,9 +1651,7 @@ Cada rancho de Fogoneros tendrá un Cabo de rancho que lo será un Cabo de Horno
 
 Los Cabos de rancho de Fogoneros tendrán las mismas atribuciones y deberes que tienen los demás Cabos de rancho de la marinería, con respecto a los individuos que constituyen el suyo, sin que por esto dejen de hacer en las máquinas el trabajo personal que les corresponda.
 
-## TITULO · CUARTO
-
-De los Cabos de Mar y de Cañón
+## TITULO CUARTO · De los Cabos de Mar y de Cañón
 
 ### Artículo 203.
 
@@ -2879,9 +2875,7 @@ En caso de ser habilitados por su Comandante para ejercer las funciones de Ofici
 
 Cuando se separen del buque por cualquier causa que no sea licencia absoluta, solicitarán del Comandante el certificado del tiempo de servicios a bordo, presentándole sus diarios de navegación y cuadernos de cálculos, para que sean firmados.
 
-## TITULO · DECIMO
-
-De los Oficiales Subalternos
+## TITULO DECIMO · De los Oficiales Subalternos
 
 ### Artículo 481.
 
@@ -3103,9 +3097,7 @@ Como Oficial de guardia en puerto, además de las obligaciones marcadas en este 
 
 Ningún Oficial podrá dejar de hacer su guardia cuando le toque, según el turno establecido, a menos que la importancia de la comisión obligue al Comandante del barco a elegir algún otro, que si es de mayor categoría y antigüedad, podrá tener a sus órdenes al que le tocaba dicho servicio, salvo el caso de que por enfermedad, según opinión facultativa, deba exceptuársele de hacer el que le corresponda.
 
-## TITULO · DECIMO PRIMERO
-
-Del Oficial de Artillería
+## TITULO DECIMO PRIMERO · Del Oficial de Artillería
 
 ### Artículo 526.
 
@@ -3175,9 +3167,7 @@ Mensualmente entregará al Oficial de equipo, un estado pormenorizado de la arti
 
 Si por trasbordo u otro motivo tuviere que desembarcar, hará entrega de su cargo bajo inventario, al nombrado para substituirlo; inspeccionando dicha entrega el Segundo Comandante y el Oficial de equipo.
 
-## TITULO · DECIMO SEGUNDO
-
-Del Oficial de Derrota
+## TITULO DECIMO SEGUNDO · Del Oficial de Derrota
 
 ### Artículo 543.
 
@@ -3317,9 +3307,7 @@ I. Estado general de las navegaciones efectuadas.
 
 En caso de transbordo u otra causa de desembarco, hará entrega de su cargo, en debida forma, con la intervención del Segundo Comandante y Oficial de equipo.
 
-## TITULO · DECIMO TERCERO
-
-Del Oficial de Equipo
+## TITULO DECIMO TERCERO · Del Oficial de Equipo
 
 ### Artículo 570.
 
@@ -3419,9 +3407,7 @@ Estado general de armamento militar.
 
 Relaciones de consumos, adquisiciones y exclusiones.
 
-## TITULO · DECIMO CUARTO
-
-Del Jefe del Detall
+## TITULO DECIMO CUARTO · Del Jefe del Detall
 
 ### Artículo 587.
 
@@ -3715,9 +3701,7 @@ Además de los documentos prescritos en el artículo anterior, formará cada cua
 
 A fin de año fiscal, además de los documentos prevenidos en los dos artículos anteriores, cerrará las hojas de servicios del personal de Oficiales, desde Primer Teniente a Oficial de mar de primera, inclusive, y sus similares de los otros Cuerpos, para que el Comandante las remita a la Secretaría de Guerra y Marina. (Modelo número 11.)
 
-## TITULO · DECIMO QUINTO
-
-Del Comandante
+## TITULO DECIMO QUINTO · Del Comandante
 
 ### Artículo 644.
 
@@ -4377,9 +4361,7 @@ El Comandante deberá vigilar estrictamente la conducta del Contador del buque, 
 
 En dicha visita no se limitará el Comandante a verificar la existencia en caja, sino que revisará las operaciones efectuadas desde la fecha de la última inspección, examinará asimismo los comprobantes correspondientes y remitirá por duplicado los cortes respectivos a la Secretaría de Guerra y Marina, dándole parte por la vía más rápida, en su caso, de las diferencias u omisiones que encontrare.
 
-## TITULO · DECIMO SEXTO
-
-Del Médico Subinspector de Escuadra o Departamento
+## TITULO DECIMO SEXTO · Del Médico Subinspector de Escuadra o Departamento
 
 ### Artículo 798.
 
@@ -4419,9 +4401,7 @@ Cada trimestre rendirá informes reservados de todos los Médicos que estén a s
 
 Pasará al Jefe del Estado Mayor las noticias que le suministren los Médicos embarcados, así como los pedidos de repuestos o pérdidas de las medicinas y útiles a su cargo.
 
-## TITULO · DECIMO SEPTIMO
-
-De los Médicos Cirujanos Embarcados
+## TITULO DECIMO SEPTIMO · De los Médicos Cirujanos Embarcados
 
 ### Artículo 804.
 
@@ -4565,9 +4545,7 @@ Cuando se formen hospitales en mar o en tierra para los equipajes de una Escuadr
 
 El Reglamento del Servicio de Sanidad Naval será complemento de esta Ordenanza, en su parte relativa, y en él constarán los servicios profesionales de hospitales, lazaretos, enfermerías, botiquines, etc., etc.
 
-## TITULO · DECIMO OCTAVO
-
-De los Farmacéuticos
+## TITULO DECIMO OCTAVO · De los Farmacéuticos
 
 ### Artículo 839.
 
@@ -4589,9 +4567,7 @@ En cualquier buque a que sean destinados se les dará como auxiliares uno o más
 
 En la mar, a falta de Médico, procurarán desempeñar sus funciones con celo y prudencia, hasta donde se los permitan sus conocimientos, y en puerto se sujetarán a las instrucciones que les diere el Médico designado para visitar los enfermos del buque.
 
-## TITULO · DECIMO NOVENO
-
-Del Maquinista Subinspector de Escuadra, División o Departamento
+## TITULO DECIMO NOVENO · Del Maquinista Subinspector de Escuadra, División o Departamento
 
 ### Artículo 844.
 
@@ -4641,9 +4617,7 @@ Inspeccionará diariamente todos los trabajos que se ejecuten a bordo o en tierr
 
 Presenciará las entregas de cargos de los Jefes de Máquinas, anotando los defectos que encontrare y dando cuenta a quien corresponda.
 
-## TITULO · VIGESIMO
-
-Del Maquinista de Cargo
+## TITULO VIGESIMO · Del Maquinista de Cargo
 
 ### Artículo 856.
 
@@ -4861,9 +4835,7 @@ Los datos de referencia deberán anotarse en el Diario de máquinas.
 
 Siempre que el buque entre en dique o suba a varadero para limpiar sus fondos o remediar cualquiera avería en el casco o máquinas, el Maquinista de cargo examinará y reconocerá escrupulosamente los grifos y válvulas de Kingston destinadas al servicio de calderas y condensadores, así como los tubos de descarga de éstos; y si el buque fuere de hélice, las bocinas, discos de empuje, guías o correderas, y todos los accesorios y parte de la máquina que no es posible reconocer a flote, dejándolos en perfecto estado de servicio. En los buques de hélice, con máquina de émbolos tubulares o de trunk, tendrá cuidado de mantener las empaquetaduras del mismo en perfecto estado. Evitará, por cuantos medios estuvieren a su alcance, que en los baldeos y limpiezas entre arena por las lumbreras y escotillas del cuarto de máquinas o por el pozo de la hélice. Para impedir los accidentes que pudieran producirse en el aparato, no hará uso del esmeril o tierra de cualquier clase en los luchaderos de toda especie; y finalmente, se cerciorará a menudo del estado de los ejes y demás piezas de hierro y acero que estén en contacto con bronce y con agua de mar.
 
-## TITULO · VIGESIMOPRIMERO
-
-De los Maquinistas Subalternos
+## TITULO VIGESIMOPRIMERO · De los Maquinistas Subalternos
 
 ### Artículo 908.
 
@@ -4925,9 +4897,7 @@ Al terminar la guardia, así en puerto como en la mar, darán parte por escrito 
 
 Los Maquinistas desembarcados por efecto de desarme o carena del buque en que sirvan, continuarán perteneciendo a él mientras no se disponga otra cosa; pero quedarán agregados a los talleres de máquinas en el Arsenal respectivo. En consecuencia, asistirán diariamente a dichos talleres y trabajarán en las obras que el Comandante del citado Arsenal les designe, según las instrucciones que reciba, dándoles de preferencia ocupación en obras correspondientes al buque de donde procedan. Mientras permanezcan agregados a los talleres, quedarán sujetos al Reglamento del repetido Arsenal.
 
-## TITULO · VIGESIMOSEGUNDO
-
-Ordenes Generales
+## TITULO VIGESIMOSEGUNDO · Ordenes Generales
 
 ### Artículo 923.
 
@@ -5557,9 +5527,7 @@ VIII. La de muertos por accidentes repentinos, con un certificado expedido por c
 
 IX. La de muertos y desaparecidos en acciones de guerra, con una relación subscrita por los Jefes del buque o dependencia, visada por el Jefe Naval superior.
 
-## TITULO · CUARTO
-
-Junta de Honor
+## TITULO CUARTO · Junta de Honor
 
 ### Artículo 1,042.
 
@@ -7811,9 +7779,7 @@ Los Oficiales Generales, Jefes y Oficiales que se encuentren separados del servi
 
 Los Oficiales Generales, Jefes y Oficiales que sean separados de la Armada por haber pedido licencia temporal, ilimitada o absoluta, receso o retiro, bien sea al abrirse una campaña en la que deban tomar parte, o durante ella, así como a los que se les destituya del empleo por efecto de sentencia de tribunal competente, se les recogerán sus despachos para cancelarlos, anotándose en los autógrafos la causa que motivó su separación.
 
-## TITULO · CUARTO
-
-Expedición de Despachos, Nombramientos y Patentes
+## TITULO CUARTO · Expedición de Despachos, Nombramientos y Patentes
 
 ### Artículo 1,446.
 
@@ -8247,9 +8213,7 @@ Sin orden especial de la Secretaría del ramo, no será permitido que haya anima
 
 Todo Comandante de buque de guerra que reciba a bordo fuerzas de transporte, hará saber al Jefe de ellas el contenido del presente Título, para su cumplimiento en la parte que le corresponda.
 
-## TITULO · DECIMO
-
-Alojamientos y Ranchos
+## TITULO DECIMO · Alojamientos y Ranchos
 
 ### Artículo 1,534.
 
@@ -8367,9 +8331,7 @@ XI.- Los Oficiales podrán tener un mayordomo especial, que se entenderá con to
 
 Las Clases y Marinería estarán divididas en ranchos, a fin de que cada cual sepa en qué lugar tiene que comer.
 
-## TITULO · DECIMO PRIMERO
-
-Servidumbre
+## TITULO DECIMO PRIMERO · Servidumbre
 
 ### Artículo 1,554.
 
@@ -8967,9 +8929,7 @@ Relación de las revistas de inspección, mandadas pasar por orden del Comandant
 
 Conceptos de los Comandantes de los barcos que estén a las órdenes del Comandante en Jefe.
 
-## TITULO · CUARTO
-
-Comandante General de Departamento Marítimo
+## TITULO CUARTO · Comandante General de Departamento Marítimo
 
 ### Artículo 1,685.
 
@@ -9719,9 +9679,7 @@ Las embarcaciones cuya neutralidad no aparezca comprobada por los documentos cor
 
 Se considerarán buques sospechosos, y quedarán sujetos a examen, los que lleven documentos dobles o que aparezcan falsos; los que carezcan de la documentación requerida por los Reglamentos del país de su nacionalidad, y los que no detengan su marcha a la intimación del crucero, o resistan el examen de los compartimientos donde se suponga que hay contrabando de guerra. Estos buques sospechosos serán tratados como enemigos, si no se destruye de algún modo la sospecha que sobre ellos recaiga.
 
-## TITULO · CUARTO
-
-Convoyes
+## TITULO CUARTO · Convoyes
 
 ### Artículo 1,841.
 

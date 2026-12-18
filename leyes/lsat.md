@@ -393,9 +393,7 @@ El Servicio de Administración Tributaria contará con una comisión responsable
 
 El régimen específico del Servicio Fiscal de Carrera quedará establecido en el Estatuto del Servicio Fiscal de Carrera que para tales efectos expida la Junta de Gobierno.
 
-## Título · Cuarto
-
-De las Disposiciones Generales
+## Título Cuarto · De las Disposiciones Generales
 
 ### Capítulo Unico
 
@@ -681,7 +679,7 @@ Los amparos contra actos de las unidades administrativas adscritas a la Subsecre
 
 **Octavo.** Los derechos de los trabajadores serán respetados y en ningún caso serán afectados por la reorganización que implica el presente ordenamiento.
 
-Artículos Segundo a Vigésimo. ..........
+**Artículos Segundo a Vigésimo. ..........**
 
 **Transitorios**
 

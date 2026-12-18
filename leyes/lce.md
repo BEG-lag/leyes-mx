@@ -741,9 +741,7 @@ Derogado
 
 En el curso de la investigación administrativa las partes interesadas podrán solicitar a la Secretaría la celebración de una audiencia conciliatoria. En esta audiencia se podrán proponer fórmulas de solución y conclusión de la investigación, las cuales, de resultar procedentes, serán sancionadas por la propia Secretaría e incorporadas en la resolución respectiva que tendrá el carácter de resolución final. Esta resolución deberá notificarse a las partes interesadas y publicarse en el Diario Oficial de la Federación.
 
-Sección cuarta
-
-Cuotas compensatorias
+#### Sección cuarta · Cuotas compensatorias
 
 ##### Artículo 62.
 

@@ -451,9 +451,7 @@ V. Las demás que les confieran los acuerdos generales de la Suprema Corte de Ju
 
 Cuando los conflictos competenciales a que refiere la fracción IV del precepto anterior, se suscite entre órganos jurisdiccionales de una misma región, conocerá el Pleno Regional correspondiente. Cuando los órganos contendientes pertenezcan a distintas regiones, conocerá el Pleno Regional con jurisdicción sobre el órgano que previno.
 
-## TÍTULO · CUARTO
-
-De los Juzgados de Distrito
+## TÍTULO CUARTO · De los Juzgados de Distrito
 
 ### CAPÍTULO I · De su Integración y Funcionamiento
 
@@ -2043,9 +2041,7 @@ En contra de las resoluciones dictadas por la o el Ministro a quien conforme a l
 
 Cuando el recurso de reclamación se interponga sin motivo, el Pleno de la Suprema Corte de Justicia de la Nación solicitará al Tribunal de Disciplina Judicial la imposición al recurrente o a su representante, a su abogado o a ambos, de una multa de diez a ciento veinte veces el valor diario de la Unidad de Medida y Actualización.
 
-## TÍTULO · DÉCIMO
-
-De las Disposiciones Generales
+## TÍTULO DÉCIMO · De las Disposiciones Generales
 
 ### CAPÍTULO I · De la División Territorial
 
@@ -2285,9 +2281,7 @@ Las y los secretarios técnicos de comisión deberán tener título profesional 
 
 En caso de fallecimiento de las Ministras y los Ministros durante el ejercicio del cargo o después de concluido, su cónyuge y sus hijos e hijas menores o que tengan alguna incapacidad para trabajar para su subsistencia tendrán derecho a una pensión equivalente al cincuenta por ciento de la remuneración mensual que corresponda a las y los Ministros. El o la cónyuge dejará de tener derecho a este beneficio, al contraer matrimonio o al entrar en concubinato, y los hijos al cumplir la mayoría de edad.
 
-## TÍTULO · DÉCIMO PRIMERO
-
-Del Tribunal Electoral del Poder Judicial de la Federación
+## TÍTULO DÉCIMO PRIMERO · Del Tribunal Electoral del Poder Judicial de la Federación
 
 ### CAPÍTULO I · De su integración y funcionamiento
 
@@ -2927,9 +2921,7 @@ Todas las personas servidoras públicas y empleadas del Tribunal Electoral se co
 
 Serán consideradas de confianza las personas servidoras públicas y personas empleadas del Tribunal Electoral adscritas a las oficinas de los Magistrados y Magistradas y aquellas personas que tengan la misma categoría o una similar a las señaladas en los artículos 246 y 247 de esta Ley, respectivamente. Todas y todos los demás serán considerados de base.
 
-## TÍTULO · DÉCIMO SEGUNDO
-
-Del Fondo de Apoyo a la Administración de Justicia
+## TÍTULO DÉCIMO SEGUNDO · Del Fondo de Apoyo a la Administración de Justicia
 
 ### CAPÍTULO I · De la Organización
 

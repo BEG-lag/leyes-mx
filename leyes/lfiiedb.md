@@ -627,9 +627,7 @@ El Consejo, se auxiliará del Comité de Análisis de Riesgos, para llevar a cab
 
 Por excepción, aquellos Proyectos para el desarrollo con bienestar que se encuentran en fase inicial, bastará que cumplan el dictamen de viabilidad jurídica a que se refiere el artículo 47, fracción II de esta Ley, para lo cual el Consejo podrá, en su caso, autorizar la asistencia para el acompañamiento técnico y financiero a proyectos de orden local, en términos del artículo 80 de esta Ley.
 
-#### Sección · Cuarta
-
-Del Análisis de Proyectos para el Desarrollo con Bienestar
+#### Sección Cuarta · Del Análisis de Proyectos para el Desarrollo con Bienestar
 
 ##### Artículo 53.
 
@@ -699,9 +697,7 @@ Para el desarrollo de los Proyectos se gestionarán y obtendrán las autorizacio
 
 Las Dependencias y Entidades darán prioridad de carácter administrativo y procedimental a los Proyectos Elegibles o Procedentes establecidos en esta Ley, en la valoración y trámites respecto del cumplimiento de los requisitos de las disposiciones jurídicas en materia de protección ambiental, asentamientos humanos, desarrollo urbano, presupuestaria, competencia económica y demás que resulten aplicables, en el ámbito federal, con el objeto de favorecer su coordinación y atención oportuna, sin que dicha prioridad implique excepción alguna al cumplimiento de los requisitos previstos en las disposiciones jurídicas aplicables.
 
-## TÍTULO · CUARTO
-
-De las Acciones de Fomento a la Inversión Estratégica
+## TÍTULO CUARTO · De las Acciones de Fomento a la Inversión Estratégica
 
 ### CAPÍTULO ÚNICO · De los Tipos de Apoyos y Beneficios
 
@@ -967,9 +963,7 @@ La Secretaría reportará en los informes trimestrales sobre la Situación Econ�
 
 Para efectos de lo previsto en el párrafo anterior, las Dependencias y Entidades deberán proporcionar la información necesaria, sujetándose a lo previsto en el Reglamento de esta Ley.
 
-#### Sección · Cuarta
-
-Del Régimen especial aplicable a los Proyectos y Contratos
+#### Sección Cuarta · Del Régimen especial aplicable a los Proyectos y Contratos
 
 ##### Artículo 89.
 
@@ -1137,9 +1131,7 @@ Iniciado el acto de presentación y apertura de propuestas, las ya presentadas n
 
 Para intervenir en el acto de presentación y apertura de las propuestas bastará que los participantes presenten un escrito en el que manifiesten, bajo protesta de decir verdad, que cuentan con las facultades suficientes para ello, sin que sea necesario que acrediten su personalidad.
 
-#### Sección · Cuarta
-
-De la Valoración de las Propuestas y Fallo de la Licitación
+#### Sección Cuarta · De la Valoración de las Propuestas y Fallo de la Licitación
 
 ##### Artículo 103.
 
@@ -1415,9 +1407,7 @@ Los inmuebles, bienes y derechos de carácter público relacionados con el contr
 
 El contrato de inversión estratégica contendrá los términos y condiciones en los que, en caso de terminación anticipada, proceda el reembolso al contratado del monto de inversiones que demuestre haber realizado.
 
-## TÍTULO · DÉCIMO
-
-De las Controversias
+## TÍTULO DÉCIMO · De las Controversias
 
 ### CAPÍTULO ÚNICO · Mecanismos Alternativos de Solución de Controversias
 
@@ -1451,9 +1441,7 @@ En el supuesto de que la Dependencia o Entidad y el desarrollador no lleguen a u
 
 El Comité de Expertos conocerá de aquellas divergencias de naturaleza técnica o económica, sin poder conocer de cuestiones jurídicas o aquellas que impliquen una modificación a los Contratos de Inversión Mixta.
 
-## TÍTULO · DÉCIMO PRIMERO
-
-De la Transparencia, Rendición de Cuentas y Fiscalización
+## TÍTULO DÉCIMO PRIMERO · De la Transparencia, Rendición de Cuentas y Fiscalización
 
 ### CAPÍTULO ÚNICO · Disposiciones Específicas
 
@@ -1487,9 +1475,7 @@ Tratándose de los riesgos y contingencias asociados a los contratos a que se re
 
 Cada una de las Dependencias y Entidades de la Administración Pública Federal, estatal o municipal, impulsoras de los Vehículos de Propósito Específico a los que se refiere esta Ley, deberá rendir cuentas respecto a los mismos, así como vigilar el estricto cumplimiento a las disposiciones aplicables en materia de transparencia.
 
-## TÍTULO · DÉCIMO SEGUNDO
-
-De las Infracciones y Sanciones
+## TÍTULO DÉCIMO SEGUNDO · De las Infracciones y Sanciones
 
 ### CAPÍTULO ÚNICO · Del Régimen Sancionatorio
 

@@ -493,9 +493,7 @@ En los casos de la sucesión del Mando por faltas temporales del Titular, el mil
 
 El funcionamiento, la estructura y las planillas orgánicas de cada Unidad, Dependencia o Instalación del Ejército y Fuerza Aérea, serán establecidos por los Reglamentos y Manuales respectivos.
 
-## TITULO · CUARTO
-
-COMPOSICION DEL EJERCITO Y FUERZA AEREA MEXICANOS
+## TITULO CUARTO · COMPOSICION DEL EJERCITO Y FUERZA AEREA MEXICANOS
 
 *Fe de erratas a la denominación del Título DOF 13-02-1987*
 

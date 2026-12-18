@@ -177,9 +177,7 @@ Las personas que contravengan lo dispuesto por este artículo, perderán a favor
 
 La Secretaría de Hacienda y Crédito Público establecerá la forma, proporciones y demás condiciones aplicables a la suscripción, tenencia y circulación de los certificados de la serie "B".
 
-## CAPITULO · CUARTO
-
-Administración y vigilancia
+## CAPITULO CUARTO · Administración y vigilancia
 
 ### Artículo 13.
 
@@ -473,9 +471,7 @@ Los Consejeros, el Director General y los delegados fiduciarios de la Sociedad y
 
 *Artículo reformado DOF 22-06-2006*
 
-## CAPÍTULO · CUARTO BIS
-
-De la Participación de la Sociedad en Instituciones de Seguros
+## CAPÍTULO CUARTO BIS · De la Participación de la Sociedad en Instituciones de Seguros
 
 *Capítulo adicionado DOF 22-06-2006*
 

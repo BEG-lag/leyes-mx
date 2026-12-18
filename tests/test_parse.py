@@ -433,3 +433,49 @@ def test_range_that_repeals_articles_already_listed_is_not_an_error():
         *HEADER, "Artículo 1.- Uno.", "Artículo 2.- Dos.", "Artículos 1 al 2.- Se derogan.", "Artículo 3.- Tres."
     )
     assert validate_articles(parsed.articles).ok
+
+
+@pytest.mark.parametrize(
+    "label",
+    [
+        "CAPÍTULO CUARTO",
+        "Sección cuarta",
+        "TITULO ONCE",
+        "TITULO DECIMOSEGUNDO",
+        "TÍTULO VIGESIMOPRIMERO",
+        "TÍTULO ESPECIAL",
+        "TÍTULO ESPECIAL BIS",
+        "SECCION B",
+    ],
+)
+def test_name_of_the_division_goes_to_its_heading(label):
+    # "CUARTO" empieza con C y se leía como número romano: el nombre caía en el artículo anterior.
+    md = law(*HEADER, "Artículo 1.- Uno.", label, "Del Juicio Oral", "Artículo 2.- Dos.").markdown_body
+    assert f"## {label} · Del Juicio Oral" in md
+    assert "Uno.\n\n## " in md
+
+
+def test_prose_is_not_a_division():
+    for text in ("Título oficial", "Capítulo a que se refiere", "Sección C del anexo", "Parte civil en el proceso"):
+        assert match_division(text) is None, text
+
+
+@pytest.mark.parametrize("word", ["Sexties", "Sexíes"])
+def test_spellings_of_sexies(word):
+    # LGDNNA 135 Sexties y LGV 84 Sexíes quedaban dentro del artículo anterior.
+    parsed = law(*HEADER, "Artículo 1.- Uno.", f"Artículo 1 {word}. Otro.", "Artículo 1 Septies. Otro más.")
+    assert parsed.article_count == 3 and validate_articles(parsed.articles).ok
+
+
+@pytest.mark.parametrize(
+    "dots",
+    [
+        "Artículo Segundo a Artículo Cuarto.- …….",
+        "ARTÍCULO SEGUNDO.- ..........",
+        "Artículo Tercero y Artículo Cuarto.- ………",
+    ],
+)
+def test_dots_of_the_decree_end_the_body(dots):
+    md = law(*HEADER, "Artículo 1.- Uno.", dots, "TRANSITORIOS", "Primero.- Vigencia.").markdown_body
+    assert "Uno.\n\n## Art" in md or "Uno.\n\n## ART" in md
+    assert "## TRANSITORIOS" in md

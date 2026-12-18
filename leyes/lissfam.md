@@ -1351,7 +1351,7 @@ La Junta Directiva del Instituto dictará las disposiciones administrativas inte
 
 La Secretaría de Hacienda y Crédito Público vigilará el funcionamiento de este seguro.
 
-### Capítulo · Cuarto: Vivienda y otras prestaciones.
+### Capítulo Cuarto · Vivienda y otras prestaciones.
 
 #### Artículo 100.
 
@@ -2307,7 +2307,7 @@ Los familiares incapacitados legalmente actuarán por medio de sus representante
 
 Las notificaciones serán personales o por correo certificado con acuse de recibo. Si el correo devolviere el oficio de notificación sin ser entregado o no remitiere al Instituto la tarjeta de acuse de recibo debidamente requisitada, se hará un envío por el mismo conducto o se hará la notificación personalmente. En caso de que no se tenga la seguridad de que el destinatario haya recibido la comunicación por vía postal y no pueda realizarse la notificación personal, se suspenderá el procedimiento hasta que el interesado se haga presente.
 
-## TÍTULO · CUARTO: Prevenciones Generales.
+## TÍTULO CUARTO · Prevenciones Generales.
 
 ### Capítulo Único
 

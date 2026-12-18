@@ -257,9 +257,7 @@ Si el sujeto activo es o fue trabajador o prestador de servicios de asignatarios
 
 Si el responsable es franquiciatario, asignatario, contratista, permisionario o distribuidor, además de las penas señaladas en la presente Ley, se le impondrá como sanción la revocación del permiso respectivo y, en su caso, la disolución y la liquidación de la sociedad.
 
-## TÍTULO · CUARTO
-
-DE LA PREVENCIÓN
+## TÍTULO CUARTO · DE LA PREVENCIÓN
 
 ### Artículo 22.
 
@@ -297,7 +295,7 @@ La imposición de medidas de prevención se realizará de manera independiente a
 
 La información o datos sobre el funcionamiento de las operaciones, instalaciones, actividades, movimientos del personal o vehículos de asignatarios, contratistas o permisionarios que se vinculen con las actividades previstas en el párrafo séptimo del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, será considerada información de Seguridad Nacional en términos de la Ley en la materia. Lo anterior, sin perjuicio de las obligaciones establecidas en la legislación aplicable en materia de transparencia y acceso a la información pública.
 
-ARTÍCULOS SEGUNDO A SÉPTIMO. ……….
+## ARTÍCULOS SEGUNDO A SÉPTIMO. ……….
 
 ## TRANSITORIOS
 

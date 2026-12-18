@@ -843,9 +843,7 @@ Las dependencias y entidades podrán utilizar el abastecimiento simultáneo a ef
 
 En este caso, los precios de los bienes o servicios contenidos en una misma partida y distribuidos entre dos o más proveedores, no podrán exceder del margen previsto por la convocante en la convocatoria a la licitación, el cual no podrá ser superior al diez por ciento respecto de la proposición solvente más baja.
 
-### Capítulo · Cuarto
-
-De las Excepciones a la Licitación Pública
+### Capítulo Cuarto · De las Excepciones a la Licitación Pública
 
 #### Artículo 53.
 
@@ -1357,9 +1355,7 @@ Cuando la suspensión obedezca a causas imputables a la dependencia o entidad, p
 
 En cualquiera de los casos previstos en este artículo, se pactará por las partes el plazo de suspensión, a cuyo término podrá iniciarse la terminación anticipada del contrato.
 
-## Título · Cuarto
-
-De la Plataforma
+## Título Cuarto · De la Plataforma
 
 ### Capítulo Único
 
@@ -1845,9 +1841,7 @@ II. Arresto hasta por treinta y seis horas, y
 
 III. Solicitar el auxilio de la fuerza pública de cualquier orden de gobierno, los que deberán de atender de inmediato el requerimiento de la autoridad.
 
-### Capítulo · Cuarto
-
-Del Arbitraje, Otros Mecanismos de Solución de Controversias y Competencia Judicial
+### Capítulo Cuarto · Del Arbitraje, Otros Mecanismos de Solución de Controversias y Competencia Judicial
 
 #### Artículo 114.
 
@@ -1881,7 +1875,7 @@ Las controversias que se susciten con motivo de la interpretación o aplicación
 
 Lo dispuesto por este Capítulo se aplicará a las entidades sólo cuando sus leyes no regulen de manera expresa la forma en que podrán resolver sus controversias.
 
-Artículo Segundo a Artículo Cuarto.- ……..
+## Artículo Segundo a Artículo Cuarto.- ……..
 
 ## Transitorios
 

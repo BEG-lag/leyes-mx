@@ -697,9 +697,7 @@ La Secretaría podrá requerir a quienes realizan Actividades Vulnerables, por e
 
 *Artículo reformado DOF 16-07-2025*
 
-### Sección · Cuarta
-
-Avisos por Conducto de Entidades Colegiadas
+### Sección Cuarta · Avisos por Conducto de Entidades Colegiadas
 
 #### Artículo 26.
 

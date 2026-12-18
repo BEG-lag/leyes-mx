@@ -873,9 +873,7 @@ Durante los procesos de negociación a que se refiere este artículo, los partic
 
 Las uniones quedarán sujetas, en lo que respecta a las operaciones de fideicomiso de garantía que administren de acuerdo con la Sección Segunda del Capítulo V del Título Segundo de la Ley General de Títulos y Operaciones de Crédito, a lo dispuesto por los artículos 79 y 80 de la Ley de Instituciones de Crédito para dichas instituciones.
 
-## TITULO · CUARTO
-
-De la contabilidad, inspección y vigilancia
+## TITULO CUARTO · De la contabilidad, inspección y vigilancia
 
 ### CAPITULO I · De la contabilidad
 
@@ -2017,7 +2015,7 @@ III. Se hubiere efectuado la última publicación a que se refiere el artículo 
 
 IV. Se hubiere efectuado por correo ordinario, telegrama, fax, medio electrónico o mensajería.
 
-ARTÍCULO SEGUNDO.- ..........
+## ARTÍCULO SEGUNDO.- ..........
 
 ## TRANSITORIOS
 

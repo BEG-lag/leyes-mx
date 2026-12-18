@@ -323,9 +323,7 @@ c) La asamblea será presidida por el representante que designe la Confederació
 
 d) La Secretaría registrará la formación de la Cámara y publicará su constitución en el Diario Oficial de la Federación.
 
-### Capítulo · Cuarto
-
-De los Estatutos de Cámaras y Confederaciones
+### Capítulo Cuarto · De los Estatutos de Cámaras y Confederaciones
 
 #### Artículo 16.
 
@@ -701,9 +699,7 @@ X. Publicidad y difusión, y
 
 XI. La información pública que habrá de aparecer en la página principal del SIEM.
 
-## TÍTULO · CUARTO
-
-DISOLUCIÓN Y LIQUIDACIÓN DE LAS CÁMARAS
+## TÍTULO CUARTO · DISOLUCIÓN Y LIQUIDACIÓN DE LAS CÁMARAS
 
 #### Artículo 35.
 

@@ -375,9 +375,7 @@ En el marco del Servicio Nacional de Registro Agropecuario se incluirá el Regis
 
 La Secretaría expedirá las bases para el funcionamiento del Sistema Nacional de Información de la Cafeticultura, así como del Registro de Personas Productoras, Acopiadoras, Industriales, Comercializadoras y Exportadoras e Importadoras Nacionales de Café.
 
-## TÍTULO · CUARTO
-
-Del fomento y desarrollo de la cafeticultura
+## TÍTULO CUARTO · Del fomento y desarrollo de la cafeticultura
 
 ### CAPÍTULO I · Del financiamiento de la cafeticultura
 

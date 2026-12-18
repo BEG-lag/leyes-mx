@@ -227,9 +227,7 @@ La resolución que dicte el Órgano Jurisdiccional sobre la Declaración Especia
 
 El Órgano Jurisdiccional solicitará a la secretaría del juzgado o su equivalente, la emisión de la certificación correspondiente, a fin de que se haga la inscripción en el Registro Civil correspondiente, en un plazo no mayor de tres días hábiles y se ordenará que la Declaratoria Especial de Ausencia se publique en el Diario Oficial de la Federación, en la página electrónica del Poder Judicial de la Federación, así como en la de la Comisión Nacional de Búsqueda, la cual será realizada de manera gratuita.
 
-## CAPÍTULO · CUARTO
-
-DE LOS EFECTOS
+## CAPÍTULO CUARTO · DE LOS EFECTOS
 
 ### Artículo 21.
 
@@ -347,7 +345,7 @@ La resolución de Declaración Especial de Ausencia no eximirá a las autoridade
 
 La autoridad o la persona que tenga conocimiento del incumplimiento a lo establecido en la presente Ley, dará vista de manera inmediata al órgano de control interno, jurisdiccional o cualquier otra autoridad que corresponda para investigar y sancionar la infracción respectiva.
 
-ARTÍCULOS SEGUNDO A OCTAVO. ……….
+## ARTÍCULOS SEGUNDO A OCTAVO. ……….
 
 ## TRANSITORIOS
 

@@ -907,9 +907,7 @@ El Registro Nacional de Regulaciones es una herramienta digital administrada por
 
 La Autoridad Nacional será la responsable de emitir los lineamientos que deberán observar los Sujetos Obligados para el registro de sus Regulaciones.
 
-## TÍTULO · CUARTO
-
-DEL MODELO NACIONAL PARA LA DIGITALIZACIÓN
+## TÍTULO CUARTO · DEL MODELO NACIONAL PARA LA DIGITALIZACIÓN
 
 ### Capítulo I · Disposiciones Generales
 

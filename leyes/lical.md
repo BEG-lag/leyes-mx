@@ -557,9 +557,7 @@ Ante la falta de revisión y notificación del informe al Secretariado Ejecutivo
 
 En todo momento, la Comisión podrá requerir a las Autoridades Normalizadoras que se analice la aplicación, efectos, observancia y cumplimiento de una Norma Oficial Mexicana a fin de que éstas elaboren y sometan a consideración de la Comisión un plan de acción para mejorar sus alcances e implementación.
 
-### TÍTULO · CUARTO
-
-PROCEDIMIENTOS DE LAS NORMAS OFICIALES MEXICANAS
+### TÍTULO CUARTO · PROCEDIMIENTOS DE LAS NORMAS OFICIALES MEXICANAS
 
 #### Capítulo I · Procedimiento de Elaboración y Expedición de las Normas Oficiales Mexicanas
 
@@ -1567,9 +1565,7 @@ Corresponde al sector industrial informar al Centro Nacional de Metrología, a l
 
 La Secretaría, el Centro Nacional de Metrología y los Institutos Designados de Metrología analizarán y, en caso de considerarlo pertinente, incorporarán dichas mejoras a las actividades que realicen para fortalecer el sistema de metrología.
 
-## LIBRO · CUARTO
-
-DISPOSICIONES FINALES
+## LIBRO CUARTO · DISPOSICIONES FINALES
 
 ### TÍTULO PRIMERO · DE LA PLATAFORMA TECNOLÓGICA INTEGRAL DE INFRAESTRUCTURA DE LA CALIDAD
 
@@ -1789,9 +1785,7 @@ II. Revocar las autorizaciones otorgadas a las Entidades de Acreditación o las 
 
 Las resoluciones que se dicten en términos de este artículo serán sin perjuicio de las sanciones que procedan de acuerdo a las disposiciones legales aplicables, en su caso, hasta que concluya el acto de Vigilancia sin que se haya detectado un incumplimiento o deficiencia.
 
-### TÍTULO · CUARTO
-
-DE LAS SANCIONES
+### TÍTULO CUARTO · DE LAS SANCIONES
 
 ###### Artículo 151.
 

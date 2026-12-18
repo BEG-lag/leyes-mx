@@ -525,9 +525,7 @@ La persona que por algún motivo participe o tenga conocimiento de productos, fu
 
 Corresponde al Centro definir las medidas de protección, destrucción, códigos de seguridad en las comunicaciones y demás aspectos necesarios para el resguardo de la información que se genere con motivo de los sistemas de coordinación en materia de Seguridad Nacional.
 
-## TÍTULO · CUARTO
-
-DEL CONTROL LEGISLATIVO
+## TÍTULO CUARTO · DEL CONTROL LEGISLATIVO
 
 ### CAPÍTULO ÚNICO
 
@@ -731,7 +729,7 @@ Será dirigido por un representante de la Secretaría de Seguridad y Protección
 
 **ARTÍCULO SÉPTIMO.-** El Poder Judicial de la Federación determinará los juzgados a que se refiere el segundo párrafo del artículo 35, dentro de los 45 días siguientes a entrada en vigor de la presente Ley.
 
-**ARTÍCULO SEGUNDO.-** ..........
+**ARTÍCULO SEGUNDO.- ..........**
 
 **ARTÍCULO TRANSITORIO**
 

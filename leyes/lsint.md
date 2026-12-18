@@ -249,9 +249,7 @@ Cuando las Fuerzas Armadas realicen Acciones de Seguridad Interior y se percaten
 
 Las Fuerzas Armadas realizarán las Acciones de Seguridad Interior con su organización, medios y adiestramiento, sin descuidar el fortalecimiento de sus capacidades.
 
-## CAPÍTULO · CUARTO
-
-DE LA INTELIGENCIA PARA LA SEGURIDAD INTERIOR
+## CAPÍTULO CUARTO · DE LA INTELIGENCIA PARA LA SEGURIDAD INTERIOR
 
 ### Artículo 29.
 

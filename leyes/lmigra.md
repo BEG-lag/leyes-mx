@@ -549,9 +549,7 @@ III. Proporcionar a las autoridades migratorias capacitación en materia de igua
 
 IV. Las demás que señale esta Ley, su Reglamento y demás disposiciones jurídicas aplicables.
 
-## TÍTULO · CUARTO
-
-DEL MOVIMIENTO INTERNACIONAL DE PERSONAS Y LA ESTANCIA DE EXTRANJEROS EN TERRITORIO NACIONAL
+## TÍTULO CUARTO · DEL MOVIMIENTO INTERNACIONAL DE PERSONAS Y LA ESTANCIA DE EXTRANJEROS EN TERRITORIO NACIONAL
 
 ### CAPÍTULO I · DE LA ENTRADA Y SALIDA DEL TERRITORIO NACIONAL
 
@@ -1887,7 +1885,7 @@ VI. Los extranjeros que hayan obtenido la calidad migratoria de inmigrado, se eq
 
 **DÉCIMO.** Los procedimientos penales iniciados antes de la entrada en vigor de la Ley de Migración, por el delito previsto en el artículo 138 de la Ley General de Población, se seguirán tramitando hasta su conclusión conforme a las disposiciones vigentes al momento de la comisión de los hechos que le dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
 
-ARTÍCULOS SEGUNDO A NOVENO. ……….
+**ARTÍCULOS SEGUNDO A NOVENO. ……….**
 
 TRANSITORIOS DEL DECRETO POR EL QUE EXPIDE LA LEY DE MIGRACIÓN Y SE REFORMAN, DEROGAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE POBLACIÓN, DEL CÓDIGO PENAL FEDERAL, DEL CÓDIGO FEDERAL DE PROCEDIMIENTOS PENALES, DE LA LEY FEDERAL CONTRA LA DELINCUENCIA ORGANIZADA, DE LA LEY DE LA POLICÍA FEDERAL, DE LA LEY DE ASOCIACIONES RELIGIOSAS Y CULTO PÚBLICO, DE LA LEY DE INVERSIÓN EXTRANJERA, Y DE LA LEY GENERAL DE TURISMO.
 

@@ -33,17 +33,17 @@ LEY FEDERAL DE LAS ENTIDADES PARAESTATALES
 
 ## CAPITULO I · De las Disposiciones Generales
 
-### ARTICULO 1o.
+#### ARTICULO 1o.
 
 La presente Ley, Reglamentaria en lo conducente del artículo 90 de la Constitución Política de los Estados Unidos Mexicanos, tiene por objeto regular la organización, funcionamiento y control de las entidades paraestatales de la Administración Pública Federal.
 
 Las relaciones del Ejecutivo Federal, o de sus dependencias, con las entidades paraestatales, en cuanto unidades auxiliares de la Administración Pública Federal, se sujetarán, en primer término, a lo establecido en esta Ley y sus disposiciones reglamentarias y, sólo en lo no previsto, a otras disposiciones según la materia que corresponda.
 
-### ARTICULO 2o.
+#### ARTICULO 2o.
 
 Son entidades paraestatales las que con tal carácter determina la Ley Orgánica de la Administración Pública Federal.
 
-### ARTICULO 3o.
+#### ARTICULO 3o.
 
 Las universidades y demás instituciones de educación superior a las que la Ley otorgue autonomía, se regirán por sus leyes específicas.
 
@@ -57,11 +57,11 @@ Las empresas productivas del Estado y sus respectivas empresas productivas subsi
 
 *Reforma DOF 11-08-2014: Derogó del artículo el entonces párrafo cuarto (antes adicionado por DOF 28-11-2008)*
 
-### ARTICULO 4o.
+#### ARTICULO 4o.
 
 El Banco de México, las sociedades nacionales de crédito, las organizaciones auxiliares nacionales de crédito, las instituciones nacionales de seguros y fianzas, los fondos y fideicomisos públicos de fomento así como las entidades paraestatales que formen parte del sistema financiero, quedan sujetas por cuanto a su constitución, organización, funcionamiento, control, evaluación y regulación a su legislación específica. Les será aplicable esta Ley en las materias y asuntos que sus leyes específicas no regulen.
 
-### ARTICULO 5o.
+#### ARTICULO 5o.
 
 El Instituto Mexicano del Seguro Social, el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, el Instituto del Fondo Nacional de Vivienda para los Trabajadores, el Instituto de Seguridad Social para las Fuerzas Armadas, el Instituto Nacional de los Pueblos Indígenas y los demás organismos de estructura análoga que hubiere, se regirán por sus leyes específicas en cuanto a las estructuras de sus órganos de gobierno y vigilancia, pero en cuanto a su funcionamiento, operación, desarrollo y control, en lo que no se oponga a aquellas leyes específicas, se sujetarán a las disposiciones de la presente Ley.
 
@@ -73,23 +73,23 @@ La Comisión Nacional Antimonopolio se regirá en cuanto a la estructura de su �
 
 *Párrafo adicionado DOF 16-07-2025*
 
-### ARTICULO 6o.
+#### ARTICULO 6o.
 
 Para los efectos de esta Ley, se consideran áreas estratégicas las expresamente determinadas en el párrafo cuarto del artículo 28 de la Constitución Política de los Estados Unidos Mexicanos y las actividades que expresamente señalen las leyes que expida el Congreso de la Unión.
 
 Se consideran áreas prioritarias las que se establezcan en los términos de los artículos 25, 26 y 28 de la propia Constitución, particularmente las tendientes a la satisfacción de los intereses nacionales y necesidades populares.
 
-### ARTICULO 7o.
+#### ARTICULO 7o.
 
 Las entidades paraestatales correspondientes al Distrito Federal quedarán sujetas a las disposiciones de esta Ley.
 
-### ARTICULO 8o.
+#### ARTICULO 8o.
 
 Corresponderá a los titulares de las Secretarías de Estado encargados de la coordinación de los sectores, establecer políticas de desarrollo para las entidades del sector correspondiente, coordinar la programación y presupuestación de conformidad, en su caso, con las asignaciones sectoriales de gasto y financiamiento previamente establecidas y autorizadas, conocer la operación y evaluar los resultados de las entidades paraestatales y las demás atribuciones que les conceda la Ley.
 
 *Artículo reformado DOF 09-04-2012*
 
-### ARTICULO 9o.
+#### ARTICULO 9o.
 
 La Secretaría de Hacienda y Crédito Público tendrá miembros en los órganos de Gobierno y en su caso en los comités técnicos de las entidades paraestatales. También participarán otras dependencias y entidades, en la medida en que tenga relación con el objeto de la entidad paraestatal de que se trate; todas ellas de conformidad a su esfera de competencia y disposiciones relativas en la materia.
 
@@ -99,7 +99,7 @@ Los representantes de las Secretarías y de las entidades paraestatales, en las 
 
 Las entidades paraestatales deberán enviar con una antelación no menor de cinco días hábiles a dichos miembros el orden del día acompañado de la información y documentación correspondientes, que les permita el conocimiento de los asuntos que se vayan a tratar, para el adecuado ejercicio de su representación.
 
-### ARTICULO 10.
+#### ARTICULO 10.
 
 Las entidades paraestatales deberán proporcionar a las demás entidades del sector donde se encuentren agrupadas, la información y datos que les soliciten así como los que les requieran las Secretarías de Estado.
 
@@ -107,11 +107,11 @@ Para el cumplimiento de lo anteriormente establecido, la coordinadora de sector 
 
 *Artículo reformado DOF 24-07-1992, 09-04-2012*
 
-### ARTICULO 11.
+#### ARTICULO 11.
 
 Las entidades paraestatales gozarán de autonomía de gestión para el cabal cumplimiento de su objeto, y de los objetivos y metas señalados en sus programas. Al efecto, contarán con una administración ágil y eficiente y se sujetarán a los sistemas de control establecidos en la presente Ley y en lo que no se oponga a ésta a los demás que se relacionen con la Administración Pública.
 
-### ARTICULO 12.
+#### ARTICULO 12.
 
 La Secretaría de Hacienda y Crédito Público publicará anualmente en el Diario Oficial de la Federación, la relación de las entidades paraestatales que formen parte de la Administración Pública Federal.
 
@@ -121,17 +121,15 @@ Además de la difusión en el Diario Oficial de la Federación, la relación a l
 
 *Artículo reformado DOF 24-07-1992*
 
-### ARTICULO 13.
+#### ARTICULO 13.
 
 Las infracciones a esta Ley serán sancionadas en los términos que legalmente correspondan atendiendo al régimen de responsabilidades de los servidores públicos federales.
 
 ## CAPITULO II · De los Organismos Descentralizados
 
-SECCION A
+### SECCION A · Constitución, Organización y Funcionamiento
 
-Constitución, Organización y Funcionamiento
-
-### ARTICULO 14.
+#### ARTICULO 14.
 
 Son organismos descentralizados las personas jurídicas creadas conforme a lo dispuesto por la Ley Orgánica de la Administración Pública Federal y cuyo objeto sea:
 
@@ -141,7 +139,7 @@ II. La prestación de un servicio público o social; o
 
 III. La obtención o aplicación de recursos para fines de asistencia o seguridad social.
 
-### ARTICULO 15.
+#### ARTICULO 15.
 
 En las leyes o decretos relativos que se expidan por el Congreso de la Unión o por el Ejecutivo Federal para la creación de un organismo descentralizado se establecerán, entre otros elementos:
 
@@ -175,19 +173,19 @@ El estatuto Orgánico deberá inscribirse en el Registro Público de organismos 
 
 En la extinción de los organismos deberán observarse las mismas formalidades establecidas para su creación, debiendo la Ley o Decreto respectivo fijar la forma y términos de su extinción y liquidación.
 
-### ARTICULO 16.
+#### ARTICULO 16.
 
 Cuando algún organismo descentralizado creado por el Ejecutivo deje de cumplir sus fines u objeto o su funcionamiento no resulte ya conveniente desde el punto de vista de la economía nacional o del interés público, la Secretaría de Hacienda y Crédito Público, atendiendo la opinión de la Dependencia Coordinadora del Sector que corresponda, propondrá al Ejecutivo Federal la disolución, liquidación o extinción de aquél. Asimismo podrá proponer su fusión, cuando su actividad combinada redunde en un incremento de eficiencia y productividad.
 
 *Artículo reformado DOF 24-07-1992*
 
-### ARTICULO 17.
+#### ARTICULO 17.
 
 La administración de los organismos descentralizados estará a cargo de un Órgano de Gobierno que podrá ser una Junta de Gobierno o su equivalente y una Dirección General.
 
 *Artículo reformado DOF 01-03-2019*
 
-### ARTICULO 18.
+#### ARTICULO 18.
 
 El Órgano de Gobierno estará compuesto por no menos de cinco ni más de quince personas integrantes propietarias y de sus respectivas suplentes. Será presidido por la persona Titular de la Coordinadora de Sector o por la persona que la persona Titular designe.
 
@@ -195,7 +193,7 @@ El cargo de integrante de Órgano de Gobierno será estrictamente personal y no 
 
 *Artículo reformado DOF 01-03-2019*
 
-### ARTICULO 19.
+#### ARTICULO 19.
 
 En ningún caso podrán ser integrantes del Órgano de Gobierno:
 
@@ -217,7 +215,7 @@ V. Las diputadas y los diputados y las senadoras y los senadores al H. Congreso 
 
 *Fracción reformada DOF 01-03-2019*
 
-### ARTICULO 20.
+#### ARTICULO 20.
 
 El Órgano de Gobierno se reunirá con la periodicidad que se señale en el Estatuto orgánico sin que pueda ser menor de 4 veces al año.
 
@@ -225,7 +223,7 @@ El propio Órgano de Gobierno sesionará válidamente con la asistencia de por l
 
 *Artículo reformado DOF 01-03-2019*
 
-### ARTICULO 21.
+#### ARTICULO 21.
 
 La persona Titular de la Dirección General será designada por la Presidenta o el Presidente de la República, o a su indicación a través de la Coordinadora o Coordinador de Sector por el Órgano de Gobierno, debiendo recaer tal nombramiento en persona que reúna los siguientes requisitos:
 
@@ -241,7 +239,7 @@ II. Haber desempeñado cargos de alto nivel decisorio en forma destacada en acti
 
 III. No encontrarse en alguno de los impedimentos que para ser miembro del Organo de Gobierno señalan las fracciones II, III, IV y V del artículo 19 de esta Ley.
 
-### ARTICULO 22.
+#### ARTICULO 22.
 
 Las directoras y los directores generales de los organismos descentralizados, en lo tocante a su representación legal, sin perjuicio de las facultades que se les otorguen en otras leyes, ordenamientos o estatutos, estarán facultados expresamente para:
 
@@ -267,17 +265,15 @@ Las directoras y los directores generales ejercerán las facultades a que se ref
 
 *Párrafo reformado DOF 01-03-2019*
 
-### ARTICULO 23.
+#### ARTICULO 23.
 
 Para acreditar la personalidad y facultades según el caso, de quienes integren el Órgano de Gobierno, de la Secretaria o del Secretario y Prosecretaria o Prosecretario, de la Directora o Director General y de las apoderadas o apoderados generales de los organismos descentralizados, bastará con exhibir una certificación de la inscripción de su nombramiento o mandato en el Registro Público de Organismos Descentralizados.
 
 *Artículo reformado DOF 01-03-2019*
 
-SECCION B
+### SECCION B · Registro Público de Organismos Descentralizados
 
-Registro Público de Organismos Descentralizados
-
-### ARTICULO 24.
+#### ARTICULO 24.
 
 Los organismos descentralizados deberán inscribirse en el Registro Público respectivo que llevará la Secretaría de Hacienda y Crédito Público.
 
@@ -287,7 +283,7 @@ Las personas titulares de las direcciones generales o quienes realicen funciones
 
 *Párrafo reformado DOF 01-03-2019*
 
-### ARTICULO 25.
+#### ARTICULO 25.
 
 En el Registro Público de Organismos Descentralizados deberán inscribirse:
 
@@ -311,33 +307,33 @@ VI. Los demás documentos o actos que determine el reglamento de este ordenamien
 
 El reglamento de esta Ley determinará la constitución y funcionamiento del Registro, así como las formalidades de las inscripciones y sus anotaciones.
 
-### ARTICULO 26.
+#### ARTICULO 26.
 
 El Registro Público de Organismos Descentralizados podrá expedir certificaciones de las inscripciones y registro a que se refiere el artículo anterior, las que tendrán fe pública.
 
-### ARTICULO 27.
+#### ARTICULO 27.
 
 Procederá la cancelación de las inscripciones en el Registro Público de los Organismos Descentralizados en el caso de su extinción una vez que se haya concluido su liquidación.
 
 ## CAPITULO III · De las Empresas de Participación Estatal Mayoritaria
 
-### ARTICULO 28.
+#### ARTICULO 28.
 
 Son empresas de participación estatal mayoritaria las que determina como tales la Ley Orgánica de la Administración Pública Federal.
 
-### ARTICULO 29.
+#### ARTICULO 29.
 
 No tienen el carácter de entidades paraestatales de la Administración Pública Federal las sociedades mercantiles en las que participen temporalmente y en forma mayoritaria en su capital, en operaciones de fomento, las sociedades nacionales de crédito, salvo que conforme a la legislación específica de éstas y siempre que se esté en los supuestos de la segunda parte del artículo 6o., el Ejecutivo Federal decida mediante acuerdo expreso en cada caso, atribuirles tal carácter e incorporarlas al régimen de este ordenamiento.
 
-### ARTICULO 30.
+#### ARTICULO 30.
 
 Las empresas en que participe de manera mayoritaria el Gobierno Federal o una o más entidades paraestatales, deberán tener por objeto las áreas prioritarias en los términos del Artículo 6o. de este ordenamiento.
 
-### ARTICULO 31.
+#### ARTICULO 31.
 
 La organización, administración y vigilancia de las empresas de participación estatal mayoritaria, sin perjuicio de lo dispuesto en la legislación aplicable, deberán sujetarse a los términos que se consignan en este ordenamiento.
 
-### ARTICULO 32.
+#### ARTICULO 32.
 
 Cuando alguna empresa de participación estatal mayoritaria no cumpla con el objeto a que se contrae el artículo 30 o ya no resulte conveniente conservarla como entidad paraestatal desde el punto de vista de la economía nacional o del interés público, la Secretaría de Hacienda y Crédito Público, atendiendo la opinión de la Dependencia Coordinadora del Sector que corresponda, propondrá al Ejecutivo Federal la enajenación de la participación estatal o en su caso su disolución o liquidación. Para la enajenación de los títulos representativos del capital de la Administración Pública Federal, se procederá en los términos que se disponen en el artículo 68 de esta Ley.
 
@@ -345,17 +341,17 @@ Cuando alguna empresa de participación estatal mayoritaria no cumpla con el obj
 
 En los casos en que se acuerde la enajenación, en igualdad de condiciones y respetando los términos de las leyes y de los estatutos correspondientes, los trabajadores organizados de la empresa tendrán preferencia para adquirir los títulos representativos del capital de los que sea titular el Gobierno Federal.
 
-### ARTICULO 33.
+#### ARTICULO 33.
 
 El Ejecutivo Federal, por conducto de la Secretaría Coordinadora de Sector, determinará los servidores públicos que deban ejercer las facultades que impliquen la titularidad de las acciones o partes sociales que integren el capital social de las empresas de participación estatal mayoritaria.
 
-### ARTICULO 34.
+#### ARTICULO 34.
 
 Los Consejos de Administración o sus equivalentes de las entidades de participación estatal mayoritaria, se integrarán de acuerdo a sus estatutos y en lo que no se oponga con sujeción a esta Ley.
 
 Los integrantes de dicho Organo de Gobierno que representen la participación de la Administración Pública Federal, además de aquellos a que se refiere el Artículo 9o. de este ordenamiento, serán designados por el titular del Ejecutivo Federal, directamente a través de la Coordinadora de Sector. Deberán constituir en todo tiempo más de la mitad de los miembros del Consejo, y serán servidores públicos de la Administración Pública Federal o personas de reconocida calidad moral o prestigio, con experiencia respecto a las actividades propias de la empresa de que se trate.
 
-### ARTICULO 35.
+#### ARTICULO 35.
 
 El Consejo de Administración o su equivalente se reunirá con la periodicidad que se señale en los estatutos de la empresa, sin que pueda ser menor de 4 veces al año.
 
@@ -363,21 +359,21 @@ El propio Consejo será presidido por la persona Titular de la Coordinadora de S
 
 *Párrafo reformado DOF 01-03-2019*
 
-### ARTICULO 36.
+#### ARTICULO 36.
 
 Los consejos de administración o sus equivalentes de las empresas de participación estatal mayoritaria, además de las facultades específicas que se les otorguen en los estatutos o legislación de la materia, tendrán en lo resulten compatibles las facultades a que se refiere el artículo 58 de esta Ley, con las salvedades de aquéllas que sean propias de las asambleas ordinarias o extraordinarias.
 
-### ARTICULO 37.
+#### ARTICULO 37.
 
 Las personas Titulares de las Direcciones Generales o sus equivalentes de las empresas de participación estatal mayoritaria, sin perjuicio de las facultades y obligaciones que se les atribuyan en los estatutos de la empresa y legislación del caso, tendrán las que se mencionan en el artículo 59 de este ordenamiento.
 
 *Artículo reformado DOF 01-03-2019*
 
-### ARTICULO 38.
+#### ARTICULO 38.
 
 Para la designación, facultades, operación y responsabilidades de los órganos de administración y dirección; autonomía de gestión, y demás normas sobre el desarrollo y operación de las empresas de participación estatal mayoritaria, sin perjuicio de las disposiciones que sobre el particular existan en los estatutos o legislación correspondiente a su forma societaria, serán aplicables en lo que sean compatibles, los capítulos II Sección A y V de esta Ley.
 
-### ARTICULO 39.
+#### ARTICULO 39.
 
 La fusión o disolución de las empresas de participación estatal mayoritaria se efectuará conforme a los lineamientos o disposiciones establecidos en los estatutos de la empresa y legislación correspondiente.
 
@@ -387,7 +383,7 @@ La dependencia Coordinadora del Sector al que corresponda la empresa, en lo que 
 
 ## CAPITULO IV · De los Fideicomisos Públicos
 
-### ARTICULO 40.
+#### ARTICULO 40.
 
 Los fideicomisos públicos que se establezcan por la Administración Pública Federal, que se organicen de manera análoga a los organismos descentralizados o empresas de participación estatal mayoritaria, que tengan como propósito auxiliar al Ejecutivo mediante la realización de actividades prioritarias, serán los que se consideren entidades paraestatales conforme a lo dispuesto en la Ley Orgánica de la Administración Pública Federal y quedarán sujetos a las disposiciones de esta Ley.
 
@@ -395,19 +391,19 @@ Los Comités Técnicos y las directoras o directores generales de los fideicomis
 
 *Párrafo reformado DOF 01-03-2019*
 
-### ARTICULO 41.
+#### ARTICULO 41.
 
 El Ejecutivo Federal a través de la Secretaría de Hacienda y Crédito Público, quien será el fideicomitente único de la Administración Pública Federal Centralizada, cuidará que en los contratos queden debidamente precisados los derechos y acciones que corresponda ejercitar al fiduciario sobre los bienes fideicomitidos, las limitaciones que establezca o que se deriven de derechos de terceros, así como los derechos que el fideicomitente se reserve y las facultades que fije en su caso al Comité Técnico, el cual deberá existir obligadamente en los fideicomisos a que se refiere el artículo anterior.
 
 *Artículo reformado DOF 24-07-1992*
 
-### ARTICULO 42.
+#### ARTICULO 42.
 
 Las instituciones fiduciarias, a través de la Delegada o Delegado Fiduciario General, dentro de los seis meses siguientes a la Constitución o modificación de los fideicomisos deberán someter a la consideración de la dependencia encargada de la coordinación del sector al que pertenezcan, los proyectos de estructura administrativa o las modificaciones que se requieran.
 
 *Artículo reformado DOF 01-03-2019*
 
-### ARTICULO 43.
+#### ARTICULO 43.
 
 Cuando, por virtud de la naturaleza, especialización u otras circunstancias de los fideicomisos, la institución fiduciaria requiera informes y controles especiales, de común acuerdo con la Coordinadora de Sector, instruirán a la Delegada o Delegado Fiduciario para:
 
@@ -423,7 +419,7 @@ IV. Presentar a la fiduciaria la información contable requerida para precisar l
 
 V. Cumplir con los demás requerimientos que de común acuerdo con la Coordinadora de Sector, le fije fiduciaria.
 
-### ARTICULO 44.
+#### ARTICULO 44.
 
 En los contratos de los fideicomisos a que se refiere el artículo 40, se deberán precisar las facultades especiales, si las hubiere, que en adición a las que establece el Capítulo V de esta Ley para los órganos de gobierno determine el Ejecutivo Federal para el Comité Técnico, indicando, en todo caso, cuales asuntos requieren de la aprobación del mismo, para el ejercicio de acciones y derechos que correspondan al fiduciario, entendiéndose que las facultades del citado cuerpo colegiado constituyen limitaciones para la institución fiduciaria.
 
@@ -431,13 +427,13 @@ La institución fiduciaria deberá abstenerse de cumplir las resoluciones que el
 
 Cuando para el cumplimiento de la encomienda fiduciaria se requiera la realización de actos urgentes, cuya omisión pueda causar notoriamente perjuicios al fideicomiso, si no es posible reunir al Comité Técnico, por cualquiera circunstancia, la institución fiduciaria procederá a consultar al Gobierno Federal a través del Coordinador de Sector quedando facultada para ejecutar aquellos actos que éste autorice.
 
-### ARTICULO 45.
+#### ARTICULO 45.
 
 En los contratos constitutivos de fideicomisos de la Administración Pública Federal Centralizada, se deberá reservar al Gobierno Federal la facultad expresa de revocarlos, sin perjuicio de los derechos que correspondan a los fideicomisarios, o a terceros, salvo que se trate de fideicomisos constituidos por mandato de la Ley o que la naturaleza de sus fines no lo permita.
 
 ## CAPITULO V · Del Desarrollo y Operación
 
-### ARTICULO 46.
+#### ARTICULO 46.
 
 Los objetivos de las entidades paraestatales se ajustarán a los programas sectoriales que formule la Coordinadora de Sector, y en todo caso, contemplarán:
 
@@ -449,29 +445,29 @@ III. Los efectos que causen sus actividades en el ámbito sectorial, así como e
 
 IV. Los rasgos más destacados de su organización para la producción o distribución de los bienes y prestación de servicios que ofrece.
 
-### ARTICULO 47.
+#### ARTICULO 47.
 
 Las entidades paraestatales, para su desarrollo y operación, deberán sujetarse a la Ley de Planeación, al Plan Nacional de Desarrollo, a los programas sectoriales que se deriven del mismo y a las asignaciones de gasto y financiamiento autorizadas. Dentro de tales directrices las entidades formularán sus programas institucionales a corto, mediano y largo plazos. El Reglamento de la presente Ley establecerá los criterios para definir la duración de los plazos.
 
-### ARTICULO 48.
+#### ARTICULO 48.
 
 El Programa Institucional constituye la asunción de compromisos en términos de metas y resultados que debe alcanzar la entidad paraestatal. La programación institucional de la entidad, en consecuencia deberá contener la fijación de objetivos y metas, los resultados económicos y financieros esperados así como las bases para evaluar las acciones que lleve a cabo; la definición de estrategias y prioridades; la previsión y organización de recursos para alcanzarlas; la expresión de programas para la coordinación de sus tareas, así como las previsiones respecto a las posibles modificaciones a sus estructuras.
 
-### ARTICULO 49.
+#### ARTICULO 49.
 
 El programa institucional de la entidad paraestatal se elaborará para los términos y condiciones a que se refiere el artículo 22 de la Ley de Planeación y se revisará anualmente para introducir las modificaciones que las circunstancias le impongan.
 
-### ARTICULO 50.
+#### ARTICULO 50.
 
 Los presupuestos de la entidad se formularán a partir de sus programas anuales. Deberán contener la descripción detallada de objetivos, metas y unidades responsables de su ejecución y los elementos que permitan la evaluación sistemática de sus programas.
 
-### ARTICULO 51.
+#### ARTICULO 51.
 
 En la formulación de sus presupuestos, la entidad paraestatal se sujetará a los lineamientos generales que en materia de gasto establezca la Secretaría de Hacienda y Crédito Público así como a los lineamientos específicos que defina la Coordinadora de Sector. En el caso de compromisos derivados de compra o de suministro que excedan al período anual del presupuesto, éste deberá contener la referencia precisa de esos compromisos con el objeto de contar con la perspectiva del desembolso a plazos mayores de un año.
 
 *Artículo reformado DOF 24-07-1992*
 
-### ARTICULO 52.
+#### ARTICULO 52.
 
 La entidad paraestatal manejará y erogará sus recursos propios por medio de sus órganos.
 
@@ -479,27 +475,27 @@ Por lo que toca a la percepción de subsidios y transferencias, los recibirá de
 
 *Párrafo reformado DOF 09-04-2012*
 
-### ARTICULO 53.
+#### ARTICULO 53.
 
 Los programas financieros de la entidad paraestatal deberán formularse conforme a los lineamientos generales que establezca la Secretaría de Hacienda y Crédito Público; deberán expresar los fondos propios, aportaciones de capital, contratación de créditos con bancos nacionales o extranjeros, o con cualquier otro intermediario financiero así como el apoyo financiero que pueda obtenerse de los proveedores de insumos y servicios y de los suministradores de los bienes de producción. El programa contendrá los criterios conforme a los cuales deba ejecutarse el mismo en cuanto a montos, costos, plazos, garantías y avales que en su caso condicionen el apoyo.
 
-### ARTICULO 54.
+#### ARTICULO 54.
 
 La Directora o Director de la entidad paraestatal someterá el programa financiero para su autorización al Órgano de Gobierno respectivo con la salvedad a que se refiere la fracción II del artículo 58 de esta Ley; una vez aprobado remitirá a la Secretaría de Hacienda y Crédito Público la parte correspondiente a la suscripción de créditos externos para su autorización y registro en los términos de la Ley correspondiente.
 
 *Artículo reformado DOF 01-03-2019*
 
-### ARTICULO 55.
+#### ARTICULO 55.
 
 Las entidades paraestatales en lo tocante al ejercicio de sus presupuestos, concertación y cumplimiento de compromisos, registro de operaciones; rendimiento de informes sobre estados financieros e integración de datos para efecto de cuenta pública deberán estar, en primer término, a lo dispuesto por esta Ley y su Reglamento y sólo en lo no previsto a los lineamientos y obligaciones consignadas en las leyes y reglamentos vigentes.
 
-### ARTICULO 56.
+#### ARTICULO 56.
 
 El Organo de Gobierno, a propuesta de su presidente o cuando menos de la tercera parte de sus miembros, podrá constituir comités o subcomités técnicos especializados para apoyar la programación estratégica y la supervisión de la marcha normal de la entidad paraestatal, atender problemas de administración y organización de los procesos productivos, así como para la selección y aplicación de los adelantos tecnológicos y uso de los demás instrumentos que permitan elevar la eficiencia.
 
 Los Coordinadores de Sector promoverán el establecimiento de comités mixtos de productividad de las entidades paraestatales, con la participación de representantes de los trabajadores y de la administración de la entidad que analizarán medidas relativas a la organización de los procesos productivos, de selección y aplicación de los adelantos tecnológicos y el uso de los demás instrumentos que permitan elevar la eficiencia de las mismas.
 
-### ARTICULO 57.
+#### ARTICULO 57.
 
 El Organo de Gobierno para el logro de los objetivos y metas de sus programas, ejercerá sus facultades con base en las políticas, lineamientos y prioridades que conforme a lo dispuesto por esta Ley establezca el Ejecutivo Federal.
 
@@ -507,7 +503,7 @@ El Órgano de Gobierno podrá acordar la realización de todas las operaciones i
 
 *Párrafo reformado DOF 01-03-2019*
 
-### ARTICULO 58.
+#### ARTICULO 58.
 
 Los órganos de gobierno de las entidades paraestatales, tendrán las siguientes atribuciones indelegables:
 
@@ -563,7 +559,7 @@ XVII.- Aprobar las normas y bases para cancelar adeudos a cargo de terceros y a 
 
 *Fracción reformada DOF 24-07-1992*
 
-### ARTICULO 59.
+#### ARTICULO 59.
 
 Serán facultades y obligaciones de las personas Titulares de las Direcciones Generales de las entidades, las siguientes:
 
@@ -599,7 +595,7 @@ XIII. Suscribir, en su caso, los contratos colectivos e individuales que regulen
 
 XIV. Las que señalen las otras Leyes, Reglamentos, Decretos, Acuerdos y demás disposiciones administrativas aplicables con las únicas salvedades a que se contrae este ordenamiento.
 
-### ARTICULO 59 BIS.
+#### ARTICULO 59 BIS.
 
 La persona titular del Ejecutivo Federal puede asignar directamente a entidades paraestatales la prestación de servicios públicos, así como el uso, aprovechamiento y explotación de bienes sujetos al régimen de dominio público de la Federación, por causas de utilidad e interés públicos, interés general, interés social o de seguridad nacional, cuando no contravenga su objeto social.
 
@@ -611,7 +607,7 @@ El título de asignación de prestación de servicios públicos, así como el us
 
 ## CAPITULO VI · Del Control y Evaluación
 
-### ARTICULO 60.
+#### ARTICULO 60.
 
 El órgano de Vigilancia de los organismos descentralizados estará integrado por una Comisaria o Comisario Público Propietario y su Suplente, designados por la Secretaría de la Función Pública.
 
@@ -619,7 +615,7 @@ Las Comisarias o Comisarios Públicos evaluarán el desempeño general y por fun
 
 *Artículo reformado DOF 09-04-2012, 01-03-2019*
 
-### ARTICULO 61.
+#### ARTICULO 61.
 
 La responsabilidad del control al interior de los organismos descentralizados se ajustará a los siguientes lineamientos:
 
@@ -631,7 +627,7 @@ II. Las Directoras y los Directores Generales definirán las políticas de instr
 
 III. Los demás servidores públicos del organismo responderán dentro del ámbito de sus competencias correspondientes sobre el funcionamiento adecuado del sistema que controle las operaciones a su cargo.
 
-### ARTICULO 62.
+#### ARTICULO 62.
 
 Los órganos de control interno serán parte integrante de la estructura de las entidades paraestatales. Sus acciones tendrán por objeto apoyar la función directiva y promover el mejoramiento de gestión de la entidad; desarrollarán sus funciones conforme a los lineamientos que emita la Secretaría de la Función Pública, de la cual dependerán los titulares de dichos órganos y de sus áreas de auditoría, quejas y responsabilidades, de acuerdo a las bases siguientes:
 
@@ -649,7 +645,7 @@ III. Examinarán y evaluarán los sistemas, mecanismos y procedimientos de contr
 
 *Fracción reformada DOF 01-03-2019*
 
-### ARTICULO 63.
+#### ARTICULO 63.
 
 Las empresas de participación estatal mayoritaria, sin perjuicio de lo establecido en sus estatutos y en los términos de la legislación civil o mercantil aplicable, para su vigilancia, control y evaluación, incorporarán los órganos de control interno y contarán con las Comisarias y los Comisarios Públicos que designa la Secretaría de la Función Pública en los términos de los precedentes artículos de esta Ley.
 
@@ -657,29 +653,29 @@ Las empresas de participación estatal mayoritaria, sin perjuicio de lo establec
 
 Los fideicomisos públicos a que se refiere el artículo 40 de esta Ley, se ajustarán en lo que les sea compatible a las disposiciones anteriores.
 
-### ARTICULO 64.
+#### ARTICULO 64.
 
 La Coordinadora de Sector, a través de su titular o representante, mediante su participación en los órganos de gobierno o consejos de administración de las paraestatales, podrá recomendar las medidas adicionales que estime pertinentes sobre las acciones tomadas en materia de control.
 
-### ARTICULO 65.
+#### ARTICULO 65.
 
 La Secretaría de la Función Pública podrá realizar visitas y auditorías a las entidades paraestatales, cualquiera que sea su naturaleza, a fin de supervisar el adecuado funcionamiento del sistema de control; el cumplimiento de las responsabilidades a cargo de cada uno de los niveles de la administración mencionados en el artículo 61, y en su caso promover lo necesario para corregir las deficiencias u omisiones en que se hubiera incurrido.
 
 *Artículo reformado DOF 09-04-2012*
 
-### ARTICULO 66.
+#### ARTICULO 66.
 
 En aquellos casos en los que el Órgano de Gobierno, Consejo de Administración, o la Dirección General no dieren cumplimiento a las obligaciones legales que les atribuyen en este ordenamiento, el Ejecutivo Federal por conducto de las dependencias competentes así como de la Coordinadora de Sector que corresponda, actuará de acuerdo a lo preceptuado en las leyes respectivas, a fin de subsanar las deficiencias y omisiones para la estricta observancia de las disposiciones de esta Ley u otras leyes. Lo anterior sin perjuicio de que se adopten otras medidas y se finquen las responsabilidades a que hubiere lugar.
 
 *Artículo reformado DOF 01-03-2019*
 
-### ARTICULO 67.
+#### ARTICULO 67.
 
 En aquellas empresas en las que participa la Administración Pública Federal con la suscripción del 25% al 50% del capital, diversas a las señaladas en el artículo 29 de esta Ley, se vigilarán las inversiones de la Federación o en su caso de la Ciudad de México, a través de la Comisaria o Comisario que se designe por la Secretaría de la Función Pública y el ejercicio de los derechos respectivos se hará por conducto de la dependencia correspondiente en los términos del artículo 33 de esta Ley.
 
 *Artículo reformado DOF 09-04-2012, 01-03-2019*
 
-### ARTICULO 68.
+#### ARTICULO 68.
 
 La enajenación de títulos representativos del capital social, propiedad del Gobierno Federal o de las entidades paraestatales, podrá realizarse a través de los procedimientos bursátiles propios del mercado de valores o de las sociedades nacionales de crédito de acuerdo con las normas que emita la Secretaría de Hacienda y Crédito Público.
 

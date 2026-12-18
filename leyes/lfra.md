@@ -581,7 +581,7 @@ La Secretaría y la Procuraduría proporcionarán los dictámenes técnicos o pe
 
 Atento a lo dispuesto por el párrafo cuarto del artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos, se considerará víctima de los delitos contra el ambiente a toda persona habitante de la comunidad posiblemente afectada por el ilícito cuando se constituya como denunciante ante el Ministerio Público.
 
-ARTÍCULOS SEGUNDO A NOVENO.- ………
+## ARTÍCULOS SEGUNDO A NOVENO.- ………
 
 ## TRANSITORIOS
 

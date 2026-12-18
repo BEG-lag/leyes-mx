@@ -853,9 +853,7 @@ II. La capacidad de la Central Eléctrica de cogeneración la cual no debe ser m
 
 III. Cualquier otra que establezca el Reglamento o las disposiciones administrativas que emita la Secretaría.
 
-## TÍTULO · CUARTO
-
-DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA
+## TÍTULO CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA
 
 ### Capítulo Único · De la Transmisión y Distribución de Energía Eléctrica
 
@@ -2299,7 +2297,7 @@ Para dichos efectos el CENACE debe establecer cuentas de orden diferenciadas por
 
 **Décimo Cuarto.** A la entrada en vigor de la presente Ley, la CNE debe revisar la metodología tarifaria y los costos del servicio de operación, investigación, actualización y desarrollo del CENACE conforme a los artículos 116 y 158, la cual surtirá efectos una vez que se emita.
 
-ARTÍCULO CUARTO A ARTÍCULO DÉCIMO.- ………
+**ARTÍCULO CUARTO A ARTÍCULO DÉCIMO.- ………**
 
 **Transitorios**
 

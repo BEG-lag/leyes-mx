@@ -469,9 +469,7 @@ La presentación de propuestas sólo da derecho al promotor a que la dependencia
 
 En caso de que durante el plazo de evaluación, el interesado no proporcione la información solicitada sin causa justificada o bien, promueva el proyecto con alguna otra entidad o de alguna otra manera, o ceda su propuesta a terceros, se dará por concluido el trámite y el interesado perderá en favor del Ejecutivo federal todos sus derechos sobre los estudios presentados, incluso si el proyecto se concursa, previa garantía de audiencia.
 
-## Capítulo · Cuarto
-
-De la Adjudicación de los Proyectos
+## Capítulo Cuarto · De la Adjudicación de los Proyectos
 
 ### Sección Primera · De los Concursos
 
@@ -641,9 +639,7 @@ Iniciado el acto de presentación y apertura de propuestas, las ya presentadas n
 
 Para intervenir en el acto de presentación y apertura de las propuestas bastará que los participantes presenten un escrito en el que manifiesten, bajo protesta de decir verdad, que cuentan con las facultades suficientes para ello, sin que sea necesario que acrediten su personalidad.
 
-### Sección · Cuarta
-
-De la Evaluación de las Propuestas y Fallo del Concurso
+### Sección Cuarta · De la Evaluación de las Propuestas y Fallo del Concurso
 
 #### Artículo 52.
 
@@ -1233,9 +1229,7 @@ Lo dispuesto en los dos párrafos inmediatos anteriores deberá incluirse en los
 
 En caso de concurso mercantil del desarrollador, la autoridad que conozca del mismo, con apoyo de la dependencia o entidad contratante, dispondrá las medidas necesarias para asegurar la continuidad en la ejecución de la obra o en la prestación del servicio.
 
-### Sección · Cuarta
-
-De la Intervención del Proyecto
+### Sección Cuarta · De la Intervención del Proyecto
 
 #### Artículo 112.
 
@@ -1373,9 +1367,7 @@ De conformidad con el artículo 92, fracción XIII, anterior, y lo dispuesto en 
 
 La dependencia o entidad contratante tendrá opción de compra en relación con los demás bienes propiedad del desarrollador, que ésta haya destinado a la prestación de los servicios contratados.
 
-## Capítulo · Décimo
-
-De la Supervisión de los Proyectos
+## Capítulo Décimo · De la Supervisión de los Proyectos
 
 #### Artículo 125.
 
@@ -1447,9 +1439,7 @@ Las dependencias o entidades, dentro de los diez días hábiles inmediatos sigui
 
 Las responsabilidades administrativas a que se refiere el presente capítulo serán independientes de las de orden civil o penal que puedan derivar de la comisión de los mismos hechos.
 
-## Capítulo · Duodécimo
-
-De las Controversias
+## Capítulo Duodécimo · De las Controversias
 
 ### Sección Primera · Comité de Expertos
 
@@ -1521,9 +1511,7 @@ Corresponde a los tribunales federales conocer de las controversias que se susci
 
 Las autoridades que conozcan de las controversias que se susciten de la interpretación o aplicación de esta Ley, o de los actos que se celebren con fundamento en ella o en las disposiciones que de la misma emanen, proveerán lo necesario a efecto de que el desarrollo del proyecto, o la prestación del servicio objeto del contrato, no se vean interrumpidos.
 
-### Sección · Cuarta
-
-Disposiciones Comunes del Capítulo de Controversias
+### Sección Cuarta · Disposiciones Comunes del Capítulo de Controversias
 
 #### Artículo 142.
 
@@ -1537,15 +1525,15 @@ La autoridad, jurisdiccional o administrativa, que conozca de una actuación not
 
 Asimismo, podrá condenar al responsable a pagar a la convocante y, en su caso, a los terceros afectados, los daños y perjuicios que tales conductas ocasionen, con independencia a las demás responsabilidades administrativas, civiles y penales a que haya lugar.
 
-Artículo Segundo. ……….
+## Artículo Segundo. ……….
 
-Artículo Tercero. ……….
+**Artículo Tercero. ……….**
 
-Artículo Cuarto. ……….
+**Artículo Cuarto. ……….**
 
-Artículo Quinto. ……….
+**Artículo Quinto. ……….**
 
-Artículo Sexto. ……….
+**Artículo Sexto. ……….**
 
 ## TRANSITORIOS
 

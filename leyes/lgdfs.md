@@ -1385,9 +1385,7 @@ Se deroga.
 
 En el marco de los principios de coordinación que establece esta Ley, el Registro Agrario Nacional estará obligado a dar parte al Registro, en los plazos que fije el Reglamento respectivo, de los actos previstos en el presente capítulo y que a aquél le corresponda inscribir. El Registro buscará asimismo la coordinación necesaria con los registros públicos de la propiedad, establecidos por los gobiernos de las Entidades Federativas o por los Municipios y las Demarcaciones Territoriales de la Ciudad de México en su caso, a fin de que éstos den parte a aquél de los actos que realicen y se relacionen con cualquiera de los enunciados en el artículo 42.
 
-#### Sección · Cuarta
-
-Del Inventario Nacional Forestal y de Suelos
+#### Sección Cuarta · Del Inventario Nacional Forestal y de Suelos
 
 ##### Artículo 46.
 
@@ -1527,9 +1525,7 @@ IX. Regular los sistemas, métodos, servicios y mecanismos relativos a la preven
 
 X. Los demás que la presente Ley señale y las que resulten necesarias.
 
-## TÍTULO · CUARTO
-
-De los Procedimientos en Materia Forestal
+## TÍTULO CUARTO · De los Procedimientos en Materia Forestal
 
 ### Capítulo I · Disposiciones Comunes a los Procedimientos en Materia Forestal
 
@@ -1865,9 +1861,7 @@ La presentación de dicho informe será requisito obligatorio para la emisión d
 
 *Artículo reformado DOF 11-04-2022, 11-04-2022*
 
-#### Sección · Cuarta
-
-Del Aprovechamiento de los Recursos Forestales No Maderables
+#### Sección Cuarta · Del Aprovechamiento de los Recursos Forestales No Maderables
 
 ##### Artículo 84.
 
@@ -2815,7 +2809,7 @@ Para los efectos de esta Ley, se considerará reincidente al infractor que incur
 
 En contra de los actos y resoluciones dictadas en los procedimientos administrativos con motivo de la aplicación de esta Ley, su Reglamento y Normas Oficiales Mexicanas que de ella emanen, se estará a lo dispuesto por la Ley Federal de Procedimiento Administrativo.
 
-Artículo Segundo. ……….
+## Artículo Segundo. ……….
 
 ## Artículos Transitorios
 

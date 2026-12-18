@@ -91,9 +91,7 @@ Cuando las Autoridades hagan Uso Oficial del Escudo Nacional en monedas, medalla
 
 *Artículo reformado DOF 21-01-2008, 11-05-2018*
 
-## CAPITULO · CUARTO
-
-Del Uso, Difusión y Honores de la Bandera Nacional
+## CAPITULO CUARTO · Del Uso, Difusión y Honores de la Bandera Nacional
 
 ### ARTÍCULO 7o.
 
@@ -829,9 +827,7 @@ V. Las demás que establezcan otras disposiciones jurídicas aplicables.
 
 *Artículo adicionado DOF 11-05-2018*
 
-CAPITULO ESPECIAL
-
-De la Letra y Música del Himno Nacional
+## CAPITULO ESPECIAL · De la Letra y Música del Himno Nacional
 
 ### ARTÍCULO 57.
 

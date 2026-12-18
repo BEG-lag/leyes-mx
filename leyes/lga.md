@@ -761,9 +761,7 @@ IX. Reflejar en el sistema, de manera coherente y auditable, la política de ges
 
 Los sujetos obligados desarrollarán medidas de interoperabilidad que permitan la gestión documental integral, considerando el documento electrónico, el expediente, la digitalización, el copiado auténtico y conversión; la política de firma electrónica, la intermediación de datos, el modelo de datos y la conexión a la red de comunicaciones de los sujetos obligados.
 
-### TÍTULO · CUARTO
-
-DEL SISTEMA NACIONAL DE ARCHIVOS
+### TÍTULO CUARTO · DEL SISTEMA NACIONAL DE ARCHIVOS
 
 #### CAPÍTULO I · DE LA ORGANIZACIÓN Y FUNCIONAMIENTO
 

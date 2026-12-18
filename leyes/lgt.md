@@ -619,9 +619,7 @@ La Secretaría, en coordinación con las dependencias y entidades de la Administ
 
 *Artículo reformado DOF 22-12-2017*
 
-## TÍTULO · CUARTO
-
-De la Promoción y Fomento al Turismo
+## TÍTULO CUARTO · De la Promoción y Fomento al Turismo
 
 ### CAPÍTULO I · De la Promoción de la Actividad Turística
 
@@ -1039,7 +1037,7 @@ Séptimo. Los convenios, acuerdos y/o contratos, así como las obligaciones y/o 
 
 Octavo. Las acciones derivadas de la entrada en vigor de esta Ley, así como las modificaciones a la estructura administrativa de la Secretaría, se realizarán conforme a la disponibilidad presupuestal de la misma.
 
-ARTÍCULO SEGUNDO.- ……….
+## ARTÍCULO SEGUNDO.- ……….
 
 ## TRANSITORIO
 

@@ -1775,9 +1775,7 @@ Serán sancionados con prisión de dos a diez años y multa de 5,000 a 150,000 U
 
 Será sancionado con prisión de uno a seis años, y multa de 5,000 a 150,000 UMA a quien se ostente frente al público en general como una ITF o sociedad o Entidad Financiera u otro sujeto supervisado por alguna Comisión Supervisora o por el Banco de México, autorizado para operar con Modelos Novedosos en términos de esta Ley, sin contar con la autorización que corresponda.
 
-#### Sección · Cuarta
-
-Delitos para la Protección del Patrimonio de las ITF y de las Sociedades Autorizadas para operar con Modelos Novedosos.
+#### Sección Cuarta · Delitos para la Protección del Patrimonio de las ITF y de las Sociedades Autorizadas para operar con Modelos Novedosos.
 
 ##### Artículo 130.
 
@@ -1951,7 +1949,7 @@ Las autoridades competentes procurarán que en los sitios de internet de socieda
 
 **DÉCIMA PRIMERA.-** El Grupo de Innovación Financiera deberá celebrar su primera sesión durante los primeros seis meses posteriores a la entrada en vigor de esta Ley. En dicha sesión se deberán aprobar las bases que rijan su organización y funcionamiento.
 
-ARTÍCULOS SEGUNDO A DÉCIMO.- ……….
+**ARTÍCULOS SEGUNDO A DÉCIMO.- ……….**
 
 **TRANSITORIO**
 

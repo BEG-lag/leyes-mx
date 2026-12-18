@@ -725,9 +725,7 @@ Los organismos evaluadores independientes que podrán participar serán instituc
 
 Las dependencias de la administración pública federal centralizada y paraestatal, de las entidades federativas y de los municipios ejecutoras de programas de mitigación o adaptación al cambio climático, deberán proporcionar la información que les requiera la Coordinación de Evaluación para el cumplimiento de sus responsabilidades, conforme a lo previsto por las disposiciones aplicables en materia de transparencia y acceso a la información.
 
-## TÍTULO · CUARTO
-
-POLÍTICA NACIONAL DE CAMBIO CLIMÁTICO
+## TÍTULO CUARTO · POLÍTICA NACIONAL DE CAMBIO CLIMÁTICO
 
 ### CAPÍTULO I · PRINCIPIOS
 

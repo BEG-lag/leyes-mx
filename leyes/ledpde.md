@@ -145,9 +145,7 @@ Cuando se presente una Contingencia que imposibilite la recepción de Medios de 
 
 Las Contingencias en sectores estratégicos o actividades relevantes no podrán justificar de manera permanente o recurrente, el incumplimiento de las obligaciones establecidas en la presente Ley.
 
-## TÍTULO · CUARTO
-
-DE LA ADOPCIÓN Y USO DE MEDIOS DE PAGO DIGITALES Y ELECTRÓNICOS
+## TÍTULO CUARTO · DE LA ADOPCIÓN Y USO DE MEDIOS DE PAGO DIGITALES Y ELECTRÓNICOS
 
 ### Capítulo Único
 

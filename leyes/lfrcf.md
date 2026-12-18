@@ -743,9 +743,7 @@ II. La contratación de los financiamientos y otras obligaciones de acuerdo a la
 
 III. El cumplimiento de inscribir y publicar la totalidad de sus financiamientos y otras obligaciones en el registro público único establecido en la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
-## TÍTULO · CUARTO
-
-De la Fiscalización durante el Ejercicio Fiscal en Curso o de Ejercicios Anteriores
+## TÍTULO CUARTO · De la Fiscalización durante el Ejercicio Fiscal en Curso o de Ejercicios Anteriores
 
 #### Artículo 59.
 
@@ -817,9 +815,7 @@ De la revisión efectuada al ejercicio fiscal en curso o a los ejercicios anteri
 
 Lo dispuesto en el presente Capítulo, no excluye la imposición de las sanciones que conforme a la Ley General de Responsabilidades Administrativas procedan ni de otras que se deriven de la revisión de la Cuenta Pública.
 
-## TÍTULO · CUARTO BIS
-
-De las investigaciones de oficio o derivadas de denuncia
+## TÍTULO CUARTO BIS · De las investigaciones de oficio o derivadas de denuncia
 
 *Título adicionado DOF 14-05-2026*
 
@@ -1337,9 +1333,9 @@ La Unidad recibirá de parte de la sociedad opiniones, solicitudes y denuncias s
 
 Dichas opiniones, solicitudes o denuncias podrán presentarse por medios electrónicos o por escrito libre dirigido ante la Unidad. La Unidad pondrá a disposición de los particulares los formatos correspondientes.
 
-ARTÍCULO SEGUNDO.- ……….
+## ARTÍCULO SEGUNDO.- ……….
 
-ARTÍCULO TERCERO.- ……….
+**ARTÍCULO TERCERO.- ……….**
 
 ## TRANSITORIOS
 

@@ -901,9 +901,7 @@ XXVI. Impulsar programas y acciones para el fortalecimiento institucional de la 
 
 XXVII. Las demás que se establezcan en esta y otras leyes, el reglamento del Secretariado Ejecutivo y demás disposiciones aplicables.
 
-## TÍTULO · CUARTO
-
-DE LAS FUNCIONES, COMPOSICIÓN Y PERSONAS INTEGRANTES DE LAS INSTITUCIONES DE SEGURIDAD PÚBLICA
+## TÍTULO CUARTO · DE LAS FUNCIONES, COMPOSICIÓN Y PERSONAS INTEGRANTES DE LAS INSTITUCIONES DE SEGURIDAD PÚBLICA
 
 ### Capítulo I · Disposiciones generales
 
@@ -1929,9 +1927,7 @@ El bloqueo de señales a que se refiere este artículo se hará sobre todas las 
 
 Las decisiones que en ese sentido emita el Consejo Nacional, deberán ser ejecutadas por las distintas Instituciones de Seguridad Pública que lo integran.
 
-## TÍTULO · DÉCIMO
-
-DE LOS SERVICIOS DE SEGURIDAD PRIVADA
+## TÍTULO DÉCIMO · DE LOS SERVICIOS DE SEGURIDAD PRIVADA
 
 ### Capítulo Único
 
@@ -1955,9 +1951,7 @@ Las personas físicas y morales que presten servicios de seguridad privada; se r
 
 La normativa en la materia establecerá la forma en la que las prestadoras de servicios de seguridad privada acreditarán las evaluaciones y, de ser el caso, los controles de confianza aplicados a su personal operativo.
 
-## TÍTULO · DÉCIMO PRIMERO
-
-DE LAS RESPONSABILIDADES, OBLIGACIONES Y SANCIONES DE LAS PERSONAS SERVIDORAS PÚBLICAS DE LAS INSTITUCIONES DE SEGURIDAD PÚBLICA
+## TÍTULO DÉCIMO PRIMERO · DE LAS RESPONSABILIDADES, OBLIGACIONES Y SANCIONES DE LAS PERSONAS SERVIDORAS PÚBLICAS DE LAS INSTITUCIONES DE SEGURIDAD PÚBLICA
 
 ### Capítulo I · Disposiciones generales
 

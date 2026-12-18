@@ -1283,9 +1283,7 @@ I. Tenga en virtud de cualquier disposición legal el carácter de confidencial,
 
 II. El usuario la requiera procesada en cualquier forma distinta a como se encuentra disponible, sin perjuicio de que el Instituto la pueda procesar y poner a disposición de los usuarios en forma onerosa, sujetándose en todo caso a los principios de confidencialidad, accesibilidad y transparencia.
 
-## TÍTULO · CUARTO
-
-DE LAS FALTAS ADMINISTRATIVAS Y DE LAS SANCIONES
+## TÍTULO CUARTO · DE LAS FALTAS ADMINISTRATIVAS Y DE LAS SANCIONES
 
 ### CAPÍTULO I · De las Faltas Administrativas
 

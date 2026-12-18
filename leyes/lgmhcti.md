@@ -711,9 +711,7 @@ El Consejo Nacional y la Secretaría de Educación Pública deben promover de ma
 
 La Secretaría de Educación Pública, con apoyo de la Secretaría de Medio Ambiente y Recursos Naturales y del Consejo Nacional, con pleno respeto a la distribución de competencias, la diversidad y la autonomía que reconozca la ley a las instituciones de educación superior, promoverá en los diferentes tipos y niveles educativos un programa educativo ambiental de humanidades, ciencias, tecnologías e innovación, con el propósito de fomentar la preservación, restauración, protección y mejoramiento del ambiente, así como de incidir en el ejercicio efectivo del derecho humano a un ambiente sano.
 
-#### Sección · Cuarta
-
-De los Programas Nacionales Estratégicos
+#### Sección Cuarta · De los Programas Nacionales Estratégicos
 
 ##### Artículo 46.
 
@@ -819,9 +817,7 @@ Además, el Gobierno Federal promoverá facilidades administrativas relacionadas
 
 Las personas que realicen proyectos de investigación humanística y científica, desarrollo tecnológico e innovación podrán gozar del estímulo fiscal previsto en el artículo 202 de la Ley del Impuesto Sobre la Renta. Para el otorgamiento de dicho estímulo se deberá aplicar lo establecido en dicho ordenamiento y en las reglas generales que al efecto se emitan conforme a esta última.
 
-## TÍTULO · CUARTO
-
-DEL ACCESO ABIERTO A LA INFORMACIÓN QUE DERIVE DE LAS HUMANIDADES, LAS CIENCIAS, LAS TECNOLOGÍAS Y LA INNOVACIÓN APOYADAS POR EL ESTADO
+## TÍTULO CUARTO · DEL ACCESO ABIERTO A LA INFORMACIÓN QUE DERIVE DE LAS HUMANIDADES, LAS CIENCIAS, LAS TECNOLOGÍAS Y LA INNOVACIÓN APOYADAS POR EL ESTADO
 
 ### Capítulo I · Del Acceso Abierto
 
@@ -1437,7 +1433,7 @@ Para la elaboración del anteproyecto de presupuesto de los Centros Públicos, s
 
 Los resultados de las evaluaciones y auditorías que se realicen respecto del cumplimiento de metas, utilización de recursos y medidas correctivas, deberán informarse al Órgano de Gobierno de cada Centro Público e incorporarse al Sistema Nacional de Información, de tal manera que sean accesibles al público, sin perjuicio de lo que establezca la legislación aplicable en materia de presupuesto.
 
-Artículos Segundo y Tercero. ………
+## Artículos Segundo y Tercero. ………
 
 ## Transitorios
 

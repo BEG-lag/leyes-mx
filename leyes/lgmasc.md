@@ -983,9 +983,7 @@ Ante dicha omisión, se procederá de conformidad con la Ley General de Responsa
 
 La información que conste en los Sistemas de Convenios, en el Sistema Nacional de Información de Convenios, en los Registros de Personas Facilitadoras, así como en la Plataforma Nacional de Personas Facilitadoras, será tratada de conformidad con lo dispuesto en las leyes en materia de transparencia y protección de datos personales.
 
-### Sección · Cuarta
-
-Del Sistema Nacional de Información de Convenios
+### Sección Cuarta · Del Sistema Nacional de Información de Convenios
 
 #### Artículo 113.
 
@@ -1157,9 +1155,7 @@ Las personas facilitadoras privadas, podrán intervenir en los procedimientos de
 
 Para garantizar la agilidad de los mecanismos alternativos de solución de controversias, las personas facilitadoras podrán formular requerimientos mediante el uso de tecnologías de la información y comunicación o sistemas en línea. La omisión en la entrega de la información requerida se considera falta administrativa no grave para efectos de la Ley General de Responsabilidades Administrativas.
 
-### Sección · Cuarta
-
-De la Tramitación de los Mecanismos Alternativos de Solución de Controversias en el ámbito administrativo
+### Sección Cuarta · De la Tramitación de los Mecanismos Alternativos de Solución de Controversias en el ámbito administrativo
 
 #### Artículo 127.
 
@@ -1407,9 +1403,9 @@ Los Congresos locales realizarán las previsiones presupuestales para el cumplim
 
 **Décimo Séptimo.** La Federación y las entidades federativas, en su respectivo ámbito de competencia, proveerán los recursos humanos, materiales, tecnológicos y financieros que requiera la implementación del presente Decreto, conforme a los presupuestos autorizados en los términos del artículo transitorio Décimo Sexto.
 
-**Artículo Segundo.-** ………
+**Artículo Segundo.- ………**
 
-**Artículo Tercero.** ………
+**Artículo Tercero. ………**
 
 Ciudad de México, a 13 de diciembre de 2023.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Dip. Olga Luz Espinosa Morales, Secretaria.- Rúbricas."
 

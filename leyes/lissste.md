@@ -2249,9 +2249,7 @@ Igual disposición se observará en lo relativo a las incorporaciones señaladas
 
 Para la terminación anticipada de algún convenio de incorporación voluntaria o respecto del régimen de continuación voluntaria de algún Trabajador, bastará una resolución de la Junta Directiva y la notificación de dicha resolución a la Dependencia o Entidad, o en su caso, a los interesados de que se trate, con un plazo mínimo de ciento ochenta días anteriores a la terminación.
 
-## TÍTULO · CUARTO
-
-DE LAS FUNCIONES Y ORGANIZACIÓN DEL INSTITUTO
+## TÍTULO CUARTO · DE LAS FUNCIONES Y ORGANIZACIÓN DEL INSTITUTO
 
 ### CAPÍTULO I · FUNCIONES
 

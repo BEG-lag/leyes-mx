@@ -387,9 +387,7 @@ En casos excepcionales y cuando peligre o se altere el orden social, los servici
 
 Una vez emitida la autorización deberá hacerse de conocimiento de la Secretaría en un plazo no mayor de quince días hábiles, informando las razones que justifiquen el ejercicio de esta atribución y la temporalidad de la misma.
 
-### Capítulo · Cuarto
-
-Del Subsistema de Desarrollo Profesional
+### Capítulo Cuarto · Del Subsistema de Desarrollo Profesional
 
 ##### Artículo 35.
 
@@ -725,7 +723,7 @@ IX. Determinar la procedencia de separación del servidor público en los casos 
 
 X. Las demás que se deriven de esta Ley y su Reglamento.
 
-## TÍTULO · CUARTO
+## TÍTULO CUARTO
 
 ### Capítulo Primero · Del Recurso de Revocación
 
@@ -801,11 +799,11 @@ A efecto de no entorpecer la implantación y operación del Sistema, los Comité
 
 Se abroga el Acuerdo por el que se crea la Comisión Intersecretarial del Servicio Civil como un Instrumento de Coordinación y Asesoría del Ejecutivo Federal para la Instauración del Servicio Civil de Carrera de la Administración Pública Federal, publicado en el Diario Oficial de la Federación el 29 de junio de 1983 y el Reglamento Interior de la Comisión Intersecretarial del Servicio Civil publicado en el Diario Oficial de la Federación el 19 de junio de 1984. Las referencias a esta Comisión se entenderán realizadas a la Secretaría de la Función Pública.
 
-**ARTÍCULO SEGUNDO.-** ..........
+**ARTÍCULO SEGUNDO.- ..........**
 
-**ARTÍCULO TERCERO.-** ..........
+**ARTÍCULO TERCERO.- ..........**
 
-**ARTÍCULO CUARTO.-** ..........
+**ARTÍCULO CUARTO.- ..........**
 
 México, D.F., a 3 de abril de 2003.- Dip. Armando Salinas Torre, Presidente.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. María de las Nieves García Fernández, Secretaria.- Sen. Yolanda E. González Hernández, Secretaria.- Rúbricas".
 

@@ -783,9 +783,7 @@ d) Sus representantes ante el Consejo General del Instituto Nacional Electoral, 
 
 3\. La falta de legitimación o de personería será causa para que el medio de impugnación sea desechado de plano.
 
-## LIBRO · CUARTO
-
-Del juicio para dirimir los conflictos o diferencias laborales entre el Instituto Nacional Electoral y sus personas servidoras públicas
+## LIBRO CUARTO · Del juicio para dirimir los conflictos o diferencias laborales entre el Instituto Nacional Electoral y sus personas servidoras públicas
 
 ### TÍTULO ÚNICO · De las reglas especiales
 

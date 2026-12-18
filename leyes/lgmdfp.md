@@ -333,9 +333,7 @@ El acceso de la Fiscalía, las Fiscalías Locales, la Comisión Nacional y las C
 
 *Artículo adicionado DOF 16-07-2025*
 
-### CAPÍTULO · CUARTO
-
-DE LAS OBLIGACIONES COMUNES DE LOS SUJETOS OBLIGADOS
+### CAPÍTULO CUARTO · DE LAS OBLIGACIONES COMUNES DE LOS SUJETOS OBLIGADOS
 
 *Capítulo adicionado DOF 16-07-2025*
 
@@ -583,9 +581,7 @@ IV. Si las personas autoras o partícipes proporcionan información efectiva que
 
 A las personas participantes que no intervinieron directamente en la privación de la libertad ni en la privación de la vida de la víctima y proporcionen información efectiva que permita la localización con vida de la víctima o conduzca a la localización del cadáver o los restos humanos de la Persona Desaparecida, se les impondrá una pena de ocho a doce años de prisión y multa de tres mil a cinco mil veces el valor diario de la Unidad de Medida y Actualización.
 
-### CAPÍTULO · CUARTO
-
-DE LA DESAPARICIÓN COMETIDA POR PARTICULARES
+### CAPÍTULO CUARTO · DE LA DESAPARICIÓN COMETIDA POR PARTICULARES
 
 ##### Artículo 34.
 
@@ -1137,9 +1133,7 @@ IV. Contribuir, de acuerdo a lo establecido en la presente Ley y su Reglamento, 
 
 V. Las demás que determine el Consejo Nacional Ciudadano, en el marco de sus atribuciones.
 
-### CAPÍTULO · CUARTO
-
-DE LOS GRUPOS DE BÚSQUEDA
+### CAPÍTULO CUARTO · DE LOS GRUPOS DE BÚSQUEDA
 
 ##### Artículo 65.
 
@@ -2029,9 +2023,7 @@ La obtención, administración, uso y conservación de información forense debe
 
 Una vez identificada la Persona Desaparecida o No Localizada, los titulares de los datos personales o sus Familiares, según sea el caso, podrán solicitar el tratamiento de sus datos en los términos de la legislación de la materia.
 
-#### SECCIÓN · CUARTA
-
-DE LA DISPOSICIÓN DE CADÁVERES DE PERSONAS
+#### SECCIÓN CUARTA · DE LA DISPOSICIÓN DE CADÁVERES DE PERSONAS
 
 ##### Artículo 128.
 
@@ -2187,9 +2179,7 @@ La Fiscalía General de la República, al ejercer la facultad a la que se refier
 
 *Párrafo reformado DOF 20-05-2021*
 
-## TÍTULO · CUARTO
-
-DE LOS DERECHOS DE LAS VÍCTIMAS
+## TÍTULO CUARTO · DE LOS DERECHOS DE LAS VÍCTIMAS
 
 ### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
@@ -2339,9 +2329,7 @@ Si la Persona Desaparecida declarada ausente es localizada con vida, ésta puede
 
 Si la persona declarada ausente es encontrada sin vida, sus Familiares pueden solicitar al juez civil competente iniciar los procedimientos que conforme a la legislación civil aplicable correspondan.
 
-### CAPÍTULO · CUARTO
-
-DE LAS MEDIDAS DE REPARACIÓN INTEGRAL A LAS VÍCTIMAS
+### CAPÍTULO CUARTO · DE LAS MEDIDAS DE REPARACIÓN INTEGRAL A LAS VÍCTIMAS
 
 ##### Artículo 150.
 
@@ -2533,7 +2521,7 @@ La Comisión Ejecutiva y las Comisiones de Víctimas deben capacitar a sus servi
 
 Además de lo establecido en el párrafo anterior, la Comisión Ejecutiva y las Comisiones de Víctimas deben implementar programas de difusión a efecto de dar a conocer los servicios y medidas que brindan a las Víctimas de los delitos a que se refiere esta Ley, en términos de lo previsto en este ordenamiento.
 
-ARTÍCULOS SEGUNDO Y TERCERO.- ……….
+## ARTÍCULOS SEGUNDO Y TERCERO.- ……….
 
 ## Transitorios
 

@@ -331,9 +331,7 @@ La asignación de la Clave Única Catastral se realizará con base en los están
 
 La asignación de la Clave Única Catastral no constituirá, por sí misma, prueba plena de propiedad, posesión, superficie o colindancias, ni convalida actos nulos o irregulares, reconocimiento, constitución, transmisión, modificación o extinción de derechos de propiedad o posesión sobre un predio o una unidad inmobiliaria.
 
-## TÍTULO · CUARTO
-
-DEL PLAN NACIONAL REGISTRAL
+## TÍTULO CUARTO · DEL PLAN NACIONAL REGISTRAL
 
 ### Capítulo I · De la Integración y Objeto del Plan Nacional Registral
 

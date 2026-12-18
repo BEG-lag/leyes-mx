@@ -659,9 +659,7 @@ Corresponderá al Comité Rector del Sistema Nacional de Fiscalización emitir l
 
 Los integrantes del Sistema Nacional de Fiscalización celebrarán reuniones ordinarias cada seis meses y extraordinarias cuantas veces sea necesario, a fin de dar seguimiento al cumplimiento de los objetivos y acciones planteados en la presente Ley y demás legislación aplicable. Para ello, podrán valerse de los medios de presencia virtual que consideren pertinentes.
 
-## TÍTULO · CUARTO
-
-PLATAFORMA DIGITAL NACIONAL
+## TÍTULO CUARTO · PLATAFORMA DIGITAL NACIONAL
 
 ### Capítulo Único · De la Plataforma Digital Nacional
 
@@ -751,7 +749,7 @@ Toda la información relacionada con la emisión, aceptación, rechazo, cumplimi
 
 En caso de que el Comité Coordinador considere que las medidas de atención a la recomendación no están justificadas con suficiencia, que la autoridad destinataria no realizó las acciones necesarias para su debida implementación o cuando ésta sea omisa en los informes a que se refieren los artículos anteriores, podrá solicitar a dicha autoridad la información que considere relevante.
 
-ARTÍCULOS SEGUNDO Y TERCERO. ………
+## ARTÍCULOS SEGUNDO Y TERCERO. ………
 
 ## TRANSITORIOS
 

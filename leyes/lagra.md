@@ -487,9 +487,7 @@ A partir de la asignación de parcelas, corresponderán a los ejidatarios benefi
 
 Cuando la asignación se hubiere hecho a un grupo de ejidatarios, se presumirá, salvo prueba en contrario, que gozan de dichos derechos en partes iguales, y serán ejercidos conforme a lo convenido entre ellos o, en su defecto, a lo que disponga el reglamento interno o la resolución de la asamblea y, supletoriamente, conforme a las reglas de copropiedad que dispone el Código Civil para el Distrito Federal en Materia Común y para toda la República en Materia Federal.
 
-#### Sección · Cuarta
-
-De las Tierras del Asentamiento Humano
+#### Sección Cuarta · De las Tierras del Asentamiento Humano
 
 ##### Artículo 63.
 
@@ -811,9 +809,7 @@ Las tierras que corresponden a los grupos indígenas deberán ser protegidas por
 
 Son aplicables a las comunidades todas las disposiciones que para los ejidos prevé esta ley, en lo que no contravengan lo dispuesto en este Capítulo.
 
-## TITULO · CUARTO
-
-DE LAS SOCIEDADES RURALES
+## TITULO CUARTO · DE LAS SOCIEDADES RURALES
 
 ##### Artículo 108.
 
@@ -1257,9 +1253,7 @@ La Secretaría de la Reforma Agraria estará facultada para enajenar a titulo on
 
 Tendrán preferencia para adquirir terrenos nacionales, a titulo oneroso, los poseedores que los hayan explotado en los últimos tres años. En su defecto, se estará a lo dispuesto en el artículo 58 de la Ley General de Bienes Nacionales.
 
-## TITULO · DECIMO
-
-DE LA JUSTICIA AGRARIA
+## TITULO DECIMO · DE LA JUSTICIA AGRARIA
 
 ### Capítulo I · Disposiciones Preliminares
 

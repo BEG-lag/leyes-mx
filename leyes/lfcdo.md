@@ -317,9 +317,7 @@ El agente del Ministerio Público de la Federación podrá retener al imputado h
 
 *Artículo adicionado DOF 16-06-2016*
 
-### CAPÍTULO · CUARTO
-
-DEL ARRAIGO
+### CAPÍTULO CUARTO · DEL ARRAIGO
 
 *Capítulo adicionado DOF 16-06-2016*
 
@@ -659,7 +657,7 @@ En los procedimientos penales se tendrá por acreditada la existencia de una org
 
 *Artículo reformado DOF 16-06-2016*
 
-## TÍTULO · CUARTO
+## TÍTULO CUARTO
 
 ### CAPÍTULO ÚNICO · DE LA PRISIÓN PREVENTIVA Y EJECUCIÓN DE LAS PENAS Y MEDIDAS DE SEGURIDAD
 

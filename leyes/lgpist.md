@@ -329,9 +329,7 @@ IX. Los autores o participes cometan el delito de tortura, con el propósito de 
 
 Las penas previstas para el delito de tortura se podrán reducir hasta en una tercera parte, cuando los autores o partícipes proporcionen a la autoridad competente información relevante o elementos de convicción que permitan esclarecer los hechos o identificar a otros responsables, siempre que estos no sean reincidentes y se garantice la reparación integral del daño a la Víctima.
 
-### CAPÍTULO · CUARTO
-
-DEL DELITO DE TRATOS O PENAS CRUELES, INHUMANOS O DEGRADANTES
+### CAPÍTULO CUARTO · DEL DELITO DE TRATOS O PENAS CRUELES, INHUMANOS O DEGRADANTES
 
 #### Artículo 29.
 
@@ -523,9 +521,7 @@ Toda investigación, persecución, procesamiento y sanción del delito de tortur
 
 De conformidad con las facultades establecidas en los artículos 99 y 101 de la Ley Orgánica del Poder Judicial de la Federación, los visitadores judiciales darán seguimiento a las vistas con efectos de denuncias del delito de tortura que hagan los órganos jurisdiccionales en el ámbito de sus competencias.
 
-## TÍTULO · CUARTO
-
-DE LAS FISCALÍAS ESPECIALIZADAS
+## TÍTULO CUARTO · DE LAS FISCALÍAS ESPECIALIZADAS
 
 *Denominación del Título reformada DOF 20-05-2021*
 
@@ -875,9 +871,7 @@ No se podrá alegar la reserva o confidencialidad de la información que sea req
 
 El uso y tratamiento de la información recabada por el Mecanismo Nacional de Prevención estará sujeta a la legislación aplicable en materia de transparencia, acceso a la información pública y protección de datos personales, en particular la que tenga el carácter de reservada y confidencial.
 
-### CAPÍTULO · CUARTO
-
-DEL REGISTRO NACIONAL
+### CAPÍTULO CUARTO · DEL REGISTRO NACIONAL
 
 #### Artículo 83.
 
@@ -1011,7 +1005,7 @@ Además de las Fiscalías Especializadas y las Víctimas, el Ministerio Público
 
 La protección de las Víctimas del delito de tortura, de los intervinientes o colaboradores en un procedimiento penal, así como de las personas o familiares cercanas a todos ellos, se otorgará en términos de lo dispuesto en la Ley Federal para la Protección a Personas que Intervienen en el Procedimiento Penal.
 
-ARTÍCULOS SEGUNDO A QUINTO.- ……….
+## ARTÍCULOS SEGUNDO A QUINTO.- ……….
 
 ## Transitorios
 

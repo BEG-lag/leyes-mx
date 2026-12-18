@@ -6848,7 +6848,7 @@ h) Proporcionen a las personas que les hubieran prestado servicios personales su
 
 i) Entreguen, en su caso, en efectivo el subsidio para el empleo, en los casos a que se refiere el segundo párrafo de la fracción I de este precepto.
 
-ARTÍCULOS DÉCIMO PRIMERO A DÉCIMO TERCERO. ……….
+**ARTÍCULOS DÉCIMO PRIMERO A DÉCIMO TERCERO. ……….**
 
 ## TRANSITORIOS
 

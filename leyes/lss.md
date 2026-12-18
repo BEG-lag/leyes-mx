@@ -941,9 +941,7 @@ Tratándose de la viuda o del viudo, o de la concubina o concubinario, o de quie
 
 Cuando se reúnan dos o más incapacidades parciales, el asegurado o sus beneficiarios, no tendrán derecho a recibir una pensión mayor de la que hubiese correspondido a la incapacidad permanente total.
 
-#### SECCION · CUARTA
-
-DEL INCREMENTO PERIODICO DE LAS PENSIONES
+#### SECCION CUARTA · DEL INCREMENTO PERIODICO DE LAS PENSIONES
 
 ##### Artículo 68.
 
@@ -1360,9 +1358,7 @@ Cuando la asegurada no cumpla con lo establecido en la fracción I del artículo
 
 Cuando fallezca un pensionado o un asegurado que tenga reconocidas cuando menos doce cotizaciones semanales en los nueve meses anteriores al fallecimiento, el Instituto pagará a la persona preferentemente familiar del asegurado o del pensionado, que presente copia del acta de defunción y la cuenta original de los gastos de funeral, una ayuda por este concepto, consistente en dos meses del salario mínimo general que rija en el Distrito Federal en la fecha del fallecimiento.
 
-#### SECCION · CUARTA
-
-DEL REGIMEN FINANCIERO
+#### SECCION CUARTA · DEL REGIMEN FINANCIERO
 
 ##### Artículo 105.
 
@@ -1672,9 +1668,7 @@ Si un pensionado desaparece de su domicilio por más de un mes sin que se tengan
 
 *Artículo adicionado DOF 07-11-2019*
 
-#### SECCION · CUARTA
-
-DE LAS ASIGNACIONES FAMILIARES Y AYUDA ASISTENCIAL
+#### SECCION CUARTA · DE LAS ASIGNACIONES FAMILIARES Y AYUDA ASISTENCIAL
 
 ##### Artículo 138.
 
@@ -1986,9 +1980,7 @@ El asegurado que elija la opción prevista en la fracción II o ambas podrá, en
 
 *Párrafo reformado DOF 16-12-2020*
 
-#### SECCION · CUARTA
-
-DE LA AYUDA PARA GASTOS DE MATRIMONIO
+#### SECCION CUARTA · DE LA AYUDA PARA GASTOS DE MATRIMONIO
 
 ##### Artículo 165.
 
@@ -2463,9 +2455,7 @@ Los patrones cubrirán íntegramente la prima para el financiamiento de las pres
 
 El Instituto podrá celebrar convenios de reversión de cuotas o subrogación de servicios, con los patrones que tengan instaladas guarderías en sus empresas o establecimientos, cuando reúnan los requisitos señalados en las disposiciones relativas.
 
-#### SECCION · CUARTA
-
-DE LAS PRESTACIONES DE SOLIDARIDAD SOCIAL
+#### SECCION CUARTA · DE LAS PRESTACIONES DE SOLIDARIDAD SOCIAL
 
 ##### Artículo 214.
 
@@ -2921,9 +2911,7 @@ Para los efectos del artículo anterior, el Gobierno Federal deberá otorgar al 
 
 *Artículo adicionado DOF 20-12-2001*
 
-## TITULO · CUARTO
-
-DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL
+## TITULO CUARTO · DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL
 
 ### CAPÍTULO I · DE LAS ATRIBUCIONES, PATRIMONIO Y ÓRGANOS DE GOBIERNO Y ADMINISTRACIÓN
 
@@ -3719,9 +3707,7 @@ El Consejo Técnico, a propuesta razonada de la Dirección General, podrá modif
 
 *Artículo adicionado DOF 20-12-2001*
 
-#### SECCIÓN · CUARTA
-
-DE LA INVERSIÓN DE LAS RESERVAS Y DE SU USO PARA LA OPERACIÓN
+#### SECCIÓN CUARTA · DE LA INVERSIÓN DE LAS RESERVAS Y DE SU USO PARA LA OPERACIÓN
 
 *Sección adicionada DOF 20-12-2001*
 

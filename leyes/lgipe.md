@@ -1359,9 +1359,7 @@ o) Cumplir las instrucciones del Presidente del Consejo General y auxiliarlo en 
 
 p) Lo demás que le sea conferido por esta Ley, el Consejo General y su presidente.
 
-##### Sección · Cuarta
-
-[De la Junta General Ejecutiva]
+##### Sección Cuarta · [De la Junta General Ejecutiva]
 
 *Denominación de la Sección reformada DOF 02-03-2023*
 
@@ -2405,9 +2403,7 @@ b) Realizar los cómputos de circunscripción plurinominal de esta elección, y
 
 c) Turnar el original y las copias del expediente del cómputo de circunscripción plurinominal de la elección de diputados por el principio de representación proporcional, en los términos señalados en el Capítulo Quinto del Título Cuarto del Libro Quinto de esta Ley.
 
-##### Sección · Cuarta
-
-De las Atribuciones de los Presidentes de los Consejos Locales
+##### Sección Cuarta · De las Atribuciones de los Presidentes de los Consejos Locales
 
 ###### Artículo 70.
 
@@ -2671,9 +2667,7 @@ l) [Supervisar las actividades de las juntas distritales ejecutivas durante el p
 
 m) Las demás que les confiera esta Ley.
 
-##### Sección · Cuarta
-
-[De las Atribuciones de los Presidentes de los Consejos Distritales]
+##### Sección Cuarta · [De las Atribuciones de los Presidentes de los Consejos Distritales]
 
 *Denominación de la Sección reformada DOF 02-03-2023*
 
@@ -3461,9 +3455,7 @@ i) [Las demás que determinen las Constituciones Locales o las leyes que resulte
 
 1\. Los magistrados electorales sólo podrán ser privados de sus cargos en términos del Título Cuarto de la Constitución y las leyes de responsabilidades de los servidores públicos aplicables.
 
-### TÍTULO · CUARTO
-
-De la Coordinación entre las Autoridades Electorales
+### TÍTULO CUARTO · De la Coordinación entre las Autoridades Electorales
 
 #### CAPÍTULO ÚNICO
 
@@ -3667,9 +3659,7 @@ d) Presuncional legal y humana.
 
 *Artículo declarado inválido y suprimido conforme al texto de la ley “que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023*
 
-## LIBRO · CUARTO
-
-De los Procedimientos Especiales en las Direcciones Ejecutivas
+## LIBRO CUARTO · De los Procedimientos Especiales en las Direcciones Ejecutivas
 
 ### TÍTULO PRIMERO · De los Procedimientos del Registro Federal de Electores
 
@@ -6803,9 +6793,7 @@ h) No haber participado como representante de partido político o coalición en 
 
 i) Presentar solicitud conforme a la convocatoria que se expida, acompañando los documentos que en ella se establezcan.
 
-### TÍTULO · CUARTO
-
-De los Actos Posteriores a la Elección y los Resultados Electorales
+### TÍTULO CUARTO · De los Actos Posteriores a la Elección y los Resultados Electorales
 
 #### CAPÍTULO I · [De la Disposición Preliminar]
 
@@ -8035,9 +8023,7 @@ g) En el caso que una misma persona haya presentado manifestación en favor de m
 
 1\. El Secretario del Consejo General y los presidentes de los consejos locales o distritales, según corresponda, tomarán las medidas necesarias para hacer pública la conclusión del registro de candidaturas independientes, dando a conocer los nombres de los candidatos o fórmulas registradas y de aquéllos que no cumplieron con los requisitos.
 
-##### Sección · Cuarta
-
-De la Sustitución y Cancelación del Registro
+##### Sección Cuarta · De la Sustitución y Cancelación del Registro
 
 ###### Artículo 390.
 
@@ -8351,9 +8337,7 @@ III. Los Candidatos Independientes al cargo de Diputado, podrán remitir propaga
 
 Derogación del artículo declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
-### TÍTULO · CUARTO
-
-De la Propaganda Electoral de los Candidatos Independientes
+### TÍTULO CUARTO · De la Propaganda Electoral de los Candidatos Independientes
 
 ###### Artículo 423.
 
@@ -10337,9 +10321,7 @@ XVI. Dictar los acuerdos necesarios para hacer efectivas las atribuciones establ
 
 *Artículo adicionado DOF 14-10-2024*
 
-##### Sección · Cuarta
-
-De las Mesas Directivas de Casilla
+##### Sección Cuarta · De las Mesas Directivas de Casilla
 
 *Sección adicionada DOF 14-10-2024*
 
@@ -10475,9 +10457,7 @@ b) Especialidad por materia a la que se postula cada persona candidata.
 
 *Artículo adicionado DOF 14-10-2024*
 
-##### Sección · Décima
-
-De las Actividades del Instituto para la Promoción de la Participación Ciudadana
+##### Sección Décima · De las Actividades del Instituto para la Promoción de la Participación Ciudadana
 
 *Sección adicionada DOF 14-10-2024*
 
@@ -10503,9 +10483,7 @@ e) La información deberá estar disponible de manera clara, completa y accesibl
 
 *Artículo adicionado DOF 14-10-2024*
 
-##### Sección · Décima Primera
-
-De la Fiscalización
+##### Sección Décima Primera · De la Fiscalización
 
 *Sección adicionada DOF 14-10-2024*
 
@@ -10521,9 +10499,7 @@ De la Fiscalización
 
 *Artículo adicionado DOF 14-10-2024*
 
-#### CAPÍTULO · CUARTO
-
-De la Jornada Electoral
+#### CAPÍTULO CUARTO · De la Jornada Electoral
 
 *Capítulo adicionado DOF 14-10-2024*
 
@@ -10697,7 +10673,7 @@ Los procesos relacionados con el Servicio Profesional Electoral Nacional iniciad
 
 **Vigésimo Cuarto.** Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-ARTÍCULOS SEGUNDO A CUARTO.- ………
+**ARTÍCULOS SEGUNDO A CUARTO.- ………**
 
 **Transitorio**
 

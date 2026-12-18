@@ -2385,7 +2385,7 @@ Un representante de los trabajadores o los patrones presidirá, alternativamente
 
 *Artículo adicionado DOF 10-12-2002*
 
-ARTICULOS SEGUNDO A SEXTO.- ..........
+## ARTICULOS SEGUNDO A SEXTO.- ..........
 
 ## TRANSITORIOS
 

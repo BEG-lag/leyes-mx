@@ -1163,9 +1163,7 @@ El calendario que la Secretaría determine para cada ciclo lectivo de educación
 
 La autoridad educativa de cada entidad federativa publicará en el órgano informativo oficial de la propia entidad, las autorizaciones de ajustes al calendario escolar determinado por la Secretaría.
 
-## Título · Cuarto
-
-De la revalorización de las maestras y los maestros
+## Título Cuarto · De la revalorización de las maestras y los maestros
 
 ### Capítulo I · Del magisterio como agente fundamental en el proceso educativo
 
@@ -1811,9 +1809,7 @@ Los medios de comunicación masiva, de conformidad con el marco jurídico que le
 
 La Secretaría promoverá, ante las autoridades competentes, las acciones necesarias para dar cumplimiento al artículo anterior, con apego a las disposiciones legales aplicables.
 
-## Título · Décimo
-
-De la validez de estudios y certificación de conocimientos
+## Título Décimo · De la validez de estudios y certificación de conocimientos
 
 ### Capítulo Único · De las disposiciones aplicables a la validez de estudios y certificación de conocimientos
 
@@ -1857,9 +1853,7 @@ La Secretaría, por acuerdo de su titular, podrá establecer procedimientos por 
 
 Los acuerdos secretariales respectivos señalarán los requisitos específicos que deban cumplirse para la acreditación de los conocimientos adquiridos.
 
-## Título · Décimo Primero
-
-De la educación impartida por particulares
+## Título Décimo Primero · De la educación impartida por particulares
 
 ### Capítulo I · Disposiciones generales
 

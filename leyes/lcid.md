@@ -423,9 +423,7 @@ La AMEXCID, bajo la coordinación de la Secretaría, diseñará y pondrá en pr�
 
 Las dependencias y entidades de la Administración Pública Federal otorgantes o beneficiarias de las acciones de cooperación internacional estarán obligadas a colaborar con la AMEXCID en la organización y actualización del sistema de información, mediante la presentación anual de informes sobre los acuerdos interinstitucionales que celebren en materia de cooperación internacional para el desarrollo.
 
-## Título · Cuarto
-
-Del Financiamiento de la Cooperación Internacional para el Desarrollo
+## Título Cuarto · Del Financiamiento de la Cooperación Internacional para el Desarrollo
 
 #### Artículo 33.
 

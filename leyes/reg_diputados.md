@@ -625,9 +625,7 @@ V. Para ocupar un cargo dentro de su partido político.
 
 *Numeral reformado DOF 20-04-2011*
 
-#### Sección · Cuarta
-
-Sesiones Solemnes
+#### Sección Cuarta · Sesiones Solemnes
 
 ##### Artículo 38.
 
@@ -1029,9 +1027,7 @@ III. La Junta Directiva o juntas directivas, por mayoría.
 
 *Artículo reformado DOF 20-04-2011*
 
-## TITULO · CUARTO
-
-De los Procedimientos en el Pleno
+## TITULO CUARTO · De los Procedimientos en el Pleno
 
 ### CAPITULO I · De la Duración de las Intervenciones y de los Asuntos que se presentan ante el Pleno
 
@@ -1185,9 +1181,7 @@ III. Las solicitudes de información, a la dependencia gubernamental que corresp
 
 IV. Las peticiones para que una comisión se reúna con algún funcionario público del Poder Ejecutivo Federal, deberán hacerse conforme a lo establecido en la Ley.
 
-#### Sección · Cuarta
-
-Dictamen
+#### Sección Cuarta · Dictamen
 
 ##### Artículo 80.
 
@@ -1733,9 +1727,7 @@ IV. El grupo o el diputado independiente que haya presentado la proposición pod
 
 *Fracción reformada DOF 18-12-2015*
 
-#### Sección · Cuarta
-
-Mociones
+#### Sección Cuarta · Mociones
 
 ##### Artículo 114.
 
@@ -2063,9 +2055,7 @@ II. Enseguida, la Secretaría pedirá a los diputados y diputadas que estén por
 
 III. Terminada la votación, la Secretaría comunicará el resultado al Presidente, quien hará el anuncio al Pleno y dará el trámite que corresponda.
 
-#### Sección · Cuarta
-
-Votación por Cédula
+#### Sección Cuarta · Votación por Cédula
 
 ##### Artículo 141.
 
@@ -2313,9 +2303,7 @@ VIII. Atender y dar cumplimiento a los acuerdos de la Junta Directiva y del plen
 
 *Numeral con fracciones adicionado DOF 25-03-2015*
 
-#### Sección · Cuarta
-
-Subcomisiones
+#### Sección Cuarta · Subcomisiones
 
 ##### Artículo 152.
 
@@ -2691,9 +2679,7 @@ XII. La información sobre la aplicación y destino final de los recursos econó
 
 2\. Los presidentes de las comisiones o comités podrán invitar a las reuniones de trabajo a aquellos diputados o diputadas, que estimen conveniente para el desahogo de un asunto determinado.
 
-#### Sección · Décima
-
-Comisiones Unidas
+#### Sección Décima · Comisiones Unidas
 
 ##### Artículo 173.
 
@@ -2715,9 +2701,7 @@ Comisiones Unidas
 
 *Numeral reformado DOF 20-04-2011*
 
-#### Sección · Décima Primera
-
-Orden de los Asuntos
+#### Sección Décima Primera · Orden de los Asuntos
 
 ##### Artículo 175.
 
@@ -2757,9 +2741,7 @@ VIII. Avisos de vencimiento de término, y
 
 IX. Asuntos Generales.
 
-#### Sección · Décima Segunda
-
-Proceso de Dictamen
+#### Sección Décima Segunda · Proceso de Dictamen
 
 ##### Artículo 176.
 
@@ -2839,9 +2821,7 @@ IV. Los demás asuntos que no ameriten dictamen.
 
 2\. A la comunicación que no amerite mayor trámite, se responderá de enterado.
 
-#### Sección · Décima Tercera
-
-Plazo para emitir Dictamen
+#### Sección Décima Tercera · Plazo para emitir Dictamen
 
 ##### Artículo 182.
 
@@ -2909,9 +2889,7 @@ Se deroga.
 
 *Numeral adicionado DOF 20-04-2011*
 
-#### Sección · Décima Cuarta
-
-Discusiones en las Comisiones
+#### Sección Décima Cuarta · Discusiones en las Comisiones
 
 ##### Artículo 188.
 
@@ -2935,9 +2913,7 @@ Discusiones en las Comisiones
 
 5\. Los diputados y diputadas que no sean integrantes de la comisión tendrán voz, pero no voto y podrán intervenir, en los trabajos de la comisión, apegándose a los tiempos y formas acordadas.
 
-#### Sección · Décima Quinta
-
-Votaciones
+#### Sección Décima Quinta · Votaciones
 
 ##### Artículo 190.
 
@@ -2957,9 +2933,7 @@ Votaciones
 
 4\. En caso de empate, se llevará a cabo el procedimiento establecido en el artículo 45, numeral 7 de la Ley.
 
-#### Sección · Décima Sexta
-
-Inasistencias, Justificaciones y Sustituciones
+#### Sección Décima Sexta · Inasistencias, Justificaciones y Sustituciones
 
 ##### Artículo 192.
 
@@ -3033,9 +3007,7 @@ V. El cumplimiento de encomiendas autorizadas por el Pleno, la Junta, la Mesa Di
 
 1\. Lo no previsto en el presente capítulo será resuelto de manera inapelable por la Conferencia.
 
-#### Sección · Décima Séptima
-
-Comparecencias en Comisiones
+#### Sección Décima Séptima · Comparecencias en Comisiones
 
 ##### Artículo 198.
 
@@ -3077,9 +3049,7 @@ Comparecencias en Comisiones
 
 2\. Cuando un funcionario del Poder Ejecutivo Federal comparezca ante alguna o algunas de las comisiones de la Cámara y a juicio de ésta, no responda satisfactoriamente o evada los cuestionamientos de alguno de los diputados o diputadas, éstos tendrán el derecho de recibir respuesta por escrito, a más tardar tres días después de la fecha de la comparecencia.
 
-#### Sección · Décima Octava
-
-La Pregunta Parlamentaria en Comisiones
+#### Sección Décima Octava · La Pregunta Parlamentaria en Comisiones
 
 ##### Artículo 201.
 
@@ -3113,17 +3083,13 @@ III. Texto de las preguntas admitidas.
 
 3\. Si el servidor público no contesta la pregunta o no satisface la solicitud de información, los diputados podrán acudir en queja ante el Titular del Ejecutivo Federal, por conducto del Presidente.
 
-#### Sección · Décima Novena
-
-Comisiones de Investigación
+#### Sección Décima Novena · Comisiones de Investigación
 
 ##### Artículo 204.
 
 1\. Los informes de resultados que presenten las comisiones investigadoras, a que se refiere el párrafo tercero del artículo 93 constitucional, se enviarán al Presidente de la República.
 
-#### Sección · Vigésima
-
-Comités y Comisiones Especiales
+#### Sección Vigésima · Comités y Comisiones Especiales
 
 ##### Artículo 205.
 
@@ -3179,9 +3145,7 @@ IV. Llevar a cabo consultas con representantes de los otros poderes de la Unión
 
 V. Entregar a la Cámara, a través de la Conferencia, y al público en general, a través de los medios de divulgación disponibles, informes semestrales e informe final en las mismas fechas que las señaladas para las comisiones ordinarias, señalando el destino final de los recursos económicos y materiales utilizados durante cada año legislativo.
 
-#### Sección · Vigésima Primera
-
-Coordinación en la Programación de las Reuniones
+#### Sección Vigésima Primera · Coordinación en la Programación de las Reuniones
 
 ##### Artículo 209.
 
@@ -3207,9 +3171,7 @@ Coordinación en la Programación de las Reuniones
 
 1\. Las comisiones, sólo de manera extraordinaria y con el permiso de la Junta, podrán reunirse durante las sesiones del Pleno. En caso de que se presente una votación en el Pleno, se decretará un receso, en la Reunión de la comisión, en tanto los integrantes acuden a votar.
 
-#### Sección · Vigésima Segunda
-
-Publicidad, Difusión y Acceso a la Información de las Comisiones y Comités
+#### Sección Vigésima Segunda · Publicidad, Difusión y Acceso a la Información de las Comisiones y Comités
 
 ##### Artículo 213.
 
@@ -4115,9 +4077,7 @@ VI. Los lineamientos y directrices que se seguirán para mejorar el desempeño d
 
 4\. Este Reglamento no podrá modificarse a través de acuerdos parlamentarios.
 
-## TÍTULO · DÉCIMO
-
-De los asuntos que pasan de una legislatura a otra
+## TÍTULO DÉCIMO · De los asuntos que pasan de una legislatura a otra
 
 *Título adicionado DOF 27-04-2021*
 
@@ -4153,9 +4113,7 @@ Se deroga.
 
 *Artículo adicionado DOF 27-04-2021. Reformado DOF 22-12-2023*
 
-## TITULO · DECIMO PRIMERO
-
-De las Sesiones Semipresenciales en casos de excepción
+## TITULO DECIMO PRIMERO · De las Sesiones Semipresenciales en casos de excepción
 
 *Título adicionado DOF 18-10-2023*
 

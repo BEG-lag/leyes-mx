@@ -629,9 +629,7 @@ V. Cualquier otro que determine el Sistema Nacional.
 
 El Sistema Nacional establecerá las medidas necesarias para garantizar la estabilidad y seguridad de la Plataforma Nacional, promoviendo la homologación de procesos y la simplicidad del uso de los sistemas por parte de las personas usuarias.
 
-## TÍTULO · CUARTO
-
-CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
+## TÍTULO CUARTO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
 
 ### Capítulo I · De la Promoción de la Transparencia y el Derecho de Acceso a la Información
 
@@ -2939,7 +2937,7 @@ En caso de que el incumplimiento de las determinaciones de las Autoridades garan
 
 Las personas físicas o morales que reciban y ejerzan recursos públicos o ejerzan actos de autoridad deberán proporcionar la información que permita al sujeto obligado que corresponda, cumplir con sus obligaciones de transparencia y para atender las solicitudes de acceso correspondientes.
 
-Artículo Segundo a Artículo Cuarto.- …….
+## Artículo Segundo a Artículo Cuarto.- …….
 
 ## Transitorios
 

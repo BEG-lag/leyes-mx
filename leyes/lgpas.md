@@ -641,9 +641,7 @@ El Consejo estará conformado por representantes de las dependencias y entidades
 
 La Secretaría promoverá la integración de Consejos Estatales de Pesca y Acuacultura en las entidades federativas del país. La Secretaría podrá solicitar al Consejo Estatal de que se trate, opiniones y observaciones técnicas respecto de las solicitudes de aprovechamiento de recursos pesqueros y acuícolas, previamente a que sean resueltas. El Consejo correspondiente contará con quince días hábiles para emitir su opinión.
 
-## TÍTULO · CUARTO
-
-DEL FOMENTO A LA PESCA Y A LA ACUACULTURA
+## TÍTULO CUARTO · DEL FOMENTO A LA PESCA Y A LA ACUACULTURA
 
 ### CAPÍTULO I · DEL FOMENTO
 
@@ -1415,9 +1413,7 @@ Las auditorías técnicas preventivas tendrán la finalidad de determinar el gra
 
 La Federación y las Entidades Federativas en el ámbito de sus respectivas competencias, diseñarán y aplicarán instrumentos económicos que incentiven el cumplimiento de los objetivos de la política acuícola.
 
-## TÍTULO · DÉCIMO
-
-DE LA ADMINISTRACIÓN DE LA ACUACULTURA
+## TÍTULO DÉCIMO · DE LA ADMINISTRACIÓN DE LA ACUACULTURA
 
 ### CAPÍTULO ÚNICO · DE LAS CONCESIONES Y PERMISOS DE ACUACULTURA
 
@@ -1529,9 +1525,7 @@ Las actividades de acuacultura efectuadas en sistemas suspendidos en aguas nacio
 
 Las concesiones sobre aguas de jurisdicción federal, para construir, operar y explotar unidades de producción acuícola se otorgan preferentemente a los propietarios de los terrenos que colindan con dichos cuerpos de agua conforme al procedimiento que establezca el reglamento de esta Ley.
 
-## TÍTULO · DÉCIMO PRIMERO
-
-DE LA SANIDAD, INOCUIDAD Y CALIDAD
+## TÍTULO DÉCIMO PRIMERO · DE LA SANIDAD, INOCUIDAD Y CALIDAD
 
 ### CAPÍTULO I · DE LA SANIDAD DE ESPECIES ACUÍCOLAS
 
@@ -1841,9 +1835,7 @@ Para efectos de trazabilidad, las normas oficiales mexicanas y demás disposicio
 
 *Artículo adicionado DOF 30-05-2012*
 
-## TÍTULO · DÉCIMO SEGUNDO
-
-DE LA INFORMACIÓN SOBRE PESCA Y ACUACULTURA
+## TÍTULO DÉCIMO SEGUNDO · DE LA INFORMACIÓN SOBRE PESCA Y ACUACULTURA
 
 ### CAPÍTULO I · DEL SISTEMA NACIONAL DE INFORMACIÓN DE PESCA Y ACUACULTURA
 
@@ -1899,9 +1891,7 @@ La organización y funcionamiento del Registro se determinarán en las disposici
 
 La Secretaría y los gobiernos de las entidades federativas integrarán una Red de Información Acuícola, que concentrará la información de los diversos organismos y entidades respecto a esta actividad e incluirá, entre otros, la identificación de las especies y ubicación de áreas apropiadas para la acuacultura, los planes de ordenamiento, los resultados de los proyectos de investigación, así como las estadísticas de producción e información de precios, oferta y demanda de los productos acuícolas.
 
-## TÍTULO · DÉCIMO TERCERO
-
-INSPECCIÓN Y VIGILANCIA
+## TÍTULO DÉCIMO TERCERO · INSPECCIÓN Y VIGILANCIA
 
 ### CAPÍTULO ÚNICO
 
@@ -1969,9 +1959,7 @@ Por lo que hace a los demás requisitos y formalidades que deben observarse en l
 
 Respecto de los actos de verificación que realice el SENASICA para la comprobación del cumplimiento de las disposiciones relativas a la sanidad de especies acuícolas, es aplicable de forma supletoria en lo que corresponda, lo dispuesto en la Ley Federal de Sanidad Animal.
 
-## TÍTULO · DÉCIMO CUARTO
-
-INFRACCIONES, SANCIONES Y RESPONSABILIDADES
+## TÍTULO DÉCIMO CUARTO · INFRACCIONES, SANCIONES Y RESPONSABILIDADES
 
 ### CAPÍTULO I · DE LAS INFRACCIONES
 
@@ -2207,9 +2195,7 @@ El recurso de revisión se interpondrá directamente ante la unidad administrati
 
 Por lo que se refiere a los demás trámites relativos a la tramitación, sustanciación y resolución del recurso de revisión a que se refiere el artículo anterior, se estará a lo dispuesto en el Título Sexto de la Ley Federal de Procedimiento Administrativo.
 
-## TÍTULO · DÉCIMO QUINTO
-
-DEL PREMIO A LA PESCA Y ACUACULTURA SUSTENTABLES
+## TÍTULO DÉCIMO QUINTO · DEL PREMIO A LA PESCA Y ACUACULTURA SUSTENTABLES
 
 *Título adicionado DOF 24-04-2018*
 

@@ -491,9 +491,7 @@ Las Secretarías y los Órganos internos de control, según corresponda, tendrá
 
 Cuando las Autoridades investigadoras, en el ámbito de sus competencias, llegaren a formular denuncias ante el Ministerio Público correspondiente, éstas serán coadyuvantes del mismo en el procedimiento penal respectivo.
 
-Sección cuarta
-
-Régimen de los servidores públicos que participan en contrataciones públicas
+##### Sección cuarta · Régimen de los servidores públicos que participan en contrataciones públicas
 
 ###### Artículo 43.
 
@@ -807,9 +805,7 @@ En ningún caso, en los procedimientos de responsabilidad administrativa podrá 
 
 Los plazos a los que se refiere el presente artículo se computarán en días naturales.
 
-### TÍTULO · CUARTO
-
-SANCIONES
+### TÍTULO CUARTO · SANCIONES
 
 #### Capítulo I · Sanciones por faltas administrativas no graves
 
@@ -1291,9 +1287,7 @@ Las medidas cautelares que tengan por objeto impedir daños a la Hacienda Públi
 
 Se podrá solicitar la suspensión de las medidas cautelares en cualquier momento del procedimiento, debiéndose justificar las razones por las que se estime innecesario que éstas continúen, para lo cual se deberá seguir el procedimiento incidental descrito en esta sección. Contra la resolución que niegue la suspensión de las medidas cautelares no procederá recurso alguno.
 
-##### Sección · Cuarta
-
-De las pruebas
+##### Sección Cuarta · De las pruebas
 
 ###### Artículo 130.
 
@@ -1621,9 +1615,7 @@ IX. Firma autógrafa de Autoridad investigadora.
 
 En caso de que la Autoridad substanciadora advierta que el Informe de Presunta Responsabilidad Administrativa adolece de alguno o algunos de los requisitos señalados en el artículo anterior, o que la narración de los hechos fuere obscura o imprecisa, prevendrá a la Autoridad investigadora para que los subsane en un término de tres días. En caso de no hacerlo se tendrá por no presentado dicho informe, sin perjuicio de que la Autoridad investigadora podrá presentarlo nuevamente siempre que la sanción prevista para la Falta administrativa en cuestión no hubiera prescrito.
 
-##### Sección · Décima
-
-De la improcedencia y el sobreseimiento
+##### Sección Décima · De la improcedencia y el sobreseimiento
 
 ###### Artículo 196.
 
@@ -1651,9 +1643,7 @@ III. Cuando el señalado como presunto responsable muera durante el procedimient
 
 Cuando las partes tengan conocimiento de alguna causa de sobreseimiento, la comunicarán de inmediato a la Autoridad substanciadora o resolutora, según corresponda, y de ser posible, acompañarán las constancias que la acrediten.
 
-##### Sección · Décimo Primera
-
-De las audiencias
+##### Sección Décimo Primera · De las audiencias
 
 ###### Artículo 198.
 
@@ -1671,9 +1661,7 @@ Las autoridades substanciadoras o resolutoras del asunto tienen el deber de mant
 
 Cuando la infracción llegare a tipificar un delito, se procederá contra quienes lo cometieren, con arreglo a lo dispuesto en la legislación penal.
 
-##### Sección · Décimo Segunda
-
-De las actuaciones y resoluciones
+##### Sección Décimo Segunda · De las actuaciones y resoluciones
 
 ###### Artículo 200.
 
@@ -1891,9 +1879,7 @@ Se exceptúan del párrafo anterior, los Agentes del Ministerio Público, perito
 
 *Párrafo reformado DOF 20-05-2021*
 
-##### Sección · Cuarta
-
-De la Revisión
+##### Sección Cuarta · De la Revisión
 
 ###### Artículo 220.
 
@@ -1959,7 +1945,7 @@ El incumplimiento de las medidas cautelares previstas en el artículo 123 de la 
 
 Mientras no se dicte sentencia definitiva el Magistrado que hubiere conocido del incidente, podrá modificar o revocar la resolución que haya decretado o negado las medidas cautelares, cuando ocurra un hecho superveniente que lo justifique.
 
-ARTÍCULO TERCERO. ..........
+## ARTÍCULO TERCERO. ..........
 
 ## TRANSITORIOS
 

@@ -603,9 +603,7 @@ Al Ejecutivo Federal le corresponde la expedición de instrumentos económicos p
 
 Las entidades federativas, conforme a sus atribuciones, diseñarán y promoverán instrumentos económicos que fomenten la Economía Circular dentro de sus respectivas jurisdicciones competenciales, así como proponer a la autoridad competente de la Administración Pública Federal los instrumentos económicos que se puedan aplicar, incluidos a los modelos de complementariedad.
 
-## Título · Cuarto
-
-De la información, la educación, la cultura y la investigación
+## Título Cuarto · De la información, la educación, la cultura y la investigación
 
 ### Capítulo Primero · De la Plataforma Nacional
 
@@ -767,9 +765,7 @@ V. Usar el Distintivo Nacional de Economía Circular sin autorización de la Sec
 
 VI. Las demás que se establecen en el Reglamento.
 
-### Capítulo · Cuarto
-
-De las responsabilidades y sanciones
+### Capítulo Cuarto · De las responsabilidades y sanciones
 
 ##### Artículo 44.
 
@@ -805,7 +801,7 @@ La Secretaría debe establecer esquemas y metas de gradualidad de cumplimiento d
 
 En lo no previsto en esta Ley se aplicarán supletoriamente la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General para la Prevención y Gestión Integral de Residuos, la Ley Federal de Procedimiento Administrativo y la normativa aplicable.
 
-Artículo Segundo y Artículo Tercero.- ………
+## Artículo Segundo y Artículo Tercero.- ………
 
 ## Transitorios
 

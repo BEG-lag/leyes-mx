@@ -2843,9 +2843,7 @@ I.- Por falta de cumplimiento, por parte del principal, de cualquiera de las con
 
 II.- Por malos tratamientos ú ofensas graves, por parte del principal.
 
-### TITULO · CUARTO
-
-Del Depósito Mercantil
+### TITULO CUARTO · Del Depósito Mercantil
 
 #### CAPITULO I · Del Depósito Mercantil en General
 
@@ -4465,9 +4463,7 @@ V. Incumplimiento de las obligaciones de alguna de las partes.
 
 *Artículo derogado DOF 27-08-1932*
 
-### TITULO · DECIMO
-
-De los Transportes por Vías Terrestres o Fluviales
+### TITULO DECIMO · De los Transportes por Vías Terrestres o Fluviales
 
 #### CAPITULO I · Del Contrato Mercantil de Transporte Terrestre
 
@@ -4773,9 +4769,7 @@ Si después del plazo a que alude el artículo anterior, el cargador o su repres
 
 *Artículo derogado DOF 27-08-1932*
 
-### TITULO · DECIMO SEGUNDO
-
-De los Efectos al Portador y de la Falsedad, Robo, Hurto o Extravío de los Mismos
+### TITULO DECIMO SEGUNDO · De los Efectos al Portador y de la Falsedad, Robo, Hurto o Extravío de los Mismos
 
 (Se deroga).
 
@@ -4907,9 +4901,7 @@ De los Efectos al Portador y de la Falsedad, Robo, Hurto o Extravío de los Mism
 
 *Artículo derogado DOF 27-08-1932*
 
-### TITULO · DECIMO TERCERO
-
-De la Moneda
+### TITULO DECIMO TERCERO · De la Moneda
 
 ###### Artículo 635.
 
@@ -4931,9 +4923,7 @@ Nadie puede ser obligado a recibir moneda extranjera.
 
 El papel, billetes de banco y títulos de deuda extranjeros, no pueden ser objeto de actos mercantiles en la República, sino considerándolos como simples mercancías; pero podrán ser objeto de contratos puramente civiles.
 
-### TITULO · DECIMO CUARTO
-
-De las Instituciones de Crédito
+### TITULO DECIMO CUARTO · De las Instituciones de Crédito
 
 Se deroga
 
@@ -6513,9 +6503,7 @@ De las Formas y Efectos del Contrato de Fletamento
 
 *Artículo derogado DOF 21-11-1963, 04-01-1994*
 
-### TITULO · CUARTO
-
-De los Riesgos, Daños y Accidentes del Comercio Marítimo
+### TITULO CUARTO · De los Riesgos, Daños y Accidentes del Comercio Marítimo
 
 (Se deroga).
 
@@ -6953,7 +6941,7 @@ De los Riesgos, Daños y Accidentes del Comercio Marítimo
 
 *Artículo derogado DOF 21-11-1963, 04-01-1994*
 
-## LIBRO · CUARTO
+## LIBRO CUARTO
 
 ### TITULO PRIMERO · De las Quiebras
 
@@ -10721,9 +10709,7 @@ Pasado que sea el término para alegar, serán citadas las partes para sentencia
 
 Dentro de los quince días siguientes a la citación para sentencia, se pronunciará ésta.
 
-TÍTULO ESPECIAL
-
-Del Juicio Oral Mercantil
+### TÍTULO ESPECIAL · Del Juicio Oral Mercantil
 
 *Título adicionado DOF 27-01-2011*
 
@@ -11137,9 +11123,7 @@ Si en la audiencia preliminar sólo se admiten pruebas documentales que no requi
 
 *Artículo adicionado DOF 27-01-2011*
 
-##### SECCIÓN · CUARTA
-
-De la Audiencia del Juicio
+##### SECCIÓN CUARTA · De la Audiencia del Juicio
 
 *Sección adicionada DOF 27-01-2011*
 
@@ -11267,9 +11251,7 @@ Si con la impugnación no se ofreciere la prueba pericial correspondiente o no s
 
 *Artículo adicionado DOF 27-01-2011*
 
-##### SECCIÓN · CUARTA
-
-Pericial
+##### SECCIÓN CUARTA · Pericial
 
 *Sección adicionada DOF 27-01-2011*
 
@@ -11333,9 +11315,7 @@ La ejecución de los convenios celebrados ante los Jueces de Proceso Oral y de l
 
 *Artículo adicionado DOF 09-01-2012*
 
-TÍTULO ESPECIAL BIS
-
-Del Juicio Ejecutivo Mercantil Oral
+### TÍTULO ESPECIAL BIS · Del Juicio Ejecutivo Mercantil Oral
 
 *Título adicionado DOF 25-01-2017*
 
@@ -11983,9 +11963,7 @@ En todo lo no previsto en este Capítulo serán aplicables las disposiciones con
 
 > Nota: Por Decreto DOF 04-01-1989 se adicionó un nuevo Título Cuarto entonces denominado “Del Procedimiento Arbitral” con los artículos 1415 al 1437. En consecuencia, se suprimieron las referencias a los Capítulos I "Disposiciones generales, II "Del aseguramiento de bienes", III "De la rectificación de créditos", IV "De la liquidación judicial", V "Del abandono de activo", VI "Del concurso necesario", VII "De la administración de la quiebra", VIII "De la graduación" y IX "De la segunda instancia", que formaban parte del anterior Título Cuarto “Del Procedimiento Especial en las Quiebras”, el cual fue previamente derogado en su totalidad con los capítulos y artículos que lo integraban mediante Ley DOF 20-04-1943.
 
-### TITULO · CUARTO
-
-DEL ARBITRAJE COMERCIAL
+### TITULO CUARTO · DEL ARBITRAJE COMERCIAL
 
 *Título derogado DOF 20-04-1943. Título adicionado y reestructurado DOF 04-01-1989. Denominación reformada DOF 22-07-1993*
 

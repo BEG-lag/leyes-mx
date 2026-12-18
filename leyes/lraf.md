@@ -1189,9 +1189,7 @@ En el caso de las Sociedades Controladoras Filiales en las cuales cuando menos e
 
 La mayoría de los consejeros de una Sociedad Controladora Filial deberá residir en territorio nacional.
 
-## TÍTULO · CUARTO
-
-De la oferta de servicios conjuntos
+## TÍTULO CUARTO · De la oferta de servicios conjuntos
 
 ### CAPÍTULO ÚNICO · Del uso de instalaciones y de la oferta conjunta de servicios financieros
 
@@ -2613,7 +2611,7 @@ El Comité de Educación Financiera seguirá aplicando las reglas de operación 
 
 VII. Las infracciones y delitos cometidos antes de la entrada en vigor de esta Ley, se sancionarán conforme a la Ley vigente al momento de cometerse las citadas infracciones o delitos.
 
-ARTÍCULOS QUINCUAGÉSIMO TERCERO Y QUINCUAGÉSIMO CUARTO.- ……….
+**ARTÍCULOS QUINCUAGÉSIMO TERCERO Y QUINCUAGÉSIMO CUARTO.- ……….**
 
 **TRANSITORIO**
 

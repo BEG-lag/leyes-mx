@@ -1185,9 +1185,7 @@ c) Respetar todas las formalidades esenciales del procedimiento, y
 
 d) Ser eficaces formal y materialmente para, en su caso, restituir a los afiliados en el goce de los derechos político–electorales en los que resientan un agravio.
 
-## TÍTULO · CUARTO
-
-DEL ACCESO A LA RADIO Y A LA TELEVISIÓN
+## TÍTULO CUARTO · DEL ACCESO A LA RADIO Y A LA TELEVISIÓN
 
 #### Artículo 49.
 
@@ -2149,9 +2147,7 @@ f) Para el caso de la interposición de los medios de impugnación previstos en 
 
 7\. Para fines electorales, el convenio de fusión deberá comunicarse al presidente del Consejo General del Instituto o del Organismo Público Local a más tardar un año antes al día de la elección.
 
-## TÍTULO · DÉCIMO
-
-DE LA PÉRDIDA DEL REGISTRO DE LOS PARTIDOS POLÍTICOS
+## TÍTULO DÉCIMO · DE LA PÉRDIDA DEL REGISTRO DE LOS PARTIDOS POLÍTICOS
 
 ### CAPÍTULO I · De la Pérdida del Registro
 

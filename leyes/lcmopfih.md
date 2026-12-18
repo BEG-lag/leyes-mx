@@ -181,7 +181,7 @@ Los beneficiarios de obras públicas federales de infraestructura hidráulica, p
 
 **ARTICULO QUINTO.-** Las obras públicas que se pongan en servicio con posterioridad a la entrada en vigor de esta Ley, se regirán por lo dispuesto en la misma, salvo lo previsto en los artículos anteriores."
 
-ARTICULOS VIGESIMO SEPTIMO A TRIGESIMO TERCERO.- ..........
+**ARTICULOS VIGESIMO SEPTIMO A TRIGESIMO TERCERO.- ..........**
 
 **TRANSITORIOS**
 

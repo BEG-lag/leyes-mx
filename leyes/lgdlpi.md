@@ -263,7 +263,7 @@ El Instituto Nacional de Lenguas Indígenas y sus correlativos estatales en su c
 
 Las autoridades, instituciones, servidores y funcionarios públicos que contravengan lo dispuesto en la presente ley serán sujetos de responsabilidad, de conformidad con lo previsto en el Título Cuarto de la Constitución Política de los Estados Unidos Mexicanos referente a la responsabilidad de los servidores públicos y sus leyes reglamentarias.
 
-ARTÍCULO SEGUNDO. ..........
+## ARTÍCULO SEGUNDO. ..........
 
 ## TRANSITORIOS
 

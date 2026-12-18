@@ -1273,9 +1273,7 @@ La misma responsabilidad recae sobre el que, para eludir los efectos de la inefi
 
 Cuando se resuelva la devolución a la Masa de algún objeto o cantidad, se entenderá aunque no se exprese, que deben devolverse también sus productos líquidos o intereses correspondientes al tiempo en que se disfrutó de la cosa o dinero. Para efectos del cómputo de los productos líquidos o intereses se estará a lo convenido originalmente entre las partes o, en su defecto, se considerará el interés legal.
 
-## TÍTULO · CUARTO
-
-Del reconocimiento de créditos
+## TÍTULO CUARTO · Del reconocimiento de créditos
 
 ### Capítulo I · De las operaciones para el reconocimiento
 
@@ -2553,9 +2551,7 @@ La sentencia de terminación del concurso mercantil se notificará a través del
 
 La sentencia de terminación del concurso mercantil será apelable por el Comerciante, cualquier Acreedor Reconocido, y el Ministerio Público así como por el visitador, el conciliador o el síndico en los mismos términos que la sentencia de concurso mercantil.
 
-## TÍTULO · DÉCIMO
-
-De los incidentes, recursos y medidas de apremio
+## TÍTULO DÉCIMO · De los incidentes, recursos y medidas de apremio
 
 ### Capítulo I · Incidentes y recursos
 
@@ -2601,9 +2597,7 @@ Si el caso exige mayor sanción, se dará parte a la autoridad competente.
 
 Cuando en ejercicio de las facultades que le confiere el artículo anterior, el juez solicite el auxilio de la fuerza pública, las autoridades competentes estarán obligadas, bajo su más estricta responsabilidad, a prestar tal auxilio con la amplitud y por todo el tiempo que sea necesario.
 
-## TÍTULO · DÉCIMO BIS
-
-Responsabilidad de los administradores
+## TÍTULO DÉCIMO BIS · Responsabilidad de los administradores
 
 *Título adicionado DOF 10-01-2014*
 
@@ -2671,9 +2665,7 @@ IV. Cumplan los acuerdos de la asamblea de accionistas, siempre y cuando éstos 
 
 *Artículo adicionado DOF 10-01-2014*
 
-## TÍTULO · DÉCIMO PRIMERO
-
-Aspectos penales del concurso mercantil
+## TÍTULO DÉCIMO PRIMERO · Aspectos penales del concurso mercantil
 
 ### Capítulo Único · De los delitos en situación de concurso mercantil
 
@@ -2723,9 +2715,7 @@ Los delitos en situación de concurso mercantil, cometidos por el Comerciante, p
 
 Las decisiones del juez que conoce del concurso mercantil no vinculan a la jurisdicción penal. No será necesaria calificación para perseguir estos delitos.
 
-## TÍTULO · DÉCIMO SEGUNDO
-
-De la cooperación en los procedimientos internacionales
+## TÍTULO DÉCIMO SEGUNDO · De la cooperación en los procedimientos internacionales
 
 ### Capítulo I · Disposiciones generales
 
@@ -3017,9 +3007,7 @@ Salvo prueba en contrario, el reconocimiento de un Procedimiento Extranjero Prin
 
 Sin perjuicio de los derechos de los titulares de créditos con privilegio especial, con garantía real o de los derechos reales, un acreedor que haya recibido un cobro parcial respecto de su crédito en un procedimiento seguido en un Estado extranjero, con arreglo a una norma relativa a la insolvencia, no podrá recibir un nuevo dividendo por ese mismo crédito en un procedimiento de insolvencia que se siga con arreglo a esta Ley respecto de ese mismo Comerciante, en tanto que el dividendo recibido por los demás acreedores de la misma categoría sea proporcionalmente inferior al cobro ya recibido por el acreedor.
 
-## TÍTULO · DÉCIMO TERCERO
-
-Del Instituto Federal de Especialistas de Concursos Mercantiles
+## TÍTULO DÉCIMO TERCERO · Del Instituto Federal de Especialistas de Concursos Mercantiles
 
 ### Capítulo I · De la Naturaleza y Atribuciones
 
@@ -3327,9 +3315,7 @@ Artículo declarado inválido por sentencia de la SCJN a Declaratoria General de
 
 10-11-2025 y publicada DOF 16-01-2026
 
-## TITULO · DÉCIMO CUARTO
-
-Del concurso mercantil con plan de reestructura previo
+## TITULO DÉCIMO CUARTO · Del concurso mercantil con plan de reestructura previo
 
 *Título adicionado DOF 27-12-2007*
 
@@ -3405,7 +3391,7 @@ El periodo del primer Director General del Instituto concluirá el 31 de diciemb
 
 **NOVENO.-** Dentro de los 5 años siguientes a su entrada en vigor, la presente Ley no se aplicará a los Comerciantes que, a la fecha de entrada en vigor de esta Ley, tengan un pasivo que, computado como la suma del valor nominal de cada crédito a la fecha de su contratación, no exceda de su equivalente a quinientas mil UDIs, salvo que voluntariamente y por escrito acepten someterse a esta Ley.
 
-**ARTÍCULO SEGUNDO.-** ..........
+**ARTÍCULO SEGUNDO.- ..........**
 
 México, D.F., a 27 de abril de 2000.- Dip. Francisco José Paoli Bolio, Presidente.- Sen. Enrique González Pedrero, Vicepresidente en funciones.- Dip. Marta Laura Carranza Aguayo, Secretario.- Sen. Raúl Juárez Valencia, Secretario.- Rúbricas".
 

@@ -369,9 +369,7 @@ En todos los espacios 100 por ciento libres de humo de tabaco y emisiones, y en 
 
 *Artículo reformado DOF 17-02-2022*
 
-## Título · Cuarto
-
-Medidas para Combatir la Producción Ilegal y el Comercio Ilícito de Productos del Tabaco
+## Título Cuarto · Medidas para Combatir la Producción Ilegal y el Comercio Ilícito de Productos del Tabaco
 
 ### Capítulo Único
 
@@ -589,9 +587,9 @@ En caso de que los propietarios, administradores o responsables de los estableci
 
 **CUARTO.** Las acciones que, en cumplimiento a lo dispuesto en este instrumento y en razón de su competencia, corresponda ejecutar a las dependencias y entidades de la Administración Pública Federal, deberán sujetarse a los ingresos aprobados en la Ley de Ingresos del ejercicio fiscal correspondiente, así como a la disponibilidad presupuestaria que se apruebe para dichos fines en el Presupuesto de Egresos de la Federación y a las disposiciones de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
 
-**ARTÍCULO SEGUNDO.** ……….
+**ARTÍCULO SEGUNDO. ……….**
 
-**ARTÍCULO TERCERO.** ……….
+**ARTÍCULO TERCERO. ……….**
 
 **ARTÍCULOS TRANSITORIOS**
 

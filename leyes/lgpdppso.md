@@ -631,9 +631,7 @@ Cuando se traten datos personales por vía electrónica en un formato estructura
 
 Cuando la persona titular haya facilitado los datos personales y el tratamiento se base en el consentimiento o en un contrato, tendrá derecho a transmitir dichos datos personales y cualquier otra información que haya facilitado y que se conserve en un sistema de tratamiento automatizado a otro sistema en un formato electrónico comúnmente utilizado, sin impedimentos por parte del responsable del tratamiento de quien se retiren los datos personales.
 
-## TÍTULO · CUARTO
-
-RELACIÓN DEL RESPONSABLE Y LA PERSONA ENCARGADA
+## TÍTULO CUARTO · RELACIÓN DEL RESPONSABLE Y LA PERSONA ENCARGADA
 
 ### Capítulo Único · Responsable y Persona Encargada
 
@@ -1355,9 +1353,7 @@ Los criterios se compondrán de un rubro, un texto y el precedente o precedentes
 
 Todo criterio que emita la Secretaría deberá contener una clave de control para su debida identificación.
 
-## TÍTULO · DÉCIMO
-
-FACULTAD DE VERIFICACIÓN
+## TÍTULO DÉCIMO · FACULTAD DE VERIFICACIÓN
 
 ### Capítulo Único · Del Procedimiento de Verificación
 
@@ -1423,9 +1419,7 @@ Los responsables podrán voluntariamente someterse a la realización de auditor�
 
 El informe de auditoría deberá dictaminar sobre la adecuación de las medidas y controles implementados por el responsable, identificar sus deficiencias, así como proponer acciones correctivas complementarias, o bien, recomendaciones que en su caso correspondan.
 
-## TÍTULO · DÉCIMO PRIMERO
-
-MEDIDAS DE APREMIO Y RESPONSABILIDADES
+## TÍTULO DÉCIMO PRIMERO · MEDIDAS DE APREMIO Y RESPONSABILIDADES
 
 ### Capítulo I · De las Medidas de Apremio
 
@@ -1569,7 +1563,7 @@ La denuncia y el expediente deberán remitirse a la contraloría, órgano intern
 
 La Autoridad garante deberá denunciar el incumplimiento de las determinaciones que ésta emita y que impliquen la presunta comisión de un delito ante la autoridad competente.
 
-Artículo Tercero y Artículo Cuarto.- ………
+## Artículo Tercero y Artículo Cuarto.- ………
 
 ## Transitorios
 

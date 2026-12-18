@@ -451,9 +451,7 @@ Asimismo, el órgano de control interno del Instituto hará un seguimiento puntu
 
 El Instituto deberá enviar anualmente al Ejecutivo Federal, con el detalle de las operaciones al 31 de diciembre, un ejemplar de la memoria a que se refiere el artículo anterior, para que conjuntamente con la Cuenta de la Hacienda Pública Federal del ejercicio correspondiente se presente a la Cámara de Diputados.
 
-## TÍTULO · CUARTO
-
-DEL INSTITUTO PARA LA PROTECCIÓN AL AHORRO BANCARIO
+## TÍTULO CUARTO · DEL INSTITUTO PARA LA PROTECCIÓN AL AHORRO BANCARIO
 
 ### CAPÍTULO I · De las Atribuciones y Patrimonio
 
@@ -943,7 +941,7 @@ h) Procedimiento para las enajenaciones en bloque de los BIENES.
 
 **VIGÉSIMO PRIMERO.-** Se derogan las demás disposiciones que se opongan a esta Ley.
 
-**ARTÍCULO SEGUNDO.-** ..........
+**ARTÍCULO SEGUNDO.-..........**
 
 **TRANSITORIOS**
 

@@ -2085,9 +2085,7 @@ En la importación de mercancías originarias de conformidad con los tratados in
 
 *Artículo adicionado DOF 19-11-2025*
 
-## Título · Cuarto
-
-Regímenes aduaneros
+## Título Cuarto · Regímenes aduaneros
 
 ### Capítulo I · Disposiciones comunes
 
@@ -6033,7 +6031,7 @@ Asimismo, las autoridades aduaneras determinarán las contribuciones relativas a
 
 **Noveno.** Las personas que hubieran introducido al país yates y veleros turísticos, así como casas rodantes, bajo el régimen de las marinas turísticas y de los campamentos de casas rodantes vigente al primero de abril de 1996, conforme a los artículos 95 y 95-A de la Ley que se abroga, deberán realizar el cambio al régimen de importación temporal, conforme al artículo 106, fracción V, incisos c) y d) de esta Ley, en un plazo que no excederá del 31 de marzo de 1997.
 
-Artículos Tercero a Vigésimo. ..........
+**Artículos Tercero a Vigésimo. ..........**
 
 **Transitorios**
 

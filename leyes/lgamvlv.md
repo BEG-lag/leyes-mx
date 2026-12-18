@@ -1533,7 +1533,7 @@ VIII. Celebrar convenios de cooperación, coordinación y concertación en la ma
 
 IX. Las demás previstas para el cumplimiento de la presente ley.
 
-#### Sección · Cuarta. De la Secretaría de Seguridad y Protección Ciudadana
+#### Sección Cuarta · De la Secretaría de Seguridad y Protección Ciudadana
 
 *Denominación de la Sección reformada DOF 08-05-2023*
 
@@ -1827,7 +1827,7 @@ XIII. Las demás previstas para el cumplimiento de la presente ley.
 
 *Artículo reformado DOF 14-06-2012. Publicado íntegro DOF 04-06-2015*
 
-#### Sección · Décima. De la Secretaría de Gobernación
+#### Sección Décima · De la Secretaría de Gobernación
 
 *Sección recorrida (antes Sección Octava) DOF 04-06-2015. Denominación reformada DOF 15-01-2026*
 
@@ -1857,7 +1857,7 @@ X. Las demás previstas para el cumplimiento de la presente ley, en el ámbito d
 
 *Artículo reformado DOF 20-01-2009. Publicado íntegro DOF 04-06-2015. Reformado DOF 11-01-2021, 16-12-2024, 15-01-2026*
 
-#### Sección · Décima Bis. Del Instituto Nacional Electoral y los Organismos Públicos Locales Electorales
+#### Sección Décima Bis · Del Instituto Nacional Electoral y los Organismos Públicos Locales Electorales
 
 *Sección adicionada DOF 13-04-2020*
 
@@ -1873,7 +1873,7 @@ III. Sancionar, de acuerdo con la normatividad aplicable, las conductas que cons
 
 *Artículo adicionado DOF 13-04-2020*
 
-#### Sección · Décima Primera. De las Entidades Federativas
+#### Sección Décima Primera · De las Entidades Federativas
 
 *Sección recorrida (antes Sección Novena) DOF 04-06-2015*
 
@@ -1969,7 +1969,7 @@ Las autoridades federales, harán las gestiones necesarias para propiciar que la
 
 *Artículo reformado DOF 20-01-2009, 28-01-2011, 14-06-2012. Reformado y publicado íntegro DOF 04-06-2015*
 
-#### Sección · Décima Segunda. De los Municipios y Demarcaciones Territoriales de la Ciudad de México
+#### Sección Décima Segunda · De los Municipios y Demarcaciones Territoriales de la Ciudad de México
 
 *Sección recorrida (antes Sección Décima) DOF 04-06-2015. Denominación reformada DOF 29-04-2022*
 

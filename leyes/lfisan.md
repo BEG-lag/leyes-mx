@@ -306,7 +306,7 @@ La recaudación a que se refiere el párrafo anterior, se asignará de conformid
 
 **Séptimo.-** A partir de que entre en vigor esta Ley quedan sin efectos las disposiciones que se opongan a la presente Ley.
 
-Artículos Décimo Sexto a Vigésimo.- ..........
+**Artículos Décimo Sexto a Vigésimo.- ..........**
 
 **Transitorio**
 

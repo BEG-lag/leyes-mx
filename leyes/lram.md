@@ -475,9 +475,7 @@ La representación del gafete para las unidades, tendrá las dimensiones que se 
 
 Cuando alguna unidad sea merecedora de una mención honorífica, el mando correspondiente someterá a la consideración del Alto Mando la relación del personal que deba portar el gafete.
 
-## TITULO · CUARTO
-
-De los Distintivos
+## TITULO CUARTO · De los Distintivos
 
 ### CAPITULO UNICO
 

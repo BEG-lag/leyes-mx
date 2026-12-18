@@ -637,9 +637,7 @@ Para efecto de lo previsto en el párrafo anterior, la Autoridad Nacional deber�
 
 La destrucción de las sustancias químicas del Listado Nacional aseguradas o decomisadas será ordenada únicamente por el Ministerio Público de la Federación o por la autoridad judicial federal cuando se trate de armas químicas en los términos de lo dispuesto en la presente Ley y, en su caso, deberán recabar muestras de dichas sustancias para que obren en la averiguación previa o en el proceso correspondientes.
 
-### CAPÍTULO · CUARTO
-
-INSPECCIONES INTERNACIONALES
+### CAPÍTULO CUARTO · INSPECCIONES INTERNACIONALES
 
 #### Artículo 35.
 
@@ -707,9 +705,7 @@ En caso de que el Grupo Nacional de Acompañamiento concluya en su informe de re
 
 En caso de que el Grupo Nacional de Acompañamiento detecte durante el desarrollo de la visita de inspección o revisión, la existencia de actos u omisiones probablemente constitutivos de delito, informará de ello a la Secretaría, la cual formulará la denuncia respectiva ante el Ministerio Público de la Federación.
 
-## TÍTULO · CUARTO
-
-DE LAS SANCIONES
+## TÍTULO CUARTO · DE LAS SANCIONES
 
 ### CAPÍTULO ÚNICO · DELITOS
 
@@ -1204,7 +1200,7 @@ ESTADOS NO PARTE
 
 Apéndice Dos reformado en su totalidad DOF 14-06-2024
 
-ARTÍCULO SEGUNDO.- ..........
+## ARTÍCULO SEGUNDO.- ..........
 
 ## TRANSITORIOS
 

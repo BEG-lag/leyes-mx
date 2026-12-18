@@ -277,9 +277,9 @@ La presentación de reclamaciones por responsabilidad patrimonial del Estado int
 
 Las cantidades que se obtengan con motivo de las sanciones económicas que las autoridades competentes impongan a los servidores públicos, en términos de lo dispuesto por la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos se adicionarán, según corresponda, al monto de los recursos previstos para cubrir las obligaciones indemnizatorias derivadas de la responsabilidad patrimonial de los entes públicos federales.
 
-ARTÍCULO SEGUNDO.- .........
+## ARTÍCULO SEGUNDO.- .........
 
-ARTÍCULO TERCERO.- .........
+**ARTÍCULO TERCERO.- .........**
 
 ## TRANSITORIOS
 

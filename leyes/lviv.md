@@ -977,9 +977,7 @@ Los gobiernos de las entidades federativas y de los municipios, las organizacion
 
 *Artículo reformado DOF 24-03-2014*
 
-## TÍTULO · CUARTO
-
-DEL FINANCIAMIENTO PARA LA VIVIENDA
+## TÍTULO CUARTO · DEL FINANCIAMIENTO PARA LA VIVIENDA
 
 ### CAPÍTULO I · De las Disposiciones Generales para el Financiamiento de la Vivienda
 

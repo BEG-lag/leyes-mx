@@ -766,9 +766,7 @@ III. Memorial de Servicios, y
 
 IV. Extracto de Antecedentes.
 
-## TÍTULO · CUARTO
-
-Armamento
+## TÍTULO CUARTO · Armamento
 
 ### Capítulo I · De la Disposición
 
@@ -1242,7 +1240,7 @@ II. Que cuente con certificación de control de confianza vigente, y
 
 III. Que tenga una jerarquía mínima de Oficial.
 
-Artículo Segundo a Artículo Noveno.- ……..
+## Artículo Segundo a Artículo Noveno.- ……..
 
 ## Transitorios
 

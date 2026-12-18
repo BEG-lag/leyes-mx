@@ -163,9 +163,7 @@ El monto de esta indemnización no podrá exceder del límite máximo establecid
 
 Los daños de esta índole causados a trabajadores del responsable se indemnizarán en los términos de las leyes laborales aplicables al caso.
 
-## CAPITULO · CUARTO
-
-De la Prescripción
+## CAPITULO CUARTO · De la Prescripción
 
 ### ARTICULO 19.
 

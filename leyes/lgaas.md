@@ -399,9 +399,7 @@ La Secretaría de Agricultura y Desarrollo Rural será la autoridad responsable 
 
 Las autoridades responsables de administrar almacenes de granos básicos y semillas deberán asegurarse de contar con la infraestructura necesaria y aplicar las mejores técnicas en la preservación de los mismos, en los términos del Reglamento de esta Ley, y conforme a los recursos aprobados expresamente para esos fines en su presupuesto de egresos.
 
-## TÍTULO · CUARTO
-
-DE LA PRODUCCIÓN ALIMENTARIA
+## TÍTULO CUARTO · DE LA PRODUCCIÓN ALIMENTARIA
 
 ### Capítulo I · De los principios de la producción alimentaria
 

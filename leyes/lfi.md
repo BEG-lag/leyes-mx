@@ -455,9 +455,7 @@ Los fondos de inversión podrán mantener acciones en tesorería que serán pues
 
 *Artículo adicionado DOF 10-01-2014*
 
-### Capítulo · Cuarto
-
-De la fusión y escisión
+### Capítulo Cuarto · De la fusión y escisión
 
 *Capítulo adicionado DOF 10-01-2014*
 
@@ -917,9 +915,7 @@ La tenencia de las acciones de empresas que hayan tenido el carácter de Empresa
 
 *Artículo reformado DOF 10-01-2014*
 
-### Capítulo · Décimo
-
-De los fondos de inversión de cobertura
+### Capítulo Décimo · De los fondos de inversión de cobertura
 
 *Capítulo adicionado DOF 10-01-2014. Denominación reformada DOF 28-12-2023*
 
@@ -1509,9 +1505,7 @@ La Comisión, mediante disposiciones de carácter general, podrá establecer req
 
 *Artículo reformado DOF 10-01-2014*
 
-### Capítulo · Cuarto
-
-De la valuación
+### Capítulo Cuarto · De la valuación
 
 *Capítulo adicionado DOF 10-01-2014*
 
@@ -2349,9 +2343,7 @@ En los casos de cuerpos de seguridad pública de las entidades federativas o de 
 
 *Artículo adicionado DOF 10-01-2014*
 
-### Capítulo · Cuarto
-
-De la fusión y escisión
+### Capítulo Cuarto · De la fusión y escisión
 
 *Capítulo adicionado DOF 10-01-2014*
 

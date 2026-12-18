@@ -1831,9 +1831,7 @@ Una vez concluida la obra o parte utilizable de la misma, las dependencias o ent
 
 Las dependencias y entidades bajo cuya responsabilidad quede una obra pública concluida, estarán obligadas, por conducto del área responsable de su operación, a mantenerla en niveles apropiados de funcionamiento. Los órganos internos de control vigilarán que su uso, operación y mantenimiento se realice conforme a los objetivos y acciones para las que fueron originalmente diseñadas.
 
-## TÍTULO · CUARTO
-
-DE LA ADMINISTRACIÓN DIRECTA
+## TÍTULO CUARTO · DE LA ADMINISTRACIÓN DIRECTA
 
 *Título reubicado DOF 28-05-2009 (antes Título Quinto)*
 
@@ -2471,9 +2469,7 @@ III. Solicitar el auxilio de la fuerza pública de cualquier orden de gobierno, 
 
 *Artículo adicionado DOF 16-04-2025*
 
-### CAPÍTULO · CUARTO
-
-DEL ARBITRAJE, OTROS MECANISMOS DE SOLUCIÓN DE CONTROVERSIAS Y COMPETENCIA JUDICIAL
+### CAPÍTULO CUARTO · DEL ARBITRAJE, OTROS MECANISMOS DE SOLUCIÓN DE CONTROVERSIAS Y COMPETENCIA JUDICIAL
 
 *Capítulo adicionado DOF 16-04-2025*
 

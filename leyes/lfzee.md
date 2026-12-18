@@ -699,9 +699,7 @@ XI. Convenir con el Administrador Integral o con otros Inversionistas, preferent
 
 XII. Observar lo dispuesto en las demás disposiciones jurídicas aplicables.
 
-## CAPÍTULO · CUARTO
-
-De las Autoridades
+## CAPÍTULO CUARTO · De las Autoridades
 
 #### Artículo 36.
 
@@ -937,7 +935,7 @@ El incumplimiento a las disposiciones de la presente Ley por parte de los servid
 
 Las responsabilidades administrativas a que se refiere el presente Capítulo serán independientes de las de orden civil o penal que puedan derivar de la comisión de los mismos hechos.
 
-ARTÍCULO SEGUNDO.- ………
+## ARTÍCULO SEGUNDO.- ………
 
 ## Transitorios
 

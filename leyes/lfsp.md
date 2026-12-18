@@ -461,9 +461,7 @@ La Dirección General podrá concertar acuerdos con los prestadores de servicios
 
 El prestador de servicios deberá registrar ante la Secretaría del Trabajo y Previsión Social los planes y programas de los cursos de capacitación, actualización o adiestramiento para el personal operativo; posteriormente deberá entregar un ejemplar a la Secretaría para su seguimiento.
 
-## TÍTULO · CUARTO
-
-Obligaciones
+## TÍTULO CUARTO · Obligaciones
 
 ### Capítulo Único · De las Obligaciones de los Prestadores de Servicios de Seguridad Privada
 

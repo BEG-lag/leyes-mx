@@ -1189,9 +1189,7 @@ Cualquier operación que se realice en contravención de este artículo será nu
 
 Para aplicar las sanciones económicas a que se hagan acreedores los concesionarios por permitir, sin la autorización respectiva, que un tercero use, aproveche o explote inmuebles sujetos al régimen de dominio público de la Federación, se deberán tomar en consideración las cantidades que aquellos hayan obtenido como contraprestación.
 
-#### Sección · Cuarta
-
-De los Inmuebles Utilizados para Fines Religiosos
+#### Sección Cuarta · De los Inmuebles Utilizados para Fines Religiosos
 
 ##### ARTÍCULO 78.
 
@@ -1719,9 +1717,7 @@ Los inmuebles propiedad de los organismos descentralizados, excepto los que por 
 
 *Artículo reformado DOF 03-05-2023*
 
-## TÍTULO · CUARTO
-
-DE LA ZONA FEDERAL MARÍTIMO TERRESTRE Y TERRENOS GANADOS AL MAR
+## TÍTULO CUARTO · DE LA ZONA FEDERAL MARÍTIMO TERRESTRE Y TERRENOS GANADOS AL MAR
 
 ### CAPÍTULO ÚNICO
 

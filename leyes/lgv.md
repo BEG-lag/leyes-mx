@@ -4,7 +4,7 @@ abbreviation: LGV
 slug: lgv
 published_dof: 2013-01-09
 last_reform_dof: 2024-04-01
-articles: 202
+articles: 203
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGV.doc
 source_sha256: f15fb4c548e0fc302a05e021a7fb6759356d45ba093dfce83d9b602a480d9574
 retrieved: 2026-12-18
@@ -921,9 +921,7 @@ La información y asesoría deberán brindarse en forma gratuita y por profesion
 
 *Artículo reformado DOF 03-05-2013*
 
-## TÍTULO · CUARTO
-
-MEDIDAS DE ASISTENCIA Y ATENCIÓN
+## TÍTULO CUARTO · MEDIDAS DE ASISTENCIA Y ATENCIÓN
 
 Título reubicado y reestructurado (se suprime su anterior Capítulo II para quedar con dos capítulos), con denominación reformada
 
@@ -1609,7 +1607,9 @@ La Junta de Gobierno celebrará sesiones ordinarias por lo menos cuatro veces al
 
 *Artículo adicionado DOF 03-01-2017*
 
-Artículo 84 Sexíes. La Junta de Gobierno sesionará válidamente con la asistencia de la mayoría de sus integrantes, siempre que esté presente la persona Titular de la Presidencia de la Junta de Gobierno. Los acuerdos se adoptarán por mayoría de votos de sus integrantes presentes.
+#### Artículo 84 Sexíes.
+
+La Junta de Gobierno sesionará válidamente con la asistencia de la mayoría de sus integrantes, siempre que esté presente la persona Titular de la Presidencia de la Junta de Gobierno. Los acuerdos se adoptarán por mayoría de votos de sus integrantes presentes.
 
 *Artículo adicionado DOF 03-01-2017. Reformado DOF 28-04-2022*
 
@@ -3087,9 +3087,7 @@ Para el cumplimiento de lo descrito se aplicarán los programas existentes en lo
 
 *Artículo reformado DOF 03-05-2013*
 
-## TÍTULO · DÉCIMO
-
-DE LA ASESORÍA JURÍDICA FEDERAL Y DE LAS ENTIDADES FEDERATIVAS DE ATENCIÓN A VÍCTIMAS
+## TÍTULO DÉCIMO · DE LA ASESORÍA JURÍDICA FEDERAL Y DE LAS ENTIDADES FEDERATIVAS DE ATENCIÓN A VÍCTIMAS
 
 *Título reubicado y denominación reformada DOF 03-05-2013*
 

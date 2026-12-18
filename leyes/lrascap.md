@@ -843,9 +843,7 @@ La Comisión fijará mediante disposiciones de carácter general, las reglas par
 
 En el proceso de emisión y modificación de las disposiciones a que se refiere el presente Artículo, en términos de lo dispuesto por el Artículo 10 de la Ley Federal de Transparencia y Acceso a la Información Pública Federal, la Comisión hará públicos los anteproyectos de disposiciones de carácter general, por lo menos con 20 días hábiles de anticipación a la fecha en que se pretendan publicar, con la finalidad de hacerlos del conocimiento del sector cooperativo de ahorro y préstamo, y éste, pueda someter a la consideración de dicha Comisión comentarios respecto de los referidos anteproyectos.
 
-## TÍTULO · CUARTO
-
-DEL FONDO DE PROTECCIÓN
+## TÍTULO CUARTO · DEL FONDO DE PROTECCIÓN
 
 ### Capítulo I · De la constitución del Fondo de Protección
 
@@ -2553,21 +2551,21 @@ En los procedimientos administrativos y judiciales que se encuentren en trámite
 
 DÉCIMO QUINTO.- El Congreso de la Unión contará con un plazo de 270 días, a partir de la entrada en vigor del presente Decreto, para evaluar la pertinencia de hacer las reformas necesarias a las legislaciones que correspondan, con el objeto de que las Instituciones de Crédito y de la Banca de Desarrollo no puedan cancelar las cuentas de las Sociedades Cooperativas de Ahorro y Préstamo con Niveles de Operación de I a IV, salvo por causas que lo justifiquen o entrañen la comisión de un delito.
 
-ARTÍCULOS SEGUNDO A OCTAVO. ……….
+## ARTÍCULOS SEGUNDO A OCTAVO. ……….
 
 TRANSITORIOS DEL DECRETO
 
-PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, salvo lo dispuesto por el Artículo Segundo siguiente.
+**PRIMERO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, salvo lo dispuesto por el Artículo Segundo siguiente.
 
-SEGUNDO.- Las derogaciones efectuadas por el Artículo TERCERO del presente Decreto a los Artículos 4 Bis, 4 Bis 1, 4 Bis 2 y 4 Bis 3 de la Ley de Ahorro y Crédito Popular, así como por el Artículo SEXTO del presente Decreto al Artículo Séptimo Transitorio del “Decreto por el que se reforman y adicionan diversas disposiciones de la Ley de Ahorro y Crédito Popular” publicado en el Diario Oficial de la Federación el 27 de mayo de 2005, entrarán en vigor a los 180 días naturales siguientes a la publicación del presente Decreto.
+**SEGUNDO.-** Las derogaciones efectuadas por el Artículo TERCERO del presente Decreto a los Artículos 4 Bis, 4 Bis 1, 4 Bis 2 y 4 Bis 3 de la Ley de Ahorro y Crédito Popular, así como por el Artículo SEXTO del presente Decreto al Artículo Séptimo Transitorio del “Decreto por el que se reforman y adicionan diversas disposiciones de la Ley de Ahorro y Crédito Popular” publicado en el Diario Oficial de la Federación el 27 de mayo de 2005, entrarán en vigor a los 180 días naturales siguientes a la publicación del presente Decreto.
 
-TERCERO.- En tanto la Comisión Nacional Bancaria y de Valores emite las disposiciones de carácter general a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo, seguirán aplicándose las emitidas por dicha Comisión en términos de la Ley de Ahorro y Crédito Popular.
+**TERCERO.-** En tanto la Comisión Nacional Bancaria y de Valores emite las disposiciones de carácter general a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo, seguirán aplicándose las emitidas por dicha Comisión en términos de la Ley de Ahorro y Crédito Popular.
 
-CUARTO.- Las referencias que otras Leyes, reglamentos o disposiciones hagan respecto de las Entidades de Ahorro y Crédito Popular, se entenderán efectuadas a las Sociedades Financieras Populares y Sociedades Cooperativas de Ahorro y Préstamo con Niveles de Operación I a IV.
+**CUARTO.-** Las referencias que otras Leyes, reglamentos o disposiciones hagan respecto de las Entidades de Ahorro y Crédito Popular, se entenderán efectuadas a las Sociedades Financieras Populares y Sociedades Cooperativas de Ahorro y Préstamo con Niveles de Operación I a IV.
 
-QUINTO.- El Ejecutivo Federal realizará sus mejores esfuerzos para difundir los beneficios de la presente reforma entre los ahorradores y las Sociedades Cooperativas de Ahorro y Préstamo.
+**QUINTO.-** El Ejecutivo Federal realizará sus mejores esfuerzos para difundir los beneficios de la presente reforma entre los ahorradores y las Sociedades Cooperativas de Ahorro y Préstamo.
 
-SEXTO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
+**SEXTO.-** Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 México, D.F., a 30 de abril de 2009.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Adrian Rivera Perez, Secretario.- Dip. Margarita Arenas Guzman, Secretaria.- Rúbricas."
 

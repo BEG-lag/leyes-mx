@@ -1147,9 +1147,7 @@ V. Inspeccionar y vigilar el cumplimiento de las normas y disposiciones relativa
 
 VI. Las demás que determinen las leyes, reglamentos y acuerdos generales correspondientes.
 
-## TÍTULO · CUARTO
-
-DE LOS PRECEDENTES, TESIS Y JURISPRUDENCIA
+## TÍTULO CUARTO · DE LOS PRECEDENTES, TESIS Y JURISPRUDENCIA
 
 ### Capítulo Único
 

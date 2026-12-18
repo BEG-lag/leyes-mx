@@ -617,9 +617,7 @@ La Secretaría, en coordinación con los gobiernos de las entidades federativas 
 
 En el caso de la generación de residuos peligrosos considerados como infecciosos, la Secretaría, conjuntamente con la Secretaría de Salud, emitirá las normas oficiales mexicanas mediante las cuales se regule su manejo y disposición final.
 
-## TÍTULO · CUARTO
-
-INSTRUMENTOS DE LA POLÍTICA DE PREVENCIÓN Y GESTIÓN INTEGRAL DE LOS RESIDUOS
+## TÍTULO CUARTO · INSTRUMENTOS DE LA POLÍTICA DE PREVENCIÓN Y GESTIÓN INTEGRAL DE LOS RESIDUOS
 
 ### CAPÍTULO I · PROGRAMAS PARA LA PREVENCIÓN Y GESTIÓN INTEGRAL DE LOS RESIDUOS
 

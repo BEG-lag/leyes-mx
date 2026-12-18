@@ -1141,9 +1141,7 @@ De comprobarse la presencia de una plaga o algún contaminante que afecte la san
 
 *Artículo reformado DOF 26-07-2007*
 
-## TÍTULO · CUARTO
-
-DE LOS INCENTIVOS, DENUNCIA CIUDADANA, SANCIONES, RECURSO DE REVISIÓN Y DELITOS
+## TÍTULO CUARTO · DE LOS INCENTIVOS, DENUNCIA CIUDADANA, SANCIONES, RECURSO DE REVISIÓN Y DELITOS
 
 *Denominación del Título reformada DOF 26-07-2007*
 

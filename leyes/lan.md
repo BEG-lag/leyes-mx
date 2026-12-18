@@ -1338,9 +1338,7 @@ Los Gobiernos de los estados, de la Ciudad de México y de los municipios confor
 
 *Artículo adicionado DOF 29-04-2004. Reformado DOF 11-12-2025*
 
-## TÍTULO · CUARTO
-
-Derechos de Explotación, Uso o Aprovechamiento de Aguas Nacionales
+## TÍTULO CUARTO · Derechos de Explotación, Uso o Aprovechamiento de Aguas Nacionales
 
 *Denominación del Título reformada DOF 29-04-2004*
 
@@ -1970,9 +1968,7 @@ Al extinguirse los títulos, por término de la concesión o asignación o de su
 
 *Artículo adicionado DOF 29-04-2004*
 
-#### Sección · Cuarta
-
-Restricciones de uso de agua
+#### Sección Cuarta · Restricciones de uso de agua
 
 *Sección adicionada DOF 29-04-2004*
 
@@ -2672,9 +2668,7 @@ Lo establecido para los distritos de riego se aplicará en lo conducente a las u
 
 *Artículo reformado DOF 29-04-2004*
 
-#### Sección · Cuarta
-
-Distritos de Riego
+#### Sección Cuarta · Distritos de Riego
 
 ##### ARTÍCULO 64.
 
@@ -3880,9 +3874,7 @@ En relación con materiales pétreos, se estará a lo dispuesto en el Artículo 
 
 *Artículo adicionado DOF 29-04-2004*
 
-## TÍTULO · DÉCIMO
-
-Régimen Sancionador y Procedimientos Administrativos
+## TÍTULO DÉCIMO · Régimen Sancionador y Procedimientos Administrativos
 
 *Denominación del Título reformada DOF 08-06-2012, 11-12-2025*
 

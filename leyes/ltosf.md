@@ -1321,11 +1321,11 @@ El cobro de las multas que impongan la Comisión Nacional para la Protección y 
 
 Para la ejecución de las multas que imponga el Banco de México en términos de esta Ley, se observará lo previsto en los artículos 66 y 67 de la Ley del Banco de México.
 
-ARTÍCULO SEGUNDO. ..........
+## ARTÍCULO SEGUNDO. ..........
 
-ARTÍCULO TERCERO. ..........
+**ARTÍCULO TERCERO. ..........**
 
-ARTÍCULO CUARTO. ...........
+**ARTÍCULO CUARTO. ...........**
 
 ## TRANSITORIOS
 

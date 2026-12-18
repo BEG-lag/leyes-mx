@@ -1077,9 +1077,7 @@ Los dispensados deberán reunir, en lo conducente, los requisitos establecidos e
 
 El personal administrativo de la Institución tendrá preferencia para ocupar los puestos de Oficial Secretario, Agente de la Policía de Investigación o Perito, cuando reúna los requisitos necesarios para dichos nombramientos.
 
-## TITULO · CUARTO
-
-DEL INSTITUTO DE FORMACIÓN PROFESIONAL
+## TITULO CUARTO · DEL INSTITUTO DE FORMACIÓN PROFESIONAL
 
 ### CAPITULO ÚNICO · DE SUS ATRIBUCIONES
 

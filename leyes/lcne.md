@@ -427,9 +427,7 @@ Las convocatorias a sesiones ordinarias o extraordinarias deben contener el luga
 
 El desarrollo de las sesiones se debe llevar a cabo en términos de las reglas de operación que emita el Comité Técnico.
 
-## TÍTULO · CUARTO
-
-PRESUPUESTO
+## TÍTULO CUARTO · PRESUPUESTO
 
 ### Capítulo Único
 
@@ -493,7 +491,7 @@ La Comisión puede solicitar el apoyo del Instituto Mexicano del Petróleo y del
 
 Los recursos humanos, financieros y materiales con que cuenten las Comisiones Reguladora de Energía y Nacional de Hidrocarburos, que estén relacionadas con las funciones que se transfieren o asignan a la Comisión y a la Secretaría, se transfieren a la Secretaría o a la Comisión, según corresponda, a fin de apoyar el cumplimiento de sus funciones.
 
-ARTÍCULO NOVENO Y ARTÍCULO DÉCIMO.- ………..
+**ARTÍCULO NOVENO Y ARTÍCULO DÉCIMO.- ………..**
 
 **Transitorios**
 

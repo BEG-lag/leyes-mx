@@ -385,7 +385,7 @@ Los datos que se generen con el Registro serán utilizados para establecer pará
 
 **Séptimo.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se cubrirán de manera progresiva con cargo a los presupuestos autorizados para el presente ejercicio fiscal y los subsecuentes.
 
-**Artículo Segundo.-** ……….
+**Artículo Segundo.- ……….**
 
 **Transitorio**
 

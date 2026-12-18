@@ -307,9 +307,7 @@ A la persona privada de su libertad en un centro de readaptación social, establ
 
 Se impondrá la pena prevista en el artículo 15 de la presente Ley incrementada de tres a cinco años de prisión, a la persona servidora pública o autoridad penitenciaria que facilite los medios o permita las condiciones para la comisión de los delitos previstos en este ordenamiento.
 
-## TÍTULO · CUARTO
-
-PREVISIONES PARA LA INVESTIGACIÓN, PERSECUCIÓN, SANCIÓN Y EJECUCIÓN PENAL
+## TÍTULO CUARTO · PREVISIONES PARA LA INVESTIGACIÓN, PERSECUCIÓN, SANCIÓN Y EJECUCIÓN PENAL
 
 ### Capítulo I · De la Investigación del Delito de Extorsión y su procesamiento
 
@@ -375,9 +373,7 @@ Para efectos de la investigación, el ingreso de una autoridad a un lugar sin au
 
 La víctima, la o el ofendido o el Ministerio Público, podrán solicitar a la persona juzgadora las providencias precautorias que resulten procedentes para garantizar la reparación del daño, en los términos previstos por el artículo 138 del Código Nacional.
 
-#### Sección · Cuarta
-
-Medidas de Protección
+#### Sección Cuarta · Medidas de Protección
 
 ##### Artículo 30.
 
@@ -517,7 +513,7 @@ V. Definir metas, líneas de acción y plazos cuantificables para el seguimiento
 
 En su contenido deberá contemplarse un diagnóstico que refleje la situación actual del delito de extorsión. Tratándose de las estrategias a cargo de las entidades federativas, dicho diagnóstico deberá limitarse al contexto social y territorial que les corresponda con el fin de visibilizar las formas de comisión del delito de extorsión, y con ello, focalizar las acciones necesarias para prevenir e investigar este delito.
 
-Artículo Segundo a Artículo Sexto.- ……….
+## Artículo Segundo a Artículo Sexto.- ……….
 
 ## Transitorios
 

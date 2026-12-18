@@ -417,9 +417,7 @@ La Junta Directiva sesionará de manera ordinaria trimestralmente y en forma ext
 
 Respecto a los asuntos señalados en la fracción II de este artículo, el titular de la Unidad del Sistema, en su caso, podrá solicitar la opinión de la Comisión.
 
-## Título · Cuarto
-
-De la admisión y promoción
+## Título Cuarto · De la admisión y promoción
 
 ### Capítulo I · De las disposiciones comunes aplicables a la admisión y promoción en educación básica y educación media superior
 

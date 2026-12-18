@@ -321,9 +321,7 @@ El Comité Técnico estará integrado por el Secretario de Hacienda y Crédito P
 
 El Reglamento establecerá lo relativo a la suplencia, organización y funcionamiento del Comité Técnico.
 
-#### Sección · Cuarta
-
-De la Custodia de los Valores que Representan Inversiones Financieras del Gobierno Federal
+#### Sección Cuarta · De la Custodia de los Valores que Representan Inversiones Financieras del Gobierno Federal
 
 ##### Artículo 32.
 

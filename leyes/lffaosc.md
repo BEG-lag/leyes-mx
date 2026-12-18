@@ -293,9 +293,7 @@ El informe respectivo, consolidado por la Secretaría de Hacienda y Crédito Pú
 
 *Párrafo reformado DOF 24-04-2018*
 
-## CAPÍTULO · CUARTO
-
-Del Registro Federal de las Organizaciones de la Sociedad Civil y del Sistema de Información
+## CAPÍTULO CUARTO · Del Registro Federal de las Organizaciones de la Sociedad Civil y del Sistema de Información
 
 ### Artículo 15.
 

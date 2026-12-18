@@ -319,9 +319,7 @@ El Comité se reunirá por lo menos cuatro veces al año, o cuando tenga dos o m
 
 Para auxiliarse en sus funciones, el Comité podrá constituir grupos de apoyo técnico compuestos por especialistas en cada género o especie. Los productores de cada género o especie podrán nombrar un especialista representante para integrar dichos grupos de apoyo, de acuerdo al reglamento respectivo.
 
-## TÍTULO · CUARTO
-
-DEL REGISTRO NACIONAL DE VARIEDADES VEGETALES
+## TÍTULO CUARTO · DEL REGISTRO NACIONAL DE VARIEDADES VEGETALES
 
 ### CAPÍTULO ÚNICO
 

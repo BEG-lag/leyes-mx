@@ -285,9 +285,7 @@ Los resultados de la evaluación diagnóstica en ningún caso tendrán efecto so
 
 La Unidad del Sistema determinará los procesos, criterios e indicadores, además de los mecanismos de participación de las autoridades de educación media superior, las autoridades educativas de los Estados y la Ciudad de México y los organismos descentralizados, mediante los cuales se realizarán las evaluaciones diagnósticas al personal que ejerza la función docente, directiva o de supervisión, en términos de las disposiciones previstas en esta Ley.
 
-## Título · Cuarto
-
-De la Comisión Nacional para la Mejora Continua de la Educación
+## Título Cuarto · De la Comisión Nacional para la Mejora Continua de la Educación
 
 ### Capítulo I · De la naturaleza, objeto y atribuciones de la Comisión
 

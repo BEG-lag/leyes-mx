@@ -619,7 +619,7 @@ También serán causas de responsabilidad para cualquier servidor de los sistema
 
 El procedimiento para determinar la responsabilidad del Director General y demás miembros del Instituto Federal de Defensoría Pública, así como las sanciones aplicables, será el previsto en el Título Octavo de la Ley Orgánica del Poder Judicial de la Federación, y su conocimiento, será de la exclusiva competencia del Consejo de la Judicatura Federal.
 
-ARTÍCULO SEGUNDO.- ..........
+## ARTÍCULO SEGUNDO.- ..........
 
 ## TRANSITORIOS
 

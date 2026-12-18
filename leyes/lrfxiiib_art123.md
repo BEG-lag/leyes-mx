@@ -193,9 +193,7 @@ Las instituciones, tomando en cuenta la opinión del sindicato correspondiente, 
 
 *Párrafo reformado DOF 09-04-2012*
 
-## CAPITULO · CUARTO
-
-Suspensión, Cese y Terminación de los Efectos de los Nombramientos
+## CAPITULO CUARTO · Suspensión, Cese y Terminación de los Efectos de los Nombramientos
 
 ### ARTICULO 19.
 

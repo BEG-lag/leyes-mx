@@ -227,9 +227,7 @@ X. Reglamentar su funcionamiento interno, y
 
 XI. Las demás que le asignen la presente Ley y demás disposiciones que se deriven de la misma.
 
-## TÍTULO · CUARTO
-
-DEL SISTEMA DE CONTROL Y CERTIFICACIÓN DE PRODUCTOS ORGÁNICOS
+## TÍTULO CUARTO · DEL SISTEMA DE CONTROL Y CERTIFICACIÓN DE PRODUCTOS ORGÁNICOS
 
 ### CAPÍTULO PRIMERO · DE LOS ORGANISMOS DE CERTIFICACIÓN Y LA CERTIFICACIÓN
 

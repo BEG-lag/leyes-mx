@@ -357,9 +357,7 @@ Para el cumplimiento de los objetivos de la presente Ley se establece el Sistema
 
 El Sistema comprende el conjunto de acciones que realice el Sector Público y los Sectores que participen en los objetivos de esta Ley, para el desarrollo de las MIPYMES, considerando las opiniones del Consejo y coordinados por la Secretaría en el ámbito de su competencia.
 
-## Capítulo · Cuarto
-
-Del Consejo Nacional para la Competitividad de la Micro, Pequeña y Mediana Empresa
+## Capítulo Cuarto · Del Consejo Nacional para la Competitividad de la Micro, Pequeña y Mediana Empresa
 
 ### Artículo 17.
 

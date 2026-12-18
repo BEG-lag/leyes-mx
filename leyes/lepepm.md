@@ -525,9 +525,7 @@ II. Tomen decisiones o voten en las sesiones del Consejo de Administración o, e
 
 III. Hayan seleccionado la alternativa más adecuada, a su leal saber y entender, o los efectos patrimoniales negativos no hayan sido previsibles; en ambos casos, con base en la información disponible al momento de la decisión.
 
-#### Sección · Cuarta
-
-Remoción de las Personas Consejeras
+#### Sección Cuarta · Remoción de las Personas Consejeras
 
 ##### Artículo 39.
 
@@ -875,9 +873,7 @@ La Auditoría Superior de la Federación es competente para fiscalizar a Petról
 
 En el desarrollo de sus auditorías y en la formulación de sus observaciones y recomendaciones, la Auditoría Superior de la Federación debe tener en cuenta lo dispuesto en los principios y normas establecidos en la presente Ley y en las disposiciones que de ella emanen, el marco legal de Petróleos Mexicanos, su naturaleza jurídica y la de sus actos y operaciones, así como los resultados de las revisiones que en el ejercicio de sus funciones realicen los órganos de auditoría y vigilancia en términos de esta Ley.
 
-## TÍTULO · CUARTO
-
-DEL RÉGIMEN ESPECIAL
+## TÍTULO CUARTO · DEL RÉGIMEN ESPECIAL
 
 ### Capítulo I · Empresas Filiales
 
@@ -1683,7 +1679,7 @@ Petróleos Mexicanos debe tomar las medidas pertinentes para el cumplimiento de 
 
 Para efectos del párrafo anterior, los pedimentos se tienen por presentados en tiempo y forma y no dan lugar a acreditamiento o devolución alguna.
 
-ARTÍCULO TERCERO A ARTÍCULO DÉCIMO.- …….
+**ARTÍCULO TERCERO A ARTÍCULO DÉCIMO.- …….**
 
 **Transitorios**
 

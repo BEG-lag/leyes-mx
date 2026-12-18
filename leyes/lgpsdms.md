@@ -703,7 +703,7 @@ Los imputados o sentenciados por las conductas previstas en esta Ley, que propor
 
 *Artículo reformado DOF 17-06-2016*
 
-ARTÍCULOS SEGUNDO A OCTAVO. ……….
+## ARTÍCULOS SEGUNDO A OCTAVO. ……….
 
 ## ARTÍCULOS TRANSITORIOS
 

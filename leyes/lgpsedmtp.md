@@ -1799,15 +1799,15 @@ Para ingresar y permanecer en las fiscalías especializadas en la investigación
 
 Las Fiscalías Especializadas de investigación, en el ámbito de sus competencias, tendrán las facultades que se señalan en el artículo transitorio anterior para la Coordinación General de la Procuraduría.
 
-**Artículo Segundo.** ……….
+**Artículo Segundo. ……….**
 
-**Artículo Tercero.** ……….
+**Artículo Tercero. ……….**
 
-**Artículo Cuarto.** ……….
+**Artículo Cuarto. ……….**
 
-**Artículo Quinto.** ……….
+**Artículo Quinto. ……….**
 
-**Artículo Sexto.** ……….
+**Artículo Sexto. ……….**
 
 **TRANSITORIO**
 

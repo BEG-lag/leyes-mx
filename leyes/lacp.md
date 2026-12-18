@@ -2395,9 +2395,7 @@ El Fondo de Protección y sus respectivos comités, estarán sujetos a la superv
 
 *Artículo adicionado DOF 13-08-2009*
 
-#### Sección · Cuarta
-
-Del objeto del Fondo de Protección
+#### Sección Cuarta · Del objeto del Fondo de Protección
 
 *Sección adicionada DOF 13-08-2009*
 
@@ -2609,9 +2607,7 @@ Las resoluciones a que se refiere este artículo podrán ser recurridas ante la 
 
 *Artículo adicionado DOF 13-08-2009*
 
-## TÍTULO · CUARTO
-
-DE LA REGULACIÓN PRUDENCIAL Y DE LA CONTABILIDAD
+## TÍTULO CUARTO · DE LA REGULACIÓN PRUDENCIAL Y DE LA CONTABILIDAD
 
 ### Capítulo I · De la Regulación Prudencial
 
@@ -3625,9 +3621,9 @@ IV. Se hubiere efectuado por correo ordinario, telegrama, fax, medio electrónic
 
 *Artículo adicionado DOF 13-08-2009*
 
-ARTÍCULO SEGUNDO.- ..........
+## ARTÍCULO SEGUNDO.- ..........
 
-ARTÍCULO TERCERO.- ..........
+**ARTÍCULO TERCERO.- ..........**
 
 ## TRANSITORIOS
 

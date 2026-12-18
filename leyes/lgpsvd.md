@@ -317,9 +317,7 @@ XXV. Dar respuesta a las temáticas planteadas por la participación ciudadana y
 
 XXVI. Las demás que establezcan otras disposiciones legales.
 
-### Sección · Cuarta
-
-De la Comisión Permanente de Prevención del Delito y Participación Ciudadana
+### Sección Cuarta · De la Comisión Permanente de Prevención del Delito y Participación Ciudadana
 
 #### Artículo 16.
 
@@ -333,9 +331,7 @@ III. Apoyar al Centro Nacional en la promoción de la participación ciudadana y
 
 IV. Proponer al Consejo Nacional los estándares y las metodologías de evaluación para medir el impacto de los programas en las materias propias de esta Ley.
 
-## CAPÍTULO · CUARTO
-
-DE LA COORDINACIÓN DE PROGRAMAS
+## CAPÍTULO CUARTO · DE LA COORDINACIÓN DE PROGRAMAS
 
 #### Artículo 17.
 

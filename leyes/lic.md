@@ -959,9 +959,7 @@ En protección de los intereses del público ahorrador, la impugnación de la co
 
 *Artículo adicionado DOF 06-07-2006*
 
-#### SECCIÓN · CUARTA
-
-Del Régimen de Operación Condicionada
+#### SECCIÓN CUARTA · Del Régimen de Operación Condicionada
 
 *Sección adicionada DOF 06-07-2006*
 
@@ -3093,9 +3091,7 @@ La Comisión Nacional Bancaria y de Valores y la Comisión Nacional de Seguros y
 
 *Artículo adicionado DOF 23-05-2000. Reformado DOF 01-02-2008*
 
-## TITULO · CUARTO
-
-De las Disposiciones Generales y de la Contabilidad
+## TITULO CUARTO · De las Disposiciones Generales y de la Contabilidad
 
 ### CAPITULO I · De las Disposiciones Generales
 

@@ -651,9 +651,7 @@ Tratándose de objetos voluminosos o de gran peso, se requiere de permiso especi
 
 Las maniobras de carga y descarga y, en general, las que auxilien y complementen el servicio de autotransporte federal de carga, no requerirán autorización alguna para su prestación, por lo que los usuarios tendrán plena libertad para contratar estos servicios con terceros o utilizar su propio personal para realizarlo.
 
-## TITULO · CUARTO
-
-DE LOS SERVICIOS AUXILIARES AL AUTOTRANSPORTE FEDERAL
+## TITULO CUARTO · DE LOS SERVICIOS AUXILIARES AL AUTOTRANSPORTE FEDERAL
 
 ### CAPITULO I · CLASIFICACION DE LOS SERVICIOS AUXILIARES
 

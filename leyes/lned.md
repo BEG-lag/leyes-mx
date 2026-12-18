@@ -607,9 +607,7 @@ Si fuere imposible el desahogo de la diligencia o medio de prueba encomendado en
 
 Para ser diligenciados los exhortos de los tribunales de la República, no se requiere la previa legalización de las firmas del tribunal que los expida.
 
-#### SECCIÓN · CUARTA
-
-Formalidades en Audiencias
+#### SECCIÓN CUARTA · Formalidades en Audiencias
 
 ##### Artículo 61.
 
@@ -887,9 +885,7 @@ Los actuarios o quienes hagan sus funciones en los términos de las disposicione
 
 Cuando la persona que debe ser por primera vez notificada residiere en lugar distinto del en que se radique el proceso, se librará el exhorto correspondiente al Juez de extinción de dominio o al Juez con competencia civil, más cercano, sin perjuicio de su fuero.
 
-### CAPÍTULO · CUARTO
-
-De las Pruebas
+### CAPÍTULO CUARTO · De las Pruebas
 
 #### SECCIÓN PRIMERA · Reglas Generales
 
@@ -1103,9 +1099,7 @@ El Juez deberá cerciorarse respecto a que los datos o medios de prueba ofrecido
 
 El Juez podrá ordenar que las constancias admitidas sean resguardadas, fuera del expediente, para preservar su secrecía, pero en todo caso garantizará que las partes tengan acceso a las mismas.
 
-#### SECCIÓN · CUARTA
-
-Declaración de Parte
+#### SECCIÓN CUARTA · Declaración de Parte
 
 Desahogo
 
@@ -1245,9 +1239,7 @@ La parte que ofrezca los medios de prueba a que se refiere esta sección, deber�
 
 Los escritos y notas taquigráficas pueden presentarse por vía de prueba, siempre que se acompañe la traducción de ellos, haciéndose especificación exacta del sistema taquigráfico empleado.
 
-#### SECCIÓN · DÉCIMA
-
-Desahogo y Valoración de los Medios de Prueba
+#### SECCIÓN DÉCIMA · Desahogo y Valoración de los Medios de Prueba
 
 ##### Artículo 147.
 
@@ -1871,7 +1863,7 @@ II. Las consentidas expresamente por las partes, sus representantes legítimos o
 
 En el caso de la fracción II del artículo anterior, las sentencias causan ejecutoria por ministerio de ley; en el caso de la fracción I, se requiere declaración judicial, la que será hecha a petición de parte. La declaración se hará por el tribunal de apelación, en la resolución que declare desierto el recurso. Si la sentencia no fuere recurrida, previa certificación de esta circunstancia por la Secretaría, la declaración la hará el tribunal que la haya pronunciado y, en caso de desistimiento, será hecha por el tribunal ante el que se haya hecho valer.
 
-## TÍTULO · CUARTO
+## TÍTULO CUARTO
 
 ### CAPÍTULO ÚNICO · De la Caducidad
 
@@ -2157,7 +2149,7 @@ La entrega de los Bienes se hará previa deducción de los gastos propios de su 
 
 En caso de que el Juez resuelva devolver los Bienes a su titular por declarar improcedente la acción de extinción de dominio, se comunicará al Estado extranjero la resolución respectiva, sin perjuicio de que los Bienes puedan ser objeto de afectación de dominio por otras causas, o bien, de decomiso, en virtud de algún procedimiento penal en los términos del Código Nacional de Procedimientos Penales.
 
-Artículo Segundo a Artículo Quinto. ………
+## Artículo Segundo a Artículo Quinto. ………
 
 ## Transitorios
 

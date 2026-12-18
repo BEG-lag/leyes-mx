@@ -4,7 +4,7 @@ abbreviation: LGDNNA
 slug: lgdnna
 published_dof: 2014-12-04
 last_reform_dof: 2026-01-15
-articles: 181
+articles: 182
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA.doc
 source_sha256: 2fdc6ea7548bcb6483cac7e62d04ba3379f78e82c6049fa9150313e29224bf98
 retrieved: 2026-12-18
@@ -443,9 +443,7 @@ En los casos en que niñas, niños o adolescentes cumplan con los requisitos par
 
 Para efectos del reconocimiento de maternidad y paternidad de niñas, niños y adolescentes, así como en relación con los derechos y obligaciones derivados de la filiación y parentesco, se estará a la legislación civil aplicable. Ante la negativa de la prueba de paternidad o maternidad, la autoridad competente, salvo prueba en contrario, presumirá que es el padre o la madre respectivamente.
 
-### Capítulo · Cuarto
-
-Del Derecho a Vivir en Familia
+### Capítulo Cuarto · Del Derecho a Vivir en Familia
 
 ##### Artículo 22.
 
@@ -1021,9 +1019,7 @@ Las autoridades federales, de las entidades federativas, municipales y de las de
 
 *Artículo reformado DOF 23-06-2017*
 
-### Capítulo · Décimo
-
-Del Derecho a la Inclusión de Niñas, Niños y Adolescentes con Discapacidad
+### Capítulo Décimo · Del Derecho a la Inclusión de Niñas, Niños y Adolescentes con Discapacidad
 
 ##### Artículo 53.
 
@@ -1079,9 +1075,7 @@ Dichos reportes deberán desagregarse, al menos, por sexo, edad, escolaridad, en
 
 Niñas, niños y adolescentes con discapacidad tienen derecho en todo momento a que se les facilite un intérprete o aquellos medios tecnológicos que les permitan obtener información de forma comprensible.
 
-### Capítulo · Décimo Primero
-
-Del Derecho a la Educación
+### Capítulo Décimo Primero · Del Derecho a la Educación
 
 ##### Artículo 57.
 
@@ -1211,9 +1205,7 @@ III. Establecer mecanismos gratuitos de atención, asesoría, orientación y pro
 
 IV. Establecer y aplicar las sanciones que correspondan a las personas, responsables de centros de asistencia social, personal docente o servidores públicos que realicen, promuevan, propicien, toleren o no denuncien actos de acoso o violencia escolar, conforme a lo dispuesto en esta Ley y demás disposiciones aplicables.
 
-### Capítulo · Décimo Segundo
-
-De los Derechos al Descanso y al Esparcimiento
+### Capítulo Décimo Segundo · De los Derechos al Descanso y al Esparcimiento
 
 ##### Artículo 60.
 
@@ -1227,9 +1219,7 @@ Las autoridades federales, de las entidades federativas, municipales y de las de
 
 *Artículo reformado DOF 23-06-2017*
 
-### Capítulo · Décimo Tercero
-
-De los Derechos de la Libertad de Convicciones Éticas, Pensamiento, Conciencia, Religión y Cultura
+### Capítulo Décimo Tercero · De los Derechos de la Libertad de Convicciones Éticas, Pensamiento, Conciencia, Religión y Cultura
 
 ##### Artículo 62.
 
@@ -1257,9 +1247,7 @@ Las autoridades federales, de las entidades federativas, municipales y de las de
 
 *Artículo adicionado DOF 26-05-2023*
 
-### Capítulo · Décimo Cuarto
-
-De los Derechos a la Libertad de Expresión y de Acceso a la Información
+### Capítulo Décimo Cuarto · De los Derechos a la Libertad de Expresión y de Acceso a la Información
 
 ##### Artículo 64.
 
@@ -1327,9 +1315,7 @@ Asimismo, las Procuradurías de Protección estarán facultadas para promover ac
 
 Lo anterior, sin perjuicio de cualquier otra responsabilidad a la que hubiere lugar de conformidad con las disposiciones aplicables.
 
-### Capítulo · Décimo Quinto
-
-Del Derecho a la Participación
+### Capítulo Décimo Quinto · Del Derecho a la Participación
 
 ##### Artículo 71.
 
@@ -1349,9 +1335,7 @@ Niñas, niños y adolescentes tienen derecho a participar, a ser escuchados y to
 
 Niñas, niños y adolescentes también tienen derecho a que las diferentes instancias gubernamentales, en los tres órdenes de gobierno, les informen de qué manera su opinión ha sido valorada y tomada en cuenta su solicitud.
 
-### Capítulo · Décimo Sexto
-
-Del Derecho de Asociación y Reunión
+### Capítulo Décimo Sexto · Del Derecho de Asociación y Reunión
 
 ##### Artículo 75.
 
@@ -1359,9 +1343,7 @@ Niñas, niños y adolescentes tienen derecho a asociarse y reunirse, sin más li
 
 Quienes ejerzan la patria potestad, tutela o guarda y custodia representarán a niñas, niños y adolescentes para el ejercicio del derecho de asociación, cuando ello sea necesario para satisfacer las formalidades que establezcan las disposiciones aplicables.
 
-### Capítulo · Décimo Séptimo
-
-Del Derecho a la Intimidad
+### Capítulo Décimo Séptimo · Del Derecho a la Intimidad
 
 ##### Artículo 76.
 
@@ -1409,9 +1391,7 @@ En los procedimientos ante órganos jurisdiccionales, se podrá solicitar que se
 
 El órgano jurisdiccional, con base en este artículo y en las disposiciones aplicables, podrá requerir a las empresas de prestación de servicios en materia de medios electrónicos que realicen las acciones necesarias para el cumplimiento de las medidas cautelares que ordene.
 
-### Capítulo · Décimo Octavo
-
-Del Derecho a la Seguridad Jurídica y al Debido Proceso
+### Capítulo Décimo Octavo · Del Derecho a la Seguridad Jurídica y al Debido Proceso
 
 ##### Artículo 82.
 
@@ -1495,9 +1475,7 @@ La legislación en materia de justicia integral para adolescentes en conflicto c
 
 La legislación a que se refiere el párrafo anterior, deberá garantizar los derechos fundamentales que reconoce la Constitución Política de los Estados Unidos Mexicanos para todo individuo, así como aquellos derechos específicos que por su condición de personas en desarrollo les han sido reconocidos.
 
-### Capítulo · Décimo Noveno
-
-Niñas, Niños y Adolescentes Migrantes
+### Capítulo Décimo Noveno · Niñas, Niños y Adolescentes Migrantes
 
 ##### Artículo 89.
 
@@ -1597,9 +1575,7 @@ Para garantizar de forma prioritaria la asistencia social y protección consular
 
 En ningún caso una situación migratoria irregular de niña, niño o adolescente, preconfigurará por sí misma la comisión de un delito, ni se prejuzgará la comisión de ilícitos por el hecho de encontrarse en condición migratoria irregular.
 
-### Capítulo · Vigésimo
-
-Derecho de Acceso a las Tecnologías de la Información y Comunicación
+### Capítulo Vigésimo · Derecho de Acceso a las Tecnologías de la Información y Comunicación
 
 *Capítulo adicionado DOF 20-06-2018*
 
@@ -1717,9 +1693,7 @@ El Ministerio Público tendrá la intervención que las leyes dispongan en los p
 
 No podrá declararse la caducidad ni la prescripción en perjuicio de niñas, niños y adolescentes.
 
-## TÍTULO · CUARTO
-
-De la Protección de Niñas, Niños y Adolescentes
+## TÍTULO CUARTO · De la Protección de Niñas, Niños y Adolescentes
 
 ### Capítulo Único · De los Centros de Asistencia Social
 
@@ -2393,9 +2367,7 @@ De acuerdo con los resultados de las evaluaciones, el CONEVAL emitirá, en su ca
 
 Los resultados de las evaluaciones serán entregados a las Cámaras de Diputados y de Senadores del Congreso de la Unión.
 
-#### Sección · Cuarta
-
-Del Registro Nacional de Obligaciones Alimentarias
+#### Sección Cuarta · Del Registro Nacional de Obligaciones Alimentarias
 
 *Sección adicionada DOF 08-05-2023*
 
@@ -2445,7 +2417,9 @@ II. Órgano jurisdiccional que ordenó el registro, cuantía de la pensión y es
 
 *Artículo adicionado DOF 08-05-2023*
 
-Artículo 135 Sexties. Las autoridades de los tres órdenes de gobierno, en el ámbito de sus competencias, dispondrán lo necesario a fin de establecer como requisito la presentación del certificado de no inscripción en el Registro Nacional de Obligaciones Alimentarias. Entre los trámites y procedimientos que podrán requerir la expedición de ese certificado, se encuentran los siguientes:
+##### Artículo 135 Sexties.
+
+Las autoridades de los tres órdenes de gobierno, en el ámbito de sus competencias, dispondrán lo necesario a fin de establecer como requisito la presentación del certificado de no inscripción en el Registro Nacional de Obligaciones Alimentarias. Entre los trámites y procedimientos que podrán requerir la expedición de ese certificado, se encuentran los siguientes:
 
 I. Obtención de licencias y permisos para conducir;
 
@@ -2475,9 +2449,7 @@ En el caso de la fracción I de este artículo; el Juez podrá autorizar la sali
 
 *Artículo adicionado DOF 08-05-2023*
 
-### Capítulo · Cuarto
-
-De los Sistemas de Protección en las Entidades Federativas
+### Capítulo Cuarto · De los Sistemas de Protección en las Entidades Federativas
 
 #### Sección Primera · De los Sistemas Locales de Protección
 
@@ -2689,7 +2661,7 @@ Para los efectos de este Título, a falta de disposición expresa y en lo que no
 
 Las entidades federativas deberán establecer las infracciones y sanciones administrativas aplicables en el ámbito de su competencia.
 
-ARTÍCULO SEGUNDO. ……….
+## ARTÍCULO SEGUNDO. ……….
 
 ## TRANSITORIOS
 

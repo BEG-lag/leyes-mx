@@ -331,9 +331,7 @@ En los asuntos relacionados con el ámbito indígena, el Ejecutivo Federal consu
 
 *Artículo adicionado DOF 13-06-2003*
 
-## CAPITULO · CUARTO
-
-Plan y Programas
+## CAPITULO CUARTO · Plan y Programas
 
 ### Artículo 21.
 

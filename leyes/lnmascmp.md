@@ -491,9 +491,7 @@ Comunicación
 
 Si por riesgo de revictimización no se lleva a cabo la reunión, o bien, de la reunión de revisión se desprende que no podrá haber cumplimiento del Acuerdo alcanzado, el área de seguimiento lo comunicará de inmediato al Facilitador, al Ministerio Público y en su caso al Juez, con el objeto de que se continúe con el procedimiento penal, si la víctima así lo decide.
 
-## TITULO · CUARTO
-
-DE LAS BASES PARA EL FUNCIONAMIENTO DE LOS MECANISMOS ALTERNATIVOS
+## TITULO CUARTO · DE LAS BASES PARA EL FUNCIONAMIENTO DE LOS MECANISMOS ALTERNATIVOS
 
 ### CAPÍTULO I · DEL ÓRGANO
 
@@ -663,7 +661,7 @@ VII. Haber manifestado su opinión sobre el Mecanismo Alternativo o haber hecho 
 
 VIII. Cuando él, su cónyuge, concubina, concubinario, conviviente o cualquiera de sus parientes en los grados que expresa la fracción II de este artículo, hubieran recibido o reciban beneficios de alguna de las partes o si, después de iniciado el Mecanismo Alternativo, hubieran recibido presentes o dádivas independientemente de cuál haya sido su valor.
 
-ARTÍCULOS SEGUNDO Y TERCERO. ………
+## ARTÍCULOS SEGUNDO Y TERCERO. ………
 
 ## TRANSITORIOS
 

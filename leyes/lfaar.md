@@ -449,9 +449,7 @@ VI. Las demás que establezcan los Estatutos.
 
 La suspensión podrá ser hasta por dos años según lo acuerde la Asamblea General de Socios. En caso de daños causados, la suspensión durará hasta que los mismos sean reparados o compensados a satisfacción del Fondo de Aseguramiento o de los socios afectados. En caso de reincidencia, la Asamblea General de Socios podrá resolver la exclusión del socio, lo que implicará la pérdida definitiva de sus derechos como tal.
 
-### Capítulo · Cuarto
-
-De su Funcionamiento y Operación
+### Capítulo Cuarto · De su Funcionamiento y Operación
 
 #### Artículo 29.
 
@@ -889,9 +887,7 @@ Además de lo dispuesto en los artículos anteriores, los Fondos de Aseguramient
 
 El Organismo Integrador que les preste el servicio de Asesoría Técnica y Seguimiento de Operaciones, podrá prestarles servicios complementarios a un costo equivalente al que corresponda a un Fondo de Aseguramiento afiliado.
 
-### Capítulo · Cuarto
-
-De la Fusión, Disolución, Liquidación y Revocación
+### Capítulo Cuarto · De la Fusión, Disolución, Liquidación y Revocación
 
 #### Artículo 70.
 
@@ -1075,9 +1071,7 @@ Los Fondos de Aseguramiento podrán constituir, por conducto de su Organismo Int
 
 Los recursos para este fin provendrán de aportaciones, adicionales a las previstas en el artículo 76, que realicen los Fondos de Aseguramiento con recursos de su reserva especial de contingencia o Fondo Social. La constitución y operación de los Fondos de Retención Común de Riesgos, así como la administración y utilización de sus recursos serán reguladas por disposiciones que al efecto emita la Secretaría, oyendo a la Comisión. Tales disposiciones deberán prever la posibilidad de que puedan conformarse Fondos de Retención Común de Riesgos administrados por dos o más Organismos Integradores Estatales, e incluso por el Organismo Integrador Nacional.
 
-## TÍTULO · CUARTO
-
-DE LAS FACULTADES DE LAS AUTORIDADES
+## TÍTULO CUARTO · DE LAS FACULTADES DE LAS AUTORIDADES
 
 ### Capítulo Primero · Del Seguimiento de las Operaciones
 

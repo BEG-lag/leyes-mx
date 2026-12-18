@@ -613,9 +613,7 @@ Disposición de vigencia DOF 13-03-2002. Título derogado DOF 18-07-2016
 
 *Artículo reformado DOF 21-07-1992, 10-01-1994. Derogado DOF 18-07-2016*
 
-## TITULO · CUARTO
-
-(Se deroga)
+## TITULO CUARTO · (Se deroga)
 
 Disposición de vigencia DOF 13-03-2002. Título derogado DOF 18-07-2016
 

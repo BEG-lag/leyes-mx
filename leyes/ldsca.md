@@ -391,9 +391,7 @@ XXVI. Suscribir, en su caso, los contratos colectivos e individuales que regulen
 
 XXVII. Las demás que le confiera la presente Ley y las disposiciones legales aplicables.
 
-#### Sección · Cuarta
-
-Del Patrimonio del Comité Nacional
+#### Sección Cuarta · Del Patrimonio del Comité Nacional
 
 ##### Artículo 18.
 
@@ -689,9 +687,7 @@ Las afiliaciones que hayan sido certificadas se incluirán en el registro del Pa
 
 El Padrón Nacional servirá de base para fomentar y fortalecer los programas y acciones de Gobierno orientados a la modernización y desarrollo de las zonas de abastecimiento.
 
-## TITULO · CUARTO
-
-DE LAS RELACIONES CONTRACTUALES
+## TITULO CUARTO · DE LAS RELACIONES CONTRACTUALES
 
 ### CAPITULO I · Del Contrato Uniforme
 

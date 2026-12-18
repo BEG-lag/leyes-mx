@@ -291,9 +291,7 @@ La Dirección y Rectoría expedirá las normas técnico-didácticas aplicables e
 
 La Secretaría proveerá los recursos necesarios para garantizar que las Instituciones del Sistema Educativo Militar cumplan la función Educativa.
 
-### SECCIÓN · CUARTA
-
-DE LA EVALUACIÓN INSTITUCIONAL
+### SECCIÓN CUARTA · DE LA EVALUACIÓN INSTITUCIONAL
 
 #### Artículo 25.
 

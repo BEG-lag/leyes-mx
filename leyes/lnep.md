@@ -1577,9 +1577,7 @@ Actividades productivas realizadas a cuenta de terceros
 
 Las actividades productivas realizadas a cuenta de terceros son la modalidad a través de la cual las personas privadas de la libertad realizan actividades productivas lícitas, en el marco de los convenios que para tal efecto suscriba la Autoridad Penitenciaria con las instituciones del Estado y las personas físicas o jurídicas correspondientes.
 
-## TÍTULO · CUARTO
-
-Del Procedimiento de Ejecución
+## TÍTULO CUARTO · Del Procedimiento de Ejecución
 
 ### Capítulo I · Disposiciones Generales
 
@@ -2575,9 +2573,7 @@ X. Asistir a reuniones de trabajo con los distintos operadores del procedimiento
 
 XI. Integrar recursos familiares que sirvan de apoyo al mismo.
 
-#### Sección · Cuarta
-
-Del Procedimiento
+#### Sección Cuarta · Del Procedimiento
 
 ##### Artículo 178.
 
@@ -2939,7 +2935,7 @@ Para tal efecto, la autoridad jurisdiccional requerirá a la Autoridad Penitenci
 
 **Décimo Segundo.** El Poder Judicial de la Federación y los poderes judiciales de las entidades federativas emitirán acuerdos generales, para determinar la competencia territorial de excepción de los juzgados de ejecución con la finalidad de conocer de los diversos asuntos en razón de seguridad y medidas especiales, en tanto entra en vigor la Ley; para lo cual podrá suscribir los convenios correspondientes con las instancias operadoras del Sistema de Justicia Penal.
 
-**Artículo Segundo.-** ………
+**Artículo Segundo.- ………**
 
 **Transitorio**
 

@@ -699,9 +699,7 @@ Las vacantes temporales mayores de seis meses serán las que se originen por lic
 
 El procedimiento para resolver las permutas de empleos, así como las inconformidades de los trabajadores afectados por trámites o movimientos escalafonarios, será previsto en los reglamentos.
 
-## TITULO · CUARTO
-
-De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo
+## TITULO CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo
 
 ### CAPITULO I
 
@@ -1561,9 +1559,7 @@ La audiencia se reducirá a la lectura y discusión del proyecto de resolución 
 
 *Artículo reformado DOF 07-06-2021*
 
-## TITULO · DECIMO
-
-De las Correcciones Disciplinarias y de las Sanciones
+## TITULO DECIMO · De las Correcciones Disciplinarias y de las Sanciones
 
 ### CAPITULO UNICO
 

@@ -1777,9 +1777,7 @@ Las dependencias que reciban donativos en dinero deberán enterar los recursos a
 
 Las dependencias y entidades que soliciten y, en su caso, ejerzan donativos provenientes del exterior deberán sujetarse al Reglamento y demás disposiciones aplicables.
 
-## TÍTULO · CUARTO
-
-Del Gasto Federal en las Entidades Federativas
+## TÍTULO CUARTO · Del Gasto Federal en las Entidades Federativas
 
 ### CAPÍTULO I · De los recursos transferidos a las entidades federativas
 

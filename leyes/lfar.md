@@ -289,9 +289,7 @@ Lo anterior, de conformidad con lo establecido en el marco normativo aplicable.
 
 La Secretaría de Hacienda y Crédito Público y la Secretaría emitirán los lineamientos aplicables en materia de austeridad republicana, sin que éstos limiten o interfieran en el cumplimiento de la prestación de servicios al público y de los objetivos de la Administración Pública Federal.
 
-## TÍTULO · CUARTO
-
-DE LA EVALUACIÓN DE LA POLÍTICA DE AUSTERIDAD REPUBLICANA Y DEL FINCAMIENTO DE RESPONSABILIDADES
+## TÍTULO CUARTO · DE LA EVALUACIÓN DE LA POLÍTICA DE AUSTERIDAD REPUBLICANA Y DEL FINCAMIENTO DE RESPONSABILIDADES
 
 ### Capítulo Primero · De la Evaluación
 
@@ -327,9 +325,9 @@ En caso de encontrar violaciones a las medidas de austeridad republicana, las au
 
 Los recursos presupuestarios federales que sean asignados bajo cualquier rubro a las entidades federativas y a los municipios, serán sujetos de seguimiento y fiscalización por parte de la Auditoría Superior de la Federación.
 
-Artículo Segundo.- ………
+## Artículo Segundo.- ………
 
-Artículo Tercero.- ……….
+**Artículo Tercero.- ……….**
 
 ## Transitorios
 

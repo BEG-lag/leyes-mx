@@ -801,9 +801,7 @@ Son aplicables a la aceptación por intervención, las disposiciones de los art�
 
 *Fe de erratas al artículo DOF 08-09-1932*
 
-#### Sección · Cuarta
-
-Del aval
+#### Sección Cuarta · Del aval
 
 ##### Artículo 109.
 
@@ -2717,9 +2715,7 @@ Salvo convenio en contrario, el término de las cartas de crédito será de seis
 
 *Fe de erratas al artículo DOF 08-09-1932*
 
-#### Sección · Cuarta
-
-Del Crédito Confirmado
+#### Sección Cuarta · Del Crédito Confirmado
 
 ##### Artículo 317.
 

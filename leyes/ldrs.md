@@ -1941,9 +1941,7 @@ La Comisión Intersecretarial apoyará al Servicio Nacional de Arbitraje del Sec
 
 La Comisión Intersecretarial, a través de la instancia correspondiente según sea el caso, prestará el servicio de arbitraje para casos o productos específicos, mediante acuerdos que emita al respecto el titular del ramo.
 
-## TÍTULO · CUARTO
-
-DE LOS APOYOS ECONÓMICOS
+## TÍTULO CUARTO · DE LOS APOYOS ECONÓMICOS
 
 #### Artículo 187.
 

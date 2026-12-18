@@ -1581,9 +1581,7 @@ El Ejecutivo Federal, salvo en el caso de guerra, indemnizará a las personas in
 
 Todas las modificaciones o renuncias a las concesiones, autorizaciones o constancias de registro deberán ser aprobadas por la Comisión, para lo cual tomará en cuenta la planeación y administración eficiente del espectro, los recursos orbitales, los avances tecnológicos y el interés público, así como la congruencia con el mecanismo por el cual fueron otorgados dichos títulos habilitantes.
 
-## TÍTULO · CUARTO
-
-De las Redes y los Servicios de Telecomunicaciones
+## TÍTULO CUARTO · De las Redes y los Servicios de Telecomunicaciones
 
 ### Capítulo I · De la Instalación y Operación de las Redes Públicas de Telecomunicaciones
 
@@ -2733,9 +2731,7 @@ Las dependencias y entidades de la Administración Pública Federal deberán apo
 
 Los programas de cobertura social, de conectividad en sitios públicos y en áreas de atención prioritaria contarán con los mecanismos que determine la Agencia, con el apoyo de la Secretaría de Hacienda y Crédito Público.
 
-## TÍTULO · DÉCIMO
-
-De los Contenidos Audiovisuales
+## TÍTULO DÉCIMO · De los Contenidos Audiovisuales
 
 ### Capítulo I · De la Competencia de las Autoridades
 
@@ -3215,9 +3211,7 @@ El defensor responderá al radioescucha o televidente en un plazo máximo de vei
 
 La rectificación, recomendación o propuesta de acción correctiva que proponga el defensor de la audiencia al concesionario, deberá ser clara y precisa. Se difundirá y hará pública dentro de un plazo de veinticuatro horas, en la página electrónica que el concesionario de radiodifusión publique para dichos efectos, sin perjuicio de que también pueda difundirse en medios de comunicación, incluyendo el del propio concesionario.
 
-## TÍTULO · DÉCIMO PRIMERO
-
-De la Regulación Asimétrica
+## TÍTULO DÉCIMO PRIMERO · De la Regulación Asimétrica
 
 ### Capítulo I · De la Preponderancia
 
@@ -3463,9 +3457,7 @@ Las medidas de fomento a la competencia en televisión, radio, telefonía y serv
 
 Los Agentes Económicos Preponderantes en los sectores de telecomunicaciones o radiodifusión serán susceptibles de ser declarados con poder sustancial, por lo que la autoridad en materia de libre competencia y concurrencia podrá imponerles las obligaciones específicas que determine conforme a lo dispuesto en esta Ley.
 
-## TÍTULO · DÉCIMO SEGUNDO
-
-Homologación, Desbloqueo y Recarga de Saldo
+## TÍTULO DÉCIMO SEGUNDO · Homologación, Desbloqueo y Recarga de Saldo
 
 ### Capítulo I · De la Homologación y de la evaluación de la conformidad
 
@@ -3519,9 +3511,7 @@ La Comisión emitirá los lineamientos que establezcan los términos en que los 
 
 Los concesionarios y, en su caso, autorizados, deberán abstenerse de celebrar contratos de exclusividad con puntos de venta y de distribución de equipos terminales distintos a los propios, incluyendo aquellos vinculados a la compra de tiempo aire y recarga de saldo, que impidan u obstaculicen a otros concesionarios o autorizados a acceder a dichos puntos de venta.
 
-## TÍTULO · DÉCIMO TERCERO
-
-Régimen de Verificación
+## TÍTULO DÉCIMO TERCERO · Régimen de Verificación
 
 ### Capítulo Único · De la Verificación y Vigilancia
 
@@ -3563,9 +3553,7 @@ II. Multa adicional por cada día que no se permita a los verificadores de la Co
 
 III. El auxilio de la fuerza pública.
 
-## TÍTULO · DÉCIMO CUARTO
-
-Régimen de Sanciones
+## TÍTULO DÉCIMO CUARTO · Régimen de Sanciones
 
 ### Capítulo I · Disposiciones Generales
 
@@ -3817,9 +3805,7 @@ En el supuesto de que haya cumplimiento espontáneo del concesionario, autorizad
 
 En caso de que se trate de la primera infracción, la Comisión amonestará al infractor por única ocasión.
 
-## TÍTULO · DÉCIMO QUINTO
-
-Medios de Impugnación
+## TÍTULO DÉCIMO QUINTO · Medios de Impugnación
 
 ### Capítulo Único · De la vía de impugnación
 

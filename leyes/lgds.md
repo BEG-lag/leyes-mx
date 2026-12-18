@@ -451,9 +451,7 @@ El Instituto llevará a cabo la actualización de los lineamientos y criterios t
 
 *Artículo adicionado DOF 16-07-2025*
 
-## TÍTULO · CUARTO
-
-DEL SISTEMA NACIONAL DE DESARROLLO SOCIAL
+## TÍTULO CUARTO · DEL SISTEMA NACIONAL DE DESARROLLO SOCIAL
 
 ### Capítulo I · Del Objeto e Integración
 

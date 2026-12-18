@@ -641,9 +641,7 @@ El Consejo Nacional de Autoridades de Educación Normal podrá convocar a un con
 
 Los criterios para el desarrollo institucional, regional y local, así como para la actualización de planes y programas de estudio de las escuelas normales, serán elaborados y definidos por la Secretaría y estarán sujetos a lo previsto en la Estrategia Nacional de Mejora de las Escuelas Normales, tomando en cuenta las aportaciones de la comunidad normalista del país, de otras instituciones formadoras de docentes y de maestras y maestros en servicio.
 
-## Título · Cuarto
-
-De las acciones, concurrencia y competencias del Estado
+## Título Cuarto · De las acciones, concurrencia y competencias del Estado
 
 ### Capítulo I · De las acciones para el ejercicio del derecho a la educación superior
 

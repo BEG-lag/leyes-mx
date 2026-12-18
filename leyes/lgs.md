@@ -2833,9 +2833,7 @@ III. Operación territorial. La realización de acciones a implementar y despleg
 
 *Artículo adicionado DOF 29-05-2023*
 
-## TITULO · CUARTO
-
-Recursos Humanos para los Servicios de Salud
+## TITULO CUARTO · Recursos Humanos para los Servicios de Salud
 
 ### CAPITULO I · Profesionales, Técnicos y Auxiliares
 
@@ -4359,9 +4357,7 @@ La Secretaría de Salud y los gobiernos de las entidades federativas, en coordin
 
 *Artículo reformado DOF 27-05-1987, 08-04-2013*
 
-## TITULO · DECIMO
-
-Acción Extraordinaria en Materia de Salubridad General
+## TITULO DECIMO · Acción Extraordinaria en Materia de Salubridad General
 
 ### CAPITULO UNICO
 
@@ -4399,9 +4395,7 @@ IV. Utilizar libre y prioritariamente los servicios telefónicos, telegráficos 
 
 V. Las demás que determine la propia Secretaría.
 
-## TITULO · DECIMO PRIMERO
-
-Programas Contra las Adicciones
+## TITULO DECIMO PRIMERO · Programas Contra las Adicciones
 
 ### CAPITULO I · Consejo Nacional Contra las Adicciones
 
@@ -4723,9 +4717,7 @@ Al tercer reporte del Ministerio Público el tratamiento del farmacodependiente 
 
 *Artículo adicionado DOF 20-08-2009*
 
-## TITULO · DECIMO SEGUNDO
-
-Control Sanitario de Productos y Servicios de su Importación y Exportación
+## TITULO DECIMO SEGUNDO · Control Sanitario de Productos y Servicios de su Importación y Exportación
 
 ### CAPITULO I · Disposiciones Comunes
 
@@ -6833,9 +6825,7 @@ Cuando se autorice la importación de las substancias mencionadas en el artícul
 
 *Artículo reformado DOF 27-05-1987*
 
-## TITULO · DECIMO TERCERO
-
-Publicidad
+## TITULO DECIMO TERCERO · Publicidad
 
 ### CAPITULO UNICO
 
@@ -7013,9 +7003,7 @@ La Secretaría de Salud determinará en qué casos la publicidad de productos y 
 
 *Artículo reformado DOF 27-05-1987*
 
-## TITULO · DECIMO CUARTO
-
-Donación, Trasplantes y Pérdida de la Vida
+## TITULO DECIMO CUARTO · Donación, Trasplantes y Pérdida de la Vida
 
 *Denominación del Título reformada DOF 07-05-1997, 26-05-2000*
 
@@ -8037,9 +8025,7 @@ Los establecimientos en los que se realicen actos relacionados con cadáveres de
 
 *Artículo adicionado DOF 26-05-2000. Reformado DOF 12-12-2011*
 
-## TITULO · DECIMO QUINTO
-
-Sanidad Internacional
+## TITULO DECIMO QUINTO · Sanidad Internacional
 
 ### CAPITULO I · Disposiciones Comunes
 
@@ -8149,9 +8135,7 @@ Las embarcaciones y aeronaves procedentes del extranjero con destino al territor
 
 *Artículo reformado DOF 27-05-1987*
 
-## TITULO · DECIMO SEXTO
-
-Autorizaciones y Certificados
+## TITULO DECIMO SEXTO · Autorizaciones y Certificados
 
 ### CAPITULO I · Autorizaciones
 
@@ -8471,9 +8455,7 @@ La distribución primaria de los certificados de nacimiento, defunción y muerte
 
 *Párrafo adicionado DOF 24-04-2013*
 
-## TITULO · DECIMO SEPTIMO
-
-Vigilancia Sanitaria
+## TITULO DECIMO SEPTIMO · Vigilancia Sanitaria
 
 ### CAPITULO UNICO
 
@@ -8623,9 +8605,7 @@ En el caso de los productos recogidos en procedimientos de muestreo o verificaci
 
 *Artículo adicionado DOF 14-06-1991*
 
-## TITULO · DECIMO OCTAVO
-
-Medidas de Seguridad, Sanciones y Delitos
+## TITULO DECIMO OCTAVO · Medidas de Seguridad, Sanciones y Delitos
 
 ### CAPITULO I · Medidas de Seguridad Sanitaria
 

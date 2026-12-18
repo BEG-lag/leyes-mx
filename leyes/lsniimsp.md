@@ -223,9 +223,7 @@ Vinculación con el Gabinete Federal de Seguridad
 
 El Consejo Nacional mantendrá comunicación y colaboración permanentes con el Gabinete Federal de Seguridad Pública, de tal manera que el ejercicio de sus atribuciones, la toma de decisiones y el análisis de casos puedan facilitarse con base en el flujo de información y las metodologías para el análisis criminal que este último sugiera. Para los propósitos de la seguridad pública y el logro de la paz social en el país, el Consejo Nacional se considerará un órgano auxiliar del Gabinete Federal de Seguridad.
 
-## TÍTULO · CUARTO
-
-DE LA SECRETARÍA DE SEGURIDAD Y PROTECCIÓN CIUDADANA
+## TÍTULO CUARTO · DE LA SECRETARÍA DE SEGURIDAD Y PROTECCIÓN CIUDADANA
 
 ### Capítulo I · Atribuciones de la Secretaría de Seguridad y Protección Ciudadana
 
@@ -811,9 +809,7 @@ Los programas, la capacitación, evaluación y certificación a las que se refie
 
 La capacitación, evaluación y certificación también será exigible para las personas designadas como enlaces y para toda persona servidora pública o particular que tenga determinada participación o injerencia en la operación o en el funcionamiento de los sistemas de inteligencia a los cuales se encuentre interconectada la Plataforma.
 
-## TÍTULO · DÉCIMO
-
-DISPOSICIONES FINALES
+## TÍTULO DÉCIMO · DISPOSICIONES FINALES
 
 ### Capítulo Único
 

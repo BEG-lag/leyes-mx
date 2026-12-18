@@ -277,9 +277,7 @@ I. Promover la participación de organismos nacionales e internacionales, que se
 
 II. Suscribir convenios de colaboración necesarios para el cumplimiento de sus atribuciones, sin perjuicio de las atribuciones que correspondan a otras autoridades en la materia.
 
-## TÍTULO · CUARTO
-
-DEL RECONOCIMIENTO DE LA CONDICIÓN DE REFUGIADO Y DEL OTORGAMIENTO DE PROTECCIÓN COMPLEMENTARIA
+## TÍTULO CUARTO · DEL RECONOCIMIENTO DE LA CONDICIÓN DE REFUGIADO Y DEL OTORGAMIENTO DE PROTECCIÓN COMPLEMENTARIA
 
 ### CAPÍTULO I · DEL RECONOCIMIENTO DE LA CONDICIÓN DE REFUGIADO
 
@@ -793,7 +791,7 @@ El detalle de los procedimientos, plazos, requisitos y criterios de los trámite
 
 **QUINTO.** El Ejecutivo a través de la Secretaría de Gobernación, contará con un plazo de 180 días naturales para la publicación del reglamento de la presente Ley, en el Diario Oficial de la Federación.
 
-**Artículo Segundo.-** ………
+**Artículo Segundo.- ………**
 
 **Transitorio**
 

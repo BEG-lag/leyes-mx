@@ -413,9 +413,7 @@ El Mando Supremo determinará a propuesta del Alto Mando, el procedimiento que d
 
 Para ascender en tiempo de guerra, no se requiere que el personal reúna los requisitos establecidos para los ascensos en tiempo de paz.
 
-## TITULO · CUARTO
-
-De los ascensos por méritos especiales
+## TITULO CUARTO · De los ascensos por méritos especiales
 
 ### CAPITULO UNICO
 

@@ -1133,9 +1133,7 @@ Las personas titulares de permisos generales y licencias están obligadas a cons
 
 *Artículo reformado DOF 29-05-2025*
 
-## TITULO · CUARTO
-
-Sanciones
+## TITULO CUARTO · Sanciones
 
 ### CAPITULO UNICO
 

@@ -315,9 +315,7 @@ La competencia entre dos o más tribunales federales se decidirá observándose 
 
 Cuando, en el lugar en que haya de seguirse el juicio, hubiere dos a más tribunales federales, será competente el que elija el actor.
 
-##### SECCION · CUARTA
-
-De las competencias entre los tribunales federales y los de los Estados
+##### SECCION CUARTA · De las competencias entre los tribunales federales y los de los Estados
 
 ###### ARTICULO 30.
 
@@ -669,9 +667,7 @@ Hecha excepción del caso del artículo 69 y de disposición contraria de la ley
 
 Si el tercerista coadyuva con una de las partes, deben ambos litigar unidos y nombrar su representante común.
 
-### TITULO · CUARTO
-
-Prueba
+### TITULO CUARTO · Prueba
 
 #### CAPITULO I · Reglas generales
 
@@ -2605,7 +2601,7 @@ La caducidad, en los casos de las fracciones II y IV, tiene por efecto anular to
 
 Esta caducidad no influye, en forma alguna, sobre las relaciones de derecho existentes entre las partes que hayan intervenido en el proceso.
 
-### TITULO · CUARTO
+### TITULO CUARTO
 
 #### CAPITULO UNICO · Medidas preparatorias, de aseguramiento y precautorias
 
@@ -3661,9 +3657,7 @@ Las informaciones se protocolizarán en la Notaría que designe el promovente.
 
 En ningún caso se admitirán, en jurisdicción voluntaria, informaciones de testigos sobre hechos que fueren materia de un juicio comenzado.
 
-## LIBRO · CUARTO
-
-De la Cooperación Procesal Internacional
+## LIBRO CUARTO · De la Cooperación Procesal Internacional
 
 *Libro adicionado DOF 12-01-1988*
 

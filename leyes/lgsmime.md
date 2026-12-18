@@ -827,9 +827,7 @@ c) A los terceros interesados, por correo certificado o por telegrama o personal
 
 2\. Estas notificaciones se realizarán a más tardar al día siguiente de que se pronuncien las sentencias.
 
-### TITULO · CUARTO
-
-Del juicio de inconformidad
+### TITULO CUARTO · Del juicio de inconformidad
 
 #### CAPITULO I · De la procedencia
 
@@ -1495,9 +1493,7 @@ b) A la autoridad u órgano partidista responsable, a más tardar dentro de los 
 
 1\. En los casos a que se refieren los incisos a) al c) del párrafo 1, del artículo 80 de este ordenamiento, cuando la sentencia que se dicte resulte favorable a los intereses de los promoventes y la autoridad responsable, federal o local, por razón de los plazos legales o por imposibilidad técnica o material, no los pueda incluir debidamente en la lista nominal de electores correspondiente a la sección de su domicilio, o expedirles el documento que exija la ley electoral para poder sufragar, bastará la exhibición de la copia certificada de los puntos resolutivos del fallo así como de una identificación para que los funcionarios electorales permitan que los ciudadanos respectivos ejerzan el derecho de voto el día de la jornada electoral, en la mesa de casilla que corresponda a su domicilio o, en su caso, en una casilla especial en los términos de la ley de la materia.
 
-## LIBRO · CUARTO
-
-Del juicio de revisión constitucional electoral
+## LIBRO CUARTO · Del juicio de revisión constitucional electoral
 
 ### TITULO UNICO · De las reglas particulares
 
@@ -1809,7 +1805,7 @@ Los juicios de inconformidad relativos a la elección del Jefe de Gobierno del D
 
 **Cuarto.-** Si a la entrada en vigor de la presente ley se encuentra en trámite cualquier medio de impugnación ante el Tribunal Electoral, será resuelto conforme a las normas vigentes al momento de su interposición.
 
-**ARTICULO QUINTO.-** ..........
+**ARTICULO QUINTO.- ..........**
 
 ARTICULOS TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CODIGO FEDERAL DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES; DE LA LEY REGLAMENTARIA DE LAS FRACCIONES I Y II DEL ARTICULO 105 DE LA CONSTITUCION POLITICA DE LOS ESTADOS UNIDOS MEXICANOS; DE LA LEY ORGANICA DEL PODER JUDICIAL DE LA FEDERACION; DEL CODIGO PENAL PARA EL DISTRITO FEDERAL EN MATERIA DE FUERO COMUN Y PARA TODA LA REPUBLICA EN MATERIA DE FUERO FEDERAL; DEL ESTATUTO DE GOBIERNO DEL DISTRITO FEDERAL; Y SE EXPIDE LA LEY GENERAL DEL SISTEMA DE MEDIOS DE IMPUGNACION EN MATERIA ELECTORAL
 

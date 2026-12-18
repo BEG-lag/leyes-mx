@@ -943,9 +943,7 @@ Dicha resolución podrá ser impugnada a través del recurso de revisión establ
 
 Las personas cuya actividad de utilización confinada esté sujeta al requisito de presentación de aviso estarán obligadas a observar y cumplir las demás disposiciones del presente ordenamiento y de las normas oficiales mexicanas que deriven del mismo, en lo que le sea aplicable.
 
-## TÍTULO · CUARTO
-
-Zonas Restringidas
+## TÍTULO CUARTO · Zonas Restringidas
 
 ### CAPÍTULO I · Centros de Origen y de Diversidad Genética
 
@@ -1193,9 +1191,7 @@ En la formulación de normas oficiales mexicanas en materia de bioseguridad debe
 
 La aplicación de las normas oficiales mexicanas en materia de bioseguridad, así como los actos de inspección y vigilancia corresponderán exclusivamente a las Secretarías competentes en los términos de esta Ley. El cumplimiento de dichas normas podrá ser evaluado por los organismos de certificación, unidades de verificación y laboratorios de pruebas aprobados por dichas Secretarías de conformidad con las disposiciones reglamentarias que deriven del presente ordenamiento y con la Ley Federal sobre Metrología y Normalización.
 
-## TÍTULO · DÉCIMO
-
-Inspección y Vigilancia y Medidas de Seguridad o de Urgente Aplicación
+## TÍTULO DÉCIMO · Inspección y Vigilancia y Medidas de Seguridad o de Urgente Aplicación
 
 ### CAPÍTULO I · Inspección y Vigilancia
 
@@ -1269,9 +1265,7 @@ Sin perjuicio de lo anterior, las Secretarías, en el ámbito de sus competencia
 
 Son aplicables supletoriamente a este Capítulo las disposiciones del Capítulo Único del Título Quinto de la Ley Federal de Procedimiento Administrativo, excepto para lo dispuesto en el artículo anterior.
 
-## TÍTULO · DECIMOPRIMERO
-
-Infracciones, Sanciones y Responsabilidades
+## TÍTULO DECIMOPRIMERO · Infracciones, Sanciones y Responsabilidades
 
 ### CAPÍTULO I · De las Infracciones
 
@@ -1383,9 +1377,7 @@ Las sanciones administrativas establecidas en el Artículo anterior se aplicará
 
 Son aplicables supletoriamente a este Capítulo en cuanto a responsabilidades administrativas, las disposiciones del Capítulo Único del Título Cuarto de la Ley Federal de Procedimiento Administrativo, con excepción del artículo 70-A de dicho ordenamiento.
 
-## TÍTULO · DECIMOSEGUNDO
-
-Recurso de Revisión
+## TÍTULO DECIMOSEGUNDO · Recurso de Revisión
 
 ##### ARTÍCULO 123.
 

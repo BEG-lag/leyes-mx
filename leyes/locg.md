@@ -379,9 +379,7 @@ e) Emitir la declaratoria de publicidad inmediatamente después de concluido el 
 
 *Numeral adicionado DOF 21-04-2008. Recorrido DOF 20-05-2014*
 
-#### Sección · Cuarta
-
-De los Vicepresidentes y de los Secretarios
+#### Sección Cuarta · De los Vicepresidentes y de los Secretarios
 
 ##### ARTICULO 24.
 
@@ -459,9 +457,7 @@ c) Nombre del diputado que haya sido designado como Coordinador del Grupo Parlam
 
 1\. Los diputados que no se inscriban o dejen de pertenecer a un Grupo Parlamentario sin integrarse a otro existente, serán considerados como diputados sin partido, debiéndoseles guardar las mismas consideraciones que a todos los legisladores y apoyándolos, conforme a las posibilidades de la Cámara, para que puedan desempeñar sus atribuciones de representación popular.
 
-### CAPITULO · CUARTO
-
-De la Junta de Coordinación Política
+### CAPITULO CUARTO · De la Junta de Coordinación Política
 
 #### Sección Primera · De su integración
 
@@ -847,9 +843,7 @@ Los proyectos de dictamen de la Sección Instructora y los de las comisiones enc
 
 *Numeral adicionado DOF 29-09-2003*
 
-#### Sección · Cuarta
-
-De los Comités
+#### Sección Cuarta · De los Comités
 
 ##### ARTICULO 46.
 
@@ -995,9 +989,7 @@ c) Realizar estudios de carácter administrativo y financiero de la Cámara; y
 
 d) Cumplir las demás funciones que le confieren esta ley y los ordenamientos relativos a la actividad administrativa y financiera.
 
-#### Sección · Cuarta
-
-De otros Organos Técnicos de la Cámara
+#### Sección Cuarta · De otros Organos Técnicos de la Cámara
 
 ##### ARTICULO 53.
 
@@ -1373,9 +1365,7 @@ e) Inmediatamente después de concluido el plazo de la comisión o comisiones pa
 
 1\. El Presidente de la Cámara estará subordinado en sus decisiones al voto del Pleno. Este voto será consultado cuando lo solicite algún senador, en cuyo caso se requerirá que al menos cinco senadores se adhieran a dicha solicitud. El trámite para que el Pleno resuelva acerca de la misma será establecido en el Reglamento.
 
-#### Sección · Cuarta
-
-De los Vicepresidentes y de los Secretarios
+#### Sección Cuarta · De los Vicepresidentes y de los Secretarios
 
 ##### ARTICULO 69.
 
@@ -1459,9 +1449,7 @@ c) Un ejemplar de los Estatutos, o documento equivalente, que norme el funcionam
 
 1\. La ocupación de los espacios y los escaños en el salón de sesiones se hará de forma que los integrantes de cada grupo parlamentario queden ubicados en un área regular y continua. La asignación definitiva de las áreas que correspondan a los grupos estará a cargo del Presidente de la Cámara. Para ello, los coordinadores de los grupos podrán formular propuestas de ubicación. En todo caso, el Presidente resolverá con base en el número de integrantes de cada grupo, en orden decreciente, el número de grupos conformados y las características del salón de sesiones.
 
-### CAPITULO · CUARTO
-
-De la Junta de Coordinación Política
+### CAPITULO CUARTO · De la Junta de Coordinación Política
 
 #### Sección Primera · De su integración
 
@@ -1927,9 +1915,7 @@ f) Unidad de Anticorrupción y Transparencia.
 
 *Artículo reformado DOF 05-03-2009*
 
-#### Sección · Cuarta
-
-Del Servicio Civil de Carrera
+#### Sección Cuarta · Del Servicio Civil de Carrera
 
 ##### ARTICULO 114.
 
@@ -1941,9 +1927,7 @@ Del Servicio Civil de Carrera
 
 1\. Los miembros del Servicio Civil de Carrera serán considerados trabajadores de confianza, y sus relaciones laborales se regirán conforme a lo establecido por la fracción XIV del Apartado B del artículo 123 de la Constitución, por esta Ley, y por los ordenamientos respectivos. A efecto de que reciban las prestaciones de seguridad social, se celebrarán los convenios respectivos con el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
 
-## TITULO · CUARTO
-
-De la Comisión Permanente
+## TITULO CUARTO · De la Comisión Permanente
 
 ##### ARTICULO 116.
 

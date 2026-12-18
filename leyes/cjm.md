@@ -767,9 +767,7 @@ Cuando para el cumplimiento de estas facultades se requiera una orden judicial, 
 
 *Artículo adicionado DOF 13-06-2014*
 
-### TITULO · CUARTO
-
-De la organización de la Defensoría de Oficio Militar
+### TITULO CUARTO · De la organización de la Defensoría de Oficio Militar
 
 *Denominación del Título reformada DOF 16-05-2016*
 
@@ -2471,9 +2469,7 @@ En los casos de la fracción II del artículo anterior, no se ejecutará la sent
 
 *Artículo derogado DOF 29-06-2005*
 
-### TITULO · CUARTO
-
-Ejecución de las sentencias, retención y libertad preparatoria
+### TITULO CUARTO · Ejecución de las sentencias, retención y libertad preparatoria
 
 #### CAPITULO I · Ejecución de sentencias
 
@@ -3953,9 +3949,7 @@ La conspiración para cometer el delito de asonada, se sancionará con un año d
 
 *Artículo reformado DOF 16-07-2025*
 
-### TITULO · DECIMO
-
-Delitos cometidos en ejercicio de las funciones militares o con motivo de ellas
+### TITULO DECIMO · Delitos cometidos en ejercicio de las funciones militares o con motivo de ellas
 
 #### CAPITULO I · Abandono de servicio
 
@@ -4245,9 +4239,7 @@ Las conductas descritas en los capítulos III y IV de este Título sólo serán 
 
 *Artículo adicionado DOF 13-06-2014*
 
-### TITULO · DECIMOPRIMERO
-
-Delitos contra el deber y decoro militares
+### TITULO DECIMOPRIMERO · Delitos contra el deber y decoro militares
 
 #### CAPITULO I · Infracción de deberes comunes a todos los que están obligados a servir en la Fuerza Armada Permanente
 
@@ -5115,9 +5107,7 @@ Las penas privativas de libertad señaladas en este capítulo, no producirán co
 
 *Fe de erratas al artículo DOF 27-09-1933*
 
-### TITULO · DECIMOSEGUNDO
-
-Delitos cometidos en la Administración de Justicia o con motivo de ella
+### TITULO DECIMOSEGUNDO · Delitos cometidos en la Administración de Justicia o con motivo de ella
 
 #### CAPITULO I · Delitos en la Administración de Justicia
 
@@ -5255,9 +5245,7 @@ El personal a cargo de las prisiones militares que maltraten indebidamente, de p
 
 *Artículo reformado DOF 16-07-2025*
 
-### TITULO · DECIMOTERCERO
-
-Definiciones
+### TITULO DECIMOTERCERO · Definiciones
 
 ##### Artículo 434.
 
@@ -7193,9 +7181,7 @@ XXII.- Policía, se refiere a las corporaciones pertenecientes a la Policía Min
 
 *Artículo derogado DOF 16-05-2016*
 
-### TITULO · CUARTO
-
-De los incidentes
+### TITULO CUARTO · De los incidentes
 
 (Se deroga)
 

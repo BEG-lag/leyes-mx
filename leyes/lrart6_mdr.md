@@ -365,7 +365,7 @@ Corresponde a la Secretaría de Hacienda y Crédito Público la ejecución de la
 
 **Tercero.-** Se deroga el artículo 27 de la Ley sobre Delitos de Imprenta publicada en el Diario Oficial de la Federación el 12 de abril de 1917, así como todas aquellas disposiciones legales y administrativas que se opongan a la presente Ley.
 
-**Artículo Segundo.-** ……….
+**Artículo Segundo.- ……….**
 
 **Transitorio**
 

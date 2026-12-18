@@ -549,9 +549,7 @@ El consejo aprobará las disposiciones generales al respecto, tomando en cuenta 
 
 Los entes públicos estarán obligados a conservar y poner a disposición de las autoridades competentes los documentos, comprobatorios y justificativos, así como los libros principales de contabilidad, de conformidad con los lineamientos que para tal efecto establezca el consejo.
 
-## TÍTULO · CUARTO
-
-De la Información Financiera Gubernamental y la Cuenta Pública
+## TÍTULO CUARTO · De la Información Financiera Gubernamental y la Cuenta Pública
 
 ### CAPÍTULO I · De la Información Financiera Gubernamental
 
@@ -1259,7 +1257,7 @@ El secretario técnico del consejo emitirá los lineamientos para el otorgamient
 
 **DÉCIMO SEGUNDO.-** Cuando, en materia de contabilidad gubernamental, una disposición legal haga referencia a la Ley Federal de Presupuesto y Responsabilidad Hacendaria, se aplicará lo previsto en esta Ley.
 
-**Artículo Segundo.-** ……….
+**Artículo Segundo.- ……….**
 
 **TRANSITORIOS**
 

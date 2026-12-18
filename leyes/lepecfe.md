@@ -529,9 +529,7 @@ II. Tomen decisiones o voten en las sesiones del Consejo de Administración o, e
 
 III. Hayan seleccionado la alternativa más adecuada, a su leal saber y entender, o los efectos patrimoniales negativos no hayan sido previsibles; en ambos casos, con base en la información disponible al momento de la decisión.
 
-#### Sección · Cuarta
-
-Remoción de las Personas Consejeras Independientes
+#### Sección Cuarta · Remoción de las Personas Consejeras Independientes
 
 ##### Artículo 38.
 
@@ -879,9 +877,7 @@ La Auditoría Superior de la Federación es competente para fiscalizar a la Comi
 
 En el desarrollo de sus auditorías y en la formulación de sus observaciones y recomendaciones, la Auditoría Superior de la Federación debe tener en cuenta lo dispuesto en los principios y normas establecidos en la presente Ley y en las disposiciones que de ella emanen, el marco legal de la Comisión Federal de Electricidad, su naturaleza jurídica y la de sus actos y operaciones, así como los resultados de las revisiones que en el ejercicio de sus funciones realicen los órganos de auditoría y vigilancia en términos de esta Ley.
 
-## TÍTULO · CUARTO
-
-DEL RÉGIMEN ESPECIAL
+## TÍTULO CUARTO · DEL RÉGIMEN ESPECIAL
 
 ### Capítulo I · Empresas Filiales
 
@@ -1721,7 +1717,7 @@ Ninguna acción de la Comisión Federal de Electricidad, derivada de la entrada 
 
 **Décimo Octavo.-** Para efectos de dar celeridad al correcto cumplimiento de las disposiciones fiscales, jurídicas o de cualquier otra índole que sean aplicables, la Comisión Federal de Electricidad y sus empresas filiales, contarán con todas las facilidades administrativas que permitan su alta, baja o cambio de sus inscripciones en padrones o registros, ante entidades públicas y privadas, así como para realizar cualquier otro trámite previo o posterior a la extinción de las empresas productivas del Estado.
 
-ARTÍCULO SEGUNDO A ARTÍCULO DÉCIMO.- ………
+**ARTÍCULO SEGUNDO A ARTÍCULO DÉCIMO.- ………**
 
 **Transitorios**
 
