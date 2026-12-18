@@ -3,12 +3,13 @@ title: Ley Federal del Derecho de Autor
 abbreviation: LFDA
 slug: lfda
 published_dof: 1996-12-24
-last_reform_dof: 2026-05-14
-articles: 259
+last_reform_dof: 2026-12-18
+articles: 261
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFDA.doc
-source_sha256: 8c4c11b98889de810cba15a1157b7a4d4f8621a9b034bfc9b06d10f530605b4a
-retrieved: 2026-11-17
+source_sha256: 83c8f7b45653ccb77c414a47526ee6103e652b539a1a0d56e84e37cd20091ff4
+retrieved: 2026-12-21
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfda.htm
+history_since: 2026-05-14
 ---
 
 # LEY FEDERAL DEL DERECHO DE AUTOR
@@ -17,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 14-05-2026
+Última reforma publicada DOF 18-12-2026
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1021,9 +1022,17 @@ Los Proveedores de Servicios de Internet no serán responsables por los daños y
 
 I. Los Proveedores de Acceso a Internet no serán responsables de las infracciones, así como de los datos, información, materiales y contenidos que se transmitan o almacenen en sus sistemas o redes controladas u operadas por ellos o en su representación cuando:
 
-a) No inicien la cadena de transmisión de los materiales o contenidos ni seleccionen los materiales o contenidos de la transmisión y los destinatarios, y
+a) No inicien la cadena de transmisión de los materiales o contenidos ni seleccionen los materiales o contenidos de la transmisión y los destinatarios;
 
-b) Incluyan y no interfieran con medidas tecnológicas efectivas estándar, que protegen o identifican material protegido por esta Ley, que se desarrollan a través de un proceso abierto y voluntario por un amplio consenso de titulares de derecho de autor y proveedores de servicios, que están disponibles de manera razonable y no discriminatoria, y que no imponen costos sustanciales a los proveedores de servicios o cargas sustanciales en sus sistemas de redes.
+*Inciso reformado DOF 18-12-2026*
+
+b) Incluyan y no interfieran con medidas tecnológicas efectivas estándar, que protegen o identifican material protegido por esta Ley, que se desarrollan a través de un proceso abierto y voluntario por un amplio consenso de titulares de derecho de autor y proveedores de servicios, que están disponibles de manera razonable y no discriminatoria, y que no imponen costos sustanciales a los proveedores de servicios o cargas sustanciales en sus sistemas de redes, y
+
+*Inciso reformado DOF 18-12-2026*
+
+c) Cuenten con una política para la terminación de la provisión del servicio a infractores reincidentes, la cual deberá hacerse del conocimiento público de sus usuarios mediante su publicación permanente en el sitio de Internet del proveedor, así como su incorporación a los términos y condiciones de la prestación del servicio. Dicha política deberá contener mecanismos mínimos de notificación al usuario.
+
+*Inciso adicionado DOF 18-12-2026*
 
 II. Los Proveedores de Servicios en Línea no serán responsables de las infracciones, así como de los datos, información, materiales y contenido que se encuentren almacenados o se transmitan o comuniquen a través de sus sistemas o redes controlados u operadas por ellos o en su representación, y en los casos que direccionen o vinculen a usuarios a un sitio en línea, cuando:
 
@@ -1066,6 +1075,16 @@ En atención a lo dispuesto en la Ley Federal de Telecomunicaciones y Radiodifus
 V. La imposibilidad de un Proveedor de Servicios de Internet para cumplir los requisitos previstos en este artículo por sí mismo no le genera responsabilidad por daños y perjuicios por violaciones a derecho de autor y derechos conexos protegidos por esta Ley.
 
 *Artículo adicionado DOF 01-07-2020*
+
+#### Artículo 114 Nonies.
+
+El Proveedor de Servicios de Internet será responsable de las infracciones cometidas por los usuarios de sus servicios cuando incumpla con lo previsto en el artículo 114 Octies de esta Ley y, además:
+
+I. Contribuya, induzca o cause la conducta infractora, y tenga conocimiento de la misma, o
+
+II. Tenga la capacidad de controlar la conducta del usuario infractor y obtenga un beneficio financiero directamente atribuible a la actividad infractora.
+
+*Artículo adicionado DOF 18-12-2026*
 
 ## TITULO V · De los Derechos Conexos
 
@@ -2349,6 +2368,22 @@ Las infracciones previstas en los artículos 232 Bis, 232 Ter, 232 Quáter y 232
 
 *Artículo adicionado DOF 01-07-2020*
 
+#### Artículo 232 Septies.
+
+El Proveedor de Servicios de Internet que incumpla con los requisitos previstos en el artículo 114 Octies de esta Ley, y se ubique dentro de alguno de los supuestos del artículo 114 Nonies de este ordenamiento, será responsable de las mismas infracciones cometidas por el usuario en términos del artículo 231 de la presente Ley.
+
+En consecuencia, dicha infracción será sancionada por el Instituto Mexicano de la Propiedad Industrial con multa:
+
+I. De cinco mil hasta cuarenta mil veces la Unidad de Medida y Actualización en los casos previstos en las fracciones I, II, III, IV, V, VII, VIII y IX del artículo 231 de esta Ley;
+
+II. De mil hasta cinco mil veces la Unidad de Medida y Actualización en los casos previstos en la fracción VI del artículo 231 de esta Ley, y
+
+III. De quinientos hasta mil veces la Unidad de Medida y Actualización en los demás casos a que se refiere la fracción X del artículo 231 de esta Ley.
+
+Se aplicará multa adicional de cien hasta quinientas veces la Unidad de Medida y Actualización, a quien persista en la infracción.
+
+*Artículo adicionado DOF 18-12-2026*
+
 #### Artículo 233.
 
 Si el infractor fuese un editor, organismo de radiodifusión, o cualquier persona física o moral que explote obras a escala comercial, la multa podrá incrementarse hasta en un cincuenta por ciento respecto de las cantidades previstas en el artículo anterior.
@@ -2978,3 +3013,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 15 de abril de 2026.- Dip. Kenia López Rabadán, Presidenta.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Julieta Villalpando Riquelme, Secretaria.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 11 de mayo de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 114 Octies y se adicionan los artículos 114 Nonies y 232 Septies de la Ley Federal del Derecho de Autor, en materia de responsabilidad secundaria para proveedores de servicios de Internet.
+
+*Publicado en el Diario Oficial de la Federación el 18 de diciembre de 2026*
+
+**Artículo Único.-** Se reforman los incisos a) y b) de la fracción I del artículo 114 Octies y se adicionan un inciso c) a la fracción I del artículo 114 Octies, y los artículos 114 Nonies y 232 Septies de la Ley Federal del Derecho de Autor, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor a los ciento ochenta días naturales siguientes a su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+**Tercero.-** Las erogaciones que se generen con motivo de la entrada en vigor e implementación del presente Decreto deberán efectuarse con cargo al presupuesto autorizado de los ejecutores de gasto correspondientes, por lo que no se incrementará su presupuesto regularizable de gasto de operación y de servicios personales, y no se autorizarán recursos adicionales para el ejercicio fiscal de que se trate.
+
+Ciudad de México, a 3 de noviembre de 2026.- Dip. Raúl Bolaños-Cacho Cué, Presidente.- Sen. Higinio Martínez Miranda, Presidente.- Dip. Felipe Miguel Delgado Carrillo, Secretario.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 17 de diciembre de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
