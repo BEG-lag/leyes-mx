@@ -34,7 +34,7 @@ la Federación* (DOF) es un commit fechado el día de su publicación. Así,
 qué hizo una reforma y `git blame` te dice qué reforma redactó cada párrafo.
 
 <!-- leyes:stats:start -->
-**36 leyes** · **13,394 artículos** · **819 decretos de reforma** catalogados · **380 versiones** en git, de 27 leyes con historia desde 1993 · datos al DOF 19-11-2026
+**36 leyes** · **13,394 artículos** · **819 decretos de reforma** catalogados · **382 versiones** en git, de 27 leyes con historia desde 1993 · datos al DOF 19-11-2026
 <!-- leyes:stats:end -->
 
 - **Para abogados:** ve exactamente qué cambió una reforma, liga a un artículo en
@@ -198,7 +198,7 @@ flowchart LR
 | [Ley de Planeación y Transición Energética](leyes/lpte.md) | LPTE | 18-03-2025 | sin reforma | 100 | [0](leyes/lpte.reformas.md) | 1 |
 | [Ley de Biocombustibles](leyes/lbio.md) | LBio | 18-03-2025 | sin reforma | 46 | [0](leyes/lbio.reformas.md) | 1 |
 | [Ley de Geotermia](leyes/lgeo.md) | LGeo | 18-03-2025 | sin reforma | 66 | [0](leyes/lgeo.reformas.md) | 1 |
-| [Ley de Ingresos sobre Hidrocarburos](leyes/lih.md) | LIH | 11-08-2014 | 28-12-2025 | 64 | [1](leyes/lih.reformas.md) | 10 |
+| [Ley de Ingresos sobre Hidrocarburos](leyes/lih.md) | LIH | 11-08-2014 | 28-12-2025 | 64 | [1](leyes/lih.reformas.md) | 11 |
 | [Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos](leyes/lansi.md) | LANSI | 11-08-2014 | 11-05-2022 | 38 | [0](leyes/lansi.reformas.md) | 3 |
 
 **Minería, agua, tierra y ambiente**
@@ -234,7 +234,7 @@ flowchart LR
 
 | Ley | Abrev. | Publicación (DOF) | Última reforma (DOF) | Artículos | Decretos de reforma | Versiones en git |
 |---|---|---|---|---:|---:|---:|
-| [Ley Federal del Trabajo](leyes/lft.md) | LFT | 01-04-1970 | 14-05-2026 | 1,266 | [54](leyes/lft.reformas.md) | 14 |
+| [Ley Federal del Trabajo](leyes/lft.md) | LFT | 01-04-1970 | 14-05-2026 | 1,266 | [54](leyes/lft.reformas.md) | 15 |
 | [Código Civil Federal](leyes/ccf.md) | CCF | 26-05-1928 | 14-11-2025 | 3,103 | [57](leyes/ccf.reformas.md) | 14 |
 | [Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos](leyes/lamp.md) | LAmp | 02-04-2013 | 16-10-2025 | 272 | [2](leyes/lamp.reformas.md) | 11 |
 | [Código Nacional de Procedimientos Civiles y Familiares](leyes/cnpcf.md) | CNPCF | 07-06-2023 | 15-01-2026 | 1,191 | [2](leyes/cnpcf.reformas.md) | 4 |
@@ -272,7 +272,7 @@ vez años antes (la Ley Agraria capturada en 2006 no cambiaba desde 1993, así q
 su historia empieza ahí).
 
 <!-- history:start -->
-Resultado: **380 versiones** en git. 27 de 36 leyes tienen más de una versión; la más antigua es de 1993. Detalle por ley en [`data/historia/`](data/historia/).
+Resultado: **382 versiones** en git. 27 de 36 leyes tienen más de una versión; la más antigua es de 1993. Detalle por ley en [`data/historia/`](data/historia/).
 
 | Ley | Versiones | Desde |
 |---|---:|---|
@@ -283,16 +283,16 @@ Resultado: **380 versiones** en git. 27 de 36 leyes tienen más de una versión;
 | [LFPC](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfpc.md) · Ley Federal de Protección al Consumidor | 27 | 2006-06-06 |
 | [LGEEPA](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lgeepa.md) · Ley General del Equilibrio Ecológico y la Protección al Ambiente | 21 | 2006-05-23 |
 | [CCom](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/ccom.md) · Código de Comercio | 20 | 2006-06-06 |
+| [LFT](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lft.md) · Ley Federal del Trabajo | 15 | 2006-01-17 |
 | [CCF](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/ccf.md) · Código Civil Federal | 14 | 2004-12-31 |
-| [LFT](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lft.md) · Ley Federal del Trabajo | 14 | 2006-01-17 |
 | [CNPP](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/cnpp.md) · Código Nacional de Procedimientos Penales | 13 | 2014-03-05 |
 | [LAmp](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lamp.md) · Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos | 11 | 2013-04-02 |
 | [LAN](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lan.md) · Ley de Aguas Nacionales | 11 | 2004-04-29 |
 | [LIE](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lie.md) · Ley de Inversión Extranjera | 11 | 2006-07-18 |
+| [LIH](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lih.md) · Ley de Ingresos sobre Hidrocarburos | 11 | 2014-08-11 |
 | [LAgra](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lagra.md) · Ley Agraria | 10 | 1993-07-09 |
 | [LFDA](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfda.md) · Ley Federal del Derecho de Autor | 10 | 2003-07-23 |
 | [LGSM](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lgsm.md) · Ley General de Sociedades Mercantiles | 10 | 2006-07-28 |
-| [LIH](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lih.md) · Ley de Ingresos sobre Hidrocarburos | 10 | 2014-08-11 |
 | [LGRA](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lgra.md) · Ley General de Responsabilidades Administrativas | 9 | 2016-07-18 |
 | [LISR](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lisr.md) · Ley del Impuesto sobre la Renta | 9 | 2013-12-11 |
 | [LGTOC](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lgtoc.md) · Ley General de Títulos y Operaciones de Crédito | 8 | 2006-07-18 |

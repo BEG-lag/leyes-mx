@@ -164,7 +164,7 @@
    "last_reform": "2025-12-28",
    "articles": 64,
    "decrees": 1,
-   "versions": 10,
+   "versions": 11,
    "history_since": "2014-08-11",
    "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lih.md",
    "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lih.reformas.md",
@@ -420,7 +420,7 @@
    "last_reform": "2026-05-14",
    "articles": 1266,
    "decrees": 54,
-   "versions": 14,
+   "versions": 15,
    "history_since": "2006-01-17",
    "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lft.md",
    "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lft.reformas.md",
@@ -1153,7 +1153,7 @@
   "laws": 36,
   "articles": 13394,
   "decrees": 819,
-  "versions": 380,
+  "versions": 382,
   "laws_with_history": 27,
   "earliest_version": "1993-07-09"
  }
