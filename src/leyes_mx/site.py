@@ -11,6 +11,7 @@ from pathlib import Path
 
 from .build import Workspace
 from .catalog import load_catalog
+from .gitutil import BOT_EMAIL
 from .render import read_front_matter
 
 REPO_URL = "https://github.com/BEG-lag/leyes-mx"
@@ -25,9 +26,11 @@ def _dmy(value: object) -> str:
 
 
 def _versions_in_git(root: Path, path: str) -> int:
+    """Versions of the law: commits by the bot. A parser fix also touches the file,
+    but it is committed by a person and it is not a reform."""
     try:
         out = subprocess.run(
-            ["git", "rev-list", "--count", "HEAD", "--", path],
+            ["git", "rev-list", "--count", f"--author={BOT_EMAIL}", "HEAD", "--", path],
             cwd=root,
             capture_output=True,
             text=True,
@@ -41,7 +44,7 @@ def _versions_in_git(root: Path, path: str) -> int:
 def _first_version(root: Path, path: str) -> str | None:
     try:
         out = subprocess.run(
-            ["git", "log", "--reverse", "--format=%ad", "--date=short", "--", path],
+            ["git", "log", "--reverse", f"--author={BOT_EMAIL}", "--format=%ad", "--date=short", "--", path],
             cwd=root,
             capture_output=True,
             text=True,
@@ -224,6 +227,9 @@ def build_site(ws: Workspace) -> dict:
     (docs / "data.json").write_text(payload + "\n", encoding="utf-8")
     template = files("leyes_mx").joinpath("templates/index.html").read_text(encoding="utf-8")
     page = template.replace("/*__DATA__*/null", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
+    t = data["totals"]
+    for name in ("laws", "articles", "decrees", "versions"):
+        page = page.replace(f"__{name.upper()}__", f"{t[name]:,}")
     (docs / "index.html").write_text(page, encoding="utf-8")
     for name, lang in (("README.md", "en"), ("README.es.md", "es")):
         path = ws.root / name
