@@ -91,13 +91,31 @@ Adicionalmente, la recaudación federal participable estará integrada por el 80
 
 El Fondo General de Participaciones se distribuirá conforme a la fórmula siguiente:
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:cdd678262949b7fe -->
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+*Transcripción de la imagen que el documento original trae en este lugar.*
 
-[imagen] con [imagen]
+Pi,t = Pi,07 + ΔFGP07,t (0.6 C1i,t + 0.3 C2i,t + 0.1 C3i,t)
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- /imagen -->
+
+<!-- imagen:b43dd4759dccab78 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+C1i,t = [(PIBi,t-1 / PIBi,t-2) ni] / Σi [(PIBi,t-1 / PIBi,t-2) ni]
+
+<!-- /imagen -->
+
+<!-- imagen:3369cfe0f88161f0 -->C2i,t = (ΔIEi,t ni) / Σi (ΔIEi,t ni)<!-- /imagen --> con <!-- imagen:327224ffdac3c2e5 -->ΔIEi,t = (1 / 3) Σj=1..3 (IEi,t-j / IEi,t-j-1)<!-- /imagen -->
+
+<!-- imagen:fb352fb888a3564d -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+C3i,t = (IEi,t-1 ni) / Σi (IEi,t-1 ni)
+
+<!-- /imagen -->
 
 Donde:
 
@@ -129,7 +147,7 @@ IEi,t es un promedio móvil de tres años de las tasas de crecimiento en la reca
 
 ni es la última información oficial de población que hubiere dado a conocer el Instituto Nacional de Estadística y Geografía para la entidad i.
 
-[imagen] es la suma sobre todas las entidades de la variable que le sigue.
+<!-- imagen:dd11cfbd442b72eb -->Σi<!-- /imagen --> es la suma sobre todas las entidades de la variable que le sigue.
 
 *Párrafo reformado DOF 26-12-1990, 31-12-1999. Párrafo con “fórmula” reformado DOF 21-12-2007, 09-12-2013*
 
@@ -215,37 +233,61 @@ b) El 83.2% incrementará dicho Fondo de Fomento Municipal y sólo corresponder�
 
 El Fondo de Fomento Municipal se distribuirá entre las entidades conforme a la fórmula siguiente:
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:3e4519808a1b2b05 -->
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+*Transcripción de la imagen que el documento original trae en este lugar.*
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+Fi,t = Fi,13 + ΔFFM13,t (0.7 Ci,t + 0.3 CPi,t)
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- /imagen -->
+
+<!-- imagen:92d490aebcadafdb -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+Ci,t = [(Ri,t-1 / Ri,t-2) ni] / Σi [(Ri,t-1 / Ri,t-2) ni]
+
+<!-- /imagen -->
+
+<!-- imagen:9f6f28e83711dd40 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+CPi,t = (Ii,t nci) / Σi (Ii,t nci)
+
+<!-- /imagen -->
+
+<!-- imagen:dbca3e2f645956cb -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+Ii,t = min {RCi,t-1 / RCi,t-2 , 2}
+
+<!-- /imagen -->
 
 Donde:
 
-[imagen] es el coeficiente de distribución del 70% del excedente del Fondo de Fomento Municipal con respecto a 2013 de la entidad i en el año t en que se efectúa el cálculo.
+<!-- imagen:49698d254553192b -->Ci,t<!-- /imagen --> es el coeficiente de distribución del 70% del excedente del Fondo de Fomento Municipal con respecto a 2013 de la entidad i en el año t en que se efectúa el cálculo.
 
-[imagen] es el coeficiente de distribución del 30% del excedente del Fondo de Fomento Municipal con respecto a 2013 de la entidad i en el año t en que se efectúa el cálculo, siempre y cuando el gobierno de dicha entidad sea el responsable de la administración del impuesto predial por cuenta y orden del municipio.
+<!-- imagen:34b899a75a398cc3 -->CPi,t<!-- /imagen --> es el coeficiente de distribución del 30% del excedente del Fondo de Fomento Municipal con respecto a 2013 de la entidad i en el año t en que se efectúa el cálculo, siempre y cuando el gobierno de dicha entidad sea el responsable de la administración del impuesto predial por cuenta y orden del municipio.
 
 Para que un estado compruebe la existencia de la coordinación fiscal en el impuesto predial, se deberá haber celebrado un convenio con el municipio correspondiente y publicado en el medio de difusión oficial estatal, en el entendido de que la inexistencia o extinción de dicho convenio hará que se deje de ser elegible para la distribución de esta porción del Fondo.
 
 Fi,t es la participación del fondo al que se refiere este artículo de la entidad i en el año t.
 
-[imagen] es la participación del fondo al que se refiere este artículo que la entidad i recibió en el año 2013.
+<!-- imagen:c302cf5a40ac71ca -->Fi,13<!-- /imagen --> es la participación del fondo al que se refiere este artículo que la entidad i recibió en el año 2013.
 
-[imagen] es el crecimiento en el Fondo de Fomento Municipal entre el año 2013 y el periodo t.
+<!-- imagen:88596c9606e86642 -->ΔFFM13,t<!-- /imagen --> es el crecimiento en el Fondo de Fomento Municipal entre el año 2013 y el periodo t.
 
-[imagen] es la recaudación local de predial y de los derechos de agua, que registren un flujo de efectivo, de la entidad i en el año t, reportada en los formatos que emita la Secretaría de Hacienda y Crédito Público.
+<!-- imagen:bd988aa2bca41f51 -->Ri,t<!-- /imagen --> es la recaudación local de predial y de los derechos de agua, que registren un flujo de efectivo, de la entidad i en el año t, reportada en los formatos que emita la Secretaría de Hacienda y Crédito Público.
 
-[imagen] es el valor mínimo entre el resultado del cociente [imagen] y el número 2.
+<!-- imagen:14787ebf46a74b87 -->Ii,t<!-- /imagen --> es el valor mínimo entre el resultado del cociente <!-- imagen:b4ee8abb98d844c9 -->RCi,t-1 / RCi,t-2<!-- /imagen --> y el número 2.
 
-[imagen] es la suma de la recaudación de predial en los municipios que hayan convenido la coordinación del cobro de dicho impuesto con la entidad i en el año t y que registren un flujo de efectivo, o de las demarcaciones territoriales del Distrito Federal en su caso, reportada en los formatos que emita la Secretaría de Hacienda y Crédito Público.
+<!-- imagen:f811021bbb75d5ae -->RCi,t<!-- /imagen --> es la suma de la recaudación de predial en los municipios que hayan convenido la coordinación del cobro de dicho impuesto con la entidad i en el año t y que registren un flujo de efectivo, o de las demarcaciones territoriales del Distrito Federal en su caso, reportada en los formatos que emita la Secretaría de Hacienda y Crédito Público.
 
-[imagen] es la última información oficial de población que hubiere dado a conocer el Instituto Nacional de Estadística y Geografía para la entidad i.
+<!-- imagen:d562b34054a8e3ba -->ni<!-- /imagen --> es la última información oficial de población que hubiere dado a conocer el Instituto Nacional de Estadística y Geografía para la entidad i.
 
-[imagen] es la última información oficial de población que hubiere dado a conocer el Instituto Nacional de Estadística y Geografía de los municipios que hayan convenido la coordinación del cobro de predial para la entidad i.
+<!-- imagen:c3f7bf88f2fdeb7c -->nci<!-- /imagen --> es la última información oficial de población que hubiere dado a conocer el Instituto Nacional de Estadística y Geografía de los municipios que hayan convenido la coordinación del cobro de predial para la entidad i.
 
 *Párrafo adicionado DOF 30-12-1983. Reformado DOF 28-12-1989. Párrafo con “fórmula” reformado DOF 26-12-1990, 21-12-2007,*
 
@@ -319,15 +361,45 @@ Las entidades que se ajusten a lo establecido en el artículo 10-A de esta Ley, 
 
 Adicionalmente, de forma trimestral, se distribuirán los recursos de este Fondo, disminuyendo las cantidades entregadas mediante los anticipos señalados en el párrafo anterior, de acuerdo con la siguiente fórmula:
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:9756de00d9cbe3a6 -->
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+*Transcripción de la imagen que el documento original trae en este lugar.*
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+Ti,t = Ti,13 + ΔFOFIR13,t (0.3 C1i,t + 0.1 C2i,t + 0.3 C3i,t + 0.3 C4i,t)
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- /imagen -->
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:db9fc8b70ea69e34 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+C1i,t = [(CVi,t-1 / PIBi,t-1) ni] / Σi [(CVi,t-1 / PIBi,t-1) ni]
+
+<!-- /imagen -->
+
+<!-- imagen:239e2b7cd84c9b5a -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+C2i,t = (VMi,t-1 ni) / Σi (VMi,t-1 ni)
+
+<!-- /imagen -->
+
+<!-- imagen:e2e2e12728b8a1c0 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+C3i,t = [(Ri,t-1 / Ri,t-2) ni] / Σi [(Ri,t-1 / Ri,t-2) ni]
+
+<!-- /imagen -->
+
+<!-- imagen:ac26ca26462ce4ee -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+C4i,t = [(Ri,t-1 / ILDi,t-1) ni] / Σi [(Ri,t-1 / ILDi,t-1) ni]
+
+<!-- /imagen -->
 
 Donde:
 
@@ -349,7 +421,7 @@ ILDi,t corresponde a la recaudación de impuestos y derechos que se recauden en 
 
 ni es la última información oficial de población que dé a conocer el Instituto Nacional de Estadística y Geografía para la entidad i.
 
-[imagen] es la suma sobre todas las entidades de la variable que le sigue.
+<!-- imagen:4c9fcfc4803e941c -->Σi<!-- /imagen --> es la suma sobre todas las entidades de la variable que le sigue.
 
 Para los efectos de la fórmula a que se refiere este artículo, se considerarán impuestos y derechos locales todos aquéllos que se recauden a nivel estatal, así como el impuesto predial y los derechos por suministro de agua que registren un flujo de efectivo.
 
@@ -385,7 +457,13 @@ II. Del total recaudado con motivo de la aplicación de las cuotas, 2/11 se dest
 
 El Fondo de Compensación se distribuirá conforme a la fórmula siguiente:
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:aa53930cdf30daeb -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+Ti,t = {(1 / PIBpci,t-1) / Σi (1 / PIBpci,t-1)} FCt
+
+<!-- /imagen -->
 
 Donde:
 
@@ -395,7 +473,7 @@ PIBpci,t-1 es el último Producto Interno Bruto per cápita no minero y no petro
 
 FCt es el Fondo de Compensación en el año t.
 
-[imagen] es la sumatoria de la variable que le sigue.
+<!-- imagen:452ccd7c23c3bd82 -->Σi<!-- /imagen --> es la sumatoria de la variable que le sigue.
 
 La Secretaría de Hacienda y Crédito Público enterará a las entidades las cantidades a que se refiere este artículo, dentro del mes siguiente al entero de dichas cantidades por parte de Petróleos Mexicanos, de los permisionarios para actividades de tratamiento y refinación de petróleo, y por aquéllos que realicen la importación al país de gasolinas y diesel.
 
@@ -421,15 +499,33 @@ El Fondo de Extracción de Hidrocarburos estará conformado por los recursos que
 
 El Fondo a que se refiere este artículo será distribuido entre aquellas entidades que formen parte de la clasificación de extracción de petróleo y gas definida en el último censo económico realizado por el Instituto Nacional de Estadística y Geografía, de acuerdo a la fórmula siguiente:
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:fb350e3c4d03bccd -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+Ti,t = (0.5 C1i,t + 0.5 C2i,t) FEXHIt
+
+<!-- /imagen -->
 
 Donde FEXHIt se refiere al Fondo de Extracción de Hidrocarburos en el año a repartir.
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:584ce8957b3abf87 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+C1i,t = EXPi,t-1 / Σi EXPi,t-1
+
+<!-- /imagen -->
 
 es el coeficiente relativo a la extracción de petróleo y gas.
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:25370bbdf6ae1175 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+C2i,t = EXGi,t-1 / Σi EXGi,t-1
+
+<!-- /imagen -->
 
 es el coeficiente relativo a la producción de gas asociado y no asociado.
 
@@ -437,7 +533,7 @@ EXPi,t-1 es el valor de extracción bruta de los hidrocarburos de la entidad fed
 
 EXGi,t-1 es el volumen de producción de gas natural asociado y no asociado de la entidad i, en el año anterior para el cual se realiza el cálculo, según el Sistema de Información Energética.
 
-[imagen] es la sumatoria de la variable que le sigue, sobre las entidades que formen parte de la clasificación de extracción de petróleo y gas definida en el último censo económico realizado por el Instituto Nacional de Estadística y Geografía.
+<!-- imagen:452ccd7c23c3bd82 -->Σi<!-- /imagen --> es la sumatoria de la variable que le sigue, sobre las entidades que formen parte de la clasificación de extracción de petróleo y gas definida en el último censo económico realizado por el Instituto Nacional de Estadística y Geografía.
 
 *Párrafo con “fórmula” reformado DOF 31-12-2008, 09-12-2013*
 
@@ -1271,11 +1367,29 @@ Fi,t=Fi,2013+ΔF2013,t (0.8zi,t+0.2ei,t)
 
 Donde:
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:9a93101772c454b0 -->
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+*Transcripción de la imagen que el documento original trae en este lugar.*
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+zi,t = xi,t / Σi xi,t
+
+<!-- /imagen -->
+
+<!-- imagen:9d46c2951133e7b3 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+xi,t = CPPEi (PPEi,T / Σi PPEi,T)
+
+<!-- /imagen -->
+
+<!-- imagen:bf4e00a99f621c1d -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+ei,t = (PPEi,T-1 / PPEi,T) / Σi (PPEi,T-1 / PPEi,T)
+
+<!-- /imagen -->
 
 Y las variables de cálculo se definen de la siguiente manera:
 
@@ -1287,11 +1401,11 @@ Fi,2013= Monto del FAIS de la entidad i en 2013, en el caso del Distrito Federal
 
 zi,t= La participación de la entidad i en el promedio nacional de las carencias de la población en pobreza extrema más reciente publicada por el Consejo Nacional de Evaluación de la Política de Desarrollo Social al año t.
 
-[imagen] = Número de carencias promedio de la población en pobreza extrema en la entidad i más reciente publicada por el Consejo Nacional de Evaluación de la Política de Desarrollo Social al año t.
+<!-- imagen:11109c0f60bbcc2d -->CPPEi<!-- /imagen --> = Número de carencias promedio de la población en pobreza extrema en la entidad i más reciente publicada por el Consejo Nacional de Evaluación de la Política de Desarrollo Social al año t.
 
-[imagen] = Población en Pobreza Extrema de la entidad i, de acuerdo con la información más reciente provista por el Consejo Nacional de Evaluación de la Política de Desarrollo Social; y
+<!-- imagen:beb7ab6bb593a047 -->PPEi,T<!-- /imagen --> = Población en Pobreza Extrema de la entidad i, de acuerdo con la información más reciente provista por el Consejo Nacional de Evaluación de la Política de Desarrollo Social; y
 
-[imagen] = Población en Pobreza Extrema de la entidad i, de acuerdo con la información inmediata anterior a la más reciente provista por el Consejo Nacional de Evaluación de la Política de Desarrollo Social.
+<!-- imagen:5fe0778264aabd8d -->PPEi,T-1<!-- /imagen --> = Población en Pobreza Extrema de la entidad i, de acuerdo con la información inmediata anterior a la más reciente provista por el Consejo Nacional de Evaluación de la Política de Desarrollo Social.
 
 La fórmula del Fondo de Aportaciones para la Infraestructura Social no será aplicable en el evento de que en el año de cálculo dicho Fondo sea inferior a la participación que la totalidad de los Estados hayan recibido en el 2013 por concepto del mismo Fondo. En dicho supuesto, la distribución se realizará en función de la cantidad efectivamente generada en el año de cálculo y de acuerdo con el coeficiente efectivo que cada Estado haya recibido por concepto del Fondo de Aportaciones para la Infraestructura Social en el año 2013. De cumplirse dicho supuesto el Distrito Federal recibirá la proporción que representen los 686,880,919.32 pesos que recibirá de Fi,2013.
 
@@ -1451,9 +1565,21 @@ El Fondo de Aportaciones para el Fortalecimiento de las Entidades Federativas se
 
 Los montos del fondo a que se refiere este artículo se enterarán mensualmente por la Secretaría de Hacienda y Crédito Público a los Estados y al Distrito Federal de manera ágil y directa, de acuerdo con la fórmula siguiente:
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:5b164787b8a99791 -->
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+Ti,t = Ti,07 + ΔFAFEF07,t Ci,t
+
+<!-- /imagen -->
+
+<!-- imagen:f4f7eabcbbec1cd0 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+Ci,t = {[1 / PIBpci] ni} / Σi {[1 / PIBpci] ni}
+
+<!-- /imagen -->
 
 Donde:
 
@@ -1469,7 +1595,7 @@ PIBpci es la última información oficial del Producto Interno Bruto per cápita
 
 ni es la última información oficial de población que hubiere dado a conocer el Instituto Nacional de Estadística, Geografía e Informática para la entidad i.
 
-[imagen] es la sumatoria sobre todas las entidades de la variable que le sigue.
+<!-- imagen:4c9fcfc4803e941c -->Σi<!-- /imagen --> es la sumatoria sobre todas las entidades de la variable que le sigue.
 
 *Párrafo con “fórmula” reformado DOF 21-12-2007*
 

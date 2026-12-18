@@ -585,7 +585,19 @@ a) Contar inicialmente con el 5% de la membresía del Padrón Nacional de Abaste
 
 b) Contar con presencia en Estados productores de caña de azúcar y con el porcentaje de membresía y de producción nacional durante los ciclos azucareros siguientes:
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:554ba3ca6466010c -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+| Ciclo Azucarero | Porcentaje de Abastecedores de Caña y de Producción Nacional | Número de Estados Cañeros en los que deberá tener presencia con organización local |
+|---|---:|---:|
+| 2005-2006 | 5% | 4 |
+| 2006-2007 | 5% | 5 |
+| 2007-2008 | 6% | 6 |
+| 2008-2009 | 8% | 7 |
+| 2009-2010 | 10% | 8 |
+
+<!-- /imagen -->
 
 Si en cualquier ciclo de los mencionados, la organización nacional que tenga registro condicionado acredita cumplir con los requisitos previstos en el párrafo segundo de este artículo, obtendrá su registro definitivo; en caso de no cumplirlos perderá el registro condicionado.
 

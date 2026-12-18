@@ -11,7 +11,7 @@ retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lspcapf.htm
 ---
 
-# [imagen] LEY DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACIÓN PÚBLICA FEDERAL
+# LEY DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACIÓN PÚBLICA FEDERAL
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 10 de abril de 2003
 

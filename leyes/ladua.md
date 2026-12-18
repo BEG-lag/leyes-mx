@@ -2235,7 +2235,13 @@ Los importadores que realicen operaciones al amparo del procedimiento de revisi�
 
 I. Se determinará el margen de error en las importaciones a que tendrá derecho cada importador, dividiendo el monto total de las contribuciones y cuotas compensatorias pagadas por el importador mediante pago espontáneo que se efectúe con posterioridad al despacho de las mercancías durante el ejercicio inmediato anterior, entre el monto que resulte de sumar a dichas contribuciones y cuotas compensatorias el total que por dichos conceptos se declaró en los pedimentos de importación efectuados en el mismo periodo y que no fueron objeto del reconocimiento aduanero, verificación de mercancías en transporte o cualquier otro tipo de revisión realizada por la autoridad de conformidad con el Código Fiscal de la Federación y la presente Ley.
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:b0a7392cdb6e5782 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+ME = (CE / (CE + CDV)) × 100
+
+<!-- /imagen -->
 
 donde
 
@@ -2255,7 +2261,13 @@ CDV
 
 II. Se determinará el porcentaje de contribuciones y cuotas compensatorias omitidas, dividiendo el monto total de las contribuciones y cuotas compensatorias omitidas detectadas con motivo del reconocimiento aduanero, verificación de mercancías en transporte o visitas domiciliarias, efectuadas en el ejercicio inmediato anterior, entre el monto que se obtenga de sumar a dichas contribuciones y cuotas compensatorias el total que por dichos conceptos se hubiera declarado en los pedimentos de importación que fueron objeto del reconocimiento aduanero, verificación de mercancías en transporte o cualquier otro tipo de revisión realizada por la autoridad de conformidad con el Código Fiscal de la Federación y la presente Ley.
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:a4bcc297461345e0 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+PCO = (CO / (CO + CDR)) × 100
+
+<!-- /imagen -->
 
 donde
 
@@ -2281,7 +2293,13 @@ III. Si el porcentaje obtenido del cálculo de la fracción II es mayor que el m
 
 El resultado será el total de contribuciones y cuotas compensatorias que en los términos de este artículo deberán pagar las empresas a que se refiere el artículo 98 de esta Ley. Es decir si PCO > ME, entonces el monto total por concepto de contribuciones y cuotas compensatorias a pagar por el importador será igual a.
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:41ea2ab85bef5e01 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+((PCO - ME) / 100) × (CDV + CE)
+
+<!-- /imagen -->
 
 El pago que se realice conforme a esta fracción se considerará efectuado por concepto de los impuestos y derechos al comercio exterior, al valor agregado, especial sobre producción y servicios, y sobre automóviles nuevos, así como por cuotas compensatorias, en la misma proporción que representen las citadas contribuciones y cuotas compensatorias respecto al monto total de las cantidades que haya pagado el importador de que se trate por cada una de las mismas, en el ejercicio por el que se efectúe el cálculo a que se refiere este artículo.
 

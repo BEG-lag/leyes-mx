@@ -189,3 +189,74 @@ def test_employer_fee_rises_in_eight_equal_steps():
         assert all(
             abs(number(v) - (Decimal("3.150") + step * i)) <= Decimal("0.001") for i, v in enumerate(values, 1)
         ), name
+
+
+def test_table_in_a_box_goes_after_the_box(known):
+    blocks = [Block(text=p) for p in (*HEADER, "Artículo 1.- Uno.")]
+    blocks.append(Block(rows=[["ANEXO 23.5.1.A"], [mark("aaaa")]]))
+    blocks.append(Block(rows=[["x", mark("bbbb")], ["", mark("aaaa")]]))
+    md = parse_law(blocks).markdown_body
+    assert "> ANEXO 23.5.1.A\n\n<!-- imagen:aaaa -->" in md
+    assert "| x | <!-- imagen:bbbb -->= (D + MPI) - DN<!-- /imagen --> |\n\n<!-- imagen:aaaa -->" in md
+    assert md.count("| A | B |") == 2
+
+
+def test_blank_objects_leave_nothing(known):
+    known["dddd"] = Transcription("en-blanco.md", ("dddd",), "")
+    md = law(*HEADER, "Artículo 1.- Uno.", mark("dddd"), f"Rúbrica. {mark('dddd')}", f"{mark('dddd')}{mark('bbbb')}")
+    assert "imagen:dddd" not in md and "[imagen]" not in md and IMAGE_NOTE not in md
+    assert "\n\nRúbrica.\n\n<!-- imagen:bbbb -->" in md
+
+
+def test_pension_bonds_discount_the_first_table():
+    # LISSSTE: a 3.5 % anual por los años que faltan para 55 de edad o 30 de servicio.
+    noveno, emision = (
+        [r[1:] for r in rows(next(iter(by_name(n).values())))[:]] for n in ("noveno-bonos", "primero-bonos")
+    )
+    assert len(noveno) == len(emision) == 51
+    cells = 0
+    for i, (a, b) in enumerate(zip(noveno, emision, strict=True)):
+        for j, (x, y) in enumerate(zip(a, b, strict=True)):
+            assert bool(x) == bool(y) == (j <= i)
+            if x:
+                years = max(0, min(55 - (15 + i), 30 - (j + 1)))
+                assert abs(float(x) / 1.035**years - float(y)) < 0.0101, (15 + i, j + 1)
+                cells += 1
+    assert cells == 1095
+
+
+@pytest.mark.parametrize("body", ["scjn", "tepjf", "tdj", "oaj"])
+def test_total_yearly_pay_adds_up(body):
+    table = [ln.strip("| ").split(" | ") for ln in by_name(f"pef-2027-{body}-rta").popitem()[1].splitlines()[-40:]]
+    pay = [
+        (r[0], int(r[1].replace(",", "")) if r[1] != "N/A" else 0)
+        for r in table
+        if len(r) == 2 and re.search(r"\d|N/A", r[1])
+    ]
+    by = dict(pay)
+    assert (
+        by["REMUNERACIÓN TOTAL ANUAL NETA"] + by["Impuesto sobre la renta retenido"]
+        == by["REMUNERACIÓN TOTAL ANUAL BRUTA"]
+    )
+    totals = by["a) Sueldos y salarios:"], by["b) Prestaciones:"], by["c) Pago por riesgo"]
+    assert sum(totals) == by["REMUNERACIÓN TOTAL ANUAL BRUTA"]
+    parts = [v for k, v in pay if re.match(r"[ivx]+\)", k)]
+    assert sum(parts[:3]) == totals[0] and abs(sum(parts[3:]) - totals[1]) <= 1 and len(parts) == 18
+
+
+def test_same_monthly_pay_same_yearly_pay():
+    def pay(name):
+        out = {}
+        for ln in by_name(name).popitem()[1].splitlines():
+            r = [c.strip() for c in ln.strip("|").split("|")]
+            if len(r) > 3 and re.fullmatch(r"\d+", r[1]):
+                out[r[1], r[2]] = r[3:]
+        return out
+
+    discipline, judicial = pay("tdj-anual"), pay("oaj-anual-1") | pay("oaj-anual-2")
+    shared = [
+        (k, a, b) for k in discipline.keys() & judicial.keys() for a, b in zip(discipline[k], judicial[k], strict=True)
+    ]
+    # El 32-00 está en dos renglones en Disciplina: se compara lo que ambos traen.
+    assert sum(bool(a and b) for _, a, b in shared) > 50
+    assert all(a == b for _, a, b in shared if a and b)

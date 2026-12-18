@@ -98,6 +98,11 @@ class Transcription:
     text: str
 
     @property
+    def blank(self) -> bool:
+        """An empty object of the .doc: there is nothing to read in it."""
+        return not self.text
+
+    @property
     def inline(self) -> bool:
         return "\n" not in self.text
 
@@ -116,8 +121,9 @@ def parse_transcription(name: str, source: str) -> Transcription:
     if not m:
         raise ValueError(f"{name}: no front matter")
     keys = re.search(r"^imagen:\s*(.+)$", m["front"], re.MULTILINE)
-    if not keys or not m["body"].strip():
-        raise ValueError(f"{name}: needs 'imagen:' and a text")
+    blank = re.search(r"^en_blanco:\s*sí\s*$", m["front"], re.MULTILINE)
+    if not keys or bool(m["body"].strip()) == bool(blank):
+        raise ValueError(f"{name}: needs 'imagen:' and a text (or 'en_blanco: sí' and none)")
     return Transcription(name, tuple(k.strip() for k in keys[1].split(",")), m["body"].strip())
 
 

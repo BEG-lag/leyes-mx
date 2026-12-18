@@ -11794,25 +11794,31 @@ La cuota que resulte de las tablas anteriores, se aplicará por cada metro cúbi
 
 El contribuyente podrá optar por adicionar a la cuota prevista en el artículo 223 de esta Ley, la cuota que se determine de acuerdo con la siguiente fórmula:
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:0b9c1a63faea05ae -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+t\* = [(1 - ti / tj) \* γ \* tj] + [(ti / tj) \* γ \* ti] + (ti \* δ)
+
+<!-- /imagen -->
 
 Donde:
 
-[imagen] : Cuota aplicable al trasvase de aguas nacionales.
+<!-- imagen:7c09bce1ac6e3200 -->t\*<!-- /imagen --> : Cuota aplicable al trasvase de aguas nacionales.
 
-[imagen] : Cuota prevista en el artículo 223 de esta Ley, aplicable según la zona de disponibilidad de exportación para trasvasar y el uso que corresponda.
+<!-- imagen:70f32ceb4bbcb0fe -->ti<!-- /imagen --> : Cuota prevista en el artículo 223 de esta Ley, aplicable según la zona de disponibilidad de exportación para trasvasar y el uso que corresponda.
 
-[imagen] : Cuota prevista en el artículo 223 de esta Ley, aplicable según la zona de disponibilidad de importación del agua trasvasada y el uso que corresponda.
+<!-- imagen:0890824eb93f60ea -->tj<!-- /imagen --> : Cuota prevista en el artículo 223 de esta Ley, aplicable según la zona de disponibilidad de importación del agua trasvasada y el uso que corresponda.
 
 ( : Porcentaje de los costos de agotamiento y degradación ambiental respecto al Producto Interno Bruto determinado con base en los costos totales por agotamiento y degradación ambiental sin considerar los costos por agotamiento de hidrocarburos, que hace público el Instituto Nacional de Estadística y Geografía vigente al treinta y uno de diciembre del ejercicio fiscal anterior.
 
 (: Tasa social de descuento vigente al treinta y uno de diciembre del ejercicio fiscal anterior, publicada en el Diario Oficial de la Federación por la Secretaría de Hacienda y Crédito Público.
 
-[imagen] : Factor de ajuste ambiental de la zona exportadora.
+<!-- imagen:bf7220696c1c1853 -->[(1 - ti / tj) \* γ \* tj]<!-- /imagen --> : Factor de ajuste ambiental de la zona exportadora.
 
-[imagen] : Factor de ajuste ambiental de la zona importadora.
+<!-- imagen:268332eaed28c6aa -->[(ti / tj) \* γ \* ti]<!-- /imagen --> : Factor de ajuste ambiental de la zona importadora.
 
-[imagen] : Factor de ajuste de costo de oportunidad social.
+<!-- imagen:821007b85f3592fe -->(ti \* δ)<!-- /imagen --> : Factor de ajuste de costo de oportunidad social.
 
 Como facilidad administrativa, la Secretaría de Hacienda y Crédito Público, publicará en el Diario Oficial de la Federación, a más tardar el último día del segundo mes del ejercicio fiscal que corresponda, las cuotas aplicables al trasvase durante dicho ejercicio.
 
