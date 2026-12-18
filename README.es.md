@@ -34,7 +34,7 @@ la Federación* (DOF) es un commit fechado el día de su publicación. Así,
 qué hizo una reforma y `git blame` te dice qué reforma redactó cada párrafo.
 
 <!-- leyes:stats:start -->
-**318 leyes** · **43,509 artículos** · **3,161 decretos de reforma** catalogados · **661 versiones** en git, de 27 leyes con historia desde 1993 · datos al DOF 27-11-2026
+**318 leyes** · **43,511 artículos** · **3,161 decretos de reforma** catalogados · **661 versiones** en git, de 27 leyes con historia desde 1993 · datos al DOF 27-11-2026
 <!-- leyes:stats:end -->
 
 - **Para abogados:** ve exactamente qué cambió una reforma, liga a un artículo en
@@ -449,10 +449,10 @@ flowchart LR
 | [Ley General de Acceso de las Mujeres a una Vida Libre de Violencias](leyes/lgamvlv.md) | LGAMVLV | 01-02-2007 | 15-01-2026 | 107 | [26](leyes/lgamvlv.reformas.md) | 1 |
 | [Ley General de Derechos Lingüísticos de los Pueblos Indígenas](leyes/lgdlpi.md) | LGDLPI | 13-03-2003 | 18-10-2023 | 25 | [11](leyes/lgdlpi.reformas.md) | 1 |
 | [Ley General de Desarrollo Social](leyes/lgds.md) | LGDS | 20-01-2004 | 15-01-2026 | 87 | [15](leyes/lgds.reformas.md) | 1 |
-| [Ley General de los Derechos de Niñas, Niños y Adolescentes](leyes/lgdnna.md) | LGDNNA | 04-12-2014 | 15-01-2026 | 181 | [23](leyes/lgdnna.reformas.md) | 1 |
+| [Ley General de los Derechos de Niñas, Niños y Adolescentes](leyes/lgdnna.md) | LGDNNA | 04-12-2014 | 15-01-2026 | 182 | [23](leyes/lgdnna.reformas.md) | 1 |
 | [Ley General de Población](leyes/lgp.md) | LGP | 07-01-1974 | 16-07-2025 | 165 | [20](leyes/lgp.reformas.md) | 1 |
 | [Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil](leyes/lgpsacdii.md) | LGPSACDII | 24-10-2011 | 01-04-2024 | 76 | [6](leyes/lgpsacdii.reformas.md) | 1 |
-| [Ley General de Víctimas](leyes/lgv.md) | LGV | 09-01-2013 | 01-04-2024 | 202 | [8](leyes/lgv.reformas.md) | 1 |
+| [Ley General de Víctimas](leyes/lgv.md) | LGV | 09-01-2013 | 01-04-2024 | 203 | [8](leyes/lgv.reformas.md) | 1 |
 | [Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas](leyes/lgmdfp.md) | LGMDFP | 17-11-2017 | 16-07-2025 | 191 | [6](leyes/lgmdfp.reformas.md) | 1 |
 | [Ley General para la Atención y Protección a Personas con la Condición del Espectro Autista](leyes/lgappcea.md) | LGAPPCEA | 30-04-2015 | 27-05-2016 | 18 | [0](leyes/lgappcea.reformas.md) | 1 |
 | [Ley General para la Igualdad Sustantiva entre Mujeres y Hombres](leyes/lgimh.md) | LGIMH | 02-08-2006 | 15-01-2026 | 52 | [18](leyes/lgimh.reformas.md) | 1 |
