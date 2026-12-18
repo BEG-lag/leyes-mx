@@ -387,6 +387,17 @@ def test_numbered_suffixes_are_different_articles():
     assert not validate_articles(parsed.articles).duplicates
 
 
+def test_latin_suffixes_up_to_nineteen():
+    # Ley de Aviación Civil, artículos 78 Bis a 78 Novodecies.
+    words = "Bis Ter Quáter Quinquies Sexies Septies Octies Nonies Decies Undecies Duodecies Terdecies Quaterdecies"
+    words += " Quinquiesdecies Sexiesdecies Septdecies Octodecies Novodecies"
+    parsed = law(*HEADER, "Artículo 1.- Uno.", *(f"Artículo 1 {w}. Texto." for w in words.split()))
+    assert parsed.article_count == 19
+    assert not validate_articles(parsed.articles).duplicates
+    keys = [suffix_key(a.suffix) for a in parsed.articles]
+    assert keys == sorted(keys)
+
+
 def test_section_with_ordinal_number_is_a_heading():
     md = law(*HEADER, "SECCIÓN 6a.", "De las denuncias", "Artículo 1.- Uno.").markdown_body
     assert "## SECCIÓN 6a · De las denuncias" in md

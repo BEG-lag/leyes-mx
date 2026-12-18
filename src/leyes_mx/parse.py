@@ -30,7 +30,9 @@ from .doc import IMAGE, Block
 
 _SUFFIX_WORD = (
     r"(?:bis|ter|qu[áa]ter|quintus|quinquies|sextus|sexies|s[eé]ptimus|septies|octavus|octies|"
-    r"nonus|nonies|novies|d[eé]cimus|decies|undecies|duodecies|terdecies|quaterdecies|quindecies)"
+    r"nonus|novenus|nonies|novies|d[eé]cimus|"
+    r"quinquiesdecies|quindecies|sexiesdecies|sexdecies|septiesdecies|septdecies|octodecies|novodecies|vicies|"
+    r"decies|undecies|duodecies|terdecies|quaterdecies)"
 )
 _SEP_AHEAD = r"(?=\s*(?:\.|[-–]|\s" + _SUFFIX_WORD + r"\b|$))"
 # Letter suffixes: "15-A", "8o.-A", "410 A", "228 a" (never "5o. A los", where the
@@ -467,6 +469,20 @@ _SUFFIX_RANK = {
     "novies": 9,
     "decimus": 10,
     "decies": 10,
+    "novenus": 9,
+    "undecies": 11,
+    "duodecies": 12,
+    "terdecies": 13,
+    "quaterdecies": 14,
+    "quindecies": 15,
+    "quinquiesdecies": 15,
+    "sexdecies": 16,
+    "sexiesdecies": 16,
+    "septdecies": 17,
+    "septiesdecies": 17,
+    "octodecies": 18,
+    "novodecies": 19,
+    "vicies": 20,
 }
 
 
