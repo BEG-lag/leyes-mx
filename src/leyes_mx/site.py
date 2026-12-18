@@ -111,7 +111,9 @@ def collect(ws: Workspace) -> dict:
             "decrees": sum(law["decrees"] for law in laws),
             "versions": sum(law["versions"] for law in laws),
             "laws_with_history": sum(1 for law in laws if law["versions"] > 1),
-            "earliest_version": min((law["history_since"] for law in laws if law["history_since"]), default=None),
+            # Only laws with history: a single commit is the current text, dated when it was
+            # published (or 1970-01-01, the first day git accepts).
+            "earliest_version": min((law["history_since"] for law in laws if law["versions"] > 1), default=None),
         },
     }
 
