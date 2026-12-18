@@ -662,8 +662,8 @@ fusionar igual sin reescribir nada.
   Ley del Impuesto sobre la Renta del 13-11-2026 que el archivo descargable
   todavía no incluye. La revisión completa de los lunes (comparación por hash)
   toma esos cambios cuando aparecen.
-- **Peculiaridades de las versiones antiguas.** 14 de las 375 versiones en git
-  tienen anomalías de numeración que vienen de los archivos archivados: 13
+- **Peculiaridades de las versiones antiguas.** 14 de las 375 versiones
+  recuperadas del archivo tienen anomalías de numeración que vienen de los archivos archivados: 13
   Códigos de Comercio antiguos capturan el artículo 291 como `29l`, y la copia
   de 2014 de la Ley Federal de Competencia Económica incluye artículos de otra
   ley del mismo decreto. Todos los textos vigentes pasan

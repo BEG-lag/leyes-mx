@@ -41,11 +41,11 @@
 
   <g class="mono" font-size="13">
     <rect x="64" y="328" width="98" height="30" rx="15" fill="none" stroke="#cfff45" stroke-opacity=".55"/>
-    <text x="113" y="348" text-anchor="middle" fill="#cfff45">36 leyes</text>
+    <text x="113" y="348" text-anchor="middle" fill="#cfff45">318 leyes</text>
     <rect x="172" y="328" width="168" height="30" rx="15" fill="none" stroke="#eceee6" stroke-opacity=".22"/>
-    <text x="256" y="348" text-anchor="middle" fill="#eceee6">13,370 artículos</text>
+    <text x="256" y="348" text-anchor="middle" fill="#eceee6">43,511 artículos</text>
     <rect x="350" y="328" width="214" height="30" rx="15" fill="none" stroke="#7fd8ff" stroke-opacity=".45"/>
-    <text x="457" y="348" text-anchor="middle" fill="#7fd8ff">375 versiones en git</text>
+    <text x="457" y="348" text-anchor="middle" fill="#7fd8ff">661 versiones en git</text>
   </g>
 
   <!-- Right: terminal -->
