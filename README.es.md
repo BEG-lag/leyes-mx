@@ -34,7 +34,7 @@ la Federación* (DOF) es un commit fechado el día de su publicación. Así,
 qué hizo una reforma y `git blame` te dice qué reforma redactó cada párrafo.
 
 <!-- leyes:stats:start -->
-**318 leyes** · **43,509 artículos** · **3,161 decretos de reforma** catalogados · **661 versiones** en git, de 27 leyes con historia desde 1970 · datos al DOF 27-11-2026
+**318 leyes** · **43,509 artículos** · **3,161 decretos de reforma** catalogados · **661 versiones** en git, de 27 leyes con historia desde 1993 · datos al DOF 27-11-2026
 <!-- leyes:stats:end -->
 
 - **Para abogados:** ve exactamente qué cambió una reforma, liga a un artículo en
@@ -594,7 +594,7 @@ vez años antes (la Ley Agraria capturada en 2006 no cambiaba desde 1993, así q
 su historia empieza ahí).
 
 <!-- history:start -->
-Resultado: **661 versiones** en git. 27 de 318 leyes tienen más de una versión; la más antigua es de 1970. Detalle por ley en [`data/historia/`](data/historia/).
+Resultado: **661 versiones** en git. 27 de 318 leyes tienen más de una versión; la más antigua es de 1993. Detalle por ley en [`data/historia/`](data/historia/).
 
 | Ley | Versiones | Desde |
 |---|---:|---|

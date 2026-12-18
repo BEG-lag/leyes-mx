@@ -34,7 +34,7 @@ changed, `git diff` shows exactly what a reform did, and `git blame` tells you
 which reform wrote each paragraph.
 
 <!-- leyes:stats:start -->
-**318 laws** · **43,509 articles** · **3,161 reform decrees** catalogued · **661 versions** in git across 27 laws with history back to 1970 · data as of DOF 27-11-2026
+**318 laws** · **43,509 articles** · **3,161 reform decrees** catalogued · **661 versions** in git across 27 laws with history back to 1993 · data as of DOF 27-11-2026
 <!-- leyes:stats:end -->
 
 - **For lawyers:** see exactly what a reform changed, link to a single article,
@@ -590,7 +590,7 @@ them hold texts last reformed years earlier (the Ley Agraria captured in 2006
 had not changed since 1993, so its history starts there).
 
 <!-- history:start -->
-Result: **661 versions** in git. 27 of 318 laws have more than one version; the oldest dates from 1970. Per-law detail in [`data/historia/`](data/historia/).
+Result: **661 versions** in git. 27 of 318 laws have more than one version; the oldest dates from 1993. Per-law detail in [`data/historia/`](data/historia/).
 
 | Law | Versions | Since |
 |---|---:|---|
