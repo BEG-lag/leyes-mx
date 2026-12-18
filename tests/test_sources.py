@@ -88,3 +88,21 @@ def test_decrees_between():
 
 def test_decode_html_falls_back_to_cp1252():
     assert decode_html("Reforma Eléctrica".encode("cp1252")) == "Reforma Eléctrica"
+
+
+def test_reform_page_with_a_stray_span_between_cells():
+    # LISF, LFGR, LANSI...: un <span> suelto entre celdas escondía las filas siguientes.
+    page = """<table><tr><td><p>02</td> <span bgcolor="#FFFFFF"> <td><p>DECRETO dos.</p>
+    <p>| <a href="l/L_ref02_12abr19.pdf">DOF 12-04-2019</a> |</p></td></tr>
+    <tr><td><p>01</td><td><p>DECRETO uno.</p><p>| <a href="l/L_ref01_09jun09.pdf">DOF 09-06-2009</a> |</p></td></tr></table>"""
+    history = parse_reform_page(page, "https://www.diputados.gob.mx/LeyesBiblio/ref/l.htm")
+    assert [(d.number, d.dof_date) for d in history.decrees] == [(1, date(2009, 6, 9)), (2, date(2019, 4, 12))]
+
+
+def test_reform_date_from_the_file_name_when_the_page_has_a_typo():
+    # LFPC 26 y LCF 36 en LeyesBiblio.
+    row = '<tr><td>{n}</td><td><p>DECRETO.</p><p>| <a href="l/L_ref{n}_{f}.pdf">{d}</a> |</p></td></tr>'
+    page = "<table>" + row.format(n=26, f="04jun14", d="DOF 04-06-214") + row.format(n=36, f="27abr16", d="27-04-2016")
+    page += row.format(n=2, f="21ene88_ima", d="Imagen") + "</table>"
+    history = parse_reform_page(page, "https://www.diputados.gob.mx/LeyesBiblio/ref/l.htm")
+    assert [d.dof_date for d in history.decrees] == [date(1988, 1, 21), date(2014, 6, 4), date(2016, 4, 27)]

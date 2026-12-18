@@ -1,0 +1,229 @@
+{
+  "slug": "reg_senado",
+  "title": "Reglamento del Senado de la República",
+  "abbreviation": "REG SENADO",
+  "published_dof": "2010-06-04",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado.htm",
+  "original": {
+    "dof_date": "2010-06-04",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_orig_04jun10.pdf"
+  },
+  "errata": [
+    {
+      "dof_date": "2011-02-09",
+      "url": null
+    }
+  ],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO aprobado por el Honorable Congreso de la Unión, por el que se modifica el artículo 219 del Reglamento del Senado de la República.",
+      "dof_date": "2010-12-20",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref01_20dic10.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref01_20dic10.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se adiciona un numeral 5 al artículo 300 y se modifica el numeral 3 del artículo 301, ambos del Reglamento del Senado de la República.",
+      "dof_date": "2011-12-20",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref02_20dic11.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref02_20dic11.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se crea el Reconocimiento “Elvia Carrillo Puerto” y se adiciona una fracción quinta al numeral 1 del artículo 56 y se adiciona un artículo 56 Bis al Reglamento del Senado de la República.",
+      "dof_date": "2013-03-05",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref03_05mar13.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref03_05mar13.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se adiciona una Sección Décima, al Capítulo Segundo del Título Octavo del Reglamento del Senado de la República, que estará conformada por el artículo 265 Bis.",
+      "dof_date": "2014-12-18",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref04_18dic14.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref04_18dic14.doc"
+    },
+    {
+      "number": 5,
+      "title": "DECRETO por el que se adiciona una fracción X al artículo 10 del Reglamento del Senado de la República.",
+      "dof_date": "2014-12-18",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref05_18dic14.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref05_18dic14.doc"
+    },
+    {
+      "number": 6,
+      "title": "DECRETO que adiciona un numeral 4 al artículo 238 del Reglamento del Senado de la República.",
+      "dof_date": "2014-12-18",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref06_18dic14.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref06_18dic14.doc"
+    },
+    {
+      "number": 7,
+      "title": "DECRETO por el que se reforma el numeral 2 y se adiciona un segundo párrafo con las fracciones I, II, III y IV al numeral 1, del artículo 276; y se adiciona un numeral 4 al artículo 277 del Reglamento del Senado de la República.",
+      "dof_date": "2014-12-22",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref07_22dic14.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref07_22dic14.doc"
+    },
+    {
+      "number": 8,
+      "title": "DECRETO por el que se reforman y derogan diversas disposiciones del Reglamento del Senado de la República.",
+      "dof_date": "2017-03-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref08_14mar17.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref08_14mar17.doc"
+    },
+    {
+      "number": 9,
+      "title": "DECRETO por el que se reforma el artículo 282 del Reglamento del Senado de la República.",
+      "dof_date": "2017-03-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref09_14mar17.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref09_14mar17.doc"
+    },
+    {
+      "number": 10,
+      "title": "DECRETO aprobado por la Cámara de Senadores del Congreso de la Unión, por el que se reforman y derogan disposiciones del Reglamento del Senado de la República.",
+      "dof_date": "2017-10-09",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref10_09oct17.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref10_09oct17.doc"
+    },
+    {
+      "number": 11,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento del Senado de la República.",
+      "dof_date": "2017-12-19",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref11_19dic17.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref11_19dic17.doc"
+    },
+    {
+      "number": 12,
+      "title": "DECRETO por el que se reforman los artículos 169, 182 y 190 del Reglamento del Senado en materia de denominación y naturaleza de las normas que emanan del Poder Legislativo.",
+      "dof_date": "2017-12-19",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref12_19dic17.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref12_19dic17.doc"
+    },
+    {
+      "number": 13,
+      "title": "DECRETO por el que se reforma el artículo 73 del Reglamento del Senado de la República.",
+      "dof_date": "2018-04-06",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref13_06abr18.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref13_06abr18.doc"
+    },
+    {
+      "number": 14,
+      "title": "DECRETO por el que se reforma n los artículos 212, 214 y 217 del Reglamento del Senado de la República.",
+      "dof_date": "2018-04-13",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref14_13abr18.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref14_13abr18.doc"
+    },
+    {
+      "number": 15,
+      "title": "DECRETO por el que se reforman los artículos 230, 265 y la denominación de la Sección Novena del Capítulo Segundo del Título Octavo, del Reglamento del Senado de la República.",
+      "dof_date": "2018-05-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref15_23may18.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref15_23may18.doc"
+    },
+    {
+      "number": 16,
+      "title": "DECRETO por el que se adicionan los numerales 4, 5, 6 y 7 al artículo 151 del Reglamento del Senado de la República.",
+      "dof_date": "2018-05-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref16_23may18.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref16_23may18.doc"
+    },
+    {
+      "number": 17,
+      "title": "DECRETO por el que se reforma el artículo 139 del Reglamento del Senado de la República.",
+      "dof_date": "2018-05-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref17_23may18.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref17_23may18.doc"
+    },
+    {
+      "number": 18,
+      "title": "DECRETO por el que se reforma el artículo 128 del Reglamento del Senado de la República.",
+      "dof_date": "2018-05-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref18_23may18.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref18_23may18.doc"
+    },
+    {
+      "number": 19,
+      "title": "DECRETO por el que se reforma el artículo 309 del Reglamento del Senado de la República.",
+      "dof_date": "2018-05-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref19_23may18.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref19_23may18.doc"
+    },
+    {
+      "number": 20,
+      "title": "DECRETO por el que se reforma el artículo 123 del Reglamento del Senado de la República.",
+      "dof_date": "2019-03-29",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref20_29mar19.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref20_29mar19.doc"
+    },
+    {
+      "number": 21,
+      "title": "DECRETO por el que se crea el Reconocimiento \"Dr. Jesús Kumate Rodríguez\" y se adiciona una fracción sexta al numeral 1 del artículo 56 y un artículo 56 Ter, ambos del Reglamento del Senado de la República.",
+      "dof_date": "2020-03-20",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref21_20mar20.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref21_20mar20.doc"
+    },
+    {
+      "number": 22,
+      "title": "DECRETO por el que se crea el Premio al Mérito Literario Rosario Castellanos y se adiciona una fracción VII al numeral 1 del artículo 56 y un artículo 56 Quater al Reglamento del Senado de la República.",
+      "dof_date": "2021-03-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref22_30mar21.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref22_30mar21.doc"
+    },
+    {
+      "number": 23,
+      "title": "DECRETO por el que se reforman los artículos 169 y 190 del Reglamento del Senado de la República.",
+      "dof_date": "2022-04-08",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref23_08abr22.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref23_08abr22.doc"
+    },
+    {
+      "number": 24,
+      "title": "DECRETO por el que se reforman los artículos 19, numerales 1 y 2; 21; 22; y 23 del Reglamento del Senado de la República.",
+      "dof_date": "2022-10-25",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref24_25oct22.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref24_25oct22.doc"
+    },
+    {
+      "number": 25,
+      "title": "DECRETO por el que se adiciona un numeral 5 al artículo 277 del Reglamento del Senado de la República.",
+      "dof_date": "2022-10-25",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref25_25oct22.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref25_25oct22.doc"
+    },
+    {
+      "number": 26,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento del Senado de la República.",
+      "dof_date": "2022-11-11",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref26_11nov22.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref26_11nov22.doc"
+    },
+    {
+      "number": 27,
+      "title": "DECRETO por el que se reforma el artículo 10 del Reglamento del Senado de la República.",
+      "dof_date": "2023-09-22",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref27_22sep23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref27_22sep23.doc"
+    },
+    {
+      "number": 28,
+      "title": "DECRETO por el que se adiciona una fracción VIII al numeral 1 del artículo 56 y un artículo 56 Quinquies al Reglamento del Senado de la República.",
+      "dof_date": "2023-09-22",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref28_22sep23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref28_22sep23.doc"
+    },
+    {
+      "number": 29,
+      "title": "DECRETO por el que se reforman los artículos 2, numeral 1; 147, numeral 2; 150, numerales 2 y 3; 183, numeral 2; y 190, numeral 1, fracción X, del Reglamento del Senado de la República.",
+      "dof_date": "2023-12-05",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref29_05dic23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref29_05dic23.doc"
+    },
+    {
+      "number": 30,
+      "title": "DECRETO por el que se reforman y adicionan diversos artículos del Reglamento del Senado de la República, en materia de reunión de comisiones y votos particulares.",
+      "dof_date": "2024-12-06",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref30_06dic24.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref30_06dic24.doc"
+    }
+  ]
+}

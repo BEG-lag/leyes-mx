@@ -1,0 +1,42 @@
+{
+  "slug": "lfrpe",
+  "title": "Ley Federal de Responsabilidad Patrimonial del Estado",
+  "abbreviation": "LFRPE",
+  "published_dof": "2004-12-31",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfrpe.htm",
+  "original": {
+    "dof_date": "2004-12-31",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfrpe/LFRPE_orig_31dic04.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforma y adiciona el artículo 2 de la Ley Federal de Responsabilidad Patrimonial del Estado.",
+      "dof_date": "2009-04-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfrpe/LFRPE_ref01_30abr09.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfrpe/LFRPE_ref01_30abr09.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman diversas disposiciones de la Ley Federal de Responsabilidad Patrimonial del Estado y de la Ley Federal de Procedimiento Contencioso Administrativo.",
+      "dof_date": "2009-06-12",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfrpe/LFRPE_ref02_12jun09.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfrpe/LFRPE_ref02_12jun09.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se expide la Ley de la Fiscalía General de la República, se abroga la Ley Orgánica de la Fiscalía General de la República y se reforman, adicionan y derogan diversas disposiciones de distintos ordenamientos legales.",
+      "dof_date": "2021-05-20",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfrpe/LFRPE_ref03_20may21.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfrpe/LFRPE_ref03_20may21.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforma el primer párrafo del artículo 1 de la Ley Federal de Responsabilidad Patrimonial del Estado.",
+      "dof_date": "2023-12-29",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfrpe/LFRPE_ref04_29dic23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfrpe/LFRPE_ref04_29dic23.doc"
+    }
+  ]
+}

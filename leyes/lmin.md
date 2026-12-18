@@ -839,9 +839,7 @@ IV. Derogada.
 
 *Reforma DOF 08-05-2023: Derogó del artículo el entonces párrafo segundo*
 
-## CAPITULO · CUARTO
-
-De las Obligaciones que Imponen las Concesiones y Asignaciones Mineras y el Beneficio de Minerales
+## CAPITULO CUARTO · De las Obligaciones que Imponen las Concesiones y Asignaciones Mineras y el Beneficio de Minerales
 
 ### Artículo 27.
 
@@ -1615,9 +1613,7 @@ Concluida la vigencia del título de concesión otorgado, o bien, en los supuest
 
 *Artículo adicionado DOF 08-05-2023*
 
-## CAPÍTULO · DÉCIMO
-
-De los Delitos
+## CAPÍTULO DÉCIMO · De los Delitos
 
 *Capítulo adicionado DOF 08-05-2023*
 

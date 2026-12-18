@@ -1505,9 +1505,7 @@ Las cantidades que correspondan a los trabajadores por concepto de utilidades qu
 
 El derecho de los trabajadores a participar en las utilidades no implica la facultad de intervenir en la dirección o administración de las empresas.
 
-## TITULO · CUARTO
-
-Derechos y Obligaciones de los Trabajadores y de los Patrones
+## TITULO CUARTO · Derechos y Obligaciones de los Trabajadores y de los Patrones
 
 ### CAPITULO I · Obligaciones de los patrones
 
@@ -9828,9 +9826,7 @@ Una vez concluida la revisión a la que se refiere el artículo 514 de la presen
 
 *Artículo reformado DOF 30-11-2012, 04-12-2023*
 
-## TITULO · DECIMO
-
-Prescripción
+## TITULO DECIMO · Prescripción
 
 ##### Artículo 516.
 
@@ -9904,9 +9900,7 @@ III. Por la presentación de la solicitud de conciliación a que se refiere el a
 
 Para los efectos de la prescripción, los meses se regularán por el número de días que les corresponda. El primer día se contará completo, aún cuando no lo sea, pero el último debe ser completo y cuando sea feriado, no se tendrá por completa la prescripción sino cumplido el primero útil siguiente.
 
-TITULO ONCE
-
-Autoridades del Trabajo y Servicios Sociales
+## TITULO ONCE · Autoridades del Trabajo y Servicios Sociales
 
 ### CAPITULO I · Disposiciones generales
 
@@ -11466,9 +11460,7 @@ Se deroga.
 
 *Artículo reformado DOF 30-11-2012. Derogado DOF 01-05-2019*
 
-## TITULO · DOCE
-
-Personal Jurídico de las Juntas de Conciliación y Arbitraje
+## TITULO DOCE · Personal Jurídico de las Juntas de Conciliación y Arbitraje
 
 ##### Artículo 625.
 
@@ -11648,9 +11640,7 @@ Se deroga.
 
 *Artículo derogado DOF 01-05-2019*
 
-TITULO TRECE
-
-Representantes de los Trabajadores y de los Patrones
+## TITULO TRECE · Representantes de los Trabajadores y de los Patrones
 
 ### CAPITULO I · De los procedimientos de designación de representantes de los trabajadores y de los patrones
 
@@ -11976,7 +11966,7 @@ II. El lugar y la fecha de presentación de los padrones y credenciales; y
 
 III. El lugar, fecha y hora en que deban celebrarse las convenciones.
 
-TÍTULO TRECE BIS
+## TÍTULO TRECE BIS
 
 *Título adicionado DOF 01-05-2019*
 
@@ -12286,9 +12276,7 @@ Una vez hecha la publicación a que se refiere el artículo que antecede, el Tit
 
 *Artículo adicionado DOF 01-05-2019*
 
-## TITULO · CATORCE
-
-Derecho Procesal del Trabajo
+## TITULO CATORCE · Derecho Procesal del Trabajo
 
 ### CAPITULO I · Principios Procesales
 
@@ -13984,9 +13972,7 @@ Las declaraciones o manifestaciones de que se trate prueban contra quienes las h
 
 *Artículo reformado DOF 04-01-1980*
 
-#### Sección · Cuarta
-
-De la Testimonial
+#### Sección Cuarta · De la Testimonial
 
 *Sección adicionada DOF 04-01-1980*
 
@@ -15930,9 +15916,7 @@ IV. Si el escrito se presenta ante las otras autoridades a que se refiere la fra
 
 *Artículo adicionado DOF 04-01-1980*
 
-TITULO QUINCE
-
-Procedimientos de Ejecución
+## TITULO QUINCE · Procedimientos de Ejecución
 
 *Título reubicado y denominación reformada DOF 04-01-1980*
 
@@ -16280,7 +16264,7 @@ En los embargos se observarán las normas siguientes:
 
 A. Si los bienes embargados son muebles:
 
-l. Se efectuará su avalúo por la persona que designe el juez; en los casos en que éste se percate de que el avalúo de los bienes es notoriamente inferior o superior a su valor, podrá ordenar la práctica de otro, razonando los motivos por los cuales considera que el avalúo no corresponde al valor real del bien;
+I. Se efectuará su avalúo por la persona que designe el juez; en los casos en que éste se percate de que el avalúo de los bienes es notoriamente inferior o superior a su valor, podrá ordenar la práctica de otro, razonando los motivos por los cuales considera que el avalúo no corresponde al valor real del bien;
 
 *Fracción reformada DOF 30-11-2012, 01-05-2019*
 
@@ -16292,7 +16276,7 @@ III. El remate se anunciará en el boletín laboral o en los estrados del Tribun
 
 B. Si los bienes embargados son inmuebles:
 
-l. Se tomará como avalúo el de un perito valuador legalmente autorizado, que será designado por el juez y en su caso, se procederá conforme a lo dispuesto por la fracción I del apartado A de este artículo;
+I. Se tomará como avalúo el de un perito valuador legalmente autorizado, que será designado por el juez y en su caso, se procederá conforme a lo dispuesto por la fracción I del apartado A de este artículo;
 
 *Fracción reformada DOF 30-11-2012, 01-05-2019*
 
@@ -16314,7 +16298,7 @@ Se citará personalmente con una anticipación de diez días a los acreedores qu
 
 Si los bienes embargados son una empresa o establecimiento se observará el procedimiento siguiente:
 
-l. Se efectuará un avalúo por perito que se solicitará por el tribunal al Banco del Ahorro Nacional y Servicios Financieros (BANSEFI) u homólogo, o alguna otra institución oficial;
+I. Se efectuará un avalúo por perito que se solicitará por el tribunal al Banco del Ahorro Nacional y Servicios Financieros (BANSEFI) u homólogo, o alguna otra institución oficial;
 
 *Fracción reformada DOF 30-11-2012, 01-05-2019*
 
@@ -16342,7 +16326,7 @@ Postura legal es la que cubre las dos terceras partes del avalúo. La persona qu
 
 El remate se efectuará de conformidad con las normas siguientes:
 
-l. El día y hora señalados se llevará a cabo en el local del Tribunal correspondiente;
+I. El día y hora señalados se llevará a cabo en el local del Tribunal correspondiente;
 
 *Fracción reformada DOF 01-05-2019*
 
@@ -16596,9 +16580,7 @@ El patrón podrá depositar ante el Tribunal la indemnización a la que se refie
 
 *Artículo adicionado DOF 01-05-2019*
 
-## TITULO · DIECISEIS
-
-Responsabilidades y Sanciones
+## TITULO DIECISEIS · Responsabilidades y Sanciones
 
 *Título reubicado DOF 04-01-1980*
 

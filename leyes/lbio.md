@@ -405,9 +405,7 @@ III. Promover el reconocimiento a los esfuerzos más destacados de la sociedad p
 
 IV. Concertar acciones e inversiones con los sectores social y privado con la finalidad de propiciar el desarrollo sustentable de Biocombustibles.
 
-## TÍTULO · CUARTO
-
-De las Actividades Reguladas para Biocombustibles
+## TÍTULO CUARTO · De las Actividades Reguladas para Biocombustibles
 
 ### Capítulo I · De los Permisos y Autorizaciones
 
@@ -691,7 +689,7 @@ Las solicitudes de autorización o permisos que se hayan recibido previo a la en
 
 **Décimo Tercero.-** Los pagos de derechos que en materia de bioenergéticos o Biocombustibles se establecen en favor de la Comisión Reguladora de Energía en la Ley Federal de Derechos, se entienden en favor de la SENER.
 
-ARTÍCULO SÉPTIMO A ARTÍCULO DÉCIMO.- ………
+**ARTÍCULO SÉPTIMO A ARTÍCULO DÉCIMO.- ………**
 
 **Transitorios**
 

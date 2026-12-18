@@ -1,9 +1,11 @@
-# Curated set of federal laws tracked by leyes-mx.
+# Federal laws tracked by leyes-mx: every law in the LeyesBiblio index.
 #
 # key:   the reform page of the law on LeyesBiblio (ref/<key>.htm). It is the
 #        stable identifier used to find the law in index.htm.
 # slug:  file name under leyes/ (leyes/<slug>.md).
 # group: section of the README table.
+# A law that leaves the index (abrogated, or a budget of a past year) stays here and
+# keeps its last text; `leyes update` reports it, and also the new laws of the index.
 # Optional:
 #   ref_url:        reform history page when it is not ref/<key>.htm.
 #   former_names:   earlier names, used to find legacy files in the archive.
@@ -18,6 +20,14 @@ groups:
   intangibles: "Propiedad intelectual y datos personales"
   general: "Trabajo, civil, amparo y procedimiento"
   publico: "Administración pública, fiscal y penal"
+  financiero: "Sistema financiero, seguros y prevención de lavado"
+  social: "Seguridad social, vivienda y salud"
+  campo: "Campo, agua y alimentación"
+  derechos: "Derechos humanos y grupos de atención"
+  educacion: "Educación, ciencia y cultura"
+  infraestructura: "Transporte, telecomunicaciones y territorio"
+  seguridad: "Seguridad, justicia penal y fuerzas armadas"
+  politico: "Congreso, elecciones y relaciones exteriores"
 
 laws:
   - {key: cpeum, slug: cpeum, group: constitucion, ref_url: "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_crono.htm"}
@@ -45,15 +55,18 @@ laws:
   - {key: lie, slug: lie, group: empresa}
   - {key: lfce, slug: lfce, group: empresa}
   - {key: lfpc, slug: lfpc, group: empresa}
+  - {key: lcm, slug: lcm, group: empresa}
 
   - {key: lfda, slug: lfda, group: intangibles}
   - {key: lfppi, slug: lfppi, group: intangibles}
   - {key: lfpdppp, slug: lfpdppp, group: intangibles}
+  - {key: lgpdppso, slug: lgpdppso, group: intangibles}
 
   - {key: lft, slug: lft, group: general}
   - {key: ccf, slug: ccf, group: general}
   - {key: lamp, slug: lamp, group: general}
   - {key: cnpcf, slug: cnpcf, group: general}
+  - {key: cfpc, slug: cfpc, group: general}
 
   - {key: loapf, slug: loapf, group: publico}
   - {key: lfpa, slug: lfpa, group: publico}
@@ -62,3 +75,312 @@ laws:
   - {key: lisr, slug: lisr, group: publico}
   - {key: cpf, slug: cpf, group: publico}
   - {key: cnpp, slug: cnpp, group: publico}
+  - {key: liva, slug: liva, group: publico}
+  - {key: lieps, slug: lieps, group: publico}
+  - {key: ladua, slug: ladua, group: publico}
+  - {key: lfpca, slug: lfpca, group: publico}
+  - {key: laassp, slug: laassp, group: publico}
+  - {key: lopsrm, slug: lopsrm, group: publico}
+  - {key: lgtaip, slug: lgtaip, group: publico}
+  - {key: lopjf, slug: lopjf, group: publico}
+
+  - {key: lic, slug: lic, group: financiero}
+  - {key: lmv, slug: lmv, group: financiero}
+  - {key: lritf, slug: lritf, group: financiero}
+  - {key: lcs, slug: lcs, group: financiero}
+  - {key: lfpiorpi, slug: lfpiorpi, group: financiero}
+
+  - {key: lss, slug: lss, group: social}
+  - {key: lissste, slug: lissste, group: social}
+  - {key: lifnvt, slug: lifnvt, group: social}
+  - {key: lgs, slug: lgs, group: social}
+
+  # campo
+  - {key: lbogm, slug: lbogm, group: campo}
+  - {key: lcpro, slug: lcpro, group: campo}
+  - {key: lcmopfih, slug: lcmopfih, group: campo}
+  - {key: ldrs, slug: ldrs, group: campo}
+  - {key: ldsc, slug: ldsc, group: campo}
+  - {key: ldsca, slug: ldsca, group: campo}
+  - {key: lec, slug: lec, group: campo}
+  - {key: lfiv, slug: lfiv, group: campo}
+  - {key: lfaar, slug: lfaar, group: campo}
+  - {key: log, slug: log, group: campo}
+  - {key: lpo, slug: lpo, group: campo}
+  - {key: lfpccs, slug: lfpccs, group: campo}
+  - {key: lfsa, slug: lfsa, group: campo}
+  - {key: lfsv, slug: lfsv, group: campo}
+  - {key: lfvv, slug: lfvv, group: campo}
+  - {key: lffpmn, slug: lffpmn, group: campo}
+  - {key: lgaas, slug: lgaas, group: campo}
+  - {key: lgpas, slug: lgpas, group: campo}
+  - {key: lota, slug: lota, group: campo}
+  - {key: lfgfaga, slug: lfgfaga, group: campo}
+  - {key: lcaaa, slug: lcaaa, group: campo}
+
+  # recursos
+  - {key: lrcdn, slug: lrcdn, group: recursos}
+  - {key: lvzmm, slug: lvzmm, group: recursos}
+  - {key: lfra, slug: lfra, group: recursos}
+  - {key: lfm, slug: lfm, group: recursos}
+  - {key: lgcc, slug: lgcc, group: recursos}
+  - {key: lgdfs, slug: lgdfs, group: recursos}
+  - {key: lgec, slug: lgec, group: recursos}
+  - {key: lgvs, slug: lgvs, group: recursos}
+  - {key: lgpgir, slug: lgpgir, group: recursos}
+  - {key: lrmnyut, slug: lrmnyut, group: recursos}
+  - {key: lrart27_mn, slug: lrart27_mn, group: recursos}
+
+  # energia
+  - {key: lfmped, slug: lfmped, group: energia}
+  - {key: lfpsdmh, slug: lfpsdmh, group: energia}
+
+  # empresa
+  - {key: lcec, slug: lcec, group: empresa}
+  - {key: lce, slug: lce, group: empresa}
+  - {key: ledpde, slug: ledpde, group: empresa}
+  - {key: lfea, slug: lfea, group: empresa}
+  - {key: lical, slug: lical, group: empresa}
+  - {key: less, slug: less, group: empresa}
+  - {key: lpcinecdi, slug: lpcinecdi, group: empresa}
+  - {key: lsrlip, slug: lsrlip, group: empresa}
+  - {key: lsss, slug: lsss, group: empresa}
+  - {key: lrpv, slug: lrpv, group: empresa}
+  - {key: lfcp, slug: lfcp, group: empresa}
+  - {key: lfjs, slug: lfjs, group: empresa}
+  - {key: lfzee, slug: lfzee, group: empresa}
+  - {key: lffmaa, slug: lffmaa, group: empresa}
+  - {key: lgsc, slug: lgsc, group: empresa}
+  - {key: lgt, slug: lgt, group: empresa}
+  - {key: lcnp, slug: lcnp, group: empresa}
+  - {key: ldcmpme, slug: ldcmpme, group: empresa}
+  - {key: liispcen, slug: liispcen, group: empresa}
+  - {key: ltpcpimcp, slug: ltpcpimcp, group: empresa}
+
+  # intangibles
+  - {key: lfll, slug: lfll, group: intangibles}
+  - {key: lfppcpcia, slug: lfppcpcia, group: intangibles}
+  - {key: lga, slug: lga, group: intangibles}
+  - {key: lgb, slug: lgb, group: intangibles}
+
+  # general
+  - {key: laat, slug: laat, group: general}
+  - {key: lcjpjf, slug: lcjpjf, group: general}
+  - {key: lfdefp, slug: lfdefp, group: general}
+  - {key: lfdc, slug: lfdc, group: general}
+  - {key: lftse, slug: lftse, group: general}
+  - {key: lgmasc, slug: lgmasc, group: general}
+  - {key: lrfxiiib_art123, slug: lrfxiiib_art123, group: general}
+  - {key: lrfiyii_art105, slug: lrfiyii_art105, group: general}
+  - {key: lrart5_prof, slug: lrart5_prof, group: general}
+
+  # publico
+  - {key: egdf, slug: egdf, group: publico}
+  - {key: lisipl, slug: lisipl, group: publico}
+  - {key: lapp, slug: lapp, group: publico}
+  - {key: lcf, slug: lcf, group: publico}
+  - {key: ldfefm, slug: ldfefm, group: publico}
+  - {key: lexp, slug: lexp, group: publico}
+  - {key: lfrcf, slug: lfrcf, group: publico}
+  - {key: lfcc, slug: lfcc, group: publico}
+  - {key: lif_2027, slug: lif_2027, group: publico}
+  - {key: lhheum, slug: lhheum, group: publico}
+  - {key: ligie_2022, slug: ligie_2022, group: publico}
+  - {key: lplan, slug: lplan, group: publico}
+  - {key: ltf, slug: ltf, group: publico}
+  - {key: ldofgg, slug: ldofgg, group: publico}
+  - {key: lsat, slug: lsat, group: publico}
+  - {key: lspcapf, slug: lspcapf, group: publico}
+  - {key: lsnieg, slug: lsnieg, group: publico}
+  - {key: lfar, slug: lfar, group: publico}
+  - {key: lfd, slug: lfd, group: publico}
+  - {key: lgdp, slug: lgdp, group: publico}
+  - {key: lfep, slug: lfep, group: publico}
+  - {key: lfprh, slug: lfprh, group: publico}
+  - {key: lfremsp, slug: lfremsp, group: publico}
+  - {key: lfrpe, slug: lfrpe, group: publico}
+  - {key: lfrsp, slug: lfrsp, group: publico}
+  - {key: lfisan, slug: lfisan, group: publico}
+  - {key: lfaebsp, slug: lfaebsp, group: publico}
+  - {key: lgbn, slug: lgbn, group: publico}
+  - {key: lgcs, slug: lgcs, group: publico}
+  - {key: lgcg, slug: lgcg, group: publico}
+  - {key: lgsna, slug: lgsna, group: publico}
+  - {key: lgfacr, slug: lgfacr, group: publico}
+  - {key: lnetb, slug: lnetb, group: publico}
+  - {key: lopdc, slug: lopdc, group: publico}
+  - {key: lopgjdf, slug: lopgjdf, group: publico}
+  - {key: lotfja, slug: lotfja, group: publico}
+  - {key: ldvuma, slug: ldvuma, group: publico}
+  - {key: lfiiedb, slug: lfiiedb, group: publico}
+  - {key: pef_2027, slug: pef_2027, group: publico}
+
+  # financiero
+  - {key: lacp, slug: lacp, group: financiero}
+  - {key: lfi, slug: lfi, group: financiero}
+  - {key: lisf, slug: lisf, group: financiero}
+  - {key: lcmm, slug: lcmm, group: financiero}
+  - {key: lcnbv, slug: lcnbv, group: financiero}
+  - {key: lsar, slug: lsar, group: financiero}
+  - {key: lpab, slug: lpab, group: financiero}
+  - {key: lpdusf, slug: lpdusf, group: financiero}
+  - {key: lsp, slug: lsp, group: financiero}
+  - {key: ltfccg, slug: ltfccg, group: financiero}
+  - {key: luc, slug: luc, group: financiero}
+  - {key: lbm, slug: lbm, group: financiero}
+  - {key: lgoaac, slug: lgoaac, group: financiero}
+  - {key: lmeum, slug: lmeum, group: financiero}
+  - {key: lonf, slug: lonf, group: financiero}
+  - {key: loshf, slug: loshf, group: financiero}
+  - {key: lobb, slug: lobb, group: financiero}
+  - {key: lobnce, slug: lobnce, group: financiero}
+  - {key: lobnosp, slug: lobnosp, group: financiero}
+  - {key: lobnefaa, slug: lobnefaa, group: financiero}
+  - {key: ltosf, slug: ltosf, group: financiero}
+  - {key: lrascap, slug: lrascap, group: financiero}
+  - {key: lraf, slug: lraf, group: financiero}
+  - {key: lrsic, slug: lrsic, group: financiero}
+  - {key: lmccbdc, slug: lmccbdc, group: financiero}
+  - {key: lccaif, slug: lccaif, group: financiero}
+  - {key: lccbid, slug: lccbid, group: financiero}
+
+  # social
+  - {key: lasoc, slug: lasoc, group: social}
+  - {key: lins, slug: lins, group: social}
+  - {key: lviv, slug: lviv, group: social}
+  - {key: lissfam, slug: lissfam, group: social}
+  - {key: lifnct, slug: lifnct, group: social}
+  - {key: lfcpq, slug: lfcpq, group: social}
+  - {key: lfcsq, slug: lfcsq, group: social}
+  - {key: lgct, slug: lgct, group: social}
+  - {key: lgdocia, slug: lgdocia, group: social}
+  - {key: lupdecr, slug: lupdecr, group: social}
+
+  # derechos
+  - {key: lamn, slug: lamn, group: derechos}
+  - {key: lamni, slug: lamni, group: derechos}
+  - {key: larcp, slug: larcp, group: derechos}
+  - {key: lcndh, slug: lcndh, group: derechos}
+  - {key: ldpam, slug: ldpam, group: derechos}
+  - {key: lmigra, slug: lmigra, group: derechos}
+  - {key: lnac, slug: lnac, group: derechos}
+  - {key: limj, slug: limj, group: derechos}
+  - {key: linpi, slug: linpi, group: derechos}
+  - {key: lfdeapd, slug: lfdeapd, group: derechos}
+  - {key: lffaosc, slug: lffaosc, group: derechos}
+  - {key: lfppipp, slug: lfppipp, group: derechos}
+  - {key: lfped, slug: lfped, group: derechos}
+  - {key: lgamvlv, slug: lgamvlv, group: derechos}
+  - {key: lgdlpi, slug: lgdlpi, group: derechos}
+  - {key: lgds, slug: lgds, group: derechos}
+  - {key: lgdnna, slug: lgdnna, group: derechos}
+  - {key: lgp, slug: lgp, group: derechos}
+  - {key: lgpsacdii, slug: lgpsacdii, group: derechos}
+  - {key: lgv, slug: lgv, group: derechos}
+  - {key: lgmdfp, slug: lgmdfp, group: derechos}
+  - {key: lgappcea, slug: lgappcea, group: derechos}
+  - {key: lgimh, slug: lgimh, group: derechos}
+  - {key: lgipd, slug: lgipd, group: derechos}
+  - {key: lgpist, slug: lgpist, group: derechos}
+  - {key: ldcpdch, slug: ldcpdch, group: derechos}
+  - {key: lppddhp, slug: lppddhp, group: derechos}
+  - {key: lrpcap, slug: lrpcap, group: derechos}
+
+  # educacion
+  - {key: lemefam, slug: lemefam, group: educacion}
+  - {key: len, slug: len, group: educacion}
+  - {key: lperc, slug: lperc, group: educacion}
+  - {key: lfca, slug: lfca, group: educacion}
+  - {key: lfmzaah, slug: lfmzaah, group: educacion}
+  - {key: lgcfd, slug: lgcfd, group: educacion}
+  - {key: lgcdc, slug: lgcdc, group: educacion}
+  - {key: lge, slug: lge, group: educacion}
+  - {key: lges, slug: lges, group: educacion}
+  - {key: lgscmm, slug: lgscmm, group: educacion}
+  - {key: lgmhcti, slug: lgmhcti, group: educacion}
+  - {key: louaaan, slug: louaaan, group: educacion}
+  - {key: louam, slug: louam, group: educacion}
+  - {key: lounam, slug: lounam, group: educacion}
+  - {key: loinah, slug: loinah, group: educacion}
+  - {key: loipn, slug: loipn, group: educacion}
+  - {key: loscm, slug: loscm, group: educacion}
+  - {key: linbal, slug: linbal, group: educacion}
+  - {key: laem, slug: laem, group: educacion}
+  - {key: luach, slug: luach, group: educacion}
+  - {key: luefa, slug: luefa, group: educacion}
+  - {key: lrart3_mmce, slug: lrart3_mmce, group: educacion}
+  - {key: lebhn, slug: lebhn, group: educacion}
+
+  # infraestructura
+  - {key: laero, slug: laero, group: infraestructura}
+  - {key: lac, slug: lac, group: infraestructura}
+  - {key: lcpaf, slug: lcpaf, group: infraestructura}
+  - {key: lncm, slug: lncm, group: infraestructura}
+  - {key: lpeam, slug: lpeam, group: infraestructura}
+  - {key: lpue, slug: lpue, group: infraestructura}
+  - {key: lvgc, slug: lvgc, group: infraestructura}
+  - {key: lspm, slug: lspm, group: infraestructura}
+  - {key: lsprem, slug: lsprem, group: infraestructura}
+  - {key: lmtr, slug: lmtr, group: infraestructura}
+  - {key: lgahotdu, slug: lgahotdu, group: infraestructura}
+  - {key: lgmsv, slug: lgmsv, group: infraestructura}
+  - {key: lrart6_mdr, slug: lrart6_mdr, group: infraestructura}
+  - {key: lrsf, slug: lrsf, group: infraestructura}
+
+  # seguridad
+  - {key: cjm, slug: cjm, group: seguridad}
+  - {key: cmpp, slug: cmpp, group: seguridad}
+  - {key: laam, slug: laam, group: seguridad}
+  - {key: larefam, slug: larefam, group: seguridad}
+  - {key: ldefam, slug: ldefam, group: seguridad}
+  - {key: ldparm, slug: ldparm, group: seguridad}
+  - {key: lfgr, slug: lfgr, group: seguridad}
+  - {key: lgn, slug: lgn, group: seguridad}
+  - {key: lpf, slug: lpf, group: seguridad}
+  - {key: lram, slug: lram, group: seguridad}
+  - {key: lsint, slug: lsint, group: seguridad}
+  - {key: lsn, slug: lsn, group: seguridad}
+  - {key: lsm, slug: lsm, group: seguridad}
+  - {key: lsniimsp, slug: lsniimsp, group: seguridad}
+  - {key: lfcdo, slug: lfcdo, group: seguridad}
+  - {key: lfafe, slug: lfafe, group: seguridad}
+  - {key: lfsp, slug: lfsp, group: seguridad}
+  - {key: lgpc, slug: lgpc, group: seguridad}
+  - {key: lgsnsp, slug: lgsnsp, group: seguridad}
+  - {key: lgpsvd, slug: lgpsvd, group: seguridad}
+  - {key: lgpisdme, slug: lgpisdme, group: seguridad}
+  - {key: lgpsedmtp, slug: lgpsedmtp, group: seguridad}
+  - {key: lgpsdms, slug: lgpsdms, group: seguridad}
+  - {key: lnep, slug: lnep, group: seguridad}
+  - {key: lned, slug: lned, group: seguridad}
+  - {key: lnmascmp, slug: lnmascmp, group: seguridad}
+  - {key: lnrd, slug: lnrd, group: seguridad}
+  - {key: lnsijpa, slug: lnsijpa, group: seguridad}
+  - {key: lnuf, slug: lnuf, group: seguridad}
+  - {key: loam, slug: loam, group: seguridad}
+  - {key: loefam, slug: loefam, group: seguridad}
+  - {key: lcacsam, slug: lcacsam, group: seguridad}
+  - {key: lcacsefam, slug: lcacsefam, group: seguridad}
+  - {key: oga, slug: oga, group: seguridad}
+
+  # politico
+  - {key: lcid, slug: lcid, group: politico}
+  - {key: lei, slug: lei, group: politico}
+  - {key: lsem, slug: lsem, group: politico}
+  - {key: lfcpo, slug: lfcpo, group: politico}
+  - {key: lfrm, slug: lfrm, group: politico}
+  - {key: lgipe, slug: lgipe, group: politico}
+  - {key: lgmime, slug: lgmime, group: politico}
+  - {key: lgpp, slug: lgpp, group: politico}
+  - {key: lgsmime, slug: lgsmime, group: politico}
+  - {key: lgmde, slug: lgmde, group: politico}
+  - {key: locfcrl, slug: locfcrl, group: politico}
+  - {key: locg, slug: locg, group: politico}
+  - {key: lrfv_art76, slug: lrfv_art76, group: politico}
+  - {key: lrart76_fracvi, slug: lrart76_fracvi, group: politico}
+  - {key: lrfxviii_art73, slug: lrfxviii_art73, group: politico}
+  - {key: latime, slug: latime, group: politico}
+  - {key: lsct, slug: lsct, group: politico}
+  - {key: reg_diputados, slug: reg_diputados, group: politico}
+  - {key: reg_senado, slug: reg_senado, group: politico}
+  - {key: rgic, slug: rgic, group: politico}

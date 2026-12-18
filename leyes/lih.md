@@ -351,9 +351,7 @@ Lo dispuesto en los artículos 23 y 24 de la presente Ley no será aplicable a l
 
 Las Contraprestaciones a favor del Contratista establecidas en los Contratos de servicios se pagarán por el Fondo Mexicano del Petróleo con los recursos generados por la comercialización de la Producción Contractual que derive de cada Contrato de servicios.
 
-#### Sección · Cuarta
-
-Disposiciones Comunes a las Contraprestaciones
+#### Sección Cuarta · Disposiciones Comunes a las Contraprestaciones
 
 ##### Artículo 23.
 
@@ -923,9 +921,7 @@ El Fondo Mexicano del Petróleo podrá establecer los lineamientos técnicos nec
 
 Para los efectos del presente Título, el Asignatario, para evaluar proyectos de inversión, para determinar el valor agregado de sus líneas de negocio y, en los casos en que les corresponda, para determinar los precios al público de los bienes y servicios que enajene a partes relacionadas y cuando el Asignatario enajene Hidrocarburos a partes relacionadas, estará obligado a determinar su valor, considerando para esas operaciones, los precios y montos de contraprestaciones que hubiera utilizado con o entre partes independientes en operaciones comparables, aplicando para ello lo dispuesto en los artículos 179 y 180 de la Ley del Impuesto sobre la Renta, específicamente el método de precio comparable no controlado.
 
-## TÍTULO · CUARTO
-
-DEL IMPUESTO POR LA ACTIVIDAD DE EXPLORACIÓN Y EXTRACCIÓN DE HIDROCARBUROS
+## TÍTULO CUARTO · DEL IMPUESTO POR LA ACTIVIDAD DE EXPLORACIÓN Y EXTRACCIÓN DE HIDROCARBUROS
 
 ##### Artículo 54.
 
@@ -1153,7 +1149,7 @@ X. Para efectos de lo dispuesto en el artículo 45 de la Ley de Hidrocarburos, l
 
 Las adecuaciones señaladas deberán considerar, al menos, la obligación de los Asignatarios y Contratistas de entregar el reporte referido al Fondo Mexicano del Petróleo y a la Secretaría, así como notificar a ambos los eventos relevantes que, en términos de las disposiciones aplicables, deban informarse. Lo dispuesto en este párrafo deberá preverse como una obligación a cargo de los Asignatarios y Contratistas en las Asignaciones o Contratos respectivos.
 
-ARTÍCULOS TERCERO A OCTAVO. ………
+**ARTÍCULOS TERCERO A OCTAVO. ………**
 
 ## TRANSITORIOS
 

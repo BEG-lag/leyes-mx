@@ -209,9 +209,7 @@ V. Proteger de forma efectiva las aguas que usan las mujeres en las actividades 
 
 VI. Garantizar que la falta de agua potable, en las instituciones educativas o en los hogares, no limite ni impida a niñas, niños y adolescentes el pleno ejercicio de sus derechos humanos, asegurando en todo momento condiciones de higiene, salud y dignidad. En el caso de niñas, adolescentes y personas menstruantes se deberá garantizar de manera prioritaria el acceso suficiente y adecuado al agua para el ejercicio del derecho a una menstruación digna.
 
-#### Sección · Cuarta
-
-Vinculación con el derecho humano al saneamiento
+#### Sección Cuarta · Vinculación con el derecho humano al saneamiento
 
 ##### Artículo 16.
 
@@ -301,9 +299,7 @@ VI. Promover la participación de todos los sectores en las entidades para coady
 
 VII. Las demás que le confiera esta Ley y otros ordenamientos jurídicos en la materia.
 
-### Capítulo · Cuarto
-
-Facultades de los municipios en materia de garantía del derecho humano al agua para consumo personal y doméstico
+### Capítulo Cuarto · Facultades de los municipios en materia de garantía del derecho humano al agua para consumo personal y doméstico
 
 ##### Artículo 28.
 
@@ -325,9 +321,7 @@ VII. Formular el programa para la prestación de los servicios públicos de agua
 
 VIII. Las que le encomienden las leyes federales y locales en la materia.
 
-## TÍTULO · CUARTO
-
-INSTRUMENTOS PARA GARANTIZAR EL DERECHO HUMANO AL AGUA
+## TÍTULO CUARTO · INSTRUMENTOS PARA GARANTIZAR EL DERECHO HUMANO AL AGUA
 
 ### Capítulo Primero · De los Instrumentos de la Política Pública
 
@@ -515,7 +509,7 @@ Dichos ordenamientos promoverán la capacitación y profesionalización necesari
 
 **Segundo.-** Las entidades federativas deben armonizar sus disposiciones jurídicas con lo dispuesto en la presente Ley, en un plazo que no exceda de ciento ochenta días naturales a partir de su entrada en vigor.
 
-**Artículo Segundo.-** ..........
+**Artículo Segundo.- ..........**
 
 **Transitorios**
 

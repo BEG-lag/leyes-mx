@@ -2039,9 +2039,7 @@ Las resoluciones que se dicten durante el procedimiento arbitral admitirán como
 
 *Párrafo reformado DOF 04-02-2004*
 
-Sección cuarta
-
-Procedimientos por infracciones a la ley
+### Sección cuarta · Procedimientos por infracciones a la ley
 
 #### ARTÍCULO 123.
 

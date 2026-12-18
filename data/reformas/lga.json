@@ -1,0 +1,35 @@
+{
+  "slug": "lga",
+  "title": "Ley General de Archivos",
+  "abbreviation": "LGA",
+  "published_dof": "2018-06-15",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lga.htm",
+  "original": {
+    "dof_date": "2018-06-15",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lga/LGA_orig_15jun18.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal y de la Ley General de Archivos.",
+      "dof_date": "2022-04-05",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lga/LGA_ref01_05abr22.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lga/LGA_ref01_05abr22.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforma el artículo 15 de la Ley General de Archivos.",
+      "dof_date": "2023-01-19",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lga/LGA_ref02_19ene23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lga/LGA_ref02_19ene23.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.",
+      "dof_date": "2025-11-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lga/LGA_ref03_14nov25.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lga/LGA_ref03_14nov25.doc"
+    }
+  ]
+}

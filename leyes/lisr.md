@@ -181,6 +181,8 @@ Tratándose de ingresos por dividendos o utilidades distribuidos por sociedades 
 
 Para los efectos del párrafo anterior, el monto proporcional del impuesto sobre la renta pagado en el extranjero por la sociedad residente en otro país correspondiente al dividendo o utilidad percibido por la persona moral residente en México, se obtendrá aplicando la siguiente fórmula:
 
+[Imagen en el documento original: su contenido no se incluye en este texto]
+
 Donde:
 
 MPI: Monto proporcional del impuesto sobre la renta pagado en el extranjero por la sociedad residente en el extranjero en primer nivel corporativo que distribuye dividendos o utilidades de manera directa a la persona moral residente en México.
@@ -192,6 +194,8 @@ U: Utilidad que sirvió de base para repartir los dividendos, después del pago 
 IC: Impuesto sobre la renta corporativo pagado en el extranjero por la sociedad residente en el extranjero que distribuyó dividendos a la persona moral residente en México.
 
 Adicionalmente a lo previsto en los párrafos anteriores, se podrá acreditar el monto proporcional del impuesto sobre la renta pagado por la sociedad residente en el extranjero que distribuya dividendos a otra sociedad residente en el extranjero, si esta última, a su vez, distribuye dichos dividendos a la persona moral residente en México. Quien efectúe el acreditamiento conforme a este párrafo, deberá considerar como ingreso acumulable, además del dividendo o utilidad percibido en forma directa por la persona moral residente en México, sin disminuir la retención o pago del impuesto sobre la renta que en su caso se haya efectuado por su distribución, el monto proporcional del impuesto sobre la renta corporativo que corresponda al dividendo o utilidad percibido en forma indirecta por el que se vaya a efectuar el acreditamiento, aun cuando el acreditamiento del monto proporcional del impuesto se limite en términos del párrafo séptimo de este artículo. Este monto proporcional del impuesto sobre la renta pagado en un segundo nivel corporativo se determinará de conformidad con la siguiente fórmula:
+
+[Imagen en el documento original: su contenido no se incluye en este texto]
 
 Donde:
 
@@ -212,6 +216,8 @@ El acreditamiento a que se refiere el párrafo anterior, sólo procederá siempr
 Tratándose de personas morales, el monto del impuesto acreditable a que se refiere el primer párrafo de este artículo no excederá de la cantidad que resulte de aplicar la tasa a que se refiere el artículo 9 de esta Ley, a la utilidad fiscal que resulte conforme a las disposiciones aplicables de la presente Ley por los ingresos percibidos en el ejercicio de fuente de riqueza ubicada en el extranjero. Para estos efectos, las deducciones que sean atribuibles exclusivamente a los ingresos de fuente de riqueza ubicada en el extranjero se considerarán al cien por ciento; las deducciones que sean atribuibles exclusivamente a los ingresos de fuente de riqueza ubicada en territorio nacional no deberán ser consideradas y, las deducciones que sean atribuibles parcialmente a ingresos de fuente de riqueza en territorio nacional y parcialmente a ingresos de fuente de riqueza en el extranjero, se considerarán en la misma proporción que represente el ingreso proveniente del extranjero de que se trate, respecto del ingreso total del contribuyente en el ejercicio. El cálculo del límite de acreditamiento a que se refiere este párrafo se realizará por cada país o territorio de que se trate.
 
 Adicionalmente, tratándose de personas morales, la suma de los montos proporcionales de los impuestos pagados en el extranjero que se tiene derecho a acreditar conforme al segundo y cuarto párrafos de este artículo, no excederá del límite de acreditamiento. El límite de acreditamiento se determinará aplicando la siguiente fórmula:
+
+[Imagen en el documento original: su contenido no se incluye en este texto]
 
 Donde:
 
@@ -2231,7 +2237,7 @@ III. El monto que se determine de conformidad con el siguiente párrafo.
 
 Cuando en el ejercicio por el cual se calcule la utilidad fiscal neta a que se refiere el párrafo anterior, la persona moral de que se trate tenga la obligación de acumular los montos proporcionales de los impuestos sobre la renta pagados en el extranjero de conformidad con los párrafos segundo y cuarto del artículo 5 de esta Ley, se deberá disminuir a la cantidad que se obtenga conforme al párrafo anterior, el monto que resulte por aplicar la siguiente fórmula:
 
-MRU
+MRU [imagen]
 
 Donde:
 
@@ -3116,6 +3122,8 @@ La tasa a que se refiere la fracción II que antecede se calculará dividiendo e
 Quienes hagan pagos por los conceptos a que se refiere este Capítulo están obligados a efectuar retenciones y enteros mensuales que tendrán el carácter de pagos provisionales a cuenta del impuesto anual. No se efectuará retención a las personas que en el mes únicamente perciban un salario mínimo general correspondiente al área geográfica del contribuyente.
 
 La retención se calculará aplicando a la totalidad de los ingresos obtenidos en un mes de calendario, la siguiente:
+
+[Imagen en el documento original: su contenido no se incluye en este texto]
 
 Quienes hagan pagos por concepto de gratificación anual, participación de utilidades, primas dominicales y primas vacacionales, podrán efectuar la retención del impuesto de conformidad con los requisitos que establezca el Reglamento de esta Ley; en las disposiciones de dicho Reglamento se preverá que la retención se pueda hacer sobre los demás ingresos obtenidos durante el año de calendario.
 
@@ -4500,6 +4508,8 @@ El monto total de las deducciones que podrán efectuar los contribuyentes en los
 Las personas físicas calcularán el impuesto del ejercicio sumando, a los ingresos obtenidos conforme a los Capítulos I, III, IV, V, VI, VIII y IX de este Título, después de efectuar las deducciones autorizadas en dichos Capítulos, la utilidad gravable determinada conforme a la Sección I del Capítulo II de este Título, al resultado obtenido se le disminuirá, en su caso, las deducciones a que se refiere el artículo 151 de esta Ley. A la cantidad que se obtenga se le aplicará la siguiente:
 
 *Párrafo reformado DOF 12-11-2021*
+
+[Imagen en el documento original: su contenido no se incluye en este texto]
 
 No será aplicable lo dispuesto en este artículo a los ingresos por los que no se esté obligado al pago del impuesto y por los que ya se pagó impuesto definitivo.
 
@@ -6838,7 +6848,7 @@ h) Proporcionen a las personas que les hubieran prestado servicios personales su
 
 i) Entreguen, en su caso, en efectivo el subsidio para el empleo, en los casos a que se refiere el segundo párrafo de la fracción I de este precepto.
 
-ARTÍCULOS DÉCIMO PRIMERO A DÉCIMO TERCERO. ……….
+**ARTÍCULOS DÉCIMO PRIMERO A DÉCIMO TERCERO. ……….**
 
 ## TRANSITORIOS
 
@@ -7161,9 +7171,17 @@ Para los contribuyentes a que se refiere el inciso i) de la fracción II, aplica
 
 TABLA
 
+[Imagen en el documento original: su contenido no se incluye en este texto]
+
+[Imagen en el documento original: su contenido no se incluye en este texto]
+
 Para los contribuyentes a que se refieren los incisos ii) y iii) de la fracción II, aplicarán respectivamente para 2016 y 2017, las siguientes tablas
 
 TABLAS
+
+[Imagen en el documento original: su contenido no se incluye en este texto]
+
+[Imagen en el documento original: su contenido no se incluye en este texto]
 
 Para los efectos de esta fracción, cuando sea impar el número de meses del periodo a que se refieren los incisos a) y c) de esta fracción, se considerará como último mes de la primera mitad el mes inmediato anterior al que corresponda la mitad del periodo.
 
@@ -7653,7 +7671,11 @@ iii) Cuando los bienes se enajenen, se pierdan o dejen de ser útiles, se podrá
 
 Las personas contribuyentes a que se refiere el párrafo primero de esta fracción, que realicen inversiones en los activos fijos por tipo de bien a que se refiere el inciso c), subinciso i), de la presente fracción, aplicarán respectivamente para los años de 2027 a 2030, la siguiente tabla:
 
+[Imagen en el documento original: su contenido no se incluye en este texto]
+
 Las personas contribuyentes a que se refiere el párrafo primero de esta fracción, que realicen inversiones en maquinaria y equipo distintos de los señalados en el inciso c), subinciso i), de la presente fracción, aplicarán respectivamente para los años de 2027 a 2030, la siguiente tabla, de acuerdo al por ciento que corresponda a las actividades a que se refiere el subinciso ii) del citado inciso c):
+
+[Imagen en el documento original: su contenido no se incluye en este texto]
 
 Para los efectos de este inciso, cuando sea impar el número de meses del periodo a que se refieren los subincisos i) y iii) de este inciso, se debe considerar como último mes de la primera mitad el mes inmediato anterior al que corresponda la mitad del periodo.
 

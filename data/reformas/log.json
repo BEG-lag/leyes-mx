@@ -1,0 +1,21 @@
+{
+  "slug": "log",
+  "title": "Ley de Organizaciones Ganaderas",
+  "abbreviation": "LOG",
+  "published_dof": "1999-01-06",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/log.htm",
+  "original": {
+    "dof_date": "1999-01-06",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/log/LOG_orig_06ene99.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.",
+      "dof_date": "2012-04-09",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/log/LOG_ref01_09abr12.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/log/LOG_ref01_09abr12.doc"
+    }
+  ]
+}

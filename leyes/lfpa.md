@@ -151,9 +151,7 @@ Se exceptúa de lo dispuesto en el párrafo anterior, el acto administrativo por
 
 Si el acto administrativo requiere aprobación de órganos o autoridades distintos del que lo emita, de conformidad a las disposiciones legales aplicables, no tendrá eficacia sino hasta en tanto aquélla se produzca.
 
-### CAPITULO · CUARTO
-
-DE LA EXTINCION DEL ACTO ADMINISTRATIVO
+### CAPITULO CUARTO · DE LA EXTINCION DEL ACTO ADMINISTRATIVO
 
 #### Artículo 11.
 
@@ -325,9 +323,7 @@ A falta de informe rendido por el recusado, se tendrá por cierto el impedimento
 
 Contra las resoluciones adoptadas en materia de impedimentos, excusas y recusaciones no cabrá recurso, sin perjuicio de la posibilidad de alegar la recusación al interponer el recurso que proceda contra la resolución que dé por concluido el procedimiento.
 
-### CAPITULO · CUARTO
-
-DE LOS TERMINOS Y PLAZOS
+### CAPITULO CUARTO · DE LOS TERMINOS Y PLAZOS
 
 #### Artículo 28.
 
@@ -531,9 +527,7 @@ Los interesados en un plazo no inferior a cinco días ni superior a diez podrán
 
 Si antes del vencimiento del plazo los interesados manifestaran su decisión de no presentar alegatos, se tendrá por concluido el trámite.
 
-### CAPITULO · DECIMO
-
-DE LA TERMINACION
+### CAPITULO DECIMO · DE LA TERMINACION
 
 #### Artículo 57.
 
@@ -573,9 +567,7 @@ Cuando se trate de procedimientos iniciados de oficio se entenderán caducados, 
 
 En aquellos casos en que medie una situación de emergencia o urgencia, debidamente fundada y motivada, la autoridad competente podrá emitir el acto administrativo sin sujetarse a los requisitos y formalidades del procedimiento administrativo previstos en esta Ley, respetando en todo caso las garantías individuales.
 
-### CAPITULO · DECIMO PRIMERO
-
-DE LAS VISITAS DE VERIFICACION
+### CAPITULO DECIMO PRIMERO · DE LAS VISITAS DE VERIFICACION
 
 #### Artículo 62.
 
@@ -755,9 +747,7 @@ Se deroga.
 
 *Artículo adicionado DOF 19-04-2000. Derogado DOF 18-05-2018*
 
-Capítulo cuarto
-
-Del Registro Federal de Trámites y Servicios
+### Capítulo cuarto · Del Registro Federal de Trámites y Servicios
 
 *Capítulo adicionado DOF 19-04-2000*
 
@@ -791,9 +781,7 @@ Se deroga.
 
 *Artículo adicionado DOF 19-04-2000. Derogado DOF 18-05-2018*
 
-## TITULO · CUARTO
-
-DE LAS INFRACCIONES Y SANCIONES ADMINISTRATIVAS
+## TITULO CUARTO · DE LAS INFRACCIONES Y SANCIONES ADMINISTRATIVAS
 
 ### CAPITULO UNICO
 

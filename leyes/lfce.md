@@ -2515,9 +2515,7 @@ La Comisión podrá valorar la existencia de un programa de cumplimiento debidam
 
 *Artículo adicionado DOF 16-07-2025*
 
-## LIBRO · CUARTO
-
-DE LAS TELECOMUNICACIONES Y RADIODIFUSIÓN
+## LIBRO CUARTO · DE LAS TELECOMUNICACIONES Y RADIODIFUSIÓN
 
 *Libro adicionado DOF 16-07-2025*
 
@@ -2633,7 +2631,7 @@ En el caso de que las medidas impuestas por la Comisión en términos de los dos
 
 *Artículo adicionado DOF 16-07-2025*
 
-ARTÍCULO SEGUNDO.- ……….
+## ARTÍCULO SEGUNDO.- ……….
 
 ## TRANSITORIOS
 

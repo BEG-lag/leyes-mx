@@ -1,0 +1,42 @@
+{
+  "slug": "lfsv",
+  "title": "Ley Federal de Sanidad Vegetal",
+  "abbreviation": "LFSV",
+  "published_dof": "1994-01-05",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfsv.htm",
+  "original": {
+    "dof_date": "1994-01-05",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfsv/LFSV_orig_05ene94_ima.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Sanidad Vegetal.",
+      "dof_date": "2007-07-26",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfsv/LFSV_ref01_26jul07.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfsv/LFSV_ref01_26jul07.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforma el artículo 77 de la Ley Federal de Sanidad Vegetal.",
+      "dof_date": "2011-11-16",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfsv/LFSV_ref02_16nov11.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfsv/LFSV_ref02_16nov11.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se adiciona un artículo 47-K a la Ley Federal de Sanidad Vegetal.",
+      "dof_date": "2017-12-26",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfsv/LFSV_ref03_26dic17.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfsv/LFSV_ref03_26dic17.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Defensoría Pública, de la Ley General de Salud, de la Ley General de Cultura Física y Deporte, de la Ley General de Cambio Climático, de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente, de la Ley Orgánica del Seminario de Cultura Mexicana, de la Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos, de la Ley de la Comisión Federal de Electricidad, de la Ley de la Comisión Nacional Bancaria y de Valores, de la Ley que Crea la Agencia de Noticias del Estado Mexicano, de la Ley del Sistema Público de Radiodifusión del Estado Mexicano, de la Ley de Instituciones de Seguros y de Fianzas, de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo, de la Ley de la Industria Eléctrica, de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al Sector Social de la Economía, de la Ley de la Casa de Moneda de México, de la Ley de Concursos Mercantiles, de la Ley de Bioseguridad de Organismos Genéticamente Modificados, de la Ley de Aguas Nacionales, de la Ley de Asistencia Social, de la Ley General de Desarrollo Social, de la Ley Orgánica de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, de la Ley Federal de Variedades Vegetales, de la Ley Federal de Sanidad Vegetal, de la Ley Federal de Sanidad Animal, de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, de la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, de la Ley de Protección al Ahorro Bancario, de la Ley de los Institutos Nacionales de Salud, de la Ley de Ciencia y Tecnología, en materia de paridad de género.",
+      "dof_date": "2022-05-11",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfsv/LFSV_ref04_11may22.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfsv/LFSV_ref04_11may22.doc"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "lfra",
+  "title": "Ley Federal de Responsabilidad Ambiental",
+  "abbreviation": "LFRA",
+  "published_dof": "2013-06-07",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfra.htm",
+  "original": {
+    "dof_date": "2013-06-07",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfra/LFRA_orig_07jun13.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se expide la Ley de la Fiscalía General de la República, se abroga la Ley Orgánica de la Fiscalía General de la República y se reforman, adicionan y derogan diversas disposiciones de distintos ordenamientos legales.",
+      "dof_date": "2021-05-20",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfra/LFRA_ref01_20may21.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfra/LFRA_ref01_20may21.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.",
+      "dof_date": "2025-11-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfra/LFRA_ref02_14nov25.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfra/LFRA_ref02_14nov25.doc"
+    }
+  ]
+}

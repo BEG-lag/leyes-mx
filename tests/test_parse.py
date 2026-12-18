@@ -2,9 +2,10 @@ from datetime import date
 
 import pytest
 
-from leyes_mx.doc import Block
+from leyes_mx.doc import IMAGE, Block
 from leyes_mx.parse import (
     ARTICLE_RE,
+    IMAGE_NOTE,
     ArticleRef,
     escape_md,
     fix_roman_label,
@@ -352,3 +353,129 @@ def test_fraction_label_fixed_inside_an_article():
     parsed = law(*HEADER, "Artículo 1.- Corresponden:", "I. Una;", "II. Dos;", "III. Tres;", "lV. Cuatro.")
     assert "\nIV. Cuatro." in parsed.markdown_body
     assert "lV." not in parsed.markdown_body
+
+
+def test_lowercase_l_fractions_outside_a_lettered_list():
+    # Ley Aduanera: "l.", "ll." y "lll." por "I.", "II." y "III."
+    md = law(*HEADER, "Artículo 1.- Requisitos:", "l. Ser mexicano.", "ll. No haber sido condenado.").markdown_body
+    assert "I. Ser mexicano." in md
+    assert "II. No haber sido condenado." in md
+    md = law(*HEADER, "Artículo 1.- Lista:", "k. Uno.", "l. Dos.").markdown_body
+    assert "\nl. Dos." in md
+
+
+@pytest.mark.parametrize(
+    ("text", "label"),
+    [
+        ("Artículo 270 Bis-1.- La acción", "Artículo 270 Bis-1."),  # LCM
+        ("Artículo 350 BIS-6.- Sólo podrá", "Artículo 350 BIS-6."),  # LGS
+        ("Artículo 77 bis 35 A.- Se deroga.", "Artículo 77 bis 35 A."),
+        ("Artículo 77 bis 16. Los recursos", "Artículo 77 bis 16."),
+        ("ARTÍCULO 58-1. El juicio", "ARTÍCULO 58-1."),  # LFPCA
+        ("ARTÍCULO 58-15.- Salvo que", "ARTÍCULO 58-15."),
+        ("Artículo 26-LL.- (Se deroga).", "Artículo 26-LL."),  # LIEPS
+        ("Artículo 31-A-1. Por la presentación", "Artículo 31-A-1."),  # LFD
+        ("Artículo 195-Z-11 Bis. Por los servicios", "Artículo 195-Z-11 Bis."),
+        ("Artículo 81- B.- Para operar", "Artículo 81- B."),  # LGOAAC
+        ("ARTICULO 1/o BIS. La Guardia", "ARTICULO 1/o BIS."),  # LOEFAM
+        ("Artículo 1,000.- Los Contramaestres", "Artículo 1,000."),  # OGA
+    ],
+)
+def test_numbered_suffixes(text, label):
+    parsed = law(*HEADER, "Artículo 1.- Uno.", text)
+    assert parsed.articles[-1].label == label
+
+
+def test_numbered_suffixes_are_different_articles():
+    labels = ("58", "58-A", "58-1", "58-10", "58-11")
+    parsed = law(*HEADER, *(f"Artículo {x}.- Texto." for x in labels))
+    assert not validate_articles(parsed.articles).duplicates
+
+
+def test_latin_suffixes_up_to_nineteen():
+    # Ley de Aviación Civil, artículos 78 Bis a 78 Novodecies.
+    words = "Bis Ter Quáter Quinquies Sexies Septies Octies Nonies Decies Undecies Duodecies Terdecies Quaterdecies"
+    words += " Quinquiesdecies Sexiesdecies Septdecies Octodecies Novodecies"
+    parsed = law(*HEADER, "Artículo 1.- Uno.", *(f"Artículo 1 {w}. Texto." for w in words.split()))
+    assert parsed.article_count == 19
+    assert not validate_articles(parsed.articles).duplicates
+    keys = [suffix_key(a.suffix) for a in parsed.articles]
+    assert keys == sorted(keys)
+
+
+def test_section_with_ordinal_number_is_a_heading():
+    md = law(*HEADER, "SECCIÓN 6a.", "De las denuncias", "Artículo 1.- Uno.").markdown_body
+    assert "## SECCIÓN 6a · De las denuncias" in md
+
+
+def test_spaced_transitorios_end_the_body():
+    # Ley Aduanera: el título viene como "T r a n s i t o r i o s".
+    md = law(*HEADER, "Artículo 1.- Uno.", "T r a n s i t o r i o s", "Primero. Vigencia.").markdown_body
+    assert "## Transitorios\n\n**Primero.** Vigencia." in md
+
+
+def test_reform_transitorios_end_the_body_without_a_previous_heading():
+    # Ley sobre el Contrato de Seguro: no tiene transitorios propios.
+    md = law(*HEADER, "Artículo 1.- Uno.", "ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA", "Nota.").markdown_body
+    assert "## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA" in md
+
+
+def test_images_leave_a_visible_mark():
+    # LSS 168, fr. IV: la tabla de la cuota social es una imagen en el .doc.
+    md = law(*HEADER, "Artículo 1.- Conforme a la tabla siguiente:", IMAGE, f"MRU {IMAGE}{IMAGE} fin").markdown_body
+    assert IMAGE_NOTE in md
+    assert "MRU [imagen] fin" in md
+    assert IMAGE not in md
+
+
+def test_range_that_repeals_articles_already_listed_is_not_an_error():
+    parsed = law(
+        *HEADER, "Artículo 1.- Uno.", "Artículo 2.- Dos.", "Artículos 1 al 2.- Se derogan.", "Artículo 3.- Tres."
+    )
+    assert validate_articles(parsed.articles).ok
+
+
+@pytest.mark.parametrize(
+    "label",
+    [
+        "CAPÍTULO CUARTO",
+        "Sección cuarta",
+        "TITULO ONCE",
+        "TITULO DECIMOSEGUNDO",
+        "TÍTULO VIGESIMOPRIMERO",
+        "TÍTULO ESPECIAL",
+        "TÍTULO ESPECIAL BIS",
+        "SECCION B",
+    ],
+)
+def test_name_of_the_division_goes_to_its_heading(label):
+    # "CUARTO" empieza con C y se leía como número romano: el nombre caía en el artículo anterior.
+    md = law(*HEADER, "Artículo 1.- Uno.", label, "Del Juicio Oral", "Artículo 2.- Dos.").markdown_body
+    assert f"## {label} · Del Juicio Oral" in md
+    assert "Uno.\n\n## " in md
+
+
+def test_prose_is_not_a_division():
+    for text in ("Título oficial", "Capítulo a que se refiere", "Sección C del anexo", "Parte civil en el proceso"):
+        assert match_division(text) is None, text
+
+
+@pytest.mark.parametrize("word", ["Sexties", "Sexíes"])
+def test_spellings_of_sexies(word):
+    # LGDNNA 135 Sexties y LGV 84 Sexíes quedaban dentro del artículo anterior.
+    parsed = law(*HEADER, "Artículo 1.- Uno.", f"Artículo 1 {word}. Otro.", "Artículo 1 Septies. Otro más.")
+    assert parsed.article_count == 3 and validate_articles(parsed.articles).ok
+
+
+@pytest.mark.parametrize(
+    "dots",
+    [
+        "Artículo Segundo a Artículo Cuarto.- …….",
+        "ARTÍCULO SEGUNDO.- ..........",
+        "Artículo Tercero y Artículo Cuarto.- ………",
+    ],
+)
+def test_dots_of_the_decree_end_the_body(dots):
+    md = law(*HEADER, "Artículo 1.- Uno.", dots, "TRANSITORIOS", "Primero.- Vigencia.").markdown_body
+    assert "Uno.\n\n## Art" in md or "Uno.\n\n## ART" in md
+    assert "## TRANSITORIOS" in md

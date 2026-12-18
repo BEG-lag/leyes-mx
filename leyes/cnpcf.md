@@ -2579,9 +2579,7 @@ El interrogatorio será previamente calificado por la autoridad jurisdiccional u
 
 En todo caso, deberá preferirse y estarse al desahogo a distancia de la prueba testimonial, caso en el cual no se requerirá de dicho interrogatorio escrito.
 
-##### Sección · Cuarta
-
-De la Prueba Pericial
+##### Sección Cuarta · De la Prueba Pericial
 
 ###### Artículo 300.
 
@@ -2921,9 +2919,7 @@ La presunción debe ser grave, esto es, digna de ser aceptada por persona de bue
 
 En los supuestos de presunciones legales que admiten prueba en contrario, opera la inversión de la carga de la prueba.
 
-##### Sección · Décima
-
-De la Valoración de las Pruebas
+##### Sección Décima · De la Valoración de las Pruebas
 
 ###### Artículo 343.
 
@@ -3225,9 +3221,7 @@ Lo mismo se hará cuando el árbitro nombrado en el compromiso renunciare o fall
 
 Habiéndose nombrado árbitro, se levantará acta de la audiencia, a través de la cual se iniciarán las actuaciones de este, emplazando a las partes como se determina en las reglas generales del juicio arbitral.
 
-##### Sección · Cuarta
-
-De las Preliminares de la Consignación
+##### Sección Cuarta · De las Preliminares de la Consignación
 
 ###### Artículo 391.
 
@@ -4015,9 +4009,7 @@ La interposición de una tercería excluyente autoriza a la persona a pedir que 
 
 Si sólo alguno de los bienes ejecutados fuere objeto de la tercería, los procedimientos del juicio principal continuarán hasta vender y hacer pago a la persona acreedora, con los bienes no comprendidos en la misma tercería.
 
-##### Sección · Cuarta
-
-Del Juicio Especial Hipotecario Oral
+##### Sección Cuarta · Del Juicio Especial Hipotecario Oral
 
 ###### Artículo 506.
 
@@ -4351,9 +4343,7 @@ V. El laudo no sea aún obligatorio para las partes o hubiere sido anulado o sus
 
 En todos los casos, la autoridad jurisdiccional verificará de oficio que, el objeto de la controversia que se pretende ejecutar sea susceptible de arbitraje; o que el reconocimiento o la ejecución del laudo no sean contrarios al orden público.
 
-## Libro · Cuarto
-
-De la Justicia Familiar
+## Libro Cuarto · De la Justicia Familiar
 
 ### Título Primero · Disposiciones Comunes a los Procedimientos Familiares
 
@@ -4631,9 +4621,7 @@ A efecto de lo anterior la autoridad jurisdiccional también podrá instruir la 
 
 En su caso, se dará vista al Ministerio Público para los efectos que corresponda.
 
-##### Sección · Cuarta
-
-De la Separación de Personas
+##### Sección Cuarta · De la Separación de Personas
 
 ###### Artículo 578.
 
@@ -4921,9 +4909,7 @@ Las personas tutoras y curadoras, no pueden ser removidas sino a través del pro
 
 Tratándose de excusa, únicamente se dará vista a los interesados y al Ministerio Público de la adscripción, la autoridad jurisdiccional resolverá en auto lo conducente, la resolución que se dicte en el último de los supuestos será recurrible a través del recurso de apelación en el efecto devolutivo.
 
-##### Sección · Cuarta
-
-De la Enajenación de Bienes de Niñas, Niños y Adolescentes
+##### Sección Cuarta · De la Enajenación de Bienes de Niñas, Niños y Adolescentes
 
 ###### Artículo 613.
 
@@ -5961,9 +5947,7 @@ Si pasados los términos establecidos en este Código Nacional, el albacea no pr
 
 Los gastos de inventario y avalúo son a cargo de la masa hereditaria, salvo que se hubiere dispuesto otra cosa en el testamento.
 
-##### Sección · Cuarta
-
-De la Administración y Rendición de Cuentas
+##### Sección Cuarta · De la Administración y Rendición de Cuentas
 
 ###### Artículo 751.
 
@@ -6221,9 +6205,7 @@ De la resolución que niegue la declaración de formalidad de un testamento priv
 
 De la que otorgue la declaración de formalidad, puede apelar el Ministerio Público.
 
-##### Sección · Cuarta
-
-Del Testamento Militar
+##### Sección Cuarta · Del Testamento Militar
 
 ###### Artículo 795.
 
@@ -8893,9 +8875,7 @@ IV. Siempre que la parte condenada haya sido emplazada personalmente para ocurri
 
 La autoridad jurisdiccional que reciba despacho u orden de su superior para ejecutar cualquier diligencia es mero ejecutor y, en consecuencia, no dará curso a ninguna excepción que opongan los interesados, y se tomará simplemente razón de sus respuestas en el expediente, antes de devolverlo.
 
-## Libro · Décimo
-
-De los Procesos de Carácter Internacional
+## Libro Décimo · De los Procesos de Carácter Internacional
 
 #### Capítulo I · De la Competencia
 
@@ -9245,9 +9225,7 @@ En caso de que se otorgue la restitución, la autoridad jurisdiccional dictará 
 
 La autoridad jurisdiccional deberá informar de dicha decisión a la Secretaría de Relaciones Exteriores.
 
-##### Sección · Cuarta
-
-De los Exhortos Internacionales y Cartas Rogatorias
+##### Sección Cuarta · De los Exhortos Internacionales y Cartas Rogatorias
 
 ###### Artículo 1162.
 

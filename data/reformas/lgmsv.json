@@ -1,0 +1,28 @@
+{
+  "slug": "lgmsv",
+  "title": "Ley General de Movilidad y Seguridad Vial",
+  "abbreviation": "LGMSV",
+  "published_dof": "2022-05-17",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgmsv.htm",
+  "original": {
+    "dof_date": "2022-05-17",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgmsv/LGMSV_orig_17may22.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se adiciona el artículo 49 de la Ley General de Movilidad y Seguridad Vial.",
+      "dof_date": "2023-05-08",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgmsv/LGMSV_ref01_08may23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgmsv/LGMSV_ref01_08may23.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Movilidad y Seguridad Vial.",
+      "dof_date": "2023-12-29",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgmsv/LGMSV_ref02_29dic23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgmsv/LGMSV_ref02_29dic23.doc"
+    }
+  ]
+}

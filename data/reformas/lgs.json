@@ -1,0 +1,1010 @@
+{
+  "slug": "lgs",
+  "title": "Ley General de Salud",
+  "abbreviation": "LGS",
+  "published_dof": "1984-02-07",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm",
+  "original": {
+    "dof_date": "1984-02-07",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_orig_07feb84_ima.pdf"
+  },
+  "errata": [
+    {
+      "dof_date": "1984-09-06",
+      "url": null
+    },
+    {
+      "dof_date": "1986-07-23",
+      "url": null
+    }
+  ],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforma y adiciona la Ley General de Salud.",
+      "dof_date": "1987-05-27",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref01_27may87_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforma la Ley General de Salud.",
+      "dof_date": "1987-12-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_fe03_18feb88_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 3,
+      "title": "DECRETO que reforma, adiciona y deroga diversas disposiciones de la Ley General de Salud.",
+      "dof_date": "1991-06-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_fe04_12jul91_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforma la Ley General de Salud.",
+      "dof_date": "1997-05-07",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref04_07may97.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 5,
+      "title": "DECRETO por el que se reforma la Ley General de Salud.",
+      "dof_date": "2000-05-26",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref05_26may00.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref05_26may00.doc"
+    },
+    {
+      "number": 6,
+      "title": "DECRETO por el que se modifica la fracción II del artículo 188 de la Ley General de Salud.",
+      "dof_date": "2000-05-31",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref06_31may00.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref06_31may00.doc"
+    },
+    {
+      "number": 7,
+      "title": "DECRETO por el que se adicionan los artículos 199-Bis y 464-Bis a la Ley General de Salud.",
+      "dof_date": "2001-01-05",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref07_05ene01.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref07_05ene01.doc"
+    },
+    {
+      "number": 8,
+      "title": "DECRETO por el que se reforma la fracción VII, del artículo 115, de la Ley General de Salud.",
+      "dof_date": "2002-06-04",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref08_04jun02.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref08_04jun02.doc"
+    },
+    {
+      "number": 9,
+      "title": "DECRETO por el que se reforma y adiciona la Ley General de Salud.",
+      "dof_date": "2003-05-15",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref09_15may03.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref09_15may03.doc"
+    },
+    {
+      "number": 10,
+      "title": "DECRETO por el que se reforma el artículo 260 de la Ley General de Salud, con relación a los responsables sanitarios en farmacias y boticas.",
+      "dof_date": "2003-06-13",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref10_13jun03.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref10_13jun03.doc"
+    },
+    {
+      "number": 11,
+      "title": "DECRETO por el que se reforman los artículos 114, 115 fracción IV, 210 y 212 de la Ley General de Salud.",
+      "dof_date": "2003-06-19",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref11_19jun03.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref11_19jun03.doc"
+    },
+    {
+      "number": 12,
+      "title": "DECRETO por el que se reforma el artículo 258 de la Ley General de Salud, en lo referente a la Farmacopea Nacional de los Estados Unidos Mexicanos.",
+      "dof_date": "2003-06-25",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref12_25jun03.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref12_25jun03.doc"
+    },
+    {
+      "number": 13,
+      "title": "DECRETO por el que se adicionan los artículos 17 bis, 17 bis 1, 17 bis 2, y se reforman los artículos 313, fracción I y 340, a la Ley General de Salud.",
+      "dof_date": "2003-06-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref13_30jun03.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref13_30jun03.doc"
+    },
+    {
+      "number": 14,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud en relación a la publicidad del tabaco.",
+      "dof_date": "2004-01-19",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref14_19ene04.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref14_19ene04.doc"
+    },
+    {
+      "number": 15,
+      "title": "DECRETO por el que se reforma la fracción II del artículo 115 de la Ley General de Salud.",
+      "dof_date": "2004-06-02",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref15_02jun04.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref15_02jun04.doc"
+    },
+    {
+      "number": 16,
+      "title": "DECRETO por el que se adiciona un segundo párrafo al artículo 329 y se reforman los artículos 333 fracción VI, 461, 462 y 462 Bis de la Ley General de Salud.",
+      "dof_date": "2004-11-05",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref16_05nov04.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref16_05nov04.doc"
+    },
+    {
+      "number": 17,
+      "title": "DECRETO por el que se adiciona un párrafo quinto al artículo 36 de la Ley General de Salud.",
+      "dof_date": "2005-01-18",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref17_18ene05.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref17_18ene05.doc"
+    },
+    {
+      "number": 18,
+      "title": "DECRETO por el que se reforma el artículo 376 de la Ley General de Salud.",
+      "dof_date": "2005-02-24",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref18_24feb05.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref18_24feb05.doc"
+    },
+    {
+      "number": 19,
+      "title": "DECRETO por el que se reforman; la fracción II del apartado A y fracción I del apartado B del artículo 13; la fracción II del artículo 61; y la fracción III del artículo 112, y se adicionan; dos fracciones, la V y VI recorriéndose las demás pasando la actual fracción XXVIII a ser XXX al artículo 3 y las fracciones IV y V al artículo 61, de la Ley General de Salud.",
+      "dof_date": "2005-02-24",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref19_24feb05.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref19_24feb05.doc"
+    },
+    {
+      "number": 20,
+      "title": "DECRETO por el que se reforman los artículos 314, fracción II, y 350 Bis-6 de la Ley General de Salud.",
+      "dof_date": "2005-06-07",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref20_07jun05.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref20_07jun05.doc"
+    },
+    {
+      "number": 21,
+      "title": "DECRETO por el que se reforman los artículos 420 y 421 y se adiciona el artículo 414 Bis a la Ley General de Salud.",
+      "dof_date": "2005-06-28",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref21_28jun05.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref21_28jun05.doc"
+    },
+    {
+      "number": 22,
+      "title": "DECRETO por el que se adiciona una fracción V al artículo 159 de la Ley General de Salud.",
+      "dof_date": "2005-12-26",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref22_26dic05.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref22_26dic05.doc"
+    },
+    {
+      "number": 23,
+      "title": "DECRETO por el que se reforma el segundo párrafo del artículo 81 de la Ley General de Salud.",
+      "dof_date": "2006-01-12",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref23_12ene06.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref23_12ene06.doc"
+    },
+    {
+      "number": 24,
+      "title": "DECRETO por el que se reforman los artículos 195, 201, 210, 258, 264, 286 Bis y 370 de la Ley General de Salud.",
+      "dof_date": "2006-02-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref24_14feb06.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref24_14feb06.doc"
+    },
+    {
+      "number": 25,
+      "title": "DECRETO por el que se adicionan los Artículos 268 Bis, 268 Bis-1, al Capítulo VIII del Título Décimo Segundo y se reforma el Artículo 419 de la Ley General de Salud.",
+      "dof_date": "2006-04-24",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref25_24abr06.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref25_24abr06.doc"
+    },
+    {
+      "number": 26,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud y del Código Federal de Procedimientos Penales.",
+      "dof_date": "2006-05-25",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref26_25may06.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref26_25may06.doc"
+    },
+    {
+      "number": 27,
+      "title": "DECRETO por el que se reforma el tercer párrafo del artículo 277 de la Ley General de Salud.",
+      "dof_date": "2006-06-06",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref27_06jun06.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref27_06jun06.doc"
+    },
+    {
+      "number": 28,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud.",
+      "dof_date": "2006-09-19",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref28_19sep06.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref28_19sep06.doc"
+    },
+    {
+      "number": 29,
+      "title": "DECRETO por el que se reforman los artículos 419, 420, 421 y 422; y se adiciona un artículo 421-bis, todos de la Ley General de Salud.",
+      "dof_date": "2007-01-18",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref29_18ene07.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref29_18ene07.doc"
+    },
+    {
+      "number": 30,
+      "title": "DECRETO por el que se reforma el artículo 164 de la Ley General de Salud.",
+      "dof_date": "2007-05-09",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref30_09may07.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref30_09may07.doc"
+    },
+    {
+      "number": 31,
+      "title": "DECRETO por el que se reforma el párrafo segundo del artículo 79 de la Ley General de Salud.",
+      "dof_date": "2007-05-09",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref31_09may07.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref31_09may07.doc"
+    },
+    {
+      "number": 32,
+      "title": "DECRETO por el que se adiciona un segundo párrafo al artículo 271 de la Ley General de Salud.",
+      "dof_date": "2007-06-19",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref32_19jun07.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref32_19jun07.doc"
+    },
+    {
+      "number": 33,
+      "title": "DECRETO por el que se adiciona una fracción VI al artículo 198 de la Ley General de Salud.",
+      "dof_date": "2007-12-18",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref33_18dic07.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref33_18dic07.doc"
+    },
+    {
+      "number": 34,
+      "title": "DECRETO por el que se expide la Ley General para el Control del Tabaco; y deroga y reforma diversas disposiciones de la Ley General de Salud.",
+      "dof_date": "2008-05-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref34_30may08.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref34_30may08.doc"
+    },
+    {
+      "number": 35,
+      "title": "DECRETO por el que se reforman los artículos 3o., fracción XXVIII, 13, Apartado B, fracción I, 313, fracción II y 350 Bis 3, segundo párrafo, y se adiciona la fracción XXVIII Bis al artículo 3o. de la Ley General de Salud.",
+      "dof_date": "2008-07-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref35_14jul08.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref35_14jul08.doc"
+    },
+    {
+      "number": 36,
+      "title": "DECRETO por el que se reforma la fracción V del artículo 100 y el artículo 461, y se adicionan los artículos 317 Bis y 317 Bis 1, todos de la Ley General de Salud.",
+      "dof_date": "2008-07-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref36_14jul08.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref36_14jul08.doc"
+    },
+    {
+      "number": 37,
+      "title": "DECRETO por el que se reforma la fracción II del Apartado A del artículo 13, y se adiciona una fracción XVII Bis al artículo 3o. y un artículo 157 Bis a la Ley General de Salud.",
+      "dof_date": "2008-12-15",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref37_15dic08.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref37_15dic08.doc"
+    },
+    {
+      "number": 38,
+      "title": "DECRETO por el que se reforma el artículo 184 de la Ley General de Salud.",
+      "dof_date": "2009-01-05",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref38_05ene09.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref38_05ene09.doc"
+    },
+    {
+      "number": 39,
+      "title": "DECRETO por el que se reforma y adiciona la Ley General de Salud en Materia de Cuidados Paliativos.",
+      "dof_date": "2009-01-05",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref39_05ene09.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref39_05ene09.doc"
+    },
+    {
+      "number": 40,
+      "title": "DECRETO por el que se reforma el artículo 51 y se adicionan los artículos 51 Bis 1, 51 Bis 2 y 51 Bis 3 a la Ley General de Salud.",
+      "dof_date": "2009-04-17",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref40_17abr09.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref40_17abr09.doc"
+    },
+    {
+      "number": 41,
+      "title": "DECRETO por el que se adiciona una fracción IV al artículo 64 de la Ley General de Salud.",
+      "dof_date": "2009-05-31",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref41_31may09.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref41_31may09.doc"
+    },
+    {
+      "number": 42,
+      "title": "DECRETO por el que se adiciona un artículo 222 Bis a la Ley General de Salud.",
+      "dof_date": "2009-06-11",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref42_11jun09.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref42_11jun09.doc"
+    },
+    {
+      "number": 43,
+      "title": "DECRETO por el que se reforma, adiciona y deroga diversas disposiciones de la Ley General de Salud en materia de trasplantes y donación de órganos.",
+      "dof_date": "2009-06-11",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref43_11jun09.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref43_11jun09.doc"
+    },
+    {
+      "number": 44,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud, del Código Penal Federal y del Código Federal de Procedimientos Penales.",
+      "dof_date": "2009-08-20",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref44_20ago09.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref44_20ago09.doc"
+    },
+    {
+      "number": 45,
+      "title": "DECRETO por el que se reforman los artículos 77 Bis 12 y 77 Bis 13 de la Ley General de Salud.",
+      "dof_date": "2009-12-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref45_30dic09.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref45_30dic09.doc"
+    },
+    {
+      "number": 46,
+      "title": "DECRETO por el que se reforma el artículo 222 de la Ley General de Salud.",
+      "dof_date": "2010-04-27",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref46_27abr10.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref46_27abr10.doc"
+    },
+    {
+      "number": 47,
+      "title": "DECRETO por el que se reforma el artículo 464 Ter de la Ley General de Salud.",
+      "dof_date": "2010-04-27",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref47_27abr10.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref47_27abr10.doc"
+    },
+    {
+      "number": 48,
+      "title": "DECRETO por el que se reforman y adicionan diversos artículos de la Ley General de Salud, en materia de cosméticos.",
+      "dof_date": "2011-06-07",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref48_07jun11.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref48_07jun11.doc"
+    },
+    {
+      "number": 49,
+      "title": "DECRETO por el que se reforman los artículos 3 y 13, fracciones II del Apartado A y I del Apartado B, de la Ley General de Salud.",
+      "dof_date": "2011-06-10",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref49_10jun11.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref49_10jun11.doc"
+    },
+    {
+      "number": 50,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud.",
+      "dof_date": "2011-08-05",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref50_05ago11.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref50_05ago11.doc"
+    },
+    {
+      "number": 51,
+      "title": "DECRETO por el que se reforman los artículos 81, 83, 271 y se adiciona el artículo 272 Bis, 272 Bis 1, 272 Bis 2, 272 Bis 3 de la Ley General de Salud.",
+      "dof_date": "2011-09-01",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref51_01sep11.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref51_01sep11.doc"
+    },
+    {
+      "number": 52,
+      "title": "DECRETO por el que se adiciona la fracción IX Bis al artículo 3o.; se adiciona un Título Quinto Bis y su Capítulo Unico; y el artículo 421 Ter de la Ley General de Salud.",
+      "dof_date": "2011-11-16",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref52_16nov11.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref52_16nov11.doc"
+    },
+    {
+      "number": 53,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud.",
+      "dof_date": "2011-12-12",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref53_12dic11.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref53_12dic11.doc"
+    },
+    {
+      "number": 54,
+      "title": "DECRETO por el que se adiciona el artículo 41 Bis y se reforma el artículo 98 de la Ley General de Salud.",
+      "dof_date": "2011-12-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref54_14dic11.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref54_14dic11.doc"
+    },
+    {
+      "number": 55,
+      "title": "DECRETO por el que se adiciona una fracción VII, recorriéndose la actual para ser VIII, al artículo 100 de la Ley General de Salud.",
+      "dof_date": "2011-12-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref55_14dic11.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref55_14dic11.doc"
+    },
+    {
+      "number": 56,
+      "title": "DECRETO por el que se adiciona un artículo 109 Bis a la Ley General de Salud.",
+      "dof_date": "2012-01-16",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref56_16ene12.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref56_16ene12.doc"
+    },
+    {
+      "number": 57,
+      "title": "DECRETO por el que se adicionan los artículos 224 Bis y 224 Bis 1 a la Ley General de Salud.",
+      "dof_date": "2012-01-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref57_30ene12.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref57_30ene12.doc"
+    },
+    {
+      "number": 58,
+      "title": "DECRETO por el que se adiciona una fracción XI al artículo 27 de la Ley General de Salud.",
+      "dof_date": "2012-01-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref58_30ene12.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref58_30ene12.doc"
+    },
+    {
+      "number": 59,
+      "title": "DECRETO por el que se reforman los artículos 100, fracción IV y 103; y se adicionan un segundo y tercer párrafos al artículo 102 y un artículo 102 Bis a la Ley General de Salud.",
+      "dof_date": "2012-01-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref59_30ene12.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref59_30ene12.doc"
+    },
+    {
+      "number": 60,
+      "title": "DECRETO por el que se adiciona un artículo 28 Bis a la Ley General de Salud.",
+      "dof_date": "2012-03-05",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref60_05mar12.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref60_05mar12.doc"
+    },
+    {
+      "number": 61,
+      "title": "DECRETO por el que se adiciona un segundo párrafo al artículo 51 Bis 1 de la Ley General de Salud.",
+      "dof_date": "2012-03-05",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref61_05mar12.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref61_05mar12.doc"
+    },
+    {
+      "number": 62,
+      "title": "DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.",
+      "dof_date": "2012-04-09",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref62_09abr12.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref62_09abr12.doc"
+    },
+    {
+      "number": 63,
+      "title": "DECRETO por el que se reforma el artículo 32 de la Ley General de Salud.",
+      "dof_date": "2012-05-28",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref63_28may12.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref63_28may12.doc"
+    },
+    {
+      "number": 64,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Sanidad Animal y de la Ley General de Salud.",
+      "dof_date": "2012-06-07",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref64_07jun12.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref64_07jun12.doc"
+    },
+    {
+      "number": 65,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones a la Ley General de Salud.",
+      "dof_date": "2012-06-07",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref65_07jun12.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref65_07jun12.doc"
+    },
+    {
+      "number": 66,
+      "title": "DECRETO por el que se reforma y adiciona la Ley General de Salud y se reforma el Código Federal de Procedimientos Penales.",
+      "dof_date": "2013-01-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref66_14ene13.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref66_14ene13.doc"
+    },
+    {
+      "number": 67,
+      "title": "DECRETO por el que se reforma la fracción I del artículo 2o. de la Ley General de Salud.",
+      "dof_date": "2013-01-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref67_14ene13.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref67_14ene13.doc"
+    },
+    {
+      "number": 68,
+      "title": "DECRETO por el que se adicionan una fracción IX al artículo 6o., y una fracción VIII bis al artículo 7o., de la Ley General de Salud.",
+      "dof_date": "2013-01-15",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref68_15ene13.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref68_15ene13.doc"
+    },
+    {
+      "number": 69,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, en materia de salud mental.",
+      "dof_date": "2013-01-15",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref69_15ene13.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref69_15ene13.doc"
+    },
+    {
+      "number": 70,
+      "title": "DECRETO por el que se reforman los artículos 198, 314, 317, 338, 339; se adicionan los artículos 314, 315, 316, 321 Bis, 327 y 338 de la Ley General de Salud.",
+      "dof_date": "2013-01-24",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref70_24ene13.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref70_24ene13.doc"
+    },
+    {
+      "number": 71,
+      "title": "DECRETO por el que se reforma el artículo 61 de la Ley General de Salud.",
+      "dof_date": "2013-01-25",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref71_25ene13.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref71_25ene13.doc"
+    },
+    {
+      "number": 72,
+      "title": "DECRETO por el que se reforma el artículo 163 de la Ley General de Salud.",
+      "dof_date": "2013-04-08",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref72_08abr13.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref72_08abr13.doc"
+    },
+    {
+      "number": 73,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, en materia de Cambio Climático.",
+      "dof_date": "2013-04-08",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref73_08abr13.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref73_08abr13.doc"
+    },
+    {
+      "number": 74,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, en materia de Discapacidad.",
+      "dof_date": "2013-04-08",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref74_08abr13.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref74_08abr13.doc"
+    },
+    {
+      "number": 75,
+      "title": "DECRETO por el que se adicionan diversas disposiciones de la Ley General de Salud.",
+      "dof_date": "2013-04-24",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref75_24abr13.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref75_24abr13.doc"
+    },
+    {
+      "number": 76,
+      "title": "DECRETO por el que se reforman diversas disposiciones de la Ley General de Salud, en materia de Genoma Humano.",
+      "dof_date": "2013-12-04",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref76_04dic13.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref76_04dic13.doc"
+    },
+    {
+      "number": 77,
+      "title": "DECRETO por el que se adiciona un artículo 1o. Bis a la Ley General de Salud.",
+      "dof_date": "2013-12-04",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref77_04dic13.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref77_04dic13.doc"
+    },
+    {
+      "number": 78,
+      "title": "DECRETO por el que se adiciona un segundo párrafo al Artículo 220 y un Artículo 467 Bis a la Ley General de Salud.",
+      "dof_date": "2013-12-04",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref78_04dic13.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref78_04dic13.doc"
+    },
+    {
+      "number": 79,
+      "title": "DECRETO por el que se reforman las fracciones I y III del artículo 245 de la Ley General de Salud.",
+      "dof_date": "2014-01-07",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref79_07ene14.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref79_07ene14.doc"
+    },
+    {
+      "number": 80,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, en materia de Atención Preventiva Integrada a la Salud.",
+      "dof_date": "2014-01-13",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref80_13ene14.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref80_13ene14.doc"
+    },
+    {
+      "number": 81,
+      "title": "DECRETO por el que se adiciona una fracción I Bis al artículo 61 de la Ley General de Salud.",
+      "dof_date": "2014-01-15",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref81_15ene14.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref81_15ene14.doc"
+    },
+    {
+      "number": 82,
+      "title": "DECRETO por el que se reforma el primer párrafo del artículo 341 Bis de la Ley General de Salud.",
+      "dof_date": "2014-03-19",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref82_19mar14.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref82_19mar14.doc"
+    },
+    {
+      "number": 83,
+      "title": "DECRETO por el que se adicionan y reforman diversas disposiciones de la Ley General de Salud; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del artículo 123 Constitucional; de la Ley del Seguro Social; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley para la Protección de los Derechos de Niñas, Niños y Adolescentes, y de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.",
+      "dof_date": "2014-04-02",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref83_02abr14.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref83_02abr14.doc"
+    },
+    {
+      "number": 84,
+      "title": "DECRETO por el que se reforman los artículos 47 y 200 Bis de la Ley General de Salud, en materia del aviso de funcionamiento.",
+      "dof_date": "2014-06-03",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref84_03jun14.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref84_03jun14.doc"
+    },
+    {
+      "number": 85,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de los Títulos Tercero Bis y Décimo Octavo de la Ley General de Salud.",
+      "dof_date": "2014-06-04",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref85_04jun14.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref85_04jun14.doc"
+    },
+    {
+      "number": 86,
+      "title": "DECRETO por el que se reforma la fracción II del artículo 64 de la Ley General de Salud.",
+      "dof_date": "2014-12-19",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref86_19dic14.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref86_19dic14.doc"
+    },
+    {
+      "number": 87,
+      "title": "DECRETO por el que se reforma el artículo 157 Bis de la Ley General de Salud.",
+      "dof_date": "2015-03-17",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref87_17mar15.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref87_17mar15.doc"
+    },
+    {
+      "number": 88,
+      "title": "DECRETO por el que se reforma el artículo 79 de la Ley General de Salud.",
+      "dof_date": "2015-03-17",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref88_17mar15.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref88_17mar15.doc"
+    },
+    {
+      "number": 89,
+      "title": "DECRETO por el que se adiciona una fracción IV al artículo 464 Ter de la Ley General de Salud.",
+      "dof_date": "2015-03-17",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref89_17mar15.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref89_17mar15.doc"
+    },
+    {
+      "number": 90,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, en materia de Seguridad Sanguínea.",
+      "dof_date": "2015-04-20",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref90_20abr15.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref90_20abr15.doc"
+    },
+    {
+      "number": 91,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, en materia de Bebidas Alcohólicas.",
+      "dof_date": "2015-04-20",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref91_20abr15.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref91_20abr15.doc"
+    },
+    {
+      "number": 92,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, en materia de salud mental.",
+      "dof_date": "2015-06-04",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref92_04jun15.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref92_04jun15.doc"
+    },
+    {
+      "number": 93,
+      "title": "DECRETO por el que se reforma el artículo 46 de la Ley General de Salud.",
+      "dof_date": "2015-06-04",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref93_04jun15.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref93_04jun15.doc"
+    },
+    {
+      "number": 94,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, para el control del sobrepeso, la obesidad y los trastornos de la conducta alimentaria.",
+      "dof_date": "2015-10-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref94_14oct15.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref94_14oct15.doc"
+    },
+    {
+      "number": 95,
+      "title": "DECRETO por el que se reforma y adiciona el artículo 73 de la Ley General de Salud.",
+      "dof_date": "2015-11-04",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref95_04nov15.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref95_04nov15.doc"
+    },
+    {
+      "number": 96,
+      "title": "DECRETO por el que se adicionan diversas disposiciones de la Ley General de Salud, de la Ley del Seguro Social y de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.",
+      "dof_date": "2015-11-12",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref96_12nov15.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref96_12nov15.doc"
+    },
+    {
+      "number": 97,
+      "title": "DECRETO por el que se adiciona un artículo 53 Bis a la Ley General de Salud.",
+      "dof_date": "2016-05-10",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref97_10may16.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref97_10may16.doc"
+    },
+    {
+      "number": 98,
+      "title": "DECRETO por el que se reforma la fracción II Bis del artículo 64 de la Ley General de Salud, en materia de bancos de leche humana.",
+      "dof_date": "2016-05-10",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref98_10may16.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref98_10may16.doc"
+    },
+    {
+      "number": 99,
+      "title": "DECRETO por el que se adiciona una fracción XII al artículo 6o. y un tercer párrafo al artículo 66 de la Ley General de Salud, en materia de Acoso y Violencia Escolar.",
+      "dof_date": "2016-06-01",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref99_01jun16.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref99_01jun16.doc"
+    },
+    {
+      "number": 100,
+      "title": "DECRETO por el que se reforma la fracción VIII del artículo 134 de la Ley General de Salud.",
+      "dof_date": "2016-06-01",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref100_01jun16.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref100_01jun16.doc"
+    },
+    {
+      "number": 101,
+      "title": "DECRETO por el que se reforma la fracción III del artículo 112 de la Ley General de Salud.",
+      "dof_date": "2016-06-01",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref101_01jun16.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref101_01jun16.doc"
+    },
+    {
+      "number": 102,
+      "title": "DECRETO por el que se adiciona un párrafo segundo al artículo 70 de la Ley General de Salud.",
+      "dof_date": "2016-06-01",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref102_01jun16.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref102_01jun16.doc"
+    },
+    {
+      "number": 103,
+      "title": "DECRETO por el que se reforma el artículo 32 de la Ley General de Salud.",
+      "dof_date": "2016-06-01",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref103_01jun16.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref103_01jun16.doc"
+    },
+    {
+      "number": 104,
+      "title": "DECRETO por el que se reforma la fracción I, Apartado B del artículo 13 y se adiciona una fracción IV Bis 3 al artículo 3o. de la Ley General de Salud.",
+      "dof_date": "2016-11-28",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref104_28nov16.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref104_28nov16.doc"
+    },
+    {
+      "number": 105,
+      "title": "DECRETO por el que se reforman y adicionan los artículos 61 y 64 de la Ley General de Salud.",
+      "dof_date": "2016-12-16",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref105_16dic16.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref105_16dic16.doc"
+    },
+    {
+      "number": 106,
+      "title": "DECRETO por el que se reforma el primer párrafo del artículo 35 de la Ley General de Salud.",
+      "dof_date": "2017-01-27",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref106_27ene17.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref106_27ene17.doc"
+    },
+    {
+      "number": 107,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud y del Código Penal Federal.",
+      "dof_date": "2017-06-19",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref107_19jun17.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref107_19jun17.doc"
+    },
+    {
+      "number": 108,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, en materia de vacunación.",
+      "dof_date": "2017-06-19",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref108_19jun17.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref108_19jun17.doc"
+    },
+    {
+      "number": 109,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud.",
+      "dof_date": "2017-06-22",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref109_22jun17.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref109_22jun17.doc"
+    },
+    {
+      "number": 110,
+      "title": "DECRETO por el que se expide la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, y se reforman y derogan diversas disposiciones del Código Penal Federal y de la Ley General de Salud.",
+      "dof_date": "2017-11-17",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref110_17nov17.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref110_17nov17.doc"
+    },
+    {
+      "number": 111,
+      "title": "DECRETO por el que se reforma el primer párrafo del artículo 79 de la Ley General de Salud.",
+      "dof_date": "2017-12-08",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref111_08dic17.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref111_08dic17.doc"
+    },
+    {
+      "number": 112,
+      "title": "DECRETO por el que se adiciona un artículo 10 Bis a la Ley General de Salud.",
+      "dof_date": "2018-05-11",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref112_11may18.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref112_11may18.doc"
+    },
+    {
+      "number": 113,
+      "title": "DECRETO por el que se reforma la fracción V del artículo 198 de la Ley General de Salud.",
+      "dof_date": "2018-06-21",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref113_21jun18.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref113_21jun18.doc"
+    },
+    {
+      "number": 114,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General para la Inclusión de las Personas con Discapacidad, de la Ley General de Salud y de la Ley General de Población.",
+      "dof_date": "2018-07-12",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref114_12jul18.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref114_12jul18.doc"
+    },
+    {
+      "number": 115,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, en materia de sobrepeso, obesidad y de etiquetado de alimentos y bebidas no alcohólicas.",
+      "dof_date": "2019-11-08",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref115_08nov19.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref115_08nov19.doc"
+    },
+    {
+      "number": 116,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud y de la Ley de los Institutos Nacionales de Salud.",
+      "dof_date": "2019-11-29",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref116_29nov19.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref116_29nov19.doc"
+    },
+    {
+      "number": 117,
+      "title": "DECRETO por el que se reforma el primer párrafo del artículo 79 de la Ley General de Salud.",
+      "dof_date": "2020-01-24",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref117_24ene20.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref117_24ene20.doc"
+    },
+    {
+      "number": 118,
+      "title": "DECRETO por el que se reforman los artículos 314, 348 y 419; y se adicionan los artículos 348 Bis, 348 Bis 1 y 348 Bis 2 de la Ley General de Salud.",
+      "dof_date": "2020-01-24",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref118_24ene20.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref118_24ene20.doc"
+    },
+    {
+      "number": 119,
+      "title": "DECRETO por el que se adiciona un párrafo segundo al artículo 77 bis 17 y se reforma el párrafo segundo del artículo 77 bis 29 de la Ley General de Salud.",
+      "dof_date": "2020-12-04",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref119_04dic20.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref119_04dic20.doc"
+    },
+    {
+      "number": 120,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, para prevenir el sobrepeso, la obesidad y los trastornos de la conducta alimentaria.",
+      "dof_date": "2020-12-22",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref120_22dic20.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref120_22dic20.doc"
+    },
+    {
+      "number": 121,
+      "title": "DECRETO por el que se expide la Ley General para la Detección Oportuna del Cáncer en la Infancia y la Adolescencia y se adiciona una fracción VI al artículo 161 Bis de la Ley General de Salud.",
+      "dof_date": "2021-01-07",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref121_07ene21.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref121_07ene21.doc"
+    },
+    {
+      "number": 122,
+      "title": "DECRETO por el que se reforma y adiciona el artículo 167 del Código Nacional de Procedimientos Penales; se reforman, adicionan y derogan diversas disposiciones de la Ley General en Materia de Delitos Electorales, de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, de la Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos, de la Ley Federal de Armas de Fuego y Explosivos, del Código Penal Federal, de la Ley General de Salud, de la Ley Federal contra la Delincuencia Organizada y de la Ley de Vías Generales de Comunicación.",
+      "dof_date": "2021-02-19",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref122_19feb21.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref122_19feb21.doc"
+    },
+    {
+      "number": 123,
+      "title": "DECRETO por el que se adiciona una fracción II Bis al artículo 61 de la Ley General de Salud.",
+      "dof_date": "2021-06-01",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref123_01jun21.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref123_01jun21.doc"
+    },
+    {
+      "number": 124,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud.",
+      "dof_date": "2021-10-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref124_14oct21.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref124_14oct21.doc"
+    },
+    {
+      "number": 125,
+      "title": "DECRETO por el que se reforma el párrafo tercero del artículo 77 de la Ley General de Salud.",
+      "dof_date": "2021-11-22",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref125_22nov21.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref125_22nov21.doc"
+    },
+    {
+      "number": 126,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud.",
+      "dof_date": "2022-03-16",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref126_16mar22.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref126_16mar22.doc"
+    },
+    {
+      "number": 127,
+      "title": "DECRETO por el que se reforman los artículos 3o; 17; 27; 37; 158; 159; 160 y 161 de la Ley General de Salud.",
+      "dof_date": "2022-03-29",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref127_29mar22.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref127_29mar22.doc"
+    },
+    {
+      "number": 128,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud.",
+      "dof_date": "2022-03-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref128_30mar22.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref128_30mar22.doc"
+    },
+    {
+      "number": 129,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, de la Ley General para la Igualdad entre Mujeres y Hombres y de la Ley de los Derechos de las Personas Adultas Mayores.",
+      "dof_date": "2022-03-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref129_30mar22.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref129_30mar22.doc"
+    },
+    {
+      "number": 130,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Defensoría Pública, de la Ley General de Salud, de la Ley General de Cultura Física y Deporte, de la Ley General de Cambio Climático, de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente, de la Ley Orgánica del Seminario de Cultura Mexicana, de la Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos, de la Ley de la Comisión Federal de Electricidad, de la Ley de la Comisión Nacional Bancaria y de Valores, de la Ley que Crea la Agencia de Noticias del Estado Mexicano, de la Ley del Sistema Público de Radiodifusión del Estado Mexicano, de la Ley de Instituciones de Seguros y de Fianzas, de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo, de la Ley de la Industria Eléctrica, de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al Sector Social de la Economía, de la Ley de la Casa de Moneda de México, de la Ley de Concursos Mercantiles, de la Ley de Bioseguridad de Organismos Genéticamente Modificados, de la Ley de Aguas Nacionales, de la Ley de Asistencia Social, de la Ley General de Desarrollo Social, de la Ley Orgánica de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, de la Ley Federal de Variedades Vegetales, de la Ley Federal de Sanidad Vegetal, de la Ley Federal de Sanidad Animal, de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, de la Ley Orgánica del Consejo Nacional de Ciencia y Tecnología, de la Ley de Protección al Ahorro Bancario, de la Ley de los Institutos Nacionales de Salud, de la Ley de Ciencia y Tecnología, en materia de paridad de género.",
+      "dof_date": "2022-05-11",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref130_11may22.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref130_11may22.doc"
+    },
+    {
+      "number": 131,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud, en materia de Salud Mental y Adicciones.",
+      "dof_date": "2022-05-16",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref131_16may22.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref131_16may22.doc"
+    },
+    {
+      "number": 132,
+      "title": "DECRETO por el que se adiciona un artículo 216 Bis a la Ley General de Salud.",
+      "dof_date": "2023-03-24",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref132_24mar23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref132_24mar23.doc"
+    },
+    {
+      "number": 133,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud.",
+      "dof_date": "2023-05-10",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref133_10may23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref133_10may23.doc"
+    },
+    {
+      "number": 134,
+      "title": "DECRETO por el que se adiciona un artículo 159 Bis a la Ley General de Salud.",
+      "dof_date": "2023-05-10",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref134_10may23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref134_10may23.doc"
+    },
+    {
+      "number": 135,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud, para regular el Sistema de Salud para el Bienestar.",
+      "dof_date": "2023-05-29",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref135_29may23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref135_29may23.doc"
+    },
+    {
+      "number": 136,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Coordinación Fiscal y de la Ley General de Salud, para consolidar la federalización del sistema de salud para el bienestar.",
+      "dof_date": "2024-01-03",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref136_03ene24.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref136_03ene24.doc"
+    },
+    {
+      "number": 137,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, en materia de partería tradicional.",
+      "dof_date": "2024-03-26",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref137_26mar24.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref137_26mar24.doc"
+    },
+    {
+      "number": 138,
+      "title": "DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.",
+      "dof_date": "2024-04-01",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref138_01abr24.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref138_01abr24.doc"
+    },
+    {
+      "number": 139,
+      "title": "DECRETO por el que se adicionan un artículo 209 Quintus al Código Penal Federal y un artículo 465 Ter a la Ley General de Salud.",
+      "dof_date": "2024-06-07",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref139_07jun24.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref139_07jun24.doc"
+    },
+    {
+      "number": 140,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; del Código Nacional de Procedimientos Civiles y Familiares; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley General de Desarrollo Social; de la Ley General de Salud; de la Ley General de Educación; de la Ley del Seguro Social; de la Ley de Migración; de la Ley General de los Derechos de Niñas, Niños y Adolescentes; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley de Planeación; de la Ley de Vivienda; de la Ley Federal del Trabajo; de la Ley Federal del Derecho de Autor; de la Ley Federal de Protección a la Propiedad Industrial y de la Ley General de Cultura y Derechos Culturales.",
+      "dof_date": "2026-01-15",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref140_15ene26.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref140_15ene26.doc"
+    },
+    {
+      "number": 141,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud.",
+      "dof_date": "2026-01-15",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref141_15ene26.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref141_15ene26.doc"
+    }
+  ]
+}

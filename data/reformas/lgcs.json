@@ -1,0 +1,42 @@
+{
+  "slug": "lgcs",
+  "title": "Ley General de Comunicación Social",
+  "abbreviation": "LGCS",
+  "published_dof": "2018-05-11",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgcs.htm",
+  "original": {
+    "dof_date": "2018-05-11",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgcs/LGCS_orig_11may18.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se adiciona una fracción VI Bis al artículo 8 de la Ley General de Comunicación Social.",
+      "dof_date": "2022-04-12",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgcs/LGCS_ref01_12abr22.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgcs/LGCS_ref01_12abr22.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Comunicación Social y de la Ley General de Responsabilidades Administrativas.",
+      "dof_date": "2022-12-27",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgcs/LGCS_ref02_27dic22.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgcs/LGCS_ref02_27dic22.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforma el párrafo último del artículo 26 de la Ley General de Comunicación Social.",
+      "dof_date": "2023-06-02",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgcs/LGCS_ref03_02jun23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgcs/LGCS_ref03_02jun23.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.",
+      "dof_date": "2024-04-01",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgcs/LGCS_ref04_01abr24.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgcs/LGCS_ref04_01abr24.doc"
+    }
+  ]
+}

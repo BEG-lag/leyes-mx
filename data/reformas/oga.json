@@ -1,0 +1,28 @@
+{
+  "slug": "oga",
+  "title": "Ordenanza General de la Armada",
+  "abbreviation": "OGA",
+  "published_dof": "1912-01-08",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/oga.htm",
+  "original": {
+    "dof_date": null,
+    "url": null
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "Ley de Ascensos de la Armada de México.",
+      "dof_date": "1985-01-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/oga/OGA_ref01_14ene85_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "REGLAMENTO de honores, banderas y luces de la Armada de México.",
+      "dof_date": "2000-10-19",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/oga/OGA_ref02_19oct00.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/oga/OGA_ref02_19oct00.doc"
+    }
+  ]
+}

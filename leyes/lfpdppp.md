@@ -659,7 +659,7 @@ Se sancionará con prisión de seis meses a cinco años al que, con el fin de al
 
 Tratándose de datos personales sensibles, las penas a que se refiere este Capítulo se duplicarán.
 
-Artículo Cuarto.- ……..
+## Artículo Cuarto.- ……..
 
 ## Transitorios
 

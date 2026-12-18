@@ -1,0 +1,38 @@
+# Reglamento del Senado de la República: reformas
+
+Texto vigente: [`reg_senado.md`](reg_senado.md) · Fuente: [LeyesBiblio, Cámara de Diputados](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado.htm)
+
+Publicación original en el DOF: **04-06-2010** · Decretos de reforma: **30**
+
+| # | DOF | Decreto |
+|---:|---|---|
+| 30 | [06-12-2024](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref30_06dic24.pdf) | DECRETO por el que se reforman y adicionan diversos artículos del Reglamento del Senado de la República, en materia de reunión de comisiones y votos particulares. |
+| 29 | [05-12-2023](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref29_05dic23.pdf) | DECRETO por el que se reforman los artículos 2, numeral 1; 147, numeral 2; 150, numerales 2 y 3; 183, numeral 2; y 190, numeral 1, fracción X, del Reglamento del Senado de la República. |
+| 28 | [22-09-2023](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref28_22sep23.pdf) | DECRETO por el que se adiciona una fracción VIII al numeral 1 del artículo 56 y un artículo 56 Quinquies al Reglamento del Senado de la República. |
+| 27 | [22-09-2023](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref27_22sep23.pdf) | DECRETO por el que se reforma el artículo 10 del Reglamento del Senado de la República. |
+| 26 | [11-11-2022](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref26_11nov22.pdf) | DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento del Senado de la República. |
+| 25 | [25-10-2022](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref25_25oct22.pdf) | DECRETO por el que se adiciona un numeral 5 al artículo 277 del Reglamento del Senado de la República. |
+| 24 | [25-10-2022](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref24_25oct22.pdf) | DECRETO por el que se reforman los artículos 19, numerales 1 y 2; 21; 22; y 23 del Reglamento del Senado de la República. |
+| 23 | [08-04-2022](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref23_08abr22.pdf) | DECRETO por el que se reforman los artículos 169 y 190 del Reglamento del Senado de la República. |
+| 22 | [30-03-2021](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref22_30mar21.pdf) | DECRETO por el que se crea el Premio al Mérito Literario Rosario Castellanos y se adiciona una fracción VII al numeral 1 del artículo 56 y un artículo 56 Quater al Reglamento del Senado de la República. |
+| 21 | [20-03-2020](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref21_20mar20.pdf) | DECRETO por el que se crea el Reconocimiento "Dr. Jesús Kumate Rodríguez" y se adiciona una fracción sexta al numeral 1 del artículo 56 y un artículo 56 Ter, ambos del Reglamento del Senado de la República. |
+| 20 | [29-03-2019](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref20_29mar19.pdf) | DECRETO por el que se reforma el artículo 123 del Reglamento del Senado de la República. |
+| 19 | [23-05-2018](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref19_23may18.pdf) | DECRETO por el que se reforma el artículo 309 del Reglamento del Senado de la República. |
+| 18 | [23-05-2018](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref18_23may18.pdf) | DECRETO por el que se reforma el artículo 128 del Reglamento del Senado de la República. |
+| 17 | [23-05-2018](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref17_23may18.pdf) | DECRETO por el que se reforma el artículo 139 del Reglamento del Senado de la República. |
+| 16 | [23-05-2018](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref16_23may18.pdf) | DECRETO por el que se adicionan los numerales 4, 5, 6 y 7 al artículo 151 del Reglamento del Senado de la República. |
+| 15 | [23-05-2018](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref15_23may18.pdf) | DECRETO por el que se reforman los artículos 230, 265 y la denominación de la Sección Novena del Capítulo Segundo del Título Octavo, del Reglamento del Senado de la República. |
+| 14 | [13-04-2018](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref14_13abr18.pdf) | DECRETO por el que se reforma n los artículos 212, 214 y 217 del Reglamento del Senado de la República. |
+| 13 | [06-04-2018](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref13_06abr18.pdf) | DECRETO por el que se reforma el artículo 73 del Reglamento del Senado de la República. |
+| 12 | [19-12-2017](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref12_19dic17.pdf) | DECRETO por el que se reforman los artículos 169, 182 y 190 del Reglamento del Senado en materia de denominación y naturaleza de las normas que emanan del Poder Legislativo. |
+| 11 | [19-12-2017](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref11_19dic17.pdf) | DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento del Senado de la República. |
+| 10 | [09-10-2017](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref10_09oct17.pdf) | DECRETO aprobado por la Cámara de Senadores del Congreso de la Unión, por el que se reforman y derogan disposiciones del Reglamento del Senado de la República. |
+| 9 | [14-03-2017](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref09_14mar17.pdf) | DECRETO por el que se reforma el artículo 282 del Reglamento del Senado de la República. |
+| 8 | [14-03-2017](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref08_14mar17.pdf) | DECRETO por el que se reforman y derogan diversas disposiciones del Reglamento del Senado de la República. |
+| 7 | [22-12-2014](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref07_22dic14.pdf) | DECRETO por el que se reforma el numeral 2 y se adiciona un segundo párrafo con las fracciones I, II, III y IV al numeral 1, del artículo 276; y se adiciona un numeral 4 al artículo 277 del Reglamento del Senado de la República. |
+| 6 | [18-12-2014](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref06_18dic14.pdf) | DECRETO que adiciona un numeral 4 al artículo 238 del Reglamento del Senado de la República. |
+| 5 | [18-12-2014](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref05_18dic14.pdf) | DECRETO por el que se adiciona una fracción X al artículo 10 del Reglamento del Senado de la República. |
+| 4 | [18-12-2014](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref04_18dic14.pdf) | DECRETO por el que se adiciona una Sección Décima, al Capítulo Segundo del Título Octavo del Reglamento del Senado de la República, que estará conformada por el artículo 265 Bis. |
+| 3 | [05-03-2013](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref03_05mar13.pdf) | DECRETO por el que se crea el Reconocimiento “Elvia Carrillo Puerto” y se adiciona una fracción quinta al numeral 1 del artículo 56 y se adiciona un artículo 56 Bis al Reglamento del Senado de la República. |
+| 2 | [20-12-2011](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref02_20dic11.pdf) | DECRETO por el que se adiciona un numeral 5 al artículo 300 y se modifica el numeral 3 del artículo 301, ambos del Reglamento del Senado de la República. |
+| 1 | [20-12-2010](https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado/Reg_Senado_ref01_20dic10.pdf) | DECRETO aprobado por el Honorable Congreso de la Unión, por el que se modifica el artículo 219 del Reglamento del Senado de la República. |

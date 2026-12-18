@@ -2527,9 +2527,7 @@ Las normas oficiales mexicanas a que se refiere el artículo anterior serán obs
 
 *Artículo reformado DOF 13-12-1996*
 
-## TÍTULO · CUARTO
-
-Protección al Ambiente
+## TÍTULO CUARTO · Protección al Ambiente
 
 ### CAPÍTULO I · Disposiciones Generales
 

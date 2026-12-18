@@ -2,14 +2,15 @@
 
 The input is the list of :class:`~leyes_mx.doc.Block` read from a LeyesBiblio
 ``.doc``. The output keeps every word of the source and only adds structure (the
-one exception is :func:`fix_roman_label`, for fraction labels typed with a
-lowercase "l"):
+exceptions are :func:`fix_roman_label` and :func:`fix_lowercase_fraction`, for
+fraction labels typed with a lowercase "l"):
 
 * the divisions (Libro, Título, Capítulo, Sección) become headings whose
   level depends on which divisions the law actually uses;
 * every article of the body becomes a heading, so it gets a GitHub anchor;
 * the editorial notes of the Cámara ("Párrafo reformado DOF ...") are kept,
   in italics, under the paragraph they annotate;
+* a picture leaves a visible mark in its place (:data:`IMAGE_NOTE`);
 * transitorios (of the original law and of each reform decree) are preserved
   with their decree headings.
 """
@@ -21,25 +22,40 @@ import unicodedata
 from dataclasses import dataclass, field
 from datetime import date
 
-from .doc import Block
+from .doc import IMAGE, Block
 
 # --------------------------------------------------------------------------
 # Regular expressions
 # --------------------------------------------------------------------------
 
 _SUFFIX_WORD = (
-    r"(?:bis|ter|qu[áa]ter|quintus|quinquies|sextus|sexies|s[eé]ptimus|septies|octavus|octies|"
-    r"nonus|nonies|novies|d[eé]cimus|decies|undecies|duodecies|terdecies|quaterdecies|quindecies)"
+    r"(?:bis|ter|qu[áa]ter|quintus|quinquies|sextus|sex[ií]es|sexties|s[eé]ptimus|septies|octavus|octies|"
+    r"nonus|novenus|nonies|novies|d[eé]cimus|"
+    r"quinquiesdecies|quindecies|sexiesdecies|sexdecies|septiesdecies|septdecies|octodecies|novodecies|vicies|"
+    r"decies|undecies|duodecies|terdecies|quaterdecies)"
 )
 _SEP_AHEAD = r"(?=\s*(?:\.|[-–]|\s" + _SUFFIX_WORD + r"\b|$))"
 # Letter suffixes: "15-A", "8o.-A", "410 A", "228 a" (never "5o. A los", where the
-# dot is the separator and "A" starts the text).
-_LETTER_SUFFIX = r"(?:\.?-|\s+-\s*|\s+)[A-Za-zÑñ](?![A-Za-záéíóúñÑ])" + _SEP_AHEAD
+# dot is the separator and "A" starts the text), and the old letter "LL" ("26-LL").
+# Also "81- B" (LGOAAC) and a number after the letter: "31-A-1" (Ley Federal de Derechos).
+_LETTER_SUFFIX = (
+    r"(?:\.?-\s?|\s+-\s*|\s+)(?:LL|[A-Za-zÑñ])(?![A-Za-záéíóúñÑ])(?:"
+    + _SEP_AHEAD
+    + r"(?!-\d)|-\d{1,2}(?=\s*\.|\s+"
+    + _SUFFIX_WORD
+    + r"\b))"
+)
+
+# Number after the article number: "58-1." ... "58-15.-" (LFPCA). The label must end there.
+_NUMBER_SUFFIX = r"-\d{1,2}(?=\s*\.)"
+# Number after a suffix word: "77 bis 16.", "270 Bis-1.-" and "77 bis 35 A.-".
+_WORD_NUMBER = r"(?:\s+|\s*-\s*)\d{1,3}(?=\s*[.\-–]|\s+[A-Z]\s*[.\-–])"
 
 ARTICLE_RE = re.compile(
     r"^(?P<kw>art[ií]culos?|art\.)\s*"
-    r"(?P<num>\d+)(?P<ord>[oº°ª]|\s+[º°ª])?"
-    r"(?P<suf>(?:" + _LETTER_SUFFIX + r"|(?:\.?\s+|\s*-\s*)" + _SUFFIX_WORD + r"\b(?:\s+\d+(?=\s*[.\-–]))?)*)"
+    r"(?P<num>\d{1,3},\d{3}|\d+)(?P<ord>/?[oº°ª]|\s+[º°ª])?"  # "1,000" and "1/o" too
+    r"(?P<suf>(?:" + _NUMBER_SUFFIX + r")?"
+    r"(?:" + _LETTER_SUFFIX + r"|(?:\.?\s+|\s*-\s*)" + _SUFFIX_WORD + r"\b(?:" + _WORD_NUMBER + r")?)*)"
     r"\s*(?P<sep>\.\s*[-–]|[-–]|\.|:)"
     r"\s*(?P<rest>.*)$",
     re.IGNORECASE | re.DOTALL,
@@ -51,6 +67,10 @@ ARTICLE_ALONE_RE = re.compile(
     r"(?P<suf>(?:" + _LETTER_SUFFIX + r"|(?:\.?\s+|\s*-\s*)" + _SUFFIX_WORD + r"\b)*)\s*\.?\s*$",
     re.IGNORECASE,
 )
+
+
+def article_number(m: re.Match) -> int:
+    return int(m.group("num").replace(",", ""))
 
 
 def match_article(text: str) -> re.Match | None:
@@ -94,11 +114,20 @@ _DIVISION_KINDS = {
     "seccion": 4,
 }
 
-_ROMAN = r"(?=[IVXLCDM])M{0,3}(?:CM|CD|D?C{0,3})(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})"
+# The look-ahead asks for a whole word: "CUARTO" starts with a C and is not a numeral.
+_ROMAN = r"(?=[IVXLCDM]+\b)M{0,3}(?:CM|CD|D?C{0,3})(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})"
+# "DECIMOSEGUNDO", "VIGESIMOPRIMERO", "DECIMOCTAVO": written as one word.
+_COMPOUND_ORDINAL = (
+    r"(?:d[eé]cim|vig[eé]sim|trig[eé]sim|cuadrag[eé]sim|quincuag[eé]sim)[oa]?"
+    r"(?:primer[oa]?|segund[oa]|tercer[oa]?|cuart[oa]|quint[oa]|sext[oa]|s[eé]ptim[oa]|[oó]ctav[oa]|noven[oa])"
+)
 _DIVISION_ORDINAL = (
-    r"(?:" + _ROMAN + r"|\d+|" + _ORDINAL_WORD + r"|preliminar|[uú]nico|[uú]nica|"
+    r"(?:" + _ROMAN + r"|\d+[ao]?|" + _COMPOUND_ORDINAL + r"|" + _ORDINAL_WORD + r"|preliminar|[uú]nico|[uú]nica|"
     r"primera|segunda|tercera|cuarta|quinta|sexta|s[eé]ptima|octava|novena|d[eé]cima"
-    r"|vig[eé]sima|trig[eé]sima)"
+    r"|vig[eé]sima|trig[eé]sima"
+    # "TITULO ONCE" to "TITULO QUINCE" (LFT), "TÍTULO ESPECIAL BIS" (CCom), "SECCION A" (LFEP).
+    r"|once|doce|trece|catorce|quince|diecis[eé]is|diecisiete|dieciocho|diecinueve|veinte|especial"
+    r"|[A-Z](?=\s*$))"
 )
 
 DIVISION_RE = re.compile(
@@ -170,11 +199,22 @@ DECREE_TRANSITORIOS_SENTENCE_RE = re.compile(
 )
 
 
+# "Artículo Segundo a Artículo Cuarto.- ……": the rest of the decree that issued the law,
+# which the Cámara leaves as dots after the last article (LGTAIP, LAASSP, LAPP...).
+DECREE_PLACEHOLDER_RE = re.compile(
+    r"^art[ií]culos?\s+" + _ORDINAL_WORD + r"\b[^.…]{0,60}[.\s\-–]*[.…]{4,}\s*$|"
+    r"^art[ií]culos?\s+" + _ORDINAL_WORD + r"\b[^.…]{0,60}[.\s\-–]*…+[.…\s]*$",
+    re.IGNORECASE,
+)
+
+
 def is_decree_transitorios(text: str) -> bool:
     """True for a title such as ``DISPOSICIONES TRANSITORIAS DE LA LEY ...`` or for the
     decree article that introduces them ("ARTÍCULO SEGUNDO. Se establecen las...")."""
     if len(text) >= 200:
         return False
+    if DECREE_PLACEHOLDER_RE.match(text):
+        return True
     if DECREE_TRANSITORIOS_SENTENCE_RE.match(text):
         return True
     return text == text.upper() and bool(DECREE_TRANSITORIOS_RE.match(text))
@@ -276,6 +316,40 @@ def fix_roman_label(text: str) -> str:
     return fixed + text[m.end("label") :]
 
 
+# Ley Aduanera: "l.", "ll." and "lll." for "I.", "II." and "III.", with no uppercase
+# letter to give the typo away.
+_ROMAN_ALL_LOWER_RE = re.compile(r"^(?P<label>l{1,3})(?=\.\s+[A-ZÁÉÍÓÚÑ])")
+_LIST_LETTER_RE = re.compile(r"^(?P<letter>[a-zñ])\s*[.)]")
+
+
+def fix_lowercase_fraction(text: str, previous_letter: str) -> str:
+    """``ll. Que el recinto...`` -> ``II. Que el recinto...``, except after item ``k.``"""
+    m = _ROMAN_ALL_LOWER_RE.match(text)
+    if not m or previous_letter == "k":
+        return text
+    return m.group("label").upper().replace("L", "I") + text[m.end("label") :]
+
+
+IMAGE_NOTE = "[Imagen en el documento original: su contenido no se incluye en este texto]"
+_SPACED_WORD_RE = re.compile(r"^(?:\S ){5,}\S$")
+
+
+def mark_images(text: str) -> str:
+    """Replace the picture placeholder with words the reader can see."""
+    if IMAGE not in text:
+        return text
+    if not text.replace(IMAGE, "").strip():
+        return IMAGE_NOTE
+    return normalize_space(re.sub(rf"\s*(?:{IMAGE}\s*)+", " [imagen] ", text))
+
+
+def join_spaced_heading(text: str) -> str:
+    """``T r a n s i t o r i o s`` -> ``Transitorios``; any other text is returned as is."""
+    if _SPACED_WORD_RE.match(text) and TRANSITORIOS_RE.match(joined := text.replace(" ", "")):
+        return joined
+    return text
+
+
 def is_note(text: str) -> bool:
     """True for the Cámara's editorial notes, e.g. ``Párrafo reformado DOF 15-01-2026``."""
     if len(text) > 600 or "(sic" in text or not _NOTE_DATE.search(text):
@@ -375,15 +449,19 @@ class _Item:
 
 def _flatten(blocks: list[Block]) -> list[_Item]:
     items: list[_Item] = []
+    letter = ""  # last "a)", "k." ... seen, to tell item "l." from fraction "I."
     for block in blocks:
         if block.is_table:
-            rows = [[c for c in row] for row in block.rows or []]
+            rows = [[mark_images(c) for c in row] for row in block.rows or []]
             if any(any(c.strip() for c in row) for row in rows):
                 items.append(_Item(rows=rows))
             continue
         text = block.text.replace("\r", "\n")
-        lines = [fix_roman_label(normalize_space(x)) for x in text.split("\n")]
-        lines = [x for x in lines if x]
+        lines = [join_spaced_heading(mark_images(normalize_space(x))) for x in text.split("\n")]
+        lines = [fix_lowercase_fraction(fix_roman_label(x), letter) for x in lines if x]
+        for line in lines:
+            if m := _LIST_LETTER_RE.match(line):
+                letter = m.group("letter")
         if not lines:
             continue
         if len(lines) > 1 and match_division(lines[0]):
@@ -413,6 +491,7 @@ _SUFFIX_RANK = {
     "quinquies": 5,
     "sextus": 6,
     "sexies": 6,
+    "sexties": 6,  # LGDNNA 135
     "septimus": 7,
     "septies": 7,
     "octavus": 8,
@@ -422,6 +501,20 @@ _SUFFIX_RANK = {
     "novies": 9,
     "decimus": 10,
     "decies": 10,
+    "novenus": 9,
+    "undecies": 11,
+    "duodecies": 12,
+    "terdecies": 13,
+    "quaterdecies": 14,
+    "quindecies": 15,
+    "quinquiesdecies": 15,
+    "sexdecies": 16,
+    "sexiesdecies": 16,
+    "septdecies": 17,
+    "septiesdecies": 17,
+    "octodecies": 18,
+    "novodecies": 19,
+    "vicies": 20,
 }
 
 
@@ -458,7 +551,7 @@ def _is_body_start(item: _Item) -> bool:
     if match_division(item.text):
         return True
     m = match_article(item.text)
-    return bool(m and int(m.group("num")) == 1)
+    return bool(m and article_number(m) == 1)
 
 
 _HEADER_RE = re.compile(
@@ -504,7 +597,13 @@ def parse_law(blocks: list[Block]) -> ParsedLaw:
         (
             i
             for i in range(body_start, len(items))
-            if items[i].rows is None and (TRANSITORIOS_RE.match(items[i].text) or is_decree_transitorios(items[i].text))
+            if items[i].rows is None
+            and (
+                TRANSITORIOS_RE.match(items[i].text)
+                or is_decree_transitorios(items[i].text)
+                # A law with no transitorios of its own (Ley sobre el Contrato de Seguro).
+                or REFORM_TRANSITORIOS_RE.match(items[i].text)
+            )
         ),
         len(items),
     )
@@ -604,7 +703,7 @@ def parse_law(blocks: list[Block]) -> ParsedLaw:
             articles.append(
                 ArticleRef(
                     label=normalize_space(label),
-                    number=int(m.group("num")),
+                    number=article_number(m),
                     suffix=normalize_space(m.group("suf") or "").strip(" .-"),
                 )
             )
@@ -715,6 +814,10 @@ def validate_articles(articles: list[ArticleRef]) -> Validation:
     out_of_order: list[str] = []
     prev: tuple | None = None
     for a in articles:
+        if a.last is not None and a.number in numbers:
+            # "Artículos 60 al 68.- Se derogan.", a note after the articles themselves
+            # (Ley de Premios, Estímulos y Recompensas Civiles).
+            continue
         key = (a.number, suffix_key(a.suffix))
         if key in seen:
             duplicates.append(a.label)

@@ -34,7 +34,7 @@ changed, `git diff` shows exactly what a reform did, and `git blame` tells you
 which reform wrote each paragraph.
 
 <!-- leyes:stats:start -->
-**36 laws** · **13,394 articles** · **819 reform decrees** catalogued · **382 versions** in git across 27 laws with history back to 1993 · data as of DOF 19-11-2026
+**318 laws** · **43,511 articles** · **3,161 reform decrees** catalogued · **661 versions** in git across 27 laws with history back to 1993 · data as of DOF 27-11-2026
 <!-- leyes:stats:end -->
 
 - **For lawyers:** see exactly what a reform changed, link to a single article,
@@ -195,58 +195,380 @@ flowchart LR
 | [Ley de Planeación y Transición Energética](leyes/lpte.md) | LPTE | 18-03-2025 | none | 100 | [0](leyes/lpte.reformas.md) | 1 |
 | [Ley de Biocombustibles](leyes/lbio.md) | LBio | 18-03-2025 | none | 46 | [0](leyes/lbio.reformas.md) | 1 |
 | [Ley de Geotermia](leyes/lgeo.md) | LGeo | 18-03-2025 | none | 66 | [0](leyes/lgeo.reformas.md) | 1 |
-| [Ley de Ingresos sobre Hidrocarburos](leyes/lih.md) | LIH | 11-08-2014 | 28-12-2025 | 64 | [1](leyes/lih.reformas.md) | 11 |
-| [Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos](leyes/lansi.md) | LANSI | 11-08-2014 | 11-05-2022 | 38 | [0](leyes/lansi.reformas.md) | 3 |
+| [Ley de Ingresos sobre Hidrocarburos](leyes/lih.md) | LIH | 11-08-2014 | 28-12-2025 | 64 | [3](leyes/lih.reformas.md) | 10 |
+| [Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos](leyes/lansi.md) | LANSI | 11-08-2014 | 11-05-2022 | 38 | [2](leyes/lansi.reformas.md) | 3 |
+| [Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo](leyes/lfmped.md) | LFMPED | 11-08-2014 | 18-03-2025 | 25 | [3](leyes/lfmped.reformas.md) | 1 |
+| [Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos](leyes/lfpsdmh.md) | LFPSDMH | 12-01-2016 | 12-11-2021 | 24 | [4](leyes/lfpsdmh.reformas.md) | 1 |
 
 **Minería, agua, tierra y ambiente**
 
 | Law | Abbr. | Published (DOF) | Last reform (DOF) | Articles | Reform decrees | Versions in git |
 |---|---|---|---|---:|---:|---:|
-| [Ley de Minería](leyes/lmin.md) | LMin | 26-06-1992 | 08-05-2023 | 79 | [2](leyes/lmin.reformas.md) | 4 |
-| [Ley de Aguas Nacionales](leyes/lan.md) | LAN | 01-12-1992 | 11-12-2025 | 215 | [5](leyes/lan.reformas.md) | 11 |
+| [Ley de Minería](leyes/lmin.md) | LMin | 26-06-1992 | 08-05-2023 | 79 | [6](leyes/lmin.reformas.md) | 4 |
+| [Ley de Aguas Nacionales](leyes/lan.md) | LAN | 01-12-1992 | 11-12-2025 | 215 | [11](leyes/lan.reformas.md) | 11 |
 | [Ley General de Aguas](leyes/lgag.md) | LGAg | 11-12-2025 | none | 45 | [0](leyes/lgag.reformas.md) | 1 |
-| [Ley General del Equilibrio Ecológico y la Protección al Ambiente](leyes/lgeepa.md) | LGEEPA | 28-01-1988 | 19-01-2026 | 270 | [33](leyes/lgeepa.reformas.md) | 21 |
-| [Ley Agraria](leyes/lagra.md) | LAgra | 26-02-1992 | 14-11-2025 | 201 | [5](leyes/lagra.reformas.md) | 10 |
+| [Ley General del Equilibrio Ecológico y la Protección al Ambiente](leyes/lgeepa.md) | LGEEPA | 28-01-1988 | 19-01-2026 | 270 | [52](leyes/lgeepa.reformas.md) | 21 |
+| [Ley Agraria](leyes/lagra.md) | LAgra | 26-02-1992 | 14-11-2025 | 201 | [19](leyes/lagra.reformas.md) | 10 |
+| [Ley de Responsabilidad Civil por Daños Nucleares](leyes/lrcdn.md) | LRCDN | 31-12-1974 | 14-11-2025 | 31 | [1](leyes/lrcdn.reformas.md) | 1 |
+| [Ley de Vertimientos en las Zonas Marinas Mexicanas](leyes/lvzmm.md) | LVZMM | 17-01-2014 | 14-11-2025 | 68 | [2](leyes/lvzmm.reformas.md) | 1 |
+| [Ley Federal de Responsabilidad Ambiental](leyes/lfra.md) | LFRA | 07-06-2013 | 14-11-2025 | 56 | [2](leyes/lfra.reformas.md) | 1 |
+| [Ley Federal del Mar](leyes/lfm.md) | LFM | 08-01-1986 | 09-01-1986 | 65 | [0](leyes/lfm.reformas.md) | 1 |
+| [Ley General de Cambio Climático](leyes/lgcc.md) | LGCC | 06-06-2012 | 01-04-2024 | 116 | [13](leyes/lgcc.reformas.md) | 1 |
+| [Ley General de Desarrollo Forestal Sustentable](leyes/lgdfs.md) | LGDFS | 05-06-2018 | 01-04-2024 | 173 | [6](leyes/lgdfs.reformas.md) | 1 |
+| [Ley General de Economía Circular](leyes/lgec.md) | LGEC | 19-01-2026 | none | 49 | [0](leyes/lgec.reformas.md) | 1 |
+| [Ley General de Vida Silvestre](leyes/lgvs.md) | LGVS | 03-07-2000 | 16-07-2025 | 143 | [25](leyes/lgvs.reformas.md) | 1 |
+| [Ley General para la Prevención y Gestión Integral de los Residuos](leyes/lgpgir.md) | LGPGIR | 08-10-2003 | 19-01-2026 | 126 | [15](leyes/lgpgir.reformas.md) | 1 |
+| [Ley que Declara Reservas Mineras Nacionales los Yacimientos de Uranio, Torio y las demás Substancias de las cuales se Obtengan Isótopos Hendibles que puedan Producir Energía Nuclear](leyes/lrmnyut.md) | LRMNYUT | 26-01-1950 | 12-01-1972 | 16 | [1](leyes/lrmnyut.reformas.md) | 1 |
+| [Ley Reglamentaria del Artículo 27 Constitucional en Materia Nuclear](leyes/lrart27_mn.md) | LRART27 MN | 04-02-1985 | 09-04-2012 | 52 | [2](leyes/lrart27_mn.reformas.md) | 1 |
 
 **Empresa, comercio y competencia**
 
 | Law | Abbr. | Published (DOF) | Last reform (DOF) | Articles | Reform decrees | Versions in git |
 |---|---|---|---|---:|---:|---:|
-| [Código de Comercio](leyes/ccom.md) | CCom | 07-10-1889 | 18-02-2026 | 1,641 | [49](leyes/ccom.reformas.md) | 20 |
-| [Ley General de Sociedades Mercantiles](leyes/lgsm.md) | LGSM | 04-08-1934 | 26-12-2025 | 277 | [12](leyes/lgsm.reformas.md) | 10 |
-| [Ley General de Títulos y Operaciones de Crédito](leyes/lgtoc.md) | LGTOC | 27-08-1932 | 26-03-2024 | 463 | [21](leyes/lgtoc.reformas.md) | 8 |
-| [Ley de Inversión Extranjera](leyes/lie.md) | LIE | 27-12-1993 | 19-11-2026 | 47 | [9](leyes/lie.reformas.md) | 11 |
-| [Ley Federal de Competencia Económica](leyes/lfce.md) | LFCE | 23-05-2014 | 14-11-2025 | 153 | [1](leyes/lfce.reformas.md) | 4 |
-| [Ley Federal de Protección al Consumidor](leyes/lfpc.md) | LFPC | 24-12-1992 | 23-12-2025 | 190 | [24](leyes/lfpc.reformas.md) | 27 |
+| [Código de Comercio](leyes/ccom.md) | CCom | 07-10-1889 | 18-02-2026 | 1,641 | [57](leyes/ccom.reformas.md) | 20 |
+| [Ley General de Sociedades Mercantiles](leyes/lgsm.md) | LGSM | 04-08-1934 | 26-12-2025 | 277 | [18](leyes/lgsm.reformas.md) | 10 |
+| [Ley General de Títulos y Operaciones de Crédito](leyes/lgtoc.md) | LGTOC | 27-08-1932 | 26-03-2024 | 463 | [24](leyes/lgtoc.reformas.md) | 8 |
+| [Ley de Inversión Extranjera](leyes/lie.md) | LIE | 27-12-1993 | 19-11-2026 | 47 | [19](leyes/lie.reformas.md) | 11 |
+| [Ley Federal de Competencia Económica](leyes/lfce.md) | LFCE | 23-05-2014 | 14-11-2025 | 153 | [4](leyes/lfce.reformas.md) | 4 |
+| [Ley Federal de Protección al Consumidor](leyes/lfpc.md) | LFPC | 24-12-1992 | 23-12-2025 | 190 | [33](leyes/lfpc.reformas.md) | 27 |
+| [Ley de Concursos Mercantiles](leyes/lcm.md) | LCM | 12-05-2000 | 16-01-2026 | 355 | [6](leyes/lcm.reformas.md) | 1 |
+| [Ley de Cámaras Empresariales y sus Confederaciones](leyes/lcec.md) | LCEC | 20-01-2005 | 12-04-2019 | 45 | [2](leyes/lcec.reformas.md) | 1 |
+| [Ley de Comercio Exterior](leyes/lce.md) | LCE | 27-07-1993 | 01-05-2026 | 109 | [6](leyes/lce.reformas.md) | 1 |
+| [Ley de Economía Digital para Pagos Digitales y Electrónicos](leyes/ledpde.md) | LEDPDE | 04-11-2026 | none | 22 | [0](leyes/ledpde.reformas.md) | 1 |
+| [Ley de Firma Electrónica Avanzada](leyes/lfea.md) | LFEA | 11-01-2012 | 14-11-2025 | 31 | [2](leyes/lfea.reformas.md) | 1 |
+| [Ley de Infraestructura de la Calidad](leyes/lical.md) | LICAL | 01-07-2020 | none | 165 | [0](leyes/lical.reformas.md) | 1 |
+| [Ley de la Economía Social y Solidaria](leyes/less.md) | LESS | 23-05-2012 | 16-04-2025 | 58 | [7](leyes/less.reformas.md) | 1 |
+| [Ley de Protección al Comercio y la Inversión de Normas Extranjeras que Contravengan el Derecho Internacional](leyes/lpcinecdi.md) | LPCINECDI | 23-10-1996 | 09-04-2012 | 9 | [1](leyes/lpcinecdi.reformas.md) | 1 |
+| [Ley de Sociedades de Responsabilidad Limitada de Interés Público](leyes/lsrlip.md) | LSRLIP | 31-08-1934 | 09-04-2012 | 13 | [1](leyes/lsrlip.reformas.md) | 1 |
+| [Ley de Sociedades de Solidaridad Social](leyes/lsss.md) | LSSS | 27-05-1976 | 24-04-2018 | 43 | [1](leyes/lsss.reformas.md) | 1 |
+| [Ley del Registro Público Vehicular](leyes/lrpv.md) | LRPV | 01-09-2004 | 20-05-2021 | 27 | [3](leyes/lrpv.reformas.md) | 1 |
+| [Ley Federal de Correduría Pública](leyes/lfcp.md) | LFCP | 29-12-1992 | 09-04-2012 | 23 | [4](leyes/lfcp.reformas.md) | 1 |
+| [Ley Federal de Juegos y Sorteos](leyes/lfjs.md) | LFJS | 31-12-1947 | none | 17 | [0](leyes/lfjs.reformas.md) | 1 |
+| [Ley Federal de Zonas Económicas Especiales](leyes/lfzee.md) | LFZEE | 01-06-2016 | 01-04-2024 | 50 | [1](leyes/lfzee.reformas.md) | 1 |
+| [Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal](leyes/lffmaa.md) | LFFMAA | 26-01-1988 | 27-03-2023 | 45 | [6](leyes/lffmaa.reformas.md) | 1 |
+| [Ley General de Sociedades Cooperativas](leyes/lgsc.md) | LGSC | 03-08-1994 | 16-04-2025 | 123 | [5](leyes/lgsc.reformas.md) | 1 |
+| [Ley General de Turismo](leyes/lgt.md) | LGT | 17-06-2009 | 13-11-2026 | 73 | [14](leyes/lgt.reformas.md) | 1 |
+| [Ley para Conservar la Neutralidad del País](leyes/lcnp.md) | LCNP | 10-11-1939 | 21-06-2018 | 0 | [1](leyes/lcnp.reformas.md) | 1 |
+| [Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa](leyes/ldcmpme.md) | LDCMPME | 30-12-2002 | 20-10-2023 | 26 | [8](leyes/ldcmpme.reformas.md) | 1 |
+| [Ley para Impulsar el Incremento Sostenido de la Productividad y la Competitividad de la Economía Nacional](leyes/liispcen.md) | LIISPCEN | 06-05-2015 | 17-04-2024 | 21 | [2](leyes/liispcen.reformas.md) | 1 |
+| [Ley para la Transparencia, Prevención y Combate de Prácticas Indebidas en Materia de Contratación de Publicidad](leyes/ltpcpimcp.md) | LTPCPIMCP | 03-06-2021 | 03-06-2021 | 13 | [0](leyes/ltpcpimcp.reformas.md) | 1 |
 
 **Propiedad intelectual y datos personales**
 
 | Law | Abbr. | Published (DOF) | Last reform (DOF) | Articles | Reform decrees | Versions in git |
 |---|---|---|---|---:|---:|---:|
-| [Ley Federal del Derecho de Autor](leyes/lfda.md) | LFDA | 24-12-1996 | 14-05-2026 | 259 | [6](leyes/lfda.reformas.md) | 10 |
-| [Ley Federal de Protección a la Propiedad Industrial](leyes/lfppi.md) | LFPPI | 01-07-2020 | 13-11-2026 | 427 | [3](leyes/lfppi.reformas.md) | 3 |
-| [Ley Federal de Protección de Datos Personales en Posesión de los Particulares](leyes/lfpdppp.md) | LFPDPPP | 20-03-2025 | 14-11-2025 | 64 | [0](leyes/lfpdppp.reformas.md) | 2 |
+| [Ley Federal del Derecho de Autor](leyes/lfda.md) | LFDA | 24-12-1996 | 14-05-2026 | 259 | [16](leyes/lfda.reformas.md) | 10 |
+| [Ley Federal de Protección a la Propiedad Industrial](leyes/lfppi.md) | LFPPI | 01-07-2020 | 13-11-2026 | 427 | [4](leyes/lfppi.reformas.md) | 3 |
+| [Ley Federal de Protección de Datos Personales en Posesión de los Particulares](leyes/lfpdppp.md) | LFPDPPP | 20-03-2025 | 14-11-2025 | 64 | [1](leyes/lfpdppp.reformas.md) | 2 |
+| [Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados](leyes/lgpdppso.md) | LGPDPPSO | 20-03-2025 | 14-11-2025 | 137 | [1](leyes/lgpdppso.reformas.md) | 1 |
+| [Ley de Fomento para la Lectura y el Libro](leyes/lfll.md) | LFLL | 24-07-2008 | 29-11-2023 | 28 | [4](leyes/lfll.reformas.md) | 1 |
+| [Ley Federal de Protección del Patrimonio Cultural de los Pueblos y Comunidades Indígenas y Afromexicanas](leyes/lfppcpcia.md) | LFPPCPCIA | 17-01-2022 | 14-11-2025 | 75 | [2](leyes/lfppcpcia.reformas.md) | 1 |
+| [Ley General de Archivos](leyes/lga.md) | LGA | 15-06-2018 | 14-11-2025 | 123 | [3](leyes/lga.reformas.md) | 1 |
+| [Ley General de Bibliotecas](leyes/lgb.md) | LGB | 01-06-2021 | 29-11-2023 | 45 | [1](leyes/lgb.reformas.md) | 1 |
 
 **Trabajo, civil, amparo y procedimiento**
 
 | Law | Abbr. | Published (DOF) | Last reform (DOF) | Articles | Reform decrees | Versions in git |
 |---|---|---|---|---:|---:|---:|
-| [Ley Federal del Trabajo](leyes/lft.md) | LFT | 01-04-1970 | 14-05-2026 | 1,266 | [54](leyes/lft.reformas.md) | 15 |
-| [Código Civil Federal](leyes/ccf.md) | CCF | 26-05-1928 | 14-11-2025 | 3,103 | [57](leyes/ccf.reformas.md) | 14 |
-| [Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos](leyes/lamp.md) | LAmp | 02-04-2013 | 16-10-2025 | 272 | [2](leyes/lamp.reformas.md) | 11 |
-| [Código Nacional de Procedimientos Civiles y Familiares](leyes/cnpcf.md) | CNPCF | 07-06-2023 | 15-01-2026 | 1,191 | [2](leyes/cnpcf.reformas.md) | 4 |
+| [Ley Federal del Trabajo](leyes/lft.md) | LFT | 01-04-1970 | 14-05-2026 | 1,266 | [54](leyes/lft.reformas.md) | 14 |
+| [Código Civil Federal](leyes/ccf.md) | CCF | 26-05-1928 | 14-11-2025 | 3,103 | [60](leyes/ccf.reformas.md) | 14 |
+| [Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos](leyes/lamp.md) | LAmp | 02-04-2013 | 16-10-2025 | 272 | [10](leyes/lamp.reformas.md) | 11 |
+| [Código Nacional de Procedimientos Civiles y Familiares](leyes/cnpcf.md) | CNPCF | 07-06-2023 | 15-01-2026 | 1,191 | [3](leyes/cnpcf.reformas.md) | 4 |
+| [Código Federal de Procedimientos Civiles](leyes/cfpc.md) | CFPC | 24-02-1943 | 05-06-2025 | 630 | [13](leyes/cfpc.reformas.md) | 1 |
+| [Ley de Ayuda Alimentaria para los Trabajadores](leyes/laat.md) | LAAT | 17-01-2011 | none | 22 | [0](leyes/laat.reformas.md) | 1 |
+| [Ley de Carrera Judicial del Poder Judicial de la Federación](leyes/lcjpjf.md) | LCJPJF | 02-01-2025 | none | 74 | [0](leyes/lcjpjf.reformas.md) | 1 |
+| [Ley Federal de Defensoría Pública](leyes/lfdefp.md) | LFDefP | 28-05-1998 | 01-04-2024 | 42 | [9](leyes/lfdefp.reformas.md) | 1 |
+| [Ley Federal de los Derechos del Contribuyente](leyes/lfdc.md) | LFDC | 23-06-2005 | none | 24 | [0](leyes/lfdc.reformas.md) | 1 |
+| [Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional](leyes/lftse.md) | LFTSE | 28-12-1963 | 15-01-2026 | 177 | [30](leyes/lftse.reformas.md) | 1 |
+| [Ley General de Mecanismos Alternativos de Solución de Controversias](leyes/lgmasc.md) | LGMASC | 26-01-2024 | none | 144 | [0](leyes/lgmasc.reformas.md) | 1 |
+| [Ley Reglamentaria de la Fracción XIII Bis del Apartado B, del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos](leyes/lrfxiiib_art123.md) | LRFXIIIB ART123 | 30-12-1983 | 14-11-2025 | 25 | [5](leyes/lrfxiiib_art123.reformas.md) | 1 |
+| [Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos](leyes/lrfiyii_art105.md) | LRFIYII ART105 | 11-05-1995 | 14-11-2025 | 74 | [7](leyes/lrfiyii_art105.reformas.md) | 1 |
+| [Ley Reglamentaria del Artículo 5o. Constitucional, relativo al ejercicio de las profesiones en la Ciudad de México](leyes/lrart5_prof.md) | LRART5 PROF | 26-05-1945 | 19-01-2018 | 73 | [5](leyes/lrart5_prof.reformas.md) | 1 |
 
 **Administración pública, fiscal y penal**
 
 | Law | Abbr. | Published (DOF) | Last reform (DOF) | Articles | Reform decrees | Versions in git |
 |---|---|---|---|---:|---:|---:|
-| [Ley Orgánica de la Administración Pública Federal](leyes/loapf.md) | LOAPF | 29-12-1976 | 07-05-2026 | 72 | [47](leyes/loapf.reformas.md) | 30 |
-| [Ley Federal de Procedimiento Administrativo](leyes/lfpa.md) | LFPA | 04-08-1994 | 14-11-2025 | 119 | [2](leyes/lfpa.reformas.md) | 5 |
-| [Ley General de Responsabilidades Administrativas](leyes/lgra.md) | LGRA | 18-07-2016 | 15-12-2025 | 235 | [4](leyes/lgra.reformas.md) | 9 |
-| [Código Fiscal de la Federación](leyes/cff.md) | CFF | 31-12-1981 | 09-04-2026 | 421 | [56](leyes/cff.reformas.md) | 27 |
-| [Ley del Impuesto sobre la Renta](leyes/lisr.md) | LISR | 11-12-2013 | 13-11-2026 | 242 | [2](leyes/lisr.reformas.md) | 9 |
-| [Código Penal Federal](leyes/cpf.md) | CPF | 14-08-1931 | 13-11-2026 | 563 | [129](leyes/cpf.reformas.md) | 37 |
-| [Código Nacional de Procedimientos Penales](leyes/cnpp.md) | CNPP | 05-03-2014 | 28-11-2025 | 490 | [8](leyes/cnpp.reformas.md) | 13 |
+| [Ley Orgánica de la Administración Pública Federal](leyes/loapf.md) | LOAPF | 29-12-1976 | 07-05-2026 | 72 | [81](leyes/loapf.reformas.md) | 30 |
+| [Ley Federal de Procedimiento Administrativo](leyes/lfpa.md) | LFPA | 04-08-1994 | 14-11-2025 | 119 | [8](leyes/lfpa.reformas.md) | 5 |
+| [Ley General de Responsabilidades Administrativas](leyes/lgra.md) | LGRA | 18-07-2016 | 15-12-2025 | 235 | [8](leyes/lgra.reformas.md) | 9 |
+| [Código Fiscal de la Federación](leyes/cff.md) | CFF | 31-12-1981 | 09-04-2026 | 421 | [64](leyes/cff.reformas.md) | 27 |
+| [Ley del Impuesto sobre la Renta](leyes/lisr.md) | LISR | 11-12-2013 | 13-11-2026 | 242 | [9](leyes/lisr.reformas.md) | 8 |
+| [Código Penal Federal](leyes/cpf.md) | CPF | 14-08-1931 | 13-11-2026 | 563 | [167](leyes/cpf.reformas.md) | 37 |
+| [Código Nacional de Procedimientos Penales](leyes/cnpp.md) | CNPP | 05-03-2014 | 28-11-2025 | 490 | [13](leyes/cnpp.reformas.md) | 13 |
+| [Ley del Impuesto al Valor Agregado](leyes/liva.md) | LIVA | 29-12-1978 | 12-11-2021 | 80 | [47](leyes/liva.reformas.md) | 1 |
+| [Ley del Impuesto Especial sobre Producción y Servicios](leyes/lieps.md) | LIEPS | 30-12-1980 | 22-12-2025 | 70 | [46](leyes/lieps.reformas.md) | 1 |
+| [Ley Aduanera](leyes/ladua.md) | LAdua | 15-12-1995 | 23-10-2026 | 277 | [21](leyes/ladua.reformas.md) | 1 |
+| [Ley Federal de Procedimiento Contencioso Administrativo](leyes/lfpca.md) | LFPCA | 01-12-2005 | 09-06-2026 | 135 | [13](leyes/lfpca.reformas.md) | 1 |
+| [Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público](leyes/laassp.md) | LAASSP | 16-04-2025 | none | 120 | [0](leyes/laassp.reformas.md) | 1 |
+| [Ley de Obras Públicas y Servicios Relacionados con las Mismas](leyes/lopsrm.md) | LOPSRM | 04-01-2000 | 14-11-2025 | 133 | [12](leyes/lopsrm.reformas.md) | 1 |
+| [Ley General de Transparencia y Acceso a la Información Pública](leyes/lgtaip.md) | LGTAIP | 20-03-2025 | none | 216 | [0](leyes/lgtaip.reformas.md) | 1 |
+| [Ley Orgánica del Poder Judicial de la Federación](leyes/lopjf.md) | LOPJF | 20-12-2024 | 28-11-2025 | 307 | [1](leyes/lopjf.reformas.md) | 1 |
+| [Estatuto de Gobierno del Distrito Federal](leyes/egdf.md) | EGDF | 26-07-1994 | 27-06-2014 | 145 | [9](leyes/egdf.reformas.md) | 1 |
+| [Impuesto sobre Servicios Expresamente Declarados de Interés Público por Ley, en los que Intervengan Empresas Concesionarias de Bienes del Dominio Directo de la Nación (LEY que establece, reforma y adiciona las disposiciones relativas a diversos impuestos)](leyes/lisipl.md) | LISIPL | 31-12-1968 | none | 0 | [0](leyes/lisipl.reformas.md) | 1 |
+| [Ley de Asociaciones Público Privadas](leyes/lapp.md) | LAPP | 16-01-2012 | 14-11-2025 | 143 | [6](leyes/lapp.reformas.md) | 1 |
+| [Ley de Coordinación Fiscal](leyes/lcf.md) | LCF | 27-12-1978 | 03-01-2024 | 67 | [39](leyes/lcf.reformas.md) | 1 |
+| [Ley de Disciplina Financiera de las Entidades Federativas y los Municipios](leyes/ldfefm.md) | LDFEFM | 27-04-2016 | 10-05-2022 | 65 | [2](leyes/ldfefm.reformas.md) | 1 |
+| [Ley de Expropiación](leyes/lexp.md) | LEXP | 25-11-1936 | 27-01-2012 | 25 | [6](leyes/lexp.reformas.md) | 1 |
+| [Ley de Fiscalización y Rendición de Cuentas de la Federación](leyes/lfrcf.md) | LFRCF | 18-07-2016 | 15-05-2026 | 115 | [3](leyes/lfrcf.reformas.md) | 1 |
+| [Ley de Fomento a la Confianza Ciudadana](leyes/lfcc.md) | LFCC | 20-01-2020 | none | 17 | [0](leyes/lfcc.reformas.md) | 1 |
+| [Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2027](leyes/lif_2027.md) | LIF 2027 | 13-11-2026 | none | 34 | [0](leyes/lif_2027.reformas.md) | 1 |
+| [Ley de los Husos Horarios en los Estados Unidos Mexicanos](leyes/lhheum.md) | LHHEUM | 28-10-2022 | 29-11-2022 | 7 | [1](leyes/lhheum.reformas.md) | 1 |
+| [Ley de los Impuestos Generales de Importación y de Exportación](leyes/ligie_2022.md) | LIGIE 2022 | 07-06-2022 | 13-10-2026 | 2 | [16](leyes/ligie_2022.reformas.md) | 1 |
+| [Ley de Planeación](leyes/lplan.md) | LPlan | 05-01-1983 | 15-01-2026 | 48 | [11](leyes/lplan.reformas.md) | 1 |
+| [Ley de Tesorería de la Federación](leyes/ltf.md) | LTF | 30-12-2015 | none | 60 | [0](leyes/ltf.reformas.md) | 1 |
+| [Ley del Diario Oficial de la Federación y Gacetas Gubernamentales](leyes/ldofgg.md) | LDOFGG | 24-12-1986 | 10-06-2019 | 20 | [2](leyes/ldofgg.reformas.md) | 1 |
+| [Ley del Servicio de Administración Tributaria](leyes/lsat.md) | LSAT | 15-12-1995 | 04-12-2018 | 41 | [6](leyes/lsat.reformas.md) | 1 |
+| [Ley del Servicio Profesional de Carrera en la Administración Pública Federal](leyes/lspcapf.md) | LSPCAPF | 10-04-2003 | 09-01-2006 | 80 | [2](leyes/lspcapf.reformas.md) | 1 |
+| [Ley del Sistema Nacional de Información Estadística y Geográfica](leyes/lsnieg.md) | LSNIEG | 16-04-2008 | 14-11-2025 | 134 | [9](leyes/lsnieg.reformas.md) | 1 |
+| [Ley Federal de Austeridad Republicana](leyes/lfar.md) | LFAR | 19-11-2019 | 16-04-2025 | 30 | [1](leyes/lfar.reformas.md) | 1 |
+| [Ley Federal de Derechos](leyes/lfd.md) | LFD | 31-12-1981 | 13-11-2026 | 789 | [63](leyes/lfd.reformas.md) | 1 |
+| [Ley Federal de Deuda Pública](leyes/lgdp.md) | LGDP | 31-12-1976 | 30-01-2018 | 32 | [7](leyes/lgdp.reformas.md) | 1 |
+| [Ley Federal de las Entidades Paraestatales](leyes/lfep.md) | LFEP | 14-05-1986 | 16-07-2025 | 69 | [19](leyes/lfep.reformas.md) | 1 |
+| [Ley Federal de Presupuesto y Responsabilidad Hacendaria](leyes/lfprh.md) | LFPRH | 30-03-2006 | 09-04-2026 | 124 | [20](leyes/lfprh.reformas.md) | 1 |
+| [Ley Federal de Remuneraciones de los Servidores Públicos](leyes/lfremsp.md) | LFREMSP | 19-05-2021 | none | 34 | [0](leyes/lfremsp.reformas.md) | 1 |
+| [Ley Federal de Responsabilidad Patrimonial del Estado](leyes/lfrpe.md) | LFRPE | 31-12-2004 | 29-12-2023 | 35 | [4](leyes/lfrpe.reformas.md) | 1 |
+| [Ley Federal de Responsabilidades de los Servidores Públicos](leyes/lfrsp.md) | LFRSP | 31-12-1982 | 01-04-2024 | 94 | [16](leyes/lfrsp.reformas.md) | 1 |
+| [Ley Federal del Impuesto sobre Automóviles Nuevos](leyes/lfisan.md) | LFISAN | 30-12-1996 | 28-12-2025 | 14 | [7](leyes/lfisan.reformas.md) | 1 |
+| [Ley Federal para la Administración y Enajenación de Bienes del Sector Público](leyes/lfaebsp.md) | LFAEBSP | 19-12-2002 | 30-04-2024 | 100 | [7](leyes/lfaebsp.reformas.md) | 1 |
+| [Ley General de Bienes Nacionales](leyes/lgbn.md) | LGBN | 20-05-2004 | 14-11-2025 | 158 | [13](leyes/lgbn.reformas.md) | 1 |
+| [Ley General de Comunicación Social](leyes/lgcs.md) | LGCS | 11-05-2018 | 01-04-2024 | 45 | [4](leyes/lgcs.reformas.md) | 1 |
+| [Ley General de Contabilidad Gubernamental](leyes/lgcg.md) | LGCG | 31-12-2008 | 14-05-2026 | 87 | [10](leyes/lgcg.reformas.md) | 1 |
+| [Ley General del Sistema Nacional Anticorrupción](leyes/lgsna.md) | LGSNA | 18-07-2016 | 20-05-2021 | 60 | [1](leyes/lgsna.reformas.md) | 1 |
+| [Ley General para el Fortalecimiento y Armonización Catastral y Registral](leyes/lgfacr.md) | LGFACR | 23-10-2026 | none | 45 | [0](leyes/lgfacr.reformas.md) | 1 |
+| [Ley Nacional para Eliminar Trámites Burocráticos](leyes/lnetb.md) | LNETB | 16-07-2025 | none | 114 | [0](leyes/lnetb.reformas.md) | 1 |
+| [Ley Orgánica de la Procuraduría de la Defensa del Contribuyente](leyes/lopdc.md) | LOPDC | 04-09-2006 | 11-05-2022 | 28 | [2](leyes/lopdc.reformas.md) | 1 |
+| [Ley Orgánica de la Procuraduría General de Justicia del Distrito Federal](leyes/lopgjdf.md) | LOPGJDF | 20-06-2011 | 24-02-2012 | 84 | [0](leyes/lopgjdf.reformas.md) | 1 |
+| [Ley Orgánica del Tribunal Federal de Justicia Administrativa](leyes/lotfja.md) | LOTFJA | 18-07-2016 | 16-10-2025 | 70 | [2](leyes/lotfja.reformas.md) | 1 |
+| [Ley para Determinar el Valor de la Unidad de Medida y Actualización](leyes/ldvuma.md) | LDVUMA | 30-12-2016 | none | 5 | [0](leyes/ldvuma.reformas.md) | 1 |
+| [Ley para el Fomento de la Inversión en Infraestructura Estratégica para el Desarrollo con Bienestar](leyes/lfiiedb.md) | LFIIEDB | 09-04-2026 | none | 141 | [0](leyes/lfiiedb.reformas.md) | 1 |
+| [Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027](leyes/pef_2027.md) | PEF 2027 | 27-11-2026 | none | 41 | [0](leyes/pef_2027.reformas.md) | 1 |
+
+**Sistema financiero, seguros y prevención de lavado**
+
+| Law | Abbr. | Published (DOF) | Last reform (DOF) | Articles | Reform decrees | Versions in git |
+|---|---|---|---|---:|---:|---:|
+| [Ley de Instituciones de Crédito](leyes/lic.md) | LIC | 18-07-1990 | 14-11-2025 | 492 | [50](leyes/lic.reformas.md) | 1 |
+| [Ley del Mercado de Valores](leyes/lmv.md) | LMV | 30-12-2005 | 14-11-2025 | 463 | [8](leyes/lmv.reformas.md) | 1 |
+| [Ley para Regular las Instituciones de Tecnología Financiera](leyes/lritf.md) | LRITF | 09-03-2018 | 14-11-2025 | 145 | [3](leyes/lritf.reformas.md) | 1 |
+| [Ley Sobre el Contrato de Seguro](leyes/lcs.md) | LCS | 31-08-1935 | 04-04-2013 | 210 | [7](leyes/lcs.reformas.md) | 1 |
+| [Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita](leyes/lfpiorpi.md) | LFPIORPI | 17-10-2012 | 16-07-2025 | 73 | [3](leyes/lfpiorpi.reformas.md) | 1 |
+| [Ley de Ahorro y Crédito Popular](leyes/lacp.md) | LACP | 04-06-2001 | 14-11-2025 | 232 | [13](leyes/lacp.reformas.md) | 1 |
+| [Ley de Fondos de Inversión](leyes/lfi.md) | LFI | 04-06-2001 | 14-11-2025 | 195 | [8](leyes/lfi.reformas.md) | 1 |
+| [Ley de Instituciones de Seguros y de Fianzas](leyes/lisf.md) | LISF | 04-04-2013 | 14-11-2025 | 510 | [5](leyes/lisf.reformas.md) | 1 |
+| [Ley de la Casa de Moneda de México](leyes/lcmm.md) | LCMM | 20-01-1986 | 11-05-2022 | 17 | [2](leyes/lcmm.reformas.md) | 1 |
+| [Ley de la Comisión Nacional Bancaria y de Valores](leyes/lcnbv.md) | LCNBV | 28-04-1995 | 11-05-2022 | 31 | [12](leyes/lcnbv.reformas.md) | 1 |
+| [Ley de los Sistemas de Ahorro para el Retiro](leyes/lsar.md) | LSAR | 23-05-1996 | 14-11-2025 | 148 | [17](leyes/lsar.reformas.md) | 1 |
+| [Ley de Protección al Ahorro Bancario](leyes/lpab.md) | LPAB | 19-01-1999 | 11-05-2022 | 95 | [6](leyes/lpab.reformas.md) | 1 |
+| [Ley de Protección y Defensa al Usuario de Servicios Financieros](leyes/lpdusf.md) | LPDUSF | 18-01-1999 | 14-11-2025 | 129 | [13](leyes/lpdusf.reformas.md) | 1 |
+| [Ley de Sistemas de Pagos](leyes/lsp.md) | LSP | 12-12-2002 | 14-11-2025 | 44 | [1](leyes/lsp.reformas.md) | 1 |
+| [Ley de Transparencia y de Fomento a la Competencia en el Crédito Garantizado](leyes/ltfccg.md) | LTFCCG | 30-12-2002 | 10-01-2014 | 23 | [5](leyes/ltfccg.reformas.md) | 1 |
+| [Ley de Uniones de Crédito](leyes/luc.md) | LUC | 20-08-2008 | 14-11-2025 | 151 | [3](leyes/luc.reformas.md) | 1 |
+| [Ley del Banco de México](leyes/lbm.md) | LBM | 23-12-1993 | 10-01-2014 | 73 | [7](leyes/lbm.reformas.md) | 1 |
+| [Ley General de Organizaciones y Actividades Auxiliares del Crédito](leyes/lgoaac.md) | LGOAAC | 14-01-1985 | 14-11-2025 | 265 | [27](leyes/lgoaac.reformas.md) | 1 |
+| [Ley Monetaria de los Estados Unidos Mexicanos](leyes/lmeum.md) | LMEUM | 27-07-1931 | 19-01-2026 | 24 | [43](leyes/lmeum.reformas.md) | 1 |
+| [Ley Orgánica de Nacional Financiera](leyes/lonf.md) | LONF | 26-12-1986 | 10-01-2014 | 38 | [6](leyes/lonf.reformas.md) | 1 |
+| [Ley Orgánica de Sociedad Hipotecaria Federal](leyes/loshf.md) | LOSHF | 11-10-2001 | 01-04-2024 | 38 | [6](leyes/loshf.reformas.md) | 1 |
+| [Ley Orgánica del Banco del Bienestar](leyes/lobb.md) | LOBB | 01-06-2001 | 19-07-2019 | 41 | [5](leyes/lobb.reformas.md) | 1 |
+| [Ley Orgánica del Banco Nacional de Comercio Exterior](leyes/lobnce.md) | LOBNCE | 20-01-1986 | 01-04-2024 | 37 | [5](leyes/lobnce.reformas.md) | 1 |
+| [Ley Orgánica del Banco Nacional de Obras y Servicios Públicos](leyes/lobnosp.md) | LOBNOSP | 20-01-1986 | 01-04-2024 | 36 | [6](leyes/lobnosp.reformas.md) | 1 |
+| [Ley Orgánica del Banco Nacional del Ejército, Fuerza Aérea y Armada](leyes/lobnefaa.md) | LOBNEFAA | 13-01-1986 | 10-01-2014 | 59 | [3](leyes/lobnefaa.reformas.md) | 1 |
+| [Ley para la Transparencia y Ordenamiento de los Servicios Financieros](leyes/ltosf.md) | LTOSF | 15-06-2007 | 14-11-2025 | 88 | [6](leyes/ltosf.reformas.md) | 1 |
+| [Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo](leyes/lrascap.md) | LRASCAP | 13-08-2009 | 14-11-2025 | 144 | [6](leyes/lrascap.reformas.md) | 1 |
+| [Ley para Regular las Agrupaciones Financieras](leyes/lraf.md) | LRAF | 10-01-2014 | 14-11-2025 | 193 | [3](leyes/lraf.reformas.md) | 1 |
+| [Ley para Regular las Sociedades de Información Crediticia](leyes/lrsic.md) | LRSIC | 15-01-2002 | 24-01-2024 | 85 | [7](leyes/lrsic.reformas.md) | 1 |
+| [Ley que Aprueba la Adhesión de México al Convenio Constitutivo del Banco de Desarrollo del Caribe y su Ejecución](leyes/lmccbdc.md) | LMCCBDC | 05-01-1982 | 29-12-2014 | 10 | [6](leyes/lmccbdc.reformas.md) | 1 |
+| [Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo de la Asociación Internacional de Fomento](leyes/lccaif.md) | LCCAIF | 31-12-1960 | 06-06-2025 | 11 | [13](leyes/lccaif.reformas.md) | 1 |
+| [Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo del Banco Interamericano de Desarrollo](leyes/lccbid.md) | LCCBID | 19-12-1959 | 29-12-2014 | 12 | [13](leyes/lccbid.reformas.md) | 1 |
+
+**Seguridad social, vivienda y salud**
+
+| Law | Abbr. | Published (DOF) | Last reform (DOF) | Articles | Reform decrees | Versions in git |
+|---|---|---|---|---:|---:|---:|
+| [Ley del Seguro Social](leyes/lss.md) | LSS | 21-12-1995 | 15-01-2026 | 385 | [43](leyes/lss.reformas.md) | 1 |
+| [Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado](leyes/lissste.md) | LISSSTE | 31-03-2007 | 15-01-2026 | 259 | [25](leyes/lissste.reformas.md) | 1 |
+| [Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores](leyes/lifnvt.md) | LIFNVT | 24-04-1972 | 21-02-2025 | 95 | [31](leyes/lifnvt.reformas.md) | 1 |
+| [Ley General de Salud](leyes/lgs.md) | LGS | 07-02-1984 | 15-01-2026 | 733 | [141](leyes/lgs.reformas.md) | 1 |
+| [Ley de Asistencia Social](leyes/lasoc.md) | LASoc | 02-09-2004 | 01-04-2024 | 68 | [9](leyes/lasoc.reformas.md) | 1 |
+| [Ley de los Institutos Nacionales de Salud](leyes/lins.md) | LINS | 26-05-2000 | 11-05-2022 | 60 | [11](leyes/lins.reformas.md) | 1 |
+| [Ley de Vivienda](leyes/lviv.md) | LViv | 27-06-2006 | 29-04-2026 | 97 | [11](leyes/lviv.reformas.md) | 1 |
+| [Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas](leyes/lissfam.md) | LISSFAM | 09-07-2003 | 16-12-2025 | 231 | [11](leyes/lissfam.reformas.md) | 1 |
+| [Ley del Instituto del Fondo Nacional para el Consumo de los Trabajadores](leyes/lifnct.md) | LIFNCT | 24-04-2006 | 03-01-2024 | 33 | [2](leyes/lifnct.reformas.md) | 1 |
+| [Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos](leyes/lfcpq.md) | LFCPQ | 26-12-1997 | 03-05-2023 | 31 | [3](leyes/lfcpq.reformas.md) | 1 |
+| [Ley Federal para el Control de Sustancias Químicas Susceptibles de Desvío para la Fabricación de Armas Químicas](leyes/lfcsq.md) | LFCSQ | 09-06-2009 | 14-11-2025 | 75 | [3](leyes/lfcsq.reformas.md) | 1 |
+| [Ley General para el Control del Tabaco](leyes/lgct.md) | LGCT | 30-05-2008 | 17-02-2022 | 57 | [4](leyes/lgct.reformas.md) | 1 |
+| [Ley General para la Detección Oportuna del Cáncer en la Infancia y la Adolescencia](leyes/lgdocia.md) | LGDOCIA | 07-01-2021 | none | 32 | [0](leyes/lgdocia.reformas.md) | 1 |
+| [Ley para el uso y protección de la denominación y del emblema de la Cruz Roja](leyes/lupdecr.md) | LUPDECR | 23-03-2007 | none | 20 | [0](leyes/lupdecr.reformas.md) | 1 |
+
+**Campo, agua y alimentación**
+
+| Law | Abbr. | Published (DOF) | Last reform (DOF) | Articles | Reform decrees | Versions in git |
+|---|---|---|---|---:|---:|---:|
+| [Ley de Bioseguridad de Organismos Genéticamente Modificados](leyes/lbogm.md) | LBOGM | 18-03-2005 | 11-05-2022 | 124 | [2](leyes/lbogm.reformas.md) | 1 |
+| [Ley de Capitalización del Procampo](leyes/lcpro.md) | LCPRO | 31-12-2001 | none | 22 | [0](leyes/lcpro.reformas.md) | 1 |
+| [Ley de Contribución de Mejoras por Obras Públicas Federales de Infraestructura Hidráulica](leyes/lcmopfih.md) | LCMOPFIH | 26-12-1990 | none | 15 | [0](leyes/lcmopfih.reformas.md) | 1 |
+| [Ley de Desarrollo Rural Sustentable](leyes/ldrs.md) | LDRS | 07-12-2001 | 07-06-2024 | 193 | [17](leyes/ldrs.reformas.md) | 1 |
+| [Ley de Desarrollo Sustentable de la Cafeticultura](leyes/ldsc.md) | LDSC | 19-12-2025 | none | 85 | [0](leyes/ldsc.reformas.md) | 1 |
+| [Ley de Desarrollo Sustentable de la Caña de Azúcar](leyes/ldsca.md) | LDSCA | 22-08-2005 | 14-11-2025 | 150 | [1](leyes/ldsca.reformas.md) | 1 |
+| [Ley de Energía para el Campo](leyes/lec.md) | LEC | 30-12-2002 | 28-12-2012 | 14 | [1](leyes/lec.reformas.md) | 1 |
+| [Ley de Fomento a la Industria Vitivinícola](leyes/lfiv.md) | LFIV | 23-05-2018 | none | 35 | [0](leyes/lfiv.reformas.md) | 1 |
+| [Ley de Fondos de Aseguramiento Agropecuario y Rural](leyes/lfaar.md) | LFAAR | 13-05-2005 | 14-11-2025 | 96 | [1](leyes/lfaar.reformas.md) | 1 |
+| [Ley de Organizaciones Ganaderas](leyes/log.md) | LOG | 06-01-1999 | 09-04-2012 | 26 | [1](leyes/log.reformas.md) | 1 |
+| [Ley de Productos Orgánicos](leyes/lpo.md) | LPO | 07-02-2006 | none | 50 | [0](leyes/lpo.reformas.md) | 1 |
+| [Ley Federal de Producción, Certificación y Comercio de Semillas](leyes/lfpccs.md) | LFPCCS | 15-06-2007 | 11-05-2018 | 42 | [1](leyes/lfpccs.reformas.md) | 1 |
+| [Ley Federal de Sanidad Animal](leyes/lfsa.md) | LFSA | 25-07-2007 | 21-05-2024 | 177 | [4](leyes/lfsa.reformas.md) | 1 |
+| [Ley Federal de Sanidad Vegetal](leyes/lfsv.md) | LFSV | 05-01-1994 | 11-05-2022 | 97 | [4](leyes/lfsv.reformas.md) | 1 |
+| [Ley Federal de Variedades Vegetales](leyes/lfvv.md) | LFVV | 25-10-1996 | 11-05-2022 | 48 | [2](leyes/lfvv.reformas.md) | 1 |
+| [Ley Federal para el Fomento y Protección del Maíz Nativo](leyes/lffpmn.md) | LFFPMN | 13-04-2020 | none | 13 | [0](leyes/lffpmn.reformas.md) | 1 |
+| [Ley General de la Alimentación Adecuada y Sostenible](leyes/lgaas.md) | LGAAS | 17-04-2024 | none | 111 | [0](leyes/lgaas.reformas.md) | 1 |
+| [Ley General de Pesca y Acuacultura Sustentables](leyes/lgpas.md) | LGPAS | 24-07-2007 | 01-04-2024 | 167 | [17](leyes/lgpas.reformas.md) | 1 |
+| [Ley Orgánica de los Tribunales Agrarios](leyes/lota.md) | LOTA | 26-02-1992 | 23-01-1998 | 30 | [2](leyes/lota.reformas.md) | 1 |
+| [Ley que Crea el Fondo de Garantía y Fomento para la Agricultura, Ganadería y Avicultura](leyes/lfgfaga.md) | LFGFAGA | 31-12-1954 | 09-04-2012 | 14 | [3](leyes/lfgfaga.reformas.md) | 1 |
+| [Ley sobre Cámaras Agrícolas, que en lo sucesivo se denominarán Asociaciones Agrícolas](leyes/lcaaa.md) | LCAAA | 27-08-1932 | 09-04-2012 | 19 | [3](leyes/lcaaa.reformas.md) | 1 |
+
+**Derechos humanos y grupos de atención**
+
+| Law | Abbr. | Published (DOF) | Last reform (DOF) | Articles | Reform decrees | Versions in git |
+|---|---|---|---|---:|---:|---:|
+| [Ley de Amnistía](leyes/lamn.md) | LAmn | 22-04-2020 | 14-06-2024 | 9 | [1](leyes/lamn.reformas.md) | 1 |
+| [Ley de Amnistía](leyes/lamni.md) | LAMNI | 22-01-1994 | none | 4 | [0](leyes/lamni.reformas.md) | 1 |
+| [Ley de Asociaciones Religiosas y Culto Público](leyes/larcp.md) | LARCP | 15-07-1992 | 14-11-2025 | 37 | [5](leyes/larcp.reformas.md) | 1 |
+| [Ley de la Comisión Nacional de los Derechos Humanos](leyes/lcndh.md) | LCNDH | 29-06-1992 | 01-04-2024 | 86 | [22](leyes/lcndh.reformas.md) | 1 |
+| [Ley de los Derechos de las Personas Adultas Mayores](leyes/ldpam.md) | LDPAM | 25-06-2002 | 14-06-2024 | 52 | [17](leyes/ldpam.reformas.md) | 1 |
+| [Ley de Migración](leyes/lmigra.md) | LMigra | 25-05-2011 | 15-01-2026 | 162 | [18](leyes/lmigra.reformas.md) | 1 |
+| [Ley de Nacionalidad](leyes/lnac.md) | LNAC | 23-01-1998 | 23-04-2012 | 37 | [3](leyes/lnac.reformas.md) | 1 |
+| [Ley del Instituto Mexicano de la Juventud](leyes/limj.md) | LIMJ | 06-01-1999 | 01-04-2024 | 20 | [9](leyes/limj.reformas.md) | 1 |
+| [Ley del Instituto Nacional de los Pueblos Indígenas](leyes/linpi.md) | LINPI | 04-12-2018 | 29-12-2023 | 29 | [3](leyes/linpi.reformas.md) | 1 |
+| [Ley Federal de Declaración Especial de Ausencia para Personas Desaparecidas](leyes/lfdeapd.md) | LFDEAPD | 22-06-2018 | 01-04-2024 | 33 | [2](leyes/lfdeapd.reformas.md) | 1 |
+| [Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil](leyes/lffaosc.md) | LFFAOSC | 09-02-2004 | 01-04-2024 | 32 | [7](leyes/lffaosc.reformas.md) | 1 |
+| [Ley Federal para la Protección a Personas que Intervienen en el Procedimiento Penal](leyes/lfppipp.md) | LFPPIPP | 08-06-2012 | 20-05-2021 | 52 | [3](leyes/lfppipp.reformas.md) | 1 |
+| [Ley Federal para Prevenir y Eliminar la Discriminación](leyes/lfped.md) | LFPED | 11-06-2003 | 14-11-2025 | 112 | [19](leyes/lfped.reformas.md) | 1 |
+| [Ley General de Acceso de las Mujeres a una Vida Libre de Violencias](leyes/lgamvlv.md) | LGAMVLV | 01-02-2007 | 15-01-2026 | 107 | [26](leyes/lgamvlv.reformas.md) | 1 |
+| [Ley General de Derechos Lingüísticos de los Pueblos Indígenas](leyes/lgdlpi.md) | LGDLPI | 13-03-2003 | 18-10-2023 | 25 | [11](leyes/lgdlpi.reformas.md) | 1 |
+| [Ley General de Desarrollo Social](leyes/lgds.md) | LGDS | 20-01-2004 | 15-01-2026 | 87 | [15](leyes/lgds.reformas.md) | 1 |
+| [Ley General de los Derechos de Niñas, Niños y Adolescentes](leyes/lgdnna.md) | LGDNNA | 04-12-2014 | 15-01-2026 | 182 | [23](leyes/lgdnna.reformas.md) | 1 |
+| [Ley General de Población](leyes/lgp.md) | LGP | 07-01-1974 | 16-07-2025 | 165 | [20](leyes/lgp.reformas.md) | 1 |
+| [Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil](leyes/lgpsacdii.md) | LGPSACDII | 24-10-2011 | 01-04-2024 | 76 | [6](leyes/lgpsacdii.reformas.md) | 1 |
+| [Ley General de Víctimas](leyes/lgv.md) | LGV | 09-01-2013 | 01-04-2024 | 203 | [8](leyes/lgv.reformas.md) | 1 |
+| [Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas](leyes/lgmdfp.md) | LGMDFP | 17-11-2017 | 16-07-2025 | 191 | [6](leyes/lgmdfp.reformas.md) | 1 |
+| [Ley General para la Atención y Protección a Personas con la Condición del Espectro Autista](leyes/lgappcea.md) | LGAPPCEA | 30-04-2015 | 27-05-2016 | 18 | [0](leyes/lgappcea.reformas.md) | 1 |
+| [Ley General para la Igualdad Sustantiva entre Mujeres y Hombres](leyes/lgimh.md) | LGIMH | 02-08-2006 | 15-01-2026 | 52 | [18](leyes/lgimh.reformas.md) | 1 |
+| [Ley General para la Inclusión de las Personas con Discapacidad](leyes/lgipd.md) | LGIPD | 30-05-2011 | 14-06-2024 | 60 | [10](leyes/lgipd.reformas.md) | 1 |
+| [Ley General para Prevenir, Investigar y Sancionar la Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes](leyes/lgpist.md) | LGPIST | 26-06-2017 | 28-04-2022 | 96 | [2](leyes/lgpist.reformas.md) | 1 |
+| [Ley para el Diálogo, la Conciliación y la Paz Digna en Chiapas](leyes/ldcpdch.md) | LDCPDCH | 11-03-1995 | none | 13 | [0](leyes/ldcpdch.reformas.md) | 1 |
+| [Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas](leyes/lppddhp.md) | LPPDDHP | 25-06-2012 | 28-04-2022 | 67 | [3](leyes/lppddhp.reformas.md) | 1 |
+| [Ley sobre Refugiados, Protección Complementaria y Asilo Político](leyes/lrpcap.md) | LRPCAP | 27-01-2011 | 18-02-2022 | 79 | [3](leyes/lrpcap.reformas.md) | 1 |
+
+**Educación, ciencia y cultura**
+
+| Law | Abbr. | Published (DOF) | Last reform (DOF) | Articles | Reform decrees | Versions in git |
+|---|---|---|---|---:|---:|---:|
+| [Ley de Educación Militar del Ejército, Fuerza Aérea y Guardia Nacional](leyes/lemefam.md) | LEMEFAM | 23-12-2005 | 16-07-2025 | 52 | [4](leyes/lemefam.reformas.md) | 1 |
+| [Ley de Educación Naval](leyes/len.md) | LEN | 12-03-2019 | 24-03-2023 | 24 | [1](leyes/len.reformas.md) | 1 |
+| [Ley de Premios, Estímulos y Recompensas Civiles](leyes/lperc.md) | LPERC | 31-12-1975 | 01-04-2024 | 146 | [24](leyes/lperc.reformas.md) | 1 |
+| [Ley Federal de Cine y el Audiovisual](leyes/lfca.md) | LFCA | 22-05-2026 | none | 68 | [0](leyes/lfca.reformas.md) | 1 |
+| [Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos](leyes/lfmzaah.md) | LFMZAAH | 06-05-1972 | 14-11-2025 | 62 | [12](leyes/lfmzaah.reformas.md) | 1 |
+| [Ley General de Cultura Física y Deporte](leyes/lgcfd.md) | LGCFD | 07-06-2013 | 14-11-2025 | 157 | [15](leyes/lgcfd.reformas.md) | 1 |
+| [Ley General de Cultura y Derechos Culturales](leyes/lgcdc.md) | LGCDC | 19-06-2017 | 15-01-2026 | 42 | [7](leyes/lgcdc.reformas.md) | 1 |
+| [Ley General de Educación](leyes/lge.md) | LGE | 30-09-2019 | 15-01-2026 | 183 | [5](leyes/lge.reformas.md) | 1 |
+| [Ley General de Educación Superior](leyes/lges.md) | LGES | 20-04-2021 | none | 77 | [0](leyes/lges.reformas.md) | 1 |
+| [Ley General del Sistema para la Carrera de las Maestras y los Maestros](leyes/lgscmm.md) | LGSCMM | 30-09-2019 | none | 107 | [0](leyes/lgscmm.reformas.md) | 1 |
+| [Ley General en materia de Humanidades, Ciencias, Tecnologías e Innovación](leyes/lgmhcti.md) | LGMHCTI | 08-05-2023 | none | 100 | [0](leyes/lgmhcti.reformas.md) | 1 |
+| [Ley Orgánica de la Universidad Autónoma Agraria Antonio Narro](leyes/louaaan.md) | LOUAAAN | 26-04-2006 | none | 26 | [0](leyes/louaaan.reformas.md) | 1 |
+| [Ley Orgánica de la Universidad Autónoma Metropolitana](leyes/louam.md) | LOUAM | 17-12-1973 | none | 37 | [0](leyes/louam.reformas.md) | 1 |
+| [Ley Orgánica de la Universidad Nacional Autónoma de México](leyes/lounam.md) | LOUNAM | 06-01-1945 | none | 18 | [0](leyes/lounam.reformas.md) | 1 |
+| [Ley Orgánica del Instituto Nacional de Antropología e Historia](leyes/loinah.md) | LOINAH | 03-02-1939 | 17-12-2015 | 20 | [3](leyes/loinah.reformas.md) | 1 |
+| [Ley Orgánica del Instituto Politécnico Nacional](leyes/loipn.md) | LOIPN | 29-12-1981 | 28-05-1982 | 34 | [0](leyes/loipn.reformas.md) | 1 |
+| [Ley Orgánica del Seminario de Cultura Mexicana](leyes/loscm.md) | LOSCM | 31-12-1949 | 11-05-2022 | 16 | [1](leyes/loscm.reformas.md) | 1 |
+| [Ley que crea el Instituto Nacional de Bellas Artes y Literatura](leyes/linbal.md) | LINBAL | 31-12-1946 | 17-12-2015 | 16 | [2](leyes/linbal.reformas.md) | 1 |
+| [Ley que crea la Agencia Espacial Mexicana](leyes/laem.md) | LAEM | 30-07-2010 | none | 17 | [0](leyes/laem.reformas.md) | 1 |
+| [Ley que crea la Universidad Autónoma Chapingo](leyes/luach.md) | LUACH | 30-12-1974 | 30-12-1977 | 16 | [1](leyes/luach.reformas.md) | 1 |
+| [Ley que Crea la Universidad del Ejército y Fuerza Aérea](leyes/luefa.md) | LUEFA | 29-12-1975 | none | 7 | [0](leyes/luefa.reformas.md) | 1 |
+| [Ley Reglamentaria del Artículo 3o. de la Constitución Política de los Estados Unidos Mexicanos, en materia de Mejora Continua de la Educación](leyes/lrart3_mmce.md) | LRART3 MMCE | 30-09-2019 | none | 68 | [0](leyes/lrart3_mmce.reformas.md) | 1 |
+| [Ley sobre el Escudo, la Bandera y el Himno Nacionales](leyes/lebhn.md) | LEBHN | 08-02-1984 | 21-07-2025 | 70 | [25](leyes/lebhn.reformas.md) | 1 |
+
+**Transporte, telecomunicaciones y territorio**
+
+| Law | Abbr. | Published (DOF) | Last reform (DOF) | Articles | Reform decrees | Versions in git |
+|---|---|---|---|---:|---:|---:|
+| [Ley de Aeropuertos](leyes/laero.md) | LAero | 22-12-1995 | 14-11-2025 | 109 | [10](leyes/laero.reformas.md) | 1 |
+| [Ley de Aviación Civil](leyes/lac.md) | LAC | 12-05-1995 | 14-11-2025 | 154 | [14](leyes/lac.reformas.md) | 1 |
+| [Ley de Caminos, Puentes y Autotransporte Federal](leyes/lcpaf.md) | LCPAF | 22-12-1993 | 14-11-2025 | 93 | [17](leyes/lcpaf.reformas.md) | 1 |
+| [Ley de Navegación y Comercio Marítimos](leyes/lncm.md) | LNCM | 01-06-2006 | 14-11-2025 | 334 | [7](leyes/lncm.reformas.md) | 1 |
+| [Ley de Protección del Espacio Aéreo Mexicano](leyes/lpeam.md) | LPEAM | 01-03-2023 | none | 26 | [0](leyes/lpeam.reformas.md) | 1 |
+| [Ley de Puertos](leyes/lpue.md) | LPUE | 19-07-1993 | 07-12-2020 | 73 | [6](leyes/lpue.reformas.md) | 1 |
+| [Ley de Vías Generales de Comunicación](leyes/lvgc.md) | LVGC | 19-02-1940 | 14-11-2025 | 593 | [51](leyes/lvgc.reformas.md) | 1 |
+| [Ley del Servicio Postal Mexicano](leyes/lspm.md) | LSPM | 24-12-1986 | 19-01-2023 | 72 | [4](leyes/lspm.reformas.md) | 1 |
+| [Ley del Sistema Público de Radiodifusión del Estado Mexicano](leyes/lsprem.md) | LSPREM | 14-07-2014 | 14-11-2025 | 32 | [5](leyes/lsprem.reformas.md) | 1 |
+| [Ley en Materia de Telecomunicaciones y Radiodifusión](leyes/lmtr.md) | LMTR | 16-07-2025 | none | 299 | [0](leyes/lmtr.reformas.md) | 1 |
+| [Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano](leyes/lgahotdu.md) | LGAHOTDU | 28-11-2016 | 01-04-2024 | 119 | [5](leyes/lgahotdu.reformas.md) | 1 |
+| [Ley General de Movilidad y Seguridad Vial](leyes/lgmsv.md) | LGMSV | 17-05-2022 | 29-12-2023 | 82 | [2](leyes/lgmsv.reformas.md) | 1 |
+| [Ley Reglamentaria del artículo 6o., párrafo primero, de la Constitución Política de los Estados Unidos Mexicanos, en materia del Derecho de Réplica](leyes/lrart6_mdr.md) | LRART6 MDR | 04-11-2015 | 14-11-2025 | 42 | [3](leyes/lrart6_mdr.reformas.md) | 1 |
+| [Ley Reglamentaria del Servicio Ferroviario](leyes/lrsf.md) | LRSF | 12-05-1995 | 14-11-2025 | 69 | [8](leyes/lrsf.reformas.md) | 1 |
+
+**Seguridad, justicia penal y fuerzas armadas**
+
+| Law | Abbr. | Published (DOF) | Last reform (DOF) | Articles | Reform decrees | Versions in git |
+|---|---|---|---|---:|---:|---:|
+| [Código de Justicia Militar](leyes/cjm.md) | CJM | 31-08-1933 | 16-07-2025 | 954 | [14](leyes/cjm.reformas.md) | 1 |
+| [Código Militar de Procedimientos Penales](leyes/cmpp.md) | CMPP | 16-05-2016 | 14-11-2025 | 452 | [4](leyes/cmpp.reformas.md) | 1 |
+| [Ley de Ascensos de la Armada de México](leyes/laam.md) | LAAM | 25-06-2004 | 17-12-2025 | 57 | [6](leyes/laam.reformas.md) | 1 |
+| [Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Nacional](leyes/larefam.md) | LAREFAM | 30-10-2003 | 16-07-2025 | 78 | [10](leyes/larefam.reformas.md) | 1 |
+| [Ley de Disciplina del Ejército, Fuerza Aérea y Guardia Nacional](leyes/ldefam.md) | LDEFAM | 15-03-1926 | 16-07-2025 | 57 | [5](leyes/ldefam.reformas.md) | 1 |
+| [Ley de Disciplina para el Personal de la Armada de México](leyes/ldparm.md) | LDPARM | 13-12-2002 | none | 80 | [0](leyes/ldparm.reformas.md) | 1 |
+| [Ley de la Fiscalía General de la República](leyes/lfgr.md) | LFGR | 20-05-2021 | 14-11-2025 | 101 | [2](leyes/lfgr.reformas.md) | 1 |
+| [Ley de la Guardia Nacional](leyes/lgn.md) | LGN | 16-07-2025 | none | 96 | [0](leyes/lgn.reformas.md) | 1 |
+| [Ley de la Policía Federal](leyes/lpf.md) | LPF | 01-06-2009 | 14-11-2025 | 55 | [3](leyes/lpf.reformas.md) | 1 |
+| [Ley de Recompensas de la Armada de México](leyes/lram.md) | LRAM | 14-01-1985 | 22-11-2021 | 71 | [1](leyes/lram.reformas.md) | 1 |
+| [Ley de Seguridad Interior](leyes/lsint.md) | LSINT | 21-12-2017 | none | 34 | [0](leyes/lsint.reformas.md) | 1 |
+| [Ley de Seguridad Nacional](leyes/lsn.md) | LSN | 31-01-2005 | 14-11-2025 | 76 | [5](leyes/lsn.reformas.md) | 1 |
+| [Ley del Servicio Militar](leyes/lsm.md) | LSM | 11-09-1940 | 18-05-2022 | 65 | [9](leyes/lsm.reformas.md) | 1 |
+| [Ley del Sistema Nacional de Investigación e Inteligencia en Materia de Seguridad Pública](leyes/lsniimsp.md) | LSNIIMSP | 16-07-2025 | none | 51 | [0](leyes/lsniimsp.reformas.md) | 1 |
+| [Ley Federal contra la Delincuencia Organizada](leyes/lfcdo.md) | LFCDO | 07-11-1996 | 28-11-2025 | 57 | [19](leyes/lfcdo.reformas.md) | 1 |
+| [Ley Federal de Armas de Fuego y Explosivos](leyes/lfafe.md) | LFAFE | 11-01-1972 | 29-05-2025 | 125 | [16](leyes/lfafe.reformas.md) | 1 |
+| [Ley Federal de Seguridad Privada](leyes/lfsp.md) | LFSP | 06-07-2006 | 17-10-2011 | 50 | [3](leyes/lfsp.reformas.md) | 1 |
+| [Ley General de Protección Civil](leyes/lgpc.md) | LGPC | 06-06-2012 | 21-12-2023 | 94 | [9](leyes/lgpc.reformas.md) | 1 |
+| [Ley General del Sistema Nacional de Seguridad Pública](leyes/lgsnsp.md) | LGSNSP | 16-07-2025 | none | 147 | [0](leyes/lgsnsp.reformas.md) | 1 |
+| [Ley General para la Prevención Social de la Violencia y la Delincuencia](leyes/lgpsvd.md) | LGPSVD | 24-01-2012 | 04-05-2021 | 30 | [1](leyes/lgpsvd.reformas.md) | 1 |
+| [Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos](leyes/lgpisdme.md) | LGPISDME | 28-11-2025 | none | 43 | [0](leyes/lgpisdme.reformas.md) | 1 |
+| [Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos](leyes/lgpsedmtp.md) | LGPSEDMTP | 14-06-2012 | 14-11-2025 | 126 | [6](leyes/lgpsedmtp.reformas.md) | 1 |
+| [Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos](leyes/lgpsdms.md) | LGPSDMS | 30-11-2010 | 20-05-2021 | 48 | [5](leyes/lgpsdms.reformas.md) | 1 |
+| [Ley Nacional de Ejecución Penal](leyes/lnep.md) | LNEP | 16-06-2016 | 01-04-2024 | 207 | [1](leyes/lnep.reformas.md) | 1 |
+| [Ley Nacional de Extinción de Dominio](leyes/lned.md) | LNED | 09-08-2019 | 28-11-2025 | 251 | [3](leyes/lned.reformas.md) | 1 |
+| [Ley Nacional de Mecanismos Alternativos de Solución de Controversias en Materia Penal](leyes/lnmascmp.md) | LNMASCMP | 29-12-2014 | 01-04-2024 | 52 | [2](leyes/lnmascmp.reformas.md) | 1 |
+| [Ley Nacional del Registro de Detenciones](leyes/lnrd.md) | LNRD | 27-05-2019 | none | 36 | [0](leyes/lnrd.reformas.md) | 1 |
+| [Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes](leyes/lnsijpa.md) | LNSIJPA | 16-06-2016 | 20-12-2022 | 266 | [2](leyes/lnsijpa.reformas.md) | 1 |
+| [Ley Nacional sobre el Uso de la Fuerza](leyes/lnuf.md) | LNUF | 27-05-2019 | 24-01-2024 | 44 | [1](leyes/lnuf.reformas.md) | 1 |
+| [Ley Orgánica de la Armada de México](leyes/loam.md) | LOAM | 07-11-2025 | none | 101 | [0](leyes/loam.reformas.md) | 1 |
+| [Ley Orgánica del Ejército y Fuerza Aérea Mexicanos](leyes/loefam.md) | LOEFAM | 26-12-1986 | 16-07-2025 | 233 | [14](leyes/loefam.reformas.md) | 1 |
+| [Ley para la Comprobación, Ajuste y Cómputo de Servicios de la Armada de México](leyes/lcacsam.md) | LCACSAM | 14-06-2004 | 12-06-2009 | 25 | [1](leyes/lcacsam.reformas.md) | 1 |
+| [Ley para la Comprobación, Ajuste y Cómputo de Servicios en el Ejército y Fuerza Aérea Mexicanos](leyes/lcacsefam.md) | LCACSEFAM | 09-02-2006 | 03-05-2024 | 37 | [2](leyes/lcacsefam.reformas.md) | 1 |
+| [Ordenanza General de la Armada](leyes/oga.md) | OGA | 08-01-1912 | 19-10-2000 | 1,868 | [2](leyes/oga.reformas.md) | 1 |
+
+**Congreso, elecciones y relaciones exteriores**
+
+| Law | Abbr. | Published (DOF) | Last reform (DOF) | Articles | Reform decrees | Versions in git |
+|---|---|---|---|---:|---:|---:|
+| [Ley de Cooperación Internacional para el Desarrollo](leyes/lcid.md) | LCID | 06-04-2011 | 06-11-2020 | 42 | [2](leyes/lcid.reformas.md) | 1 |
+| [Ley de Extradición Internacional](leyes/lei.md) | LEI | 29-12-1975 | 20-05-2021 | 38 | [5](leyes/lei.reformas.md) | 1 |
+| [Ley del Servicio Exterior Mexicano](leyes/lsem.md) | LSEM | 04-01-1994 | 19-04-2018 | 86 | [6](leyes/lsem.reformas.md) | 1 |
+| [Ley Federal de Consulta Popular](leyes/lfcpo.md) | LFCPO | 14-03-2014 | 19-05-2021 | 65 | [1](leyes/lfcpo.reformas.md) | 1 |
+| [Ley Federal de Revocación de Mandato](leyes/lfrm.md) | LFRM | 14-09-2021 | 26-09-2022 | 61 | [0](leyes/lfrm.reformas.md) | 1 |
+| [Ley General de Instituciones y Procedimientos Electorales](leyes/lgipe.md) | LGIPE | 23-05-2014 | 02-06-2026 | 542 | [7](leyes/lgipe.reformas.md) | 1 |
+| [Ley General de los Medios de Impugnación en Materia Electoral](leyes/lgmime.md) | LGMIME | 02-03-2023 | 02-03-2023 | 70 | [0](leyes/lgmime.reformas.md) | 1 |
+| [Ley General de Partidos Políticos](leyes/lgpp.md) | LGPP | 23-05-2014 | 02-03-2023 | 97 | [3](leyes/lgpp.reformas.md) | 1 |
+| [Ley General del Sistema de Medios de Impugnación en Materia Electoral](leyes/lgsmime.md) | LGSMIME | 22-11-1996 | 02-03-2023 | 118 | [9](leyes/lgsmime.reformas.md) | 1 |
+| [Ley General en Materia de Delitos Electorales](leyes/lgmde.md) | LGMDE | 23-05-2014 | 20-05-2021 | 29 | [5](leyes/lgmde.reformas.md) | 1 |
+| [Ley Orgánica del Centro Federal de Conciliación y Registro Laboral](leyes/locfcrl.md) | LOCFCRL | 06-01-2020 | none | 25 | [0](leyes/locfcrl.reformas.md) | 1 |
+| [Ley Orgánica del Congreso General de los Estados Unidos Mexicanos](leyes/locg.md) | LOCG | 03-09-1999 | 07-07-2025 | 151 | [46](leyes/locg.reformas.md) | 1 |
+| [Ley Reglamentaria de la Fracción V del Artículo 76 de la Constitución General de la República](leyes/lrfv_art76.md) | LRFV ART76 | 29-12-1978 | none | 15 | [0](leyes/lrfv_art76.reformas.md) | 1 |
+| [Ley Reglamentaria de la fracción VI del artículo 76 de la Constitución Política de los Estados Unidos Mexicanos](leyes/lrart76_fracvi.md) | LRART76 FRACVI | 31-08-2007 | 14-11-2025 | 25 | [1](leyes/lrart76_fracvi.reformas.md) | 1 |
+| [Ley Reglamentaria de la Fracción XVIII del Artículo 73 Constitucional, en lo que se Refiere a la Facultad del Congreso para Dictar Reglas para Determinar el Valor Relativo de la Moneda Extranjera](leyes/lrfxviii_art73.md) | LRFXVIII ART73 | 27-12-1982 | none | 0 | [0](leyes/lrfxviii_art73.reformas.md) | 1 |
+| [Ley Sobre la Aprobación de Tratados Internacionales en Materia Económica](leyes/latime.md) | LATIME | 02-09-2004 | none | 14 | [0](leyes/latime.reformas.md) | 1 |
+| [Ley sobre la Celebración de Tratados](leyes/lsct.md) | LSCT | 02-01-1992 | 14-11-2025 | 11 | [2](leyes/lsct.reformas.md) | 1 |
+| [Reglamento de la Cámara de Diputados](leyes/reg_diputados.md) | REG DIPUTADOS | 24-12-2010 | 07-05-2025 | 323 | [39](leyes/reg_diputados.reformas.md) | 1 |
+| [Reglamento del Senado de la República](leyes/reg_senado.md) | REG SENADO | 04-06-2010 | 06-12-2024 | 317 | [30](leyes/reg_senado.reformas.md) | 1 |
+| [Reglamento para el Gobierno Interior del Congreso General de los Estados Unidos Mexicanos](leyes/rgic.md) | RGIC | 20-03-1934 | 24-12-2010 | 214 | [13](leyes/rgic.reformas.md) | 1 |
 <!-- leyes:table:end -->
 
 The list lives in [`catalog.yml`](catalog.yml); adding a law is one line.
@@ -268,7 +590,7 @@ them hold texts last reformed years earlier (the Ley Agraria captured in 2006
 had not changed since 1993, so its history starts there).
 
 <!-- history:start -->
-Result: **382 versions** in git. 27 of 36 laws have more than one version; the oldest dates from 1993. Per-law detail in [`data/historia/`](data/historia/).
+Result: **661 versions** in git. 27 of 318 laws have more than one version; the oldest dates from 1993. Per-law detail in [`data/historia/`](data/historia/).
 
 | Law | Versions | Since |
 |---|---:|---|
@@ -279,19 +601,19 @@ Result: **382 versions** in git. 27 of 36 laws have more than one version; the o
 | [LFPC](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfpc.md) · Ley Federal de Protección al Consumidor | 27 | 2006-06-06 |
 | [LGEEPA](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lgeepa.md) · Ley General del Equilibrio Ecológico y la Protección al Ambiente | 21 | 2006-05-23 |
 | [CCom](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/ccom.md) · Código de Comercio | 20 | 2006-06-06 |
-| [LFT](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lft.md) · Ley Federal del Trabajo | 15 | 2006-01-17 |
 | [CCF](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/ccf.md) · Código Civil Federal | 14 | 2004-12-31 |
+| [LFT](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lft.md) · Ley Federal del Trabajo | 14 | 2006-01-17 |
 | [CNPP](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/cnpp.md) · Código Nacional de Procedimientos Penales | 13 | 2014-03-05 |
 | [LAmp](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lamp.md) · Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos | 11 | 2013-04-02 |
 | [LAN](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lan.md) · Ley de Aguas Nacionales | 11 | 2004-04-29 |
 | [LIE](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lie.md) · Ley de Inversión Extranjera | 11 | 2006-07-18 |
-| [LIH](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lih.md) · Ley de Ingresos sobre Hidrocarburos | 11 | 2014-08-11 |
 | [LAgra](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lagra.md) · Ley Agraria | 10 | 1993-07-09 |
 | [LFDA](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfda.md) · Ley Federal del Derecho de Autor | 10 | 2003-07-23 |
 | [LGSM](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lgsm.md) · Ley General de Sociedades Mercantiles | 10 | 2006-07-28 |
+| [LIH](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lih.md) · Ley de Ingresos sobre Hidrocarburos | 10 | 2014-08-11 |
 | [LGRA](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lgra.md) · Ley General de Responsabilidades Administrativas | 9 | 2016-07-18 |
-| [LISR](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lisr.md) · Ley del Impuesto sobre la Renta | 9 | 2013-12-11 |
 | [LGTOC](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lgtoc.md) · Ley General de Títulos y Operaciones de Crédito | 8 | 2006-07-18 |
+| [LISR](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lisr.md) · Ley del Impuesto sobre la Renta | 8 | 2013-12-11 |
 | [LFPA](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfpa.md) · Ley Federal de Procedimiento Administrativo | 5 | 2000-05-30 |
 | [CNPCF](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/cnpcf.md) · Código Nacional de Procedimientos Civiles y Familiares | 4 | 2023-06-07 |
 | [LFCE](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfce.md) · Ley Federal de Competencia Económica | 4 | 2014-05-23 |
@@ -340,10 +662,14 @@ imports of more laws can be merged the same way without rewriting anything.
 - **One capture fix.** The Cámara's `.doc` writes fraction IV of article 539 of the
   LFT as `lV.` (with a lowercase L). At the start of a paragraph the parser normalizes
   fraction labels captured that way (`lV.` becomes `IV.`), and only when the result is
-  a valid Roman numeral. It is the only place where the text departs from the source.
+  a valid Roman numeral. The Ley Aduanera also has `l.`, `ll.` and `lll.` for `I.`,
+  `II.` and `III.`; they are normalized too, unless they follow an item `k.`. These are
+  the only places where the text departs from the source.
 - **Formatting.** Bold and italics from Word are not preserved (editorial
-  notes are rendered in italics on purpose); images, scanned annexes and
-  formulas are not included; tables are kept as Markdown tables.
+  notes are rendered in italics on purpose); tables are kept as Markdown tables.
+  Images and scanned annexes are not included, and some tables and formulas of the law
+  are pictures in the `.doc` (for example, the cuota social of article 168 of the LSS):
+  the mark `[Imagen en el documento original...]` is left in their place.
 - **Scope.** Federal laws and codes only: no regulations, NOMs, state law or
   case law. The SCJN legislation portal was evaluated and not used: it sits
   behind bot protection and session-based forms, and this project does not
@@ -364,7 +690,7 @@ src/leyes_mx/           doc.py, parse.py, sources.py, wayback.py, history.py, cl
 tests/                  pytest suite (parser, sources, git history)
 docs/                   static index page (GitHub Pages ready)
 CHANGES.md              recent reforms across all tracked laws
-catalog.yml             the curated list of laws
+catalog.yml             the list of laws, by subject
 ```
 
 ## Politeness

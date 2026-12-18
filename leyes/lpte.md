@@ -893,9 +893,7 @@ Con base en este reporte, la Secretaría debe determinar la conveniencia de esta
 
 La Secretaría, en colaboración con la Secretaría de Economía y el apoyo técnico de la CONUEE, debe diseñar y establecer un programa para asesorar y apoyar a las micros, pequeñas y medianas empresas en la implementación de medidas de Eficiencia Energética, informar sobre los beneficios que ésta conlleva, e identificar las opciones de financiamiento para que éstas realicen mejoras de Eficiencia Energética.
 
-## TÍTULO · CUARTO
-
-De la Transparencia y Acceso a la Información
+## TÍTULO CUARTO · De la Transparencia y Acceso a la Información
 
 ##### Artículo 87.
 
@@ -997,7 +995,7 @@ La Secretaría de Energía fijará como meta una participación mínima de energ
 
 **Octavo.-** El Fondo para la Transición Energética y el Aprovechamiento Sustentable de la Energía debe seguir operando conforme a sus contratos de fideicomiso actual en tanto se actualice la normatividad aplicable. De igual manera el Acuerdo por el que se dan a conocer las disposiciones generales aplicables a la administración y operación de los apoyos para las actividades de investigación científica, desarrollo tecnológico e innovación en materia de hidrocarburos y de sustentabilidad energética, publicado en el Diario Oficial de la Federación el 19 de agosto de 2021 y los lineamientos que se derivan de este acuerdo siguen vigentes, sin perjuicio de que puedan ser adecuadas, modificadas o sustituidas, en términos de las disposiciones de esta Ley y las demás disposiciones aplicables.
 
-ARTÍCULO SEXTO A ARTÍCULO DÉCIMO.- ……..
+**ARTÍCULO SEXTO A ARTÍCULO DÉCIMO.- ……..**
 
 **Transitorios**
 

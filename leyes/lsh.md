@@ -1747,9 +1747,7 @@ XXIV. Generar el registro de información de forma diaria y reportes mensuales d
 
 El incumplimiento de las obligaciones previstas en las fracciones XXII, XXIII y XXIV del presente artículo, podrán dar lugar a la restricción temporal o cancelación de los certificados de sello digital para la expedición de comprobantes fiscales digitales por Internet, en los términos previstos en las disposiciones fiscales.
 
-## TÍTULO · CUARTO
-
-Disposiciones aplicables a la Industria de Hidrocarburos
+## TÍTULO CUARTO · Disposiciones aplicables a la Industria de Hidrocarburos
 
 ### Capítulo I · De las Sanciones
 
@@ -2435,7 +2433,7 @@ La Secretaría de Hacienda y Crédito Público debe garantizar que para el ejerc
 
 Para la determinación de dichos aprovechamientos, la Comisión Nacional de Energía debe establecer un costo promedio por actividad regulada con base en la información que los laboratorios de prueba aprobados deben remitir en términos de la Ley de Infraestructura de la Calidad.
 
-ARTÍCULO QUINTO A ARTÍCULO DÉCIMO.- ……..
+**ARTÍCULO QUINTO A ARTÍCULO DÉCIMO.- ……..**
 
 **Transitorios**
 

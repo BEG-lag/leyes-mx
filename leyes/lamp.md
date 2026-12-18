@@ -2643,9 +2643,7 @@ En los asuntos del orden penal, cuando se desprendan violaciones de fondo de las
 
 *Artículo reformado DOF 13-03-2025*
 
-##### Sección · Cuarta
-
-Suspensión del Acto Reclamado
+##### Sección Cuarta · Suspensión del Acto Reclamado
 
 ###### Artículo 190.
 
@@ -2935,9 +2933,7 @@ En el recurso e incidentes a que se refiere este título, el órgano jurisdiccio
 
 No podrá archivarse ningún juicio de amparo sin que se haya cumplido la sentencia que concedió la protección constitucional o no exista materia para la ejecución y así se haya determinado por el órgano jurisdiccional de amparo en resolución fundada y motivada.
 
-### TÍTULO · CUARTO
-
-Jurisprudencia y Declaratoria General de Inconstitucionalidad
+### TÍTULO CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad
 
 #### CAPÍTULO I · Disposiciones Generales
 
@@ -3475,15 +3471,15 @@ Asimismo el Consejo de la Judicatura Federal dictará los acuerdos generales a q
 
 Las anteriores disposiciones deberán emitirse en un plazo de noventa días a partir de la entrada en vigor del presente Decreto.
 
-**ARTÍCULO SEGUNDO.** ……….
+**ARTÍCULO SEGUNDO. ……….**
 
-**ARTÍCULO TERCERO.** ……….
+**ARTÍCULO TERCERO. ……….**
 
-**ARTÍCULO CUARTO.** ……….
+**ARTÍCULO CUARTO. ……….**
 
-**ARTÍCULO QUINTO.** ……….
+**ARTÍCULO QUINTO. ……….**
 
-**ARTÍCULO SEXTO.** ……….
+**ARTÍCULO SEXTO. ……….**
 
 **TRANSITORIO**
 

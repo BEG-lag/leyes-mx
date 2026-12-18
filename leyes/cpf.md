@@ -1131,7 +1131,7 @@ Para la procedencia de la sustitución y la conmutación, se exigirá al sentenc
 
 *Artículo reformado DOF 19-03-1971, 17-06-2016*
 
-### TITULO · CUARTO
+### TITULO CUARTO
 
 #### CAPITULO I · Ejecución de las sentencias
 
@@ -2155,9 +2155,7 @@ Este delito se perseguirá por querella.
 
 *Artículo adicionado DOF 14-06-2012*
 
-### TITULO · CUARTO
-
-Delitos contra la seguridad pública
+### TITULO CUARTO · Delitos contra la seguridad pública
 
 *Título recorrido DOF 20-01-1967. Recorrido (antes Título Quinto) DOF 29-07-1970*
 
@@ -3307,9 +3305,7 @@ Las penas previstas en este capítulo se aumentarán hasta en una mitad cuando l
 
 *Artículo adicionado DOF 17-05-1999*
 
-### TITULO · DECIMO
-
-Delitos por hechos de corrupción
+### TITULO DECIMO · Delitos por hechos de corrupción
 
 *Título recorrido DOF 20-01-1967. Recorrido (antes Título Decimoprimero) DOF 29-07-1970. Denominación reformada DOF 05-01-1983,*
 
@@ -3855,9 +3851,7 @@ Cuando el monto a que ascienda el enriquecimiento ilícito exceda del equivalent
 
 *Artículo reformado DOF 05-01-1983*
 
-### TITULO · DECIMOPRIMERO
-
-Delitos cometidos contra la administración de justicia
+### TITULO DECIMOPRIMERO · Delitos cometidos contra la administración de justicia
 
 *Título recorrido DOF 20-01-1967. Recorrido (antes Título Decimosegundo) DOF 29-07-1970. Denominación reformada DOF 13-01-1984*
 
@@ -4023,9 +4017,7 @@ Al que para hacer efectivo un derecho o pretendido derecho que deba ejercitar, e
 
 Las disposiciones anteriores se aplicarán a todos los funcionarios o empleados de la administración pública, cuando en el ejercicio de su encargo ejecuten los hechos o incurran en las omisiones expresadas en los propios artículos.
 
-### TITULO · DECIMOSEGUNDO
-
-Responsabilidad Profesional
+### TITULO DECIMOSEGUNDO · Responsabilidad Profesional
 
 *Título recorrido DOF 20-01-1967. Recorrido (antes Título Decimotercero) DOF 29-07-1970*
 
@@ -4101,9 +4093,7 @@ Los defensores de oficio que sin fundamento no promuevan las pruebas conducentes
 
 *Fe de erratas al artículo DOF 31-08-1931*
 
-### TITULO · DECIMOTERCERO
-
-Falsedad
+### TITULO DECIMOTERCERO · Falsedad
 
 *Título recorrido DOF 20-01-1967. Recorrido (antes Título Decimocuarto) DOF 29-07-1970*
 
@@ -4459,9 +4449,7 @@ Si el falsario hiciere uso de los documentos u objetos falsos que se detallen en
 
 Las disposiciones contenidas en este título no se aplicarán sino en lo que no estuviere previsto en las leyes especiales o no se opusiere a lo establecido en ellas.
 
-### TITULO · DECIMOCUARTO
-
-Delitos contra la economía pública
+### TITULO DECIMOCUARTO · Delitos contra la economía pública
 
 *Título recorrido DOF 20-01-1967. Recorrido (antes Título Decimoquinto) DOF 29-07-1970*
 
@@ -4653,9 +4641,7 @@ Si con los actos a que se refiere el párrafo anterior se causa algún daño, la
 
 *Artículo reformado DOF 23-12-1974. Derogado DOF 14-01-1985*
 
-### TITULO · DECIMOQUINTO
-
-Delitos contra la Libertad y el Normal Desarrollo Psicosexual
+### TITULO DECIMOQUINTO · Delitos contra la Libertad y el Normal Desarrollo Psicosexual
 
 *Título recorrido DOF 20-01-1967. Recorrido (antes Título Decimosexto) DOF 29-07-1970. Denominación reformada DOF 21-01-1991*
 
@@ -4905,9 +4891,7 @@ Cuando a consecuencia de la comisión de alguno de los delitos previstos en este
 
 *Artículo adicionado DOF 13-01-1984*
 
-### TITULO · DECIMOSEXTO
-
-Delitos Contra el Estado Civil y Bigamia
+### TITULO DECIMOSEXTO · Delitos Contra el Estado Civil y Bigamia
 
 *Título recorrido DOF 20-01-1967. Recorrido (antes Título Decimoséptimo) DOF 29-07-1970*
 
@@ -4935,9 +4919,7 @@ Se impondrá hasta cinco años de prisión o de 180 a 360 días multa al que, es
 
 *Artículo reformado DOF 30-12-1991*
 
-### TITULO · DECIMOSEPTIMO
-
-Delitos en materia de inhumaciones y exhumaciones
+### TITULO DECIMOSEPTIMO · Delitos en materia de inhumaciones y exhumaciones
 
 *Denominación reformada DOF 15-01-1951. Título recorrido DOF 20-01-1967. Recorrido (antes Título Decimoctavo) DOF 29-07-1970*
 
@@ -4977,9 +4959,7 @@ II.- Al que profane un cadáver o restos humanos con actos de vilipendio, mutila
 
 *Artículo reformado DOF 13-01-1984*
 
-### TITULO · DECIMOCTAVO
-
-Delitos Contra la Paz y Seguridad de las Personas
+### TITULO DECIMOCTAVO · Delitos Contra la Paz y Seguridad de las Personas
 
 *Título recorrido DOF 20-01-1967. Recorrido (antes Título Decimonoveno) DOF 29-07-1970*
 
@@ -5061,9 +5041,7 @@ La pena será de diez a treinta años de prisión para el que en vías generales
 
 Si los salteadores atacaren una población, se aplicarán de veinte a treinta años de prisión a los cabecillas o jefes, y de quince a veinte años a los demás.
 
-### TITULO · DECIMONOVENO
-
-Delitos contra la vida y la integridad corporal
+### TITULO DECIMONOVENO · Delitos contra la vida y la integridad corporal
 
 *Título recorrido DOF 20-01-1967. Recorrido (antes Título Vigésimo) DOF 29-07-1970*
 
@@ -5551,9 +5529,7 @@ La autoridad administrativa vigilará el cumplimiento de estas medidas en térmi
 
 *Artículo adicionado DOF 30-12-1997. Reformado DOF 17-01-2024*
 
-### TITULO · VIGESIMO
-
-Delitos Contra el Honor
+### TITULO VIGESIMO · Delitos Contra el Honor
 
 *Título recorrido DOF 20-01-1967. Recorrido (antes Título Vigésimo Primero) DOF 29-07-1970*
 
@@ -5685,9 +5661,7 @@ Delitos Contra el Honor
 
 *Artículo derogado DOF 13-04-2007*
 
-### TITULO · VIGESIMO PRIMERO
-
-Privación ilegal de la libertad y de otras garantías
+### TITULO VIGESIMO PRIMERO · Privación ilegal de la libertad y de otras garantías
 
 *Denominación adicionada DOF 15-01-1951. Título recorrido DOF 20-01-1967. Recorrido con denominación reformada (antes Título Vigésimo Segundo) DOF 29-07-1970*
 
@@ -5781,9 +5755,7 @@ En los casos a que se refiere este artículo, el delito se perseguirá a petici�
 
 *Artículo adicionado DOF 30-12-1997. Reformado DOF 12-06-2000*
 
-### TITULO · VIGESIMO SEGUNDO
-
-Delitos en contra de las personas en su patrimonio
+### TITULO VIGESIMO SEGUNDO · Delitos en contra de las personas en su patrimonio
 
 *Título recorrido DOF 20-01-1967. Recorrido (antes Título Vigésimo Tercero) DOF 29-07-1970*
 
@@ -6353,9 +6325,7 @@ Se perseguirán por querella los delitos previstos en los artículos 380 y 382 a
 
 *Artículo adicionado DOF 13-01-1984. Reformado DOF 14-01-1985, 30-12-1991, 07-06-2024*
 
-### TITULO · VIGESIMOTERCERO
-
-Encubrimiento y Operaciones con Recursos de Procedencia Ilícita
+### TITULO VIGESIMOTERCERO · Encubrimiento y Operaciones con Recursos de Procedencia Ilícita
 
 *Título recorrido DOF 20-01-1967. Recorrido (antes Título Vigesimocuarto) DOF 29-07-1970. Denominación reformada DOF 13-05-1996*
 
@@ -6449,9 +6419,7 @@ Asimismo, las penas previstas en este Capítulo se aumentarán hasta en una mita
 
 *Artículo adicionado DOF 14-03-2014*
 
-### TITULO · VIGESIMOCUARTO
-
-Delitos Electorales y en materia de Registro Nacional de Ciudadanos
+### TITULO VIGESIMOCUARTO · Delitos Electorales y en materia de Registro Nacional de Ciudadanos
 
 *Título adicionado DOF 15-08-1990*
 
@@ -6669,9 +6637,7 @@ Los responsables de los delitos contenidos en el presente capítulo por haber ac
 
 *Artículo adicionado DOF 25-03-1994*
 
-### TITULO · VIGESIMO QUINTO
-
-Delitos Contra el Ambiente y la Gestión Ambiental
+### TITULO VIGESIMO QUINTO · Delitos Contra el Ambiente y la Gestión Ambiental
 
 *Título adicionado DOF 13-12-1996. Denominación adicionada DOF 06-02-2002*
 
@@ -6837,9 +6803,7 @@ Para efectos de este artículo, se entenderá como organismo genéticamente modi
 
 *Artículo adicionado DOF 06-02-2002*
 
-#### CAPÍTULO · CUARTO
-
-Delitos contra la gestión ambiental
+#### CAPÍTULO CUARTO · Delitos contra la gestión ambiental
 
 *Capítulo adicionado DOF 06-02-2002*
 
@@ -6911,9 +6875,7 @@ No se aplicará pena alguna a quien incurra en la conducta señalada en el párr
 
 *Artículo adicionado DOF 13-12-1996. Reformado DOF 06-02-2002, 08-05-2023*
 
-### TITULO · VIGESIMO SEXTO
-
-De los Delitos en Materia de Derechos de Autor
+### TITULO VIGESIMO SEXTO · De los Delitos en Materia de Derechos de Autor
 
 *Título adicionado DOF 24-12-1996*
 

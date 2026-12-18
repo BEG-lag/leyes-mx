@@ -285,9 +285,7 @@ Las sucursales que operen en lugares distintos de donde radica la casa matriz, t
 
 Se tiene derecho de designar un domicilio convencional para el cumplimiento de determinadas obligaciones.
 
-#### TITULO · CUARTO
-
-Del Registro Civil
+#### TITULO CUARTO · Del Registro Civil
 
 ##### CAPITULO I · Disposiciones Generales
 
@@ -2819,9 +2817,7 @@ No pueden adoptar mediante adopción plena, las personas que tengan vínculo de 
 
 *Artículo adicionado DOF 28-05-1998*
 
-###### SECCIÓN · CUARTA
-
-De la Adopción Internacional
+###### SECCIÓN CUARTA · De la Adopción Internacional
 
 *Sección adicionada DOF 28-05-1998*
 
@@ -4217,9 +4213,7 @@ La acción para pedir la nulidad, prescribe en los términos en que prescriben l
 
 Tampoco pueden alegarla los menores, si han presentado certificados falsos del Registro Civil, para hacerse pasar como mayores o han manifestado dolosamente que lo eran.
 
-#### TITULO · DECIMO
-
-De la Emancipación y de la Mayor Edad
+#### TITULO DECIMO · De la Emancipación y de la Mayor Edad
 
 ##### CAPITULO I · De la Emancipación
 
@@ -4631,9 +4625,7 @@ Por causa de ausencia no se suspenden los términos que fija la ley para la pres
 
 El Ministerio Público velará por los intereses del ausente, será oído en todos los juicios que tengan relación con él, y en las declaraciones de ausencia y presunción de muerte.
 
-#### TITULO · DUODECIMO
-
-Del Patrimonio de la Familia
+#### TITULO DUODECIMO · Del Patrimonio de la Familia
 
 ##### CAPITULO UNICO
 
@@ -5229,9 +5221,7 @@ VII. Por expropiación por causa de utilidad pública.
 
 Se pierde la posesión de los derechos cuando es imposible ejercitarlos o cuando no se ejercen por el tiempo que baste para que queden prescritos
 
-#### TITULO · CUARTO
-
-De la Propiedad
+#### TITULO CUARTO · De la Propiedad
 
 *Fe de erratas a la numeración del Título DOF 21-12-1928*
 
@@ -9047,9 +9037,7 @@ Si el testamento fuere confiado a la guarda del Secretario de Legación, Cónsul
 
 El papel en que se extiendan los testamentos otorgados ante los Agentes Diplomáticos o Consulares, llevará el sello de la Legación o Consulado, respectivo.
 
-#### TITULO · CUARTO
-
-De la Sucesión Legítima
+#### TITULO CUARTO · De la Sucesión Legítima
 
 ##### CAPITULO I · Disposiciones Generales
 
@@ -9991,9 +9979,7 @@ La partición hecha con un heredero falso, es nula en cuanto tenga relación con
 
 Si hecha la partición aparecieren algunos bienes omitidos en ella, se hará una división suplementaria, en la cual se observarán las disposiciones contenidas en este Título.
 
-## LIBRO · CUARTO
-
-De las Obligaciones
+## LIBRO CUARTO · De las Obligaciones
 
 ### PRIMERA PARTE · De las Obligaciones en General
 
@@ -11411,9 +11397,7 @@ No habrá subrogación parcial en deudas de solución indivisible.
 
 El pago de los subrogados en diversas porciones del mismo crédito, cuando no basten los bienes del deudor para cubrirlos todos, se hará a prorrata.
 
-#### TITULO · CUARTO
-
-Efectos de las Obligaciones
+#### TITULO CUARTO · Efectos de las Obligaciones
 
 I.- Efectos de las Obligaciones entre las Partes
 
@@ -12715,9 +12699,7 @@ Lo dispuesto en el artículo anterior no perjudica los derechos que a título on
 
 Con excepción de lo relativo al precio, son aplicables a este contrato las reglas de la compra-venta, en cuanto no se opongan a los artículos anteriores.
 
-#### TITULO · CUARTO
-
-De las Donaciones
+#### TITULO CUARTO · De las Donaciones
 
 ##### CAPITULO I · De las Donaciones en General
 
@@ -14249,9 +14231,7 @@ El mandatario que renuncie tiene obligación de seguir el negocio mientras el ma
 
 Lo que el mandatario, sabiendo que ha cesado el mandato, hiciere con un tercero que ignora el término de la procuración, no obliga al mandante, fuera del caso previsto en el artículo 2597.
 
-#### TITULO · DECIMO
-
-Del Contrato de Prestación de Servicios
+#### TITULO DECIMO · Del Contrato de Prestación de Servicios
 
 ##### CAPITULO I · Del Servicio Doméstico, del Servicio por Jornal, del Servicio a Precio Alzado en el que el Operario sólo pone su Trabajo y del Contrato de Aprendizaje
 
@@ -14547,9 +14527,7 @@ El hospedaje expreso se rige por las condiciones estipuladas y el tácito por el
 
 Los equipajes de los pasajeros responden preferentemente del importe del hospedaje; a ese efecto, los dueños de los establecimientos donde se hospeden podrán retenerlos en prenda hasta que obtengan el pago de lo adeudado.
 
-#### TITULO · DECIMO PRIMERO
-
-De las Asociaciones y de las Sociedades
+#### TITULO DECIMO PRIMERO · De las Asociaciones y de las Sociedades
 
 I.- De las Asociaciones
 
@@ -15043,9 +15021,7 @@ Si el propietario no exige su parte dentro de los sesenta días después de fene
 
 En el caso de venta de los animales, antes de que termine el contrato de aparcería, disfrutarán los contratantes del derecho del tanto.
 
-#### TITULO · DECIMOSEGUNDO
-
-De los Contratos Aleatorios
+#### TITULO DECIMOSEGUNDO · De los Contratos Aleatorios
 
 ##### CAPITULO I · Del Juego y de la Apuesta
 
@@ -15179,9 +15155,7 @@ El vendedor tiene derecho al precio aunque no lleguen a existir los frutos o pro
 
 Los demás derechos y obligaciones de las partes, en la compra de esperanza, serán los que se determinan en el título de compra-venta.
 
-#### TITULO · DECIMO TERCERO
-
-De la Fianza
+#### TITULO DECIMO TERCERO · De la Fianza
 
 ##### CAPITULO I · De la Fianza en General
 
@@ -15503,9 +15477,7 @@ Si el fiador enajena o grava los bienes raíces cuyas inscripciones de propiedad
 
 El fiador legal o judicial no puede pedir la excusión de los bienes del deudor principal; ni los que fían a esos fiadores, pueden pedir la excusión de éstos, así como tampoco la del deudor.
 
-#### TITULO · DECIMOCUARTO
-
-De la Prenda
+#### TITULO DECIMOCUARTO · De la Prenda
 
 ###### Artículo 2856.
 
@@ -15683,9 +15655,7 @@ Extinguida la obligación principal, sea por el pago, sea por cualquiera otra ca
 
 Respecto de los montes de piedad, que con autorización legal prestan dinero sobre prenda, se observarán las leyes y reglamentos que les conciernen, y supletoriamente las disposiciones de este título.
 
-#### TITULO · DECIMOQUINTO
-
-De la Hipoteca
+#### TITULO DECIMOQUINTO · De la Hipoteca
 
 ##### CAPITULO I · De la Hipoteca en General
 
@@ -15987,9 +15957,7 @@ La hipoteca extinguida por dación en pago, revivirá si el pago queda sin efect
 
 En los casos del artículo anterior, si el registro hubiere sido ya cancelado, revivirá solamente desde la fecha de la nueva inscripción; quedando siempre a salvo al acreedor el derecho para ser indemnizado por el deudor, de los daños y perjuicios que se le hayan seguido.
 
-#### TITULO · DECIMOSEXTO
-
-De las Transacciones
+#### TITULO DECIMOSEXTO · De las Transacciones
 
 ###### Artículo 2944.
 

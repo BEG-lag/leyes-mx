@@ -22,7 +22,13 @@ BOT_EMAIL = "dof@leyes-mx.invalid"
 DOF_TIME = "12:00:00 -0600"
 
 
+# Git does not accept earlier dates. The subject of the commit and the front matter keep
+# the real one (Ley Orgánica de la UNAM, 06-01-1945).
+FIRST_GIT_DAY = date(1970, 1, 1)
+
+
 def dof_timestamp(day: date) -> str:
+    day = max(day, FIRST_GIT_DAY)
     return f"{day.isoformat()} {DOF_TIME}"
 
 

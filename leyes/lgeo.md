@@ -705,9 +705,7 @@ III. El aseguramiento de sustancias, materiales, equipo y accesorios, y
 
 IV. En su caso, el desmantelamiento de instalaciones y sistemas destinados a la realización de actividades.
 
-## TÍTULO · CUARTO
-
-INFRACCIONES, SANCIONES Y RECURSOS
+## TÍTULO CUARTO · INFRACCIONES, SANCIONES Y RECURSOS
 
 ### Capítulo Único
 
@@ -769,7 +767,7 @@ Una vez otorgada a la Comisión Federal de Electricidad la prórroga para los Pe
 
 Para dar certeza jurídica a la implementación de la presente Ley, los actos de cualquier naturaleza que se encuentren en proceso de atención o sujetos al cómputo de plazos se suspenden por un periodo de noventa días naturales contados a partir de la entrada en vigor de la presente Ley.
 
-ARTÍCULO OCTAVO A ARTÍCULO DÉCIMO.- ……….
+**ARTÍCULO OCTAVO A ARTÍCULO DÉCIMO.- ……….**
 
 **Transitorios**
 

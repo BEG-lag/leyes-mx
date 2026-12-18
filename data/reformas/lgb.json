@@ -1,0 +1,21 @@
+{
+  "slug": "lgb",
+  "title": "Ley General de Bibliotecas",
+  "abbreviation": "LGB",
+  "published_dof": "2021-06-01",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgb.htm",
+  "original": {
+    "dof_date": "2021-06-01",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgb/LGB_orig_01jun21.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman los artículos 33, 39 y 43 y se adiciona un artículo 34 Bis de la Ley General de Bibliotecas.",
+      "dof_date": "2023-11-29",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgb/LGB_ref01_29nov23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgb/LGB_ref01_29nov23.doc"
+    }
+  ]
+}

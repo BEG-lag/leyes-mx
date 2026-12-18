@@ -4149,9 +4149,7 @@ XVIII. Se deroga.
 
 *Artículo reformado DOF 19-02-1951*
 
-## Título · Cuarto
-
-De las Responsabilidades de los Servidores Públicos, Particulares Vinculados con Faltas Administrativas Graves o Hechos de Corrupción, y Patrimonial del Estado.
+## Título Cuarto · De las Responsabilidades de los Servidores Públicos, Particulares Vinculados con Faltas Administrativas Graves o Hechos de Corrupción, y Patrimonial del Estado.
 
 *Denominación del Título reformada DOF 28-12-1982, 14-06-2002, 27-05-2015*
 

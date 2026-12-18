@@ -1,0 +1,21 @@
+# Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo del Banco Interamericano de Desarrollo: reformas
+
+Texto vigente: [`lccbid.md`](lccbid.md) · Fuente: [LeyesBiblio, Cámara de Diputados](https://www.diputados.gob.mx/LeyesBiblio/ref/lccbid.htm)
+
+Publicación original en el DOF: **19-12-1959** · Decretos de reforma: **13**
+
+| # | DOF | Decreto |
+|---:|---|---|
+| 13 | [29-12-2014](https://www.diputados.gob.mx/LeyesBiblio/ref/lccbid/LCCBID_ref13_29dic14.pdf) | DECRETO por el que se reforma la Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo del Banco Interamericano de Desarrollo. |
+| 12 | [14-05-2012](https://www.diputados.gob.mx/LeyesBiblio/ref/lccbid/LCCBID_ref12_14may12.pdf) | DECRETO por el que se reforman los Artículos 2o. y 3o. de la Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo del Banco Interamericano de Desarrollo. |
+| 11 | [10-05-1996](https://www.diputados.gob.mx/LeyesBiblio/ref/lccbid/LCCBID_ref11_10may96_ima.pdf) | DECRETO por el que se reforman y derogan diversas disposiciones de la Ley que establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo del Banco Interamericano de Desarrollo. |
+| 10 | [26-12-1989](https://www.diputados.gob.mx/LeyesBiblio/ref/lccbid/LCCBID_ref10_26dic89_ima.pdf) | DECRETO por el que se reforma la Ley que establece bases para la ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo del Banco Interamericano de Desarrollo. |
+| 9 | [13-01-1986](https://www.diputados.gob.mx/LeyesBiblio/ref/lccbid/LCCBID_ref09_13ene86_ima.pdf) | DECRETO que autoriza al Ejecutivo Federal para aceptar enmiendas al Convenio Constitutivo del Banco Interamericano de Desarrollo y que reforma la Ley que establece bases para la ejecución en México, por el Poder Ejecutivo Federal, del citado Convenio Constitutivo. |
+| 8 | [01-12-1983](https://www.diputados.gob.mx/LeyesBiblio/ref/lccbid/LCCBID_ref08_01dic83_ima.pdf) | Decreto por el que se reforma la Ley que establece las bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo del Banco Interamericano de Desarrollo. |
+| 7 | [07-01-1980](https://www.diputados.gob.mx/LeyesBiblio/ref/lccbid/LCCBID_ref07_07ene80_ima.pdf) | DECRETO que reforma los artículos 2o. y 3o. al diverso que establece las bases para la ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo del Banco Interamericano de Desarrollo. |
+| 6 | [30-12-1977](https://www.diputados.gob.mx/LeyesBiblio/ref/lccbid/LCCBID_ref06_30dic77_ima.pdf) | DECRETO de reformas al Artículo 2o. del Decreto que establece las bases del Convenio Constitutivo del Banco Interamericano de Desarrollo. |
+| 5 | [31-12-1975](https://www.diputados.gob.mx/LeyesBiblio/ref/lccbid/LCCBID_ref05_31dic75_ima.pdf) | DECRETO por el que se reforman los Artículos 2o. y 3o. de la Ley que establece bases para la ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo del Banco Interamericano de Desarrollo. |
+| 4 | [31-12-1970](https://www.diputados.gob.mx/LeyesBiblio/ref/lccbid/LCCBID_ref04_31dic70_ima.pdf) | REFORMA a los Artículos 2o. y 3o. de la Ley que establece bases para la ejecución en México por el Poder Ejecutivo Federal del Convenio Constitutivo del Banco Interamericano de Desarrollo. |
+| 3 | [28-12-1967](https://www.diputados.gob.mx/LeyesBiblio/ref/lccbid/LCCBID_ref03_28dic67_ima.pdf) | REFORMAS al Artículo 3o. de la Ley que establece bases para la ejecución, en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo del Banco Interamericano de Desarrollo. |
+| 2 | [13-01-1965](https://www.diputados.gob.mx/LeyesBiblio/ref/lccbid/LCCBID_ref02_13ene65_ima.pdf) | DECRETO que autoriza al Ejecutivo Federal para modificar la participación de México en el Banco Interamericano de Desarrollo y en el Fondo para Operaciones Especiales que maneja el mismo organismo. |
+| 1 | [30-12-1963](https://www.diputados.gob.mx/LeyesBiblio/ref/lccbid/LCCBID_ref01_30dic63_ima.pdf) | REFORMA a los artículos 2o. y 3o. del Decreto que establece bases para la ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo del Banco Interamericano de Desarrollo. |

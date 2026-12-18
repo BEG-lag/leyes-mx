@@ -919,6 +919,8 @@ El Banco de México publicará en el Diario Oficial de la Federación el valor, 
 
 El valor de la unidad de inversión se calculará conforme a la siguiente fórmula:
 
+[Imagen en el documento original: su contenido no se incluye en este texto]
+
 Donde:
 
 |   |   |
@@ -928,7 +930,7 @@ Donde:
 | UDId,m | \= Unidad de Inversión correspondiente al día d del mes m. |
 | UDId-1,m | \= Unidad de Inversión correspondiente al día inmediato anterior al día d del mes m. |
 | \* | \= Operador de multiplicación. |
-|  | \= Raíz enésima. |
+| [Imagen en el documento original: su contenido no se incluye en este texto] | \= Raíz enésima. |
 
 1\. Para determinar el valor de la UDI para los días del 11 al 25 del mes m se utiliza:
 
@@ -3706,9 +3708,7 @@ En contra de los acuerdos conclusivos alcanzados y suscritos por el contribuyent
 
 Las autoridades fiscales no podrán desconocer los hechos u omisiones sobre los que versó el acuerdo conclusivo, ni procederá el juicio a que se refiere el artículo 36, primer párrafo de este Código, salvo que se compruebe que se trate de hechos falsos.
 
-## TITULO · CUARTO
-
-De las Infracciones y Delitos Fiscales
+## TITULO CUARTO · De las Infracciones y Delitos Fiscales
 
 ### CAPITULO I · De las infracciones
 
@@ -6014,9 +6014,7 @@ Cuando se interponga un medio de impugnación, se suspenderá el efecto de la re
 
 Los plazos para cumplimiento de la resolución que establece este artículo empezarán a correr a partir de que hayan transcurrido los treinta días para impugnarla, salvo que el contribuyente demuestre haber interpuesto medio de defensa.
 
-#### Sección · Cuarta
-
-Del Trámite y Resolución del Recurso de Revocación Exclusivo de Fondo
+#### Sección Cuarta · Del Trámite y Resolución del Recurso de Revocación Exclusivo de Fondo
 
 ##### Artículo 133-B.
 
@@ -6810,9 +6808,7 @@ La intervención se levantará cuando el crédito fiscal se hubiera satisfecho o
 
 Las autoridades fiscales podrán proceder a la enajenación de la negociación intervenida o a la enajenación de los bienes o derechos que componen la misma de forma separada, cuando lo recaudado en tres meses no alcance a cubrir por lo menos el 24% del crédito fiscal, salvo que se trate de negociaciones que obtengan sus ingresos en un determinado período del año, en cuyo caso el porciento será el que corresponda al número de meses transcurridos a razón del 8% mensual y siempre que lo recaudado no alcance para cubrir el porciento del crédito que resulte.
 
-#### Sección · Cuarta
-
-Del Remate
+#### Sección Cuarta · Del Remate
 
 ##### Artículo 173.
 
@@ -7544,7 +7540,7 @@ Ley del Servicio de Administración Tributaria
 
 ..........
 
-T r a n s i t o r i o s
+**Transitorios**
 
 **Primero.** La presente Ley entrará en vigor el 1o. de julio de 1997.
 
@@ -7892,7 +7888,7 @@ IX. Los contribuyentes autorizados con anterioridad a la entrada en vigor del pr
 
 Artículos Sexto a Vigésimo. .........
 
-T r a n s i t o r i o s
+**Transitorios**
 
 **Primero.** El presente Decreto entrará en vigor el 1o. de enero de 1996.
 

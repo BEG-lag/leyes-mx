@@ -1,0 +1,21 @@
+# Ley Federal de Procedimiento Contencioso Administrativo: reformas
+
+Texto vigente: [`lfpca.md`](lfpca.md) · Fuente: [LeyesBiblio, Cámara de Diputados](https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca.htm)
+
+Publicación original en el DOF: **01-12-2005** · Decretos de reforma: **13**
+
+| # | DOF | Decreto |
+|---:|---|---|
+| 13 | [09-06-2026](https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref13_09jun26.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Procedimiento Contencioso Administrativo. |
+| 12 | [14-11-2025](https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref12_14nov25.pdf) | DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares. |
+| 11 | [21-05-2024](https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref11_21may24.pdf) | DECRETO por el que se deroga un párrafo del artículo 58 de la Ley Federal de Procedimiento Contencioso Administrativo. |
+| 10 | [27-01-2017](https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref10_27ene17.pdf) | DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Procedimiento Contencioso Administrativo y al Código Fiscal de la Federación. |
+| 9 | [13-06-2016](https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref09_13jun16.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Procedimiento Contencioso Administrativo. |
+| 8 | [24-12-2013](https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref08_24dic13.pdf) | DECRETO por el que se reforma el artículo 13, fracción I, inciso a) de la Ley Federal de Procedimiento Contencioso Administrativo. |
+| 7 | [28-01-2011](https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref07_28ene11.pdf) | DECRETO por el que se reforma y adiciona el artículo 180 de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, y se reforma la fracción I del artículo 8o. de la Ley Federal de Procedimiento Contencioso Administrativo. |
+| 6 | [10-12-2010](https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref06_10dic10.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Procedimiento Contencioso Administrativo y de la Ley Orgánica del Tribunal Federal de Justicia Fiscal y Administrativa. |
+| 5 | [28-01-2010](https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref05_28ene10.pdf) | DECRETO por el que se reforma el artículo 5o. de la Ley Federal de Procedimiento Contencioso Administrativo. |
+| 4 | [12-06-2009](https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref04_12jun09.pdf) | DECRETO por el que se reforman diversas disposiciones de la Ley Federal de Responsabilidad Patrimonial del Estado y de la Ley Federal de Procedimiento Contencioso Administrativo. |
+| 3 | [12-06-2009](https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref03_12jun09.pdf) | DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Procedimiento Contencioso Administrativo y de la Ley Orgánica del Tribunal Federal de Justicia Fiscal y Administrativa. |
+| 2 | [23-01-2009](https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref02_23ene09.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Código Federal de Procedimientos Penales, de la Ley Federal contra la Delincuencia Organizada, de la Ley que Establece las Normas Mínimas sobre Readaptación Social de Sentenciados, del Código Penal Federal, de la Ley de la Policía Federal Preventiva, de la Ley Orgánica de la Procuraduría General de la República, de la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos, y de la Ley Federal de Procedimiento Contencioso Administrativo. |
+| 1 | [27-12-2006](https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref01_27dic06.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Código Fiscal de la Federación; de las leyes de los Impuestos sobre la Renta, al Activo y Especial sobre Producción y Servicios; de la Ley Federal del Impuesto sobre Automóviles Nuevos y de la Ley Federal de Procedimiento Contencioso Administrativo. |

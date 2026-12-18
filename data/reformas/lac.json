@@ -1,0 +1,112 @@
+{
+  "slug": "lac",
+  "title": "Ley de Aviación Civil",
+  "abbreviation": "LAC",
+  "published_dof": "1995-05-12",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac.htm",
+  "original": {
+    "dof_date": "1995-05-12",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_orig_12may95_ima.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "LEY de Aeropuertos.",
+      "dof_date": "1995-12-22",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref01_22dic95.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref01_22dic95.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman diversos ordenamientos legales.",
+      "dof_date": "1998-01-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref02_23ene98.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref02_23ene98.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman y adicionan diversos artículos de la Ley de Aviación Civil.",
+      "dof_date": "2001-12-28",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref03_28dic01.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref03_28dic01.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforma el artículo 15, de la Ley de Aviación Civil.",
+      "dof_date": "2006-06-06",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref04_06jun06.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref04_06jun06.doc"
+    },
+    {
+      "number": 5,
+      "title": "DECRETO por el que se reforma y adiciona la Ley de Aviación Civil y la Ley de Aeropuertos.",
+      "dof_date": "2006-07-05",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref05_05jul06.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref05_05jul06.doc"
+    },
+    {
+      "number": 6,
+      "title": "DECRETO por el que se reforman los artículos 6, 15 y 76 y se adiciona un artículo 76 Bis a la Ley de Aviación Civil.",
+      "dof_date": "2013-05-21",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref06_21may13.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref06_21may13.doc"
+    },
+    {
+      "number": 7,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Aviación Civil y de la Ley de Aeropuertos.",
+      "dof_date": "2015-01-26",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref07_26ene15.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref07_26ene15.doc"
+    },
+    {
+      "number": 8,
+      "title": "DECRETO por el que se reforma el artículo 50 de la Ley de Aviación Civil.",
+      "dof_date": "2016-10-10",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref08_10oct16.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref08_10oct16.doc"
+    },
+    {
+      "number": 9,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Aviación Civil.",
+      "dof_date": "2017-06-26",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref09_26jun17.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref09_26jun17.doc"
+    },
+    {
+      "number": 10,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Aviación Civil y de la Ley de Aeropuertos.",
+      "dof_date": "2018-06-18",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref10_18jun18.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref10_18jun18.doc"
+    },
+    {
+      "number": 11,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Aviación Civil.",
+      "dof_date": "2021-05-20",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref11_20may21.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref11_20may21.doc"
+    },
+    {
+      "number": 12,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversos artículos de la Ley Orgánica de la Administración Pública Federal, de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, de la Ley de Aeropuertos y de la Ley de Aviación Civil, en Materia de Protección del Espacio Aéreo Mexicano.",
+      "dof_date": "2023-05-03",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref12_03may23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref12_03may23.doc"
+    },
+    {
+      "number": 13,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Aeropuertos y de la Ley de Aviación Civil.",
+      "dof_date": "2023-05-03",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref13_03may23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref13_03may23.doc"
+    },
+    {
+      "number": 14,
+      "title": "DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.",
+      "dof_date": "2025-11-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref14_14nov25.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lac/LAC_ref14_14nov25.doc"
+    }
+  ]
+}

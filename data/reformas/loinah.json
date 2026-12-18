@@ -1,0 +1,35 @@
+{
+  "slug": "loinah",
+  "title": "Ley Orgánica del Instituto Nacional de Antropología e Historia",
+  "abbreviation": "LOINAH",
+  "published_dof": "1939-02-03",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/loinah.htm",
+  "original": {
+    "dof_date": "1939-02-03",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/loinah/LOINAH_orig_03feb39_ima.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforma la Ley Orgánica del Instituto Nacional de Antropología e Historia.",
+      "dof_date": "1986-01-13",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/loinah/LOINAH_ref01_13ene86_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman diversos ordenamientos legales.",
+      "dof_date": "1998-01-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/loinah/LOINAH_ref02_23ene98.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/loinah/LOINAH_ref02_23ene98.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, así como de otras leyes para crear la Secretaría de Cultura.",
+      "dof_date": "2015-12-17",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/loinah/LOINAH_ref03_17dic15.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/loinah/LOINAH_ref03_17dic15.doc"
+    }
+  ]
+}

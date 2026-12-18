@@ -1,4 +1,16 @@
-from leyes_mx.site import _replace_block, changes_md, history_block, laws_table, stats_line
+import subprocess
+from datetime import date
+
+from leyes_mx.gitutil import commit_as_bot
+from leyes_mx.site import (
+    _first_version,
+    _replace_block,
+    _versions_in_git,
+    changes_md,
+    history_block,
+    laws_table,
+    stats_line,
+)
 
 DATA = {
     "generated": "2026-10-07",
@@ -75,3 +87,19 @@ def test_changes_escapes_pipes_and_links_decrees():
 def test_replace_block_keeps_markers():
     text = "a\n<!-- x:start -->\nold\n<!-- x:end -->\nb"
     assert _replace_block(text, "x", "new\n") == "a\n<!-- x:start -->\nnew\n<!-- x:end -->\nb"
+
+
+def test_versions_count_reforms_and_not_parser_fixes(tmp_path):
+    def git(*args):
+        subprocess.run(["git", *args], cwd=tmp_path, check=True, capture_output=True)
+
+    git("init", "-q")
+    git("config", "user.name", "Persona")
+    git("config", "user.email", "persona@example.com")
+    law = tmp_path / "ley.md"
+    law.write_text("uno")
+    commit_as_bot(tmp_path, ["ley.md"], "LEY: texto", date(2020, 1, 2))
+    law.write_text("dos")
+    git("commit", "-qam", "parse: corrección del lector")
+    assert _versions_in_git(tmp_path, "ley.md") == 1
+    assert _first_version(tmp_path, "ley.md") == "2020-01-02"

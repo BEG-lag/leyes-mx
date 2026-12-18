@@ -2,11 +2,19 @@
 
 Texto vigente: [`ccom.md`](ccom.md) · Fuente: [LeyesBiblio, Cámara de Diputados](https://www.diputados.gob.mx/LeyesBiblio/ref/ccom.htm)
 
-Publicación original en el DOF: **07-10-1889** · Decretos de reforma: **49**
+Publicación original en el DOF: **07-10-1889** · Decretos de reforma: **57**
 
 | # | DOF | Decreto |
 |---:|---|---|
 | 57 | [14-11-2025](https://www.diputados.gob.mx/LeyesBiblio/ref/ccom/CCom_ref57_14nov25.pdf) | DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares. |
+| 56 | [28-03-2018](https://www.diputados.gob.mx/LeyesBiblio/ref/ccom/CCom_ref56_28mar18.pdf) | DECRETO por el que se reforman los artículos Transitorios Segundo; primer párrafo del artículo Tercero; primer párrafo del artículo Cuarto, y artículo Quinto; se adicionan los párrafos segundo y tercero al artículo Segundo Transitorio del “Decreto por el que se reforman y adicionan diversas disposiciones del Código de Comercio, en materia de Juicios Orales Mercantiles”, publicado en el Diario Oficial de la Federación el 25 de enero de 2017. |
+| 55 | [02-05-2017](https://www.diputados.gob.mx/LeyesBiblio/ref/ccom/CCom_ref55_02may17.pdf) | DECRETO por el que se reforma el artículo 35, fracción II de la Ley Federal de Procedimiento Administrativo y se reforman y adicionan diversas disposiciones de los artículos 90 Bis, 91 y 92 del Código de Comercio. |
+| 54 | [25-01-2017](https://www.diputados.gob.mx/LeyesBiblio/ref/ccom/CCom_ref54_25ene17.pdf) | DECRETO por el que se reforman y adicionan diversas disposiciones del Código de Comercio, en materia de Juicios Orales Mercantiles. |
+| 53 | [07-04-2016](https://www.diputados.gob.mx/LeyesBiblio/ref/ccom/CCom_ref53_07abr16.pdf) | DECRETO por el que se reforman y adicionan diversas disposiciones del Código de Comercio y del Código Penal Federal. |
+| 52 | [13-06-2014](https://www.diputados.gob.mx/LeyesBiblio/ref/ccom/CCom_ref52_13jun14.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Código de Comercio, de la Ley General de Sociedades Mercantiles, de la Ley de Fondos de Inversión, de la Ley General de Títulos y Operaciones de Crédito, de la Ley Federal de Derechos y de la Ley Orgánica de la Administración Pública Federal, en relación con la Miscelánea en Materia Mercantil. |
+| 51 | [10-01-2014](https://www.diputados.gob.mx/LeyesBiblio/ref/ccom/CCom_ref51_10ene14.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones en materia financiera y se expide la Ley para Regular las Agrupaciones Financieras. |
+| 50 | [17-04-2012](https://www.diputados.gob.mx/LeyesBiblio/ref/ccom/CCom_ref50_17abr12.pdf) | DECRETO por el que se adiciona al artículo 1391 una fracción VIII, recorriendo la actual VIII para quedar como IX, del Código de Comercio. |
+| 49 | [09-04-2012](https://www.diputados.gob.mx/LeyesBiblio/ref/ccom/CCom_ref49_09abr12.pdf) | DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia. |
 | 48 | [09-01-2012](https://www.diputados.gob.mx/LeyesBiblio/ref/ccom/CCom_ref48_09ene12.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Código de Comercio, en materia de juicios orales mercantiles. |
 | 47 | [14-12-2011](https://www.diputados.gob.mx/LeyesBiblio/ref/ccom/CCom_ref47_14dic11.pdf) | DECRETO por el que se deroga la fracción V del artículo 1391 del Código de Comercio. |
 | 46 | [19-10-2011](https://www.diputados.gob.mx/LeyesBiblio/ref/ccom/CCom_ref46_19oct11.pdf) | DECRETO por el que se reforma el artículo 1411 del Código de Comercio. |

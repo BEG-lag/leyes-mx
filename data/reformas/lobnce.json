@@ -1,0 +1,49 @@
+{
+  "slug": "lobnce",
+  "title": "Ley Orgánica del Banco Nacional de Comercio Exterior",
+  "abbreviation": "LOBNCE",
+  "published_dof": "1986-01-20",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lobnce.htm",
+  "original": {
+    "dof_date": "1986-01-20",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lobnce/LOBNCE_orig_20ene86_ima.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Instituciones de Crédito; de la Ley Orgánica de Nacional Financiera; de la Ley Orgánica del Banco Nacional de Comercio Exterior; de la Ley Orgánica del Banco Nacional de Obras y Servicios Públicos; de la Ley Orgánica del Banco Nacional del Ejército, Fuerza Aérea y Armada; de la Ley Orgánica del Banco del Ahorro Nacional y Servicios Financieros y de la Ley Orgánica de Sociedad Hipotecaria Federal.",
+      "dof_date": "2002-06-24",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lobnce/LOBNCE_ref01_24jun02.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lobnce/LOBNCE_ref01_24jun02.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman y adicionan diversos artículos de las Leyes Orgánicas de la Banca de Desarrollo.",
+      "dof_date": "2005-08-01",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lobnce/LOBNCE_ref02_01ago05.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lobnce/LOBNCE_ref02_01ago05.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.",
+      "dof_date": "2012-04-09",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lobnce/LOBNCE_ref03_09abr12.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lobnce/LOBNCE_ref03_09abr12.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones en materia financiera y se expide la Ley para Regular las Agrupaciones Financieras.",
+      "dof_date": "2014-01-10",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lobnce/LOBNCE_ref04_10ene14.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lobnce/LOBNCE_ref04_10ene14.doc"
+    },
+    {
+      "number": 5,
+      "title": "DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.",
+      "dof_date": "2024-04-01",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lobnce/LOBNCE_ref05_01abr24.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lobnce/LOBNCE_ref05_01abr24.doc"
+    }
+  ]
+}

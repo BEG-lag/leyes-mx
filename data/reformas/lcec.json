@@ -1,0 +1,28 @@
+{
+  "slug": "lcec",
+  "title": "Ley de Cámaras Empresariales y sus Confederaciones",
+  "abbreviation": "LCEC",
+  "published_dof": "2005-01-20",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcec.htm",
+  "original": {
+    "dof_date": "2005-01-20",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcec/LCEC_orig_20ene05.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Cámaras Empresariales y sus Confederaciones y del Código de Comercio.",
+      "dof_date": "2009-06-09",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcec/LCEC_ref01_09jun09.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcec/LCEC_ref01_09jun09.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se adiciona la fracción XIV al artículo 7 de la Ley de Cámaras Empresariales y sus Confederaciones.",
+      "dof_date": "2019-04-12",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcec/LCEC_ref02_12abr19.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcec/LCEC_ref02_12abr19.doc"
+    }
+  ]
+}

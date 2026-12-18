@@ -11,11 +11,32 @@
   "errata": [],
   "decrees": [
     {
+      "number": 1,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Competencia Económica, de la Ley de la Comisión Nacional de los Derechos Humanos, de la Ley Federal de Telecomunicaciones y Radiodifusión, de la Ley del Sistema Nacional de Información Estadística y Geográfica, de la Ley General de Instituciones y Procedimientos Electorales, de la Ley del Instituto Nacional para la Evaluación de la Educación, de la Ley Federal de Transparencia y Acceso a la Información Pública, y de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos.",
+      "dof_date": "2017-01-27",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfce/LFCE_ref01_27ene17.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfce/LFCE_ref01_27ene17.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se expide la Ley de la Fiscalía General de la República, se abroga la Ley Orgánica de la Fiscalía General de la República y se reforman, adicionan y derogan diversas disposiciones de distintos ordenamientos legales.",
+      "dof_date": "2021-05-20",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfce/LFCE_ref02_20may21.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfce/LFCE_ref02_20may21.doc"
+    },
+    {
       "number": 3,
       "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Competencia Económica y de la Ley Federal de las Entidades Paraestatales.",
       "dof_date": "2025-07-16",
       "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfce/LFCE_ref03_16jul25.pdf",
       "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfce/LFCE_ref03_16jul25.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.",
+      "dof_date": "2025-11-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfce/LFCE_ref04_14nov25.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfce/LFCE_ref04_14nov25.doc"
     }
   ]
 }

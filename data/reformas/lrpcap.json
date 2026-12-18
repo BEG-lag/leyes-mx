@@ -1,0 +1,35 @@
+{
+  "slug": "lrpcap",
+  "title": "Ley sobre Refugiados, Protección Complementaria y Asilo Político",
+  "abbreviation": "LRPCAP",
+  "published_dof": "2011-01-27",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lrpcap.htm",
+  "original": {
+    "dof_date": "2011-01-27",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lrpcap/LRPC_orig_27ene11.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones, así como la denominación de la Ley sobre Refugiados y Protección Complementaria; y se reforman y adicionan diversos artículos de la Ley de Migración.",
+      "dof_date": "2014-10-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lrpcap/LRPCAP_ref01_30oct14.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lrpcap/LRPCAP_ref01_30oct14.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman diversos artículos de la Ley de Migración y de la Ley sobre Refugiados, Protección Complementaria y Asilo Político, en materia de Infancia Migrante.",
+      "dof_date": "2020-11-11",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lrpcap/LRPCAP_ref02_11nov20.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lrpcap/LRPCAP_ref02_11nov20.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley sobre Refugiados, Protección Complementaria y Asilo Político.",
+      "dof_date": "2022-02-18",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lrpcap/LRPCAP_ref03_18feb22.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lrpcap/LRPCAP_ref03_18feb22.doc"
+    }
+  ]
+}

@@ -399,9 +399,7 @@ Las solicitudes a que se refieren los artículos 15 y 16 de esta ley deberán se
 
 *Artículo adicionado DOF 24-12-1996. Reformado DOF 15-12-2011*
 
-## TITULO · CUARTO
-
-DE LA INVERSION DE PERSONAS MORALES EXTRANJERAS
+## TITULO CUARTO · DE LA INVERSION DE PERSONAS MORALES EXTRANJERAS
 
 #### ARTÍCULO 17.
 

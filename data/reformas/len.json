@@ -1,0 +1,21 @@
+{
+  "slug": "len",
+  "title": "Ley de Educación Naval",
+  "abbreviation": "LEN",
+  "published_dof": "2019-03-12",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/len.htm",
+  "original": {
+    "dof_date": "2019-03-12",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/len/LEN_orig_12mar19.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforma la fracción III del artículo 10 de la Ley de Educación Naval.",
+      "dof_date": "2023-03-24",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/len/LEN_ref01_24mar23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/len/LEN_ref01_24mar23.doc"
+    }
+  ]
+}
