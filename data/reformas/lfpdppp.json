@@ -9,5 +9,13 @@
     "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfpdppp/LFPDPPP_orig_20mar25.pdf"
   },
   "errata": [],
-  "decrees": []
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.",
+      "dof_date": "2025-11-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfpdppp/LFPDPPP_ref01_14nov25.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfpdppp/LFPDPPP_ref01_14nov25.doc"
+    }
+  ]
 }

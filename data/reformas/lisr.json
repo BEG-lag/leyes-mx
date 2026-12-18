@@ -11,11 +11,60 @@
   "errata": [],
   "decrees": [
     {
+      "number": 1,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto Especial sobre Producción y Servicios, del Código Fiscal de la Federación y de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.",
+      "dof_date": "2015-11-18",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref01_18nov15.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref01_18nov15.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto al Valor Agregado, del Código Fiscal de la Federación y de la Ley Federal del Impuesto sobre Automóviles Nuevos.",
+      "dof_date": "2016-11-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref02_30nov16.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref02_30nov16.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto al Valor Agregado, de la Ley del Impuesto Especial sobre Producción y Servicios y del Código Fiscal de la Federación.",
+      "dof_date": "2019-12-09",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref03_09dic19.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref03_09dic19.doc"
+    },
+    {
       "number": 4,
       "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto al Valor Agregado y del Código Fiscal de la Federación.",
       "dof_date": "2020-12-08",
       "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref04_08dic20.pdf",
       "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref04_08dic20.doc"
+    },
+    {
+      "number": 5,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Trabajo; de la Ley del Seguro Social; de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores; del Código Fiscal de la Federación; de la Ley del Impuesto sobre la Renta; de la Ley del Impuesto al Valor Agregado; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley Reglamentaria de la Fracción XIII Bis del Apartado B, del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Subcontratación Laboral.",
+      "dof_date": "2021-04-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref05_23abr21.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref05_23abr21.doc"
+    },
+    {
+      "number": 6,
+      "title": "DECRETO por el que se reforman los Artículos Transitorios Primero, Tercero, Cuarto, Quinto, Sexto y Séptimo del \"Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Trabajo; de la Ley del Seguro Social; de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores; del Código Fiscal de la Federación; de la Ley del Impuesto sobre la Renta; de la Ley del Impuesto al Valor Agregado; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley Reglamentaria de la Fracción XIII Bis del Apartado B, del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Subcontratación Laboral\", publicado el 23 de abril de 2021.",
+      "dof_date": "2021-07-31",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref06_31jul21.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref06_31jul21.doc"
+    },
+    {
+      "number": 7,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto al Valor Agregado, de la Ley del Impuesto Especial sobre Producción y Servicios, de la Ley Federal del Impuesto sobre Automóviles Nuevos, del Código Fiscal de la Federación y otros ordenamientos.",
+      "dof_date": "2021-11-12",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref07_12nov21.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref07_12nov21.doc"
+    },
+    {
+      "number": 8,
+      "title": "DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.",
+      "dof_date": "2024-04-01",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref08_01abr24.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref08_01abr24.doc"
     },
     {
       "number": 9,

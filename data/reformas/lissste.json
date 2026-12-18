@@ -11,6 +11,13 @@
   "errata": [],
   "decrees": [
     {
+      "number": 1,
+      "title": "DECRETO por el que se reforman los artículos 6 y 134 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, y 64 y 84 de la Ley del Seguro Social.",
+      "dof_date": "2011-05-27",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref01_27may11.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref01_27may11.doc"
+    },
+    {
       "number": 2,
       "title": "DECRETO por el que se reforman diversas disposiciones de la Ley del Seguro Social y de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.",
       "dof_date": "2012-05-28",
@@ -72,6 +79,104 @@
       "dof_date": "2021-05-20",
       "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref10_20may21.pdf",
       "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref10_20may21.doc"
+    },
+    {
+      "number": 11,
+      "title": "DECRETO por el que se adicionan diversas disposiciones de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional y de la Ley General de Responsabilidades Administrativas.",
+      "dof_date": "2021-11-22",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref11_22nov21.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref11_22nov21.doc"
+    },
+    {
+      "number": 12,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley del Seguro Social, y de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.",
+      "dof_date": "2023-01-20",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref12_20ene23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref12_20ene23.doc"
+    },
+    {
+      "number": 13,
+      "title": "DECRETO por el que se derogan las fracciones II y III del artículo 132 de la Ley del Seguro Social, y las fracciones II y III del artículo 136 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.",
+      "dof_date": "2023-03-24",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref13_24mar23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref13_24mar23.doc"
+    },
+    {
+      "number": 14,
+      "title": "DECRETO por el que se adiciona el inciso e) a la fracción III del artículo 4 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.",
+      "dof_date": "2023-03-24",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref14_24mar23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref14_24mar23.doc"
+    },
+    {
+      "number": 15,
+      "title": "DECRETO por el que se deroga el numeral 2, del inciso d), de la fracción XII, del artículo 6 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.",
+      "dof_date": "2023-03-24",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref15_24mar23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref15_24mar23.doc"
+    },
+    {
+      "number": 16,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.",
+      "dof_date": "2023-05-08",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref16_08may23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref16_08may23.doc"
+    },
+    {
+      "number": 17,
+      "title": "DECRETO por el que se deroga la fracción V del artículo 131 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.",
+      "dof_date": "2023-11-29",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref17_29nov23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref17_29nov23.doc"
+    },
+    {
+      "number": 18,
+      "title": "DECRETO por el que se reforman y adicionan el artículo 303 de la Ley del Seguro Social y el artículo 29 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.",
+      "dof_date": "2023-11-29",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref18_29nov23.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref18_29nov23.doc"
+    },
+    {
+      "number": 19,
+      "title": "DECRETO por el que se reforma la fracción II del artículo 210 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, en materia de actualización de la denominación de la Secretaría de Bienestar.",
+      "dof_date": "2024-03-27",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref19_27mar24.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref19_27mar24.doc"
+    },
+    {
+      "number": 20,
+      "title": "DECRETO por el que se adiciona el artículo 202 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.",
+      "dof_date": "2024-03-27",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref20_27mar24.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref20_27mar24.doc"
+    },
+    {
+      "number": 21,
+      "title": "DECRETO por el que se reforman los artículos 170 y 210 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.",
+      "dof_date": "2024-04-01",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref21_01abr24.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref21_01abr24.doc"
+    },
+    {
+      "number": 22,
+      "title": "DECRETO por el que se adicionan los artículos 251 de la Ley del Seguro Social y 208 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.",
+      "dof_date": "2024-04-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref22_23abr24.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref22_23abr24.doc"
+    },
+    {
+      "number": 23,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Seguro Social, de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, de la Ley de los Sistemas de Ahorro para el Retiro, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, y del Decreto por el que se extingue el organismo público descentralizado denominado Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, y se abroga su Ley Orgánica, publicado en el Diario Oficial de la Federación el 29 de mayo de 2023, para la creación del Fondo de Pensiones para el Bienestar.",
+      "dof_date": "2024-04-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref23_30abr24.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref23_30abr24.doc"
+    },
+    {
+      "number": 24,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley del Seguro Social y de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.",
+      "dof_date": "2024-06-07",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref24_07jun24.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref24_07jun24.doc"
     },
     {
       "number": 25,

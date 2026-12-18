@@ -2,7 +2,7 @@
 
 Texto vigente: [`ccf.md`](ccf.md) · Fuente: [LeyesBiblio, Cámara de Diputados](https://www.diputados.gob.mx/LeyesBiblio/ref/ccf.htm)
 
-Publicación original en el DOF: **26-05-1928** · Decretos de reforma: **57**
+Publicación original en el DOF: **26-05-1928** · Decretos de reforma: **60**
 
 | # | DOF | Decreto |
 |---:|---|---|
@@ -15,7 +15,10 @@ Publicación original en el DOF: **26-05-1928** · Decretos de reforma: **57**
 | 54 | [19-01-2018](https://www.diputados.gob.mx/LeyesBiblio/ref/ccf/CCF_ref54_19ene18.pdf) | DECRETO por el que se reforma el artículo 1915 del Código Civil Federal. |
 | 53 | [24-12-2013](https://www.diputados.gob.mx/LeyesBiblio/ref/ccf/CCF_ref53_24dic13.pdf) | DECRETO por el que se derogan los artículos 139, 140, 141, 142, 143, 144 y 145 del Código Civil Federal. |
 | 52 | [24-12-2013](https://www.diputados.gob.mx/LeyesBiblio/ref/ccf/CCF_ref52_24dic13.pdf) | DECRETO por el que se reforman los artículos 86, 87, 133, 292, 395 y 1612 y se derogan los artículos 88, 157, 295, 394, 1613 y 1620 del Código Civil Federal. |
+| 51 | [08-04-2013](https://www.diputados.gob.mx/LeyesBiblio/ref/ccf/CCF_ref51_08abr13.pdf) | DECRETO por el que se reforman y derogan diversas disposiciones del Código Civil Federal. |
+| 50 | [09-04-2012](https://www.diputados.gob.mx/LeyesBiblio/ref/ccf/CCF_ref50_09abr12.pdf) | DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia. |
 | 49 | [30-08-2011](https://www.diputados.gob.mx/LeyesBiblio/ref/ccf/CCF_ref49_30ago11.pdf) | DECRETO por el que se reforman y adicionan el Código Federal de Procedimientos Civiles, el Código Civil Federal, la Ley Federal de Competencia Económica, la Ley Federal de Protección al Consumidor, la Ley Orgánica del Poder Judicial de la Federación, la Ley General del Equilibrio Ecológico y la Protección al Ambiente y la Ley de Protección y Defensa al Usuario de Servicios Financieros. |
+| 48 | [28-01-2010](https://www.diputados.gob.mx/LeyesBiblio/ref/ccf/CCF_ref48_28ene10.pdf) | DECRETO por el que se reforma el artículo 1661 del Código Civil Federal. |
 | 47 | [13-04-2007](https://www.diputados.gob.mx/LeyesBiblio/ref/ccf/CCF_ref47_13abr07.pdf) | DECRETO por el que se derogan diversas disposiciones del Código Penal Federal y se adicionan diversas disposiciones al Código Civil Federal. |
 | 46 | [31-12-2004](https://www.diputados.gob.mx/LeyesBiblio/ref/ccf/CCF_ref46_31dic04.pdf) | LEY Federal de Responsabilidad Patrimonial del Estado. |
 | 45 | [13-06-2003](https://www.diputados.gob.mx/LeyesBiblio/ref/ccf/CCF_ref45_13jun03.pdf) | DECRETO por el que se modifica el artículo quinto transitorio del decreto por el que se reforman y adicionan diversas disposiciones del Código Civil para el Distrito Federal en Materia Común y para toda la República en Materia Federal, del Código Federal de Procedimientos Civiles, del Código de Comercio y de la Ley Federal de Protección al Consumidor, publicado el 29 de mayo de 2000. |

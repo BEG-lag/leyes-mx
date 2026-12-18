@@ -2,11 +2,15 @@
 
 Texto vigente: [`lieps.md`](lieps.md) · Fuente: [LeyesBiblio, Cámara de Diputados](https://www.diputados.gob.mx/LeyesBiblio/ref/lieps.htm)
 
-Publicación original en el DOF: **30-12-1980** · Decretos de reforma: **42**
+Publicación original en el DOF: **30-12-1980** · Decretos de reforma: **46**
 
 | # | DOF | Decreto |
 |---:|---|---|
 | 46 | [07-11-2025](https://www.diputados.gob.mx/LeyesBiblio/ref/lieps/LIEPS_ref46_07nov25.pdf) | DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley del Impuesto Especial sobre Producción y Servicios. |
+| 45 | [12-11-2021](https://www.diputados.gob.mx/LeyesBiblio/ref/lieps/LIEPS_ref45_12nov21.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto al Valor Agregado, de la Ley del Impuesto Especial sobre Producción y Servicios, de la Ley Federal del Impuesto sobre Automóviles Nuevos, del Código Fiscal de la Federación y otros ordenamientos. |
+| 44 | [09-12-2019](https://www.diputados.gob.mx/LeyesBiblio/ref/lieps/LIEPS_ref44_09dic19.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto al Valor Agregado, de la Ley del Impuesto Especial sobre Producción y Servicios y del Código Fiscal de la Federación. |
+| 43 | [15-11-2016](https://www.diputados.gob.mx/LeyesBiblio/ref/lieps/LIEPS_ref43_15nov16.pdf) | DECRETO por el que se expide la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2017. |
+| 42 | [18-11-2015](https://www.diputados.gob.mx/LeyesBiblio/ref/lieps/LIEPS_ref42_18nov15.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto Especial sobre Producción y Servicios, del Código Fiscal de la Federación y de la Ley Federal de Presupuesto y Responsabilidad Hacendaria. |
 | 41 | [11-12-2013](https://www.diputados.gob.mx/LeyesBiblio/ref/lieps/LIEPS_ref41_11dic13.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto al Valor Agregado; de la Ley del Impuesto Especial sobre Producción y Servicios; de la Ley Federal de Derechos, se expide la Ley del Impuesto sobre la Renta, y se abrogan la Ley del Impuesto Empresarial a Tasa Única, y la Ley del Impuesto a los Depósitos en Efectivo. |
 | 40 | [12-12-2011](https://www.diputados.gob.mx/LeyesBiblio/ref/lieps/LIEPS_ref40_12dic11.pdf) | DECRETO por el que se reforman diversos artículos del Decreto por el que se reforman, adicionan, derogan y abrogan diversas disposiciones de la Ley de Coordinación Fiscal, de la Ley del Impuesto sobre Tenencia o Uso de Vehículos y de la Ley del Impuesto Especial sobre Producción y Servicios, publicado el 21 de diciembre de 2007. |
 | 39 | [19-11-2010](https://www.diputados.gob.mx/LeyesBiblio/ref/lieps/LIEPS_ref39_19nov10.pdf) | DECRETO por el que se reforma el artículo 2o. de la Ley del Impuesto Especial sobre Producción y Servicios. |

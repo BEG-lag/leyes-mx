@@ -146,8 +146,34 @@ class ReformHistory:
         )
 
 
+# Some pages have a stray <span> between two cells or rows. The HTML parser nests the
+# rest of the table inside it and the decrees are lost (LISF, LFGR, LANSI and others).
+_STRAY_INLINE_RE = re.compile(
+    r"(</td>|</tr>|<tr\b[^>]*>|<table\b[^>]*>)((?:\s*</?(?:span|font|b|strong|p|div)\b[^>]*>)+)(?=\s*<(?:td|tr|/tr|/table)\b)",
+    re.IGNORECASE,
+)
+
+
+_MONTHS = ("ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic")
+
+
+def _date_from_links(tr) -> date | None:
+    """Date in the file name of the decree (``LFPC_ref26_04jun14.pdf``), for the rows
+    where the page has a typo ("DOF 04-06-214") or leaves out "DOF"."""
+    for a in tr.find_all("a"):
+        m = re.search(r"_ref_?\d+_(\d{2})([a-z]{3})(\d{2})\b", (a.get("href") or "").lower().replace("_ima", ""))
+        if m and m.group(2) in _MONTHS:
+            year = int(m.group(3))
+            century = 1900 if year > date.today().year % 100 else 2000
+            try:
+                return date(century + year, _MONTHS.index(m.group(2)) + 1, int(m.group(1)))
+            except ValueError:
+                return None
+    return None
+
+
 def parse_reform_page(html: str, ref_url: str) -> ReformHistory:
-    soup = BeautifulSoup(html, "html.parser")
+    soup = BeautifulSoup(_STRAY_INLINE_RE.sub(r"\1", html), "html.parser")
     history = ReformHistory(ref_url=ref_url)
     decrees: dict[int, Decree] = {}
     for tr in soup.find_all("tr"):
@@ -166,7 +192,8 @@ def parse_reform_page(html: str, ref_url: str) -> ReformHistory:
                 m = re.fullmatch(r"(\d{1,2}/\d{1,2}/\d{4})", _clean(td.get_text()))
                 if m:
                     break
-        if not m:
+        day = parse_date(m.group(1)) if m else _date_from_links(tr)
+        if day is None:
             continue
         pdf_url = image_url = doc_url = None
         for a in tr.find_all("a"):
@@ -188,7 +215,7 @@ def parse_reform_page(html: str, ref_url: str) -> ReformHistory:
             Decree(
                 number=number,
                 title=title,
-                dof_date=parse_date(m.group(1)),
+                dof_date=day,
                 pdf_url=pdf_url or image_url,
                 doc_url=doc_url,
             ),

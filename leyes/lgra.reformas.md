@@ -2,11 +2,15 @@
 
 Texto vigente: [`lgra.md`](lgra.md) · Fuente: [LeyesBiblio, Cámara de Diputados](https://www.diputados.gob.mx/LeyesBiblio/ref/lgra.htm)
 
-Publicación original en el DOF: **18-07-2016** · Decretos de reforma: **4**
+Publicación original en el DOF: **18-07-2016** · Decretos de reforma: **8**
 
 | # | DOF | Decreto |
 |---:|---|---|
 | 8 | [15-12-2025](https://www.diputados.gob.mx/LeyesBiblio/ref/lgra/LGRA_ref08_15dic25.pdf) | DECRETO por el que se adiciona un artículo 69 Bis a la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional, y se adiciona un artículo 64 Quáter a la Ley General de Responsabilidades Administrativas. |
 | 7 | [02-01-2025](https://www.diputados.gob.mx/LeyesBiblio/ref/lgra/LGRA_ref07_02ene25.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Responsabilidades Administrativas. |
+| 6 | [27-12-2022](https://www.diputados.gob.mx/LeyesBiblio/ref/lgra/LGRA_ref06_27dic22.pdf) | DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Comunicación Social y de la Ley General de Responsabilidades Administrativas. |
+| 5 | [22-11-2021](https://www.diputados.gob.mx/LeyesBiblio/ref/lgra/LGRA_ref05_22nov21.pdf) | DECRETO por el que se adicionan diversas disposiciones de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional y de la Ley General de Responsabilidades Administrativas. |
+| 4 | [20-05-2021](https://www.diputados.gob.mx/LeyesBiblio/ref/lgra/LGRA_ref04_20may21.pdf) | DECRETO por el que se expide la Ley de la Fiscalía General de la República, se abroga la Ley Orgánica de la Fiscalía General de la República y se reforman, adicionan y derogan diversas disposiciones de distintos ordenamientos legales. |
+| 3 | [13-04-2020](https://www.diputados.gob.mx/LeyesBiblio/ref/lgra/LGRA_ref03_13abr20.pdf) | DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, de la Ley General de Partidos Políticos, de la Ley General en Materia de Delitos Electorales, de la Ley Orgánica de la Fiscalía General de la República, de la Ley Orgánica del Poder Judicial de la Federación y de la Ley General de Responsabilidades Administrativas. |
 | 2 | [19-11-2019](https://www.diputados.gob.mx/LeyesBiblio/ref/lgra/LGRA_ref02_19nov19.pdf) | DECRETO por el que se expide la Ley Federal de Austeridad Republicana; y se reforman y adicionan diversas disposiciones de la Ley General de Responsabilidades Administrativas y de la Ley Federal de Presupuesto y Responsabilidad Hacendaria. |
 | 1 | [12-04-2019](https://www.diputados.gob.mx/LeyesBiblio/ref/lgra/LGRA_ref01_12abr19.pdf) | DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Remuneraciones de los Servidores Públicos, reglamentaria de los artículos 75 y 127 de la Constitución Política de los Estados Unidos Mexicanos, del Código Penal Federal y de la Ley General de Responsabilidades Administrativas. |
