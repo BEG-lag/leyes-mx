@@ -24,7 +24,7 @@ from .build import (
     write_reforms,
 )
 from .net import PoliteClient
-from .parse import ARTICLE_RANGE_RE, ARTICLE_RE, ArticleRef, validate_articles
+from .parse import ARTICLE_RANGE_RE, ARTICLE_RE, ArticleRef, article_number, validate_articles
 from .render import SourceInfo, read_front_matter
 
 log = logging.getLogger("leyes")
@@ -109,7 +109,7 @@ def markdown_articles(text: str) -> list[ArticleRef]:
         if not label.endswith("."):
             label += "."
         if a := ARTICLE_RE.match(label):
-            refs.append(ArticleRef(label, int(a.group("num")), (a.group("suf") or "").strip(" .-")))
+            refs.append(ArticleRef(label, article_number(a), (a.group("suf") or "").strip(" .-")))
         elif r := ARTICLE_RANGE_RE.match(label):
             refs.append(ArticleRef(label, int(r.group("a")), last=int(r.group("b"))))
     return refs

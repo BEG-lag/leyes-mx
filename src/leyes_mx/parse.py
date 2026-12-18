@@ -37,7 +37,14 @@ _SUFFIX_WORD = (
 _SEP_AHEAD = r"(?=\s*(?:\.|[-–]|\s" + _SUFFIX_WORD + r"\b|$))"
 # Letter suffixes: "15-A", "8o.-A", "410 A", "228 a" (never "5o. A los", where the
 # dot is the separator and "A" starts the text), and the old letter "LL" ("26-LL").
-_LETTER_SUFFIX = r"(?:\.?-|\s+-\s*|\s+)(?:LL|[A-Za-zÑñ])(?![A-Za-záéíóúñÑ])" + _SEP_AHEAD
+# Also "81- B" (LGOAAC) and a number after the letter: "31-A-1" (Ley Federal de Derechos).
+_LETTER_SUFFIX = (
+    r"(?:\.?-\s?|\s+-\s*|\s+)(?:LL|[A-Za-zÑñ])(?![A-Za-záéíóúñÑ])(?:"
+    + _SEP_AHEAD
+    + r"(?!-\d)|-\d{1,2}(?=\s*\.|\s+"
+    + _SUFFIX_WORD
+    + r"\b))"
+)
 
 # Number after the article number: "58-1." ... "58-15.-" (LFPCA). The label must end there.
 _NUMBER_SUFFIX = r"-\d{1,2}(?=\s*\.)"
@@ -46,7 +53,7 @@ _WORD_NUMBER = r"(?:\s+|\s*-\s*)\d{1,3}(?=\s*[.\-–]|\s+[A-Z]\s*[.\-–])"
 
 ARTICLE_RE = re.compile(
     r"^(?P<kw>art[ií]culos?|art\.)\s*"
-    r"(?P<num>\d+)(?P<ord>[oº°ª]|\s+[º°ª])?"
+    r"(?P<num>\d{1,3},\d{3}|\d+)(?P<ord>/?[oº°ª]|\s+[º°ª])?"  # "1,000" and "1/o" too
     r"(?P<suf>(?:" + _NUMBER_SUFFIX + r")?"
     r"(?:" + _LETTER_SUFFIX + r"|(?:\.?\s+|\s*-\s*)" + _SUFFIX_WORD + r"\b(?:" + _WORD_NUMBER + r")?)*)"
     r"\s*(?P<sep>\.\s*[-–]|[-–]|\.|:)"
@@ -60,6 +67,10 @@ ARTICLE_ALONE_RE = re.compile(
     r"(?P<suf>(?:" + _LETTER_SUFFIX + r"|(?:\.?\s+|\s*-\s*)" + _SUFFIX_WORD + r"\b)*)\s*\.?\s*$",
     re.IGNORECASE,
 )
+
+
+def article_number(m: re.Match) -> int:
+    return int(m.group("num").replace(",", ""))
 
 
 def match_article(text: str) -> re.Match | None:
@@ -519,7 +530,7 @@ def _is_body_start(item: _Item) -> bool:
     if match_division(item.text):
         return True
     m = match_article(item.text)
-    return bool(m and int(m.group("num")) == 1)
+    return bool(m and article_number(m) == 1)
 
 
 _HEADER_RE = re.compile(
@@ -671,7 +682,7 @@ def parse_law(blocks: list[Block]) -> ParsedLaw:
             articles.append(
                 ArticleRef(
                     label=normalize_space(label),
-                    number=int(m.group("num")),
+                    number=article_number(m),
                     suffix=normalize_space(m.group("suf") or "").strip(" .-"),
                 )
             )
@@ -782,6 +793,10 @@ def validate_articles(articles: list[ArticleRef]) -> Validation:
     out_of_order: list[str] = []
     prev: tuple | None = None
     for a in articles:
+        if a.last is not None and a.number in numbers:
+            # "Artículos 60 al 68.- Se derogan.", a note after the articles themselves
+            # (Ley de Premios, Estímulos y Recompensas Civiles).
+            continue
         key = (a.number, suffix_key(a.suffix))
         if key in seen:
             duplicates.append(a.label)

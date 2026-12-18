@@ -374,6 +374,11 @@ def test_lowercase_l_fractions_outside_a_lettered_list():
         ("ARTÍCULO 58-1. El juicio", "ARTÍCULO 58-1."),  # LFPCA
         ("ARTÍCULO 58-15.- Salvo que", "ARTÍCULO 58-15."),
         ("Artículo 26-LL.- (Se deroga).", "Artículo 26-LL."),  # LIEPS
+        ("Artículo 31-A-1. Por la presentación", "Artículo 31-A-1."),  # LFD
+        ("Artículo 195-Z-11 Bis. Por los servicios", "Artículo 195-Z-11 Bis."),
+        ("Artículo 81- B.- Para operar", "Artículo 81- B."),  # LGOAAC
+        ("ARTICULO 1/o BIS. La Guardia", "ARTICULO 1/o BIS."),  # LOEFAM
+        ("Artículo 1,000.- Los Contramaestres", "Artículo 1,000."),  # OGA
     ],
 )
 def test_numbered_suffixes(text, label):
@@ -421,3 +426,10 @@ def test_images_leave_a_visible_mark():
     assert IMAGE_NOTE in md
     assert "MRU [imagen] fin" in md
     assert IMAGE not in md
+
+
+def test_range_that_repeals_articles_already_listed_is_not_an_error():
+    parsed = law(
+        *HEADER, "Artículo 1.- Uno.", "Artículo 2.- Dos.", "Artículos 1 al 2.- Se derogan.", "Artículo 3.- Tres."
+    )
+    assert validate_articles(parsed.articles).ok
