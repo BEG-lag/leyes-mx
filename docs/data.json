@@ -7,7 +7,9 @@
   "empresa": "Empresa, comercio y competencia",
   "intangibles": "Propiedad intelectual y datos personales",
   "general": "Trabajo, civil, amparo y procedimiento",
-  "publico": "Administración pública, fiscal y penal"
+  "publico": "Administración pública, fiscal y penal",
+  "financiero": "Sistema financiero, seguros y prevención de lavado",
+  "social": "Seguridad social, vivienda y salud"
  },
  "laws": [
   {
@@ -164,7 +166,7 @@
    "last_reform": "2025-12-28",
    "articles": 64,
    "decrees": 1,
-   "versions": 11,
+   "versions": 10,
    "history_since": "2014-08-11",
    "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lih.md",
    "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lih.reformas.md",
@@ -363,6 +365,22 @@
    "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPC.doc"
   },
   {
+   "slug": "lcm",
+   "group": "empresa",
+   "group_name": "Empresa, comercio y competencia",
+   "title": "Ley de Concursos Mercantiles",
+   "abbreviation": "LCM",
+   "published": "2000-05-12",
+   "last_reform": "2026-01-16",
+   "articles": 355,
+   "decrees": 6,
+   "versions": 1,
+   "history_since": "2026-01-16",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lcm.md",
+   "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lcm.reformas.md",
+   "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCM.doc"
+  },
+  {
    "slug": "lfda",
    "group": "intangibles",
    "group_name": "Propiedad intelectual y datos personales",
@@ -411,6 +429,22 @@
    "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPDPPP.doc"
   },
   {
+   "slug": "lgpdppso",
+   "group": "intangibles",
+   "group_name": "Propiedad intelectual y datos personales",
+   "title": "Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados",
+   "abbreviation": "LGPDPPSO",
+   "published": "2025-03-20",
+   "last_reform": "2025-11-14",
+   "articles": 137,
+   "decrees": 0,
+   "versions": 1,
+   "history_since": "2025-11-14",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lgpdppso.md",
+   "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lgpdppso.reformas.md",
+   "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPDPPSO.doc"
+  },
+  {
    "slug": "lft",
    "group": "general",
    "group_name": "Trabajo, civil, amparo y procedimiento",
@@ -420,7 +454,7 @@
    "last_reform": "2026-05-14",
    "articles": 1266,
    "decrees": 54,
-   "versions": 15,
+   "versions": 14,
    "history_since": "2006-01-17",
    "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lft.md",
    "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lft.reformas.md",
@@ -473,6 +507,22 @@
    "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/cnpcf.md",
    "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/cnpcf.reformas.md",
    "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/CNPCF.doc"
+  },
+  {
+   "slug": "cfpc",
+   "group": "general",
+   "group_name": "Trabajo, civil, amparo y procedimiento",
+   "title": "Código Federal de Procedimientos Civiles",
+   "abbreviation": "CFPC",
+   "published": "1943-02-24",
+   "last_reform": "2025-06-05",
+   "articles": 630,
+   "decrees": 8,
+   "versions": 1,
+   "history_since": "2025-06-05",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/cfpc.md",
+   "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/cfpc.reformas.md",
+   "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/CFPC.doc"
   },
   {
    "slug": "loapf",
@@ -548,7 +598,7 @@
    "last_reform": "2026-11-13",
    "articles": 242,
    "decrees": 2,
-   "versions": 9,
+   "versions": 8,
    "history_since": "2013-12-11",
    "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lisr.md",
    "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lisr.reformas.md",
@@ -585,6 +635,278 @@
    "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/cnpp.md",
    "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/cnpp.reformas.md",
    "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/CNPP.doc"
+  },
+  {
+   "slug": "liva",
+   "group": "publico",
+   "group_name": "Administración pública, fiscal y penal",
+   "title": "Ley del Impuesto al Valor Agregado",
+   "abbreviation": "LIVA",
+   "published": "1978-12-29",
+   "last_reform": "2021-11-12",
+   "articles": 80,
+   "decrees": 39,
+   "versions": 1,
+   "history_since": "2021-11-12",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/liva.md",
+   "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/liva.reformas.md",
+   "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIVA.doc"
+  },
+  {
+   "slug": "lieps",
+   "group": "publico",
+   "group_name": "Administración pública, fiscal y penal",
+   "title": "Ley del Impuesto Especial sobre Producción y Servicios",
+   "abbreviation": "LIEPS",
+   "published": "1980-12-30",
+   "last_reform": "2025-12-22",
+   "articles": 70,
+   "decrees": 42,
+   "versions": 1,
+   "history_since": "2025-12-22",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lieps.md",
+   "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lieps.reformas.md",
+   "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIEPS.doc"
+  },
+  {
+   "slug": "ladua",
+   "group": "publico",
+   "group_name": "Administración pública, fiscal y penal",
+   "title": "Ley Aduanera",
+   "abbreviation": "LAdua",
+   "published": "1995-12-15",
+   "last_reform": "2026-10-23",
+   "articles": 277,
+   "decrees": 18,
+   "versions": 1,
+   "history_since": "2026-10-23",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/ladua.md",
+   "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/ladua.reformas.md",
+   "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAdua.doc"
+  },
+  {
+   "slug": "lfpca",
+   "group": "publico",
+   "group_name": "Administración pública, fiscal y penal",
+   "title": "Ley Federal de Procedimiento Contencioso Administrativo",
+   "abbreviation": "LFPCA",
+   "published": "2005-12-01",
+   "last_reform": "2026-06-09",
+   "articles": 135,
+   "decrees": 6,
+   "versions": 1,
+   "history_since": "2026-06-09",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lfpca.md",
+   "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lfpca.reformas.md",
+   "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc"
+  },
+  {
+   "slug": "laassp",
+   "group": "publico",
+   "group_name": "Administración pública, fiscal y penal",
+   "title": "Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público",
+   "abbreviation": "LAASSP",
+   "published": "2025-04-16",
+   "last_reform": "",
+   "articles": 120,
+   "decrees": 0,
+   "versions": 1,
+   "history_since": "2025-04-16",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/laassp.md",
+   "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/laassp.reformas.md",
+   "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAASSP.doc"
+  },
+  {
+   "slug": "lopsrm",
+   "group": "publico",
+   "group_name": "Administración pública, fiscal y penal",
+   "title": "Ley de Obras Públicas y Servicios Relacionados con las Mismas",
+   "abbreviation": "LOPSRM",
+   "published": "2000-01-04",
+   "last_reform": "2025-11-14",
+   "articles": 133,
+   "decrees": 9,
+   "versions": 1,
+   "history_since": "2025-11-14",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lopsrm.md",
+   "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lopsrm.reformas.md",
+   "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPSRM.doc"
+  },
+  {
+   "slug": "lgtaip",
+   "group": "publico",
+   "group_name": "Administración pública, fiscal y penal",
+   "title": "Ley General de Transparencia y Acceso a la Información Pública",
+   "abbreviation": "LGTAIP",
+   "published": "2025-03-20",
+   "last_reform": "",
+   "articles": 216,
+   "decrees": 0,
+   "versions": 1,
+   "history_since": "2025-03-20",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lgtaip.md",
+   "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lgtaip.reformas.md",
+   "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGTAIP.doc"
+  },
+  {
+   "slug": "lopjf",
+   "group": "publico",
+   "group_name": "Administración pública, fiscal y penal",
+   "title": "Ley Orgánica del Poder Judicial de la Federación",
+   "abbreviation": "LOPJF",
+   "published": "2024-12-20",
+   "last_reform": "2025-11-28",
+   "articles": 307,
+   "decrees": 1,
+   "versions": 1,
+   "history_since": "2025-11-28",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lopjf.md",
+   "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lopjf.reformas.md",
+   "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPJF.doc"
+  },
+  {
+   "slug": "lic",
+   "group": "financiero",
+   "group_name": "Sistema financiero, seguros y prevención de lavado",
+   "title": "Ley de Instituciones de Crédito",
+   "abbreviation": "LIC",
+   "published": "1990-07-18",
+   "last_reform": "2025-11-14",
+   "articles": 492,
+   "decrees": 37,
+   "versions": 1,
+   "history_since": "2025-11-14",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lic.md",
+   "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lic.reformas.md",
+   "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIC.doc"
+  },
+  {
+   "slug": "lmv",
+   "group": "financiero",
+   "group_name": "Sistema financiero, seguros y prevención de lavado",
+   "title": "Ley del Mercado de Valores",
+   "abbreviation": "LMV",
+   "published": "2005-12-30",
+   "last_reform": "2025-11-14",
+   "articles": 463,
+   "decrees": 1,
+   "versions": 1,
+   "history_since": "2025-11-14",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lmv.md",
+   "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lmv.reformas.md",
+   "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc"
+  },
+  {
+   "slug": "lritf",
+   "group": "financiero",
+   "group_name": "Sistema financiero, seguros y prevención de lavado",
+   "title": "Ley para Regular las Instituciones de Tecnología Financiera",
+   "abbreviation": "LRITF",
+   "published": "2018-03-09",
+   "last_reform": "2025-11-14",
+   "articles": 145,
+   "decrees": 0,
+   "versions": 1,
+   "history_since": "2025-11-14",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lritf.md",
+   "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lritf.reformas.md",
+   "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRITF.doc"
+  },
+  {
+   "slug": "lcs",
+   "group": "financiero",
+   "group_name": "Sistema financiero, seguros y prevención de lavado",
+   "title": "Ley Sobre el Contrato de Seguro",
+   "abbreviation": "LCS",
+   "published": "1935-08-31",
+   "last_reform": "2013-04-04",
+   "articles": 210,
+   "decrees": 7,
+   "versions": 1,
+   "history_since": "2013-04-04",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lcs.md",
+   "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lcs.reformas.md",
+   "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/211.doc"
+  },
+  {
+   "slug": "lfpiorpi",
+   "group": "financiero",
+   "group_name": "Sistema financiero, seguros y prevención de lavado",
+   "title": "Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita",
+   "abbreviation": "LFPIORPI",
+   "published": "2012-10-17",
+   "last_reform": "2025-07-16",
+   "articles": 73,
+   "decrees": 1,
+   "versions": 1,
+   "history_since": "2025-07-16",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lfpiorpi.md",
+   "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lfpiorpi.reformas.md",
+   "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPIORPI.doc"
+  },
+  {
+   "slug": "lss",
+   "group": "social",
+   "group_name": "Seguridad social, vivienda y salud",
+   "title": "Ley del Seguro Social",
+   "abbreviation": "LSS",
+   "published": "1995-12-21",
+   "last_reform": "2026-01-15",
+   "articles": 385,
+   "decrees": 16,
+   "versions": 1,
+   "history_since": "2026-01-15",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lss.md",
+   "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lss.reformas.md",
+   "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSS.doc"
+  },
+  {
+   "slug": "lissste",
+   "group": "social",
+   "group_name": "Seguridad social, vivienda y salud",
+   "title": "Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado",
+   "abbreviation": "LISSSTE",
+   "published": "2007-03-31",
+   "last_reform": "2026-01-15",
+   "articles": 259,
+   "decrees": 10,
+   "versions": 1,
+   "history_since": "2026-01-15",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lissste.md",
+   "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lissste.reformas.md",
+   "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc"
+  },
+  {
+   "slug": "lifnvt",
+   "group": "social",
+   "group_name": "Seguridad social, vivienda y salud",
+   "title": "Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores",
+   "abbreviation": "LIFNVT",
+   "published": "1972-04-24",
+   "last_reform": "2025-02-21",
+   "articles": 95,
+   "decrees": 22,
+   "versions": 1,
+   "history_since": "2025-02-21",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lifnvt.md",
+   "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lifnvt.reformas.md",
+   "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIFNVT.doc"
+  },
+  {
+   "slug": "lgs",
+   "group": "social",
+   "group_name": "Seguridad social, vivienda y salud",
+   "title": "Ley General de Salud",
+   "abbreviation": "LGS",
+   "published": "1984-02-07",
+   "last_reform": "2026-01-15",
+   "articles": 733,
+   "decrees": 103,
+   "versions": 1,
+   "history_since": "2026-01-15",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lgs.md",
+   "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lgs.reformas.md",
+   "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGS.doc"
   }
  ],
  "recent": [
@@ -617,11 +939,25 @@
    "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpf/CPF_ref167_13nov26.pdf"
   },
   {
+   "date": "2026-10-23",
+   "slug": "ladua",
+   "abbreviation": "LAdua",
+   "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Aduanera.",
+   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/ladua/LAdua_ref21_23oct26.pdf"
+  },
+  {
    "date": "2026-10-07",
    "slug": "cpeum",
    "abbreviation": "CPEUM",
    "title": "DECRETO por el que se reforman y adicionan los artículos 82, 116 y 122 de la Constitución Política de los Estados Unidos Mexicanos, en materia de nacionalidad única para el ejercicio de la titularidad de los Poderes Ejecutivos Federal y Locales.",
    "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_ref_285_07oct26.pdf"
+  },
+  {
+   "date": "2026-06-09",
+   "slug": "lfpca",
+   "abbreviation": "LFPCA",
+   "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Procedimiento Contencioso Administrativo.",
+   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca/LFPCA_ref13_09jun26.pdf"
   },
   {
    "date": "2026-06-02",
@@ -737,6 +1073,34 @@
   },
   {
    "date": "2026-01-15",
+   "slug": "lss",
+   "abbreviation": "LSS",
+   "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; del Código Nacional de Procedimientos Civiles y Familiares; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley General de Desarrollo Social; de la Ley General de Salud; de la Ley General de Educación; de la Ley del Seguro Social; de la Ley de Migración; de la Ley General de los Derechos de Niñas, Niños y Adolescentes; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley de Planeación; de la Ley de Vivienda; de la Ley Federal del Trabajo; de la Ley Federal del Derecho de Autor; de la Ley Federal de Protección a la Propiedad Industrial y de la Ley General de Cultura y Derechos Culturales.",
+   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/lss/LSS_ref43_15ene26.pdf"
+  },
+  {
+   "date": "2026-01-15",
+   "slug": "lissste",
+   "abbreviation": "LISSSTE",
+   "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; del Código Nacional de Procedimientos Civiles y Familiares; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley General de Desarrollo Social; de la Ley General de Salud; de la Ley General de Educación; de la Ley del Seguro Social; de la Ley de Migración; de la Ley General de los Derechos de Niñas, Niños y Adolescentes; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley de Planeación; de la Ley de Vivienda; de la Ley Federal del Trabajo; de la Ley Federal del Derecho de Autor; de la Ley Federal de Protección a la Propiedad Industrial y de la Ley General de Cultura y Derechos Culturales.",
+   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/lissste/LISSSTE_ref25_15ene26.pdf"
+  },
+  {
+   "date": "2026-01-15",
+   "slug": "lgs",
+   "abbreviation": "LGS",
+   "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; del Código Nacional de Procedimientos Civiles y Familiares; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley General de Desarrollo Social; de la Ley General de Salud; de la Ley General de Educación; de la Ley del Seguro Social; de la Ley de Migración; de la Ley General de los Derechos de Niñas, Niños y Adolescentes; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley de Planeación; de la Ley de Vivienda; de la Ley Federal del Trabajo; de la Ley Federal del Derecho de Autor; de la Ley Federal de Protección a la Propiedad Industrial y de la Ley General de Cultura y Derechos Culturales.",
+   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref140_15ene26.pdf"
+  },
+  {
+   "date": "2026-01-15",
+   "slug": "lgs",
+   "abbreviation": "LGS",
+   "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud.",
+   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_ref141_15ene26.pdf"
+  },
+  {
+   "date": "2026-01-15",
    "slug": "lft",
    "abbreviation": "LFT",
    "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; del Código Nacional de Procedimientos Civiles y Familiares; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional; de la Ley General de Desarrollo Social; de la Ley General de Salud; de la Ley General de Educación; de la Ley del Seguro Social; de la Ley de Migración; de la Ley General de los Derechos de Niñas, Niños y Adolescentes; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley de Planeación; de la Ley de Vivienda; de la Ley Federal del Trabajo; de la Ley Federal del Derecho de Autor; de la Ley Federal de Protección a la Propiedad Industrial y de la Ley General de Cultura y Derechos Culturales.",
@@ -793,6 +1157,13 @@
   },
   {
    "date": "2025-11-28",
+   "slug": "lopjf",
+   "abbreviation": "LOPJF",
+   "title": "DECRETO por el que se expide la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos y, se reforman, adicionan y derogan diversas disposiciones del Código Penal Federal, del Código Nacional de Procedimientos Penales, de la Ley Federal contra la Delincuencia Organizada, de la Ley Nacional de Extinción de Dominio y de la Ley Orgánica del Poder Judicial de la Federación.",
+   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/lopjf/LOPJF_ref01_28nov25.pdf"
+  },
+  {
+   "date": "2025-11-28",
    "slug": "cpf",
    "abbreviation": "CPF",
    "title": "DECRETO por el que se expide la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos y, se reforman, adicionan y derogan diversas disposiciones del Código Penal Federal, del Código Nacional de Procedimientos Penales, de la Ley Federal contra la Delincuencia Organizada, de la Ley Nacional de Extinción de Dominio y de la Ley Orgánica del Poder Judicial de la Federación.",
@@ -804,6 +1175,20 @@
    "abbreviation": "CNPP",
    "title": "DECRETO por el que se expide la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos y, se reforman, adicionan y derogan diversas disposiciones del Código Penal Federal, del Código Nacional de Procedimientos Penales, de la Ley Federal contra la Delincuencia Organizada, de la Ley Nacional de Extinción de Dominio y de la Ley Orgánica del Poder Judicial de la Federación.",
    "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/cnpp/CNPP_ref13_28nov25.pdf"
+  },
+  {
+   "date": "2025-11-19",
+   "slug": "ladua",
+   "abbreviation": "LAdua",
+   "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Aduanera.",
+   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/ladua/LAdua_ref20_19nov25.pdf"
+  },
+  {
+   "date": "2025-11-14",
+   "slug": "lcm",
+   "abbreviation": "LCM",
+   "title": "DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.",
+   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcm/LCM_ref06_14nov25.pdf"
   },
   {
    "date": "2025-11-14",
@@ -818,6 +1203,13 @@
    "abbreviation": "CCF",
    "title": "DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.",
    "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/ccf/CCF_ref60_14nov25.pdf"
+  },
+  {
+   "date": "2025-11-07",
+   "slug": "lieps",
+   "abbreviation": "LIEPS",
+   "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley del Impuesto Especial sobre Producción y Servicios.",
+   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/lieps/LIEPS_ref46_07nov25.pdf"
   },
   {
    "date": "2025-11-07",
@@ -870,6 +1262,13 @@
   },
   {
    "date": "2025-07-16",
+   "slug": "lfpiorpi",
+   "abbreviation": "LFPIORPI",
+   "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita, y se reforma el artículo 400 Bis del Código Penal Federal.",
+   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfpiorpi/LFPIORPI_ref03_16jul25.pdf"
+  },
+  {
+   "date": "2025-07-16",
    "slug": "lfce",
    "abbreviation": "LFCE",
    "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Competencia Económica y de la Ley Federal de las Entidades Paraestatales.",
@@ -881,6 +1280,13 @@
    "abbreviation": "CPF",
    "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita, y se reforma el artículo 400 Bis del Código Penal Federal.",
    "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpf/CPF_ref164_16jul25.pdf"
+  },
+  {
+   "date": "2025-04-16",
+   "slug": "lopsrm",
+   "abbreviation": "LOPSRM",
+   "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Obras Públicas y Servicios Relacionados con las Mismas.",
+   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/lopsrm/LOPSRM_ref11_16abr25.pdf"
   },
   {
    "date": "2025-04-15",
@@ -930,6 +1336,13 @@
    "abbreviation": "LAmp",
    "title": "DECRETO por el que se reforman y derogan diversas disposiciones de la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos.",
    "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/lamp/LAmp_ref09_13mar25.pdf"
+  },
+  {
+   "date": "2025-02-21",
+   "slug": "lifnvt",
+   "abbreviation": "LIFNVT",
+   "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores y de la Ley Federal del Trabajo, en materia de vivienda con orientación social.",
+   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt/LIFNVT_ref31_21feb25.pdf"
   },
   {
    "date": "2025-02-21",
@@ -1056,104 +1469,13 @@
    "abbreviation": "CPEUM",
    "title": "DECRETO por el que se reforma el párrafo cuarto y se adiciona un párrafo quinto al artículo 28 de la Constitución Política de los Estados Unidos Mexicanos, en materia de vías y transporte ferroviario.",
    "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_ref_261_30oct24.pdf"
-  },
-  {
-   "date": "2024-09-30",
-   "slug": "lft",
-   "abbreviation": "LFT",
-   "title": "DECRETO por el que se reforma la fracción VII del artículo 74 de la Ley Federal del Trabajo, para establecer el 1o. de octubre de cada seis años, día de descanso obligatorio con motivo de la transmisión del Poder Ejecutivo Federal.",
-   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft/LFT_ref46_30sep24.pdf"
-  },
-  {
-   "date": "2024-09-30",
-   "slug": "cpeum",
-   "abbreviation": "CPEUM",
-   "title": "DECRETO por el que se reforman y adicionan los artículos 13, 16, 21, 32, 55, 73, 76, 78, 82, 89, 123 y 129 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Guardia Nacional.",
-   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_ref_259_30sep24.pdf"
-  },
-  {
-   "date": "2024-09-30",
-   "slug": "cpeum",
-   "abbreviation": "CPEUM",
-   "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del artículo 2o. de la Constitución Política de los Estados Unidos Mexicanos, en materia de Pueblos y Comunidades Indígenas y Afromexicanos.",
-   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_ref_260_30sep24.pdf"
-  },
-  {
-   "date": "2024-09-15",
-   "slug": "cpeum",
-   "abbreviation": "CPEUM",
-   "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de reforma del Poder Judicial.",
-   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_ref_258_15sep24.pdf"
-  },
-  {
-   "date": "2024-06-07",
-   "slug": "cpf",
-   "abbreviation": "CPF",
-   "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Código Penal Federal y de la Ley Federal de Armas de Fuego y Explosivos.",
-   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpf/CPF_ref162_07jun24.pdf"
-  },
-  {
-   "date": "2024-06-04",
-   "slug": "cnpcf",
-   "abbreviation": "CNPCF",
-   "title": "DECRETO por el que se adicionan los artículos 314 y 1144 del Código Nacional de Procedimientos Civiles y Familiares.",
-   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/cnpcf/CNPCF_ref01_04jun24.pdf"
-  },
-  {
-   "date": "2024-04-04",
-   "slug": "lft",
-   "abbreviation": "LFT",
-   "title": "DECRETO por el que se reforma la fracción III del artículo 994 de la Ley Federal del Trabajo.",
-   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft/LFT_ref45_04abr24.pdf"
-  },
-  {
-   "date": "2024-04-01",
-   "slug": "loapf",
-   "abbreviation": "LOAPF",
-   "title": "DECRETO por el que se reforman diversos ordenamientos en materia de pueblos y comunidades indígenas y afromexicanas.",
-   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/loapf/LOAPF_ref74_01abr24.pdf"
-  },
-  {
-   "date": "2024-03-22",
-   "slug": "cpeum",
-   "abbreviation": "CPEUM",
-   "title": "DECRETO por el que se declara aprobada la interpretación al alcance del Artículo Tercero Transitorio del \"Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de Guardia Nacional\", publicado en el Diario Oficial de la Federación el 26 de marzo del año 2019.",
-   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_ref_257_22mar24.pdf"
-  },
-  {
-   "date": "2024-01-24",
-   "slug": "lft",
-   "abbreviation": "LFT",
-   "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Trabajo y de la Ley del Seguro Social, en materia de derechos laborales de las personas trabajadoras del campo.",
-   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft/LFT_ref44_24ene24.pdf"
-  },
-  {
-   "date": "2024-01-24",
-   "slug": "cpeum",
-   "abbreviation": "CPEUM",
-   "title": "DECRETO por el que se declara reformado el primer párrafo del artículo 65 de la Constitución Política de los Estados Unidos Mexicanos, en materia de periodos de sesiones ordinarias del Congreso de la Unión.",
-   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_ref_256_24ene24.pdf"
-  },
-  {
-   "date": "2024-01-17",
-   "slug": "ccf",
-   "abbreviation": "CCF",
-   "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, del Código Civil Federal y del Código Penal Federal, en materia de violencia a través de interpósita persona.",
-   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/ccf/CCF_ref59_17ene24.pdf"
-  },
-  {
-   "date": "2023-12-04",
-   "slug": "lft",
-   "abbreviation": "LFT",
-   "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal del Trabajo.",
-   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft/LFT_ref43_04dic23.pdf"
   }
  ],
  "totals": {
-  "laws": 36,
-  "articles": 13394,
-  "decrees": 819,
-  "versions": 382,
+  "laws": 56,
+  "articles": 18709,
+  "decrees": 1145,
+  "versions": 399,
   "laws_with_history": 27,
   "earliest_version": "1993-07-09"
  }

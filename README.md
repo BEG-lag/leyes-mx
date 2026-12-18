@@ -34,7 +34,7 @@ changed, `git diff` shows exactly what a reform did, and `git blame` tells you
 which reform wrote each paragraph.
 
 <!-- leyes:stats:start -->
-**36 laws** · **13,394 articles** · **819 reform decrees** catalogued · **382 versions** in git across 27 laws with history back to 1993 · data as of DOF 19-11-2026
+**56 laws** · **18,709 articles** · **1,145 reform decrees** catalogued · **399 versions** in git across 27 laws with history back to 1993 · data as of DOF 19-11-2026
 <!-- leyes:stats:end -->
 
 - **For lawyers:** see exactly what a reform changed, link to a single article,
@@ -195,7 +195,7 @@ flowchart LR
 | [Ley de Planeación y Transición Energética](leyes/lpte.md) | LPTE | 18-03-2025 | none | 100 | [0](leyes/lpte.reformas.md) | 1 |
 | [Ley de Biocombustibles](leyes/lbio.md) | LBio | 18-03-2025 | none | 46 | [0](leyes/lbio.reformas.md) | 1 |
 | [Ley de Geotermia](leyes/lgeo.md) | LGeo | 18-03-2025 | none | 66 | [0](leyes/lgeo.reformas.md) | 1 |
-| [Ley de Ingresos sobre Hidrocarburos](leyes/lih.md) | LIH | 11-08-2014 | 28-12-2025 | 64 | [1](leyes/lih.reformas.md) | 11 |
+| [Ley de Ingresos sobre Hidrocarburos](leyes/lih.md) | LIH | 11-08-2014 | 28-12-2025 | 64 | [1](leyes/lih.reformas.md) | 10 |
 | [Ley de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos](leyes/lansi.md) | LANSI | 11-08-2014 | 11-05-2022 | 38 | [0](leyes/lansi.reformas.md) | 3 |
 
 **Minería, agua, tierra y ambiente**
@@ -218,6 +218,7 @@ flowchart LR
 | [Ley de Inversión Extranjera](leyes/lie.md) | LIE | 27-12-1993 | 19-11-2026 | 47 | [9](leyes/lie.reformas.md) | 11 |
 | [Ley Federal de Competencia Económica](leyes/lfce.md) | LFCE | 23-05-2014 | 14-11-2025 | 153 | [1](leyes/lfce.reformas.md) | 4 |
 | [Ley Federal de Protección al Consumidor](leyes/lfpc.md) | LFPC | 24-12-1992 | 23-12-2025 | 190 | [24](leyes/lfpc.reformas.md) | 27 |
+| [Ley de Concursos Mercantiles](leyes/lcm.md) | LCM | 12-05-2000 | 16-01-2026 | 355 | [6](leyes/lcm.reformas.md) | 1 |
 
 **Propiedad intelectual y datos personales**
 
@@ -226,15 +227,17 @@ flowchart LR
 | [Ley Federal del Derecho de Autor](leyes/lfda.md) | LFDA | 24-12-1996 | 14-05-2026 | 259 | [6](leyes/lfda.reformas.md) | 10 |
 | [Ley Federal de Protección a la Propiedad Industrial](leyes/lfppi.md) | LFPPI | 01-07-2020 | 13-11-2026 | 427 | [3](leyes/lfppi.reformas.md) | 3 |
 | [Ley Federal de Protección de Datos Personales en Posesión de los Particulares](leyes/lfpdppp.md) | LFPDPPP | 20-03-2025 | 14-11-2025 | 64 | [0](leyes/lfpdppp.reformas.md) | 2 |
+| [Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados](leyes/lgpdppso.md) | LGPDPPSO | 20-03-2025 | 14-11-2025 | 137 | [0](leyes/lgpdppso.reformas.md) | 1 |
 
 **Trabajo, civil, amparo y procedimiento**
 
 | Law | Abbr. | Published (DOF) | Last reform (DOF) | Articles | Reform decrees | Versions in git |
 |---|---|---|---|---:|---:|---:|
-| [Ley Federal del Trabajo](leyes/lft.md) | LFT | 01-04-1970 | 14-05-2026 | 1,266 | [54](leyes/lft.reformas.md) | 15 |
+| [Ley Federal del Trabajo](leyes/lft.md) | LFT | 01-04-1970 | 14-05-2026 | 1,266 | [54](leyes/lft.reformas.md) | 14 |
 | [Código Civil Federal](leyes/ccf.md) | CCF | 26-05-1928 | 14-11-2025 | 3,103 | [57](leyes/ccf.reformas.md) | 14 |
 | [Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos](leyes/lamp.md) | LAmp | 02-04-2013 | 16-10-2025 | 272 | [2](leyes/lamp.reformas.md) | 11 |
 | [Código Nacional de Procedimientos Civiles y Familiares](leyes/cnpcf.md) | CNPCF | 07-06-2023 | 15-01-2026 | 1,191 | [2](leyes/cnpcf.reformas.md) | 4 |
+| [Código Federal de Procedimientos Civiles](leyes/cfpc.md) | CFPC | 24-02-1943 | 05-06-2025 | 630 | [8](leyes/cfpc.reformas.md) | 1 |
 
 **Administración pública, fiscal y penal**
 
@@ -244,9 +247,36 @@ flowchart LR
 | [Ley Federal de Procedimiento Administrativo](leyes/lfpa.md) | LFPA | 04-08-1994 | 14-11-2025 | 119 | [2](leyes/lfpa.reformas.md) | 5 |
 | [Ley General de Responsabilidades Administrativas](leyes/lgra.md) | LGRA | 18-07-2016 | 15-12-2025 | 235 | [4](leyes/lgra.reformas.md) | 9 |
 | [Código Fiscal de la Federación](leyes/cff.md) | CFF | 31-12-1981 | 09-04-2026 | 421 | [56](leyes/cff.reformas.md) | 27 |
-| [Ley del Impuesto sobre la Renta](leyes/lisr.md) | LISR | 11-12-2013 | 13-11-2026 | 242 | [2](leyes/lisr.reformas.md) | 9 |
+| [Ley del Impuesto sobre la Renta](leyes/lisr.md) | LISR | 11-12-2013 | 13-11-2026 | 242 | [2](leyes/lisr.reformas.md) | 8 |
 | [Código Penal Federal](leyes/cpf.md) | CPF | 14-08-1931 | 13-11-2026 | 563 | [129](leyes/cpf.reformas.md) | 37 |
 | [Código Nacional de Procedimientos Penales](leyes/cnpp.md) | CNPP | 05-03-2014 | 28-11-2025 | 490 | [8](leyes/cnpp.reformas.md) | 13 |
+| [Ley del Impuesto al Valor Agregado](leyes/liva.md) | LIVA | 29-12-1978 | 12-11-2021 | 80 | [39](leyes/liva.reformas.md) | 1 |
+| [Ley del Impuesto Especial sobre Producción y Servicios](leyes/lieps.md) | LIEPS | 30-12-1980 | 22-12-2025 | 70 | [42](leyes/lieps.reformas.md) | 1 |
+| [Ley Aduanera](leyes/ladua.md) | LAdua | 15-12-1995 | 23-10-2026 | 277 | [18](leyes/ladua.reformas.md) | 1 |
+| [Ley Federal de Procedimiento Contencioso Administrativo](leyes/lfpca.md) | LFPCA | 01-12-2005 | 09-06-2026 | 135 | [6](leyes/lfpca.reformas.md) | 1 |
+| [Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público](leyes/laassp.md) | LAASSP | 16-04-2025 | none | 120 | [0](leyes/laassp.reformas.md) | 1 |
+| [Ley de Obras Públicas y Servicios Relacionados con las Mismas](leyes/lopsrm.md) | LOPSRM | 04-01-2000 | 14-11-2025 | 133 | [9](leyes/lopsrm.reformas.md) | 1 |
+| [Ley General de Transparencia y Acceso a la Información Pública](leyes/lgtaip.md) | LGTAIP | 20-03-2025 | none | 216 | [0](leyes/lgtaip.reformas.md) | 1 |
+| [Ley Orgánica del Poder Judicial de la Federación](leyes/lopjf.md) | LOPJF | 20-12-2024 | 28-11-2025 | 307 | [1](leyes/lopjf.reformas.md) | 1 |
+
+**Sistema financiero, seguros y prevención de lavado**
+
+| Law | Abbr. | Published (DOF) | Last reform (DOF) | Articles | Reform decrees | Versions in git |
+|---|---|---|---|---:|---:|---:|
+| [Ley de Instituciones de Crédito](leyes/lic.md) | LIC | 18-07-1990 | 14-11-2025 | 492 | [37](leyes/lic.reformas.md) | 1 |
+| [Ley del Mercado de Valores](leyes/lmv.md) | LMV | 30-12-2005 | 14-11-2025 | 463 | [1](leyes/lmv.reformas.md) | 1 |
+| [Ley para Regular las Instituciones de Tecnología Financiera](leyes/lritf.md) | LRITF | 09-03-2018 | 14-11-2025 | 145 | [0](leyes/lritf.reformas.md) | 1 |
+| [Ley Sobre el Contrato de Seguro](leyes/lcs.md) | LCS | 31-08-1935 | 04-04-2013 | 210 | [7](leyes/lcs.reformas.md) | 1 |
+| [Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita](leyes/lfpiorpi.md) | LFPIORPI | 17-10-2012 | 16-07-2025 | 73 | [1](leyes/lfpiorpi.reformas.md) | 1 |
+
+**Seguridad social, vivienda y salud**
+
+| Law | Abbr. | Published (DOF) | Last reform (DOF) | Articles | Reform decrees | Versions in git |
+|---|---|---|---|---:|---:|---:|
+| [Ley del Seguro Social](leyes/lss.md) | LSS | 21-12-1995 | 15-01-2026 | 385 | [16](leyes/lss.reformas.md) | 1 |
+| [Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado](leyes/lissste.md) | LISSSTE | 31-03-2007 | 15-01-2026 | 259 | [10](leyes/lissste.reformas.md) | 1 |
+| [Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores](leyes/lifnvt.md) | LIFNVT | 24-04-1972 | 21-02-2025 | 95 | [22](leyes/lifnvt.reformas.md) | 1 |
+| [Ley General de Salud](leyes/lgs.md) | LGS | 07-02-1984 | 15-01-2026 | 733 | [103](leyes/lgs.reformas.md) | 1 |
 <!-- leyes:table:end -->
 
 The list lives in [`catalog.yml`](catalog.yml); adding a law is one line.
@@ -268,7 +298,7 @@ them hold texts last reformed years earlier (the Ley Agraria captured in 2006
 had not changed since 1993, so its history starts there).
 
 <!-- history:start -->
-Result: **382 versions** in git. 27 of 36 laws have more than one version; the oldest dates from 1993. Per-law detail in [`data/historia/`](data/historia/).
+Result: **399 versions** in git. 27 of 56 laws have more than one version; the oldest dates from 1993. Per-law detail in [`data/historia/`](data/historia/).
 
 | Law | Versions | Since |
 |---|---:|---|
@@ -279,19 +309,19 @@ Result: **382 versions** in git. 27 of 36 laws have more than one version; the o
 | [LFPC](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfpc.md) · Ley Federal de Protección al Consumidor | 27 | 2006-06-06 |
 | [LGEEPA](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lgeepa.md) · Ley General del Equilibrio Ecológico y la Protección al Ambiente | 21 | 2006-05-23 |
 | [CCom](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/ccom.md) · Código de Comercio | 20 | 2006-06-06 |
-| [LFT](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lft.md) · Ley Federal del Trabajo | 15 | 2006-01-17 |
 | [CCF](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/ccf.md) · Código Civil Federal | 14 | 2004-12-31 |
+| [LFT](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lft.md) · Ley Federal del Trabajo | 14 | 2006-01-17 |
 | [CNPP](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/cnpp.md) · Código Nacional de Procedimientos Penales | 13 | 2014-03-05 |
 | [LAmp](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lamp.md) · Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos | 11 | 2013-04-02 |
 | [LAN](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lan.md) · Ley de Aguas Nacionales | 11 | 2004-04-29 |
 | [LIE](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lie.md) · Ley de Inversión Extranjera | 11 | 2006-07-18 |
-| [LIH](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lih.md) · Ley de Ingresos sobre Hidrocarburos | 11 | 2014-08-11 |
 | [LAgra](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lagra.md) · Ley Agraria | 10 | 1993-07-09 |
 | [LFDA](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfda.md) · Ley Federal del Derecho de Autor | 10 | 2003-07-23 |
 | [LGSM](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lgsm.md) · Ley General de Sociedades Mercantiles | 10 | 2006-07-28 |
+| [LIH](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lih.md) · Ley de Ingresos sobre Hidrocarburos | 10 | 2014-08-11 |
 | [LGRA](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lgra.md) · Ley General de Responsabilidades Administrativas | 9 | 2016-07-18 |
-| [LISR](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lisr.md) · Ley del Impuesto sobre la Renta | 9 | 2013-12-11 |
 | [LGTOC](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lgtoc.md) · Ley General de Títulos y Operaciones de Crédito | 8 | 2006-07-18 |
+| [LISR](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lisr.md) · Ley del Impuesto sobre la Renta | 8 | 2013-12-11 |
 | [LFPA](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfpa.md) · Ley Federal de Procedimiento Administrativo | 5 | 2000-05-30 |
 | [CNPCF](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/cnpcf.md) · Código Nacional de Procedimientos Civiles y Familiares | 4 | 2023-06-07 |
 | [LFCE](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfce.md) · Ley Federal de Competencia Económica | 4 | 2014-05-23 |
