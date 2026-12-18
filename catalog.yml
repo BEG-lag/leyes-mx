@@ -18,6 +18,8 @@ groups:
   intangibles: "Propiedad intelectual y datos personales"
   general: "Trabajo, civil, amparo y procedimiento"
   publico: "Administración pública, fiscal y penal"
+  financiero: "Sistema financiero, seguros y prevención de lavado"
+  social: "Seguridad social, vivienda y salud"
 
 laws:
   - {key: cpeum, slug: cpeum, group: constitucion, ref_url: "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_crono.htm"}
@@ -45,15 +47,18 @@ laws:
   - {key: lie, slug: lie, group: empresa}
   - {key: lfce, slug: lfce, group: empresa}
   - {key: lfpc, slug: lfpc, group: empresa}
+  - {key: lcm, slug: lcm, group: empresa}
 
   - {key: lfda, slug: lfda, group: intangibles}
   - {key: lfppi, slug: lfppi, group: intangibles}
   - {key: lfpdppp, slug: lfpdppp, group: intangibles}
+  - {key: lgpdppso, slug: lgpdppso, group: intangibles}
 
   - {key: lft, slug: lft, group: general}
   - {key: ccf, slug: ccf, group: general}
   - {key: lamp, slug: lamp, group: general}
   - {key: cnpcf, slug: cnpcf, group: general}
+  - {key: cfpc, slug: cfpc, group: general}
 
   - {key: loapf, slug: loapf, group: publico}
   - {key: lfpa, slug: lfpa, group: publico}
@@ -62,3 +67,22 @@ laws:
   - {key: lisr, slug: lisr, group: publico}
   - {key: cpf, slug: cpf, group: publico}
   - {key: cnpp, slug: cnpp, group: publico}
+  - {key: liva, slug: liva, group: publico}
+  - {key: lieps, slug: lieps, group: publico}
+  - {key: ladua, slug: ladua, group: publico}
+  - {key: lfpca, slug: lfpca, group: publico}
+  - {key: laassp, slug: laassp, group: publico}
+  - {key: lopsrm, slug: lopsrm, group: publico}
+  - {key: lgtaip, slug: lgtaip, group: publico}
+  - {key: lopjf, slug: lopjf, group: publico}
+
+  - {key: lic, slug: lic, group: financiero}
+  - {key: lmv, slug: lmv, group: financiero}
+  - {key: lritf, slug: lritf, group: financiero}
+  - {key: lcs, slug: lcs, group: financiero}
+  - {key: lfpiorpi, slug: lfpiorpi, group: financiero}
+
+  - {key: lss, slug: lss, group: social}
+  - {key: lissste, slug: lissste, group: social}
+  - {key: lifnvt, slug: lifnvt, group: social}
+  - {key: lgs, slug: lgs, group: social}
