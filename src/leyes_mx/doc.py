@@ -29,10 +29,13 @@ from pathlib import Path
 
 import olefile
 
+from .images import read_picture
+
 # Field offsets inside the FIB (see [MS-DOC] 2.5.1).
 _FIB_FLAGS = 0x0A
 _FIB_CCP_TEXT = 0x4C
 _FIB_RGFCLCB = 0x9A
+_IDX_PLCF_BTE_CHPX = 12
 _IDX_PLCF_BTE_PAPX = 13
 _IDX_CLX = 33
 
@@ -41,6 +44,7 @@ _SPRM_PF_TTP = 0x2417
 _SPRM_PF_INNER_TTP = 0x244C
 _SPRM_PT_DEF_TABLE = 0xD608
 _SPRM_PCHG_TABS = 0xC615
+_SPRM_C_PIC_LOCATION = 0x6A03
 
 PARAGRAPH = "\r"
 CELL = "\x07"
@@ -198,9 +202,35 @@ def _read_papx(word: bytes, table: bytes, fc: int, lcb: int) -> _PapxIndex:
     return index
 
 
-# Stands for a picture. Some tables and formulas of the law are pictures in the .doc,
-# and dropping them silently would leave "conforme a la tabla siguiente:" with no table.
+def _read_pic_locations(word: bytes, table: bytes, fc: int, lcb: int) -> list[tuple[int, int, int]]:
+    """(first FC, end FC, offset in the Data stream) of the runs that are a picture."""
+    found = []
+    plc = table[fc : fc + lcb]
+    n = (lcb - 4) // 8
+    for i in range(n):
+        pn = _u32(plc, 4 * (n + 1) + 4 * i) & 0x003FFFFF
+        page = word[pn * 512 : pn * 512 + 512]
+        if len(page) < 512:
+            continue
+        crun = page[511]
+        for j in range(crun):
+            at = page[4 * (crun + 1) + j] * 2
+            grpprl = page[at + 1 : at + 1 + page[at]] if at else b""
+            pos = 0
+            while pos + 2 < len(grpprl):
+                sprm = _u16(grpprl, pos)
+                pos += 2
+                if sprm == _SPRM_C_PIC_LOCATION:
+                    found.append((_u32(page, 4 * j), _u32(page, 4 * j + 4), _u32(grpprl, pos)))
+                pos += _sprm_operand_size(sprm, grpprl, pos)
+    return found
+
+
+# Stands for a picture, followed by its key when it could be read (see images.py). Some
+# tables and formulas of the law are pictures in the .doc, and dropping them silently
+# would leave "conforme a la tabla siguiente:" with no table.
 IMAGE = "\ufffc"
+IMAGE_KEY_END = "\ufffd"
 
 
 def _clean_char(ch: str) -> str:
@@ -234,6 +264,7 @@ class _Reader:
             if not ole.exists(table_name):
                 raise DocFormatError(f"missing {table_name} stream")
             self.table = ole.openstream(table_name).read()
+            self.data = ole.openstream("Data").read() if ole.exists("Data") else b""
         self.ccp_text = _u32(self.word, _FIB_CCP_TEXT)
         fc_clx = _u32(self.word, _FIB_RGFCLCB + 8 * _IDX_CLX)
         lcb_clx = _u32(self.word, _FIB_RGFCLCB + 8 * _IDX_CLX + 4)
@@ -244,6 +275,20 @@ class _Reader:
             self.papx = _read_papx(self.word, self.table, fc_papx, lcb_papx)
         except (IndexError, struct.error):
             self.papx = _PapxIndex()
+        fc_chpx = _u32(self.word, _FIB_RGFCLCB + 8 * _IDX_PLCF_BTE_CHPX)
+        lcb_chpx = _u32(self.word, _FIB_RGFCLCB + 8 * _IDX_PLCF_BTE_CHPX + 4)
+        try:
+            self.pictures = _read_pic_locations(self.word, self.table, fc_chpx, lcb_chpx)
+        except (IndexError, struct.error):
+            self.pictures = []
+
+    def image(self, fc: int) -> str:
+        """The placeholder of the picture at ``fc``, with its key if it can be read."""
+        for start, end, offset in self.pictures:
+            if start <= fc < end:
+                key = read_picture(self.data, offset).key
+                return f"{IMAGE}{key}{IMAGE_KEY_END}" if key else IMAGE
+        return IMAGE
 
     def chars(self):
         """Yield (character, fc) for the main document story."""
@@ -323,7 +368,7 @@ def read_blocks(data: bytes) -> list[Block]:
             blocks.append(Block(text="".join(buf)))
             buf.clear()
             continue
-        buf.append(_clean_char(ch))
+        buf.append(reader.image(fc) if ch == "\x01" else _clean_char(ch))
     if rows or row:
         flush_table()
     if buf:

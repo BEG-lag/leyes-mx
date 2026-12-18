@@ -181,7 +181,13 @@ Tratándose de ingresos por dividendos o utilidades distribuidos por sociedades 
 
 Para los efectos del párrafo anterior, el monto proporcional del impuesto sobre la renta pagado en el extranjero por la sociedad residente en otro país correspondiente al dividendo o utilidad percibido por la persona moral residente en México, se obtendrá aplicando la siguiente fórmula:
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:4b6ddf21724aec0f -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+MPI = (D / U) (IC)
+
+<!-- /imagen -->
 
 Donde:
 
@@ -195,7 +201,13 @@ IC: Impuesto sobre la renta corporativo pagado en el extranjero por la sociedad 
 
 Adicionalmente a lo previsto en los párrafos anteriores, se podrá acreditar el monto proporcional del impuesto sobre la renta pagado por la sociedad residente en el extranjero que distribuya dividendos a otra sociedad residente en el extranjero, si esta última, a su vez, distribuye dichos dividendos a la persona moral residente en México. Quien efectúe el acreditamiento conforme a este párrafo, deberá considerar como ingreso acumulable, además del dividendo o utilidad percibido en forma directa por la persona moral residente en México, sin disminuir la retención o pago del impuesto sobre la renta que en su caso se haya efectuado por su distribución, el monto proporcional del impuesto sobre la renta corporativo que corresponda al dividendo o utilidad percibido en forma indirecta por el que se vaya a efectuar el acreditamiento, aun cuando el acreditamiento del monto proporcional del impuesto se limite en términos del párrafo séptimo de este artículo. Este monto proporcional del impuesto sobre la renta pagado en un segundo nivel corporativo se determinará de conformidad con la siguiente fórmula:
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:b36536909b7669ed -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+MPI2 = (D / U) (D2 / U2) (IC2)
+
+<!-- /imagen -->
 
 Donde:
 
@@ -217,7 +229,13 @@ Tratándose de personas morales, el monto del impuesto acreditable a que se refi
 
 Adicionalmente, tratándose de personas morales, la suma de los montos proporcionales de los impuestos pagados en el extranjero que se tiene derecho a acreditar conforme al segundo y cuarto párrafos de este artículo, no excederá del límite de acreditamiento. El límite de acreditamiento se determinará aplicando la siguiente fórmula:
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:b6fee2509ddea42a -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+LA = [(D + MPI + MPI2) (T)] - ID
+
+<!-- /imagen -->
 
 Donde:
 
@@ -2237,7 +2255,7 @@ III. El monto que se determine de conformidad con el siguiente párrafo.
 
 Cuando en el ejercicio por el cual se calcule la utilidad fiscal neta a que se refiere el párrafo anterior, la persona moral de que se trate tenga la obligación de acumular los montos proporcionales de los impuestos sobre la renta pagados en el extranjero de conformidad con los párrafos segundo y cuarto del artículo 5 de esta Ley, se deberá disminuir a la cantidad que se obtenga conforme al párrafo anterior, el monto que resulte por aplicar la siguiente fórmula:
 
-MRU [imagen]
+MRU <!-- imagen:1c031dd9db665d20 -->= (D + MPI + MPI2) - DN - AC<!-- /imagen -->
 
 Donde:
 
@@ -3123,7 +3141,28 @@ Quienes hagan pagos por los conceptos a que se refiere este Capítulo están obl
 
 La retención se calculará aplicando a la totalidad de los ingresos obtenidos en un mes de calendario, la siguiente:
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:64654c2be6b5bbb1 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+TARIFA MENSUAL
+
+| Límite inferior | Límite superior | Cuota fija | Por ciento para aplicarse sobre el excedente del límite inferior |
+|---:|---:|---:|---:|
+| \$ | \$ | \$ | % |
+| 0.01 | 496.07 | 0.00 | 1.92% |
+| 496.08 | 4,210.41 | 9.52 | 6.40% |
+| 4,210.42 | 7,399.42 | 247.24 | 10.88% |
+| 7,399.43 | 8,601.50 | 594.21 | 16.00% |
+| 8,601.51 | 10,298.35 | 786.54 | 17.92% |
+| 10,298.36 | 20,770.29 | 1,090.61 | 21.36% |
+| 20,770.30 | 32,736.83 | 3,327.42 | 23.52% |
+| 32,736.84 | 62,500.00 | 6,141.95 | 30.00% |
+| 62,500.01 | 83,333.33 | 15,070.90 | 32.00% |
+| 83,333.34 | 250,000.00 | 21,737.57 | 34.00% |
+| 250,000.01 | En adelante | 78,404.23 | 35.00% |
+
+<!-- /imagen -->
 
 Quienes hagan pagos por concepto de gratificación anual, participación de utilidades, primas dominicales y primas vacacionales, podrán efectuar la retención del impuesto de conformidad con los requisitos que establezca el Reglamento de esta Ley; en las disposiciones de dicho Reglamento se preverá que la retención se pueda hacer sobre los demás ingresos obtenidos durante el año de calendario.
 
@@ -4509,7 +4548,28 @@ Las personas físicas calcularán el impuesto del ejercicio sumando, a los ingre
 
 *Párrafo reformado DOF 12-11-2021*
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:6ec8674d808c0f81 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+TARIFA ANUAL
+
+| Límite inferior | Límite superior | Cuota fija | Por ciento para aplicarse sobre el excedente del límite inferior |
+|---:|---:|---:|---:|
+| \$ | \$ | \$ | % |
+| 0.01 | 5,952.84 | 0.00 | 1.92% |
+| 5,952.85 | 50,524.92 | 114.29 | 6.40% |
+| 50,524.93 | 88,793.04 | 2,966.91 | 10.88% |
+| 88,793.05 | 103,218.00 | 7,130.48 | 16.00% |
+| 103,218.01 | 123,580.20 | 9,438.47 | 17.92% |
+| 123,580.21 | 249,243.48 | 13,087.37 | 21.36% |
+| 249,243.49 | 392,841.96 | 39,929.05 | 23.52% |
+| 392,841.97 | 750,000.00 | 73,703.41 | 30.00% |
+| 750,000.01 | 1,000,000.00 | 180,850.82 | 32.00% |
+| 1,000,000.01 | 3,000,000.00 | 260,850.81 | 34.00% |
+| 3,000,000.01 | En adelante | 940,850.81 | 35.00% |
+
+<!-- /imagen -->
 
 No será aplicable lo dispuesto en este artículo a los ingresos por los que no se esté obligado al pago del impuesto y por los que ya se pagó impuesto definitivo.
 
@@ -7171,17 +7231,101 @@ Para los contribuyentes a que se refiere el inciso i) de la fracción II, aplica
 
 TABLA
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:d6222138b2f705a1-7-8-8-46 -->
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+NÚMERO DE AÑOS TRANSCURRIDOS
+
+| POR CIENTO DEL MONTO ORIGINAL DE LA INVERSIÓN DEDUCIDO | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|  | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % |
+| 95 | 0.44 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 94 | 1.35 | 0.20 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 93 | 2.16 | 0.73 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 92 | 3.43 | 1.73 | 0.58 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 90 | 5.04 | 3.15 | 1.68 | 0.65 | 0.07 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 87 | 7.71 | 5.66 | 3.91 | 2.47 | 1.34 | 0.54 | 0.08 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 86 | 8.67 | 6.59 | 4.77 | 3.24 | 1.98 | 1.02 | 0.37 | 0.02 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 85 | 9.80 | 7.70 | 5.83 | 4.20 | 2.83 | 1.71 | 0.87 | 0.29 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 84 | 11.17 | 9.05 | 7.13 | 5.42 | 3.93 | 2.67 | 1.64 | 0.85 | 0.31 | 0.02 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 82 | 12.85 | 10.71 | 8.75 | 6.98 | 5.39 | 3.99 | 2.79 | 1.79 | 1.00 | 0.43 | 0.09 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 80 | 14.95 | 12.81 | 10.83 | 8.99 | 7.31 | 5.79 | 4.44 | 3.25 | 2.24 | 1.40 | 0.76 | 0.30 | 0.04 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 78 | 17.64 | 15.53 | 13.54 | 11.66 | 9.91 | 8.29 | 6.80 | 5.45 | 4.23 | 3.16 | 2.23 | 1.46 | 0.84 | 0.39 | 0.10 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 74 | 21.23 | 19.17 | 17.19 | 15.31 | 13.52 | 11.83 | 10.23 | 8.74 | 7.35 | 6.07 | 4.90 | 3.85 | 2.91 | 2.10 | 1.41 | 0.86 | 0.43 | 0.15 | 0.00 | 0.00 | 0.00 |
+| 63 | 33.61 | 31.79 | 30.02 | 28.28 | 26.58 | 24.91 | 23.29 | 21.71 | 20.17 | 18.68 | 17.23 | 15.82 | 14.47 | 13.16 | 11.91 | 10.71 | 9.56 | 8.46 | 7.43 | 6.45 | 5.53 |
+
+<!-- /imagen -->
+
+<!-- imagen:d6222138b2f705a1-0-0-57-0 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+NÚMERO DE AÑOS TRANSCURRIDOS
+
+| POR CIENTO DEL MONTO ORIGINAL DE LA INVERSIÓN DEDUCIDO | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|  | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % |
+| 89 | 1.58 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 88 | 2.62 | 0.38 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 87 | 4.17 | 1.42 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 84 | 6.54 | 3.33 | 1.13 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 81 | 9.50 | 5.99 | 3.23 | 1.27 | 0.14 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 77 | 14.28 | 10.58 | 7.37 | 4.69 | 2.58 | 1.05 | 0.15 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 75 | 15.95 | 12.23 | 8.94 | 6.12 | 3.78 | 1.97 | 0.71 | 0.03 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 74 | 17.90 | 14.18 | 10.83 | 7.88 | 5.35 | 3.27 | 1.67 | 0.57 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 71 | 20.21 | 16.50 | 13.11 | 10.06 | 7.37 | 5.05 | 3.13 | 1.64 | 0.60 | 0.03 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 69 | 22.98 | 19.32 | 15.92 | 12.79 | 9.96 | 7.44 | 5.25 | 3.40 | 1.93 | 0.84 | 0.17 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 66 | 26.36 | 22.78 | 19.40 | 16.25 | 13.32 | 10.64 | 8.22 | 6.07 | 4.22 | 2.67 | 1.45 | 0.58 | 0.07 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 62 | 30.54 | 27.10 | 23.80 | 20.67 | 17.71 | 14.93 | 12.35 | 9.97 | 7.81 | 5.88 | 4.19 | 2.76 | 1.61 | 0.75 | 0.19 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 57 | 35.86 | 32.61 | 29.47 | 26.44 | 23.53 | 20.74 | 18.08 | 15.57 | 13.20 | 10.99 | 8.95 | 7.09 | 5.41 | 3.94 | 2.67 | 1.63 | 0.83 | 0.28 | 0.00 | 0.00 | 0.00 |
+| 43 | 52.05 | 49.54 | 47.05 | 44.59 | 42.17 | 39.78 | 37.43 | 35.11 | 32.84 | 30.61 | 28.42 | 26.29 | 24.21 | 22.18 | 20.21 | 18.30 | 16.46 | 14.69 | 12.99 | 11.37 | 9.83 |
+
+<!-- /imagen -->
 
 Para los contribuyentes a que se refieren los incisos ii) y iii) de la fracción II, aplicarán respectivamente para 2016 y 2017, las siguientes tablas
 
 TABLAS
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:3e6f69fb05095f8d -->
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+NÚMERO DE AÑOS TRANSCURRIDOS
+
+| POR CIENTO DEL MONTO ORIGINAL DE LA INVERSIÓN DEDUCIDO | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|  | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % |
+| 95 | 0.44 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 93 | 2.16 | 0.73 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 85 | 9.80 | 7.70 | 5.83 | 4.20 | 2.83 | 1.71 | 0.87 | 0.29 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 82 | 12.85 | 10.71 | 8.75 | 6.98 | 5.39 | 3.99 | 2.79 | 1.79 | 1.00 | 0.43 | 0.09 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 80 | 14.95 | 12.81 | 10.83 | 8.99 | 7.31 | 5.79 | 4.44 | 3.25 | 2.24 | 1.40 | 0.76 | 0.30 | 0.04 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 78 | 17.64 | 15.53 | 13.54 | 11.66 | 9.91 | 8.29 | 6.80 | 5.45 | 4.23 | 3.16 | 2.23 | 1.46 | 0.84 | 0.39 | 0.10 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 74 | 21.23 | 19.17 | 17.19 | 15.31 | 13.52 | 11.83 | 10.23 | 8.74 | 7.35 | 6.07 | 4.90 | 3.85 | 2.91 | 2.10 | 1.41 | 0.86 | 0.43 | 0.15 | 0.00 | 0.00 | 0.00 |
+| 63 | 33.61 | 31.79 | 30.02 | 28.28 | 26.58 | 24.91 | 23.29 | 21.71 | 20.17 | 18.68 | 17.23 | 15.82 | 14.47 | 13.16 | 11.91 | 10.71 | 9.56 | 8.46 | 7.43 | 6.45 | 5.53 |
+
+<!-- /imagen -->
+
+<!-- imagen:c7e2098630bba950 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+NÚMERO DE AÑOS TRANSCURRIDOS
+
+| POR CIENTO DEL MONTO ORIGINAL DE LA INVERSIÓN DEDUCIDO | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|  | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % |
+| 89 | 1.58 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 87 | 4.17 | 1.42 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 74 | 17.90 | 14.18 | 10.83 | 7.88 | 5.35 | 3.27 | 1.67 | 0.57 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 69 | 22.98 | 19.32 | 15.92 | 12.79 | 9.96 | 7.44 | 5.25 | 3.40 | 1.93 | 0.84 | 0.17 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 66 | 26.36 | 22.78 | 19.40 | 16.25 | 13.32 | 10.64 | 8.22 | 6.07 | 4.22 | 2.67 | 1.45 | 0.58 | 0.07 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 62 | 30.54 | 27.10 | 23.80 | 20.67 | 17.71 | 14.93 | 12.35 | 9.97 | 7.81 | 5.88 | 4.19 | 2.76 | 1.61 | 0.75 | 0.19 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 57 | 35.86 | 32.61 | 29.47 | 26.44 | 23.53 | 20.74 | 18.08 | 15.57 | 13.20 | 10.99 | 8.95 | 7.09 | 5.41 | 3.94 | 2.67 | 1.63 | 0.83 | 0.28 | 0.00 | 0.00 | 0.00 |
+| 43 | 52.05 | 49.54 | 47.05 | 44.59 | 42.17 | 39.78 | 37.43 | 35.11 | 32.84 | 30.61 | 28.42 | 26.29 | 24.21 | 22.18 | 20.21 | 18.30 | 16.46 | 14.69 | 12.99 | 11.37 | 9.83 |
+
+<!-- /imagen -->
 
 Para los efectos de esta fracción, cuando sea impar el número de meses del periodo a que se refieren los incisos a) y c) de esta fracción, se considerará como último mes de la primera mitad el mes inmediato anterior al que corresponda la mitad del periodo.
 
@@ -7671,11 +7815,53 @@ iii) Cuando los bienes se enajenen, se pierdan o dejen de ser útiles, se podrá
 
 Las personas contribuyentes a que se refiere el párrafo primero de esta fracción, que realicen inversiones en los activos fijos por tipo de bien a que se refiere el inciso c), subinciso i), de la presente fracción, aplicarán respectivamente para los años de 2027 a 2030, la siguiente tabla:
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:6842c206abb18467 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+NÚMERO DE AÑOS TRANSCURRIDOS
+
+| POR CIENTO DEL MONTO ORIGINAL DE LA INVERSIÓN DEDUCIDO | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|  | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % |
+| 86 | 2.07 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 85 | 3.43 | 0.50 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 83 | 5.42 | 1.85 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 67 | 22.53 | 17.94 | 13.77 | 10.07 | 6.88 | 4.23 | 2.17 | 0.74 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 62 | 28.57 | 24.14 | 19.99 | 16.15 | 12.64 | 9.49 | 6.73 | 4.39 | 2.50 | 1.10 | 0.23 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 58 | 32.49 | 28.21 | 24.15 | 20.32 | 16.75 | 13.45 | 10.44 | 7.76 | 5.42 | 3.45 | 1.89 | 0.76 | 0.10 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 54 | 37.26 | 33.20 | 29.29 | 25.56 | 22.00 | 18.64 | 15.49 | 12.57 | 9.90 | 7.49 | 5.37 | 3.56 | 2.08 | 0.97 | 0.25 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 49 | 43.14 | 39.39 | 35.74 | 32.20 | 28.78 | 25.48 | 22.32 | 19.31 | 16.45 | 13.77 | 11.27 | 8.97 | 6.89 | 5.04 | 3.44 | 2.11 | 1.08 | 0.37 | 0.00 | 0.00 | 0.00 |
+| 35 | 59.86 | 57.13 | 54.42 | 51.74 | 49.08 | 46.44 | 43.84 | 41.26 | 38.73 | 36.22 | 33.76 | 31.34 | 28.97 | 26.65 | 24.38 | 22.17 | 20.02 | 17.94 | 15.94 | 14.01 | 12.18 |
+
+<!-- /imagen -->
 
 Las personas contribuyentes a que se refiere el párrafo primero de esta fracción, que realicen inversiones en maquinaria y equipo distintos de los señalados en el inciso c), subinciso i), de la presente fracción, aplicarán respectivamente para los años de 2027 a 2030, la siguiente tabla, de acuerdo al por ciento que corresponda a las actividades a que se refiere el subinciso ii) del citado inciso c):
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:e2e2012ff11f5e0e -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+NÚMERO DE AÑOS TRANSCURRIDOS
+
+| POR CIENTO DEL MONTO ORIGINAL DE LA INVERSIÓN DEDUCIDO | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|  | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % |
+| 89 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 86 | 2.07 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 83 | 5.42 | 1.85 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 80 | 8.46 | 4.33 | 1.48 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 76 | 12.20 | 7.74 | 4.20 | 1.66 | 0.19 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 71 | 18.13 | 13.50 | 9.46 | 6.06 | 3.34 | 1.37 | 0.20 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 69 | 20.17 | 15.54 | 11.43 | 7.86 | 4.89 | 2.56 | 0.93 | 0.04 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 67 | 22.53 | 17.94 | 13.77 | 10.07 | 6.88 | 4.23 | 2.17 | 0.74 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 65 | 25.30 | 20.76 | 16.58 | 12.79 | 9.41 | 6.49 | 4.05 | 2.13 | 0.78 | 0.04 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 62 | 28.57 | 24.14 | 19.99 | 16.15 | 12.64 | 9.49 | 6.73 | 4.39 | 2.50 | 1.10 | 0.23 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 58 | 32.49 | 28.21 | 24.15 | 20.32 | 16.75 | 13.45 | 10.44 | 7.76 | 5.42 | 3.45 | 1.89 | 0.76 | 0.10 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 54 | 37.26 | 33.20 | 29.29 | 25.56 | 22.00 | 18.64 | 15.49 | 12.57 | 9.90 | 7.49 | 5.37 | 3.56 | 2.08 | 0.97 | 0.25 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 49 | 43.14 | 39.39 | 35.74 | 32.20 | 28.78 | 25.48 | 22.32 | 19.31 | 16.45 | 13.77 | 11.27 | 8.97 | 6.89 | 5.04 | 3.44 | 2.11 | 1.08 | 0.37 | 0.00 | 0.00 | 0.00 |
+
+<!-- /imagen -->
 
 Para los efectos de este inciso, cuando sea impar el número de meses del periodo a que se refieren los subincisos i) y iii) de este inciso, se debe considerar como último mes de la primera mitad el mes inmediato anterior al que corresponda la mitad del periodo.
 

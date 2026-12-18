@@ -919,7 +919,13 @@ El Banco de México publicará en el Diario Oficial de la Federación el valor, 
 
 El valor de la unidad de inversión se calculará conforme a la siguiente fórmula:
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:f3550786ba9f5615 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+UDId,m = UDId-1,m \* n√(INPCq / INPCq-1)
+
+<!-- /imagen -->
 
 Donde:
 
@@ -930,7 +936,7 @@ Donde:
 | UDId,m | \= Unidad de Inversión correspondiente al día d del mes m. |
 | UDId-1,m | \= Unidad de Inversión correspondiente al día inmediato anterior al día d del mes m. |
 | \* | \= Operador de multiplicación. |
-| [Imagen en el documento original: su contenido no se incluye en este texto] | \= Raíz enésima. |
+| <!-- imagen:7cbce553f67bf58f -->n√(  )<!-- /imagen --> | \= Raíz enésima. |
 
 1\. Para determinar el valor de la UDI para los días del 11 al 25 del mes m se utiliza:
 
