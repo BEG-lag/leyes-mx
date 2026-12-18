@@ -16280,7 +16280,7 @@ En los embargos se observarán las normas siguientes:
 
 A. Si los bienes embargados son muebles:
 
-l. Se efectuará su avalúo por la persona que designe el juez; en los casos en que éste se percate de que el avalúo de los bienes es notoriamente inferior o superior a su valor, podrá ordenar la práctica de otro, razonando los motivos por los cuales considera que el avalúo no corresponde al valor real del bien;
+I. Se efectuará su avalúo por la persona que designe el juez; en los casos en que éste se percate de que el avalúo de los bienes es notoriamente inferior o superior a su valor, podrá ordenar la práctica de otro, razonando los motivos por los cuales considera que el avalúo no corresponde al valor real del bien;
 
 *Fracción reformada DOF 30-11-2012, 01-05-2019*
 
@@ -16292,7 +16292,7 @@ III. El remate se anunciará en el boletín laboral o en los estrados del Tribun
 
 B. Si los bienes embargados son inmuebles:
 
-l. Se tomará como avalúo el de un perito valuador legalmente autorizado, que será designado por el juez y en su caso, se procederá conforme a lo dispuesto por la fracción I del apartado A de este artículo;
+I. Se tomará como avalúo el de un perito valuador legalmente autorizado, que será designado por el juez y en su caso, se procederá conforme a lo dispuesto por la fracción I del apartado A de este artículo;
 
 *Fracción reformada DOF 30-11-2012, 01-05-2019*
 
@@ -16314,7 +16314,7 @@ Se citará personalmente con una anticipación de diez días a los acreedores qu
 
 Si los bienes embargados son una empresa o establecimiento se observará el procedimiento siguiente:
 
-l. Se efectuará un avalúo por perito que se solicitará por el tribunal al Banco del Ahorro Nacional y Servicios Financieros (BANSEFI) u homólogo, o alguna otra institución oficial;
+I. Se efectuará un avalúo por perito que se solicitará por el tribunal al Banco del Ahorro Nacional y Servicios Financieros (BANSEFI) u homólogo, o alguna otra institución oficial;
 
 *Fracción reformada DOF 30-11-2012, 01-05-2019*
 
@@ -16342,7 +16342,7 @@ Postura legal es la que cubre las dos terceras partes del avalúo. La persona qu
 
 El remate se efectuará de conformidad con las normas siguientes:
 
-l. El día y hora señalados se llevará a cabo en el local del Tribunal correspondiente;
+I. El día y hora señalados se llevará a cabo en el local del Tribunal correspondiente;
 
 *Fracción reformada DOF 01-05-2019*
 

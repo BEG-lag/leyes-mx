@@ -198,13 +198,20 @@ def _read_papx(word: bytes, table: bytes, fc: int, lcb: int) -> _PapxIndex:
     return index
 
 
+# Stands for a picture. Some tables and formulas of the law are pictures in the .doc,
+# and dropping them silently would leave "conforme a la tabla siguiente:" with no table.
+IMAGE = "\ufffc"
+
+
 def _clean_char(ch: str) -> str:
     if ch == "\x0b":
         return "\n"  # manual line break inside a paragraph
     if ch in "\x1e":
         return "-"  # non-breaking hyphen
-    if ch in "\x1f\x01\x02\x05\x08\x00":
-        return ""  # optional hyphen, embedded objects, note references
+    if ch in "\x01\x08":
+        return IMAGE  # picture, formula or embedded object
+    if ch in "\x1f\x02\x05\x00":
+        return ""  # optional hyphen, note references
     if ch in "\t\xa0":
         return " "
     return ch

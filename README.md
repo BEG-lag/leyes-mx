@@ -340,10 +340,14 @@ imports of more laws can be merged the same way without rewriting anything.
 - **One capture fix.** The Cámara's `.doc` writes fraction IV of article 539 of the
   LFT as `lV.` (with a lowercase L). At the start of a paragraph the parser normalizes
   fraction labels captured that way (`lV.` becomes `IV.`), and only when the result is
-  a valid Roman numeral. It is the only place where the text departs from the source.
+  a valid Roman numeral. The Ley Aduanera also has `l.`, `ll.` and `lll.` for `I.`,
+  `II.` and `III.`; they are normalized too, unless they follow an item `k.`. These are
+  the only places where the text departs from the source.
 - **Formatting.** Bold and italics from Word are not preserved (editorial
-  notes are rendered in italics on purpose); images, scanned annexes and
-  formulas are not included; tables are kept as Markdown tables.
+  notes are rendered in italics on purpose); tables are kept as Markdown tables.
+  Images and scanned annexes are not included, and some tables and formulas of the law
+  are pictures in the `.doc` (for example, the cuota social of article 168 of the LSS):
+  the mark `[Imagen en el documento original...]` is left in their place.
 - **Scope.** Federal laws and codes only: no regulations, NOMs, state law or
   case law. The SCJN legislation portal was evaluated and not used: it sits
   behind bot protection and session-based forms, and this project does not

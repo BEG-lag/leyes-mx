@@ -349,11 +349,14 @@ fusionar igual sin reescribir nada.
 - **Una corrección de captura.** El `.doc` de la Cámara escribe la fracción IV del
   artículo 539 de la LFT como `lV.` (con L minúscula). El parser normaliza al inicio de
   un párrafo las etiquetas de fracción capturadas así (`lV.` pasa a `IV.`) y sólo si el
-  resultado es un número romano válido. Es el único punto en que el texto se aparta de la
-  fuente.
+  resultado es un número romano válido. La Ley Aduanera trae además `l.`, `ll.` y `lll.`
+  por `I.`, `II.` y `III.`; también se normalizan, salvo que sigan a un inciso `k.`. Son los
+  únicos puntos en que el texto se aparta de la fuente.
 - **Formato.** No se conservan negritas ni cursivas de Word (las notas
-  editoriales van en cursivas a propósito); no se incluyen imágenes, anexos
-  escaneados ni fórmulas; las tablas se conservan como tablas de Markdown.
+  editoriales van en cursivas a propósito); las tablas se conservan como tablas de
+  Markdown. No se incluyen imágenes ni anexos escaneados, y algunas tablas y fórmulas de
+  la ley son imágenes en el `.doc` (por ejemplo, la cuota social del artículo 168 de la
+  LSS): en su lugar queda la marca `[Imagen en el documento original...]`.
 - **Alcance.** Sólo leyes y códigos federales: no reglamentos, NOM, leyes
   estatales ni jurisprudencia. Se evaluó el portal de legislación de la SCJN y
   no se usó: está detrás de una protección contra bots y de formularios con

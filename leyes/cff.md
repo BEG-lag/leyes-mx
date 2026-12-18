@@ -919,6 +919,8 @@ El Banco de México publicará en el Diario Oficial de la Federación el valor, 
 
 El valor de la unidad de inversión se calculará conforme a la siguiente fórmula:
 
+[Imagen en el documento original: su contenido no se incluye en este texto]
+
 Donde:
 
 |   |   |
@@ -928,7 +930,7 @@ Donde:
 | UDId,m | \= Unidad de Inversión correspondiente al día d del mes m. |
 | UDId-1,m | \= Unidad de Inversión correspondiente al día inmediato anterior al día d del mes m. |
 | \* | \= Operador de multiplicación. |
-|  | \= Raíz enésima. |
+| [Imagen en el documento original: su contenido no se incluye en este texto] | \= Raíz enésima. |
 
 1\. Para determinar el valor de la UDI para los días del 11 al 25 del mes m se utiliza:
 
@@ -7544,7 +7546,7 @@ Ley del Servicio de Administración Tributaria
 
 ..........
 
-T r a n s i t o r i o s
+**Transitorios**
 
 **Primero.** La presente Ley entrará en vigor el 1o. de julio de 1997.
 
@@ -7892,7 +7894,7 @@ IX. Los contribuyentes autorizados con anterioridad a la entrada en vigor del pr
 
 Artículos Sexto a Vigésimo. .........
 
-T r a n s i t o r i o s
+**Transitorios**
 
 **Primero.** El presente Decreto entrará en vigor el 1o. de enero de 1996.
 
