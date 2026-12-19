@@ -2,6 +2,8 @@
 
 * ``index.htm`` lists every federal law in force, with its DOF publication
   date, the date of its last reform and links to the consolidated text.
+* ``regla.htm`` lists the regulations of those laws; each row already has the date and
+  the link of every reform, so regulations have no page of their own.
 * ``ref/<abbr>.htm`` lists, for one law, the original publication and every
   reform decree with its DOF date and a link to the decree.
 """
@@ -17,6 +19,7 @@ from bs4 import BeautifulSoup
 
 BASE_URL = "https://www.diputados.gob.mx/LeyesBiblio/"
 INDEX_URL = urljoin(BASE_URL, "index.htm")
+REGULATIONS_URL = urljoin(BASE_URL, "regla.htm")
 
 _DATE_SLASH = re.compile(r"(\d{1,2})/(\d{1,2})/(\d{4})")
 _DATE_DASH = re.compile(r"(\d{1,2})-(\d{1,2})-(\d{4})")
@@ -52,10 +55,14 @@ class IndexEntry:
     last_reform: date | None
     doc_url: str | None
     pdf_url: str | None
+    key: str | None = None  # regulations: the name of their file, without the date
+    reforms: ReformHistory | None = None  # regulations: read from the same row
 
     @property
     def abbr(self) -> str | None:
         """Abbreviation taken from the reform page name, e.g. ``ref/lft.htm``."""
+        if self.key:
+            return self.key.upper()
         if not self.ref_url:
             return None
         return self.ref_url.rsplit("/", 1)[-1].removesuffix(".htm").upper()
@@ -238,3 +245,109 @@ def parse_reform_page(html: str, ref_url: str) -> ReformHistory:
             seen.add(day)
             history.errata.append((day, None))
     return history
+
+
+# regley/Reg_LISR_060516.doc -> Reg_LISR. A decree has "_orig_", "_ref03_", "_cant01_" or "_fe_".
+_REGULATION_FILE_RE = re.compile(r"regley/(?P<key>[^/]+?)(?:_\d{6})?(?:\.doc)?\.doc$", re.IGNORECASE)
+_REGULATION_DECREE_RE = re.compile(
+    r"_(?P<kind>orig|ref|cant|fe)_?\d*_(?P<d>\d{2})(?P<m>[a-z]{3})(?P<y>\d{2})", re.IGNORECASE
+)
+_AMOUNTS_TITLE = "Actualización de cantidades"
+_REFORM_TITLE = "Decreto de reforma"
+
+
+def parse_regulations(html: str, base_url: str = REGULATIONS_URL) -> list[IndexEntry]:
+    """Regulations of federal laws in force, with their reforms.
+
+    A row reads "REGLAMENTO de la Ley Aduanera, Original DOF 20/04/2015, Cantidades DOF
+    22/12/2017, 24/12/2020, Reforma DOF 23/02/2026", and each date links to its decree.
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    entries: list[IndexEntry] = []
+    for tr in soup.find_all("tr"):
+        if tr.find("tr"):
+            continue
+        text = _clean(tr.get_text(" "))
+        # Abrogated regulations stay on the page with an "A" for a number. The row of the
+        # one of the LISR has "nos": a typo, it is in force.
+        if not (m := re.match(r"(\d+|[a-z]+)\s+(?=REGLAMENTO)", text)) or "Reglamento Abrogado" in text:
+            continue
+        key = doc_url = pdf_url = None
+        links: dict[date, str] = {}
+        original_url = None
+        for a in tr.find_all("a"):
+            href = (a.get("href") or "").strip()
+            if d := _REGULATION_DECREE_RE.search(href):
+                if d["m"].lower() not in _MONTHS:
+                    continue
+                year = int(d["y"]) + (1900 if int(d["y"]) > date.today().year % 100 else 2000)
+                url = urljoin(base_url, href)
+                try:
+                    links[date(year, _MONTHS.index(d["m"].lower()) + 1, int(d["d"]))] = url
+                except ValueError:
+                    continue
+                if d["kind"].lower() == "orig":
+                    original_url = url
+            elif f := _REGULATION_FILE_RE.search(href):
+                key, doc_url = f["key"], urljoin(base_url, href)
+            elif href.lower().startswith("regley/") and href.lower().endswith(".pdf"):
+                pdf_url = urljoin(base_url, href)
+        if not key:
+            continue
+        body = re.sub(r"(\d)\s+/", r"\1/", text[m.end() :])  # "DOF 04 /05/2000"
+        head = re.split(r"\b(?:Nuevo\s+)?Original DOF\b|\s\d{1,2}/\d{1,2}/\d{4}", body, maxsplit=1)[0]
+        name = _clean(re.sub(r"\(\s*Antes\b.*$", "", head))
+        published, reforms, amounts = None, [], []
+        for label, dates in re.findall(
+            r"(Original|Reformas?|Cantidades|Fe de E\.?) DOF ((?:\d{1,2}/\d{1,2}/\d{4}[\s,]*)+)", body
+        ):
+            days = [d for x in re.findall(r"\d{1,2}/\d{1,2}/\d{4}", dates) if (d := parse_date(x))]
+            if label == "Original":
+                published = days[0]
+            elif label.startswith("Reforma"):
+                reforms += days
+            elif label == "Cantidades":
+                amounts += days
+        published = published or parse_date(body)
+        # The next cell repeats the date of publication, right after the last reform.
+        reforms = [d for d in reforms if d != published]
+        amounts = [d for d in amounts if d != published]
+        days = sorted({(d, _REFORM_TITLE) for d in reforms} | {(d, _AMOUNTS_TITLE) for d in amounts})
+        history = ReformHistory(
+            ref_url=base_url,
+            original_date=published,
+            original_url=original_url,
+            decrees=[Decree(number=i, title=t, dof_date=d, doc_url=links.get(d)) for i, (d, t) in enumerate(days, 1)],
+        )
+        last = max((d for d, _ in days), default=None)
+        entries.append(
+            IndexEntry(
+                number=int(m[1]) if m[1].isdigit() else len(entries) + 1,
+                name=name,
+                ref_url=base_url,
+                published=published,
+                last_reform=last,
+                doc_url=doc_url,
+                pdf_url=pdf_url,
+                key=key,
+                reforms=history,
+            )
+        )
+    return entries
+
+
+def titles_from_text(history: ReformHistory, markdown: str) -> None:
+    """The page gives only the dates of the reforms; the text of the regulation, at its end,
+    has the title of each decree followed by "Publicado en el Diario Oficial ... el ..."."""
+    found: dict[date, str] = {}
+    for m in re.finditer(
+        r"^#{2,4} (?P<title>.+)\n\n\*?Publicad[oa] en el Diario Oficial de la Federaci[oó]n el "
+        r"(?P<d>\d{1,2})[oº°]?\.? de (?P<m>[a-z]+) de (?P<y>\d{4})",
+        markdown,
+        re.MULTILINE | re.IGNORECASE,
+    ):
+        month = m["m"].lower()[:3]
+        if month in _MONTHS:
+            found[date(int(m["y"]), _MONTHS.index(month) + 1, int(m["d"]))] = m["title"].replace("\\", "")
+    for decree in history.decrees:
+        decree.title = found.get(decree.dof_date, decree.title)

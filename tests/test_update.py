@@ -10,7 +10,7 @@ from leyes_mx.build import Workspace, update
 from leyes_mx.catalog import compare_with_index
 from leyes_mx.gitutil import BOT_EMAIL, BOT_NAME, commit_as_bot
 from leyes_mx.render import read_front_matter
-from leyes_mx.sources import INDEX_URL, parse_index
+from leyes_mx.sources import INDEX_URL, REGULATIONS_URL, parse_index
 
 FIXTURE = Path(__file__).parent / "fixtures" / "mini-ley.doc"
 BASE = "https://www.diputados.gob.mx/LeyesBiblio/"
@@ -34,6 +34,8 @@ class FakeClient:
         self.requests.append(url)
         if url == INDEX_URL:
             return INDEX.format(last=self.last).encode()
+        if url == REGULATIONS_URL:
+            return b"<table></table>"
         if url == BASE + "doc/LP.doc":
             return FIXTURE.read_bytes()
         if url == BASE + "ref/lp.htm":
@@ -73,7 +75,7 @@ def test_update_writes_and_commits_as_the_bot(tmp_path: Path):
     client = FakeClient("15/03/2024")
     again = update(client, ws, commit=True)
     assert [r.status for r in again] == ["unchanged"]
-    assert client.requests == [INDEX_URL]
+    assert client.requests == [INDEX_URL, REGULATIONS_URL]
     assert len(git(tmp_path, "log", "--format=%H").split()) == len(log)
 
 

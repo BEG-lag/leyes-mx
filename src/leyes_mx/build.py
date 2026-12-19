@@ -15,7 +15,17 @@ from .gitutil import commit_as_bot, git, header_notes, reform_message
 from .net import PoliteClient
 from .parse import ParsedLaw, Validation, parse_law, validate_articles
 from .render import SourceInfo, read_front_matter, render_law, render_reforms
-from .sources import INDEX_URL, IndexEntry, ReformHistory, decode_html, parse_index, parse_reform_page
+from .sources import (
+    INDEX_URL,
+    REGULATIONS_URL,
+    IndexEntry,
+    ReformHistory,
+    decode_html,
+    parse_index,
+    parse_reform_page,
+    parse_regulations,
+    titles_from_text,
+)
 
 log = logging.getLogger(__name__)
 
@@ -51,14 +61,20 @@ def sha256(data: bytes) -> str:
 
 
 def fetch_index(client: PoliteClient, ws: Workspace, offline: bool = False) -> list[IndexEntry]:
-    cached = ws.cache / "index.htm"
-    if offline and cached.exists():
-        data = cached.read_bytes()
-    else:
-        data = client.get(INDEX_URL)
-        cached.parent.mkdir(parents=True, exist_ok=True)
-        cached.write_bytes(data)
-    return parse_index(decode_html(data))
+    """Laws (index.htm) and the regulations of those laws (regla.htm)."""
+
+    def page(name: str, url: str) -> str:
+        cached = ws.cache / name
+        if offline and cached.exists():
+            data = cached.read_bytes()
+        else:
+            data = client.get(url)
+            cached.parent.mkdir(parents=True, exist_ok=True)
+            cached.write_bytes(data)
+        return decode_html(data)
+
+    laws = parse_index(page("index.htm", INDEX_URL))
+    return laws + parse_regulations(page("regla.htm", REGULATIONS_URL))
 
 
 def load_laws(
@@ -107,11 +123,17 @@ def render(
         source=source,
         reforms_url=law.ref_url,
         history_since=history_since,
+        kind=law.kind,
     )
     return text, parsed, validation
 
 
 def fetch_reforms(client: PoliteClient, ws: Workspace, law: Law, offline: bool = False) -> ReformHistory:
+    if law.index.reforms is not None:  # a regulation
+        path = ws.law_path(law.slug)
+        if path.exists():
+            titles_from_text(law.index.reforms, path.read_text(encoding="utf-8"))
+        return law.index.reforms
     cached = ws.cache / "ref" / f"{law.slug}.htm"
     if offline and cached.exists():
         data = cached.read_bytes()

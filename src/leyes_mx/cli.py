@@ -24,6 +24,7 @@ from .build import (
     update,
     write_reforms,
 )
+from .catalog import load_catalog
 from .net import PoliteClient
 from .parse import (
     ARTICLE_RANGE_RE,
@@ -135,6 +136,7 @@ def cmd_validate(args: argparse.Namespace) -> int:
     ws = Workspace(Path(args.root))
     problems = 0
     total = 0
+    known = {e.slug: set(e.gaps) for e in load_catalog(ws.root / "catalog.yml")[1]}
     files = sorted(p for p in ws.leyes.glob("*.md") if not p.name.endswith(".reformas.md"))
     if not files:
         print("no laws found in leyes/")
@@ -153,8 +155,8 @@ def cmd_validate(args: argparse.Namespace) -> int:
             issues.append(f"front matter says {fm.get('articles')} articles, headings say {v.articles}")
         if not articles:
             issues.append("no articles")
-        if v.missing:
-            issues.append(f"gaps in numbering: {v.missing[:8]}")
+        if missing := [n for n in v.missing if n not in known.get(path.stem, ())]:
+            issues.append(f"gaps in numbering: {missing[:8]}")
         if v.duplicates:
             issues.append(f"duplicated: {v.duplicates[:5]}")
         status = "ok" if not issues else "; ".join(issues)

@@ -25,6 +25,7 @@ class CatalogEntry:
     ref_url: str | None = None
     former_names: list[str] = field(default_factory=list)
     history: bool = True
+    gaps: list[int] = field(default_factory=list)  # article numbers missing in the source itself
 
 
 @dataclass
@@ -45,6 +46,8 @@ class Law:
     @property
     def abbreviation(self) -> str:
         """The Cámara's own abbreviation, taken from the file name when possible."""
+        if self.index.key:  # Reg_LGS_MIS -> RLGS MIS
+            return re.sub(r"^Reg_", "R", self.index.key, flags=re.IGNORECASE).replace("_", " ")
         if self.index.doc_url:
             stem = self.index.doc_url.rsplit("/", 1)[-1].removesuffix(".doc")
             if re.fullmatch(r"[A-Za-z]+", stem) and stem.upper() == self.entry.key.upper():
@@ -54,6 +57,11 @@ class Law:
     @property
     def ref_url(self) -> str:
         return self.entry.ref_url or self.index.ref_url or ""
+
+    @property
+    def kind(self) -> str | None:
+        """``reglamento``, or None for a law."""
+        return "reglamento" if self.index.key else None
 
     @property
     def published(self) -> date | None:

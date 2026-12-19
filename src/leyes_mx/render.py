@@ -41,11 +41,12 @@ def front_matter(
     source: SourceInfo,
     reforms_url: str | None,
     history_since: date | None = None,
+    kind: str | None = None,
 ) -> str:
-    data: dict[str, object] = {
-        "title": title,
-        "abbreviation": abbreviation,
-        "slug": slug,
+    data: dict[str, object] = {"title": title, "abbreviation": abbreviation, "slug": slug}
+    if kind:
+        data["kind"] = kind
+    data |= {
         "published_dof": published,
         "last_reform_dof": last_reform,
         "articles": articles,
@@ -73,6 +74,7 @@ def render_law(
     source: SourceInfo,
     reforms_url: str | None,
     history_since: date | None = None,
+    kind: str | None = None,
 ) -> str:
     fm = front_matter(
         title=title,
@@ -84,6 +86,7 @@ def render_law(
         source=source,
         reforms_url=reforms_url,
         history_since=history_since,
+        kind=kind,
     )
     return fm + "\n" + parsed.markdown_body
 

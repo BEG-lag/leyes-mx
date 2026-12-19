@@ -9,6 +9,7 @@
 # Optional:
 #   ref_url:        reform history page when it is not ref/<key>.htm.
 #   former_names:   earlier names, used to find legacy files in the archive.
+#   gaps:           article numbers that are missing in the text of the Cámara itself.
 #   history: false  skip archived versions (e.g. a different, abrogated law
 #                   used the same name and file).
 
@@ -28,6 +29,7 @@ groups:
   infraestructura: "Transporte, telecomunicaciones y territorio"
   seguridad: "Seguridad, justicia penal y fuerzas armadas"
   politico: "Congreso, elecciones y relaciones exteriores"
+  reglamentos: "Reglamentos de leyes federales"
 
 laws:
   - {key: cpeum, slug: cpeum, group: constitucion, ref_url: "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_crono.htm"}
@@ -384,3 +386,143 @@ laws:
   - {key: reg_diputados, slug: reg_diputados, group: politico}
   - {key: reg_senado, slug: reg_senado, group: politico}
   - {key: rgic, slug: rgic, group: politico}
+
+  # reglamentos: key is the name of their file in regley/, without the date
+  - {key: Reg_LAdua, slug: reg_ladua, group: reglamentos, history: false}
+  - {key: Reg_LAgra_MCDETS, slug: reg_lagra_mcdets, group: reglamentos, history: false}
+  - {key: Reg_LAgra_MOPR, slug: reg_lagra_mopr, group: reglamentos, history: false}
+  - {key: Reg_LAgra_FODMC, slug: reg_lagra_fodmc, group: reglamentos, history: false}
+  - {key: Reg_LAASSP, slug: reg_laassp, group: reglamentos, history: false}
+  - {key: Reg_LAero, slug: reg_laero, group: reglamentos, history: false}
+  - {key: Reg_LAN, slug: reg_lan, group: reglamentos, history: false}
+  - {key: Reg_LAAM, slug: reg_laam, group: reglamentos, history: false}
+  - {key: Reg_LAREFAGN, slug: reg_larefagn, group: reglamentos, history: false}
+  - {key: Reg_LAPP, slug: reg_lapp, group: reglamentos, history: false}
+  - {key: Reg_LARCP, slug: reg_larcp, group: reglamentos, history: false}
+  - {key: Reg_LAC, slug: reg_lac, group: reglamentos, history: false}
+  - {key: Reg_LAAT, slug: reg_laat, group: reglamentos, history: false}
+  - {key: Reg_LBio, slug: reg_lbio, group: reglamentos, history: false}
+  - {key: Reg_LBOGM, slug: reg_lbogm, group: reglamentos, history: false}
+  - {key: Reg_LCEC, slug: reg_lcec, group: reglamentos, history: false}
+  - {key: Reg_LCE, slug: reg_lce, group: reglamentos, history: false}
+  - {key: Reg_LDRS_MOIRSSE, slug: reg_ldrs_moirsse, group: reglamentos, history: false}
+  - {key: Reg_LEMEFAGN, slug: reg_lemefagn, group: reglamentos, history: false}
+  - {key: Reg_LEN, slug: reg_len, group: reglamentos, history: false}
+  - {key: Reg_LECampo, slug: reg_lecampo, group: reglamentos, history: false}
+  - {key: Reg_LFEA, slug: reg_lfea, group: reglamentos, history: false}
+  - {key: Reg_LFLL, slug: reg_lfll, group: reglamentos, history: false}
+  - {key: Reg_LGeo, slug: reg_lgeo, group: reglamentos, history: false}
+  - {key: Reg_LIEG, slug: reg_lieg, group: reglamentos, history: false}
+  - {key: Reg_LICal, slug: reg_lical, group: reglamentos, history: false}
+  - {key: Reg_LIH, slug: reg_lih, group: reglamentos, history: false}
+  - {key: Reg_LIERNIE, slug: reg_liernie, group: reglamentos, history: false}
+  - {key: Reg_LEPECFE, slug: reg_lepecfe, group: reglamentos, history: false}
+  - {key: Reg_LEPEPM, slug: reg_lepepm, group: reglamentos, history: false}
+  - {key: Reg_LGN, slug: reg_lgn, group: reglamentos, history: false}
+  - {key: Reg_LPF, slug: reg_lpf, group: reglamentos, history: false}
+  - {key: Reg_LSAR, slug: reg_lsar, group: reglamentos, history: false}
+  - {key: Reg_LMigra, slug: reg_lmigra, group: reglamentos, history: false}
+  - {key: Reg_LNac, slug: reg_lnac, group: reglamentos, history: false}
+  - {key: Reg_LNCM, slug: reg_lncm, group: reglamentos, history: false}
+  - {key: Reg_LOPSRM, slug: reg_lopsrm, group: reglamentos, history: false}
+  - {key: Reg_LOGan, slug: reg_logan, group: reglamentos, history: false}
+  - {key: Reg_LPesca, slug: reg_lpesca, group: reglamentos, history: false}
+  - {key: Reg_LPTE, slug: reg_lpte, group: reglamentos, history: false}
+  - {key: Reg_LPO, slug: reg_lpo, group: reglamentos, history: false}
+  - {key: Reg_LPEAM, slug: reg_lpeam, group: reglamentos, history: false}
+  - {key: Reg_LPue, slug: reg_lpue, group: reglamentos, history: false}
+  - {key: Reg_LTF, slug: reg_ltf, group: reglamentos, history: false}
+  - {key: Reg_LIVA, slug: reg_liva, group: reglamentos, history: false}
+  - {key: Reg_LIEPS, slug: reg_lieps, group: reglamentos, history: false}
+  - {key: Reg_LISR, slug: reg_lisr, group: reglamentos, history: false}
+  - {key: Reg_LISSFAM, slug: reg_lissfam, group: reglamentos, history: false}
+  - {key: Reg_LInfonavit_MTAI, slug: reg_linfonavit_mtai, group: reglamentos, history: false}
+  - {key: Reg_LIFNCT, slug: reg_lifnct, group: reglamentos, history: false}
+  - {key: Reg_LRPV, slug: reg_lrpv, group: reglamentos, history: false}
+  - {key: Reg_LSE, slug: reg_lse, group: reglamentos, history: false}
+  - {key: Reg_LSH, slug: reg_lsh, group: reglamentos, history: false}
+  - {key: Reg_LSS_MAEBA, slug: reg_lss_maeba, group: reglamentos, history: false}
+  - {key: Reg_LSS_MACERF, slug: reg_lss_macerf, group: reglamentos, history: false}
+  - {key: Reg_LSS_RFARGFA, slug: reg_lss_rfargfa, group: reglamentos, history: false}
+  - {key: Reg_LSEM, slug: reg_lsem, group: reglamentos, history: false}
+  - {key: Reg_LSM, slug: reg_lsm, group: reglamentos, history: false}
+  - {key: Reg_LSPCAPF, slug: reg_lspcapf, group: reglamentos, history: false}
+  - {key: Reg_LSPEE_MA, slug: reg_lspee_ma, group: reglamentos, history: false}
+  - {key: Reg_LFA, slug: reg_lfa, group: reglamentos, history: false}
+  - {key: Reg_LFAFE, slug: reg_lfafe, group: reglamentos, history: false}
+  - {key: Reg_LFCine, slug: reg_lfcine, group: reglamentos, history: false}
+  - {key: Reg_LFCE, slug: reg_lfce, group: reglamentos, history: false}
+  - {key: Reg_LFCP, slug: reg_lfcp, group: reglamentos, history: false}
+  - {key: Reg_LFFAROSC, slug: reg_lffarosc, group: reglamentos, history: false}
+  - {key: Reg_LFJS, slug: reg_lfjs, group: reglamentos, history: false}
+  - {key: Reg_LFEP, slug: reg_lfep, group: reglamentos, history: false}
+  - {key: Reg_LFPRH, slug: reg_lfprh, group: reglamentos, history: false}
+  - {key: Reg_LFPCCS, slug: reg_lfpccs, group: reglamentos, history: false}
+  - {key: Reg_LFPPI, slug: reg_lfppi, group: reglamentos, history: false}
+  - {key: Reg_LFPC, slug: reg_lfpc, group: reglamentos, history: false}
+  - {key: Reg_LFPDPPP, slug: reg_lfpdppp, group: reglamentos, history: false}
+  - {key: Reg_LFRT_MCPCTRT, slug: reg_lfrt_mcpctrt, group: reglamentos, history: false}
+  - {key: Reg_LFSA, slug: reg_lfsa, group: reglamentos, history: false}
+  - {key: Reg_LFSV, slug: reg_lfsv, group: reglamentos, history: false}
+  - {key: Reg_LFSP, slug: reg_lfsp, group: reglamentos, history: false}
+  - {key: Reg_LFTR_MCSRE, slug: reg_lftr_mcsre, group: reglamentos, history: false}
+  - {key: Reg_LFTAIPG, slug: reg_lftaipg, group: reglamentos, history: false}
+  - {key: Reg_LFVV, slug: reg_lfvv, group: reglamentos, history: false}
+  - {key: Reg_LFZEE, slug: reg_lfzee, group: reglamentos, history: false}
+  - {key: Reg_LFDA, slug: reg_lfda, group: reglamentos, history: false}
+  - {key: Reg_LFCPrecQuim, slug: reg_lfcprecquim, group: reglamentos, history: false}
+  - {key: Reg_LFAEBSP, slug: reg_lfaebsp, group: reglamentos, history: false}
+  - {key: Reg_LFPIORPI, slug: reg_lfpiorpi, group: reglamentos, history: false}
+  - {key: Reg_LFMZAAH, slug: reg_lfmzaah, group: reglamentos, history: false}
+  - {key: Reg_LGAMVLV, slug: reg_lgamvlv, group: reglamentos, history: false}
+  - {key: Reg_LGCC_MRNE, slug: reg_lgcc_mrne, group: reglamentos, history: false}
+  - {key: Reg_LGCFD, slug: reg_lgcfd, group: reglamentos, history: false}
+  - {key: Reg_LGCDC, slug: reg_lgcdc, group: reglamentos, history: false}
+  - {key: Reg_LGDFS, slug: reg_lgdfs, group: reglamentos, history: false}
+  - {key: Reg_LGDS, slug: reg_lgds, group: reglamentos, history: false}
+  - {key: Reg_LGIFE, slug: reg_lgife, group: reglamentos, history: false}
+  - {key: Reg_LGDNNA, slug: reg_lgdnna, group: reglamentos, history: false}
+  - {key: Reg_LGP, slug: reg_lgp, group: reglamentos, history: false}
+  - {key: Reg_LGPSACDII, slug: reg_lgpsacdii, group: reglamentos, history: false}
+  - {key: Reg_LGPC, slug: reg_lgpc, group: reglamentos, history: false}
+  - {key: Reg_LGS_MCSAEPS, slug: reg_lgs_mcsaeps, group: reglamentos, history: false}
+  - {key: Reg_LGS_MCSOTCSH, slug: reg_lgs_mcsotcsh, group: reglamentos, history: false}
+  - {key: Reg_LGS_MCSPIUMC, slug: reg_lgs_mcspiumc, group: reglamentos, history: false}
+  - {key: Reg_LGS_MIS, slug: reg_lgs_mis, group: reglamentos, history: false}
+  - {key: Reg_LGS_MPSAM, slug: reg_lgs_mpsam, group: reglamentos, history: false}
+  - {key: Reg_LGS_MP, slug: reg_lgs_mp, group: reglamentos, history: false}
+  - {key: Reg_LGS_MSI, slug: reg_lgs_msi, group: reglamentos, history: false, gaps: [23]}
+  - {key: Reg_LGS_MT, slug: reg_lgs_mt, group: reglamentos, history: false}
+  - {key: Reg_LGT, slug: reg_lgt, group: reglamentos, history: false}
+  - {key: Reg_LGV, slug: reg_lgv, group: reglamentos, history: false}
+  - {key: Reg_LGVS, slug: reg_lgvs, group: reglamentos, history: false}
+  - {key: Reg_LGEEPA_ANP, slug: reg_lgeepa_anp, group: reglamentos, history: false}
+  - {key: Reg_LGEEPA_MAAA, slug: reg_lgeepa_maaa, group: reglamentos, history: false}
+  - {key: Reg_LGEEPA_MEIA, slug: reg_lgeepa_meia, group: reglamentos, history: false}
+  - {key: Reg_LGEEPA_MOE, slug: reg_lgeepa_moe, group: reglamentos, history: false}
+  - {key: Reg_LGEEPA_MPCCA, slug: reg_lgeepa_mpcca, group: reglamentos, history: false}
+  - {key: Reg_LGEEPA_MRETC, slug: reg_lgeepa_mretc, group: reglamentos, history: false}
+  - {key: Reg_LGCT, slug: reg_lgct, group: reglamentos, history: false}
+  - {key: Reg_LGAPPCEA, slug: reg_lgappcea, group: reglamentos, history: false}
+  - {key: Reg_LGIPD, slug: reg_lgipd, group: reglamentos, history: false}
+  - {key: Reg_LGPSVD, slug: reg_lgpsvd, group: reglamentos, history: false}
+  - {key: Reg_LGPGIR, slug: reg_lgpgir, group: reglamentos, history: false}
+  - {key: Reg_LGPSEDMTP, slug: reg_lgpsedmtp, group: reglamentos, history: false}
+  - {key: Reg_LMin, slug: reg_lmin, group: reglamentos, history: false}
+  - {key: Reg_LOPGJDF, slug: reg_lopgjdf, group: reglamentos, history: false}
+  - {key: Reg_LOPGR, slug: reg_lopgr, group: reglamentos, history: false}
+  - {key: Reg_LOINAH, slug: reg_loinah, group: reglamentos, history: false}
+  - {key: Reg_LDCMPME, slug: reg_ldcmpme, group: reglamentos, history: false}
+  - {key: Reg_LFIIEDB, slug: reg_lfiiedb, group: reglamentos, history: false}
+  - {key: Reg_LUPDECR, slug: reg_lupdecr, group: reglamentos, history: false}
+  - {key: Reg_LPPDDHP, slug: reg_lppddhp, group: reglamentos, history: false}
+  - {key: Reg_LFGFAGA, slug: reg_lfgfaga, group: reglamentos, history: false}
+  - {key: Reg_LRMineras, slug: reg_lrmineras, group: reglamentos, history: false}
+  - {key: Reg_LRArt5C, slug: reg_lrart5c, group: reglamentos, history: false}
+  - {key: Reg_LEBHN, slug: reg_lebhn, group: reglamentos, history: false}
+  - {key: Reg_LRPC, slug: reg_lrpc, group: reglamentos, history: false}
+  - {key: Reg_Art121-122_LFT, slug: reg_art121_122_lft, group: reglamentos, history: false}
+  - {key: Reg_LFPC_Art122, slug: reg_lfpc_art122, group: reglamentos, history: false}
+  - {key: Reg_LFIF_Art95, slug: reg_lfif_art95, group: reglamentos, history: false}
+  - {key: Reg_CComer_MPSC, slug: reg_ccomer_mpsc, group: reglamentos, history: false}
+  - {key: Reg_CFF, slug: reg_cff, group: reglamentos, history: false}
