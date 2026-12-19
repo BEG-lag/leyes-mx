@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFLL.doc
 source_sha256: a087952e0ffb813e50f0b9bb5a23292a921af4f853fd6ff52feecc1006079343
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfll.htm
+history_since: 2008-07-24
 ---
 
 # LEY DE FOMENTO PARA LA LECTURA Y EL LIBRO

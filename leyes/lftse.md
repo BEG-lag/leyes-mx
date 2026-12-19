@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFTSE.doc
 source_sha256: 0c4ed52c8f515935128272b911efe59f518739d0e2bbd36c116c24fa8c50a17b
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lftse.htm
+history_since: 2006-05-03
 ---
 
 # LEY FEDERAL DE LOS TRABAJADORES AL SERVICIO DEL ESTADO, REGLAMENTARIA DEL APARTADO B) DEL ARTÍCULO 123 CONSTITUCIONAL

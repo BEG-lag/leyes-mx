@@ -1,0 +1,124 @@
+{
+  "slug": "lplan",
+  "abbreviation": "LPlan",
+  "versions": [
+    {
+      "dof": "2003-06-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/59.doc",
+      "archived": "https://web.archive.org/web/20081010042309/http://www.diputados.gob.mx:80/LeyesBiblio/doc/59.doc",
+      "sha256": "e5d3b694ef20d4bbda2c27211884f6a30b1418af7d318bf1b33b35815051bcea",
+      "articles": 45
+    },
+    {
+      "dof": "2011-06-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/59.doc",
+      "archived": "https://web.archive.org/web/20110911072047/http://www.diputados.gob.mx:80/LeyesBiblio/doc/59.doc",
+      "sha256": "bfc6cca059c3d8b11b85f613d41a94fdf1575e7b2946c2d2630646b747033049",
+      "articles": 45
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/59.doc",
+      "archived": "https://web.archive.org/web/20130626060317/http://www.diputados.gob.mx/LeyesBiblio/doc/59.doc",
+      "sha256": "55571abb99d1cc49eac35a06c47136e48e0b87db233d22beb3d8fc3f43956ea5",
+      "articles": 45
+    },
+    {
+      "dof": "2015-05-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/59_060515.doc",
+      "archived": "https://web.archive.org/web/20160328120324/http://www.diputados.gob.mx:80/LeyesBiblio/doc/59_060515.doc",
+      "sha256": "2883cef31ac8d9318c24783e55cbf127c4a2666ab87b87accc1580d055fb1178",
+      "articles": 46
+    },
+    {
+      "dof": "2016-11-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/59_281116.doc",
+      "archived": "https://web.archive.org/web/20170517101957/http://www.diputados.gob.mx:80/LeyesBiblio/doc/59_281116.doc",
+      "sha256": "a7dfb7910d44a8070fa911b27c226516df6df8543f68a7761967404c1b42c361",
+      "articles": 46
+    },
+    {
+      "dof": "2018-02-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/59_160218.doc",
+      "archived": "https://web.archive.org/web/20181105064737/http://www.diputados.gob.mx:80/LeyesBiblio/doc/59_160218.doc",
+      "sha256": "4dd6e0af43c353222a41053721d7ceac43810a89610c60992ccf501793a83fc2",
+      "articles": 48
+    },
+    {
+      "dof": "2023-05-08",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPlan.doc",
+      "archived": "https://web.archive.org/web/20260228095204/https://www.diputados.gob.mx/LeyesBiblio/doc/LPlan.doc",
+      "sha256": "1e20409dd8cc4279b52ef39de54ed235838cf2327006c83f0a83ced6569204c1",
+      "articles": 48
+    },
+    {
+      "dof": "2026-01-15",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPlan.doc",
+      "archived": null,
+      "sha256": "4ac906a43098f3379a6e7de6f3ddc450fab97e8abff43732c02dae3f3b8f64b3",
+      "articles": 48
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20060817060210",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/59.doc",
+      "dof": "2003-06-13",
+      "kept": true
+    },
+    {
+      "capture": "20081010042309",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/59.doc",
+      "dof": "2003-06-13",
+      "kept": true
+    },
+    {
+      "capture": "20110911072047",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/59.doc",
+      "dof": "2011-06-20",
+      "kept": true
+    },
+    {
+      "capture": "20120511142741",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/59.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20130626060317",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/59.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20160328120324",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/59_060515.doc",
+      "dof": "2015-05-06",
+      "kept": true
+    },
+    {
+      "capture": "20170517101957",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/59_281116.doc",
+      "dof": "2016-11-28",
+      "kept": true
+    },
+    {
+      "capture": "20181105064737",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/59_160218.doc",
+      "dof": "2018-02-16",
+      "kept": true
+    },
+    {
+      "capture": "20230602015917",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPlan.doc",
+      "dof": "2023-05-08",
+      "kept": true
+    },
+    {
+      "capture": "20260228095204",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPlan.doc",
+      "dof": "2023-05-08",
+      "kept": true
+    }
+  ]
+}

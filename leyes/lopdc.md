@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOPDC.doc
 source_sha256: 01d18aea162f399a58994838d07690f31294e139730b5843af9567a0761b8758
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lopdc.htm
+history_since: 2006-09-04
 ---
 
 # LEY ORGÁNICA DE LA PROCURADURÍA DE LA DEFENSA DEL CONTRIBUYENTE

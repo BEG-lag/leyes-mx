@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc
 source_sha256: 751a2e1d9ecd63f3aade83e2ed6a31400ace5e97510f1eade2b653d192154233
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lviv.htm
+history_since: 2006-06-27
 ---
 
 # LEY DE VIVIENDA

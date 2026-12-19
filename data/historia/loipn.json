@@ -1,0 +1,27 @@
+{
+  "slug": "loipn",
+  "abbreviation": "LOIPN",
+  "versions": [
+    {
+      "dof": "1982-05-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/171.doc",
+      "archived": null,
+      "sha256": "907eee61379f6f6cd850fc8b5af373d024d13b034bf1037da2727083282e34b2",
+      "articles": 34
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609112104",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/171.doc",
+      "dof": "1982-05-28",
+      "kept": true
+    },
+    {
+      "capture": "20181105063910",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/171.doc",
+      "dof": "1982-05-28",
+      "kept": true
+    }
+  ]
+}

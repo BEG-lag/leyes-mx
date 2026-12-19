@@ -1,0 +1,53 @@
+{
+  "slug": "laam",
+  "abbreviation": "LAAM",
+  "versions": [
+    {
+      "dof": "2004-06-25",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/21.doc",
+      "archived": "https://web.archive.org/web/20081216104005/http://www.diputados.gob.mx/LeyesBiblio/doc/21.doc",
+      "sha256": "88027355566f1e14b933707ba75fbe2a62fba04f89bdd7adabe57ae4cb9a3676",
+      "articles": 56
+    },
+    {
+      "dof": "2011-06-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/21.doc",
+      "archived": "https://web.archive.org/web/20181105064112/http://www.diputados.gob.mx:80/LeyesBiblio/doc/21.doc",
+      "sha256": "37948c6222040124b53846c5140bf54e8b09b20eec23b7d099784e8d8acf65c1",
+      "articles": 57
+    },
+    {
+      "dof": "2025-12-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAAM.doc",
+      "archived": null,
+      "sha256": "d7cfeb55846b364089ba78b9441b9cc200bbef73c4e612f5c3ac9cd1c8fff777",
+      "articles": 57
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070110121952",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/21.doc",
+      "dof": "2004-06-25",
+      "kept": true
+    },
+    {
+      "capture": "20081216104005",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/21.doc",
+      "dof": "2004-06-25",
+      "kept": true
+    },
+    {
+      "capture": "20110911070107",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/21.doc",
+      "dof": "2011-06-01",
+      "kept": true
+    },
+    {
+      "capture": "20181105064112",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/21.doc",
+      "dof": "2011-06-01",
+      "kept": true
+    }
+  ]
+}

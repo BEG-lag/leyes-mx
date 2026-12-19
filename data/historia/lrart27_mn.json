@@ -1,0 +1,46 @@
+{
+  "slug": "lrart27_mn",
+  "abbreviation": "LRART27 MN",
+  "versions": [
+    {
+      "dof": "1998-01-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/207.doc",
+      "archived": "https://web.archive.org/web/20110815144000/http://www.diputados.gob.mx:80/LeyesBiblio/doc/207.doc",
+      "sha256": "a977a0bcffb1a26328d07a2c6a5dc7a8ee00d9970d6929bb57d6c85b8bdaa824",
+      "articles": 52
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/207.doc",
+      "archived": null,
+      "sha256": "392486a44383dc68e3b8eae8c8d644cd71081cacfa29aca81fe97fa665554a81",
+      "articles": 52
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609122254",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/207.doc",
+      "dof": "1998-01-23",
+      "kept": true
+    },
+    {
+      "capture": "20110815144000",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/207.doc",
+      "dof": "1998-01-23",
+      "kept": true
+    },
+    {
+      "capture": "20120511160449",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/207.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20181105064058",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/207.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    }
+  ]
+}

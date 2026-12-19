@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/246.doc
 source_sha256: 172b099a09d400d1b309dfffcf2c7ee441cea8bf015a047adf00ea0c79d31c0c
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lec.htm
+history_since: 2002-12-30
 ---
 
 # LEY DE ENERGÍA PARA EL CAMPO

@@ -1,0 +1,54 @@
+{
+  "slug": "lraf",
+  "abbreviation": "LRAF",
+  "versions": [
+    {
+      "dof": "2014-01-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRAF.doc",
+      "archived": "https://web.archive.org/web/20140408230722/http://www.diputados.gob.mx/LeyesBiblio/doc/LRAF.doc",
+      "sha256": "1a5873256ac27f98e843c528a12d3eea1a20dadbd5d3c74ab7845e24e2dbbea3",
+      "articles": 193
+    },
+    {
+      "dof": "2018-03-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRAF_090318.doc",
+      "archived": "https://web.archive.org/web/20181105070356/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LRAF_090318.doc",
+      "sha256": "ec156fed92b8b9db417c72b093126a6ebdb0e32760dd303c17fe7005be103f68",
+      "articles": 193
+    },
+    {
+      "dof": "2024-01-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRAF.doc",
+      "archived": "https://web.archive.org/web/20240405093711/https://www.diputados.gob.mx/LeyesBiblio/doc/LRAF.doc",
+      "sha256": "88ed0169deb5c208774a9480e8bcd55a0a1eac67d0d8dad2c541df5d2e3b7b44",
+      "articles": 193
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRAF.doc",
+      "archived": null,
+      "sha256": "460b46aae114f316f3283785bcd904f7031df54ad6017a77d1bd11b7b04f257e",
+      "articles": 193
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20140408230722",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRAF.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20181105070356",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRAF_090318.doc",
+      "dof": "2018-03-09",
+      "kept": true
+    },
+    {
+      "capture": "20240405093711",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRAF.doc",
+      "dof": "2024-01-24",
+      "kept": true
+    }
+  ]
+}

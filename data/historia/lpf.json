@@ -1,0 +1,73 @@
+{
+  "slug": "lpf",
+  "abbreviation": "LPF",
+  "versions": [
+    {
+      "dof": "2009-06-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPF.doc",
+      "archived": "https://web.archive.org/web/20090731084556/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LPF.doc",
+      "sha256": "ffb71e3b3922f45e944d1e2f8a56866ec058a687a81b07ecb9379522c7777007",
+      "articles": 55
+    },
+    {
+      "dof": "2010-11-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPF.doc",
+      "archived": "https://web.archive.org/web/20110409013639/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LPF.doc",
+      "sha256": "022b2aecf0bd43771d710d4bbd6230631af1be3e05eb8ab371f607d21ae085ad",
+      "articles": 55
+    },
+    {
+      "dof": "2011-05-25",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPF.doc",
+      "archived": "https://web.archive.org/web/20110911085844/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LPF.doc",
+      "sha256": "9f4b9069ea0a2a50afb8562c52a8910969fdd3fd1a0a5fc4ad44a2b9d8680332",
+      "articles": 55
+    },
+    {
+      "dof": "2011-06-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPF.doc",
+      "archived": "https://web.archive.org/web/20210422185108/http://www.diputados.gob.mx/LeyesBiblio/doc/LPF.doc",
+      "sha256": "7f27878b72c4fd887a85c0bd4f3c77ae4574f88e2a7305ec9f2be9f08bb58baf",
+      "articles": 55
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPF.doc",
+      "archived": null,
+      "sha256": "26149696d995a9c30483eb34439240ffdeec3235dc45c5f117a2e9171b38d05c",
+      "articles": 55
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20090731084556",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPF.doc",
+      "dof": "2009-06-01",
+      "kept": true
+    },
+    {
+      "capture": "20110409013639",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPF.doc",
+      "dof": "2010-11-30",
+      "kept": true
+    },
+    {
+      "capture": "20110911085844",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPF.doc",
+      "dof": "2011-05-25",
+      "kept": true
+    },
+    {
+      "capture": "20120511160156",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPF.doc",
+      "dof": "2011-06-24",
+      "kept": true
+    },
+    {
+      "capture": "20210422185108",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPF.doc",
+      "dof": "2011-06-24",
+      "kept": true
+    }
+  ]
+}

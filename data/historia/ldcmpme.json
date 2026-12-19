@@ -1,0 +1,124 @@
+{
+  "slug": "ldcmpme",
+  "abbreviation": "LDCMPME",
+  "versions": [
+    {
+      "dof": "2006-06-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/247.doc",
+      "archived": "https://web.archive.org/web/20110815150535/http://www.diputados.gob.mx:80/LeyesBiblio/doc/247.doc",
+      "sha256": "60c1dfccfd87eda423cba4b1bf3e5283dc7aa11e1fc17b5456158091cbc5b556",
+      "articles": 26
+    },
+    {
+      "dof": "2011-08-05",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/247.doc",
+      "archived": "https://web.archive.org/web/20111017230749/http://www.diputados.gob.mx/LeyesBiblio/doc/247.doc",
+      "sha256": "7f9cf34eeb210e995f0d7c3b4c26e9fc34a60f146dfc639fd3ca269fdbefce90",
+      "articles": 26
+    },
+    {
+      "dof": "2012-01-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/247.doc",
+      "archived": "https://web.archive.org/web/20130626054941/http://www.diputados.gob.mx/LeyesBiblio/doc/247.doc",
+      "sha256": "144f300c1393334d6ded8fd7c9fadac6507e4d699aa9f61ed68d9b2d05ba8112",
+      "articles": 26
+    },
+    {
+      "dof": "2015-01-21",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/247_210115.doc",
+      "archived": "https://web.archive.org/web/20150315234757/http://www.diputados.gob.mx/LeyesBiblio/doc/247_210115.doc",
+      "sha256": "2e4c6e2c5f1aafccab6f369fcff9dadfd6042bab56e7a9b82fd2764f74719355",
+      "articles": 26
+    },
+    {
+      "dof": "2016-12-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/247_011216.doc",
+      "archived": "https://web.archive.org/web/20170518231608/http://www.diputados.gob.mx:80/LeyesBiblio/doc/247_011216.doc",
+      "sha256": "4e42511f8380a6bbaa05e4ff97c953535e613a76cde55cde61ebecf6d8d4e908",
+      "articles": 26
+    },
+    {
+      "dof": "2017-05-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/247_190517.doc",
+      "archived": "https://web.archive.org/web/20190711031607/http://www.diputados.gob.mx:80/LeyesBiblio/doc/247_190517.doc",
+      "sha256": "9ee2ca44f723041fde8bb024f292e9ea9afcf5b279da3614ae076cac010bdb0c",
+      "articles": 26
+    },
+    {
+      "dof": "2019-08-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/247_130819.doc",
+      "archived": "https://web.archive.org/web/20191113044031/http://www.diputados.gob.mx:80/LeyesBiblio/doc/247_130819.doc",
+      "sha256": "8a46edc5d19b1e369aa79b9bd81f75ffaf4e97e2d16a2e98c2768a7e0462a5fa",
+      "articles": 26
+    },
+    {
+      "dof": "2023-10-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDCMPME.doc",
+      "archived": null,
+      "sha256": "832e5fac3550fc7568daf1c5baf72593c280bfee87b9c1ae947b5505e159155d",
+      "articles": 26
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20060817060140",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/247.doc",
+      "dof": "2006-06-06",
+      "kept": true
+    },
+    {
+      "capture": "20110815150535",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/247.doc",
+      "dof": "2006-06-06",
+      "kept": true
+    },
+    {
+      "capture": "20111017230749",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/247.doc",
+      "dof": "2011-08-05",
+      "kept": true
+    },
+    {
+      "capture": "20120511151325",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/247.doc",
+      "dof": "2012-01-18",
+      "kept": true
+    },
+    {
+      "capture": "20130626054941",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/247.doc",
+      "dof": "2012-01-18",
+      "kept": true
+    },
+    {
+      "capture": "20150315234757",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/247_210115.doc",
+      "dof": "2015-01-21",
+      "kept": true
+    },
+    {
+      "capture": "20170518231608",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/247_011216.doc",
+      "dof": "2016-12-01",
+      "kept": true
+    },
+    {
+      "capture": "20190711031607",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/247_190517.doc",
+      "dof": "2017-05-19",
+      "kept": true
+    },
+    {
+      "capture": "20191113044031",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/247_130819.doc",
+      "dof": "2019-08-13",
+      "kept": true
+    },
+    {
+      "capture": "20240405093806",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDCMPME.doc",
+      "dof": "2023-10-20",
+      "kept": true
+    }
+  ]
+}

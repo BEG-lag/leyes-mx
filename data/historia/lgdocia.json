@@ -1,0 +1,21 @@
+{
+  "slug": "lgdocia",
+  "abbreviation": "LGDOCIA",
+  "versions": [
+    {
+      "dof": "2021-01-07",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDOCIA_070121.doc",
+      "archived": null,
+      "sha256": "f44c9f41e4461f8fe423d47eeeb5588ba0056282dc6ad38a4e11ca6bea3d9c67",
+      "articles": 32
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20210422194620",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDOCIA_070121.doc",
+      "dof": "2021-01-07",
+      "kept": true
+    }
+  ]
+}

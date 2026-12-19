@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado.doc
 source_sha256: 1cc8ab9f4c07d4a6370c0bea5feeeead5ebcdb952d1b07f2e84be8d865f175e6
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado.htm
+history_since: 2014-12-22
 ---
 
 # REGLAMENTO DEL SENADO DE LA REPÚBLICA

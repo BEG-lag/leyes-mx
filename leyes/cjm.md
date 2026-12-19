@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/CJM.doc
 source_sha256: ed80465d36d0081dbf589ee5efff761139184fd066eeb106422016cd79d97af3
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cjm.htm
+history_since: 2005-06-29
 ---
 
 # CÓDIGO DE JUSTICIA MILITAR

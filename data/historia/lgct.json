@@ -1,0 +1,85 @@
+{
+  "slug": "lgct",
+  "abbreviation": "LGCT",
+  "versions": [
+    {
+      "dof": "2008-05-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCT.doc",
+      "archived": "https://web.archive.org/web/20080912000840/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCT.doc",
+      "sha256": "f7dbc7b8f489746815c165d521a49b16882cf1af4ba0f21ab1bb02631a0ec34c",
+      "articles": 55
+    },
+    {
+      "dof": "2010-01-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCT.doc",
+      "archived": "https://web.archive.org/web/20130626020738/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCT.doc",
+      "sha256": "e2331a88805e993a2b534a66b6e87baf5d00707f00946c9115c5ee38d6cfd3f7",
+      "articles": 55
+    },
+    {
+      "dof": "2018-06-15",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCT_150618.doc",
+      "archived": "https://web.archive.org/web/20181105065927/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCT_150618.doc",
+      "sha256": "ba3af979be1772c5544b93ff20bf7455445cbcc7a5df1e21161d2192fbae32fb",
+      "articles": 57
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCT_200521.doc",
+      "archived": "https://web.archive.org/web/20210820005943/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCT_200521.doc",
+      "sha256": "0eaa73d0ad981838064d0bc382cd9e5615af420213cb1c8c49880c3c64972d5f",
+      "articles": 57
+    },
+    {
+      "dof": "2022-02-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCT.doc",
+      "archived": null,
+      "sha256": "5f8deac14e415f7bc1ec15d7eb55603b92d5b00edb31395aba5579c650195f5b",
+      "articles": 57
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20080611012041",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCT.doc",
+      "dof": "2008-05-30",
+      "kept": true
+    },
+    {
+      "capture": "20080912000840",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCT.doc",
+      "dof": "2008-05-30",
+      "kept": true
+    },
+    {
+      "capture": "20110815145527",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCT.doc",
+      "dof": "2010-01-06",
+      "kept": true
+    },
+    {
+      "capture": "20130626020738",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCT.doc",
+      "dof": "2010-01-06",
+      "kept": true
+    },
+    {
+      "capture": "20181105065927",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCT_150618.doc",
+      "dof": "2018-06-15",
+      "kept": true
+    },
+    {
+      "capture": "20210820005943",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCT_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    },
+    {
+      "capture": "20220818031743",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCT.doc",
+      "dof": "2022-02-17",
+      "kept": true
+    }
+  ]
+}

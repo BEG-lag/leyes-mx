@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc
 source_sha256: 1aafdf8532a4cb947776b20d3c846a59adc48cb372496767aff21887d9c5e62c
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissste.htm
+history_since: 2007-03-31
 ---
 
 # LEY DEL INSTITUTO DE SEGURIDAD Y SERVICIOS SOCIALES DE LOS TRABAJADORES DEL ESTADO

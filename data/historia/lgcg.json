@@ -1,0 +1,125 @@
+{
+  "slug": "lgcg",
+  "abbreviation": "LGCG",
+  "versions": [
+    {
+      "dof": "2008-12-31",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc",
+      "archived": "https://web.archive.org/web/20110815144501/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCG.doc",
+      "sha256": "54ef86bc36ba576988075a84ae702c117d3897b9507645eab77fd08ccd7ffc25",
+      "articles": 57
+    },
+    {
+      "dof": "2012-11-12",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc",
+      "archived": "https://web.archive.org/web/20130626013041/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc",
+      "sha256": "9176dd9df3d8f1af2c28aaee41a69230db49b6273314d69ca64a36cddf3f6953",
+      "articles": 86
+    },
+    {
+      "dof": "2013-12-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc",
+      "archived": "https://web.archive.org/web/20140408215050/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc",
+      "sha256": "323bc711a924b939304bd7a6ba5f4e897d83af92e76b72daea6afaf24f897c06",
+      "articles": 86
+    },
+    {
+      "dof": "2015-12-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG_301215.doc",
+      "archived": "https://web.archive.org/web/20160328120618/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCG_301215.doc",
+      "sha256": "c10874e0889cf56775d19b7a60913e4af364921d9880e179b68cb0520c1561fb",
+      "articles": 87
+    },
+    {
+      "dof": "2016-04-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG_270416.doc",
+      "archived": "https://web.archive.org/web/20160519044647/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCG_270416.doc",
+      "sha256": "b462654e6ec835a312cf362f12e35b2ac5e07ba2c62b24b28df120e6586a90b9",
+      "articles": 87
+    },
+    {
+      "dof": "2016-07-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG_180716.doc",
+      "archived": "https://web.archive.org/web/20160806131850/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCG_180716.doc",
+      "sha256": "9868f854863de0dc460df2ff7e75fd14666865d478f89fc5ee2caa24b5c90076",
+      "articles": 87
+    },
+    {
+      "dof": "2018-01-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG_300118.doc",
+      "archived": "https://web.archive.org/web/20181105065916/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCG_300118.doc",
+      "sha256": "04caf245c00f6a5eaae1f988c08aaa7b1d1558f0acd7ad18958831d333eab768",
+      "articles": 87
+    },
+    {
+      "dof": "2024-04-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc",
+      "archived": "https://web.archive.org/web/20240628104358/https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc",
+      "sha256": "d81bc9042a027195756538e51dc4135478d664d323092a5c48950552da517525",
+      "articles": 87
+    },
+    {
+      "dof": "2026-05-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc",
+      "archived": null,
+      "sha256": "70e31d20432a1b293d4082f696d2b87cd11ddd801ec6760c1325faf7bec7c63d",
+      "articles": 87
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20110815144501",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc",
+      "dof": "2008-12-31",
+      "kept": true
+    },
+    {
+      "capture": "20121115121627",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc",
+      "dof": "2012-11-12",
+      "kept": true
+    },
+    {
+      "capture": "20130626013041",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc",
+      "dof": "2012-11-12",
+      "kept": true
+    },
+    {
+      "capture": "20140408215050",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc",
+      "dof": "2013-12-09",
+      "kept": true
+    },
+    {
+      "capture": "20160328120618",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG_301215.doc",
+      "dof": "2015-12-30",
+      "kept": true
+    },
+    {
+      "capture": "20160519044647",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG_270416.doc",
+      "dof": "2016-04-27",
+      "kept": true
+    },
+    {
+      "capture": "20160806131850",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG_180716.doc",
+      "dof": "2016-07-18",
+      "kept": true
+    },
+    {
+      "capture": "20181105065916",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG_300118.doc",
+      "dof": "2018-01-30",
+      "kept": true
+    },
+    {
+      "capture": "20240628104358",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc",
+      "dof": "2024-04-01",
+      "kept": true
+    }
+  ]
+}

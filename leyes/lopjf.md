@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOPJF.doc
 source_sha256: d63ccb84009a8fa9a80fc3ef5b86ac83ad66082ec48952b5e9965c9364076205
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lopjf.htm
+history_since: 2024-12-20
 ---
 
 # LEY ORGÁNICA DEL PODER JUDICIAL DE LA FEDERACIÓN

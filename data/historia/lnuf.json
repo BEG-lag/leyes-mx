@@ -1,0 +1,53 @@
+{
+  "slug": "lnuf",
+  "abbreviation": "LNUF",
+  "versions": [
+    {
+      "dof": "2019-05-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNUF_270519.doc",
+      "archived": "https://web.archive.org/web/20190710185619/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LNUF_270519.doc",
+      "sha256": "1c73cf8c6c142aaf71cac24c89e27f1dace4b9c90fdc41b6154fca64d48957b2",
+      "articles": 44
+    },
+    {
+      "dof": "2022-04-08",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNUF.doc",
+      "archived": "https://web.archive.org/web/20230219225655/http://www.diputados.gob.mx/LeyesBiblio/doc/LNUF.doc",
+      "sha256": "e8291b069f5979769e70fdc695e201d7a58e66f9aa689dda834fd4cfe0f0ac6c",
+      "articles": 44
+    },
+    {
+      "dof": "2024-01-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNUF.doc",
+      "archived": null,
+      "sha256": "1d7007ff86bd14d25f7eeaa335301e8ce4d48dc3179ab8b5241224125405c1fd",
+      "articles": 44
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20190710185619",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNUF_270519.doc",
+      "dof": "2019-05-27",
+      "kept": true
+    },
+    {
+      "capture": "20220404202124",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNUF.doc",
+      "dof": "2019-05-27",
+      "kept": true
+    },
+    {
+      "capture": "20230219225655",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNUF.doc",
+      "dof": "2022-04-08",
+      "kept": true
+    },
+    {
+      "capture": "20240405093826",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNUF.doc",
+      "dof": "2024-01-24",
+      "kept": true
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "lota",
+  "abbreviation": "LOTA",
+  "versions": [
+    {
+      "dof": "1998-01-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/159.doc",
+      "archived": null,
+      "sha256": "9adf2912086eda5c9e69b0c56d23f05d29e4876bd6e887d3687a020a177759c4",
+      "articles": 30
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609120921",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/159.doc",
+      "dof": "1998-01-23",
+      "kept": true
+    },
+    {
+      "capture": "20181105063808",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/159.doc",
+      "dof": "1998-01-23",
+      "kept": true
+    }
+  ]
+}

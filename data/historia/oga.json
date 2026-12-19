@@ -1,0 +1,46 @@
+{
+  "slug": "oga",
+  "abbreviation": "OGA",
+  "versions": [
+    {
+      "dof": "1912-01-08",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/218.doc",
+      "archived": "https://web.archive.org/web/20110815140556/http://www.diputados.gob.mx:80/LeyesBiblio/doc/218.doc",
+      "sha256": "e694eec41c4e8bf664ea9ff721ca2cb05f406f56ed0c2517274bd835b926459c",
+      "articles": 1868
+    },
+    {
+      "dof": "2000-10-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/218.doc",
+      "archived": null,
+      "sha256": "279dccd747d202dfe25058e5a299da2dee68fd93b060ad356202d9c337ae0af8",
+      "articles": 1868
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609110204",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/218.doc",
+      "dof": "1912-01-08",
+      "kept": true
+    },
+    {
+      "capture": "20110815140556",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/218.doc",
+      "dof": "1912-01-08",
+      "kept": true
+    },
+    {
+      "capture": "20121115143738",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/218.doc",
+      "dof": "2000-10-19",
+      "kept": true
+    },
+    {
+      "capture": "20190711023338",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/218.doc",
+      "dof": "2000-10-19",
+      "kept": true
+    }
+  ]
+}

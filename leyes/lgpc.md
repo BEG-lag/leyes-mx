@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPC.doc
 source_sha256: eb7d98ddcaefea003f8bbb8af91cd3f2544f81fbbac4cf4c0d38bde0ab3c53b0
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpc.htm
+history_since: 2012-06-06
 ---
 
 # LEY GENERAL DE PROTECCIÓN CIVIL

@@ -1,0 +1,21 @@
+{
+  "slug": "lfcc",
+  "abbreviation": "LFCC",
+  "versions": [
+    {
+      "dof": "2020-01-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFCC_200120.doc",
+      "archived": null,
+      "sha256": "d09adf65393576e221a19c2e558267e0ad56fe79f5b16865d335405380341b13",
+      "articles": 17
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20210422195154",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFCC_200120.doc",
+      "dof": "2020-01-20",
+      "kept": true
+    }
+  ]
+}

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFVV.doc
 source_sha256: 3a7dac84546aeee340c83f8dc612a4c5b1b32677703729487128e248c9c717c2
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfvv.htm
+history_since: 1996-10-25
 ---
 
 # LEY FEDERAL DE VARIEDADES VEGETALES

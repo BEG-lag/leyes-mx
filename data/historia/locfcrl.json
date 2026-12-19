@@ -1,0 +1,21 @@
+{
+  "slug": "locfcrl",
+  "abbreviation": "LOCFCRL",
+  "versions": [
+    {
+      "dof": "2020-01-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOCFCRL_060120.doc",
+      "archived": null,
+      "sha256": "985dba6b9508d348fd9fa195d3f9a58aadd6c05adc941e427987847ad3a57068",
+      "articles": 25
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20210422190153",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOCFCRL_060120.doc",
+      "dof": "2020-01-06",
+      "kept": true
+    }
+  ]
+}

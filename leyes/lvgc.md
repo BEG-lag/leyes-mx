@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LVGC.doc
 source_sha256: d897a5353fb7744e608273cc900c98080e5248b33cfcfb953df2c45adf16721e
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lvgc.htm
+history_since: 2005-10-25
 ---
 
 # LEY DE VÍAS GENERALES DE COMUNICACIÓN

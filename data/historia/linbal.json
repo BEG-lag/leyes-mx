@@ -1,0 +1,40 @@
+{
+  "slug": "linbal",
+  "abbreviation": "LINBAL",
+  "versions": [
+    {
+      "dof": "1950-12-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/193.doc",
+      "archived": "https://web.archive.org/web/20130626060655/http://www.diputados.gob.mx/LeyesBiblio/doc/193.doc",
+      "sha256": "df26e593968b272b616783259cd921fb4020ac08c2545f57dde119afa37370ee",
+      "articles": 16
+    },
+    {
+      "dof": "2015-12-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/193_171215.doc",
+      "archived": null,
+      "sha256": "e3f03a61ef3d83bc16aa04904e09d989a8eba1a9ebfe702148c778cc01fe654d",
+      "articles": 16
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609113715",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/193.doc",
+      "dof": "1950-12-11",
+      "kept": true
+    },
+    {
+      "capture": "20130626060655",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/193.doc",
+      "dof": "1950-12-11",
+      "kept": true
+    },
+    {
+      "capture": "20181105064006",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/193_171215.doc",
+      "dof": "2015-12-17",
+      "kept": true
+    }
+  ]
+}

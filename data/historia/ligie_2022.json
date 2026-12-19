@@ -1,0 +1,34 @@
+{
+  "slug": "ligie_2022",
+  "abbreviation": "LIGIE 2022",
+  "versions": [
+    {
+      "dof": "2023-12-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIGIE_2022.doc",
+      "archived": "https://web.archive.org/web/20240405093847/https://www.diputados.gob.mx/LeyesBiblio/doc/LIGIE_2022.doc",
+      "sha256": "d9cc0c9d62f944a2303c1adcd71b036984bd220b4289df05dccac49f504f824c",
+      "articles": 2
+    },
+    {
+      "dof": "2026-10-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIGIE_2022.doc",
+      "archived": null,
+      "sha256": "d61045132412e188f65323099de479170464382a13fc06add849b20cdf253112",
+      "articles": 2
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20230307184724",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIGIEx.doc",
+      "dof": "2022-06-29",
+      "skipped": "another law with the same name, published 1 de julio de 2020"
+    },
+    {
+      "capture": "20240405093847",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIGIE_2022.doc",
+      "dof": "2023-12-27",
+      "kept": true
+    }
+  ]
+}

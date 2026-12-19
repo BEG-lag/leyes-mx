@@ -1,0 +1,54 @@
+{
+  "slug": "lned",
+  "abbreviation": "LNED",
+  "versions": [
+    {
+      "dof": "2019-08-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNED_090819.doc",
+      "archived": "https://web.archive.org/web/20191113071145/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LNED_090819.doc",
+      "sha256": "97f8271ede5190528065dda83da85db4d338c991ca2916e56976324503921e70",
+      "articles": 251
+    },
+    {
+      "dof": "2020-01-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNED_220120.doc",
+      "archived": "https://web.archive.org/web/20200327151558/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LNED_220120.doc",
+      "sha256": "faa144b326cfcb3d89de081f6e86a67c4c036b431e4012ca64f8369535c87a99",
+      "articles": 251
+    },
+    {
+      "dof": "2022-01-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNED.doc",
+      "archived": "https://web.archive.org/web/20220404202124/http://www.diputados.gob.mx/LeyesBiblio/doc/LNED.doc",
+      "sha256": "5e2406b3655e7895ebb975b991b80898d6ef9be8a2dad470f3ab600c3671faa2",
+      "articles": 251
+    },
+    {
+      "dof": "2025-11-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNED.doc",
+      "archived": null,
+      "sha256": "31a6fa484538b2dd87002a6a9adac08fe5ec49834e135fe545d32f30bec9253d",
+      "articles": 251
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20191113071145",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNED_090819.doc",
+      "dof": "2019-08-09",
+      "kept": true
+    },
+    {
+      "capture": "20200327151558",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNED_220120.doc",
+      "dof": "2020-01-22",
+      "kept": true
+    },
+    {
+      "capture": "20220404202124",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNED.doc",
+      "dof": "2022-01-06",
+      "kept": true
+    }
+  ]
+}

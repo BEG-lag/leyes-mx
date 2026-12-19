@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LAPP.doc
 source_sha256: 099ee671f59ef400126490d2110ead57ade0def195634174dbd3c5d3e8165fd7
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lapp.htm
+history_since: 2012-01-16
 ---
 
 # LEY DE ASOCIACIONES PÚBLICO PRIVADAS

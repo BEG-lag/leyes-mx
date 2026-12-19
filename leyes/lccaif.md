@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCCAIF.doc
 source_sha256: 170bf3c6782f44ad1ca7b7ecb7cc183d2a3700e74569f951c5607856651cce0b
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lccaif.htm
+history_since: 1997-05-07
 ---
 
 # LEY QUE ESTABLECE BASES PARA LA EJECUCIÓN EN MÉXICO, POR EL PODER EJECUTIVO FEDERAL, DEL CONVENIO CONSTITUTIVO DE LA ASOCIACIÓN INTERNACIONAL DE FOMENTO

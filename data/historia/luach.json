@@ -1,0 +1,27 @@
+{
+  "slug": "luach",
+  "abbreviation": "LUACH",
+  "versions": [
+    {
+      "dof": "1977-12-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/195.doc",
+      "archived": null,
+      "sha256": "c43d9ad4fde33f1e9694a748dddd00025be76c9fc71c3b26e92684c763bc6994",
+      "articles": 16
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609110049",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/195.doc",
+      "dof": "1977-12-30",
+      "kept": true
+    },
+    {
+      "capture": "20181105064010",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/195.doc",
+      "dof": "1977-12-30",
+      "kept": true
+    }
+  ]
+}

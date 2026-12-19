@@ -1,0 +1,27 @@
+{
+  "slug": "lgmhcti",
+  "abbreviation": "LGMHCTI",
+  "versions": [
+    {
+      "dof": "2023-05-08",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGMHCTI.doc",
+      "archived": null,
+      "sha256": "503e9a22582b6eb7085afa6bd40a8ab6f95fa0a929b430f266eb375b221c8566",
+      "articles": 100
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20230602100343",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGMHCTI.doc",
+      "dof": "2023-05-08",
+      "kept": true
+    },
+    {
+      "capture": "20240405093431",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGMHCTI.doc",
+      "dof": "2023-05-08",
+      "kept": true
+    }
+  ]
+}

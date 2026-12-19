@@ -1,0 +1,21 @@
+{
+  "slug": "lgappcea",
+  "abbreviation": "LGAPPCEA",
+  "versions": [
+    {
+      "dof": "2016-05-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAPPCEA_270516.doc",
+      "archived": null,
+      "sha256": "07df076ca72c4c4a370a674a71aef9cc0bc9d423e1e7498c1c45f421589071bf",
+      "articles": 18
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20181105065649",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAPPCEA_270516.doc",
+      "dof": "2016-05-27",
+      "kept": true
+    }
+  ]
+}

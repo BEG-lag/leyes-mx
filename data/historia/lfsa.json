@@ -1,0 +1,79 @@
+{
+  "slug": "lfsa",
+  "abbreviation": "LFSA",
+  "versions": [
+    {
+      "dof": "2007-07-25",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFSA.doc",
+      "archived": "https://web.archive.org/web/20110911085829/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFSA.doc",
+      "sha256": "8837ed53c1bbd4fc54af0c583f9e5bbb2fb2b1f6c41baa4a2eaf7476024137af",
+      "articles": 175
+    },
+    {
+      "dof": "2012-06-07",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFSA.doc",
+      "archived": "https://web.archive.org/web/20130626005129/http://www.diputados.gob.mx/LeyesBiblio/doc/LFSA.doc",
+      "sha256": "aee03257bb2fb8f08b77e13cb025672d47f96fb386057be0fa672cf13cf66dfc",
+      "articles": 176
+    },
+    {
+      "dof": "2018-02-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFSA_160218.doc",
+      "archived": "https://web.archive.org/web/20181105065614/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFSA_160218.doc",
+      "sha256": "18181334e3d7014eda4a4fc49ac95724ab38fb49d9927ee09571267e009b280b",
+      "articles": 176
+    },
+    {
+      "dof": "2022-05-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFSA.doc",
+      "archived": "https://web.archive.org/web/20221007014235/https://www.diputados.gob.mx/LeyesBiblio/doc/LFSA.doc",
+      "sha256": "0f3dba240fca1500b41f94701ec938cdd126f0587085e65e3d8bd9d292be3c03",
+      "articles": 176
+    },
+    {
+      "dof": "2024-05-21",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFSA.doc",
+      "archived": null,
+      "sha256": "ee1e815e94e745b563aa882d1c30af5db798837211267331a17a182bd43c4456",
+      "articles": 177
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20071123001651",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFSA.doc",
+      "dof": "2007-07-25",
+      "kept": true
+    },
+    {
+      "capture": "20110911085829",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFSA.doc",
+      "dof": "2007-07-25",
+      "kept": true
+    },
+    {
+      "capture": "20121115140028",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFSA.doc",
+      "dof": "2012-06-07",
+      "kept": true
+    },
+    {
+      "capture": "20130626005129",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFSA.doc",
+      "dof": "2012-06-07",
+      "kept": true
+    },
+    {
+      "capture": "20181105065614",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFSA_160218.doc",
+      "dof": "2018-02-16",
+      "kept": true
+    },
+    {
+      "capture": "20221007014235",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFSA.doc",
+      "dof": "2022-05-11",
+      "kept": true
+    }
+  ]
+}

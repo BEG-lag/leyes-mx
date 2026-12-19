@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIISPCEN.doc
 source_sha256: 4c60185715d17ecd5918946db6151ba1ac8b65a7ae7f142d3d1eb934e758fb28
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/liispcen.htm
+history_since: 2015-05-06
 ---
 
 # LEY PARA IMPULSAR EL INCREMENTO SOSTENIDO DE LA PRODUCTIVIDAD Y LA COMPETITIVIDAD DE LA ECONOMÍA NACIONAL

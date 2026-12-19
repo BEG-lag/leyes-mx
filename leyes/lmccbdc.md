@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/187_291214.doc
 source_sha256: 744ae3158892c66bf7379cac09663d10f29d4980c21b2bda2ed2dccd102818f3
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmccbdc.htm
+history_since: 1991-12-24
 ---
 
 # LEY QUE APRUEBA LA ADHESIÓN DE MÉXICO AL CONVENIO CONSTITUTIVO DEL BANCO DE DESARROLLO DEL CARIBE Y SU EJECUCIÓN

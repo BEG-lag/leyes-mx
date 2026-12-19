@@ -1,0 +1,84 @@
+{
+  "slug": "lobnce",
+  "abbreviation": "LOBNCE",
+  "versions": [
+    {
+      "dof": "2005-08-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/165.doc",
+      "archived": "https://web.archive.org/web/20110815145334/http://www.diputados.gob.mx:80/LeyesBiblio/doc/165.doc",
+      "sha256": "d0ded083467b521b5ad4584299d5cb9c256eeb3294880c0b506be83354cc812c",
+      "articles": 36
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/165.doc",
+      "archived": "https://web.archive.org/web/20130626051122/http://www.diputados.gob.mx/LeyesBiblio/doc/165.doc",
+      "sha256": "233959e1b7b7ac312f5d9293b70d2e153fa6bb16be033670c08d29383458d44b",
+      "articles": 36
+    },
+    {
+      "dof": "2014-01-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/165.doc",
+      "archived": "https://web.archive.org/web/20181105063829/http://www.diputados.gob.mx:80/LeyesBiblio/doc/165.doc",
+      "sha256": "83f841400699effd25408f8df9ececdaec47e366d5b582f7a4722ab745b8dc53",
+      "articles": 37
+    },
+    {
+      "dof": "2024-04-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOBNCE.doc",
+      "archived": null,
+      "sha256": "f1aff9b53ce00feb200a3e0839bac1428e68d03e27de6ed39c33e6591c5e29d4",
+      "articles": 37
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20061213104037",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/165.doc",
+      "dof": "2005-08-01",
+      "kept": true
+    },
+    {
+      "capture": "20081216104011",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/165.doc",
+      "dof": "2005-08-01",
+      "kept": true
+    },
+    {
+      "capture": "20110815145334",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/165.doc",
+      "dof": "2005-08-01",
+      "kept": true
+    },
+    {
+      "capture": "20120511161133",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/165.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20130626051122",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/165.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20140408223536",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/165.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20181105063829",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/165.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20240706170038",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOBNCE.doc",
+      "dof": "2024-04-01",
+      "kept": true
+    }
+  ]
+}

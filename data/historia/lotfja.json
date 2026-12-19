@@ -1,0 +1,59 @@
+{
+  "slug": "lotfja",
+  "abbreviation": "LOTFJA",
+  "versions": [
+    {
+      "dof": "2016-07-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOTFJA.doc",
+      "archived": "https://web.archive.org/web/20190711032832/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LOTFJA.doc",
+      "sha256": "2ef92c2f0cbf3a3c839bcfa414431c243c86827fcb6998345d52545b2433df7d",
+      "articles": 70
+    },
+    {
+      "dof": "2024-01-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOTFJA.doc",
+      "archived": "https://web.archive.org/web/20240405093514/https://www.diputados.gob.mx/LeyesBiblio/doc/LOTFJA.doc",
+      "sha256": "de1de18db1693c97294ff9621b47f3f2c35d7abd08a91c6780983d5b00c3e946",
+      "articles": 70
+    },
+    {
+      "dof": "2025-10-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOTFJA.doc",
+      "archived": null,
+      "sha256": "9e7880dba96ac7a8217b47696cd486d5743238e2f24938e760b3a7373ea275b7",
+      "articles": 70
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20160806131905",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOTFJA.doc",
+      "dof": "2016-07-18",
+      "kept": true
+    },
+    {
+      "capture": "20181105070319",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOTFJA.doc",
+      "dof": "2016-07-18",
+      "kept": true
+    },
+    {
+      "capture": "20190711032832",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOTFJA.doc",
+      "dof": "2016-07-18",
+      "kept": true
+    },
+    {
+      "capture": "20240405093514",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOTFJA.doc",
+      "dof": "2024-01-26",
+      "kept": true
+    },
+    {
+      "capture": "20260505174704",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOTFJA.doc",
+      "dof": "2025-10-16",
+      "kept": true
+    }
+  ]
+}

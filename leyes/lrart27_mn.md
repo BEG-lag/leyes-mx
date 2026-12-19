@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/207.doc
 source_sha256: 392486a44383dc68e3b8eae8c8d644cd71081cacfa29aca81fe97fa665554a81
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrart27_mn.htm
+history_since: 1998-01-23
 ---
 
 # LEY REGLAMENTARIA DEL ARTÍCULO 27 CONSTITUCIONAL EN MATERIA NUCLEAR

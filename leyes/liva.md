@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIVA.doc
 source_sha256: 8c517be03c6a65d856f95e41f5b0094fe3537a00f65003b9f16d49bea3d12a18
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/liva.htm
+history_since: 2006-07-18
 ---
 
 # LEY DEL IMPUESTO AL VALOR AGREGADO

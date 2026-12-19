@@ -1,0 +1,78 @@
+{
+  "slug": "lbm",
+  "abbreviation": "LBM",
+  "versions": [
+    {
+      "dof": "2000-12-31",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/74.doc",
+      "archived": "https://web.archive.org/web/20081216105241/http://www.diputados.gob.mx/LeyesBiblio/doc/74.doc",
+      "sha256": "9a575401adca919fc08e951c6ad96ee9edc6c7abd1f68376820467c3f1ac1f32",
+      "articles": 68
+    },
+    {
+      "dof": "2010-05-25",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/74.doc",
+      "archived": "https://web.archive.org/web/20101122030127/http://www.diputados.gob.mx:80/LeyesBiblio/doc/74.doc",
+      "sha256": "bc8e7cc23ff280dc525643bc9d3476cc65f782badbe760b9ede519f6c1600b45",
+      "articles": 68
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/74.doc",
+      "archived": "https://web.archive.org/web/20130515143139/http://www.diputados.gob.mx/LeyesBiblio/doc/74.doc",
+      "sha256": "3678ca06ae181b0d6110adb82cbad95a0a7c2064acb343146dd38c640d29386d",
+      "articles": 68
+    },
+    {
+      "dof": "2014-01-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/74.doc",
+      "archived": null,
+      "sha256": "c64cfbc8f7d7a5015a256637117a7c2ae7bcb0fd93d5d87a56beb19bcb50bfdc",
+      "articles": 73
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20061213104716",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/74.doc",
+      "dof": "2000-12-31",
+      "kept": true
+    },
+    {
+      "capture": "20081216105241",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/74.doc",
+      "dof": "2000-12-31",
+      "kept": true
+    },
+    {
+      "capture": "20101122030127",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/74.doc",
+      "dof": "2010-05-25",
+      "kept": true
+    },
+    {
+      "capture": "20120511160937",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/74.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20130515143139",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/74.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20140408224637",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/74.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20181105065035",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/74.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    }
+  ]
+}

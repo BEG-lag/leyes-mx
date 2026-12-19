@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc
 source_sha256: b52f68e760944958166877a0a036d9bb4edb2cb9941f6d2d96e841c986b8a9c4
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lncm.htm
+history_since: 2006-06-01
 ---
 
 # LEY DE NAVEGACIÓN Y COMERCIO MARÍTIMOS

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSCT.doc
 source_sha256: 6f18fa6153ca5983d8002b15146668fe39a5e4b6915d5c9c5b2acef02dc48529
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsct.htm
+history_since: 1992-01-02
 ---
 
 # LEY SOBRE LA CELEBRACIÓN DE TRATADOS

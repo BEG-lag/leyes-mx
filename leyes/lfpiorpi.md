@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPIORPI.doc
 source_sha256: 49f53d224796a12125d23d350a7f5521e1d7d78693fcea7722c81d6298319a2e
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfpiorpi.htm
+history_since: 2012-10-17
 ---
 
 # LEY FEDERAL PARA LA PREVENCIÓN E IDENTIFICACIÓN DE OPERACIONES CON RECURSOS DE PROCEDENCIA ILÍCITA

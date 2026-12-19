@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LDFEFM.doc
 source_sha256: 3b7d36517a0444dcaeae65bf89838361745a83d2ec8575c4075d86cd1a1c0818
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldfefm.htm
+history_since: 2016-04-27
 ---
 
 # LEY DE DISCIPLINA FINANCIERA DE LAS ENTIDADES FEDERATIVAS Y LOS MUNICIPIOS

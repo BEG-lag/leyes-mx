@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/36_200521.doc
 source_sha256: 5e9d82ba5c0cf7031a87c60095134e330696d48890e8bc87e00480eb767ea31a
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lei.htm
+history_since: 1999-05-18
 ---
 
 # LEY DE EXTRADICIÓN INTERNACIONAL

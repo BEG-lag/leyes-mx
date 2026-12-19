@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGT.doc
 source_sha256: abbe40fdc161403cbda41133dcedfb8f3dd0b6079614dbed095fbae5c3819031
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgt.htm
+history_since: 2009-06-17
 ---
 
 # LEY GENERAL DE TURISMO

@@ -1,0 +1,27 @@
+{
+  "slug": "lrmnyut",
+  "abbreviation": "LRMNYUT",
+  "versions": [
+    {
+      "dof": "1972-01-12",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/197.doc",
+      "archived": null,
+      "sha256": "4ad77f2b5a320f5c6265d4ed5f626a1a380f4e0d150337bb2139d2385c47603d",
+      "articles": 16
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609130303",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/197.doc",
+      "dof": "1972-01-12",
+      "kept": true
+    },
+    {
+      "capture": "20181105064020",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/197.doc",
+      "dof": "1972-01-12",
+      "kept": true
+    }
+  ]
+}

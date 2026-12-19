@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRSF.doc
 source_sha256: 9486da350a0195d1dd18fdbdd97b6f354ae9f5ef0077698a16e48f1a8f3b5c03
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrsf.htm
+history_since: 1995-05-12
 ---
 
 # LEY REGLAMENTARIA DEL SERVICIO FERROVIARIO

@@ -1,0 +1,47 @@
+{
+  "slug": "lsct",
+  "abbreviation": "LSCT",
+  "versions": [
+    {
+      "dof": "1992-01-02",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/216.doc",
+      "archived": "https://web.archive.org/web/20181105064232/http://www.diputados.gob.mx:80/LeyesBiblio/doc/216.doc",
+      "sha256": "cda7dab3555611e5ac5ee3e739a565d035f391207a9e45de19887df26a656fe6",
+      "articles": 11
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/216_200521.doc",
+      "archived": "https://web.archive.org/web/20220404202121/http://www.diputados.gob.mx/LeyesBiblio/doc/216_200521.doc",
+      "sha256": "f61bb9f7e2b2c21069bafc4f781fe13973e22eb43664175d7e02634e12856b36",
+      "articles": 11
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSCT.doc",
+      "archived": null,
+      "sha256": "6f18fa6153ca5983d8002b15146668fe39a5e4b6915d5c9c5b2acef02dc48529",
+      "articles": 11
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20060719162559",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/216.doc",
+      "dof": "1992-01-02",
+      "kept": true
+    },
+    {
+      "capture": "20181105064232",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/216.doc",
+      "dof": "1992-01-02",
+      "kept": true
+    },
+    {
+      "capture": "20220404202121",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/216_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    }
+  ]
+}

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LDRS.doc
 source_sha256: b7923f2ddc65f56330db2a08d99d85377583ee6c220acf3456d5a50603dff2c8
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldrs.htm
+history_since: 2001-12-07
 ---
 
 # LEY DE DESARROLLO RURAL SUSTENTABLE

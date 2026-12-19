@@ -1,0 +1,105 @@
+{
+  "slug": "lviv",
+  "abbreviation": "LViv",
+  "versions": [
+    {
+      "dof": "2006-06-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc",
+      "archived": "https://web.archive.org/web/20101122030344/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LViv.doc",
+      "sha256": "8600f4316fe9e5b8bbb96f7a0c74e7f131b8d22b6637f76acd54577c0d3ad4ae",
+      "articles": 97
+    },
+    {
+      "dof": "2011-06-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc",
+      "archived": "https://web.archive.org/web/20130626023211/http://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc",
+      "sha256": "e8c070d7c9cfa463cb87b2ba64ec1cdf6f9a559c1a162286cd81b5dfcfd22004",
+      "articles": 97
+    },
+    {
+      "dof": "2014-03-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc",
+      "archived": "https://web.archive.org/web/20140408224948/http://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc",
+      "sha256": "15467939467b6f4ee6aaf647bea69a3c91e2ff0f6b0369c1c0672a6ba52b86e4",
+      "articles": 97
+    },
+    {
+      "dof": "2015-04-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LViv_200415.doc",
+      "archived": "https://web.archive.org/web/20160328121324/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LViv_200415.doc",
+      "sha256": "0f98c3b09cd6eda91418c1f85ddb1280c1b73eeb08265b00890725b8ffe98880",
+      "articles": 97
+    },
+    {
+      "dof": "2017-06-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LViv_230617.doc",
+      "archived": "https://web.archive.org/web/20181105071826/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LViv_230617.doc",
+      "sha256": "c8e8fdfc9b562be14fe660f01e234397a7c58b4220ee4b8e9075ea011354a8ef",
+      "articles": 97
+    },
+    {
+      "dof": "2019-05-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LViv_140519.doc",
+      "archived": "https://web.archive.org/web/20190711032931/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LViv_140519.doc",
+      "sha256": "f00de8e4ff03c59ec4ac6316c6c73397deb7a28e9efb759e385cced1215c8882",
+      "articles": 97
+    },
+    {
+      "dof": "2026-04-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc",
+      "archived": null,
+      "sha256": "751a2e1d9ecd63f3aade83e2ed6a31400ace5e97510f1eade2b653d192154233",
+      "articles": 97
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609114923",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc",
+      "dof": "2006-06-27",
+      "kept": true
+    },
+    {
+      "capture": "20101122030344",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc",
+      "dof": "2006-06-27",
+      "kept": true
+    },
+    {
+      "capture": "20110911072250",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc",
+      "dof": "2011-06-16",
+      "kept": true
+    },
+    {
+      "capture": "20130626023211",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc",
+      "dof": "2011-06-16",
+      "kept": true
+    },
+    {
+      "capture": "20140408224948",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc",
+      "dof": "2014-03-24",
+      "kept": true
+    },
+    {
+      "capture": "20160328121324",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LViv_200415.doc",
+      "dof": "2015-04-20",
+      "kept": true
+    },
+    {
+      "capture": "20181105071826",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LViv_230617.doc",
+      "dof": "2017-06-23",
+      "kept": true
+    },
+    {
+      "capture": "20190711032931",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LViv_140519.doc",
+      "dof": "2019-05-14",
+      "kept": true
+    }
+  ]
+}

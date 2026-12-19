@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGSNA_200521.doc
 source_sha256: 61206743cca62e95efac042c546698a379164056fd59fa02e4d9ee74fda60120
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgsna.htm
+history_since: 2016-07-18
 ---
 
 # LEY GENERAL DEL SISTEMA NACIONAL ANTICORRUPCIÓN

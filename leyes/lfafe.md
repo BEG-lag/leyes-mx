@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFAFE.doc
 source_sha256: f2fcc609ef8672a906412f1bb428546852506089804f15549e9f68dd9ff96820
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfafe.htm
+history_since: 2004-01-23
 ---
 
 # LEY FEDERAL DE ARMAS DE FUEGO Y EXPLOSIVOS

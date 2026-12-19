@@ -1,0 +1,60 @@
+{
+  "slug": "lga",
+  "abbreviation": "LGA",
+  "versions": [
+    {
+      "dof": "2018-06-15",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGA_150618.doc",
+      "archived": "https://web.archive.org/web/20191113023414/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGA_150618.doc",
+      "sha256": "a51c61785eb2e4fd69692238a3580167a96ad3a19f9acede166d3623dab6e3ca",
+      "articles": 123
+    },
+    {
+      "dof": "2022-04-05",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGA.doc",
+      "archived": "https://web.archive.org/web/20221007040426/https://www.diputados.gob.mx/LeyesBiblio/doc/LGA.doc",
+      "sha256": "7e11c93a3c4cc59e019169519b89fc8d733a42edfb61f61a2dc4b410210f7288",
+      "articles": 123
+    },
+    {
+      "dof": "2023-01-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGA.doc",
+      "archived": "https://web.archive.org/web/20230219223545/http://www.diputados.gob.mx/LeyesBiblio/doc/LGA.doc",
+      "sha256": "fca042ae9aaad395e2648ab8f88076eb91d5237da4123307997b3a100d4eea74",
+      "articles": 123
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGA.doc",
+      "archived": null,
+      "sha256": "e975b0373bd99312b5f9eb842fe6dc1828ca43e95240eec94519f9922ccfc850",
+      "articles": 123
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20191113023414",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGA_150618.doc",
+      "dof": "2018-06-15",
+      "kept": true
+    },
+    {
+      "capture": "20221007040426",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGA.doc",
+      "dof": "2022-04-05",
+      "kept": true
+    },
+    {
+      "capture": "20230219223545",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGA.doc",
+      "dof": "2023-01-19",
+      "kept": true
+    },
+    {
+      "capture": "20261115104214",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGA.doc",
+      "dof": "2025-11-14",
+      "kept": true
+    }
+  ]
+}

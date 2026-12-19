@@ -1,0 +1,21 @@
+{
+  "slug": "lgtaip",
+  "abbreviation": "LGTAIP",
+  "versions": [
+    {
+      "dof": "2025-03-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGTAIP.doc",
+      "archived": null,
+      "sha256": "0808804f860668af7bf1ef57b36c118d536bd05cd03c29e62af2cad0081288ae",
+      "articles": 216
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20261109161910",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGTAIP.doc",
+      "dof": "2025-03-20",
+      "kept": true
+    }
+  ]
+}

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPED.doc
 source_sha256: c4340b421333141c481f478f407ec1bf2210276f81745b8e081d186dc12cb382
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfped.htm
+history_since: 2003-06-11
 ---
 
 # LEY FEDERAL PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN

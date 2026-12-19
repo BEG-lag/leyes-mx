@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/269_200521.doc
 source_sha256: 107485e87a42efd5796253075f8fd182e80773c7e9d1e1e5091d6b1089f84329
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrpv.htm
+history_since: 2004-09-01
 ---
 
 # LEY DEL REGISTRO PÚBLICO VEHICULAR

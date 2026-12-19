@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRArt6_MDR.doc
 source_sha256: 43e128576af02c31d51d472fa7e8a4ee82453f5461f5dc99cd975fb851943d2b
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrart6_mdr.htm
+history_since: 2015-11-04
 ---
 
 # LEY REGLAMENTARIA DEL ARTÍCULO 6o., PÁRRAFO PRIMERO, DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN MATERIA DEL DERECHO DE RÉPLICA

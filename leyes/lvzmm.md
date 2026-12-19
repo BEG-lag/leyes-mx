@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LVZMM.doc
 source_sha256: 1d032528fd5f5823f088606738c25d878186bfe3b02fcd036be8b9c606d802a1
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lvzmm.htm
+history_since: 2014-01-17
 ---
 
 # LEY DE VERTIMIENTOS EN LAS ZONAS MARINAS MEXICANAS

@@ -1,0 +1,53 @@
+{
+  "slug": "lei",
+  "abbreviation": "LEI",
+  "versions": [
+    {
+      "dof": "1999-05-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/36.doc",
+      "archived": "https://web.archive.org/web/20130626010543/http://www.diputados.gob.mx/LeyesBiblio/doc/36.doc",
+      "sha256": "c31dfdde0092f105d48dea590c7c9e641fd21edd6c73175987e00f5329b06efa",
+      "articles": 37
+    },
+    {
+      "dof": "2017-06-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/36_260617.doc",
+      "archived": "https://web.archive.org/web/20181105064621/http://www.diputados.gob.mx:80/LeyesBiblio/doc/36_260617.doc",
+      "sha256": "1d23cc32d175b9ec1978ac5e4af8fcb0798262f41b0d80c1584ece6e0e056d37",
+      "articles": 38
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/36_200521.doc",
+      "archived": null,
+      "sha256": "5e9d82ba5c0cf7031a87c60095134e330696d48890e8bc87e00480eb767ea31a",
+      "articles": 38
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609130239",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/36.doc",
+      "dof": "1999-05-18",
+      "kept": true
+    },
+    {
+      "capture": "20130626010543",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/36.doc",
+      "dof": "1999-05-18",
+      "kept": true
+    },
+    {
+      "capture": "20181105064621",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/36_260617.doc",
+      "dof": "2017-06-26",
+      "kept": true
+    },
+    {
+      "capture": "20210825041748",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/36_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    }
+  ]
+}

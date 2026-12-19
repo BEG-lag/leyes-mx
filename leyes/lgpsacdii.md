@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII.doc
 source_sha256: 2637446664da15725bd5eb91cd1fe6c6f50d4c988a0c286b227dadd1453a5221
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpsacdii.htm
+history_since: 2011-10-24
 ---
 
 # LEY GENERAL DE PRESTACIÓN DE SERVICIOS PARA LA ATENCIÓN, CUIDADO Y DESARROLLO INTEGRAL INFANTIL

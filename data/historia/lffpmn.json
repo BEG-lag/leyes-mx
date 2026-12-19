@@ -1,0 +1,21 @@
+{
+  "slug": "lffpmn",
+  "abbreviation": "LFFPMN",
+  "versions": [
+    {
+      "dof": "2020-04-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFFPMN_130420.doc",
+      "archived": null,
+      "sha256": "8fae3a5a36c09b1dc677a7f09164e0da12feda1899fa4fee677d2a8c87d1a885",
+      "articles": 13
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20200720020420",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFFPMN_130420.doc",
+      "dof": "2020-04-13",
+      "kept": true
+    }
+  ]
+}

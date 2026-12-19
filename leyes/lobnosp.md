@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOBNOSP.doc
 source_sha256: 3c0effe253368392b29117cae3006c72335ba3b42f1078068f790afa7b81535c
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lobnosp.htm
+history_since: 2005-08-01
 ---
 
 # LEY ORGÁNICA DEL BANCO NACIONAL DE OBRAS Y SERVICIOS PÚBLICOS

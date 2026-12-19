@@ -1,0 +1,41 @@
+{
+  "slug": "lnmascmp",
+  "abbreviation": "LNMASCMP",
+  "versions": [
+    {
+      "dof": "2014-12-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNMASCMP_291214.doc",
+      "archived": "https://web.archive.org/web/20181105070250/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LNMASCMP_291214.doc",
+      "sha256": "be3be764369585aac60126cf4211dd6f5a2ae06809b324b84f72eed3332c1eba",
+      "articles": 52
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNMASCMP_200521.doc",
+      "archived": "https://web.archive.org/web/20220404202130/http://www.diputados.gob.mx/LeyesBiblio/doc/LNMASCMP_200521.doc",
+      "sha256": "1acc00ad74363db5fcf61d9150cbbc6061bdb3aae79296df341a6f8a291c0820",
+      "articles": 52
+    },
+    {
+      "dof": "2024-04-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNMASCMP.doc",
+      "archived": null,
+      "sha256": "3756e92e38bf8746c7a786835a6d7f5a8fe60f00912552b59ff0b119e2fa316f",
+      "articles": 52
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20181105070250",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNMASCMP_291214.doc",
+      "dof": "2014-12-29",
+      "kept": true
+    },
+    {
+      "capture": "20220404202130",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNMASCMP_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    }
+  ]
+}

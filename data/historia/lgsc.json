@@ -1,0 +1,73 @@
+{
+  "slug": "lgsc",
+  "abbreviation": "LGSC",
+  "versions": [
+    {
+      "dof": "2001-06-04",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/143.doc",
+      "archived": "https://web.archive.org/web/20060817060219/http://www.diputados.gob.mx/LeyesBiblio/doc/143.doc",
+      "sha256": "f1529c597cc60d443ec5d84233cc62566582264f0194c3b117724d92f59153e5",
+      "articles": 94
+    },
+    {
+      "dof": "2007-11-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/143.doc",
+      "archived": "https://web.archive.org/web/20071213045412/http://www.diputados.gob.mx/LeyesBiblio/doc/143.doc",
+      "sha256": "1352fb7504ad8911ca8f65cfc5a2d3dec9826f17a29953979fafa2b01650df35",
+      "articles": 94
+    },
+    {
+      "dof": "2009-08-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/143.doc",
+      "archived": "https://web.archive.org/web/20130626025928/http://www.diputados.gob.mx/LeyesBiblio/doc/143.doc",
+      "sha256": "4eae32b37a7297b54c81ec2d6e31b2de8b2aa932c8c1713faeb16c429cc099dd",
+      "articles": 122
+    },
+    {
+      "dof": "2018-01-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/143_190118.doc",
+      "archived": "https://web.archive.org/web/20181105062958/http://www.diputados.gob.mx:80/LeyesBiblio/doc/143_190118.doc",
+      "sha256": "44d5461f1d14f2f0a57b02456b9cfad4b0310881004444b44c95cb8980f6fd57",
+      "articles": 122
+    },
+    {
+      "dof": "2025-04-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGSC.doc",
+      "archived": null,
+      "sha256": "9890e6f54360a02ecb338ed3b623d6a5cc7b8f01146db8ec3306dac4f6601887",
+      "articles": 123
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20060817060219",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/143.doc",
+      "dof": "2001-06-04",
+      "kept": true
+    },
+    {
+      "capture": "20071213045412",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/143.doc",
+      "dof": "2007-11-27",
+      "kept": true
+    },
+    {
+      "capture": "20110911070003",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/143.doc",
+      "dof": "2009-08-13",
+      "kept": true
+    },
+    {
+      "capture": "20130626025928",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/143.doc",
+      "dof": "2009-08-13",
+      "kept": true
+    },
+    {
+      "capture": "20181105062958",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/143_190118.doc",
+      "dof": "2018-01-19",
+      "kept": true
+    }
+  ]
+}

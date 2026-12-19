@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LTOSF.doc
 source_sha256: 5c582f5816a05e890301289f3671c851f7c2c9f334527d96fa05f8bf33c2f53e
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ltosf.htm
+history_since: 2007-06-15
 ---
 
 # LEY PARA LA TRANSPARENCIA Y ORDENAMIENTO DE LOS SERVICIOS FINANCIEROS

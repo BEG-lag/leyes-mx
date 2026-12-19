@@ -1,0 +1,60 @@
+{
+  "slug": "lfpiorpi",
+  "abbreviation": "LFPIORPI",
+  "versions": [
+    {
+      "dof": "2012-10-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPIORPI.doc",
+      "archived": "https://web.archive.org/web/20160328120536/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPIORPI.doc",
+      "sha256": "9852f6ed69491c6061d75e29d7fd65c4d97f5b46d7c829777c0d8269c931e612",
+      "articles": 65
+    },
+    {
+      "dof": "2018-03-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPIORPI_090318.doc",
+      "archived": "https://web.archive.org/web/20191113055443/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPIORPI_090318.doc",
+      "sha256": "ee3687f9c9f7a227c8b6df3a0d4e31159052d6ec578e1058a53f6505d324ec5e",
+      "articles": 65
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPIORPI_200521.doc",
+      "archived": "https://web.archive.org/web/20210820005943/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPIORPI_200521.doc",
+      "sha256": "e6b2633055c765ca9237259d34efeaa943884a3dce69abc9a7661ffeb5434bfd",
+      "articles": 65
+    },
+    {
+      "dof": "2025-07-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPIORPI.doc",
+      "archived": null,
+      "sha256": "49f53d224796a12125d23d350a7f5521e1d7d78693fcea7722c81d6298319a2e",
+      "articles": 73
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20130303051550",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPIORPI.doc",
+      "dof": "2012-10-17",
+      "kept": true
+    },
+    {
+      "capture": "20160328120536",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPIORPI.doc",
+      "dof": "2012-10-17",
+      "kept": true
+    },
+    {
+      "capture": "20191113055443",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPIORPI_090318.doc",
+      "dof": "2018-03-09",
+      "kept": true
+    },
+    {
+      "capture": "20210820005943",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPIORPI_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    }
+  ]
+}

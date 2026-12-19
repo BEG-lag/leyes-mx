@@ -1,0 +1,47 @@
+{
+  "slug": "liispcen",
+  "abbreviation": "LIISPCEN",
+  "versions": [
+    {
+      "dof": "2015-05-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIISPCEN.doc",
+      "archived": "https://web.archive.org/web/20160328121227/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LIISPCEN.doc",
+      "sha256": "ffc40275cd309cf15d5e48b2dc7089a26767c1a1780ceab3ddf8917414e25407",
+      "articles": 21
+    },
+    {
+      "dof": "2017-05-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIISPCEN_170517.doc",
+      "archived": "https://web.archive.org/web/20181105070208/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LIISPCEN_170517.doc",
+      "sha256": "2450b5c158c645518dd9a1de0bea5ed4155632048cbb7cce2d05e41465b4cd7b",
+      "articles": 21
+    },
+    {
+      "dof": "2024-04-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIISPCEN.doc",
+      "archived": null,
+      "sha256": "4c60185715d17ecd5918946db6151ba1ac8b65a7ae7f142d3d1eb934e758fb28",
+      "articles": 21
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20160328121227",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIISPCEN.doc",
+      "dof": "2015-05-06",
+      "kept": true
+    },
+    {
+      "capture": "20181105070208",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIISPCEN_170517.doc",
+      "dof": "2017-05-17",
+      "kept": true
+    },
+    {
+      "capture": "20240629151319",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIISPCEN.doc",
+      "dof": "2024-04-17",
+      "kept": true
+    }
+  ]
+}

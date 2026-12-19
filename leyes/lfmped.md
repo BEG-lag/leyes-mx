@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFMPED.doc
 source_sha256: 7a4d4acedfca365c34647f770546df5f1994057e447348e23a1d2de3e1c88013
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfmped.htm
+history_since: 2014-08-11
 ---
 
 # LEY DEL FONDO MEXICANO DEL PETRÓLEO PARA LA ESTABILIZACIÓN Y EL DESARROLLO

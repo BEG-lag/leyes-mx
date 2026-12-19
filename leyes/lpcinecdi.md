@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/63.doc
 source_sha256: 75349687aaa58e7a26137f612d3fa5feb6908aeebe5a000c8a09d2d42ec25c65
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lpcinecdi.htm
+history_since: 1996-10-23
 ---
 
 # LEY DE PROTECCIÓN AL COMERCIO Y LA INVERSIÓN DE NORMAS EXTRANJERAS QUE CONTRAVENGAN EL DERECHO INTERNACIONAL

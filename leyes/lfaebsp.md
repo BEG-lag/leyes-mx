@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFAEBSP.doc
 source_sha256: 62ed33e71be9186505a71c0efd8ca0996be20897c2305db7231353afb0dd5752
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfaebsp.htm
+history_since: 2005-02-23
 ---
 
 # LEY FEDERAL PARA LA ADMINISTRACIÓN Y ENAJENACIÓN DE BIENES DEL SECTOR PÚBLICO

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/75_100619.doc
 source_sha256: 6ad68f63deb454822fcbb46cea5dfe4e4ff5106c2c8bdacb5280e7e2140319c3
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldofgg.htm
+history_since: 1986-12-24
 ---
 
 # LEY DEL DIARIO OFICIAL DE LA FEDERACIÓN Y GACETAS GUBERNAMENTALES

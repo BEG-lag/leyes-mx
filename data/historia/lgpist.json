@@ -1,0 +1,47 @@
+{
+  "slug": "lgpist",
+  "abbreviation": "LGPIST",
+  "versions": [
+    {
+      "dof": "2017-06-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPIST_260617.doc",
+      "archived": "https://web.archive.org/web/20181105070033/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPIST_260617.doc",
+      "sha256": "bfbbd0fc5e117010cae58682fa1f21b8885b670c355d4a3e0194f6f587f3dad3",
+      "articles": 96
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPIST_200521.doc",
+      "archived": "https://web.archive.org/web/20210819152912/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPIST_200521.doc",
+      "sha256": "d88c834522fef354169d39c22ae9ab0349d33eae37d95ca7e4e82b652c3819e7",
+      "articles": 96
+    },
+    {
+      "dof": "2022-04-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPIST.doc",
+      "archived": null,
+      "sha256": "ba4c8ae6c3ce1576a2eb824eea102a4a58d3e43ebb932b626ce817ddd96b4441",
+      "articles": 96
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20181105070033",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPIST_260617.doc",
+      "dof": "2017-06-26",
+      "kept": true
+    },
+    {
+      "capture": "20210819152912",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPIST_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    },
+    {
+      "capture": "20230219225400",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPIST.doc",
+      "dof": "2022-04-28",
+      "kept": true
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "lfiv",
+  "abbreviation": "LFIV",
+  "versions": [
+    {
+      "dof": "2018-05-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFIV_230518.doc",
+      "archived": null,
+      "sha256": "c9c65d2e48269dc35456dbeb2f8a47164f201f463428e95a1cc2081755c219bf",
+      "articles": 35
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20190212163517",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFIV_230518.doc",
+      "dof": "2018-05-23",
+      "kept": true
+    }
+  ]
+}

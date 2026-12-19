@@ -1,0 +1,67 @@
+{
+  "slug": "lgdfs",
+  "abbreviation": "LGDFS",
+  "versions": [
+    {
+      "dof": "2018-06-05",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS_050618.doc",
+      "archived": "https://web.archive.org/web/20191113023425/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGDFS_050618.doc",
+      "sha256": "de29fd235933017a72e85115d12a825a3b54948507a4ba37675c7399b863c7a5",
+      "articles": 163
+    },
+    {
+      "dof": "2020-04-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS_130420.doc",
+      "archived": "https://web.archive.org/web/20210422194532/http://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS_130420.doc",
+      "sha256": "58592f2d1035c51f20446c2bf7a9ed42474a7accb0f8d534e00d400f6b47356d",
+      "articles": 163
+    },
+    {
+      "dof": "2021-04-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS_260421.doc",
+      "archived": "https://web.archive.org/web/20220404202115/http://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS_260421.doc",
+      "sha256": "498791ba52c07a9aa0bed41a1854e23b307ae15015930d96e4862af9cac64838",
+      "articles": 163
+    },
+    {
+      "dof": "2022-04-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS.doc",
+      "archived": "https://web.archive.org/web/20230219224153/http://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS.doc",
+      "sha256": "a9b4892ffbca518540d96b14a4920abd30316c441ececec1fbb5f5ea56d7a5e0",
+      "articles": 173
+    },
+    {
+      "dof": "2024-04-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS.doc",
+      "archived": null,
+      "sha256": "c919ea8b7a5ee8f7d78922bef5fca6e1d2dacf3b9afe3f885644f66f58dc9b85",
+      "articles": 173
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20191113023425",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS_050618.doc",
+      "dof": "2018-06-05",
+      "kept": true
+    },
+    {
+      "capture": "20210422194532",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS_130420.doc",
+      "dof": "2020-04-13",
+      "kept": true
+    },
+    {
+      "capture": "20220404202115",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS_260421.doc",
+      "dof": "2021-04-26",
+      "kept": true
+    },
+    {
+      "capture": "20230219224153",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS.doc",
+      "dof": "2022-04-28",
+      "kept": true
+    }
+  ]
+}

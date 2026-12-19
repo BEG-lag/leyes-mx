@@ -1,0 +1,80 @@
+{
+  "slug": "lsprem",
+  "abbreviation": "LSPREM",
+  "versions": [
+    {
+      "dof": "2014-07-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSPREM_140714.doc",
+      "archived": "https://web.archive.org/web/20150316024138/http://www.diputados.gob.mx/LeyesBiblio/doc/LSPREM_140714.doc",
+      "sha256": "942db63891e2185ba98f465db4a1730f1a08ee735e63effd536230362d5bb31e",
+      "articles": 32
+    },
+    {
+      "dof": "2015-12-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSPREM_181215.doc",
+      "archived": "https://web.archive.org/web/20160221052054/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LSPREM_181215.doc",
+      "sha256": "8f0910747929acbca7af88697e9058c1538021e73adc84903830ac56b3778b68",
+      "articles": 32
+    },
+    {
+      "dof": "2018-06-15",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSPREM_150618.doc",
+      "archived": "https://web.archive.org/web/20181105070437/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LSPREM_150618.doc",
+      "sha256": "2026055bda447130389fc5b6b439556faf14519d28b7c84b3ff5ffa5b370e419",
+      "articles": 32
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSPREM_200521.doc",
+      "archived": "https://web.archive.org/web/20210819152514/http://www.diputados.gob.mx/LeyesBiblio/doc/LSPREM_200521.doc",
+      "sha256": "8976aa85b2a4b941be4ff0e35610b4d70061cc05fb495912ffdd1603a816897c",
+      "articles": 32
+    },
+    {
+      "dof": "2022-05-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSPREM.doc",
+      "archived": "https://web.archive.org/web/20221014081421/https://www.diputados.gob.mx/LeyesBiblio/doc/LSPREM.doc",
+      "sha256": "88816b9061432ff2c23685b78deb7cae5d38db9547a57117e4ac837f54ebc9eb",
+      "articles": 32
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSPREM.doc",
+      "archived": null,
+      "sha256": "abc60410e1df564aea912ff447c001459417a051ad73043401da3d5ed8bcde54",
+      "articles": 32
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20150316024138",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSPREM_140714.doc",
+      "dof": "2014-07-14",
+      "kept": true
+    },
+    {
+      "capture": "20160221052054",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSPREM_181215.doc",
+      "dof": "2015-12-18",
+      "kept": true
+    },
+    {
+      "capture": "20181105070437",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSPREM_150618.doc",
+      "dof": "2018-06-15",
+      "kept": true
+    },
+    {
+      "capture": "20210819152514",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSPREM_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    },
+    {
+      "capture": "20221014081421",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSPREM.doc",
+      "dof": "2022-05-11",
+      "kept": true
+    }
+  ]
+}

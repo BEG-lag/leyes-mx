@@ -1,0 +1,53 @@
+{
+  "slug": "lfcp",
+  "abbreviation": "LFCP",
+  "versions": [
+    {
+      "dof": "2006-05-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/105.doc",
+      "archived": "https://web.archive.org/web/20060817055907/http://www.diputados.gob.mx/LeyesBiblio/doc/105.doc",
+      "sha256": "a2a645c04106533e289fe73e0023528cfd1f50ff8f6cec5035fd40cd9b6e6c12",
+      "articles": 23
+    },
+    {
+      "dof": "2011-06-08",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/105.doc",
+      "archived": "https://web.archive.org/web/20110815150411/http://www.diputados.gob.mx:80/LeyesBiblio/doc/105.doc",
+      "sha256": "1bb51315ac0d2885681a51728ee72d848261d22b461cd7e46be7e7aba8b2ed04",
+      "articles": 23
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/105.doc",
+      "archived": null,
+      "sha256": "27c5105ff8a95f2d442caaa455e39a1bde1e2bd293743300ab3861eb4ad24cf7",
+      "articles": 23
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20060817055907",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/105.doc",
+      "dof": "2006-05-23",
+      "kept": true
+    },
+    {
+      "capture": "20110815150411",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/105.doc",
+      "dof": "2011-06-08",
+      "kept": true
+    },
+    {
+      "capture": "20120511161725",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/105.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20181105061927",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/105.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    }
+  ]
+}

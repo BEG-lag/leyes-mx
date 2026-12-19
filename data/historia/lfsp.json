@@ -1,0 +1,53 @@
+{
+  "slug": "lfsp",
+  "abbreviation": "LFSP",
+  "versions": [
+    {
+      "dof": "2006-07-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFSP.doc",
+      "archived": "https://web.archive.org/web/20070226134216/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFSP.doc",
+      "sha256": "63bcec79fb3ef2b737025dfef926d767748a1e9d1011e86bb1f0e9286b3b750d",
+      "articles": 44
+    },
+    {
+      "dof": "2011-08-05",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFSP.doc",
+      "archived": "https://web.archive.org/web/20111017233619/http://www.diputados.gob.mx/LeyesBiblio/doc/LFSP.doc",
+      "sha256": "4bec77930ee2bd2c84fbcb66290ca74f2cc2956103ea7e38dc655d9bc8c27d64",
+      "articles": 50
+    },
+    {
+      "dof": "2011-10-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFSP.doc",
+      "archived": null,
+      "sha256": "818ac955df6c55cddedae0b66fb6fa80a0b8ebe53fc917d8836bf386ee691edb",
+      "articles": 50
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070226134216",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFSP.doc",
+      "dof": "2006-07-06",
+      "kept": true
+    },
+    {
+      "capture": "20111017233619",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFSP.doc",
+      "dof": "2011-08-05",
+      "kept": true
+    },
+    {
+      "capture": "20120511153606",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFSP.doc",
+      "dof": "2011-10-17",
+      "kept": true
+    },
+    {
+      "capture": "20190711032429",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFSP.doc",
+      "dof": "2011-10-17",
+      "kept": true
+    }
+  ]
+}

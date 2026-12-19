@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc
 source_sha256: ae2032bf2acba400d20ac840850e4b9502ec53b0788ba6b5bac8b9f2d3a0a683
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmv.htm
+history_since: 2005-12-30
 ---
 
 # LEY DEL MERCADO DE VALORES

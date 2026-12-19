@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRPCAP.doc
 source_sha256: 08b5cd1084c6733f1e236539502850d0c1d3b478b15e90ad8a61644219375dfa
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrpcap.htm
+history_since: 2014-10-30
 ---
 
 # LEY SOBRE REFUGIADOS, PROTECCIÓN COMPLEMENTARIA Y ASILO POLÍTICO

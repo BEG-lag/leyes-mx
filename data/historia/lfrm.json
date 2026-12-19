@@ -1,0 +1,40 @@
+{
+  "slug": "lfrm",
+  "abbreviation": "LFRM",
+  "versions": [
+    {
+      "dof": "2021-09-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRM.doc",
+      "archived": "https://web.archive.org/web/20220404202126/http://www.diputados.gob.mx/LeyesBiblio/doc/LFRM.doc",
+      "sha256": "db4cbc7218c343818f173310ef038af092d60f32e7f10d0b1f4ae4130ca88bc9",
+      "articles": 61
+    },
+    {
+      "dof": "2022-09-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRM.doc",
+      "archived": null,
+      "sha256": "1af688134ffeaa78ba11ea7998122e010047b4b29f2cba62b3d3c9b5a612eec6",
+      "articles": 61
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20220404202126",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRM.doc",
+      "dof": "2021-09-14",
+      "kept": true
+    },
+    {
+      "capture": "20230107020421",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRM.doc",
+      "dof": "2022-09-26",
+      "kept": true
+    },
+    {
+      "capture": "20240405093504",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRM.doc",
+      "dof": "2022-09-26",
+      "kept": true
+    }
+  ]
+}

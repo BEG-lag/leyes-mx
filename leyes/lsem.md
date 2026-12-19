@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/96_190418.doc
 source_sha256: 586ea0d284e9305a8ff513c31b81ca8ecbb638761d36d7d0267554d9883bcc98
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsem.htm
+history_since: 2002-01-25
 ---
 
 # LEY DEL SERVICIO EXTERIOR MEXICANO

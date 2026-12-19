@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFISAN.doc
 source_sha256: 54d51f015f5b6dfb9d3c003bd28325ebdd633fca3a859b345d244551dd46a6ef
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan.htm
+history_since: 2006-12-27
 ---
 
 # LEY FEDERAL DEL IMPUESTO SOBRE AUTOMÓVILES NUEVOS

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LBOGM.doc
 source_sha256: 6f2483a158433b2b8fbad3462f082d3da3ca324f47c07f49fb2cfd968e6d2491
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lbogm.htm
+history_since: 2005-03-18
 ---
 
 # LEY DE BIOSEGURIDAD DE ORGANISMOS GENÉTICAMENTE MODIFICADOS

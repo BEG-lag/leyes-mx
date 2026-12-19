@@ -1,0 +1,99 @@
+{
+  "slug": "lgpsacdii",
+  "abbreviation": "LGPSACDII",
+  "versions": [
+    {
+      "dof": "2011-10-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII.doc",
+      "archived": "https://web.archive.org/web/20130626013656/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII.doc",
+      "sha256": "7cb65b1100b3d440a8c843244b29f6c56e7ecd541e9fb3f779f9dd2f3423f451",
+      "articles": 75
+    },
+    {
+      "dof": "2014-12-04",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_041214.doc",
+      "archived": "https://web.archive.org/web/20150315084146/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_041214.doc",
+      "sha256": "14bd901f890e937b9875d9d5f263d2256212c85f13bff6199b90137d217c3b43",
+      "articles": 75
+    },
+    {
+      "dof": "2016-04-07",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_070416.doc",
+      "archived": "https://web.archive.org/web/20160430032302/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPSACDII_070416.doc",
+      "sha256": "50933859abc48115007ff072abd2f4e2d31bf5e1fded9e39d4ff92205811041d",
+      "articles": 75
+    },
+    {
+      "dof": "2017-06-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_230617.doc",
+      "archived": "https://web.archive.org/web/20170709032944/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPSACDII_230617.doc",
+      "sha256": "dc6a6a9622cab88a03e35c1d2e2108dd0b38702f31608ae7f58dbcc86337fc41",
+      "articles": 75
+    },
+    {
+      "dof": "2018-01-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_260118.doc",
+      "archived": "https://web.archive.org/web/20180205015932/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPSACDII_260118.doc",
+      "sha256": "4c9f107e659c856bdbabf53fee1ea3e7180dc91ca6b1d0818e6ab15efe1528c8",
+      "articles": 75
+    },
+    {
+      "dof": "2018-06-25",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_250618.doc",
+      "archived": "https://web.archive.org/web/20181105070045/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPSACDII_250618.doc",
+      "sha256": "f3bbf53371640aacbb1914bbb95ed2d1e41ca6ecd1fd4285c36964265f78838f",
+      "articles": 76
+    },
+    {
+      "dof": "2024-04-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII.doc",
+      "archived": null,
+      "sha256": "2637446664da15725bd5eb91cd1fe6c6f50d4c988a0c286b227dadd1453a5221",
+      "articles": 76
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20120511154957",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII.doc",
+      "dof": "2011-10-24",
+      "kept": true
+    },
+    {
+      "capture": "20130626013656",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII.doc",
+      "dof": "2011-10-24",
+      "kept": true
+    },
+    {
+      "capture": "20150315084146",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_041214.doc",
+      "dof": "2014-12-04",
+      "kept": true
+    },
+    {
+      "capture": "20160430032302",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_070416.doc",
+      "dof": "2016-04-07",
+      "kept": true
+    },
+    {
+      "capture": "20170709032944",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_230617.doc",
+      "dof": "2017-06-23",
+      "kept": true
+    },
+    {
+      "capture": "20180205015932",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_260118.doc",
+      "dof": "2018-01-26",
+      "kept": true
+    },
+    {
+      "capture": "20181105070045",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_250618.doc",
+      "dof": "2018-06-25",
+      "kept": true
+    }
+  ]
+}

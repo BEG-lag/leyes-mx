@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIGIE_2022.doc
 source_sha256: d61045132412e188f65323099de479170464382a13fc06add849b20cdf253112
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ligie_2022.htm
+history_since: 2023-12-27
 ---
 
 # LEY DE LOS IMPUESTOS GENERALES DE IMPORTACIÓN Y DE EXPORTACIÓN

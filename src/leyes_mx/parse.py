@@ -54,7 +54,7 @@ _NUMBER_SUFFIX = r"-\d{1,2}(?=\s*\.)"
 _WORD_NUMBER = r"(?:\s+|\s*-\s*)\d{1,3}(?=\s*[.\-–]|\s+[A-Z]\s*[.\-–])"
 
 ARTICLE_RE = re.compile(
-    r"^(?P<kw>art[ií]culos?|art\.)\s*"
+    r"^(?P<kw>art[ií]culos?\.?|art\.)\s*"
     r"(?P<num>\d{1,3},\d{3}|\d+)(?P<ord>/?[oº°ª]|\s+[º°ª])?"  # "1,000" and "1/o" too
     r"(?P<suf>(?:" + _NUMBER_SUFFIX + r")?"
     r"(?:" + _LETTER_SUFFIX + r"|(?:\.?\s+|\s*-\s*)" + _SUFFIX_WORD + r"\b(?:" + _WORD_NUMBER + r")?)*)"
@@ -82,6 +82,9 @@ def match_article(text: str) -> re.Match | None:
     return ARTICLE_RE.match(text) or ARTICLE_ALONE_RE.match(text)
 
 
+# The label of an article with nothing between the number and its text or title.
+_BARE_ARTICLE_RE = re.compile(r"^(?P<suf>Art[ií]culo\s+(?P<num>\d+))\s+(?P<rest>[A-ZÁÉÍÓÚÑ][^\n]*)$")
+
 ARTICLE_RANGE_RE = re.compile(
     r"^(?P<kw>art[ií]culos)\s+(?P<a>\d+)\s*[oº°]?\.?\s*(?:a|al|y)\s+(?P<b>\d+)\s*[oº°]?"
     r"\s*(?P<sep>\.\s*[-–]|[-–]|\.)\s*(?P<rest>.*)$",
@@ -104,6 +107,25 @@ ORDINAL_ARTICLE_RE = re.compile(
     + r")*(?:\s+transitorios?)?\s*(?:\.\s*[-–]|[-–]|\.|:))\s*(?P<rest>.*)$",
     re.IGNORECASE | re.DOTALL,
 )
+
+# "ARTICULO PRIMERO.-": how a few short laws number their own articles. Elsewhere it is an
+# article of the decree or a transitorio, so it is only read when nothing else is found.
+_ORDINAL_VALUES = {
+    "unic": 1, "primer": 1, "segund": 2, "tercer": 3, "cuart": 4, "quint": 5, "sext": 6, "septim": 7,
+    "octav": 8, "noven": 9, "decim": 10, "undecim": 11, "duodecim": 12, "vigesim": 20, "trigesim": 30,
+}  # fmt: skip
+WORD_ARTICLE_RE = re.compile(
+    r"^(?P<suf>art[ií]culo\s+(?P<words>" + _ORDINAL_WORD + r"(?:[\s-]+" + _ORDINAL_WORD + r")*))"
+    r"\s*(?:\.\s*[-–]|[-–]|\.|:)\s*(?P<rest>.*)$",
+    re.IGNORECASE | re.DOTALL,
+)
+
+
+def word_article_number(words: str) -> int | None:
+    """``DECIMO PRIMERO`` -> 11. None for a word that is not a number of this kind."""
+    values = [_ORDINAL_VALUES.get(_fold(w).rstrip("oa")) for w in re.split(r"[\s-]+", words.strip())]
+    return None if None in values else sum(v for v in values if v)
+
 
 _DIVISION_KINDS = {
     "libro": 0,
@@ -627,6 +649,16 @@ def _is_body_start(item: _Item) -> bool:
     return bool(m and article_number(m) == 1)
 
 
+def _is_quoted_article_1(item: _Item) -> bool:
+    return item.rows is None and item.text[:1] in _QUOTES and _is_body_start(_Item(item.text[1:].lstrip()))
+
+
+def _is_word_article_1(item: _Item) -> bool:
+    m = WORD_ARTICLE_RE.match(item.text) if item.rows is None else None
+    return bool(m and item.text[:1].isupper() and word_article_number(m["words"]) == 1)
+
+
+_QUOTES = ('"', "“")
 _HEADER_RE = re.compile(
     r"texto vigente|[uú]ltima reforma|publicad[oa]s? en el diario oficial|^los d[ií]as|^en cuatro partes|"
     r"^\(antes\b",
@@ -665,6 +697,15 @@ def parse_law(blocks: list[Block]) -> ParsedLaw:
     # Where the articulated body starts and the transitorios begin.
     body_start = next((i for i in range(pos, len(items)) if _is_body_start(items[i])), None)
     warnings: list[str] = []
+    # Two fallbacks for laws with no numbered article 1 in sight: articles in quotes inside
+    # the decree ('"ARTICULO 1o.- ...') and articles numbered with words.
+    style = "numbers"
+    if body_start is None:
+        for name, first in (("quoted", _is_quoted_article_1), ("words", _is_word_article_1)):
+            body_start = next((i for i in range(pos, len(items)) if first(items[i])), None)
+            if body_start is not None:
+                style = name
+                break
     if body_start is None:
         warnings.append("no article 1 or division heading found; whole text kept as preamble")
         body_start = len(items)
@@ -770,11 +811,28 @@ def parse_law(blocks: list[Block]) -> ParsedLaw:
             if m.group("rest").strip():
                 emit(escape_md(m.group("rest").strip()))
             continue
-        m = match_article(text)
+        if style == "words" and (m := WORD_ARTICLE_RE.match(text)) and (number := word_article_number(m["words"])):
+            label = normalize_space(m["suf"]) + "."
+            articles.append(ArticleRef(label=label, number=number))
+            emit(f"{'#' * article_level} {escape_md(label)}")
+            if m["rest"].strip():
+                emit(escape_md(m["rest"].strip()))
+            continue
+        quote = text[0] if style == "quoted" and text.startswith(_QUOTES) else ""
+        # "[Artículo 39. ...]" (LGT, 2013 to 2017) is an article. "[Artículo 3 Bis. Suprimido]"
+        # (LGCS, LGIPE) is not any more: the SCJN invalidated the decree that added it.
+        if text.startswith("[Art") and "suprimid" not in text.lower():
+            quote = "["
+        m = match_article(text[len(quote) :].lstrip())
+        if not m and articles and (bare := _BARE_ARTICLE_RE.match(text)) and len(text) < 120:
+            # "Artículo 260 Derogado": no punctuation, so only if it is the next number.
+            m = bare if article_number(bare) == articles[-1].number + 1 else None
         if m:
+            text = text[len(quote) :].lstrip()
             # Headings always end in "." ("Artículo 890-" in the source becomes
             # "Artículo 890."), so anchors and labels are uniform.
             label = text[: m.end("suf")].strip().rstrip(".") + "."
+            label = re.sub(r"^(art[ií]culo)\.\s*", r"\1 ", label, flags=re.IGNORECASE)  # "Artículo. 12.-"
             articles.append(
                 ArticleRef(
                     label=normalize_space(label),
@@ -785,7 +843,7 @@ def parse_law(blocks: list[Block]) -> ParsedLaw:
             emit(f"{'#' * article_level} {escape_md(normalize_space(label))}")
             rest = (m.groupdict().get("rest") or "").strip()
             if rest:
-                emit(escape_md(rest))
+                emit(escape_md(quote + rest))  # the closing quote is at the end of the article
             continue
         if _LOOKS_LIKE_ARTICLE.match(text):
             unparsed.append(text[:60])

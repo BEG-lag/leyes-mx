@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/10_270614.doc
 source_sha256: 41969cb4d3f609aaf4bd113b2370c4dad9daaef8af740b17b18967382fb4fbbe
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/egdf.htm
+history_since: 1999-10-14
 ---
 
 # ESTATUTO DE GOBIERNO DEL DISTRITO FEDERAL

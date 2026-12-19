@@ -1,0 +1,53 @@
+{
+  "slug": "lcid",
+  "abbreviation": "LCID",
+  "versions": [
+    {
+      "dof": "2011-04-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCID.doc",
+      "archived": "https://web.archive.org/web/20130626043408/http://www.diputados.gob.mx/LeyesBiblio/doc/LCID.doc",
+      "sha256": "60a3d9a2e578073a18d4ddb1cdf651f36db5d20ea050b1ad81e35f55d098fab1",
+      "articles": 42
+    },
+    {
+      "dof": "2015-12-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCID_171215.doc",
+      "archived": "https://web.archive.org/web/20181105065248/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LCID_171215.doc",
+      "sha256": "2e5d827db2716a8a81cfe154638d73924dd8803720b590d00d5b3d707c280f20",
+      "articles": 42
+    },
+    {
+      "dof": "2020-11-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCID_061120.doc",
+      "archived": null,
+      "sha256": "ac18540e6d94ee42bc790b7eab8c83491b99f8a3546a870ea72d7fbcb1bb0c6a",
+      "articles": 42
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20110815144459",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCID.doc",
+      "dof": "2011-04-06",
+      "kept": true
+    },
+    {
+      "capture": "20130626043408",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCID.doc",
+      "dof": "2011-04-06",
+      "kept": true
+    },
+    {
+      "capture": "20181105065248",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCID_171215.doc",
+      "dof": "2015-12-17",
+      "kept": true
+    },
+    {
+      "capture": "20210422164645",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCID_061120.doc",
+      "dof": "2020-11-06",
+      "kept": true
+    }
+  ]
+}

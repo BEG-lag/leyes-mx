@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPSDMH.doc
 source_sha256: 599eaec4a4b170d1288c196b5bb725d1ad1b5c2ce83ad00a3dcd28e7ab5fc291
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfpsdmh.htm
+history_since: 2016-01-12
 ---
 
 # LEY FEDERAL PARA PREVENIR Y SANCIONAR LOS DELITOS COMETIDOS EN MATERIA DE HIDROCARBUROS

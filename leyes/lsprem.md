@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSPREM.doc
 source_sha256: abc60410e1df564aea912ff447c001459417a051ad73043401da3d5ed8bcde54
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsprem.htm
+history_since: 2014-07-14
 ---
 
 # LEY DEL SISTEMA PÚBLICO DE RADIODIFUSIÓN DEL ESTADO MEXICANO

@@ -1,0 +1,54 @@
+{
+  "slug": "lrart6_mdr",
+  "abbreviation": "LRART6 MDR",
+  "versions": [
+    {
+      "dof": "2015-11-04",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRArt6_MDR_041115.doc",
+      "archived": "https://web.archive.org/web/20160328121302/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LRArt6_MDR_041115.doc",
+      "sha256": "c73027b3a41a624c54bd8d4acd79780293c973d9c601efac435cb7484f2e7214",
+      "articles": 42
+    },
+    {
+      "dof": "2018-05-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRArt6_MDR_300518.doc",
+      "archived": "https://web.archive.org/web/20181105070407/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LRArt6_MDR_300518.doc",
+      "sha256": "5d4459230fded6c7c33401473668492ef261927876e0b0b51cc5f9e6cadc3e81",
+      "articles": 42
+    },
+    {
+      "dof": "2024-04-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRArt6_MDR.doc",
+      "archived": "https://web.archive.org/web/20240630102736/https://www.diputados.gob.mx/LeyesBiblio/doc/LRArt6_MDR.doc",
+      "sha256": "485e85d3eb1023e032f030d4f2619a6ad92723f8e10da91b1adceb728a9c7cd6",
+      "articles": 42
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRArt6_MDR.doc",
+      "archived": null,
+      "sha256": "43e128576af02c31d51d472fa7e8a4ee82453f5461f5dc99cd975fb851943d2b",
+      "articles": 42
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20160328121302",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRArt6_MDR_041115.doc",
+      "dof": "2015-11-04",
+      "kept": true
+    },
+    {
+      "capture": "20181105070407",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRArt6_MDR_300518.doc",
+      "dof": "2018-05-30",
+      "kept": true
+    },
+    {
+      "capture": "20240630102736",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRArt6_MDR.doc",
+      "dof": "2024-04-01",
+      "kept": true
+    }
+  ]
+}

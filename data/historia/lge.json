@@ -1,0 +1,66 @@
+{
+  "slug": "lge",
+  "abbreviation": "LGE",
+  "versions": [
+    {
+      "dof": "2019-09-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGE_300919.doc",
+      "archived": "https://web.archive.org/web/20191012071416/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGE_300919.doc",
+      "sha256": "7568ebaaeece5f71bce5baaa90b14d9c6222c7b1be8f91cd264f6570679ee1b2",
+      "articles": 181
+    },
+    {
+      "dof": "2023-03-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGE.doc",
+      "archived": "https://web.archive.org/web/20230602031730/https://www.diputados.gob.mx/LeyesBiblio/doc/LGE.doc",
+      "sha256": "a4e8e5d76718fa3218155859345f8624cc68852b37daeca8dda2438db667c7b5",
+      "articles": 181
+    },
+    {
+      "dof": "2023-12-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGE.doc",
+      "archived": "https://web.archive.org/web/20240306200315/https://www.diputados.gob.mx/LeyesBiblio/doc/LGE.doc",
+      "sha256": "2b4630ad2ec486466a9f9787eeafb30896fec7e2e70b6386fd52f4b54ac5b1bd",
+      "articles": 182
+    },
+    {
+      "dof": "2026-01-15",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGE.doc",
+      "archived": null,
+      "sha256": "e632d9e8ebbd05c18b486269cc20bbf6d20798ae8c24d69bcaf7b5d91d72c954",
+      "articles": 183
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20191012071416",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGE_300919.doc",
+      "dof": "2019-09-30",
+      "kept": true
+    },
+    {
+      "capture": "20220404202217",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGE.doc",
+      "dof": "2019-09-30",
+      "kept": true
+    },
+    {
+      "capture": "20230602031730",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGE.doc",
+      "dof": "2023-03-13",
+      "kept": true
+    },
+    {
+      "capture": "20240306200315",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGE.doc",
+      "dof": "2023-12-20",
+      "kept": true
+    },
+    {
+      "capture": "20260508212033",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGE.doc",
+      "dof": "2026-01-15",
+      "kept": true
+    }
+  ]
+}

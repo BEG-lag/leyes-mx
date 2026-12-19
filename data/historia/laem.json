@@ -1,0 +1,27 @@
+{
+  "slug": "laem",
+  "abbreviation": "LAEM",
+  "versions": [
+    {
+      "dof": "2010-07-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAEM.doc",
+      "archived": null,
+      "sha256": "793d95f31e23d65fb06caa70d80f96bd4b80af8fabdf13192670c527fa5d139d",
+      "articles": 17
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20110815144042",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAEM.doc",
+      "dof": "2010-07-30",
+      "kept": true
+    },
+    {
+      "capture": "20181105065201",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAEM.doc",
+      "dof": "2010-07-30",
+      "kept": true
+    }
+  ]
+}

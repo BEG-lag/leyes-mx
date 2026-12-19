@@ -1,0 +1,47 @@
+{
+  "slug": "ldefam",
+  "abbreviation": "LDEFAM",
+  "versions": [
+    {
+      "dof": "2004-12-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/33.doc",
+      "archived": "https://web.archive.org/web/20181105064611/http://www.diputados.gob.mx:80/LeyesBiblio/doc/33.doc",
+      "sha256": "46d27241d4bf877b43fcdb4c4def744ced5e9dbda30ca122f64a754db638dbb7",
+      "articles": 53
+    },
+    {
+      "dof": "2024-05-03",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDEFAM.doc",
+      "archived": "https://web.archive.org/web/20240629184132/https://www.diputados.gob.mx/LeyesBiblio/doc/LDEFAM.doc",
+      "sha256": "7e3602310cd05e0250c82c3dc22c02b52aa8b68bbc660075878174d4bfaa22c7",
+      "articles": 53
+    },
+    {
+      "dof": "2025-07-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDEFAGN.doc",
+      "archived": null,
+      "sha256": "fe642a2a7b2ef02a056895628aca01657acbbf4488554ad29d5495782c8abecf",
+      "articles": 57
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070216025848",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/33.doc",
+      "dof": "2004-12-10",
+      "kept": true
+    },
+    {
+      "capture": "20181105064611",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/33.doc",
+      "dof": "2004-12-10",
+      "kept": true
+    },
+    {
+      "capture": "20240629184132",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDEFAM.doc",
+      "dof": "2024-05-03",
+      "kept": true
+    }
+  ]
+}

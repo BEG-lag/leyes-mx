@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDLPI.doc
 source_sha256: 3af125f9c66d47ae0a934c144e7f3963f1ee93079096e71a1d5287bbbaac41da
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdlpi.htm
+history_since: 2003-03-13
 ---
 
 # LEY GENERAL DE DERECHOS LINGÜÍSTICOS DE LOS PUEBLOS INDÍGENAS

@@ -1,0 +1,21 @@
+{
+  "slug": "lsniimsp",
+  "abbreviation": "LSNIIMSP",
+  "versions": [
+    {
+      "dof": "2025-07-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIIMSP.doc",
+      "archived": null,
+      "sha256": "b2261606a0dc391de5cf06e0662534eedbf74e2fbaea6eddbb95766788f53fd6",
+      "articles": 51
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20261114193220",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIIMSP.doc",
+      "dof": "2025-07-16",
+      "kept": true
+    }
+  ]
+}

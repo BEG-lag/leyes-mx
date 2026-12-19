@@ -1,0 +1,59 @@
+{
+  "slug": "lffmaa",
+  "abbreviation": "LFFMAA",
+  "versions": [
+    {
+      "dof": "1991-07-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/127.doc",
+      "archived": "https://web.archive.org/web/20110815150432/http://www.diputados.gob.mx:80/LeyesBiblio/doc/127.doc",
+      "sha256": "c0079d8bdd307ea9c38c9f89d92927570ee9acb028f278b459508eac1b97cf9a",
+      "articles": 45
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/127.doc",
+      "archived": "https://web.archive.org/web/20210422142735/http://www.diputados.gob.mx/LeyesBiblio/doc/127.doc",
+      "sha256": "be8810709d51a9555ab75b94de1064bbf6a6c2a22cb761bfaa02d8ef7f788aff",
+      "articles": 45
+    },
+    {
+      "dof": "2023-03-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFFMAA.doc",
+      "archived": null,
+      "sha256": "c8b3ca370ffe6e01cc556d6f7c54acfb9be055884a8a800e0e6ea76216ea9d66",
+      "articles": 45
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20060817060039",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/127.doc",
+      "dof": "1991-07-22",
+      "kept": true
+    },
+    {
+      "capture": "20110815150432",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/127.doc",
+      "dof": "1991-07-22",
+      "kept": true
+    },
+    {
+      "capture": "20120511160809",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/127.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20210422142735",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/127.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20230602003135",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFFMAA.doc",
+      "dof": "2023-03-27",
+      "kept": true
+    }
+  ]
+}

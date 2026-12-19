@@ -1,0 +1,85 @@
+{
+  "slug": "lopdc",
+  "abbreviation": "LOPDC",
+  "versions": [
+    {
+      "dof": "2006-09-04",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPDC.doc",
+      "archived": "https://web.archive.org/web/20070609110105/http://www.diputados.gob.mx/LeyesBiblio/doc/LOPDC.doc",
+      "sha256": "dab4bb7e563932fb526998ab3247d8619654ea0f866133d3ca7471f33b158f32",
+      "articles": 28
+    },
+    {
+      "dof": "2008-05-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPDC.doc",
+      "archived": "https://web.archive.org/web/20080611022622/http://www.diputados.gob.mx/LeyesBiblio/doc/LOPDC.doc",
+      "sha256": "b8880c5dad784bafcd11978c0fe2ed4856772e5c38c05da5eccdde17113ddbe0",
+      "articles": 28
+    },
+    {
+      "dof": "2009-03-02",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPDC.doc",
+      "archived": "https://web.archive.org/web/20090320083138/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LOPDC.doc",
+      "sha256": "6c116e9181ab1f68c1d456faf36fc3df98dd47661d731967c26053cee2b05087",
+      "articles": 28
+    },
+    {
+      "dof": "2009-09-07",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPDC.doc",
+      "archived": "https://web.archive.org/web/20181105070259/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LOPDC.doc",
+      "sha256": "4f2fdab880c2dbc96e22b35ce58d1126c50400c034295b697f05e568c4f4a0dc",
+      "articles": 28
+    },
+    {
+      "dof": "2022-05-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPDC.doc",
+      "archived": null,
+      "sha256": "01d18aea162f399a58994838d07690f31294e139730b5843af9567a0761b8758",
+      "articles": 28
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609110105",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPDC.doc",
+      "dof": "2006-09-04",
+      "kept": true
+    },
+    {
+      "capture": "20080611022622",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPDC.doc",
+      "dof": "2008-05-28",
+      "kept": true
+    },
+    {
+      "capture": "20090320083138",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPDC.doc",
+      "dof": "2009-03-02",
+      "kept": true
+    },
+    {
+      "capture": "20100202023704",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPDC.doc",
+      "dof": "2009-09-07",
+      "kept": true
+    },
+    {
+      "capture": "20130626015841",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPDC.doc",
+      "dof": "2009-09-07",
+      "kept": true
+    },
+    {
+      "capture": "20181105070259",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPDC.doc",
+      "dof": "2009-09-07",
+      "kept": true
+    },
+    {
+      "capture": "20230219225819",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPDC.doc",
+      "dof": "2022-05-11",
+      "kept": true
+    }
+  ]
+}

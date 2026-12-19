@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGOAAC.doc
 source_sha256: 20a99def57988854052c856c207dbbf2fed4c0b82df4d3016cab8a50746a78b8
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgoaac.htm
+history_since: 2006-07-18
 ---
 
 # LEY GENERAL DE ORGANIZACIONES Y ACTIVIDADES AUXILIARES DEL CRÉDITO

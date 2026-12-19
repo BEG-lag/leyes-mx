@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFSA.doc
 source_sha256: ee1e815e94e745b563aa882d1c30af5db798837211267331a17a182bd43c4456
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfsa.htm
+history_since: 2007-07-25
 ---
 
 # LEY FEDERAL DE SANIDAD ANIMAL

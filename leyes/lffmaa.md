@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFFMAA.doc
 source_sha256: c8b3ca370ffe6e01cc556d6f7c54acfb9be055884a8a800e0e6ea76216ea9d66
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lffmaa.htm
+history_since: 1991-07-22
 ---
 
 # LEY FEDERAL PARA EL FOMENTO DE LA MICROINDUSTRIA Y LA ACTIVIDAD ARTESANAL

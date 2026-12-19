@@ -1,0 +1,27 @@
+{
+  "slug": "luefa",
+  "abbreviation": "LUEFA",
+  "versions": [
+    {
+      "dof": "1975-12-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/196.doc",
+      "archived": null,
+      "sha256": "a491585cb772f2dbf65fb22d80dac65d1f522c1444f5e3b287f7ec7648efeac9",
+      "articles": 7
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609123828",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/196.doc",
+      "dof": "1975-12-29",
+      "kept": true
+    },
+    {
+      "capture": "20181105064015",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/196.doc",
+      "dof": "1975-12-29",
+      "kept": true
+    }
+  ]
+}

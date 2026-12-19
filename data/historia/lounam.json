@@ -1,0 +1,27 @@
+{
+  "slug": "lounam",
+  "abbreviation": "LOUNAM",
+  "versions": [
+    {
+      "dof": "1945-01-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/158.doc",
+      "archived": null,
+      "sha256": "550de193bec63a03f3018c491b293c1bd53f6a70d4323300f5f4035de8fc1928",
+      "articles": 18
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20071122203325",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/158.doc",
+      "dof": "1945-01-06",
+      "kept": true
+    },
+    {
+      "capture": "20181105063807",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/158.doc",
+      "dof": "1945-01-06",
+      "kept": true
+    }
+  ]
+}

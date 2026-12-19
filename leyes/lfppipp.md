@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPIPP_200521.doc
 source_sha256: 0c9c5fdaeb188b9ac6bea2fa28eb1ab2f5d40a929beb2243c556af6fab195f0a
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfppipp.htm
+history_since: 2012-06-08
 ---
 
 # LEY FEDERAL PARA LA PROTECCIÓN A PERSONAS QUE INTERVIENEN EN EL PROCEDIMIENTO PENAL

@@ -1,0 +1,125 @@
+{
+  "slug": "lasoc",
+  "abbreviation": "LASoc",
+  "versions": [
+    {
+      "dof": "2004-09-02",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/270.doc",
+      "archived": "https://web.archive.org/web/20101122030055/http://www.diputados.gob.mx:80/LeyesBiblio/doc/270.doc",
+      "sha256": "37f118663f767b53a18529d0c094750096f609a702716a499d30ed72532e9837",
+      "articles": 68
+    },
+    {
+      "dof": "2011-06-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/270.doc",
+      "archived": "https://web.archive.org/web/20110911083534/http://www.diputados.gob.mx:80/LeyesBiblio/doc/270.doc",
+      "sha256": "fb188662f522ed2723828e89d270b2bbdfdac875ccdaa8e8e6e82a9d9ab1ddf0",
+      "articles": 68
+    },
+    {
+      "dof": "2012-06-08",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/270.doc",
+      "archived": "https://web.archive.org/web/20121115124557/http://www.diputados.gob.mx/LeyesBiblio/doc/270.doc",
+      "sha256": "6c6c496e3810f05e6dac535e9f6e7a64d2b048a2560c57aaa4911313c141c3c7",
+      "articles": 68
+    },
+    {
+      "dof": "2013-04-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/270.doc",
+      "archived": "https://web.archive.org/web/20130626030209/http://www.diputados.gob.mx/LeyesBiblio/doc/270.doc",
+      "sha256": "984b134dc580f733aa851dc5f418f437941717f6aa9f5aa16a5b3c63ac986bdb",
+      "articles": 68
+    },
+    {
+      "dof": "2014-12-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/270_191214.doc",
+      "archived": "https://web.archive.org/web/20150315073020/http://www.diputados.gob.mx/LeyesBiblio/doc/270_191214.doc",
+      "sha256": "3b037de1c71d0f9817aa2b04adb5992d492ad932c479b1bb983bfa3f9634f50a",
+      "articles": 68
+    },
+    {
+      "dof": "2018-04-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/270_240418.doc",
+      "archived": "https://web.archive.org/web/20190711023504/http://www.diputados.gob.mx:80/LeyesBiblio/doc/270_240418.doc",
+      "sha256": "76dba20d4da4930e6a57fe392032abb92f747d6181467398bdb930f84128c6a0",
+      "articles": 68
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/270_200521.doc",
+      "archived": "https://web.archive.org/web/20220325202922/http://www.diputados.gob.mx/LeyesBiblio/doc/270_200521.doc",
+      "sha256": "ce7a149523cefc0fade7ca24a0e8e9dea809c899ffa07ca4cef0621c519290a0",
+      "articles": 68
+    },
+    {
+      "dof": "2023-01-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LASoc.doc",
+      "archived": "https://web.archive.org/web/20230219212224/http://www.diputados.gob.mx/LeyesBiblio/doc/LASoc.doc",
+      "sha256": "6b70a6f34f0adb245a2656549ff7a4c0d67e2333e7efc9311779e3d342aa7b87",
+      "articles": 68
+    },
+    {
+      "dof": "2024-04-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LASoc.doc",
+      "archived": null,
+      "sha256": "42dc3136433a44a813d18d5a82917ff76ef32e9e5d088b2a7852f3216131dbf4",
+      "articles": 68
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070207070638",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/270.doc",
+      "dof": "2004-09-02",
+      "kept": true
+    },
+    {
+      "capture": "20101122030055",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/270.doc",
+      "dof": "2004-09-02",
+      "kept": true
+    },
+    {
+      "capture": "20110911083534",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/270.doc",
+      "dof": "2011-06-01",
+      "kept": true
+    },
+    {
+      "capture": "20121115124557",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/270.doc",
+      "dof": "2012-06-08",
+      "kept": true
+    },
+    {
+      "capture": "20130626030209",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/270.doc",
+      "dof": "2013-04-23",
+      "kept": true
+    },
+    {
+      "capture": "20150315073020",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/270_191214.doc",
+      "dof": "2014-12-19",
+      "kept": true
+    },
+    {
+      "capture": "20190711023504",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/270_240418.doc",
+      "dof": "2018-04-24",
+      "kept": true
+    },
+    {
+      "capture": "20220325202922",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/270_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    },
+    {
+      "capture": "20230219212224",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LASoc.doc",
+      "dof": "2023-01-06",
+      "kept": true
+    }
+  ]
+}

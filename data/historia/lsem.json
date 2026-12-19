@@ -1,0 +1,72 @@
+{
+  "slug": "lsem",
+  "abbreviation": "LSEM",
+  "versions": [
+    {
+      "dof": "2002-01-25",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/96.doc",
+      "archived": "https://web.archive.org/web/20110303220135/http://www.diputados.gob.mx:80/LeyesBiblio/doc/96.doc",
+      "sha256": "bf4179f1564da491ee055d2ce7b638bfbb8e5ed071a364b6caf64c22a38a62d1",
+      "articles": 73
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/96.doc",
+      "archived": "https://web.archive.org/web/20130626024611/http://www.diputados.gob.mx/LeyesBiblio/doc/96.doc",
+      "sha256": "f00b0d0f0a047024542eec4c4ea6c0fa4ddd6ecb1093608407ba778fe1ffa249",
+      "articles": 73
+    },
+    {
+      "dof": "2016-06-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/96_010616.doc",
+      "archived": "https://web.archive.org/web/20160607055017/http://www.diputados.gob.mx:80/LeyesBiblio/doc/96_010616.doc",
+      "sha256": "59c68c7321493b490c5b96d154f08413965543d3e8721915e9e28d8845c6bb05",
+      "articles": 73
+    },
+    {
+      "dof": "2018-04-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/96_190418.doc",
+      "archived": null,
+      "sha256": "586ea0d284e9305a8ff513c31b81ca8ecbb638761d36d7d0267554d9883bcc98",
+      "articles": 86
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609124701",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/96.doc",
+      "dof": "2002-01-25",
+      "kept": true
+    },
+    {
+      "capture": "20110303220135",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/96.doc",
+      "dof": "2002-01-25",
+      "kept": true
+    },
+    {
+      "capture": "20120511142727",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/96.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20130626024611",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/96.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20160607055017",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/96_010616.doc",
+      "dof": "2016-06-01",
+      "kept": true
+    },
+    {
+      "capture": "20190120054849",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/96_190418.doc",
+      "dof": "2018-04-19",
+      "kept": true
+    }
+  ]
+}

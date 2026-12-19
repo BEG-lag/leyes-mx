@@ -1,0 +1,14 @@
+{
+  "slug": "lgsnsp",
+  "abbreviation": "LGSNSP",
+  "versions": [
+    {
+      "dof": "2025-07-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGSNSP.doc",
+      "archived": null,
+      "sha256": "80877b558d6438363430430bb7aa567b7ae65f13b4d9e0f1ebc144a5b73600b5",
+      "articles": 147
+    }
+  ],
+  "captures_examined": []
+}

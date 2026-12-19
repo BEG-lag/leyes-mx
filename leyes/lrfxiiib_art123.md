@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRFXIIIB_Art123.doc
 source_sha256: b2982e9d0a4ed75b81f7d8ad2ff48261f2cd21b0915eb4c34dedd4cf4f555bc8
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrfxiiib_art123.htm
+history_since: 1984-05-11
 ---
 
 # LEY REGLAMENTARIA DE LA FRACCIÓN XIII BIS DEL APARTADO B, DEL ARTÍCULO 123 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS.doc
 source_sha256: c919ea8b7a5ee8f7d78922bef5fca6e1d2dacf3b9afe3f885644f66f58dc9b85
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdfs.htm
+history_since: 2018-06-05
 ---
 
 # LEY GENERAL DE DESARROLLO FORESTAL SUSTENTABLE

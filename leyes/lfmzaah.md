@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFMZAAH.doc
 source_sha256: 6a6b17f2f1b8c70e33e5d4fe1615b4cbc7a639e3b22aa57f6b9a843b2678bd68
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfmzaah.htm
+history_since: 1986-01-13
 ---
 
 # LEY FEDERAL SOBRE MONUMENTOS Y ZONAS ARQUEOLÓGICOS, ARTÍSTICOS E HISTÓRICOS

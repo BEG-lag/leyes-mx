@@ -1,0 +1,66 @@
+{
+  "slug": "lfgr",
+  "abbreviation": "LFGR",
+  "versions": [
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFGR_200521.doc",
+      "archived": "https://web.archive.org/web/20220404202126/http://www.diputados.gob.mx/LeyesBiblio/doc/LFGR_200521.doc",
+      "sha256": "58f2fa8ec25b56c6128b168b23dabb39e540a8a57332087253243aeb6699bd97",
+      "articles": 101
+    },
+    {
+      "dof": "2023-09-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFGR.doc",
+      "archived": "https://web.archive.org/web/20240405093357/https://www.diputados.gob.mx/LeyesBiblio/doc/LFGR.doc",
+      "sha256": "2ba29282d77d70e1a6372dcc7d3e0f10d29160d6efade7f08cb587597acfe3b0",
+      "articles": 101
+    },
+    {
+      "dof": "2024-04-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFGR.doc",
+      "archived": "https://web.archive.org/web/20240629192003/http://www.diputados.gob.mx/LeyesBiblio/doc/LFGR.doc",
+      "sha256": "3f42ec58d15bf37f87399dc51bd5143cdb293274f19e125dde87de4c2f767b25",
+      "articles": 101
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFGR.doc",
+      "archived": null,
+      "sha256": "9cb9f1814cfcd989a597addbba066972772bd9a258663c2542975e2486c81cd5",
+      "articles": 101
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20220404202126",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFGR_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    },
+    {
+      "capture": "20230602032033",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFGR.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    },
+    {
+      "capture": "20240405093357",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFGR.doc",
+      "dof": "2023-09-27",
+      "kept": true
+    },
+    {
+      "capture": "20240629192003",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFGR.doc",
+      "dof": "2024-04-01",
+      "kept": true
+    },
+    {
+      "capture": "20251212144935",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFGR.doc",
+      "dof": "2025-11-14",
+      "kept": true
+    }
+  ]
+}

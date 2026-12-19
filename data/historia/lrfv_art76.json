@@ -1,0 +1,27 @@
+{
+  "slug": "lrfv_art76",
+  "abbreviation": "LRFV ART76",
+  "versions": [
+    {
+      "dof": "1978-12-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/202.doc",
+      "archived": null,
+      "sha256": "a220649aa1b88accb5f1c8c342bcc5c4e94f5c916e50f12a231e7e0fab97c41e",
+      "articles": 15
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609113241",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/202.doc",
+      "dof": "1978-12-29",
+      "kept": true
+    },
+    {
+      "capture": "20181105064036",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/202.doc",
+      "dof": "1978-12-29",
+      "kept": true
+    }
+  ]
+}

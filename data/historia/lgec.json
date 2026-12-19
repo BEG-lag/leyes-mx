@@ -1,0 +1,14 @@
+{
+  "slug": "lgec",
+  "abbreviation": "LGEC",
+  "versions": [
+    {
+      "dof": "2026-01-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGEC.doc",
+      "archived": null,
+      "sha256": "c90c4616acf90b3ccb79cdcf3f78801edf66cb27000a55198218c51612f39a18",
+      "articles": 49
+    }
+  ],
+  "captures_examined": []
+}

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFAR.doc
 source_sha256: b905430fd2a3b7e21798d7f94774423522c90c9da5c028d2736648dd31ddf220
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfar.htm
+history_since: 2019-11-19
 ---
 
 # LEY FEDERAL DE AUSTERIDAD REPUBLICANA

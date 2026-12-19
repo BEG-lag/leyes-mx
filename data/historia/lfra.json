@@ -1,0 +1,47 @@
+{
+  "slug": "lfra",
+  "abbreviation": "LFRA",
+  "versions": [
+    {
+      "dof": "2013-06-07",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRA.doc",
+      "archived": "https://web.archive.org/web/20190711032412/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFRA.doc",
+      "sha256": "5bbf2e5d07c5d6bd064759c8904c74463a965b3b500edbb2c7e89d7c7badf69a",
+      "articles": 56
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRA_200521.doc",
+      "archived": "https://web.archive.org/web/20210824083944/http://www.diputados.gob.mx/LeyesBiblio/doc/LFRA_200521.doc",
+      "sha256": "12f30e69075c58c2394393d51a3a5e3ac17247706baabe65dfb2834006444a7e",
+      "articles": 56
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRA.doc",
+      "archived": null,
+      "sha256": "3892159c3224d09b5d94cb89242ca38ca892faec3e64ecf7d2aa1e1608b0f90f",
+      "articles": 56
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20131107053240",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRA.doc",
+      "dof": "2013-06-07",
+      "kept": true
+    },
+    {
+      "capture": "20190711032412",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRA.doc",
+      "dof": "2013-06-07",
+      "kept": true
+    },
+    {
+      "capture": "20210824083944",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRA_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    }
+  ]
+}

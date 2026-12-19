@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOSCM.doc
 source_sha256: 05229df7a97c50e7410d7fbd682a53de8c2c4d0f57610c8b0addc17bb431d2dc
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/loscm.htm
+history_since: 1949-12-31
 ---
 
 # LEY ORGÁNICA DEL SEMINARIO DE CULTURA MEXICANA

@@ -1,0 +1,14 @@
+{
+  "slug": "ledpde",
+  "abbreviation": "LEDPDE",
+  "versions": [
+    {
+      "dof": "2026-11-04",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LEDPDE.doc",
+      "archived": null,
+      "sha256": "602cac3367901b66f0ee72364d6525f2335ebbb2f9c6f3d00d5ba6991f20390f",
+      "articles": 22
+    }
+  ],
+  "captures_examined": []
+}

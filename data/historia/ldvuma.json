@@ -1,0 +1,21 @@
+{
+  "slug": "ldvuma",
+  "abbreviation": "LDVUMA",
+  "versions": [
+    {
+      "dof": "2016-12-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDVUMA_301216.doc",
+      "archived": null,
+      "sha256": "f2db836095fed7c42a5df4d6be59e955dfce039dbbe1f6438d084631239ce1d8",
+      "articles": 5
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20181105065403",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDVUMA_301216.doc",
+      "dof": "2016-12-30",
+      "kept": true
+    }
+  ]
+}

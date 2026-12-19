@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LEBHN.doc
 source_sha256: 4f10631cd7f116ac5cc05715beaa88e69d77604cb5ca2437c0f9e558f644ad11
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lebhn.htm
+history_since: 2007-10-20
 ---
 
 # LEY SOBRE EL ESCUDO, LA BANDERA Y EL HIMNO NACIONALES

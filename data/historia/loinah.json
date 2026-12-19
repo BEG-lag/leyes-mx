@@ -1,0 +1,40 @@
+{
+  "slug": "loinah",
+  "abbreviation": "LOINAH",
+  "versions": [
+    {
+      "dof": "1998-01-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/170.doc",
+      "archived": "https://web.archive.org/web/20130626010206/http://www.diputados.gob.mx/LeyesBiblio/doc/170.doc",
+      "sha256": "f5d053ef6bd94df7a99120a7c0ce3d34d09dbd8694dcfa18f88fd1c4014c54f7",
+      "articles": 20
+    },
+    {
+      "dof": "2015-12-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/170_171215.doc",
+      "archived": null,
+      "sha256": "572146aef5bb61f8a6d57a0fe9aaeac9d098a77a9280f0b1db177c2e4f8d88bc",
+      "articles": 20
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609122655",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/170.doc",
+      "dof": "1998-01-23",
+      "kept": true
+    },
+    {
+      "capture": "20130626010206",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/170.doc",
+      "dof": "1998-01-23",
+      "kept": true
+    },
+    {
+      "capture": "20181105063905",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/170_171215.doc",
+      "dof": "2015-12-17",
+      "kept": true
+    }
+  ]
+}

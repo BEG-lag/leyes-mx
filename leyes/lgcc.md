@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc
 source_sha256: 6ad6d686e8fc04d870091aba0668846bba207f29fecf8f37121d877f6ae56e3d
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcc.htm
+history_since: 2012-06-06
 ---
 
 # LEY GENERAL DE CAMBIO CLIMÁTICO

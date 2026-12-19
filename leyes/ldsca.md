@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc
 source_sha256: e5c1e606a70f1fd0d76139f01ffe3908f04a6f4fa150f6febbc87568548837a1
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldsca.htm
+history_since: 2005-08-22
 ---
 
 # LEY DE DESARROLLO SUSTENTABLE DE LA CAÑA DE AZÚCAR

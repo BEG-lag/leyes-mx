@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGV.doc
 source_sha256: f15fb4c548e0fc302a05e021a7fb6759356d45ba093dfce83d9b602a480d9574
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgv.htm
+history_since: 2013-01-09
 ---
 
 # LEY GENERAL DE VÍCTIMAS

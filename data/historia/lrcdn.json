@@ -1,0 +1,34 @@
+{
+  "slug": "lrcdn",
+  "abbreviation": "LRCDN",
+  "versions": [
+    {
+      "dof": "1974-12-31",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/67.doc",
+      "archived": "https://web.archive.org/web/20181105065017/http://www.diputados.gob.mx:80/LeyesBiblio/doc/67.doc",
+      "sha256": "34d9e1b778d88633fccbd6b6dfa1b4a3c23324d983999e03af091ffe1bed875f",
+      "articles": 31
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRCDN.doc",
+      "archived": null,
+      "sha256": "1b1095773e32dfd6ef681e90b96ee183c0e931dc55ab729b067b20208f92977f",
+      "articles": 31
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609122836",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/67.doc",
+      "dof": "1974-12-31",
+      "kept": true
+    },
+    {
+      "capture": "20181105065017",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/67.doc",
+      "dof": "1974-12-31",
+      "kept": true
+    }
+  ]
+}

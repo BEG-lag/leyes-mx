@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/136_300118.doc
 source_sha256: bfab8a32a6262ad5e2aa0c0df27e8742a8c80719cb4fa4a233ecca0f46d62548
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdp.htm
+history_since: 1995-12-21
 ---
 
 # LEY FEDERAL DE DEUDA PÚBLICA

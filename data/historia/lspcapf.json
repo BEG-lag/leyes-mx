@@ -1,0 +1,27 @@
+{
+  "slug": "lspcapf",
+  "abbreviation": "LSPCAPF",
+  "versions": [
+    {
+      "dof": "2006-01-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/260.doc",
+      "archived": null,
+      "sha256": "a6881cb3c8f2c7ac89a712dcc9899a7c76232796592988343708743b21bedf03",
+      "articles": 80
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20060817060252",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/260.doc",
+      "dof": "2006-01-09",
+      "kept": true
+    },
+    {
+      "capture": "20181105064442",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/260.doc",
+      "dof": "2006-01-09",
+      "kept": true
+    }
+  ]
+}

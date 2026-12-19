@@ -1,0 +1,14 @@
+{
+  "slug": "lnetb",
+  "abbreviation": "LNETB",
+  "versions": [
+    {
+      "dof": "2025-07-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNETB.doc",
+      "archived": null,
+      "sha256": "e5a8a5b8f3fe9aeb79935ca941e556775a86a2fba97bc300a5c863dc11881058",
+      "articles": 114
+    }
+  ],
+  "captures_examined": []
+}

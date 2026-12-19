@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNEP.doc
 source_sha256: 54b9975e3e82d64f1578b1409a460d30a595e1bdcc04e9b686c749de93fe69c7
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lnep.htm
+history_since: 2016-06-16
 ---
 
 # LEY NACIONAL DE EJECUCIÓN PENAL

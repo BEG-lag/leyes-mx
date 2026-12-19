@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGMDE_200521.doc
 source_sha256: ef9a878f3985ecc1b755b969f325c86eef448e2fe823da117642d85949be7cf4
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgmde.htm
+history_since: 2014-06-27
 ---
 
 # LEY GENERAL EN MATERIA DE DELITOS ELECTORALES

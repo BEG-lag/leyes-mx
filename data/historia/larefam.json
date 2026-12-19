@@ -1,0 +1,143 @@
+{
+  "slug": "larefam",
+  "abbreviation": "LAREFAM",
+  "versions": [
+    {
+      "dof": "2003-10-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/22.doc",
+      "archived": "https://web.archive.org/web/20081216100129/http://www.diputados.gob.mx/LeyesBiblio/doc/22.doc",
+      "sha256": "f5b9097b0ca7f0214a0b6cadba8f4e6479cd53050390718a3516f438df58ceee",
+      "articles": 76
+    },
+    {
+      "dof": "2009-06-12",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/22.doc",
+      "archived": "https://web.archive.org/web/20110303220117/http://www.diputados.gob.mx:80/LeyesBiblio/doc/22.doc",
+      "sha256": "e11e7652b99f2648b94c1c1879bc5329145576f976c77d536b873c02d89f33e2",
+      "articles": 76
+    },
+    {
+      "dof": "2011-08-05",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/22.doc",
+      "archived": "https://web.archive.org/web/20130626041352/http://www.diputados.gob.mx/LeyesBiblio/doc/22.doc",
+      "sha256": "a887eeeb23074f0c515a947cf708de7b67b8984092620802bd602028bb0fb02e",
+      "articles": 77
+    },
+    {
+      "dof": "2017-01-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/22_270117.doc",
+      "archived": "https://web.archive.org/web/20181105064245/http://www.diputados.gob.mx:80/LeyesBiblio/doc/22_270117.doc",
+      "sha256": "df7aa24add82bc7a723f21c36c5c6d2d1f91c917983475a8984ccadbb546ef1c",
+      "articles": 78
+    },
+    {
+      "dof": "2020-04-15",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/22_150420.doc",
+      "archived": "https://web.archive.org/web/20200720020356/http://www.diputados.gob.mx:80/LeyesBiblio/doc/22_150420.doc",
+      "sha256": "ccbc3105c4599f1d9285993826425e040c21d6037ffd39f12a7985a672ab995d",
+      "articles": 78
+    },
+    {
+      "dof": "2021-11-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAREFAM.doc",
+      "archived": "https://web.archive.org/web/20220404202128/http://www.diputados.gob.mx/LeyesBiblio/doc/LAREFAM.doc",
+      "sha256": "34675d65d9c5960a157d7b637e5d717ba161bb9c5495fed49e1888669e2cee80",
+      "articles": 78
+    },
+    {
+      "dof": "2022-09-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAREFAM.doc",
+      "archived": "https://web.archive.org/web/20230219212224/http://www.diputados.gob.mx/LeyesBiblio/doc/LAREFAM.doc",
+      "sha256": "d4a20557d07b925f645594e42305b650be4788e868df1867f88b018cdc1eeadb",
+      "articles": 78
+    },
+    {
+      "dof": "2023-09-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAREFAM.doc",
+      "archived": "https://web.archive.org/web/20240405093649/https://www.diputados.gob.mx/LeyesBiblio/doc/LAREFAM.doc",
+      "sha256": "52ecd7e9eda8a1e16ead4f36ff4adfaf139af7393c6f2cf70dcf53a7ef769bf8",
+      "articles": 78
+    },
+    {
+      "dof": "2025-07-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAREFAGN.doc",
+      "archived": null,
+      "sha256": "5c2dc8d1bb74530196a55a8bed503d792cc427efb74050cbd73b6f392bb46c07",
+      "articles": 78
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070216071936",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/22.doc",
+      "dof": "2003-10-30",
+      "kept": true
+    },
+    {
+      "capture": "20081216100129",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/22.doc",
+      "dof": "2003-10-30",
+      "kept": true
+    },
+    {
+      "capture": "20090711111903",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/22.doc",
+      "dof": "2009-06-12",
+      "kept": true
+    },
+    {
+      "capture": "20110303220117",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/22.doc",
+      "dof": "2009-06-12",
+      "kept": true
+    },
+    {
+      "capture": "20110911070112",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/22.doc",
+      "dof": "2011-08-05",
+      "kept": true
+    },
+    {
+      "capture": "20130626041352",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/22.doc",
+      "dof": "2011-08-05",
+      "kept": true
+    },
+    {
+      "capture": "20181105064245",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/22_270117.doc",
+      "dof": "2017-01-27",
+      "kept": true
+    },
+    {
+      "capture": "20200720020356",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/22_150420.doc",
+      "dof": "2020-04-15",
+      "kept": true
+    },
+    {
+      "capture": "20220404202128",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAREFAM.doc",
+      "dof": "2021-11-22",
+      "kept": true
+    },
+    {
+      "capture": "20230219212224",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAREFAM.doc",
+      "dof": "2022-09-09",
+      "kept": true
+    },
+    {
+      "capture": "20230602005152",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAREFAM.doc",
+      "dof": "2022-09-09",
+      "kept": true
+    },
+    {
+      "capture": "20240405093649",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAREFAM.doc",
+      "dof": "2023-09-20",
+      "kept": true
+    }
+  ]
+}

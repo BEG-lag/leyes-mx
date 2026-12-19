@@ -1,0 +1,79 @@
+{
+  "slug": "lfafe",
+  "abbreviation": "LFAFE",
+  "versions": [
+    {
+      "dof": "2004-01-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/102.doc",
+      "archived": "https://web.archive.org/web/20130626031221/http://www.diputados.gob.mx/LeyesBiblio/doc/102.doc",
+      "sha256": "2f95adb74c5e696fee7160bbe635223802b36c6ce9a689fedc01b21f99031136",
+      "articles": 97
+    },
+    {
+      "dof": "2015-11-12",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/102_12nov15.doc",
+      "archived": "https://web.archive.org/web/20181105061917/http://www.diputados.gob.mx:80/LeyesBiblio/doc/102_12nov15.doc",
+      "sha256": "60f12c8be1dbfb18979076fca275eef45dbef24a203f1988e01cc7ca41f15070",
+      "articles": 99
+    },
+    {
+      "dof": "2021-02-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/102_190221.doc",
+      "archived": "https://web.archive.org/web/20210422192753/http://www.diputados.gob.mx/LeyesBiblio/doc/102_190221.doc",
+      "sha256": "d7623f8ad4e3e29ddc532b8df4d104d475264376fc4e8fbd3aef62d9b1bfd249",
+      "articles": 100
+    },
+    {
+      "dof": "2022-12-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFAFE.doc",
+      "archived": "https://web.archive.org/web/20240405093656/https://www.diputados.gob.mx/LeyesBiblio/doc/LFAFE.doc",
+      "sha256": "0c457bcba293e383ca0129fcea82a3b6a01685d3437f15c998fb39b418092037",
+      "articles": 100
+    },
+    {
+      "dof": "2025-05-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFAFE.doc",
+      "archived": null,
+      "sha256": "f2fcc609ef8672a906412f1bb428546852506089804f15549e9f68dd9ff96820",
+      "articles": 125
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070115051252",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/102.doc",
+      "dof": "2004-01-23",
+      "kept": true
+    },
+    {
+      "capture": "20130626031221",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/102.doc",
+      "dof": "2004-01-23",
+      "kept": true
+    },
+    {
+      "capture": "20181105061917",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/102_12nov15.doc",
+      "dof": "2015-11-12",
+      "kept": true
+    },
+    {
+      "capture": "20210422192753",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/102_190221.doc",
+      "dof": "2021-02-19",
+      "kept": true
+    },
+    {
+      "capture": "20230219221334",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFAFE.doc",
+      "dof": "2022-12-06",
+      "kept": true
+    },
+    {
+      "capture": "20240405093656",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFAFE.doc",
+      "dof": "2022-12-06",
+      "kept": true
+    }
+  ]
+}

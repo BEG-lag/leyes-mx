@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFZEE.doc
 source_sha256: fc27c3020f0b6952ccb81c290dbcdd699df90f23dd63409bfc8d82dbc2f0ea58
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfzee.htm
+history_since: 2016-06-01
 ---
 
 # LEY FEDERAL DE ZONAS ECONÓMICAS ESPECIALES

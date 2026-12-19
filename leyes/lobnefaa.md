@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/167.doc
 source_sha256: 6a525eb4120a8fb805cb0600ebc0ed21d42a3fc79be979925dadffde30c2e3a4
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lobnefaa.htm
+history_since: 2002-07-08
 ---
 
 # LEY ORGÁNICA DEL BANCO NACIONAL DEL EJÉRCITO, FUERZA AÉREA Y ARMADA

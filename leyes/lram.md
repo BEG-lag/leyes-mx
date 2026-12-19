@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRAM.doc
 source_sha256: f9602fe1e5ff138d936fe2e00989ed290ddb96854f30cb4ec8d1e4caeb5d55c8
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lram.htm
+history_since: 1985-01-14
 ---
 
 # LEY DE RECOMPENSAS DE LA ARMADA DE MÉXICO

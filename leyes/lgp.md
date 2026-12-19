@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGP.doc
 source_sha256: cd82baefda1278b1e13e36c7aa2bb0b884de19d6d6a22b68319e3e3efb21e1d6
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgp.htm
+history_since: 1999-01-04
 ---
 
 # LEY GENERAL DE POBLACIÓN

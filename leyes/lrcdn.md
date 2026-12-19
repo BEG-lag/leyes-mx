@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRCDN.doc
 source_sha256: 1b1095773e32dfd6ef681e90b96ee183c0e931dc55ab729b067b20208f92977f
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrcdn.htm
+history_since: 1974-12-31
 ---
 
 # LEY DE RESPONSABILIDAD CIVIL POR DAÑOS NUCLEARES

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LAC.doc
 source_sha256: ceef754f672ed101f960c75f7209f9fed4f0d4592e55c933d34c32fa2569945f
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lac.htm
+history_since: 2006-07-05
 ---
 
 # LEY DE AVIACIÓN CIVIL

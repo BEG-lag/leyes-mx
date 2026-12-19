@@ -1,0 +1,14 @@
+{
+  "slug": "lgfacr",
+  "abbreviation": "LGFACR",
+  "versions": [
+    {
+      "dof": "2026-10-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGFACR.doc",
+      "archived": null,
+      "sha256": "f16598488866dba5ad00e4b9212f59d331cd316cb95b6c5ce1fab1828826a63c",
+      "articles": 45
+    }
+  ],
+  "captures_examined": []
+}

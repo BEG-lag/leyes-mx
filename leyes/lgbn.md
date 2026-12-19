@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGBN.doc
 source_sha256: 66452bde41ca947cd80cacd960a94cf3ce9e549af4afd83dfaaa75a9db709f18
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgbn.htm
+history_since: 2004-05-20
 ---
 
 # LEY GENERAL DE BIENES NACIONALES

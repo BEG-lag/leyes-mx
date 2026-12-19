@@ -1,0 +1,59 @@
+{
+  "slug": "ldofgg",
+  "abbreviation": "LDOFGG",
+  "versions": [
+    {
+      "dof": "1986-12-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/75.doc",
+      "archived": "https://web.archive.org/web/20110815140718/http://www.diputados.gob.mx:80/LeyesBiblio/doc/75.doc",
+      "sha256": "3ad683d6bd11d11bb6aec5c267a4baaf5ef4802bd83c1d584b129d6cb39e9861",
+      "articles": 18
+    },
+    {
+      "dof": "2012-06-05",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/75.doc",
+      "archived": "https://web.archive.org/web/20181105065039/http://www.diputados.gob.mx:80/LeyesBiblio/doc/75.doc",
+      "sha256": "7c8419083a1336f5ec1db800e85486c3b3303fc7e594c6505c418ed69acc9953",
+      "articles": 20
+    },
+    {
+      "dof": "2019-06-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/75_100619.doc",
+      "archived": null,
+      "sha256": "6ad68f63deb454822fcbb46cea5dfe4e4ff5106c2c8bdacb5280e7e2140319c3",
+      "articles": 20
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609115958",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/75.doc",
+      "dof": "1986-12-24",
+      "kept": true
+    },
+    {
+      "capture": "20110815140718",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/75.doc",
+      "dof": "1986-12-24",
+      "kept": true
+    },
+    {
+      "capture": "20121115133644",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/75.doc",
+      "dof": "2012-06-05",
+      "kept": true
+    },
+    {
+      "capture": "20181105065039",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/75.doc",
+      "dof": "2012-06-05",
+      "kept": true
+    },
+    {
+      "capture": "20190710185436",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/75_100619.doc",
+      "dof": "2019-06-10",
+      "kept": true
+    }
+  ]
+}

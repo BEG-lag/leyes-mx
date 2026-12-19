@@ -1,0 +1,65 @@
+{
+  "slug": "lfvv",
+  "abbreviation": "LFVV",
+  "versions": [
+    {
+      "dof": "1996-10-25",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/120.doc",
+      "archived": "https://web.archive.org/web/20110815150416/http://www.diputados.gob.mx:80/LeyesBiblio/doc/120.doc",
+      "sha256": "071a2473d98a4a77e3e402d6efe665467e594378ad4764a5fbd7298afd3b42de",
+      "articles": 48
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/120.doc",
+      "archived": "https://web.archive.org/web/20210422201333/http://www.diputados.gob.mx/LeyesBiblio/doc/120.doc",
+      "sha256": "0c5378ba25b72887f57a11c3c7971ef5b6c5042b06d5f825b8f8743a2c4ce3b3",
+      "articles": 48
+    },
+    {
+      "dof": "2022-05-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFVV.doc",
+      "archived": null,
+      "sha256": "3a7dac84546aeee340c83f8dc612a4c5b1b32677703729487128e248c9c717c2",
+      "articles": 48
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609112319",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/120.doc",
+      "dof": "1996-10-25",
+      "kept": true
+    },
+    {
+      "capture": "20081216100152",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/120.doc",
+      "dof": "1996-10-25",
+      "kept": true
+    },
+    {
+      "capture": "20110815150416",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/120.doc",
+      "dof": "1996-10-25",
+      "kept": true
+    },
+    {
+      "capture": "20120511161128",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/120.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20210422201333",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/120.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20230219222835",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFVV.doc",
+      "dof": "2022-05-11",
+      "kept": true
+    }
+  ]
+}

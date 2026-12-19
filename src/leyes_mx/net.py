@@ -54,6 +54,7 @@ class PoliteClient:
     def get(self, url: str) -> bytes:
         host = urlsplit(url).netloc
         attempt = 0
+        cut = -1
         while True:
             self._wait_turn(host)
             request = urllib.request.Request(url, headers={"User-Agent": self.user_agent})
@@ -64,6 +65,12 @@ class PoliteClient:
                 if exc.code not in RETRY_STATUS or attempt >= self.retries:
                     raise FetchError(f"HTTP {exc.code} for {url}") from exc
                 reason = f"HTTP {exc.code}"
+            except http.client.IncompleteRead as exc:
+                # An archived copy can be truncated for good: cut twice at the same byte, it is.
+                if len(exc.partial) == cut or attempt >= self.retries:
+                    raise FetchError(f"truncated at {len(exc.partial)} bytes: {url}") from exc
+                cut = len(exc.partial)
+                reason = f"truncated at {cut} bytes"
             except (urllib.error.URLError, http.client.HTTPException, TimeoutError, ConnectionError) as exc:
                 if attempt >= self.retries:
                     raise FetchError(f"{exc} for {url}") from exc

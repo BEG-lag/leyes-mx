@@ -1,0 +1,234 @@
+{
+  "slug": "lfprh",
+  "abbreviation": "LFPRH",
+  "versions": [
+    {
+      "dof": "2006-03-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRA.doc",
+      "archived": "https://web.archive.org/web/20060817055658/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPRA.doc",
+      "sha256": "63a714118a21dd901c0efb54c519355e01e47edb8634fc48b257f877fcc2f267",
+      "articles": 118
+    },
+    {
+      "dof": "2006-12-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "archived": "https://web.archive.org/web/20070609124120/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "sha256": "b67700da7b11423ee64b006e6ec0822a5cae3af521c21899e965886e65947217",
+      "articles": 118
+    },
+    {
+      "dof": "2007-10-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "archived": "https://web.archive.org/web/20080611025354/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "sha256": "11d0918f798da67c0b373eddaf117634ecba2bc057079f55b639d4a5fbdce209",
+      "articles": 118
+    },
+    {
+      "dof": "2008-11-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "archived": "https://web.archive.org/web/20081216102151/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "sha256": "7fc67d95d23b17d859c61a16a5c9ec96554992a383f81a3be1059800fff233fe",
+      "articles": 118
+    },
+    {
+      "dof": "2008-12-31",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "archived": "https://web.archive.org/web/20110303220341/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPRH.doc",
+      "sha256": "d2b14c8e94056f292820ef636fc08a975be41f89451458c917364424484a7631",
+      "articles": 118
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "archived": "https://web.archive.org/web/20130626050746/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "sha256": "f54b4b3fb55671379a4c320fb2643ecf8a71bfa20c1eb76a64e45c1f6060287b",
+      "articles": 118
+    },
+    {
+      "dof": "2014-01-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "archived": "https://web.archive.org/web/20140408231415/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "sha256": "9a2e34a1d2dce3ce0536b49c20af36f42069c1ea9f1950e6e236610a0f286659",
+      "articles": 118
+    },
+    {
+      "dof": "2014-08-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH_110814.doc",
+      "archived": "https://web.archive.org/web/20150316000542/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH_110814.doc",
+      "sha256": "c506f58be351c3a514eaf03387b2f095206b9ba03cda1afd52b995527ddbefb0",
+      "articles": 119
+    },
+    {
+      "dof": "2015-12-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH_301215.doc",
+      "archived": "https://web.archive.org/web/20181105065547/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPRH_301215.doc",
+      "sha256": "ac9bfc81d37ba9169143d3c6724460ceb93478bd4e3dace4d7ac6a02ab3a9729",
+      "articles": 120
+    },
+    {
+      "dof": "2019-11-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH_191119.doc",
+      "archived": "https://web.archive.org/web/20191221221246/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPRH_191119.doc",
+      "sha256": "0023ca51b256d570c615f2f91c567d6b6b7a56228dd0d9a47c837a39350e3959",
+      "articles": 120
+    },
+    {
+      "dof": "2020-11-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH_061120.doc",
+      "archived": "https://web.archive.org/web/20210422142649/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH_061120.doc",
+      "sha256": "79520151b034a6fd8829402c3ccf4a088ba57dbe2e737a49cd51ca02fd0b3887",
+      "articles": 120
+    },
+    {
+      "dof": "2022-09-02",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "archived": "https://web.archive.org/web/20221006175804/https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "sha256": "4e114a7a79b86dbf6432a898ae73b75e60be28e6de1d7aa7c49e01f601d97cb0",
+      "articles": 121
+    },
+    {
+      "dof": "2023-11-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "archived": "https://web.archive.org/web/20240405093519/https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "sha256": "10e33c6225d4298a9286c406eeeb1b968f7495358d28bc0aabe963bf79b4cd97",
+      "articles": 121
+    },
+    {
+      "dof": "2024-04-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "archived": "https://web.archive.org/web/20241230150916/https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "sha256": "2c81c49a401724836bc27c22554cd772490c382a13f23beff769eaeed1c46d33",
+      "articles": 122
+    },
+    {
+      "dof": "2025-07-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "archived": "https://web.archive.org/web/20250918133920/https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "sha256": "3d1ea092a465f7aaa9e7a18067abca50ca628d2015d11d24a13dda80dc2b9722",
+      "articles": 122
+    },
+    {
+      "dof": "2026-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "archived": null,
+      "sha256": "34b156cd4a3c8cb170f7252ecaa54b0980f128c56ba369161bc0545220611791",
+      "articles": 124
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20060817055658",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRA.doc",
+      "dof": "2006-03-30",
+      "kept": true
+    },
+    {
+      "capture": "20070609124120",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "dof": "2006-12-27",
+      "kept": true
+    },
+    {
+      "capture": "20071122233136",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "dof": "2007-10-01",
+      "kept": true
+    },
+    {
+      "capture": "20080611025354",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "dof": "2007-10-01",
+      "kept": true
+    },
+    {
+      "capture": "20081216102151",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "dof": "2008-11-13",
+      "kept": true
+    },
+    {
+      "capture": "20090306070743",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "dof": "2008-12-31",
+      "kept": true
+    },
+    {
+      "capture": "20110303220341",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "dof": "2008-12-31",
+      "kept": true
+    },
+    {
+      "capture": "20120511164625",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20130626050746",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20140408231415",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "dof": "2014-01-24",
+      "kept": true
+    },
+    {
+      "capture": "20150316000542",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH_110814.doc",
+      "dof": "2014-08-11",
+      "kept": true
+    },
+    {
+      "capture": "20181105065547",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH_301215.doc",
+      "dof": "2015-12-30",
+      "kept": true
+    },
+    {
+      "capture": "20191221221246",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH_191119.doc",
+      "dof": "2019-11-19",
+      "kept": true
+    },
+    {
+      "capture": "20210422142649",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH_061120.doc",
+      "dof": "2020-11-06",
+      "kept": true
+    },
+    {
+      "capture": "20221006175804",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "dof": "2022-09-02",
+      "kept": true
+    },
+    {
+      "capture": "20230219222654",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "dof": "2022-09-02",
+      "kept": true
+    },
+    {
+      "capture": "20240405093519",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "dof": "2023-11-13",
+      "kept": true
+    },
+    {
+      "capture": "20241230150916",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "dof": "2024-04-30",
+      "kept": true
+    },
+    {
+      "capture": "20250918133920",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc",
+      "dof": "2025-07-16",
+      "kept": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "linpi",
+  "abbreviation": "LINPI",
+  "versions": [
+    {
+      "dof": "2018-12-04",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LINPI_041218.doc",
+      "archived": "https://web.archive.org/web/20181220212145/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LINPI_041218.doc",
+      "sha256": "b583231da937b93a364518de819b204f9d6365197237c5987d6aa5c6b83e4fea",
+      "articles": 29
+    },
+    {
+      "dof": "2022-05-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LINPI.doc",
+      "archived": "https://web.archive.org/web/20220609015246/http://www.diputados.gob.mx/LeyesBiblio/doc/LINPI.doc",
+      "sha256": "1967dc5584c1fad6a1582732b2b2c8828f60283a19bcb0ec140c1c8abccad2cf",
+      "articles": 29
+    },
+    {
+      "dof": "2023-12-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LINPI.doc",
+      "archived": null,
+      "sha256": "c71c0820e6297947ae17fdcefa718ba48e2b4585c5113aecd93dfa80ac690164",
+      "articles": 29
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20181220212145",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LINPI_041218.doc",
+      "dof": "2018-12-04",
+      "kept": true
+    },
+    {
+      "capture": "20220609015246",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LINPI.doc",
+      "dof": "2022-05-18",
+      "kept": true
+    },
+    {
+      "capture": "20240405093741",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LINPI.doc",
+      "dof": "2023-12-29",
+      "kept": true
+    }
+  ]
+}

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGMDFP.doc
 source_sha256: 0ef7bbe9477405d76a587dbc5ee68aa3d643272603beecab34626f581c1c1b11
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgmdfp.htm
+history_since: 2017-11-17
 ---
 
 # LEY GENERAL EN MATERIA DE DESAPARICIÓN FORZADA DE PERSONAS, DESAPARICIÓN COMETIDA POR PARTICULARES Y DEL SISTEMA NACIONAL DE BÚSQUEDA DE PERSONAS

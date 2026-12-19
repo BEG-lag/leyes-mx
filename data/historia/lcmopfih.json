@@ -1,0 +1,27 @@
+{
+  "slug": "lcmopfih",
+  "abbreviation": "LCMOPFIH",
+  "versions": [
+    {
+      "dof": "1990-12-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/30.doc",
+      "archived": null,
+      "sha256": "ec95f151334ecf70aa68e1d179731cbce342a6aa061f66ee305518db64c12db8",
+      "articles": 15
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609115931",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/30.doc",
+      "dof": "1990-12-26",
+      "kept": true
+    },
+    {
+      "capture": "20190711031650",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/30.doc",
+      "dof": "1990-12-26",
+      "kept": true
+    }
+  ]
+}

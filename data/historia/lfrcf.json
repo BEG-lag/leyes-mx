@@ -1,0 +1,60 @@
+{
+  "slug": "lfrcf",
+  "abbreviation": "LFRCF",
+  "versions": [
+    {
+      "dof": "2016-07-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRCF.doc",
+      "archived": "https://web.archive.org/web/20181105065603/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFRCF.doc",
+      "sha256": "218002a08320370101b974f5ef77dcb769bc88d3d65ca2d8e648f281f08b8d50",
+      "articles": 111
+    },
+    {
+      "dof": "2021-01-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRCF_110121.doc",
+      "archived": "https://web.archive.org/web/20210422195125/http://www.diputados.gob.mx/LeyesBiblio/doc/LFRCF_110121.doc",
+      "sha256": "f7eb667a889b452a3f1d90c2eba73b2a6b86611a358754df823c1fdc880f88de",
+      "articles": 113
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRCF_200521.doc",
+      "archived": "https://web.archive.org/web/20210819152729/http://www.diputados.gob.mx/LeyesBiblio/doc/LFRCF_200521.doc",
+      "sha256": "c75805399fda2a64b57d290f998d5140dce3b5a7cc2d676c015becd0e20585cc",
+      "articles": 113
+    },
+    {
+      "dof": "2026-05-15",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRCF.doc",
+      "archived": null,
+      "sha256": "a30f45e2feb98329e37ae9848238bfede9f3e5f9479e50fdef348da300c11a9f",
+      "articles": 115
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20160928073045",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRCF.doc",
+      "dof": "2016-07-18",
+      "kept": true
+    },
+    {
+      "capture": "20181105065603",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRCF.doc",
+      "dof": "2016-07-18",
+      "kept": true
+    },
+    {
+      "capture": "20210422195125",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRCF_110121.doc",
+      "dof": "2021-01-11",
+      "kept": true
+    },
+    {
+      "capture": "20210819152729",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRCF_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    }
+  ]
+}

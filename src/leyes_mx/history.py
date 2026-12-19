@@ -28,6 +28,7 @@ from .build import Workspace, convert, fetch_doc, fetch_reforms, sha256
 from .catalog import Law
 from .gitutil import BOT_EMAIL, BOT_NAME, bot_env, git, header_notes, reform_message
 from .net import PoliteClient
+from .parse import Validation
 from .render import SourceInfo, render_law
 from .sources import ReformHistory, decode_html
 from .wayback import (
@@ -100,6 +101,7 @@ class Version:
     source: SourceInfo
     capture: Capture | None = None  # None for the live text
     articles: int = 0
+    late: bool = False  # the text cites something later than ``day``
     warnings: list[str] = field(default_factory=list)
 
 
@@ -124,6 +126,71 @@ def _group_captures(captures: list[Capture]) -> list[list[Capture]]:
     for group in groups.values():
         out.append(group[::-1] if _dated_name(group[0].original) else group)
     return sorted(out, key=lambda g: min(c.timestamp for c in g))
+
+
+def _warnings(validation: Validation) -> list[str]:
+    """What to look at in an old version: the numbering of its articles is not 1..N."""
+    found = (
+        ("missing", [str(n) for n in validation.missing]),
+        ("duplicated", validation.duplicates),
+        ("out of order", validation.out_of_order),
+    )
+    return [f"{name}: {', '.join(items[:12])}" for name, items in found if items]
+
+
+def same_law(title: str, names: list[str]) -> bool:
+    """Is ``title`` the title of this law? Names change ("...y Fuerza Aérea Mexicanos" became
+    "..., Fuerza Aérea y Guardia Nacional"), so most of the words of one must be in the other."""
+
+    def words(text: str) -> set[str]:
+        return {w for w in normalize_name(text).split() if len(w) > 3}
+
+    ours = words(title)
+    return any(len(ours & w) >= 0.6 * min(len(ours), len(w)) for n in names if ours and (w := words(n)))
+
+
+_FIRST_PUBLISHED = re.compile(
+    r"publicad[oa]s?\s+en\s+(?:el\s+)?Diario Oficial.*?\b(\d{1,2})[oº°]?\s+de\s+([a-z]+)\s+del?\s+(\d{4})",
+    re.IGNORECASE | re.DOTALL,
+)
+
+
+def first_published(header: list[str]) -> tuple[str, str, str] | None:
+    """Day, month and year of "Nueva Ley publicada en el Diario Oficial de la Federación el ..."."""
+    for line in header:
+        if not re.search(r"reforma|erratas|sentencia|declara|abrogada", line, re.IGNORECASE) and (
+            m := _FIRST_PUBLISHED.search(line)
+        ):
+            return m[1], m[2].lower(), m[3]
+    return None
+
+
+def version_day(header_day: date | None, markdown: str, captured: date) -> date | None:
+    """DOF date of an archived text: the latest one it cites, up to the day it was archived.
+
+    The "Última reforma" line does not move when the Cámara writes a ruling of the SCJN or an
+    erratum into the text: the LGIPE "of 02-03-2023" archived in 2024 already carries the
+    invalidity published on 24-11-2023, and nobody could read that text in June 2023.
+    """
+    if header_day is None:
+        return None
+    cited = [header_day]
+    for d, m, y in re.findall(r"\bDOF (\d\d)-(\d\d)-(\d{4})\b", markdown):
+        try:
+            cited.append(date(int(y), int(m), int(d)))
+        except ValueError:  # a date mistyped in the source
+            continue
+    return max((c for c in cited if c <= captured), default=header_day)
+
+
+def cites_after(day: date, markdown: str, captured: date) -> bool:
+    """Does the text mention something later than its own date?
+
+    The Cámara writes "notificada para efectos legales el 23-06-2023" months before the ruling
+    is in the DOF: that copy no longer says what the law said on its date.
+    """
+    stamps = {f"{y}-{m}-{d}" for d, m, y in re.findall(r"\b(\d\d)-(\d\d)-(\d{4})\b", markdown)}
+    return any(day.isoformat() < s <= captured.isoformat() for s in stamps)
 
 
 def download_capture(client: PoliteClient, ws: Workspace, slug: str, capture: Capture) -> bytes:
@@ -188,8 +255,13 @@ def collect(
         captures_file.parent.mkdir(parents=True, exist_ok=True)
         captures_file.write_text(json.dumps([c.__dict__ for c in captures], indent=1))
 
+    if law.published:
+        # A copy older than the law belongs to an abrogated namesake.
+        captures = [c for c in captures if c.day >= law.published.isoformat()]
+
     live_data, retrieved = fetch_doc(client, ws, law, offline=True)
     live_parsed, _ = convert(live_data)
+    origin = first_published(live_parsed.header)
     live_day = live_parsed.last_reform or law.published
     by_day: dict[date, Version] = {}
     seen: dict[str, date | None] = {}
@@ -209,30 +281,42 @@ def collect(
         except Exception as exc:  # unreadable or not a .doc (e.g. an HTML error page)
             row["skipped"] = f"unreadable: {exc}"[:200]
         else:
-            day = parsed.last_reform or law.published
+            day = version_day(
+                parsed.last_reform or law.published, parsed.markdown_body, date.fromisoformat(capture.day)
+            )
             row["dof"] = day.isoformat() if day else None
             if day is None or (law.published and day < law.published):
                 row["skipped"] = "older than this law (abrogated namesake or no date)"
             elif day > live_day:
                 row["skipped"] = "newer than the current text"
+            elif not same_law(parsed.title, [live_parsed.title, law.name, *law.entry.former_names]):
+                row["skipped"] = f"another document: {parsed.title[:80]}"
+            elif origin and (first := first_published(parsed.header)) and first != origin:
+                row["skipped"] = f"another law with the same name, published {' de '.join(first)}"
             elif not parsed.articles:
                 row["skipped"] = "no articles parsed"
             else:
                 current = by_day.get(day)
-                if current is None or (current.capture and current.capture.timestamp < capture.timestamp):
+                late = cites_after(day, parsed.markdown_body, date.fromisoformat(capture.day))
+                # Of the copies with one date, the latest (it has the corrections of the Cámara)
+                # among those that do not know anything later.
+                if current is None or (
+                    current.capture and (not late, capture.timestamp) > (not current.late, current.capture.timestamp)
+                ):
                     by_day[day] = Version(
                         slug=law.slug,
                         day=day,
                         data=data,
                         capture=capture,
                         articles=parsed.article_count,
+                        late=late,
                         source=SourceInfo(
                             url=_clean_original(capture.original),
                             sha256=sha256(data),
                             retrieved=date.fromisoformat(capture.day),
                             archived_url=capture.view_url,
                         ),
-                        warnings=[] if validation.ok else [f"{len(validation.missing)} missing article numbers"],
+                        warnings=_warnings(validation) + (["cites a later date"] if late else []),
                     )
                 row["kept"] = True
         log_rows.append(row)
@@ -278,7 +362,8 @@ def plan(laws: list[Law], versions: dict[str, list[Version]], reforms: dict[str,
     for law in laws:
         previous: Version | None = None
         last_text = None
-        for version in versions.get(law.slug, []):
+        found = versions.get(law.slug, [])
+        for version in found:
             parsed, _ = convert(version.data)
             text = render_law(
                 parsed,
@@ -288,6 +373,7 @@ def plan(laws: list[Law], versions: dict[str, list[Version]], reforms: dict[str,
                 published=law.published,
                 source=version.source,
                 reforms_url=law.ref_url,
+                history_since=found[0].day,
             )
             if last_text is not None and _body(last_text) == _body(text):
                 continue  # same text, only metadata differs
@@ -318,7 +404,8 @@ def _body(text: str) -> str:
 
 def build_branch(ws: Workspace, commits: list[PlannedCommit], branch: str = HISTORY_BRANCH) -> str:
     """Write the commits on an orphan branch using git plumbing (no checkout)."""
-    index_file = ws.root / ".git" / "leyes-historia.index"
+    # In a worktree .git is a file, not a folder: ask git where its files go.
+    index_file = ws.root / git(ws.root, "rev-parse", "--git-path", "leyes-historia.index").strip()
     env_base = {"GIT_INDEX_FILE": str(index_file)}
     if index_file.exists():
         index_file.unlink()
@@ -342,16 +429,44 @@ def build_branch(ws: Workspace, commits: list[PlannedCommit], branch: str = HIST
 
 
 def merge_branch(ws: Workspace, branch: str = HISTORY_BRANCH, versions: int = 0, laws: int = 0) -> str:
-    """Merge the reconstructed history into the current branch (as the bot, dated now)."""
-    now = datetime.now().astimezone().strftime("%Y-%m-%d %H:%M:%S %z")
+    """Merge the reconstructed history into the current branch (as the bot, dated now).
+
+    The laws can already be in the current branch with only their latest text. The
+    merge takes their file from the history branch, whose last version must say the
+    same: only the metadata may differ. It does differ (``history_since``), and that
+    matters: if the file were identical on both sides, ``git log`` would follow the
+    current branch alone and hide every older version.
+    """
+    head = git(ws.root, "rev-parse", "HEAD").strip()
+    entries = git(ws.root, "ls-tree", "-r", branch).splitlines()
+    for entry in entries:
+        path = entry.split("\t", 1)[1]
+        new = git(ws.root, "cat-file", "blob", f"{branch}:{path}")
+        try:
+            old = git(ws.root, "cat-file", "blob", f"{head}:{path}")
+        except RuntimeError:
+            continue  # a law that was not in the repository
+        if _body(old) != _body(new):
+            raise RuntimeError(f"{path}: the last version of the history is not the current text")
+        if old == new:
+            raise RuntimeError(f"{path}: git log would hide the history of a file that does not change")
+    index_file = ws.root / git(ws.root, "rev-parse", "--git-path", "leyes-historia.index").strip()
+    env = {**bot_env(datetime.now().astimezone().strftime("%Y-%m-%d %H:%M:%S %z")), "GIT_INDEX_FILE": str(index_file)}
+    index_file.unlink(missing_ok=True)
+    git(ws.root, "read-tree", head, env=env)
+    git(ws.root, "update-index", "--add", "--index-info", env=env, input="\n".join(entries) + "\n")
+    tree = git(ws.root, "write-tree", env=env).strip()
+    index_file.unlink(missing_ok=True)
     message = (
         "Importa el historial reconstruido de las leyes\n\n"
         f"{versions} versiones de {laws} leyes, una por commit, cada una fechada con la "
         "publicación en el DOF de la reforma que refleja. Fuente: textos consolidados "
         "de la Cámara de Diputados (LeyesBiblio) archivados por el Internet Archive.\n"
     )
-    git(ws.root, "merge", "--no-ff", "--allow-unrelated-histories", "-q", "-m", message, branch, env=bot_env(now))
-    return git(ws.root, "rev-parse", "HEAD").strip()
+    tip = git(ws.root, "rev-parse", branch).strip()
+    merged = git(ws.root, "commit-tree", tree, "-p", head, "-p", tip, env=env, input=message).strip()
+    git(ws.root, "merge", "--ff-only", "-q", merged)
+    return merged
 
 
 def write_manifest(ws: Workspace, law: Law, versions: list[Version], log_rows: list[dict]) -> Path:

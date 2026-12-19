@@ -1,0 +1,14 @@
+{
+  "slug": "lfca",
+  "abbreviation": "LFCA",
+  "versions": [
+    {
+      "dof": "2026-05-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFCA.doc",
+      "archived": null,
+      "sha256": "33288884fe80c262147a6b3894368ee6a38e2e5951773d15daf9205425176cd8",
+      "articles": 68
+    }
+  ],
+  "captures_examined": []
+}

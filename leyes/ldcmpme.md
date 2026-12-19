@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LDCMPME.doc
 source_sha256: 832e5fac3550fc7568daf1c5baf72593c280bfee87b9c1ae947b5505e159155d
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldcmpme.htm
+history_since: 2006-06-06
 ---
 
 # LEY PARA EL DESARROLLO DE LA COMPETITIVIDAD DE LA MICRO, PEQUEÑA Y MEDIANA EMPRESA

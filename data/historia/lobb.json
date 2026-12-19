@@ -1,0 +1,21 @@
+{
+  "slug": "lobb",
+  "abbreviation": "LOBB",
+  "versions": [
+    {
+      "dof": "2019-07-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/164_190719.doc",
+      "archived": null,
+      "sha256": "d32f6cf266c919f1611c644b7ee4c52214c12287055979e78666aefb1d18a91c",
+      "articles": 41
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20191113040444",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/164_190719.doc",
+      "dof": "2019-07-19",
+      "kept": true
+    }
+  ]
+}

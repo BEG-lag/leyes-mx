@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/193_171215.doc
 source_sha256: e3f03a61ef3d83bc16aa04904e09d989a8eba1a9ebfe702148c778cc01fe654d
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/linbal.htm
+history_since: 1950-12-11
 ---
 
 # LEY QUE CREA EL INSTITUTO NACIONAL DE BELLAS ARTES Y LITERATURA

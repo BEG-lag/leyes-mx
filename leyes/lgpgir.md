@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPGIR.doc
 source_sha256: dcb655a4cd383e343de7552f714203c97e47ddc4c908707e54fab85f4fc38d67
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpgir.htm
+history_since: 2006-05-22
 ---
 
 # LEY GENERAL PARA LA PREVENCIÓN Y GESTIÓN INTEGRAL DE LOS RESIDUOS

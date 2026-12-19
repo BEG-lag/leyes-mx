@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LAdua.doc
 source_sha256: ce2f9954ec5d8e43638c513cc5ac449af1da224d2a67c5fa20075dcf441c125d
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ladua.htm
+history_since: 2006-04-10
 ---
 
 # LEY ADUANERA

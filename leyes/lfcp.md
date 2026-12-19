@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/105.doc
 source_sha256: 27c5105ff8a95f2d442caaa455e39a1bde1e2bd293743300ab3861eb4ad24cf7
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfcp.htm
+history_since: 2006-05-23
 ---
 
 # LEY FEDERAL DE CORREDURÍA PÚBLICA

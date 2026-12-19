@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/162.doc
 source_sha256: 6311754f5945142991c141a65e7b517bdfa935283d72eb0a1b54888d88ddadca
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lonf.htm
+history_since: 2005-08-01
 ---
 
 # LEY ORGÁNICA DE NACIONAL FINANCIERA

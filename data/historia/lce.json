@@ -1,0 +1,53 @@
+{
+  "slug": "lce",
+  "abbreviation": "LCE",
+  "versions": [
+    {
+      "dof": "2006-01-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/28.doc",
+      "archived": "https://web.archive.org/web/20060817060134/http://www.diputados.gob.mx/LeyesBiblio/doc/28.doc",
+      "sha256": "49912333eea9b803e85581464f6407081291b6472cee9b1b6fd58f00512bc357",
+      "articles": 108
+    },
+    {
+      "dof": "2006-12-21",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/28.doc",
+      "archived": "https://web.archive.org/web/20181105064546/http://www.diputados.gob.mx:80/LeyesBiblio/doc/28.doc",
+      "sha256": "93b1f4657ea136a1029328af88900fa4b60c0908bad7b0aed3287733c7ca7ec5",
+      "articles": 109
+    },
+    {
+      "dof": "2026-05-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCE.doc",
+      "archived": null,
+      "sha256": "1cb224946819990ddf188e73d0ab7fbbda103e0b76b565a13dfeed37a54dfd33",
+      "articles": 109
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20060817060134",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/28.doc",
+      "dof": "2006-01-24",
+      "kept": true
+    },
+    {
+      "capture": "20070202021446",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/28.doc",
+      "dof": "2006-12-21",
+      "kept": true
+    },
+    {
+      "capture": "20110815145502",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/28.doc",
+      "dof": "2006-12-21",
+      "kept": true
+    },
+    {
+      "capture": "20181105064546",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/28.doc",
+      "dof": "2006-12-21",
+      "kept": true
+    }
+  ]
+}

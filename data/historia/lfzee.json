@@ -1,0 +1,34 @@
+{
+  "slug": "lfzee",
+  "abbreviation": "LFZEE",
+  "versions": [
+    {
+      "dof": "2016-06-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFZEE.doc",
+      "archived": "https://web.archive.org/web/20190711024208/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFZEE.doc",
+      "sha256": "0857d88dda8574e2a63dbf64b2cf878580812f7dffabfbbbf4cc9b6f399ddc47",
+      "articles": 50
+    },
+    {
+      "dof": "2024-04-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFZEE.doc",
+      "archived": null,
+      "sha256": "fc27c3020f0b6952ccb81c290dbcdd699df90f23dd63409bfc8d82dbc2f0ea58",
+      "articles": 50
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20160607072012",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFZEE.doc",
+      "dof": "2016-06-01",
+      "kept": true
+    },
+    {
+      "capture": "20190711024208",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFZEE.doc",
+      "dof": "2016-06-01",
+      "kept": true
+    }
+  ]
+}

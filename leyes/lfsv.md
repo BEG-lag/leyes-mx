@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFSV.doc
 source_sha256: c51ddb0853743ba83810aa86b7976a49ed0105d6d348d7ca7160eb86e68d7258
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfsv.htm
+history_since: 1994-01-05
 ---
 
 # LEY FEDERAL DE SANIDAD VEGETAL

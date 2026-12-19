@@ -1,0 +1,66 @@
+{
+  "slug": "lfppipp",
+  "abbreviation": "LFPPIPP",
+  "versions": [
+    {
+      "dof": "2012-06-08",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPIPP.doc",
+      "archived": "https://web.archive.org/web/20140408224806/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPPIPP.doc",
+      "sha256": "1f6be11770b4b399ebfa4dbc0634a9b1dfe5bbeec2c1a871c4f0b0f8ee2401e9",
+      "articles": 50
+    },
+    {
+      "dof": "2015-03-12",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPIPP_120315.doc",
+      "archived": "https://web.archive.org/web/20160328120541/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPPIPP_120315.doc",
+      "sha256": "d801e7fd8df3f8c90839c61ab5e9d9cd1cc84ec3e13641bbcb380d624fd6c7db",
+      "articles": 50
+    },
+    {
+      "dof": "2016-06-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPIPP_170616.doc",
+      "archived": "https://web.archive.org/web/20190711024149/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPPIPP_170616.doc",
+      "sha256": "cf7a46974ba35a797b188f2aa6cde90fe55f672705d05c9865545a7a46e29ad8",
+      "articles": 51
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPIPP_200521.doc",
+      "archived": null,
+      "sha256": "0c9c5fdaeb188b9ac6bea2fa28eb1ab2f5d40a929beb2243c556af6fab195f0a",
+      "articles": 52
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20120616204130",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPIPP.doc",
+      "dof": "2012-06-08",
+      "kept": true
+    },
+    {
+      "capture": "20140408224806",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPIPP.doc",
+      "dof": "2012-06-08",
+      "kept": true
+    },
+    {
+      "capture": "20160328120541",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPIPP_120315.doc",
+      "dof": "2015-03-12",
+      "kept": true
+    },
+    {
+      "capture": "20190711024149",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPIPP_170616.doc",
+      "dof": "2016-06-17",
+      "kept": true
+    },
+    {
+      "capture": "20210819182100",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPIPP_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    }
+  ]
+}

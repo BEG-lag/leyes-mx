@@ -1,0 +1,123 @@
+{
+  "slug": "lrsic",
+  "abbreviation": "LRSIC",
+  "versions": [
+    {
+      "dof": "2004-01-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/237.doc",
+      "archived": "https://web.archive.org/web/20070204055753/http://www.diputados.gob.mx:80/LeyesBiblio/doc/237.doc",
+      "sha256": "277c47f60a0ae306ff44ce0f1ae325b98b87d158d347ccc4de1492281e41105e",
+      "articles": 70
+    },
+    {
+      "dof": "2008-02-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/237.doc",
+      "archived": "https://web.archive.org/web/20080911233910/http://www.diputados.gob.mx/LeyesBiblio/doc/237.doc",
+      "sha256": "b41720dcc1288a10778f10a1653f438129ea340cdde0492cd0b3285359496367",
+      "articles": 75
+    },
+    {
+      "dof": "2009-01-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/237.doc",
+      "archived": "https://web.archive.org/web/20090320082405/http://www.diputados.gob.mx:80/LeyesBiblio/doc/237.doc",
+      "sha256": "537376d7393af9ab6b35384cb0dc96cc0a4e5dcd03eeb9d29aaaba21b11b912f",
+      "articles": 75
+    },
+    {
+      "dof": "2010-05-25",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/237.doc",
+      "archived": "https://web.archive.org/web/20130515100325/http://www.diputados.gob.mx/LeyesBiblio/doc/237.doc",
+      "sha256": "1c60e15aa1e25d1c9420471e423676b3e94d434a10768bb3ead1520864d53606",
+      "articles": 76
+    },
+    {
+      "dof": "2014-01-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/237.doc",
+      "archived": "https://web.archive.org/web/20150315082334/http://www.diputados.gob.mx/LeyesBiblio/doc/237.doc",
+      "sha256": "7bcc2fbbcd3e68cb0c1f5ee56a757fe3835984af260c661399b26c6017e9239b",
+      "articles": 85
+    },
+    {
+      "dof": "2018-03-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/237_090318.doc",
+      "archived": "https://web.archive.org/web/20181105064306/http://www.diputados.gob.mx:80/LeyesBiblio/doc/237_090318.doc",
+      "sha256": "138092a8085818c65a74b1cc610b8b32c15f42a234163db592ba32e4d2f18d28",
+      "articles": 85
+    },
+    {
+      "dof": "2024-01-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRSIC.doc",
+      "archived": null,
+      "sha256": "b87de863d20305a76c1659b16438d1b06a5a5911d104316d5db156502557f260",
+      "articles": 85
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070204055753",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/237.doc",
+      "dof": "2004-01-23",
+      "kept": true
+    },
+    {
+      "capture": "20080313044051",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/237.doc",
+      "dof": "2008-02-01",
+      "kept": true
+    },
+    {
+      "capture": "20080611023727",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/237.doc",
+      "dof": "2008-02-01",
+      "kept": true
+    },
+    {
+      "capture": "20080911233910",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/237.doc",
+      "dof": "2008-02-01",
+      "kept": true
+    },
+    {
+      "capture": "20090320082405",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/237.doc",
+      "dof": "2009-01-20",
+      "kept": true
+    },
+    {
+      "capture": "20110815145436",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/237.doc",
+      "dof": "2010-05-25",
+      "kept": true
+    },
+    {
+      "capture": "20130515100325",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/237.doc",
+      "dof": "2010-05-25",
+      "kept": true
+    },
+    {
+      "capture": "20140408222433",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/237.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20150315082334",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/237.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20181105064306",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/237_090318.doc",
+      "dof": "2018-03-09",
+      "kept": true
+    },
+    {
+      "capture": "20240405093738",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRSIC.doc",
+      "dof": "2024-01-24",
+      "kept": true
+    }
+  ]
+}

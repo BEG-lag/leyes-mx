@@ -1,0 +1,27 @@
+{
+  "slug": "lcjpjf",
+  "abbreviation": "LCJPJF",
+  "versions": [
+    {
+      "dof": "2025-01-02",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCJPJF.doc",
+      "archived": null,
+      "sha256": "fd74dc8d6067d53871392c7c889ac8597352ef149e6c4226005e3386e450491c",
+      "articles": 74
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20250130162742",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCJPJF.doc",
+      "dof": "2025-01-02",
+      "kept": true
+    },
+    {
+      "capture": "20260308011112",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCJPJF.doc",
+      "dof": "2025-01-02",
+      "kept": true
+    }
+  ]
+}

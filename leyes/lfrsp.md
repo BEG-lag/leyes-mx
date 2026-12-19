@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFRSP.doc
 source_sha256: ae6a9efdc6212570bd0013b62ca92498ed5cea99ae0c0249d32dbcde1fc3a00e
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfrsp.htm
+history_since: 2003-06-13
 ---
 
 # LEY FEDERAL DE RESPONSABILIDADES DE LOS SERVIDORES PÚBLICOS

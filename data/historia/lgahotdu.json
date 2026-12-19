@@ -1,0 +1,86 @@
+{
+  "slug": "lgahotdu",
+  "abbreviation": "LGAHOTDU",
+  "versions": [
+    {
+      "dof": "2016-11-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_281116.doc",
+      "archived": "https://web.archive.org/web/20190120032139/http://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_281116.doc",
+      "sha256": "517a2c828ac13b3a4f3cfd3061f5c86ba31be296d47a9877a99cf1603966751d",
+      "articles": 119
+    },
+    {
+      "dof": "2019-05-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_140519.doc",
+      "archived": "https://web.archive.org/web/20190711024211/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAHOTDU_140519.doc",
+      "sha256": "94f185b412c7ce3261b5a9dd84860e417c1197b119483f55e70caf2fb61b5eaa",
+      "articles": 119
+    },
+    {
+      "dof": "2020-01-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_060120.doc",
+      "archived": "https://web.archive.org/web/20200131180732/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAHOTDU_060120.doc",
+      "sha256": "97824b787ba6aea1d6ce9c99aa2cec65b5ddcb5f5a764ac687b06f4e02133cef",
+      "articles": 119
+    },
+    {
+      "dof": "2020-12-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_011220.doc",
+      "archived": "https://web.archive.org/web/20210422215751/http://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_011220.doc",
+      "sha256": "161f5130d9f7a2fa5eb219663235e01ed7c121b4195255f4f3921af7cc95459a",
+      "articles": 119
+    },
+    {
+      "dof": "2021-06-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_010621.doc",
+      "archived": "https://web.archive.org/web/20210821100045/http://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_010621.doc",
+      "sha256": "3a20fefd2a592c9449fad1013b87b7d49c2fd9b0aa5e74253d53f6934db7cba5",
+      "articles": 119
+    },
+    {
+      "dof": "2024-04-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU.doc",
+      "archived": null,
+      "sha256": "6d4165f22b6b4ad972b7fc2b9423fcd5ff27e8f41a4717a01c2fa249ef50ff7b",
+      "articles": 119
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20190120032139",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_281116.doc",
+      "dof": "2016-11-28",
+      "kept": true
+    },
+    {
+      "capture": "20190711024211",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_140519.doc",
+      "dof": "2019-05-14",
+      "kept": true
+    },
+    {
+      "capture": "20200131180732",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_060120.doc",
+      "dof": "2020-01-06",
+      "kept": true
+    },
+    {
+      "capture": "20210422215751",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_011220.doc",
+      "dof": "2020-12-01",
+      "kept": true
+    },
+    {
+      "capture": "20210821100045",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_010621.doc",
+      "dof": "2021-06-01",
+      "kept": true
+    },
+    {
+      "capture": "20240629191841",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU.doc",
+      "dof": "2024-04-01",
+      "kept": true
+    }
+  ]
+}

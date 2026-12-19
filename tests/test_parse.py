@@ -2,6 +2,7 @@ from datetime import date
 
 import pytest
 
+from leyes_mx.cli import markdown_articles
 from leyes_mx.doc import IMAGE, Block
 from leyes_mx.parse import (
     ARTICLE_RE,
@@ -479,3 +480,65 @@ def test_dots_of_the_decree_end_the_body(dots):
     md = law(*HEADER, "Artículo 1.- Uno.", dots, "TRANSITORIOS", "Primero.- Vigencia.").markdown_body
     assert "Uno.\n\n## Art" in md or "Uno.\n\n## ART" in md
     assert "## TRANSITORIOS" in md
+
+
+def test_articles_numbered_with_words_when_the_law_has_no_others():
+    # Ley para Conservar la Neutralidad del País.
+    p = law(
+        *HEADER,
+        '"El Congreso de los Estados Unidos Mexicanos, decreta:',
+        "ARTICULO PRIMERO.- No serán admitidos los submarinos.",
+        "ARTICULO SEGUNDO.- Se deroga.",
+        "ARTICULO DECIMO PRIMERO.- No se permitirá.",
+        "ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA",
+        "Artículo Cuarto.- Se deroga el Artículo Segundo.",
+    )
+    assert [(a.label, a.number) for a in p.articles] == [
+        ("ARTICULO PRIMERO.", 1),
+        ("ARTICULO SEGUNDO.", 2),
+        ("ARTICULO DECIMO PRIMERO.", 11),
+    ]
+    assert "## ARTICULO PRIMERO.\n\nNo serán admitidos los submarinos." in p.markdown_body
+    assert [a.number for a in markdown_articles(p.markdown_body)] == [1, 2, 11]
+
+
+def test_articles_numbered_with_words_are_of_the_decree_when_the_law_has_numbers():
+    p = law(
+        *HEADER, "ARTICULO PRIMERO.- Se expide la Ley de Prueba.", "Artículo 1.- Texto.", "ARTICULO SEGUNDO.- Otro."
+    )
+    assert [a.label for a in p.articles] == ["Artículo 1."]
+    # The decree article that opens the transitorios is a heading too.
+    assert [a.number for a in markdown_articles("## Artículo 1.\n\nTexto.\n\n## ARTÍCULO SEGUNDO.\n")] == [1]
+
+
+def test_articles_in_quotes_inside_the_decree():
+    # Impuesto sobre servicios expresamente declarados de interés público (1968).
+    p = law(
+        *HEADER,
+        "ARTICULO NOVENO.- Se establece un impuesto.",
+        '"ARTICULO 1o.- El impuesto grava:',
+        'a).- Los pagos".',
+        '"ARTICULO 2o.- Son sujetos del impuesto".',
+        "ARTICULO DECIMO.- ..........",
+        "TRANSITORIOS.",
+        "ARTICULO PRIMERO.- Entrará en vigor.",
+    )
+    assert [a.label for a in p.articles] == ["ARTICULO 1o.", "ARTICULO 2o."]
+    assert '## ARTICULO 2o.\n\n"Son sujetos del impuesto".' in p.markdown_body
+
+
+def test_badly_typed_article_labels():
+    p = law(
+        *HEADER,
+        "Artículo 1. Uno.",
+        "Artículo. 2.- Dos.",  # LOPDC 12
+        "[Artículo 3. Tres.]",  # LGT 39, invalidated by the SCJN
+        "Artículo 4 Derogado",  # Reglamento del Senado 260
+        "Artículo 5 Aseguramiento de flora y fauna",  # CMPP 234
+        "[Artículo 5 Bis. Suprimido]",
+        "Artículo 27 Constitucional y los demás aplicables",  # not the next number: prose
+    )
+    assert [(a.label, a.number) for a in p.articles] == [(f"Artículo {n}.", n) for n in range(1, 6)]
+    assert "## Artículo 3.\n\n\\[Tres.]" in p.markdown_body or "## Artículo 3.\n\n[Tres.]" in p.markdown_body
+    assert "Artículo 27 Constitucional" in p.markdown_body
+    assert "#### Artículo 5 Bis" not in p.markdown_body

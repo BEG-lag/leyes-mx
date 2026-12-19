@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados.doc
 source_sha256: 7f3f079a5e6259fa8e86369bc726c4ddb9a8b241ab516347964f154a69a63e3e
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_diputados.htm
+history_since: 2014-09-08
 ---
 
 # REGLAMENTO DE LA CÁMARA DE DIPUTADOS

@@ -1,0 +1,46 @@
+{
+  "slug": "log",
+  "abbreviation": "LOG",
+  "versions": [
+    {
+      "dof": "1999-01-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/57.doc",
+      "archived": "https://web.archive.org/web/20110815144031/http://www.diputados.gob.mx:80/LeyesBiblio/doc/57.doc",
+      "sha256": "8c6d3b045c79e3864494511138ce2704062119d2267f99f4e25f71d692c26f0b",
+      "articles": 26
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/57.doc",
+      "archived": null,
+      "sha256": "a40883a228144f1490c25e1335ca71991d1ad9456ccb1ab62b2b7ad031c4af76",
+      "articles": 26
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609115233",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/57.doc",
+      "dof": "1999-01-06",
+      "kept": true
+    },
+    {
+      "capture": "20110815144031",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/57.doc",
+      "dof": "1999-01-06",
+      "kept": true
+    },
+    {
+      "capture": "20120511141727",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/57.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20181105064731",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/57.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    }
+  ]
+}

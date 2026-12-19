@@ -1,0 +1,47 @@
+{
+  "slug": "lvzmm",
+  "abbreviation": "LVZMM",
+  "versions": [
+    {
+      "dof": "2014-01-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LVZMM.doc",
+      "archived": "https://web.archive.org/web/20191113023522/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LVZMM.doc",
+      "sha256": "b250ffac15dad82495d9bf2c547c17dca928a24699676d2efc713f026ec50ef3",
+      "articles": 63
+    },
+    {
+      "dof": "2020-04-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LVZMM_130420.doc",
+      "archived": "https://web.archive.org/web/20200720020846/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LVZMM_130420.doc",
+      "sha256": "fac9a3753feff5ff56ca805b59651009bd1b2d30a78416e5014d8625ebd5636e",
+      "articles": 68
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LVZMM.doc",
+      "archived": null,
+      "sha256": "1d032528fd5f5823f088606738c25d878186bfe3b02fcd036be8b9c606d802a1",
+      "articles": 68
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20140408223440",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LVZMM.doc",
+      "dof": "2014-01-17",
+      "kept": true
+    },
+    {
+      "capture": "20191113023522",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LVZMM.doc",
+      "dof": "2014-01-17",
+      "kept": true
+    },
+    {
+      "capture": "20200720020846",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LVZMM_130420.doc",
+      "dof": "2020-04-13",
+      "kept": true
+    }
+  ]
+}

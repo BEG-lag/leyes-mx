@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCS.doc
 source_sha256: ba73397a0d9142e0ab7525b2f4fdda40e9a26b21f164ff1cdf69f66aca2b6c9e
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcs.htm
+history_since: 2018-05-11
 ---
 
 # LEY GENERAL DE COMUNICACIÓN SOCIAL

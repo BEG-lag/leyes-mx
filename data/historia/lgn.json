@@ -1,0 +1,21 @@
+{
+  "slug": "lgn",
+  "abbreviation": "LGN",
+  "versions": [
+    {
+      "dof": "2025-07-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGN.doc",
+      "archived": null,
+      "sha256": "2ba42249ca494e0e1f094786114f701b383edd6f80b62ce31fd9b510931fe1b9",
+      "articles": 96
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20261115104210",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGN.doc",
+      "dof": "2025-07-16",
+      "kept": true
+    }
+  ]
+}

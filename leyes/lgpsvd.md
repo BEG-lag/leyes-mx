@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSVD_040521.doc
 source_sha256: 4336079c5862248d41f83f2f29767ab9990be143b092ebe05e42275ef2274987
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpsvd.htm
+history_since: 2012-01-24
 ---
 
 # LEY GENERAL PARA LA PREVENCIÓN SOCIAL DE LA VIOLENCIA Y LA DELINCUENCIA

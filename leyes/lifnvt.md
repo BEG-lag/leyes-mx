@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIFNVT.doc
 source_sha256: d86b6a1355d7cc532585f5c362abe073a2f4e4e5d0b816af75520713ce524cd4
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt.htm
+history_since: 2005-06-01
 ---
 
 # LEY DEL INSTITUTO DEL FONDO NACIONAL DE LA VIVIENDA PARA LOS TRABAJADORES

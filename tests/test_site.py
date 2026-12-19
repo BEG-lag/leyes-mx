@@ -73,7 +73,7 @@ def test_laws_table_in_both_languages():
 
 def test_stats_and_history_blocks_use_the_totals():
     assert stats_line(DATA).startswith("**2 laws** · **324 articles** · **285 reform decrees**")
-    assert "back to 2006" in stats_line(DATA)
+    assert "1 laws with history · data as of" in stats_line(DATA)
     block = history_block(DATA)
     assert "**45 versions**" in block and "| 44 | 2006-04-07 |" in block
     assert "lse" not in block.split("| Law |")[1]

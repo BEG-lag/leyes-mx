@@ -1,0 +1,54 @@
+{
+  "slug": "lritf",
+  "abbreviation": "LRITF",
+  "versions": [
+    {
+      "dof": "2018-03-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRITF_090318.doc",
+      "archived": "https://web.archive.org/web/20181105070417/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LRITF_090318.doc",
+      "sha256": "38db03c2a4560505730bb0f211b31339b04aa6f24d77015610753de28fcca7e8",
+      "articles": 145
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRITF_200521.doc",
+      "archived": "https://web.archive.org/web/20220404202122/http://www.diputados.gob.mx/LeyesBiblio/doc/LRITF_200521.doc",
+      "sha256": "f8fc29f751ad89926b71cbf793e31cf294e5674dab7c06c69db1c6635ed6fde5",
+      "articles": 145
+    },
+    {
+      "dof": "2024-01-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRITF.doc",
+      "archived": "https://web.archive.org/web/20240405093701/https://www.diputados.gob.mx/LeyesBiblio/doc/LRITF.doc",
+      "sha256": "d264b0b1165e1ccf7f52c63e742a91676b0251efa7e895f763919133e298d7f9",
+      "articles": 145
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRITF.doc",
+      "archived": null,
+      "sha256": "7b5d3ec10dbe24aec5500c4b7f1e50b63e7bb0bf5cfd13d2ce67b2c020acdf4d",
+      "articles": 145
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20181105070417",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRITF_090318.doc",
+      "dof": "2018-03-09",
+      "kept": true
+    },
+    {
+      "capture": "20220404202122",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRITF_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    },
+    {
+      "capture": "20240405093701",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRITF.doc",
+      "dof": "2024-01-24",
+      "kept": true
+    }
+  ]
+}

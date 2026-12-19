@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCE.doc
 source_sha256: 1cb224946819990ddf188e73d0ab7fbbda103e0b76b565a13dfeed37a54dfd33
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lce.htm
+history_since: 2006-01-24
 ---
 
 # LEY DE COMERCIO EXTERIOR

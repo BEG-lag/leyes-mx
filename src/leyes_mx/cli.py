@@ -25,7 +25,15 @@ from .build import (
     write_reforms,
 )
 from .net import PoliteClient
-from .parse import ARTICLE_RANGE_RE, ARTICLE_RE, ArticleRef, article_number, validate_articles
+from .parse import (
+    ARTICLE_RANGE_RE,
+    ARTICLE_RE,
+    WORD_ARTICLE_RE,
+    ArticleRef,
+    article_number,
+    validate_articles,
+    word_article_number,
+)
 from .render import SourceInfo, read_front_matter
 
 log = logging.getLogger("leyes")
@@ -59,11 +67,13 @@ def cmd_build(args: argparse.Namespace) -> int:
             data, retrieved = fetch_doc(client, ws, law, offline=args.offline)
             source = SourceInfo(url=law.index.doc_url or "", sha256=sha256(data), retrieved=retrieved)
             path = ws.law_path(law.slug)
+            since = None
             if path.exists():
                 old = read_front_matter(path.read_text(encoding="utf-8"))
                 if old.get("source_sha256") == source.sha256 and old.get("retrieved"):
                     source.retrieved = date.fromisoformat(str(old["retrieved"]))
-            text, parsed, validation = render(law, data, source)
+                since = old.get("history_since")
+            text, parsed, validation = render(law, data, source, since)
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(text, encoding="utf-8")
             if not args.no_reforms:
@@ -104,6 +114,7 @@ def cmd_update(args: argparse.Namespace) -> int:
 def markdown_articles(text: str) -> list[ArticleRef]:
     """Body articles of a rendered law, read back from its headings."""
     refs: list[ArticleRef] = []
+    words: list[ArticleRef] = []  # "ARTICULO PRIMERO.": of the decree if the law has numbers
     for line in text.splitlines():
         m = re.match(r"^#{2,6} (Art[ií]culos? .+)$", line, re.IGNORECASE)
         if not m:
@@ -115,7 +126,9 @@ def markdown_articles(text: str) -> list[ArticleRef]:
             refs.append(ArticleRef(label, article_number(a), (a.group("suf") or "").strip(" .-")))
         elif r := ARTICLE_RANGE_RE.match(label):
             refs.append(ArticleRef(label, int(r.group("a")), last=int(r.group("b"))))
-    return refs
+        elif (w := WORD_ARTICLE_RE.match(label)) and (number := word_article_number(w["words"])):
+            words.append(ArticleRef(label, number))
+    return refs or words
 
 
 def cmd_validate(args: argparse.Namespace) -> int:
@@ -138,6 +151,8 @@ def cmd_validate(args: argparse.Namespace) -> int:
             issues.append(f"front matter missing {missing_fields}")
         if fm.get("articles") != v.articles:
             issues.append(f"front matter says {fm.get('articles')} articles, headings say {v.articles}")
+        if not articles:
+            issues.append("no articles")
         if v.missing:
             issues.append(f"gaps in numbering: {v.missing[:8]}")
         if v.duplicates:
@@ -219,6 +234,8 @@ def cmd_history(args: argparse.Namespace) -> int:
         print(f"{law.slug:10} {len(found):3d} versions  ({days})", flush=True)
     if args.action == "collect":
         return 0
+    # A law with no archived version has no history to import.
+    laws = [law for law in laws if len(versions[law.slug]) > 1]
     commits = history.plan(laws, versions, reforms)
     head = history.build_branch(ws, commits)
     print(f"branch {history.HISTORY_BRANCH}: {len(commits)} commits, head {head[:10]}")

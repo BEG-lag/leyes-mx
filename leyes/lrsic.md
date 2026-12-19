@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRSIC.doc
 source_sha256: b87de863d20305a76c1659b16438d1b06a5a5911d104316d5db156502557f260
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrsic.htm
+history_since: 2004-01-23
 ---
 
 # LEY PARA REGULAR LAS SOCIEDADES DE INFORMACIÓN CREDITICIA

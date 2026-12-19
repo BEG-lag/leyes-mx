@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LAREFAGN.doc
 source_sha256: 5c2dc8d1bb74530196a55a8bed503d792cc427efb74050cbd73b6f392bb46c07
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/larefam.htm
+history_since: 2003-10-30
 ---
 
 # LEY DE ASCENSOS Y RECOMPENSAS DEL EJÉRCITO, FUERZA AÉREA Y GUARDIA NACIONAL

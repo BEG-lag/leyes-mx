@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS.doc
 source_sha256: 5219e86102d5fceea67e83dcc32db1337788a020c304884f011de51a2adbe7db
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpas.htm
+history_since: 2007-07-24
 ---
 
 # LEY GENERAL DE PESCA Y ACUACULTURA SUSTENTABLES

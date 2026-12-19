@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LEN.doc
 source_sha256: becdf65ca2028af9fd96cc4d5f5f09e9001aa52e02e11b7748e870ead01407ce
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/len.htm
+history_since: 2019-03-12
 ---
 
 # LEY DE EDUCACIÓN NAVAL

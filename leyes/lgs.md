@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGS.doc
 source_sha256: 130641da82c19e7cb77cd4975d7b7c1855e54831f5113e963c6b54483ef94c0b
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
+history_since: 2006-06-06
 ---
 
 # LEY GENERAL DE SALUD

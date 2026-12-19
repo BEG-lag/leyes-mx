@@ -1,0 +1,34 @@
+{
+  "slug": "lopjf",
+  "abbreviation": "LOPJF",
+  "versions": [
+    {
+      "dof": "2024-12-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPJF.doc",
+      "archived": "https://web.archive.org/web/20250407213526/https://www.diputados.gob.mx/LeyesBiblio/doc/LOPJF.doc",
+      "sha256": "2b8e9b1f4f24e8fd24b7c681e5e5456aa1e6d55c1130068bc691a68112a16769",
+      "articles": 307
+    },
+    {
+      "dof": "2025-11-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPJF.doc",
+      "archived": null,
+      "sha256": "d63ccb84009a8fa9a80fc3ef5b86ac83ad66082ec48952b5e9965c9364076205",
+      "articles": 307
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20250407213526",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPJF.doc",
+      "dof": "2024-12-20",
+      "kept": true
+    },
+    {
+      "capture": "20251204100733",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPJF.doc",
+      "dof": "2025-11-28",
+      "kept": true
+    }
+  ]
+}

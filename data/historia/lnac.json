@@ -1,0 +1,46 @@
+{
+  "slug": "lnac",
+  "abbreviation": "LNAC",
+  "versions": [
+    {
+      "dof": "2005-01-12",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/53.doc",
+      "archived": "https://web.archive.org/web/20110815145513/http://www.diputados.gob.mx:80/LeyesBiblio/doc/53.doc",
+      "sha256": "c16460bc705cfc7378070df86b34283882f8ad9d728f345fee20e9460dd043a1",
+      "articles": 37
+    },
+    {
+      "dof": "2012-04-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/53.doc",
+      "archived": null,
+      "sha256": "9bf563cb396852bdb3ca3d426c74f7150d7a09a5e7e23f5cc0a3ba6fe1bdf9d4",
+      "articles": 37
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20061021232712",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/53.doc",
+      "dof": "2005-01-12",
+      "kept": true
+    },
+    {
+      "capture": "20110815145513",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/53.doc",
+      "dof": "2005-01-12",
+      "kept": true
+    },
+    {
+      "capture": "20120511153039",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/53.doc",
+      "dof": "2012-04-23",
+      "kept": true
+    },
+    {
+      "capture": "20181105064722",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/53.doc",
+      "dof": "2012-04-23",
+      "kept": true
+    }
+  ]
+}

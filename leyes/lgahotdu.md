@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU.doc
 source_sha256: 6d4165f22b6b4ad972b7fc2b9423fcd5ff27e8f41a4717a01c2fa249ef50ff7b
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgahotdu.htm
+history_since: 2016-11-28
 ---
 
 # LEY GENERAL DE ASENTAMIENTOS HUMANOS, ORDENAMIENTO TERRITORIAL Y DESARROLLO URBANO

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/93_041218.doc
 source_sha256: 3d054c6468e65d0243e998a37246da179ac02e85930131b6219a937e0a4f9dff
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsat.htm
+history_since: 2003-06-12
 ---
 
 # LEY DEL SERVICIO DE ADMINISTRACIÓN TRIBUTARIA

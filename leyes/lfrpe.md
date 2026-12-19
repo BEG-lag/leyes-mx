@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFRPE.doc
 source_sha256: d154e6c8d42ba2b0c6856dac7ef746aad559338fea37e5fdd47122238470ff1d
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfrpe.htm
+history_since: 2004-12-31
 ---
 
 # LEY FEDERAL DE RESPONSABILIDAD PATRIMONIAL DEL ESTADO

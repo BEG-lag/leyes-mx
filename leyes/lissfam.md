@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSFAM.doc
 source_sha256: d8699d2b5f5ff753226e3f2918c2242421cebbb8f6d920e297ed1b8702291570
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissfam.htm
+history_since: 2006-05-08
 ---
 
 # LEY DEL INSTITUTO DE SEGURIDAD SOCIAL PARA LAS FUERZAS ARMADAS MEXICANAS

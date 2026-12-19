@@ -1,0 +1,209 @@
+{
+  "slug": "lgamvlv",
+  "abbreviation": "LGAMVLV",
+  "versions": [
+    {
+      "dof": "2007-02-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "archived": "https://web.archive.org/web/20070214103253/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAMVLV.doc",
+      "sha256": "d04d398091f10579dd44d42eeb502b46b3de174172ae678ebb2ca0d8a3ef595e",
+      "articles": 59
+    },
+    {
+      "dof": "2009-01-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "archived": "https://web.archive.org/web/20090306104443/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAMVLV.doc",
+      "sha256": "7dab783e2f33f515427f665e8e027162f18eb0bbc892cbf7b01b3d780fb0cb40",
+      "articles": 59
+    },
+    {
+      "dof": "2011-01-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "archived": "https://web.archive.org/web/20110409013618/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAMVLV.doc",
+      "sha256": "bbf695c11066cf10efd2bff77620bf33bd3ccd65c194a83b546e959b33324af1",
+      "articles": 60
+    },
+    {
+      "dof": "2012-06-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "archived": "https://web.archive.org/web/20121115132833/http://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "sha256": "b333422a0fe7f2c9fc446048751da2acf43b1eb5fa8d8ab77a334005b8649cf0",
+      "articles": 61
+    },
+    {
+      "dof": "2013-01-15",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "archived": "https://web.archive.org/web/20130626050517/http://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "sha256": "2f5c4fea1e6812bfdf2bdb5d436a8b421470bc91c5ad07913f1f9f2e1f43ddef",
+      "articles": 61
+    },
+    {
+      "dof": "2014-04-02",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "archived": "https://web.archive.org/web/20140701194504/http://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "sha256": "66e29d43d20e978a9e8249112f0d0df80bd3fc323866016144816bbde68e96cd",
+      "articles": 61
+    },
+    {
+      "dof": "2015-12-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_171215.doc",
+      "archived": "https://web.archive.org/web/20160328120607/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAMVLV_171215.doc",
+      "sha256": "9620527fb262431e09e2ea7bf003b653e7f5752e5c975476724bcbbcfef6e109",
+      "articles": 62
+    },
+    {
+      "dof": "2017-06-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_220617.doc",
+      "archived": "https://web.archive.org/web/20170708215215/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAMVLV_220617.doc",
+      "sha256": "4df5b4013d1c116af571db1ae3c6d4fef44462aa37fabcd631c8b1e4c183adf2",
+      "articles": 62
+    },
+    {
+      "dof": "2018-04-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_130418.doc",
+      "archived": "https://web.archive.org/web/20181105065644/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAMVLV_130418.doc",
+      "sha256": "dcd0a966a5b85d026de9458c00bef36011835c592911d047d3fc427464b6b2cd",
+      "articles": 62
+    },
+    {
+      "dof": "2020-04-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_130420.doc",
+      "archived": "https://web.archive.org/web/20200720020431/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAMVLV_130420.doc",
+      "sha256": "c53f0816eef0d04a2057612b20432da9f35cf39490dc6c82c927c6e0306fd559",
+      "articles": 65
+    },
+    {
+      "dof": "2021-03-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_180321.doc",
+      "archived": "https://web.archive.org/web/20210422165253/http://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_180321.doc",
+      "sha256": "8c154f21e87c243a42ba261dcdc91183c90292d5883829464dceb7c29feb7bd2",
+      "articles": 78
+    },
+    {
+      "dof": "2021-06-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_010621.doc",
+      "archived": "https://web.archive.org/web/20211222211650/http://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_010621.doc",
+      "sha256": "4511f6a2e6c81143ce43202ab36d244536dcad6d0e4f2f8387beb90fbba18b09",
+      "articles": 81
+    },
+    {
+      "dof": "2022-10-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "archived": "https://web.archive.org/web/20230112142433/https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "sha256": "b17455172163dd5adcdd90946bc75ecd17e522bf3bdd260e22b40ae061b368d2",
+      "articles": 89
+    },
+    {
+      "dof": "2024-01-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "archived": "https://web.archive.org/web/20240405093507/https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "sha256": "f185951d4953d8bf1ee9cef8d1ce238d528fff406568154094dd76eaef53e54d",
+      "articles": 100
+    },
+    {
+      "dof": "2026-01-15",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "archived": null,
+      "sha256": "02828978553252b63cd943b89778a87a810772a0f8379f00e8740f9f4087431c",
+      "articles": 107
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070214103253",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "dof": "2007-02-01",
+      "kept": true
+    },
+    {
+      "capture": "20090306104443",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "dof": "2009-01-20",
+      "kept": true
+    },
+    {
+      "capture": "20110409013618",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "dof": "2011-01-28",
+      "kept": true
+    },
+    {
+      "capture": "20121115132833",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "dof": "2012-06-14",
+      "kept": true
+    },
+    {
+      "capture": "20130303053455",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "dof": "2013-01-15",
+      "kept": true
+    },
+    {
+      "capture": "20130626050517",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "dof": "2013-01-15",
+      "kept": true
+    },
+    {
+      "capture": "20140701194504",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "dof": "2014-04-02",
+      "kept": true
+    },
+    {
+      "capture": "20160328120607",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_171215.doc",
+      "dof": "2015-12-17",
+      "kept": true
+    },
+    {
+      "capture": "20170708215215",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_220617.doc",
+      "dof": "2017-06-22",
+      "kept": true
+    },
+    {
+      "capture": "20181105065644",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_130418.doc",
+      "dof": "2018-04-13",
+      "kept": true
+    },
+    {
+      "capture": "20200720020431",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_130420.doc",
+      "dof": "2020-04-13",
+      "kept": true
+    },
+    {
+      "capture": "20210422165253",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_180321.doc",
+      "dof": "2021-03-18",
+      "kept": true
+    },
+    {
+      "capture": "20211222211650",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_010621.doc",
+      "dof": "2021-06-01",
+      "kept": true
+    },
+    {
+      "capture": "20230112142433",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "dof": "2022-10-18",
+      "kept": true
+    },
+    {
+      "capture": "20240405093507",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "dof": "2024-01-26",
+      "kept": true
+    },
+    {
+      "capture": "20261205011010",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc",
+      "dof": "2026-01-15",
+      "kept": true
+    }
+  ]
+}

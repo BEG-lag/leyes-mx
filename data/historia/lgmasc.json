@@ -1,0 +1,21 @@
+{
+  "slug": "lgmasc",
+  "abbreviation": "LGMASC",
+  "versions": [
+    {
+      "dof": "2024-01-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGMASC.doc",
+      "archived": null,
+      "sha256": "2731fc851adaf8011b00404c4cfc630ff131915dfbae23c5edbde7f26a00728b",
+      "articles": 144
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20240405093556",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGMASC.doc",
+      "dof": "2024-01-26",
+      "kept": true
+    }
+  ]
+}

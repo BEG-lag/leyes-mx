@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LAAM.doc
 source_sha256: d7cfeb55846b364089ba78b9441b9cc200bbef73c4e612f5c3ac9cd1c8fff777
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/laam.htm
+history_since: 2004-06-25
 ---
 
 # LEY DE ASCENSOS DE LA ARMADA DE MÉXICO

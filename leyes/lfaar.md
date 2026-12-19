@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFAAR.doc
 source_sha256: ac276212563eec42929d27b31cd45a119532e986256bf442c4112e3ced01c09a
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfaar.htm
+history_since: 2005-05-13
 ---
 
 # LEY DE FONDOS DE ASEGURAMIENTO AGROPECUARIO Y RURAL

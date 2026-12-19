@@ -1,0 +1,92 @@
+{
+  "slug": "lisf",
+  "abbreviation": "LISF",
+  "versions": [
+    {
+      "dof": "2013-04-04",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc",
+      "archived": "https://web.archive.org/web/20130626014423/http://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc",
+      "sha256": "26e6bf335c04663ec9acd99af4a4dca34eb7d852e951f831a83de51588c7cb3f",
+      "articles": 510
+    },
+    {
+      "dof": "2014-01-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc",
+      "archived": "https://web.archive.org/web/20160221054441/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISF.doc",
+      "sha256": "01a62aa93067caefc023e48841d0886960d44cba4ec15d42528f03861c50b340",
+      "articles": 510
+    },
+    {
+      "dof": "2018-06-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISF_220618.doc",
+      "archived": "https://web.archive.org/web/20190711024351/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISF_220618.doc",
+      "sha256": "c69d7211e0ce05d4d43cacec4ad207d811e90b2b6283383a0876cd5da09df4e1",
+      "articles": 510
+    },
+    {
+      "dof": "2022-05-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc",
+      "archived": "https://web.archive.org/web/20221017163850/https://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc",
+      "sha256": "949fa627a1ec08bc7746b28210cb0a58cb15fb4958db961f431bf9e2f196b8af",
+      "articles": 510
+    },
+    {
+      "dof": "2024-01-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc",
+      "archived": "https://web.archive.org/web/20240405093416/https://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc",
+      "sha256": "f1659f73c202cc31a449d25a3c73ffb0564dea55d6d10cf7c1141261ecf26819",
+      "articles": 510
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc",
+      "archived": null,
+      "sha256": "1cb3917b683a58699a58fca36957dbbb151a0159b20aacf6dc779f56b23fbaec",
+      "articles": 510
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20130626014423",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc",
+      "dof": "2013-04-04",
+      "kept": true
+    },
+    {
+      "capture": "20140408221208",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20160221054441",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20190711024351",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISF_220618.doc",
+      "dof": "2018-06-22",
+      "kept": true
+    },
+    {
+      "capture": "20221017163850",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc",
+      "dof": "2022-05-11",
+      "kept": true
+    },
+    {
+      "capture": "20240405093416",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc",
+      "dof": "2024-01-24",
+      "kept": true
+    },
+    {
+      "capture": "20260304102524",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc",
+      "dof": "2025-11-14",
+      "kept": true
+    }
+  ]
+}

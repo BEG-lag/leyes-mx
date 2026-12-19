@@ -1,0 +1,21 @@
+{
+  "slug": "lrart3_mmce",
+  "abbreviation": "LRART3 MMCE",
+  "versions": [
+    {
+      "dof": "2019-09-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRArt3_MMCE_300919.doc",
+      "archived": null,
+      "sha256": "fd66f2e61042b6fd2355b740d4eda776b2f4edd0d556fd7661365b814e0480c4",
+      "articles": 68
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20191113071658",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRArt3_MMCE_300919.doc",
+      "dof": "2019-09-30",
+      "kept": true
+    }
+  ]
+}

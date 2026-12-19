@@ -1,0 +1,21 @@
+{
+  "slug": "lgscmm",
+  "abbreviation": "LGSCMM",
+  "versions": [
+    {
+      "dof": "2019-09-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGSCMM_300919.doc",
+      "archived": null,
+      "sha256": "d4a5d4096ba72349d601e02cd71c912bc16f939063c187f477fa89135d6fcd38",
+      "articles": 107
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20191005173735",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGSCMM_300919.doc",
+      "dof": "2019-09-30",
+      "kept": true
+    }
+  ]
+}

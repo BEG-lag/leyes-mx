@@ -1,0 +1,27 @@
+{
+  "slug": "laat",
+  "abbreviation": "LAAT",
+  "versions": [
+    {
+      "dof": "2011-01-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAAT.doc",
+      "archived": null,
+      "sha256": "76cb38dd2ce573a7b83af62c30d193072f3b69f4266c10a6b60e3a7289804516",
+      "articles": 22
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20110911072126",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAAT.doc",
+      "dof": "2011-01-17",
+      "kept": true
+    },
+    {
+      "capture": "20181105065156",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAAT.doc",
+      "dof": "2011-01-17",
+      "kept": true
+    }
+  ]
+}

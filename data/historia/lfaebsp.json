@@ -1,0 +1,117 @@
+{
+  "slug": "lfaebsp",
+  "abbreviation": "LFAEBSP",
+  "versions": [
+    {
+      "dof": "2005-02-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/251.doc",
+      "archived": "https://web.archive.org/web/20110815145446/http://www.diputados.gob.mx:80/LeyesBiblio/doc/251.doc",
+      "sha256": "2eafddeef2b69ec75e7b7bddc3d4123f3e1eba90ecf586d3aa70c40a718747cd",
+      "articles": 97
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/251.doc",
+      "archived": "https://web.archive.org/web/20190711023430/http://www.diputados.gob.mx:80/LeyesBiblio/doc/251.doc",
+      "sha256": "4207ce7092b8e729411c60e13bff0ab99df99700b46742fceadbb33eb0c62d0c",
+      "articles": 97
+    },
+    {
+      "dof": "2019-08-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/251_090819.doc",
+      "archived": "https://web.archive.org/web/20191113044050/http://www.diputados.gob.mx:80/LeyesBiblio/doc/251_090819.doc",
+      "sha256": "067b3b294347d7e5a2b75e5b531a2b132c3ed1de65247685c3e9c6fec4273706",
+      "articles": 100
+    },
+    {
+      "dof": "2020-01-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/251_220120.doc",
+      "archived": "https://web.archive.org/web/20200327143828/http://www.diputados.gob.mx:80/LeyesBiblio/doc/251_220120.doc",
+      "sha256": "da6b2f6f655d66fe635fd12a5c8f176e711d624d4c118f9f090bb51495c8cc23",
+      "articles": 100
+    },
+    {
+      "dof": "2021-09-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFAEBSP.doc",
+      "archived": "https://web.archive.org/web/20220404202124/http://www.diputados.gob.mx/LeyesBiblio/doc/LFAEBSP.doc",
+      "sha256": "2a30ee681a90b28da5d6b6bdb15d66192b234bc0ea9d178d5e5171fbb6f0cb4c",
+      "articles": 100
+    },
+    {
+      "dof": "2022-05-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFAEBSP.doc",
+      "archived": "https://web.archive.org/web/20221014084932/https://www.diputados.gob.mx/LeyesBiblio/doc/LFAEBSP.doc",
+      "sha256": "338ed1ae6c03a35443d5798cb5ed3de8c1ad774556cfe1480f69b75280d5041f",
+      "articles": 100
+    },
+    {
+      "dof": "2024-04-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFAEBSP.doc",
+      "archived": null,
+      "sha256": "62ed33e71be9186505a71c0efd8ca0996be20897c2305db7231353afb0dd5752",
+      "articles": 100
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20060901221618",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/251.doc",
+      "dof": "2005-02-23",
+      "kept": true
+    },
+    {
+      "capture": "20081216100115",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/251.doc",
+      "dof": "2005-02-23",
+      "kept": true
+    },
+    {
+      "capture": "20110815145446",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/251.doc",
+      "dof": "2005-02-23",
+      "kept": true
+    },
+    {
+      "capture": "20120511155928",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/251.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20190711023430",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/251.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20191113044050",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/251_090819.doc",
+      "dof": "2019-08-09",
+      "kept": true
+    },
+    {
+      "capture": "20200327143828",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/251_220120.doc",
+      "dof": "2020-01-22",
+      "kept": true
+    },
+    {
+      "capture": "20220404202124",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFAEBSP.doc",
+      "dof": "2021-09-14",
+      "kept": true
+    },
+    {
+      "capture": "20221014084932",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFAEBSP.doc",
+      "dof": "2022-05-11",
+      "kept": true
+    },
+    {
+      "capture": "20251217222905",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFAEBSP.doc",
+      "dof": "2024-04-30",
+      "kept": true
+    }
+  ]
+}

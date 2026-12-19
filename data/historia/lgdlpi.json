@@ -1,0 +1,124 @@
+{
+  "slug": "lgdlpi",
+  "abbreviation": "LGDLPI",
+  "versions": [
+    {
+      "dof": "2003-03-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/257.doc",
+      "archived": "https://web.archive.org/web/20081216101251/http://www.diputados.gob.mx/LeyesBiblio/doc/257.doc",
+      "sha256": "79141aea0d11467ab6445b941a3381be52784a956568cf8a5251a6e1ccf22c9c",
+      "articles": 25
+    },
+    {
+      "dof": "2010-06-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/257.doc",
+      "archived": "https://web.archive.org/web/20110815145451/http://www.diputados.gob.mx:80/LeyesBiblio/doc/257.doc",
+      "sha256": "5c96d21e2b47cae55779abf9d61651608c445002b88392d914438ede90211759",
+      "articles": 25
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/257.doc",
+      "archived": "https://web.archive.org/web/20130626041135/http://www.diputados.gob.mx/LeyesBiblio/doc/257.doc",
+      "sha256": "8daefe803a82871c0da970f606a326fe69a5b6f9cdc8d3b5055736ca7676bffe",
+      "articles": 25
+    },
+    {
+      "dof": "2015-12-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/257_171215.doc",
+      "archived": "https://web.archive.org/web/20160328115135/http://www.diputados.gob.mx:80/LeyesBiblio/doc/257_171215.doc",
+      "sha256": "1c6d82c6b68faca856d25d5d7dac54d51a8beab839bd78bc8441da320801dc9b",
+      "articles": 25
+    },
+    {
+      "dof": "2018-06-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/257_200618.doc",
+      "archived": "https://web.archive.org/web/20181105064430/http://www.diputados.gob.mx:80/LeyesBiblio/doc/257_200618.doc",
+      "sha256": "38b3508628c1f3de5b5b60e4e1cc289b4c3f3f1a8ad54709f573dd73a0bb79d3",
+      "articles": 25
+    },
+    {
+      "dof": "2022-01-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDLPI.doc",
+      "archived": "https://web.archive.org/web/20220404202115/http://www.diputados.gob.mx/LeyesBiblio/doc/LGDLPI.doc",
+      "sha256": "e9aa532e42ec663903ae14ed7851b08a901893f4ae04ce512cc101838ae08651",
+      "articles": 25
+    },
+    {
+      "dof": "2022-04-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDLPI.doc",
+      "archived": "https://web.archive.org/web/20221014081440/https://www.diputados.gob.mx/LeyesBiblio/doc/LGDLPI.doc",
+      "sha256": "5171525ee32d5b1cf85f82466a722547ce42b5080f42e9d1f5081e54d8ad3ae7",
+      "articles": 25
+    },
+    {
+      "dof": "2023-10-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDLPI.doc",
+      "archived": null,
+      "sha256": "3af125f9c66d47ae0a934c144e7f3963f1ee93079096e71a1d5287bbbaac41da",
+      "articles": 25
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070314192630",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/257.doc",
+      "dof": "2003-03-13",
+      "kept": true
+    },
+    {
+      "capture": "20081216101251",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/257.doc",
+      "dof": "2003-03-13",
+      "kept": true
+    },
+    {
+      "capture": "20110815145451",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/257.doc",
+      "dof": "2010-06-18",
+      "kept": true
+    },
+    {
+      "capture": "20120511160942",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/257.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20130626041135",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/257.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20160328115135",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/257_171215.doc",
+      "dof": "2015-12-17",
+      "kept": true
+    },
+    {
+      "capture": "20181105064430",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/257_200618.doc",
+      "dof": "2018-06-20",
+      "kept": true
+    },
+    {
+      "capture": "20220404202115",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDLPI.doc",
+      "dof": "2022-01-17",
+      "kept": true
+    },
+    {
+      "capture": "20221014081440",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDLPI.doc",
+      "dof": "2022-04-28",
+      "kept": true
+    },
+    {
+      "capture": "20240405093657",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDLPI.doc",
+      "dof": "2023-10-18",
+      "kept": true
+    }
+  ]
+}

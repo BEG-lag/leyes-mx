@@ -1,0 +1,40 @@
+{
+  "slug": "lgsna",
+  "abbreviation": "LGSNA",
+  "versions": [
+    {
+      "dof": "2016-07-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGSNA.doc",
+      "archived": "https://web.archive.org/web/20181105070109/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGSNA.doc",
+      "sha256": "4d3667bce82d973d2d3bb0d95450953033f5f62f2046ee4d57bd05ebd1502c44",
+      "articles": 60
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGSNA_200521.doc",
+      "archived": null,
+      "sha256": "61206743cca62e95efac042c546698a379164056fd59fa02e4d9ee74fda60120",
+      "articles": 60
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20160806131855",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGSNA.doc",
+      "dof": "2016-07-18",
+      "kept": true
+    },
+    {
+      "capture": "20181105070109",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGSNA.doc",
+      "dof": "2016-07-18",
+      "kept": true
+    },
+    {
+      "capture": "20220404202129",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGSNA_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    }
+  ]
+}

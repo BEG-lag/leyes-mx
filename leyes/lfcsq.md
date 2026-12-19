@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFCSQ.doc
 source_sha256: 1141707ad51e9c41cdff1b3c7a9117cf088e975086312dd7d6d6620cf58f6209
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfcsq.htm
+history_since: 2009-07-03
 ---
 
 # LEY FEDERAL PARA EL CONTROL DE SUSTANCIAS QUÍMICAS SUSCEPTIBLES DE DESVÍO PARA LA FABRICACIÓN DE ARMAS QUÍMICAS

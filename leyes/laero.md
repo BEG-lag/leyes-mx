@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LAero.doc
 source_sha256: c9757bd52d948814b51df6e1849f82e9eedc06a36213eed055bab3f2bef51c03
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/laero.htm
+history_since: 2006-07-05
 ---
 
 # LEY DE AEROPUERTOS

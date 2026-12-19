@@ -1,0 +1,59 @@
+{
+  "slug": "lmccbdc",
+  "abbreviation": "LMCCBDC",
+  "versions": [
+    {
+      "dof": "1991-12-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/187.doc",
+      "archived": "https://web.archive.org/web/20110815140534/http://www.diputados.gob.mx:80/LeyesBiblio/doc/187.doc",
+      "sha256": "4074ed4a4d27324dc8a40ec02e98deef7768839030795be655c2bbaf32714356",
+      "articles": 10
+    },
+    {
+      "dof": "2011-06-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/187.doc",
+      "archived": "https://web.archive.org/web/20130626032448/http://www.diputados.gob.mx/LeyesBiblio/doc/187.doc",
+      "sha256": "1b6b2eac573198c4ce25584a24191680f2a06b1d934793f4a4a2a27fba65051d",
+      "articles": 10
+    },
+    {
+      "dof": "2014-12-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/187_291214.doc",
+      "archived": null,
+      "sha256": "744ae3158892c66bf7379cac09663d10f29d4980c21b2bda2ed2dccd102818f3",
+      "articles": 10
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609123025",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/187.doc",
+      "dof": "1991-12-24",
+      "kept": true
+    },
+    {
+      "capture": "20110815140534",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/187.doc",
+      "dof": "1991-12-24",
+      "kept": true
+    },
+    {
+      "capture": "20111017223539",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/187.doc",
+      "dof": "2011-06-16",
+      "kept": true
+    },
+    {
+      "capture": "20130626032448",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/187.doc",
+      "dof": "2011-06-16",
+      "kept": true
+    },
+    {
+      "capture": "20181105063945",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/187_291214.doc",
+      "dof": "2014-12-29",
+      "kept": true
+    }
+  ]
+}

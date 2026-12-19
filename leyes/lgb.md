@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGB.doc
 source_sha256: 48cc46e942f4611038d7bdffd6e843a516d9fae10ed01eda7fc17d2de812eb3e
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgb.htm
+history_since: 2021-06-01
 ---
 
 # LEY GENERAL DE BIBLIOTECAS

@@ -1,0 +1,14 @@
+{
+  "slug": "lgpisdme",
+  "abbreviation": "LGPISDME",
+  "versions": [
+    {
+      "dof": "2025-11-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPISDME.doc",
+      "archived": null,
+      "sha256": "56e28a05bfeca7b26a5240e352b6d9468b02ca102fcf0ab50e225d15fdb7eb13",
+      "articles": 43
+    }
+  ],
+  "captures_examined": []
+}

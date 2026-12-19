@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMEUM.doc
 source_sha256: 8b7bfd30a87fa9477acd1f87344b16163dad0f5a77c93b932cd95f6b214863a7
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmeum.htm
+history_since: 2004-05-11
 ---
 
 # LEY MONETARIA DE LOS ESTADOS UNIDOS MEXICANOS

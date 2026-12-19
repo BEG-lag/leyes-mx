@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSAR.doc
 source_sha256: f954c6cd2473a08b72f4465e9c24b9ac2637b65e3f7d403475e28361b6d5330d
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsar.htm
+history_since: 2005-01-11
 ---
 
 # LEY DE LOS SISTEMAS DE AHORRO PARA EL RETIRO

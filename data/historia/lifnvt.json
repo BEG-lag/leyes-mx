@@ -1,0 +1,188 @@
+{
+  "slug": "lifnvt",
+  "abbreviation": "LIFNVT",
+  "versions": [
+    {
+      "dof": "2005-06-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/86.doc",
+      "archived": "https://web.archive.org/web/20110815150622/http://www.diputados.gob.mx:80/LeyesBiblio/doc/86.doc",
+      "sha256": "14949fcf8d0333d1ad2cf41327b74586f2389edef5477e251eda6c377f4beae7",
+      "articles": 84
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/86.doc",
+      "archived": "https://web.archive.org/web/20130626011719/http://www.diputados.gob.mx/LeyesBiblio/doc/86.doc",
+      "sha256": "bbf1753326541f822e7d2d19ae824004df43ef8ff1ccb848cb060c3ca2c86e51",
+      "articles": 84
+    },
+    {
+      "dof": "2014-03-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/86.doc",
+      "archived": "https://web.archive.org/web/20150315105337/http://www.diputados.gob.mx/LeyesBiblio/doc/86.doc",
+      "sha256": "d94bad8787d0b9873b2a46e8e512f32998048276807bf85821a191a60756b6a7",
+      "articles": 86
+    },
+    {
+      "dof": "2016-01-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/86_060116.doc",
+      "archived": "https://web.archive.org/web/20160328120407/http://www.diputados.gob.mx:80/LeyesBiblio/doc/86_060116.doc",
+      "sha256": "11a34a0e10609c2aeace4ced17b0aa2bfa5ad91781ed53cfafa97b11b0299e40",
+      "articles": 89
+    },
+    {
+      "dof": "2016-04-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/86_270416.doc",
+      "archived": "https://web.archive.org/web/20160519000703/http://www.diputados.gob.mx:80/LeyesBiblio/doc/86_270416.doc",
+      "sha256": "be3fce92e0cd995019ad3d126c0c3a6b3d62f38b9b24696fe7c383b6adb54507",
+      "articles": 89
+    },
+    {
+      "dof": "2017-01-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/86_240117.doc",
+      "archived": "https://web.archive.org/web/20181105065100/http://www.diputados.gob.mx:80/LeyesBiblio/doc/86_240117.doc",
+      "sha256": "40614235e8878369bb5bbb63a9c31b08c23f4b1657588cd3e3f5cfc2dc55cd38",
+      "articles": 89
+    },
+    {
+      "dof": "2019-05-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/86_010519.doc",
+      "archived": "https://web.archive.org/web/20190711031907/http://www.diputados.gob.mx:80/LeyesBiblio/doc/86_010519.doc",
+      "sha256": "b7080a1fd9d67e941e2c7a98553bc14d78e0e6e58154b541a23541e9daa69912",
+      "articles": 89
+    },
+    {
+      "dof": "2020-12-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/86_161220.doc",
+      "archived": "https://web.archive.org/web/20210422215808/http://www.diputados.gob.mx/LeyesBiblio/doc/86_161220.doc",
+      "sha256": "f9b878fd4bca3175229b26fcf0939f03b6bacb76beda97a2866caaf7a093fb46",
+      "articles": 89
+    },
+    {
+      "dof": "2021-07-31",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/86_310721.doc",
+      "archived": "https://web.archive.org/web/20220404202637/http://www.diputados.gob.mx/LeyesBiblio/doc/86_310721.doc",
+      "sha256": "4720129651a173c29db02f8a3ac63985d18ad8caef3148995c96f404fb8deca1",
+      "articles": 89
+    },
+    {
+      "dof": "2022-05-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIFNVT.doc",
+      "archived": "https://web.archive.org/web/20220716001402/https://www.diputados.gob.mx/LeyesBiblio/doc/LIFNVT.doc",
+      "sha256": "4e048c796ff6437510cb660606f9ab8f50bfcadcce3a9b2ce658f6e618ee3e16",
+      "articles": 89
+    },
+    {
+      "dof": "2023-11-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIFNVT.doc",
+      "archived": "https://web.archive.org/web/20240405093521/https://www.diputados.gob.mx/LeyesBiblio/doc/LIFNVT.doc",
+      "sha256": "b70646d4d36b0930fcc9199d8ac1dd67f67d536dd403c71795a10c339f57239d",
+      "articles": 90
+    },
+    {
+      "dof": "2025-02-21",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIFNVT.doc",
+      "archived": null,
+      "sha256": "d86b6a1355d7cc532585f5c362abe073a2f4e4e5d0b816af75520713ce524cd4",
+      "articles": 95
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070202021608",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/86.doc",
+      "dof": "2005-06-01",
+      "kept": true
+    },
+    {
+      "capture": "20081216100312",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/86.doc",
+      "dof": "2005-06-01",
+      "kept": true
+    },
+    {
+      "capture": "20110815150622",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/86.doc",
+      "dof": "2005-06-01",
+      "kept": true
+    },
+    {
+      "capture": "20120511152241",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/86.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20130626011719",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/86.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20140408231317",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/86.doc",
+      "dof": "2014-03-19",
+      "kept": true
+    },
+    {
+      "capture": "20150315105337",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/86.doc",
+      "dof": "2014-03-19",
+      "kept": true
+    },
+    {
+      "capture": "20160328120407",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/86_060116.doc",
+      "dof": "2016-01-06",
+      "kept": true
+    },
+    {
+      "capture": "20160519000703",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/86_270416.doc",
+      "dof": "2016-04-27",
+      "kept": true
+    },
+    {
+      "capture": "20181105065100",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/86_240117.doc",
+      "dof": "2017-01-24",
+      "kept": true
+    },
+    {
+      "capture": "20190711031907",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/86_010519.doc",
+      "dof": "2019-05-01",
+      "kept": true
+    },
+    {
+      "capture": "20210422215808",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/86_161220.doc",
+      "dof": "2020-12-16",
+      "kept": true
+    },
+    {
+      "capture": "20220404202637",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/86_310721.doc",
+      "dof": "2021-07-31",
+      "kept": true
+    },
+    {
+      "capture": "20220716001402",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIFNVT.doc",
+      "dof": "2022-05-18",
+      "kept": true
+    },
+    {
+      "capture": "20240405093521",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIFNVT.doc",
+      "dof": "2023-11-29",
+      "kept": true
+    },
+    {
+      "capture": "20261115104212",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIFNVT.doc",
+      "dof": "2025-02-21",
+      "kept": true
+    }
+  ]
+}

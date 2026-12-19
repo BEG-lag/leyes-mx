@@ -1,0 +1,27 @@
+{
+  "slug": "ltpcpimcp",
+  "abbreviation": "LTPCPIMCP",
+  "versions": [
+    {
+      "dof": "2021-06-03",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTPCPIMCP.doc",
+      "archived": null,
+      "sha256": "62fdba084a1e47f53e2fdd12b818d3c913c1b60b6c8202c15f663fb81c27329f",
+      "articles": 13
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20230219231556",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTPCPIMCP_030621.doc",
+      "dof": "2021-06-03",
+      "kept": true
+    },
+    {
+      "capture": "20240405093432",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTPCPIMCP.doc",
+      "dof": "2023-12-22",
+      "skipped": "newer than the current text"
+    }
+  ]
+}

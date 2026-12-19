@@ -1,0 +1,21 @@
+{
+  "slug": "lnrd",
+  "abbreviation": "LNRD",
+  "versions": [
+    {
+      "dof": "2019-05-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNRD_270519.doc",
+      "archived": null,
+      "sha256": "5c424b34b5900d70cd6fed7fedd1a3cedfa0ebf74d423634a6718b2ed3185013",
+      "articles": 36
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20190710185613",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNRD_270519.doc",
+      "dof": "2019-05-27",
+      "kept": true
+    }
+  ]
+}

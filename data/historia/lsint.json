@@ -1,0 +1,33 @@
+{
+  "slug": "lsint",
+  "abbreviation": "LSINT",
+  "versions": [
+    {
+      "dof": "2017-12-21",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSInt_300519.doc",
+      "archived": null,
+      "sha256": "10723fe5f7acdc70a2699282a607394335c9d5f3d68592845c9e68bcb3e85bfa",
+      "articles": 34
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20181105070427",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSInt_211217.doc",
+      "dof": "2017-12-21",
+      "kept": true
+    },
+    {
+      "capture": "20181220173539",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSInt_151118.doc",
+      "dof": "2017-12-21",
+      "kept": true
+    },
+    {
+      "capture": "20191113071726",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSInt_300519.doc",
+      "dof": "2019-05-30",
+      "skipped": "newer than the current text"
+    }
+  ]
+}

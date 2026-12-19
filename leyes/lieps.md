@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIEPS.doc
 source_sha256: 44bca4ca1933490ab4ecf8e1196040ac5c75b460a0fe17b8ecf34c0109d2c576
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lieps.htm
+history_since: 2005-12-23
 ---
 
 # LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCIÓN Y SERVICIOS

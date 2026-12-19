@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LACP.doc
 source_sha256: 19d935898628cfc4975f31e5626495b7611c30da1709a89262d70abab2d0120e
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lacp.htm
+history_since: 2006-07-18
 ---
 
 # LEY DE AHORRO Y CRÉDITO POPULAR

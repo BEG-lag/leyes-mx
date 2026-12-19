@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc
 source_sha256: 70e31d20432a1b293d4082f696d2b87cd11ddd801ec6760c1325faf7bec7c63d
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcg.htm
+history_since: 2008-12-31
 ---
 
 # LEY GENERAL DE CONTABILIDAD GUBERNAMENTAL

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOCGEUM.doc
 source_sha256: 80b9b09d20e647f852243f7d3cf9b41cd388e03b64ac5deb0226fbdd53c76069
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/locg.htm
+history_since: 2021-10-06
 ---
 
 # LEY ORGÁNICA DEL CONGRESO GENERAL DE LOS ESTADOS UNIDOS MEXICANOS

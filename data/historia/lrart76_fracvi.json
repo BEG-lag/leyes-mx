@@ -1,0 +1,28 @@
+{
+  "slug": "lrart76_fracvi",
+  "abbreviation": "LRART76 FRACVI",
+  "versions": [
+    {
+      "dof": "2007-08-31",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRArt76_fracVI.doc",
+      "archived": "https://web.archive.org/web/20181105070411/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LRArt76_fracVI.doc",
+      "sha256": "89d4b5ebbb0865e9c0bbfe35ae7e5b05ddd66e58257f23dfbb6aed0a7ea11b41",
+      "articles": 25
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRArt76_fracVI.doc",
+      "archived": null,
+      "sha256": "a54a94054d746d4ae4dfeb090f23b9063d3ce46f5597999f770baf4b4fe1701a",
+      "articles": 25
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20181105070411",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRArt76_fracVI.doc",
+      "dof": "2007-08-31",
+      "kept": true
+    }
+  ]
+}

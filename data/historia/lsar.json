@@ -1,0 +1,143 @@
+{
+  "slug": "lsar",
+  "abbreviation": "LSAR",
+  "versions": [
+    {
+      "dof": "2005-01-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/52.doc",
+      "archived": "https://web.archive.org/web/20070609120124/http://www.diputados.gob.mx/LeyesBiblio/doc/52.doc",
+      "sha256": "881b1e5c4fee9f962e99c3fc1f16921835b1af882d2ce13f57d157f288d45ac8",
+      "articles": 140
+    },
+    {
+      "dof": "2007-06-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/52.doc",
+      "archived": "https://web.archive.org/web/20080611011747/http://www.diputados.gob.mx/LeyesBiblio/doc/52.doc",
+      "sha256": "ec13ff6e9b25e40b938301c0946dec5bf0df2a5d137c450ef77ad95da7714642",
+      "articles": 141
+    },
+    {
+      "dof": "2009-01-21",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/52.doc",
+      "archived": "https://web.archive.org/web/20110815140657/http://www.diputados.gob.mx:80/LeyesBiblio/doc/52.doc",
+      "sha256": "95edb654e7d2f11ae4fd7aa834509c8e270b4d5dfedcc6d4fdb330c30ffb3083",
+      "articles": 146
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/52.doc",
+      "archived": "https://web.archive.org/web/20130515102842/http://www.diputados.gob.mx/LeyesBiblio/doc/52.doc",
+      "sha256": "4144bfe8bf678ab237e7774ab417851f36d1b7d0066a5f662b787e950f41189e",
+      "articles": 146
+    },
+    {
+      "dof": "2014-01-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/52.doc",
+      "archived": "https://web.archive.org/web/20181105064718/http://www.diputados.gob.mx:80/LeyesBiblio/doc/52.doc",
+      "sha256": "ce09b4ec734600b69300f992aca053743d1d3ca6a727fe206e2280691b83399a",
+      "articles": 147
+    },
+    {
+      "dof": "2020-12-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/52_161220.doc",
+      "archived": "https://web.archive.org/web/20210422140553/http://www.diputados.gob.mx/LeyesBiblio/doc/52_161220.doc",
+      "sha256": "4379b1e1795446f6ed89d42cd9d39a388ec1cb87001af5cf7f2e7baeea6e8581",
+      "articles": 147
+    },
+    {
+      "dof": "2024-01-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSAR.doc",
+      "archived": "https://web.archive.org/web/20240405093737/https://www.diputados.gob.mx/LeyesBiblio/doc/LSAR.doc",
+      "sha256": "259e49c6e843bbcd5191ff07da02e41fa009eea24af17e0f1876067ff3ae2289",
+      "articles": 147
+    },
+    {
+      "dof": "2024-04-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSAR.doc",
+      "archived": "https://web.archive.org/web/20240701160317/https://www.diputados.gob.mx/LeyesBiblio/doc/LSAR.doc",
+      "sha256": "369548ecdde147cff369d1b26c19177fc641d57c85d296cf0151e94e8fbba628",
+      "articles": 148
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSAR.doc",
+      "archived": null,
+      "sha256": "f954c6cd2473a08b72f4465e9c24b9ac2637b65e3f7d403475e28361b6d5330d",
+      "articles": 148
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609120124",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/52.doc",
+      "dof": "2005-01-11",
+      "kept": true
+    },
+    {
+      "capture": "20071122205940",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/52.doc",
+      "dof": "2007-06-28",
+      "kept": true
+    },
+    {
+      "capture": "20080611011747",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/52.doc",
+      "dof": "2007-06-28",
+      "kept": true
+    },
+    {
+      "capture": "20090521062934",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/52.doc",
+      "dof": "2009-01-21",
+      "kept": true
+    },
+    {
+      "capture": "20110815140657",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/52.doc",
+      "dof": "2009-01-21",
+      "kept": true
+    },
+    {
+      "capture": "20120511162518",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/52.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20130515102842",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/52.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20140408225950",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/52.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20181105064718",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/52.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20210422140553",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/52_161220.doc",
+      "dof": "2020-12-16",
+      "kept": true
+    },
+    {
+      "capture": "20240405093737",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSAR.doc",
+      "dof": "2024-01-24",
+      "kept": true
+    },
+    {
+      "capture": "20240701160317",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSAR.doc",
+      "dof": "2024-04-30",
+      "kept": true
+    }
+  ]
+}

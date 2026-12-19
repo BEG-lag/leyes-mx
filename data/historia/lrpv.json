@@ -1,0 +1,72 @@
+{
+  "slug": "lrpv",
+  "abbreviation": "LRPV",
+  "versions": [
+    {
+      "dof": "2004-09-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/269.doc",
+      "archived": "https://web.archive.org/web/20101121141946/http://www.diputados.gob.mx:80/LeyesBiblio/doc/269.doc",
+      "sha256": "7ca4fc9045daef5878a16039cc8a776a66c694304500b5c5ac540c1c701ed02d",
+      "articles": 27
+    },
+    {
+      "dof": "2012-06-05",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/269.doc",
+      "archived": "https://web.archive.org/web/20130626001724/http://www.diputados.gob.mx/LeyesBiblio/doc/269.doc",
+      "sha256": "689afb21ee2ce0780ec1baa71d3f0f65f5a7d53e6debcbb29c6c6f33f558ce17",
+      "articles": 27
+    },
+    {
+      "dof": "2017-11-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/269_301117.doc",
+      "archived": "https://web.archive.org/web/20181105064523/http://www.diputados.gob.mx:80/LeyesBiblio/doc/269_301117.doc",
+      "sha256": "6f0f72b9d8c06bf9f79e7b7ac26e728d22abba35c898770195d096de64c899d3",
+      "articles": 27
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/269_200521.doc",
+      "archived": null,
+      "sha256": "107485e87a42efd5796253075f8fd182e80773c7e9d1e1e5091d6b1089f84329",
+      "articles": 27
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20060817055901",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/269.doc",
+      "dof": "2004-09-01",
+      "kept": true
+    },
+    {
+      "capture": "20101121141946",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/269.doc",
+      "dof": "2004-09-01",
+      "kept": true
+    },
+    {
+      "capture": "20121115125723",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/269.doc",
+      "dof": "2012-06-05",
+      "kept": true
+    },
+    {
+      "capture": "20130626001724",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/269.doc",
+      "dof": "2012-06-05",
+      "kept": true
+    },
+    {
+      "capture": "20181105064523",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/269_301117.doc",
+      "dof": "2017-11-30",
+      "kept": true
+    },
+    {
+      "capture": "20220404202126",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/269_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    }
+  ]
+}

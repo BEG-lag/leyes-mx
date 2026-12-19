@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFRM.doc
 source_sha256: 1af688134ffeaa78ba11ea7998122e010047b4b29f2cba62b3d3c9b5a612eec6
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfrm.htm
+history_since: 2021-09-14
 ---
 
 # LEY FEDERAL DE REVOCACIÓN DE MANDATO

@@ -1,0 +1,34 @@
+{
+  "slug": "lamn",
+  "abbreviation": "LAmn",
+  "versions": [
+    {
+      "dof": "2020-04-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAmn_220420.doc",
+      "archived": "https://web.archive.org/web/20200720020415/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LAmn_220420.doc",
+      "sha256": "023bc15af91b80ae82d7e8c801616f9937d3e70ba28c7e0fb8f415a0f6916997",
+      "articles": 8
+    },
+    {
+      "dof": "2024-06-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAmn.doc",
+      "archived": null,
+      "sha256": "1001b679f41de26843ecd160ee7beb7699b15820e77f06e5809712209aa080bb",
+      "articles": 9
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20200720020415",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAmn_220420.doc",
+      "dof": "2020-04-22",
+      "kept": true
+    },
+    {
+      "capture": "20240731035818",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAmn.doc",
+      "dof": "2024-06-14",
+      "kept": true
+    }
+  ]
+}

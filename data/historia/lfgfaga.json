@@ -1,0 +1,46 @@
+{
+  "slug": "lfgfaga",
+  "abbreviation": "LFGFAGA",
+  "versions": [
+    {
+      "dof": "2005-05-12",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/192.doc",
+      "archived": "https://web.archive.org/web/20110911083456/http://www.diputados.gob.mx:80/LeyesBiblio/doc/192.doc",
+      "sha256": "a34ddbd73e7d1f931b19e53275c36b58ac7cebc6f3527a1718c3c12fbeac9308",
+      "articles": 14
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/192.doc",
+      "archived": null,
+      "sha256": "e31e701309e1d07f658ed3278bb4725e2a195cf177d783c3951004573c9d045b",
+      "articles": 14
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609114737",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/192.doc",
+      "dof": "2005-05-12",
+      "kept": true
+    },
+    {
+      "capture": "20110911083456",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/192.doc",
+      "dof": "2005-05-12",
+      "kept": true
+    },
+    {
+      "capture": "20120511161354",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/192.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20181105064000",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/192.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    }
+  ]
+}

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCID_061120.doc
 source_sha256: ac18540e6d94ee42bc790b7eab8c83491b99f8a3546a870ea72d7fbcb1bb0c6a
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcid.htm
+history_since: 2011-04-06
 ---
 
 # LEY DE COOPERACIÓN INTERNACIONAL PARA EL DESARROLLO

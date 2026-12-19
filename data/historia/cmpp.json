@@ -1,0 +1,85 @@
+{
+  "slug": "cmpp",
+  "abbreviation": "CMPP",
+  "versions": [
+    {
+      "dof": "2016-05-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP.doc",
+      "archived": "https://web.archive.org/web/20161022153539/http://www.diputados.gob.mx:80/LeyesBiblio/doc/CMPP.doc",
+      "sha256": "cac9959e229a37e1c3999d8245d298401b13cd1778304a75cec822bbb553b20f",
+      "articles": 452
+    },
+    {
+      "dof": "2018-06-21",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP_210618.doc",
+      "archived": "https://web.archive.org/web/20191113022430/http://www.diputados.gob.mx:80/LeyesBiblio/doc/CMPP_210618.doc",
+      "sha256": "5e4e61668d38f83ef269376a791bdb4cd7cf9275cdb454ee2c2a3472563ae3ec",
+      "articles": 452
+    },
+    {
+      "dof": "2023-09-05",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP.doc",
+      "archived": "https://web.archive.org/web/20240405093804/https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP.doc",
+      "sha256": "dae92b49fc5522a175d0d2e74eb4ca9a1fd197e716fff3f392b84943cad69045",
+      "articles": 452
+    },
+    {
+      "dof": "2024-04-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP.doc",
+      "archived": "https://web.archive.org/web/20251227203731/https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP.doc",
+      "sha256": "707620a8c5aeb09beab9592dcc66f5fb6f096c47e11bc1094cf4d807921710f9",
+      "articles": 452
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP.doc",
+      "archived": null,
+      "sha256": "47459107954e63ba5db7c68d376b4933d63ced2ccb0ad19b51573d4100d89c23",
+      "articles": 452
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20160606060453",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP.doc",
+      "dof": "2016-05-16",
+      "kept": true
+    },
+    {
+      "capture": "20161022153539",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP.doc",
+      "dof": "2016-05-16",
+      "kept": true
+    },
+    {
+      "capture": "20191113022430",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP_210618.doc",
+      "dof": "2018-06-21",
+      "kept": true
+    },
+    {
+      "capture": "20230602012440",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP.doc",
+      "dof": "2018-06-21",
+      "kept": true
+    },
+    {
+      "capture": "20240405093804",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP.doc",
+      "dof": "2023-09-05",
+      "kept": true
+    },
+    {
+      "capture": "20250123121056",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP.doc",
+      "dof": "2024-04-01",
+      "kept": true
+    },
+    {
+      "capture": "20251227203731",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP.doc",
+      "dof": "2024-04-01",
+      "kept": true
+    }
+  ]
+}

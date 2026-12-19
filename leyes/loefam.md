@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc
 source_sha256: b3c46493af17abfb883ad2ef8d3b0a74b86b88d0073c3a6c7d13aa4a0242c4e1
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/loefam.htm
+history_since: 1998-01-23
 ---
 
 # LEY ORGÁNICA DEL EJÉRCITO Y FUERZA AÉREA MEXICANOS

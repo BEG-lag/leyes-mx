@@ -1,0 +1,40 @@
+{
+  "slug": "lfcpo",
+  "abbreviation": "LFCPO",
+  "versions": [
+    {
+      "dof": "2014-03-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFCPo.doc",
+      "archived": "https://web.archive.org/web/20181105065435/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFCPo.doc",
+      "sha256": "4c33fba05b1f590fbad706fa04eb340dd26dc63f31df57536054e6e139449e19",
+      "articles": 65
+    },
+    {
+      "dof": "2021-05-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFCPo_190521.doc",
+      "archived": null,
+      "sha256": "0655424d0c5fba99bcbc4fdd098782127244f40469d963de1682b54db1db742d",
+      "articles": 65
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20140701202027",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFCPo.doc",
+      "dof": "2014-03-14",
+      "kept": true
+    },
+    {
+      "capture": "20181105065435",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFCPo.doc",
+      "dof": "2014-03-14",
+      "kept": true
+    },
+    {
+      "capture": "20220404202130",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFCPo_190521.doc",
+      "dof": "2021-05-19",
+      "kept": true
+    }
+  ]
+}

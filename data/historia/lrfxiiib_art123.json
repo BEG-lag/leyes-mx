@@ -1,0 +1,110 @@
+{
+  "slug": "lrfxiiib_art123",
+  "abbreviation": "LRFXIIIB ART123",
+  "versions": [
+    {
+      "dof": "1984-05-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/203.doc",
+      "archived": "https://web.archive.org/web/20110815145409/http://www.diputados.gob.mx:80/LeyesBiblio/doc/203.doc",
+      "sha256": "d2cd8a1bfaa83528b977eb4489b686e865fe81cb8dbc57d56db39e21b782b108",
+      "articles": 24
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/203.doc",
+      "archived": "https://web.archive.org/web/20130626020357/http://www.diputados.gob.mx/LeyesBiblio/doc/203.doc",
+      "sha256": "7f6bbed22eb7614495e3bbf73e578e009b20ea1604a2e85f9099682ad22fa9d9",
+      "articles": 24
+    },
+    {
+      "dof": "2014-01-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/203.doc",
+      "archived": "https://web.archive.org/web/20181105064041/http://www.diputados.gob.mx:80/LeyesBiblio/doc/203.doc",
+      "sha256": "3b59c24761f19e810073fa16052862825ebee6e7b524f0151b32d9eaf0b935da",
+      "articles": 24
+    },
+    {
+      "dof": "2021-04-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/203_230421.doc",
+      "archived": "https://web.archive.org/web/20210822082759/http://www.diputados.gob.mx/LeyesBiblio/doc/203_230421.doc",
+      "sha256": "e66fa55df9c9836c444823c2ac48810b583aa12cb3e227fc6a8560fa815cec0d",
+      "articles": 25
+    },
+    {
+      "dof": "2021-07-31",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRFXIIIB_Art123.doc",
+      "archived": "https://web.archive.org/web/20240405093438/https://www.diputados.gob.mx/LeyesBiblio/doc/LRFXIIIB_Art123.doc",
+      "sha256": "03878cc685ea106bd94c406fd15b164caa9e2d446b3c66dea2953f657a87398d",
+      "articles": 25
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRFXIIIB_Art123.doc",
+      "archived": null,
+      "sha256": "b2982e9d0a4ed75b81f7d8ad2ff48261f2cd21b0915eb4c34dedd4cf4f555bc8",
+      "articles": 25
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20061208215047",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/203.doc",
+      "dof": "1984-05-11",
+      "kept": true
+    },
+    {
+      "capture": "20081216101632",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/203.doc",
+      "dof": "1984-05-11",
+      "kept": true
+    },
+    {
+      "capture": "20110815145409",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/203.doc",
+      "dof": "1984-05-11",
+      "kept": true
+    },
+    {
+      "capture": "20120511150206",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/203.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20130626020357",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/203.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20140408225336",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/203.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20181105064041",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/203.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20210822082759",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/203_230421.doc",
+      "dof": "2021-04-23",
+      "kept": true
+    },
+    {
+      "capture": "20220404202121",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/203_310721.doc",
+      "dof": "2021-07-31",
+      "kept": true
+    },
+    {
+      "capture": "20240405093438",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRFXIIIB_Art123.doc",
+      "dof": "2021-07-31",
+      "kept": true
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "lgpdppso",
+  "abbreviation": "LGPDPPSO",
+  "versions": [
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPDPPSO.doc",
+      "archived": null,
+      "sha256": "0a38414b97d6d25b11c3e717043fecc2d59097e1d01fc065065c7d97c217ab9b",
+      "articles": 137
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20260813203724",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPDPPSO.doc",
+      "dof": "2025-11-14",
+      "kept": true
+    }
+  ]
+}

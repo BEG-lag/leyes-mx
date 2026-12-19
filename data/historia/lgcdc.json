@@ -1,0 +1,67 @@
+{
+  "slug": "lgcdc",
+  "abbreviation": "LGCDC",
+  "versions": [
+    {
+      "dof": "2017-06-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC_190617.doc",
+      "archived": "https://web.archive.org/web/20181105065908/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCDC_190617.doc",
+      "sha256": "425b281336f1047c712f6ffea6e9c989fe829c0669856eebd05ea7c7f3ef8466",
+      "articles": 42
+    },
+    {
+      "dof": "2021-05-04",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC_040521.doc",
+      "archived": "https://web.archive.org/web/20220404202121/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC_040521.doc",
+      "sha256": "900aef916f08fdb3611d7b026a7be78027f7126e45f532edeb8b79f792390c29",
+      "articles": 42
+    },
+    {
+      "dof": "2023-12-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC.doc",
+      "archived": "https://web.archive.org/web/20240405093516/https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC.doc",
+      "sha256": "42eea47a469e941a183ad4935996b8b6ce67f639e830b9dae582dc1902eed7e2",
+      "articles": 42
+    },
+    {
+      "dof": "2024-04-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC.doc",
+      "archived": "https://web.archive.org/web/20240702014926/https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC.doc",
+      "sha256": "543322e3c14f049ae74ed8ebc2fa0488af318f18a9ad3a08ee785e01ba75abf8",
+      "articles": 42
+    },
+    {
+      "dof": "2026-01-15",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC.doc",
+      "archived": null,
+      "sha256": "cb310647ba0e796668322301f4e43100aeb1cae9b13b32d6e48d49dd19f9a5cf",
+      "articles": 42
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20181105065908",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC_190617.doc",
+      "dof": "2017-06-19",
+      "kept": true
+    },
+    {
+      "capture": "20220404202121",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC_040521.doc",
+      "dof": "2021-05-04",
+      "kept": true
+    },
+    {
+      "capture": "20240405093516",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC.doc",
+      "dof": "2023-12-29",
+      "kept": true
+    },
+    {
+      "capture": "20240702014926",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC.doc",
+      "dof": "2024-04-01",
+      "kept": true
+    }
+  ]
+}

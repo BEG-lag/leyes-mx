@@ -1,0 +1,34 @@
+{
+  "slug": "lfaar",
+  "abbreviation": "LFAAR",
+  "versions": [
+    {
+      "dof": "2005-05-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFAAR.doc",
+      "archived": "https://web.archive.org/web/20181105065421/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFAAR.doc",
+      "sha256": "13beee4a218ce53aff8f6373eb3913b4cb84e6317e390bb96ee4c5865dffdc5f",
+      "articles": 96
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFAAR.doc",
+      "archived": null,
+      "sha256": "ac276212563eec42929d27b31cd45a119532e986256bf442c4112e3ced01c09a",
+      "articles": 96
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609110538",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFAAR.doc",
+      "dof": "2005-05-13",
+      "kept": true
+    },
+    {
+      "capture": "20181105065421",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFAAR.doc",
+      "dof": "2005-05-13",
+      "kept": true
+    }
+  ]
+}

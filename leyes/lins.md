@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LINS.doc
 source_sha256: 6f7d9380b1370fb43d24f0a61a0fbf5897ef60d4aaa9441cf8694feccf16f919
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lins.htm
+history_since: 2006-06-22
 ---
 
 # LEY DE LOS INSTITUTOS NACIONALES DE SALUD
