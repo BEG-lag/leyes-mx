@@ -4,9 +4,9 @@
   "versions": [
     {
       "dof": "2021-05-20",
-      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFGR.doc",
-      "archived": "https://web.archive.org/web/20230602032033/https://www.diputados.gob.mx/LeyesBiblio/doc/LFGR.doc",
-      "sha256": "0450816f7aaba9c691fc33f16c3407ea3eb4cd9255e7bace9ef811749f1bdb49",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFGR_200521.doc",
+      "archived": "https://web.archive.org/web/20220404202126/http://www.diputados.gob.mx/LeyesBiblio/doc/LFGR_200521.doc",
+      "sha256": "58f2fa8ec25b56c6128b168b23dabb39e540a8a57332087253243aeb6699bd97",
       "articles": 101
     },
     {

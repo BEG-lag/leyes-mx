@@ -4,9 +4,9 @@
   "versions": [
     {
       "dof": "2019-05-27",
-      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNUF.doc",
-      "archived": "https://web.archive.org/web/20220404202124/http://www.diputados.gob.mx/LeyesBiblio/doc/LNUF.doc",
-      "sha256": "9bd352e916b730ccc018c7173523ac4335a04bfacdbd7e53fb04ec0011effe0c",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNUF_270519.doc",
+      "archived": "https://web.archive.org/web/20190710185619/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LNUF_270519.doc",
+      "sha256": "1c73cf8c6c142aaf71cac24c89e27f1dace4b9c90fdc41b6154fca64d48957b2",
       "articles": 44
     },
     {

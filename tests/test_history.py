@@ -10,11 +10,11 @@ from leyes_mx.gitutil import BOT_EMAIL, BOT_NAME, reform_message
 from leyes_mx.history import (
     PlannedCommit,
     Version,
-    _better,
     _clean_original,
     _select_captures,
     bisect_versions,
     build_branch,
+    cites_after,
     first_published,
     merge_branch,
     same_law,
@@ -270,9 +270,9 @@ def test_a_version_is_dated_by_the_latest_publication_in_its_text():
     assert version_day(None, text, date(2024, 4, 5)) is None
 
 
-def test_a_copy_changed_after_the_date_of_the_version_does_not_replace_it():
-    plain = Capture("20140701182438", "http://www.diputados.gob.mx/LeyesBiblio/doc/LGIPE.doc", "A")
-    later = Capture("20150316000629", "http://www.diputados.gob.mx/LeyesBiblio/doc/LGIPE_100914.doc", "B")
-    assert not _better(later, plain, date(2014, 5, 23))
-    assert _better(plain, later, date(2014, 5, 23))
-    assert _better(later, plain, date(2014, 9, 10))
+def test_a_copy_that_knows_the_future_is_told_apart():
+    day, captured = date(2023, 3, 2), date(2023, 10, 16)
+    ruling = "[Artículo 11 Bis. Suprimido] *por sentencia de la SCJN notificada para efectos legales el 23-06-2023*"
+    assert cites_after(day, ruling, captured)
+    assert not cites_after(day, "*Artículo adicionado DOF 02-03-2023*", captured)
+    assert not cites_after(day, "DOF 23-06-2203", captured)  # a typo of the source

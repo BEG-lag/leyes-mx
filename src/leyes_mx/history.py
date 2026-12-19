@@ -101,6 +101,7 @@ class Version:
     source: SourceInfo
     capture: Capture | None = None  # None for the live text
     articles: int = 0
+    late: bool = False  # the text cites something later than ``day``
     warnings: list[str] = field(default_factory=list)
 
 
@@ -182,15 +183,14 @@ def version_day(header_day: date | None, markdown: str, captured: date) -> date 
     return max((c for c in cited if c <= captured), default=header_day)
 
 
-def _better(new: Capture, old: Capture, day: date) -> bool:
-    """Which of two copies with the same DOF date to keep: the latest, unless its file name
-    says that the text was changed after that date (LGIPE_100914.doc, for a law of 23-05-2014)."""
+def cites_after(day: date, markdown: str, captured: date) -> bool:
+    """Does the text mention something later than its own date?
 
-    def key(c: Capture) -> tuple[bool, str]:
-        m = re.search(r"_(\d\d)(\d\d)(\d\d)\.doc$", c.original, re.IGNORECASE)
-        return not (m and f"20{m[3]}-{m[2]}-{m[1]}" > day.isoformat()), c.timestamp
-
-    return key(new) > key(old)
+    The Cámara writes "notificada para efectos legales el 23-06-2023" months before the ruling
+    is in the DOF: that copy no longer says what the law said on its date.
+    """
+    stamps = {f"{y}-{m}-{d}" for d, m, y in re.findall(r"\b(\d\d)-(\d\d)-(\d{4})\b", markdown)}
+    return any(day.isoformat() < s <= captured.isoformat() for s in stamps)
 
 
 def download_capture(client: PoliteClient, ws: Workspace, slug: str, capture: Capture) -> bytes:
@@ -297,20 +297,26 @@ def collect(
                 row["skipped"] = "no articles parsed"
             else:
                 current = by_day.get(day)
-                if current is None or (current.capture and _better(capture, current.capture, day)):
+                late = cites_after(day, parsed.markdown_body, date.fromisoformat(capture.day))
+                # Of the copies with one date, the latest (it has the corrections of the Cámara)
+                # among those that do not know anything later.
+                if current is None or (
+                    current.capture and (not late, capture.timestamp) > (not current.late, current.capture.timestamp)
+                ):
                     by_day[day] = Version(
                         slug=law.slug,
                         day=day,
                         data=data,
                         capture=capture,
                         articles=parsed.article_count,
+                        late=late,
                         source=SourceInfo(
                             url=_clean_original(capture.original),
                             sha256=sha256(data),
                             retrieved=date.fromisoformat(capture.day),
                             archived_url=capture.view_url,
                         ),
-                        warnings=_warnings(validation),
+                        warnings=_warnings(validation) + (["cites a later date"] if late else []),
                     )
                 row["kept"] = True
         log_rows.append(row)

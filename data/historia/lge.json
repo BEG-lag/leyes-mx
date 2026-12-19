@@ -4,9 +4,9 @@
   "versions": [
     {
       "dof": "2019-09-30",
-      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGE.doc",
-      "archived": "https://web.archive.org/web/20220404202217/http://www.diputados.gob.mx/LeyesBiblio/doc/LGE.doc",
-      "sha256": "3fe49e3304f0ceee41732c0e8ed296dd05ceea7233edf212d57b07ec65a903f1",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGE_300919.doc",
+      "archived": "https://web.archive.org/web/20191012071416/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGE_300919.doc",
+      "sha256": "7568ebaaeece5f71bce5baaa90b14d9c6222c7b1be8f91cd264f6570679ee1b2",
       "articles": 181
     },
     {
