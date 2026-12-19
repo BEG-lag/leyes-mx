@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNMASCMP.doc
 source_sha256: 3756e92e38bf8746c7a786835a6d7f5a8fe60f00912552b59ff0b119e2fa316f
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lnmascmp.htm
+history_since: 2014-12-29
 ---
 
 # LEY NACIONAL DE MECANISMOS ALTERNATIVOS DE SOLUCIÓN DE CONTROVERSIAS EN MATERIA PENAL

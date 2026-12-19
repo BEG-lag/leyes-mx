@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LPERC.doc
 source_sha256: 1e3105752aea873f138312f4be62f606343e4a4ffd65d3c4d666b54d48593282
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lperc.htm
+history_since: 2006-06-30
 ---
 
 # LEY DE PREMIOS, ESTÍMULOS Y RECOMPENSAS CIVILES

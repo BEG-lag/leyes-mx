@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCFD.doc
 source_sha256: fc1df960af1e63f62b14c5e7c556b6836d1dcac615c28a33fda4c4368b4d2119
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcfd.htm
+history_since: 2013-06-07
 ---
 
 # LEY GENERAL DE CULTURA FÍSICA Y DEPORTE

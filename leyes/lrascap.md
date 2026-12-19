@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP.doc
 source_sha256: d9a0fa1217b95d55111c7c158408a4a269a6e59a10c333fe53992c1db5cd4048
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrascap.htm
+history_since: 2009-08-21
 ---
 
 # LEY PARA REGULAR LAS ACTIVIDADES DE LAS SOCIEDADES COOPERATIVAS DE AHORRO Y PRÉSTAMO

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/70.doc
 source_sha256: a27b61bc4c09c6374767587515c16f6a1f379b3321ed574e1211f0d5cf7d2f6c
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsrlip.htm
+history_since: 1934-08-31
 ---
 
 # LEY DE SOCIEDADES DE RESPONSABILIDAD LIMITADA DE INTERÉS PÚBLICO

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCM.doc
 source_sha256: 9bbc486014eace24e0199e90646448eaaff47d1a0aa1adedd4843e606e1e475a
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcm.htm
+history_since: 2000-05-12
 ---
 
 # LEY DE CONCURSOS MERCANTILES

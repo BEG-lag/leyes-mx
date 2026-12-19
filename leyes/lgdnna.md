@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA.doc
 source_sha256: 2fdc6ea7548bcb6483cac7e62d04ba3379f78e82c6049fa9150313e29224bf98
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdnna.htm
+history_since: 2014-12-04
 ---
 
 # LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES

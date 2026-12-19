@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LPDUSF.doc
 source_sha256: 8307e6ebbdbf2233df2e04956889ff630a0be20f16a4de821ce9dc72388252df
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lpdusf.htm
+history_since: 2006-06-06
 ---
 
 # LEY DE PROTECCIÓN Y DEFENSA AL USUARIO DE SERVICIOS FINANCIEROS

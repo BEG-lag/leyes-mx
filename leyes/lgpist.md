@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPIST.doc
 source_sha256: ba4c8ae6c3ce1576a2eb824eea102a4a58d3e43ebb932b626ce817ddd96b4441
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpist.htm
+history_since: 2017-06-26
 ---
 
 # LEY GENERAL PARA PREVENIR, INVESTIGAR Y SANCIONAR LA TORTURA Y OTROS TRATOS O PENAS CRUELES, INHUMANOS O DEGRADANTES

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LPPDDHP.doc
 source_sha256: 7e8f5d20c4ac1ef1531c110f3a1f26918a95f30c440430edc773c3c2c879be32
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lppddhp.htm
+history_since: 2012-06-25
 ---
 
 # LEY PARA LA PROTECCIÓN DE PERSONAS DEFENSORAS DE DERECHOS HUMANOS Y PERIODISTAS

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNED.doc
 source_sha256: 31a6fa484538b2dd87002a6a9adac08fe5ec49834e135fe545d32f30bec9253d
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lned.htm
+history_since: 2019-08-09
 ---
 
 # LEY NACIONAL DE EXTINCIÓN DE DOMINIO

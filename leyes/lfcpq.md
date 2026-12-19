@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFCPQ.doc
 source_sha256: bf0da6040c41f74e27315615f087c1ca6cfcea04c642a511a2e3140b969a6dd9
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfcpq.htm
+history_since: 1997-12-26
 ---
 
 # LEY FEDERAL PARA EL CONTROL DE PRECURSORES QUÍMICOS, PRODUCTOS QUÍMICOS ESENCIALES Y MÁQUINAS PARA ELABORAR CÁPSULAS, TABLETAS Y/O COMPRIMIDOS

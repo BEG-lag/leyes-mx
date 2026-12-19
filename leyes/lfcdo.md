@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFCDO.doc
 source_sha256: 28dffb634f96fe87aba1ca51da4bf36c70dc89f38847f2d0aeff129f001478c8
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfcdo.htm
+history_since: 2004-12-21
 ---
 
 # LEY FEDERAL CONTRA LA DELINCUENCIA ORGANIZADA

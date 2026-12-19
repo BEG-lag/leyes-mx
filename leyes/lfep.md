@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFEP.doc
 source_sha256: d8e9863e7245eefef17b8af2a1b0f2252f185bd67fa8491f5c9f5630d75819ab
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfep.htm
+history_since: 2006-06-02
 ---
 
 # LEY FEDERAL DE LAS ENTIDADES PARAESTATALES

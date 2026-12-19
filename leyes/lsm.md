@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSM.doc
 source_sha256: 6ecb08ebe503e91b3ed7c7e0b53807dcac2df82abe17e653866a814bec93e865
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsm.htm
+history_since: 1998-01-23
 ---
 
 # LEY DEL SERVICIO MILITAR

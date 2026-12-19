@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/211.doc
 source_sha256: 379f3573981a7cae7733dae37c36b6c19272a8f3f015bdab95abcfaad0fe5e5f
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcs.htm
+history_since: 2006-04-24
 ---
 
 # LEY SOBRE EL CONTRATO DE SEGURO

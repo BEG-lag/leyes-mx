@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LARCP.doc
 source_sha256: e6405b6d3caaed1c7426be2b66f95a682baab06a7b4206711b9cf09dbc67d33b
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/larcp.htm
+history_since: 2006-04-24
 ---
 
 # LEY DE ASOCIACIONES RELIGIOSAS Y CULTO PÚBLICO

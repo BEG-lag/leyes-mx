@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGMSV.doc
 source_sha256: ae1da3b0c657e124e1036065f25c90ed1b186cfba736d5d7fe25c696f2655718
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgmsv.htm
+history_since: 2022-05-17
 ---
 
 # LEY GENERAL DE MOVILIDAD Y SEGURIDAD VIAL

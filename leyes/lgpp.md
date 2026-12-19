@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPP.doc
 source_sha256: fd46beface8b21bc6fbbe4d7da6f1de3ba4ea742029591b977295cfc8ad44d0e
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpp.htm
+history_since: 2014-05-23
 ---
 
 # LEY GENERAL DE PARTIDOS POLÍTICOS

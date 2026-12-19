@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LEMEFAGN.doc
 source_sha256: 07ab780efc7d93a4491ba8d21b5dfc1ea3d71af9356740808bf72ac2bc126c1a
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lemefam.htm
+history_since: 2005-12-23
 ---
 
 # LEY DE EDUCACIÓN MILITAR DEL EJÉRCITO, FUERZA AÉREA Y GUARDIA NACIONAL

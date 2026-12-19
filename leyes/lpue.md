@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/65_071220.doc
 source_sha256: 6660d6abbe0d5734675b9334b8cd1b564ab493cb06ca88aee26b248be7ffa635
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lpue.htm
+history_since: 1993-07-19
 ---
 
 # LEY DE PUERTOS

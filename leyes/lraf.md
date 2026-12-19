@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRAF.doc
 source_sha256: 460b46aae114f316f3283785bcd904f7031df54ad6017a77d1bd11b7b04f257e
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lraf.htm
+history_since: 2014-01-10
 ---
 
 # LEY PARA REGULAR LAS AGRUPACIONES FINANCIERAS

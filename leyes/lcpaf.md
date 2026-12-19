@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCPAF.doc
 source_sha256: 5b0e00cd7ddb22742f9398d72ef30aa2f0f7a8e85ea51a4fb70a66dbf6668681
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcpaf.htm
+history_since: 2005-10-25
 ---
 
 # LEY DE CAMINOS, PUENTES Y AUTOTRANSPORTE FEDERAL

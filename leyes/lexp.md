@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/35.doc
 source_sha256: 299ac537783d6f4aecc8e8219935f61b3cf2a7bcdadc6fb3ae74de7d485acca0
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lexp.htm
+history_since: 1997-12-04
 ---
 
 # LEY DE EXPROPIACIÓN

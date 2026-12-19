@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFSP.doc
 source_sha256: 818ac955df6c55cddedae0b66fb6fa80a0b8ebe53fc917d8836bf386ee691edb
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfsp.htm
+history_since: 2006-07-06
 ---
 
 # LEY FEDERAL DE SEGURIDAD PRIVADA

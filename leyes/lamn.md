@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LAmn.doc
 source_sha256: 1001b679f41de26843ecd160ee7beb7699b15820e77f06e5809712209aa080bb
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lamn.htm
+history_since: 2020-04-22
 ---
 
 # LEY DE AMNISTÍA

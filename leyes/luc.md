@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LUC.doc
 source_sha256: 128711e1d954d104f219bc1bcfafccbf9ece358afef27fe37d53d1937409d2a0
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/luc.htm
+history_since: 2008-08-20
 ---
 
 # LEY DE UNIONES DE CRÉDITO

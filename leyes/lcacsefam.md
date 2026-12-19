@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCACSEFAM.doc
 source_sha256: 7c501745a4e0ef078366ca4423a2f378548ddcb0cc3fb72e8c006419fde110af
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcacsefam.htm
+history_since: 2006-02-09
 ---
 
 # LEY PARA LA COMPROBACIÓN, AJUSTE Y CÓMPUTO DE SERVICIOS EN EL EJÉRCITO Y FUERZA AÉREA MEXICANOS

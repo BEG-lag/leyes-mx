@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSN.doc
 source_sha256: f246049b4cc3fd9380378a53f463edf54df0951a8b373df2e4b1b340e6598274
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsn.htm
+history_since: 2005-12-26
 ---
 
 # LEY DE SEGURIDAD NACIONAL

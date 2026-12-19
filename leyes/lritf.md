@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRITF.doc
 source_sha256: 7b5d3ec10dbe24aec5500c4b7f1e50b63e7bb0bf5cfd13d2ce67b2c020acdf4d
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lritf.htm
+history_since: 2018-03-09
 ---
 
 # LEY PARA REGULAR LAS INSTITUCIONES DE TECNOLOGÍA FINANCIERA

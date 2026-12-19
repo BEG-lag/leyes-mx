@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCT.doc
 source_sha256: 5f8deac14e415f7bc1ec15d7eb55603b92d5b00edb31395aba5579c650195f5b
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgct.htm
+history_since: 2008-05-30
 ---
 
 # LEY GENERAL PARA EL CONTROL DEL TABACO

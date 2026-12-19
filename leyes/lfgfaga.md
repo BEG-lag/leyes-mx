@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/192.doc
 source_sha256: e31e701309e1d07f658ed3278bb4725e2a195cf177d783c3951004573c9d045b
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfgfaga.htm
+history_since: 2005-05-12
 ---
 
 # LEY QUE CREA EL FONDO DE GARANTÍA Y FOMENTO PARA LA AGRICULTURA, GANADERÍA Y AVICULTURA

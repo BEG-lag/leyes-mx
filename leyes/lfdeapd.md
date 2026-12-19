@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFDEAPD.doc
 source_sha256: 002fb259c9e603d5c5690e697dc8e2a9cb5c8ce7dffcaaaed19722391254bbd0
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfdeapd.htm
+history_since: 2018-06-22
 ---
 
 # LEY FEDERAL DE DECLARACIÓN ESPECIAL DE AUSENCIA PARA PERSONAS DESAPARECIDAS

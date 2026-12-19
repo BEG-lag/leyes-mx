@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRArt76_fracVI.doc
 source_sha256: a54a94054d746d4ae4dfeb090f23b9063d3ce46f5597999f770baf4b4fe1701a
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrart76_fracvi.htm
+history_since: 2007-08-31
 ---
 
 # LEY REGLAMENTARIA DE LA FRACCIÓN VI DEL ARTÍCULO 76 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS

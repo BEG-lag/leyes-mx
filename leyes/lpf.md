@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LPF.doc
 source_sha256: 26149696d995a9c30483eb34439240ffdeec3235dc45c5f117a2e9171b38d05c
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lpf.htm
+history_since: 2009-06-01
 ---
 
 # LEY DE LA POLICÍA FEDERAL

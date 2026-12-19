@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCF.doc
 source_sha256: ee8e8aa1df19faa082409c4a06f636afafc7e8c549a2a71d9c9a006f8e88ae03
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcf.htm
+history_since: 2006-12-27
 ---
 
 # LEY DE COORDINACIÓN FISCAL

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOPSRM.doc
 source_sha256: 551f0152497d063a086e5dfc0b8a9309e5bb2e3585c8f78599967f465521519e
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lopsrm.htm
+history_since: 2005-07-07
 ---
 
 # LEY DE OBRAS PÚBLICAS Y SERVICIOS RELACIONADOS CON LAS MISMAS

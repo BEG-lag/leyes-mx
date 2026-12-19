@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/57.doc
 source_sha256: a40883a228144f1490c25e1335ca71991d1ad9456ccb1ab62b2b7ad031c4af76
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/log.htm
+history_since: 1999-01-06
 ---
 
 # LEY DE ORGANIZACIONES GANADERAS

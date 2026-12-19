@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFRA.doc
 source_sha256: 3892159c3224d09b5d94cb89242ca38ca892faec3e64ecf7d2aa1e1608b0f90f
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfra.htm
+history_since: 2013-06-07
 ---
 
 # LEY FEDERAL DE RESPONSABILIDAD AMBIENTAL

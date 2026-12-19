@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSS.doc
 source_sha256: 43ef26b2113f4ff0c9212e11edd11cb8fb866a652465e7fa156f1948c47ecc80
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lss.htm
+history_since: 2006-08-11
 ---
 
 # LEY DEL SEGURO SOCIAL

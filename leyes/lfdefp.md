@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFDefP.doc
 source_sha256: 1a4d750cfd9623a803e4ce1314b158fd3ecd62ea9c458778175111a8542222fc
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfdefp.htm
+history_since: 1998-05-28
 ---
 
 # LEY FEDERAL DE DEFENSORÍA PÚBLICA

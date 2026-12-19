@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIC.doc
 source_sha256: a9933a727b4d83613766fd7ebeb341f6cfefcaca38d648ba0fab4e36b6922ff5
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lic.htm
+history_since: 2006-07-18
 ---
 
 # LEY DE INSTITUCIONES DE CRÉDITO

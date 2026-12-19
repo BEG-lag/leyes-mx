@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LASoc.doc
 source_sha256: 42dc3136433a44a813d18d5a82917ff76ef32e9e5d088b2a7852f3216131dbf4
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lasoc.htm
+history_since: 2004-09-02
 ---
 
 # LEY DE ASISTENCIA SOCIAL

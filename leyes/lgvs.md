@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGVS.doc
 source_sha256: 888a24272755b8d2f793b7129ca40ad9f97966ee6315a02552b33209cf75c855
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgvs.htm
+history_since: 2006-06-26
 ---
 
 # LEY GENERAL DE VIDA SILVESTRE

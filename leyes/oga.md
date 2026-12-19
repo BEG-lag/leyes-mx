@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/218.doc
 source_sha256: 279dccd747d202dfe25058e5a299da2dee68fd93b060ad356202d9c337ae0af8
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/oga.htm
+history_since: 1912-01-08
 ---
 
 # ORDENANZA GENERAL DE LA ARMADA

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/256.doc
 source_sha256: 4f3c0d317979d8940a8f99f893a5c24a46ecca282173bedeab383bb835120487
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ltfccg.htm
+history_since: 2005-02-07
 ---
 
 # LEY DE TRANSPARENCIA Y DE FOMENTO A LA COMPETENCIA EN EL CRÉDITO GARANTIZADO

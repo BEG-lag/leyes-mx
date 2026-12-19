@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/219.doc
 source_sha256: 23c28d9a57dffede2a0c8c2137747480c6c18808bff80343c47b0d2bb84981f9
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/rgic.htm
+history_since: 1981-11-27
 ---
 
 # REGLAMENTO PARA EL GOBIERNO INTERIOR DEL CONGRESO GENERAL DE LOS ESTADOS UNIDOS MEXICANOS

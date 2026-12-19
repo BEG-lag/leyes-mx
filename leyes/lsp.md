@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSP.doc
 source_sha256: d3b2c522a1f394ea3d137697c5e240c0acea310cfa48d3912afebfa89df94bbe
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsp.htm
+history_since: 2002-12-12
 ---
 
 # LEY DE SISTEMAS DE PAGOS

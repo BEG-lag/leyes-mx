@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc
 source_sha256: 34b156cd4a3c8cb170f7252ecaa54b0980f128c56ba369161bc0545220611791
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfprh.htm
+history_since: 2006-03-30
 ---
 
 # LEY FEDERAL DE PRESUPUESTO Y RESPONSABILIDAD HACENDARIA

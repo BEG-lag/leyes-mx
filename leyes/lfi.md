@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFI.doc
 source_sha256: de9283a6249259f73fdd23a84c76f7f3ac13c7b9267893526c91a1c21642493a
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfi.htm
+history_since: 2024-01-24
 ---
 
 # LEY DE FONDOS DE INVERSIÓN

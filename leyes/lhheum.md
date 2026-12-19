@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LHHEUM.doc
 source_sha256: 94689fec02ac8c1fed05a539b68a1e4a93d4a483c890bd6a9360925f7c5a56ab
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lhheum.htm
+history_since: 2022-10-28
 ---
 
 # LEY DE LOS HUSOS HORARIOS EN LOS ESTADOS UNIDOS MEXICANOS

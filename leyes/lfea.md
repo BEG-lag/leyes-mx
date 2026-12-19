@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFEA.doc
 source_sha256: 478b97217371b533b854a31d6a28fe7bc0a05cbb57a34259cc742250c0cc1da1
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfea.htm
+history_since: 2012-01-11
 ---
 
 # LEY DE FIRMA ELECTRÓNICA AVANZADA

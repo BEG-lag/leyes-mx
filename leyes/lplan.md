@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LPlan.doc
 source_sha256: 4ac906a43098f3379a6e7de6f3ddc450fab97e8abff43732c02dae3f3b8f64b3
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lplan.htm
+history_since: 2003-06-13
 ---
 
 # LEY DE PLANEACIÓN

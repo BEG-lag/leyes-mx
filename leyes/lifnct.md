@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIFNCT.doc
 source_sha256: 9528aff7f7cd8d71f582299acd22d3cef8bad92988f61e0597b91cdb8faaf18c
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lifnct.htm
+history_since: 2006-04-24
 ---
 
 # LEY DEL INSTITUTO DEL FONDO NACIONAL PARA EL CONSUMO DE LOS TRABAJADORES

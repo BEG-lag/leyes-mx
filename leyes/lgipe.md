@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPE.doc
 source_sha256: a970f34b5fac085ca0e88a9e93892bec85c778a48a763822634c38ffe1913b93
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgipe.htm
+history_since: 2014-05-23
 ---
 
 # LEY GENERAL DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES

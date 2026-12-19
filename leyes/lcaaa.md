@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/23.doc
 source_sha256: 8fc76fee1ebd96f46f7a4cf6888c11d6754690f674226ce2d3be4c8216cf088d
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcaaa.htm
+history_since: 1936-05-12
 ---
 
 # LEY SOBRE CÁMARAS AGRÍCOLAS, QUE EN LO SUCESIVO SE DENOMINARÁN ASOCIACIONES AGRÍCOLAS

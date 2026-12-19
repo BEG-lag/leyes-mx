@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNSIJPA.doc
 source_sha256: 16150724c44ce8acc99636cb2e575afc204201719eb4d5e384eee7221304ed95
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lnsijpa.htm
+history_since: 2016-06-16
 ---
 
 # LEY NACIONAL DEL SISTEMA INTEGRAL DE JUSTICIA PENAL PARA ADOLESCENTES

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCMM.doc
 source_sha256: 9c0f2c46e2debbf2051f46170607c204346eaf068cf912787083c6579bf9c54a
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcmm.htm
+history_since: 1986-01-24
 ---
 
 # LEY DE LA CASA DE MONEDA DE MÉXICO

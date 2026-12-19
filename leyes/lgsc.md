@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGSC.doc
 source_sha256: 9890e6f54360a02ecb338ed3b623d6a5cc7b8f01146db8ec3306dac4f6601887
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgsc.htm
+history_since: 2001-06-04
 ---
 
 # LEY GENERAL DE SOCIEDADES COOPERATIVAS

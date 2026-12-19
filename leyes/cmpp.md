@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP.doc
 source_sha256: 47459107954e63ba5db7c68d376b4933d63ced2ccb0ad19b51573d4100d89c23
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cmpp.htm
+history_since: 2016-05-16
 ---
 
 # CÓDIGO MILITAR DE PROCEDIMIENTOS PENALES

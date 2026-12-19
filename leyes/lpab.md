@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LPAB.doc
 source_sha256: 313ffd720738bf973eabee314cc12d6faf82a00b2193c27a4c52ac51c215f855
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lpab.htm
+history_since: 2006-07-06
 ---
 
 # LEY DE PROTECCIÓN AL AHORRO BANCARIO

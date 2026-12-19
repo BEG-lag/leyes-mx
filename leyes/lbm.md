@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/74.doc
 source_sha256: c64cfbc8f7d7a5015a256637117a7c2ae7bcb0fd93d5d87a56beb19bcb50bfdc
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lbm.htm
+history_since: 2000-12-31
 ---
 
 # LEY DEL BANCO DE MÉXICO

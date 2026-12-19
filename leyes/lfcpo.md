@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFCPo_190521.doc
 source_sha256: 0655424d0c5fba99bcbc4fdd098782127244f40469d963de1682b54db1db742d
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfcpo.htm
+history_since: 2014-03-14
 ---
 
 # LEY FEDERAL DE CONSULTA POPULAR

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCEC_120419.doc
 source_sha256: e4e889b29b2961dfb766e4ff28587e52c1b4a0a412bc4502d168dc53c0f8914a
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcec.htm
+history_since: 2005-01-20
 ---
 
 # LEY DE CÁMARAS EMPRESARIALES Y SUS CONFEDERACIONES

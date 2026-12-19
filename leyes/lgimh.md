@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGISMH.doc
 source_sha256: bd8816e24fd0c0a0b9256014ce83886370d5e8d0181013f3fe7906b4b12447b1
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgimh.htm
+history_since: 2006-08-02
 ---
 
 # LEY GENERAL PARA LA IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES

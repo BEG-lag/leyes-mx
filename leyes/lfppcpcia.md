@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPCPCIA.doc
 source_sha256: 5cb79b62f0b31961ab3bc4110526e42e34755604e4564fa00cd66173314badbc
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfppcpcia.htm
+history_since: 2022-01-17
 ---
 
 # LEY FEDERAL DE PROTECCIÓN DEL PATRIMONIO CULTURAL DE LOS PUEBLOS Y COMUNIDADES INDÍGENAS Y AFROMEXICANAS

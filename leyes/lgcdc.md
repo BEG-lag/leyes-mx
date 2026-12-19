@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC.doc
 source_sha256: cb310647ba0e796668322301f4e43100aeb1cae9b13b32d6e48d49dd19f9a5cf
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcdc.htm
+history_since: 2017-06-19
 ---
 
 # LEY GENERAL DE CULTURA Y DERECHOS CULTURALES

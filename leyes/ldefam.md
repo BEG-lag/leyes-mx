@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LDEFAGN.doc
 source_sha256: fe642a2a7b2ef02a056895628aca01657acbbf4488554ad29d5495782c8abecf
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldefam.htm
+history_since: 2004-12-10
 ---
 
 # LEY DE DISCIPLINA DEL EJÉRCITO, FUERZA AÉREA Y GUARDIA NACIONAL

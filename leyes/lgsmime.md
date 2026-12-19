@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGSMIME.doc
 source_sha256: 10645d1d75dcf8abd4409e98ae34eca3e530bae7522dd5eb614f082a55922279
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgsmime.htm
+history_since: 1996-11-22
 ---
 
 # LEY GENERAL DEL SISTEMA DE MEDIOS DE IMPUGNACIÓN EN MATERIA ELECTORAL

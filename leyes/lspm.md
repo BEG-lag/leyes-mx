@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSPM.doc
 source_sha256: 39cf2eaacf38fc3cde800ccbe8a18bc8ac833b32268859b41deca07609e08a01
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lspm.htm
+history_since: 1986-12-24
 ---
 
 # LEY DEL SERVICIO POSTAL MEXICANO

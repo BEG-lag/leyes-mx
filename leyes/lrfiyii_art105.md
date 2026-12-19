@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRFIyII_Art105.doc
 source_sha256: fac8515efa7514cf54e6666aab68068976fe0296ea7695db897298aa8742723f
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrfiyii_art105.htm
+history_since: 1996-11-22
 ---
 
 # LEY REGLAMENTARIA DE LAS FRACCIONES I Y II DEL ARTÍCULO 105 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS

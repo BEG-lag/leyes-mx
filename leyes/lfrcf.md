@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFRCF.doc
 source_sha256: a30f45e2feb98329e37ae9848238bfede9f3e5f9479e50fdef348da300c11a9f
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfrcf.htm
+history_since: 2016-07-18
 ---
 
 # LEY DE FISCALIZACIÓN Y RENDICIÓN DE CUENTAS DE LA FEDERACIÓN

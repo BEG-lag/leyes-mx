@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNUF.doc
 source_sha256: 1d7007ff86bd14d25f7eeaa335301e8ce4d48dc3179ab8b5241224125405c1fd
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lnuf.htm
+history_since: 2019-05-27
 ---
 
 # LEY NACIONAL SOBRE EL USO DE LA FUERZA

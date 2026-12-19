@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCNDH.doc
 source_sha256: 5abb28482f042d488490c838d2545b1cf74b14b79272b6baa66d5cba1c75b394
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcndh.htm
+history_since: 2006-06-30
 ---
 
 # LEY DE LA COMISIÓN NACIONAL DE LOS DERECHOS HUMANOS

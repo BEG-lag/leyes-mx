@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD.doc
 source_sha256: db48f05cd76a6b45bcbf3d6f3214f8f3fa89aecc21afc1c52442bc59d9928cde
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgipd.htm
+history_since: 2011-05-30
 ---
 
 # LEY GENERAL PARA LA INCLUSIÓN DE LAS PERSONAS CON DISCAPACIDAD

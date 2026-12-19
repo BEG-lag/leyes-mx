@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LDPAM.doc
 source_sha256: 3d4a58a0af267d3bc2accba7b54f7e0958a24c7a349b9c64744dbb95f3d5d2a0
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldpam.htm
+history_since: 2006-01-26
 ---
 
 # LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES

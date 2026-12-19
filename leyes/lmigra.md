@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMigra.doc
 source_sha256: d81710dc7b2343c90ca70b792fbc7318bbdd782236aa505304d08ba4fceaa9a9
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmigra.htm
+history_since: 2011-05-25
 ---
 
 # LEY DE MIGRACIÓN

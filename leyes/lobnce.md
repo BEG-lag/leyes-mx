@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOBNCE.doc
 source_sha256: f1aff9b53ce00feb200a3e0839bac1428e68d03e27de6ed39c33e6591c5e29d4
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lobnce.htm
+history_since: 2005-08-01
 ---
 
 # LEY ORGÁNICA DEL BANCO NACIONAL DE COMERCIO EXTERIOR

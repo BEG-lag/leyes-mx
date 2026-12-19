@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/170_171215.doc
 source_sha256: 572146aef5bb61f8a6d57a0fe9aaeac9d098a77a9280f0b1db177c2e4f8d88bc
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/loinah.htm
+history_since: 1998-01-23
 ---
 
 # LEY ORGÁNICA DEL INSTITUTO NACIONAL DE ANTROPOLOGÍA E HISTORIA

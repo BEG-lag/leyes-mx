@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc
 source_sha256: 1cb3917b683a58699a58fca36957dbbb151a0159b20aacf6dc779f56b23fbaec
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lisf.htm
+history_since: 2013-04-04
 ---
 
 # LEY DE INSTITUCIONES DE SEGUROS Y DE FIANZAS

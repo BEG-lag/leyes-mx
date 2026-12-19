@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/268.doc
 source_sha256: 32db04bb04d6505b0ee77973265d87c7613096b0edde8fe499e4fbdb460fe683
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcacsam.htm
+history_since: 2004-06-14
 ---
 
 # LEY PARA LA COMPROBACIÓN, AJUSTE Y CÓMPUTO DE SERVICIOS DE LA ARMADA DE MÉXICO

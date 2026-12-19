@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFFAOSC.doc
 source_sha256: 2ae3ec0f51fffbe60b5972c87610f96ee618dd77fcf8dc35bf4fe3eef7d50cc8
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lffaosc.htm
+history_since: 2004-02-09
 ---
 
 # LEY FEDERAL DE FOMENTO A LAS ACTIVIDADES REALIZADAS POR ORGANIZACIONES DE LA SOCIEDAD CIVIL

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG.doc
 source_sha256: 02b4544b2e03ffb8ae8887157e5e467740ef2b90c6d6478cc8b53cef66039b79
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsnieg.htm
+history_since: 2008-04-16
 ---
 
 # LEY DEL SISTEMA NACIONAL DE INFORMACIÓN ESTADÍSTICA Y GEOGRÁFICA

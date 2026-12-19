@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/CFPC.doc
 source_sha256: 8e4dfefd83ed765abb802e29ec0e2813e7ed59ab8cdbf7467f4b14ccbfbb9d7c
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc.htm
+history_since: 2003-06-13
 ---
 
 # CÓDIGO FEDERAL DE PROCEDIMIENTOS CIVILES

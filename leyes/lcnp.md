@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/176_210618.doc
 source_sha256: e9e0e09ffee03321b3548410ef20f7d680b285365b26868a61f6c37dbf7bd332
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcnp.htm
+history_since: 1939-11-10
 ---
 
 # LEY PARA CONSERVAR LA NEUTRALIDAD DEL PAÍS

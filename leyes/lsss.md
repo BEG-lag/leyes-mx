@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/71_240418.doc
 source_sha256: 143f408492dc57f8ee231597fc3f7706892f83dbc184096b8d35661438ad83df
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsss.htm
+history_since: 1976-05-27
 ---
 
 # LEY DE SOCIEDADES DE SOLIDARIDAD SOCIAL

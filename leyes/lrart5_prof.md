@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/208_190118.doc
 source_sha256: 907be66c7a09909e5bf775d0c7f90348d14a5eae18ac09e37f6c1ff0eaa9afa1
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrart5_prof.htm
+history_since: 1993-12-22
 ---
 
 # LEY REGLAMENTARIA DEL ARTÍCULO 5o. CONSTITUCIONAL, RELATIVO AL EJERCICIO DE LAS PROFESIONES EN LA CIUDAD DE MÉXICO

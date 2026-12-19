@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOSHF.doc
 source_sha256: bf69d45d7588192a212d14c8a6d9eb1773e9e31f71d5a31800e1394b5383af96
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/loshf.htm
+history_since: 2006-06-22
 ---
 
 # LEY ORGÁNICA DE SOCIEDAD HIPOTECARIA FEDERAL

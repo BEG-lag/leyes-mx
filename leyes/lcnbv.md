@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCNBV.doc
 source_sha256: 217b67d20299082bdd889263b995c8dda95ec6018169bd9044b9ee8d6217a675
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcnbv.htm
+history_since: 2005-06-20
 ---
 
 # LEY DE LA COMISIÓN NACIONAL BANCARIA Y DE VALORES

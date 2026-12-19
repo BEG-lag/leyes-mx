@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc
 source_sha256: 6df0b2eb95bf9e017f06d2a8cdbb757bf8e0ca081c2122fae0282aae93df5e6a
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca.htm
+history_since: 2005-12-01
 ---
 
 # LEY FEDERAL DE PROCEDIMIENTO CONTENCIOSO ADMINISTRATIVO

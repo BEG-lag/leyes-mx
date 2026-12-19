@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGE.doc
 source_sha256: e632d9e8ebbd05c18b486269cc20bbf6d20798ae8c24d69bcaf7b5d91d72c954
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lge.htm
+history_since: 2019-09-30
 ---
 
 # LEY GENERAL DE EDUCACIÓN

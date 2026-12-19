@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc
 source_sha256: 02828978553252b63cd943b89778a87a810772a0f8379f00e8740f9f4087431c
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgamvlv.htm
+history_since: 2007-02-01
 ---
 
 # LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIAS

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIMJ.doc
 source_sha256: 07a5ec4b850ab83716d4bafe5030d204c38054cd15a52b41e077d7b05cf6ab96
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/limj.htm
+history_since: 2006-06-22
 ---
 
 # LEY DEL INSTITUTO MEXICANO DE LA JUVENTUD

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGA.doc
 source_sha256: e975b0373bd99312b5f9eb842fe6dc1828ca43e95240eec94519f9922ccfc850
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lga.htm
+history_since: 2018-06-15
 ---
 
 # LEY GENERAL DE ARCHIVOS

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFGR.doc
 source_sha256: 9cb9f1814cfcd989a597addbba066972772bd9a258663c2542975e2486c81cd5
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfgr.htm
+history_since: 2021-05-20
 ---
 
 # LEY DE LA FISCALÍA GENERAL DE LA REPÚBLICA

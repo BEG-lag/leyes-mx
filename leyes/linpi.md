@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LINPI.doc
 source_sha256: c71c0820e6297947ae17fdcefa718ba48e2b4585c5113aecd93dfa80ac690164
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/linpi.htm
+history_since: 2018-12-04
 ---
 
 # LEY DEL INSTITUTO NACIONAL DE LOS PUEBLOS INDÍGENAS

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOTFJA.doc
 source_sha256: 9e7880dba96ac7a8217b47696cd486d5743238e2f24938e760b3a7373ea275b7
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lotfja.htm
+history_since: 2016-07-18
 ---
 
 # LEY ORGÁNICA DEL TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA

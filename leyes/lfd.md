@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFD.doc
 source_sha256: abb00174a6a156ae6aa5ce65307c4c8332eec47b2c41579291087f4910ef6b58
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfd.htm
+history_since: 2006-02-03
 ---
 
 # LEY FEDERAL DE DERECHOS

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDS.doc
 source_sha256: 33b2d5bd598d8175388a2ae9fda4ff25c37a10972adca1ad3532008a3c270c7f
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgds.htm
+history_since: 2004-01-20
 ---
 
 # LEY GENERAL DE DESARROLLO SOCIAL

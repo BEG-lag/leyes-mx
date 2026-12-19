@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCCS_110518.doc
 source_sha256: a5d0eee42c58c31b4e5ab0f8b4c00a42dc7b5fda3ec3d3b4dfe273fe5dc4c68d
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfpccs.htm
+history_since: 2007-06-15
 ---
 
 # LEY FEDERAL DE PRODUCCIÓN, CERTIFICACIÓN Y COMERCIO DE SEMILLAS

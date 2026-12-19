@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/53.doc
 source_sha256: 9bf563cb396852bdb3ca3d426c74f7150d7a09a5e7e23f5cc0a3ba6fe1bdf9d4
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lnac.htm
+history_since: 2005-01-12
 ---
 
 # LEY DE NACIONALIDAD

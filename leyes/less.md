@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc
 source_sha256: 020f86aa14d118bad72877ed08904a637d8cbcfa1c519827e48680ff731699d8
 retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/less.htm
+history_since: 2012-05-23
 ---
 
 # LEY DE LA ECONOMÍA SOCIAL Y SOLIDARIA
