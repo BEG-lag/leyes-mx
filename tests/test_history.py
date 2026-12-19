@@ -170,7 +170,8 @@ def test_header_notes_are_cited_when_no_decree_matches():
 
 
 def _git(repo: Path, *args: str) -> str:
-    return subprocess.run(["git", *args], cwd=repo, check=True, capture_output=True, text=True).stdout
+    who = ["-c", "user.name=Prueba", "-c", "user.email=prueba@example.invalid"]
+    return subprocess.run(["git", *who, *args], cwd=repo, check=True, capture_output=True, text=True).stdout
 
 
 def test_history_of_a_law_already_in_the_repository_is_visible(repo: Path):
