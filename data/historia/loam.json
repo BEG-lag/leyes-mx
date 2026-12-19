@@ -1,0 +1,14 @@
+{
+  "slug": "loam",
+  "abbreviation": "LOAM",
+  "versions": [
+    {
+      "dof": "2025-11-07",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOAM.doc",
+      "archived": null,
+      "sha256": "16a421dbf96226740c24cfb5bcd2cd8cbf8e1e6b77296ea6c0977b418fb38f58",
+      "articles": 101
+    }
+  ],
+  "captures_examined": []
+}

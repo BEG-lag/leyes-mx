@@ -1,0 +1,27 @@
+{
+  "slug": "lrfxviii_art73",
+  "abbreviation": "LRFXVIII ART73",
+  "versions": [
+    {
+      "dof": "1982-12-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/204.doc",
+      "archived": null,
+      "sha256": "e0722f7863c9ff4dd2425ec939f0d794528306f94da15fe70c22454551a72e04",
+      "articles": 2
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609112006",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/204.doc",
+      "dof": "1982-12-27",
+      "kept": true
+    },
+    {
+      "capture": "20181105064046",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/204.doc",
+      "dof": "1982-12-27",
+      "kept": true
+    }
+  ]
+}

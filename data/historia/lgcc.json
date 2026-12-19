@@ -1,0 +1,163 @@
+{
+  "slug": "lgcc",
+  "abbreviation": "LGCC",
+  "versions": [
+    {
+      "dof": "2012-06-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc",
+      "archived": "https://web.archive.org/web/20131107050350/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCC.doc",
+      "sha256": "9c845b999ea5cb313dddf1b7fc63611a65573ffcdf6d7395cc9474370ea2a968",
+      "articles": 116
+    },
+    {
+      "dof": "2014-05-07",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc",
+      "archived": "https://web.archive.org/web/20140701201004/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc",
+      "sha256": "924d7b874a7ef92ea4effd0aa8de333e5ea968300e08a93adfb10f891b8a9fb4",
+      "articles": 116
+    },
+    {
+      "dof": "2014-12-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_291214.doc",
+      "archived": "https://web.archive.org/web/20150315093637/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_291214.doc",
+      "sha256": "67a5755520fc137c2b8354b0c2d13c288309393f3976f531cbc0408d49757314",
+      "articles": 116
+    },
+    {
+      "dof": "2015-05-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_130515.doc",
+      "archived": "https://web.archive.org/web/20160328120612/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCC_130515.doc",
+      "sha256": "8cde1b00047396064eb621940742d2a7011b74fd513a43980d601448368dc368",
+      "articles": 116
+    },
+    {
+      "dof": "2016-06-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_010616.doc",
+      "archived": "https://web.archive.org/web/20160607053522/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCC_010616.doc",
+      "sha256": "6e8c337bd75f0016a32d1b408b37446c59398161d937d82a79529ab86d55f701",
+      "articles": 116
+    },
+    {
+      "dof": "2018-01-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_190118.doc",
+      "archived": "https://web.archive.org/web/20180304173727/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCC_190118.doc",
+      "sha256": "2425cd5af1ab0ee1c21bd7d3f8e20b4660f9973d9c1e5dd652725d9c4fb93636",
+      "articles": 116
+    },
+    {
+      "dof": "2018-07-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_130718.doc",
+      "archived": "https://web.archive.org/web/20181105065659/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCC_130718.doc",
+      "sha256": "61af18b4a82290760d2fbbebe4aaa7a49535bff908e37dd56a23b5b1ee1ca988",
+      "articles": 116
+    },
+    {
+      "dof": "2020-11-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_061120.doc",
+      "archived": "https://web.archive.org/web/20210422142942/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_061120.doc",
+      "sha256": "0e8b425b8068bee442fc72dd16fd1a3fb95d3355d6dfb69fd0f2bc3c08859ea2",
+      "articles": 116
+    },
+    {
+      "dof": "2022-05-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc",
+      "archived": "https://web.archive.org/web/20220815134020/https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc",
+      "sha256": "57cf95dfae3116c77f1585c02b84e6fa8aabfc45593f6b0b9a4394549885f281",
+      "articles": 116
+    },
+    {
+      "dof": "2023-11-15",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc",
+      "archived": "https://web.archive.org/web/20240405093705/https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc",
+      "sha256": "1f5ad6780b3845386e94de6b93a21ddc9961c3edbb6792dfa4df36afd3824c44",
+      "articles": 116
+    },
+    {
+      "dof": "2024-04-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc",
+      "archived": null,
+      "sha256": "6ad6d686e8fc04d870091aba0668846bba207f29fecf8f37121d877f6ae56e3d",
+      "articles": 116
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20121115133028",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc",
+      "dof": "2012-06-06",
+      "kept": true
+    },
+    {
+      "capture": "20130626053424",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc",
+      "dof": "2012-06-06",
+      "kept": true
+    },
+    {
+      "capture": "20131107050350",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc",
+      "dof": "2012-06-06",
+      "kept": true
+    },
+    {
+      "capture": "20140701201004",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc",
+      "dof": "2014-05-07",
+      "kept": true
+    },
+    {
+      "capture": "20150315093637",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_291214.doc",
+      "dof": "2014-12-29",
+      "kept": true
+    },
+    {
+      "capture": "20160328120612",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_130515.doc",
+      "dof": "2015-05-13",
+      "kept": true
+    },
+    {
+      "capture": "20160607053522",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_010616.doc",
+      "dof": "2016-06-01",
+      "kept": true
+    },
+    {
+      "capture": "20180304173727",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_190118.doc",
+      "dof": "2018-01-19",
+      "kept": true
+    },
+    {
+      "capture": "20181105065659",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_130718.doc",
+      "dof": "2018-07-13",
+      "kept": true
+    },
+    {
+      "capture": "20210422142942",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_061120.doc",
+      "dof": "2020-11-06",
+      "kept": true
+    },
+    {
+      "capture": "20220815134020",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc",
+      "dof": "2022-05-11",
+      "kept": true
+    },
+    {
+      "capture": "20240405093705",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc",
+      "dof": "2023-11-15",
+      "kept": true
+    },
+    {
+      "capture": "20240629164556",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc",
+      "dof": "2024-04-01",
+      "kept": true
+    }
+  ]
+}

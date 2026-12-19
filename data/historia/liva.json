@@ -1,0 +1,137 @@
+{
+  "slug": "liva",
+  "abbreviation": "LIVA",
+  "versions": [
+    {
+      "dof": "2006-07-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/77.doc",
+      "archived": "https://web.archive.org/web/20061107034721/http://www.diputados.gob.mx:80/LeyesBiblio/doc/77.doc",
+      "sha256": "0d2f544953e7319704e2dccf72e992af68d0f52ac51f37fd5277e2108caeaa54",
+      "articles": 61
+    },
+    {
+      "dof": "2007-10-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/77.doc",
+      "archived": "https://web.archive.org/web/20071122200744/http://www.diputados.gob.mx/LeyesBiblio/doc/77.doc",
+      "sha256": "6ab4002efdc859fd2e7afb12c4537a2b275de82cdbdfb324e55ba9c33c3b05d2",
+      "articles": 61
+    },
+    {
+      "dof": "2009-12-07",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/77.doc",
+      "archived": "https://web.archive.org/web/20130626004958/http://www.diputados.gob.mx/LeyesBiblio/doc/77.doc",
+      "sha256": "5fc54496d48685e136373ab7df385109fc3cba6519bd564b4411dda79a1aaea2",
+      "articles": 61
+    },
+    {
+      "dof": "2013-12-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/77.doc",
+      "archived": "https://web.archive.org/web/20160417101352/http://www.diputados.gob.mx:80/LeyesBiblio/doc/77.doc",
+      "sha256": "c36ab137d726fca4d7f20ff27dcf088e58f0bde800d170cf7efddb5a10588092",
+      "articles": 63
+    },
+    {
+      "dof": "2016-11-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/77_301116.doc",
+      "archived": "https://web.archive.org/web/20181105065046/http://www.diputados.gob.mx:80/LeyesBiblio/doc/77_301116.doc",
+      "sha256": "5bee291ee0d46d5b08bc6726c65b5a378dc6cae03242efc584511e6dfba06b5b",
+      "articles": 63
+    },
+    {
+      "dof": "2019-12-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/77_091219.doc",
+      "archived": "https://web.archive.org/web/20200131180711/http://www.diputados.gob.mx:80/LeyesBiblio/doc/77_091219.doc",
+      "sha256": "85cf8fe1ada65006bdb03931133e3068507c90d95bdf3271e835e9aa230aa587",
+      "articles": 76
+    },
+    {
+      "dof": "2020-12-08",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/77_081220.doc",
+      "archived": "https://web.archive.org/web/20210422165401/http://www.diputados.gob.mx/LeyesBiblio/doc/77_081220.doc",
+      "sha256": "1e6b59ff0bf75d3a6b7027eb685eb5d304d2bf0c2a2fed7e6783d321defdb044",
+      "articles": 80
+    },
+    {
+      "dof": "2021-04-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/77_230421.doc",
+      "archived": "https://web.archive.org/web/20210821192409/http://www.diputados.gob.mx/LeyesBiblio/doc/77_230421.doc",
+      "sha256": "81959cfd179be52b5af61909fd05d0e799b6e5a19729c9a975099ae1d054f608",
+      "articles": 80
+    },
+    {
+      "dof": "2021-11-12",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIVA.doc",
+      "archived": null,
+      "sha256": "8c517be03c6a65d856f95e41f5b0094fe3537a00f65003b9f16d49bea3d12a18",
+      "articles": 80
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20061107034721",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/77.doc",
+      "dof": "2006-07-18",
+      "kept": true
+    },
+    {
+      "capture": "20071122200744",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/77.doc",
+      "dof": "2007-10-01",
+      "kept": true
+    },
+    {
+      "capture": "20110911085718",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/77.doc",
+      "dof": "2009-12-07",
+      "kept": true
+    },
+    {
+      "capture": "20130626004958",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/77.doc",
+      "dof": "2009-12-07",
+      "kept": true
+    },
+    {
+      "capture": "20140408225121",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/77.doc",
+      "dof": "2013-12-11",
+      "kept": true
+    },
+    {
+      "capture": "20160417101352",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/77.doc",
+      "dof": "2013-12-11",
+      "kept": true
+    },
+    {
+      "capture": "20181105065046",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/77_301116.doc",
+      "dof": "2016-11-30",
+      "kept": true
+    },
+    {
+      "capture": "20200131180711",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/77_091219.doc",
+      "dof": "2019-12-09",
+      "kept": true
+    },
+    {
+      "capture": "20210422165401",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/77_081220.doc",
+      "dof": "2020-12-08",
+      "kept": true
+    },
+    {
+      "capture": "20210821192409",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/77_230421.doc",
+      "dof": "2021-04-23",
+      "kept": true
+    },
+    {
+      "capture": "20220404202128",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIVA.doc",
+      "dof": "2021-11-12",
+      "kept": true
+    }
+  ]
+}

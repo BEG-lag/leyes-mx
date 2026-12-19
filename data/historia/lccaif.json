@@ -1,0 +1,60 @@
+{
+  "slug": "lccaif",
+  "abbreviation": "LCCAIF",
+  "versions": [
+    {
+      "dof": "1997-05-07",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/199.doc",
+      "archived": "https://web.archive.org/web/20070203101314/http://www.diputados.gob.mx:80/LeyesBiblio/doc/199.doc",
+      "sha256": "a535e829dbcd0241c3ffc2c2a3b3c9239440205dbef405f74db075de3e721404",
+      "articles": 11
+    },
+    {
+      "dof": "2009-01-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/199.doc",
+      "archived": "https://web.archive.org/web/20130626010130/http://www.diputados.gob.mx/LeyesBiblio/doc/199.doc",
+      "sha256": "6ac1fd8e15b058c1f04ba88088916172e4a6c6c1389ef8fd706f006efa9445b4",
+      "articles": 11
+    },
+    {
+      "dof": "2014-12-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/199_291214.doc",
+      "archived": "https://web.archive.org/web/20181105064026/http://www.diputados.gob.mx:80/LeyesBiblio/doc/199_291214.doc",
+      "sha256": "2330e5e8a37e4c21cf3847ba8b23a14a4c2764a36db68779781000a7ab107701",
+      "articles": 11
+    },
+    {
+      "dof": "2025-06-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCCAIF.doc",
+      "archived": null,
+      "sha256": "170bf3c6782f44ad1ca7b7ecb7cc183d2a3700e74569f951c5607856651cce0b",
+      "articles": 11
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070203101314",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/199.doc",
+      "dof": "1997-05-07",
+      "kept": true
+    },
+    {
+      "capture": "20090320082056",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/199.doc",
+      "dof": "2009-01-22",
+      "kept": true
+    },
+    {
+      "capture": "20130626010130",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/199.doc",
+      "dof": "2009-01-22",
+      "kept": true
+    },
+    {
+      "capture": "20181105064026",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/199_291214.doc",
+      "dof": "2014-12-29",
+      "kept": true
+    }
+  ]
+}

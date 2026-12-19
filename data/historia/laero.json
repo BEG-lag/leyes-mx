@@ -1,0 +1,124 @@
+{
+  "slug": "laero",
+  "abbreviation": "LAero",
+  "versions": [
+    {
+      "dof": "2006-07-05",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/15.doc",
+      "archived": "https://web.archive.org/web/20061102053518/http://www.diputados.gob.mx:80/LeyesBiblio/doc/15.doc",
+      "sha256": "922043acb1c7d84acdb1f0fe06e0c89ffa6362cdccdb0658b49750a92c81e11d",
+      "articles": 85
+    },
+    {
+      "dof": "2009-01-21",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/15.doc",
+      "archived": "https://web.archive.org/web/20130626010331/http://www.diputados.gob.mx/LeyesBiblio/doc/15.doc",
+      "sha256": "5ef8f07965b8b6b7f3e07b29f80396be30eec99ee9e823e74e1156f966c58fd3",
+      "articles": 85
+    },
+    {
+      "dof": "2015-01-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/15_260115.doc",
+      "archived": "https://web.archive.org/web/20150316023854/http://www.diputados.gob.mx/LeyesBiblio/doc/15_260115.doc",
+      "sha256": "f9d0495726f676e974b09014b3d2d2dc99a30985daa030c30a8102c8500e8b24",
+      "articles": 85
+    },
+    {
+      "dof": "2016-06-08",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/15_080616.doc",
+      "archived": "https://web.archive.org/web/20160626145850/http://www.diputados.gob.mx:80/LeyesBiblio/doc/15_080616.doc",
+      "sha256": "4dd45b27120eda7855f893dab280fd5cb69f7946a36674ec0599309b85dddec4",
+      "articles": 86
+    },
+    {
+      "dof": "2018-06-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/15_180618.doc",
+      "archived": "https://web.archive.org/web/20181105063817/http://www.diputados.gob.mx:80/LeyesBiblio/doc/15_180618.doc",
+      "sha256": "e02601a9315d8346c5e88e46b3567c66bf239b23e7af3d857791bc9e85fc9ff2",
+      "articles": 87
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/15_200521.doc",
+      "archived": "https://web.archive.org/web/20210822052534/http://www.diputados.gob.mx/LeyesBiblio/doc/15_200521.doc",
+      "sha256": "aed69d0d94957cbe4e5c7b6ca7e494a1f0d838190254858baaffeb562883fab5",
+      "articles": 87
+    },
+    {
+      "dof": "2023-05-03",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAero.doc",
+      "archived": "https://web.archive.org/web/20240405093658/https://www.diputados.gob.mx/LeyesBiblio/doc/LAero.doc",
+      "sha256": "de8ebb292f9d31cbf515f9df5517b5c1dd989c14386c4e6356148a51a210d72e",
+      "articles": 109
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAero.doc",
+      "archived": null,
+      "sha256": "c9757bd52d948814b51df6e1849f82e9eedc06a36213eed055bab3f2bef51c03",
+      "articles": 109
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20061102053518",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/15.doc",
+      "dof": "2006-07-05",
+      "kept": true
+    },
+    {
+      "capture": "20110303214749",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/15.doc",
+      "dof": "2009-01-21",
+      "kept": true
+    },
+    {
+      "capture": "20130626010331",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/15.doc",
+      "dof": "2009-01-21",
+      "kept": true
+    },
+    {
+      "capture": "20150316023854",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/15_260115.doc",
+      "dof": "2015-01-26",
+      "kept": true
+    },
+    {
+      "capture": "20160626145850",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/15_080616.doc",
+      "dof": "2016-06-08",
+      "kept": true
+    },
+    {
+      "capture": "20181105063817",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/15_180618.doc",
+      "dof": "2018-06-18",
+      "kept": true
+    },
+    {
+      "capture": "20210822052534",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/15_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    },
+    {
+      "capture": "20230602180450",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAero.doc",
+      "dof": "2023-05-03",
+      "kept": true
+    },
+    {
+      "capture": "20240405093658",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAero.doc",
+      "dof": "2023-05-03",
+      "kept": true
+    },
+    {
+      "capture": "20261110234029",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAero.doc",
+      "dof": "2025-11-14",
+      "kept": true
+    }
+  ]
+}

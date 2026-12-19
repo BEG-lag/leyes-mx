@@ -1,0 +1,21 @@
+{
+  "slug": "lical",
+  "abbreviation": "LICAL",
+  "versions": [
+    {
+      "dof": "2020-07-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LICal_010720.doc",
+      "archived": null,
+      "sha256": "6a6e8c4780d4cc18cebadcd7f433c52757c2341c5c95392cb1a24741567deba8",
+      "articles": 165
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20210422201016",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LICal_010720.doc",
+      "dof": "2020-07-01",
+      "kept": true
+    }
+  ]
+}

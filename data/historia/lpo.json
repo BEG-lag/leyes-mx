@@ -1,0 +1,27 @@
+{
+  "slug": "lpo",
+  "abbreviation": "LPO",
+  "versions": [
+    {
+      "dof": "2006-02-07",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPO.doc",
+      "archived": null,
+      "sha256": "946b85ffd0d51a311d3d2ece3d3d556735f8bfa924dcb5627439b954bfa6ec84",
+      "articles": 50
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070216072008",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPO.doc",
+      "dof": "2006-02-07",
+      "kept": true
+    },
+    {
+      "capture": "20181105070347",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPO.doc",
+      "dof": "2006-02-07",
+      "kept": true
+    }
+  ]
+}

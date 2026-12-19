@@ -1,0 +1,86 @@
+{
+  "slug": "lgipd",
+  "abbreviation": "LGIPD",
+  "versions": [
+    {
+      "dof": "2011-05-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD.doc",
+      "archived": "https://web.archive.org/web/20130626060138/http://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD.doc",
+      "sha256": "04121ed900d5c382aa686fa3958426a825de5f11b66db3262acd01aee978a411",
+      "articles": 60
+    },
+    {
+      "dof": "2015-12-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD_171215.doc",
+      "archived": "https://web.archive.org/web/20160221051859/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGIPD_171215.doc",
+      "sha256": "2ad51c856d5f16321b4eb8433fad8a1c7c86b232cad8d1cd7bb769959d2692b8",
+      "articles": 60
+    },
+    {
+      "dof": "2018-07-12",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD_120718.doc",
+      "archived": "https://web.archive.org/web/20191113060225/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGIPD_120718.doc",
+      "sha256": "95e2c4a97b83476c0127af846e69e4934eba15f1d2eb1fdf050cef4a90b0e8bd",
+      "articles": 60
+    },
+    {
+      "dof": "2022-04-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD.doc",
+      "archived": "https://web.archive.org/web/20220715225421/https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD.doc",
+      "sha256": "2a36bf5e6de162219e2ff28b30caa845911040d0e071bc45842254f259fe7a81",
+      "articles": 60
+    },
+    {
+      "dof": "2023-01-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD.doc",
+      "archived": "https://web.archive.org/web/20230219225254/http://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD.doc",
+      "sha256": "07e2c85a1a94d352c4500cecd6c7b2a63b196bbd9f83f173b48ed171cbdb1a89",
+      "articles": 60
+    },
+    {
+      "dof": "2024-06-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD.doc",
+      "archived": null,
+      "sha256": "db48f05cd76a6b45bcbf3d6f3214f8f3fa89aecc21afc1c52442bc59d9928cde",
+      "articles": 60
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20111017223008",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD.doc",
+      "dof": "2011-05-30",
+      "kept": true
+    },
+    {
+      "capture": "20130626060138",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD.doc",
+      "dof": "2011-05-30",
+      "kept": true
+    },
+    {
+      "capture": "20160221051859",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD_171215.doc",
+      "dof": "2015-12-17",
+      "kept": true
+    },
+    {
+      "capture": "20191113060225",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD_120718.doc",
+      "dof": "2018-07-12",
+      "kept": true
+    },
+    {
+      "capture": "20220715225421",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD.doc",
+      "dof": "2022-04-29",
+      "kept": true
+    },
+    {
+      "capture": "20230219225254",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD.doc",
+      "dof": "2023-01-06",
+      "kept": true
+    }
+  ]
+}

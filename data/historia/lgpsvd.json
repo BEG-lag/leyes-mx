@@ -1,0 +1,40 @@
+{
+  "slug": "lgpsvd",
+  "abbreviation": "LGPSVD",
+  "versions": [
+    {
+      "dof": "2012-01-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSVD.doc",
+      "archived": "https://web.archive.org/web/20181105070059/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPSVD.doc",
+      "sha256": "c754fb9c843e2e892a43c5b5b3a32a8f0123dbed2de0c8f4af91f1f6ec6b0628",
+      "articles": 30
+    },
+    {
+      "dof": "2021-05-04",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSVD_040521.doc",
+      "archived": null,
+      "sha256": "4336079c5862248d41f83f2f29767ab9990be143b092ebe05e42275ef2274987",
+      "articles": 30
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20120511161020",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSVD.doc",
+      "dof": "2012-01-24",
+      "kept": true
+    },
+    {
+      "capture": "20181105070059",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSVD.doc",
+      "dof": "2012-01-24",
+      "kept": true
+    },
+    {
+      "capture": "20220404202122",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSVD_040521.doc",
+      "dof": "2021-05-04",
+      "kept": true
+    }
+  ]
+}

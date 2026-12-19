@@ -1,0 +1,86 @@
+{
+  "slug": "lapp",
+  "abbreviation": "LAPP",
+  "versions": [
+    {
+      "dof": "2012-01-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAPP.doc",
+      "archived": "https://web.archive.org/web/20130626010217/http://www.diputados.gob.mx/LeyesBiblio/doc/LAPP.doc",
+      "sha256": "e4d5bff760d933959f9a3a9370bbb0cdd06f7c9152ad9d2fcb48964ca2e2e875",
+      "articles": 143
+    },
+    {
+      "dof": "2014-08-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAPP_110814.doc",
+      "archived": "https://web.archive.org/web/20150316001218/http://www.diputados.gob.mx/LeyesBiblio/doc/LAPP_110814.doc",
+      "sha256": "888305593ac559be04d40ed0573a935202ce04f44b66e7dc30dbc1bbce40cd98",
+      "articles": 143
+    },
+    {
+      "dof": "2015-12-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAPP_181215.doc",
+      "archived": "https://web.archive.org/web/20160221053758/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LAPP_181215.doc",
+      "sha256": "61da116084085d5d27c8cdb3d392c3a4169e781bbae97044de6542a917a48ae0",
+      "articles": 143
+    },
+    {
+      "dof": "2016-04-21",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAPP_210416.doc",
+      "archived": "https://web.archive.org/web/20160430030826/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LAPP_210416.doc",
+      "sha256": "4cf02f41251ede3c6ce5509fa0c7cdcb4df7cd8e6472875b55f9febf6c8c925a",
+      "articles": 143
+    },
+    {
+      "dof": "2018-06-15",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAPP_150618.doc",
+      "archived": "https://web.archive.org/web/20181105065216/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LAPP_150618.doc",
+      "sha256": "f3c23113ee84df57c87a1980423bc0c708ae578efe565717c4722eac0093af93",
+      "articles": 143
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAPP.doc",
+      "archived": null,
+      "sha256": "099ee671f59ef400126490d2110ead57ade0def195634174dbd3c5d3e8165fd7",
+      "articles": 143
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20120511161054",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAPP.doc",
+      "dof": "2012-01-16",
+      "kept": true
+    },
+    {
+      "capture": "20130626010217",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAPP.doc",
+      "dof": "2012-01-16",
+      "kept": true
+    },
+    {
+      "capture": "20150316001218",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAPP_110814.doc",
+      "dof": "2014-08-11",
+      "kept": true
+    },
+    {
+      "capture": "20160221053758",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAPP_181215.doc",
+      "dof": "2015-12-18",
+      "kept": true
+    },
+    {
+      "capture": "20160430030826",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAPP_210416.doc",
+      "dof": "2016-04-21",
+      "kept": true
+    },
+    {
+      "capture": "20181105065216",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAPP_150618.doc",
+      "dof": "2018-06-15",
+      "kept": true
+    }
+  ]
+}

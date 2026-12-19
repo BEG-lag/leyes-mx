@@ -1,0 +1,40 @@
+{
+  "slug": "lsss",
+  "abbreviation": "LSSS",
+  "versions": [
+    {
+      "dof": "1976-05-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/71.doc",
+      "archived": "https://web.archive.org/web/20130626021809/http://www.diputados.gob.mx/LeyesBiblio/doc/71.doc",
+      "sha256": "bd366c1eb3b2af2a6048f683ea8dd7b184f99662e676d209b71bc8929fa4dab6",
+      "articles": 43
+    },
+    {
+      "dof": "2018-04-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/71_240418.doc",
+      "archived": null,
+      "sha256": "143f408492dc57f8ee231597fc3f7706892f83dbc184096b8d35661438ad83df",
+      "articles": 43
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070106034246",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/71.doc",
+      "dof": "1976-05-27",
+      "kept": true
+    },
+    {
+      "capture": "20130626021809",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/71.doc",
+      "dof": "1976-05-27",
+      "kept": true
+    },
+    {
+      "capture": "20181105065026",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/71_240418.doc",
+      "dof": "2018-04-24",
+      "kept": true
+    }
+  ]
+}

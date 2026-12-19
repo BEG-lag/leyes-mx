@@ -1,0 +1,28 @@
+{
+  "slug": "lfi",
+  "abbreviation": "LFI",
+  "versions": [
+    {
+      "dof": "2024-01-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFI.doc",
+      "archived": "https://web.archive.org/web/20240405093352/https://www.diputados.gob.mx/LeyesBiblio/doc/LFI.doc",
+      "sha256": "aa3eef03354cfe01d23b9cdacb6574dd859fe06967b8d9b2ad312c0a4de529cc",
+      "articles": 195
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFI.doc",
+      "archived": null,
+      "sha256": "de9283a6249259f73fdd23a84c76f7f3ac13c7b9267893526c91a1c21642493a",
+      "articles": 195
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20240405093352",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFI.doc",
+      "dof": "2024-01-24",
+      "kept": true
+    }
+  ]
+}

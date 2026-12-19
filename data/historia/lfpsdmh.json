@@ -1,0 +1,66 @@
+{
+  "slug": "lfpsdmh",
+  "abbreviation": "LFPSDMH",
+  "versions": [
+    {
+      "dof": "2016-01-12",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPSDMH.doc",
+      "archived": "https://web.archive.org/web/20170224055512/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPSDMH.doc",
+      "sha256": "c33a07bd476765c33ad2014b382cab4abee31d53616621d9f3f67795e58ef512",
+      "articles": 23
+    },
+    {
+      "dof": "2018-06-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPSDMH_010618.doc",
+      "archived": "https://web.archive.org/web/20181105065552/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPSDMH_010618.doc",
+      "sha256": "241f5e350bde907582ba77f4168f3541dcada3a6dabe0a58167b5ec42b9b9e64",
+      "articles": 24
+    },
+    {
+      "dof": "2021-02-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPSDMH_190221.doc",
+      "archived": "https://web.archive.org/web/20210422201317/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPSDMH_190221.doc",
+      "sha256": "330abd7f95ed1cbd8a5695f08232f36b4bbc58a12530e506ec23b73be85b8ef5",
+      "articles": 24
+    },
+    {
+      "dof": "2021-11-12",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPSDMH.doc",
+      "archived": null,
+      "sha256": "599eaec4a4b170d1288c196b5bb725d1ad1b5c2ce83ad00a3dcd28e7ab5fc291",
+      "articles": 24
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20160221051845",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPSDMH.doc",
+      "dof": "2016-01-12",
+      "kept": true
+    },
+    {
+      "capture": "20170224055512",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPSDMH.doc",
+      "dof": "2016-01-12",
+      "kept": true
+    },
+    {
+      "capture": "20181105065552",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPSDMH_010618.doc",
+      "dof": "2018-06-01",
+      "kept": true
+    },
+    {
+      "capture": "20210422201317",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPSDMH_190221.doc",
+      "dof": "2021-02-19",
+      "kept": true
+    },
+    {
+      "capture": "20220404202143",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPSDMH.doc",
+      "dof": "2021-11-12",
+      "kept": true
+    }
+  ]
+}

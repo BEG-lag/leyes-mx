@@ -1,0 +1,78 @@
+{
+  "slug": "luc",
+  "abbreviation": "LUC",
+  "versions": [
+    {
+      "dof": "2008-08-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LUC.doc",
+      "archived": "https://web.archive.org/web/20130626052751/http://www.diputados.gob.mx/LeyesBiblio/doc/LUC.doc",
+      "sha256": "22d829eb1ce6dd682648db06c63ea21c7913228eabfe2c4d6a45c1997de8bf1f",
+      "articles": 145
+    },
+    {
+      "dof": "2014-01-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LUC.doc",
+      "archived": "https://web.archive.org/web/20181105071811/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LUC.doc",
+      "sha256": "a3a73de06e6e622caf0f9baf057fb3b8a8822affca95ba065f87a84a5b93e6dc",
+      "articles": 151
+    },
+    {
+      "dof": "2024-01-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LUC.doc",
+      "archived": "https://web.archive.org/web/20240405093609/https://www.diputados.gob.mx/LeyesBiblio/doc/LUC.doc",
+      "sha256": "978cf9222da1bfc44994e4e8089550409be7d2733d1c7cfa227b9f7aa2a796c5",
+      "articles": 151
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LUC.doc",
+      "archived": null,
+      "sha256": "128711e1d954d104f219bc1bcfafccbf9ece358afef27fe37d53d1937409d2a0",
+      "articles": 151
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20080911232015",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LUC.doc",
+      "dof": "2008-08-20",
+      "kept": true
+    },
+    {
+      "capture": "20101122030340",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LUC.doc",
+      "dof": "2008-08-20",
+      "kept": true
+    },
+    {
+      "capture": "20130626052751",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LUC.doc",
+      "dof": "2008-08-20",
+      "kept": true
+    },
+    {
+      "capture": "20140408230407",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LUC.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20150315105626",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LUC.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20181105071811",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LUC.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20240405093609",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LUC.doc",
+      "dof": "2024-01-24",
+      "kept": true
+    }
+  ]
+}

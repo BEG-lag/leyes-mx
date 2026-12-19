@@ -1,0 +1,14 @@
+{
+  "slug": "lgaas",
+  "abbreviation": "LGAAS",
+  "versions": [
+    {
+      "dof": "2024-04-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGAAS.doc",
+      "archived": null,
+      "sha256": "8034287c31f5628c445f03c6b88868f0b0ce8e8b205f8e30522186c392f4d0be",
+      "articles": 111
+    }
+  ],
+  "captures_examined": []
+}

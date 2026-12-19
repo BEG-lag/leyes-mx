@@ -1,0 +1,99 @@
+{
+  "slug": "limj",
+  "abbreviation": "LIMJ",
+  "versions": [
+    {
+      "dof": "2006-06-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/87.doc",
+      "archived": "https://web.archive.org/web/20110911085726/http://www.diputados.gob.mx:80/LeyesBiblio/doc/87.doc",
+      "sha256": "55fe233d59cc92d3220be50d61c0a66093957b0e2108c5b8f99cc4cf0fef0611",
+      "articles": 17
+    },
+    {
+      "dof": "2011-08-05",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/87.doc",
+      "archived": "https://web.archive.org/web/20111018000105/http://www.diputados.gob.mx/LeyesBiblio/doc/87.doc",
+      "sha256": "505d9aff5c47852fd1f26076207ea00f4f433b9d339f2f5db6f68d5b836738be",
+      "articles": 20
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/87.doc",
+      "archived": "https://web.archive.org/web/20120511161954/http://www.diputados.gob.mx/LeyesBiblio/doc/87.doc",
+      "sha256": "9952c17229684932e7f9d1d82fad68a8522e0c4c0627bdb6480aadb701005b2c",
+      "articles": 20
+    },
+    {
+      "dof": "2013-05-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/87.doc",
+      "archived": "https://web.archive.org/web/20130626032844/http://www.diputados.gob.mx/LeyesBiblio/doc/87.doc",
+      "sha256": "44b7617a465155e49006c703cea5cf1d2cefb19e3e6fe94e6d53ab6d71254c8b",
+      "articles": 20
+    },
+    {
+      "dof": "2015-04-02",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/87_020415.doc",
+      "archived": "https://web.archive.org/web/20181105065106/http://www.diputados.gob.mx:80/LeyesBiblio/doc/87_020415.doc",
+      "sha256": "7b67070000f22f17177b17fc488ab10c774677d9e9ffafb2ee1b7294a3ec22cb",
+      "articles": 20
+    },
+    {
+      "dof": "2022-03-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIMJ.doc",
+      "archived": "https://web.archive.org/web/20220404202152/http://www.diputados.gob.mx/LeyesBiblio/doc/LIMJ.doc",
+      "sha256": "1e7e930b9c0ac393c04e57e9b8ecbe1c283cdafdb06b298677cb6556ea95ae23",
+      "articles": 20
+    },
+    {
+      "dof": "2024-04-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIMJ.doc",
+      "archived": null,
+      "sha256": "07a5ec4b850ab83716d4bafe5030d204c38054cd15a52b41e077d7b05cf6ab96",
+      "articles": 20
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609110532",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/87.doc",
+      "dof": "2006-06-22",
+      "kept": true
+    },
+    {
+      "capture": "20110911085726",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/87.doc",
+      "dof": "2006-06-22",
+      "kept": true
+    },
+    {
+      "capture": "20111018000105",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/87.doc",
+      "dof": "2011-08-05",
+      "kept": true
+    },
+    {
+      "capture": "20120511161954",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/87.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20130626032844",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/87.doc",
+      "dof": "2013-05-14",
+      "kept": true
+    },
+    {
+      "capture": "20181105065106",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/87_020415.doc",
+      "dof": "2015-04-02",
+      "kept": true
+    },
+    {
+      "capture": "20220404202152",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIMJ.doc",
+      "dof": "2022-03-23",
+      "kept": true
+    }
+  ]
+}

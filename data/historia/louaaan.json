@@ -1,0 +1,27 @@
+{
+  "slug": "louaaan",
+  "abbreviation": "LOUAAAN",
+  "versions": [
+    {
+      "dof": "2006-04-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOUAAAN.doc",
+      "archived": null,
+      "sha256": "9e9ef93099ec7fa30cb75eb2a6af424ddc71c0d2be2aef418543807cb0e62223",
+      "articles": 26
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609122816",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOUAAAN.doc",
+      "dof": "2006-04-26",
+      "kept": true
+    },
+    {
+      "capture": "20181105070324",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOUAAAN.doc",
+      "dof": "2006-04-26",
+      "kept": true
+    }
+  ]
+}

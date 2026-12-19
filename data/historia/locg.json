@@ -1,0 +1,41 @@
+{
+  "slug": "locg",
+  "abbreviation": "LOCG",
+  "versions": [
+    {
+      "dof": "2021-10-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOCGEUM.doc",
+      "archived": "https://web.archive.org/web/20220404202119/http://www.diputados.gob.mx/LeyesBiblio/doc/LOCGEUM.doc",
+      "sha256": "97ed8d2006523f53f332f0221fbf9736c2f098fbda59565d73d178f63d7f4f6d",
+      "articles": 150
+    },
+    {
+      "dof": "2022-12-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOCGEUM.doc",
+      "archived": "https://web.archive.org/web/20230219230517/http://www.diputados.gob.mx/LeyesBiblio/doc/LOCGEUM.doc",
+      "sha256": "7941533debe1fb3196b62664d2ce0d7aa784128d2d342c2a64c8eb8e4123e078",
+      "articles": 151
+    },
+    {
+      "dof": "2025-07-07",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOCGEUM.doc",
+      "archived": null,
+      "sha256": "80b9b09d20e647f852243f7d3cf9b41cd388e03b64ac5deb0226fbdd53c76069",
+      "articles": 151
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20220404202119",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOCGEUM.doc",
+      "dof": "2021-10-06",
+      "kept": true
+    },
+    {
+      "capture": "20230219230517",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOCGEUM.doc",
+      "dof": "2022-12-09",
+      "kept": true
+    }
+  ]
+}

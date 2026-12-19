@@ -1,0 +1,47 @@
+{
+  "slug": "ldfefm",
+  "abbreviation": "LDFEFM",
+  "versions": [
+    {
+      "dof": "2016-04-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDFEFM_270416.doc",
+      "archived": "https://web.archive.org/web/20160519000709/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LDFEFM_270416.doc",
+      "sha256": "beb21d403cee82d6e9a4a0f6d2529a3a992aeb659cdec8f828b45544203b60a3",
+      "articles": 65
+    },
+    {
+      "dof": "2018-01-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDFEFM_300118.doc",
+      "archived": "https://web.archive.org/web/20190711031954/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LDFEFM_300118.doc",
+      "sha256": "43e72eb6484833d5317c73a1a66479010a203a8afbddde8335e2e227029cf943",
+      "articles": 65
+    },
+    {
+      "dof": "2022-05-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDFEFM.doc",
+      "archived": null,
+      "sha256": "3b7d36517a0444dcaeae65bf89838361745a83d2ec8575c4075d86cd1a1c0818",
+      "articles": 65
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20160519000709",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDFEFM_270416.doc",
+      "dof": "2016-04-27",
+      "kept": true
+    },
+    {
+      "capture": "20190711031954",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDFEFM_300118.doc",
+      "dof": "2018-01-30",
+      "kept": true
+    },
+    {
+      "capture": "20221005214408",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDFEFM.doc",
+      "dof": "2022-05-10",
+      "kept": true
+    }
+  ]
+}

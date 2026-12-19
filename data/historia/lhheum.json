@@ -1,0 +1,47 @@
+{
+  "slug": "lhheum",
+  "abbreviation": "LHHEUM",
+  "versions": [
+    {
+      "dof": "2022-10-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LHHEUM.doc",
+      "archived": "https://web.archive.org/web/20221030083913/http://www.diputados.gob.mx/LeyesBiblio/doc/LHHEUM.doc",
+      "sha256": "ec1dfd199ff9edd6b3bce50bf50168e771ca70d22a0af892eb9029b9ff0ff9fb",
+      "articles": 7
+    },
+    {
+      "dof": "2022-11-02",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LHHEUM.doc",
+      "archived": "https://web.archive.org/web/20221129213217/https://www.diputados.gob.mx/LeyesBiblio/doc/LHHEUM.doc",
+      "sha256": "30d6ebeddb878c325e653207e750a5b68d3f5a70d1540670ab7f5c48fe85450e",
+      "articles": 7
+    },
+    {
+      "dof": "2022-11-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LHHEUM.doc",
+      "archived": null,
+      "sha256": "94689fec02ac8c1fed05a539b68a1e4a93d4a483c890bd6a9360925f7c5a56ab",
+      "articles": 7
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20221030083913",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LHHEUM.doc",
+      "dof": "2022-10-28",
+      "kept": true
+    },
+    {
+      "capture": "20221129213217",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LHHEUM.doc",
+      "dof": "2022-11-02",
+      "kept": true
+    },
+    {
+      "capture": "20230219215159",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LHHEUM.doc",
+      "dof": "2022-11-29",
+      "kept": true
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "lamni",
+  "abbreviation": "LAMNI",
+  "versions": [
+    {
+      "dof": "1994-01-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/19.doc",
+      "archived": null,
+      "sha256": "8ed66dea2bcf353eff24a2b8d4c2897445645aaab18c66684054c5c0bce494de",
+      "articles": 4
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20061212043548",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/19.doc",
+      "dof": "1994-01-22",
+      "kept": true
+    },
+    {
+      "capture": "20121122081200",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAmn78.doc",
+      "dof": "1994-01-22",
+      "skipped": "another law with the same name, published 28 de septiembre de 1978"
+    },
+    {
+      "capture": "20130626002014",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAmn78.doc",
+      "dof": "1994-01-22",
+      "skipped": "another law with the same name, published 28 de septiembre de 1978"
+    },
+    {
+      "capture": "20181105063950",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/19.doc",
+      "dof": "1994-01-22",
+      "kept": true
+    },
+    {
+      "capture": "20240731035818",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAmn.doc",
+      "dof": "2024-06-14",
+      "skipped": "newer than the current text"
+    }
+  ]
+}

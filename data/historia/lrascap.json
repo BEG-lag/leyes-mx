@@ -1,0 +1,105 @@
+{
+  "slug": "lrascap",
+  "abbreviation": "LRASCAP",
+  "versions": [
+    {
+      "dof": "2009-08-21",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP.doc",
+      "archived": "https://web.archive.org/web/20110815150720/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LRASCAP.doc",
+      "sha256": "d73469cf065d28dc5576dd5f0fc603abedc25aebe5d6c43709932d0b126eb557",
+      "articles": 132
+    },
+    {
+      "dof": "2013-01-04",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP.doc",
+      "archived": "https://web.archive.org/web/20130626033550/http://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP.doc",
+      "sha256": "163a70676c36fe9eb44e88681764e5fc6db2bf507d72f3761f7598fc2d21d65f",
+      "articles": 132
+    },
+    {
+      "dof": "2014-01-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP.doc",
+      "archived": "https://web.archive.org/web/20140408231335/http://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP.doc",
+      "sha256": "00faef84c9c1245096f8f8d23046cedb64227c2269fd782aae26aea03f9d25d7",
+      "articles": 142
+    },
+    {
+      "dof": "2014-04-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP_280414.doc",
+      "archived": "https://web.archive.org/web/20181105070403/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LRASCAP_280414.doc",
+      "sha256": "f9b38e3ad1d639f7fcaed5dfad7c62bedb6b805cf7e2d683147316a366142035",
+      "articles": 144
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP_200521.doc",
+      "archived": "https://web.archive.org/web/20220404202124/http://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP_200521.doc",
+      "sha256": "113259a26a46652e85b81057fd3d1746496e06374c7b977d37111e9fe01d9265",
+      "articles": 144
+    },
+    {
+      "dof": "2024-01-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP.doc",
+      "archived": "https://web.archive.org/web/20240306202111/https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP.doc",
+      "sha256": "96edc27ca9e121577c1b8b69ca0543fd29090b78ac3d18110af1206e17f41020",
+      "articles": 144
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP.doc",
+      "archived": null,
+      "sha256": "d9a0fa1217b95d55111c7c158408a4a269a6e59a10c333fe53992c1db5cd4048",
+      "articles": 144
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20090902094532",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP.doc",
+      "dof": "2009-08-13",
+      "skipped": "another document: TERCERA SECCION"
+    },
+    {
+      "capture": "20110815150720",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP.doc",
+      "dof": "2009-08-21",
+      "kept": true
+    },
+    {
+      "capture": "20130303053813",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP.doc",
+      "dof": "2013-01-04",
+      "kept": true
+    },
+    {
+      "capture": "20130626033550",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP.doc",
+      "dof": "2013-01-04",
+      "kept": true
+    },
+    {
+      "capture": "20140408231335",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20181105070403",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP_280414.doc",
+      "dof": "2014-04-28",
+      "kept": true
+    },
+    {
+      "capture": "20220404202124",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    },
+    {
+      "capture": "20240306202111",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP.doc",
+      "dof": "2024-01-24",
+      "kept": true
+    }
+  ]
+}

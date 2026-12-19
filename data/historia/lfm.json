@@ -1,0 +1,27 @@
+{
+  "slug": "lfm",
+  "abbreviation": "LFM",
+  "versions": [
+    {
+      "dof": "1986-01-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/124.doc",
+      "archived": null,
+      "sha256": "f62f25ebe237091d72095ae9fa7a0fe70653ed4cfe17c5fdc14c6c3521d3e292",
+      "articles": 65
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20061107035105",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/124.doc",
+      "dof": "1986-01-09",
+      "kept": true
+    },
+    {
+      "capture": "20181105062847",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/124.doc",
+      "dof": "1986-01-09",
+      "kept": true
+    }
+  ]
+}

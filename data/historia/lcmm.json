@@ -1,0 +1,65 @@
+{
+  "slug": "lcmm",
+  "abbreviation": "LCMM",
+  "versions": [
+    {
+      "dof": "1986-01-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/45.doc",
+      "archived": "https://web.archive.org/web/20110815140640/http://www.diputados.gob.mx:80/LeyesBiblio/doc/45.doc",
+      "sha256": "1cb4f442200103ba82590251890575c7a8c97a0637256e07c12321bff739b3b4",
+      "articles": 17
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/45.doc",
+      "archived": "https://web.archive.org/web/20190711031709/http://www.diputados.gob.mx:80/LeyesBiblio/doc/45.doc",
+      "sha256": "920f6be7caa100136d9938b7c4023411cfd2592a0e44321b5c6740f796324c9d",
+      "articles": 17
+    },
+    {
+      "dof": "2022-05-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCMM.doc",
+      "archived": null,
+      "sha256": "9c0f2c46e2debbf2051f46170607c204346eaf068cf912787083c6579bf9c54a",
+      "articles": 17
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609130424",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/45.doc",
+      "dof": "1986-01-24",
+      "kept": true
+    },
+    {
+      "capture": "20081216105253",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/45.doc",
+      "dof": "1986-01-24",
+      "kept": true
+    },
+    {
+      "capture": "20110815140640",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/45.doc",
+      "dof": "1986-01-24",
+      "kept": true
+    },
+    {
+      "capture": "20120511154532",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/45.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20190711031709",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/45.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20230219214736",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCMM.doc",
+      "dof": "2022-05-11",
+      "kept": true
+    }
+  ]
+}

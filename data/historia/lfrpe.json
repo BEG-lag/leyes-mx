@@ -1,0 +1,78 @@
+{
+  "slug": "lfrpe",
+  "abbreviation": "LFRPE",
+  "versions": [
+    {
+      "dof": "2004-12-31",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRPE.doc",
+      "archived": "https://web.archive.org/web/20081216103811/http://www.diputados.gob.mx/LeyesBiblio/doc/LFRPE.doc",
+      "sha256": "de0325bc1721c4f9803775718247c77f62c821124812359acaf93c2637393c52",
+      "articles": 35
+    },
+    {
+      "dof": "2009-06-12",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRPE.doc",
+      "archived": "https://web.archive.org/web/20181105065608/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFRPE.doc",
+      "sha256": "9a4bcb321e2106875dca3e4352425612f9332d6c96c621b99435d0887583063d",
+      "articles": 35
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRPE_200521.doc",
+      "archived": "https://web.archive.org/web/20210824032706/http://www.diputados.gob.mx/LeyesBiblio/doc/LFRPE_200521.doc",
+      "sha256": "f9eb3d5c82f22c415de490f6d8d3c25de952cefc792247f915176e59db7cc75b",
+      "articles": 35
+    },
+    {
+      "dof": "2023-12-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRPE.doc",
+      "archived": null,
+      "sha256": "d154e6c8d42ba2b0c6856dac7ef746aad559338fea37e5fdd47122238470ff1d",
+      "articles": 35
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609123210",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRPE.doc",
+      "dof": "2004-12-31",
+      "kept": true
+    },
+    {
+      "capture": "20081216103811",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRPE.doc",
+      "dof": "2004-12-31",
+      "kept": true
+    },
+    {
+      "capture": "20100922153743",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRPE.doc",
+      "dof": "2009-06-12",
+      "kept": true
+    },
+    {
+      "capture": "20130626005802",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRPE.doc",
+      "dof": "2009-06-12",
+      "kept": true
+    },
+    {
+      "capture": "20181105065608",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRPE.doc",
+      "dof": "2009-06-12",
+      "kept": true
+    },
+    {
+      "capture": "20210824032706",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRPE_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    },
+    {
+      "capture": "20240405093448",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRPE.doc",
+      "dof": "2023-12-29",
+      "kept": true
+    }
+  ]
+}

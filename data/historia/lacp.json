@@ -1,0 +1,116 @@
+{
+  "slug": "lacp",
+  "abbreviation": "LACP",
+  "versions": [
+    {
+      "dof": "2006-07-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/17.doc",
+      "archived": "https://web.archive.org/web/20061107034149/http://www.diputados.gob.mx:80/LeyesBiblio/doc/17.doc",
+      "sha256": "be8982cafd02775781b1fad87641b84a508054d6f53ddefeddd592dd0d907fad",
+      "articles": 147
+    },
+    {
+      "dof": "2007-08-31",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/17.doc",
+      "archived": "https://web.archive.org/web/20071122211730/http://www.diputados.gob.mx/LeyesBiblio/doc/17.doc",
+      "sha256": "0be2056b6305f7e6e412445a2b93a1f43035c4bd644bd282ec8c5dc1fa11cab4",
+      "articles": 158
+    },
+    {
+      "dof": "2009-08-21",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/17.doc",
+      "archived": "https://web.archive.org/web/20130515130335/http://www.diputados.gob.mx/LeyesBiblio/doc/17.doc",
+      "sha256": "7cbaa0545d3776089085c936d901444d005419bbee208bfe5f5bef51ba5585bb",
+      "articles": 218
+    },
+    {
+      "dof": "2014-01-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/17.doc",
+      "archived": "https://web.archive.org/web/20181105063900/http://www.diputados.gob.mx:80/LeyesBiblio/doc/17.doc",
+      "sha256": "95d012d9f37f99968e8b420ad9e293daf7ed5e22a4545741ab93457a7d45312a",
+      "articles": 232
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/17_200521.doc",
+      "archived": "https://web.archive.org/web/20220404202126/http://www.diputados.gob.mx/LeyesBiblio/doc/17_200521.doc",
+      "sha256": "e200d35db22c56ab600c39a8be45be62029b120ca575147941e800fb95147ca0",
+      "articles": 232
+    },
+    {
+      "dof": "2024-01-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LACP.doc",
+      "archived": "https://web.archive.org/web/20240405093606/https://www.diputados.gob.mx/LeyesBiblio/doc/LACP.doc",
+      "sha256": "dd81ff10b20b1a13b16a4ecbd10d877a7df87d9248a702425f6967c4341a0c64",
+      "articles": 232
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LACP.doc",
+      "archived": null,
+      "sha256": "19d935898628cfc4975f31e5626495b7611c30da1709a89262d70abab2d0120e",
+      "articles": 232
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20061107034149",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/17.doc",
+      "dof": "2006-07-18",
+      "kept": true
+    },
+    {
+      "capture": "20071122211730",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/17.doc",
+      "dof": "2007-08-31",
+      "kept": true
+    },
+    {
+      "capture": "20091007104825",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/17.doc",
+      "dof": "2009-08-21",
+      "kept": true
+    },
+    {
+      "capture": "20130515130335",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/17.doc",
+      "dof": "2009-08-21",
+      "kept": true
+    },
+    {
+      "capture": "20140408225607",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/17.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20140701191716",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/17.doc",
+      "skipped": "unreadable: truncated at 114119 bytes: https://web.archive.org/web/20140701191716id_/http://www.diputados.gob.mx/LeyesBiblio/doc/17.doc"
+    },
+    {
+      "capture": "20150315095851",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/17.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20181105063900",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/17.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20220404202126",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/17_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    },
+    {
+      "capture": "20240405093606",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LACP.doc",
+      "dof": "2024-01-24",
+      "kept": true
+    }
+  ]
+}

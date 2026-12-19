@@ -1,0 +1,91 @@
+{
+  "slug": "lobnosp",
+  "abbreviation": "LOBNOSP",
+  "versions": [
+    {
+      "dof": "2005-08-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/166.doc",
+      "archived": "https://web.archive.org/web/20070609123440/http://www.diputados.gob.mx/LeyesBiblio/doc/166.doc",
+      "sha256": "30def6eb046dc4c0aa441cf0f6e3a11f625121dd9a407a00a7fec522cd894b45",
+      "articles": 35
+    },
+    {
+      "dof": "2008-02-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/166.doc",
+      "archived": "https://web.archive.org/web/20110815145339/http://www.diputados.gob.mx:80/LeyesBiblio/doc/166.doc",
+      "sha256": "45607b9db38906d039c229c9956c1075a7198fec1492035e727f8580eaf2b435",
+      "articles": 35
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/166.doc",
+      "archived": "https://web.archive.org/web/20130626015612/http://www.diputados.gob.mx/LeyesBiblio/doc/166.doc",
+      "sha256": "48f9ca620445c2706e10dbe348a52502d797d555d9fa4ae1d1c9aa813c6aab65",
+      "articles": 35
+    },
+    {
+      "dof": "2014-01-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/166.doc",
+      "archived": "https://web.archive.org/web/20181105063835/http://www.diputados.gob.mx:80/LeyesBiblio/doc/166.doc",
+      "sha256": "73084a10aabb297783eb8b24605685a627417cb0a30cb86c55ccf55db8f6ef47",
+      "articles": 36
+    },
+    {
+      "dof": "2024-04-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOBNOSP.doc",
+      "archived": null,
+      "sha256": "3c0effe253368392b29117cae3006c72335ba3b42f1078068f790afa7b81535c",
+      "articles": 36
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609123440",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/166.doc",
+      "dof": "2005-08-01",
+      "kept": true
+    },
+    {
+      "capture": "20080313044843",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/166.doc",
+      "dof": "2008-02-01",
+      "kept": true
+    },
+    {
+      "capture": "20110815145339",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/166.doc",
+      "dof": "2008-02-01",
+      "kept": true
+    },
+    {
+      "capture": "20120511161926",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/166.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20130626015612",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/166.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20140408224434",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/166.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20181105063835",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/166.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20240629133817",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOBNOSP.doc",
+      "dof": "2024-04-01",
+      "kept": true
+    }
+  ]
+}

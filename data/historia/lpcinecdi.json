@@ -1,0 +1,46 @@
+{
+  "slug": "lpcinecdi",
+  "abbreviation": "LPCINECDI",
+  "versions": [
+    {
+      "dof": "1996-10-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/63.doc",
+      "archived": "https://web.archive.org/web/20110815150605/http://www.diputados.gob.mx:80/LeyesBiblio/doc/63.doc",
+      "sha256": "f1efca139b6dc98621189677e54d2376c87bdb9952f5076c9f5462f4eb48334f",
+      "articles": 9
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/63.doc",
+      "archived": null,
+      "sha256": "75349687aaa58e7a26137f612d3fa5feb6908aeebe5a000c8a09d2d42ec25c65",
+      "articles": 9
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20071122210326",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/63.doc",
+      "dof": "1996-10-23",
+      "kept": true
+    },
+    {
+      "capture": "20110815150605",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/63.doc",
+      "dof": "1996-10-23",
+      "kept": true
+    },
+    {
+      "capture": "20120511152932",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/63.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20181105064752",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/63.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    }
+  ]
+}

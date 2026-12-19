@@ -1,0 +1,40 @@
+{
+  "slug": "lram",
+  "abbreviation": "LRAM",
+  "versions": [
+    {
+      "dof": "1985-01-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/66.doc",
+      "archived": "https://web.archive.org/web/20181105064808/http://www.diputados.gob.mx:80/LeyesBiblio/doc/66.doc",
+      "sha256": "b4ad7e657ab8990d0a50d0b5c5edff03a5ea819ff99908fd91de26f81ab30bb4",
+      "articles": 69
+    },
+    {
+      "dof": "2021-11-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRAM.doc",
+      "archived": null,
+      "sha256": "f9602fe1e5ff138d936fe2e00989ed290ddb96854f30cb4ec8d1e4caeb5d55c8",
+      "articles": 71
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609112124",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/66.doc",
+      "dof": "1985-01-14",
+      "kept": true
+    },
+    {
+      "capture": "20181105064808",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/66.doc",
+      "dof": "1985-01-14",
+      "kept": true
+    },
+    {
+      "capture": "20220404202131",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRAM.doc",
+      "dof": "2021-11-22",
+      "kept": true
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "ldsca",
+  "abbreviation": "LDSCA",
+  "versions": [
+    {
+      "dof": "2005-08-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc",
+      "archived": "https://web.archive.org/web/20070609123819/http://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc",
+      "sha256": "22727574c49e56b80cde801487fc36395605e065ffa2dd8a3396ecab637b20c5",
+      "articles": 150
+    },
+    {
+      "dof": "2007-12-07",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc",
+      "archived": "https://web.archive.org/web/20080313041549/http://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc",
+      "sha256": "5032e8f14bd2f4837cb8f67ddcae2981916586a511f1eb70181b6a5f3e9f570b",
+      "articles": 150
+    },
+    {
+      "dof": "2008-07-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc",
+      "archived": "https://web.archive.org/web/20080912011751/http://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc",
+      "sha256": "c5111a4e947d6724a5335ef2ebae3d13c69d768161712cdef8e98b841c0a4728",
+      "articles": 150
+    },
+    {
+      "dof": "2008-10-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc",
+      "archived": "https://web.archive.org/web/20210422140413/http://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc",
+      "sha256": "9f947af21045de98abccfdd65ccde742f49cb84e0ac24bf8d1c6c4577ad5c2cd",
+      "articles": 150
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc",
+      "archived": null,
+      "sha256": "e5c1e606a70f1fd0d76139f01ffe3908f04a6f4fa150f6febbc87568548837a1",
+      "articles": 150
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609123819",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc",
+      "dof": "2005-08-22",
+      "kept": true
+    },
+    {
+      "capture": "20080313041549",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc",
+      "dof": "2007-12-07",
+      "kept": true
+    },
+    {
+      "capture": "20080912011751",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc",
+      "dof": "2008-07-23",
+      "kept": true
+    },
+    {
+      "capture": "20081216105146",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc",
+      "dof": "2008-10-20",
+      "kept": true
+    },
+    {
+      "capture": "20210422140413",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc",
+      "dof": "2008-10-20",
+      "kept": true
+    }
+  ]
+}

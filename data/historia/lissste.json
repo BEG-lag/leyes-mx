@@ -1,0 +1,196 @@
+{
+  "slug": "lissste",
+  "abbreviation": "LISSSTE",
+  "versions": [
+    {
+      "dof": "2007-03-31",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "archived": "https://web.archive.org/web/20110616214439/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISSSTE.doc",
+      "sha256": "ecbbf37c6addabe9014d6101bb89c839e591878c4414168d5ef9a32161b9d267",
+      "articles": 254
+    },
+    {
+      "dof": "2011-05-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "archived": "https://web.archive.org/web/20110911072219/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISSSTE.doc",
+      "sha256": "024bcdbec55c3d8936c5dfd0a60a6d2018249216014c6a836a6bafd629fed800",
+      "articles": 254
+    },
+    {
+      "dof": "2012-05-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "archived": "https://web.archive.org/web/20130626005049/http://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "sha256": "826622dbf359fc67f25165a5c0a5a1b9ce7ca13378233edd875d81062b96e67b",
+      "articles": 255
+    },
+    {
+      "dof": "2014-04-02",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "archived": "https://web.archive.org/web/20140408222742/http://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "sha256": "bbe26019f29dfb7dae9750ac40854c1b29344bcf87e1efa5b8c18e06c6698edb",
+      "articles": 255
+    },
+    {
+      "dof": "2015-11-12",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_12nov15.doc",
+      "archived": "https://web.archive.org/web/20160221051915/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISSSTE_12nov15.doc",
+      "sha256": "53e9e77a40fdd7a42115f10ac43828642961934336cb3ae215117ed7b0bf9a88",
+      "articles": 256
+    },
+    {
+      "dof": "2016-03-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_240316.doc",
+      "archived": "https://web.archive.org/web/20160430034208/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISSSTE_240316.doc",
+      "sha256": "ca1a1a6e88cca03dcd094f4dab1700a29636fefec6c9431ed8b7068fcd31475b",
+      "articles": 256
+    },
+    {
+      "dof": "2018-06-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_220618.doc",
+      "archived": "https://web.archive.org/web/20181105070229/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISSSTE_220618.doc",
+      "sha256": "0f7c9dfdec258d3e8eab3fcf4121445572afd435f93f0a9e62580547e9780066",
+      "articles": 257
+    },
+    {
+      "dof": "2019-06-04",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_040619.doc",
+      "archived": "https://web.archive.org/web/20190710185609/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISSSTE_040619.doc",
+      "sha256": "c8317a2605a77f8ecf8de864a6a3864bca699d450ed704aaf46a27f27d8d34e8",
+      "articles": 258
+    },
+    {
+      "dof": "2020-12-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_161220.doc",
+      "archived": "https://web.archive.org/web/20210422142549/http://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_161220.doc",
+      "sha256": "39afca20d34b7225357cbcf7cda905e7e35901083438f4b356562325aaf6bf40",
+      "articles": 258
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_200521.doc",
+      "archived": "https://web.archive.org/web/20210820083719/http://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_200521.doc",
+      "sha256": "dfcc5ef06a6a73dadd730a68d6904582207ffc343bc0acdeddffa1b92272aa5c",
+      "articles": 258
+    },
+    {
+      "dof": "2021-11-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "archived": "https://web.archive.org/web/20221006212843/https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "sha256": "0ddc15559235b09a3a0d1fa51cbbad9b9ff0252a7788cbf32ff1816c99927a5a",
+      "articles": 258
+    },
+    {
+      "dof": "2023-01-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "archived": "https://web.archive.org/web/20230129184439/https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "sha256": "430c39d3a8e02bb7a473de4229ca6dcda49a5edcac5ff310201aa6dbbf00f423",
+      "articles": 258
+    },
+    {
+      "dof": "2023-11-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "archived": "https://web.archive.org/web/20240405093433/https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "sha256": "d30cf5e4d5534129d9058ad7b4daffa964f4afba30d20801657cf3f3e03004a8",
+      "articles": 259
+    },
+    {
+      "dof": "2026-01-15",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "archived": null,
+      "sha256": "1aafdf8532a4cb947776b20d3c846a59adc48cb372496767aff21887d9c5e62c",
+      "articles": 259
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609123408",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "dof": "2007-03-31",
+      "kept": true
+    },
+    {
+      "capture": "20110616214439",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "dof": "2007-03-31",
+      "kept": true
+    },
+    {
+      "capture": "20110911072219",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "dof": "2011-05-27",
+      "kept": true
+    },
+    {
+      "capture": "20120611201243",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "dof": "2012-05-28",
+      "kept": true
+    },
+    {
+      "capture": "20130626005049",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "dof": "2012-05-28",
+      "kept": true
+    },
+    {
+      "capture": "20140408222742",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "dof": "2014-04-02",
+      "kept": true
+    },
+    {
+      "capture": "20160221051915",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_12nov15.doc",
+      "dof": "2015-11-12",
+      "kept": true
+    },
+    {
+      "capture": "20160430034208",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_240316.doc",
+      "dof": "2016-03-24",
+      "kept": true
+    },
+    {
+      "capture": "20181105070229",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_220618.doc",
+      "dof": "2018-06-22",
+      "kept": true
+    },
+    {
+      "capture": "20190710185609",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_040619.doc",
+      "dof": "2019-06-04",
+      "kept": true
+    },
+    {
+      "capture": "20210422142549",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_161220.doc",
+      "dof": "2020-12-16",
+      "kept": true
+    },
+    {
+      "capture": "20210820083719",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    },
+    {
+      "capture": "20221006212843",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "dof": "2021-11-22",
+      "kept": true
+    },
+    {
+      "capture": "20230129184439",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "dof": "2023-01-20",
+      "kept": true
+    },
+    {
+      "capture": "20240405093433",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc",
+      "dof": "2023-11-29",
+      "kept": true
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "lexp",
+  "abbreviation": "LEXP",
+  "versions": [
+    {
+      "dof": "1997-12-04",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/35.doc",
+      "archived": "https://web.archive.org/web/20070204054509/http://www.diputados.gob.mx:80/LeyesBiblio/doc/35.doc",
+      "sha256": "65ddab5ff3dc9b24bcb054daa6119b960eac536832e693897fa2d16cf0a494ba",
+      "articles": 22
+    },
+    {
+      "dof": "2009-06-05",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/35.doc",
+      "archived": "https://web.archive.org/web/20110911072034/http://www.diputados.gob.mx:80/LeyesBiblio/doc/35.doc",
+      "sha256": "e015c1c4ade04b14f7a815da4109462833efda1fc55c838d5b8ccb18c4348fcf",
+      "articles": 22
+    },
+    {
+      "dof": "2012-01-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/35.doc",
+      "archived": null,
+      "sha256": "299ac537783d6f4aecc8e8219935f61b3cf2a7bcdadc6fb3ae74de7d485acca0",
+      "articles": 25
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070204054509",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/35.doc",
+      "dof": "1997-12-04",
+      "kept": true
+    },
+    {
+      "capture": "20110911072034",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/35.doc",
+      "dof": "2009-06-05",
+      "kept": true
+    },
+    {
+      "capture": "20120511145723",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/35.doc",
+      "dof": "2012-01-27",
+      "kept": true
+    },
+    {
+      "capture": "20181105064616",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/35.doc",
+      "dof": "2012-01-27",
+      "kept": true
+    }
+  ]
+}

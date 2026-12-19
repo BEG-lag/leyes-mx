@@ -1,0 +1,197 @@
+{
+  "slug": "reg_diputados",
+  "abbreviation": "REG DIPUTADOS",
+  "versions": [
+    {
+      "dof": "2014-09-08",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_080914.doc",
+      "archived": "https://web.archive.org/web/20150315105121/http://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_080914.doc",
+      "sha256": "03c42e2d86081ae6aa13105f61cb6f1394bedb0b6415546e98ee3d01f10bea03",
+      "articles": 285
+    },
+    {
+      "dof": "2015-12-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_181215.doc",
+      "archived": "https://web.archive.org/web/20160221052219/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_181215.doc",
+      "sha256": "a9879b1c74268d1d521d0064434ae65ffcf1c3f9560ed4adde46b6f50e22f0c0",
+      "articles": 285
+    },
+    {
+      "dof": "2016-04-15",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_150416.doc",
+      "archived": "https://web.archive.org/web/20160430033023/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_150416.doc",
+      "sha256": "9d62e159a1671ee8059f7689859703473b5398cd425229d60edd7e8db06b7bf4",
+      "articles": 285
+    },
+    {
+      "dof": "2016-05-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_130516.doc",
+      "archived": "https://web.archive.org/web/20160606055249/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_130516.doc",
+      "sha256": "791056813536987c9eeff663782e6c4eb388f527ae4ab428c2b2e53a843a905d",
+      "articles": 285
+    },
+    {
+      "dof": "2017-04-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_140417.doc",
+      "archived": "https://web.archive.org/web/20170518233325/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_140417.doc",
+      "sha256": "01e25831c4a153d4ad37b43475caea686cf9dff1841a733e99e13b923f54934b",
+      "articles": 285
+    },
+    {
+      "dof": "2017-05-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_190517.doc",
+      "archived": "https://web.archive.org/web/20170622063519/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_190517.doc",
+      "sha256": "9e28e06a97dbb59cbecf126e4745daa1f1aa2c858c863e899ec70e01f1ff2bcf",
+      "articles": 285
+    },
+    {
+      "dof": "2017-12-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_191217.doc",
+      "archived": "https://web.archive.org/web/20180107121513/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_191217.doc",
+      "sha256": "5513c1da84835613e13e2f9be125f2fba128b369c236e0002b41206039ae989a",
+      "articles": 285
+    },
+    {
+      "dof": "2018-02-15",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_150218.doc",
+      "archived": "https://web.archive.org/web/20180304174645/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_150218.doc",
+      "sha256": "1f50217cc2c432f54febb7f01f81eb1f2c57aecfacc53b10793b5f13579d5034",
+      "articles": 285
+    },
+    {
+      "dof": "2018-03-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_130318.doc",
+      "archived": "https://web.archive.org/web/20180324171033/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_130318.doc",
+      "sha256": "3d1742ca9b247c0fcc040866f44aa2fe30133a6c07d9936709e5d045c4410455",
+      "articles": 285
+    },
+    {
+      "dof": "2018-05-08",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_080518.doc",
+      "archived": "https://web.archive.org/web/20181105071831/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_080518.doc",
+      "sha256": "064d310044643710cd90fe9ec761897fe412f2c38b55de2e1f0ad8e23e16aebb",
+      "articles": 291
+    },
+    {
+      "dof": "2019-12-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_181219.doc",
+      "archived": "https://web.archive.org/web/20200131180759/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_181219.doc",
+      "sha256": "6e5ff888812014eaafb479175aaf0ef0acf783bc94a526317bd1c5ea61820941",
+      "articles": 291
+    },
+    {
+      "dof": "2020-12-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_221220.doc",
+      "archived": "https://web.archive.org/web/20210422200843/http://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_221220.doc",
+      "sha256": "d47cad24f83f36620beeaa62de7b49f809f785bbc265a1ff1037aa99a22f9c40",
+      "articles": 291
+    },
+    {
+      "dof": "2021-04-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_270421.doc",
+      "archived": "https://web.archive.org/web/20210820004205/http://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_270421.doc",
+      "sha256": "72d5e1d627593824c28c00adcd717b742ca03956fa9e5fa62468a831d86d3647",
+      "articles": 294
+    },
+    {
+      "dof": "2023-12-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados.doc",
+      "archived": "https://web.archive.org/web/20240405093626/https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados.doc",
+      "sha256": "0d19831dd12ff75cec627c1a94e605936180372aadd47dba12e8232c87264fbb",
+      "articles": 323
+    },
+    {
+      "dof": "2025-05-07",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados.doc",
+      "archived": null,
+      "sha256": "7f3f079a5e6259fa8e86369bc726c4ddb9a8b241ab516347964f154a69a63e3e",
+      "articles": 323
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20150315105121",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_080914.doc",
+      "dof": "2014-09-08",
+      "kept": true
+    },
+    {
+      "capture": "20160221052219",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_181215.doc",
+      "dof": "2015-12-18",
+      "kept": true
+    },
+    {
+      "capture": "20160430033023",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_150416.doc",
+      "dof": "2016-04-15",
+      "kept": true
+    },
+    {
+      "capture": "20160606055249",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_130516.doc",
+      "dof": "2016-05-13",
+      "kept": true
+    },
+    {
+      "capture": "20170518233325",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_140417.doc",
+      "dof": "2017-04-14",
+      "kept": true
+    },
+    {
+      "capture": "20170622063519",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_190517.doc",
+      "dof": "2017-05-19",
+      "kept": true
+    },
+    {
+      "capture": "20180107121513",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_191217.doc",
+      "dof": "2017-12-19",
+      "kept": true
+    },
+    {
+      "capture": "20180304174645",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_150218.doc",
+      "dof": "2018-02-15",
+      "kept": true
+    },
+    {
+      "capture": "20180324171033",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_130318.doc",
+      "dof": "2018-03-13",
+      "kept": true
+    },
+    {
+      "capture": "20181105071831",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_080518.doc",
+      "dof": "2018-05-08",
+      "kept": true
+    },
+    {
+      "capture": "20200131180759",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_181219.doc",
+      "dof": "2019-12-18",
+      "kept": true
+    },
+    {
+      "capture": "20210422200843",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_221220.doc",
+      "dof": "2020-12-22",
+      "kept": true
+    },
+    {
+      "capture": "20210820004205",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_270421.doc",
+      "dof": "2021-04-27",
+      "kept": true
+    },
+    {
+      "capture": "20240405093626",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados.doc",
+      "dof": "2023-12-22",
+      "kept": true
+    }
+  ]
+}

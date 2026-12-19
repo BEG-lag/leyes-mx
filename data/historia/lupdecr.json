@@ -1,0 +1,27 @@
+{
+  "slug": "lupdecr",
+  "abbreviation": "LUPDECR",
+  "versions": [
+    {
+      "dof": "2007-03-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LUPDECR.doc",
+      "archived": null,
+      "sha256": "a03246469cad768f934770a18a0dc407276add74459e485c571e070c923cb552",
+      "articles": 20
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609123414",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LUPDECR.doc",
+      "dof": "2007-03-23",
+      "kept": true
+    },
+    {
+      "capture": "20181105071815",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LUPDECR.doc",
+      "dof": "2007-03-23",
+      "kept": true
+    }
+  ]
+}

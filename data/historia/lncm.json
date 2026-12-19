@@ -1,0 +1,93 @@
+{
+  "slug": "lncm",
+  "abbreviation": "LNCM",
+  "versions": [
+    {
+      "dof": "2006-06-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc",
+      "archived": "https://web.archive.org/web/20070609105911/http://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc",
+      "sha256": "5143f07ee73b646016d35240a4374ccc09c446c78fb435899431dfe0717875ce",
+      "articles": 328
+    },
+    {
+      "dof": "2011-05-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc",
+      "archived": "https://web.archive.org/web/20110815145847/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LNCM.doc",
+      "sha256": "39b5c920cdea93dc0cf150cd1e7af7bbde86e5ce362b8323f506f57202f9e364",
+      "articles": 328
+    },
+    {
+      "dof": "2013-06-07",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc",
+      "archived": "https://web.archive.org/web/20130626010855/http://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc",
+      "sha256": "4e0b1f3eb587e69cdf0752afb8919a9fbb5682a8f3ed6ff531239bba99f8afdd",
+      "articles": 329
+    },
+    {
+      "dof": "2014-01-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc",
+      "archived": "https://web.archive.org/web/20140408222948/http://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc",
+      "sha256": "3c66acdf6ed6198fcc388f2f01240636d61a64e08bba6742544e9eddfd881cf8",
+      "articles": 331
+    },
+    {
+      "dof": "2016-12-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNCM_191216.doc",
+      "archived": "https://web.archive.org/web/20181105070245/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LNCM_191216.doc",
+      "sha256": "16280670b70ce76b389ff0112dbf95ed8a4409604895448e3bbe3cb832f78e94",
+      "articles": 334
+    },
+    {
+      "dof": "2020-12-07",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNCM_071220.doc",
+      "archived": "https://web.archive.org/web/20220404202224/http://www.diputados.gob.mx/LeyesBiblio/doc/LNCM_071220.doc",
+      "sha256": "186555d52879433a55c05ea2987f5616d8f38e47d2539db5e743dbcd9d598164",
+      "articles": 334
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc",
+      "archived": null,
+      "sha256": "b52f68e760944958166877a0a036d9bb4edb2cb9941f6d2d96e841c986b8a9c4",
+      "articles": 334
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609105911",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc",
+      "dof": "2006-06-01",
+      "kept": true
+    },
+    {
+      "capture": "20110815145847",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc",
+      "dof": "2011-05-26",
+      "kept": true
+    },
+    {
+      "capture": "20130626010855",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc",
+      "dof": "2013-06-07",
+      "kept": true
+    },
+    {
+      "capture": "20140408222948",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc",
+      "dof": "2014-01-23",
+      "kept": true
+    },
+    {
+      "capture": "20181105070245",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNCM_191216.doc",
+      "dof": "2016-12-19",
+      "kept": true
+    },
+    {
+      "capture": "20220404202224",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNCM_071220.doc",
+      "dof": "2020-12-07",
+      "kept": true
+    }
+  ]
+}

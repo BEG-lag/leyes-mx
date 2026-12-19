@@ -1,0 +1,21 @@
+{
+  "slug": "laassp",
+  "abbreviation": "LAASSP",
+  "versions": [
+    {
+      "dof": "2025-04-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAASSP.doc",
+      "archived": null,
+      "sha256": "52c68510c7033f8ccbdd272af507c40ea499df5f8695b18262d40517156088dd",
+      "articles": 120
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20260223053744",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAASSP.doc",
+      "dof": "2025-04-16",
+      "kept": true
+    }
+  ]
+}

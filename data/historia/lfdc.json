@@ -1,0 +1,27 @@
+{
+  "slug": "lfdc",
+  "abbreviation": "LFDC",
+  "versions": [
+    {
+      "dof": "2005-06-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFDC.doc",
+      "archived": null,
+      "sha256": "d2940b662e137f51872466f42e2784f130e9bb2c70f80949b8bb3dae25a97481",
+      "articles": 24
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20061102052720",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFDC.doc",
+      "dof": "2005-06-23",
+      "kept": true
+    },
+    {
+      "capture": "20210422195404",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFDC.doc",
+      "dof": "2005-06-23",
+      "kept": true
+    }
+  ]
+}

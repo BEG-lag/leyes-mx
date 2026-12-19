@@ -1,0 +1,52 @@
+{
+  "slug": "rgic",
+  "abbreviation": "RGIC",
+  "versions": [
+    {
+      "dof": "1981-11-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/219.doc",
+      "archived": "https://web.archive.org/web/20080911232253/http://www.diputados.gob.mx/LeyesBiblio/doc/219.doc",
+      "sha256": "e13e8c58d70b6c8e4054a1e15e0c12743a0a96618a592164c33c77171f20a0ff",
+      "articles": 214
+    },
+    {
+      "dof": "2010-12-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/219.doc",
+      "archived": null,
+      "sha256": "23c28d9a57dffede2a0c8c2137747480c6c18808bff80343c47b0d2bb84981f9",
+      "articles": 214
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20060719162639",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/219.doc",
+      "dof": "1981-11-27",
+      "kept": true
+    },
+    {
+      "capture": "20070106054948",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/219.doc",
+      "dof": "1981-11-27",
+      "kept": true
+    },
+    {
+      "capture": "20080911232253",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/219.doc",
+      "dof": "1981-11-27",
+      "kept": true
+    },
+    {
+      "capture": "20110911083506",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/219.doc",
+      "dof": "2010-12-24",
+      "kept": true
+    },
+    {
+      "capture": "20181105064241",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/219.doc",
+      "dof": "2010-12-24",
+      "kept": true
+    }
+  ]
+}

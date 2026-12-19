@@ -1,0 +1,72 @@
+{
+  "slug": "lppddhp",
+  "abbreviation": "LPPDDHP",
+  "versions": [
+    {
+      "dof": "2012-06-25",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPPDDHP.doc",
+      "archived": "https://web.archive.org/web/20181105070351/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LPPDDHP.doc",
+      "sha256": "a9da024b1f64a015f437594d4c8dae537f73eb64960c51fa6c75825bedd00acc",
+      "articles": 67
+    },
+    {
+      "dof": "2020-11-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPPDDHP_061120.doc",
+      "archived": "https://web.archive.org/web/20210422185430/http://www.diputados.gob.mx/LeyesBiblio/doc/LPPDDHP_061120.doc",
+      "sha256": "90179810aebfab74757e93328282007c9170f7006d856bf63aeaa5c45a4c1ba3",
+      "articles": 67
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPPDDHP_200521.doc",
+      "archived": "https://web.archive.org/web/20220404202730/http://www.diputados.gob.mx/LeyesBiblio/doc/LPPDDHP_200521.doc",
+      "sha256": "7bb04df586b262380858ebf5b58563397430a5ea660a1ff780ab53c79fecb19f",
+      "articles": 67
+    },
+    {
+      "dof": "2022-04-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPPDDHP.doc",
+      "archived": null,
+      "sha256": "7e8f5d20c4ac1ef1531c110f3a1f26918a95f30c440430edc773c3c2c879be32",
+      "articles": 67
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20121115142406",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPPDDHP.doc",
+      "dof": "2012-06-25",
+      "kept": true
+    },
+    {
+      "capture": "20130626055721",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPPDDHP.doc",
+      "dof": "2012-06-25",
+      "kept": true
+    },
+    {
+      "capture": "20181105070351",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPPDDHP.doc",
+      "dof": "2012-06-25",
+      "kept": true
+    },
+    {
+      "capture": "20210422185430",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPPDDHP_061120.doc",
+      "dof": "2020-11-06",
+      "kept": true
+    },
+    {
+      "capture": "20220404202730",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPPDDHP_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    },
+    {
+      "capture": "20230219231619",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPPDDHP.doc",
+      "dof": "2022-04-28",
+      "kept": true
+    }
+  ]
+}

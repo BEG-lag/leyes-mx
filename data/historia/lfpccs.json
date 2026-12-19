@@ -1,0 +1,40 @@
+{
+  "slug": "lfpccs",
+  "abbreviation": "LFPCCS",
+  "versions": [
+    {
+      "dof": "2007-06-15",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCCS.doc",
+      "archived": "https://web.archive.org/web/20130626034119/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPCCS.doc",
+      "sha256": "160a26d3f7ccddc3d542d2bc9442fb2f68c4aeaf79ebb13848c33a20fdb8b2bc",
+      "articles": 42
+    },
+    {
+      "dof": "2018-05-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCCS_110518.doc",
+      "archived": null,
+      "sha256": "a5d0eee42c58c31b4e5ab0f8b4c00a42dc7b5fda3ec3d3b4dfe273fe5dc4c68d",
+      "articles": 42
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20071122210525",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCCS.doc",
+      "dof": "2007-06-15",
+      "kept": true
+    },
+    {
+      "capture": "20130626034119",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCCS.doc",
+      "dof": "2007-06-15",
+      "kept": true
+    },
+    {
+      "capture": "20181105065526",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCCS_110518.doc",
+      "dof": "2018-05-11",
+      "kept": true
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "ldcpdch",
+  "abbreviation": "LDCPDCH",
+  "versions": [
+    {
+      "dof": "1995-03-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/177.doc",
+      "archived": null,
+      "sha256": "20ae3e180b0b55d9ee6317a56aa425ec191ccc409a5bb0106a5b0b9f24dd53ed",
+      "articles": 13
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609124156",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/177.doc",
+      "dof": "1995-03-11",
+      "kept": true
+    },
+    {
+      "capture": "20181105063931",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/177.doc",
+      "dof": "1995-03-11",
+      "kept": true
+    }
+  ]
+}

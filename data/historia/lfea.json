@@ -1,0 +1,47 @@
+{
+  "slug": "lfea",
+  "abbreviation": "LFEA",
+  "versions": [
+    {
+      "dof": "2012-01-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFEA.doc",
+      "archived": "https://web.archive.org/web/20181105065456/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFEA.doc",
+      "sha256": "3573443a524d3b7da307635c150d0c9a7285c61edc8c40d589bb6a66f7d17728",
+      "articles": 31
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFEA_200521.doc",
+      "archived": "https://web.archive.org/web/20220404202214/http://www.diputados.gob.mx/LeyesBiblio/doc/LFEA_200521.doc",
+      "sha256": "91067134cf716a7d224c92828a06622fe7e26126e12d3c3613578f1cbfc88c3d",
+      "articles": 31
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFEA.doc",
+      "archived": null,
+      "sha256": "478b97217371b533b854a31d6a28fe7bc0a05cbb57a34259cc742250c0cc1da1",
+      "articles": 31
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20120511145924",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFEA.doc",
+      "dof": "2012-01-11",
+      "kept": true
+    },
+    {
+      "capture": "20181105065456",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFEA.doc",
+      "dof": "2012-01-11",
+      "kept": true
+    },
+    {
+      "capture": "20220404202214",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFEA_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    }
+  ]
+}

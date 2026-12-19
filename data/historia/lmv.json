@@ -1,0 +1,130 @@
+{
+  "slug": "lmv",
+  "abbreviation": "LMV",
+  "versions": [
+    {
+      "dof": "2005-12-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMVal.doc",
+      "archived": "https://web.archive.org/web/20070218093709/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LMVal.doc",
+      "sha256": "e525383a0f1e0f2f69ea338fb829098652606a68eeef7007e4d8749598a94425",
+      "articles": 423
+    },
+    {
+      "dof": "2007-06-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc",
+      "archived": "https://web.archive.org/web/20071122210909/http://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc",
+      "sha256": "96316f317897c6ceb7006e858ac075f217982b8e3bcf616c1d37c5c2ab7429c3",
+      "articles": 423
+    },
+    {
+      "dof": "2009-05-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc",
+      "archived": "https://web.archive.org/web/20130515114729/http://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc",
+      "sha256": "9b3828da0017c7239cbe9eb8e07d9804a2c42caa5d6851617f4d517a83309adc",
+      "articles": 423
+    },
+    {
+      "dof": "2014-01-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc",
+      "archived": "https://web.archive.org/web/20150316022233/http://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc",
+      "sha256": "4229833d82c9cb95dc42ab6688825e8c9c7a12f0f279f26d4d2ff05bb8bb9417",
+      "articles": 451
+    },
+    {
+      "dof": "2018-03-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMV_090318.doc",
+      "archived": "https://web.archive.org/web/20181105070235/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LMV_090318.doc",
+      "sha256": "cf3a9a6f3cab7b61cca96dc665dadddfb542b34d7128b8503f1d029657ce6916",
+      "articles": 452
+    },
+    {
+      "dof": "2019-01-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMV_090119.doc",
+      "archived": "https://web.archive.org/web/20190711032814/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LMV_090119.doc",
+      "sha256": "48c823ad8e834e57fb8dbcc7091d945c9679e5dfeadb1d15e34477add64accbb",
+      "articles": 452
+    },
+    {
+      "dof": "2024-01-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc",
+      "archived": "https://web.archive.org/web/20240405093834/https://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc",
+      "sha256": "009aaae8a2d4d18655d02dcb3bc15c72f9c2e3711675352c8fc06ddb03861ebf",
+      "articles": 463
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc",
+      "archived": null,
+      "sha256": "ae2032bf2acba400d20ac840850e4b9502ec53b0788ba6b5bac8b9f2d3a0a683",
+      "articles": 463
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20061025025730",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMVal.doc",
+      "dof": "2005-12-30",
+      "kept": true
+    },
+    {
+      "capture": "20070218093709",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMVal.doc",
+      "dof": "2005-12-30",
+      "kept": true
+    },
+    {
+      "capture": "20071122210909",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc",
+      "dof": "2007-06-28",
+      "kept": true
+    },
+    {
+      "capture": "20091007053113",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc",
+      "dof": "2009-05-06",
+      "kept": true
+    },
+    {
+      "capture": "20130515114729",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc",
+      "dof": "2009-05-06",
+      "kept": true
+    },
+    {
+      "capture": "20140408222216",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20150316022233",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20181105070235",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMV_090318.doc",
+      "dof": "2018-03-09",
+      "kept": true
+    },
+    {
+      "capture": "20190711032814",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMV_090119.doc",
+      "dof": "2019-01-09",
+      "kept": true
+    },
+    {
+      "capture": "20240405093834",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc",
+      "dof": "2024-01-24",
+      "kept": true
+    },
+    {
+      "capture": "20261115104212",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc",
+      "dof": "2025-11-14",
+      "kept": true
+    }
+  ]
+}

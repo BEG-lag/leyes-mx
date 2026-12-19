@@ -1,0 +1,53 @@
+{
+  "slug": "lcacsefam",
+  "abbreviation": "LCACSEFAM",
+  "versions": [
+    {
+      "dof": "2006-02-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCACSEFAM.doc",
+      "archived": "https://web.archive.org/web/20070609110511/http://www.diputados.gob.mx/LeyesBiblio/doc/LCACSEFAM.doc",
+      "sha256": "f851cbb7779077b10bbb55cb8bf5cf8141bd1be0c074e1232ff85bdf5f698ff3",
+      "articles": 37
+    },
+    {
+      "dof": "2009-06-12",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCACSEFAM.doc",
+      "archived": "https://web.archive.org/web/20181105065231/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LCACSEFAM.doc",
+      "sha256": "55628a41eced1d05f39eb9cff49badd0885b75732bec527c7700fe92368972e4",
+      "articles": 37
+    },
+    {
+      "dof": "2024-05-03",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCACSEFAM.doc",
+      "archived": null,
+      "sha256": "7c501745a4e0ef078366ca4423a2f378548ddcb0cc3fb72e8c006419fde110af",
+      "articles": 37
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609110511",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCACSEFAM.doc",
+      "dof": "2006-02-09",
+      "kept": true
+    },
+    {
+      "capture": "20090731073539",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCACSEFAM.doc",
+      "dof": "2009-06-12",
+      "kept": true
+    },
+    {
+      "capture": "20101121142032",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCACSEFAM.doc",
+      "dof": "2009-06-12",
+      "kept": true
+    },
+    {
+      "capture": "20181105065231",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCACSEFAM.doc",
+      "dof": "2009-06-12",
+      "kept": true
+    }
+  ]
+}

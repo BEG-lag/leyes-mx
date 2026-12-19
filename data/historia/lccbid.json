@@ -1,0 +1,59 @@
+{
+  "slug": "lccbid",
+  "abbreviation": "LCCBID",
+  "versions": [
+    {
+      "dof": "1996-05-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/200.doc",
+      "archived": "https://web.archive.org/web/20110815143950/http://www.diputados.gob.mx:80/LeyesBiblio/doc/200.doc",
+      "sha256": "982edd8e86ca7c4ba3a2e18b4eb562f446ef73df4be07c92afb586e5a5bf1390",
+      "articles": 12
+    },
+    {
+      "dof": "2012-05-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/200.doc",
+      "archived": "https://web.archive.org/web/20130626045644/http://www.diputados.gob.mx/LeyesBiblio/doc/200.doc",
+      "sha256": "d86ad655ec021504a99db48e4e10c92a68419ad9699e26417f6e22d7b121ab8a",
+      "articles": 12
+    },
+    {
+      "dof": "2014-12-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/200_291214.doc",
+      "archived": null,
+      "sha256": "089eedc69311979ab32ed8e69f8bb838eced74f611c94169fccaf15e44ce449d",
+      "articles": 12
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609121311",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/200.doc",
+      "dof": "1996-05-10",
+      "kept": true
+    },
+    {
+      "capture": "20110815143950",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/200.doc",
+      "dof": "1996-05-10",
+      "kept": true
+    },
+    {
+      "capture": "20121115131406",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/200.doc",
+      "dof": "2012-05-14",
+      "kept": true
+    },
+    {
+      "capture": "20130626045644",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/200.doc",
+      "dof": "2012-05-14",
+      "kept": true
+    },
+    {
+      "capture": "20181105064031",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/200_291214.doc",
+      "dof": "2014-12-29",
+      "kept": true
+    }
+  ]
+}

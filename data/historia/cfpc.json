@@ -1,0 +1,125 @@
+{
+  "slug": "cfpc",
+  "abbreviation": "CFPC",
+  "versions": [
+    {
+      "dof": "2003-06-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/6.doc",
+      "archived": "https://web.archive.org/web/20060820120723/http://www.diputados.gob.mx:80/LeyesBiblio/doc/6.doc",
+      "sha256": "635bd989e5cdcd4e232f7505f6377d71beb6ad84fcbbd06a0886e27f46026e67",
+      "articles": 581
+    },
+    {
+      "dof": "2008-06-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/6.doc",
+      "archived": "https://web.archive.org/web/20080912001650/http://www.diputados.gob.mx/LeyesBiblio/doc/6.doc",
+      "sha256": "39208f1f9876a9d83b2236815968b969aee1fe8313cc16553998cec29d5b0af2",
+      "articles": 581
+    },
+    {
+      "dof": "2008-12-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/6.doc",
+      "archived": "https://web.archive.org/web/20110124162048/http://www.diputados.gob.mx:80/LeyesBiblio/doc/6.doc",
+      "sha256": "95d5112ca9842d09f591ecabff78107d3fcbb72a98d910a97d1b04a2ec6b599d",
+      "articles": 581
+    },
+    {
+      "dof": "2011-05-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/6.doc",
+      "archived": "https://web.archive.org/web/20110911085654/http://www.diputados.gob.mx:80/LeyesBiblio/doc/6.doc",
+      "sha256": "5e809395c026e8e477c3d3a1ef6c8cafbfdbd468d6d26d67269fdf3b9f652492",
+      "articles": 581
+    },
+    {
+      "dof": "2011-08-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/6.doc",
+      "archived": "https://web.archive.org/web/20111018000916/http://www.diputados.gob.mx/LeyesBiblio/doc/6.doc",
+      "sha256": "da4357fd980c00b4a9045f1ce8f1e9cb8b2b67d0cdc07cdc13b6d67e8f1791dc",
+      "articles": 630
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/6.doc",
+      "archived": "https://web.archive.org/web/20190212181028/http://www.diputados.gob.mx/LeyesBiblio/doc/6.doc",
+      "sha256": "dfff1fc655fd279483270a91a609145198e63150ddbaf728a55c4678bb2dd3a3",
+      "articles": 630
+    },
+    {
+      "dof": "2022-02-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/CFPC.doc",
+      "archived": "https://web.archive.org/web/20220404202121/http://www.diputados.gob.mx/LeyesBiblio/doc/CFPC.doc",
+      "sha256": "afc9349a046fc00e1f9243846c04b8b73c3902d369163ba56efa91ee5c534b45",
+      "articles": 630
+    },
+    {
+      "dof": "2023-06-07",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/CFPC.doc",
+      "archived": "https://web.archive.org/web/20240405093700/https://www.diputados.gob.mx/LeyesBiblio/doc/CFPC.doc",
+      "sha256": "5472c1cbe7100957d2547d200dfbcc0612b6835a9973ba171f4ca9a3d71c3324",
+      "articles": 630
+    },
+    {
+      "dof": "2025-06-05",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/CFPC.doc",
+      "archived": null,
+      "sha256": "8e4dfefd83ed765abb802e29ec0e2813e7ed59ab8cdbf7467f4b14ccbfbb9d7c",
+      "articles": 630
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20060820120723",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/6.doc",
+      "dof": "2003-06-13",
+      "kept": true
+    },
+    {
+      "capture": "20080912001650",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/6.doc",
+      "dof": "2008-06-20",
+      "kept": true
+    },
+    {
+      "capture": "20110124162048",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/6.doc",
+      "dof": "2008-12-30",
+      "kept": true
+    },
+    {
+      "capture": "20110911085654",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/6.doc",
+      "dof": "2011-05-24",
+      "kept": true
+    },
+    {
+      "capture": "20111018000916",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/6.doc",
+      "dof": "2011-08-30",
+      "kept": true
+    },
+    {
+      "capture": "20120511162732",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/6.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20190212181028",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/6.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20220404202121",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CFPC.doc",
+      "dof": "2022-02-18",
+      "kept": true
+    },
+    {
+      "capture": "20240405093700",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CFPC.doc",
+      "dof": "2023-06-07",
+      "kept": true
+    }
+  ]
+}

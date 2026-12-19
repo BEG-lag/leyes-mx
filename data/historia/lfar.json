@@ -1,0 +1,41 @@
+{
+  "slug": "lfar",
+  "abbreviation": "LFAR",
+  "versions": [
+    {
+      "dof": "2019-11-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFAR_191119.doc",
+      "archived": "https://web.archive.org/web/20191221225227/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFAR_191119.doc",
+      "sha256": "2e51aa680df841b9a2e7fd393e9661cf60929d57e330a1412da823ed37128fd3",
+      "articles": 30
+    },
+    {
+      "dof": "2022-09-02",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFAR.doc",
+      "archived": "https://web.archive.org/web/20230219221416/http://www.diputados.gob.mx/LeyesBiblio/doc/LFAR.doc",
+      "sha256": "37dff2b830e81f281c2220a5bebe9fe9eea7b6450ff6f68770e6be6e657f6f28",
+      "articles": 30
+    },
+    {
+      "dof": "2025-04-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFAR.doc",
+      "archived": null,
+      "sha256": "b905430fd2a3b7e21798d7f94774423522c90c9da5c028d2736648dd31ddf220",
+      "articles": 30
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20191221225227",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFAR_191119.doc",
+      "dof": "2019-11-19",
+      "kept": true
+    },
+    {
+      "capture": "20230219221416",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFAR.doc",
+      "dof": "2022-09-02",
+      "kept": true
+    }
+  ]
+}

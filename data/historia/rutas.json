@@ -2,6 +2,7 @@
   "cpeum": [
     "doc/1.doc",
     "doc/1_*",
+    "doc/1_07jul14.doc",
     "doc/CPEUM.doc"
   ],
   "lse": [
@@ -89,6 +90,11 @@
     "doc/113_*",
     "doc/LFPC.doc"
   ],
+  "lcm": [
+    "doc/29.doc",
+    "doc/29_*",
+    "doc/LCM.doc"
+  ],
   "lfda": [
     "doc/122.doc",
     "doc/122_*",
@@ -100,6 +106,9 @@
   ],
   "lfpdppp": [
     "doc/LFPDPPP.doc"
+  ],
+  "lgpdppso": [
+    "doc/LGPDPPSO.doc"
   ],
   "lft": [
     "doc/125.doc",
@@ -118,6 +127,10 @@
   ],
   "cnpcf": [
     "doc/CNPCF.doc"
+  ],
+  "cfpc": [
+    "doc/6.doc",
+    "doc/CFPC.doc"
   ],
   "loapf": [
     "doc/153.doc",
@@ -151,5 +164,1120 @@
   "cnpp": [
     "doc/CNPP.doc",
     "doc/CNPP_*"
+  ],
+  "liva": [
+    "doc/77.doc",
+    "doc/77_*",
+    "doc/LIVA.doc"
+  ],
+  "lieps": [
+    "doc/78.doc",
+    "doc/78_*",
+    "doc/LIEPS.doc"
+  ],
+  "ladua": [
+    "doc/12.doc",
+    "doc/12_*",
+    "doc/LAdua.doc"
+  ],
+  "lfpca": [
+    "doc/LFPCA.doc",
+    "doc/LFPCA_*"
+  ],
+  "laassp": [
+    "doc/14.doc",
+    "doc/14_*",
+    "doc/LAASSP.doc"
+  ],
+  "lopsrm": [
+    "doc/56.doc",
+    "doc/56_*",
+    "doc/LOPSRM.doc"
+  ],
+  "lgtaip": [
+    "doc/LGTAIP.doc",
+    "doc/LGTAIP_*"
+  ],
+  "lopjf": [
+    "doc/172.doc",
+    "doc/172_*",
+    "doc/LOPJF.doc"
+  ],
+  "lic": [
+    "doc/43.doc",
+    "doc/43_*",
+    "doc/LIC.doc"
+  ],
+  "lmv": [
+    "doc/LMV.doc",
+    "doc/LMV_*",
+    "doc/LMVal.doc"
+  ],
+  "lritf": [
+    "doc/LRITF.doc",
+    "doc/LRITF_*"
+  ],
+  "lcs": [
+    "doc/211.doc"
+  ],
+  "lfpiorpi": [
+    "doc/LFPIORPI.doc",
+    "doc/LFPIORPI_*"
+  ],
+  "lss": [
+    "doc/92.doc",
+    "doc/92_*",
+    "doc/LSS.doc"
+  ],
+  "lissste": [
+    "doc/85.doc",
+    "doc/LISSSTE.doc",
+    "doc/LISSSTE_*"
+  ],
+  "lifnvt": [
+    "doc/86.doc",
+    "doc/86_*",
+    "doc/LIFNVT.doc"
+  ],
+  "lgs": [
+    "doc/142.doc",
+    "doc/142_*",
+    "doc/LGS.doc"
+  ],
+  "lbogm": [
+    "doc/LBOGM.doc",
+    "doc/LBOGM_*",
+    "doc/Ley_BOGM.doc"
+  ],
+  "lcpro": [
+    "doc/238.doc"
+  ],
+  "lcmopfih": [
+    "doc/30.doc"
+  ],
+  "ldrs": [
+    "doc/235.doc",
+    "doc/235_*",
+    "doc/LDRS.doc"
+  ],
+  "ldsc": [
+    "doc/LDSC.doc"
+  ],
+  "ldsca": [
+    "doc/LDSCA.doc"
+  ],
+  "lec": [
+    "doc/246.doc"
+  ],
+  "lfiv": [
+    "doc/LFIV_*"
+  ],
+  "lfaar": [
+    "doc/LFAAR.doc"
+  ],
+  "log": [
+    "doc/57.doc"
+  ],
+  "lpo": [
+    "doc/LPO.doc"
+  ],
+  "lfpccs": [
+    "doc/LFPCCS.doc",
+    "doc/LFPCCS_*"
+  ],
+  "lfsa": [
+    "doc/116.doc",
+    "doc/LFSA.doc",
+    "doc/LFSA_*"
+  ],
+  "lfsv": [
+    "doc/117.doc",
+    "doc/117_*",
+    "doc/LFSV.doc"
+  ],
+  "lfvv": [
+    "doc/120.doc",
+    "doc/LFVV.doc"
+  ],
+  "lffpmn": [
+    "doc/LFFPMN_*"
+  ],
+  "lgaas": [
+    "doc/LGAAS.doc"
+  ],
+  "lgpas": [
+    "doc/LGPAS.doc",
+    "doc/LGPAS_*"
+  ],
+  "lota": [
+    "doc/159.doc"
+  ],
+  "lfgfaga": [
+    "doc/192.doc"
+  ],
+  "lcaaa": [
+    "doc/23.doc"
+  ],
+  "lrcdn": [
+    "doc/67.doc",
+    "doc/LRCDN.doc"
+  ],
+  "lvzmm": [
+    "doc/LVZMM.doc",
+    "doc/LVZMM_*"
+  ],
+  "lfra": [
+    "doc/LFRA.doc",
+    "doc/LFRA_*"
+  ],
+  "lfm": [
+    "doc/124.doc"
+  ],
+  "lgcc": [
+    "doc/LGCC.doc",
+    "doc/LGCC_*"
+  ],
+  "lgdfs": [
+    "doc/259.doc",
+    "doc/259_*",
+    "doc/LGDFS.doc",
+    "doc/LGDFS_*"
+  ],
+  "lgec": [
+    "doc/LGEC.doc"
+  ],
+  "lgvs": [
+    "doc/146.doc",
+    "doc/146_*",
+    "doc/LGVS.doc"
+  ],
+  "lgpgir": [
+    "doc/263.doc",
+    "doc/263_*",
+    "doc/LGPGIR.doc"
+  ],
+  "lrmnyut": [
+    "doc/197.doc"
+  ],
+  "lrart27_mn": [
+    "doc/207.doc"
+  ],
+  "lfmped": [
+    "doc/LFMPED.doc",
+    "doc/LFMPED_*"
+  ],
+  "lfpsdmh": [
+    "doc/LFPSDMH.doc",
+    "doc/LFPSDMH_*"
+  ],
+  "lcec": [
+    "doc/LCEC.doc",
+    "doc/LCEC_*"
+  ],
+  "lce": [
+    "doc/28.doc",
+    "doc/LCE.doc"
+  ],
+  "ledpde": [
+    "doc/LEDPDE.doc"
+  ],
+  "lfea": [
+    "doc/LFEA.doc",
+    "doc/LFEA_*"
+  ],
+  "lical": [
+    "doc/LICal_*"
+  ],
+  "less": [
+    "doc/LESS.doc",
+    "doc/LESS_*"
+  ],
+  "lpcinecdi": [
+    "doc/63.doc"
+  ],
+  "lsrlip": [
+    "doc/70.doc"
+  ],
+  "lsss": [
+    "doc/71.doc",
+    "doc/71_*"
+  ],
+  "lrpv": [
+    "doc/269.doc",
+    "doc/269_*"
+  ],
+  "lfcp": [
+    "doc/105.doc"
+  ],
+  "lfjs": [
+    "doc/109.doc"
+  ],
+  "lfzee": [
+    "doc/LFZEE.doc"
+  ],
+  "lffmaa": [
+    "doc/127.doc",
+    "doc/LFFMAA.doc"
+  ],
+  "lgsc": [
+    "doc/143.doc",
+    "doc/143_*",
+    "doc/LGSC.doc"
+  ],
+  "lgt": [
+    "doc/LGT.doc",
+    "doc/LGT_*"
+  ],
+  "lcnp": [
+    "doc/176.doc",
+    "doc/176_*"
+  ],
+  "ldcmpme": [
+    "doc/247.doc",
+    "doc/247_*",
+    "doc/LDCMPME.doc"
+  ],
+  "liispcen": [
+    "doc/LIISPCEN.doc",
+    "doc/LIISPCEN_*"
+  ],
+  "ltpcpimcp": [
+    "doc/LTPCPIMCP.doc",
+    "doc/LTPCPIMCP_*"
+  ],
+  "lfll": [
+    "doc/39.doc",
+    "doc/LFLL.doc",
+    "doc/LFLL_*"
+  ],
+  "lfppcpcia": [
+    "doc/LFPPCPCIA.doc"
+  ],
+  "lga": [
+    "doc/LGA.doc",
+    "doc/LGA_*"
+  ],
+  "lgb": [
+    "doc/134.doc",
+    "doc/134_*",
+    "doc/LGB.doc",
+    "doc/LGB_*"
+  ],
+  "laat": [
+    "doc/LAAT.doc"
+  ],
+  "lcjpjf": [
+    "doc/LCJPJF.doc"
+  ],
+  "lfdefp": [
+    "doc/106.doc",
+    "doc/106_*",
+    "doc/LFDefP.doc"
+  ],
+  "lfdc": [
+    "doc/LFDC.doc"
+  ],
+  "lftse": [
+    "doc/111.doc",
+    "doc/111_*",
+    "doc/LFTSE.doc"
+  ],
+  "lgmasc": [
+    "doc/LGMASC.doc"
+  ],
+  "lrfxiiib_art123": [
+    "doc/203.doc",
+    "doc/203_*",
+    "doc/LRFXIIIB_Art123.doc"
+  ],
+  "lrfiyii_art105": [
+    "doc/205.doc",
+    "doc/205_*",
+    "doc/LRFIyII_Art105.doc"
+  ],
+  "lrart5_prof": [
+    "doc/208.doc",
+    "doc/208_*"
+  ],
+  "egdf": [
+    "doc/10.doc",
+    "doc/10_*"
+  ],
+  "lisipl": [
+    "doc/79.doc"
+  ],
+  "lapp": [
+    "doc/LAPP.doc",
+    "doc/LAPP_*"
+  ],
+  "lcf": [
+    "doc/31.doc",
+    "doc/31_*",
+    "doc/LCF.doc"
+  ],
+  "ldfefm": [
+    "doc/LDFEFM.doc",
+    "doc/LDFEFM_*"
+  ],
+  "lexp": [
+    "doc/35.doc"
+  ],
+  "lfrcf": [
+    "doc/LFRCF.doc",
+    "doc/LFRCF_*"
+  ],
+  "lfcc": [
+    "doc/LFCC_*"
+  ],
+  "lif_2027": [
+    "doc/LIF_2027.doc"
+  ],
+  "lhheum": [
+    "doc/LHHEUM.doc"
+  ],
+  "ligie_2022": [
+    "doc/241.doc",
+    "doc/LIGIE.doc",
+    "doc/LIGIE_2022.doc",
+    "doc/LIGIEx.doc",
+    "doc/LIGIEx_*"
+  ],
+  "lplan": [
+    "doc/59.doc",
+    "doc/59_*",
+    "doc/LPlan.doc"
+  ],
+  "ltf": [
+    "doc/LTF.doc"
+  ],
+  "ldofgg": [
+    "doc/75.doc",
+    "doc/75_*"
+  ],
+  "lsat": [
+    "doc/93.doc",
+    "doc/93_*"
+  ],
+  "lspcapf": [
+    "doc/260.doc"
+  ],
+  "lsnieg": [
+    "doc/LSNIEG.doc",
+    "doc/LSNIEG_*"
+  ],
+  "lfar": [
+    "doc/LFAR.doc",
+    "doc/LFAR_*"
+  ],
+  "lfd": [
+    "doc/107.doc",
+    "doc/107_*",
+    "doc/LFD.doc"
+  ],
+  "lgdp": [
+    "doc/136.doc",
+    "doc/136_*"
+  ],
+  "lfep": [
+    "doc/110.doc",
+    "doc/110_*",
+    "doc/LFEP.doc"
+  ],
+  "lfprh": [
+    "doc/LFPRA.doc",
+    "doc/LFPRH.doc",
+    "doc/LFPRH_*"
+  ],
+  "lfremsp": [
+    "doc/LFRemSP_*"
+  ],
+  "lfrpe": [
+    "doc/LFRPE.doc",
+    "doc/LFRPE_*"
+  ],
+  "lfrsp": [
+    "doc/115.doc",
+    "doc/115_*",
+    "doc/LFRSP.doc"
+  ],
+  "lfisan": [
+    "doc/123.doc",
+    "doc/123_*",
+    "doc/LFISAN.doc"
+  ],
+  "lfaebsp": [
+    "doc/251.doc",
+    "doc/251_*",
+    "doc/LFAEBSP.doc"
+  ],
+  "lgbn": [
+    "doc/267.doc",
+    "doc/267_*",
+    "doc/LGBN.doc"
+  ],
+  "lgcs": [
+    "doc/LGCS.doc",
+    "doc/LGCS_*"
+  ],
+  "lgcg": [
+    "doc/LGCG.doc",
+    "doc/LGCG_*"
+  ],
+  "lgsna": [
+    "doc/LGSNA.doc",
+    "doc/LGSNA_*"
+  ],
+  "lgfacr": [
+    "doc/LGFACR.doc"
+  ],
+  "lnetb": [
+    "doc/LNETB.doc"
+  ],
+  "lopdc": [
+    "doc/LOPDC.doc"
+  ],
+  "lopgjdf": [
+    "doc/LOPGJDF.doc"
+  ],
+  "lotfja": [
+    "doc/LOTFJA.doc"
+  ],
+  "ldvuma": [
+    "doc/LDVUMA_*"
+  ],
+  "lfiiedb": [
+    "doc/LFIIEDB.doc"
+  ],
+  "pef_2027": [
+    "doc/PEF_2027.doc"
+  ],
+  "lacp": [
+    "doc/17.doc",
+    "doc/17_*",
+    "doc/LACP.doc"
+  ],
+  "lfi": [
+    "doc/LFI.doc"
+  ],
+  "lisf": [
+    "doc/LISF.doc",
+    "doc/LISF_*"
+  ],
+  "lcmm": [
+    "doc/45.doc",
+    "doc/LCMM.doc"
+  ],
+  "lcnbv": [
+    "doc/46.doc",
+    "doc/46_*",
+    "doc/LCNBV.doc"
+  ],
+  "lsar": [
+    "doc/52.doc",
+    "doc/52_*",
+    "doc/LSAR.doc"
+  ],
+  "lpab": [
+    "doc/62.doc",
+    "doc/LPAB.doc"
+  ],
+  "lpdusf": [
+    "doc/64.doc",
+    "doc/64_*",
+    "doc/LPDUSF.doc"
+  ],
+  "lsp": [
+    "doc/255.doc",
+    "doc/LSP.doc"
+  ],
+  "ltfccg": [
+    "doc/256.doc"
+  ],
+  "luc": [
+    "doc/LUC.doc"
+  ],
+  "lbm": [
+    "doc/74.doc"
+  ],
+  "lgoaac": [
+    "doc/139.doc",
+    "doc/139_*",
+    "doc/LGOAAC.doc"
+  ],
+  "lmeum": [
+    "doc/152.doc",
+    "doc/LMEUM.doc"
+  ],
+  "lonf": [
+    "doc/162.doc"
+  ],
+  "loshf": [
+    "doc/234.doc",
+    "doc/LOSHF.doc"
+  ],
+  "lobb": [
+    "doc/164_*"
+  ],
+  "lobnce": [
+    "doc/165.doc",
+    "doc/LOBNCE.doc"
+  ],
+  "lobnosp": [
+    "doc/166.doc",
+    "doc/LOBNOSP.doc"
+  ],
+  "lobnefaa": [
+    "doc/167.doc"
+  ],
+  "ltosf": [
+    "doc/265.doc",
+    "doc/LTOSF.doc",
+    "doc/LTOSF_*"
+  ],
+  "lrascap": [
+    "doc/LRASCAP.doc",
+    "doc/LRASCAP_*"
+  ],
+  "lraf": [
+    "doc/186.doc",
+    "doc/LRAF.doc",
+    "doc/LRAF_*"
+  ],
+  "lrsic": [
+    "doc/237.doc",
+    "doc/237_*",
+    "doc/LRSIC.doc"
+  ],
+  "lmccbdc": [
+    "doc/187.doc",
+    "doc/187_*"
+  ],
+  "lccaif": [
+    "doc/199.doc",
+    "doc/199_*",
+    "doc/LCCAIF.doc"
+  ],
+  "lccbid": [
+    "doc/200.doc",
+    "doc/200_*"
+  ],
+  "lasoc": [
+    "doc/270.doc",
+    "doc/270_*",
+    "doc/LASoc.doc"
+  ],
+  "lins": [
+    "doc/51.doc",
+    "doc/51_*",
+    "doc/LINS.doc"
+  ],
+  "lviv": [
+    "doc/LViv.doc",
+    "doc/LViv_*"
+  ],
+  "lissfam": [
+    "doc/84.doc",
+    "doc/84_*",
+    "doc/LISSFAM.doc"
+  ],
+  "lifnct": [
+    "doc/LIFNCT.doc"
+  ],
+  "lfcpq": [
+    "doc/126.doc",
+    "doc/126_*",
+    "doc/LFCPQ.doc"
+  ],
+  "lfcsq": [
+    "doc/LFCSQ.doc",
+    "doc/LFCSQ_*"
+  ],
+  "lgct": [
+    "doc/LGCT.doc",
+    "doc/LGCT_*"
+  ],
+  "lgdocia": [
+    "doc/LGDOCIA_*"
+  ],
+  "lupdecr": [
+    "doc/LUPDECR.doc"
+  ],
+  "lamn": [
+    "doc/19.doc",
+    "doc/LAmn.doc",
+    "doc/LAmn78.doc",
+    "doc/LAmn_*"
+  ],
+  "lamni": [
+    "doc/19.doc",
+    "doc/LAmn.doc",
+    "doc/LAmn78.doc"
+  ],
+  "larcp": [
+    "doc/24.doc",
+    "doc/24_*",
+    "doc/LARCP.doc"
+  ],
+  "lcndh": [
+    "doc/47.doc",
+    "doc/47_*",
+    "doc/LCNDH.doc"
+  ],
+  "ldpam": [
+    "doc/245.doc",
+    "doc/245_*",
+    "doc/LDPAM.doc"
+  ],
+  "lmigra": [
+    "doc/LMigra.doc",
+    "doc/LMigra_*"
+  ],
+  "lnac": [
+    "doc/53.doc"
+  ],
+  "limj": [
+    "doc/87.doc",
+    "doc/87_*",
+    "doc/LIMJ.doc"
+  ],
+  "linpi": [
+    "doc/LINPI.doc",
+    "doc/LINPI_*"
+  ],
+  "lfdeapd": [
+    "doc/LFDEAPD.doc",
+    "doc/LFDEAPD_*"
+  ],
+  "lffaosc": [
+    "doc/266.doc",
+    "doc/266_*",
+    "doc/LFFAOSC.doc"
+  ],
+  "lfppipp": [
+    "doc/LFPPIPP.doc",
+    "doc/LFPPIPP_*"
+  ],
+  "lfped": [
+    "doc/262.doc",
+    "doc/262_*",
+    "doc/LFPED.doc"
+  ],
+  "lgamvlv": [
+    "doc/LGAMVLV.doc",
+    "doc/LGAMVLV_*"
+  ],
+  "lgdlpi": [
+    "doc/257.doc",
+    "doc/257_*",
+    "doc/LGDLPI.doc"
+  ],
+  "lgds": [
+    "doc/264.doc",
+    "doc/264_*",
+    "doc/LGDS.doc"
+  ],
+  "lgdnna": [
+    "doc/LGDNNA.doc",
+    "doc/LGDNNA_*"
+  ],
+  "lgp": [
+    "doc/140.doc",
+    "doc/140_*",
+    "doc/LGP.doc"
+  ],
+  "lgpsacdii": [
+    "doc/LGPSACDII.doc",
+    "doc/LGPSACDII_*"
+  ],
+  "lgv": [
+    "doc/LGV.doc",
+    "doc/LGV_*"
+  ],
+  "lgmdfp": [
+    "doc/LGMDFP.doc",
+    "doc/LGMDFP_*"
+  ],
+  "lgappcea": [
+    "doc/LGAPPCEA_*"
+  ],
+  "lgimh": [
+    "doc/LGIMH.doc",
+    "doc/LGIMH_*",
+    "doc/LGISMH.doc"
+  ],
+  "lgipd": [
+    "doc/LGIPD.doc",
+    "doc/LGIPD_*"
+  ],
+  "lgpist": [
+    "doc/LGPIST.doc",
+    "doc/LGPIST_*"
+  ],
+  "ldcpdch": [
+    "doc/177.doc"
+  ],
+  "lppddhp": [
+    "doc/LPPDDHP.doc",
+    "doc/LPPDDHP_*"
+  ],
+  "lrpcap": [
+    "doc/LRPCAP.doc",
+    "doc/LRPCAP_*"
+  ],
+  "lemefam": [
+    "doc/LEMEFAGN.doc",
+    "doc/LEMEFAM.doc",
+    "doc/LEMEFAM_*"
+  ],
+  "len": [
+    "doc/LEN.doc",
+    "doc/LEN_*"
+  ],
+  "lperc": [
+    "doc/60.doc",
+    "doc/60_*",
+    "doc/LPERC.doc"
+  ],
+  "lfca": [
+    "doc/LFCA.doc"
+  ],
+  "lfmzaah": [
+    "doc/131.doc",
+    "doc/131_*",
+    "doc/LFMZAAH.doc"
+  ],
+  "lgcfd": [
+    "doc/258.doc",
+    "doc/LGCFD.doc",
+    "doc/LGCFD_*"
+  ],
+  "lgcdc": [
+    "doc/LGCDC.doc",
+    "doc/LGCDC_*"
+  ],
+  "lge": [
+    "doc/137.doc",
+    "doc/137_*",
+    "doc/LGE.doc",
+    "doc/LGE_*"
+  ],
+  "lges": [
+    "doc/LGES_*"
+  ],
+  "lgscmm": [
+    "doc/LGSCMM_*"
+  ],
+  "lgmhcti": [
+    "doc/LGMHCTI.doc"
+  ],
+  "louaaan": [
+    "doc/LOUAAAN.doc"
+  ],
+  "louam": [
+    "doc/157.doc"
+  ],
+  "lounam": [
+    "doc/158.doc"
+  ],
+  "loinah": [
+    "doc/170.doc",
+    "doc/170_*"
+  ],
+  "loipn": [
+    "doc/171.doc"
+  ],
+  "loscm": [
+    "doc/173.doc",
+    "doc/LOSCM.doc"
+  ],
+  "linbal": [
+    "doc/193.doc",
+    "doc/193_*"
+  ],
+  "laem": [
+    "doc/LAEM.doc"
+  ],
+  "luach": [
+    "doc/195.doc"
+  ],
+  "luefa": [
+    "doc/196.doc"
+  ],
+  "lrart3_mmce": [
+    "doc/LRArt3_MMCE_*"
+  ],
+  "lebhn": [
+    "doc/213.doc",
+    "doc/213_*",
+    "doc/LEBHN.doc"
+  ],
+  "laero": [
+    "doc/15.doc",
+    "doc/15_*",
+    "doc/LAero.doc"
+  ],
+  "lac": [
+    "doc/25.doc",
+    "doc/25_*",
+    "doc/LAC.doc"
+  ],
+  "lcpaf": [
+    "doc/27.doc",
+    "doc/27_*",
+    "doc/LCPAF.doc"
+  ],
+  "lncm": [
+    "doc/LNCM.doc",
+    "doc/LNCM_*"
+  ],
+  "lpeam": [
+    "doc/LPEAM.doc"
+  ],
+  "lpue": [
+    "doc/65.doc",
+    "doc/65_*"
+  ],
+  "lvgc": [
+    "doc/73.doc",
+    "doc/73_*",
+    "doc/LVGC.doc"
+  ],
+  "lspm": [
+    "doc/98.doc",
+    "doc/98_*",
+    "doc/LSPM.doc"
+  ],
+  "lsprem": [
+    "doc/LSPREM.doc",
+    "doc/LSPREM_*"
+  ],
+  "lmtr": [
+    "doc/LMTR.doc"
+  ],
+  "lgahotdu": [
+    "doc/LGAHOTDU.doc",
+    "doc/LGAHOTDU_*"
+  ],
+  "lgmsv": [
+    "doc/LGMSV.doc"
+  ],
+  "lrart6_mdr": [
+    "doc/LRArt6_MDR.doc",
+    "doc/LRArt6_MDR_*"
+  ],
+  "lrsf": [
+    "doc/209.doc",
+    "doc/209_*",
+    "doc/LRSF.doc"
+  ],
+  "cjm": [
+    "doc/4.doc",
+    "doc/4_*",
+    "doc/CJM.doc"
+  ],
+  "cmpp": [
+    "doc/CMPP.doc",
+    "doc/CMPP_*"
+  ],
+  "laam": [
+    "doc/21.doc",
+    "doc/LAAM.doc"
+  ],
+  "larefam": [
+    "doc/22.doc",
+    "doc/22_*",
+    "doc/LAREFAGN.doc",
+    "doc/LAREFAM.doc"
+  ],
+  "ldefam": [
+    "doc/33.doc",
+    "doc/LDEFAGN.doc",
+    "doc/LDEFAM.doc"
+  ],
+  "ldparm": [
+    "doc/252.doc"
+  ],
+  "lfgr": [
+    "doc/LFGR.doc",
+    "doc/LFGR_*"
+  ],
+  "lgn": [
+    "doc/LGN.doc",
+    "doc/LGN_*"
+  ],
+  "lpf": [
+    "doc/LPF.doc"
+  ],
+  "lram": [
+    "doc/66.doc",
+    "doc/LRAM.doc"
+  ],
+  "lsint": [
+    "doc/LSInt_*"
+  ],
+  "lsn": [
+    "doc/LSN.doc",
+    "doc/LSegNac.doc",
+    "doc/LSegNac_*"
+  ],
+  "lsm": [
+    "doc/97.doc",
+    "doc/97_*",
+    "doc/LSM.doc"
+  ],
+  "lsniimsp": [
+    "doc/LSNIIMSP.doc"
+  ],
+  "lfcdo": [
+    "doc/101.doc",
+    "doc/101_*",
+    "doc/LFCDO.doc"
+  ],
+  "lfafe": [
+    "doc/102.doc",
+    "doc/102_*",
+    "doc/102_12nov15.doc",
+    "doc/LFAFE.doc"
+  ],
+  "lfsp": [
+    "doc/LFSP.doc"
+  ],
+  "lgpc": [
+    "doc/141.doc",
+    "doc/LGPC.doc",
+    "doc/LGPC_*"
+  ],
+  "lgsnsp": [
+    "doc/LGSNSP.doc",
+    "doc/LGSNSP_*"
+  ],
+  "lgpsvd": [
+    "doc/LGPSVD.doc",
+    "doc/LGPSVD_*"
+  ],
+  "lgpisdme": [
+    "doc/LGPISDME.doc"
+  ],
+  "lgpsedmtp": [
+    "doc/LGPSEDMTP.doc",
+    "doc/LGPSEDMTP_*"
+  ],
+  "lgpsdms": [
+    "doc/LGPSDMS.doc",
+    "doc/LGPSDMS_*"
+  ],
+  "lnep": [
+    "doc/LNEP.doc",
+    "doc/LNEP_*"
+  ],
+  "lned": [
+    "doc/LNED.doc",
+    "doc/LNED_*"
+  ],
+  "lnmascmp": [
+    "doc/LNMASCMP.doc",
+    "doc/LNMASCMP_*"
+  ],
+  "lnrd": [
+    "doc/LNRD_*"
+  ],
+  "lnsijpa": [
+    "doc/LNSIJPA.doc",
+    "doc/LNSIJPA_*"
+  ],
+  "lnuf": [
+    "doc/LNUF.doc",
+    "doc/LNUF_*"
+  ],
+  "loam": [
+    "doc/249.doc",
+    "doc/249_*",
+    "doc/LOAM.doc"
+  ],
+  "loefam": [
+    "doc/169.doc",
+    "doc/169_*",
+    "doc/LOEFAM.doc"
+  ],
+  "lcacsam": [
+    "doc/268.doc"
+  ],
+  "lcacsefam": [
+    "doc/LCACSEFAM.doc"
+  ],
+  "oga": [
+    "doc/218.doc"
+  ],
+  "lcid": [
+    "doc/LCID.doc",
+    "doc/LCID_*"
+  ],
+  "lei": [
+    "doc/36.doc",
+    "doc/36_*"
+  ],
+  "lsem": [
+    "doc/96.doc",
+    "doc/96_*"
+  ],
+  "lfcpo": [
+    "doc/LFCPo.doc",
+    "doc/LFCPo_*"
+  ],
+  "lfrm": [
+    "doc/LFRM.doc"
+  ],
+  "lgipe": [
+    "doc/LGIPE.doc",
+    "doc/LGIPE_*"
+  ],
+  "lgmime": [
+    "doc/LGMIME.doc"
+  ],
+  "lgpp": [
+    "doc/LGPP.doc",
+    "doc/LGPP_*"
+  ],
+  "lgsmime": [
+    "doc/149.doc",
+    "doc/149_*",
+    "doc/LGSMIME.doc"
+  ],
+  "lgmde": [
+    "doc/LGMDE_*"
+  ],
+  "locfcrl": [
+    "doc/LOCFCRL_*"
+  ],
+  "locg": [
+    "doc/LOCGEUM.doc"
+  ],
+  "lrfv_art76": [
+    "doc/202.doc"
+  ],
+  "lrart76_fracvi": [
+    "doc/LRArt76_fracVI.doc"
+  ],
+  "lrfxviii_art73": [
+    "doc/204.doc"
+  ],
+  "latime": [
+    "doc/271.doc"
+  ],
+  "lsct": [
+    "doc/216.doc",
+    "doc/216_*",
+    "doc/LSCT.doc"
+  ],
+  "reg_diputados": [
+    "doc/Reg_Diputados.doc",
+    "doc/Reg_Diputados_*"
+  ],
+  "reg_senado": [
+    "doc/Reg_Senado.doc",
+    "doc/Reg_Senado_*"
+  ],
+  "rgic": [
+    "doc/219.doc"
   ]
 }

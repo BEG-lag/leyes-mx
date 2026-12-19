@@ -1,0 +1,105 @@
+{
+  "slug": "ltosf",
+  "abbreviation": "LTOSF",
+  "versions": [
+    {
+      "dof": "2007-06-15",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTOSF.doc",
+      "archived": "https://web.archive.org/web/20071122203013/http://www.diputados.gob.mx/LeyesBiblio/doc/LTOSF.doc",
+      "sha256": "1699b366fa73dd0f3a21d4797f68b6ad14157695b8d7ff21eb258cf56e9ea15e",
+      "articles": 53
+    },
+    {
+      "dof": "2009-06-25",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTOSF.doc",
+      "archived": "https://web.archive.org/web/20090731084614/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LTOSF.doc",
+      "sha256": "3e464ee0faa9b87e9f8daaa63ac019cf4865ed1c46689c226d92a98f7b32fe1a",
+      "articles": 68
+    },
+    {
+      "dof": "2010-05-25",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTOSF.doc",
+      "archived": "https://web.archive.org/web/20130515095744/http://www.diputados.gob.mx/LeyesBiblio/doc/LTOSF.doc",
+      "sha256": "da05af3e0bf471a85f83e877209f6dbef0a5a77efb05ee70c436c83ecfbe8255",
+      "articles": 76
+    },
+    {
+      "dof": "2014-01-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTOSF.doc",
+      "archived": "https://web.archive.org/web/20140408225822/http://www.diputados.gob.mx/LeyesBiblio/doc/LTOSF.doc",
+      "sha256": "55d31d71e553853b16293d02052428d500dcbaed50b3645a79cb7afdeed45e9b",
+      "articles": 86
+    },
+    {
+      "dof": "2018-03-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTOSF_090318.doc",
+      "archived": "https://web.archive.org/web/20181105070458/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LTOSF_090318.doc",
+      "sha256": "7504f4488b1d68ee17961bddcbe89357bd12766b0352a4ac8f35a6edcae3659f",
+      "articles": 86
+    },
+    {
+      "dof": "2024-01-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTOSF.doc",
+      "archived": "https://web.archive.org/web/20240405093520/https://www.diputados.gob.mx/LeyesBiblio/doc/LTOSF.doc",
+      "sha256": "d07c57a0708c5464f0e6fc5812569dd43342bad1aaccd1883bdf39d3cfa723b7",
+      "articles": 88
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTOSF.doc",
+      "archived": null,
+      "sha256": "5c582f5816a05e890301289f3671c851f7c2c9f334527d96fa05f8bf33c2f53e",
+      "articles": 88
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20071122203013",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTOSF.doc",
+      "dof": "2007-06-15",
+      "kept": true
+    },
+    {
+      "capture": "20090731084614",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTOSF.doc",
+      "dof": "2009-06-25",
+      "kept": true
+    },
+    {
+      "capture": "20101122030332",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTOSF.doc",
+      "dof": "2010-05-25",
+      "kept": true
+    },
+    {
+      "capture": "20130515095744",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTOSF.doc",
+      "dof": "2010-05-25",
+      "kept": true
+    },
+    {
+      "capture": "20140408225822",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTOSF.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20181105070458",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTOSF_090318.doc",
+      "dof": "2018-03-09",
+      "kept": true
+    },
+    {
+      "capture": "20240405093520",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTOSF.doc",
+      "dof": "2024-01-24",
+      "kept": true
+    },
+    {
+      "capture": "20261019091141",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTOSF.doc",
+      "dof": "2025-11-14",
+      "kept": true
+    }
+  ]
+}

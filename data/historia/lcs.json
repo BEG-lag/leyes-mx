@@ -1,0 +1,66 @@
+{
+  "slug": "lcs",
+  "abbreviation": "LCS",
+  "versions": [
+    {
+      "dof": "2006-04-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/211.doc",
+      "archived": "https://web.archive.org/web/20070227233214/http://www.diputados.gob.mx:80/LeyesBiblio/doc/211.doc",
+      "sha256": "d32f2e4574f34b7ecba7cbe2d8be8e5f965c1ddd1b1bbc41e9eaee2d696bf194",
+      "articles": 198
+    },
+    {
+      "dof": "2009-05-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/211.doc",
+      "archived": "https://web.archive.org/web/20110815140550/http://www.diputados.gob.mx:80/LeyesBiblio/doc/211.doc",
+      "sha256": "6bedd77d8284a1c8f206b81449fee1dfedfd352d5e4d991aa0ec3041e193ce13",
+      "articles": 198
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/211.doc",
+      "archived": "https://web.archive.org/web/20120511162926/http://www.diputados.gob.mx/LeyesBiblio/doc/211.doc",
+      "sha256": "15997dc55dcd087116ada4281d9d06aac8192c4a7e2d68479a323ee8c1f4a053",
+      "articles": 198
+    },
+    {
+      "dof": "2013-04-04",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/211.doc",
+      "archived": null,
+      "sha256": "379f3573981a7cae7733dae37c36b6c19272a8f3f015bdab95abcfaad0fe5e5f",
+      "articles": 210
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070227233214",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/211.doc",
+      "dof": "2006-04-24",
+      "kept": true
+    },
+    {
+      "capture": "20110815140550",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/211.doc",
+      "dof": "2009-05-06",
+      "kept": true
+    },
+    {
+      "capture": "20120511162926",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/211.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20130626041426",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/211.doc",
+      "dof": "2013-04-04",
+      "kept": true
+    },
+    {
+      "capture": "20181105064219",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/211.doc",
+      "dof": "2013-04-04",
+      "kept": true
+    }
+  ]
+}

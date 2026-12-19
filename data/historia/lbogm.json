@@ -1,0 +1,65 @@
+{
+  "slug": "lbogm",
+  "abbreviation": "LBOGM",
+  "versions": [
+    {
+      "dof": "2005-03-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LBOGM.doc",
+      "archived": "https://web.archive.org/web/20181105065226/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LBOGM.doc",
+      "sha256": "f0c22ec649131b9e11151727e7120ae0fb17f73233bbcf0c38f61d9ba31801be",
+      "articles": 124
+    },
+    {
+      "dof": "2020-11-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LBOGM_061120.doc",
+      "archived": "https://web.archive.org/web/20210422200250/http://www.diputados.gob.mx/LeyesBiblio/doc/LBOGM_061120.doc",
+      "sha256": "96d9171d09e137782f5b012ca2ff1b9d590a17f0ea1b1e17a76438bc09820ac9",
+      "articles": 124
+    },
+    {
+      "dof": "2022-05-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LBOGM.doc",
+      "archived": null,
+      "sha256": "6f2483a158433b2b8fbad3462f082d3da3ca324f47c07f49fb2cfd968e6d2491",
+      "articles": 124
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20081216101556",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Ley_BOGM.doc",
+      "dof": "2005-03-18",
+      "kept": true
+    },
+    {
+      "capture": "20110303174404",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LBOGM.doc",
+      "dof": "2005-03-18",
+      "kept": true
+    },
+    {
+      "capture": "20130626025050",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LBOGM.doc",
+      "dof": "2005-03-18",
+      "kept": true
+    },
+    {
+      "capture": "20181105065226",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LBOGM.doc",
+      "dof": "2005-03-18",
+      "kept": true
+    },
+    {
+      "capture": "20210422200250",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LBOGM_061120.doc",
+      "dof": "2020-11-06",
+      "kept": true
+    },
+    {
+      "capture": "20221007014225",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LBOGM.doc",
+      "dof": "2022-05-11",
+      "kept": true
+    }
+  ]
+}

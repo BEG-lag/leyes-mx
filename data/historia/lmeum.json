@@ -1,0 +1,59 @@
+{
+  "slug": "lmeum",
+  "abbreviation": "LMEUM",
+  "versions": [
+    {
+      "dof": "2004-05-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/152.doc",
+      "archived": "https://web.archive.org/web/20081216104953/http://www.diputados.gob.mx/LeyesBiblio/doc/152.doc",
+      "sha256": "4dc2912895b8ea660f626d7660acd5d204e320e79df822cfacd850f880ddd6ff",
+      "articles": 24
+    },
+    {
+      "dof": "2009-01-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/152.doc",
+      "archived": "https://web.archive.org/web/20190711030847/http://www.diputados.gob.mx:80/LeyesBiblio/doc/152.doc",
+      "sha256": "a37c5d3abb6881bcf4f9a90bad4c7bfc194f79de354a9aae4bee4ce68f3d1818",
+      "articles": 24
+    },
+    {
+      "dof": "2026-01-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMEUM.doc",
+      "archived": null,
+      "sha256": "8b7bfd30a87fa9477acd1f87344b16163dad0f5a77c93b932cd95f6b214863a7",
+      "articles": 24
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20061213104704",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/152.doc",
+      "dof": "2004-05-11",
+      "kept": true
+    },
+    {
+      "capture": "20081216104953",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/152.doc",
+      "dof": "2004-05-11",
+      "kept": true
+    },
+    {
+      "capture": "20110815140518",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/152.doc",
+      "dof": "2009-01-20",
+      "kept": true
+    },
+    {
+      "capture": "20131107045150",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/152.doc",
+      "dof": "2009-01-20",
+      "kept": true
+    },
+    {
+      "capture": "20190711030847",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/152.doc",
+      "dof": "2009-01-20",
+      "kept": true
+    }
+  ]
+}

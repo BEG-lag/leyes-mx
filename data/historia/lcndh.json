@@ -1,0 +1,157 @@
+{
+  "slug": "lcndh",
+  "abbreviation": "LCNDH",
+  "versions": [
+    {
+      "dof": "2006-06-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/47.doc",
+      "archived": "https://web.archive.org/web/20110815140649/http://www.diputados.gob.mx:80/LeyesBiblio/doc/47.doc",
+      "sha256": "b4d83a8299cfec2f78bc066ac8c90583a4c3edb4fb1c797fa107f50197d2f616",
+      "articles": 76
+    },
+    {
+      "dof": "2011-12-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/47.doc",
+      "archived": "https://web.archive.org/web/20120511150654/http://www.diputados.gob.mx/LeyesBiblio/doc/47.doc",
+      "sha256": "1c3284fe7780e5b2b079691c2f859cfe0889e4df8211cac96580f9c8e6a6e9c8",
+      "articles": 76
+    },
+    {
+      "dof": "2012-06-15",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/47.doc",
+      "archived": "https://web.archive.org/web/20121115142748/http://www.diputados.gob.mx/LeyesBiblio/doc/47.doc",
+      "sha256": "7e941dcef03937d61a7288522f97c1fa114f12adcb06410f05b1911d6fd3026b",
+      "articles": 77
+    },
+    {
+      "dof": "2013-06-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/47.doc",
+      "archived": "https://web.archive.org/web/20130626041008/http://www.diputados.gob.mx/LeyesBiblio/doc/47.doc",
+      "sha256": "3ae3f44a9937a209013db9608837765da30670ee50fb84a55bd23422f6745eaf",
+      "articles": 77
+    },
+    {
+      "dof": "2014-04-02",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/47.doc",
+      "archived": "https://web.archive.org/web/20140408230627/http://www.diputados.gob.mx/LeyesBiblio/doc/47.doc",
+      "sha256": "699fb81a39909235220c8a8cc9e664edf254ef36bdac8c73c8441ba32261a041",
+      "articles": 77
+    },
+    {
+      "dof": "2017-01-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/47_270117.doc",
+      "archived": "https://web.archive.org/web/20170518233228/http://www.diputados.gob.mx:80/LeyesBiblio/doc/47_270117.doc",
+      "sha256": "8f47101e35ad8a9b2c8ddbc4aec13ca42e5d6123a8ee659de4afde1d0df65571",
+      "articles": 84
+    },
+    {
+      "dof": "2017-06-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/47_260617.doc",
+      "archived": "https://web.archive.org/web/20170709032743/http://www.diputados.gob.mx:80/LeyesBiblio/doc/47_260617.doc",
+      "sha256": "56017dafacbf6e817c0aafbe9432801f72efb9528453bf318a243694a14b523b",
+      "articles": 84
+    },
+    {
+      "dof": "2018-06-25",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/47_250618.doc",
+      "archived": "https://web.archive.org/web/20181105064657/http://www.diputados.gob.mx:80/LeyesBiblio/doc/47_250618.doc",
+      "sha256": "5ec0f785ddcf3ba2232a844fb5a86ce3f06848106d5e769c51254648b0e32344",
+      "articles": 86
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/47_200521.doc",
+      "archived": "https://web.archive.org/web/20210824083943/http://www.diputados.gob.mx/LeyesBiblio/doc/47_200521.doc",
+      "sha256": "f285329160ecab67f2442a0df24b5b20fb925619b6a10f4cd1c26c77c9491b6c",
+      "articles": 86
+    },
+    {
+      "dof": "2023-01-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCNDH.doc",
+      "archived": "https://web.archive.org/web/20230219214736/http://www.diputados.gob.mx/LeyesBiblio/doc/LCNDH.doc",
+      "sha256": "a6b55f0ffad4e7d2574957599b1d2f695d7a69af3da0c513781d9b1e651bc43e",
+      "articles": 86
+    },
+    {
+      "dof": "2024-04-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCNDH.doc",
+      "archived": null,
+      "sha256": "5abb28482f042d488490c838d2545b1cf74b14b79272b6baa66d5cba1c75b394",
+      "articles": 86
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20061206223145",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/47.doc",
+      "dof": "2006-06-30",
+      "kept": true
+    },
+    {
+      "capture": "20110815140649",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/47.doc",
+      "dof": "2006-06-30",
+      "kept": true
+    },
+    {
+      "capture": "20120511150654",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/47.doc",
+      "dof": "2011-12-14",
+      "kept": true
+    },
+    {
+      "capture": "20121115142748",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/47.doc",
+      "dof": "2012-06-15",
+      "kept": true
+    },
+    {
+      "capture": "20130626041008",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/47.doc",
+      "dof": "2013-06-10",
+      "kept": true
+    },
+    {
+      "capture": "20140408230627",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/47.doc",
+      "dof": "2014-04-02",
+      "kept": true
+    },
+    {
+      "capture": "20170518233228",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/47_270117.doc",
+      "dof": "2017-01-27",
+      "kept": true
+    },
+    {
+      "capture": "20170709032743",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/47_260617.doc",
+      "dof": "2017-06-26",
+      "kept": true
+    },
+    {
+      "capture": "20181105064657",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/47_250618.doc",
+      "dof": "2018-06-25",
+      "kept": true
+    },
+    {
+      "capture": "20210824083943",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/47_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    },
+    {
+      "capture": "20230219214736",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCNDH.doc",
+      "dof": "2023-01-19",
+      "kept": true
+    },
+    {
+      "capture": "20240701173518",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCNDH.doc",
+      "dof": "2024-04-01",
+      "kept": true
+    }
+  ]
+}

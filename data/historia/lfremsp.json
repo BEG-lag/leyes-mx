@@ -1,0 +1,21 @@
+{
+  "slug": "lfremsp",
+  "abbreviation": "LFREMSP",
+  "versions": [
+    {
+      "dof": "2021-05-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRemSP_190521.doc",
+      "archived": null,
+      "sha256": "65ec8829aa5b39f12163d2b5ed653fa873cabd811e75c32be3c1bdc5986dadf9",
+      "articles": 34
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20210827102132",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFRemSP_190521.doc",
+      "dof": "2021-05-19",
+      "kept": true
+    }
+  ]
+}

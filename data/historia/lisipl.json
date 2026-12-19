@@ -1,0 +1,27 @@
+{
+  "slug": "lisipl",
+  "abbreviation": "LISIPL",
+  "versions": [
+    {
+      "dof": "1968-12-31",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/79.doc",
+      "archived": null,
+      "sha256": "398c7f501d68216f7fad21825f1e45f552da5d7531dede8b3c901b06391db776",
+      "articles": 7
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609114659",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/79.doc",
+      "dof": "1968-12-31",
+      "kept": true
+    },
+    {
+      "capture": "20181105065054",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/79.doc",
+      "dof": "1968-12-31",
+      "kept": true
+    }
+  ]
+}

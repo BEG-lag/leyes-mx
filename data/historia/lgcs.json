@@ -1,0 +1,66 @@
+{
+  "slug": "lgcs",
+  "abbreviation": "LGCS",
+  "versions": [
+    {
+      "dof": "2018-05-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCS_110518.doc",
+      "archived": "https://web.archive.org/web/20190711024239/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCS_110518.doc",
+      "sha256": "1f7fbcdca71c39581806775ca7d7c09a48e968cff67660eb6da4be641a84c1e3",
+      "articles": 45
+    },
+    {
+      "dof": "2022-12-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCS.doc",
+      "archived": "https://web.archive.org/web/20230602071134/https://www.diputados.gob.mx/LeyesBiblio/doc/LGCS.doc",
+      "sha256": "02547b78919130b4db79aea747e2ccefeb5dc7036c1ab03207d282b92b0756b7",
+      "articles": 45
+    },
+    {
+      "dof": "2023-11-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCS.doc",
+      "archived": "https://web.archive.org/web/20240405093840/https://www.diputados.gob.mx/LeyesBiblio/doc/LGCS.doc",
+      "sha256": "c78e665b19e115cc8c053e23fca8ace04083cee15017e443798b5a442c871951",
+      "articles": 45
+    },
+    {
+      "dof": "2024-04-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCS.doc",
+      "archived": null,
+      "sha256": "ba73397a0d9142e0ab7525b2f4fdda40e9a26b21f164ff1cdf69f66aca2b6c9e",
+      "articles": 45
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20190711024239",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCS_110518.doc",
+      "dof": "2018-05-11",
+      "kept": true
+    },
+    {
+      "capture": "20230219223755",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCS.doc",
+      "dof": "2022-12-27",
+      "kept": true
+    },
+    {
+      "capture": "20230602071134",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCS.doc",
+      "dof": "2022-12-27",
+      "kept": true
+    },
+    {
+      "capture": "20240405093840",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCS.doc",
+      "dof": "2023-11-24",
+      "kept": true
+    },
+    {
+      "capture": "20240529092529",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGCS.doc",
+      "dof": "2024-04-01",
+      "kept": true
+    }
+  ]
+}

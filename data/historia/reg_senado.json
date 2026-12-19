@@ -1,0 +1,119 @@
+{
+  "slug": "reg_senado",
+  "abbreviation": "REG SENADO",
+  "versions": [
+    {
+      "dof": "2014-12-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_221214.doc",
+      "archived": "https://web.archive.org/web/20150315101639/http://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_221214.doc",
+      "sha256": "c982de58df596f3cba644d511b286910e622a05323d5c641ea3b7f22ccecf87f",
+      "articles": 314
+    },
+    {
+      "dof": "2017-03-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_140317.doc",
+      "archived": "https://web.archive.org/web/20170519004914/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Senado_140317.doc",
+      "sha256": "5796cacbf8a421a4f4f8416ac1d1c75971d15320617b8ab12d2f3e0626939b08",
+      "articles": 314
+    },
+    {
+      "dof": "2017-10-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_091017.doc",
+      "archived": "https://web.archive.org/web/20171025042533/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Senado_091017.doc",
+      "sha256": "0f497930e3514a65bbe2a654d6b3851ab1884a80acba9949480f852213864626",
+      "articles": 314
+    },
+    {
+      "dof": "2017-12-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_191217.doc",
+      "archived": "https://web.archive.org/web/20180107121519/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Senado_191217.doc",
+      "sha256": "3f08831e5e3f87ee9755e19cf749dd89e4c6ffda28c2121390241043bc452231",
+      "articles": 314
+    },
+    {
+      "dof": "2018-05-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_230518.doc",
+      "archived": "https://web.archive.org/web/20181105071836/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Senado_230518.doc",
+      "sha256": "a9b12a30a7f094653b9f7e3038d48fd8484fba8e188ba874a260c44da9ea1f4d",
+      "articles": 314
+    },
+    {
+      "dof": "2019-03-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_290319.doc",
+      "archived": "https://web.archive.org/web/20190711024531/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Senado_290319.doc",
+      "sha256": "b3985f7f5a35294effbd57b4b6349272153feeb9d6a161bd43b33e004b4e3c55",
+      "articles": 314
+    },
+    {
+      "dof": "2021-03-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_300321.doc",
+      "archived": "https://web.archive.org/web/20210422193021/http://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_300321.doc",
+      "sha256": "3a17ce7e997a1dc1f23400571277df6fc0875f1a0a3c5fafe7ac52b234298397",
+      "articles": 316
+    },
+    {
+      "dof": "2023-12-05",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado.doc",
+      "archived": "https://web.archive.org/web/20240405093805/https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado.doc",
+      "sha256": "d1eae86af9f013f6981c487528b3d356502309c259c1ae61faf87c8905799af7",
+      "articles": 317
+    },
+    {
+      "dof": "2024-12-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado.doc",
+      "archived": null,
+      "sha256": "1cc8ab9f4c07d4a6370c0bea5feeeead5ebcdb952d1b07f2e84be8d865f175e6",
+      "articles": 317
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20150315101639",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_221214.doc",
+      "dof": "2014-12-22",
+      "kept": true
+    },
+    {
+      "capture": "20170519004914",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_140317.doc",
+      "dof": "2017-03-14",
+      "kept": true
+    },
+    {
+      "capture": "20171025042533",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_091017.doc",
+      "dof": "2017-10-09",
+      "kept": true
+    },
+    {
+      "capture": "20180107121519",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_191217.doc",
+      "dof": "2017-12-19",
+      "kept": true
+    },
+    {
+      "capture": "20181105071836",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_230518.doc",
+      "dof": "2018-05-23",
+      "kept": true
+    },
+    {
+      "capture": "20190711024531",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_290319.doc",
+      "dof": "2019-03-29",
+      "kept": true
+    },
+    {
+      "capture": "20210422193021",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_300321.doc",
+      "dof": "2021-03-30",
+      "kept": true
+    },
+    {
+      "capture": "20240405093805",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado.doc",
+      "dof": "2023-12-05",
+      "kept": true
+    }
+  ]
+}

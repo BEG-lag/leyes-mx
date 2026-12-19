@@ -1,0 +1,27 @@
+{
+  "slug": "ltf",
+  "abbreviation": "LTF",
+  "versions": [
+    {
+      "dof": "2015-12-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTF.doc",
+      "archived": null,
+      "sha256": "a85dafbc5bf59ac2752d869c3d8a9ac25750886dedbc34f221505e5e08fd3968",
+      "articles": 60
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20160328121312",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTF.doc",
+      "dof": "2015-12-30",
+      "kept": true
+    },
+    {
+      "capture": "20181105070452",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LTF.doc",
+      "dof": "2015-12-30",
+      "kept": true
+    }
+  ]
+}

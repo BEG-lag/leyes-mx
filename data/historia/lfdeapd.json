@@ -1,0 +1,47 @@
+{
+  "slug": "lfdeapd",
+  "abbreviation": "LFDEAPD",
+  "versions": [
+    {
+      "dof": "2018-06-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFDEAPD_220618.doc",
+      "archived": "https://web.archive.org/web/20181105065450/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFDEAPD_220618.doc",
+      "sha256": "3ca564d6e64835edfe23b3a5dc3bf887887c51ba3c4cf25bddde6ce6bff96293",
+      "articles": 33
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFDEAPD_200521.doc",
+      "archived": "https://web.archive.org/web/20210825114300/http://www.diputados.gob.mx/LeyesBiblio/doc/LFDEAPD_200521.doc",
+      "sha256": "13702926f444ba590a33d4da0f6dcf13f0af599c3d52b44d4c754535049d743b",
+      "articles": 33
+    },
+    {
+      "dof": "2024-04-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFDEAPD.doc",
+      "archived": null,
+      "sha256": "002fb259c9e603d5c5690e697dc8e2a9cb5c8ce7dffcaaaed19722391254bbd0",
+      "articles": 33
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20181105065450",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFDEAPD_220618.doc",
+      "dof": "2018-06-22",
+      "kept": true
+    },
+    {
+      "capture": "20210825114300",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFDEAPD_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    },
+    {
+      "capture": "20240702105609",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFDEAPD.doc",
+      "dof": "2024-04-01",
+      "kept": true
+    }
+  ]
+}

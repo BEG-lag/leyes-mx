@@ -1,0 +1,137 @@
+{
+  "slug": "lgoaac",
+  "abbreviation": "LGOAAC",
+  "versions": [
+    {
+      "dof": "2006-07-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/139.doc",
+      "archived": "https://web.archive.org/web/20061029083914/http://www.diputados.gob.mx:80/LeyesBiblio/doc/139.doc",
+      "sha256": "438e66386e367642d4a83877f68ecc297ad7badbc811c51cd870b7d7c5244a30",
+      "articles": 198
+    },
+    {
+      "dof": "2007-06-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/139.doc",
+      "archived": "https://web.archive.org/web/20071122202949/http://www.diputados.gob.mx/LeyesBiblio/doc/139.doc",
+      "sha256": "9c449bd23a4ce7bbe75736d21d38ec952e5eb338c5d6fb7d4d7ddd9c54fe1380",
+      "articles": 198
+    },
+    {
+      "dof": "2008-08-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/139.doc",
+      "archived": "https://web.archive.org/web/20110815135754/http://www.diputados.gob.mx:80/LeyesBiblio/doc/139.doc",
+      "sha256": "75721775b8b9900d28e4f0e712c1a1c2a5a0dbe15a2c9e6930c6679cc6be6ea1",
+      "articles": 198
+    },
+    {
+      "dof": "2011-08-03",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/139.doc",
+      "archived": "https://web.archive.org/web/20130626025522/http://www.diputados.gob.mx/LeyesBiblio/doc/139.doc",
+      "sha256": "3622bae0883f1f5536c86147ebc0671dd25dc2401a4309e4c61d180552eebfae",
+      "articles": 202
+    },
+    {
+      "dof": "2014-01-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/139.doc",
+      "archived": "https://web.archive.org/web/20170519000628/http://www.diputados.gob.mx:80/LeyesBiblio/doc/139.doc",
+      "sha256": "8a66764f99ec9b407faeda777dddee3c15b668349b8d9b2ecb38fa851180c16c",
+      "articles": 264
+    },
+    {
+      "dof": "2018-03-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/139_090318.doc",
+      "archived": "https://web.archive.org/web/20181105062939/http://www.diputados.gob.mx:80/LeyesBiblio/doc/139_090318.doc",
+      "sha256": "783eb70462ef0326232ffe93c8382f663c6d5773326dbd237572d798e533666b",
+      "articles": 264
+    },
+    {
+      "dof": "2024-01-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGOAAC.doc",
+      "archived": "https://web.archive.org/web/20240405093605/https://www.diputados.gob.mx/LeyesBiblio/doc/LGOAAC.doc",
+      "sha256": "51b6aa0eeecb51ec3d8b8eb0535774f281f40c5bf7638585d55e04b71db48ad1",
+      "articles": 264
+    },
+    {
+      "dof": "2024-03-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGOAAC.doc",
+      "archived": "https://web.archive.org/web/20240701224321/http://www.diputados.gob.mx/LeyesBiblio/doc/LGOAAC.doc",
+      "sha256": "ae559f7a07d9a55f79c6c8f5ae60259dde76ff5d4e8e494002d4bf29314f4a60",
+      "articles": 265
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGOAAC.doc",
+      "archived": null,
+      "sha256": "20a99def57988854052c856c207dbbf2fed4c0b82df4d3016cab8a50746a78b8",
+      "articles": 265
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20061029083914",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/139.doc",
+      "dof": "2006-07-18",
+      "kept": true
+    },
+    {
+      "capture": "20071122202949",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/139.doc",
+      "dof": "2007-06-28",
+      "kept": true
+    },
+    {
+      "capture": "20080911233916",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/139.doc",
+      "dof": "2008-08-20",
+      "kept": true
+    },
+    {
+      "capture": "20110815135754",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/139.doc",
+      "dof": "2008-08-20",
+      "kept": true
+    },
+    {
+      "capture": "20111017224509",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/139.doc",
+      "dof": "2011-08-03",
+      "kept": true
+    },
+    {
+      "capture": "20130626025522",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/139.doc",
+      "dof": "2011-08-03",
+      "kept": true
+    },
+    {
+      "capture": "20140408231301",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/139.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20170519000628",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/139.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20181105062939",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/139_090318.doc",
+      "dof": "2018-03-09",
+      "kept": true
+    },
+    {
+      "capture": "20240405093605",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGOAAC.doc",
+      "dof": "2024-01-24",
+      "kept": true
+    },
+    {
+      "capture": "20240701224321",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGOAAC.doc",
+      "dof": "2024-03-26",
+      "kept": true
+    }
+  ]
+}

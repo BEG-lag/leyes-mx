@@ -1,0 +1,14 @@
+{
+  "slug": "lfiiedb",
+  "abbreviation": "LFIIEDB",
+  "versions": [
+    {
+      "dof": "2026-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFIIEDB.doc",
+      "archived": null,
+      "sha256": "1fa7effbc50c7a629dfcbcc61a5605ec69f01834c7193faa58569ddde234b5dc",
+      "articles": 141
+    }
+  ],
+  "captures_examined": []
+}

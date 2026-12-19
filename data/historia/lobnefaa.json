@@ -1,0 +1,65 @@
+{
+  "slug": "lobnefaa",
+  "abbreviation": "LOBNEFAA",
+  "versions": [
+    {
+      "dof": "2002-07-08",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/167.doc",
+      "archived": "https://web.archive.org/web/20110815145344/http://www.diputados.gob.mx:80/LeyesBiblio/doc/167.doc",
+      "sha256": "e40ecd542a20993e0b5d79a67ec2c5cce357005155160a73cc2b8ada6f02f870",
+      "articles": 58
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/167.doc",
+      "archived": "https://web.archive.org/web/20130626031639/http://www.diputados.gob.mx/LeyesBiblio/doc/167.doc",
+      "sha256": "e48eb108e721dc259dd898688e9c1fa0b529cfa819e026de5b7f297da496fcca",
+      "articles": 58
+    },
+    {
+      "dof": "2014-01-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/167.doc",
+      "archived": null,
+      "sha256": "6a525eb4120a8fb805cb0600ebc0ed21d42a3fc79be979925dadffde30c2e3a4",
+      "articles": 59
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609113736",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/167.doc",
+      "dof": "2002-07-08",
+      "kept": true
+    },
+    {
+      "capture": "20110815145344",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/167.doc",
+      "dof": "2002-07-08",
+      "kept": true
+    },
+    {
+      "capture": "20120511152318",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/167.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20130626031639",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/167.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20140408230019",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/167.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20181105063840",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/167.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    }
+  ]
+}

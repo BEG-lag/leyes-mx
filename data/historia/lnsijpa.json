@@ -1,0 +1,59 @@
+{
+  "slug": "lnsijpa",
+  "abbreviation": "LNSIJPA",
+  "versions": [
+    {
+      "dof": "2016-06-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNSIJPA.doc",
+      "archived": "https://web.archive.org/web/20181105070255/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LNSIJPA.doc",
+      "sha256": "5ed6f423f3eaf8ac989b7d952a0600b9f53613635de459d1958ed2ebf3bc2f8c",
+      "articles": 266
+    },
+    {
+      "dof": "2020-12-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNSIJPA_011220.doc",
+      "archived": "https://web.archive.org/web/20210422141627/http://www.diputados.gob.mx/LeyesBiblio/doc/LNSIJPA_011220.doc",
+      "sha256": "64a55ab851455fb1e95bb108fd7fc6da4182f3683f229e48cfed017a0d00a602",
+      "articles": 266
+    },
+    {
+      "dof": "2022-12-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNSIJPA.doc",
+      "archived": null,
+      "sha256": "16150724c44ce8acc99636cb2e575afc204201719eb4d5e384eee7221304ed95",
+      "articles": 266
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20160625235216",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNSIJPA.doc",
+      "dof": "2016-06-16",
+      "kept": true
+    },
+    {
+      "capture": "20170518233304",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNSIJPA.doc",
+      "dof": "2016-06-16",
+      "kept": true
+    },
+    {
+      "capture": "20181105070255",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNSIJPA.doc",
+      "dof": "2016-06-16",
+      "kept": true
+    },
+    {
+      "capture": "20210422141627",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNSIJPA_011220.doc",
+      "dof": "2020-12-01",
+      "kept": true
+    },
+    {
+      "capture": "20230219225650",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNSIJPA.doc",
+      "dof": "2022-12-20",
+      "kept": true
+    }
+  ]
+}

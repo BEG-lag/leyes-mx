@@ -1,0 +1,137 @@
+{
+  "slug": "lsnieg",
+  "abbreviation": "LSNIEG",
+  "versions": [
+    {
+      "dof": "2008-04-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG.doc",
+      "archived": "https://web.archive.org/web/20130626042931/http://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG.doc",
+      "sha256": "13becb17401e74d4aa19da45bcbc36d18d29e25a625193f4ea5bf3865e84689c",
+      "articles": 126
+    },
+    {
+      "dof": "2014-07-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG_140714.doc",
+      "archived": "https://web.archive.org/web/20150315234850/http://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG_140714.doc",
+      "sha256": "9c260aca755b2a785c38368a72eac43bed79a73181606da2baba493df1a3442d",
+      "articles": 126
+    },
+    {
+      "dof": "2015-12-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG_181215.doc",
+      "archived": "https://web.archive.org/web/20160221051946/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LSNIEG_181215.doc",
+      "sha256": "57e56ffedeee7155ce0dc81447a98347e0353d26d4cdd6d261296fe0136959d8",
+      "articles": 126
+    },
+    {
+      "dof": "2017-01-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG_270117.doc",
+      "archived": "https://web.archive.org/web/20170221212848/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LSNIEG_270117.doc",
+      "sha256": "cfd410ded22201a7b9e7cfa58cebebe98382bff867a6911efdda17774c3f85b6",
+      "articles": 130
+    },
+    {
+      "dof": "2018-01-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG_190118.doc",
+      "archived": "https://web.archive.org/web/20180205015947/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LSNIEG_190118.doc",
+      "sha256": "70a6e14f6c76af6ef1424716127c5a49ee164cd3e73cede0898ca1c6bab1a6fd",
+      "articles": 130
+    },
+    {
+      "dof": "2018-06-25",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG_250618.doc",
+      "archived": "https://web.archive.org/web/20181105070432/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LSNIEG_250618.doc",
+      "sha256": "a75a5729ff13cdc75b0d57ab74b262ec960fc8fd364d98a6d8186fba37ace90f",
+      "articles": 134
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG_200521.doc",
+      "archived": "https://web.archive.org/web/20210822091445/http://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG_200521.doc",
+      "sha256": "e0456bcbf664c24785f015e69fb62259ae7d94d9b60c88c4797863a64041ca55",
+      "articles": 134
+    },
+    {
+      "dof": "2023-12-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG.doc",
+      "archived": "https://web.archive.org/web/20240405093803/https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG.doc",
+      "sha256": "c36b52fee0affad50b3faff281cfab937c49a3aa8bc92537a6996053beb8194f",
+      "articles": 134
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG.doc",
+      "archived": null,
+      "sha256": "02b4544b2e03ffb8ae8887157e5e467740ef2b90c6d6478cc8b53cef66039b79",
+      "articles": 134
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20080611023145",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG.doc",
+      "dof": "2008-04-16",
+      "kept": true
+    },
+    {
+      "capture": "20110815141107",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG.doc",
+      "dof": "2008-04-16",
+      "kept": true
+    },
+    {
+      "capture": "20120511160008",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG.doc",
+      "dof": "2008-04-16",
+      "kept": true
+    },
+    {
+      "capture": "20130626042931",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG.doc",
+      "dof": "2008-04-16",
+      "kept": true
+    },
+    {
+      "capture": "20150315234850",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG_140714.doc",
+      "dof": "2014-07-14",
+      "kept": true
+    },
+    {
+      "capture": "20160221051946",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG_181215.doc",
+      "dof": "2015-12-18",
+      "kept": true
+    },
+    {
+      "capture": "20170221212848",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG_270117.doc",
+      "dof": "2017-01-27",
+      "kept": true
+    },
+    {
+      "capture": "20180205015947",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG_190118.doc",
+      "dof": "2018-01-19",
+      "kept": true
+    },
+    {
+      "capture": "20181105070432",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG_250618.doc",
+      "dof": "2018-06-25",
+      "kept": true
+    },
+    {
+      "capture": "20210822091445",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    },
+    {
+      "capture": "20240405093803",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG.doc",
+      "dof": "2023-12-01",
+      "kept": true
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "lnep",
+  "abbreviation": "LNEP",
+  "versions": [
+    {
+      "dof": "2016-06-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNEP.doc",
+      "archived": "https://web.archive.org/web/20170224060938/http://www.diputados.gob.mx/LeyesBiblio/doc/LNEP.doc",
+      "sha256": "db36964d0b7b0905d03124242c68c10553343fd696b6a4f4bdef0309c4c038ac",
+      "articles": 207
+    },
+    {
+      "dof": "2018-05-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNEP.doc",
+      "archived": "https://web.archive.org/web/20240405093559/https://www.diputados.gob.mx/LeyesBiblio/doc/LNEP.doc",
+      "sha256": "1b0c02d1bf87f9183458b21f6c50559b92042072e3d46fc9d17b29f0020619ca",
+      "articles": 207
+    },
+    {
+      "dof": "2024-04-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNEP.doc",
+      "archived": null,
+      "sha256": "54b9975e3e82d64f1578b1409a460d30a595e1bdcc04e9b686c749de93fe69c7",
+      "articles": 207
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20160625235350",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNEP.doc",
+      "dof": "2016-06-16",
+      "kept": true
+    },
+    {
+      "capture": "20160909043735",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNEP.doc",
+      "dof": "2016-06-16",
+      "kept": true
+    },
+    {
+      "capture": "20170224060938",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNEP.doc",
+      "dof": "2016-06-16",
+      "kept": true
+    },
+    {
+      "capture": "20191113071158",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNEP_090518.doc",
+      "dof": "2018-05-09",
+      "kept": true
+    },
+    {
+      "capture": "20240405093559",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LNEP.doc",
+      "dof": "2018-05-09",
+      "kept": true
+    }
+  ]
+}

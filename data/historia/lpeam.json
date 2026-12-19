@@ -1,0 +1,27 @@
+{
+  "slug": "lpeam",
+  "abbreviation": "LPEAM",
+  "versions": [
+    {
+      "dof": "2023-03-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPEAM.doc",
+      "archived": null,
+      "sha256": "217cde4a2d9b089c2398f6547c9de357ca4826e8a8f184fe849513162e32a733",
+      "articles": 26
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20230307184908",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPEAM.doc",
+      "dof": "2023-03-01",
+      "kept": true
+    },
+    {
+      "capture": "20230602005023",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPEAM.doc",
+      "dof": "2023-03-01",
+      "kept": true
+    }
+  ]
+}

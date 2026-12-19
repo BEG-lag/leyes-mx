@@ -1,0 +1,54 @@
+{
+  "slug": "lfmped",
+  "abbreviation": "LFMPED",
+  "versions": [
+    {
+      "dof": "2014-08-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFMPED_110814.doc",
+      "archived": "https://web.archive.org/web/20181105065516/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFMPED_110814.doc",
+      "sha256": "8c677f8f44359d7beaa0784bef4b2bd99d4f781da68dce725d8340dce815a6db",
+      "articles": 25
+    },
+    {
+      "dof": "2020-11-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFMPED_061120.doc",
+      "archived": "https://web.archive.org/web/20210422200505/http://www.diputados.gob.mx/LeyesBiblio/doc/LFMPED_061120.doc",
+      "sha256": "7a9c82613969bea9669cc61187d6a4efa6f96891358c868b7ae88f69e01f4ee0",
+      "articles": 25
+    },
+    {
+      "dof": "2022-05-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFMPED.doc",
+      "archived": "https://web.archive.org/web/20220818015058/https://www.diputados.gob.mx/LeyesBiblio/doc/LFMPED.doc",
+      "sha256": "3850a9df36adf425091693af1f8e4a97d4891c00b4c6baafbd5ba0da320d8a48",
+      "articles": 25
+    },
+    {
+      "dof": "2025-03-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFMPED.doc",
+      "archived": null,
+      "sha256": "7a4d4acedfca365c34647f770546df5f1994057e447348e23a1d2de3e1c88013",
+      "articles": 25
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20181105065516",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFMPED_110814.doc",
+      "dof": "2014-08-11",
+      "kept": true
+    },
+    {
+      "capture": "20210422200505",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFMPED_061120.doc",
+      "dof": "2020-11-06",
+      "kept": true
+    },
+    {
+      "capture": "20220818015058",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFMPED.doc",
+      "dof": "2022-05-11",
+      "kept": true
+    }
+  ]
+}

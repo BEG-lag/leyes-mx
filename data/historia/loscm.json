@@ -1,0 +1,40 @@
+{
+  "slug": "loscm",
+  "abbreviation": "LOSCM",
+  "versions": [
+    {
+      "dof": "1949-12-31",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/173.doc",
+      "archived": "https://web.archive.org/web/20181105063919/http://www.diputados.gob.mx:80/LeyesBiblio/doc/173.doc",
+      "sha256": "b3f0ac2549c78a0925e7ba5f5e9b965afa4416ebfc90909a2acac80942210a89",
+      "articles": 16
+    },
+    {
+      "dof": "2022-05-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOSCM.doc",
+      "archived": null,
+      "sha256": "05229df7a97c50e7410d7fbd682a53de8c2c4d0f57610c8b0addc17bb431d2dc",
+      "articles": 16
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609123052",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/173.doc",
+      "dof": "1949-12-31",
+      "kept": true
+    },
+    {
+      "capture": "20181105063919",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/173.doc",
+      "dof": "1949-12-31",
+      "kept": true
+    },
+    {
+      "capture": "20230219230949",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOSCM.doc",
+      "dof": "2022-05-11",
+      "kept": true
+    }
+  ]
+}

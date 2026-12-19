@@ -1,0 +1,78 @@
+{
+  "slug": "loshf",
+  "abbreviation": "LOSHF",
+  "versions": [
+    {
+      "dof": "2006-06-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/234.doc",
+      "archived": "https://web.archive.org/web/20070223055156/http://www.diputados.gob.mx:80/LeyesBiblio/doc/234.doc",
+      "sha256": "4a9d06f54f9b7a733799be3fe7424fb989e3473fcc8e0e4a1f29b1d4c267bc95",
+      "articles": 36
+    },
+    {
+      "dof": "2008-08-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/234.doc",
+      "archived": "https://web.archive.org/web/20130626051926/http://www.diputados.gob.mx/LeyesBiblio/doc/234.doc",
+      "sha256": "3f157892cbbaa663730410010b4a9947befc3f328c0d8f7f6601022eb44febe5",
+      "articles": 37
+    },
+    {
+      "dof": "2014-01-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/234.doc",
+      "archived": "https://web.archive.org/web/20181105064255/http://www.diputados.gob.mx:80/LeyesBiblio/doc/234.doc",
+      "sha256": "672144acda0576a4055d00788b7cb2ca5f0605069a2e78460226178775a5be1c",
+      "articles": 38
+    },
+    {
+      "dof": "2024-04-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOSHF.doc",
+      "archived": null,
+      "sha256": "bf69d45d7588192a212d14c8a6d9eb1773e9e31f71d5a31800e1394b5383af96",
+      "articles": 38
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070223055156",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/234.doc",
+      "dof": "2006-06-22",
+      "kept": true
+    },
+    {
+      "capture": "20080911225107",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/234.doc",
+      "dof": "2008-08-20",
+      "kept": true
+    },
+    {
+      "capture": "20110815145430",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/234.doc",
+      "dof": "2008-08-20",
+      "kept": true
+    },
+    {
+      "capture": "20130626051926",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/234.doc",
+      "dof": "2008-08-20",
+      "kept": true
+    },
+    {
+      "capture": "20140408225652",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/234.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20181105064255",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/234.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20240629182742",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOSHF.doc",
+      "dof": "2024-04-01",
+      "kept": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "lrpcap",
+  "abbreviation": "LRPCAP",
+  "versions": [
+    {
+      "dof": "2014-10-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRPCAP_301014.doc",
+      "archived": "https://web.archive.org/web/20181105070422/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LRPCAP_301014.doc",
+      "sha256": "00ac7d40cc35ec4ac5e607da9bcb83cce003cb2f4ea52ab69a1f51166d6404a0",
+      "articles": 79
+    },
+    {
+      "dof": "2020-11-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRPCAP_111120.doc",
+      "archived": "https://web.archive.org/web/20210422143317/http://www.diputados.gob.mx/LeyesBiblio/doc/LRPCAP_111120.doc",
+      "sha256": "49412aab1371b337faee2698d17e1d3c360e0ab814008de1f1c13e709ba0b4e7",
+      "articles": 79
+    },
+    {
+      "dof": "2022-02-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRPCAP.doc",
+      "archived": null,
+      "sha256": "08b5cd1084c6733f1e236539502850d0c1d3b478b15e90ad8a61644219375dfa",
+      "articles": 79
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20181105070422",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRPCAP_301014.doc",
+      "dof": "2014-10-30",
+      "kept": true
+    },
+    {
+      "capture": "20210422143317",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRPCAP_111120.doc",
+      "dof": "2020-11-11",
+      "kept": true
+    },
+    {
+      "capture": "20220404202207",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LRPCAP.doc",
+      "dof": "2022-02-18",
+      "kept": true
+    }
+  ]
+}

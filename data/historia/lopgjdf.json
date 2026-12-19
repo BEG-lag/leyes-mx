@@ -1,0 +1,27 @@
+{
+  "slug": "lopgjdf",
+  "abbreviation": "LOPGJDF",
+  "versions": [
+    {
+      "dof": "2012-02-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPGJDF.doc",
+      "archived": null,
+      "sha256": "f5318723cfccf7871cf57c5f0a9865fec33b067a451327afa2232f80c19d1297",
+      "articles": 84
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20120511162657",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPGJDF.doc",
+      "dof": "2012-02-24",
+      "kept": true
+    },
+    {
+      "capture": "20191113071524",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOPGJDF.doc",
+      "dof": "2012-02-24",
+      "kept": true
+    }
+  ]
+}

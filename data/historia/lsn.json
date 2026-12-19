@@ -1,0 +1,79 @@
+{
+  "slug": "lsn",
+  "abbreviation": "LSN",
+  "versions": [
+    {
+      "dof": "2005-12-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSegNac.doc",
+      "archived": "https://web.archive.org/web/20181105070443/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LSegNac.doc",
+      "sha256": "1aeb1485710b8fb536898d17a0668d6f7001ee74af538e9ff914bc08f2dbc9ac",
+      "articles": 67
+    },
+    {
+      "dof": "2019-11-08",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSegNac_081119.doc",
+      "archived": "https://web.archive.org/web/20191221201503/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LSegNac_081119.doc",
+      "sha256": "a0d4c91c3b56b113efa98a2fdefc7bd2ee813b1accd440267d5edfc7fcc4a579",
+      "articles": 67
+    },
+    {
+      "dof": "2020-12-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSegNac_181220.doc",
+      "archived": "https://web.archive.org/web/20210422185725/http://www.diputados.gob.mx/LeyesBiblio/doc/LSegNac_181220.doc",
+      "sha256": "fc18be573f0520f28482561a277a78310f6300758cd9fc634055c54af2238d01",
+      "articles": 76
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSN.doc",
+      "archived": "https://web.archive.org/web/20230219221029/http://www.diputados.gob.mx/LeyesBiblio/doc/LSN.doc",
+      "sha256": "9fa76aece652293af899af1f205696b34ff63bfe1c6a46b3ad0d921911baa95d",
+      "articles": 76
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSN.doc",
+      "archived": null,
+      "sha256": "f246049b4cc3fd9380378a53f463edf54df0951a8b373df2e4b1b340e6598274",
+      "articles": 76
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070222095937",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSegNac.doc",
+      "dof": "2005-12-26",
+      "kept": true
+    },
+    {
+      "capture": "20181105070443",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSegNac.doc",
+      "dof": "2005-12-26",
+      "kept": true
+    },
+    {
+      "capture": "20191221201503",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSegNac_081119.doc",
+      "dof": "2019-11-08",
+      "kept": true
+    },
+    {
+      "capture": "20210422185725",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSegNac_181220.doc",
+      "dof": "2020-12-18",
+      "kept": true
+    },
+    {
+      "capture": "20210826065204",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSegNac_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    },
+    {
+      "capture": "20230219221029",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSN.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    }
+  ]
+}

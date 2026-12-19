@@ -1,0 +1,46 @@
+{
+  "slug": "lec",
+  "abbreviation": "LEC",
+  "versions": [
+    {
+      "dof": "2002-12-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/246.doc",
+      "archived": "https://web.archive.org/web/20110815145440/http://www.diputados.gob.mx:80/LeyesBiblio/doc/246.doc",
+      "sha256": "63308c097b205120aec501af058e3a6af4a1f945aa3d4a1d53982fa4220c9ea4",
+      "articles": 14
+    },
+    {
+      "dof": "2012-12-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/246.doc",
+      "archived": null,
+      "sha256": "172b099a09d400d1b309dfffcf2c7ee441cea8bf015a047adf00ea0c79d31c0c",
+      "articles": 14
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609125807",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/246.doc",
+      "dof": "2002-12-30",
+      "kept": true
+    },
+    {
+      "capture": "20110815145440",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/246.doc",
+      "dof": "2002-12-30",
+      "kept": true
+    },
+    {
+      "capture": "20130303053206",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/246.doc",
+      "dof": "2012-12-28",
+      "kept": true
+    },
+    {
+      "capture": "20181105064339",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/246.doc",
+      "dof": "2012-12-28",
+      "kept": true
+    }
+  ]
+}

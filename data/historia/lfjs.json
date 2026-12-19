@@ -1,0 +1,27 @@
+{
+  "slug": "lfjs",
+  "abbreviation": "LFJS",
+  "versions": [
+    {
+      "dof": "1947-12-31",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/109.doc",
+      "archived": null,
+      "sha256": "4298182f813744207c13cda3d02f9f336c45565835e946c0e065dd399a190e50",
+      "articles": 17
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609110424",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/109.doc",
+      "dof": "1947-12-31",
+      "kept": true
+    },
+    {
+      "capture": "20181105061942",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/109.doc",
+      "dof": "1947-12-31",
+      "kept": true
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "lcpro",
+  "abbreviation": "LCPRO",
+  "versions": [
+    {
+      "dof": "2001-12-31",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/238.doc",
+      "archived": null,
+      "sha256": "ac6030f2826aad75efb38cd054f4c87e49fb8a3a96e308bd48326501b8d23217",
+      "articles": 22
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609120621",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/238.doc",
+      "dof": "2001-12-31",
+      "kept": true
+    },
+    {
+      "capture": "20181105064313",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/238.doc",
+      "dof": "2001-12-31",
+      "kept": true
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "latime",
+  "abbreviation": "LATIME",
+  "versions": [
+    {
+      "dof": "2004-09-02",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/271.doc",
+      "archived": null,
+      "sha256": "f5bda3f4ffaf226d35792ed5c0578e761ed050dc64c84043361c865f7b82a3b8",
+      "articles": 14
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20060719162508",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/271.doc",
+      "dof": "2004-09-02",
+      "kept": true
+    },
+    {
+      "capture": "20181105064535",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/271.doc",
+      "dof": "2004-09-02",
+      "kept": true
+    }
+  ]
+}

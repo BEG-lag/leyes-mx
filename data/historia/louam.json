@@ -1,0 +1,27 @@
+{
+  "slug": "louam",
+  "abbreviation": "LOUAM",
+  "versions": [
+    {
+      "dof": "1973-12-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/157.doc",
+      "archived": null,
+      "sha256": "e1e7d57bae679d264541b0685b79c225440c3cce7082bad3a30fafce9fc0090a",
+      "articles": 37
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609125826",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/157.doc",
+      "dof": "1973-12-17",
+      "kept": true
+    },
+    {
+      "capture": "20181105063055",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/157.doc",
+      "dof": "1973-12-17",
+      "kept": true
+    }
+  ]
+}

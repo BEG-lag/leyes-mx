@@ -1,0 +1,158 @@
+{
+  "slug": "lgdnna",
+  "abbreviation": "LGDNNA",
+  "versions": [
+    {
+      "dof": "2014-12-04",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_041214.doc",
+      "archived": "https://web.archive.org/web/20150315102335/http://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_041214.doc",
+      "sha256": "c6e2b4ea1617fe1c50dddedd3facb71f9fca1a8c4bfc06aa51b9054b9c0b3c5c",
+      "articles": 154
+    },
+    {
+      "dof": "2017-06-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_230617.doc",
+      "archived": "https://web.archive.org/web/20170709032939/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGDNNA_230617.doc",
+      "sha256": "811ee1619a05ff882519d81e74caab50a7d7ebf1399a7d5b066a4708c0fcb731",
+      "articles": 154
+    },
+    {
+      "dof": "2018-01-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_260118.doc",
+      "archived": "https://web.archive.org/web/20180205020618/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGDNNA_260118.doc",
+      "sha256": "d43bbe5e4011f4d0357d539a9a3b47b0af20bc6c5c08e1021247d5e83fd629d8",
+      "articles": 154
+    },
+    {
+      "dof": "2018-03-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_090318.doc",
+      "archived": "https://web.archive.org/web/20180324200051/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGDNNA_090318.doc",
+      "sha256": "2fd584c3a27d56490ec0aab4d54f974bcb029125b84fcbc2f2ec91eed1cd60e8",
+      "articles": 155
+    },
+    {
+      "dof": "2018-06-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_200618.doc",
+      "archived": "https://web.archive.org/web/20181105065938/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGDNNA_200618.doc",
+      "sha256": "fca029e697a6e3d2e7c4dc3bae256d99e27be30e21458f3c05d414b90b6c9564",
+      "articles": 158
+    },
+    {
+      "dof": "2019-06-04",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_040619.doc",
+      "archived": "https://web.archive.org/web/20190710185553/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGDNNA_040619.doc",
+      "sha256": "43101e55319d492a335d4353fb34b2ba54813293a1db7c7c76c19968cf989e18",
+      "articles": 174
+    },
+    {
+      "dof": "2019-10-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_171019.doc",
+      "archived": "https://web.archive.org/web/20191113060214/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGDNNA_171019.doc",
+      "sha256": "3bf13975b6ee76acf829d9a36f1a3526f0e6f6924c15a30a4a46880384ec9faf",
+      "articles": 174
+    },
+    {
+      "dof": "2021-01-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_110121.doc",
+      "archived": "https://web.archive.org/web/20210422201520/http://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_110121.doc",
+      "sha256": "57f89f7d43888e618ca5ce2d8a57f774baa5937b56102c9f9bdc9cec7a383911",
+      "articles": 174
+    },
+    {
+      "dof": "2022-03-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA.doc",
+      "archived": "https://web.archive.org/web/20220404202127/http://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA.doc",
+      "sha256": "e2978c3cdd4148ecf96d8088ad623f514ce145f33c4a1d7866652242c658567b",
+      "articles": 174
+    },
+    {
+      "dof": "2022-04-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA.doc",
+      "archived": "https://web.archive.org/web/20230219224226/http://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA.doc",
+      "sha256": "0e849521338948e446429cbe56efdee1734152a10211cabac5a6707c73a0aedf",
+      "articles": 174
+    },
+    {
+      "dof": "2023-12-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA.doc",
+      "archived": "https://web.archive.org/web/20240405093558/https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA.doc",
+      "sha256": "e4dbd2823cb7deaa9a5a5d0d4e9d227f7061a336fe4360bcbadb04a47c5abb6c",
+      "articles": 181
+    },
+    {
+      "dof": "2026-01-15",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA.doc",
+      "archived": null,
+      "sha256": "2fdc6ea7548bcb6483cac7e62d04ba3379f78e82c6049fa9150313e29224bf98",
+      "articles": 182
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20150315102335",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_041214.doc",
+      "dof": "2014-12-04",
+      "kept": true
+    },
+    {
+      "capture": "20170709032939",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_230617.doc",
+      "dof": "2017-06-23",
+      "kept": true
+    },
+    {
+      "capture": "20180205020618",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_260118.doc",
+      "dof": "2018-01-26",
+      "kept": true
+    },
+    {
+      "capture": "20180324200051",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_090318.doc",
+      "dof": "2018-03-09",
+      "kept": true
+    },
+    {
+      "capture": "20181105065938",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_200618.doc",
+      "dof": "2018-06-20",
+      "kept": true
+    },
+    {
+      "capture": "20190710185553",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_040619.doc",
+      "dof": "2019-06-04",
+      "kept": true
+    },
+    {
+      "capture": "20191113060214",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_171019.doc",
+      "dof": "2019-10-17",
+      "kept": true
+    },
+    {
+      "capture": "20210422201520",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_110121.doc",
+      "dof": "2021-01-11",
+      "kept": true
+    },
+    {
+      "capture": "20220404202127",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA.doc",
+      "dof": "2022-03-23",
+      "kept": true
+    },
+    {
+      "capture": "20230219224226",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA.doc",
+      "dof": "2022-04-28",
+      "kept": true
+    },
+    {
+      "capture": "20240405093558",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA.doc",
+      "dof": "2023-12-11",
+      "kept": true
+    }
+  ]
+}

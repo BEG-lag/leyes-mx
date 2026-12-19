@@ -1,0 +1,46 @@
+{
+  "slug": "lcacsam",
+  "abbreviation": "LCACSAM",
+  "versions": [
+    {
+      "dof": "2004-06-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/268.doc",
+      "archived": "https://web.archive.org/web/20081216100000/http://www.diputados.gob.mx/LeyesBiblio/doc/268.doc",
+      "sha256": "33dfdb40829be0e476659c8091124c05cc8f90dcca11a31add6cebdd83baf006",
+      "articles": 25
+    },
+    {
+      "dof": "2009-06-12",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/268.doc",
+      "archived": null,
+      "sha256": "32db04bb04d6505b0ee77973265d87c7613096b0edde8fe499e4fbdb460fe683",
+      "articles": 25
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609115505",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/268.doc",
+      "dof": "2004-06-14",
+      "kept": true
+    },
+    {
+      "capture": "20081216100000",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/268.doc",
+      "dof": "2004-06-14",
+      "kept": true
+    },
+    {
+      "capture": "20090731073421",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/268.doc",
+      "dof": "2009-06-12",
+      "kept": true
+    },
+    {
+      "capture": "20181105064519",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/268.doc",
+      "dof": "2009-06-12",
+      "kept": true
+    }
+  ]
+}

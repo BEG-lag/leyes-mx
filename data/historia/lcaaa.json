@@ -1,0 +1,59 @@
+{
+  "slug": "lcaaa",
+  "abbreviation": "LCAAA",
+  "versions": [
+    {
+      "dof": "1936-05-12",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/23.doc",
+      "archived": "https://web.archive.org/web/20081216095650/http://www.diputados.gob.mx/LeyesBiblio/doc/23.doc",
+      "sha256": "1484d9820a6c86f28707dd90cd21019337e63f1a875ac4d86e32a41c8e66cc8e",
+      "articles": 19
+    },
+    {
+      "dof": "2010-11-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/23.doc",
+      "archived": "https://web.archive.org/web/20110815145425/http://www.diputados.gob.mx:80/LeyesBiblio/doc/23.doc",
+      "sha256": "02afc9c89b19361bf58d2322bf3fa29610d435a7e7a4e923f01dff0128bda331",
+      "articles": 19
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/23.doc",
+      "archived": null,
+      "sha256": "8fc76fee1ebd96f46f7a4cf6888c11d6754690f674226ce2d3be4c8216cf088d",
+      "articles": 19
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609124037",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/23.doc",
+      "dof": "1936-05-12",
+      "kept": true
+    },
+    {
+      "capture": "20081216095650",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/23.doc",
+      "dof": "1936-05-12",
+      "kept": true
+    },
+    {
+      "capture": "20110815145425",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/23.doc",
+      "dof": "2010-11-30",
+      "kept": true
+    },
+    {
+      "capture": "20120511161912",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/23.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20181105064250",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/23.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    }
+  ]
+}

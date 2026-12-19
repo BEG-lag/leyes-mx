@@ -1,0 +1,21 @@
+{
+  "slug": "lges",
+  "abbreviation": "LGES",
+  "versions": [
+    {
+      "dof": "2021-04-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGES_200421.doc",
+      "archived": null,
+      "sha256": "2b261f4a3398165c2ae374d697e1a7dc60fb05d7fee8be9af35ac4e23a43f6a0",
+      "articles": 77
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20210822082733",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGES_200421.doc",
+      "dof": "2021-04-20",
+      "kept": true
+    }
+  ]
+}

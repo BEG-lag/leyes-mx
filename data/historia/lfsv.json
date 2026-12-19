@@ -1,0 +1,98 @@
+{
+  "slug": "lfsv",
+  "abbreviation": "LFSV",
+  "versions": [
+    {
+      "dof": "1994-01-05",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/117.doc",
+      "archived": "https://web.archive.org/web/20070609110215/http://www.diputados.gob.mx/LeyesBiblio/doc/117.doc",
+      "sha256": "ccf16ba65876ff0a03d02d3bdbe562a5ed2e6c3a0f7b7a42159bc5ee917e7fd6",
+      "articles": 72
+    },
+    {
+      "dof": "2007-07-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/117.doc",
+      "archived": "https://web.archive.org/web/20071122211630/http://www.diputados.gob.mx/LeyesBiblio/doc/117.doc",
+      "sha256": "33af377ed006984cb3dafafcecb10dbc3b0c66c5187e7487c1ff3a54292222c9",
+      "articles": 96
+    },
+    {
+      "dof": "2008-11-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/117.doc",
+      "archived": "https://web.archive.org/web/20101122024734/http://www.diputados.gob.mx:80/LeyesBiblio/doc/117.doc",
+      "sha256": "29ef0c813388b8defffd01d6fe44a4cb80bef504eadce49945b34e9a6bbf3de8",
+      "articles": 96
+    },
+    {
+      "dof": "2011-11-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/117.doc",
+      "archived": "https://web.archive.org/web/20150315084427/http://www.diputados.gob.mx/LeyesBiblio/doc/117.doc",
+      "sha256": "cd3bfc59112e0dc8747bd10bd04e08f689558a43147112c5dc730566cc3907c2",
+      "articles": 96
+    },
+    {
+      "dof": "2017-12-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/117_261217.doc",
+      "archived": "https://web.archive.org/web/20210422165224/http://www.diputados.gob.mx/LeyesBiblio/doc/117_261217.doc",
+      "sha256": "5cbd8bd39d06a01ee73cd60ed00cde27a4241d9c36e9e5f1f29f0c2167dd30cb",
+      "articles": 97
+    },
+    {
+      "dof": "2022-05-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFSV.doc",
+      "archived": null,
+      "sha256": "c51ddb0853743ba83810aa86b7976a49ed0105d6d348d7ca7160eb86e68d7258",
+      "articles": 97
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609110215",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/117.doc",
+      "dof": "1994-01-05",
+      "kept": true
+    },
+    {
+      "capture": "20071122211630",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/117.doc",
+      "dof": "2007-07-26",
+      "kept": true
+    },
+    {
+      "capture": "20081216103624",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/117.doc",
+      "dof": "2008-11-18",
+      "kept": true
+    },
+    {
+      "capture": "20101122024734",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/117.doc",
+      "dof": "2008-11-18",
+      "kept": true
+    },
+    {
+      "capture": "20120511143416",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/117.doc",
+      "dof": "2011-11-16",
+      "kept": true
+    },
+    {
+      "capture": "20150315084427",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/117.doc",
+      "dof": "2011-11-16",
+      "kept": true
+    },
+    {
+      "capture": "20210422165224",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/117_261217.doc",
+      "dof": "2017-12-26",
+      "kept": true
+    },
+    {
+      "capture": "20221007014129",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFSV.doc",
+      "dof": "2022-05-11",
+      "kept": true
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "lrart5_prof",
+  "abbreviation": "LRART5 PROF",
+  "versions": [
+    {
+      "dof": "1993-12-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/208.doc",
+      "archived": "https://web.archive.org/web/20081216105039/http://www.diputados.gob.mx/LeyesBiblio/doc/208.doc",
+      "sha256": "00c899ee82c4f39284d277c5a9c4b3a1b279f4cecb361ed8f153c91627400b9d",
+      "articles": 73
+    },
+    {
+      "dof": "2010-08-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/208.doc",
+      "archived": "https://web.archive.org/web/20130626055603/http://www.diputados.gob.mx/LeyesBiblio/doc/208.doc",
+      "sha256": "bb6dd58fddcfe4a58a255e52d6e2f1959087894200087fd0364d57f867a6ac85",
+      "articles": 73
+    },
+    {
+      "dof": "2018-01-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/208_190118.doc",
+      "archived": null,
+      "sha256": "907be66c7a09909e5bf775d0c7f90348d14a5eae18ac09e37f6c1ff0eaa9afa1",
+      "articles": 73
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609113336",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/208.doc",
+      "dof": "1993-12-22",
+      "kept": true
+    },
+    {
+      "capture": "20081216105039",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/208.doc",
+      "dof": "1993-12-22",
+      "kept": true
+    },
+    {
+      "capture": "20110911070102",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/208.doc",
+      "dof": "2010-08-19",
+      "kept": true
+    },
+    {
+      "capture": "20130626055603",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/208.doc",
+      "dof": "2010-08-19",
+      "kept": true
+    },
+    {
+      "capture": "20181105064101",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/208_190118.doc",
+      "dof": "2018-01-19",
+      "kept": true
+    }
+  ]
+}

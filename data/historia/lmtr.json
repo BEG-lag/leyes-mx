@@ -1,0 +1,21 @@
+{
+  "slug": "lmtr",
+  "abbreviation": "LMTR",
+  "versions": [
+    {
+      "dof": "2025-07-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMTR.doc",
+      "archived": null,
+      "sha256": "f28a6617307c0d440d52afab2eb50d696cd163619a191729bc1d75a0005e18a2",
+      "articles": 299
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20260817201708",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LMTR.doc",
+      "dof": "2025-07-16",
+      "kept": true
+    }
+  ]
+}

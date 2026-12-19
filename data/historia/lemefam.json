@@ -1,0 +1,66 @@
+{
+  "slug": "lemefam",
+  "abbreviation": "LEMEFAM",
+  "versions": [
+    {
+      "dof": "2005-12-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LEMEFAM.doc",
+      "archived": "https://web.archive.org/web/20130626011443/http://www.diputados.gob.mx/LeyesBiblio/doc/LEMEFAM.doc",
+      "sha256": "c109e43d7683de9785288d958a8d55ae51ef9401dddfd6ff01f3ce55ff35607e",
+      "articles": 51
+    },
+    {
+      "dof": "2018-05-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LEMEFAM_220518.doc",
+      "archived": "https://web.archive.org/web/20181105065409/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LEMEFAM_220518.doc",
+      "sha256": "44b4f95a62d641dbaa0815a2fae64c44d0a094801f55d1cda25f35d895326c92",
+      "articles": 51
+    },
+    {
+      "dof": "2022-01-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LEMEFAM.doc",
+      "archived": "https://web.archive.org/web/20220404202119/http://www.diputados.gob.mx/LeyesBiblio/doc/LEMEFAM.doc",
+      "sha256": "ec0c82549a101e60b18da047b37bcea0fd24a920a9f4d6750bf8ef4aad697a1e",
+      "articles": 51
+    },
+    {
+      "dof": "2025-07-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LEMEFAGN.doc",
+      "archived": null,
+      "sha256": "07ab780efc7d93a4491ba8d21b5dfc1ea3d71af9356740808bf72ac2bc126c1a",
+      "articles": 52
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609111802",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LEMEFAM.doc",
+      "dof": "2005-12-23",
+      "kept": true
+    },
+    {
+      "capture": "20110815150648",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LEMEFAM.doc",
+      "dof": "2005-12-23",
+      "kept": true
+    },
+    {
+      "capture": "20130626011443",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LEMEFAM.doc",
+      "dof": "2005-12-23",
+      "kept": true
+    },
+    {
+      "capture": "20181105065409",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LEMEFAM_220518.doc",
+      "dof": "2018-05-22",
+      "kept": true
+    },
+    {
+      "capture": "20220404202119",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LEMEFAM.doc",
+      "dof": "2022-01-17",
+      "kept": true
+    }
+  ]
+}

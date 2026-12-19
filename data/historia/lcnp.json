@@ -1,0 +1,40 @@
+{
+  "slug": "lcnp",
+  "abbreviation": "LCNP",
+  "versions": [
+    {
+      "dof": "1939-11-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/176.doc",
+      "archived": "https://web.archive.org/web/20130626020310/http://www.diputados.gob.mx/LeyesBiblio/doc/176.doc",
+      "sha256": "f612fecc6e6141d70adeb8d9b8e9be68507a47639b6626cf4dd0a7d0ba888157",
+      "articles": 4
+    },
+    {
+      "dof": "2018-06-21",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/176_210618.doc",
+      "archived": null,
+      "sha256": "e9e0e09ffee03321b3548410ef20f7d680b285365b26868a61f6c37dbf7bd332",
+      "articles": 4
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609110814",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/176.doc",
+      "dof": "1939-11-10",
+      "kept": true
+    },
+    {
+      "capture": "20130626020310",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/176.doc",
+      "dof": "1939-11-10",
+      "kept": true
+    },
+    {
+      "capture": "20181105063925",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/176_210618.doc",
+      "dof": "2018-06-21",
+      "kept": true
+    }
+  ]
+}

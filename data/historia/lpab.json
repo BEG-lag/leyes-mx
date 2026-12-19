@@ -1,0 +1,78 @@
+{
+  "slug": "lpab",
+  "abbreviation": "LPAB",
+  "versions": [
+    {
+      "dof": "2006-07-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/62.doc",
+      "archived": "https://web.archive.org/web/20110815140700/http://www.diputados.gob.mx:80/LeyesBiblio/doc/62.doc",
+      "sha256": "25e2324aceb71fcc71998317f291d71c16afe782b616f73d9a7e73b053b5a524",
+      "articles": 93
+    },
+    {
+      "dof": "2012-04-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/62.doc",
+      "archived": "https://web.archive.org/web/20130515134827/http://www.diputados.gob.mx/LeyesBiblio/doc/62.doc",
+      "sha256": "ede4ac668048b102f3fc23bb00612e760695a0960075341a8a84f763fa65c0c1",
+      "articles": 93
+    },
+    {
+      "dof": "2014-01-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/62.doc",
+      "archived": "https://web.archive.org/web/20190711023912/http://www.diputados.gob.mx:80/LeyesBiblio/doc/62.doc",
+      "sha256": "33cbda2c1765560e5324e54d93ad0b3310c464fe05edfd836a68638512989b8e",
+      "articles": 95
+    },
+    {
+      "dof": "2022-05-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPAB.doc",
+      "archived": null,
+      "sha256": "313ffd720738bf973eabee314cc12d6faf82a00b2193c27a4c52ac51c215f855",
+      "articles": 95
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070422150741",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/62.doc",
+      "dof": "2006-07-06",
+      "kept": true
+    },
+    {
+      "capture": "20110815140700",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/62.doc",
+      "dof": "2006-07-06",
+      "kept": true
+    },
+    {
+      "capture": "20120511150453",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/62.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20130515134827",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/62.doc",
+      "dof": "2012-04-09",
+      "kept": true
+    },
+    {
+      "capture": "20140408230033",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/62.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20190711023912",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/62.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20230219221030",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LPAB.doc",
+      "dof": "2022-05-11",
+      "kept": true
+    }
+  ]
+}

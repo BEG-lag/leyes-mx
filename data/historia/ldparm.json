@@ -1,0 +1,27 @@
+{
+  "slug": "ldparm",
+  "abbreviation": "LDPARM",
+  "versions": [
+    {
+      "dof": "2002-12-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/252.doc",
+      "archived": null,
+      "sha256": "a6a833243463aa7589ef00fa11cdb486e7eae64b66ba7204b2f65273a052b511",
+      "articles": 80
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20061029084248",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/252.doc",
+      "dof": "2002-12-13",
+      "kept": true
+    },
+    {
+      "capture": "20181105064409",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/252.doc",
+      "dof": "2002-12-13",
+      "kept": true
+    }
+  ]
+}

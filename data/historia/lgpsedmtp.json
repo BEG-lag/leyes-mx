@@ -1,0 +1,86 @@
+{
+  "slug": "lgpsedmtp",
+  "abbreviation": "LGPSEDMTP",
+  "versions": [
+    {
+      "dof": "2012-06-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP.doc",
+      "archived": "https://web.archive.org/web/20130626021148/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP.doc",
+      "sha256": "a86d2b0dbb9e22f17aef7ac4f8d506ff2f7977255d667309c51558aed4713e81",
+      "articles": 126
+    },
+    {
+      "dof": "2014-03-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP.doc",
+      "archived": "https://web.archive.org/web/20140408224959/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP.doc",
+      "sha256": "a962363cff700cebaf0d18b20bbe282164f566581060aff951f098c281d742cf",
+      "articles": 126
+    },
+    {
+      "dof": "2018-01-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP_190118.doc",
+      "archived": "https://web.archive.org/web/20181105070054/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPSEDMTP_190118.doc",
+      "sha256": "bc4bedfb1ba11591a0481bc1353bbf66dc928252d8338340afba9188db5cb137",
+      "articles": 126
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP_200521.doc",
+      "archived": "https://web.archive.org/web/20220404202117/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP_200521.doc",
+      "sha256": "a064bde067c83e4d16ad33eca2afe6276da379c45b02ec69eef9eb047bcd6571",
+      "articles": 126
+    },
+    {
+      "dof": "2023-04-05",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP.doc",
+      "archived": "https://web.archive.org/web/20230602040120/https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP.doc",
+      "sha256": "14f976542867fce8d2fc623839958831b499a93b5577882e3d97f144923842fd",
+      "articles": 126
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP.doc",
+      "archived": null,
+      "sha256": "f73c5b75655cfce73a9f5d8ec6008971dde584376b7f12f3c654c40618bfe713",
+      "articles": 126
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20121115122655",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP.doc",
+      "dof": "2012-06-14",
+      "kept": true
+    },
+    {
+      "capture": "20130626021148",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP.doc",
+      "dof": "2012-06-14",
+      "kept": true
+    },
+    {
+      "capture": "20140408224959",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP.doc",
+      "dof": "2014-03-19",
+      "kept": true
+    },
+    {
+      "capture": "20181105070054",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP_190118.doc",
+      "dof": "2018-01-19",
+      "kept": true
+    },
+    {
+      "capture": "20220404202117",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    },
+    {
+      "capture": "20230602040120",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP.doc",
+      "dof": "2023-04-05",
+      "kept": true
+    }
+  ]
+}

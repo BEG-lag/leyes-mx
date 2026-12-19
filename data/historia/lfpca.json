@@ -1,0 +1,131 @@
+{
+  "slug": "lfpca",
+  "abbreviation": "LFPCA",
+  "versions": [
+    {
+      "dof": "2005-12-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc",
+      "archived": "https://web.archive.org/web/20060817060024/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc",
+      "sha256": "55e97b3f8aeb838c0d25bf9ca2449666d75f3e4b1af9fec2ca3f1c3ad4fab76a",
+      "articles": 79
+    },
+    {
+      "dof": "2006-12-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc",
+      "archived": "https://web.archive.org/web/20070110152229/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPCA.doc",
+      "sha256": "736822cce0c85d52338724b86c778b075ae88758d4b505823aaa48972e83aa43",
+      "articles": 79
+    },
+    {
+      "dof": "2009-01-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc",
+      "archived": "https://web.archive.org/web/20090306124101/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPCA.doc",
+      "sha256": "68f308af079bee89ae4d48b9821e037457b1349bb49a8f8f0cb5692babe2b0f6",
+      "articles": 79
+    },
+    {
+      "dof": "2010-01-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc",
+      "archived": "https://web.archive.org/web/20100922153738/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPCA.doc",
+      "sha256": "b1fc9f3ad945d6db7a9fe3bda3256a776e7d5350595310e25a542e01775e6b08",
+      "articles": 100
+    },
+    {
+      "dof": "2011-01-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc",
+      "archived": "https://web.archive.org/web/20130626033023/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc",
+      "sha256": "4f82228f2f45509a65459d15fe114c6edfafc3ec4f6b36d1d6c40abdc83d0de1",
+      "articles": 116
+    },
+    {
+      "dof": "2013-12-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc",
+      "archived": "https://web.archive.org/web/20140408231500/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc",
+      "sha256": "7c3a4c2eb91f490c2618bb0cab9e2d3d2454fe9c322bbb789a2c3f79810380a7",
+      "articles": 116
+    },
+    {
+      "dof": "2016-06-13",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA_130616.doc",
+      "archived": "https://web.archive.org/web/20160626152440/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPCA_130616.doc",
+      "sha256": "0131854c2006c015d0b87a1a53232e42ce1c2a642851cd303a7ca44a9043ff3d",
+      "articles": 118
+    },
+    {
+      "dof": "2017-01-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA_270117.doc",
+      "archived": "https://web.archive.org/web/20181105065521/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPCA_270117.doc",
+      "sha256": "a170c9ca1954a76da6c7b3a072868a7100fd826f0f44c6522be10aa29e1621d4",
+      "articles": 132
+    },
+    {
+      "dof": "2026-06-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc",
+      "archived": null,
+      "sha256": "6df0b2eb95bf9e017f06d2a8cdbb757bf8e0ca081c2122fae0282aae93df5e6a",
+      "articles": 135
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20060817060024",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc",
+      "dof": "2005-12-01",
+      "kept": true
+    },
+    {
+      "capture": "20070110152229",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc",
+      "dof": "2006-12-27",
+      "kept": true
+    },
+    {
+      "capture": "20090306124101",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc",
+      "dof": "2009-01-23",
+      "kept": true
+    },
+    {
+      "capture": "20100922153738",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc",
+      "dof": "2010-01-28",
+      "kept": true
+    },
+    {
+      "capture": "20110911085810",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc",
+      "dof": "2011-01-28",
+      "kept": true
+    },
+    {
+      "capture": "20120511152430",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc",
+      "dof": "2011-01-28",
+      "kept": true
+    },
+    {
+      "capture": "20130626033023",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc",
+      "dof": "2011-01-28",
+      "kept": true
+    },
+    {
+      "capture": "20140408231500",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc",
+      "dof": "2013-12-24",
+      "kept": true
+    },
+    {
+      "capture": "20160626152440",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA_130616.doc",
+      "dof": "2016-06-13",
+      "kept": true
+    },
+    {
+      "capture": "20181105065521",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA_270117.doc",
+      "dof": "2017-01-27",
+      "kept": true
+    }
+  ]
+}

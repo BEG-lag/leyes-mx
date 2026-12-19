@@ -1,0 +1,59 @@
+{
+  "slug": "lcec",
+  "abbreviation": "LCEC",
+  "versions": [
+    {
+      "dof": "2005-01-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCEC.doc",
+      "archived": "https://web.archive.org/web/20081216100722/http://www.diputados.gob.mx/LeyesBiblio/doc/LCEC.doc",
+      "sha256": "c38add6308c1e11b91005ab8ced34bb0206ca9033d474984348e9ebf0405c31c",
+      "articles": 45
+    },
+    {
+      "dof": "2009-06-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCEC.doc",
+      "archived": "https://web.archive.org/web/20181105065237/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LCEC.doc",
+      "sha256": "d4e310012945e63206c989ed01768c3bc68503ce54d0801fb80dee2324d8fcd8",
+      "articles": 45
+    },
+    {
+      "dof": "2019-04-12",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCEC_120419.doc",
+      "archived": null,
+      "sha256": "e4e889b29b2961dfb766e4ff28587e52c1b4a0a412bc4502d168dc53c0f8914a",
+      "articles": 45
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20060817055809",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCEC.doc",
+      "dof": "2005-01-20",
+      "kept": true
+    },
+    {
+      "capture": "20081216100722",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCEC.doc",
+      "dof": "2005-01-20",
+      "kept": true
+    },
+    {
+      "capture": "20110815150633",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCEC.doc",
+      "dof": "2009-06-09",
+      "kept": true
+    },
+    {
+      "capture": "20181105065237",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCEC.doc",
+      "dof": "2009-06-09",
+      "kept": true
+    },
+    {
+      "capture": "20190711031944",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LCEC_120419.doc",
+      "dof": "2019-04-12",
+      "kept": true
+    }
+  ]
+}

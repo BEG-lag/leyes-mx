@@ -1,0 +1,183 @@
+{
+  "slug": "loefam",
+  "abbreviation": "LOEFAM",
+  "versions": [
+    {
+      "dof": "1998-01-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/169.doc",
+      "archived": "https://web.archive.org/web/20081216102121/http://www.diputados.gob.mx/LeyesBiblio/doc/169.doc",
+      "sha256": "b162e18d1a8b535062748882fbdbf903d9f942144c80ab5e7ac796acdafc50ff",
+      "articles": 210
+    },
+    {
+      "dof": "2009-06-12",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/169.doc",
+      "archived": "https://web.archive.org/web/20091007053059/http://www.diputados.gob.mx:80/LeyesBiblio/doc/169.doc",
+      "sha256": "831e7a67f5aefc929d7827e0be484d6171be50091ac69ee5f0b004518476326a",
+      "articles": 211
+    },
+    {
+      "dof": "2011-06-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/169.doc",
+      "archived": "https://web.archive.org/web/20110815150454/http://www.diputados.gob.mx:80/LeyesBiblio/doc/169.doc",
+      "sha256": "1b7a7190fbdec824e7149377ed7c9ca18bb6fe24db7d3c1e0e187ec1d4bb91aa",
+      "articles": 211
+    },
+    {
+      "dof": "2012-04-03",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/169.doc",
+      "archived": "https://web.archive.org/web/20130626034412/http://www.diputados.gob.mx/LeyesBiblio/doc/169.doc",
+      "sha256": "a36f8e4bc748d46e1d0a3dc2d6eba57c0ffb88afbe0f8a1057e32870c9438655",
+      "articles": 211
+    },
+    {
+      "dof": "2014-11-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/169_061114.doc",
+      "archived": "https://web.archive.org/web/20150315111103/http://www.diputados.gob.mx/LeyesBiblio/doc/169_061114.doc",
+      "sha256": "8722763184063e6eed7198f5457f7adb127bd1062ae482a81798b912d7730c37",
+      "articles": 213
+    },
+    {
+      "dof": "2017-11-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/169_301117.doc",
+      "archived": "https://web.archive.org/web/20180107064851/http://www.diputados.gob.mx:80/LeyesBiblio/doc/169_301117.doc",
+      "sha256": "c4345a4d353fc03f1aa7fa5790fd257ae39dcd58b951be459b7f8e2326fac6b7",
+      "articles": 213
+    },
+    {
+      "dof": "2018-06-21",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/169_210618.doc",
+      "archived": "https://web.archive.org/web/20181105063850/http://www.diputados.gob.mx:80/LeyesBiblio/doc/169_210618.doc",
+      "sha256": "c8fecbb79f3ca52016f82e12d337d7932d10e529b8fdbb712d57319b53139157",
+      "articles": 213
+    },
+    {
+      "dof": "2022-02-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc",
+      "archived": "https://web.archive.org/web/20220404202208/http://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc",
+      "sha256": "dea62bd3f216ecc9c66b2e3bf5be8086e697ea4210bdf3425dc3e62b931ea074",
+      "articles": 216
+    },
+    {
+      "dof": "2022-09-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc",
+      "archived": "https://web.archive.org/web/20220926223124/http://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc",
+      "sha256": "34042e38405fbef55302c6b5bfe7c84a925ef4e50f122f9e46e62237b0be16f1",
+      "articles": 217
+    },
+    {
+      "dof": "2023-05-03",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc",
+      "archived": "https://web.archive.org/web/20230602084304/https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc",
+      "sha256": "413e72553383e83765750282bce29e50727627a1c9169ee8155d4e12cf843865",
+      "articles": 232
+    },
+    {
+      "dof": "2023-09-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc",
+      "archived": "https://web.archive.org/web/20240405093525/https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc",
+      "sha256": "bbd60a86f01ba9f49aa548e59376bd92d8ca106f1f95fa4e9032109dfab23b21",
+      "articles": 232
+    },
+    {
+      "dof": "2024-05-03",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc",
+      "archived": "https://web.archive.org/web/20250729140207/https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc",
+      "sha256": "2537b79bfa6eccbd198c107086ace345d0fb47a468caf3e97ab865a7cc436b10",
+      "articles": 232
+    },
+    {
+      "dof": "2025-07-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc",
+      "archived": null,
+      "sha256": "b3c46493af17abfb883ad2ef8d3b0a74b86b88d0073c3a6c7d13aa4a0242c4e1",
+      "articles": 233
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070216071408",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/169.doc",
+      "dof": "1998-01-23",
+      "kept": true
+    },
+    {
+      "capture": "20081216102121",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/169.doc",
+      "dof": "1998-01-23",
+      "kept": true
+    },
+    {
+      "capture": "20091007053059",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/169.doc",
+      "dof": "2009-06-12",
+      "kept": true
+    },
+    {
+      "capture": "20110815150454",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/169.doc",
+      "dof": "2011-06-01",
+      "kept": true
+    },
+    {
+      "capture": "20120511150836",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/169.doc",
+      "dof": "2012-04-03",
+      "kept": true
+    },
+    {
+      "capture": "20130626034412",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/169.doc",
+      "dof": "2012-04-03",
+      "kept": true
+    },
+    {
+      "capture": "20150315111103",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/169_061114.doc",
+      "dof": "2014-11-06",
+      "kept": true
+    },
+    {
+      "capture": "20180107064851",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/169_301117.doc",
+      "dof": "2017-11-30",
+      "kept": true
+    },
+    {
+      "capture": "20181105063850",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/169_210618.doc",
+      "dof": "2018-06-21",
+      "kept": true
+    },
+    {
+      "capture": "20220404202208",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc",
+      "dof": "2022-02-18",
+      "kept": true
+    },
+    {
+      "capture": "20220926223124",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc",
+      "dof": "2022-09-09",
+      "kept": true
+    },
+    {
+      "capture": "20230602084304",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc",
+      "dof": "2023-05-03",
+      "kept": true
+    },
+    {
+      "capture": "20240405093525",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc",
+      "dof": "2023-09-20",
+      "kept": true
+    },
+    {
+      "capture": "20250729140207",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LOEFAM.doc",
+      "dof": "2024-05-03",
+      "kept": true
+    }
+  ]
+}

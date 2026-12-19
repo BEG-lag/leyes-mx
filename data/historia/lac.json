@@ -1,0 +1,131 @@
+{
+  "slug": "lac",
+  "abbreviation": "LAC",
+  "versions": [
+    {
+      "dof": "2006-07-05",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/25.doc",
+      "archived": "https://web.archive.org/web/20110911072010/http://www.diputados.gob.mx:80/LeyesBiblio/doc/25.doc",
+      "sha256": "0ba3b428ac4ef6b21fa4766573fda12ef125d0b13b16b97d4a1572392e1df641",
+      "articles": 94
+    },
+    {
+      "dof": "2013-05-21",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/25.doc",
+      "archived": "https://web.archive.org/web/20130626042135/http://www.diputados.gob.mx/LeyesBiblio/doc/25.doc",
+      "sha256": "267f62f47dd29bda1dc8d1c71454c878e6af2d8ad862df325bf0eb7100b16d88",
+      "articles": 95
+    },
+    {
+      "dof": "2015-01-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/25_260115.doc",
+      "archived": "https://web.archive.org/web/20160328115147/http://www.diputados.gob.mx:80/LeyesBiblio/doc/25_260115.doc",
+      "sha256": "7c9d7772f7270c2e6e6e901daa4d8c3b0f796b04471dc606f2e90792c74509e2",
+      "articles": 107
+    },
+    {
+      "dof": "2016-10-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/25_101016.doc",
+      "archived": "https://web.archive.org/web/20170223223450/http://www.diputados.gob.mx/LeyesBiblio/doc/25_101016.doc",
+      "sha256": "2fe34948540c60ecadaa14d40519e806825a43402a65e84e344b382ee1bf3fab",
+      "articles": 107
+    },
+    {
+      "dof": "2017-06-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/25_260617.doc",
+      "archived": "https://web.archive.org/web/20170709032934/http://www.diputados.gob.mx:80/LeyesBiblio/doc/25_260617.doc",
+      "sha256": "96c4d74984dd6ce67b54185a711a87fc49f36c8864a40e5a3175a837f33d59c3",
+      "articles": 114
+    },
+    {
+      "dof": "2018-06-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/25_180618.doc",
+      "archived": "https://web.archive.org/web/20181105064436/http://www.diputados.gob.mx:80/LeyesBiblio/doc/25_180618.doc",
+      "sha256": "e7907a02951785df2b9597c5b7ff2c68cd7936c5a1d2681635fd143e60a0fb0c",
+      "articles": 115
+    },
+    {
+      "dof": "2021-05-20",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/25_200521.doc",
+      "archived": "https://web.archive.org/web/20210822204226/http://www.diputados.gob.mx/LeyesBiblio/doc/25_200521.doc",
+      "sha256": "4228f5855ff6b2e9ecbcebebc1935f70ba72f76ad32e09ccb484301f92c1e3c6",
+      "articles": 122
+    },
+    {
+      "dof": "2023-05-03",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAC.doc",
+      "archived": "https://web.archive.org/web/20240405093608/https://www.diputados.gob.mx/LeyesBiblio/doc/LAC.doc",
+      "sha256": "2cee5bae9b0f2ee37f8df3dac9770c527d61b3f66f675c4391b99eba17c2c790",
+      "articles": 154
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAC.doc",
+      "archived": null,
+      "sha256": "ceef754f672ed101f960c75f7209f9fed4f0d4592e55c933d34c32fa2569945f",
+      "articles": 154
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609114605",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/25.doc",
+      "dof": "2006-07-05",
+      "kept": true
+    },
+    {
+      "capture": "20110911072010",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/25.doc",
+      "dof": "2006-07-05",
+      "kept": true
+    },
+    {
+      "capture": "20130626042135",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/25.doc",
+      "dof": "2013-05-21",
+      "kept": true
+    },
+    {
+      "capture": "20160328115147",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/25_260115.doc",
+      "dof": "2015-01-26",
+      "kept": true
+    },
+    {
+      "capture": "20170223223450",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/25_101016.doc",
+      "dof": "2016-10-10",
+      "kept": true
+    },
+    {
+      "capture": "20170709032934",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/25_260617.doc",
+      "dof": "2017-06-26",
+      "kept": true
+    },
+    {
+      "capture": "20181105064436",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/25_180618.doc",
+      "dof": "2018-06-18",
+      "kept": true
+    },
+    {
+      "capture": "20210822204226",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/25_200521.doc",
+      "dof": "2021-05-20",
+      "kept": true
+    },
+    {
+      "capture": "20230602230733",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAC.doc",
+      "dof": "2023-05-03",
+      "kept": true
+    },
+    {
+      "capture": "20240405093608",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LAC.doc",
+      "dof": "2023-05-03",
+      "kept": true
+    }
+  ]
+}

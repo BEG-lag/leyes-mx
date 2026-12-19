@@ -1,0 +1,41 @@
+{
+  "slug": "lfppcpcia",
+  "abbreviation": "LFPPCPCIA",
+  "versions": [
+    {
+      "dof": "2022-01-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPCPCIA.doc",
+      "archived": "https://web.archive.org/web/20220404202121/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPPCPCIA.doc",
+      "sha256": "ee72f5c23ce961f68b990db8a470dd100eeee37548e18e5f53c104132c6d4e28",
+      "articles": 75
+    },
+    {
+      "dof": "2023-11-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPCPCIA.doc",
+      "archived": "https://web.archive.org/web/20240405093428/https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPCPCIA.doc",
+      "sha256": "978735f1f30e6f42c91d3570734528fbd3f1c636360e574a5e54a6bfde91d95d",
+      "articles": 75
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPCPCIA.doc",
+      "archived": null,
+      "sha256": "5cb79b62f0b31961ab3bc4110526e42e34755604e4564fa00cd66173314badbc",
+      "articles": 75
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20220404202121",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPCPCIA.doc",
+      "dof": "2022-01-17",
+      "kept": true
+    },
+    {
+      "capture": "20240405093428",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPCPCIA.doc",
+      "dof": "2023-11-29",
+      "kept": true
+    }
+  ]
+}

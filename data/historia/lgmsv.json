@@ -1,0 +1,40 @@
+{
+  "slug": "lgmsv",
+  "abbreviation": "LGMSV",
+  "versions": [
+    {
+      "dof": "2022-05-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGMSV.doc",
+      "archived": "https://web.archive.org/web/20230219224257/http://www.diputados.gob.mx/LeyesBiblio/doc/LGMSV.doc",
+      "sha256": "7596140345c2792add18da097bd707ab24ef792bd4197b61b715f16a87718dc1",
+      "articles": 82
+    },
+    {
+      "dof": "2023-12-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGMSV.doc",
+      "archived": null,
+      "sha256": "ae1da3b0c657e124e1036065f25c90ed1b186cfba736d5d7fe25c696f2655718",
+      "articles": 82
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20220721135036",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGMSV.doc",
+      "dof": "2022-05-17",
+      "kept": true
+    },
+    {
+      "capture": "20230219224257",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGMSV.doc",
+      "dof": "2022-05-17",
+      "kept": true
+    },
+    {
+      "capture": "20240405093632",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGMSV.doc",
+      "dof": "2023-12-29",
+      "kept": true
+    }
+  ]
+}

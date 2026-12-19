@@ -1,0 +1,106 @@
+{
+  "slug": "less",
+  "abbreviation": "LESS",
+  "versions": [
+    {
+      "dof": "2012-05-23",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc",
+      "archived": "https://web.archive.org/web/20121115123056/http://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc",
+      "sha256": "384f8a2d4e20b21b51ecaa559a0e28928978afc31f62ffc312f13d2466e85816",
+      "articles": 58
+    },
+    {
+      "dof": "2013-01-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc",
+      "archived": "https://web.archive.org/web/20130303051159/http://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc",
+      "sha256": "e5fcad88b9b2ef61997fbf8f5044cb2512ac2eeabe634dcc8034a7755fbfac4d",
+      "articles": 58
+    },
+    {
+      "dof": "2013-06-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc",
+      "archived": "https://web.archive.org/web/20130626023414/http://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc",
+      "sha256": "0576127e4acbfe763323eb5c7e2b2cf4abbeac1a8ffdbabe901f736724c92ca1",
+      "articles": 58
+    },
+    {
+      "dof": "2015-12-30",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LESS_301215.doc",
+      "archived": "https://web.archive.org/web/20181105065414/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LESS_301215.doc",
+      "sha256": "e170be239149227676691fdd88f762031af0c1d5052d717317f061ca1db31478",
+      "articles": 58
+    },
+    {
+      "dof": "2019-04-12",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LESS_120419.doc",
+      "archived": "https://web.archive.org/web/20190711024115/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LESS_120419.doc",
+      "sha256": "f002935c83773918f8ea0d415417a8d302fa4f90104ec0e2c44ec2921b93a11e",
+      "articles": 58
+    },
+    {
+      "dof": "2022-05-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc",
+      "archived": "https://web.archive.org/web/20221006172217/https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc",
+      "sha256": "5876a0b2dbdef173972eed7c01f6d21f667dcf9f74b79a7a93d87b75b44593d5",
+      "articles": 58
+    },
+    {
+      "dof": "2023-12-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc",
+      "archived": "https://web.archive.org/web/20240405093438/https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc",
+      "sha256": "3a9c3c8cbf2752a1552059ade90e466f055a2dcba09350021cdb0140bcbdd156",
+      "articles": 58
+    },
+    {
+      "dof": "2025-04-16",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc",
+      "archived": null,
+      "sha256": "020f86aa14d118bad72877ed08904a637d8cbcfa1c519827e48680ff731699d8",
+      "articles": 58
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20121115123056",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc",
+      "dof": "2012-05-23",
+      "kept": true
+    },
+    {
+      "capture": "20130303051159",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc",
+      "dof": "2013-01-24",
+      "kept": true
+    },
+    {
+      "capture": "20130626023414",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc",
+      "dof": "2013-06-11",
+      "kept": true
+    },
+    {
+      "capture": "20181105065414",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LESS_301215.doc",
+      "dof": "2015-12-30",
+      "kept": true
+    },
+    {
+      "capture": "20190711024115",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LESS_120419.doc",
+      "dof": "2019-04-12",
+      "kept": true
+    },
+    {
+      "capture": "20221006172217",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc",
+      "dof": "2022-05-11",
+      "kept": true
+    },
+    {
+      "capture": "20240405093438",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc",
+      "dof": "2023-12-29",
+      "kept": true
+    }
+  ]
+}

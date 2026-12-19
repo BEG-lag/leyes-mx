@@ -1,0 +1,14 @@
+{
+  "slug": "ldsc",
+  "abbreviation": "LDSC",
+  "versions": [
+    {
+      "dof": "2025-12-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LDSC.doc",
+      "archived": null,
+      "sha256": "7e7490c513b4ecb33c5146150a79082be93bb5cfa163b85d1d8cf0e48ca83c21",
+      "articles": 85
+    }
+  ],
+  "captures_examined": []
+}

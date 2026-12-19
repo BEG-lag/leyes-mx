@@ -1,0 +1,72 @@
+{
+  "slug": "lfll",
+  "abbreviation": "LFLL",
+  "versions": [
+    {
+      "dof": "2008-07-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFLL.doc",
+      "archived": "https://web.archive.org/web/20130626022035/http://www.diputados.gob.mx/LeyesBiblio/doc/LFLL.doc",
+      "sha256": "31fad9277732b9765904a55ad3801eb74eced4846e36f0939fce8812f95a8c57",
+      "articles": 27
+    },
+    {
+      "dof": "2015-12-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFLL_171215.doc",
+      "archived": "https://web.archive.org/web/20160328120516/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFLL_171215.doc",
+      "sha256": "81ea32b9786fa3dd57b8535f6c297f05c4cbe8c94e4e8876d2719a702d5d4f3f",
+      "articles": 27
+    },
+    {
+      "dof": "2018-01-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFLL_190118.doc",
+      "archived": "https://web.archive.org/web/20181105065511/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFLL_190118.doc",
+      "sha256": "13c0229af4959c3715f55e8629c36859b1c631da32d6c9da1c3578b32fd78357",
+      "articles": 27
+    },
+    {
+      "dof": "2023-11-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFLL.doc",
+      "archived": null,
+      "sha256": "a087952e0ffb813e50f0b9bb5a23292a921af4f853fd6ff52feecc1006079343",
+      "articles": 28
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20080912011851",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFLL.doc",
+      "dof": "2008-07-24",
+      "kept": true
+    },
+    {
+      "capture": "20110815150653",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFLL.doc",
+      "dof": "2008-07-24",
+      "kept": true
+    },
+    {
+      "capture": "20130626022035",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFLL.doc",
+      "dof": "2008-07-24",
+      "kept": true
+    },
+    {
+      "capture": "20160328120516",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFLL_171215.doc",
+      "dof": "2015-12-17",
+      "kept": true
+    },
+    {
+      "capture": "20181105065511",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFLL_190118.doc",
+      "dof": "2018-01-19",
+      "kept": true
+    },
+    {
+      "capture": "20240405093840",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFLL.doc",
+      "dof": "2023-11-29",
+      "kept": true
+    }
+  ]
+}

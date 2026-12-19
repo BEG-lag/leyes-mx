@@ -1,0 +1,85 @@
+{
+  "slug": "lspm",
+  "abbreviation": "LSPM",
+  "versions": [
+    {
+      "dof": "1986-12-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/98.doc",
+      "archived": "https://web.archive.org/web/20081216104623/http://www.diputados.gob.mx/LeyesBiblio/doc/98.doc",
+      "sha256": "cc09aac55876e2ea6a525c8d11ac9e4239047a9509cabb9f56bc0bc5c62867c1",
+      "articles": 68
+    },
+    {
+      "dof": "2010-03-26",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/98.doc",
+      "archived": "https://web.archive.org/web/20130626022837/http://www.diputados.gob.mx/LeyesBiblio/doc/98.doc",
+      "sha256": "72f50fe08d51de066ba675132cd235f393c31abe8dffa01d7df7411b6187b3f5",
+      "articles": 72
+    },
+    {
+      "dof": "2015-06-04",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/98_040615.doc",
+      "archived": "https://web.archive.org/web/20160421194810/http://www.diputados.gob.mx/LeyesBiblio/doc/98_040615.doc",
+      "sha256": "8e3d02fd6c058495fe217662d1021215e3b5214ecaea660e6592a7d53c658654",
+      "articles": 72
+    },
+    {
+      "dof": "2018-05-31",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/98_310518.doc",
+      "archived": "https://web.archive.org/web/20181105065136/http://www.diputados.gob.mx:80/LeyesBiblio/doc/98_310518.doc",
+      "sha256": "9d3141e20154b8a32cfe5c5097b1230dec4e1bafba240c30af18c6a221804751",
+      "articles": 72
+    },
+    {
+      "dof": "2023-01-19",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSPM.doc",
+      "archived": null,
+      "sha256": "39cf2eaacf38fc3cde800ccbe8a18bc8ac833b32268859b41deca07609e08a01",
+      "articles": 72
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20070609113857",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/98.doc",
+      "dof": "1986-12-24",
+      "kept": true
+    },
+    {
+      "capture": "20081216104623",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/98.doc",
+      "dof": "1986-12-24",
+      "kept": true
+    },
+    {
+      "capture": "20101122030310",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/98.doc",
+      "dof": "2010-03-26",
+      "kept": true
+    },
+    {
+      "capture": "20130626022837",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/98.doc",
+      "dof": "2010-03-26",
+      "kept": true
+    },
+    {
+      "capture": "20160421194810",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/98_040615.doc",
+      "dof": "2015-06-04",
+      "kept": true
+    },
+    {
+      "capture": "20181105065136",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/98_310518.doc",
+      "dof": "2018-05-31",
+      "kept": true
+    },
+    {
+      "capture": "20230219221202",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LSPM.doc",
+      "dof": "2023-01-19",
+      "kept": true
+    }
+  ]
+}

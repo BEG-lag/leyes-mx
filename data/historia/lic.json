@@ -1,0 +1,202 @@
+{
+  "slug": "lic",
+  "abbreviation": "LIC",
+  "versions": [
+    {
+      "dof": "2006-07-18",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/43.doc",
+      "archived": "https://web.archive.org/web/20061025030911/http://www.diputados.gob.mx:80/LeyesBiblio/doc/43.doc",
+      "sha256": "9942f5b22e77fa95177279f46a8fffbc443fc25bb14391cb586b3d127bbbe441",
+      "articles": 252
+    },
+    {
+      "dof": "2007-06-28",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/43.doc",
+      "archived": "https://web.archive.org/web/20071122211055/http://www.diputados.gob.mx/LeyesBiblio/doc/43.doc",
+      "sha256": "6b5286f0d2eba7b675756bf9678b0eea9fc6ebb37262bb3037c70e69b7c7d503",
+      "articles": 256
+    },
+    {
+      "dof": "2008-02-06",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/43.doc",
+      "archived": "https://web.archive.org/web/20080611022708/http://www.diputados.gob.mx/LeyesBiblio/doc/43.doc",
+      "sha256": "1bd321417dd7586cc34bf703daa1b6d0af2bebb420cf7225818392c0f843f555",
+      "articles": 321
+    },
+    {
+      "dof": "2008-07-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/43.doc",
+      "archived": "https://web.archive.org/web/20081216102625/http://www.diputados.gob.mx/LeyesBiblio/doc/43.doc",
+      "sha256": "037e90327d94a9ac71837395c2f5867a89010325ecf8a107d79516391c7aa436",
+      "articles": 324
+    },
+    {
+      "dof": "2010-05-25",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/43.doc",
+      "archived": "https://web.archive.org/web/20130515110849/http://www.diputados.gob.mx/LeyesBiblio/doc/43.doc",
+      "sha256": "30d3cdb3c0a3cebd7739d2f92089965aec71cd2941f0b5ec6f16fa6d6ab8b7a7",
+      "articles": 328
+    },
+    {
+      "dof": "2014-01-10",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/43.doc",
+      "archived": "https://web.archive.org/web/20150315235314/http://www.diputados.gob.mx/LeyesBiblio/doc/43.doc",
+      "sha256": "8b36424e177a4b3daded920b88c0d99956f5b663412ecba37633f4a51f0083d2",
+      "articles": 489
+    },
+    {
+      "dof": "2016-06-17",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/43_170616.doc",
+      "archived": "https://web.archive.org/web/20160716233143/http://www.diputados.gob.mx:80/LeyesBiblio/doc/43_170616.doc",
+      "sha256": "e3b52af21fae168dcdcd1e86f0681b653411105705a859b8c662240fe3600688",
+      "articles": 489
+    },
+    {
+      "dof": "2018-03-09",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/43_090318.doc",
+      "archived": "https://web.archive.org/web/20180324200016/http://www.diputados.gob.mx:80/LeyesBiblio/doc/43_090318.doc",
+      "sha256": "dee5fe69be92b537ea99c432878e4577012738d1808a138eb5136f422e6aa022",
+      "articles": 491
+    },
+    {
+      "dof": "2018-06-22",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/43_220618.doc",
+      "archived": "https://web.archive.org/web/20180820090752/http://www.diputados.gob.mx:80/LeyesBiblio/doc/43_220618.doc",
+      "sha256": "3436bce7007b47ec94d7429a8020c79ad85e2ef84b0e3c003a854cd9e86eeffc",
+      "articles": 491
+    },
+    {
+      "dof": "2019-06-04",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/43_040619.doc",
+      "archived": "https://web.archive.org/web/20200113113713/http://www.diputados.gob.mx:80/LeyesBiblio/doc/43_040619.doc",
+      "sha256": "c912c5a175c3274feca5a6dc27b04540e09b98fd853b633e7aa3aa9a7ecd5813",
+      "articles": 491
+    },
+    {
+      "dof": "2020-03-27",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/43_270320.doc",
+      "archived": "https://web.archive.org/web/20200720020404/http://www.diputados.gob.mx:80/LeyesBiblio/doc/43_270320.doc",
+      "sha256": "ba6f04567c826124d4b7393027dd2ff100c8ceb2b98fac8da0a6975ba5acbe36",
+      "articles": 491
+    },
+    {
+      "dof": "2022-03-11",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIC.doc",
+      "archived": "https://web.archive.org/web/20220404202124/http://www.diputados.gob.mx/LeyesBiblio/doc/LIC.doc",
+      "sha256": "3764696d3be4419fe397940ec2b88fb0176dd1ba22e6df138181567e79b9ad6a",
+      "articles": 492
+    },
+    {
+      "dof": "2024-01-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIC.doc",
+      "archived": "https://web.archive.org/web/20240405093352/https://www.diputados.gob.mx/LeyesBiblio/doc/LIC.doc",
+      "sha256": "13547b9c5d4f0ba64668a36834a800fc9a9c07ae2e5fb860eb05f20068b2106e",
+      "articles": 492
+    },
+    {
+      "dof": "2025-11-14",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIC.doc",
+      "archived": null,
+      "sha256": "a9933a727b4d83613766fd7ebeb341f6cfefcaca38d648ba0fab4e36b6922ff5",
+      "articles": 492
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20061025030911",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/43.doc",
+      "dof": "2006-07-18",
+      "kept": true
+    },
+    {
+      "capture": "20071122211055",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/43.doc",
+      "dof": "2007-06-28",
+      "kept": true
+    },
+    {
+      "capture": "20080313045824",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/43.doc",
+      "dof": "2008-02-06",
+      "kept": true
+    },
+    {
+      "capture": "20080611022708",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/43.doc",
+      "dof": "2008-02-06",
+      "kept": true
+    },
+    {
+      "capture": "20081216102625",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/43.doc",
+      "dof": "2008-07-01",
+      "kept": true
+    },
+    {
+      "capture": "20110303195240",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/43.doc",
+      "dof": "2010-05-25",
+      "kept": true
+    },
+    {
+      "capture": "20130515110849",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/43.doc",
+      "dof": "2010-05-25",
+      "kept": true
+    },
+    {
+      "capture": "20140408225332",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/43.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20150315235314",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/43.doc",
+      "dof": "2014-01-10",
+      "kept": true
+    },
+    {
+      "capture": "20160716233143",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/43_170616.doc",
+      "dof": "2016-06-17",
+      "kept": true
+    },
+    {
+      "capture": "20180324200016",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/43_090318.doc",
+      "dof": "2018-03-09",
+      "kept": true
+    },
+    {
+      "capture": "20180820090752",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/43_220618.doc",
+      "dof": "2018-06-22",
+      "kept": true
+    },
+    {
+      "capture": "20200113113713",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/43_040619.doc",
+      "dof": "2019-06-04",
+      "kept": true
+    },
+    {
+      "capture": "20200720020404",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/43_270320.doc",
+      "dof": "2020-03-27",
+      "kept": true
+    },
+    {
+      "capture": "20220404202124",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIC.doc",
+      "dof": "2022-03-11",
+      "kept": true
+    },
+    {
+      "capture": "20240405093352",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIC.doc",
+      "dof": "2024-01-24",
+      "kept": true
+    }
+  ]
+}

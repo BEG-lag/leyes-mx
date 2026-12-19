@@ -1,0 +1,34 @@
+{
+  "slug": "lgb",
+  "abbreviation": "LGB",
+  "versions": [
+    {
+      "dof": "2021-06-01",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGB_010621.doc",
+      "archived": "https://web.archive.org/web/20210824032709/http://www.diputados.gob.mx/LeyesBiblio/doc/LGB_010621.doc",
+      "sha256": "1850db410001fe90b3025cb8c545155fce2fb744b88185a7356eabb381199c61",
+      "articles": 44
+    },
+    {
+      "dof": "2023-11-29",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGB.doc",
+      "archived": null,
+      "sha256": "48cc46e942f4611038d7bdffd6e843a516d9fae10ed01eda7fc17d2de812eb3e",
+      "articles": 45
+    }
+  ],
+  "captures_examined": [
+    {
+      "capture": "20210824032709",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGB_010621.doc",
+      "dof": "2021-06-01",
+      "kept": true
+    },
+    {
+      "capture": "20240405093545",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGB.doc",
+      "dof": "2023-11-29",
+      "kept": true
+    }
+  ]
+}
