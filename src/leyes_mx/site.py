@@ -80,7 +80,8 @@ def collect(ws: Workspace) -> dict:
                 "articles": fm.get("articles"),
                 "decrees": len(decrees),
                 "versions": _versions_in_git(ws.root, rel),
-                "history_since": _first_version(ws.root, rel),
+                # Git does not take dates before 1970; the front matter has the real one.
+                "history_since": str(fm.get("history_since") or "") or _first_version(ws.root, rel),
                 "url": f"{BLOB_URL}/{rel}",
                 "reforms_url": f"{BLOB_URL}/leyes/{entry.slug}.reformas.md",
                 "source": fm.get("source"),
@@ -112,7 +113,7 @@ def collect(ws: Workspace) -> dict:
             "versions": sum(law["versions"] for law in laws),
             "laws_with_history": sum(1 for law in laws if law["versions"] > 1),
             # Only laws with history: a single commit is the current text, dated when it was
-            # published (or 1970-01-01, the first day git accepts).
+            # published.
             "earliest_version": min((law["history_since"] for law in laws if law["versions"] > 1), default=None),
         },
     }
@@ -141,22 +142,22 @@ def laws_table(data: dict, lang: str = "en") -> str:
 
 def stats_line(data: dict, lang: str = "en") -> str:
     t = data["totals"]
-    since = (t["earliest_version"] or "")[:4]
     if lang == "es":
         return (
             f"**{t['laws']} leyes** · **{t['articles']:,} artículos** · "
             f"**{t['decrees']:,} decretos de reforma** catalogados · "
             f"**{t['versions']:,} versiones** en git, de {t['laws_with_history']} leyes con historia"
-            + (f" desde {since}" if since else "")
             + f" · datos al DOF {_dmy(data['generated'])}\n"
         )
     return (
         f"**{t['laws']} laws** · **{t['articles']:,} articles** · "
         f"**{t['decrees']:,} reform decrees** catalogued · "
         f"**{t['versions']:,} versions** in git across {t['laws_with_history']} laws with history"
-        + (f" back to {since}" if since else "")
         + f" · data as of DOF {_dmy(data['generated'])}\n"
     )
+
+
+HISTORY_ROWS = 40  # in the README; the rest is in data/historia/
 
 
 def history_block(data: dict, lang: str = "en") -> str:
@@ -169,21 +170,21 @@ def history_block(data: dict, lang: str = "en") -> str:
     if lang == "es":
         intro = (
             f"Resultado: **{t['versions']:,} versiones** en git. {t['laws_with_history']} de "
-            f"{t['laws']} leyes tienen más de una versión; la más antigua es de "
-            f"{(t['earliest_version'] or '')[:4]}. Detalle por ley en "
+            f"{t['laws']} leyes tienen más de una versión. Estas son las "
+            f"{min(len(rows), HISTORY_ROWS)} con más; el detalle de todas está en "
             "[`data/historia/`](data/historia/)."
         )
         head = "| Ley | Versiones | Desde |"
     else:
         intro = (
             f"Result: **{t['versions']:,} versions** in git. {t['laws_with_history']} of "
-            f"{t['laws']} laws have more than one version; the oldest dates from "
-            f"{(t['earliest_version'] or '')[:4]}. Per-law detail in "
+            f"{t['laws']} laws have more than one version. These are the "
+            f"{min(len(rows), HISTORY_ROWS)} with the most; the detail of every law is in "
             "[`data/historia/`](data/historia/)."
         )
         head = "| Law | Versions | Since |"
     lines = [intro, "", head, "|---|---:|---|"]
-    for law in rows:
+    for law in rows[:HISTORY_ROWS]:
         lines.append(
             f"| [{law['abbreviation']}](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/{law['slug']}.md) "
             f"· {law['title']} | {law['versions']} | {law['history_since']} |"

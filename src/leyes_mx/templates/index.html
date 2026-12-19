@@ -208,7 +208,7 @@ if (DATA) {
   DATA.recent_cutoff = cutoff.toISOString().slice(0, 10);
   document.getElementById("stats").innerHTML = [
     [t.laws, "leyes"], [num(t.articles), "artículos"], [num(t.decrees), "decretos de reforma"],
-    [num(t.versions), "versiones en git"], [t.earliest_version ? t.earliest_version.slice(0, 4) : "hoy", "historia desde"],
+    [num(t.versions), "versiones en git"], [num(t.laws_with_history), "leyes con historial"],
   ].map(([n, l]) => `<div class="stat"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("");
   render("");
   document.getElementById("q").addEventListener("input", (e) => render(e.target.value));
