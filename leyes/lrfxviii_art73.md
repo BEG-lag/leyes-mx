@@ -4,7 +4,7 @@ abbreviation: LRFXVIII ART73
 slug: lrfxviii_art73
 published_dof: 1982-12-27
 last_reform_dof: null
-articles: 0
+articles: 2
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/204.doc
 source_sha256: e0722f7863c9ff4dd2425ec939f0d794528306f94da15fe70c22454551a72e04
 retrieved: 2026-12-18
@@ -29,7 +29,9 @@ DECRETO
 
 Ley reglamentaria de la fracción XVIII del artículo 73 Constitucional, en lo que se refiere a la facultad del Congreso para dictar reglas para determinar el valor relativo de la moneda extranjera.
 
-ARTICULO PRIMERO.- El Banco de México al determinar el valor relativo de la moneda extranjera con la nacional, de conformidad con lo previsto en su Ley Orgánica, tomará en consideración como reglas generales, además de las existentes, los siguientes factores y criterios:
+## ARTICULO PRIMERO.
+
+El Banco de México al determinar el valor relativo de la moneda extranjera con la nacional, de conformidad con lo previsto en su Ley Orgánica, tomará en consideración como reglas generales, además de las existentes, los siguientes factores y criterios:
 
 a) El equilibrio de la balanza de pagos;
 
@@ -45,11 +47,13 @@ f) El comportamiento de los niveles de precios y de las tasas de interés intern
 
 g) La equidad entre acreedores y deudores de obligaciones denominadas en moneda extranjera, pagaderas en el Territorio Nacional.
 
-ARTICULO SEGUNDO.- La valoración de los factores y criterios contenidos en las reglas del artículo anterior, tendrá por objeto promover el desarrollo equilibrado del país y el aseguramiento de la realización de los planes de desarrollo con justicia social.
+## ARTICULO SEGUNDO.
 
-TRANSITORIO
+La valoración de los factores y criterios contenidos en las reglas del artículo anterior, tendrá por objeto promover el desarrollo equilibrado del país y el aseguramiento de la realización de los planes de desarrollo con justicia social.
 
-ARTICULO UNICO.- Esta Ley entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+## TRANSITORIO
+
+**ARTICULO UNICO.-** Esta Ley entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
 
 México, D. F., 14 de diciembre de 1982.- Antonio Riva Palacio López, S.P.- Mariano Piña Olaya, D.P.- Alfonso Segbe Sanen, S.S.- Hilda Anderson Nevárez de Rojas, D.S.- Rúbricas".
 

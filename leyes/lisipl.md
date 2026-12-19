@@ -4,7 +4,7 @@ abbreviation: LISIPL
 slug: lisipl
 published_dof: 1968-12-31
 last_reform_dof: null
-articles: 0
+articles: 7
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/79.doc
 source_sha256: 398c7f501d68216f7fad21825f1e45f552da5d7531dede8b3c901b06391db776
 retrieved: 2026-12-18
@@ -35,7 +35,9 @@ SERVICIOS EXPRESAMENTE DECLARADOS DE INTERES PUBLICO POR LEY, EN LOS QUE INTERVE
 
 ARTICULO NOVENO.- Se establece un impuesto sobre servicios expresamente declarados de interés público por Ley, en los que intervengan empresas concesionarias de bienes del dominio directo de la Nación.
 
-"ARTICULO 1o.- El impuesto a que esta Ley se refiere grava el importe total de los pagos que se efectúen por los servicios prestados por empresas que funcionen al amparo de concesiones federales para el uso de bienes del domino directo de la Nación, cuando la actividad del concesionario esté declarada expresamente de interés público por la ley. El objeto del impuesto comprenderá:
+## ARTICULO 1o.
+
+"El impuesto a que esta Ley se refiere grava el importe total de los pagos que se efectúen por los servicios prestados por empresas que funcionen al amparo de concesiones federales para el uso de bienes del domino directo de la Nación, cuando la actividad del concesionario esté declarada expresamente de interés público por la ley. El objeto del impuesto comprenderá:
 
 a).- Los pagos al concesionario;
 
@@ -43,41 +45,53 @@ b).- Los pagos a las empresas que por arreglos con el concesionario contraten lo
 
 c).- Los pagos a cualquiera otra empresa que intervenga entre el que cubra el costo total del servicio y el concesionario".
 
-"ARTICULO 2o.- Son sujetos del impuesto las personas que hagan los pagos que se mencionan en el artículo 1o.
+## ARTICULO 2o.
+
+"Son sujetos del impuesto las personas que hagan los pagos que se mencionan en el artículo 1o.
 
 Las personas que reciben pagos responderán solidariamente del cumplimiento de las obligaciones establecidas en esta ley y deberán recabar el impuesto a cargo de los sujetos".
 
-"ARTICULO 3o.- Sólo estarán exentos del impuesto la Federación y los sujetos señalados en las fracciones I y II del artículo 16 del Código Fiscal de la Federación. Las exenciones o limitaciones respecto de impuestos federales, establecidas en otras leyes, quedan derogadas en lo que toca al pago del impuesto a que esta ley se refiere".
+## ARTICULO 3o.
 
-"ARTICULO 4o.- La base del impuesto será el monto total de los pagos en efectivo o en especie que se hagan por los conceptos señalados en el artículo 1o. de esta ley".
+"Sólo estarán exentos del impuesto la Federación y los sujetos señalados en las fracciones I y II del artículo 16 del Código Fiscal de la Federación. Las exenciones o limitaciones respecto de impuestos federales, establecidas en otras leyes, quedan derogadas en lo que toca al pago del impuesto a que esta ley se refiere".
 
-"ARTICULO 5o.- El impuesto se determinará aplicando la tasa de 25% a la base señalada en el artículo que antecede".
+## ARTICULO 4o.
 
-"ARTICULO 6o.- Los responsables solidarios deberán presentar declaraciones mensuales en las que determinarán el monto del impuesto, utilizando al efecto las formas que apruebe la Secretaría de Hacienda y Crédito Público.
+"La base del impuesto será el monto total de los pagos en efectivo o en especie que se hagan por los conceptos señalados en el artículo 1o. de esta ley".
+
+## ARTICULO 5o.
+
+"El impuesto se determinará aplicando la tasa de 25% a la base señalada en el artículo que antecede".
+
+## ARTICULO 6o.
+
+"Los responsables solidarios deberán presentar declaraciones mensuales en las que determinarán el monto del impuesto, utilizando al efecto las formas que apruebe la Secretaría de Hacienda y Crédito Público.
 
 Las declaraciones deberán presentarse en la oficina receptora correspondiente, dentro de los veinte días siguientes al mes de calendario en que se hubieren recibido los pagos".
 
-"ARTICULO 7o.- Los responsables solidarios deberán enterar el impuesto al presentar la declaración a que se refiere el artículo 6o. de esta ley".
+## ARTICULO 7o.
 
-ARTICULO DECIMO.- ..........
+"Los responsables solidarios deberán enterar el impuesto al presentar la declaración a que se refiere el artículo 6o. de esta ley".
 
-TRANSITORIOS.
+## ARTICULO DECIMO.- ..........
 
-ARTICULO PRIMERO.- Las disposiciones contenidas en esta Ley, entrarán en vigor en toda la República, el día 1o. de enero de 1969, salvo lo dispuesto en los artículos segundo, tercero y cuarto transitorios.
+## TRANSITORIOS.
 
-ARTICULO SEGUNDO.- La reforma al artículo 499 del Código Aduanero, entrará en vigor en toda la República el día 11 de enero de 1969.
+**ARTICULO PRIMERO.-** Las disposiciones contenidas en esta Ley, entrarán en vigor en toda la República, el día 1o. de enero de 1969, salvo lo dispuesto en los artículos segundo, tercero y cuarto transitorios.
 
-ARTICULO TERCERO.- Los Agentes Aduanales actualmente autorizados para ejercer, deberán otorgar la fianza a que se refiere la reforma al artículo 701 del Código Aduanero, dentro de un plazo de sesenta días contados a partir de la fecha de vigencia de la presente Ley.
+**ARTICULO SEGUNDO.-** La reforma al artículo 499 del Código Aduanero, entrará en vigor en toda la República el día 11 de enero de 1969.
 
-ARTICULO CUARTO.- El impuesto establecido en el ARTICULO NOVENO de este Ordenamiento, entrará en vigor en toda la República el día 1o. de julio de 1969.
+**ARTICULO TERCERO.-** Los Agentes Aduanales actualmente autorizados para ejercer, deberán otorgar la fianza a que se refiere la reforma al artículo 701 del Código Aduanero, dentro de un plazo de sesenta días contados a partir de la fecha de vigencia de la presente Ley.
 
-ARTICULO QUINTO.- Se autoriza a la Secretaría de Hacienda y Crédito Público, a efecto de que en el ejercicio de 1969, mediante reglas generales, establezca bases para determinar el ingreso gravable en relación con el impuesto sobre la renta en los siguientes casos:
+**ARTICULO CUARTO.-** El impuesto establecido en el ARTICULO NOVENO de este Ordenamiento, entrará en vigor en toda la República el día 1o. de julio de 1969.
+
+**ARTICULO QUINTO.-** Se autoriza a la Secretaría de Hacienda y Crédito Público, a efecto de que en el ejercicio de 1969, mediante reglas generales, establezca bases para determinar el ingreso gravable en relación con el impuesto sobre la renta en los siguientes casos:
 
 I.- Agricultura, ganadería y pesca.
 
 II.- Personas físicas, permisionarias de autotransportes de carga y de pasajeros o sociedades a las que se hubiere aportado en goce cuando menos el 51% de unidades y permisos.
 
-ARTICULO SEXTO.- Las empresas de construcción de obras públicas o privadas deberán pagar impuesto sobre la renta al ingreso global de las empresas, por el ejercicio de 1969, de acuerdo con lo siguiente:
+**ARTICULO SEXTO.-** Las empresas de construcción de obras públicas o privadas deberán pagar impuesto sobre la renta al ingreso global de las empresas, por el ejercicio de 1969, de acuerdo con lo siguiente:
 
 Por el año de calendario de 1969 el impuesto será el 2% del valor de la obra ejecutada en dicho período, incluyendo el correspondiente a materiales y mano de obra.
 
@@ -87,7 +101,7 @@ El Gobierno Federal, el del Distrito Federal, los de los Territorios y los Gobie
 
 Las empresas de construcción no estarán obligadas a hacer los pagos provisionales a que se refiere el artículo 35 de la Ley del Impuesto sobre la Renta.
 
-ARTICULO SEPTIMO.- Se deroga el artículo 14 de la Ley que establece, reforma y adiciona las disposiciones relativas a diversos impuestos, de fecha 28 de diciembre de 1967, publicada en el "Diario Oficial" de la Federación, el día 29 del mismo mes y año.
+**ARTICULO SEPTIMO.-** Se deroga el artículo 14 de la Ley que establece, reforma y adiciona las disposiciones relativas a diversos impuestos, de fecha 28 de diciembre de 1967, publicada en el "Diario Oficial" de la Federación, el día 29 del mismo mes y año.
 
 México, D. F., a 30 de diciembre de 1968.- José del Valle de la Cajiga, D. P.- Lic. Alfredo Ruiseco Avellaneda, S. P.- Hesiquio Aguilar Marañón, D. S.- Lic. Diódoro Rivera Uribe, S. S.- Rúbricas".
 
