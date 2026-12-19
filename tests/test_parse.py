@@ -525,3 +525,20 @@ def test_articles_in_quotes_inside_the_decree():
     )
     assert [a.label for a in p.articles] == ["ARTICULO 1o.", "ARTICULO 2o."]
     assert '## ARTICULO 2o.\n\n"Son sujetos del impuesto".' in p.markdown_body
+
+
+def test_badly_typed_article_labels():
+    p = law(
+        *HEADER,
+        "Artículo 1. Uno.",
+        "Artículo. 2.- Dos.",  # LOPDC 12
+        "[Artículo 3. Tres.]",  # LGT 39, invalidated by the SCJN
+        "Artículo 4 Derogado",  # Reglamento del Senado 260
+        "Artículo 5 Aseguramiento de flora y fauna",  # CMPP 234
+        "[Artículo 5 Bis. Suprimido]",
+        "Artículo 27 Constitucional y los demás aplicables",  # not the next number: prose
+    )
+    assert [(a.label, a.number) for a in p.articles] == [(f"Artículo {n}.", n) for n in range(1, 6)]
+    assert "## Artículo 3.\n\n\\[Tres.]" in p.markdown_body or "## Artículo 3.\n\n[Tres.]" in p.markdown_body
+    assert "Artículo 27 Constitucional" in p.markdown_body
+    assert "#### Artículo 5 Bis" not in p.markdown_body

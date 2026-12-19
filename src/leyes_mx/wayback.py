@@ -145,10 +145,12 @@ def path_patterns(paths: set[str]) -> list[str]:
     """Turn concrete file names into CDX patterns.
 
     ``doc/125_120615.doc`` becomes the prefix ``doc/125_*`` so that every
-    dated file of that law is found, not only the ones seen in a snapshot.
+    dated file of that law is found, not only the ones seen in a snapshot. Only the
+    date is cut: ``doc/Reg_Senado_221214.doc`` is ``doc/Reg_Senado_*``, because
+    ``doc/Reg_*`` would also bring the reglamento of the other chamber.
     """
     patterns: set[str] = set()
     for path in paths:
-        m = re.match(r"^(doc/[^/_]+)_[^/]*\.doc$", path, re.IGNORECASE)
+        m = re.match(r"^(doc/[^/]+)_\d{6}[^/_]*\.doc$", path, re.IGNORECASE)
         patterns.add(f"{m.group(1)}_*" if m else path)
     return sorted(patterns)

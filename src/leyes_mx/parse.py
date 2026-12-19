@@ -54,7 +54,7 @@ _NUMBER_SUFFIX = r"-\d{1,2}(?=\s*\.)"
 _WORD_NUMBER = r"(?:\s+|\s*-\s*)\d{1,3}(?=\s*[.\-–]|\s+[A-Z]\s*[.\-–])"
 
 ARTICLE_RE = re.compile(
-    r"^(?P<kw>art[ií]culos?|art\.)\s*"
+    r"^(?P<kw>art[ií]culos?\.?|art\.)\s*"
     r"(?P<num>\d{1,3},\d{3}|\d+)(?P<ord>/?[oº°ª]|\s+[º°ª])?"  # "1,000" and "1/o" too
     r"(?P<suf>(?:" + _NUMBER_SUFFIX + r")?"
     r"(?:" + _LETTER_SUFFIX + r"|(?:\.?\s+|\s*-\s*)" + _SUFFIX_WORD + r"\b(?:" + _WORD_NUMBER + r")?)*)"
@@ -81,6 +81,9 @@ def match_article(text: str) -> re.Match | None:
         return None
     return ARTICLE_RE.match(text) or ARTICLE_ALONE_RE.match(text)
 
+
+# The label of an article with nothing between the number and its text or title.
+_BARE_ARTICLE_RE = re.compile(r"^(?P<suf>Art[ií]culo\s+(?P<num>\d+))\s+(?P<rest>[A-ZÁÉÍÓÚÑ][^\n]*)$")
 
 ARTICLE_RANGE_RE = re.compile(
     r"^(?P<kw>art[ií]culos)\s+(?P<a>\d+)\s*[oº°]?\.?\s*(?:a|al|y)\s+(?P<b>\d+)\s*[oº°]?"
@@ -816,12 +819,20 @@ def parse_law(blocks: list[Block]) -> ParsedLaw:
                 emit(escape_md(m["rest"].strip()))
             continue
         quote = text[0] if style == "quoted" and text.startswith(_QUOTES) else ""
+        # "[Artículo 39. ...]" (LGT, 2013 to 2017) is an article. "[Artículo 3 Bis. Suprimido]"
+        # (LGCS, LGIPE) is not any more: the SCJN invalidated the decree that added it.
+        if text.startswith("[Art") and "suprimid" not in text.lower():
+            quote = "["
         m = match_article(text[len(quote) :].lstrip())
+        if not m and articles and (bare := _BARE_ARTICLE_RE.match(text)) and len(text) < 120:
+            # "Artículo 260 Derogado": no punctuation, so only if it is the next number.
+            m = bare if article_number(bare) == articles[-1].number + 1 else None
         if m:
             text = text[len(quote) :].lstrip()
             # Headings always end in "." ("Artículo 890-" in the source becomes
             # "Artículo 890."), so anchors and labels are uniform.
             label = text[: m.end("suf")].strip().rstrip(".") + "."
+            label = re.sub(r"^(art[ií]culo)\.\s*", r"\1 ", label, flags=re.IGNORECASE)  # "Artículo. 12.-"
             articles.append(
                 ArticleRef(
                     label=normalize_space(label),

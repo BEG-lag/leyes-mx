@@ -137,6 +137,62 @@ def _warnings(validation: Validation) -> list[str]:
     return [f"{name}: {', '.join(items[:12])}" for name, items in found if items]
 
 
+def same_law(title: str, names: list[str]) -> bool:
+    """Is ``title`` the title of this law? Names change ("...y Fuerza Aérea Mexicanos" became
+    "..., Fuerza Aérea y Guardia Nacional"), so most of the words of one must be in the other."""
+
+    def words(text: str) -> set[str]:
+        return {w for w in normalize_name(text).split() if len(w) > 3}
+
+    ours = words(title)
+    return any(len(ours & w) >= 0.6 * min(len(ours), len(w)) for n in names if ours and (w := words(n)))
+
+
+_FIRST_PUBLISHED = re.compile(
+    r"publicad[oa]s?\s+en\s+(?:el\s+)?Diario Oficial.*?\b(\d{1,2})[oº°]?\s+de\s+([a-z]+)\s+del?\s+(\d{4})",
+    re.IGNORECASE | re.DOTALL,
+)
+
+
+def first_published(header: list[str]) -> tuple[str, str, str] | None:
+    """Day, month and year of "Nueva Ley publicada en el Diario Oficial de la Federación el ..."."""
+    for line in header:
+        if not re.search(r"reforma|erratas|sentencia|declara|abrogada", line, re.IGNORECASE) and (
+            m := _FIRST_PUBLISHED.search(line)
+        ):
+            return m[1], m[2].lower(), m[3]
+    return None
+
+
+def version_day(header_day: date | None, markdown: str, captured: date) -> date | None:
+    """DOF date of an archived text: the latest one it cites, up to the day it was archived.
+
+    The "Última reforma" line does not move when the Cámara writes a ruling of the SCJN or an
+    erratum into the text: the LGIPE "of 02-03-2023" archived in 2024 already carries the
+    invalidity published on 24-11-2023, and nobody could read that text in June 2023.
+    """
+    if header_day is None:
+        return None
+    cited = [header_day]
+    for d, m, y in re.findall(r"\bDOF (\d\d)-(\d\d)-(\d{4})\b", markdown):
+        try:
+            cited.append(date(int(y), int(m), int(d)))
+        except ValueError:  # a date mistyped in the source
+            continue
+    return max((c for c in cited if c <= captured), default=header_day)
+
+
+def _better(new: Capture, old: Capture, day: date) -> bool:
+    """Which of two copies with the same DOF date to keep: the latest, unless its file name
+    says that the text was changed after that date (LGIPE_100914.doc, for a law of 23-05-2014)."""
+
+    def key(c: Capture) -> tuple[bool, str]:
+        m = re.search(r"_(\d\d)(\d\d)(\d\d)\.doc$", c.original, re.IGNORECASE)
+        return not (m and f"20{m[3]}-{m[2]}-{m[1]}" > day.isoformat()), c.timestamp
+
+    return key(new) > key(old)
+
+
 def download_capture(client: PoliteClient, ws: Workspace, slug: str, capture: Capture) -> bytes:
     cached = ws.cache / "wayback" / slug / f"{capture.timestamp}_{capture.digest[:8]}.doc"
     if cached.exists():
@@ -205,6 +261,7 @@ def collect(
 
     live_data, retrieved = fetch_doc(client, ws, law, offline=True)
     live_parsed, _ = convert(live_data)
+    origin = first_published(live_parsed.header)
     live_day = live_parsed.last_reform or law.published
     by_day: dict[date, Version] = {}
     seen: dict[str, date | None] = {}
@@ -224,17 +281,23 @@ def collect(
         except Exception as exc:  # unreadable or not a .doc (e.g. an HTML error page)
             row["skipped"] = f"unreadable: {exc}"[:200]
         else:
-            day = parsed.last_reform or law.published
+            day = version_day(
+                parsed.last_reform or law.published, parsed.markdown_body, date.fromisoformat(capture.day)
+            )
             row["dof"] = day.isoformat() if day else None
             if day is None or (law.published and day < law.published):
                 row["skipped"] = "older than this law (abrogated namesake or no date)"
             elif day > live_day:
                 row["skipped"] = "newer than the current text"
+            elif not same_law(parsed.title, [live_parsed.title, law.name, *law.entry.former_names]):
+                row["skipped"] = f"another document: {parsed.title[:80]}"
+            elif origin and (first := first_published(parsed.header)) and first != origin:
+                row["skipped"] = f"another law with the same name, published {' de '.join(first)}"
             elif not parsed.articles:
                 row["skipped"] = "no articles parsed"
             else:
                 current = by_day.get(day)
-                if current is None or (current.capture and current.capture.timestamp < capture.timestamp):
+                if current is None or (current.capture and _better(capture, current.capture, day)):
                     by_day[day] = Version(
                         slug=law.slug,
                         day=day,

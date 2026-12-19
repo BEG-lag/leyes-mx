@@ -10,11 +10,15 @@ from leyes_mx.gitutil import BOT_EMAIL, BOT_NAME, reform_message
 from leyes_mx.history import (
     PlannedCommit,
     Version,
+    _better,
     _clean_original,
     _select_captures,
     bisect_versions,
     build_branch,
+    first_published,
     merge_branch,
+    same_law,
+    version_day,
 )
 from leyes_mx.render import SourceInfo, front_matter, read_front_matter, render_law
 from leyes_mx.sources import Decree, IndexEntry
@@ -217,3 +221,58 @@ def test_front_matter_repeats_a_date_without_yaml_aliases():
         source=source, reforms_url=None, history_since=day,
     )  # fmt: skip
     assert "published_dof: 2007-03-31\n" in fm and "history_since: 2007-03-31\n" in fm
+
+
+def test_only_the_date_is_cut_from_a_file_name():
+    assert path_patterns({"doc/Reg_Senado_221214.doc", "doc/Reg_Senado.doc", "doc/LISSSTE_120419.doc"}) == [
+        "doc/LISSSTE_*",
+        "doc/Reg_Senado.doc",
+        "doc/Reg_Senado_*",
+    ]
+
+
+@pytest.mark.parametrize(
+    ("title", "name", "same"),
+    [
+        ("REGLAMENTO DEL SENADO DE LA REPÚBLICA", "Reglamento de la Cámara de Diputados", False),
+        ("TERCERA SECCION", "Ley para Regular las Actividades de las Sociedades Cooperativas", False),
+        (
+            "LEY DE ASOCIACIONES AGRÍCOLAS",
+            "Ley sobre Cámaras Agrícolas, que se denominarán Asociaciones Agrícolas",
+            True,
+        ),
+        ("LEY GENERAL DE DEUDA PÚBLICA", "Ley Federal de Deuda Pública", True),
+        (
+            "LEY DE DISCIPLINA DEL EJÉRCITO Y FUERZA AÉREA MEXICANOS",
+            "Ley de Disciplina del Ejército, Fuerza Aérea y Guardia Nacional",
+            True,
+        ),
+    ],
+)
+def test_a_copy_of_another_document_is_not_a_version(title, name, same):
+    assert same_law(title, [name]) is same
+
+
+def test_a_law_with_the_same_name_is_told_apart_by_its_first_publication():
+    # There are three Leyes de Amnistía: 1978, 1994 and 2020.
+    dof = "Nueva Ley publicada en el Diario Oficial de la Federación el"
+    assert first_published(["TEXTO VIGENTE", f"{dof} 22 de enero de 1994"]) == ("22", "enero", "1994")
+    assert first_published([f"{dof} 1º de julio de 2020", "Ley abrogada"]) == ("1", "julio", "2020")
+    assert first_published(["Última reforma publicada DOF 30-05-2018"]) is None
+
+
+def test_a_version_is_dated_by_the_latest_publication_in_its_text():
+    text = "*Artículo declarado inválido por sentencia de la SCJN publicada DOF 24-11-2023*\n\nDOF 31-02-2020"
+    assert version_day(date(2023, 3, 2), text, date(2024, 4, 5)) == date(2023, 11, 24)
+    assert version_day(date(2024, 4, 1), text, date(2024, 5, 29)) == date(2024, 4, 1)
+    # A date after the day of the copy is a typo of the source.
+    assert version_day(date(2023, 3, 2), text, date(2023, 6, 2)) == date(2023, 3, 2)
+    assert version_day(None, text, date(2024, 4, 5)) is None
+
+
+def test_a_copy_changed_after_the_date_of_the_version_does_not_replace_it():
+    plain = Capture("20140701182438", "http://www.diputados.gob.mx/LeyesBiblio/doc/LGIPE.doc", "A")
+    later = Capture("20150316000629", "http://www.diputados.gob.mx/LeyesBiblio/doc/LGIPE_100914.doc", "B")
+    assert not _better(later, plain, date(2014, 5, 23))
+    assert _better(plain, later, date(2014, 5, 23))
+    assert _better(later, plain, date(2014, 9, 10))
