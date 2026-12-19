@@ -28,6 +28,7 @@ from .build import Workspace, convert, fetch_doc, fetch_reforms, sha256
 from .catalog import Law
 from .gitutil import BOT_EMAIL, BOT_NAME, bot_env, git, header_notes, reform_message
 from .net import PoliteClient
+from .parse import Validation
 from .render import SourceInfo, render_law
 from .sources import ReformHistory, decode_html
 from .wayback import (
@@ -124,6 +125,16 @@ def _group_captures(captures: list[Capture]) -> list[list[Capture]]:
     for group in groups.values():
         out.append(group[::-1] if _dated_name(group[0].original) else group)
     return sorted(out, key=lambda g: min(c.timestamp for c in g))
+
+
+def _warnings(validation: Validation) -> list[str]:
+    """What to look at in an old version: the numbering of its articles is not 1..N."""
+    found = (
+        ("missing", [str(n) for n in validation.missing]),
+        ("duplicated", validation.duplicates),
+        ("out of order", validation.out_of_order),
+    )
+    return [f"{name}: {', '.join(items[:12])}" for name, items in found if items]
 
 
 def download_capture(client: PoliteClient, ws: Workspace, slug: str, capture: Capture) -> bytes:
@@ -236,7 +247,7 @@ def collect(
                             retrieved=date.fromisoformat(capture.day),
                             archived_url=capture.view_url,
                         ),
-                        warnings=[] if validation.ok else [f"{len(validation.missing)} missing article numbers"],
+                        warnings=_warnings(validation),
                     )
                 row["kept"] = True
         log_rows.append(row)

@@ -221,6 +221,8 @@ def cmd_history(args: argparse.Namespace) -> int:
         print(f"{law.slug:10} {len(found):3d} versions  ({days})", flush=True)
     if args.action == "collect":
         return 0
+    # A law with no archived version has no history to import.
+    laws = [law for law in laws if len(versions[law.slug]) > 1]
     commits = history.plan(laws, versions, reforms)
     head = history.build_branch(ws, commits)
     print(f"branch {history.HISTORY_BRANCH}: {len(commits)} commits, head {head[:10]}")
