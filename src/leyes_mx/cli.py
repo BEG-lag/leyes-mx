@@ -59,11 +59,13 @@ def cmd_build(args: argparse.Namespace) -> int:
             data, retrieved = fetch_doc(client, ws, law, offline=args.offline)
             source = SourceInfo(url=law.index.doc_url or "", sha256=sha256(data), retrieved=retrieved)
             path = ws.law_path(law.slug)
+            since = None
             if path.exists():
                 old = read_front_matter(path.read_text(encoding="utf-8"))
                 if old.get("source_sha256") == source.sha256 and old.get("retrieved"):
                     source.retrieved = date.fromisoformat(str(old["retrieved"]))
-            text, parsed, validation = render(law, data, source)
+                since = old.get("history_since")
+            text, parsed, validation = render(law, data, source, since)
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(text, encoding="utf-8")
             if not args.no_reforms:

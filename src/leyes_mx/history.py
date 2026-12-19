@@ -188,6 +188,10 @@ def collect(
         captures_file.parent.mkdir(parents=True, exist_ok=True)
         captures_file.write_text(json.dumps([c.__dict__ for c in captures], indent=1))
 
+    if law.published:
+        # A copy older than the law belongs to an abrogated namesake.
+        captures = [c for c in captures if c.day >= law.published.isoformat()]
+
     live_data, retrieved = fetch_doc(client, ws, law, offline=True)
     live_parsed, _ = convert(live_data)
     live_day = live_parsed.last_reform or law.published
@@ -278,7 +282,8 @@ def plan(laws: list[Law], versions: dict[str, list[Version]], reforms: dict[str,
     for law in laws:
         previous: Version | None = None
         last_text = None
-        for version in versions.get(law.slug, []):
+        found = versions.get(law.slug, [])
+        for version in found:
             parsed, _ = convert(version.data)
             text = render_law(
                 parsed,
@@ -288,6 +293,7 @@ def plan(laws: list[Law], versions: dict[str, list[Version]], reforms: dict[str,
                 published=law.published,
                 source=version.source,
                 reforms_url=law.ref_url,
+                history_since=found[0].day,
             )
             if last_text is not None and _body(last_text) == _body(text):
                 continue  # same text, only metadata differs
@@ -318,7 +324,8 @@ def _body(text: str) -> str:
 
 def build_branch(ws: Workspace, commits: list[PlannedCommit], branch: str = HISTORY_BRANCH) -> str:
     """Write the commits on an orphan branch using git plumbing (no checkout)."""
-    index_file = ws.root / ".git" / "leyes-historia.index"
+    # In a worktree .git is a file, not a folder: ask git where its files go.
+    index_file = ws.root / git(ws.root, "rev-parse", "--git-path", "leyes-historia.index").strip()
     env_base = {"GIT_INDEX_FILE": str(index_file)}
     if index_file.exists():
         index_file.unlink()
@@ -342,16 +349,44 @@ def build_branch(ws: Workspace, commits: list[PlannedCommit], branch: str = HIST
 
 
 def merge_branch(ws: Workspace, branch: str = HISTORY_BRANCH, versions: int = 0, laws: int = 0) -> str:
-    """Merge the reconstructed history into the current branch (as the bot, dated now)."""
-    now = datetime.now().astimezone().strftime("%Y-%m-%d %H:%M:%S %z")
+    """Merge the reconstructed history into the current branch (as the bot, dated now).
+
+    The laws can already be in the current branch with only their latest text. The
+    merge takes their file from the history branch, whose last version must say the
+    same: only the metadata may differ. It does differ (``history_since``), and that
+    matters: if the file were identical on both sides, ``git log`` would follow the
+    current branch alone and hide every older version.
+    """
+    head = git(ws.root, "rev-parse", "HEAD").strip()
+    entries = git(ws.root, "ls-tree", "-r", branch).splitlines()
+    for entry in entries:
+        path = entry.split("\t", 1)[1]
+        new = git(ws.root, "cat-file", "blob", f"{branch}:{path}")
+        try:
+            old = git(ws.root, "cat-file", "blob", f"{head}:{path}")
+        except RuntimeError:
+            continue  # a law that was not in the repository
+        if _body(old) != _body(new):
+            raise RuntimeError(f"{path}: the last version of the history is not the current text")
+        if old == new:
+            raise RuntimeError(f"{path}: git log would hide the history of a file that does not change")
+    index_file = ws.root / git(ws.root, "rev-parse", "--git-path", "leyes-historia.index").strip()
+    env = {**bot_env(datetime.now().astimezone().strftime("%Y-%m-%d %H:%M:%S %z")), "GIT_INDEX_FILE": str(index_file)}
+    index_file.unlink(missing_ok=True)
+    git(ws.root, "read-tree", head, env=env)
+    git(ws.root, "update-index", "--add", "--index-info", env=env, input="\n".join(entries) + "\n")
+    tree = git(ws.root, "write-tree", env=env).strip()
+    index_file.unlink(missing_ok=True)
     message = (
         "Importa el historial reconstruido de las leyes\n\n"
         f"{versions} versiones de {laws} leyes, una por commit, cada una fechada con la "
         "publicación en el DOF de la reforma que refleja. Fuente: textos consolidados "
         "de la Cámara de Diputados (LeyesBiblio) archivados por el Internet Archive.\n"
     )
-    git(ws.root, "merge", "--no-ff", "--allow-unrelated-histories", "-q", "-m", message, branch, env=bot_env(now))
-    return git(ws.root, "rev-parse", "HEAD").strip()
+    tip = git(ws.root, "rev-parse", branch).strip()
+    merged = git(ws.root, "commit-tree", tree, "-p", head, "-p", tip, env=env, input=message).strip()
+    git(ws.root, "merge", "--ff-only", "-q", merged)
+    return merged
 
 
 def write_manifest(ws: Workspace, law: Law, versions: list[Version], log_rows: list[dict]) -> Path:

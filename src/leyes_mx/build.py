@@ -94,7 +94,9 @@ def convert(data: bytes) -> tuple[ParsedLaw, Validation]:
     return parsed, validate_articles(parsed.articles)
 
 
-def render(law: Law, data: bytes, source: SourceInfo) -> tuple[str, ParsedLaw, Validation]:
+def render(
+    law: Law, data: bytes, source: SourceInfo, history_since: date | None = None
+) -> tuple[str, ParsedLaw, Validation]:
     parsed, validation = convert(data)
     text = render_law(
         parsed,
@@ -104,6 +106,7 @@ def render(law: Law, data: bytes, source: SourceInfo) -> tuple[str, ParsedLaw, V
         published=law.published,
         source=source,
         reforms_url=law.ref_url,
+        history_since=history_since,
     )
     return text, parsed, validation
 
@@ -140,7 +143,11 @@ def _same_text(old: str, new: str) -> bool:
     """Compare two renderings ignoring retrieval metadata."""
 
     def strip(text: str) -> str:
-        return "\n".join(line for line in text.splitlines() if not line.startswith(("retrieved:", "source_sha256:")))
+        return "\n".join(
+            line
+            for line in text.splitlines()
+            if not line.startswith(("retrieved:", "source_sha256:", "history_since:"))
+        )
 
     return strip(old) == strip(new)
 
@@ -200,7 +207,7 @@ def update(
                 results.append(UpdateResult(law.slug, "unchanged", _to_date(index_date), "same file"))
                 continue
             source = SourceInfo(url=law.index.doc_url or "", sha256=digest, retrieved=retrieved)
-            text, parsed, validation = render(law, data, source)
+            text, parsed, validation = render(law, data, source, _history_since(old))
         except Exception as exc:  # keep going with the other laws
             log.exception("%s failed", law.slug)
             results.append(UpdateResult(law.slug, "error", detail=str(exc)))
@@ -280,6 +287,11 @@ def _tracked(ws: Workspace, path: Path) -> bool:
     except RuntimeError:
         return False
     return True
+
+
+def _history_since(old: dict) -> date | None:
+    """Date of the oldest version: the recorded one or, for a law with one version, that one."""
+    return _to_date(old.get("history_since") or old.get("last_reform_dof") or old.get("published_dof"))
 
 
 def _to_date(value: object) -> date | None:

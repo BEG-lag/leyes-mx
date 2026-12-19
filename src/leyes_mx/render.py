@@ -11,6 +11,13 @@ from .parse import ParsedLaw, escape_md
 from .sources import ReformHistory
 
 
+class _PlainDumper(yaml.SafeDumper):
+    """Write a date that appears twice twice, not as a YAML alias (``&id001``)."""
+
+    def ignore_aliases(self, data: object) -> bool:
+        return True
+
+
 @dataclass
 class SourceInfo:
     url: str
@@ -33,6 +40,7 @@ def front_matter(
     articles: int,
     source: SourceInfo,
     reforms_url: str | None,
+    history_since: date | None = None,
 ) -> str:
     data: dict[str, object] = {
         "title": title,
@@ -49,7 +57,9 @@ def front_matter(
     data["retrieved"] = source.retrieved
     if reforms_url:
         data["reforms"] = reforms_url
-    dumped = yaml.safe_dump(data, sort_keys=False, allow_unicode=True, width=1000)
+    if history_since:  # DOF date of the oldest version of the law in this repository
+        data["history_since"] = history_since
+    dumped = yaml.dump(data, Dumper=_PlainDumper, sort_keys=False, allow_unicode=True, width=1000)
     return f"---\n{dumped}---\n"
 
 
@@ -62,6 +72,7 @@ def render_law(
     published: date | None,
     source: SourceInfo,
     reforms_url: str | None,
+    history_since: date | None = None,
 ) -> str:
     fm = front_matter(
         title=title,
@@ -72,6 +83,7 @@ def render_law(
         articles=parsed.article_count,
         source=source,
         reforms_url=reforms_url,
+        history_since=history_since,
     )
     return fm + "\n" + parsed.markdown_body
 
