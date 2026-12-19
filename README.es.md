@@ -678,7 +678,10 @@ fusionar igual sin reescribir nada.
   editoriales van en cursivas a propósito); las tablas se conservan como tablas de
   Markdown. No se incluyen imágenes ni anexos escaneados, y algunas tablas y fórmulas de
   la ley son imágenes en el `.doc` (por ejemplo, la cuota social del artículo 168 de la
-  LSS): en su lugar queda la marca `[Imagen en el documento original...]`.
+  LSS): en su lugar queda la marca `[Imagen en el documento original...]`. Casi todas
+  ya están transcritas, ligadas a la huella de la imagen
+  ([cómo](src/leyes_mx/transcripciones/README.md)). La marca queda en la partitura del
+  Himno Nacional y en un anexo del Presupuesto 2027.
 - **Alcance.** Sólo leyes y códigos federales: no reglamentos, NOM, leyes
   estatales ni jurisprudencia. Se evaluó el portal de legislación de la SCJN y
   no se usó: está detrás de una protección contra bots y de formularios con

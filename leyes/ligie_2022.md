@@ -25719,4 +25719,4 @@ Dado en la residencia del Poder Ejecutivo Federal, en Ciudad de México, a 23 de
 
 **ÚNICO.** El presente decreto entra en vigor al día siguiente de su publicación en el Diario Oficial de la Federación y tendrá una vigencia de cinco años contados a partir de su entrada en vigor.
 
-Dado en la residencia del Poder Ejecutivo Federal, en Ciudad de México, a 09 de octubre de 2026.- Presidenta de los Estados Unidos Mexicanos, Claudia Sheinbaum Pardo.- Rúbrica.- Secretario de Hacienda y Crédito Público, Édgar Abraham Amador Zamora.- Rúbrica.- Secretario de Economía, Marcelo Luis Ebrard Casaubon.- Rúbrica. [imagen]
+Dado en la residencia del Poder Ejecutivo Federal, en Ciudad de México, a 09 de octubre de 2026.- Presidenta de los Estados Unidos Mexicanos, Claudia Sheinbaum Pardo.- Rúbrica.- Secretario de Hacienda y Crédito Público, Édgar Abraham Amador Zamora.- Rúbrica.- Secretario de Economía, Marcelo Luis Ebrard Casaubon.- Rúbrica.

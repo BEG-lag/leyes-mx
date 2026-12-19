@@ -669,7 +669,10 @@ imports of more laws can be merged the same way without rewriting anything.
   notes are rendered in italics on purpose); tables are kept as Markdown tables.
   Images and scanned annexes are not included, and some tables and formulas of the law
   are pictures in the `.doc` (for example, the cuota social of article 168 of the LSS):
-  the mark `[Imagen en el documento original...]` is left in their place.
+  the mark `[Imagen en el documento original...]` is left in their place. Almost all are
+  already transcribed, tied to the fingerprint of the picture
+  ([how](src/leyes_mx/transcripciones/README.md)). The mark remains in the score of the
+  National Anthem and in one annex of the 2027 budget.
 - **Scope.** Federal laws and codes only: no regulations, NOMs, state law or
   case law. The SCJN legislation portal was evaluated and not used: it sits
   behind bot protection and session-based forms, and this project does not

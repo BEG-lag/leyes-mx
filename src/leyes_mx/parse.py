@@ -10,7 +10,8 @@ fraction labels typed with a lowercase "l"):
 * every article of the body becomes a heading, so it gets a GitHub anchor;
 * the editorial notes of the Cámara ("Párrafo reformado DOF ...") are kept,
   in italics, under the paragraph they annotate;
-* a picture leaves a visible mark in its place (:data:`IMAGE_NOTE`);
+* a picture leaves its transcription, if there is one in ``transcripciones/``, or a
+  visible mark in its place (:data:`IMAGE_NOTE`);
 * transitorios (of the original law and of each reform decree) are preserved
   with their decree headings.
 """
@@ -22,7 +23,8 @@ import unicodedata
 from dataclasses import dataclass, field
 from datetime import date
 
-from .doc import IMAGE, Block
+from .doc import IMAGE, IMAGE_KEY_END, Block
+from .images import transcriptions
 
 # --------------------------------------------------------------------------
 # Regular expressions
@@ -334,13 +336,82 @@ IMAGE_NOTE = "[Imagen en el documento original: su contenido no se incluye en es
 _SPACED_WORD_RE = re.compile(r"^(?:\S ){5,}\S$")
 
 
+# A picture with a transcription travels through the parser as this token, which no rule
+# reads as a heading, an article or a note, and becomes its text at the very end.
+_TOKEN = "[[imagen:{}]]"
+_TOKEN_RE = re.compile(r"\[\[imagen:([0-9a-f-]+)\]\]")
+_IMAGE_RE = re.compile(rf"{IMAGE}(?:([0-9a-f-]+){IMAGE_KEY_END})?")
+
+
 def mark_images(text: str) -> str:
-    """Replace the picture placeholder with words the reader can see."""
+    """Replace the picture placeholder with its token or with words the reader can see."""
     if IMAGE not in text:
         return text
-    if not text.replace(IMAGE, "").strip():
+    known = transcriptions()
+    text = _IMAGE_RE.sub(lambda m: "" if m[1] in known and known[m[1]].blank else m[0], text)
+    if IMAGE not in text:
+        return normalize_space(text)
+    alone = not _IMAGE_RE.sub("", text).strip()
+    text = _IMAGE_RE.sub(lambda m: f" {_TOKEN.format(m[1])} " if m[1] in known else IMAGE, text)
+    if alone and text.replace(IMAGE, "").strip():
+        # Only pictures, some of them transcribed: each on its own.
+        text = re.sub(rf"(?:{IMAGE}\s*)+", f" {IMAGE_NOTE} ", text)
+    elif alone:
         return IMAGE_NOTE
     return normalize_space(re.sub(rf"\s*(?:{IMAGE}\s*)+", " [imagen] ", text))
+
+
+def _mark_cell(cell: str) -> str:
+    """Like :func:`mark_images`, keeping the paragraphs of the cell."""
+    if IMAGE not in cell:
+        return cell
+    return "\n".join(x for x in (mark_images(line) for line in cell.split("\n")) if x)
+
+
+def _split_table(rows: list[list[str]]) -> tuple[list[list[str]], list[str]]:
+    """Take out of a table the cells that are only a transcribed table.
+
+    The boxes of the PEF annexes hold a picture of a whole table, and a Markdown cell
+    cannot hold another table: it goes right after the box.
+    """
+    known = transcriptions()
+    taken: list[str] = []
+    kept: list[list[str]] = []
+    for row in rows:
+        cells = []
+        for cell in row:
+            lines = []
+            for line in cell.split("\n"):
+                m = _TOKEN_RE.fullmatch(line.strip())
+                if m and not known[m[1]].inline:
+                    taken.append(line.strip())
+                else:
+                    lines.append(line)
+            cells.append("\n".join(lines).strip() if len(lines) < cell.count("\n") + 1 else cell)
+        if any(c.strip() for c in cells) or cells == row:
+            kept.append(cells)
+    return kept, taken
+
+
+def insert_transcriptions(markdown: str) -> str:
+    """Replace the tokens left by :func:`mark_images` with the transcriptions."""
+    if not _TOKEN_RE.search(markdown):
+        return markdown
+    known = transcriptions()
+    paragraphs = []
+    for paragraph in markdown.split("\n\n"):
+        if not _TOKEN_RE.sub("", paragraph).replace(IMAGE_NOTE, "").strip() and _TOKEN_RE.search(paragraph):
+            for part in re.split(r"(\[\[imagen:[0-9a-f-]+\]\])", paragraph):
+                if m := _TOKEN_RE.fullmatch(part):
+                    paragraphs.append(known[m[1]].block(m[1]))
+                elif part.strip():
+                    paragraphs.append(part.strip())
+            continue
+        for key in _TOKEN_RE.findall(paragraph):
+            if not known[key].inline:
+                raise ValueError(f"{known[key].name}: the picture is inside a paragraph, its text must be one line")
+        paragraphs.append(_TOKEN_RE.sub(lambda m: known[m[1]].within(m[1]), paragraph))
+    return "\n\n".join(paragraphs)
 
 
 def join_spaced_heading(text: str) -> str:
@@ -452,9 +523,11 @@ def _flatten(blocks: list[Block]) -> list[_Item]:
     letter = ""  # last "a)", "k." ... seen, to tell item "l." from fraction "I."
     for block in blocks:
         if block.is_table:
-            rows = [[mark_images(c) for c in row] for row in block.rows or []]
+            rows = [[_mark_cell(c) for c in row] for row in block.rows or []]
+            rows, taken = _split_table(rows)
             if any(any(c.strip() for c in row) for row in rows):
                 items.append(_Item(rows=rows))
+            items.extend(_Item(text=token) for token in taken)
             continue
         text = block.text.replace("\r", "\n")
         lines = [join_spaced_heading(mark_images(normalize_space(x))) for x in text.split("\n")]
@@ -567,6 +640,8 @@ def parse_law(blocks: list[Block]) -> ParsedLaw:
     items = _flatten(blocks)
     if not items:
         raise ValueError("empty document")
+    # LSPCAPF: a drawn ornament before the title is not a table that cannot be read.
+    items[0].text = items[0].text.removeprefix("[imagen] ")
     title = items[0].text.replace("\n", " ")
     pos = 1
 
@@ -769,7 +844,7 @@ def parse_law(blocks: list[Block]) -> ParsedLaw:
     if not articles:
         warnings.append("no articles parsed in the body")
     warnings += [f"article-like paragraph not parsed: {u}" for u in unparsed]
-    body = "\n\n".join(out) + "\n"
+    body = insert_transcriptions("\n\n".join(out) + "\n")
     return ParsedLaw(
         title=title,
         header=header,

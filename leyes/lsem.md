@@ -1723,9 +1723,37 @@ Asimismo, en caso de que los recursos acumulados en el Fondo de Previsión Socia
 
 Los miembros que reúnan los requisitos establecidos en el presente artículo podrán optar por un apoyo económico complementario a cargo del Gobierno Federal conforme a la tabla siguiente:
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:133e90852a2eabd1-29-28-36-34 -->
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+| Puesto | Apoyo Económico Complementario en Pesos, Moneda Nacional |
+|---|---:|
+| Embajador | 17,279 |
+| Ministro | 15,426 |
+| Consejero | 8,821 |
+| Primer Secretario | 8,615 |
+| Segundo Secretario | 8,202 |
+| Tercer Secretario | 7,902 |
+| Agregado Diplomático | 7,067 |
+| Coordinador Administrativo del SEM | 8,615 |
+| Agregado Administrativo A | 8,202 |
+| Agregado Administrativo B | 7,902 |
+| Agregado Administrativo C | 7,067 |
+
+<!-- /imagen -->
+
+<!-- imagen:6c26aa02a1fde652-35-53-36-34 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+| Puesto | Apoyo Económico Complementario en Pesos, Moneda Nacional |
+|---|---:|
+| Técnico Administrativo A | 6,808 |
+| Técnico Administrativo B | 6,088 |
+| Técnico Administrativo C | 6,088 |
+
+<!-- /imagen -->
 
 Los montos anteriores se actualizarán anualmente en el mes de febrero, conforme al Índice Nacional de Precios al Consumidor a partir del mes de febrero de 2019.
 
