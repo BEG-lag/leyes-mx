@@ -649,6 +649,11 @@ fusionar igual sin reescribir nada.
 
 ## Limitaciones
 
+Este repositorio es copia fiel de la Cámara de Diputados, también cuando su texto no
+coincide con el Diario Oficial. El informe [Donde la Cámara no coincide con el Diario
+Oficial](informes/camara-y-dof.md) reúne 24 artículos con el facsímil al lado: en el
+artículo 2605 del Código Civil Federal, por ejemplo, desaparece un «no».
+
 - **No oficial y derivado.** Los textos son las versiones consolidadas de la
   Cámara de Diputados, no el DOF. La consolidación puede tener errores; prevalece
   el DOF.

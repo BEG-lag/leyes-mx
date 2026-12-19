@@ -642,6 +642,11 @@ imports of more laws can be merged the same way without rewriting anything.
 
 ## Limitations
 
+This repository is a faithful copy of the Cámara de Diputados, even where its text does
+not match the official gazette. The report [Where the Cámara does not match the Diario
+Oficial](informes/camara-y-dof.md) (in Spanish) collects 24 articles with the facsimile
+next to them: in article 2605 of the Código Civil Federal, for example, a "no" is missing.
+
 - **Unofficial and derived.** The texts are the Cámara de Diputados'
   consolidated versions, not the DOF itself. Consolidation can contain errors;
   the DOF prevails.

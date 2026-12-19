@@ -1,0 +1,270 @@
+{
+ "fuentes": {
+  "ccf": {
+   "titulo": "Código Civil Federal",
+   "dof": "DOF 26-05, 14-07, 03-08 y 31-08-1928",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/ccf/CCF_orig_26may28_ima.pdf",
+   "erratas": "Se leyeron las tres aclaraciones de 1928 (13-06, 20-07 y 21-12): ninguna menciona estos artículos."
+  },
+  "ccom": {
+   "titulo": "Código de Comercio",
+   "dof": "DOF 07-10 a 13-12-1889",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/ccom/CCom_orig_07oct-13dic1889_ima.zip",
+   "erratas": "La Cámara no registra fe de erratas del texto de 1889."
+  },
+  "lft": {
+   "titulo": "Ley Federal del Trabajo",
+   "dof": "DOF 01-04-1970",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lft/LFT_orig_01abr70_ima.pdf",
+   "erratas": "Se leyeron las fes de erratas del 30-04 y el 05-06-1970: no tocan este artículo."
+  },
+  "lgs": {
+   "titulo": "Ley General de Salud",
+   "dof": "DOF 07-02-1984",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgs/LGS_orig_07feb84_ima.pdf",
+   "erratas": "Se leyeron las fes de erratas del 06-09-1984 y el 23-07-1986: no tocan este artículo."
+  }
+ },
+ "casos": [
+  {
+   "ley": "ccf",
+   "articulo": "885",
+   "tipo": "sentido",
+   "dof": "exigir del propietario una indemnización **por los daños y perjuicios que origine la interrupción** del usufructo",
+   "camara": "exigir del propietario una indemnización del usufructo",
+   "nota": "Se perdió la frase que dice qué se indemniza.",
+   "pagina_pdf": "198",
+   "facsimil": "facsimiles/ccf-885.png"
+  },
+  {
+   "ley": "ccf",
+   "articulo": "911",
+   "tipo": "sentido",
+   "dof": "en recogerlos **o** ponerlos en lugar seguro",
+   "camara": "en recogerlos **y** ponerlos en lugar seguro",
+   "nota": "",
+   "pagina_pdf": "202",
+   "facsimil": "facsimiles/ccf-911.png"
+  },
+  {
+   "ley": "ccf",
+   "articulo": "1962",
+   "tipo": "sentido",
+   "dof": "Si el deudor se ha obligado a uno de **dos** hechos",
+   "camara": "Si el deudor se ha obligado a uno de **los** hechos",
+   "nota": "El artículo trata de elegir entre dos prestaciones.",
+   "pagina_pdf": "406",
+   "facsimil": "facsimiles/ccf-1962.png"
+  },
+  {
+   "ley": "ccf",
+   "articulo": "2022",
+   "tipo": "sentido",
+   "dof": "designada sólo por su género y **cantidad**",
+   "camara": "designada sólo por su género y **calidad**",
+   "nota": "",
+   "pagina_pdf": "417",
+   "facsimil": "facsimiles/ccf-2022.png"
+  },
+  {
+   "ley": "ccf",
+   "articulo": "2030",
+   "tipo": "sentido",
+   "dof": "cuando ese convenio **no** conste en el título constitutivo del derecho",
+   "camara": "cuando ese convenio **se** conste en el título constitutivo del derecho",
+   "nota": "Desaparece el «no».",
+   "pagina_pdf": "420",
+   "facsimil": "facsimiles/ccf-2030.png"
+  },
+  {
+   "ley": "ccf",
+   "articulo": "2043",
+   "tipo": "sentido",
+   "dof": "a no ser que se haya estipulado expresamente **o** que la insolvencia sea pública",
+   "camara": "a no ser que se haya estipulado expresamente **a** que la insolvencia sea pública",
+   "nota": "El original da dos supuestos; con la «a» parece uno solo.",
+   "pagina_pdf": "422",
+   "facsimil": "facsimiles/ccf-2043.png"
+  },
+  {
+   "ley": "ccf",
+   "articulo": "2463",
+   "tipo": "sentido",
+   "dof": "pero si el **arrendamiento** se ajusta por períodos de tiempo",
+   "camara": "pero si el **arrendatario** se ajusta por períodos de tiempo",
+   "nota": "",
+   "pagina_pdf": "500 y 501",
+   "facsimil": "facsimiles/ccf-2463.png"
+  },
+  {
+   "ley": "ccf",
+   "articulo": "2605",
+   "tipo": "sentido",
+   "dof": "en lo que **no** contradigan las bases fijadas en el citado artículo 123 constitucional",
+   "camara": "en lo que contradigan las bases fijadas en el citado artículo 123 constitucional",
+   "nota": "Desaparece el «no».",
+   "pagina_pdf": "529 y 530",
+   "facsimil": "facsimiles/ccf-2605.png"
+  },
+  {
+   "ley": "ccom",
+   "articulo": "85",
+   "tipo": "sentido",
+   "dof": "Y en los que **no** lo tengan, desde el día en que el acreedor le reclamare al deudor",
+   "camara": "Y en los que lo tengan, desde el día en que el acreedor le reclamare al deudor",
+   "nota": "Desaparece el «no»: es la regla de la mora cuando no hay día señalado.",
+   "pagina_pdf": "8",
+   "facsimil": "facsimiles/ccom-85.png"
+  },
+  {
+   "ley": "ccom",
+   "articulo": "303",
+   "tipo": "sentido",
+   "dof": "El **comisionista** que no verificare oportunamente la cobranza de los créditos",
+   "camara": "El **accionista** que no verificare oportunamente la cobranza de los créditos",
+   "nota": "",
+   "pagina_pdf": "24",
+   "facsimil": "facsimiles/ccom-303.png"
+  },
+  {
+   "ley": "lgs",
+   "articulo": "206",
+   "tipo": "sentido",
+   "dof": "Su naturaleza **o** composición no correspondan",
+   "camara": "Su naturaleza **y** composición no correspondan",
+   "nota": "",
+   "pagina_pdf": "26",
+   "facsimil": "facsimiles/lgs-206.png"
+  },
+  {
+   "ley": "ccf",
+   "articulo": "119",
+   "tipo": "errata",
+   "dof": "todos los informes que se **tengan** en caso de muerte violenta",
+   "camara": "todos los informes que se **hagan** en caso de muerte violenta",
+   "nota": "",
+   "pagina_pdf": "33",
+   "facsimil": "facsimiles/ccf-119.png"
+  },
+  {
+   "ley": "ccf",
+   "articulo": "270",
+   "tipo": "errata",
+   "dof": "ya de uno **solo** de ellos",
+   "camara": "ya de uno de ellos",
+   "nota": "",
+   "pagina_pdf": "67",
+   "facsimil": "facsimiles/ccf-270.png"
+  },
+  {
+   "ley": "ccf",
+   "articulo": "1380",
+   "tipo": "errata",
+   "dof": "la designación **de** día en que deba comenzar",
+   "camara": "la designación **del** día en que deba comenzar",
+   "nota": "",
+   "pagina_pdf": "299",
+   "facsimil": "facsimiles/ccf-1380.png"
+  },
+  {
+   "ley": "ccf",
+   "articulo": "1575",
+   "tipo": "errata",
+   "dof": "Si los testigos **fueren** idóneos y **estuvieren** conformes",
+   "camara": "Si los testigos **fueron** idóneos y **estuvieron** conformes",
+   "nota": "",
+   "pagina_pdf": "333",
+   "facsimil": "facsimiles/ccf-1575.png"
+  },
+  {
+   "ley": "ccf",
+   "articulo": "1924",
+   "tipo": "errata",
+   "dof": "causados por sus obreros **o** dependientes",
+   "camara": "causados por sus obreros **a** dependientes",
+   "nota": "",
+   "pagina_pdf": "398 y 399",
+   "facsimil": "facsimiles/ccf-1924.png"
+  },
+  {
+   "ley": "ccf",
+   "articulo": "2995",
+   "tipo": "errata",
+   "dof": "que no hayan sido **garantizados** en la forma allí prevenida",
+   "camara": "que no hayan sido **garantizadas** en la forma allí prevenida",
+   "nota": "",
+   "pagina_pdf": "610",
+   "facsimil": "facsimiles/ccf-2995.png"
+  },
+  {
+   "ley": "ccom",
+   "articulo": "377",
+   "tipo": "errata",
+   "dof": "jurídica o virtualmente; **y** si no le hubieren sido entregadas",
+   "camara": "jurídica o virtualmente; **o** si no le hubieren sido entregadas",
+   "nota": "",
+   "pagina_pdf": "31",
+   "facsimil": "facsimiles/ccom-377.png"
+  },
+  {
+   "ley": "ccom",
+   "articulo": "585",
+   "tipo": "errata",
+   "dof": "**pudiéndose** rendir sobre las que faltan las pruebas relativas",
+   "camara": "**pudiendo** rendir sobre las que faltan las pruebas relativas",
+   "nota": "",
+   "pagina_pdf": "51",
+   "facsimil": "facsimiles/ccom-585.png"
+  },
+  {
+   "ley": "ccom",
+   "articulo": "597",
+   "tipo": "errata",
+   "dof": "reglamentos y anuncios que **circularen** al público",
+   "camara": "reglamentos y anuncios que **circulen** al público",
+   "nota": "También dice «transportes», en plural.",
+   "pagina_pdf": "54",
+   "facsimil": "facsimiles/ccom-597.png"
+  },
+  {
+   "ley": "ccom",
+   "articulo": "1297",
+   "tipo": "errata",
+   "dof": "Los documentos simples comprobados por testigos **tendrán** el valor",
+   "camara": "Los documentos simples comprobados por testigos **tendrá** el valor",
+   "nota": "",
+   "pagina_pdf": "120",
+   "facsimil": "facsimiles/ccom-1297.png"
+  },
+  {
+   "ley": "ccom",
+   "articulo": "1371",
+   "tipo": "errata",
+   "dof": "**Evacuado** el traslado de que trata",
+   "camara": "**Evacuando** el traslado de que trata",
+   "nota": "",
+   "pagina_pdf": "124",
+   "facsimil": "facsimiles/ccom-1371.png"
+  },
+  {
+   "ley": "lft",
+   "articulo": "77",
+   "tipo": "errata",
+   "dof": "en proporción al número de días **trabajados** en el año",
+   "camara": "en proporción al número de días **de trabajos** en el año",
+   "nota": "",
+   "pagina_pdf": "8",
+   "facsimil": "facsimiles/lft-77.png"
+  },
+  {
+   "ley": "ccf",
+   "articulo": "2522",
+   "tipo": "corrige",
+   "dof": "devolverla cuando el **depositario** se lo pida",
+   "camara": "devolverla cuando el **depositante** se lo pida",
+   "nota": "Aquí la errata parece ser del DOF, y la Cámara la salva sin nota.",
+   "pagina_pdf": "512",
+   "facsimil": "facsimiles/ccf-2522.png"
+  }
+ ]
+}
