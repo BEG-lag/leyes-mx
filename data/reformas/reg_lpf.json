@@ -1,0 +1,21 @@
+{
+  "slug": "reg_lpf",
+  "title": "Reglamento de la Ley de la Policía Federal",
+  "abbreviation": "RLPF",
+  "published_dof": "2010-05-17",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2010-05-17",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPF_orig_17may10.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento de la Ley de la Policía Federal.",
+      "dof_date": "2014-08-22",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPF_ref01_22ago14.doc"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "reg_lgs_mcsaeps",
+  "title": "Reglamento de la Ley General de Salud en Materia de Control Sanitario de Actividades, Establecimientos, Productos y Servicios",
+  "abbreviation": "RLGS MCSAEPS",
+  "published_dof": "1988-01-18",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "1988-01-18",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MCSAEPS_orig_18ene88_ima.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "REGLAMENTO de Insumos para la Salud.",
+      "dof_date": "1998-02-04",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MCSAEPS_ref01_04feb98.doc"
+    },
+    {
+      "number": 2,
+      "title": "REGLAMENTO de Control Sanitario de Productos y Servicios.",
+      "dof_date": "1999-08-09",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MCSAEPS_ref02_09ago99.doc"
+    },
+    {
+      "number": 3,
+      "title": "REGLAMENTO en Materia de Registros, Autorizaciones de Importación y Exportación y Certificados de Exportación de Plaguicidas, Nutrientes Vegetales y Sustancias y Materiales Tóxicos o Peligrosos.",
+      "dof_date": "2004-12-28",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MCSAEPS_ref03_28dic04.doc"
+    }
+  ]
+}

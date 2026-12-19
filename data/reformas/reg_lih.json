@@ -1,0 +1,28 @@
+{
+  "slug": "reg_lih",
+  "title": "Reglamento de la Ley de Ingresos sobre Hidrocarburos",
+  "abbreviation": "RLIH",
+  "published_dof": "2014-10-31",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2014-10-31",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIH_orig_31oct14.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforma el Reglamento de la Ley de Ingresos sobre Hidrocarburos.",
+      "dof_date": "2017-05-22",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIH_ref01_22may17.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman y derogan diversas disposiciones del Reglamento de la Ley de Ingresos sobre Hidrocarburos.",
+      "dof_date": "2025-10-03",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIH_ref02_03oct25.doc"
+    }
+  ]
+}

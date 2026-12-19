@@ -1,6 +1,13 @@
 from datetime import date
 
-from leyes_mx.sources import decode_html, parse_date, parse_index, parse_reform_page
+from leyes_mx.sources import (
+    decode_html,
+    parse_date,
+    parse_index,
+    parse_reform_page,
+    parse_regulations,
+    titles_from_text,
+)
 
 INDEX_ROW = """
 <table><tr>
@@ -106,3 +113,32 @@ def test_reform_date_from_the_file_name_when_the_page_has_a_typo():
     page += row.format(n=2, f="21ene88_ima", d="Imagen") + "</table>"
     history = parse_reform_page(page, "https://www.diputados.gob.mx/LeyesBiblio/ref/l.htm")
     assert [d.dof_date for d in history.decrees] == [date(1988, 1, 21), date(2014, 6, 4), date(2016, 4, 27)]
+
+
+REGULATIONS = """<table>
+<tr><td>01</td><td>REGLAMENTO de la Ley Aduanera Original DOF <a href="regley/Reg_LAdua_orig_20abr15.doc">20/04/2015</a>
+Cantidades DOF <a href="regley/Reg_LAdua_cant01_22dic17.doc">22/12/2017</a>
+Reforma DOF <a href="regley/Reg_LAdua_ref01_23feb26.doc">23/02/2026</a></td><td>20/04/2015</td>
+<td><a href="regley/Reg_LAdua.pdf">PDF</a> <a href="regley/Reg_LAdua.doc">WORD</a></td></tr>
+<tr><td>nos</td><td>REGLAMENTO de la Ley del Impuesto sobre la Renta (Antes "Otro") Original DOF 08/10/2015
+Reforma DOF 06/05/2016</td><td>08/10/2015</td><td><a href="regley/Reg_LISR_060516.doc">WORD</a></td></tr>
+<tr><td>A</td><td>REGLAMENTO de la Ley de Hidrocarburos Reglamento Abrogado</td><td>03/10/2025</td>
+<td><a href="regley/Reg_LHidro.doc">WORD</a></td></tr></table>"""
+
+
+def test_regulations_come_with_their_reforms_and_without_the_abrogated():
+    ladua, lisr = parse_regulations(REGULATIONS)
+    assert (ladua.abbr, ladua.name) == ("REG_LADUA", "REGLAMENTO de la Ley Aduanera")
+    assert ladua.doc_url.endswith("regley/Reg_LAdua.doc") and ladua.pdf_url.endswith("regley/Reg_LAdua.pdf")
+    assert (str(ladua.published), str(ladua.last_reform)) == ("2015-04-20", "2026-02-23")
+    assert [(str(d.dof_date), d.title) for d in ladua.reforms.decrees] == [
+        ("2017-12-22", "Actualización de cantidades"),
+        ("2026-02-23", "Decreto de reforma"),
+    ]
+    assert ladua.reforms.decrees[1].doc_url.endswith("Reg_LAdua_ref01_23feb26.doc")
+    assert (lisr.key, lisr.name) == ("Reg_LISR", "REGLAMENTO de la Ley del Impuesto sobre la Renta")
+    titles_from_text(
+        ladua.reforms,
+        "### DECRETO por el que se reforma.\n\n*Publicado en el Diario Oficial de la Federación el 23 de febrero de 2026*\n",
+    )
+    assert ladua.reforms.decrees[1].title == "DECRETO por el que se reforma."

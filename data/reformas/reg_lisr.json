@@ -1,0 +1,21 @@
+{
+  "slug": "reg_lisr",
+  "title": "Reglamento de la Ley del Impuesto sobre la Renta",
+  "abbreviation": "RLISR",
+  "published_dof": "2015-10-08",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2015-10-08",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LISR_orig_08oct15.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman y derogan diversas disposiciones del Reglamento de la Ley del Impuesto sobre la Renta.",
+      "dof_date": "2016-05-06",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LISR_ref01_06may16.doc"
+    }
+  ]
+}

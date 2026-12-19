@@ -1,0 +1,28 @@
+{
+  "slug": "reg_lsar",
+  "title": "Reglamento de la Ley de los Sistemas de Ahorro para el Retiro",
+  "abbreviation": "RLSAR",
+  "published_dof": "2009-08-24",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2009-08-24",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSAR_orig_24ago09.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento de la Ley de los Sistemas de Ahorro para el Retiro.",
+      "dof_date": "2020-02-25",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSAR_ref01_25feb20.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento de la Ley de los Sistemas de Ahorro para el Retiro.",
+      "dof_date": "2024-09-27",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSAR_ref02_27sep24.doc"
+    }
+  ]
+}

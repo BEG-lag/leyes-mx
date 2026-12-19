@@ -152,7 +152,7 @@
 <div class="wrap">
   <main>
     <section aria-labelledby="laws-h">
-      <h2 id="laws-h">Leyes</h2>
+      <h2 id="laws-h">Leyes y reglamentos</h2>
       <input class="search" id="q" type="search" placeholder="Filtrar: trabajo, LSH, amparo..." aria-label="Filtrar leyes">
       <div id="laws"></div>
     </section>
@@ -208,7 +208,7 @@ if (DATA) {
   DATA.recent_cutoff = cutoff.toISOString().slice(0, 10);
   document.getElementById("stats").innerHTML = [
     [t.laws, "leyes"], [num(t.articles), "artículos"], [num(t.decrees), "decretos de reforma"],
-    [num(t.versions), "versiones en git"], [num(t.laws_with_history), "leyes con historial"],
+    [num(t.versions), "versiones en git"], [num(t.laws_with_history), "leyes con historial"], [num(t.regulations), "reglamentos"],
   ].map(([n, l]) => `<div class="stat"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("");
   render("");
   document.getElementById("q").addEventListener("input", (e) => render(e.target.value));

@@ -1,0 +1,28 @@
+{
+  "slug": "reg_lfda",
+  "title": "Reglamento de la Ley Federal del Derecho de Autor Nueva reforma",
+  "abbreviation": "RLFDA",
+  "published_dof": "1998-05-22",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "1998-05-22",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFDA_orig_22may98.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO que reforma y adiciona diversas disposiciones del Reglamento de la Ley Federal del Derecho de Autor.",
+      "dof_date": "2005-09-14",
+      "pdf_url": null,
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se adicionan diversas disposiciones al Reglamento de la Ley Federal del Derecho de Autor.",
+      "dof_date": "2026-09-24",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFDA_ref02_24sep26.doc"
+    }
+  ]
+}

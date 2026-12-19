@@ -569,6 +569,7 @@ def _flatten(blocks: list[Block]) -> list[_Item]:
 
 def _header_dates(text: str) -> list[date]:
     found = []
+    text = re.sub(r"(?<=\d)[–‐‑](?=\d)", "-", text)  # "DOF 06–06-1947" (Reg_LSM)
     for m in [*LAST_REFORM_RE.finditer(text), *re.finditer(r"DOF\s+(\d{1,2}-\d{1,2}-\d{4})", text)]:
         d, mth, y = (int(x) for x in m.group(1).split("-"))
         try:
@@ -659,6 +660,36 @@ def _is_word_article_1(item: _Item) -> bool:
 
 
 _QUOTES = ('"', "“")
+
+
+def _titles_after_labels(items: list[_Item], start: int, end: int) -> None:
+    """Reglamento de la LFPDPPP: the title of each article comes before its label, in its own
+    paragraph ("Definiciones" / "Artículo 2. Además de..."), so it would end up in the article
+    before. Only when practically every article of the text has one."""
+
+    def title_at(i: int) -> bool:
+        item = items[i]
+        return (
+            item.rows is None
+            and len(item.text) < 160
+            and item.text[:1].isupper()
+            and not re.search(r"[.;:,]$", item.text)
+            and not match_division(item.text)
+            and not is_note(item.text)
+            and not match_article(item.text)
+        )
+
+    labels = [i for i in range(max(start, 1), end) if items[i].rows is None and match_article(items[i].text)]
+    titled = [i for i in labels if title_at(i - 1)]
+    if len(labels) < 10 or len(titled) < 0.9 * len(labels):
+        return
+    for i in titled:
+        m = match_article(items[i].text)
+        rest = (m.groupdict().get("rest") or "").strip()
+        cut = len(items[i].text) - len(rest)
+        items[i - 1].text, items[i].text = items[i].text[:cut].strip(), f"{items[i - 1].text}\n\n{rest}"
+
+
 _HEADER_RE = re.compile(
     r"texto vigente|[uú]ltima reforma|publicad[oa]s? en el diario oficial|^los d[ií]as|^en cuatro partes|"
     r"^\(antes\b",
@@ -723,6 +754,8 @@ def parse_law(blocks: list[Block]) -> ParsedLaw:
         ),
         len(items),
     )
+
+    _titles_after_labels(items, body_start, trans_start)
 
     # Division kinds actually used decide the heading levels.
     kinds_used: dict[int, str] = {}
@@ -819,6 +852,7 @@ def parse_law(blocks: list[Block]) -> ParsedLaw:
                 emit(escape_md(m["rest"].strip()))
             continue
         quote = text[0] if style == "quoted" and text.startswith(_QUOTES) else ""
+        text = re.sub(r"^\.\s+(?=Art[ií]culo\s+\d)", "", text)  # ". Artículo 40." (Reg_LFCine)
         # "[Artículo 39. ...]" (LGT, 2013 to 2017) is an article. "[Artículo 3 Bis. Suprimido]"
         # (LGCS, LGIPE) is not any more: the SCJN invalidated the decree that added it.
         if text.startswith("[Art") and "suprimid" not in text.lower():

@@ -1,0 +1,28 @@
+{
+  "slug": "reg_lfep",
+  "title": "Reglamento de la Ley Federal de las Entidades Paraestatales",
+  "abbreviation": "RLFEP",
+  "published_dof": "1990-01-26",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "1990-01-26",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFEP_orig_26ene90.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforma y adiciona el Reglamento de la Ley Federal de las Entidades Paraestatales.",
+      "dof_date": "1995-04-07",
+      "pdf_url": null,
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforma y adicionan diversas disposiciones del Reglamento de la Ley Federal de las Entidades Paraestatales.",
+      "dof_date": "2010-11-23",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFEP_ref02_23nov10.doc"
+    }
+  ]
+}

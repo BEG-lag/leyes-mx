@@ -542,3 +542,18 @@ def test_badly_typed_article_labels():
     assert "## Artículo 3.\n\n\\[Tres.]" in p.markdown_body or "## Artículo 3.\n\n[Tres.]" in p.markdown_body
     assert "Artículo 27 Constitucional" in p.markdown_body
     assert "#### Artículo 5 Bis" not in p.markdown_body
+
+
+def test_header_date_with_a_dash_instead_of_a_hyphen():
+    p = law("REGLAMENTO", "TEXTO VIGENTE", "Última reforma publicada DOF 06–06-1947", "Artículo 1.- Uno.")
+    assert p.last_reform == date(1947, 6, 6)
+
+
+def test_titles_before_the_label_belong_to_the_article_that_follows():
+    # Reglamento de la LFPDPPP.
+    body = [x for n in range(1, 13) for x in (f"Tema {n}", f"Artículo {n}. Texto del artículo {n}.")]
+    p = law(*HEADER, "CAPÍTULO I", "Disposiciones generales", *body)
+    assert p.article_count == 12
+    assert "## Artículo 2.\n\nTema 2" in p.markdown_body
+    second = p.markdown_body.split("Artículo 2.\n")[1].split("#")[0]
+    assert "Texto del artículo 2." in second and "Tema 3" not in second

@@ -1,0 +1,28 @@
+{
+  "slug": "reg_lnac",
+  "title": "Reglamento de la Ley de Nacionalidad",
+  "abbreviation": "RLNac",
+  "published_dof": "2009-06-17",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2009-06-17",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LNac_orig_17jun09.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforma el artículo 17 del Reglamento de la Ley de Nacionalidad.",
+      "dof_date": "2013-03-21",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LNac_ref01_21mar13.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforma el artículo 14 del Reglamento de la Ley de Nacionalidad.",
+      "dof_date": "2013-11-25",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LNac_ref02_25nov13.doc"
+    }
+  ]
+}

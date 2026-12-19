@@ -1,0 +1,21 @@
+{
+  "slug": "reg_lgn",
+  "title": "Reglamento de la Ley de la Guardia Nacional",
+  "abbreviation": "RLGN",
+  "published_dof": "2019-06-29",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2019-06-29",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGN_orig_29jun19.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento de la Ley de la Guardia Nacional y del Reglamento Interior de la Secretaría de Seguridad y Protección Ciudadana.",
+      "dof_date": "2020-12-11",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGN_ref01_11dic20.doc"
+    }
+  ]
+}

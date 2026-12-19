@@ -1,0 +1,35 @@
+{
+  "slug": "reg_lfmzaah",
+  "title": "Reglamento de la Ley Federal Sobre Monumentos y Zonas Arqueológicas, Artísticos e Históricos",
+  "abbreviation": "RLFMZAAH",
+  "published_dof": "1975-12-08",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "1975-12-08",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFMZAAH_orig_08dic75.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se adiciona el Reglamento de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos.",
+      "dof_date": "1993-01-05",
+      "pdf_url": null,
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos.",
+      "dof_date": "2015-07-08",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFMZAAH_ref02_08jul15.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se adiciona el artículo 37 ter al Reglamento de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos.",
+      "dof_date": "2020-12-03",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFMZAAH_ref03_03dic20.doc"
+    }
+  ]
+}

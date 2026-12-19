@@ -1,0 +1,28 @@
+{
+  "slug": "reg_lgt",
+  "title": "Reglamento de la Ley General de Turismo",
+  "abbreviation": "RLGT",
+  "published_dof": "2015-07-06",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2015-07-06",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGT_orig_06jul15.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se adiciona un segundo párrafo al artículo 83 y se deroga la fracción I del artículo 87 del Reglamento de la Ley General de Turismo.",
+      "dof_date": "2017-08-16",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGT_ref01_16ago17.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley General de Turismo.",
+      "dof_date": "2025-11-25",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGT_ref02_25nov25.doc"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "reg_lgp",
+  "title": "Reglamento de la Ley General de Población",
+  "abbreviation": "RLGP",
+  "published_dof": "2000-04-14",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2000-04-14",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGP_orig_14abr00.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforma el primer párrafo del artículo 146 y se adiciona el inciso b), pasando el actual inciso b), a ser el inciso c), de la fracción I del artículo 158 del Reglamento de la Ley General de Población.",
+      "dof_date": "2006-11-29",
+      "pdf_url": null,
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento de la Ley General de Población.",
+      "dof_date": "2011-01-19",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGP_ref02_19ene11.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se expide el Reglamento de la Ley de Migración y se reforman, derogan y adicionan diversas disposiciones del Reglamento de la Ley General de Población y del Reglamento de la Ley de Asociaciones Religiosas y Culto Público.",
+      "dof_date": "2012-09-28",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGP_ref03_28sep12.doc"
+    }
+  ]
+}

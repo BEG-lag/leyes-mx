@@ -1,0 +1,35 @@
+{
+  "slug": "reg_lgs_mcsotcsh",
+  "title": "Reglamento de la Ley General de Salud en Materia de Control Sanitario de la Disposición de Órganos, Tejidos y Cadáveres de Seres Humanos",
+  "abbreviation": "RLGS MCSOTCSH",
+  "published_dof": "1985-02-20",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "1985-02-20",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MCSOTCSH_orig_20feb85.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman los Artículos que se señalan del Reglamento de la Ley General de Salud en Materia de Control Sanitario de la Disposición de Organos, Tejidos y Cadáveres de Seres Humanos, para quedar como se indica.",
+      "dof_date": "1987-11-26",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MCSOTCSH_ref01_26nov87.pdf"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforma el artículo 92 del Reglamento de la Ley General de Salud en materia de Control Sanitario de la Disposición de Organos, Tejidos y Cadáveres de Seres Humanos.",
+      "dof_date": "2012-01-27",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MCSOTCSH_ref02_27ene12.doc"
+    },
+    {
+      "number": 3,
+      "title": "REGLAMENTO de la Ley General de Salud en Materia de Trasplantes.",
+      "dof_date": "2014-03-26",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MCSOTCSH_ref03_26mar14.doc"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "reg_lfjs",
+  "title": "Reglamento de la Ley Federal de Juegos y Sorteos",
+  "abbreviation": "RLFJS",
+  "published_dof": "2004-09-17",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2004-09-17",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFJS_orig_17sep04.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman y adicionan diversos artículos del Reglamento de la Ley Federal de Juegos y Sorteos.",
+      "dof_date": "2012-10-19",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFJS_ref01_19oct12.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley Federal de Juegos y Sorteos.",
+      "dof_date": "2013-10-23",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFJS_ref02_23oct13.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley Federal de Juegos y Sorteos.",
+      "dof_date": "2023-11-16",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFJS_ref03_16nov23.doc"
+    }
+  ]
+}

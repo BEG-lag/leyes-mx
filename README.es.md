@@ -34,7 +34,7 @@ la Federación* (DOF) es un commit fechado el día de su publicación. Así,
 qué hizo una reforma y `git blame` te dice qué reforma redactó cada párrafo.
 
 <!-- leyes:stats:start -->
-**318 leyes** · **43,524 artículos** · **3,161 decretos de reforma** catalogados · **1,784 versiones** en git, de 242 leyes con historia · datos al DOF 27-11-2026
+**318 leyes** · **43,524 artículos** · **3,161 decretos de reforma** catalogados · **1,784 versiones** en git, de 242 leyes con historia · **138 reglamentos** con 17,633 artículos · datos al DOF 27-11-2026
 <!-- leyes:stats:end -->
 
 **¿Quieres usarla sin abrir git?** Con estos datos funcionan dos herramientas, también abiertas:
@@ -579,6 +579,149 @@ flowchart LR
 | [Reglamento de la Cámara de Diputados](leyes/reg_diputados.md) | REG DIPUTADOS | 24-12-2010 | 07-05-2025 | 323 | [39](leyes/reg_diputados.reformas.md) | 15 |
 | [Reglamento del Senado de la República](leyes/reg_senado.md) | REG SENADO | 04-06-2010 | 06-12-2024 | 317 | [30](leyes/reg_senado.reformas.md) | 9 |
 | [Reglamento para el Gobierno Interior del Congreso General de los Estados Unidos Mexicanos](leyes/rgic.md) | RGIC | 20-03-1934 | 24-12-2010 | 214 | [13](leyes/rgic.reformas.md) | 2 |
+
+**Reglamentos de leyes federales**
+
+| Ley | Abrev. | Publicación (DOF) | Última reforma (DOF) | Artículos | Decretos de reforma | Versiones en git |
+|---|---|---|---|---:|---:|---:|
+| [Reglamento de la Ley Aduanera](leyes/reg_ladua.md) | RLAdua | 20-04-2015 | 23-02-2026 | 282 | [8](leyes/reg_ladua.reformas.md) | 1 |
+| [Reglamento de la Ley Agraria en Materia de Certificación de Derechos Ejidales y Titulación de Solares](leyes/reg_lagra_mcdets.md) | RLAgra MCDETS | 06-01-1993 | sin reforma | 68 | [0](leyes/reg_lagra_mcdets.reformas.md) | 1 |
+| [Reglamento de la Ley Agraria en Materia de Ordenamiento de la Propiedad Rural](leyes/reg_lagra_mopr.md) | RLAgra MOPR | 28-11-2012 | sin reforma | 164 | [0](leyes/reg_lagra_mopr.reformas.md) | 1 |
+| [Reglamento de la Ley Agraria para Fomentar la Organización y Desarrollo de la Mujer Campesina](leyes/reg_lagra_fodmc.md) | RLAgra FODMC | 08-05-1998 | sin reforma | 15 | [0](leyes/reg_lagra_fodmc.reformas.md) | 1 |
+| [Reglamento de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público](leyes/reg_laassp.md) | RLAASSP | 18-12-2025 | 27-03-2026 | 197 | [1](leyes/reg_laassp.reformas.md) | 1 |
+| [Reglamento de la Ley de Aeropuertos](leyes/reg_laero.md) | RLAero | 17-02-2000 | 09-06-2026 | 191 | [6](leyes/reg_laero.reformas.md) | 1 |
+| [Reglamento de la Ley de Aguas Nacionales](leyes/reg_lan.md) | RLAN | 12-01-1994 | 25-08-2014 | 202 | [4](leyes/reg_lan.reformas.md) | 1 |
+| [Reglamento de la Ley de Ascensos de la Armada de México](leyes/reg_laam.md) | RLAAM | 09-11-2006 | 02-04-2026 | 144 | [4](leyes/reg_laam.reformas.md) | 1 |
+| [Reglamento de la Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Nacional](leyes/reg_larefagn.md) | RLAREFAGN | 19-07-2004 | 20-03-2026 | 153 | [6](leyes/reg_larefagn.reformas.md) | 1 |
+| [Reglamento de la Ley de Asociaciones Público Privadas](leyes/reg_lapp.md) | RLAPP | 05-11-2012 | 20-02-2017 | 162 | [2](leyes/reg_lapp.reformas.md) | 1 |
+| [Reglamento de la Ley de Asociaciones Religiosas y Culto Público](leyes/reg_larcp.md) | RLARCP | 06-11-2003 | 28-09-2012 | 50 | [1](leyes/reg_larcp.reformas.md) | 1 |
+| [Reglamento de la Ley de Aviación Civil](leyes/reg_lac.md) | RLAC | 07-12-1998 | 31-05-2023 | 290 | [7](leyes/reg_lac.reformas.md) | 1 |
+| [Reglamento de la Ley de Ayuda Alimentaria para los Trabajadores](leyes/reg_laat.md) | RLAAT | 04-06-2015 | sin reforma | 11 | [0](leyes/reg_laat.reformas.md) | 1 |
+| [Reglamento de la Ley de Biocombustibles](leyes/reg_lbio.md) | RLBio | 03-10-2025 | sin reforma | 116 | [0](leyes/reg_lbio.reformas.md) | 1 |
+| [Reglamento de la Ley de Bioseguridad de Organismos Genéticamente Modificados](leyes/reg_lbogm.md) | RLBOGM | 19-03-2008 | 06-03-2009 | 73 | [1](leyes/reg_lbogm.reformas.md) | 1 |
+| [Reglamento de la Ley de Cámaras Empresariales y sus Confederaciones](leyes/reg_lcec.md) | RLCEC | 09-02-2012 | 13-02-2013 | 50 | [1](leyes/reg_lcec.reformas.md) | 1 |
+| [Reglamento de la Ley de Comercio Exterior](leyes/reg_lce.md) | RLCE | 30-12-1993 | 22-05-2014 | 223 | [2](leyes/reg_lce.reformas.md) | 1 |
+| [Reglamento de la Ley de Desarrollo Rural Sustentable en Materia de Organismos, Instancias de Representación, Sistemas y Servicios Especializados](leyes/reg_ldrs_moirsse.md) | RLDRS MOIRSSE | 05-10-2004 | sin reforma | 46 | [0](leyes/reg_ldrs_moirsse.reformas.md) | 1 |
+| [Reglamento de la Ley de Educación Militar del Ejército, Fuerza Aérea y Guardia Nacional](leyes/reg_lemefagn.md) | RLEMEFAGN | 14-08-2006 | 20-03-2026 | 180 | [4](leyes/reg_lemefagn.reformas.md) | 1 |
+| [Reglamento de la Ley de Educación Naval](leyes/reg_len.md) | RLEN | 27-01-2020 | sin reforma | 50 | [0](leyes/reg_len.reformas.md) | 1 |
+| [Reglamento de la Ley de Energía para el Campo](leyes/reg_lecampo.md) | RLECampo | 04-12-2003 | sin reforma | 21 | [0](leyes/reg_lecampo.reformas.md) | 1 |
+| [Reglamento de la Ley de Firma Electrónica Avanzada](leyes/reg_lfea.md) | RLFEA | 21-03-2014 | sin reforma | 27 | [0](leyes/reg_lfea.reformas.md) | 1 |
+| [Reglamento de la Ley de Fomento para la Lectura y el Libro](leyes/reg_lfll.md) | RLFLL | 23-04-2010 | sin reforma | 32 | [0](leyes/reg_lfll.reformas.md) | 1 |
+| [Reglamento de la Ley de Geotermia](leyes/reg_lgeo.md) | RLGeo | 03-10-2025 | sin reforma | 100 | [0](leyes/reg_lgeo.reformas.md) | 1 |
+| [Reglamento de la Ley de Información Estadística y Geográfica](leyes/reg_lieg.md) | RLIEG | 03-11-1982 | 24-03-2004 | 92 | [1](leyes/reg_lieg.reformas.md) | 1 |
+| [Reglamento de la Ley de Infraestructura de la Calidad](leyes/reg_lical.md) | RLICal | 04-09-2026 | sin reforma | 253 | [0](leyes/reg_lical.reformas.md) | 1 |
+| [Reglamento de la Ley de Ingresos sobre Hidrocarburos](leyes/reg_lih.md) | RLIH | 31-10-2014 | 03-10-2025 | 36 | [2](leyes/reg_lih.reformas.md) | 1 |
+| [Reglamento de la Ley de Inversión Extranjera y del Registro Nacional de Inversiones Extranjeras](leyes/reg_liernie.md) | RLIERNIE | 08-09-1998 | 17-08-2016 | 52 | [3](leyes/reg_liernie.reformas.md) | 1 |
+| [Reglamento de la Ley de la Empresa Pública del Estado, Comisión Federal de Electricidad](leyes/reg_lepecfe.md) | RLEPECFE | 02-12-2025 | 29-12-2025 | 82 | [0](leyes/reg_lepecfe.reformas.md) | 1 |
+| [Reglamento de la Ley de la Empresa Pública del Estado, Petróleos Mexicanos](leyes/reg_lepepm.md) | RLEPEPM | 03-12-2025 | sin reforma | 81 | [0](leyes/reg_lepepm.reformas.md) | 1 |
+| [Reglamento de la Ley de la Guardia Nacional](leyes/reg_lgn.md) | RLGN | 29-06-2019 | 11-12-2020 | 260 | [1](leyes/reg_lgn.reformas.md) | 1 |
+| [Reglamento de la Ley de la Policía Federal](leyes/reg_lpf.md) | RLPF | 17-05-2010 | 22-08-2014 | 226 | [1](leyes/reg_lpf.reformas.md) | 1 |
+| [Reglamento de la Ley de los Sistemas de Ahorro para el Retiro](leyes/reg_lsar.md) | RLSAR | 24-08-2009 | 27-09-2024 | 162 | [2](leyes/reg_lsar.reformas.md) | 1 |
+| [Reglamento de la Ley de Migración](leyes/reg_lmigra.md) | RLMigra | 28-09-2012 | 23-05-2014 | 262 | [2](leyes/reg_lmigra.reformas.md) | 1 |
+| [Reglamento de la Ley de Nacionalidad](leyes/reg_lnac.md) | RLNac | 17-06-2009 | 25-11-2013 | 46 | [2](leyes/reg_lnac.reformas.md) | 1 |
+| [Reglamento de la Ley de Navegación y Comercio Marítimos](leyes/reg_lncm.md) | RLNCM | 04-03-2015 | sin reforma | 696 | [0](leyes/reg_lncm.reformas.md) | 1 |
+| [Reglamento de la Ley de Obras Públicas y Servicios Relacionados con las Mismas](leyes/reg_lopsrm.md) | RLOPSRM | 28-07-2010 | 24-02-2023 | 298 | [3](leyes/reg_lopsrm.reformas.md) | 1 |
+| [Reglamento de la Ley de Organizaciones Ganaderas](leyes/reg_logan.md) | RLOGan | 24-12-1999 | 10-01-2000 | 114 | [0](leyes/reg_logan.reformas.md) | 1 |
+| [Reglamento de la Ley de Pesca](leyes/reg_lpesca.md) | RLPesca | 29-09-1999 | 28-01-2004 | 165 | [1](leyes/reg_lpesca.reformas.md) | 1 |
+| [Reglamento de la Ley de Planeación y Transición Energética](leyes/reg_lpte.md) | RLPTE | 03-10-2025 | sin reforma | 136 | [0](leyes/reg_lpte.reformas.md) | 1 |
+| [Reglamento de la Ley de Productos Orgánicos](leyes/reg_lpo.md) | RLPO | 01-04-2010 | 08-04-2010 | 70 | [0](leyes/reg_lpo.reformas.md) | 1 |
+| [Reglamento de la Ley de Protección del Espacio Aéreo Mexicano](leyes/reg_lpeam.md) | RLPEAM | 10-02-2026 | sin reforma | 70 | [0](leyes/reg_lpeam.reformas.md) | 1 |
+| [Reglamento de la Ley de Puertos](leyes/reg_lpue.md) | RLPue | 16-12-2021 | sin reforma | 147 | [0](leyes/reg_lpue.reformas.md) | 1 |
+| [Reglamento de la Ley de Tesorería de la Federación](leyes/reg_ltf.md) | RLTF | 30-06-2017 | sin reforma | 110 | [0](leyes/reg_ltf.reformas.md) | 1 |
+| [Reglamento de la Ley del Impuesto al Valor Agregado](leyes/reg_liva.md) | RLIVA | 04-12-2006 | 25-09-2014 | 84 | [1](leyes/reg_liva.reformas.md) | 1 |
+| [Reglamento de la Ley del Impuesto Especial sobre Producción y Servicios](leyes/reg_lieps.md) | RLIEPS | 04-12-2006 | sin reforma | 19 | [0](leyes/reg_lieps.reformas.md) | 1 |
+| [Reglamento de la Ley del Impuesto sobre la Renta](leyes/reg_lisr.md) | RLISR | 08-10-2015 | 06-05-2016 | 313 | [1](leyes/reg_lisr.reformas.md) | 1 |
+| [Reglamento de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas](leyes/reg_lissfam.md) | RLISSFAM | 10-05-2013 | 20-03-2026 | 95 | [0](leyes/reg_lissfam.reformas.md) | 1 |
+| [Reglamento de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores en Materia de Transparencia y Acceso a la Información](leyes/reg_linfonavit_mtai.md) | RLInfonavit MTAI | 12-12-2005 | 24-02-2006 | 14 | [1](leyes/reg_linfonavit_mtai.reformas.md) | 1 |
+| [Reglamento de la Ley del Instituto del Fondo Nacional para el Consumo de los Trabajadores](leyes/reg_lifnct.md) | RLIFNCT | 30-11-2006 | sin reforma | 37 | [0](leyes/reg_lifnct.reformas.md) | 1 |
+| [Reglamento de la Ley del Registro Público Vehicular](leyes/reg_lrpv.md) | RLRPV | 05-12-2007 | sin reforma | 44 | [0](leyes/reg_lrpv.reformas.md) | 1 |
+| [Reglamento de la Ley del Sector Eléctrico](leyes/reg_lse.md) | RLSE | 03-10-2025 | sin reforma | 306 | [0](leyes/reg_lse.reformas.md) | 1 |
+| [Reglamento de la Ley del Sector Hidrocarburos](leyes/reg_lsh.md) | RLSH | 03-10-2025 | sin reforma | 336 | [0](leyes/reg_lsh.reformas.md) | 1 |
+| [Reglamento de la Ley del Seguro Social, en materia de administración y enajenación de bienes adjudicados con motivo de la aplicación del procedimiento administrativo de ejecución](leyes/reg_lss_maeba.md) | RLSS MAEBA | 20-11-2012 | sin reforma | 58 | [0](leyes/reg_lss_maeba.reformas.md) | 1 |
+| [Reglamento de la Ley del Seguro Social en Materia de Afiliación, Clasificación de Empresas, Recaudación y Fiscalización](leyes/reg_lss_macerf.md) | RLSS MACERF | 01-11-2002 | 15-07-2005 | 196 | [1](leyes/reg_lss_macerf.reformas.md) | 1 |
+| [Reglamento de la Ley del Seguro Social para la constitución, inversión y uso para la operación de las Reservas Financieras y Actuariales y la Reserva General Financiera y Actuarial, así como para la determinación de los costos financieros que deberán reintegrarse a la Reserva de Operación para Contingencias y Financiamiento](leyes/reg_lss_rfargfa.md) | RLSS RFARGFA | 20-08-2013 | sin reforma | 18 | [0](leyes/reg_lss_rfargfa.reformas.md) | 1 |
+| [Reglamento de la Ley del Servicio Exterior Mexicano](leyes/reg_lsem.md) | RLSEM | 28-04-2017 | 27-05-2025 | 186 | [3](leyes/reg_lsem.reformas.md) | 1 |
+| [Reglamento de la Ley del Servicio Militar](leyes/reg_lsm.md) | RLSM | 10-11-1942 | 06-06-1947 | 255 | [3](leyes/reg_lsm.reformas.md) | 1 |
+| [Reglamento de la Ley del Servicio Profesional de Carrera en la Administración Pública Federal](leyes/reg_lspcapf.md) | RLSPCAPF | 06-09-2007 | 04-01-2024 | 100 | [1](leyes/reg_lspcapf.reformas.md) | 1 |
+| [Reglamento de la Ley del Servicio Público de Energía Eléctrica, en Materia de Aportaciones](leyes/reg_lspee_ma.md) | RLSPEE MA | 10-11-1998 | 03-10-2025 | 63 | [1](leyes/reg_lspee_ma.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de Archivos](leyes/reg_lfa.md) | RLFA | 13-05-2014 | sin reforma | 71 | [0](leyes/reg_lfa.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de Armas de Fuego y Explosivos](leyes/reg_lfafe.md) | RLFAFE | 20-11-2026 | sin reforma | 129 | [0](leyes/reg_lfafe.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de Cinematografía](leyes/reg_lfcine.md) | RLFCine | 29-03-2001 | sin reforma | 72 | [0](leyes/reg_lfcine.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de Competencia Económica](leyes/reg_lfce.md) | RLFCE | 12-10-2007 | sin reforma | 72 | [0](leyes/reg_lfce.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de Correduría Pública](leyes/reg_lfcp.md) | RLFCP | 04-06-1993 | 26-11-2012 | 86 | [1](leyes/reg_lfcp.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil](leyes/reg_lffarosc.md) | RLFFAROSC | 07-06-2005 | sin reforma | 58 | [0](leyes/reg_lffarosc.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de Juegos y Sorteos](leyes/reg_lfjs.md) | RLFJS | 17-09-2004 | 16-11-2023 | 158 | [3](leyes/reg_lfjs.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de las Entidades Paraestatales](leyes/reg_lfep.md) | RLFEP | 26-01-1990 | 23-11-2010 | 46 | [2](leyes/reg_lfep.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de Presupuesto y Responsabilidad Hacendaria](leyes/reg_lfprh.md) | RLFPRH | 28-06-2006 | 08-08-2025 | 355 | [0](leyes/reg_lfprh.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de Producción, Certificación y Comercio de Semillas](leyes/reg_lfpccs.md) | RLFPCCS | 02-09-2011 | sin reforma | 122 | [0](leyes/reg_lfpccs.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de Protección a la Propiedad Industrial](leyes/reg_lfppi.md) | RLFPPI | 28-04-2026 | sin reforma | 202 | [0](leyes/reg_lfppi.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de Protección al Consumidor](leyes/reg_lfpc.md) | RLFPC | 19-12-2019 | sin reforma | 100 | [0](leyes/reg_lfpc.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares](leyes/reg_lfpdppp.md) | RLFPDPPP | 21-12-2011 | sin reforma | 144 | [0](leyes/reg_lfpdppp.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de Radio y Televisión, en Materia de Concesiones, Permisos y Contenido de las Transmisiones de Radio y Televisión](leyes/reg_lfrt_mcpctrt.md) | RLFRT MCPCTRT | 10-10-2002 | sin reforma | 54 | [0](leyes/reg_lfrt_mcpctrt.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de Sanidad Animal](leyes/reg_lfsa.md) | RLFSA | 21-05-2012 | sin reforma | 373 | [0](leyes/reg_lfsa.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de Sanidad Vegetal](leyes/reg_lfsv.md) | RLFSV | 15-07-2016 | sin reforma | 193 | [0](leyes/reg_lfsv.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de Seguridad Privada](leyes/reg_lfsp.md) | RLFSP | 18-10-2011 | sin reforma | 77 | [0](leyes/reg_lfsp.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de Telecomunicaciones y Radiodifusión en Materia de Capacidad Satelital como Reserva del Estado](leyes/reg_lftr_mcsre.md) | RLFTR MCSRE | 25-04-2024 | sin reforma | 28 | [0](leyes/reg_lftr_mcsre.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de Transparencia y Acceso a la Información Pública Gubernamental](leyes/reg_lftaipg.md) | RLFTAIPG | 11-06-2003 | sin reforma | 95 | [0](leyes/reg_lftaipg.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de Variedades Vegetales](leyes/reg_lfvv.md) | RLFVV | 24-09-1998 | sin reforma | 89 | [0](leyes/reg_lfvv.reformas.md) | 1 |
+| [Reglamento de la Ley Federal de Zonas Económicas Especiales](leyes/reg_lfzee.md) | RLFZEE | 30-06-2016 | 29-09-2017 | 146 | [1](leyes/reg_lfzee.reformas.md) | 1 |
+| [Reglamento de la Ley Federal del Derecho de Autor Nueva reforma](leyes/reg_lfda.md) | RLFDA | 22-05-1998 | 24-09-2026 | 196 | [2](leyes/reg_lfda.reformas.md) | 1 |
+| [Reglamento de la Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos](leyes/reg_lfcprecquim.md) | RLFCPrecQuim | 15-09-1999 | sin reforma | 18 | [0](leyes/reg_lfcprecquim.reformas.md) | 1 |
+| [Reglamento de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público](leyes/reg_lfaebsp.md) | RLFAEBSP | 17-06-2003 | 29-11-2006 | 74 | [1](leyes/reg_lfaebsp.reformas.md) | 1 |
+| [Reglamento de la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita](leyes/reg_lfpiorpi.md) | RLFPIORPI | 16-08-2013 | 27-03-2026 | 70 | [1](leyes/reg_lfpiorpi.reformas.md) | 1 |
+| [Reglamento de la Ley Federal Sobre Monumentos y Zonas Arqueológicas, Artísticos e Históricos](leyes/reg_lfmzaah.md) | RLFMZAAH | 08-12-1975 | 03-12-2020 | 56 | [3](leyes/reg_lfmzaah.reformas.md) | 1 |
+| [Reglamento de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia](leyes/reg_lgamvlv.md) | RLGAMVLV | 11-03-2008 | 14-03-2014 | 72 | [2](leyes/reg_lgamvlv.reformas.md) | 1 |
+| [Reglamento de la Ley General de Cambio Climático en Materia del Registro Nacional de Emisiones](leyes/reg_lgcc_mrne.md) | RLGCC MRNE | 28-10-2014 | sin reforma | 29 | [0](leyes/reg_lgcc_mrne.reformas.md) | 1 |
+| [Reglamento de la Ley General de Cultura Física y Deporte](leyes/reg_lgcfd.md) | RLGCFD | 23-05-2014 | 01-04-2024 | 147 | [0](leyes/reg_lgcfd.reformas.md) | 1 |
+| [Reglamento de la Ley General de Cultura y Derechos Culturales](leyes/reg_lgcdc.md) | RLGCDC | 29-11-2018 | sin reforma | 22 | [0](leyes/reg_lgcdc.reformas.md) | 1 |
+| [Reglamento de la Ley General de Desarrollo Forestal Sustentable](leyes/reg_lgdfs.md) | RLGDFS | 09-12-2020 | 20-11-2025 | 234 | [1](leyes/reg_lgdfs.reformas.md) | 1 |
+| [Reglamento de la Ley General de Desarrollo Social](leyes/reg_lgds.md) | RLGDS | 18-01-2006 | 28-08-2008 | 83 | [1](leyes/reg_lgds.reformas.md) | 1 |
+| [Reglamento de la Ley General de la Infraestructura Física Educativa](leyes/reg_lgife.md) | RLGIFE | 05-07-2013 | sin reforma | 77 | [0](leyes/reg_lgife.reformas.md) | 1 |
+| [Reglamento de la Ley General de los Derechos de Niñas, Niños y Adolescentes](leyes/reg_lgdnna.md) | RLGDNNA | 02-12-2015 | sin reforma | 114 | [0](leyes/reg_lgdnna.reformas.md) | 1 |
+| [Reglamento de la Ley General de Población](leyes/reg_lgp.md) | RLGP | 14-04-2000 | 28-09-2012 | 240 | [3](leyes/reg_lgp.reformas.md) | 1 |
+| [Reglamento de la Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil](leyes/reg_lgpsacdii.md) | RLGPSACDII | 22-08-2012 | 10-05-2016 | 66 | [1](leyes/reg_lgpsacdii.reformas.md) | 1 |
+| [Reglamento de la Ley General de Protección Civil](leyes/reg_lgpc.md) | RLGPC | 13-05-2014 | 09-12-2015 | 114 | [1](leyes/reg_lgpc.reformas.md) | 1 |
+| [Reglamento de la Ley General de Salud en Materia de Control Sanitario de Actividades, Establecimientos, Productos y Servicios](leyes/reg_lgs_mcsaeps.md) | RLGS MCSAEPS | 18-01-1988 | 28-12-2004 | 1,356 | [3](leyes/reg_lgs_mcsaeps.reformas.md) | 1 |
+| [Reglamento de la Ley General de Salud en Materia de Control Sanitario de la Disposición de Órganos, Tejidos y Cadáveres de Seres Humanos](leyes/reg_lgs_mcsotcsh.md) | RLGS MCSOTCSH | 20-02-1985 | 26-03-2014 | 136 | [3](leyes/reg_lgs_mcsotcsh.reformas.md) | 1 |
+| [Reglamento de la Ley General de Salud en Materia de Control Sanitario para la Producción, Investigación y Uso Medicinal de la Cannabis y sus Derivados Farmacológicos](leyes/reg_lgs_mcspiumc.md) | RLGS MCSPIUMC | 12-01-2021 | sin reforma | 80 | [0](leyes/reg_lgs_mcspiumc.reformas.md) | 1 |
+| [Reglamento de la Ley General de Salud en Materia de Investigación para la Salud](leyes/reg_lgs_mis.md) | RLGS MIS | 06-01-1987 | 02-04-2014 | 143 | [1](leyes/reg_lgs_mis.reformas.md) | 1 |
+| [Reglamento de la Ley General de Salud en Materia de Prestación de Servicios de Atención Médica](leyes/reg_lgs_mpsam.md) | RLGS MPSAM | 14-05-1986 | 17-07-2018 | 310 | [6](leyes/reg_lgs_mpsam.reformas.md) | 1 |
+| [Reglamento de la Ley General de Salud en Materia de Publicidad](leyes/reg_lgs_mp.md) | RLGS MP | 04-05-2000 | 08-09-2022 | 116 | [5](leyes/reg_lgs_mp.reformas.md) | 1 |
+| [Reglamento de la Ley General de Salud en Materia de Sanidad Internacional](leyes/reg_lgs_msi.md) | RLGS MSI | 18-02-1985 | 10-07-1985 | 88 | [0](leyes/reg_lgs_msi.reformas.md) | 1 |
+| [Reglamento de la Ley General de Salud en Materia de Trasplantes](leyes/reg_lgs_mt.md) | RLGS MT | 26-03-2014 | sin reforma | 89 | [0](leyes/reg_lgs_mt.reformas.md) | 1 |
+| [Reglamento de la Ley General de Turismo](leyes/reg_lgt.md) | RLGT | 06-07-2015 | 25-11-2025 | 114 | [2](leyes/reg_lgt.reformas.md) | 1 |
+| [Reglamento de la Ley General de Víctimas](leyes/reg_lgv.md) | RLGV | 28-11-2014 | sin reforma | 93 | [0](leyes/reg_lgv.reformas.md) | 1 |
+| [Reglamento de la Ley General de Vida Silvestre](leyes/reg_lgvs.md) | RLGVS | 30-11-2006 | 09-05-2014 | 154 | [2](leyes/reg_lgvs.reformas.md) | 1 |
+| [Reglamento de la Ley General del Equilibrio Ecológico y la Protección al Ambiente en Materia de Áreas Naturales Protegidas](leyes/reg_lgeepa_anp.md) | RLGEEPA ANP | 30-11-2000 | 21-05-2014 | 149 | [2](leyes/reg_lgeepa_anp.reformas.md) | 1 |
+| [Reglamento de la Ley General del Equilibrio Ecológico y la Protección al Ambiente en Materia de Autorregulación y Auditorías Ambientales](leyes/reg_lgeepa_maaa.md) | RLGEEPA MAAA | 29-04-2010 | 31-10-2014 | 48 | [1](leyes/reg_lgeepa_maaa.reformas.md) | 1 |
+| [Reglamento de la Ley General del Equilibrio Ecológico y la Protección al Ambiente en Materia de Evaluación del Impacto Ambiental](leyes/reg_lgeepa_meia.md) | RLGEEPA MEIA | 30-05-2000 | 31-10-2014 | 65 | [1](leyes/reg_lgeepa_meia.reformas.md) | 1 |
+| [Reglamento de la Ley General del Equilibrio Ecológico y la Protección al Ambiente en Materia de Ordenamiento Ecológico](leyes/reg_lgeepa_moe.md) | RLGEEPA MOE | 08-08-2003 | 31-10-2014 | 79 | [2](leyes/reg_lgeepa_moe.reformas.md) | 1 |
+| [Reglamento de la Ley General del Equilibrio Ecológico y la Protección al Ambiente en Materia de Prevención y Control de la Contaminación de la Atmósfera](leyes/reg_lgeepa_mpcca.md) | RLGEEPA MPCCA | 25-11-1988 | 31-10-2014 | 53 | [2](leyes/reg_lgeepa_mpcca.reformas.md) | 1 |
+| [Reglamento de la Ley General del Equilibrio Ecológico y la Protección al Ambiente en Materia de Registro de Emisiones y Transferencia de Contaminantes](leyes/reg_lgeepa_mretc.md) | RLGEEPA MRETC | 03-06-2004 | 31-10-2014 | 32 | [1](leyes/reg_lgeepa_mretc.reformas.md) | 1 |
+| [Reglamento de la Ley General para el Control del Tabaco](leyes/reg_lgct.md) | RLGCT | 31-05-2009 | 16-12-2022 | 86 | [2](leyes/reg_lgct.reformas.md) | 1 |
+| [Reglamento de la Ley General para la Atención y Protección a Personas con la Condición del Espectro Autista](leyes/reg_lgappcea.md) | RLGAPPCEA | 21-07-2016 | sin reforma | 34 | [0](leyes/reg_lgappcea.reformas.md) | 1 |
+| [Reglamento de la Ley General para la Inclusión de las Personas con Discapacidad](leyes/reg_lgipd.md) | RLGIPD | 30-11-2012 | sin reforma | 93 | [0](leyes/reg_lgipd.reformas.md) | 1 |
+| [Reglamento de la Ley General para la Prevención Social de la Violencia y la Delincuencia](leyes/reg_lgpsvd.md) | RLGPSVD | 19-09-2014 | sin reforma | 42 | [0](leyes/reg_lgpsvd.reformas.md) | 1 |
+| [Reglamento de la Ley General para la Prevención y Gestión Integral de los Residuos](leyes/reg_lgpgir.md) | RLGPGIR | 30-11-2006 | 31-10-2014 | 164 | [1](leyes/reg_lgpgir.reformas.md) | 1 |
+| [Reglamento de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos](leyes/reg_lgpsedmtp.md) | RLGPSEDMTP | 23-09-2013 | sin reforma | 86 | [0](leyes/reg_lgpsedmtp.reformas.md) | 1 |
+| [Reglamento de la Ley Minera](leyes/reg_lmin.md) | RLMin | 12-10-2012 | 11-12-2025 | 108 | [1](leyes/reg_lmin.reformas.md) | 1 |
+| [Reglamento de la Ley Orgánica de la Procuraduría General de Justicia del Distrito Federal](leyes/reg_lopgjdf.md) | RLOPGJDF | 24-10-2011 | sin reforma | 137 | [0](leyes/reg_lopgjdf.reformas.md) | 1 |
+| [Reglamento de la Ley Orgánica de la Procuraduría General de la República](leyes/reg_lopgr.md) | RLOPGR | 23-07-2012 | 21-09-2012 | 137 | [0](leyes/reg_lopgr.reformas.md) | 1 |
+| [Reglamento de la Ley Orgánica del Instituto Nacional de Antropología e Historia](leyes/reg_loinah.md) | RLOINAH | 24-05-2021 | sin reforma | 57 | [0](leyes/reg_loinah.reformas.md) | 1 |
+| [Reglamento de la Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa](leyes/reg_ldcmpme.md) | RLDCMPME | 24-05-2006 | 24-05-2018 | 37 | [1](leyes/reg_ldcmpme.reformas.md) | 1 |
+| [Reglamento de la Ley para el Fomento de la Inversión en Infraestructura Estratégica para el Desarrollo con Bienestar](leyes/reg_lfiiedb.md) | RLFIIEDB | 08-05-2026 | sin reforma | 320 | [0](leyes/reg_lfiiedb.reformas.md) | 1 |
+| [Reglamento de la Ley para el Uso y Protección de la Denominación y del Emblema de la Cruz Roja](leyes/reg_lupdecr.md) | RLUPDECR | 25-03-2014 | sin reforma | 17 | [0](leyes/reg_lupdecr.reformas.md) | 1 |
+| [Reglamento de la Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas](leyes/reg_lppddhp.md) | RLPPDDHP | 30-11-2012 | sin reforma | 114 | [0](leyes/reg_lppddhp.reformas.md) | 1 |
+| [Reglamento de la Ley que Crea el Fondo de Garantía y Fomento para la Agricultura, Ganadería y Avicultura](leyes/reg_lfgfaga.md) | RLFGFAGA | 06-05-1955 | 10-05-2007 | 25 | [2](leyes/reg_lfgfaga.reformas.md) | 1 |
+| [Reglamento de la Ley que Declara Reservas Mineras Nacionales los Yacimientos de Uranio, Torio y las demás Substancias de las cuales se Obtengan Isótopos Hendibles que puedan Producir Energía Nuclear](leyes/reg_lrmineras.md) | RLRMineras | 17-01-1952 | sin reforma | 27 | [0](leyes/reg_lrmineras.reformas.md) | 1 |
+| [Reglamento de la Ley Reglamentaria del Artículo 5o. Constitucional, Relativo al Ejercicio de las Profesiones en el Distrito Federal](leyes/reg_lrart5c.md) | RLRArt5C | 01-10-1945 | 05-04-2018 | 102 | [3](leyes/reg_lrart5c.reformas.md) | 1 |
+| [Reglamento de la Ley sobre el Escudo, la Bandera y el Himno Nacionales](leyes/reg_lebhn.md) | RLEBHN | 09-09-2025 | sin reforma | 43 | [0](leyes/reg_lebhn.reformas.md) | 1 |
+| [Reglamento de la Ley sobre Refugiados y Protección Complementaria](leyes/reg_lrpc.md) | RLRPC | 21-02-2012 | sin reforma | 96 | [0](leyes/reg_lrpc.reformas.md) | 1 |
+| [Reglamento de los Artículos 121 y 122 de la Ley Federal del Trabajo](leyes/reg_art121_122_lft.md) | RArt121-122 LFT | 05-06-2014 | sin reforma | 29 | [0](leyes/reg_art121_122_lft.reformas.md) | 1 |
+| [Reglamento del Artículo 122 de la Ley Federal de Protección al Consumidor](leyes/reg_lfpc_art122.md) | RLFPC Art122 | 27-08-1997 | sin reforma | 14 | [0](leyes/reg_lfpc_art122.reformas.md) | 1 |
+| [Reglamento del Artículo 95 de la Ley Federal de Instituciones de Fianzas, para el Cobro de Fianzas Otorgadas a Favor de la Federación, del Distrito Federal, de los Estados y de los Municipios, Distintas de las que Garantizan Obligaciones Fiscales Federales a cargo de Terceros](leyes/reg_lfif_art95.md) | RLFIF Art95 | 15-01-1991 | sin reforma | 7 | [0](leyes/reg_lfif_art95.reformas.md) | 1 |
+| [Reglamento del Código de Comercio en Materia de Prestadores de Servicios de Certificación](leyes/reg_ccomer_mpsc.md) | RCComer MPSC | 19-07-2004 | sin reforma | 29 | [0](leyes/reg_ccomer_mpsc.reformas.md) | 1 |
+| [Reglamento del Código Fiscal de la Federación](leyes/reg_cff.md) | RCFF | 02-04-2014 | sin reforma | 113 | [0](leyes/reg_cff.reformas.md) | 1 |
 <!-- leyes:table:end -->
 
 La lista vive en [`catalog.yml`](catalog.yml); agregar una ley es una línea.
@@ -716,8 +859,9 @@ artículo 2605 del Código Civil Federal, por ejemplo, desaparece un «no».
   ya están transcritas, ligadas a la huella de la imagen
   ([cómo](src/leyes_mx/transcripciones/README.md)). La marca queda en la partitura del
   Himno Nacional y en un anexo del Presupuesto 2027.
-- **Alcance.** Sólo leyes y códigos federales: no reglamentos, NOM, leyes
-  estatales ni jurisprudencia. Se evaluó el portal de legislación de la SCJN y
+- **Alcance.** Leyes y códigos federales, y los reglamentos de esas leyes que publica
+  la Cámara, éstos sólo con su texto vigente. No están los reglamentos interiores de las
+  dependencias, las NOM, las leyes estatales ni la jurisprudencia. Se evaluó el portal de legislación de la SCJN y
   no se usó: está detrás de una protección contra bots y de formularios con
   sesión, y este proyecto no la rodea.
 - **Transitorios.** Se conservan como texto con etiquetas en negritas y no como

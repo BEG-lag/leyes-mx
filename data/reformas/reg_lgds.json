@@ -1,0 +1,21 @@
+{
+  "slug": "reg_lgds",
+  "title": "Reglamento de la Ley General de Desarrollo Social",
+  "abbreviation": "RLGDS",
+  "published_dof": "2006-01-18",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2006-01-18",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGDS_orig_18ene06.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se adiciona el artículo 19 bis al Reglamento de la Ley General de Desarrollo Social.",
+      "dof_date": "2008-08-28",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGDS_ref01_28ago08.doc"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "reg_lgeepa_moe",
+  "title": "Reglamento de la Ley General del Equilibrio Ecológico y la Protección al Ambiente en Materia de Ordenamiento Ecológico",
+  "abbreviation": "RLGEEPA MOE",
+  "published_dof": "2003-08-08",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2003-08-08",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGEEPA_MOE_orig_08ago03.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman y derogan diversas disposiciones del Reglamento de la Ley General del Equilibrio Ecológico y la Protección al Ambiente en materia de Ordenamiento Ecológico.",
+      "dof_date": "2010-09-28",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGEEPA_MOE_ref01_28sep10.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento de la Ley General del Equilibrio Ecológico y la Protección al Ambiente en Materia de Ordenamiento Ecológico.",
+      "dof_date": "2014-10-31",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGEEPA_MOE_ref02_31oct14.doc"
+    }
+  ]
+}

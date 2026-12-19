@@ -1,0 +1,35 @@
+{
+  "slug": "reg_liernie",
+  "title": "Reglamento de la Ley de Inversión Extranjera y del Registro Nacional de Inversiones Extranjeras",
+  "abbreviation": "RLIERNIE",
+  "published_dof": "1998-09-08",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "1998-09-08",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIERNIE_orig_08sep98.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO que reforma el Reglamento de la Ley de Inversión Extranjera y del Registro Nacional de Inversiones Extranjeras.",
+      "dof_date": "2009-05-04",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIERNIE_ref01_04may09.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley de Inversión Extranjera y del Registro Nacional de Inversiones Extranjeras.",
+      "dof_date": "2014-10-31",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIERNIE_ref02_31oct14.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforma el párrafo segundo y se adiciona un párrafo tercero al artículo 11 del Reglamento de la Ley de Inversión Extranjera y del Registro Nacional de Inversiones Extranjeras.",
+      "dof_date": "2016-08-17",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIERNIE_ref03_17ago16.doc"
+    }
+  ]
+}
