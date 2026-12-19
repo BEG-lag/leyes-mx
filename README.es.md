@@ -37,6 +37,13 @@ qué hizo una reforma y `git blame` te dice qué reforma redactó cada párrafo.
 **318 leyes** · **43,524 artículos** · **3,161 decretos de reforma** catalogados · **1,784 versiones** en git, de 242 leyes con historia · datos al DOF 27-11-2026
 <!-- leyes:stats:end -->
 
+**¿Quieres usarla sin abrir git?** Con estos datos funcionan dos herramientas, también abiertas:
+
+| Si quieres | Usa |
+|---|---|
+| Revisar las citas de un escrito y recibirlo con comentarios de Word | [verifica-citas](https://beg-lag.github.io/verifica-citas/), en tu navegador y sin subir el texto |
+| Que Claude u otro agente conteste qué decía un artículo en cierta fecha | [mcp-leyes](https://github.com/BEG-lag/mcp-leyes) |
+
 - **Para abogados:** ve exactamente qué cambió una reforma, liga a un artículo en
   particular y lee una ley como estaba en cualquier fecha desde su primera
   versión archivada.

@@ -37,6 +37,13 @@ which reform wrote each paragraph.
 **318 laws** · **43,524 articles** · **3,161 reform decrees** catalogued · **1,784 versions** in git across 242 laws with history · data as of DOF 27-11-2026
 <!-- leyes:stats:end -->
 
+**Want to use it without opening git?** Two tools run on this data, both open source:
+
+| If you want to | Use |
+|---|---|
+| Check the citations in a document and get it back with Word comments | [verifica-citas](https://beg-lag.github.io/verifica-citas/), in your browser, with nothing uploaded |
+| Let Claude or another agent answer what an article said on a given date | [mcp-leyes](https://github.com/BEG-lag/mcp-leyes) |
+
 - **For lawyers:** see exactly what a reform changed, link to a single article,
   and read a law as it stood on any date since its first archived version.
 - **For developers:** a clean, versioned corpus of Mexican federal law, with
