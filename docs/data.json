@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27",
+ "generated": "2026-12-18",
  "groups": {
   "constitucion": "Constitución",
   "energia": "Energía (reforma de 2025)",
@@ -418,11 +418,11 @@
    "title": "Ley Federal del Derecho de Autor",
    "abbreviation": "LFDA",
    "published": "1996-12-24",
-   "last_reform": "2026-05-14",
-   "articles": 259,
-   "decrees": 16,
-   "versions": 10,
-   "history_since": "2003-07-23",
+   "last_reform": "2026-12-18",
+   "articles": 261,
+   "decrees": 17,
+   "versions": 11,
+   "history_since": "2026-05-14",
    "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lfda.md",
    "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lfda.reformas.md",
    "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LFDA.doc"
@@ -7774,6 +7774,13 @@
  ],
  "recent": [
   {
+   "date": "2026-12-18",
+   "slug": "lfda",
+   "abbreviation": "LFDA",
+   "title": "DECRETO por el que se reforma el artículo 114 Octies y se adicionan los artículos 114 Nonies y 232 Septies de la Ley Federal del Derecho de Autor, en materia de responsabilidad secundaria para proveedores de servicios de Internet.",
+   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfda/LFDA_ref17_18dic26.pdf"
+  },
+  {
    "date": "2026-11-19",
    "slug": "lie",
    "abbreviation": "LIE",
@@ -8325,20 +8332,13 @@
    "abbreviation": "LAdua",
    "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Aduanera.",
    "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/ladua/LAdua_ref20_19nov25.pdf"
-  },
-  {
-   "date": "2025-11-14",
-   "slug": "lvzmm",
-   "abbreviation": "LVZMM",
-   "title": "DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.",
-   "pdf": "https://www.diputados.gob.mx/LeyesBiblio/ref/lvzmm/LVZMM_ref02_14nov25.pdf"
   }
  ],
  "totals": {
   "laws": 318,
-  "articles": 43524,
-  "decrees": 3161,
-  "versions": 1784,
+  "articles": 43526,
+  "decrees": 3162,
+  "versions": 1785,
   "regulations": 138,
   "regulation_articles": 17633,
   "laws_with_history": 242,

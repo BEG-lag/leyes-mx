@@ -34,7 +34,7 @@ changed, `git diff` shows exactly what a reform did, and `git blame` tells you
 which reform wrote each paragraph.
 
 <!-- leyes:stats:start -->
-**318 laws** · **43,524 articles** · **3,161 reform decrees** catalogued · **1,784 versions** in git across 242 laws with history · **138 regulations** with 17,633 articles · data as of DOF 27-11-2026
+**318 laws** · **43,526 articles** · **3,162 reform decrees** catalogued · **1,785 versions** in git across 242 laws with history · **138 regulations** with 17,633 articles · data as of DOF 18-12-2026
 <!-- leyes:stats:end -->
 
 **Want to use it without opening git?** Two tools run on this data, both open source:
@@ -264,7 +264,7 @@ flowchart LR
 
 | Law | Abbr. | Published (DOF) | Last reform (DOF) | Articles | Reform decrees | Versions in git |
 |---|---|---|---|---:|---:|---:|
-| [Ley Federal del Derecho de Autor](leyes/lfda.md) | LFDA | 24-12-1996 | 14-05-2026 | 259 | [16](leyes/lfda.reformas.md) | 10 |
+| [Ley Federal del Derecho de Autor](leyes/lfda.md) | LFDA | 24-12-1996 | 18-12-2026 | 261 | [17](leyes/lfda.reformas.md) | 11 |
 | [Ley Federal de Protección a la Propiedad Industrial](leyes/lfppi.md) | LFPPI | 01-07-2020 | 13-11-2026 | 427 | [4](leyes/lfppi.reformas.md) | 3 |
 | [Ley Federal de Protección de Datos Personales en Posesión de los Particulares](leyes/lfpdppp.md) | LFPDPPP | 20-03-2025 | 14-11-2025 | 64 | [1](leyes/lfpdppp.reformas.md) | 2 |
 | [Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados](leyes/lgpdppso.md) | LGPDPPSO | 20-03-2025 | 14-11-2025 | 137 | [1](leyes/lgpdppso.reformas.md) | 1 |
@@ -747,7 +747,7 @@ Leyes de Amnistía. `history_since`, in the front matter of each law, is the dat
 oldest version.
 
 <!-- history:start -->
-Result: **1,784 versions** in git. 242 of 318 laws have more than one version. These are the 40 with the most; the detail of every law is in [`data/historia/`](data/historia/).
+Result: **1,785 versions** in git. 242 of 318 laws have more than one version. These are the 40 with the most; the detail of every law is in [`data/historia/`](data/historia/).
 
 | Law | Versions | Since |
 |---|---:|---|
@@ -789,8 +789,8 @@ Result: **1,784 versions** in git. 242 of 318 laws have more than one version. T
 | [LAmp](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lamp.md) · Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos | 11 | 2013-04-02 |
 | [LAN](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lan.md) · Ley de Aguas Nacionales | 11 | 2004-04-29 |
 | [LCNDH](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lcndh.md) · Ley de la Comisión Nacional de los Derechos Humanos | 11 | 2006-06-30 |
+| [LFDA](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfda.md) · Ley Federal del Derecho de Autor | 11 | 2026-05-14 |
 | [LFEP](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lfep.md) · Ley Federal de las Entidades Paraestatales | 11 | 2006-06-02 |
-| [LGBN](https://github.com/BEG-lag/leyes-mx/commits/main/leyes/lgbn.md) · Ley General de Bienes Nacionales | 11 | 2004-05-20 |
 <!-- history:end -->
 
 **Who commits what.** Every commit that records a version of a law is authored
