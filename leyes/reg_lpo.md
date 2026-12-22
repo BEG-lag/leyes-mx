@@ -5,6 +5,7 @@ slug: reg_lpo
 kind: reglamento
 published_dof: 2010-04-01
 last_reform_dof: 2010-04-08
+last_decree_dof: null
 articles: 70
 source: https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPO.doc
 source_sha256: 7f92a11d9226943b6884aa6d43f0d131864d9e457140f545d58956895c18af9f

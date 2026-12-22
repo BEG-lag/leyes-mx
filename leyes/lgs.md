@@ -5310,7 +5310,7 @@ ACETILFENTANILO.
 
 ACETILMETADOL (3-acetoxi-6-dimetilamino-4,4-difenilheptano).
 
-ACETORFINA (3-0-acetiltetrahidro-7-(1-hidroxi-1-etilbutil)-6, 14-endoeteno-oripavina) denominada también 3-0-acetil-tetrahidro-7 (1-hidroxi-1-metilbutil)-6, 14-endoeteno-oripavina y, 5 acetoxil-1,2,3, 3, 8 9-hexahidro-2 (1-(R) hidroxi-1-metilbutil)3-metoxi-12-metil-3; 9-eteno-9,9-B-iminoctanofenantreno (4,5 bed) furano.
+ACETORFINA (3-0-acetiltetrahidro-7α-(1-hidroxi-1-etilbutil)-6, 14-endoeteno-oripavina) denominada también 3-0-acetil-tetrahidro-7α (1-hidroxi-1-metilbutil)-6, 14-endoeteno-oripavina y, 5 acetoxil-1,2,3, 3α, 8 9-hexahidro-2α (1-(R) hidroxi-1-metilbutil)3-metoxi-12-metil-3; 9α-eteno-9,9-B-iminoctanofenantreno (4α,5 bed) furano.
 
 ACRILFENTANILO.
 
@@ -5390,7 +5390,7 @@ DESPROPIONILFENTANILO.
 
 DEXTROMORAMIDA ((+)-4-[2-metil-4-oxo-3,3-difenil-4-(1-pirrolidinil)-butil] morfolina) ó [+]-3-metil-2,2- difenil-4-morfolinobutirilpirrolidina).
 
-DEXTROPROPOXIFENO ( -(+)-4 dimetilamino-1,2-difenil-3-metil-2 butanol propionato) y sus sales.
+DEXTROPROPOXIFENO (α -(+)-4 dimetilamino-1,2-difenil-3-metil-2 butanol propionato) y sus sales.
 
 DIAMPROMIDA (n-[2-(metilfenetilamino)-propil]-propionanilida).
 
@@ -5412,7 +5412,7 @@ DIMETILTIAMBUTENO (3-dimetilamino-1,1-di-(2'-tienil)-1-buteno).
 
 DIPIPANONA (4,4-difenil-6-piperidín-3-heptanona).
 
-DROTEBANOL (3,4-dimetoxi-17-metilmorfinán-6 ,14-diol).
+DROTEBANOL (3,4-dimetoxi-17-metilmorfinán-6 β,14-diol).
 
 ECGONINA sus ésteres y derivados que sean convertibles en ecgonina y cocaína.
 
@@ -5422,7 +5422,7 @@ ETILMORFINA (3-etilmorfina) ó dionina.
 
 ETONITACENO (1-dietilaminoetil-2-para-etoxibencil-5-nitrobencimidazol).
 
-ETORFINA (7,8-dihidro-7 ,1 (R)-hidroxi-1-metilbutil 06 -metil-6-14-endoeteno-morfina, denominada también (tetrahidro-7 ;-(1-hidroxi-1-metilbutil)-6,14 endoeteno-oripavina).
+ETORFINA (7,8-dihidro-7 α,1 (R)-hidroxi-1-metilbutil 06 -metil-6-14-endoeteno-morfina, denominada también (tetrahidro-7 α;-(1-hidroxi-1-metilbutil)-6,14 endoeteno-oripavina).
 
 ETOXERIDINA (éster etílico del ácido 1-[2-(2-hidroxietoxi) etil]-4-fenilpiperidín-4-carboxílico.
 
@@ -5642,7 +5642,7 @@ BUPRENORFINA
 
 CODEINA (3-metilmorfina) y sus sales.
 
-DEXTROPROPOXIFENO (-(+)(-4 dimetilamino-1,2-difenil-3-metil-2 butanol propionato) y sus sales.
+DEXTROPROPOXIFENO (-(+)α-4 dimetilamino-1,2-difenil-3-metil-2 butanol propionato) y sus sales.
 
 *Fe de erratas a la sustancia DOF 12-07-1991*
 
@@ -5650,7 +5650,7 @@ DIFENOXILATO (éster etílico del ácido 1-(3-ciano-3,3-difenilpropil) 4-fenilpi
 
 DIHIDROCODEINA
 
-ETORFINA (7,8 dihidro-7((-1(R)-hidroxi-1-metilbutil)-06 metil-6-14-endoeteno-morfina, denominada también (tetrahidro-7(-(1-hidroxi -1-metilbutil)-6,14- endoeteno-oripavina).
+ETORFINA (7,8 dihidro-7α(-1(R)-hidroxi-1-metilbutil)-06 metil-6-14-endoeteno-morfina, denominada también (tetrahidro-7α-(1-hidroxi -1-metilbutil)-6,14- endoeteno-oripavina).
 
 FENTANIL (1-fenetil-4-N-propionilanilinopiperidina).
 
@@ -5738,23 +5738,23 @@ I. Las que tienen valor terapéutico escaso o nulo y que, por ser susceptibles d
 |---|---|---|
 | Denominación Común Internacional | Otras Denominaciones Comunes o Vulgares | Denominación Química |
 |  |  |  |
-| CATINONA | NO TIENE | (-)-(-aminopropiofenona. |
+| CATINONA | NO TIENE | (-)-α-aminopropiofenona. |
 | MEFEDRONA | 4- METILMETCATITONA | 2-methylamino-1ptolylpropan-1-one |
 | NO TIENE | DET | n,n-dietiltriptamina |
-| NO TIENE | DMA | dl-2,5-dimetoxi-(-metilfeniletilamina. |
+| NO TIENE | DMA | dl-2,5-dimetoxi-α-metilfeniletilamina. |
 | NO TIENE | DMHP | 3-(1,2-dimetilhetil)-1-hidroxi-7,8,9,10-tetrahidro-6,6,9-trimetil-6H dibenzo (b,d) pirano. |
 | NO TIENE | DMT | n,n-dimetiltriptamina. |
 | BROLAMFETAMINA | DOB | 2,5-dimetoxi-4-bromoanfetamina. |
-| NO TIENE | DOET | d1-2,5-dimetoxi-4-etil-(-metilfeniletilamina. |
+| NO TIENE | DOET | d1-2,5-dimetoxi-4-etil-α-metilfeniletilamina. |
 | (+)-LISERGIDA | LSD, LSD-25 | (+)-n,n-dietilisergamida-(dietilamida del ácido d-lisérgico). |
 | NO TIENE | MDA | 3,4-metilenodioxianfetamina. |
 | TENANFETAMINA | MDMA | dl-3,4-metilendioxi-n,-dimetilfeniletilamina. |
 | NO TIENE | MESCALINA (PEYOTE; LO-PHOPHORA WILLIAMS II ANHALONIUM WILLIAMS II; ANHALONIUM LEWIN II. | 3,4,5-trimetoxifenetilamina. |
-| NO TIENE | MMDA. | dl-5-metoxi-3,4-metilendioxi-(-metilfeniletilamina. |
+| NO TIENE | MMDA. | dl-5-metoxi-3,4-metilendioxi-α-metilfeniletilamina. |
 | NO TIENE | PARAHEXILO | 3-hexil-1-hidroxi-7,8,9,10-tetrahidro-6,6,9-trimetil-6h-dibenzo [b,d] pirano. |
 | ETICICLIDINA | PCE | n-etil-1-fenilciclohexilamina. |
 | ROLICICLIDINA | PHP, PCPY | 1-(1-fenilciclohexil) pirrolidina. |
-| NO TIENE | PMA | 4-metoxi-(-metilfenile-tilamina. |
+| NO TIENE | PMA | 4-metoxi-α-metilfenile-tilamina. |
 | NO TIENE | PSILOCINA, PSILOTSINA | 3-(2-dimetilaminoetil)<br>\-4-hidroxi-indol. |
 | PSILOCIBINA | HONGOS ALUCINANTES DE CUALQUIER VARIEDAD BOTANICA, EN ESPECIAL LAS ESPECIES PSILOCYBE MEXICANA, STOPHARIA CUBENSIS Y CONOCYBE, Y SUS PRINCIPIOS ACTIVOS. | fosfato dihidrogenado de 3-(2-dimetil-aminoetil)-indol-4-ilo. |
 | NO TIENE | STP, DOM | 2-amino-1-(2,5 dimetoxi-4-metil) fenilpropano. |
@@ -5816,7 +5816,7 @@ PSEUDOEFEDRINA.
 
 SECOBARBITAL.
 
-TETRAHIDROCANNABINOL, las que sean o contengan en concentraciones mayores al 1%, los siguientes isómeros: (6a (10a), (6a (7), (7, (8, (9, (10, (9 (11) y sus variantes estereoquímicas.
+TETRAHIDROCANNABINOL, las que sean o contengan en concentraciones mayores al 1%, los siguientes isómeros: Δ6a (10a), Δ6a (7), Δ7, Δ8, Δ9, Δ10, Δ9 (11) y sus variantes estereoquímicas.
 
 Y sus sales, precursores y derivados químicos.
 
@@ -6076,7 +6076,7 @@ SULPIRIDE.
 
 TETRABENAZINA.
 
-TETRAHIDROCANNABINOL, las que sean o contengan en concentraciones iguales o menores al 1%, los siguientes isómeros: (6a (10a), (6a (7), (7, (8, (9, (10, (9 (11) y sus variantes estereoquímicas.
+TETRAHIDROCANNABINOL, las que sean o contengan en concentraciones iguales o menores al 1%, los siguientes isómeros: Δ6a (10a), Δ6a (7), Δ7, Δ8, Δ9, Δ10, Δ9 (11) y sus variantes estereoquímicas.
 
 TIALBARBITAL.
 

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPDPPP.doc
 source_sha256: e044244159869c9d25611f601ddd7064925ddb85529acd3502048b8bd6e8ff25
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfpdppp.htm
+history_since: 2025-03-20
 ---
 
 # LEY FEDERAL DE PROTECCIÓN DE DATOS PERSONALES EN POSESIÓN DE LOS PARTICULARES

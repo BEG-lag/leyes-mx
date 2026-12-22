@@ -9,5 +9,20 @@
     "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGCFD_orig_23may14.doc"
   },
   "errata": [],
-  "decrees": []
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley General de Cultura Física y Deporte.",
+      "dof_date": "2015-02-27",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGCFD_ref01_27feb15.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley General de Cultura Física y Deporte.",
+      "dof_date": "2024-04-01",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGCFD_ref02_01abr24.doc"
+    }
+  ]
 }

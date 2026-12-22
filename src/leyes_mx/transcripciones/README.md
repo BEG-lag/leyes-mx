@@ -27,6 +27,9 @@ leer la tabla no es una reforma.
 admite una tabla dentro de otra. Los objetos vacíos del documento van en `en-blanco.md`
 (`en_blanco: sí`) y no dejan marca.
 
+**Faltan por transcribir** las de cuatro reglamentos (Obras Públicas, Ley Minera, Símbolos
+Patrios y Ascensos y Recompensas) y las del Presupuesto 2026.
+
 **Las que siguen con su marca,** a propósito: las ocho páginas de la partitura del Himno
 Nacional (no son texto) y el anexo 23.5.2.A del Presupuesto 2027, donde una firma digital
 tapa el último dígito de varias cantidades.

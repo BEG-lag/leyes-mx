@@ -25,6 +25,7 @@ from .build import (
     write_reforms,
 )
 from .catalog import load_catalog
+from .gitutil import version_days
 from .net import PoliteClient
 from .parse import (
     ARTICLE_RANGE_RE,
@@ -68,17 +69,24 @@ def cmd_build(args: argparse.Namespace) -> int:
             data, retrieved = fetch_doc(client, ws, law, offline=args.offline)
             source = SourceInfo(url=law.index.doc_url or "", sha256=sha256(data), retrieved=retrieved)
             path = ws.law_path(law.slug)
-            since = None
             if path.exists():
                 old = read_front_matter(path.read_text(encoding="utf-8"))
                 if old.get("source_sha256") == source.sha256 and old.get("retrieved"):
                     source.retrieved = date.fromisoformat(str(old["retrieved"]))
-                since = old.get("history_since")
-            text, parsed, validation = render(law, data, source, since)
+            history = None if args.no_reforms else fetch_reforms(client, ws, law, offline=args.offline)
+            text, parsed, validation = render(
+                law,
+                data,
+                source,
+                version_days(ws.root, str(path.relative_to(ws.root))),
+                history.reform_days() if history else (),
+            )
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(text, encoding="utf-8")
-            if not args.no_reforms:
-                write_reforms(ws, law, fetch_reforms(client, ws, law, offline=args.offline))
+            if history is not None:
+                if law.kind:  # the titles of the decrees of a regulation are in its text
+                    history = fetch_reforms(client, ws, law, offline=args.offline)
+                write_reforms(ws, law, history)
         except Exception as exc:
             failures += 1
             print(f"{law.slug:10} ERROR {exc}")
@@ -132,10 +140,17 @@ def markdown_articles(text: str) -> list[ArticleRef]:
     return refs or words
 
 
+def _has_history(root: Path) -> bool:
+    """False in a copy without its history: CI only brings the last commit."""
+    r = subprocess.run(["git", "rev-parse", "--is-shallow-repository"], cwd=root, capture_output=True, text=True)
+    return r.returncode == 0 and r.stdout.strip() == "false"
+
+
 def cmd_validate(args: argparse.Namespace) -> int:
     ws = Workspace(Path(args.root))
     problems = 0
     total = 0
+    complete = _has_history(ws.root)
     known = {e.slug: set(e.gaps) for e in load_catalog(ws.root / "catalog.yml")[1]}
     files = sorted(p for p in ws.leyes.glob("*.md") if not p.name.endswith(".reformas.md"))
     if not files:
@@ -155,6 +170,12 @@ def cmd_validate(args: argparse.Namespace) -> int:
             issues.append(f"front matter says {fm.get('articles')} articles, headings say {v.articles}")
         if not articles:
             issues.append("no articles")
+        if complete:
+            days = version_days(ws.root, f"leyes/{path.name}")
+            first = str(days[0]) if len(days) > 1 else None
+            since = str(fm["history_since"]) if fm.get("history_since") else None
+            if since != first:
+                issues.append(f"history_since is {since}, the oldest version in git is {first}")
         if missing := [n for n in v.missing if n not in known.get(path.stem, ())]:
             issues.append(f"gaps in numbering: {missing[:8]}")
         if v.duplicates:

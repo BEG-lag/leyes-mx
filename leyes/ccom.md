@@ -4,11 +4,13 @@ abbreviation: CCom
 slug: ccom
 published_dof: 1889-10-07
 last_reform_dof: 2026-02-18
+last_decree_dof: 2025-11-14
 articles: 1641
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/CCom.doc
 source_sha256: 823ff8eaeb1e740d8e344b13592f5f4a81f0a595fe6259be06e131f6b91248dd
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ccom.htm
+history_since: 2006-06-06
 ---
 
 # CÓDIGO DE COMERCIO

@@ -15,6 +15,7 @@ from datetime import date, datetime
 from pathlib import Path
 
 from .sources import Decree
+from .vigencia import MONTHS
 
 BOT_NAME = "Diario Oficial (leyes-mx)"
 BOT_EMAIL = "dof@leyes-mx.invalid"
@@ -70,10 +71,30 @@ def commit_as_bot(root: Path, paths: list[str], message: str, when: date | None)
     return git(root, "rev-parse", "HEAD").strip()
 
 
+def version_days(root: Path, path: str) -> list[date]:
+    """DOF dates of the versions of a law in git, oldest first: the commits of the bot."""
+    try:
+        out = git(root, "log", f"--author={BOT_EMAIL}", "--format=%as %s", "HEAD", "--", path)
+    except RuntimeError:  # no commits yet
+        return []
+    days = set()
+    for line in out.splitlines():
+        day, _, subject = line.partition(" ")
+        # Git does not take dates before 1970: the subject has the real one.
+        m = re.search(r"DOF (\d\d)-(\d\d)-(\d{4})", subject) if day == FIRST_GIT_DAY.isoformat() else None
+        days.add(date(int(m[3]), int(m[2]), int(m[1])) if m else date.fromisoformat(day))
+    return sorted(days)
+
+
 def header_notes(header: list[str], day: date) -> list[str]:
     """Header lines dated ``day`` other than the plain "Última reforma" line."""
     stamp = day.strftime("%d-%m-%Y")
-    return [line for line in header if stamp in line and not re.match(r"^[uú]ltima reforma", line, re.IGNORECASE)]
+    words = f"{day.day} de {MONTHS[day.month - 1]} de {day.year}"  # a ruling: "el 24 de noviembre de 2023"
+    return [
+        line
+        for line in header
+        if (stamp in line or words in line) and not re.match(r"^[uú]ltima reforma", line, re.IGNORECASE)
+    ]
 
 
 def _dmy(day: date) -> str:

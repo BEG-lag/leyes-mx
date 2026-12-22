@@ -4,6 +4,9 @@ abbreviation: LIVA
 slug: liva
 published_dof: 1978-12-29
 last_reform_dof: 2021-11-12
+deferred:
+- dof: 2021-11-12
+  in_force: 2022-01-01
 articles: 80
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIVA.doc
 source_sha256: 8c517be03c6a65d856f95e41f5b0094fe3537a00f65003b9f16d49bea3d12a18
@@ -2460,39 +2463,39 @@ Ley del Impuesto al Valor Agregado
 
 I. Se reforman los artículos:
 
-2o.-A, fracción I, inciso b);
+• 2o.-A, fracción I, inciso b);
 
-4o., penúltimo párrafo;
+• 4o., penúltimo párrafo;
 
-15, fracción XII, inciso c);
+• 15, fracción XII, inciso c);
 
-17, cuarto párrafo;
+• 17, cuarto párrafo;
 
-31;
+• 31;
 
-32, primer párrafo y fracción III, tercer párrafo, y
+• 32, primer párrafo y fracción III, tercer párrafo, y
 
-41, fracciones I, II, y III.
+• 41, fracciones I, II, y III.
 
 II. Se adicionan los artículos:
 
-5o., con un tercer párrafo, pasando los actuales tercero, cuarto y quinto párrafos a ser cuarto, quinto y sexto, respectivamente;
+• 5o., con un tercer párrafo, pasando los actuales tercero, cuarto y quinto párrafos a ser cuarto, quinto y sexto, respectivamente;
 
-15, con una fracción XV;
+• 15, con una fracción XV;
 
-17, con un quinto párrafo;
+• 17, con un quinto párrafo;
 
-18-A;
+• 18-A;
 
-19, con un segundo párrafo;
+• 19, con un segundo párrafo;
 
-29, con una fracción VII, y
+• 29, con una fracción VII, y
 
-41, con un último párrafo.
+• 41, con un último párrafo.
 
 III. Se deroga el artículo:
 
-2o.-B.
+• 2o.-B.
 
 Disposiciones Transitorias de la Ley del Impuesto al Valor Agregado
 

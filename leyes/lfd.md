@@ -4,6 +4,7 @@ abbreviation: LFD
 slug: lfd
 published_dof: 1981-12-31
 last_reform_dof: 2026-11-13
+in_force: 2027-01-01
 articles: 789
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFD.doc
 source_sha256: abb00174a6a156ae6aa5ce65307c4c8332eec47b2c41579291087f4910ef6b58
@@ -10960,179 +10961,179 @@ I. Por persona, por día, por cada Área Natural Protegida considerada como de c
 
 *Párrafo reformado DOF 19-12-2024*
 
-Parque Nacional Bahía de Loreto
+• Parque Nacional Bahía de Loreto
 
-Parque Nacional Arrecifes de Cozumel
+• Parque Nacional Arrecifes de Cozumel
 
-Parque Nacional Isla Contoy
+• Parque Nacional Isla Contoy
 
-Área de Protección de Flora y Fauna Islas del Golfo de California
+• Área de Protección de Flora y Fauna Islas del Golfo de California
 
-Reserva de la Biosfera El Vizcaíno
+• Reserva de la Biosfera El Vizcaíno
 
-Reserva de la Biosfera Sian Ka’an
+• Reserva de la Biosfera Sian Ka’an
 
-Reserva de la Biosfera Arrecifes de Sian Ka’an
+• Reserva de la Biosfera Arrecifes de Sian Ka’an
 
-Parque Nacional Zona Marina del Archipiélago de Espíritu Santo
+• Parque Nacional Zona Marina del Archipiélago de Espíritu Santo
 
-Reserva de la Biosfera Zona Marina Bahía de los Ángeles, canales de Ballenas y de Salsipuedes
+• Reserva de la Biosfera Zona Marina Bahía de los Ángeles, canales de Ballenas y de Salsipuedes
 
-Reserva de la Biosfera Calakmul
+• Reserva de la Biosfera Calakmul
 
-Reserva de la Biosfera Complejo Lagunar Ojo de Liebre
+• Reserva de la Biosfera Complejo Lagunar Ojo de Liebre
 
-Reserva de la Biosfera El Pinacate y Gran Desierto de Altar
+• Reserva de la Biosfera El Pinacate y Gran Desierto de Altar
 
-Reserva de la Biosfera El Triunfo
+• Reserva de la Biosfera El Triunfo
 
-Reserva de la Biosfera Isla San Pedro Mártir
+• Reserva de la Biosfera Isla San Pedro Mártir
 
-Área de Protección de Flora y Fauna La porción norte y la franja costera oriental, terrestres y marinas de la Isla de Cozumel
+• Área de Protección de Flora y Fauna La porción norte y la franja costera oriental, terrestres y marinas de la Isla de Cozumel
 
-Parque Nacional Palenque
+• Parque Nacional Palenque
 
-Reserva de la Biosfera Tiburón Ballena
+• Reserva de la Biosfera Tiburón Ballena
 
-Área de Protección de Flora y Fauna Valle de los Cirios
+• Área de Protección de Flora y Fauna Valle de los Cirios
 
-Área de Protección de Flora y Fauna Yum Balam
+• Área de Protección de Flora y Fauna Yum Balam
 
 I Bis. Por persona, por día, por cada Área Natural Protegida considerada como de muy baja capacidad de carga por la muy alta vulnerabilidad y fragilidad de sus ecosistemas, de conformidad con la siguiente lista: \$3,759.29
 
 *Párrafo reformado DOF 19-12-2024*
 
-Parque Nacional Revillagigedo
+• Parque Nacional Revillagigedo
 
-Reserva de la Biosfera Isla Guadalupe
+• Reserva de la Biosfera Isla Guadalupe
 
 I Ter. Por persona, por día, por cada Área Natural Protegida considerada como de capacidad de carga media por la mediana vulnerabilidad y fragilidad de sus ecosistemas, de conformidad con la siguiente lista: \$125.32
 
 *Párrafo reformado DOF 19-12-2024*
 
-Parque Nacional Arrecife de Puerto Morelos
+• Parque Nacional Arrecife de Puerto Morelos
 
-Parque Nacional Arrecifes de Xcalak
+• Parque Nacional Arrecifes de Xcalak
 
-Área de Protección de Flora y Fauna Balandra
+• Área de Protección de Flora y Fauna Balandra
 
-Reserva de la Biosfera Barranca de Metztitlán
+• Reserva de la Biosfera Barranca de Metztitlán
 
-Área de Protección de Flora y Fauna Cabo San Lucas
+• Área de Protección de Flora y Fauna Cabo San Lucas
 
-Parque Nacional Cabo Pulmo
+• Parque Nacional Cabo Pulmo
 
-Área de Protección de Flora y Fauna Cañón de Santa Elena
+• Área de Protección de Flora y Fauna Cañón de Santa Elena
 
-Parque Nacional Cañón del Sumidero
+• Parque Nacional Cañón del Sumidero
 
-Área de Protección de Flora y Fauna Cascada de Agua Azul
+• Área de Protección de Flora y Fauna Cascada de Agua Azul
 
-Parque Nacional Cascada de Bassaseachic
+• Parque Nacional Cascada de Bassaseachic
 
-Parque Nacional Cofre de Perote o Nauhcampatépetl
+• Parque Nacional Cofre de Perote o Nauhcampatépetl
 
-Parque Nacional Constitución de 1857
+• Parque Nacional Constitución de 1857
 
-Parque Nacional Costa Occidental de Isla Mujeres, Punta Cancún y Punta Nizuc
+• Parque Nacional Costa Occidental de Isla Mujeres, Punta Cancún y Punta Nizuc
 
-Parque Nacional Cumbres de Monterrey
+• Parque Nacional Cumbres de Monterrey
 
-Parque Nacional Huatulco
+• Parque Nacional Huatulco
 
-Reserva de la Biosfera Islas del Pacífico de la Península de Baja California
+• Reserva de la Biosfera Islas del Pacífico de la Península de Baja California
 
-Parque Nacional Islas Marietas
+• Parque Nacional Islas Marietas
 
-Parque Nacional Iztaccíhuatl-Popocatépetl
+• Parque Nacional Iztaccíhuatl-Popocatépetl
 
-Reserva de la Biosfera Janos
+• Reserva de la Biosfera Janos
 
-Reserva de la Biosfera La Encrucijada
+• Reserva de la Biosfera La Encrucijada
 
-Reserva de la Biosfera La Michilía
+• Reserva de la Biosfera La Michilía
 
-Parque Nacional La Montaña Malinche o Matlalcuéyatl
+• Parque Nacional La Montaña Malinche o Matlalcuéyatl
 
-Reserva de la Biosfera La Sepultura
+• Reserva de la Biosfera La Sepultura
 
-Parque Nacional Lagunas de Montebello
+• Parque Nacional Lagunas de Montebello
 
-Reserva de la Biosfera Los Petenes
+• Reserva de la Biosfera Los Petenes
 
-Área de Protección de Flora y Fauna Maderas del Carmen
+• Área de Protección de Flora y Fauna Maderas del Carmen
 
-Área de Protección de Flora y Fauna Manglares de Nichupté
+• Área de Protección de Flora y Fauna Manglares de Nichupté
 
-Reserva de la Biosfera Mariposa Monarca
+• Reserva de la Biosfera Mariposa Monarca
 
-Reserva de la Biosfera Marismas Nacionales Nayarit
+• Reserva de la Biosfera Marismas Nacionales Nayarit
 
-Área de Protección de Flora y Fauna Médanos de Samalayuca
+• Área de Protección de Flora y Fauna Médanos de Samalayuca
 
-Reserva de la Biosfera Montes Azules
+• Reserva de la Biosfera Montes Azules
 
-Área de Protección de Flora y Fauna Nevado de Toluca
+• Área de Protección de Flora y Fauna Nevado de Toluca
 
-Área de Protección de Flora y Fauna Ocampo
+• Área de Protección de Flora y Fauna Ocampo
 
-Reserva de la Biosfera Pantanos de Centla
+• Reserva de la Biosfera Pantanos de Centla
 
-Reserva de la Biosfera Ría Celestún
+• Reserva de la Biosfera Ría Celestún
 
-Reserva de la Biosfera Ría Lagartos
+• Reserva de la Biosfera Ría Lagartos
 
-Reserva de la Biosfera Selva El Ocote
+• Reserva de la Biosfera Selva El Ocote
 
-Área de Protección de Flora y Fauna Sierra de Álamos-Río Cuchujaqui
+• Área de Protección de Flora y Fauna Sierra de Álamos-Río Cuchujaqui
 
-Parque Nacional Sierra de Órganos
+• Parque Nacional Sierra de Órganos
 
-Parque Nacional Sierra de San Pedro Mártir
+• Parque Nacional Sierra de San Pedro Mártir
 
-Reserva de la Biosfera Sierra del Abra Tanchipa
+• Reserva de la Biosfera Sierra del Abra Tanchipa
 
-Reserva de la Biosfera Sierra Gorda
+• Reserva de la Biosfera Sierra Gorda
 
-Reserva de la Biosfera Sierra Gorda de Guanajuato
+• Reserva de la Biosfera Sierra Gorda de Guanajuato
 
-Reserva de la Biosfera Sierra La Laguna
+• Reserva de la Biosfera Sierra La Laguna
 
-Reserva de la Biosfera Tehuacán-Cuicatlán
+• Reserva de la Biosfera Tehuacán-Cuicatlán
 
-Parque Nacional Volcán Nevado de Colima
+• Parque Nacional Volcán Nevado de Colima
 
-Reserva de la Biosfera Volcán Tacaná
+• Reserva de la Biosfera Volcán Tacaná
 
-Parque Nacional Zona marina del Archipiélago de San Lorenzo
+• Parque Nacional Zona marina del Archipiélago de San Lorenzo
 
-Parque Nacional Grutas de Cacahuamilpa
+• Parque Nacional Grutas de Cacahuamilpa
 
-Reserva de la Biosfera Caribe Mexicano
+• Reserva de la Biosfera Caribe Mexicano
 
-Parque Nacional Pico de Orizaba
+• Parque Nacional Pico de Orizaba
 
-Parque Nacional Tulum
+• Parque Nacional Tulum
 
-Reserva de la Biosfera Mapimí
+• Reserva de la Biosfera Mapimí
 
-Área de Protección de Flora y Fauna Cuatrociénegas
+• Área de Protección de Flora y Fauna Cuatrociénegas
 
-Parque Nacional Cumbres de Majalca
+• Parque Nacional Cumbres de Majalca
 
-Parque Nacional Isla Isabel
+• Parque Nacional Isla Isabel
 
 I Quáter. Por persona, por día, por cada Área Natural Protegida considerada como de baja capacidad de carga por la muy alta vulnerabilidad y fragilidad de sus ecosistemas, de conformidad con la siguiente lista: \$751.85
 
 *Párrafo reformado DOF 12-11-2021, 19-12-2024*
 
-Reserva de la Biosfera Banco Chinchorro
+• Reserva de la Biosfera Banco Chinchorro
 
-Reserva de la Biosfera Islas Marías
+• Reserva de la Biosfera Islas Marías
 
 Área natural adicionada DOF 12-11-2021
 
-Parque Nacional Arrecife Alacranes
+• Parque Nacional Arrecife Alacranes
 
 II. Por las demás Áreas Naturales Protegidas no enlistadas en las fracciones I, I Bis, I Ter y I Quáter por persona, por día, por Área Natural Protegida: \$95.96
 
@@ -11811,9 +11812,9 @@ Donde:
 
 <!-- imagen:0890824eb93f60ea -->tj<!-- /imagen --> : Cuota prevista en el artículo 223 de esta Ley, aplicable según la zona de disponibilidad de importación del agua trasvasada y el uso que corresponda.
 
-( : Porcentaje de los costos de agotamiento y degradación ambiental respecto al Producto Interno Bruto determinado con base en los costos totales por agotamiento y degradación ambiental sin considerar los costos por agotamiento de hidrocarburos, que hace público el Instituto Nacional de Estadística y Geografía vigente al treinta y uno de diciembre del ejercicio fiscal anterior.
+γ : Porcentaje de los costos de agotamiento y degradación ambiental respecto al Producto Interno Bruto determinado con base en los costos totales por agotamiento y degradación ambiental sin considerar los costos por agotamiento de hidrocarburos, que hace público el Instituto Nacional de Estadística y Geografía vigente al treinta y uno de diciembre del ejercicio fiscal anterior.
 
-(: Tasa social de descuento vigente al treinta y uno de diciembre del ejercicio fiscal anterior, publicada en el Diario Oficial de la Federación por la Secretaría de Hacienda y Crédito Público.
+δ: Tasa social de descuento vigente al treinta y uno de diciembre del ejercicio fiscal anterior, publicada en el Diario Oficial de la Federación por la Secretaría de Hacienda y Crédito Público.
 
 <!-- imagen:bf7220696c1c1853 -->[(1 - ti / tj) \* γ \* tj]<!-- /imagen --> : Factor de ajuste ambiental de la zona exportadora.
 
@@ -12082,7 +12083,7 @@ I. Tratándose de aguas superficiales la determinación será por cuenca hidrol�
 |   |   |
 |---|---|
 | Dr= | Cp+Ar+R+Im |
-|  | Uc+Rxy+Ex+Ev+(V |
+|  | Uc+Rxy+Ex+Ev+ΔV |
 
 Donde:
 
@@ -12104,7 +12105,7 @@ Ex= Volumen anual de exportaciones.
 
 Ev= Volumen anual de evaporación en embalses.
 
-(V= Volumen anual de variación del almacenamiento en embalses.
+ΔV= Volumen anual de variación del almacenamiento en embalses.
 
 El volumen anual de retornos, se determina mediante aforo de las salidas de los volúmenes que se reincorporan a la red de drenaje de una cuenca.
 
@@ -12112,7 +12113,7 @@ El volumen anual de evaporación en embalses, se determina a partir de la lámin
 
 El volumen anual de variación del almacenamiento en embalses, se determina mediante la diferencia del volumen final, menos el volumen inicial (V final–V inicial), de cada año en particular.
 
-Las variables que integran la fórmula prevista en esta fracción, salvo Ev (volumen anual de evaporación en embalses) y (V (volumen anual de variación del almacenamiento en embalses) se determinarán en términos del método obligatorio previsto en la Norma Oficial Mexicana NOM-011-CONAGUA-2000 que establece las especificaciones y el método para determinar la disponibilidad media anual de las aguas nacionales.
+Las variables que integran la fórmula prevista en esta fracción, salvo Ev (volumen anual de evaporación en embalses) y ΔV (volumen anual de variación del almacenamiento en embalses) se determinarán en términos del método obligatorio previsto en la Norma Oficial Mexicana NOM-011-CONAGUA-2000 que establece las especificaciones y el método para determinar la disponibilidad media anual de las aguas nacionales.
 
 En caso de que la Norma Oficial Mexicana señalada en el párrafo anterior se modifique, para efectos de este artículo se continuará aplicando la NOM-011-CONAGUA-2000.
 
@@ -14313,7 +14314,7 @@ Qi = caudal medido en la descarga en el momento de colectar la muestra simple, e
 
 Concepto reformado DOF 13-11-2023
 
-Qt = (Qi hasta Qn, en litros por segundo.
+Qt = ΣQi hasta Qn, en litros por segundo.
 
 Concepto reformado DOF 13-11-2023
 
@@ -14511,16 +14512,27 @@ I. Los contribuyentes cuya descarga de aguas residuales del trimestre no rebase 
 
 Tabla LÍMITES PERMISIBLES
 
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Parámetros (\*)<br>(miligramos por<br>litro, excepto cuando se<br>especifique) | Ríos, arroyos,<br>canales, drenes | Embalses,<br>lagos y lagunas | Zonas marinas<br>mexicanas | Suelo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  | Riego de áreas<br>verdes | Infiltración y<br>otros riegos | Cárstico |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | PM | PD | VI | PM | PD | VI | PM | PD | VI | PM | PD | VI | PM | PD | VI | PM | PD | VI |  | Temperatura (°C) | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 |  | Grasas y Aceites | 15 | 18 | 21 | 15 | 18 | 21 | 15 | 18 | 21 | 15 | 18 | 21 | 15 | 18 | 21 | 15 | 18 | 21 |  | Sólidos Suspendidos Totales | 60 | 72 | 84 | 20 | 24 | 28 | 20 | 24 | 28 | 30 | 36 | 42 | 100 | 120 | 140 | 20 | 24 | 28 |  | Demanda Química de Oxígeno | 150 | 180 | 210 | 100 | 120 | 140 | 85 | 100 | 120 | 60 | 72 | 84 | 150 | 180 | 210 | 60 | 72 | 84 |  | Carbono Orgánico Total\* | 38 | 45 | 53 | 25 | 30 | 35 | 21 | 25 | 30 | 15 | 18 | 21 | 38 | 45 | 53 | 15 | 18 | 21 |  | Nitrógeno Total | 25 | 30 | 35 | 15 | 25 | 30 | 25 | 30 | 35 | NA | NA | NA | NA | NA | NA | 15 | 25 | 30 |  | Fósforo Total | 15 | 18 | 21 | 5 | 10 | 15 | 15 | 18 | 21 | NA | NA | NA | NA | NA | NA | 5 | 10 | 15 |  | Huevos de Helmintos (huevos/litros) | NA | NA | NA | NA | NA | NA | NA | NA | NA | 1 |  | Escherichia coli (NMP/100 ml) | 250 | 500 | 600 | 250 | 500 | 600 | 250 | 500 | 600 | 250 | 500 | 600 | 250 | 500 | 600 | 50 | 100 | 200 |  | Enterococos fecales\* (NMP/100 ml) | 250 | 400 | 500 | 250 | 400 | 500 | 250 | 400 | 500 | 250 | 400 | 500 | 250 | 400 | 500 | 50 | 100 | 200 |  | pH<br>(UpH) | 6-9 |
-| Color verdadero | Longitud de onda | Coeficiente de absorción espectral máximo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | 436 nm | 7,0 m-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | 525 nm | 5,0 m-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | 620 nm | 3,0 m-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Toxicidad aguda (UT) | 2 a los 15 minutos de exposición |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Parámetros (\*)<br>(miligramos por<br>litro, excepto cuando se<br>especifique) | Ríos, arroyos,<br>canales, drenes | Embalses,<br>lagos y lagunas | Zonas marinas<br>mexicanas | Suelo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | Riego de áreas<br>verdes | Infiltración y<br>otros riegos | Cárstico |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | PM | PD | VI | PM | PD | VI | PM | PD | VI | PM | PD | VI | PM | PD | VI | PM | PD | VI |
+| Temperatura (°C) | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 |
+| Grasas y Aceites | 15 | 18 | 21 | 15 | 18 | 21 | 15 | 18 | 21 | 15 | 18 | 21 | 15 | 18 | 21 | 15 | 18 | 21 |
+| Sólidos Suspendidos Totales | 60 | 72 | 84 | 20 | 24 | 28 | 20 | 24 | 28 | 30 | 36 | 42 | 100 | 120 | 140 | 20 | 24 | 28 |
+| Demanda Química de Oxígeno | 150 | 180 | 210 | 100 | 120 | 140 | 85 | 100 | 120 | 60 | 72 | 84 | 150 | 180 | 210 | 60 | 72 | 84 |
+| Carbono Orgánico Total\* | 38 | 45 | 53 | 25 | 30 | 35 | 21 | 25 | 30 | 15 | 18 | 21 | 38 | 45 | 53 | 15 | 18 | 21 |
+| Nitrógeno Total | 25 | 30 | 35 | 15 | 25 | 30 | 25 | 30 | 35 | NA | NA | NA | NA | NA | NA | 15 | 25 | 30 |
+| Fósforo Total | 15 | 18 | 21 | 5 | 10 | 15 | 15 | 18 | 21 | NA | NA | NA | NA | NA | NA | 5 | 10 | 15 |
+| Huevos de Helmintos (huevos/litros) | NA | NA | NA | NA | NA | NA | NA | NA | NA | 1 |  |  |  |  |  |  |  |  |
+| Escherichia coli (NMP/100 ml) | 250 | 500 | 600 | 250 | 500 | 600 | 250 | 500 | 600 | 250 | 500 | 600 | 250 | 500 | 600 | 50 | 100 | 200 |
+| Enterococos fecales\* (NMP/100 ml) | 250 | 400 | 500 | 250 | 400 | 500 | 250 | 400 | 500 | 250 | 400 | 500 | 250 | 400 | 500 | 50 | 100 | 200 |
+| pH<br>(UpH) | 6-9 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Color verdadero | Longitud de onda | Coeficiente de absorción espectral máximo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 436 nm | 7,0 m-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 525 nm | 5,0 m-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 620 nm | 3,0 m-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Toxicidad aguda (UT) | 2 a los 15 minutos de exposición |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 NA: No Aplica
 
@@ -14550,11 +14562,21 @@ Las determinaciones de Conductividad eléctrica y de Cloruros no requieren la ac
 
 Tabla LÍMITES PERMISIBLES PARA METALES Y CIANUROS
 
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Parámetros<br>(miligramos<br>por litro) | Ríos, arroyos,<br>canales, drenes | Embalses, lagos<br>y lagunas | Zonas marinas<br>mexicanas | Suelo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  | Riego de áreas<br>verdes | Infiltración y<br>otros riegos | Cárstico |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | P.M. | P.D. | V.I. | P.M. | P.D. | V.I. | P.M. | P.D. | V.I. | P.M. | P.D. | V.I. | P.M. | P.D. | V.I. | P.M. | P.D. | V.I. |  | Arsénico | 0,2 | 0,3 | 0,4 | 0,1 | 0,15 | 0,2 | 0,2 | 0,3 | 0,4 | 0,2 | 0,3 | 0,4 | 0,1 | 0,15 | 0,2 | 0,1 | 0,15 | 0,2 |  | Cadmio | 0,2 | 0,3 | 0,4 | 0,1 | 0,15 | 0,2 | 0,2 | 0,3 | 0,4 | 0,05 | 0,075 | 0,1 | 0,1 | 0,15 | 0,2 | 0,05 | 0,075 | 0,1 |  | Cianuro | 1 | 2 | 3 | 1 | 1,5 | 2 | 2 | 2,50 | 3 | 2 | 2,5 | 3 | 1 | 1,50 | 2 | 1 | 1,5 | 2 |  | Cobre | 4 | 5 | 6 | 4 | 5 | 6 | 4 | 5 | 6 | 4 | 5 | 6 | 4 | 5 | 6 | 4 | 5 | 6 |  | Cromo | 1 | 1,25 | 1,5 | 0,5 | 0,75 | 1 | 1 | 1,25 | 1,5 | 0,5 | 0,75 | 1 | 0,5 | 0,75 | 1 | 0,5 | 0,75 | 1 |  | Mercurio | 0,01 | 0,015 | 0,02 | 0,005 | 0,008 | 0,01 | 0,01 | 0,015 | 0,02 | 0,005 | 0,008 | 0,01 | 0,005 | 0,008 | 0,01 | 0,005 | 0,008 | 0,01 |  | Níquel | 2 | 3 | 4 | 2 | 3 | 4 | 2 | 3 | 4 | 2 | 3 | 4 | 2 | 3 | 4 | 2 | 3 | 4 |  | Plomo | 0,2 | 0,3 | 0,4 | 0,2 | 0,3 | 0,4 | 0,5 | 0,75 | 1 | 0,5 | 0,75 | 1 | 0,2 | 0,3 | 0,4 | 0,2 | 0,3 | 0,4 |  | Zinc | 10 | 15 | 20 | 10 | 15 | 20 | 10 | 15 | 20 | 10 | 15 | 20 | 10 | 15 | 20 | 10 | 15 | 20 |  | Parámetros medidos de manera total | P.M: Promedio Mensual<br>P.D: Promedio Diario<br>V.I: Valor Instantáneo |
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Parámetros<br>(miligramos<br>por litro) | Ríos, arroyos,<br>canales, drenes | Embalses, lagos<br>y lagunas | Zonas marinas<br>mexicanas | Suelo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | Riego de áreas<br>verdes | Infiltración y<br>otros riegos | Cárstico |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | P.M. | P.D. | V.I. | P.M. | P.D. | V.I. | P.M. | P.D. | V.I. | P.M. | P.D. | V.I. | P.M. | P.D. | V.I. | P.M. | P.D. | V.I. |
+| Arsénico | 0,2 | 0,3 | 0,4 | 0,1 | 0,15 | 0,2 | 0,2 | 0,3 | 0,4 | 0,2 | 0,3 | 0,4 | 0,1 | 0,15 | 0,2 | 0,1 | 0,15 | 0,2 |
+| Cadmio | 0,2 | 0,3 | 0,4 | 0,1 | 0,15 | 0,2 | 0,2 | 0,3 | 0,4 | 0,05 | 0,075 | 0,1 | 0,1 | 0,15 | 0,2 | 0,05 | 0,075 | 0,1 |
+| Cianuro | 1 | 2 | 3 | 1 | 1,5 | 2 | 2 | 2,50 | 3 | 2 | 2,5 | 3 | 1 | 1,50 | 2 | 1 | 1,5 | 2 |
+| Cobre | 4 | 5 | 6 | 4 | 5 | 6 | 4 | 5 | 6 | 4 | 5 | 6 | 4 | 5 | 6 | 4 | 5 | 6 |
+| Cromo | 1 | 1,25 | 1,5 | 0,5 | 0,75 | 1 | 1 | 1,25 | 1,5 | 0,5 | 0,75 | 1 | 0,5 | 0,75 | 1 | 0,5 | 0,75 | 1 |
+| Mercurio | 0,01 | 0,015 | 0,02 | 0,005 | 0,008 | 0,01 | 0,01 | 0,015 | 0,02 | 0,005 | 0,008 | 0,01 | 0,005 | 0,008 | 0,01 | 0,005 | 0,008 | 0,01 |
+| Níquel | 2 | 3 | 4 | 2 | 3 | 4 | 2 | 3 | 4 | 2 | 3 | 4 | 2 | 3 | 4 | 2 | 3 | 4 |
+| Plomo | 0,2 | 0,3 | 0,4 | 0,2 | 0,3 | 0,4 | 0,5 | 0,75 | 1 | 0,5 | 0,75 | 1 | 0,2 | 0,3 | 0,4 | 0,2 | 0,3 | 0,4 |
+| Zinc | 10 | 15 | 20 | 10 | 15 | 20 | 10 | 15 | 20 | 10 | 15 | 20 | 10 | 15 | 20 | 10 | 15 | 20 |
+| Parámetros medidos de manera total | P.M: Promedio Mensual<br>P.D: Promedio Diario<br>V.I: Valor Instantáneo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 *Tabla reformada DOF 13-11-2023, 19-12-2024, 07-11-2025*
 
@@ -14878,17 +14900,17 @@ Recinto tipo 3: \$48.23
 
 Para los efectos de este artículo se consideran:
 
-Recintos tipo 1 Museos Históricos:
+• Recintos tipo 1 Museos Históricos:
 
 Museo del Palacio de Bellas Artes; Museo Nacional de Arte; Museo de Arte Moderno y Museo Tamayo Arte Contemporáneo Internacional “Rufino Tamayo”.
 
-Recintos tipo 2 Museos Emblemáticos:
+• Recintos tipo 2 Museos Emblemáticos:
 
 Museo de Arte Alvar y Carmen T. Carrillo Gil; Museo Nacional de San Carlos y Museo Nacional de la Estampa.
 
 Recintos tipo 2 reformados DOF 07-11-2025
 
-Recintos tipo 3 Centros Expositivos:
+• Recintos tipo 3 Centros Expositivos:
 
 Museo Casa Estudio Diego Rivera y Frida Kahlo; Sala de Arte Público Siqueiros/La Tallera; Laboratorio Arte Alameda y Museo Mural Diego Rivera.
 
@@ -16670,15 +16692,15 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 En la página 38, Segunda Sección, renglones 18, 19 y 20, dice:
 
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| la inversión deducido | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | en delan-te |  |
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| la inversión deducido | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | en delan-te |
 
 Debe decir:
 
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| la inversión deducido | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | en adelan-te |  |
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| la inversión deducido | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | en adelan-te |
 
 En la página 68, Segunda Sección, renglón 21, dice:
 
@@ -16700,155 +16722,155 @@ I. Se reforman:
 
 a. Los artículos:
 
-3o., séptimo párrafo;
+• 3o., séptimo párrafo;
 
-4o., séptimo párrafo;
+• 4o., séptimo párrafo;
 
-11, fracción V, inciso b);
+• 11, fracción V, inciso b);
 
-13, fracciones I, II, III y IV;
+• 13, fracciones I, II, III y IV;
 
-19-B, primer párrafo;
+• 19-B, primer párrafo;
 
-19-E, fracción II, incisos a) y b);
+• 19-E, fracción II, incisos a) y b);
 
-20, fracciones II, III y IV;
+• 20, fracciones II, III y IV;
 
-22, fracción IV, incisos d) y e);
+• 22, fracción IV, incisos d) y e);
 
-23, fracciones III y V;
+• 23, fracciones III y V;
 
-24, fracciones I, inciso b), III y V;
+• 24, fracciones I, inciso b), III y V;
 
-25, fracciones III, V, inciso d), VII, XI y XIII;
+• 25, fracciones III, V, inciso d), VII, XI y XIII;
 
-26, fracción V, incisos a) y b);
+• 26, fracción V, incisos a) y b);
 
-29;
+• 29;
 
-29-A;
+• 29-A;
 
-29-B;
+• 29-B;
 
-29-C;
+• 29-C;
 
-29-D;
+• 29-D;
 
-29-E;
+• 29-E;
 
-29-F;
+• 29-F;
 
-29-G, primer párrafo y fracción II;
+• 29-G, primer párrafo y fracción II;
 
-29-H;
+• 29-H;
 
-30, fracciones I y II;
+• 30, fracciones I y II;
 
-32, fracciones I, inciso g) y II, inciso a);
+• 32, fracciones I, inciso g) y II, inciso a);
 
-33, primer párrafo, fracción I, inciso a), subincisos 1, 2, 3, 4 y 6, inciso b), subincisos 1 a 7, fracción II, inciso a), fracción III, inciso a), subinciso 1, inciso b), subincisos 1 y 2, y fracciones IV y V;
+• 33, primer párrafo, fracción I, inciso a), subincisos 1, 2, 3, 4 y 6, inciso b), subincisos 1 a 7, fracción II, inciso a), fracción III, inciso a), subinciso 1, inciso b), subincisos 1 y 2, y fracciones IV y V;
 
-33-A, primer párrafo y fracciones I, II, III, IV y V;
+• 33-A, primer párrafo y fracciones I, II, III, IV y V;
 
-34, primer párrafo;
+• 34, primer párrafo;
 
-35, último párrafo;
+• 35, último párrafo;
 
-45, fracción VI;
+• 45, fracción VI;
 
-49, fracciones II y III;
+• 49, fracciones II y III;
 
-73-A, fracción II, incisos a), b), c) y d), y último párrafo de la fracción;
+• 73-A, fracción II, incisos a), b), c) y d), y último párrafo de la fracción;
 
-75;
+• 75;
 
-83, fracción III;
+• 83, fracción III;
 
-86-A, fracciones II, IV, V y VI;
+• 86-A, fracciones II, IV, V y VI;
 
-90-A, fracción I;
+• 90-A, fracción I;
 
-90-B, fracciones I y II;
+• 90-B, fracciones I y II;
 
-90-H, fracción I, inciso f);
+• 90-H, fracción I, inciso f);
 
-120, primer párrafo y fracciones I, II, III y IV;
+• 120, primer párrafo y fracciones I, II, III y IV;
 
-124, fracciones I, II, III y IV;
+• 124, fracciones I, II, III y IV;
 
-124-A, primer párrafo, fracción I, incisos a) y b);
+• 124-A, primer párrafo, fracción I, incisos a) y b);
 
-125, fracciones I, II incisos a), g), h), i), j) y k) y III;
+• 125, fracciones I, II incisos a), g), h), i), j) y k) y III;
 
-125-A, primer párrafo y fracción I, primer párrafo;
+• 125-A, primer párrafo y fracción I, primer párrafo;
 
-128-C, primer párrafo;
+• 128-C, primer párrafo;
 
-128-F, fracciones I, inciso b) y II, inciso c);
+• 128-F, fracciones I, inciso b) y II, inciso c);
 
-153, fracciones I y II;
+• 153, fracciones I y II;
 
-154, primer párrafo;
+• 154, primer párrafo;
 
-155, fracción V, primer párrafo;
+• 155, fracción V, primer párrafo;
 
-159, fracciones III, IV, VII, incisos a), b), d), e) y f), XIV, XV apartados B, F, H, incisos a) y b) y apartado K, primer párrafo, XVIII;
+• 159, fracciones III, IV, VII, incisos a), b), d), e) y f), XIV, XV apartados B, F, H, incisos a) y b) y apartado K, primer párrafo, XVIII;
 
-160, primer párrafo y fracciones II y III;
+• 160, primer párrafo y fracciones II y III;
 
-170, primer y último párrafos;
+• 170, primer y último párrafos;
 
-174-I;
+• 174-I;
 
-174-J, fracción I;
+• 174-J, fracción I;
 
-174-Q;
+• 174-Q;
 
-185, fracciones II, III, IV, V, VIII, IX y X;
+• 185, fracciones II, III, IV, V, VIII, IX y X;
 
-186, fracciones I, II, VI, incisos b), VII, VIII, incisos a) y b), X, incisos a) y b), XI, XII, inciso b), XIII, XIV, XV, incisos a) y b) y XXV;
+• 186, fracciones I, II, VI, incisos b), VII, VIII, incisos a) y b), X, incisos a) y b), XI, XII, inciso b), XIII, XIV, XV, incisos a) y b) y XXV;
 
-195-D-1;
+• 195-D-1;
 
-195-G, primer párrafo, fracción I;
+• 195-G, primer párrafo, fracción I;
 
-195-H;
+• 195-H;
 
-195-I;
+• 195-I;
 
-223, apartados A, fracciones I, II, III y IV, apartado B, fracciones I, II y IV;
+• 223, apartados A, fracciones I, II, III y IV, apartado B, fracciones I, II y IV;
 
-224\. Fracciones III y V, primer párrafo:
+• 224. Fracciones III y V, primer párrafo:
 
-231;
+• 231;
 
-231-A;
+• 231-A;
 
-232, fracción VIII, inciso c) y actual último párrafo del artículo;
+• 232, fracción VIII, inciso c) y actual último párrafo del artículo;
 
-232-A;
+• 232-A;
 
-236, último párrafo;
+• 236, último párrafo;
 
-236-B;
+• 236-B;
 
-240, fracción VII;
+• 240, fracción VII;
 
-244-A, primer párrafo y fracciones I, II y III;
+• 244-A, primer párrafo y fracciones I, II y III;
 
-278;
+• 278;
 
-279;
+• 279;
 
-280;
+• 280;
 
-281, fracciones I, primer párrafo, II y IV, incisos a), e) y f);
+• 281, fracciones I, primer párrafo, II y IV, incisos a), e) y f);
 
-282, fracción I;
+• 282, fracción I;
 
-282-A, tercer párrafo;
+• 282-A, tercer párrafo;
 
-285, fracción III;
+• 285, fracción III;
 
 b. Las denominaciones del Capítulo V del Título I; del Capítulo VII del Título I; la Sección Tercera, del Capítulo VII, integrándose con los artículos 87, 88, 89, 89-A, 89-B y 90 del Título I; el Capítulo XIII y su Sección Cuarta, integrándose con los artículos 194-A, 194-B; 194-C y el actual 195 del Título I;
 
@@ -16856,249 +16878,249 @@ II. Se adicionan:
 
 a. Los artículos:
 
-19-G;
+• 19-G;
 
-19-H;
+• 19-H;
 
-22, con una fracción V;
+• 22, con una fracción V;
 
-24, con una fracción II;
+• 24, con una fracción II;
 
-25, con una fracción XIV;
+• 25, con una fracción XIV;
 
-29-G, con una fracción III;
+• 29-G, con una fracción III;
 
-29-I;
+• 29-I;
 
-29-J;
+• 29-J;
 
-29-K;
+• 29-K;
 
-29-L;
+• 29-L;
 
-33, a la fracción II, el inciso c);
+• 33, a la fracción II, el inciso c);
 
-34, con dos últimos párrafos;
+• 34, con dos últimos párrafos;
 
-50-C;
+• 50-C;
 
-73-A, fracciones VI y VII;
+• 73-A, fracciones VI y VII;
 
-74-A;
+• 74-A;
 
-83-A;
+• 83-A;
 
-86-A, con una fracción VII;
+• 86-A, con una fracción VII;
 
-86-B;
+• 86-B;
 
-86-C;
+• 86-C;
 
-87;
+• 87;
 
-88;
+• 88;
 
-89;
+• 89;
 
-89-A;
+• 89-A;
 
-89-B;
+• 89-B;
 
-90;
+• 90;
 
-90-A, con una fracción III;
+• 90-A, con una fracción III;
 
-90-B, con las fracciones III y IV;
+• 90-B, con las fracciones III y IV;
 
-120, con una fracción V;
+• 120, con una fracción V;
 
-123, a la fracción III, el inciso g);
+• 123, a la fracción III, el inciso g);
 
-123-A;
+• 123-A;
 
-123-B;
+• 123-B;
 
-123-C;
+• 123-C;
 
-123-D;
+• 123-D;
 
-123-E;
+• 123-E;
 
-123-F;
+• 123-F;
 
-123-G;
+• 123-G;
 
-125, a la fracción II, los incisos l) y m);
+• 125, a la fracción II, los incisos l) y m);
 
-128-F, a la fracción II, el inciso d);
+• 128-F, a la fracción II, el inciso d);
 
-153, con una fracción III;
+• 153, con una fracción III;
 
-154, con un apartado D;
+• 154, con un apartado D;
 
-155, a la fracción II, un inciso e) y las fracciones XVII y XVIII;
+• 155, a la fracción II, un inciso e) y las fracciones XVII y XVIII;
 
-159, fracciones II, apartado A con un inciso u), VI con un inciso d), VII con un inciso g) y XIX a la XXXII;
+• 159, fracciones II, apartado A con un inciso u), VI con un inciso d), VII con un inciso g) y XIX a la XXXII;
 
-160, las fracciones IV y V;
+• 160, las fracciones IV y V;
 
-165, con una fracción X;
+• 165, con una fracción X;
 
-169-A;
+• 169-A;
 
-170-A;
+• 170-A;
 
-170-B;
+• 170-B;
 
-170-C;
+• 170-C;
 
-170-D;
+• 170-D;
 
-170-E;
+• 170-E;
 
-170-F;
+• 170-F;
 
-171, con una fracción VI;
+• 171, con una fracción VI;
 
-171-A;
+• 171-A;
 
-184, con una fracción XXX;
+• 184, con una fracción XXX;
 
-186, fracción VI con los incisos c) y d);
+• 186, fracción VI con los incisos c) y d);
 
-190-B;
+• 190-B;
 
-190-C;
+• 190-C;
 
-194-A;
+• 194-A;
 
-194-B;
+• 194-B;
 
-194-C;
+• 194-C;
 
-195-G, con un último párrafo;
+• 195-G, con un último párrafo;
 
-195-S;
+• 195-S;
 
-195-T;
+• 195-T;
 
-195-U;
+• 195-U;
 
-195-V;
+• 195-V;
 
-195-W;
+• 195-W;
 
-195-X;
+• 195-X;
 
-200;
+• 200;
 
-200-A;
+• 200-A;
 
-201;
+• 201;
 
-201-A;
+• 201-A;
 
-202;
+• 202;
 
-203;
+• 203;
 
-204;
+• 204;
 
-205, pasando al Capítulo III del Título II;
+• 205, pasando al Capítulo III del Título II;
 
-206;
+• 206;
 
-207;
+• 207;
 
-208;
+• 208;
 
-209;
+• 209;
 
-210, pasando al Capítulo IV del Título II;
+• 210, pasando al Capítulo IV del Título II;
 
-211, pasando al Capítulo IV del Título II;
+• 211, pasando al Capítulo IV del Título II;
 
-213, con un segundo párrafo, pasando el actual segundo párrafo a ser tercero;
+• 213, con un segundo párrafo, pasando el actual segundo párrafo a ser tercero;
 
-223, apartado A fracciones V a IX;
+• 223, apartado A fracciones V a IX;
 
-224, fracciones V, con un segundo párrafo y VII;
+• 224, fracciones V, con un segundo párrafo y VII;
 
-232, con tres párrafos finales;
+• 232, con tres párrafos finales;
 
-240, fracciones V, con un último párrafo y IX;
+• 240, fracciones V, con un último párrafo y IX;
 
-242-B, fracciones III y IV, y un último párrafo;
+• 242-B, fracciones III y IV, y un último párrafo;
 
-245-B, fracción II, con un inciso c);
+• 245-B, fracción II, con un inciso c);
 
-278-A;
+• 278-A;
 
-282, con las fracciones V y VI;
+• 282, con las fracciones V y VI;
 
 b. Las Secciones Quinta y Sexta, del Capítulo I del Título I con los artículos 19-G, 19-H; la Sección Primera, Capítulo XII del Título I, con el nombre “Del Registro Público de la Propiedad Federal”, integrándose con los artículos 190-B y 190-C, pasando la actual Sección Unica a ser Sección Segunda; y el Capítulo XVII y las Secciones Primera y Segunda del Título I, integrándose con los artículos 195-S a 195-X;
 
 III. Se derogan los artículos:
 
-22, de la fracción III, el inciso c);
+• 22, de la fracción III, el inciso c);
 
-26, de la fracción V, el inciso c), pasando el actual c) a ser inciso b);
+• 26, de la fracción V, el inciso c), pasando el actual c) a ser inciso b);
 
-33-A, fracciones VI y VII;
+• 33-A, fracciones VI y VII;
 
-37;
+• 37;
 
-79-A;
+• 79-A;
 
-79-B;
+• 79-B;
 
-80;
+• 80;
 
-81;
+• 81;
 
-83, fracción I;
+• 83, fracción I;
 
-86-A, fracciones I y III;
+• 86-A, fracciones I y III;
 
-90-F;
+• 90-F;
 
-90-G;
+• 90-G;
 
-121, fracciones I y II;
+• 121, fracciones I y II;
 
-122, de la fracción I, los incisos a) y b) y fracción II;
+• 122, de la fracción I, los incisos a) y b) y fracción II;
 
-123, fracciones I y II;
+• 123, fracciones I y II;
 
-124, fracción V;
+• 124, fracción V;
 
-126;
+• 126;
 
-128-B;
+• 128-B;
 
-128-F, de la fracción II, los incisos a) y b);
+• 128-F, de la fracción II, los incisos a) y b);
 
-138, fracción III;
+• 138, fracción III;
 
-141;
+• 141;
 
-159, fracciones X y XI;
+• 159, fracciones X y XI;
 
-170, fracción II;
+• 170, fracción II;
 
-175;
+• 175;
 
-232, fracción VI, segundo párrafo;
+• 232, fracción VI, segundo párrafo;
 
-240, fracción III, tercer párrafo;
+• 240, fracción III, tercer párrafo;
 
-276, último párrafo;
+• 276, último párrafo;
 
-281, fracción IV, incisos c) y d);
+• 281, fracción IV, incisos c) y d);
 
-282, fracción II, y
+• 282, fracción II, y
 
-285, fracción VI, segundo párrafo.
+• 285, fracción VI, segundo párrafo.
 
 Las modificaciones a que hace referencia el Artículo Décimo Noveno, quedan de la siguiente manera:
 
@@ -20741,11 +20763,20 @@ Las personas concesionarias de las bandas de frecuencias del espectro radioeléc
 
 **Tercero.** Las personas contribuyentes que estén obligadas al pago del derecho por el uso o aprovechamiento de bienes del dominio público de la Nación como cuerpos receptores de las descargas de aguas residuales, a que se refiere el Capítulo XIV del Título II de la Ley Federal de Derechos, que cuenten con un Programa vigente para el Cumplimiento de la Norma Oficial Mexicana NOM-001-SEMARNAT-2021, de conformidad con los "Lineamientos que establecen las Disposiciones administrativas de carácter general para la presentación de los programas para el cumplimiento establecidos en el artículo cuarto transitorio de la Norma Oficial Mexicana NOM-001-SEMARNAT-2021, Que establece los límites permisibles de contaminantes en las descargas de aguas residuales en cuerpos receptores propiedad de la nación", publicados en el Diario Oficial de la Federación el 5 de diciembre de 2022, que tenga como finalidad mejorar la calidad de las descargas de sus aguas residuales, ya sea mediante la modificación de sus instalaciones y/o procesos productivos para el control o tratamiento de sus descargas, a fin de no rebasar dichos límites, no estarán obligados al pago del derecho por el uso o aprovechamiento de bienes del dominio público de la Nación como cuerpos receptores de las descargas de aguas residuales, siempre y cuando cumplan además de lo comprometido en el Programa, con los límites y parámetros establecidos en las siguientes Tablas:
 
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| LÍMITES MÁXIMOS PERMISIBLES PARA CONTAMINANTES BÁSICOS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| PARÁMETROS (Miligramos por litro, excepto cuando se especifique) | RÍOS | EMBALSES NATURALES Y ARTIFICIALES | AGUAS COSTERAS | SUELO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Uso en riego agrícola (A) | Uso público urbano (B) | Protección de vida acuática<br>(C) | Uso en riego agrícola (B) | Uso público urbano (C) | Explotación pesquera, navegación y otros usos (A) | Recreación<br>(B) | Estuarios<br>(B) | Uso en riego agrícola (A) | Humedales naturales (B) |  |  | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD |  | Temperatura °C<br>(1) | N.A. | N.A. | 40 | 40 | 40 | 40 | 40 | 40 | 40 | 40 | 40 | 40 | 40 | 40 | 40 | 40 | N.A. | N.A. | 40 | 40 |  | Grasas y Aceites (2) | 15 | 25 | 15 | 25 | 15 | 25 | 15 | 25 | 15 | 25 | 15 | 25 | 15 | 25 | 15 | 25 | 15 | 25 | 15 | 25 |  | Materia Flotante<br>(3) | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente |  | Sólidos sedimentables<br>(m/l) | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 2 | N.A. | N.A. | 1 | 2 |  | Sólidos Suspendidos Totales | 150 | 200 | 75 | 125 | 40 | 60 | 75 | 125 | 40 | 60 | 100 | 175 | 75 | 125 | 75 | 125 | N.A. | N.A. | 75 | 125 |  | Demanda Bioquímica de Oxígeno 5 | 150 | 200 | 75 | 150 | 30 | 60 | 75 | 150 | 30 | 60 | 100 | 200 | 75 | 150 | 75 | 150 | N.A. | N.A. | 75 | 150 |  | Nitrógeno Total | 40 | 60 | 40 | 60 | 15 | 25 | 40 | 60 | 15 | 25 | N.A. | N.A. | N.A. | N.A. | 15 | 25 | N.A. | N.A. | N.A. | N.A. |  | Fósforo Total | 20 | 30 | 20 | 30 | 5 | 10 | 20 | 30 | 5 | 10 | N.A. | N.A. | N.A. | N.A. | 5 | 10 | N.A. | N.A. | N.A. | N.A. |  |
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| LÍMITES MÁXIMOS PERMISIBLES PARA CONTAMINANTES BÁSICOS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| PARÁMETROS (Miligramos por litro, excepto cuando se especifique) | RÍOS | EMBALSES NATURALES Y ARTIFICIALES | AGUAS COSTERAS | SUELO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Uso en riego agrícola (A) | Uso público urbano (B) | Protección de vida acuática<br>(C) | Uso en riego agrícola (B) | Uso público urbano (C) | Explotación pesquera, navegación y otros usos (A) | Recreación<br>(B) | Estuarios<br>(B) | Uso en riego agrícola (A) | Humedales naturales (B) |  |  |  |  |  |  |  |  |  |  |
+|  | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD |
+| Temperatura °C<br>(1) | N.A. | N.A. | 40 | 40 | 40 | 40 | 40 | 40 | 40 | 40 | 40 | 40 | 40 | 40 | 40 | 40 | N.A. | N.A. | 40 | 40 |
+| Grasas y Aceites (2) | 15 | 25 | 15 | 25 | 15 | 25 | 15 | 25 | 15 | 25 | 15 | 25 | 15 | 25 | 15 | 25 | 15 | 25 | 15 | 25 |
+| Materia Flotante<br>(3) | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente | Ausente |
+| Sólidos sedimentables<br>(m/l) | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 2 | N.A. | N.A. | 1 | 2 |
+| Sólidos Suspendidos Totales | 150 | 200 | 75 | 125 | 40 | 60 | 75 | 125 | 40 | 60 | 100 | 175 | 75 | 125 | 75 | 125 | N.A. | N.A. | 75 | 125 |
+| Demanda Bioquímica de Oxígeno 5 | 150 | 200 | 75 | 150 | 30 | 60 | 75 | 150 | 30 | 60 | 100 | 200 | 75 | 150 | 75 | 150 | N.A. | N.A. | 75 | 150 |
+| Nitrógeno Total | 40 | 60 | 40 | 60 | 15 | 25 | 40 | 60 | 15 | 25 | N.A. | N.A. | N.A. | N.A. | 15 | 25 | N.A. | N.A. | N.A. | N.A. |
+| Fósforo Total | 20 | 30 | 20 | 30 | 5 | 10 | 20 | 30 | 5 | 10 | N.A. | N.A. | N.A. | N.A. | 5 | 10 | N.A. | N.A. | N.A. | N.A. |
 
 (1) Instantáneo
 
@@ -20761,11 +20792,21 @@ NA= No es aplicable
 
 (A), (B) y (C): Tipo de Cuerpo Receptor según la Ley Federal de Derechos
 
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| LÍMITES MÁXIMOS PERMISIBLES PARA METALES PESADOS Y CIANUROS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| PARÁMETROS (\*) (miligramos por litro, excepto cuando se especifique) | RÍOS | EMBALSES NATURALES Y ARTIFICIALES | AGUAS COSTERAS | SUELO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Uso en riego agrícola (A) | Uso público urbano (B) | Protección de vida acuática (C) | Uso en riego agrícola (B) | Uso público urbano (C) | Explotación pesquera, navegación y otros usos (A) | Recreación (B) | Estuarios (B) | Uso en riego agrícola (A) | Humedales Naturales (B) |  |  | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD |  | Arsénico | 0.2 | 0.4 | 0.1 | 0.2 | 0.1 | 0.2 | 0.2 | 0.4 | 0.1 | 0.2 | 0.1 | 0.2 | 0.2 | 0.4 | 0.1 | 0.2 | 0.2 | 0.4 | 0.1 | 0.2 |  | Cadmio | 0.2 | 0.4 | 0.1 | 0.2 | 0.1 | 0.2 | 0.2 | 0.4 | 0.1 | 0.2 | 0.1 | 0.2 | 0.2 | 0.4 | 0.1 | 0.2 | 0.05 | 0.1 | 0.1 | 0.2 |  | Cianuro | 2.0 | 3.0 | 1.0 | 2.0 | 1.0 | 2.0 | 2.0 | 3.0 | 1.0 | 2.0 | 2.0 | 2.0 | 2.0 | 3.0 | 1.0 | 2.0 | 2.0 | 3.0 | 1.0 | 2.0 |  | Cobre | 4.0 | 6.0 | 4.0 | 6.0 | 4.0 | 6.0 | 4.0 | 6.0 | 4 | 6.0 | 4 | 6.0 | 4.0 | 6.0 | 4.0 | 6.0 | 4 | 6.0 | 4.0 | 6.0 |  | Cromo | 1 | 1.5 | 0.5 | 1.0 | 0.5 | 1.0 | 1 | 1.5 | 0.5 | 1.0 | 0.5 | 1.0 | 1 | 1.5 | 0.5 | 1.0 | 0.5 | 1.0 | 0.5 | 1.0 |  | Mercurio | 0.01 | 0.02 | 0.005 | 0.01 | 0.005 | 0.01 | 0.01 | 0.02 | 0.005 | 0.01 | 0.01 | 0.02 | 0.01 | 0.02 | 0.01 | 0.02 | 0.005 | 0.01 | 0.005 | 0.01 |  | Níquel | 2 | 4 | 2 | 4 | 2 | 4 | 2 | 4 | 2 | 4 | 2 | 4 | 2 | 4 | 2 | 4 | 2 | 4 | 2 | 4 |  | Plomo | 0.5 | 1 | 0.2 | 0.4 | 0.2 | 0.4 | 0.5 | 1 | 0.2 | 0.4 | 0.2 | 0.4 | 0.5 | 1 | 0.2 | 0.4 | 5 | 10 | 0.2 | 0.4 |  | Zinc | 10 | 20 | 10 | 20 | 10 | 20 | 10 | 20 | 10 | 20 | 10 | 20 | 10 | 20 | 10 | 20 | 10 | 20 | 10 | 20 |  |
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| LÍMITES MÁXIMOS PERMISIBLES PARA METALES PESADOS Y CIANUROS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| PARÁMETROS (\*) (miligramos por litro, excepto cuando se especifique) | RÍOS | EMBALSES NATURALES Y ARTIFICIALES | AGUAS COSTERAS | SUELO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Uso en riego agrícola (A) | Uso público urbano (B) | Protección de vida acuática (C) | Uso en riego agrícola (B) | Uso público urbano (C) | Explotación pesquera, navegación y otros usos (A) | Recreación (B) | Estuarios (B) | Uso en riego agrícola (A) | Humedales Naturales (B) |  |  |  |  |  |  |  |  |  |  |
+|  | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD | PM | PD |
+| Arsénico | 0.2 | 0.4 | 0.1 | 0.2 | 0.1 | 0.2 | 0.2 | 0.4 | 0.1 | 0.2 | 0.1 | 0.2 | 0.2 | 0.4 | 0.1 | 0.2 | 0.2 | 0.4 | 0.1 | 0.2 |
+| Cadmio | 0.2 | 0.4 | 0.1 | 0.2 | 0.1 | 0.2 | 0.2 | 0.4 | 0.1 | 0.2 | 0.1 | 0.2 | 0.2 | 0.4 | 0.1 | 0.2 | 0.05 | 0.1 | 0.1 | 0.2 |
+| Cianuro | 2.0 | 3.0 | 1.0 | 2.0 | 1.0 | 2.0 | 2.0 | 3.0 | 1.0 | 2.0 | 2.0 | 2.0 | 2.0 | 3.0 | 1.0 | 2.0 | 2.0 | 3.0 | 1.0 | 2.0 |
+| Cobre | 4.0 | 6.0 | 4.0 | 6.0 | 4.0 | 6.0 | 4.0 | 6.0 | 4 | 6.0 | 4 | 6.0 | 4.0 | 6.0 | 4.0 | 6.0 | 4 | 6.0 | 4.0 | 6.0 |
+| Cromo | 1 | 1.5 | 0.5 | 1.0 | 0.5 | 1.0 | 1 | 1.5 | 0.5 | 1.0 | 0.5 | 1.0 | 1 | 1.5 | 0.5 | 1.0 | 0.5 | 1.0 | 0.5 | 1.0 |
+| Mercurio | 0.01 | 0.02 | 0.005 | 0.01 | 0.005 | 0.01 | 0.01 | 0.02 | 0.005 | 0.01 | 0.01 | 0.02 | 0.01 | 0.02 | 0.01 | 0.02 | 0.005 | 0.01 | 0.005 | 0.01 |
+| Níquel | 2 | 4 | 2 | 4 | 2 | 4 | 2 | 4 | 2 | 4 | 2 | 4 | 2 | 4 | 2 | 4 | 2 | 4 | 2 | 4 |
+| Plomo | 0.5 | 1 | 0.2 | 0.4 | 0.2 | 0.4 | 0.5 | 1 | 0.2 | 0.4 | 0.2 | 0.4 | 0.5 | 1 | 0.2 | 0.4 | 5 | 10 | 0.2 | 0.4 |
+| Zinc | 10 | 20 | 10 | 20 | 10 | 20 | 10 | 20 | 10 | 20 | 10 | 20 | 10 | 20 | 10 | 20 | 10 | 20 | 10 | 20 |
 
 (\*) Medidos de manera total.
 

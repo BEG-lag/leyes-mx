@@ -128,7 +128,7 @@ Pi,t es la participación del fondo a que se refiere este artículo, de la entid
 
 Pi,07 es la participación del fondo a que se refiere este artículo que la entidad i recibió en el año 2007.
 
-FGP07,t es el crecimiento en el Fondo General de Participaciones entre el año 2007 y el año t.
+ΔFGP07,t es el crecimiento en el Fondo General de Participaciones entre el año 2007 y el año t.
 
 PIBi,t-1 es la información oficial del Producto Interno Bruto del último año que hubiere dado a conocer el Instituto Nacional de Estadística y Geografía para la entidad i.
 
@@ -144,7 +144,7 @@ En lo que corresponde a los derechos, se considerarán aquellas contribuciones e
 
 La Comisión Permanente de Funcionarios Fiscales podrá aprobar otros impuestos y derechos respecto de los cuales exista información certera y verificable, atendiendo a criterios de equidad entre las entidades federativas.
 
-IEi,t es un promedio móvil de tres años de las tasas de crecimiento en la recaudación de los impuestos y derechos locales de la entidad i, referidos en la variable anterior.
+ΔIEi,t es un promedio móvil de tres años de las tasas de crecimiento en la recaudación de los impuestos y derechos locales de la entidad i, referidos en la variable anterior.
 
 ni es la última información oficial de población que hubiere dado a conocer el Instituto Nacional de Estadística y Geografía para la entidad i.
 
@@ -408,7 +408,7 @@ Ti,t es la participación de la entidad i en el año t.
 
 Ti,13 es la participación que la entidad i recibió en el año 2013, por concepto del Fondo de Fiscalización.
 
-FOFIR13,t es la diferencia entre el Fondo de Fiscalización y Recaudación del año t y el Fondo de Fiscalización del año 2013.
+ΔFOFIR13,t es la diferencia entre el Fondo de Fiscalización y Recaudación del año t y el Fondo de Fiscalización del año 2013.
 
 CVi,t son las cifras virtuales de la entidad i en el año t que dé a conocer el Servicio de Administración Tributaria.
 
@@ -1262,9 +1262,9 @@ El monto que corresponda a Servicios de Salud del Instituto Mexicano del Seguro 
 
 ### Artículo 31.
 
-Para la distribución de los recursos a que se refiere la fracción IV del artículo anterior, se aplicará la siguiente fórmula de asignación de recursos, donde ( representa la sumatoria correspondiente a las entidades federativas y el subíndice i se refiere a la i-ésima entidad federativa.
+Para la distribución de los recursos a que se refiere la fracción IV del artículo anterior, se aplicará la siguiente fórmula de asignación de recursos, donde ∑ representa la sumatoria correspondiente a las entidades federativas y el subíndice i se refiere a la i-ésima entidad federativa.
 
-(Fi = ((M\*Ti)
+∑Fi = ∑(M\*Ti)
 
 En donde:
 
@@ -1398,7 +1398,7 @@ Fi,t= Monto del FAIS de la entidad i en el año t.
 
 Fi,2013= Monto del FAIS de la entidad i en 2013, en el caso del Distrito Federal dicho monto será equivalente a 686,880,919.32 pesos.
 
-(F2013,t= FAISt-Fi,2013, donde FAISt corresponde a los recursos del Fondo en el año de cálculo t.
+ΔF2013,t= FAISt-ΣFi,2013, donde FAISt corresponde a los recursos del Fondo en el año de cálculo t.
 
 zi,t= La participación de la entidad i en el promedio nacional de las carencias de la población en pobreza extrema más reciente publicada por el Consejo Nacional de Evaluación de la Política de Desarrollo Social al año t.
 
@@ -1592,7 +1592,7 @@ Ti,07 es la aportación del fondo al que se refiere este artículo que la entida
 
 PIBpci es la última información oficial del Producto Interno Bruto per cápita que hubiere dado a conocer el Instituto Nacional de Estadística, Geografía e Informática para la entidad i.
 
-(FAFEF07,t es el crecimiento en el Fondo de Aportaciones para el Fortalecimiento de las Entidades Federativas entre el año 2007 y el año t.
+ΔFAFEF07,t es el crecimiento en el Fondo de Aportaciones para el Fortalecimiento de las Entidades Federativas entre el año 2007 y el año t.
 
 ni es la última información oficial de población que hubiere dado a conocer el Instituto Nacional de Estadística, Geografía e Informática para la entidad i.
 
@@ -1882,35 +1882,35 @@ Ley de Coordinación Fiscal
 
 I. Se reforman los artículos:
 
-2o., primer, cuarto y último párrafos,
+• 2o., primer, cuarto y último párrafos,
 
-2o.-A, fracción I, segundo párrafo; y la fracción III;
+• 2o.-A, fracción I, segundo párrafo; y la fracción III;
 
-3o., último párrafo;
+• 3o., último párrafo;
 
-4o., primero y quinto párrafos;
+• 4o., primero y quinto párrafos;
 
-7o., primero y quinto párrafos;
+• 7o., primero y quinto párrafos;
 
-8o., primer párrafo;
+• 8o., primer párrafo;
 
-9o., tercero y cuarto párrafos;
+• 9o., tercero y cuarto párrafos;
 
-9o.-A;
+• 9o.-A;
 
-10-A, fracción III y segundo párrafo del propio artículo;
+• 10-A, fracción III y segundo párrafo del propio artículo;
 
-12, último párrafo, y
+• 12, último párrafo, y
 
-13, segundo párrafo.
+• 13, segundo párrafo.
 
 II. Se adicionan los artículos:
 
-3o.-A;
+• 3o.-A;
 
-9o., quinto párrafo, pasando el actual quinto a ser sexto párrafo;
+• 9o., quinto párrafo, pasando el actual quinto a ser sexto párrafo;
 
-10-A, fracción I, incisos f) y g).
+• 10-A, fracción I, incisos f) y g).
 
 Disposiciones Transitorias de la Ley de Coordinación Fiscal
 

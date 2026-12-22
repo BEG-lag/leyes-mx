@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LANSI.doc
 source_sha256: c99d7d06ad68ad781718a1fb78849f3ae129c34b6df11a1ee0e5777aebaf14e1
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lansi.htm
+history_since: 2014-08-11
 ---
 
 # LEY DE LA AGENCIA NACIONAL DE SEGURIDAD INDUSTRIAL Y DE PROTECCIÓN AL MEDIO AMBIENTE DEL SECTOR HIDROCARBUROS

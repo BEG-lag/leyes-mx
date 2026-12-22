@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGRA.doc
 source_sha256: a6965ca932fceef4906a8a04f4c1346a3027c87e90972174210ff72ac7b72055
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgra.htm
+history_since: 2016-07-18
 ---
 
 # LEY GENERAL DE RESPONSABILIDADES ADMINISTRATIVAS

@@ -188,7 +188,7 @@ LV. MARPOL. Por sus siglas en inglés, Convenio Internacional para Prevenir la C
 
 LVI. Medios y Dispositivos de Salvamento. Aquéllos necesarios para salvaguardar la vida de las personas en caso de accidentes o siniestros en el cual está en riesgo su integridad física, y que son entre otros: señales visuales, Embarcaciones de Supervivencia, Botes de Rescate, dispositivos de puesta a flote y de embarco;
 
-LVII. Nave de Gran Velocidad. Aquélla capaz de desarrollar una velocidad máxima en metros por segundo (m/s) igual o superior a 3,7 0.1667 con la salvedad de las naves cuyo casco está completamente sustentado por encima de la superficie del agua en la modalidad sin desplazamiento, estando sustentado por las fuerzas aerodinámicas generadas por las aletas de soporte;
+LVII. Nave de Gran Velocidad. Aquélla capaz de desarrollar una velocidad máxima en metros por segundo (m/s) igual o superior a 3,7 ∇0.1667 con la salvedad de las naves cuyo casco está completamente sustentado por encima de la superficie del agua en la modalidad sin desplazamiento, estando sustentado por las fuerzas aerodinámicas generadas por las aletas de soporte;
 
 LVIII. OCPM. La persona designada como Oficial de la Compañía para la Protección Marítima;
 

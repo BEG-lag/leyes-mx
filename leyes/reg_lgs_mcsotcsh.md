@@ -5,6 +5,8 @@ slug: reg_lgs_mcsotcsh
 kind: reglamento
 published_dof: 1985-02-20
 last_reform_dof: 2014-03-26
+status: nota
+status_note: Nota relativa a la vigencia integral del presente Reglamento
 articles: 136
 source: https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MCSOTCSH.doc
 source_sha256: c33640977802c658b373e5caf6f7f3846585d8942790632ba6edffaf470c509b

@@ -4,6 +4,7 @@ abbreviation: LCNE
 slug: lcne
 published_dof: 2025-03-18
 last_reform_dof: 2025-12-26
+last_decree_dof: null
 articles: 28
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCNE.doc
 source_sha256: 401dfa459fdbfb6b6e37ca61fb4872772af7ec0c8afc6c7414d211f10b43cc6b

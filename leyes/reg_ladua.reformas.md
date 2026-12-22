@@ -2,7 +2,7 @@
 
 Texto vigente: [`reg_ladua.md`](reg_ladua.md) · Fuente: [LeyesBiblio, Cámara de Diputados](https://www.diputados.gob.mx/LeyesBiblio/regla.htm)
 
-Publicación original en el DOF: **20-04-2015** · Decretos de reforma: **8**
+Publicación original en el DOF: **20-04-2015** · Decretos de reforma: **1** · Actualizaciones de cantidades: **7**
 
 | # | DOF | Decreto |
 |---:|---|---|

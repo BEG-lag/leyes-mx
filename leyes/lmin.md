@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMin.doc
 source_sha256: bea3bf5a2bdaab806afacf035f56bfe41ce31fe5d392dea987bc202e57f69255
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmin.htm
+history_since: 2006-06-26
 ---
 
 # LEY DE MINERÍA

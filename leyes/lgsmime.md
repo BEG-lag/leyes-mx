@@ -3,11 +3,11 @@ title: Ley General del Sistema de Medios de Impugnación en Materia Electoral
 abbreviation: LGSMIME
 slug: lgsmime
 published_dof: 1996-11-22
-last_reform_dof: 2023-03-02
+last_reform_dof: 2025-11-14
 articles: 118
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGSMIME.doc
 source_sha256: 10645d1d75dcf8abd4409e98ae34eca3e530bae7522dd5eb614f082a55922279
-retrieved: 2026-12-18
+retrieved: 2026-12-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgsmime.htm
 history_since: 1996-11-22
 ---
@@ -20,7 +20,7 @@ Ley Abrogada DOF 02-03-2023
 
 Texto “Que Recupera Vigencia”
 
-*Declaratoria de invalidez del Decreto DOF 02-03-2023 que abrogó esta Ley, por Sentencia de la SCJN publicada en el Diario Oficial de la Federación el 24 de noviembre de 2023*
+Declaratoria de invalidez del Decreto DOF 02-03-2023 que abrogó esta Ley, por Sentencia de la SCJN publicada en el Diario Oficial de la Federación el 24 de noviembre de 2023
 
 TEXTO VIGENTE
 

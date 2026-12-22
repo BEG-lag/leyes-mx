@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGEEPA.doc
 source_sha256: d313461ee994d9e48e9c2d2e5829db85415aca42e24a60348b9cf6b7a37922c4
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgeepa.htm
+history_since: 2006-05-23
 ---
 
 # LEY GENERAL DEL EQUILIBRIO ECOLÓGICO Y LA PROTECCIÓN AL AMBIENTE

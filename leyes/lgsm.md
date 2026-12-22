@@ -4,11 +4,13 @@ abbreviation: LGSM
 slug: lgsm
 published_dof: 1934-08-04
 last_reform_dof: 2025-12-26
+last_decree_dof: 2023-10-20
 articles: 277
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGSM.doc
 source_sha256: c3486886a618e2b5717f1e84fd04c7fd9717a8ef7e848c694fffa0d6b86fca6d
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgsm.htm
+history_since: 2006-07-28
 ---
 
 # LEY GENERAL DE SOCIEDADES MERCANTILES

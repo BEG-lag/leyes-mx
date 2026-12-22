@@ -74,7 +74,7 @@ IX. Corrección: documento que elabora el patrón o sujeto obligado para regular
 
 X. Programa informático: el medio de captura, transmisión y recepción de información, que permite a los patrones o sujetos obligados cumplir, a través de medios remotos de comunicación electrónica, con sus obligaciones previstas en la Ley, y
 
-Entidad receptora: persona moral autorizada para recibir el pago de cuotas y sus accesorios, así como aportaciones voluntarias a los Sistemas de Ahorro para el Retiro, y para efectuar la verificación aritmética de los importes parciales y totales de las cédulas de determinación presentadas por los patrones.
+XI. Entidad receptora: persona moral autorizada para recibir el pago de cuotas y sus accesorios, así como aportaciones voluntarias a los Sistemas de Ahorro para el Retiro, y para efectuar la verificación aritmética de los importes parciales y totales de las cédulas de determinación presentadas por los patrones.
 
 #### Artículo 3.
 

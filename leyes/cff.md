@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/CFF.doc
 source_sha256: 96e4133a2f5fbe7b40c4bc2526063a59745344b2045724a01df225ae28b9274a
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cff.htm
+history_since: 2006-05-12
 ---
 
 # CÓDIGO FISCAL DE LA FEDERACIÓN
@@ -7576,183 +7577,183 @@ I. Se reforman:
 
 a. Los artículos:
 
-6o, antepenúltimo y penúltimo párrafos;
+• 6o, antepenúltimo y penúltimo párrafos;
 
-11, segundo párrafo;
+• 11, segundo párrafo;
 
-14-A, fracciones I y II;
+• 14-A, fracciones I y II;
 
-15-A, inciso b);
+• 15-A, inciso b);
 
-16-A;
+• 16-A;
 
-19, primer párrafo;
+• 19, primer párrafo;
 
-20, séptimo y penúltimo párrafos;
+• 20, séptimo y penúltimo párrafos;
 
-21, séptimo párrafo;
+• 21, séptimo párrafo;
 
-22, primero, segundo, tercero y cuarto párrafos;
+• 22, primero, segundo, tercero y cuarto párrafos;
 
-23, primer párrafo y actual cuarto párrafos;
+• 23, primer párrafo y actual cuarto párrafos;
 
-26, fracción XI;
+• 26, fracción XI;
 
-29, penúltimo y último párrafos;
+• 29, penúltimo y último párrafos;
 
-31, penúltimo párrafo;
+• 31, penúltimo párrafo;
 
-32-A, fracciones III y IV y el actual último párrafo;
+• 32-A, fracciones III y IV y el actual último párrafo;
 
-37, primer párrafo;
+• 37, primer párrafo;
 
-41, primer párrafo y fracciones I, primer párrafo y III;
+• 41, primer párrafo y fracciones I, primer párrafo y III;
 
-42, primer párrafo y las fracciones I, IV y actual VII;
+• 42, primer párrafo y las fracciones I, IV y actual VII;
 
-45, segundo, tercero, penúltimo y último párrafos;
+• 45, segundo, tercero, penúltimo y último párrafos;
 
-46, fracciones III, V y V;
+• 46, fracciones III, V y V;
 
-46-A;
+• 46-A;
 
-48, fracciones I, y actuales V y VI;
+• 48, fracciones I, y actuales V y VI;
 
-51, segundo párrafo;
+• 51, segundo párrafo;
 
-52, primero y actual último párrafos, así como la fracción I, primer párrafo;
+• 52, primero y actual último párrafos, así como la fracción I, primer párrafo;
 
-55, fracción V;
+• 55, fracción V;
 
-66,
+• 66,
 
-74, primer párrafo;
+• 74, primer párrafo;
 
-81, primer párrafo;
+• 81, primer párrafo;
 
-82, fracción I, incisos a), b) y actual c);
+• 82, fracción I, incisos a), b) y actual c);
 
-83, fracción X;
+• 83, fracción X;
 
-92, cuarto y quinto párrafos;
+• 92, cuarto y quinto párrafos;
 
-102, último párrafo;
+• 102, último párrafo;
 
-109, fracciones I y V;
+• 109, fracciones I y V;
 
-112, primer párrafo;
+• 112, primer párrafo;
 
-115, primer párrafo;
+• 115, primer párrafo;
 
-116;
+• 116;
 
-117;
+• 117;
 
-120, primer párrafo;
+• 120, primer párrafo;
 
-121, primero y segundo párrafos;
+• 121, primero y segundo párrafos;
 
-122;
+• 122;
 
-123, fracción I;
+• 123, fracción I;
 
-126;
+• 126;
 
-127, primer párrafo;
+• 127, primer párrafo;
 
-128;
+• 128;
 
-129, primer párrafo;
+• 129, primer párrafo;
 
-130, primer párrafo;
+• 130, primer párrafo;
 
-131, primer párrafo;
+• 131, primer párrafo;
 
-133, fracción I y último párrafo;
+• 133, fracción I y último párrafo;
 
-134, fracción III;
+• 134, fracción III;
 
-144, párrafos segundo y actual sexto;
+• 144, párrafos segundo y actual sexto;
 
-145, segundo párrafo;
+• 145, segundo párrafo;
 
-150, tercero y quinto párrafos;
+• 150, tercero y quinto párrafos;
 
-152, primer párrafo;
+• 152, primer párrafo;
 
-158;
+• 158;
 
-175, segundo y último párrafos;
+• 175, segundo y último párrafos;
 
-185, segundo párrafo;
+• 185, segundo párrafo;
 
-197, primer párrafo;
+• 197, primer párrafo;
 
-202, fracción X;
+• 202, fracción X;
 
-206;
+• 206;
 
-208, fracciones I y VI;
+• 208, fracciones I y VI;
 
-209, penúltimo y último párrafos;
+• 209, penúltimo y último párrafos;
 
-210, primero y actual último párrafos;
+• 210, primero y actual último párrafos;
 
-212, primer párrafo;
+• 212, primer párrafo;
 
-213, fracción IV;
+• 213, fracción IV;
 
-217, fracción IV;
+• 217, fracción IV;
 
-218, antepenúltimo, penúltimo y último párrafos;
+• 218, antepenúltimo, penúltimo y último párrafos;
 
-223, tercer párrafo;
+• 223, tercer párrafo;
 
-224;
+• 224;
 
-226, primer párrafo;
+• 226, primer párrafo;
 
-228 bis, segundo párrafo;
+• 228 bis, segundo párrafo;
 
-229;
+• 229;
 
-230, primer párrafo;
+• 230, primer párrafo;
 
-233, primer párrafo;
+• 233, primer párrafo;
 
-237, segundo y cuarto párrafos;
+• 237, segundo y cuarto párrafos;
 
-239, antepenúltimo, penúltimo y último párrafos;
+• 239, antepenúltimo, penúltimo y último párrafos;
 
-239 bis y pasa a ser 239-A;
+• 239 bis y pasa a ser 239-A;
 
-239 ter y pasa a ser 239-B;
+• 239 ter y pasa a ser 239-B;
 
-240;
+• 240;
 
-241;
+• 241;
 
-242;
+• 242;
 
-243;
+• 243;
 
-248, primero, tercero y actual antepenúltimo párrafos;
+• 248, primero, tercero y actual antepenúltimo párrafos;
 
-259;
+• 259;
 
-260, y
+• 260, y
 
-261\.
+• 261.
 
 b. Las denominaciones siguientes:
 
-Del Capítulo I del Título V;
+• Del Capítulo I del Título V;
 
-De la Sección I, del Capítulo I, del Título V, comprendiendo los artículos 116 a 128;
+• De la Sección I, del Capítulo I, del Título V, comprendiendo los artículos 116 a 128;
 
-De la Sección II, del Capítulo I; del Título V, comprendiendo el artículo 129, y
+• De la Sección II, del Capítulo I; del Título V, comprendiendo el artículo 129, y
 
-De la Sección III, del Capítulo I, del Título V, comprendiendo los artículos 130 a 133;
+• De la Sección III, del Capítulo I, del Título V, comprendiendo los artículos 130 a 133;
 
 Desapareciendo las denominaciones de las actuales Secciones IV y V, del Capítulo I, del Título V.
 
@@ -7760,107 +7761,107 @@ II. Se adicionan:
 
 a. Los artículos:
 
-14-A, con dos párrafos finales;
+• 14-A, con dos párrafos finales;
 
-16-C;
+• 16-C;
 
-17-A, con un segundo párrafo, pasando los actuales segundo y tercer párrafos, a ser tercero y cuarto párrafos, respectivamente;
+• 17-A, con un segundo párrafo, pasando los actuales segundo y tercer párrafos, a ser tercero y cuarto párrafos, respectivamente;
 
-23, con un segundo párrafo, pasando los actuales segundo, tercero, cuarto y quinto párrafos a ser tercero, cuarto, quinto y sexto respectivamente;
+• 23, con un segundo párrafo, pasando los actuales segundo, tercero, cuarto y quinto párrafos a ser tercero, cuarto, quinto y sexto respectivamente;
 
-32-A, con cuatro párrafos finales;
+• 32-A, con cuatro párrafos finales;
 
-33, con un último párrafo;
+• 33, con un último párrafo;
 
-33-A;
+• 33-A;
 
-36, con dos párrafos finales;
+• 36, con dos párrafos finales;
 
-40, con dos párrafos finales;
+• 40, con dos párrafos finales;
 
-42, con una fracción V, pasando las actuales fracciones V, VI y VII a ser VI, VII y VIII, respectivamente;
+• 42, con una fracción V, pasando las actuales fracciones V, VI y VII a ser VI, VII y VIII, respectivamente;
 
-48, con las fracciones V y VII, pasando las actuales V y VI a ser VI y VIII, respectivamente;
+• 48, con las fracciones V y VII, pasando las actuales V y VI a ser VI y VIII, respectivamente;
 
-49;
+• 49;
 
 52, con un último párrafo;
 
-67, con una fracción IV;
+• 67, con una fracción IV;
 
-75, fracción V, con un segundo párrafo;
+• 75, fracción V, con un segundo párrafo;
 
-81, con una fracción V;
+• 81, con una fracción V;
 
-82, fracción I con un inciso c), pasando el actual c) a ser inciso d) y con una fracción V;
+• 82, fracción I con un inciso c), pasando el actual c) a ser inciso d) y con una fracción V;
 
-83, con una fracción XIII;
+• 83, con una fracción XIII;
 
-84, con una fracción VIII;
+• 84, con una fracción VIII;
 
-109, con un párrafo final;
+• 109, con un párrafo final;
 
-111, con un último párrafo;
+• 111, con un último párrafo;
 
-121, con un último párrafo;
+• 121, con un último párrafo;
 
-123, con un segundo párrafo, pasando los actuales segundo, tercero y cuarto, a ser tercero, cuarto y quinto párrafos, respectivamente;
+• 123, con un segundo párrafo, pasando los actuales segundo, tercero y cuarto, a ser tercero, cuarto y quinto párrafos, respectivamente;
 
-130, con un último párrafo;
+• 130, con un último párrafo;
 
-141, con la fracción VI;
+• 141, con la fracción VI;
 
-144, con un cuarto párrafo, pasando los actuales cuarto, quinto, sexto y séptimo, a ser quinto, sexto, séptimo y octavo párrafos, respectivamente;
+• 144, con un cuarto párrafo, pasando los actuales cuarto, quinto, sexto y séptimo, a ser quinto, sexto, séptimo y octavo párrafos, respectivamente;
 
-145, con un tercer y cuarto párrafos, pasando los actuales tercero, cuarto, quinto y sexto párrafos a ser quinto, sexto, séptimo y octavo párrafos, respectivamente;
+• 145, con un tercer y cuarto párrafos, pasando los actuales tercero, cuarto, quinto y sexto párrafos a ser quinto, sexto, séptimo y octavo párrafos, respectivamente;
 
-185, con un penúltimo párrafo;
+• 185, con un penúltimo párrafo;
 
-197, con un último párrafo;
+• 197, con un último párrafo;
 
-207, con un último párrafo;
+• 207, con un último párrafo;
 
-208, con un último párrafo;
+• 208, con un último párrafo;
 
-209, con una fracción VI y con un antepenúltimo párrafo;
+• 209, con una fracción VI y con un antepenúltimo párrafo;
 
-210, con una fracción IV y con dos párrafos finales;
+• 210, con una fracción IV y con dos párrafos finales;
 
-214, con una fracción IV y un último párrafo;
+• 214, con una fracción IV y un último párrafo;
 
-232, con un segundo párrafo;
+• 232, con un segundo párrafo;
 
-238, con un último párrafo;
+• 238, con un último párrafo;
 
-239-C;
+• 239-C;
 
-245;
+• 245;
 
-246;
+• 246;
 
-247;
+• 247;
 
-249, con un segundo párrafo;
+• 249, con un segundo párrafo;
 
-253, con un último párrafo;
+• 253, con un último párrafo;
 
-256;
+• 256;
 
-262, y
+• 262, y
 
-263\.
+• 263.
 
 b. Al Capítulo X del Título VI, la Sección II denominada “De la Apelación” que comprende los artículos 245 a 247, pasando la actual Sección II a ser la Sección III, que comprende los artículos 248 a 250.
 
 III. Se derogan los artículos:
 
-118;
+• 118;
 
-213, último párrafo;
+• 213, último párrafo;
 
-228-bis, quinto párrafo, y
+• 228-bis, quinto párrafo, y
 
-248, penúltimo párrafo.
+• 248, penúltimo párrafo.
 
 Las modificaciones anteriores quedan de la siguiente manera:
 
@@ -8324,11 +8325,11 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 **Segundo.** Se modifican los siguientes Anexos de la Resolución Miscelánea Fiscal para 2000, en vigor:
 
-5
+• 5
 
-7
+• 7
 
-14
+• 14
 
 **Transitorios**
 

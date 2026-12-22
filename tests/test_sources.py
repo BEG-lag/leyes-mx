@@ -67,6 +67,19 @@ def test_index_rows():
     assert lft.ref_url == "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm"
 
 
+def test_index_keeps_the_budget_of_the_year():
+    # From November to December the page has two: next year's, and this year's with "061A".
+    row = """<tr><td>{n}</td><td><a href="ref/lif_{y}.htm">LEY de Ingresos {y}</a> DOF {p} {note}</td>
+    <td>{last}</td><td><a href="doc/LIF_{y}.doc">doc</a></td></tr>"""
+    page = "<table>" + row.format(n="061", y=2027, p="13/11/2026", note="", last="Sin reforma")
+    page += row.format(n="061A", y=2026, p="07/11/2025", note="Ley abrogada el 01/01/2027", last="DOF 13/11/2026")
+    page += row.format(n="A", y=1999, p="01/01/1999", note="Ley Abrogada", last="DOF 22/05/2026") + "</table>"
+    now, old = parse_index(page)
+    assert (now.abbr, old.abbr) == ("LIF_2027", "LIF_2026")
+    # The date of the last column is the decree that abrogates it, not a reform.
+    assert old.last_reform is None and old.abrogated == date(2027, 1, 1) and now.abrogated is None
+
+
 def test_reform_page_with_both_layouts():
     history = parse_reform_page(REF_PAGE, "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm")
     assert history.original_date == date(1970, 4, 1)
@@ -142,3 +155,21 @@ def test_regulations_come_with_their_reforms_and_without_the_abrogated():
         "### DECRETO por el que se reforma.\n\n*Publicado en el Diario Oficial de la Federación el 23 de febrero de 2026*\n",
     )
     assert ladua.reforms.decrees[1].title == "DECRETO por el que se reforma."
+
+
+def test_regulation_with_a_loose_s_and_two_decrees_of_one_day():
+    # "Reforma s DOF" (RLFPRH, RLISSFAM, RLGCFD) hid all their reforms.
+    page = REGULATIONS.replace("Reforma DOF 06/05/2016", "Reforma s DOF 17/04/2014 , 17/04/2014 , 08/08/2025")
+    lisr = parse_regulations(page)[1]
+    assert [str(d.dof_date) for d in lisr.reforms.decrees] == ["2014-04-17", "2014-04-17", "2025-08-08"]
+    assert lisr.last_reform == date(2025, 8, 8)
+    published = "\n\n*Publicado en el Diario Oficial de la Federación el 17 de abril de 2014*\n\n"
+    titles_from_text(lisr.reforms, f"### DECRETO uno.{published}### DECRETO dos.{published}")
+    assert [d.title for d in lisr.reforms.decrees[:2]] == ["DECRETO uno.", "DECRETO dos."]
+
+
+def test_updates_of_amounts_are_not_reforms():
+    ladua, _ = parse_regulations(REGULATIONS)
+    assert [d.kind for d in ladua.reforms.decrees] == ["cantidades", None]
+    assert ladua.reforms.reform_days() == [date(2026, 2, 23)]
+    assert "kind" in ladua.reforms.to_json()["decrees"][0] and "kind" not in ladua.reforms.to_json()["decrees"][1]

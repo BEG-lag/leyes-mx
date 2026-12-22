@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LAgra.doc
 source_sha256: 517367b4be51364662c6cc5f3d6690647c613c7b2321f6255a4255df0ff12649
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lagra.htm
+history_since: 1993-07-09
 ---
 
 # LEY AGRARIA

@@ -4,6 +4,7 @@ abbreviation: LFRCF
 slug: lfrcf
 published_dof: 2016-07-18
 last_reform_dof: 2026-05-15
+last_decree_dof: 2026-05-14
 articles: 115
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFRCF.doc
 source_sha256: a30f45e2feb98329e37ae9848238bfede9f3e5f9479e50fdef348da300c11a9f

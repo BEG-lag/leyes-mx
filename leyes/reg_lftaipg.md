@@ -184,7 +184,7 @@ IV. El procedimiento que se siguió para su otorgamiento en caso de concesiones.
 
 Las dependencias y entidades deberán publicar en sus sitios de internet, la información relativa a los contratos que hayan celebrado en materia de adquisiciones, arrendamientos, servicios, obras públicas y los servicios relacionados con éstas, detallando en cada caso:
 
-La unidad administrativa que celebró el contrato;
+I. La unidad administrativa que celebró el contrato;
 
 II. El procedimiento de contratación;
 

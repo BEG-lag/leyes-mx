@@ -5,6 +5,7 @@ slug: reg_lmin
 kind: reglamento
 published_dof: 2012-10-12
 last_reform_dof: 2025-12-11
+last_decree_dof: 2014-10-31
 articles: 108
 source: https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LMin.doc
 source_sha256: 4f950763af2468de8af55fd1e3de7474c1865f6e62fbb5025cdee3efb29456ac

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/CPF.doc
 source_sha256: 346be4c7828732e5ab3ca2dea26c7a05850e19e9b861305d1fc6331bfb1efcff
 retrieved: 2026-12-14
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cpf.htm
+history_since: 2006-06-30
 ---
 
 # CÓDIGO PENAL FEDERAL
@@ -7093,30 +7094,47 @@ Apéndice 1 adicionado DOF 10-01-1994. Apéndice con Tablas reformado DOF 22-07-
 
 TABLA 1
 
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| MARIHUANA | RESINA DE<br>CANNABIS<br>(HASCHICH) | MORFINA | BUPRENORFINA A<br>(NUVAINE) | CLORHIDRATO<br>DE COCAINA | SULFATO DE<br>COCAINA | HEROINA<br>(DIACETIL-<br>MORFINA) | FENTANIL<br>(ALFA-METIL)<br>(CHINA-WHITE) | MEPERIDINA<br>(DEMEROL) | PRIMODELINCUENCIA | 1ª<br>REINCIDENCIA | 2ª<br>REINCIDENCIA | MULTIREINCIDENTE |  |  |  |  |  |  |  |  |  |  | PENA DE PRISION |  | máx 250 grs | máx 5 grs | máx 150 mgs | máx 200 mgs | máx 25 grs<br>Fe de erratas DOF 01-08-1994 | máx 250 mgs | máx 1 gr | máx 2 grs | máx 2 grs | 10 meses a<br>1 año 4 meses | 1 año a<br>1 año 6 meses | 1 año 3 meses a<br>1 año 9 meses | 1 año 9 meses a<br>2 años 3 meses |  | 250 grs a 1 kg | 5-20 grs | 150-300 mgs | 200-400 mgs | 25-50 grs | 250-500 mgs | 1-2 grs | 2-4-grs | 2-4 grs | 1 año 4 meses a<br>1 año 9 meses | 1 año 6 meses a<br>2 años | 1 año 9 meses a<br>2 años 3 meses | 2 años 3 meses a<br>2 años 9 meses |  | 1 a 2.5 kg | 20-50 grs | 300-500 mgs | 400-800 mgs | 50-100 grs | 500 mgs-1gr | 2-4 grs | 4-8 grs | 4-8 grs | 1 año 9 meses a<br>2 años 9 meses | 2 años a<br>3 años 1 mes | 2 años 3 meses a<br>3 años 5 meses | 2 años 9 meses a<br>4 años 3 meses |  | 2.5 a 5 kg | 50-100 grs | 500-1 gr | 800-1 gr | 100-200 grs | 1-2 grs | 4-6 grs | 8-16 grs | 8-16 grs | 2 años 9 meses a<br>4 años 3 meses | 3 años 1 mes a<br>4 años 9 meses | 3 años 5 meses a<br>5 años 3 meses | 4 años 3 meses a<br>6 años 6 meses |  |
+|   |   |   |   |   |   |   |   |   |   |   |   |   |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| MARIHUANA | RESINA DE<br>CANNABIS<br>(HASCHICH) | MORFINA | BUPRENORFINA A<br>(NUVAINE) | CLORHIDRATO<br>DE COCAINA | SULFATO DE<br>COCAINA | HEROINA<br>(DIACETIL-<br>MORFINA) | FENTANIL<br>(ALFA-METIL)<br>(CHINA-WHITE) | MEPERIDINA<br>(DEMEROL) | PRIMODELINCUENCIA | 1ª<br>REINCIDENCIA | 2ª<br>REINCIDENCIA | MULTIREINCIDENTE |
+|  |  |  |  |  |  |  |  |  | PENA DE PRISION |  |  |  |
+| máx 250 grs | máx 5 grs | máx 150 mgs | máx 200 mgs | máx 25 grs<br>Fe de erratas DOF 01-08-1994 | máx 250 mgs | máx 1 gr | máx 2 grs | máx 2 grs | 10 meses a<br>1 año 4 meses | 1 año a<br>1 año 6 meses | 1 año 3 meses a<br>1 año 9 meses | 1 año 9 meses a<br>2 años 3 meses |
+| 250 grs a 1 kg | 5-20 grs | 150-300 mgs | 200-400 mgs | 25-50 grs | 250-500 mgs | 1-2 grs | 2-4-grs | 2-4 grs | 1 año 4 meses a<br>1 año 9 meses | 1 año 6 meses a<br>2 años | 1 año 9 meses a<br>2 años 3 meses | 2 años 3 meses a<br>2 años 9 meses |
+| 1 a 2.5 kg | 20-50 grs | 300-500 mgs | 400-800 mgs | 50-100 grs | 500 mgs-1gr | 2-4 grs | 4-8 grs | 4-8 grs | 1 año 9 meses a<br>2 años 9 meses | 2 años a<br>3 años 1 mes | 2 años 3 meses a<br>3 años 5 meses | 2 años 9 meses a<br>4 años 3 meses |
+| 2.5 a 5 kg | 50-100 grs | 500-1 gr | 800-1 gr | 100-200 grs | 1-2 grs | 4-6 grs | 8-16 grs | 8-16 grs | 2 años 9 meses a<br>4 años 3 meses | 3 años 1 mes a<br>4 años 9 meses | 3 años 5 meses a<br>5 años 3 meses | 4 años 3 meses a<br>6 años 6 meses |
 
 TABLA 2
 
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| FENCICLIDINA<br>(PCP) | MEZCALINA | ACIDO LISERGICO<br>(LSD) | PSILOCIBINA | CLORHIDRATO DE<br>METANFETAMINA<br>(ICE) | METANFETAMINA | PRIMODELINCUENCIA | 1ª<br>REINCIDENCIA | 2ª<br>REINCIDENCIA | MULTIREINCIDENTE |  |  |  |  |  |  |  | PENA DE PRISIÓN |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| máx 2 grs | máx 2.5 grs | máx 50 mgs | máx 2.5 grs | máx 1.5 gr | máx 1.5 gr | 10 meses a<br>1 año 4 meses | 1 años a<br>1 año 6 meses | 1 año 3 meses a<br>1 año 9 meses | 1 año 9 meses a<br>2 años 3 meses |  | 2-4 grs | 2.5-5 grs | 50-100 mgs | 2.5-5 grs | 1.5-3 grs | 1.5-3 grs | 1 año 4 meses a<br>1 año 9 meses | 1 año 6 meses a<br>2 años | 1 año 9 meses a<br>2 años 3 meses | 2 años 3 meses a<br>2 años 9 meses |  | 4-8 grs | 5-10 grs | 100-200 mgs | 5-10 grs | 3-5 grs | 3-5 grs | 1 año 9 meses a<br>2 años 9 meses | 2 años a<br>3 años 1 mes | 2 años 3 meses a<br>3 años 5 meses | 2 años 9 meses a<br>4 años 3 meses |  | 8-16 grs | 10-20 grs | 200-400 mgs | 10-20 grs | 5-10 grs | 5-10 grs | 2 años 9 meses a<br>4 años 3 meses | 3 años 1 mes a<br>4 años 9 meses | 3 años 5 meses a<br>5 años 3 meses | 4 años 3 meses a<br>6 años 6 meses |  |
+|   |   |   |   |   |   |   |   |   |   |
+|---|---|---|---|---|---|---|---|---|---|
+| FENCICLIDINA<br>(PCP) | MEZCALINA | ACIDO LISERGICO<br>(LSD) | PSILOCIBINA | CLORHIDRATO DE<br>METANFETAMINA<br>(ICE) | METANFETAMINA | PRIMODELINCUENCIA | 1ª<br>REINCIDENCIA | 2ª<br>REINCIDENCIA | MULTIREINCIDENTE |
+|  |  |  |  |  |  | PENA DE PRISIÓN |  |  |  |
+| máx 2 grs | máx 2.5 grs | máx 50 mgs | máx 2.5 grs | máx 1.5 gr | máx 1.5 gr | 10 meses a<br>1 año 4 meses | 1 años a<br>1 año 6 meses | 1 año 3 meses a<br>1 año 9 meses | 1 año 9 meses a<br>2 años 3 meses |
+| 2-4 grs | 2.5-5 grs | 50-100 mgs | 2.5-5 grs | 1.5-3 grs | 1.5-3 grs | 1 año 4 meses a<br>1 año 9 meses | 1 año 6 meses a<br>2 años | 1 año 9 meses a<br>2 años 3 meses | 2 años 3 meses a<br>2 años 9 meses |
+| 4-8 grs | 5-10 grs | 100-200 mgs | 5-10 grs | 3-5 grs | 3-5 grs | 1 año 9 meses a<br>2 años 9 meses | 2 años a<br>3 años 1 mes | 2 años 3 meses a<br>3 años 5 meses | 2 años 9 meses a<br>4 años 3 meses |
+| 8-16 grs | 10-20 grs | 200-400 mgs | 10-20 grs | 5-10 grs | 5-10 grs | 2 años 9 meses a<br>4 años 3 meses | 3 años 1 mes a<br>4 años 9 meses | 3 años 5 meses a<br>5 años 3 meses | 4 años 3 meses a<br>6 años 6 meses |
 
 TABLA 3
 
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DIAZEPAM | FLUNITRAZEPAM | FENPROPOREX | TRIHEXIFENIDILO | CLORODIAZEPOXIDO | PRIMODELINCUENCIA | 1ª REINCIDENCIA | 2ª REINCIDENCIA | MULTIREINCIDENTE |  |  |  |  |  |  | PENA DE PRISION |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| máx 150 mgs | máx 100mgs | máx 200 mgs | máx 100 mgs | máx 240 mgs | 10 meses a<br>1 año 4 meses | 1 año a<br>1 año 6 meses | 1 año 3 meses a<br>1 año 9 meses | 1 año 9 meses a<br>2 años 3 meses |  | 150-300 mgs | 100-200 mgs | 200-300 mgs | 100-200 mgs | 240-600 mgs | 1 año 4 meses a<br>1 año 9 meses | 1 año 6 meses a<br>2 años | 1 año 9 meses a<br>2 años 3 meses | 2 años 3 meses a<br>2 años 9 meses |  | 300-600 mgs | 200-300 mgs | 300-400 mgs | 200-300 mgs | 600 mgs-1 gr | 1 año 9 meses a<br>2 años 9 meses | 2 años a<br>3 años 1 mes | 2 años 3 meses a<br>3 años 5 meses | 2 años 9 meses a<br>4 años 3 meses |  | 600 mgs-1 gr | 300-400 mgs | 400-600 mgs | 300-400 mgs | 1-2 grs | 2 años 9 meses a<br>4 años 3 meses | 3 años 1 mes a<br>4 años 9 meses | 3 años 5 meses a<br>5 años 3 meses | 4 años 3 meses a<br>6 años 6 meses |  |
+|   |   |   |   |   |   |   |   |   |
+|---|---|---|---|---|---|---|---|---|
+| DIAZEPAM | FLUNITRAZEPAM | FENPROPOREX | TRIHEXIFENIDILO | CLORODIAZEPOXIDO | PRIMODELINCUENCIA | 1ª REINCIDENCIA | 2ª REINCIDENCIA | MULTIREINCIDENTE |
+|  |  |  |  |  | PENA DE PRISION |  |  |  |
+| máx 150 mgs | máx 100mgs | máx 200 mgs | máx 100 mgs | máx 240 mgs | 10 meses a<br>1 año 4 meses | 1 año a<br>1 año 6 meses | 1 año 3 meses a<br>1 año 9 meses | 1 año 9 meses a<br>2 años 3 meses |
+| 150-300 mgs | 100-200 mgs | 200-300 mgs | 100-200 mgs | 240-600 mgs | 1 año 4 meses a<br>1 año 9 meses | 1 año 6 meses a<br>2 años | 1 año 9 meses a<br>2 años 3 meses | 2 años 3 meses a<br>2 años 9 meses |
+| 300-600 mgs | 200-300 mgs | 300-400 mgs | 200-300 mgs | 600 mgs-1 gr | 1 año 9 meses a<br>2 años 9 meses | 2 años a<br>3 años 1 mes | 2 años 3 meses a<br>3 años 5 meses | 2 años 9 meses a<br>4 años 3 meses |
+| 600 mgs-1 gr | 300-400 mgs | 400-600 mgs | 300-400 mgs | 1-2 grs | 2 años 9 meses a<br>4 años 3 meses | 3 años 1 mes a<br>4 años 9 meses | 3 años 5 meses a<br>5 años 3 meses | 4 años 3 meses a<br>6 años 6 meses |
 
 TABLA 4
 
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| SECOBARBITAL | MECUALONA | PENTOBARBITAL | RAFETAMINA | DEXTROANFETAMINA | PRIMODELINCUENCIA | 1ª REINCIDENCIA | 2ª REINCIDENCIA | MULTIREINCIDENTE |  |  |  |  |  |  | PENA DE PRISION |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| máx 2 grs | máx 2.5 grs | máx 5 grs | máx 150 mgs | máx 150 mgs | 10 meses a<br>1 año 4 meses | 1 año a<br>1 años 6 meses | 1 año 3 meses a<br>1 año 9 meses | 1 año 9 meses a<br>2 años 3 meses |  | 2-4 grs | 2.5-5 grs | 5-20 grs | 150-300 mgs | 150-300 mgs | 1 año 4 meses a<br>1 año 9 meses | 1 año 6 meses a<br>2 años | 1 año 9 meses a<br>2 años 3 meses | 2 años 3 meses a<br>2 años 9 meses |  | 4-8 grs | 5-10 grs | 20-50 grs | 300-500 mgs | 300-500 mgs | 1 año 9 meses a<br>2 años 9 meses | 2 años a<br>3 años 1 mes | 2 años 3 meses a<br>3 años 5 meses | 2 años 9 meses a<br>4 años 3 meses |  | 8- 16 grs | 10-20 grs | 50-100 grs | 500 mgs-1 gr | 500 mgs-1 gr | 2 años 9 meses a<br>4 años 3 meses | 3 años 1 meses a<br>4 años 9 meses | 3 años 5 meses a<br>5 años 3 meses | 4 años 3 meses a<br>6 años 6 meses |  |
+|   |   |   |   |   |   |   |   |   |
+|---|---|---|---|---|---|---|---|---|
+| SECOBARBITAL | MECUALONA | PENTOBARBITAL | RAFETAMINA | DEXTROANFETAMINA | PRIMODELINCUENCIA | 1ª REINCIDENCIA | 2ª REINCIDENCIA | MULTIREINCIDENTE |
+|  |  |  |  |  | PENA DE PRISION |  |  |  |
+| máx 2 grs | máx 2.5 grs | máx 5 grs | máx 150 mgs | máx 150 mgs | 10 meses a<br>1 año 4 meses | 1 año a<br>1 años 6 meses | 1 año 3 meses a<br>1 año 9 meses | 1 año 9 meses a<br>2 años 3 meses |
+| 2-4 grs | 2.5-5 grs | 5-20 grs | 150-300 mgs | 150-300 mgs | 1 año 4 meses a<br>1 año 9 meses | 1 año 6 meses a<br>2 años | 1 año 9 meses a<br>2 años 3 meses | 2 años 3 meses a<br>2 años 9 meses |
+| 4-8 grs | 5-10 grs | 20-50 grs | 300-500 mgs | 300-500 mgs | 1 año 9 meses a<br>2 años 9 meses | 2 años a<br>3 años 1 mes | 2 años 3 meses a<br>3 años 5 meses | 2 años 9 meses a<br>4 años 3 meses |
+| 8- 16 grs | 10-20 grs | 50-100 grs | 500 mgs-1 gr | 500 mgs-1 gr | 2 años 9 meses a<br>4 años 3 meses | 3 años 1 meses a<br>4 años 9 meses | 3 años 5 meses a<br>5 años 3 meses | 4 años 3 meses a<br>6 años 6 meses |
 
 ## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
 
@@ -9332,9 +9350,9 @@ c. Que en dicha concentración no participe el agente económico preponderante e
 
 d. No tengan como efecto disminuir, dañar o impedir la libre competencia y concurrencia, en el sector que corresponda.
 
-Por Índice Hirschman-Herfindahl “IHH” se entiende la suma de los cuadrados de las participaciones de cada agente económico (IHH=(i qi2), en el sector que corresponda, medida para el caso del sector de las telecomunicaciones con base en el indicador de número de suscriptores y usuarios de servicios de telecomunicaciones, y para el sector de la radiodifusión con base en audiencia. Este índice puede tomar valores entre cero y diez mil.
+Por Índice Hirschman-Herfindahl “IHH” se entiende la suma de los cuadrados de las participaciones de cada agente económico (IHH=Σi qi2), en el sector que corresponda, medida para el caso del sector de las telecomunicaciones con base en el indicador de número de suscriptores y usuarios de servicios de telecomunicaciones, y para el sector de la radiodifusión con base en audiencia. Este índice puede tomar valores entre cero y diez mil.
 
-Para calcular el Índice de Dominancia “ID”, se determinará primero la contribución porcentual hi de cada agente económico al índice IHH definido en el párrafo anterior (hi = 100xqi2/IHH). Después se calculará el valor de ID aplicando la fórmula del Hirschman-Herfindahl, pero utilizando ahora las contribuciones hi en vez de las participaciones qi (es decir, ID=(i hi2). Este índice también varía entre cero y diez mil.
+Para calcular el Índice de Dominancia “ID”, se determinará primero la contribución porcentual hi de cada agente económico al índice IHH definido en el párrafo anterior (hi = 100xqi2/IHH). Después se calculará el valor de ID aplicando la fórmula del Hirschman-Herfindahl, pero utilizando ahora las contribuciones hi en vez de las participaciones qi (es decir, ID=Σi hi2). Este índice también varía entre cero y diez mil.
 
 Los agentes económicos deberán presentar al Instituto Federal de Telecomunicaciones, dentro de los 10 días siguientes a la concentración, un aviso por escrito que contendrá la información a que se refiere el artículo 89 de la Ley Federal de Competencia Económica referida al sector correspondiente así como los elementos de convicción que demuestren que la concentración cumple con los incisos anteriores.
 

@@ -4,6 +4,8 @@ abbreviation: RGIC
 slug: rgic
 published_dof: 1934-03-20
 last_reform_dof: 2010-12-24
+status: nota
+status_note: Notas sobre la vigencia de este Reglamento
 articles: 214
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/219.doc
 source_sha256: 23c28d9a57dffede2a0c8c2137747480c6c18808bff80343c47b0d2bb84981f9
@@ -21,9 +23,9 @@ TEXTO VIGENTE
 Última reforma publicada DOF 24-12-2010
 
 > Notas sobre la vigencia de este Reglamento:
-> De conformidad con el Artículo Primero Transitorio del Reglamento del Senado de la República, publicado en el Diario Oficial de la Federación el 4 de junio de 2010 y que entró en vigor el 1 de septiembre de 2010, “a partir de esa fecha dejarán de ser aplicables en cuanto se refiere al Senado de la República, las disposiciones relativas del Reglamento para el Gobierno Interior del Congreso General de los Estados Unidos Mexicanos”.
-> De conformidad con el Artículo Tercero Transitorio del Reglamento de la Cámara de Diputados, publicado en el Diario Oficial de la Federación el 24 de diciembre de 2010 y que entró en vigor el 1 de enero de 2011, “quedan sin efecto para la Cámara de Diputados, las disposiciones contenidas en el Reglamento para el Gobierno Interior del Congreso General de los Estados Unidos Mexicanos publicado en el Diario Oficial de la Federación el 20 de marzo de 1934 y sus reformas”.
-> De conformidad con el Artículo Noveno Transitorio del Reglamento de la Cámara de Diputados, publicado en el Diario Oficial de la Federación el 24 de diciembre de 2010 y que entró en vigor el 1 de enero de 2011, “todas aquellas disposiciones del Reglamento para el Gobierno Interior del Congreso General de los Estados Unidos Mexicanos que sean materia de Congreso General, así como de la Comisión Permanente, seguirán vigentes en tanto no se expida el ordenamiento específico”.
+> 1\. De conformidad con el Artículo Primero Transitorio del Reglamento del Senado de la República, publicado en el Diario Oficial de la Federación el 4 de junio de 2010 y que entró en vigor el 1 de septiembre de 2010, “a partir de esa fecha dejarán de ser aplicables en cuanto se refiere al Senado de la República, las disposiciones relativas del Reglamento para el Gobierno Interior del Congreso General de los Estados Unidos Mexicanos”.
+> 2\. De conformidad con el Artículo Tercero Transitorio del Reglamento de la Cámara de Diputados, publicado en el Diario Oficial de la Federación el 24 de diciembre de 2010 y que entró en vigor el 1 de enero de 2011, “quedan sin efecto para la Cámara de Diputados, las disposiciones contenidas en el Reglamento para el Gobierno Interior del Congreso General de los Estados Unidos Mexicanos publicado en el Diario Oficial de la Federación el 20 de marzo de 1934 y sus reformas”.
+> 3\. De conformidad con el Artículo Noveno Transitorio del Reglamento de la Cámara de Diputados, publicado en el Diario Oficial de la Federación el 24 de diciembre de 2010 y que entró en vigor el 1 de enero de 2011, “todas aquellas disposiciones del Reglamento para el Gobierno Interior del Congreso General de los Estados Unidos Mexicanos que sean materia de Congreso General, así como de la Comisión Permanente, seguirán vigentes en tanto no se expida el ordenamiento específico”.
 
 Al margen un sello que dice: Poder Ejecutivo Federal.-Estados Unidos Mexicanos.-México. - Secretaría de Gobernación.
 

@@ -131,3 +131,43 @@ def test_laws_published_before_1970_can_be_committed(tmp_path: Path):
         git(tmp_path, "log", "-1", "--format=%as %s").strip()
         == "1970-01-01 LOUNAM: publicación original DOF 06-01-1945"
     )
+
+
+def test_a_law_is_retried_until_its_file_catches_up_with_the_index(tmp_path: Path):
+    git(tmp_path, "init", "-q", "-b", "main")
+    (tmp_path / "catalog.yml").write_text(
+        "groups: {general: General}\nlaws:\n  - {key: lp, slug: lp, group: general}\n"
+    )
+    ws = Workspace(tmp_path)
+    update(FakeClient("15/03/2024"), ws, commit=True)
+
+    # The index announces a reform and the .doc is still the old one (LFDA, 19-12-2026).
+    late = FakeClient("18/12/2026")
+    assert [r.status for r in update(late, ws, commit=True)] == ["waiting"]
+    assert BASE + "ref/lp.htm" in late.requests  # the list of reforms is refreshed anyway
+    # The next day too, although the index does not move.
+    assert [r.status for r in update(FakeClient("18/12/2026"), ws, commit=True)] == ["waiting"]
+    assert git(tmp_path, "status", "--short", "leyes", "data").strip() == ""
+
+    # A file that never gets that date is not fetched forever.
+    waiting = tmp_path / "data" / "en-espera.json"
+    waiting.write_text('{"lp": "2026-01-01"}')
+    client = FakeClient("18/12/2026")
+    assert [r.status for r in update(client, ws)] == ["unchanged"]
+    assert client.requests == [INDEX_URL, REGULATIONS_URL]
+    assert waiting.read_text().strip() == "{}"
+
+
+def test_history_since_is_the_first_version_in_git(tmp_path: Path):
+    git(tmp_path, "init", "-q", "-b", "main")
+    (tmp_path / "catalog.yml").write_text(
+        "groups: {general: General}\nlaws:\n  - {key: lp, slug: lp, group: general}\n"
+    )
+    path = tmp_path / "leyes" / "lp.md"
+    path.parent.mkdir()
+    for day in (date(2003, 7, 23), date(2023, 1, 1)):
+        # Without ``history_since``, like the first laws of the repository.
+        path.write_text(f"---\nslug: lp\npublished_dof: 2020-01-02\nlast_reform_dof: {day}\n---\n\ntexto\n")
+        commit_as_bot(tmp_path, ["leyes/lp.md"], f"LP: texto DOF {day}", day)
+    update(FakeClient("15/03/2024"), Workspace(tmp_path), commit=True)
+    assert str(read_front_matter(path.read_text())["history_since"]) == "2003-07-23"

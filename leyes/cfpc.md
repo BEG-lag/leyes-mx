@@ -4,6 +4,9 @@ abbreviation: CFPC
 slug: cfpc
 published_dof: 1943-02-24
 last_reform_dof: 2025-06-05
+last_decree_dof: 2021-06-07
+status: nota
+status_note: Código Abrogado, en un plazo que no exceda del 1o. de abril de 2027, por Decreto DOF 07-06-2023
 articles: 630
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/CFPC.doc
 source_sha256: 8e4dfefd83ed765abb802e29ec0e2813e7ed59ab8cdbf7467f4b14ccbfbb9d7c

@@ -284,7 +284,7 @@ Las autoridades, instituciones, servidores y funcionarios públicos que contrave
 
 **Octavo.** Se derogan todas las disposiciones que contravengan al presente Decreto.
 
-México, D.F., a 15 de diciembre de 2002.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Beatriz Elena Paredes Rangel, Presidenta.- Sen. Sara I. Castellanos Cortés, Secretario.- Dip. Adela Cerezo Bautista, Secretario.- Rúbricas.
+México, D.F., a 15 de diciembre de 2002.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Beatriz Elena Paredes Rangel, Presidenta.- Sen. Sara I. Castellanos Cortés, Secretario.- Dip. Adela Cerezo Bautista, Secretario.- Rúbricas”.
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diez días del mes de marzo de dos mil tres.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
 

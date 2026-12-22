@@ -4,6 +4,7 @@ abbreviation: LGAPPCEA
 slug: lgappcea
 published_dof: 2015-04-30
 last_reform_dof: 2016-05-27
+last_decree_dof: null
 articles: 18
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAPPCEA_270516.doc
 source_sha256: 07df076ca72c4c4a370a674a71aef9cc0bc9d423e1e7498c1c45f421589071bf

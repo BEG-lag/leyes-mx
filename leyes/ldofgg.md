@@ -4,6 +4,10 @@ abbreviation: LDOFGG
 slug: ldofgg
 published_dof: 1986-12-24
 last_reform_dof: 2019-06-10
+last_decree_dof: 2019-05-31
+deferred:
+- dof: 2019-05-31
+  in_force: 2019-07-01
 articles: 20
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/75_100619.doc
 source_sha256: 6ad68f63deb454822fcbb46cea5dfe4e4ff5106c2c8bdacb5280e7e2140319c3

@@ -3,12 +3,17 @@ title: Ley General de los Medios de Impugnación en Materia Electoral
 abbreviation: LGMIME
 slug: lgmime
 published_dof: 2023-03-02
-last_reform_dof: 2023-03-02
+last_reform_dof: 2023-11-24
+last_decree_dof: null
+status: invalidada
+status_since: 2023-06-23
+status_note: Declaratoria de invalidez del Decreto DOF 02-03-2023 que expidió esta Ley, por Sentencia de la SCJN publicada en el Diario Oficial de la Federación el 24 de noviembre de 2023
 articles: 70
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGMIME.doc
 source_sha256: 72303c13d7d27bd5f37fe3ef0b54a40b49c2f41ff8387bed75139ad91b25d5f0
-retrieved: 2026-12-18
+retrieved: 2026-12-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgmime.htm
+history_since: 2023-03-02
 ---
 
 # LEY GENERAL DE LOS MEDIOS DE IMPUGNACIÓN EN MATERIA ELECTORAL
