@@ -47,9 +47,16 @@
     {
       "dof": "2023-03-02",
       "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGSMIME.doc",
-      "archived": null,
-      "sha256": "10645d1d75dcf8abd4409e98ae34eca3e530bae7522dd5eb614f082a55922279",
-      "articles": 118
+      "archived": "https://web.archive.org/web/20230219224901/http://www.diputados.gob.mx/LeyesBiblio/doc/LGSMIME.doc",
+      "sha256": "c1c76a30b077418a68a81b7cb7ce8061683fb2bd700ccf3d32e3691668ddeaed",
+      "articles": 115
+    },
+    {
+      "dof": "2023-11-24",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LGSMIME.doc",
+      "archived": "https://web.archive.org/web/20240405093453/http://www.diputados.gob.mx/LeyesBiblio/doc/LGSMIME.doc",
+      "sha256": "79cf9433bd54610cb905bd48530069842e1810f778927c194ab5120f5391c27a",
+      "articles": 115
     }
   ],
   "captures_examined": [
