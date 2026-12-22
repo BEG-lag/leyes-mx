@@ -4,6 +4,8 @@ abbreviation: EGDF
 slug: egdf
 published_dof: 1994-07-26
 last_reform_dof: 2014-06-27
+status: nota
+status_note: Nota con relación a la vigencia de este Estatuto
 articles: 145
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/10_270614.doc
 source_sha256: 41969cb4d3f609aaf4bd113b2370c4dad9daaef8af740b17b18967382fb4fbbe

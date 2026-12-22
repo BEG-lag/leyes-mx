@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LAN.doc
 source_sha256: 89cffb9aa5addab411111b2876df5ede12cea7bfb79122688d55e9350b7a9157
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lan.htm
+history_since: 2004-04-29
 ---
 
 # LEY DE AGUAS NACIONALES

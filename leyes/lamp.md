@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LAmp.doc
 source_sha256: bdca96c29633bd0b15849372b9047d434ebfca3876890df336b8bf1231fbea64
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lamp.htm
+history_since: 2013-04-02
 ---
 
 # LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS

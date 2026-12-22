@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPI.doc
 source_sha256: 373f14d578e1de277b568616ad354034941584910703a3f99682589f32031fc2
 retrieved: 2026-12-14
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfppi.htm
+history_since: 2020-07-01
 ---
 
 # LEY FEDERAL DE PROTECCIÓN A LA PROPIEDAD INDUSTRIAL

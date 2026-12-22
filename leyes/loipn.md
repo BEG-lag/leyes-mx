@@ -4,6 +4,7 @@ abbreviation: LOIPN
 slug: loipn
 published_dof: 1981-12-29
 last_reform_dof: 1982-05-28
+last_decree_dof: null
 articles: 34
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/171.doc
 source_sha256: 907eee61379f6f6cd850fc8b5af373d024d13b034bf1037da2727083282e34b2

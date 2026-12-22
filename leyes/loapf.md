@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOAPF.doc
 source_sha256: 364d822734d45d77da337a5ac5f6d7ea84fd4f78e8900d000ea324d7e5353ebf
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/loapf.htm
+history_since: 2006-06-02
 ---
 
 # LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA FEDERAL

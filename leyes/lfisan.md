@@ -4,6 +4,7 @@ abbreviation: LFISAN
 slug: lfisan
 published_dof: 1996-12-30
 last_reform_dof: 2025-12-28
+last_decree_dof: 2021-11-12
 articles: 14
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFISAN.doc
 source_sha256: 54d51f015f5b6dfb9d3c003bd28325ebdd633fca3a859b345d244551dd46a6ef

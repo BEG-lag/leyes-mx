@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFCE.doc
 source_sha256: a767982cc1e6588085ed08d258498430e8ec4a70fa5f144029327ecfacd2cbbb
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfce.htm
+history_since: 2014-05-23
 ---
 
 # LEY FEDERAL DE COMPETENCIA ECONÓMICA

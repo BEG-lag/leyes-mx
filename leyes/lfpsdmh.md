@@ -4,6 +4,9 @@ abbreviation: LFPSDMH
 slug: lfpsdmh
 published_dof: 2016-01-12
 last_reform_dof: 2021-11-12
+deferred:
+- dof: 2021-11-12
+  in_force: 2022-01-01
 articles: 24
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPSDMH.doc
 source_sha256: 599eaec4a4b170d1288c196b5bb725d1ad1b5c2ce83ad00a3dcd28e7ab5fc291

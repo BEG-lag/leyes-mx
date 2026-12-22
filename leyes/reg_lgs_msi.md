@@ -5,6 +5,7 @@ slug: reg_lgs_msi
 kind: reglamento
 published_dof: 1985-02-18
 last_reform_dof: 1985-07-10
+last_decree_dof: null
 articles: 88
 source: https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MSI.doc
 source_sha256: 45ad2bb7303c230dfbf987d126eec9fe45f2d0a3f7851c993a81d040aaa574dc

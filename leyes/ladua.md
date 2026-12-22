@@ -4,6 +4,9 @@ abbreviation: LAdua
 slug: ladua
 published_dof: 1995-12-15
 last_reform_dof: 2026-10-23
+deferred:
+- dof: 2026-10-23
+  in_force: 2027-01-01
 articles: 277
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LAdua.doc
 source_sha256: ce2f9954ec5d8e43638c513cc5ac449af1da224d2a67c5fa20075dcf441c125d

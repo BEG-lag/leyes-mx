@@ -5,6 +5,7 @@ slug: reg_lopgr
 kind: reglamento
 published_dof: 2012-07-23
 last_reform_dof: 2012-09-21
+last_decree_dof: null
 articles: 137
 source: https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LOPGR.doc
 source_sha256: bd16e642a709ba8062be53e440467024b66175863b953cb8a5eadf425f06e34e

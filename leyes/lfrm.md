@@ -4,6 +4,7 @@ abbreviation: LFRM
 slug: lfrm
 published_dof: 2021-09-14
 last_reform_dof: 2022-09-26
+last_decree_dof: null
 articles: 61
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFRM.doc
 source_sha256: 1af688134ffeaa78ba11ea7998122e010047b4b29f2cba62b3d3c9b5a612eec6

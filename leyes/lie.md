@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIE.doc
 source_sha256: 6280824352cf20866c325ddba083415109d122e21a36606d9b7ef8e66968daef
 retrieved: 2026-12-14
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lie.htm
+history_since: 2006-07-18
 ---
 
 # LEY DE INVERSIÓN EXTRANJERA

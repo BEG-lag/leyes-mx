@@ -4,11 +4,14 @@ abbreviation: CNPCF
 slug: cnpcf
 published_dof: 2023-06-07
 last_reform_dof: 2026-01-15
+status: nota
+status_note: Nota sobre la entrada en vigor y aplicación gradual de este Código
 articles: 1191
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/CNPCF.doc
 source_sha256: a9e9e831ce78934d48733399f635de90314a6571fd3beaffc4b6abff283c5bb4
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cnpcf.htm
+history_since: 2023-06-07
 ---
 
 # CÓDIGO NACIONAL DE PROCEDIMIENTOS CIVILES Y FAMILIARES

@@ -4,6 +4,7 @@ abbreviation: LISSFAM
 slug: lissfam
 published_dof: 2003-07-09
 last_reform_dof: 2025-12-16
+last_decree_dof: 2025-11-14
 articles: 231
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSFAM.doc
 source_sha256: d8699d2b5f5ff753226e3f2918c2242421cebbb8f6d920e297ed1b8702291570

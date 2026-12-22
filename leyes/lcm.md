@@ -4,6 +4,7 @@ abbreviation: LCM
 slug: lcm
 published_dof: 2000-05-12
 last_reform_dof: 2026-01-16
+last_decree_dof: 2025-11-14
 articles: 355
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCM.doc
 source_sha256: 9bbc486014eace24e0199e90646448eaaff47d1a0aa1adedd4843e606e1e475a

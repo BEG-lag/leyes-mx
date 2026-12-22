@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/CCF.doc
 source_sha256: 75bc335cf70c53c3e407c5355fb96227e4760e2fd05d29ec1a693e172fcc68d6
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ccf.htm
+history_since: 2004-12-31
 ---
 
 # CÓDIGO CIVIL FEDERAL

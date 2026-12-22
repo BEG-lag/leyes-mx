@@ -4,6 +4,7 @@ abbreviation: LFM
 slug: lfm
 published_dof: 1986-01-08
 last_reform_dof: 1986-01-09
+last_decree_dof: null
 articles: 65
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/124.doc
 source_sha256: f62f25ebe237091d72095ae9fa7a0fe70653ed4cfe17c5fdc14c6c3521d3e292

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFT.doc
 source_sha256: 0d6860c68de91de2e9f2410fcc54b296a262324c6a67da7ece5bba9865ffef43
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm
+history_since: 2006-01-17
 ---
 
 # LEY FEDERAL DEL TRABAJO

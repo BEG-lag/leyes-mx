@@ -5,6 +5,7 @@ slug: reg_lspee_ma
 kind: reglamento
 published_dof: 1998-11-10
 last_reform_dof: 2025-10-03
+last_decree_dof: 2011-12-16
 articles: 63
 source: https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSPEE_MA.doc
 source_sha256: fe4b36648d5ddf2218e44a413b01832cd59d83ce329bbf8a8004505993e8605b

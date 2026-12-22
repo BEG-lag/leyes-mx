@@ -9,7 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFDA.doc
 source_sha256: 83c8f7b45653ccb77c414a47526ee6103e652b539a1a0d56e84e37cd20091ff4
 retrieved: 2026-12-21
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfda.htm
-history_since: 2026-05-14
+history_since: 2003-07-23
 ---
 
 # LEY FEDERAL DEL DERECHO DE AUTOR

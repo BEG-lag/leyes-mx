@@ -5,6 +5,7 @@ slug: reg_lepecfe
 kind: reglamento
 published_dof: 2025-12-02
 last_reform_dof: 2025-12-29
+last_decree_dof: null
 articles: 82
 source: https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LEPECFE.doc
 source_sha256: 20825e0abda32abb70a28895b95935b149069c887b31ce0370a28e842e509701

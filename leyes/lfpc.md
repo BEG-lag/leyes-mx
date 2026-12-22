@@ -4,11 +4,16 @@ abbreviation: LFPC
 slug: lfpc
 published_dof: 1992-12-24
 last_reform_dof: 2025-12-23
+last_decree_dof: 2025-12-12
+deferred:
+- dof: 2025-12-23
+  in_force: 2026-01-01
 articles: 190
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPC.doc
 source_sha256: 418684daaeb7869dcdf6d83fe4a310b689c64967817de4cf194efd68418ac835
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfpc.htm
+history_since: 2006-06-06
 ---
 
 # LEY FEDERAL DE PROTECCIÓN AL CONSUMIDOR

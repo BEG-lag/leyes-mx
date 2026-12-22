@@ -4,11 +4,13 @@ abbreviation: LISR
 slug: lisr
 published_dof: 2013-12-11
 last_reform_dof: 2026-11-13
+in_force: 2027-01-01
 articles: 242
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISR.doc
 source_sha256: 26e0d5a32b97ba02e6d6cfd31cff20483f05545c016b03e25af6a39dcdb0c024
 retrieved: 2026-12-14
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lisr.htm
+history_since: 2013-12-11
 ---
 
 # LEY DEL IMPUESTO SOBRE LA RENTA

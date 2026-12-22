@@ -4,6 +4,7 @@ abbreviation: LOPGJDF
 slug: lopgjdf
 published_dof: 2011-06-20
 last_reform_dof: 2012-02-24
+last_decree_dof: null
 articles: 84
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOPGJDF.doc
 source_sha256: f5318723cfccf7871cf57c5f0a9865fec33b067a451327afa2232f80c19d1297

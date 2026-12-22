@@ -5,6 +5,7 @@ slug: reg_logan
 kind: reglamento
 published_dof: 1999-12-24
 last_reform_dof: 2000-01-10
+last_decree_dof: null
 articles: 114
 source: https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LOGan.doc
 source_sha256: c106f9d1b270fa9ac6a87ebc95d0b4ab5fb1f08a0cfb41f3f91e6743f63470a8

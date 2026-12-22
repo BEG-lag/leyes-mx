@@ -4,6 +4,9 @@ abbreviation: LIVA
 slug: liva
 published_dof: 1978-12-29
 last_reform_dof: 2021-11-12
+deferred:
+- dof: 2021-11-12
+  in_force: 2022-01-01
 articles: 80
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIVA.doc
 source_sha256: 8c517be03c6a65d856f95e41f5b0094fe3537a00f65003b9f16d49bea3d12a18

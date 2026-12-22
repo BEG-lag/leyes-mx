@@ -4,6 +4,7 @@ abbreviation: LFD
 slug: lfd
 published_dof: 1981-12-31
 last_reform_dof: 2026-11-13
+in_force: 2027-01-01
 articles: 789
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFD.doc
 source_sha256: abb00174a6a156ae6aa5ce65307c4c8332eec47b2c41579291087f4910ef6b58

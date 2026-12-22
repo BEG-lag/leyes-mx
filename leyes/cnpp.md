@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/CNPP.doc
 source_sha256: d9748449446d54f8525f98b569d8f88d751e5a70747824d39983e5df0c5a83b0
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cnpp.htm
+history_since: 2014-03-05
 ---
 
 # CÓDIGO NACIONAL DE PROCEDIMIENTOS PENALES

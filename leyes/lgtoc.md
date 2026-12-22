@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGTOC.doc
 source_sha256: 3024e8fd14ffd0277fbf4b9d3789ea218612abf3958691089c0ae06f57276b79
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgtoc.htm
+history_since: 2006-07-18
 ---
 
 # LEY GENERAL DE TÍTULOS Y OPERACIONES DE CRÉDITO

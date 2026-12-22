@@ -4,6 +4,7 @@ abbreviation: LDSC
 slug: ldsc
 published_dof: 2025-12-19
 last_reform_dof: null
+in_force: 2026-06-17
 articles: 85
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LDSC.doc
 source_sha256: 7e7490c513b4ecb33c5146150a79082be93bb5cfa163b85d1d8cf0e48ca83c21

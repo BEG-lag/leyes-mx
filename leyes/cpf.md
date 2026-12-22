@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/CPF.doc
 source_sha256: 346be4c7828732e5ab3ca2dea26c7a05850e19e9b861305d1fc6331bfb1efcff
 retrieved: 2026-12-14
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cpf.htm
+history_since: 2006-06-30
 ---
 
 # CÓDIGO PENAL FEDERAL

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/CFF.doc
 source_sha256: 96e4133a2f5fbe7b40c4bc2526063a59745344b2045724a01df225ae28b9274a
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cff.htm
+history_since: 2006-05-12
 ---
 
 # CÓDIGO FISCAL DE LA FEDERACIÓN

@@ -4,11 +4,13 @@ abbreviation: LIH
 slug: lih
 published_dof: 2014-08-11
 last_reform_dof: 2025-12-28
+last_decree_dof: 2025-03-18
 articles: 64
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIH.doc
 source_sha256: c4ce45962c6cf2fd10b1784c94ec88cf6a4494c3c4b403e3858bcc00286f8ec4
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lih.htm
+history_since: 2014-08-11
 ---
 
 # LEY DE INGRESOS SOBRE HIDROCARBUROS

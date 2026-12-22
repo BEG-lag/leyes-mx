@@ -9,5 +9,27 @@
     "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LISSFAM_orig_10may13.doc"
   },
   "errata": [],
-  "decrees": []
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se adicionan diversas disposiciones al Reglamento de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas.",
+      "dof_date": "2018-10-11",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LISSFAM_ref01_11oct18.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se deroga el artículo 16 del Reglamento de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas.",
+      "dof_date": "2019-02-19",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LISSFAM_ref02_19feb19.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman diversas disposiciones del Reglamento de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas.",
+      "dof_date": "2026-03-20",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LISSFAM_ref03_20mar26.doc"
+    }
+  ]
 }

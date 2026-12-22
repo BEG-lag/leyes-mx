@@ -4,6 +4,12 @@ abbreviation: LIEPS
 slug: lieps
 published_dof: 1980-12-30
 last_reform_dof: 2025-12-22
+last_decree_dof: 2025-11-07
+deferred:
+- dof: 2025-11-07
+  in_force: 2026-01-01
+- dof: 2025-12-22
+  in_force: 2026-01-01
 articles: 70
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIEPS.doc
 source_sha256: 44bca4ca1933490ab4ecf8e1196040ac5c75b460a0fe17b8ecf34c0109d2c576

@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPA.doc
 source_sha256: 4800aa4f5e67d50a353acf4ee9a2813b485c1b58bb4ecf0ad637b0ca1dea3995
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfpa.htm
+history_since: 2000-05-30
 ---
 
 # LEY FEDERAL DE PROCEDIMIENTO ADMINISTRATIVO

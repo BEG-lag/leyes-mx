@@ -4,6 +4,8 @@ abbreviation: RGIC
 slug: rgic
 published_dof: 1934-03-20
 last_reform_dof: 2010-12-24
+status: nota
+status_note: Notas sobre la vigencia de este Reglamento
 articles: 214
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/219.doc
 source_sha256: 23c28d9a57dffede2a0c8c2137747480c6c18808bff80343c47b0d2bb84981f9

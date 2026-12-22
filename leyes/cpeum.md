@@ -9,6 +9,7 @@ source: https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc
 source_sha256: 59575113f930213aa9060a868232e0aabfb024e105529d2998ce377c1bc317aa
 retrieved: 2026-11-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_crono.htm
+history_since: 2006-04-07
 ---
 
 # CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS
