@@ -1280,10 +1280,10 @@ La calificación final quedará representada por la suma aritmética de cada uno
 
 > CONCEPTOS DEL CONCURSO DE SELECCIÓN
 > A. Exámenes
-> Académico
-> Capacidad física
-> Médico
-> Práctico
+> • Académico
+> • Capacidad física
+> • Médico
+> • Práctico
 > B. Mérito
 > C. Aptitud y competencia profesional
 

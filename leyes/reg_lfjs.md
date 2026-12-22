@@ -380,15 +380,15 @@ La Secretaría podrá otorgar permisos para celebrar los juegos con apuestas y s
 
 *Párrafo reformado DOF 16-11-2023*
 
-Para la apertura y operación del cruce de apuestas en hipódromos, galgódromos, frontones, así como para la instalación de centros de apuestas remotas y de salas de sorteos de números o símbolos, sólo a sociedades mercantiles que estén debidamente constituidas conforme a las leyes de los Estados Unidos Mexicanos;
+I. Para la apertura y operación del cruce de apuestas en hipódromos, galgódromos, frontones, así como para la instalación de centros de apuestas remotas y de salas de sorteos de números o símbolos, sólo a sociedades mercantiles que estén debidamente constituidas conforme a las leyes de los Estados Unidos Mexicanos;
 
 *Fracción reformada DOF 23-10-2013*
 
-Para la apertura y operación del cruce de apuestas en ferias, a personas morales mexicanas;
+II. Para la apertura y operación del cruce de apuestas en ferias, a personas morales mexicanas;
 
-Para la apertura y operación del cruce de apuestas en carreras de caballos en escenarios temporales y en peleas de gallos, a sociedades mercantiles que estén debidamente constituidas conforme a las leyes de los Estados Unidos Mexicanos y a personas físicas, y
+III. Para la apertura y operación del cruce de apuestas en carreras de caballos en escenarios temporales y en peleas de gallos, a sociedades mercantiles que estén debidamente constituidas conforme a las leyes de los Estados Unidos Mexicanos y a personas físicas, y
 
-Para organizar sorteos, a personas físicas y morales constituidas conforme a las leyes de los Estados Unidos Mexicanos.
+IV. Para organizar sorteos, a personas físicas y morales constituidas conforme a las leyes de los Estados Unidos Mexicanos.
 
 Los permisos señalados en el presente artículo deben otorgarse únicamente con relación a un evento o establecimiento. Por ningún motivo podrán operar diversos establecimientos bajo un mismo permiso.
 
@@ -402,17 +402,17 @@ Los cambios de ubicación de algún establecimiento requieren un nuevo permiso a
 
 Para la obtención de un permiso el solicitante deberá cumplir con los siguientes requisitos:
 
-Presentar solicitud por escrito en el formato que establezca la Secretaría;
+I. Presentar solicitud por escrito en el formato que establezca la Secretaría;
 
-Presentar copia de la constancia de inscripción en el Registro Federal de Contribuyentes o Cédula de Identificación Fiscal;
+II. Presentar copia de la constancia de inscripción en el Registro Federal de Contribuyentes o Cédula de Identificación Fiscal;
 
-Tratándose de personas físicas:
+III. Tratándose de personas físicas:
 
 a) Señalar nombre, nacionalidad, domicilio y adjuntar copia de identificación oficial con fotografía del solicitante, y
 
 b) Declarar, bajo protesta de decir verdad, que no ha sido procesado ni condenado por delito doloso de índole patrimonial, fiscal ni relacionado con la delincuencia organizada o de operaciones con recursos de procedencia ilícita.
 
-Tratándose de personas morales:
+IV. Tratándose de personas morales:
 
 a) Exhibir testimonio o copia certificada de su acta constitutiva debidamente inscrita en el Registro Público de la Propiedad y del Comercio que corresponda o del instrumento jurídico de su creación, por el que se acredite que se encuentra debidamente constituida conforme a las leyes de los Estados Unidos Mexicanos;
 
@@ -456,23 +456,23 @@ d) Nexos patrimoniales o profesionales existentes con otras sociedades permision
 
 e) Declaración, bajo protesta de decir verdad, en el sentido de que no ha sido procesado ni condenado por delito doloso de índole patrimonial, fiscal, ni relacionado con la delincuencia organizada o de operaciones con recursos de procedencia ilícita, ni declarado en concurso, y
 
-Reporte de crédito emitido por una sociedad de información crediticia debidamente autorizada por la autoridad federal competente, del que se desprenda que no tiene registros de antecedentes negativos o créditos vencidos.
+f) Reporte de crédito emitido por una sociedad de información crediticia debidamente autorizada por la autoridad federal competente, del que se desprenda que no tiene registros de antecedentes negativos o créditos vencidos.
 
 La información anterior también deberá presentarse respecto del beneficiario de la sociedad solicitante y, en su caso, de los beneficiarios de las personas morales que participen en ésta.
 
 III. Respecto de cada persona moral que participe como socio o accionista en la sociedad solicitante y, en su caso, en personas morales que a su vez sean socias o accionistas de la sociedad solicitante:
 
-Testimonio de la escritura constitutiva y de todas las modificaciones hechas a la misma, señalando los respectivos datos de inscripción en el Registro Público de la Propiedad y del Comercio que corresponda;
+a) Testimonio de la escritura constitutiva y de todas las modificaciones hechas a la misma, señalando los respectivos datos de inscripción en el Registro Público de la Propiedad y del Comercio que corresponda;
 
-Balances generales, estados de resultados, de origen y aplicación de recursos y de variaciones en el capital contable por los últimos cinco años y notas respectivas de estos documentos, debidamente auditados y dictaminados por contador público independiente registrado ante la Secretaría de Hacienda y Crédito Público;
+b) Balances generales, estados de resultados, de origen y aplicación de recursos y de variaciones en el capital contable por los últimos cinco años y notas respectivas de estos documentos, debidamente auditados y dictaminados por contador público independiente registrado ante la Secretaría de Hacienda y Crédito Público;
 
-Copia certificada ante fedatario público del acta en la que el órgano facultado de la persona moral haya autorizado la inversión en la sociedad solicitante del permiso;
+c) Copia certificada ante fedatario público del acta en la que el órgano facultado de la persona moral haya autorizado la inversión en la sociedad solicitante del permiso;
 
-Lista de nombres, nacionalidad y domicilio de las personas integrantes del consejo de administración y de los comisarios;
+d) Lista de nombres, nacionalidad y domicilio de las personas integrantes del consejo de administración y de los comisarios;
 
-Lista de los socios o accionistas que a la fecha de la solicitud detenten 10% o más de las acciones o partes sociales representativas del capital social, indicando nombres, nacionalidad, domicilio, cantidad de acciones o partes sociales, valor nominal de la participación y derechos de voto correspondientes a cada uno, y
+e) Lista de los socios o accionistas que a la fecha de la solicitud detenten 10% o más de las acciones o partes sociales representativas del capital social, indicando nombres, nacionalidad, domicilio, cantidad de acciones o partes sociales, valor nominal de la participación y derechos de voto correspondientes a cada uno, y
 
-La identidad de los beneficiarios.
+f) La identidad de los beneficiarios.
 
 IV. Respecto de personas que tengan el carácter de consejeros, comisarios y funcionarios con nivel de director general e inmediato siguiente a éste en la sociedad solicitante:
 
@@ -568,15 +568,15 @@ Además de la información y documentación a que se refieren las fracciones ant
 
 Para efecto de los permisos previstos en la fracción IV del artículo 20, en adición a los requisitos que señala el artículo 21, el solicitante deberá acompañar a su solicitud la información y documentación siguiente:
 
-Presentar la descripción de la condición de participación, así como de la mecánica de concentrado, del sorteo, de la entrega de premios y, en su caso, del sembrado de premios;
+I. Presentar la descripción de la condición de participación, así como de la mecánica de concentrado, del sorteo, de la entrega de premios y, en su caso, del sembrado de premios;
 
-Exhibir muestra del boleto, con las bases de participación y medios para la difusión de los resultados, impresos al reverso. En su caso, deberán describirse las medidas de seguridad del boleto;
+II. Exhibir muestra del boleto, con las bases de participación y medios para la difusión de los resultados, impresos al reverso. En su caso, deberán describirse las medidas de seguridad del boleto;
 
-Exhibir documentación que acredite la identidad del proveedor de los boletos, tratándose de sorteos instantáneos;
+III. Exhibir documentación que acredite la identidad del proveedor de los boletos, tratándose de sorteos instantáneos;
 
-Exhibir original de las cotizaciones que correspondan al valor máximo de reposición nuevo de los premios a entregar. Cuando se trate de inmuebles, se solicitará avalúo sobre el valor máximo de reposición de los mismos, y
+IV. Exhibir original de las cotizaciones que correspondan al valor máximo de reposición nuevo de los premios a entregar. Cuando se trate de inmuebles, se solicitará avalúo sobre el valor máximo de reposición de los mismos, y
 
-Señalar la estructura y el monto de premios, con la descripción de cada uno de ellos, las características de marca y modelo, cantidad, valor máximo unitario y los demás que sean aplicables.
+V. Señalar la estructura y el monto de premios, con la descripción de cada uno de ellos, las características de marca y modelo, cantidad, valor máximo unitario y los demás que sean aplicables.
 
 ##### ARTÍCULO 27.
 
@@ -658,23 +658,23 @@ Los permisos son intransferibles y no podrán ser objeto de gravamen, cesión, e
 
 El permiso que en su caso otorgue la Secretaría deberá contener lo siguiente:
 
-El nombre, denominación o razón social y domicilio del permisionario. En el caso de sociedades mercantiles, el nombre de las personas físicas que tengan el control de la sociedad permisionaria, sea como accionistas, socios o como último beneficiario de los accionistas de ésta, cuando corresponda;
+I. El nombre, denominación o razón social y domicilio del permisionario. En el caso de sociedades mercantiles, el nombre de las personas físicas que tengan el control de la sociedad permisionaria, sea como accionistas, socios o como último beneficiario de los accionistas de ésta, cuando corresponda;
 
-El domicilio en el que se autoriza la instalación del o de los establecimientos o, en su caso, la realización del juego con apuestas o sorteo;
+II. El domicilio en el que se autoriza la instalación del o de los establecimientos o, en su caso, la realización del juego con apuestas o sorteo;
 
-La descripción pormenorizada de los juegos con apuestas o sorteos autorizados;
+III. La descripción pormenorizada de los juegos con apuestas o sorteos autorizados;
 
-Las obligaciones del permisionario;
+IV. Las obligaciones del permisionario;
 
-Las participaciones correspondientes al permiso de que se trate;
+V. Las participaciones correspondientes al permiso de que se trate;
 
-La vigencia del permiso;
+VI. La vigencia del permiso;
 
-El monto de la fianza que deberá otorgar el permisionario para asegurar las obligaciones derivadas del permiso, la cual deberá ser actualizada de acuerdo con la modalidad del juego con apuestas o sorteo de que se trate;
+VII. El monto de la fianza que deberá otorgar el permisionario para asegurar las obligaciones derivadas del permiso, la cual deberá ser actualizada de acuerdo con la modalidad del juego con apuestas o sorteo de que se trate;
 
-Las causas de revocación del permiso, y
+VIII. Las causas de revocación del permiso, y
 
-Los demás elementos contemplados en las leyes aplicables, este Reglamento y los que determine la Dirección para asegurar su cabal cumplimiento.
+IX. Los demás elementos contemplados en las leyes aplicables, este Reglamento y los que determine la Dirección para asegurar su cabal cumplimiento.
 
 ##### ARTÍCULO 33.
 
@@ -696,13 +696,13 @@ Los permisos señalados en la fracción I podrán ser prorrogados por periodos s
 
 Los permisos se extinguirán por:
 
-Terminación de la vigencia;
+I. Terminación de la vigencia;
 
-Realización del evento;
+II. Realización del evento;
 
-Revocación, y
+III. Revocación, y
 
-Concurso mercantil, disolución, liquidación o extinción del permisionario y, tratándose de personas físicas, por concurso o fallecimiento del permisionario.
+IV. Concurso mercantil, disolución, liquidación o extinción del permisionario y, tratándose de personas físicas, por concurso o fallecimiento del permisionario.
 
 ##### ARTÍCULO 35.
 
@@ -718,9 +718,9 @@ No podrán participar en sorteos las personas organizadoras o empleadas de permi
 
 Se considera ganador a la persona que por haber acertado o logrado el objeto materia del evento, obtenga el derecho a recibir el premio correspondiente y pueda acreditar esta circunstancia:
 
-Por ser el poseedor del boleto o del comprobante de participación, o
+I. Por ser el poseedor del boleto o del comprobante de participación, o
 
-Por estar en la posibilidad de acreditar su condición de ganador, valiéndose de los medios de prueba idóneos.
+II. Por estar en la posibilidad de acreditar su condición de ganador, valiéndose de los medios de prueba idóneos.
 
 Quien se considere ganador y no reciba el premio por parte del permisionario podrá presentar reclamación ante la Secretaría. En estos supuestos, la Dirección determinará lo conducente y, en su caso, sancionará al permisionario en los términos de la Ley y este Reglamento y le requerirá para que entregue el premio al ganador.
 
@@ -730,9 +730,9 @@ Los establecimientos deberán estar ubicados exactamente en los lugares que la S
 
 Los establecimientos no podrán instalarse a menos de doscientos metros de distancia de los inmuebles en que se ubique alguna de las instituciones u organizaciones siguientes:
 
-Instituciones de educación básica, media superior y superior, y
+I. Instituciones de educación básica, media superior y superior, y
 
-Lugares de culto público debidamente registrados ante la Secretaría.
+II. Lugares de culto público debidamente registrados ante la Secretaría.
 
 Cuando un sorteo sea organizado por una institución contemplada en las fracciones anteriores, la Secretaría podrá autorizar que dicho evento se lleve a cabo en las propias instalaciones de la permisionaria.
 
@@ -776,27 +776,27 @@ El sistema de apuestas utilizado deberá asegurar un adecuado manejo de la infor
 
 Para que una persona física pueda prestar sus servicios profesionales vinculados al corretaje, cruce de apuestas o intendencia de frontón en un establecimiento autorizado, deberá cumplir con los siguientes requisitos:
 
-Ser mayor de edad;
+I. Ser mayor de edad;
 
-Acreditar la nacionalidad mexicana y, en caso de ser extranjero, su legal estancia en el país y el permiso de las autoridades migratorias para desempeñar las actividades para las que sea contratado;
+II. Acreditar la nacionalidad mexicana y, en caso de ser extranjero, su legal estancia en el país y el permiso de las autoridades migratorias para desempeñar las actividades para las que sea contratado;
 
-Comprobar con medios documentales o técnicos que cuenta con los conocimientos técnicos o profesionales suficientes para realizar la actividad respectiva de manera eficiente;
+III. Comprobar con medios documentales o técnicos que cuenta con los conocimientos técnicos o profesionales suficientes para realizar la actividad respectiva de manera eficiente;
 
-No haber sido condenado por delito intencional de índole patrimonial, fiscal o relacionado con el crimen organizado o de operaciones con recursos de procedencia ilícita;
+IV. No haber sido condenado por delito intencional de índole patrimonial, fiscal o relacionado con el crimen organizado o de operaciones con recursos de procedencia ilícita;
 
-Los supervisores de apuestas, jefes de sala e intendentes de frontón deberán otorgar al permisionario una fianza para asegurar el debido cumplimiento de su función, y
+V. Los supervisores de apuestas, jefes de sala e intendentes de frontón deberán otorgar al permisionario una fianza para asegurar el debido cumplimiento de su función, y
 
-Aportar y actualizar la información que sea necesaria para integrar la Base de Datos prevista en el artículo 17 del presente Reglamento.
+VI. Aportar y actualizar la información que sea necesaria para integrar la Base de Datos prevista en el artículo 17 del presente Reglamento.
 
 ##### ARTÍCULO 45.
 
 Respecto a los corredores de apuestas, intendentes de frontón y sus supervisores el permisionario deberá:
 
-Recabar la información y abrir un expediente por corredor, con una copia de la documentación e información requerida en el artículo anterior de este Reglamento;
+I. Recabar la información y abrir un expediente por corredor, con una copia de la documentación e información requerida en el artículo anterior de este Reglamento;
 
-Instrumentar los medios necesarios para asegurar que el corredor de apuestas se encuentre debidamente identificado ante el público asistente, mediante el uso adecuado y visible de un gafete, credencial o distintivo similar, y
+II. Instrumentar los medios necesarios para asegurar que el corredor de apuestas se encuentre debidamente identificado ante el público asistente, mediante el uso adecuado y visible de un gafete, credencial o distintivo similar, y
 
-Informar a la Secretaría, por conducto del inspector, cualquier irregularidad o falta en que hubiere incurrido un corredor de apuestas o supervisor de éste.
+III. Informar a la Secretaría, por conducto del inspector, cualquier irregularidad o falta en que hubiere incurrido un corredor de apuestas o supervisor de éste.
 
 ##### ARTÍCULO 46.
 
@@ -874,17 +874,17 @@ El permisionario notificará a la Secretaría, con al menos 20 días hábiles de
 
 El permisionario en todo momento deberá:
 
-Contar con un sistema continuo de grabación de video y voz durante la celebración de todos los juegos con apuestas incluidos en el programa;
+I. Contar con un sistema continuo de grabación de video y voz durante la celebración de todos los juegos con apuestas incluidos en el programa;
 
-Conservar dichas grabaciones por lo menos noventa días hábiles después de celebrada la competencia, a fin de que constituyan un soporte adicional para los casos de reclamación;
+II. Conservar dichas grabaciones por lo menos noventa días hábiles después de celebrada la competencia, a fin de que constituyan un soporte adicional para los casos de reclamación;
 
-Contar con los lineamientos de operación del cruce de apuestas, que incluya la descripción de los sistemas de apuestas aceptadas en el establecimiento, los nombres de los corredores de apuestas y los supervisores de éstos, así como el nombre del juez y del intendente responsable del local;
+III. Contar con los lineamientos de operación del cruce de apuestas, que incluya la descripción de los sistemas de apuestas aceptadas en el establecimiento, los nombres de los corredores de apuestas y los supervisores de éstos, así como el nombre del juez y del intendente responsable del local;
 
-Publicar el programa de partidos a jugar en el cual se incluya el nombre de los jugadores y la hora aproximada de juego, así como el récord de juegos de cada pelotari durante el año en curso y el año anterior;
+IV. Publicar el programa de partidos a jugar en el cual se incluya el nombre de los jugadores y la hora aproximada de juego, así como el récord de juegos de cada pelotari durante el año en curso y el año anterior;
 
-Contar con un libro de reclamaciones abierto al público que deberá hacer del conocimiento de la Secretaría a través del inspector, y
+V. Contar con un libro de reclamaciones abierto al público que deberá hacer del conocimiento de la Secretaría a través del inspector, y
 
-Contar con un juez calificado que sancione los juegos con imparcialidad y apego a la reglamentación aplicable, y solucione cualquier conflicto que se presente durante la realización de éstos.
+VI. Contar con un juez calificado que sancione los juegos con imparcialidad y apego a la reglamentación aplicable, y solucione cualquier conflicto que se presente durante la realización de éstos.
 
 ##### ARTÍCULO 58.
 
@@ -920,15 +920,15 @@ En un año calendario, la Secretaría podrá autorizar permisos para la operaci�
 
 La Secretaría podrá permitir el cruce de apuestas en ferias, únicamente en los siguientes espectáculos:
 
-Carreras de caballos en escenarios temporales;
+I. Carreras de caballos en escenarios temporales;
 
-Peleas de gallos;
+II. Peleas de gallos;
 
-Juegos de naipes y dados;
+III. Juegos de naipes y dados;
 
-Ruleta, y
+IV. Ruleta, y
 
-Sorteos de símbolos y números en las modalidades que autoriza el presente Reglamento. Estos últimos podrán realizarse exclusivamente en las instalaciones en que se celebren las peleas de gallos, antes, durante y después de éstas, mientras que dicha instalación se encuentre abierta al público.
+V. Sorteos de símbolos y números en las modalidades que autoriza el presente Reglamento. Estos últimos podrán realizarse exclusivamente en las instalaciones en que se celebren las peleas de gallos, antes, durante y después de éstas, mientras que dicha instalación se encuentre abierta al público.
 
 En las ferias está prohibida la realización de cualquier otro espectáculo con cruce de apuestas.
 
@@ -960,9 +960,9 @@ El permiso otorgado para realizar apuestas deberá establecer con precisión el 
 
 La Secretaría podrá otorgar el permiso para operar el cruce de apuestas en carreras de caballos en escenarios temporales, cuando el solicitante cumpla los requisitos establecidos en el Capítulo I del Título Segundo de este Reglamento, así como los siguientes:
 
-Presentar el programa de carreras que se pretenda celebrar, y
+I. Presentar el programa de carreras que se pretenda celebrar, y
 
-Presentar comunicación escrita del órgano técnico de consulta que certifique que el escenario temporal en que se pretende celebrar las carreras cumple con los requisitos técnicos necesarios.
+II. Presentar comunicación escrita del órgano técnico de consulta que certifique que el escenario temporal en que se pretende celebrar las carreras cumple con los requisitos técnicos necesarios.
 
 #### SECCIÓN III · DE LAS PELEAS DE GALLOS
 
@@ -970,9 +970,9 @@ Presentar comunicación escrita del órgano técnico de consulta que certifique 
 
 La Secretaría podrá otorgar permiso para operar el cruce de apuestas en peleas de gallos, cuando el solicitante cumpla los requisitos establecidos en el Capítulo I del Título Segundo de este Reglamento, así como los siguientes:
 
-Presentar el programa de peleas que se pretenda celebrar, y
+I. Presentar el programa de peleas que se pretenda celebrar, y
 
-Señalar el nombre e identidad de las personas que fungirán como jueces durante la celebración de las peleas de gallos.
+II. Señalar el nombre e identidad de las personas que fungirán como jueces durante la celebración de las peleas de gallos.
 
 ##### ARTÍCULO 71.
 
@@ -1048,9 +1048,9 @@ No se podrán cruzar o captar apuestas sobre eventos nacionales no profesionales
 
 Los establecimientos podrán captar apuestas vía Internet, telefónica o electrónica. Para ello, deberán establecer un sistema de control interno para las transacciones que se efectúen por estas vías, elaborando por escrito la descripción de los procedimientos y reglas que aseguren la inviolabilidad e impidan la manipulación de los sistemas de apuestas. En dicho sistema deberá quedar registrado, al menos:
 
-El número de la cuenta e identidad del apostador, y
+I. El número de la cuenta e identidad del apostador, y
 
-La fecha, hora, número de la transacción, cantidad apostada y selección solicitada.
+II. La fecha, hora, número de la transacción, cantidad apostada y selección solicitada.
 
 La mecánica de captación de apuestas deberá ser aprobada previamente por la Secretaría.
 
@@ -1062,31 +1062,31 @@ Sólo se captarán o cruzarán apuestas en efectivo, salvo aquellas que se ejecu
 
 Los permisionarios a que se refiere este Capítulo deberán cumplir con el siguiente procedimiento para la expedición de los comprobantes de apuesta:
 
-Por cada apuesta aceptada se deberá expedir un comprobante original y único que se entregará al apostador, el cual deberá estar impreso con número de serie, código de barras y un número distinto por cada máquina expendedora de boletos, además de la fecha y hora de expedición, monto apostado, tipo de apuesta y selección;
+I. Por cada apuesta aceptada se deberá expedir un comprobante original y único que se entregará al apostador, el cual deberá estar impreso con número de serie, código de barras y un número distinto por cada máquina expendedora de boletos, además de la fecha y hora de expedición, monto apostado, tipo de apuesta y selección;
 
-En las apuestas vía Internet, telefónica o electrónica no se emitirá boleto alguno, pero la información de dicha apuesta quedará registrada en el sistema central de apuestas inmediatamente después de haber pagado la apuesta. Tratándose de apuestas vía Internet o electrónica, los participantes deberán tener acceso, para consulta e impresión, a una constancia de su número de folio y de los derechos que les correspondan. Las apuestas vía telefónica, previo consentimiento del apostador, deberán quedar grabadas en un registro de audio;
+II. En las apuestas vía Internet, telefónica o electrónica no se emitirá boleto alguno, pero la información de dicha apuesta quedará registrada en el sistema central de apuestas inmediatamente después de haber pagado la apuesta. Tratándose de apuestas vía Internet o electrónica, los participantes deberán tener acceso, para consulta e impresión, a una constancia de su número de folio y de los derechos que les correspondan. Las apuestas vía telefónica, previo consentimiento del apostador, deberán quedar grabadas en un registro de audio;
 
-Las máquinas expendedoras de comprobantes deberán estar conectadas en línea y en tiempo real al sistema central de apuestas;
+III. Las máquinas expendedoras de comprobantes deberán estar conectadas en línea y en tiempo real al sistema central de apuestas;
 
-Cuando al emitir un comprobante de apuesta se produjera un error en la máquina expendedora de boletos, se procederá a cancelarlo de manera administrativa;
+IV. Cuando al emitir un comprobante de apuesta se produjera un error en la máquina expendedora de boletos, se procederá a cancelarlo de manera administrativa;
 
-Los comprobantes únicamente podrán ser expedidos en los horarios y sitios designados o autorizados en el permiso, pudiendo expedir el permisionario comprobantes en forma anticipada, y
+V. Los comprobantes únicamente podrán ser expedidos en los horarios y sitios designados o autorizados en el permiso, pudiendo expedir el permisionario comprobantes en forma anticipada, y
 
-Los comprobantes de apuesta deberán ser pagados al momento de que sean solicitados sea en efectivo o a través de medios de pago legalmente aceptados.
+VI. Los comprobantes de apuesta deberán ser pagados al momento de que sean solicitados sea en efectivo o a través de medios de pago legalmente aceptados.
 
 ##### ARTÍCULO 88.
 
 Los permisionarios deberán cumplir el siguiente procedimiento para el pago de premios:
 
-El comprobante original deberá ser validado en la máquina expendedora para su pago. Una vez realizado lo anterior, el comprobante será retenido por el permisionario;
+I. El comprobante original deberá ser validado en la máquina expendedora para su pago. Una vez realizado lo anterior, el comprobante será retenido por el permisionario;
 
-Los permisionarios efectuarán los pagos de los premios a las personas que presenten los comprobantes originales correspondientes. Una vez validado el comprobante por la máquina expendedora, dicho comprobante no podrá volverse a cobrar;
+II. Los permisionarios efectuarán los pagos de los premios a las personas que presenten los comprobantes originales correspondientes. Una vez validado el comprobante por la máquina expendedora, dicho comprobante no podrá volverse a cobrar;
 
-Los comprobantes ganadores tendrán una vigencia de 60 días hábiles para ser cobrados después de realizado el evento;
+III. Los comprobantes ganadores tendrán una vigencia de 60 días hábiles para ser cobrados después de realizado el evento;
 
-La información oficial mediante la cual se determinen los comprobantes ganadores, deberá ser conservada por el permisionario durante los 90 días hábiles siguientes a la celebración del evento, y
+IV. La información oficial mediante la cual se determinen los comprobantes ganadores, deberá ser conservada por el permisionario durante los 90 días hábiles siguientes a la celebración del evento, y
 
-El permisionario no pagará los premios cuando los comprobantes estén alterados o mutilados.
+V. El permisionario no pagará los premios cuando los comprobantes estén alterados o mutilados.
 
 ##### ARTÍCULO 89.
 
@@ -1144,15 +1144,15 @@ III. Asociaciones civiles y religiosas, instituciones educativas, instituciones 
 
 En adición a lo establecido en el artículo 32 del presente Reglamento, los permisos que se otorguen para la organización de sorteos deberán contener los siguientes datos:
 
-La descripción y el valor de los premios, así como el precio y la cantidad de los boletos emitidos;
+I. La descripción y el valor de los premios, así como el precio y la cantidad de los boletos emitidos;
 
-El procedimiento y la mecánica bajo los cuales se realizará el sorteo;
+II. El procedimiento y la mecánica bajo los cuales se realizará el sorteo;
 
-El área geográfica que abarcará la promoción del sorteo, en su caso;
+III. El área geográfica que abarcará la promoción del sorteo, en su caso;
 
-Los medios de comunicación y fechas en los que se publicarán los resultados del sorteo, y
+IV. Los medios de comunicación y fechas en los que se publicarán los resultados del sorteo, y
 
-Los medios publicitarios que propongan utilizar los permisionarios.
+V. Los medios publicitarios que propongan utilizar los permisionarios.
 
 ##### ARTÍCULO 94.
 
@@ -1162,15 +1162,15 @@ Una vez autorizado el sorteo o, en su caso la prórroga, el permisionario podrá
 
 Al inicio de la realización del evento en que se obtengan los boletos ganadores de un sorteo, el permisionario deberá precisar y hacer del conocimiento del público asistente la siguiente información:
 
-El número del permiso otorgado por la Secretaría;
+I. El número del permiso otorgado por la Secretaría;
 
-El nombre del inspector;
+II. El nombre del inspector;
 
-El número de boletos emitidos y su precio unitario;
+III. El número de boletos emitidos y su precio unitario;
 
-El número de premios a entregar, y
+IV. El número de premios a entregar, y
 
-El procedimiento para realizar el sorteo.
+V. El procedimiento para realizar el sorteo.
 
 ##### ARTÍCULO 96.
 
@@ -1214,13 +1214,13 @@ Para el caso de los sorteos instantáneos, durante el plazo que se mantenga vige
 
 No se autorizarán sorteos en los que se promueva el consumo de:
 
-Tabaco;
+I. Tabaco;
 
-Bebidas alcohólicas;
+II. Bebidas alcohólicas;
 
-Medicamentos, o
+III. Medicamentos, o
 
-Productos o artículos que atenten contra la salud, en los términos previstos por la Ley General de Salud.
+IV. Productos o artículos que atenten contra la salud, en los términos previstos por la Ley General de Salud.
 
 ##### ARTÍCULO 102.
 
@@ -1254,21 +1254,21 @@ La Secretaría autorizará la celebración de sorteos con venta de boletos, siem
 
 Los boletos de sorteos, así como toda clase de difusión o publicidad impresa que realice el permisionario, deberán contener la siguiente información:
 
-El número de boletos emitidos;
+I. El número de boletos emitidos;
 
-El valor nominal del boleto;
+II. El valor nominal del boleto;
 
-El valor total de la emisión;
+III. El valor total de la emisión;
 
-El número de premios a entregar;
+IV. El número de premios a entregar;
 
-El valor del premio mayor;
+V. El valor del premio mayor;
 
-El número y la vigencia del permiso;
+VI. El número y la vigencia del permiso;
 
-La fecha, lugar y mecánica del sorteo, y
+VII. La fecha, lugar y mecánica del sorteo, y
 
-Los medios de difusión y fechas en que aparecerán publicados los resultados del sorteo.
+VIII. Los medios de difusión y fechas en que aparecerán publicados los resultados del sorteo.
 
 ##### ARTÍCULO 109.
 
@@ -1312,9 +1312,9 @@ La mecánica de los sorteos en sistemas de comercialización será mediante tóm
 
 El permisionario se sujetará a lo siguiente:
 
-No podrá modificar las condiciones del sorteo establecidas en el permiso sin previa autorización por escrito de la Secretaría, y
+I. No podrá modificar las condiciones del sorteo establecidas en el permiso sin previa autorización por escrito de la Secretaría, y
 
-Antes de la celebración del primer sorteo de cada grupo de consumidores deberá enviar a la Secretaría la integración del grupo, dentro de los 5 días hábiles previos a la fecha en que éste se verifique.
+II. Antes de la celebración del primer sorteo de cada grupo de consumidores deberá enviar a la Secretaría la integración del grupo, dentro de los 5 días hábiles previos a la fecha en que éste se verifique.
 
 ### CAPÍTULO IV · DE LOS SORTEOS TRANSMITIDOS POR MEDIOS DE COMUNICACIÓN MASIVA
 
@@ -1336,13 +1336,13 @@ En el caso de que un premio recaiga en un boleto no vendido y posteriormente, co
 
 En el caso de los boletos que no sean vendidos o distribuidos antes de la realización del evento, se procederá de la siguiente manera:
 
-Si el sorteo se realiza mediante tómbola, los boletos referidos no participarán en el sorteo;
+I. Si el sorteo se realiza mediante tómbola, los boletos referidos no participarán en el sorteo;
 
-Si el resultado se obtiene conforme a los números premiados en el sorteo de la Lotería Nacional, el boleto premiado se obtendrá de los resultados del sorteo inmediato siguiente de la propia Lotería Nacional, difundiendo en los medios autorizados la nueva fecha del sorteo. Esta mecánica se verificará tantas veces como sea necesario;
+II. Si el resultado se obtiene conforme a los números premiados en el sorteo de la Lotería Nacional, el boleto premiado se obtendrá de los resultados del sorteo inmediato siguiente de la propia Lotería Nacional, difundiendo en los medios autorizados la nueva fecha del sorteo. Esta mecánica se verificará tantas veces como sea necesario;
 
-Si el sorteo se realiza a través de la formación de números, se deberá obtener un nuevo número conforme a este procedimiento hasta que resulte ganador un número cuyo boleto haya sido vendido o distribuido, y
+III. Si el sorteo se realiza a través de la formación de números, se deberá obtener un nuevo número conforme a este procedimiento hasta que resulte ganador un número cuyo boleto haya sido vendido o distribuido, y
 
-En todo caso, los boletos ganadores deberán ser rotulados a nombre del ganador antes de la entrega de los premios.
+IV. En todo caso, los boletos ganadores deberán ser rotulados a nombre del ganador antes de la entrega de los premios.
 
 ##### ARTÍCULO 120.
 
@@ -1354,9 +1354,9 @@ Tratándose de los boletos para sorteos instantáneos que hayan sido utilizados 
 
 Sólo se entregarán los premios cuando los boletos ganadores reúnan las características siguientes:
 
-Carezcan de tachaduras, enmendaduras o alguna otra alteración grave que genere duda sobre la identificación del ganador o la autenticidad del boleto, y
+I. Carezcan de tachaduras, enmendaduras o alguna otra alteración grave que genere duda sobre la identificación del ganador o la autenticidad del boleto, y
 
-Hayan sido llenados adecuadamente por el participante mediante inscripciones que generen certeza sobre los datos de identificación que individualicen al tenedor.
+II. Hayan sido llenados adecuadamente por el participante mediante inscripciones que generen certeza sobre los datos de identificación que individualicen al tenedor.
 
 ##### ARTÍCULO 122.
 
@@ -1376,21 +1376,21 @@ Los sorteos de símbolos o números son aquellos en los que los participantes ad
 
 Los sorteos a que se refiere el presente artículo podrán ser los siguientes:
 
-Sorteo de símbolos tipo la lotería mexicana tradicional. Consiste en el sorteo de diferentes símbolos o figuras que tradicionalmente han sido definidas y determinadas, en el que se participa a través de la compra de un cartón u objeto similar que contiene impreso una dotación de algunos de dichos símbolos o figuras, donde resulta ganador aquél o aquellos participantes que cumplen o completan primero que los demás participantes la secuencia previamente establecida de los símbolos o figuras sorteadas.
+I. Sorteo de símbolos tipo la lotería mexicana tradicional. Consiste en el sorteo de diferentes símbolos o figuras que tradicionalmente han sido definidas y determinadas, en el que se participa a través de la compra de un cartón u objeto similar que contiene impreso una dotación de algunos de dichos símbolos o figuras, donde resulta ganador aquél o aquellos participantes que cumplen o completan primero que los demás participantes la secuencia previamente establecida de los símbolos o figuras sorteadas.
 
 En la mecánica de este sorteo, el comprador de la tarjeta señala los símbolos que aparecen en el cartón adquirido y que se obtienen mediante un sorteo. Los símbolos sorteados se difunden o ‘cantan’ habitualmente a través de la persona que los extrae uno a uno, para hacerlo del conocimiento de los asistentes. El ganador del sorteo será la primera o primeras personas que completen su cartón con los símbolos anunciados. El premio pagado generalmente es una cantidad proporcional del monto recaudado de entre los participantes en el sorteo;
 
-Sorteo de números tradicionalmente conocido como rifas de números. Consiste en sortear y extraer un número ganador de entre el total de los números participantes en el sorteo, los cuales son generalmente 14. Esta modalidad se efectúa, por lo general, introduciendo en una botella u otro recipiente similar, tantas esferas como números determinados previamente, a efecto de que el organizador extraiga un número en forma aleatoria y a la vista del público.
+II. Sorteo de números tradicionalmente conocido como rifas de números. Consiste en sortear y extraer un número ganador de entre el total de los números participantes en el sorteo, los cuales son generalmente 14. Esta modalidad se efectúa, por lo general, introduciendo en una botella u otro recipiente similar, tantas esferas como números determinados previamente, a efecto de que el organizador extraiga un número en forma aleatoria y a la vista del público.
 
 El ganador en este sorteo será la persona que posea el boleto o comprobante con el número agraciado o, en su caso, con la terminación del mismo. El premio consiste en una cantidad igual a un número determinado de veces la cantidad aportada, en tanto que el resto de las cantidades aportadas se aplican como la ganancia del organizador.
 
 Este sorteo exclusivamente podrá practicarse, previo permiso de la Secretaría, en las ferias y en los escenarios temporales destinados a palenques para peleas de gallos;
 
-Sorteo de números en tarjetas con números preimpresos. Consiste en el sorteo que se lleva a cabo mediante la venta al público de tarjetas preimpresas en papel o soporte electrónico con números seleccionados en forma aleatoria. El participante señala los números que aparecen en ésta y que son a la vez obtenidos mediante la extracción al azar de esferas numeradas. Los números sorteados se difunden habitualmente a través de un tablero electrónico u otro dispositivo idóneo para hacerlo del conocimiento de los asistentes.
+III. Sorteo de números en tarjetas con números preimpresos. Consiste en el sorteo que se lleva a cabo mediante la venta al público de tarjetas preimpresas en papel o soporte electrónico con números seleccionados en forma aleatoria. El participante señala los números que aparecen en ésta y que son a la vez obtenidos mediante la extracción al azar de esferas numeradas. Los números sorteados se difunden habitualmente a través de un tablero electrónico u otro dispositivo idóneo para hacerlo del conocimiento de los asistentes.
 
 El ganador del sorteo será la primera o primeras personas que completen su tarjeta con los números publicados en el tablero. Asimismo, recibe un premio la o las personas que bajo el mismo procedimiento sean el primero o primeros en completar los números que aparecen en una de las líneas de la tarjeta adquirida y lo hagan del conocimiento público, según se haya establecido en la mecánica del sorteo. Cabe igualmente la distribución de premios a otras combinaciones ganadoras siempre que lo establezca el reglamento del permisionario aprobado por la Secretaría. Los ganadores obtienen un premio en efectivo si coinciden los números necesarios, el cual podrá ser variable con relación al costo de las tarjetas y al número vendido de éstas, y
 
-Sorteo de números predeterminados por el participante. Consiste en el sorteo que se lleva a cabo en centros de apuestas remotas, mediante la venta de tarjetas o soporte electrónico bajo el mismo principio que la modalidad descrita en la fracción anterior, con la diferencia de que el participante selecciona y anota voluntariamente una combinación de números, y su selección se compara con el resultado del sorteo para determinar si es o no el ganador.
+IV. Sorteo de números predeterminados por el participante. Consiste en el sorteo que se lleva a cabo en centros de apuestas remotas, mediante la venta de tarjetas o soporte electrónico bajo el mismo principio que la modalidad descrita en la fracción anterior, con la diferencia de que el participante selecciona y anota voluntariamente una combinación de números, y su selección se compara con el resultado del sorteo para determinar si es o no el ganador.
 
 La modalidad de sorteo señalada en la fracción III de este artículo, exclusivamente podrá practicarse, previa autorización de la Secretaría, en Salas de Sorteos de Números.
 
@@ -1458,15 +1458,15 @@ El sorteo de números tradicionalmente conocido como rifas de números podrá pr
 
 Los permisionarios deberán cumplir con lo siguiente:
 
-Abstenerse de practicar un número mayor de sorteos que los expresamente autorizados en el permiso correspondiente;
+I. Abstenerse de practicar un número mayor de sorteos que los expresamente autorizados en el permiso correspondiente;
 
-No realizar un número mayor a 5 sorteos antes del inicio de la primera pelea;
+II. No realizar un número mayor a 5 sorteos antes del inicio de la primera pelea;
 
-No realizar un número mayor a 7 sorteos entre cada pelea programada y autorizada;
+III. No realizar un número mayor a 7 sorteos entre cada pelea programada y autorizada;
 
-No realizar un número mayor a 5 sorteos al final del programa autorizado de peleas, y
+IV. No realizar un número mayor a 5 sorteos al final del programa autorizado de peleas, y
 
-Designar a un responsable de la correcta conducción y transparencia del sorteo, cuyo nombre deberá de ser del conocimiento del público.
+V. Designar a un responsable de la correcta conducción y transparencia del sorteo, cuyo nombre deberá de ser del conocimiento del público.
 
 ### CAPÍTULO VIII · DE LOS SORTEOS DE NÚMEROS O SÍMBOLOS A TRAVÉS DE MÁQUINAS
 
@@ -1506,15 +1506,15 @@ Para el control y vigilancia en los juegos con apuestas y los sorteos, la Secret
 
 Para ser designado inspector se deberán reunir los siguientes requisitos:
 
-Ser ciudadano mexicano, mayor de edad, en pleno ejercicio de sus derechos civiles;
+I. Ser ciudadano mexicano, mayor de edad, en pleno ejercicio de sus derechos civiles;
 
-No estar sujeto a proceso penal ni haber sido condenado por delito doloso de índole patrimonial, fiscal o relacionado con el crimen organizado o de operaciones con recursos de procedencia ilícita;
+II. No estar sujeto a proceso penal ni haber sido condenado por delito doloso de índole patrimonial, fiscal o relacionado con el crimen organizado o de operaciones con recursos de procedencia ilícita;
 
-Contar con la experiencia y conocimientos necesarios para desempeñar la función;
+III. Contar con la experiencia y conocimientos necesarios para desempeñar la función;
 
-Haber asistido y aprobado el curso que para el efecto imparta la Secretaría, y
+IV. Haber asistido y aprobado el curso que para el efecto imparta la Secretaría, y
 
-Aprobar los exámenes que garanticen su buen desempeño.
+V. Aprobar los exámenes que garanticen su buen desempeño.
 
 Los inspectores, una vez designados, deberán asistir a los cursos y actividades necesarios para mantener actualizados sus conocimientos técnicos sobre la materia.
 
@@ -1600,47 +1600,47 @@ XXXIV. Las demás que señalen las disposiciones aplicables y la Secretaría par
 
 Los inspectores estarán impedidos y deberán abstenerse de intervenir en los siguientes casos:
 
-Cuando tengan parentesco, relación de amistad o subordinación con el permisionario;
+I. Cuando tengan parentesco, relación de amistad o subordinación con el permisionario;
 
-Cuando participen por sí o por conducto de terceros en los juegos con apuestas o sorteos en los que hayan sido comisionados por la Secretaría;
+II. Cuando participen por sí o por conducto de terceros en los juegos con apuestas o sorteos en los que hayan sido comisionados por la Secretaría;
 
-Cuando tengan conocimiento de que familiares, amigos o conocidos vayan a tomar parte en juegos con apuestas o sorteos para los que hayan sido comisionados por la Secretaría;
+III. Cuando tengan conocimiento de que familiares, amigos o conocidos vayan a tomar parte en juegos con apuestas o sorteos para los que hayan sido comisionados por la Secretaría;
 
-Cuando tengan interés personal en los eventos a que asistan con carácter oficial, y
+IV. Cuando tengan interés personal en los eventos a que asistan con carácter oficial, y
 
-Cuando así lo establezcan otras disposiciones jurídicas aplicables.
+V. Cuando así lo establezcan otras disposiciones jurídicas aplicables.
 
 ##### ARTÍCULO 144.
 
 A los inspectores les está prohibido:
 
-Hacer ostentación de su cargo para conseguir tratamientos especiales en relación con sus funciones;
+I. Hacer ostentación de su cargo para conseguir tratamientos especiales en relación con sus funciones;
 
-Favorecer deliberadamente a algún participante en detrimento de otro;
+II. Favorecer deliberadamente a algún participante en detrimento de otro;
 
-Exigir o sugerir al permisionario o a sus representantes cualquier clase de compensación, beneficio o remuneración por los servicios prestados;
+III. Exigir o sugerir al permisionario o a sus representantes cualquier clase de compensación, beneficio o remuneración por los servicios prestados;
 
-Permanecer en el lugar del evento más tiempo que el necesario para cumplir con la comisión conferida;
+IV. Permanecer en el lugar del evento más tiempo que el necesario para cumplir con la comisión conferida;
 
-Acudir a los eventos bajo el influjo del alcohol o de alguna sustancia enervante;
+V. Acudir a los eventos bajo el influjo del alcohol o de alguna sustancia enervante;
 
-Representar a cualquier concursante o actuar como depositario del bien obtenido por un ganador;
+VI. Representar a cualquier concursante o actuar como depositario del bien obtenido por un ganador;
 
-Suministrar información a personas distintas a las que comprenda el permiso, salvo el caso de aclaraciones a los concurrentes;
+VII. Suministrar información a personas distintas a las que comprenda el permiso, salvo el caso de aclaraciones a los concurrentes;
 
-Adoptar actitudes que denoten prepotencia, desprecio o intolerancia para con el permisionario, los participantes o los ganadores;
+VIII. Adoptar actitudes que denoten prepotencia, desprecio o intolerancia para con el permisionario, los participantes o los ganadores;
 
-Ejercer violencia física o moral para conseguir algún bien o servicio con motivo de su intervención;
+IX. Ejercer violencia física o moral para conseguir algún bien o servicio con motivo de su intervención;
 
-Realizar actos que vayan en contra de la moral, las buenas costumbres o que afecten la imagen de la autoridad federal;
+X. Realizar actos que vayan en contra de la moral, las buenas costumbres o que afecten la imagen de la autoridad federal;
 
-Sugerir o permitir a los permisionarios la realización de eventos, la fijación de fechas o el señalamiento de horarios distintos a los autorizados en el permiso respectivo;
+XI. Sugerir o permitir a los permisionarios la realización de eventos, la fijación de fechas o el señalamiento de horarios distintos a los autorizados en el permiso respectivo;
 
-Asistir a los domicilios de los ganadores para llevar a cabo cualesquiera entrega de premios;
+XII. Asistir a los domicilios de los ganadores para llevar a cabo cualesquiera entrega de premios;
 
-Hacer constar en las actas hechos que no ocurrieron, o dejar de hacer constar en las mismas los que efectivamente sucedieron, y
+XIII. Hacer constar en las actas hechos que no ocurrieron, o dejar de hacer constar en las mismas los que efectivamente sucedieron, y
 
-Las demás que les impongan las disposiciones aplicables y la Secretaría para el debido cumplimiento de sus funciones.
+XIV. Las demás que les impongan las disposiciones aplicables y la Secretaría para el debido cumplimiento de sus funciones.
 
 ##### ARTÍCULO 145.
 
@@ -1658,13 +1658,13 @@ La Secretaría ejercerá la vigilancia de los eventos que se celebren bajo el pa
 
 De conformidad con el artículo 17 de la Ley, las violaciones a la misma, al presente Reglamento o a los permisos que expida la Secretaría, serán sancionadas con:
 
-Multa;
+I. Multa;
 
-Arresto;
+II. Arresto;
 
-Suspensión de funciones, y
+III. Suspensión de funciones, y
 
-Revocación del permiso y clausura.
+IV. Revocación del permiso y clausura.
 
 Las sanciones anteriores se aplicarán en forma separada o conjunta, atendiendo a la naturaleza, gravedad y frecuencia de la infracción cometida.
 

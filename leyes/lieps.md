@@ -2469,15 +2469,15 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 En la página 38, Segunda Sección, renglones 18, 19 y 20, dice:
 
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| la inversión deducido | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | en delan-<br>te |  |
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| la inversión deducido | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | en delan-<br>te |
 
 Debe decir:
 
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| la inversión deducido | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | en adelan-<br>te |  |
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| la inversión deducido | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | en adelan-<br>te |
 
 En la página 68, Segunda Sección, renglón 21, dice:
 
@@ -2497,19 +2497,19 @@ Ley del Impuesto Especial sobre Producción y Servicios
 
 I. Se reforman los artículos:
 
-2o., fracción I, inciso I;
+• 2o., fracción I, inciso I;
 
-2o.-A, primer párrafo y fracciones II y III;
+• 2o.-A, primer párrafo y fracciones II y III;
 
-4o., último párrafo;
+• 4o., último párrafo;
 
-4o.-C, segundo y tercer párrafos, y
+• 4o.-C, segundo y tercer párrafos, y
 
-11, tercer párrafo.
+• 11, tercer párrafo.
 
 II. Se adiciona el artículo:
 
-4 A.- con una fracción IV.
+• 4 A.- con una fracción IV.
 
 Las modificaciones anteriores quedan de la siguiente manera:
 

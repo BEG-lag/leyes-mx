@@ -2016,7 +2016,7 @@ VIII. Ordenar de manera temporal la suspensión total o parcial de las operacion
 
 IX. Ordenar las medidas conducentes para que se realice la investigación de todo incidente o accidente que involucre aeronaves, vehículos terrestres o personas dentro de los límites de los aeródromos de su jurisdicción, y
 
-Otras que le señale la Ley, este Reglamento, la Ley de Aviación Civil y su reglamento y las demás disposiciones aplicables.
+X. Otras que le señale la Ley, este Reglamento, la Ley de Aviación Civil y su reglamento y las demás disposiciones aplicables.
 
 ### Capítulo II · De la coordinación de autoridades
 
@@ -2088,7 +2088,7 @@ a) Las funciones del presidente y del secretario técnico;
 
 b) La periodicidad de las reuniones ordinarias y extraordinarias, y
 
-Los procedimientos para emitir recomendaciones en materia urbana, turística y equilibrio ecológico de la zona.
+c) Los procedimientos para emitir recomendaciones en materia urbana, turística y equilibrio ecológico de la zona.
 
 ## Título Décimo Primero · De la información, evaluación, verificación y trámites
 

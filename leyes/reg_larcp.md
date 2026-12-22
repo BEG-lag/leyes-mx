@@ -36,15 +36,15 @@ El presente ordenamiento tiene por objeto reglamentar la Ley de Asociaciones Rel
 
 Para los efectos de este Reglamento se entenderá por:
 
-Ley: La Ley de Asociaciones Religiosas y Culto Público;
+I. Ley: La Ley de Asociaciones Religiosas y Culto Público;
 
-Reglamento: El Reglamento de la Ley de Asociaciones Religiosas y Culto Público;
+II. Reglamento: El Reglamento de la Ley de Asociaciones Religiosas y Culto Público;
 
-Secretaría: La Secretaría de Gobernación;
+III. Secretaría: La Secretaría de Gobernación;
 
-Subsecretaría: La Subsecretaría de Población, Migración y Asuntos Religiosos, y
+IV. Subsecretaría: La Subsecretaría de Población, Migración y Asuntos Religiosos, y
 
-Dirección General: La Dirección General de Asociaciones Religiosas.
+V. Dirección General: La Dirección General de Asociaciones Religiosas.
 
 #### Artículo 3o.
 
@@ -88,29 +88,29 @@ Las asociaciones religiosas podrán tramitar ante dicha autoridad la solicitud d
 
 La solicitud de registro constitutivo como asociación religiosa deberá contener:
 
-Propuesta de denominación, que en ningún caso podrá ser igual a la de alguna asociación religiosa registrada en términos de la Ley;
+I. Propuesta de denominación, que en ningún caso podrá ser igual a la de alguna asociación religiosa registrada en términos de la Ley;
 
-Domicilio que tendrá la asociación religiosa, el cual deberá estar dentro del territorio nacional;
+II. Domicilio que tendrá la asociación religiosa, el cual deberá estar dentro del territorio nacional;
 
-Relación de los bienes inmuebles que en su caso utiliza, posee o administra, así como los que pretendan aportar para integrar su patrimonio como asociación religiosa, en términos del artículo séptimo transitorio de la Ley.
+III. Relación de los bienes inmuebles que en su caso utiliza, posee o administra, así como los que pretendan aportar para integrar su patrimonio como asociación religiosa, en términos del artículo séptimo transitorio de la Ley.
 
 Para el caso de bienes propiedad de la Nación, se deberá informar denominación, ubicación, uso al que está destinado y nombre del responsable del inmueble, así como la manifestación bajo protesta de decir verdad, si existe conflicto en cuanto a su uso o posesión;
 
-Los estatutos que regirán a la asociación religiosa en términos del artículo 14 del presente Reglamento y demás disposiciones aplicables de la Ley;
+IV. Los estatutos que regirán a la asociación religiosa en términos del artículo 14 del presente Reglamento y demás disposiciones aplicables de la Ley;
 
-Las pruebas que acrediten que la Iglesia o agrupación religiosa de que se trate, cuenta con notorio arraigo entre la población, tales como testimoniales o documentales expedidas por las autoridades competentes, así como el correspondiente comprobante del aviso a que se refiere el artículo 26 del presente Reglamento, entre otras pruebas.
+V. Las pruebas que acrediten que la Iglesia o agrupación religiosa de que se trate, cuenta con notorio arraigo entre la población, tales como testimoniales o documentales expedidas por las autoridades competentes, así como el correspondiente comprobante del aviso a que se refiere el artículo 26 del presente Reglamento, entre otras pruebas.
 
 Para efectos de la Ley y el presente Reglamento, se entenderá por notorio arraigo la práctica ininterrumpida de una doctrina, cuerpo de creencias o actividades de carácter religioso por un grupo de personas, en algún inmueble que bajo cualquier título utilice, posea o administre, en el cual sus miembros se hayan venido reuniendo regularmente para celebrar actos de culto público por un mínimo de cinco años anteriores a la presentación de la respectiva solicitud de registro.
 
 Por lo que se refiere al notorio arraigo, no serán tomadas en cuenta las actividades que realicen aquellas entidades o agrupaciones relacionadas con el estudio y experimentación de fenómenos psíquicos o parapsicológicos, la práctica del esoterismo, así como la difusión exclusiva de valores humanísticos o culturales u otros fines que sean diferentes a los religiosos;
 
-Relación de representantes y de asociados, en su caso. Tratándose de representantes, se deberá presentar copia de identificación oficial u otro documento idóneo que acredite su nacionalidad y edad.
+VI. Relación de representantes y de asociados, en su caso. Tratándose de representantes, se deberá presentar copia de identificación oficial u otro documento idóneo que acredite su nacionalidad y edad.
 
 Para efectos de las estructuras internas de las asociaciones religiosas, son asociados a quienes éstas les confieran ese carácter, conforme a los estatutos de las mismas. Dichas personas deberán ser mayores de edad;
 
-Dos ejemplares del escrito con firmas autógrafas de las personas señaladas en la fracción anterior, donde se solicite a la Secretaría de Relaciones Exteriores la celebración del convenio a que se refiere la fracción I del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, y
+VII. Dos ejemplares del escrito con firmas autógrafas de las personas señaladas en la fracción anterior, donde se solicite a la Secretaría de Relaciones Exteriores la celebración del convenio a que se refiere la fracción I del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, y
 
-Señalar, en su caso, a las personas autorizadas para oír y recibir todo tipo de notificaciones.
+VIII. Señalar, en su caso, a las personas autorizadas para oír y recibir todo tipo de notificaciones.
 
 #### Artículo 9o.
 
@@ -140,9 +140,9 @@ Para determinar la procedencia del registro constitutivo como asociación religi
 
 En tales casos, la Secretaría deberá expedir y entregar a la parte promovente de la solicitud de registro constitutivo, un ejemplar de los documentos siguientes:
 
-Dictamen con el que se funda y motiva la procedencia del registro constitutivo como asociación religiosa, y
+I. Dictamen con el que se funda y motiva la procedencia del registro constitutivo como asociación religiosa, y
 
-Certificado de registro constitutivo como asociación religiosa.
+II. Certificado de registro constitutivo como asociación religiosa.
 
 Dichos documentos contendrán la denominación y el número de registro constitutivo de la asociación religiosa de que se trate, los cuales tienen el carácter de exclusivos a favor de la misma.
 
@@ -152,9 +152,9 @@ Dichos documentos contendrán la denominación y el número de registro constitu
 
 Para efectos de organización y actualización de los registros de las asociaciones religiosas, éstas deberán proporcionar a la Dirección General los datos y documentos siguientes:
 
-Nombre de las personas que integran sus órganos de dirección o de administración, en su caso, y
+I. Nombre de las personas que integran sus órganos de dirección o de administración, en su caso, y
 
-Relación de las personas a quienes confieran el carácter de ministro de culto, en la que se especificará su nacionalidad y edad, anexando copia del documento oficial que las acredite. En caso de ser extranjeros, se estará a lo previsto en el artículo 18 del presente Reglamento.
+II. Relación de las personas a quienes confieran el carácter de ministro de culto, en la que se especificará su nacionalidad y edad, anexando copia del documento oficial que las acredite. En caso de ser extranjeros, se estará a lo previsto en el artículo 18 del presente Reglamento.
 
 Las asociaciones religiosas que no hayan proporcionado dichos datos y documentos durante el trámite de solicitud de registro constitutivo, lo deberán hacer en el término de veinte días hábiles, contados a partir de la fecha de entrega de los documentos a que se refiere el artículo anterior.
 
@@ -164,17 +164,17 @@ Para efectos de la toma de nota a que se refiere el presente Capítulo, la autor
 
 Los estatutos de las asociaciones religiosas deberán contener, al menos:
 
-Denominación y domicilio de la asociación religiosa de que se trate;
+I. Denominación y domicilio de la asociación religiosa de que se trate;
 
-Las bases fundamentales de su doctrina o cuerpo de creencias religiosas, mismas que podrán presentarse conjunta o separadamente a los estatutos;
+II. Las bases fundamentales de su doctrina o cuerpo de creencias religiosas, mismas que podrán presentarse conjunta o separadamente a los estatutos;
 
-Su objeto;
+III. Su objeto;
 
-Lo relativo a su sistema de autoridad y funcionamiento, las facultades de sus órganos de dirección, administración y representación, así como la vigencia de sus respectivos cargos;
+IV. Lo relativo a su sistema de autoridad y funcionamiento, las facultades de sus órganos de dirección, administración y representación, así como la vigencia de sus respectivos cargos;
 
-Los requisitos que se deben cubrir para ostentar el carácter de ministro de culto y el procedimiento para su designación, y
+V. Los requisitos que se deben cubrir para ostentar el carácter de ministro de culto y el procedimiento para su designación, y
 
-Lo que determinen en cuanto a los derechos y obligaciones de los representantes y de los asociados, en su caso.
+VI. Lo que determinen en cuanto a los derechos y obligaciones de los representantes y de los asociados, en su caso.
 
 #### Artículo 15.
 
@@ -250,11 +250,11 @@ La Dirección General tendrá a su cargo organizar y mantener actualizados los r
 
 Para que la Dirección General resuelva sobre la declaratoria de procedencia prevista en el artículo 17 de la Ley, las asociaciones religiosas que bajo cualquier título pretendan adquirir en propiedad bienes inmuebles, deberán informar lo siguiente:
 
-Ubicación y características del inmueble;
+I. Ubicación y características del inmueble;
 
-Superficie, medidas y colindancias, y
+II. Superficie, medidas y colindancias, y
 
-Uso actual y al que será destinado.
+III. Uso actual y al que será destinado.
 
 Además, se deberá manifestar, bajo protesta de decir verdad, si existe conflicto por el uso, posesión o propiedad de los inmuebles de que se trate.
 
@@ -362,13 +362,13 @@ La Comisión Sancionadora a que se refiere el artículo 30 de la Ley, estará in
 
 A dicho órgano, le corresponderá la aplicación de las sanciones previstas en la Ley, en términos de la misma, de conformidad con las reglas de operación siguientes:
 
-La Comisión sesionará las veces que sea necesario, correspondiéndole a la Dirección General instrumentar las respectivas convocatorias cuando menos con tres días hábiles de anticipación, la cual deberá contener el orden del día, el lugar, la fecha y la hora en que se celebrará la sesión;
+I. La Comisión sesionará las veces que sea necesario, correspondiéndole a la Dirección General instrumentar las respectivas convocatorias cuando menos con tres días hábiles de anticipación, la cual deberá contener el orden del día, el lugar, la fecha y la hora en que se celebrará la sesión;
 
-Los integrantes titulares del referido órgano sancionador podrán designar un suplente, suscribiendo al efecto el correspondiente documento, el cual será comunicado a la Dirección General y en el caso de ésta, la comunicación será dirigida a los demás integrantes titulares de la Comisión;
+II. Los integrantes titulares del referido órgano sancionador podrán designar un suplente, suscribiendo al efecto el correspondiente documento, el cual será comunicado a la Dirección General y en el caso de ésta, la comunicación será dirigida a los demás integrantes titulares de la Comisión;
 
-En toda sesión se requerirá como mínimo la asistencia del titular de la Dirección General y otro integrante de la Comisión, o de sus respectivos suplentes, y
+III. En toda sesión se requerirá como mínimo la asistencia del titular de la Dirección General y otro integrante de la Comisión, o de sus respectivos suplentes, y
 
-La Dirección General sustanciará los expedientes que deba conocer la Comisión, en términos de la Ley y demás ordenamientos aplicables.
+IV. La Dirección General sustanciará los expedientes que deba conocer la Comisión, en términos de la Ley y demás ordenamientos aplicables.
 
 Para los efectos a que se refiere el artículo 86 de la Ley Federal de Procedimiento Administrativo, se entenderá como superior jerárquico de la Comisión al titular de la Subsecretaría.
 
@@ -386,25 +386,25 @@ Las personas que realicen actividades de ministros de culto o se ostenten con es
 
 La asociación religiosa que se considere afectada en sus intereses jurídicos por otra asociación religiosa, podrá promover queja ante la Dirección General, la cual deberá contener los requisitos siguientes:
 
-Presentarse por escrito, en original y copia;
+I. Presentarse por escrito, en original y copia;
 
-La firma del promovente, quien deberá ser representante o apoderado legal de la quejosa y acreditar dicho carácter;
+II. La firma del promovente, quien deberá ser representante o apoderado legal de la quejosa y acreditar dicho carácter;
 
-Denominación de la asociación religiosa quejosa;
+III. Denominación de la asociación religiosa quejosa;
 
-Domicilio para oír y recibir notificaciones en el Distrito Federal;
+IV. Domicilio para oír y recibir notificaciones en el Distrito Federal;
 
-Denominación de la asociación religiosa en contra de la cual se promueve la queja, así como el domicilio en que deberá efectuarse el emplazamiento;
+V. Denominación de la asociación religiosa en contra de la cual se promueve la queja, así como el domicilio en que deberá efectuarse el emplazamiento;
 
-Las pretensiones que se reclaman;
+VI. Las pretensiones que se reclaman;
 
-Los hechos en que el quejoso basa sus pretensiones, narrándolos sucintamente, con claridad y precisión, de tal manera que la contraparte pueda producir su contestación y defensa;
+VII. Los hechos en que el quejoso basa sus pretensiones, narrándolos sucintamente, con claridad y precisión, de tal manera que la contraparte pueda producir su contestación y defensa;
 
-Los documentos base de la queja, en original y copia;
+VIII. Los documentos base de la queja, en original y copia;
 
-Los documentos que la quejosa tenga en su poder y que habrán de servir como pruebas de su parte, y
+IX. Los documentos que la quejosa tenga en su poder y que habrán de servir como pruebas de su parte, y
 
-Los fundamentos de derecho, citando los preceptos legales o principios jurídicos aplicables.
+X. Los fundamentos de derecho, citando los preceptos legales o principios jurídicos aplicables.
 
 #### Artículo 41.
 

@@ -472,7 +472,7 @@ VIII. Revisar y aprobar los presupuestos de conservación y mantenimiento de cam
 
 IX. Aprobar el control y rotación de estibas de caña en el batey del Ingenio;
 
-Aprobar la distribución de todos los gastos prorrateables efectuados durante los períodos de pre-zafra y zafra que deban ser aplicados a la masa común de caña liquidable;
+X. Aprobar la distribución de todos los gastos prorrateables efectuados durante los períodos de pre-zafra y zafra que deban ser aplicados a la masa común de caña liquidable;
 
 XI. Informar al Comité Nacional en los formatos que el mismo expida, el avance de los programas convenidos; los avances semanales y acumulados de los programas de campo y de recepción de caña en fábrica; los reportes de evaluación de actividades y los cambios de programas; el inicio y término de la operación de zafra y los demás que se le soliciten;
 
