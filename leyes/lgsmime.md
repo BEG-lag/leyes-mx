@@ -3,11 +3,14 @@ title: Ley General del Sistema de Medios de Impugnación en Materia Electoral
 abbreviation: LGSMIME
 slug: lgsmime
 published_dof: 1996-11-22
-last_reform_dof: 2023-03-02
-articles: 118
+last_reform_dof: 2022-12-20
+status: abrogada
+status_note: Ley Abrogada DOF 02-03-2023
+articles: 115
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGSMIME.doc
-source_sha256: 10645d1d75dcf8abd4409e98ae34eca3e530bae7522dd5eb614f082a55922279
-retrieved: 2026-12-18
+archived: https://web.archive.org/web/20230219224901/http://www.diputados.gob.mx/LeyesBiblio/doc/LGSMIME.doc
+source_sha256: c1c76a30b077418a68a81b7cb7ce8061683fb2bd700ccf3d32e3691668ddeaed
+retrieved: 2023-02-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgsmime.htm
 history_since: 1996-11-22
 ---
@@ -16,15 +19,9 @@ history_since: 1996-11-22
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 22 de noviembre de 1996
 
-Ley Abrogada DOF 02-03-2023
-
-Texto “Que Recupera Vigencia”
-
-*Declaratoria de invalidez del Decreto DOF 02-03-2023 que abrogó esta Ley, por Sentencia de la SCJN publicada en el Diario Oficial de la Federación el 24 de noviembre de 2023*
-
 TEXTO VIGENTE
 
-Última reforma publicada DOF 14-11-2025
+Última reforma publicada DOF 20-12-2022
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -43,8 +40,6 @@ ARTICULOS PRIMERO A TERCERO. ..........
 ARTICULO CUARTO.- Se expide la siguiente:
 
 LEY GENERAL DEL SISTEMA DE MEDIOS DE IMPUGNACION EN MATERIA ELECTORAL
-
-Abrogación de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, declarada inválida y “recupera su vigencia con el texto que tenía al 2 de marzo de 2023” por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
 
 ## LIBRO PRIMERO · Del sistema de medios de impugnación
 
@@ -102,9 +97,7 @@ f) El recurso de revisión en contra de las resoluciones y sentencias emitidas e
 
 1\. Corresponde a los órganos del Instituto Federal Electoral conocer y resolver el recurso de revisión y al Tribunal Electoral del Poder Judicial de la Federación los demás medios de impugnación previstos en el artículo anterior, en la forma y términos establecidos por esta ley y por los acuerdos generales que en aplicación de la misma dicte la Sala Superior.
 
-2\. Para la sustanciación y resolución de los medios de impugnación de la competencia del Tribunal Electoral del Poder Judicial de la Federación, a falta de disposición expresa, se estará a lo dispuesto en el Código Nacional de Procedimientos Civiles y Familiares.
-
-*Numeral reformado DOF 14-11-2025*
+2\. Para la sustanciación y resolución de los medios de impugnación de la competencia del Tribunal Electoral del Poder Judicial de la Federación, a falta de disposición expresa, se estará a lo dispuesto en el Código Federal de Procedimientos Civiles.
 
 *Artículo reformado DOF 01-07-2008*
 
@@ -206,7 +199,7 @@ h) [Cuando se pretenda impugnar cualquier acto parlamentario del Congreso de la 
 
 *Inciso adicionado DOF 19-04-2022*
 
-*Inciso declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 23-08-2022 y publicada DOF 07-07-2023*
+Inciso declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 23-08-2022
 
 ##### Artículo 11.
 
@@ -836,19 +829,11 @@ c) A los terceros interesados, por correo certificado o por telegrama o personal
 
 1\. Durante el proceso electoral federal y exclusivamente en la etapa de resultados y de declaraciones de validez, el juicio de inconformidad procederá para impugnar las determinaciones de las autoridades electorales federales que violen normas constitucionales o legales relativas a las elecciones de Presidente de los Estados Unidos Mexicanos, senadores y diputados, en los términos señalados por el presente ordenamiento.
 
-2\. Durante el proceso electoral para la elección de personas juzgadoras del Poder Judicial de la Federación, el juicio de inconformidad procederá para impugnar las determinaciones de las autoridades electorales federales que violen normas constitucionales o legales, en los términos señalados por esta ley. Los medios de impugnación no producirán efectos suspensivos sobre la resolución o acto impugnado.
-
-*Numeral adicionado DOF 15-10-2024*
-
 ##### Artículo 50.
 
-1\. Son actos impugnables a través del juicio de inconformidad, en los términos de la Ley General de Instituciones y Procedimientos Electorales y la presente ley, los siguientes:
+1\. Son actos impugnables a través del juicio de inconformidad, en los términos del Código Federal de Instituciones y Procedimientos Electorales y la presente ley, los siguientes:
 
-*Párrafo reformado DOF 15-10-2024*
-
-a) En la elección de Presidente de los Estados Unidos Mexicanos y de personas ministras de la Suprema Corte de Justicia de la Nación, así como magistradas de la Sala Superior del Tribunal Electoral y del Tribunal de Disciplina Judicial:
-
-*Párrafo reformado DOF 15-10-2024*
+a) En la elección de Presidente de los Estados Unidos Mexicanos:
 
 I. Los resultados consignados en las actas de cómputo distrital respectivas, por nulidad de la votación recibida en una o varias casillas o por error aritmético, y
 
@@ -864,9 +849,7 @@ II. Las determinaciones sobre el otorgamiento de las Constancias de Mayoría y V
 
 III. Los resultados consignados en las actas de cómputo distrital, por error aritmético.
 
-c) En la elección de diputados por el principio de representación proporcional, así como de personas magistradas de las Salas Regionales del Tribunal Electoral, los resultados consignados en las actas de cómputo distrital respectivas:
-
-*Párrafo reformado DOF 15-10-2024*
+c) En la elección de diputados por el principio de representación proporcional, los resultados consignados en las actas de cómputo distrital respectivas:
 
 I. Por nulidad de la votación recibida en una o varias casillas; o
 
@@ -885,14 +868,6 @@ e) En la elección de senadores por el principio de representación proporcional
 I. Por nulidad de la votación recibida en una o varias casillas; o
 
 II. Por error aritmético.
-
-f) En la elección de personas magistradas de Tribunales Colegiados de Circuito y de Apelación, así como personas juzgadoras de Juzgados de Distrito:
-
-I. Los resultados consignados en las actas de cómputo de entidad federativa, las declaraciones de validez de las elecciones y el otorgamiento de las Constancias de Mayoría y Validez, por nulidad de la votación recibida en una o varias casillas o por nulidad de la elección, y
-
-II. Los resultados consignados en las actas de cómputo de entidad federativa, por error aritmético.
-
-*Inciso adicionado DOF 15-10-2024*
 
 ##### Artículo 51.
 
@@ -954,17 +929,9 @@ e) La conexidad, en su caso, que guarde con otras impugnaciones.
 
 1\. Son competentes para resolver los juicios de inconformidad:
 
-a) La Sala Superior del Tribunal Electoral del Poder Judicial de la Federación, respecto de la impugnación de los actos señalados en el inciso a) del párrafo 1 del artículo 50 del presente ordenamiento, con excepción de la elección de sus integrantes, en cuyo caso corresponderá conocer al Pleno de la Suprema Corte de Justicia de la Nación quien deberá observar lo dispuesto en esta ley;
+a) La Sala Superior del Tribunal Electoral, respecto de la impugnación de los actos señalados en el inciso a) del párrafo 1 del artículo 50 del presente ordenamiento; y
 
-*Inciso reformado DOF 15-10-2024*
-
-b) La Sala Regional que ejerza jurisdicción sobre la circunscripción plurinominal a la que pertenezca la autoridad electoral responsable de los actos a que se refieren los incisos b) al e) del párrafo 1 del artículo precisado en el inciso anterior, con excepción de los cargos del Poder Judicial de la Federación, y
-
-*Inciso reformado DOF 15-10-2024*
-
-c) La Sala Superior del Tribunal Electoral del Poder Judicial de la Federación respecto de la impugnación de los actos correspondientes a los cargos del Poder Judicial de la Federación señalados en el inciso c) y en el inciso f) del párrafo del artículo señalado en el inciso anterior.
-
-*Inciso adicionado DOF 15-10-2024*
+b) La Sala Regional que ejerza jurisdicción sobre la circunscripción plurinominal a la que pertenezca la autoridad electoral responsable de los actos a que se refieren los incisos b) al e) del párrafo 1 del artículo precisado en el inciso anterior.
 
 #### CAPITULO IV · De la legitimación y de la personería
 
@@ -980,33 +947,21 @@ b) Los candidatos, exclusivamente cuando por motivos de inelegibilidad la autori
 
 *Párrafo adicionado DOF 01-07-2008*
 
-3\. Cuando se impugne la elección de personas juzgadoras del Poder Judicial de la Federación, el respectivo juicio de inconformidad deberá presentarse por la persona candidata interesada.
-
-*Numeral adicionado DOF 15-10-2024*
-
 #### CAPITULO V · De los plazos y de los términos
 
 ##### Artículo 55.
 
 1\. La demanda del juicio de inconformidad deberá presentarse dentro de los cuatro días contados a partir del día siguiente de que concluya la práctica de los cómputos:
 
-a) Distritales de la elección presidencial y de la elección de personas ministras de la Suprema Corte de Justicia de la Nación, así como personas magistradas de la Sala Superior del Tribunal Electoral o del Tribunal de Disciplina Judicial, para impugnar los actos a que se refiere el inciso a) del párrafo 1 del artículo 50 de este ordenamiento;
-
-*Inciso reformado DOF 15-10-2024*
+a) Distritales de la elección presidencial, para impugnar los actos a que se refiere el inciso a) del párrafo 1 del artículo 50 de este ordenamiento;
 
 b) Distritales de la elección de diputados por ambos principios, para impugnar los actos a que se refieren los incisos b) y c) del párrafo 1 del artículo 50 de este ordenamiento; y
 
-c) De entidades federativas de la elección de senadores por ambos principios y de asignación a la primera minoría, así como la elección de personas magistradas de Tribunales de Circuito, de Apelación, de las Salas Regionales del Tribunal Electoral y juezas de Juzgados de Distrito, para impugnar los actos a que se refieren los incisos d), e) y f) del párrafo 1 del artículo 50 de este ordenamiento.
+c) De entidades federativas de la elección de senadores por ambos principios y de asignación a la primera minoría, para impugnar los actos a que se refieren los incisos d) y e) del párrafo 1 del artículo 50 de este ordenamiento.
 
-*Inciso reformado DOF 15-10-2024*
+2\. Cuando se impugne la elección de Presidente de los Estados Unidos Mexicanos por nulidad de toda la elección, el respectivo juicio de inconformidad deberá promoverse a más tardar dentro de los cuatro días posteriores a la presentación del informe a que se refiere el artículo 310 del Código Federal de Instituciones y Procedimientos Electorales.
 
-2\. Cuando se impugne la elección de Presidente de los Estados Unidos Mexicanos por nulidad de toda la elección, el respectivo juicio de inconformidad deberá promoverse a más tardar dentro de los cuatro días posteriores a la presentación del informe a que se refiere el artículo 326 de la Ley General de Instituciones y Procedimientos Electorales.
-
-*Numeral adicionado DOF 01-07-2008. Reformado DOF 15-10-2024*
-
-3\. Cuando se impugne la elección de personas ministras de la Suprema Corte de Justicia de la Nación, magistradas de la Sala Superior y del Tribunal de Disciplina Judicial, deberá promoverse a más tardar dentro de los cuatro días posteriores a que el Consejo General del Instituto realice la declaratoria de resultados correspondiente.
-
-*Numeral adicionado DOF 15-10-2024*
+*Párrafo adicionado DOF 01-07-2008*
 
 #### CAPITULO VI · De las sentencias
 
@@ -1076,13 +1031,7 @@ c) En su caso, a la Oficialía Mayor de la Cámara del Congreso de la Unión que
 
 a) En juicios de inconformidad que se hayan promovido en contra de los resultados de las elecciones de diputados y senadores, así como las asignaciones por el principio de representación proporcional que respecto de dichas elecciones realice el Consejo General del Instituto, siempre y cuando se cumplan los presupuestos y requisitos establecidos en este ordenamiento, y
 
-b) En los demás medios de impugnación de la competencia de las Salas Regionales, cuando hayan determinado la no aplicación de una ley electoral por considerarla contraria a la Constitución Federal.
-
-*Inciso reformado DOF 15-10-2024*
-
-2\. El recurso de reconsideración también procederá para impugnar las sentencias de las Salas Regionales vinculadas con los juicios relacionados con la elección de cargos del Poder Judicial de la Federación a que se refiere el artículo 96 de la Constitución Federal.
-
-*Numeral adicionado DOF 15-10-2024*
+b) En los demás medios de impugnación de la competencia de las Salas Regionales, cuando hayan determinado la no aplicación de una ley electoral por considerarla contraria a la Constitución.
 
 *Artículo reformado DOF 01-07-2008*
 
@@ -1222,9 +1171,7 @@ c) A la Oficialía Mayor de la Cámara que corresponda del Congreso de la Unión
 
 ##### Artículo 71.
 
-1\. Las nulidades establecidas en este Título podrán afectar la votación emitida en una o varias casillas y, en consecuencia, los resultados del cómputo de la elección impugnada; o la elección en un distrito electoral uninominal para la fórmula de diputados de mayoría relativa; o la elección en una entidad federativa para la fórmula de senadores por el principio de mayoría relativa o la asignación de primera minoría; o la elección para Presidente de los Estados Unidos Mexicanos. Para la impugnación de la elección de diputados o senadores por el principio de representación proporcional, se estará a lo dispuesto por los párrafos 2 y 3 del artículo 52 de esta ley. Asimismo, podrán afectar los resultados del cómputo de las elecciones de personas integrantes del Poder Judicial de la Federación.
-
-*Numeral reformado DOF 15-10-2024*
+1\. Las nulidades establecidas en este Título podrán afectar la votación emitida en una o varias casillas y, en consecuencia, los resultados del cómputo de la elección impugnada; o la elección en un distrito electoral uninominal para la fórmula de diputados de mayoría relativa; o la elección en una entidad federativa para la fórmula de senadores por el principio de mayoría relativa o la asignación de primera minoría; o la elección para Presidente de los Estados Unidos Mexicanos. Para la impugnación de la elección de diputados o senadores por el principio de representación proporcional, se estará a lo dispuesto por los párrafos 2 y 3 del artículo 52 de esta ley.
 
 2\. Los efectos de las nulidades decretadas por el Tribunal Electoral respecto de la votación emitida en una o varias casillas o de una elección en un distrito electoral uninominal o en una entidad federativa, o bien, en la elección de Presidente de los Estados Unidos Mexicanos, se contraen exclusivamente a la votación o elección para la que expresamente se haya hecho valer el juicio de inconformidad, tomando en cuenta lo dispuesto en la parte final del párrafo anterior.
 
@@ -1314,24 +1261,6 @@ c) Cuando el candidato ganador de la elección resulte inelegible.
 
 *Artículo adicionado DOF 01-07-2008*
 
-##### Artículo 77 Ter.
-
-1\. Son causales de nulidad de la elección de personas juzgadoras del Poder Judicial de la Federación, adicionalmente a las aplicables previstas en la base VI del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos:
-
-a) Cuando alguna o algunas de las causales de nulidad previstas en el párrafo 1 del artículo 75 de esta ley, se acrediten en por lo menos el veinticinco por ciento de las casillas instaladas en el territorio nacional, o en el respectivo circuito judicial o circunscripción plurinominal y, en su caso, no se hayan corregido durante el recuento de votos;
-
-b) Cuando en el territorio nacional o en el respectivo circuito judicial o circunscripción plurinominal, no se instale el veinticinco por ciento o más de las casillas y consecuentemente la votación no hubiere sido recibida;
-
-c) Cuando la candidatura ganadora de la elección resulte inelegible;
-
-d) Cuando se acredite el uso de financiamiento público o privado, con excepción del legalmente permitido por la Ley General de Instituciones y Procedimientos Electorales, o
-
-e) Cuando se acredite que partidos políticos o personas servidoras públicas beneficiaron o perjudicaron indebidamente una campaña de una persona candidata.
-
-2\. Las causales de nulidad señaladas en el párrafo anterior deberán estar plenamente acreditadas y se debe demostrar que las mismas fueron determinantes para el resultado de la elección.
-
-*Artículo adicionado DOF 15-10-2024*
-
 ##### Artículo 78.
 
 1\. Las Salas del Tribunal Electoral podrán declarar la nulidad de una elección de diputados o senadores cuando se hayan cometido en forma generalizada violaciones sustanciales en la jornada electoral, en el distrito o entidad de que se trate, se encuentren plenamente acreditadas y se demuestre que las mismas fueron determinantes para el resultado de la elección, salvo que las irregularidades sean imputables a los partidos promoventes o sus candidatos.
@@ -1366,11 +1295,11 @@ A fin de salvaguardar las libertades de expresión, información y a fin de fort
 
 ##### Artículo 79.
 
-1\. El juicio para la protección de los derechos político-electorales, sólo procederá cuando la ciudadanía en forma individual o a través de sus representantes legales, haga valer presuntas violaciones a sus derechos de votar y ser votado en las elecciones populares, de asociarse individual y libremente para tomar parte en forma pacífica en los asuntos políticos y de afiliarse libre e individualmente a los partidos políticos. En el supuesto previsto en el inciso e) del párrafo 1 del siguiente artículo, la demanda deberá presentarse por conducto de quien ostente la representación legítima de la organización o agrupación política agraviada.
+1\. El juicio para la protección de los derechos político-electorales, sólo procederá cuando el ciudadano por sí mismo y en forma individual o a través de sus representantes legales, haga valer presuntas violaciones a sus derechos de votar y ser votado en las elecciones populares, de asociarse individual y libremente para tomar parte en forma pacífica en los asuntos políticos y de afiliarse libre e individualmente a los partidos políticos. En el supuesto previsto en el inciso e) del párrafo 1 del siguiente artículo, la demanda deberá presentarse por conducto de quien ostente la representación legítima de la organización o agrupación política agraviada.
 
-2\. Asimismo, resultará procedente para impugnar los actos y resoluciones por quien, teniendo interés jurídico, considere que indebidamente se afecta su derecho para integrar las autoridades electorales de las entidades federativas, así como la titularidad de los diversos cargos del Poder Judicial de la Federación electos por votación libre, directa y secreta, a que se refiere el artículo 96 de la Constitución Federal.
+2\. Asimismo, resultará procedente para impugnar los actos y resoluciones por quien teniendo interés jurídico, considere que indebidamente se afecta su derecho para integrar las autoridades electorales de las entidades federativas.
 
-*Artículo reformado DOF 01-07-2008, 15-10-2024*
+*Artículo reformado DOF 01-07-2008*
 
 ##### Artículo 80.
 
@@ -1403,12 +1332,6 @@ g) Considere que los actos o resoluciones del partido político al que está afi
 h) Considere que se actualiza algún supuesto de violencia política contra las mujeres en razón de género, en los términos establecidos en la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia y en la Ley General de Instituciones y Procedimientos Electorales.
 
 *Inciso adicionado DOF 13-04-2020*
-
-i) Considere que se violó su derecho político-electoral de ser votado o votada a alguno de los cargos del Poder Judicial de la Federación electos por votación libre, directa y secreta, a que se refiere el artículo 96 de la Constitución Federal.
-
-En estos casos no operará la suplencia de la queja.
-
-*Inciso adicionado DOF 15-10-2024*
 
 2\. El juicio sólo será procedente cuando el actor haya agotado todas las instancias previas y realizado las gestiones necesarias para estar en condiciones de ejercer el derecho político–electoral presuntamente violado, en la forma y en los plazos que las leyes respectivas establezcan para tal efecto.
 
@@ -1618,9 +1541,7 @@ a) La Ley Federal de los Trabajadores al Servicio del Estado;
 
 b) La Ley Federal del Trabajo;
 
-c) Código Nacional de Procedimientos Civiles y Familiares;
-
-*Inciso reformado DOF 14-11-2025*
+c) El Código Federal de Procedimientos Civiles;
 
 d) Las leyes de orden común;
 
@@ -1749,36 +1670,6 @@ c) Del acuerdo de desechamiento que emita el Instituto a una denuncia.
 1\. Para la tramitación, sustanciación y resolución del recurso previsto en este Libro, serán aplicables, en lo conducente, las reglas de procedimiento establecidas en esta Ley y en particular las señaladas en el recurso de apelación contenidas en el Título Tercero del Libro Segundo.
 
 *Artículo adicionado DOF 23-05-2014*
-
-## LIBRO SEPTIMO · Del Juicio Electoral
-
-*Libro adicionado DOF 15-10-2024*
-
-### TITULO UNICO · De las Reglas Particulares
-
-*Título adicionado DOF 15-10-2024*
-
-#### CAPITULO UNICO · De la Procedencia y Competencia
-
-*Capítulo adicionado DOF 15-10-2024*
-
-##### Artículo 111.
-
-1\. El Juicio Electoral será procedente para impugnar los actos y resoluciones que restrinjan el derecho a ser votadas de las personas candidatas a ministras, magistradas o juezas del Poder Judicial de la Federación en el proceso electoral respectivo.
-
-2\. Sólo podrán promover Juicio Electoral las personas que acrediten su interés jurídico como candidatas a ministras, magistradas o juezas del Poder Judicial de la Federación.
-
-3\. Las Salas del Tribunal Electoral, en sus respectivas jurisdicciones, serán competentes para conocer de este recurso. Tratándose de asuntos vinculados con la elección de personas magistradas de las Salas Regionales del Tribunal Electoral, será competente la Sala Superior. En los casos de asuntos vinculados con la elección de personas magistradas de la Sala Superior, será competente el Pleno de la Suprema Corte de Justicia de la Nación.
-
-4\. El plazo para impugnar será de tres días, contados a partir del día siguiente a aquél en que se haya notificado o tenga conocimiento de la resolución o el acto correspondiente.
-
-*Artículo adicionado DOF 15-10-2024*
-
-##### Artículo 112.
-
-1\. Para la tramitación, sustanciación y resolución del Juicio Electoral, serán aplicables, en lo conducente, las reglas de procedimiento establecidas en esta ley y en particular las señaladas en el recurso de apelación contenidas en el Título Tercero del Libro Segundo, con excepción de lo relacionado a las pruebas.
-
-*Artículo adicionado DOF 15-10-2024*
 
 ## TRANSITORIOS
 
@@ -2015,321 +1906,3 @@ Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de 
 Ciudad de México, a 9 de noviembre de 2022.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 19 de diciembre de 2022.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.
-
-[DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación y se expide la Ley General de los Medios de Impugnación en Materia Electoral.]
-
-### Decreto declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales el 23-06-2023 y publicada DOF 24-11-2023
-
-*Publicado en el Diario Oficial de la Federación el 2 de marzo de 2023*
-
-[Transitorios]
-
-[Primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.]
-
-[Segundo. Se abroga la Ley General del Sistema de Medios de Impugnación en Materia Electoral, publicada el 22 de noviembre de 1996 en el Diario Oficial de la Federación.]
-
-[Tercero. Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
-
-Las disposiciones generales emitidas por el Instituto Nacional Electoral con antelación a la entrada en vigor del presente Decreto seguirán vigentes, en lo que no se opongan a la Constitución y el presente Decreto, hasta en tanto el Consejo General del Instituto Nacional Electoral emita aquéllas que deban sustituirlas.]
-
-[Cuarto. El presente Decreto no será aplicable en los procesos electorales del Estado de México y de Coahuila en 2023.]
-
-[Quinto. Los módulos de atención ciudadana del Registro Federal de Electores con que cuente el Instituto Nacional Electoral seguirán operando de forma normal. No deberá alterarse su cantidad con motivo de la restructuración administrativa.]
-
-[Sexto. Los procedimientos, medios de impugnación y actos jurídicos en general que se encuentren en trámite a la entrada en vigor del presente Decreto, se resolverán conforme a las disposiciones jurídicas vigentes al momento de su inicio.]
-
-[Séptimo. Entre enero y abril de 2023, el Consejo General del Instituto Nacional Electoral identificará la normativa que se deberá adecuar conforme al presente Decreto, para garantizar que, antes del inicio del proceso electoral 2023-2024, haya emitido la necesaria para proveer el cumplimiento de lo dispuesto en las reformas contenidas.]
-
-[Octavo. Los acuerdos mediante los cuales el Instituto Nacional Electoral haya ejercido la facultad de atracción a la entrada en vigor del presente Decreto, conservarán su vigencia y objeto en sus términos y, en lo aplicable, se ejecutarán en la organización de los procesos electorales federal y locales de 2023-2024.]
-
-[Noveno. Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto aprobado al Instituto Nacional Electoral, por lo que no se autorizarán recursos adicionales para tales efectos ni en los ejercicios fiscales subsecuentes.]
-
-[Décimo. A más tardar en abril de 2023, el Consejo General identificará las medidas, adecuaciones administrativas y el costo que implicará la reestructuración orgánica del Instituto para el cumplimiento de las disposiciones establecidas en el presente Decreto, y planificará su ejecución para que, a más tardar el 1 de agosto de 2023, se haya concluido. Los remanentes presupuestales que se generen con motivo de la presente disposición, deben ser reintegrados a la Tesorería de la Federación.]
-
-[Décimo Primero. El Instituto garantizará que la reestructuración orgánica que derive del presente Decreto se realice con pleno respeto a los derechos laborales de las personas trabajadoras que se encuentren adscritas bajo cualquier régimen laboral.
-
-Para cubrir el pago de posibles indemnizaciones, se destinarán los recursos que integran los fideicomisos de pasivo laboral y de infraestructura inmobiliaria del Instituto Nacional Electoral. Una vez ejecutada la totalidad de los pagos correspondientes, se extinguirán y liquidarán dichos fideicomisos; sus remanentes se entregarán a la Tesorería Federación.]
-
-[Décimo Segundo. Entre enero y mayo de 2023, el Consejo General tomará opinión de los órganos desconcentrados con relación al perfil y competencias idóneas de los vocales operativos, con el fin de que, a más tardar el 1o. de junio siguiente, se tenga concluido el diseño del proceso de evaluación de los actuales vocales de las Juntas Distritales para determinar de entre ellos, quiénes ocuparán el cargo de vocal operativo en las oficinas auxiliares que se instalarán con motivo de la entrada en vigor del presente Decreto.
-
-El mismo mecanismo se seguirá respecto de las actuales Juntas Locales para diseñar el proceso de evaluación y determinar la integración de los órganos locales.
-
-A más tardar el 15 de agosto de 2023, deberán quedar instalados los órganos locales y las oficinas auxiliares de conformidad con el presente Decreto, para operar en los siguientes procesos electorales.]
-
-[Décimo Tercero. La Secretaría Ejecutiva revisará con las unidades administrativas, órganos delegacionales y subdelegacionales del Instituto las estructuras orgánicas no incluidas en la reestructuración prevista en el presente Decreto, con el fin de compactarlas al mínimo indispensable para su operación.]
-
-[Décimo Cuarto. A más tardar el 1o. de mayo de 2023, el Consejo General emitirá los lineamientos para la revisión, redimensionamiento y compactación de la estructura orgánica de las unidades administrativas del Instituto ordenada en el presente Decreto, así como de la Coordinación Nacional de Comunicación Social, la Coordinación de Asuntos Internacionales, la Dirección del Secretariado y la Unidad Técnica de Servicios de Informática.
-
-Los lineamientos deberán establecer la metodología y políticas para cumplir tal fin, así como criterios técnicos para garantizar la debida alineación de las estructuras orgánicas y ocupacionales con las atribuciones conferidas en los ordenamientos jurídicos aplicables; evitar la duplicidad de funciones con otras unidades administrativas; establecer y justificar la descripción y perfiles de puestos; ejecutar una efectiva valuación de puestos; propiciar el equilibrio en los tramos de control, y evitar saltos jerárquicos en la línea de mando.
-
-Las propuestas que se realicen para cada una de las unidades administrativas serán validadas técnicamente por el Órgano Interno de Control.]
-
-[Décimo Quinto. La Dirección Ejecutiva de Administración auxiliará a la Comisión de Administración para definir y realizar, a más tardar el 1o. de agosto de 2023, los cambios en las asignaciones presupuestales, adscripción de personal, mobiliario, vehículos, instrumentos, aparatos, maquinaria, archivos y demás bienes utilizados por las unidades administrativas sujetas a la reestructuración señalada en el presente Decreto.]
-
-[Décimo Sexto. En la sesión ordinaria del mes de mayo de 2023, el Consejo General del Instituto emitirá los nombramientos de titulares de Direcciones Ejecutivas conforme a la reestructuración ordenada en el presente Decreto.]
-
-[Décimo Séptimo. Dada la modificación de las facultades de Secretaría Ejecutiva con la entrada en vigor del presente Decreto, la persona titular de dicho cargo cesará en sus funciones a partir de su publicación.
-
-De inmediato, el Consejo General nombrará de entre los directores ejecutivos, a un encargado de despacho. En la sesión ordinaria del mes de mayo de 2023, designará a la persona titular de la Secretaría Ejecutiva para el periodo 2023-2029 que cumpla los requisitos correspondientes.]
-
-[Décimo Octavo. El Instituto expedirá un nuevo Estatuto del Servicio Profesional Electoral Nacional a más tardar el 30 de julio de 2023, con el fin de unificar sus dos sistemas: del Instituto y de los organismos públicos locales.]
-
-[Décimo Noveno. Los Congresos de los Estados realizarán las adecuaciones necesarias a su legislación secundaria conforme al presente Decreto antes de noventa días del inicio del proceso electoral de 2023-2024.]
-
-[Vigésimo. Los Organismos Públicos Locales realizarán las adecuaciones de sus estructuras orgánicas para establecer la estructura ocupacional mínima señalada en el artículo 99, párrafos 3 y 4 de la reforma a la Ley General de Instituciones y Procedimientos Electorales contenida en el presente Decreto, antes de noventa días del inicio del proceso electoral local de 2023-2024.]
-
-[Vigésimo Primero. Se ratifica a los actuales Consejeros Electorales del Consejo Generales y al titular del Órgano Interno de Control del Instituto Nacional Electoral para seguir en funciones hasta en tanto concluyan su encargo para el periodo en que fueron designados por la Cámara de Diputados.]
-
-[Vigésimo Segundo. El Congreso de la Unión creará una comisión de estudio para la implementación del voto electrónico, con la participación del Instituto Nacional Electoral y el Consejo Nacional de Ciencia y Tecnología para diseñar de manera gradual, cierta, segura y austera, un sistema de votación que utilice las tecnologías de la información y telecomunicaciones para facilitar la emisión del voto, con certeza absoluta y seguridad comprobada, en resguardo del ejercicio del voto libre y secreto. En un lapso máximo de cinco años deberá presentar al Congreso sus resultados. Mientras tanto, el Instituto Nacional Electoral y los Organismos Públicos Locales se abstendrán de destinar recursos para el diseño e implementación de sistemas de votación que ajenos a los resultados de la Comisión señalada en el presente transitorio.]
-
-[Vigésimo Tercero. A más tardar en la sesión ordinaria de mayo de 2023, el Consejo General del Instituto Nacional Electoral emitirá un reglamento único que regule el funcionamiento de su estructura orgánica, así como la organización y el funcionamiento de las comisiones del Consejo General y los órganos del Instituto.]
-
-[Vigésimo Cuarto. Los “libros de registro” a que se refieren la Ley General de Instituciones y Procedimientos Electorales y la Ley General de Partidos Políticos podrán convertirse en sistemas informáticos que permitan garantizar la generación de bases de datos oficiales sobre los asuntos mandatados por dichos ordenamientos.]
-
-[Vigésimo Quinto. El Instituto Nacional Electoral, a partir de la entrada en vigor del presente Decreto, realizará un nuevo cálculo y revisión integral de los tabuladores salariales de su personal y de los organismos públicos locales, para ser aplicados dentro de los 180 días siguientes a la fecha referida, con el fin de adecuar las remuneraciones a los topes establecidos en el artículo 127 constitucional. En ningún caso, se considerará que el personal de Instituto Nacional Electoral y organismos públicos locales realizan un trabajo especializado o técnico calificado que justifique una excepción al límite establecido en la fracción II del párrafo segundo de la disposición constitucional señalada.]
-
-[Vigésimo Sexto. El Consejo General del Instituto Nacional Electoral, a propuesta de la Dirección Ejecutiva de Administración, deberá emitir lineamientos que regulen las funciones de su personal de la rama administrativa, conforme a las disposiciones contenidas en el presente Decreto.]
-
-[Vigésimo Séptimo. La Comisión de Administración y el Pleno de la Sala Superior emitirán los acuerdos necesarios para garantizar que la entrada en vigor del presente Decreto se realice con pleno respeto a los derechos laborales de las personas trabajadoras que se encuentren adscritas bajo cualquier régimen laboral.]
-
-[Vigésimo Octavo. Las normas establecidas en los artículos 11 bis, párrafo 1, de la Ley General de instituciones y Procedimientos Electorales y 44, párrafo 2, de la Ley General de Partidos Políticos serán vigentes, en tanto no se homogenicen las fechas de elección de las personas titulares de los poderes ejecutivos de las entidades federativas para garantizar que la elección paritaria de dichos ejecutivos en una sola circunscripción.]
-
-[Vigésimo Noveno. Se abrogan todos los acuerdos o resoluciones emitidos por la autoridad electoral que vulneren el derecho a la libertad de expresión o al libre ejercicio periodístico.]
-
-[Trigésimo. Para efectos de lo dispuesto en el numeral 1 del artículo 11 Bis de la Ley General de Instituciones y Procedimientos Electorales, se computará el inicio del ciclo de las postulaciones a las gubernaturas y jefatura de gobierno de las entidades federativas a partir de la elección de 2024.]
-
-[Ciudad de México, a 22 de febrero de 2023.- Dip. Santiago Creel Miranda, Presidente.- Sen. Alejandro Armenta Mier, Presidente.- Dip. Brenda Espinoza Lopez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas."]
-
-[En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 1 de marzo de 2023.- Andrés Manuel López Obrador.- Rúbrica.- El Secretario de Gobernación, Lic. Adán Augusto López Hernández.- Rúbrica.]
-
-PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 71/2023 y sus acumuladas 75/2023, 89/2023, 90/2023, 91/2023, 92/2023 y 93/2023, promovidas por los Partidos Políticos Movimiento Ciudadano, de la Revolución Democrática y Acción Nacional, diversos diputados y senadores del Congreso de la Unión, el Partido Político Revolucionario Institucional y el Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales.
-
-Notificados al Congreso de la Unión para efectos legales el 23 de junio de 2023
-
-Al margen un sello con el Escudo Nacional, que dice: Poder Judicial de la Federación.- Suprema Corte de Justicia de la Nación.
-
-SECRETARÍA GENERAL DE ACUERDOS
-
-OFICIO NÚM. SGA/MOKM/252/2023
-
-SEÑOR LICENCIADO EDUARDO ARANDA MARTÍNEZ
-
-SECRETARIO DE LA SECCIÓN DE TRÁMITE DE
-
-CONTROVERSIAS CONSTITUCIONALES Y DE
-
-ACCIONES DE INCONSTITUCIONALIDAD DE LA
-
-SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
-
-P R E S E N T E
-
-El Tribunal Pleno, en su sesión celebrada el veintidós de junio de dos mil veintitrés, resolvió la acción de inconstitucionalidad 71/2023 y sus acumuladas 75/2023, 89/2023, 90/2023, 91/2023, 92/2023 y 93/2023, promovidas por los Partidos Políticos Movimiento Ciudadano, de la Revolución Democrática y Acción Nacional, diversos diputados y senadores del Congreso de la Unión, el Partido Político Revolucionario Institucional y el Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales, en los términos siguientes:
-
-“PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad y sus acumuladas.
-
-**SEGUNDO.** Se declara la invalidez del DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación y se expide la Ley General de los Medios de Impugnación en Materia Electoral, publicado en el Diario Oficial de la Federación el dos de marzo de dos mil veintitrés, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, de conformidad con los apartados VI y VII de esta decisión.
-
-**TERCERO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.”
-
-Cabe señalar que el Tribunal Pleno determinó que la declaratoria de invalidez surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, por lo que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación, inclusive al titular del Poder Ejecutivo Federal, al Instituto Nacional Electoral, al Tribunal Electoral del Poder Judicial de la Federación y a la Fiscalía General de la República.
-
-Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez, le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso de la Unión.
-
-Atentamente
-
-Ciudad de México; 22 de junio de 2023
-
-LICENCIADO RAFAEL COELLO CETINA.- Rúbrica.
-
-Notificados los puntos resolutivos a la Cámara de Diputados del H. Congreso de la Unión el viernes 23 de junio de 2023 a las 13:00 hrs.- Dirección General de Asuntos Jurídicos.- Sello de Recibido.
-
-### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 62/2022 y su acumulada 77/2022, así como los Votos Particular de la señora Ministra Yasmín Esquivel Mossa y Concurrente del señor Ministro Javier Laynez Potisek.
-
-*Publicada en el Diario Oficial de la Federación el 7 de julio de 2023*
-
-Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
-
-ACCIÓN DE INCONSTITUCIONALIDAD 62/2022 Y SU ACUMULADA 77/2022
-
-PROMOVENTES: PARTIDO POLÍTICO MOVIMIENTO CIUDADANO Y DIVERSOS INTEGRANTES DE LA SEXAGÉSIMA QUINTA LEGISLATURA DE LA CÁMARA DE SENADORES DEL CONGRESO DE LA UNIÓN.
-
-PONENTE: MINISTRO LUIS MARÍA AGUILAR MORALES
-
-SECRETARIO: LUIS ALBERTO TREJO OSORNIO
-
-Ciudad de México. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, en sesión correspondiente al veintidós de agosto de dos mil veintidós, emite la siguiente:
-
-SENTENCIA
-
-……..
-
-VI. EFECTOS.
-
-229\. El artículo 73, en relación con los diversos 41, 43, 44 y 45 de la Ley Reglamentaria de la materia, señalan que las sentencias deben contener los alcances y efectos de estas, así como fijar con precisión los órganos obligados a cumplirla, las normas generales respecto de las cuales opere y todos aquellos elementos necesarios para su plena eficacia en el ámbito que corresponda. Además, se debe fijar la fecha a partir de la cual la sentencia producirá sus efectos.
-
-230\. Declaratoria de invalidez: En atención a las consideraciones desarrolladas en el apartado precedente, se declara la invalidez del inciso h) del numeral 1 del artículo 10 de la Ley General del Sistemas de Medios de Impugnación en Materia Electoral, adicionado mediante Decreto publicado en el Diario Oficial de la Federación el diecinueve de abril de dos mil veintidós.
-
-231\. Fecha a partir de la cual surtirá efectos la declaratoria general de invalidez: Conforme a lo dispuesto por el artículo 45, párrafo primero, de la ley Reglamentaria, esta resolución y la declaratoria de invalidez surtirán efectos a partir de la notificación de los puntos resolutivos de esta sentencia al Congreso de la Unión.
-
-232\. Lo anterior, porque si bien esta acción de inconstitucionalidad fue tramitada como un medio de control abstracto de constitucionalidad en materia electoral, lo cierto es que no tiene un impacto directo en los procesos electorales que se encuentran en curso, ni en aquellos que darán inicio en los próximos meses. Las consecuencias de la presente decisión se circunscriben al ámbito del acceso y desempeño de los cargos públicos representativos de los parlamentarios, de manera que la promoción de medios de impugnación relacionados con esta temática no afectará directamente el desarrollo de los procesos electorales en curso, de manera que no es necesario postergar los efectos de la declaratoria de invalidez.
-
-233\. Notificaciones: Finalmente, para el eficaz cumplimiento de esta sentencia, además del Congreso de la Unión y las Partes, también deberá notificarse a la Sala Superior del Tribunal Electoral del Poder Judicial de la Federación.
-
-VII. DECISIÓN.
-
-234\. Por lo antes expuesto, el Pleno de la Suprema Corte de Justicia de la Nación resuelve:
-
-**PRIMERO.** Es procedente y fundada la presente acción de inconstitucionalidad y su acumulada.
-
-**SEGUNDO.** Se declara la invalidez del artículo 10, numeral 1, inciso h), de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, adicionado mediante el DECRETO publicado en el Diario Oficial de la Federación el diecinueve de abril de dos mil veintidós, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, en términos de los apartados V y VI de esta decisión.
-
-**TERCERO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
-
-Notifíquese; mediante oficio a las partes y a la Sala Superior del Tribunal Electoral del Poder Judicial de la Federación y, en su oportunidad, archívese el expediente como asunto concluido.
-
-Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
-
-……..
-
-El señor Ministro Presidente Zaldívar Lelo de Larrea declaró que el asunto se resolvió en los términos precisados.
-
-Firman los señores Ministros Presidente y el Ponente con el Secretario General de Acuerdos que autoriza y da fe.
-
-Presidente, Ministro Arturo Zaldívar Lelo de Larrea.- Firmado electrónicamente.- Ponente, Ministro Luis María Aguilar Morales.- Firmado electrónicamente.- Secretario General de Acuerdos, Lic. Rafael Coello Cetina.- Firmado electrónicamente.
-
-EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de cuarenta y cuatro fojas útiles, en las que se cuenta esta certificación, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 62/2022 y su acumulada 77/2022, promovidas por el Partido Político Movimiento Ciudadano y diversos integrantes de la Sexagésima Quinta Legislatura de la Cámara de Senadores del Congreso de la Unión, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veintidós de agosto de dos mil veintidós. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a treinta de mayo de dos mil veintitrés.- Rúbrica.
-
-### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 71/2023 y sus acumuladas 75/2023, 89/2023, 90/2023, 91/2023, 92/2023 y 93/2023, así como los Votos Particular de la señora Ministra Loretta Ortiz Ahlf, Concurrentes de las señoras Ministras Ana Margarita Ríos Farjat y Presidenta Norma Lucía Piña Hernández, y Concurrente y Particular del señor Ministro Arturo Zaldívar Lelo de Larrea.
-
-*Publicada en el Diario Oficial de la Federación el 24 de noviembre de 2023*
-
-Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
-
-ACCIÓN DE INCONSTITUCIONALIDAD 71/2023 Y SUS ACUMULADAS 75/2023, 89/2023, 90/2023, 91/2023, 92/2023 y 93/2023
-
-PROMOVENTES: PARTIDO MOVIMIENTO CIUDADANO, PARTIDO DE LA REVOLUCIÓN DEMOCRÁTICA, PARTIDO ACCIÓN NACIONAL, DIPUTADOS Y SENADORES DEL CONGRESO DE LA UNIÓN, PARTIDO REVOLUCIONARIO INSTITUCIONAL E INSTITUTO NACIONAL DE TRANSPARENCIA, ACCESO A LA INFORMACIÓN Y PROTECCIÓN DE DATOS PERSONALES
-
-VISTO BUENO
-
-SR. MINISTRO
-
-MINISTRO PONENTE: JAVIER LAYNEZ POTISEK
-
-COTEJÓ
-
-SECRETARIO: ALFREDO NARVÁEZ MEDÉCIGO
-
-COLABORARON: HÉCTOR ARMANDO SALINAS OLIVARES Y RAFAEL DE LEÓN DEL ÁNGEL
-
-Ciudad de México. El Tribunal Pleno de la Suprema Corte de Justicia de la Nación, en sesión correspondiente al veintidós de junio de dos mil veintitrés, emite la siguiente:
-
-SENTENCIA
-
-………
-
-VII. EFECTOS.
-
-200\. En términos de los artículos 41, fracción IV, y 73 de la Ley Reglamentaria, en las sentencias dictadas en acciones de inconstitucionalidad la Suprema Corte de Justicia de la Nación debe fijar los alcances y efectos, así como cualquier otro elemento que resulte indispensable para la plena eficacia del fallo.
-
-201\. Declaratoria de invalidez. En el apartado relativo al estudio de fondo se determinó que resultaban fundados algunos de los conceptos de invalidez relacionados con el procedimiento legislativo.
-
-202\. Toda vez que estos motivos de inconstitucionalidad afectan a todas las disposiciones del decreto impugnado, se declara la invalidez del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación, y se expide la Ley General de los Medios de Impugnación en Materia Electoral, publicado en el Diario Oficial de la Federación el dos de marzo de dos mil veintitrés, en su totalidad.
-
-203\. Vigencia de las normas anteriores al decreto. Tal como se resolvió en la acción de inconstitucionalidad 29/2023 y sus acumuladas 30/2023, 31/2023, 37/2023, 38/2023, 43/2023 y 47/2023, a fin de preservar el principio de certeza que rige en materia electoral, este Tribunal Pleno estima conveniente precisar que, toda vez que se determinó la invalidez del decreto impugnado en su totalidad, éste deja de tener eficacia por completo. En consecuencia, las normas vinculadas por él recuperan su vigencia con el texto que tenían al dos de marzo de dos mil veintitrés. Esto abarca, desde luego, las disposiciones reformadas, adicionadas y derogadas de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación, así como la totalidad de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, que se encontraban vigentes hasta antes de la entrada en vigor del decreto impugnado.
-
-204\. Adicionalmente, tal como se hizo en la acción de inconstitucionalidad 142/2022 y sus acumuladas 145/2022, 146/2022, 148/2022, 150/2022 y 151/2022, resulta pertinente aclarar que, de conformidad con el artículo 105, fracción II, penúltimo párrafo, de la Constitución Federal, la legislación electoral que recupera su vigencia por virtud de esta ejecutoria ya no puede ser objeto de modificaciones legales fundamentales para su aplicación en el proceso electoral a nivel federal que, en términos del artículo 225, numeral 1, de la Ley General de Instituciones y Procedimientos Electorales, iniciará partir de la primera semana de septiembre de dos mil veintitrés.
-
-205\. Asimismo, si con posterioridad a la conclusión de dicho proceso electoral el Congreso de la Unión decide en ejercicio de sus facultades legislar nuevamente sobre la materia del decreto invalidado, no deberá incurrir en el vicio de inconstitucionalidad relativo a la ausencia de consulta previa a los pueblos y comunidades indígenas y afromexicanas, así como a las personas con discapacidad. Aunque en el presente caso esta Suprema Corte estimó innecesario pronunciarse sobre el tema porque ya había determinado declarar la invalidez del decreto impugnado, los accionantes expusieron múltiples conceptos de invalidez en ese sentido sobre todo en relación con las reformas a la regulación de acciones afirmativas.
-
-206\. Fecha a partir de la cual surtirá efectos la declaratoria general de invalidez. De conformidad con el artículo 45 de la Ley Reglamentaria, esta declaratoria de inconstitucionalidad surtirá sus efectos a partir de la notificación de los puntos resolutivos de la presente sentencia al Congreso de la Unión.
-
-207\. Notificaciones. Por último, esta resolución deberá ser notificada, además de a las partes, al Instituto Nacional Electoral, al Tribunal Electoral del Poder Judicial de la Federación y a la Fiscalía General de la República.
-
-208\. Estas consideraciones son obligatorias al haberse aprobado por mayoría de ocho votos.
-
-VIII. DECISIÓN.
-
-209\. Por lo antes expuesto, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación resuelve:
-
-**PRIMERO.** Es procedente y fundada la presente acción de inconstitucionalidad y sus acumuladas.
-
-**SEGUNDO.** Se declara la invalidez del DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación, y se expide la Ley General de los Medios de Impugnación en Materia Electoral, publicado en el Diario Oficial de la Federación el dos de marzo de dos mil veintitrés, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión, de conformidad con los apartados VI y VII de esta decisión.
-
-**TERCERO.** Publíquese esta resolución en el Diario Oficial de la Federación, así como en el Semanario Judicial de la Federación y su Gaceta.
-
-Notifíquese; mediante oficio a las partes y, en su oportunidad, archívese el expediente como asunto concluido.
-
-Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
-
-En relación con el punto resolutivo primero:
-
-Se aprobó por unanimidad de once votos de las señoras ministras y de los señores ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá en contra de la nota al pie 58, Esquivel Mossa, Ortiz Ahlf, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández, respecto de los apartados del I al V relativos, respectivamente, a la competencia, a la precisión de las normas reclamadas, a la oportunidad, a la legitimación y a las causas de improcedencia.
-
-En relación con el punto resolutivo segundo:
-
-Se aprobó por mayoría de diez votos de las señoras ministras y de los señores ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá, Esquivel Mossa, Ortiz Ahlf, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández, respecto del apartado VI, relativo al estudio de fondo, en su subapartado VI.1, denominado “Violación a la veda electoral”, consistente en declarar infundado el argumento respectivo. El señor ministro Aguilar Morales votó en contra. El señor ministro Gutiérrez Ortiz Mena anunció voto aclaratorio.
-
-Se aprobó por mayoría de nueve votos de las señoras ministras y de los señores ministros Gutiérrez Ortiz Mena apartándose de las consideraciones, González Alcántara Carrancá, Aguilar Morales, Pardo Rebolledo en contra de algunas consideraciones, Zaldívar Lelo de Larrea en contra de las consideraciones, Ríos Farjat apartándose de algunas consideraciones, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández apartándose de algunas consideraciones, respecto del apartado VI, relativo al estudio de fondo, en su subapartado VI.2, denominado “Violaciones al procedimiento legislativo”, consistente en declarar la invalidez del DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación y se expide la Ley General de los Medios de Impugnación en Materia Electoral, publicado en el Diario Oficial de la Federación el dos de marzo de dos mil veintitrés. Las señoras ministras Esquivel Mossa y Ortiz Ahlf votaron en contra y anunciaron sendos votos particulares. El señor ministro Zaldívar Lelo de Larrea y la señora ministra Presidenta Piña Hernández anunciaron sendos votos concurrentes.
-
-Se aprobó por mayoría de nueve votos de las señoras ministras y de los señores ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández, respecto del apartado VII, relativo a los efectos, consistente en: 1) determinar que la declaratoria de invalidez surta sus efectos a partir de la notificación de los puntos resolutivos de esta sentencia al Congreso de la Unión, 2) precisar que las normas vinculadas por el decreto impugnado recuperan su vigencia con el texto que tenían al dos de marzo de dos mil veintitrés y 4) determinar que esta resolución deberá ser notificada al Instituto Nacional Electoral, al Tribunal Electoral del Poder Judicial de la Federación y a la Fiscalía General de la República. Las señoras ministras Esquivel Mossa y Ortiz Ahlf votaron en contra y anunciaron sendos votos particulares.
-
-Se aprobó por mayoría de ocho votos de las señoras ministras y de los señores ministros Gutiérrez Ortiz Mena, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández, respecto del apartado VII, relativo a los efectos, consistente en: 3) determinar que, si el Congreso de la Unión decide, en ejercicio de sus facultades, legislar nuevamente sobre la materia del decreto invalidado, no deberá incurrir en el vicio de inconstitucionalidad relativo a la ausencia de consulta previa a los pueblos y comunidades indígenas y afromexicanas, así como a las personas con discapacidad. Las señoras ministras y el señor ministro González Alcántara Carrancá, Esquivel Mossa y Ortiz Ahlf votaron en contra. Las señoras ministras Esquivel Mossa y Ortiz Ahlf anunciaron sendos votos particulares.
-
-En relación con el punto resolutivo tercero:
-
-Se aprobó por unanimidad de once votos de las señoras ministras y de los señores ministros Gutiérrez Ortiz Mena, González Alcántara Carrancá, Esquivel Mossa, Ortiz Ahlf, Aguilar Morales, Pardo Rebolledo, Zaldívar Lelo de Larrea, Ríos Farjat, Laynez Potisek, Pérez Dayán y Presidenta Piña Hernández.
-
-La señora Ministra Presidenta Piña Hernández declaró que el asunto se resolvió en los términos precisados.
-
-Firman la señora Ministra Presidenta y el señor Ministro Ponente con el Secretario General de Acuerdos, quien da fe.
-
-Presidenta, Ministra Norma Lucía Piña Hernández.- Firmado electrónicamente.- Ponente, Ministro Javier Laynez Potisek.- Firmado electrónicamente.- Secretario General de Acuerdos, Lic. Rafael Coello Cetina.- Firmado electrónicamente.
-
-EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN: CERTIFICA: Que la presente copia fotostática constante de setenta y tres fojas útiles, concuerda fiel y exactamente con el original firmado electrónicamente de la sentencia emitida en la acción de inconstitucionalidad 71/2023 y sus acumuladas 75/2023, 89/2023, 90/2023, 91/2023, 92/2023 y 93/2023, promovidas por el Partido Movimiento Ciudadano, el Partido de la Revolución Democrática, el Partido Acción Nacional, por Diputados y Senadores del Congreso de la Unión, por el Partido Revolucionario Institucional y el Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en su sesión del veintidós de junio de dos mil veintitrés. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a veintitrés de octubre de dos mil veintitrés.- Rúbrica.
-
-### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General del Sistema de Medios de Impugnación en Materia Electoral.
-
-*Publicado en el Diario Oficial de la Federación el 15 de octubre de 2024*
-
-**Artículo Único.-** Se reforman el numeral 1 y sus incisos a) y c) del artículo 50; los incisos a) y b) del numeral 1 del artículo 53; los incisos a) y c) del numeral 1 y el numeral 2 del artículo 55; el inciso b) del numeral 1 del artículo 61; el numeral 1 del artículo 71; y el artículo 79, y se adicionan el numeral 2 al artículo 49; el inciso f) al numeral 1 del artículo 50; el inciso c) al numeral 1 del artículo 53; el numeral 3 al artículo 54; el numeral 3 al artículo 55; el numeral 2 al artículo 61; el artículo 77 Ter; el inciso i) al numeral 1 del artículo 80; el Libro Séptimo denominado “Del Juicio Electoral”, conformado por los artículos 111 y 112, de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, para quedar como sigue:
-
-………
-
-**Transitorios**
-
-**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
-
-**Segundo.-** Se derogan todas las disposiciones que se opongan al presente Decreto.
-
-Ciudad de México, a 14 de octubre de 2024.- Sen. Gerardo Fernández Noroña, Presidente.- Dip. Sergio Carlos Gutiérrez Luna, Presidente.- Sen. Julieta Andrea Ramírez Padilla, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
-
-En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de octubre de 2024.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- La Secretaria de Gobernación, Rosa Icela Rodríguez Velázquez.- Rúbrica.
-
-### DECRETO por el que se reforman diversas disposiciones de diversos ordenamientos legales, en materia de homologación normativa relativa al Código Nacional de Procedimientos Civiles y Familiares.
-
-*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2025*
-
-**Artículo Sexagésimo Segundo.-** Se reforman los artículos 4, párrafo 2 y 95, párrafo 1, inciso c) de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, para quedar como sigue:
-
-…….
-
-**Transitorios**
-
-**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
-
-**Segundo.** La aplicación de lo dispuesto en el presente Decreto entrará en vigor en cada una de las entidades federativas al mismo tiempo que la Declaratoria de aplicación gradual que expidan los Congresos Locales para efecto de la entrada en vigor del Código Nacional de Procedimientos Civiles y Familiares, de conformidad con el Artículo Segundo Transitorio del Decreto publicado en el Diario Oficial de la Federación el 7 de junio de 2023.
-
-En el orden federal, la aplicación de lo dispuesto en el presente Decreto entrará en vigor de conformidad con la Declaratoria de aplicación gradual que, indistinta y sucesivamente, realicen para el Código Nacional de Procedimientos Civiles y Familiares las Cámaras de Diputados y Senadores que integran el Congreso de la Unión.
-
-En todos los casos, vencido el plazo sin que se hubiera emitido la Declaratoria respectiva, la entrada en vigor de lo previsto en el presente Decreto será automática a partir del 1o. de abril de 2027.
-
-**Tercero.** Los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto conforme con lo dispuesto en el artículo anterior, continuarán su sustanciación con la legislación aplicable al momento del inicio de los mismos, salvo que las partes conjuntamente opten por la regulación del contenido del Código Nacional de Procedimientos Civiles y Familiares.
-
-No procederá la acumulación de procesos cuando alguno de ellos se tramite conforme con el Código Nacional de Procedimientos Civiles y Familiares y el otro proceso conforme a un Código abrogado.
-
-**Cuarto.** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el artículo Sexto Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
-
-Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas."
-
-En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
