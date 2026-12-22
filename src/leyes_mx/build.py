@@ -5,13 +5,14 @@ from __future__ import annotations
 import hashlib
 import json
 import logging
+from collections.abc import Iterable
 from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 
 from .catalog import Law, compare_with_index, load_catalog, resolve
 from .doc import read_blocks
-from .gitutil import commit_as_bot, git, header_notes, reform_message
+from .gitutil import commit_as_bot, git, header_notes, reform_message, version_days
 from .net import PoliteClient
 from .parse import ParsedLaw, Validation, parse_law, validate_articles
 from .render import SourceInfo, read_front_matter, render_law, render_reforms
@@ -111,9 +112,16 @@ def convert(data: bytes) -> tuple[ParsedLaw, Validation]:
 
 
 def render(
-    law: Law, data: bytes, source: SourceInfo, history_since: date | None = None
+    law: Law,
+    data: bytes,
+    source: SourceInfo,
+    versions: list[date] | None = None,
+    decrees: Iterable[date] = (),
 ) -> tuple[str, ParsedLaw, Validation]:
+    """``versions`` are the DOF dates of the ones already in git."""
     parsed, validation = convert(data)
+    day = parsed.last_reform or law.published
+    days = sorted({*(versions or []), *([day] if day else [])})
     text = render_law(
         parsed,
         title=law.name,
@@ -122,8 +130,10 @@ def render(
         published=law.published,
         source=source,
         reforms_url=law.ref_url,
-        history_since=history_since,
+        history_since=days[0] if len(days) > 1 else None,
         kind=law.kind,
+        previous=max((d for d in days if day and d < day), default=None),
+        decrees=decrees,
     )
     return text, parsed, validation
 
@@ -177,7 +187,7 @@ def _same_text(old: str, new: str) -> bool:
 @dataclass
 class UpdateResult:
     slug: str
-    status: str  # unchanged | updated | new | error
+    status: str  # unchanged | updated | new | waiting | error
     last_reform: date | None = None
     detail: str = ""
 
@@ -200,7 +210,8 @@ def update(
     """
     _, laws = load_laws(client, ws, slugs=slugs)
     state = load_index_dates(ws)
-    before = dict(state)
+    waiting = load_waiting(ws)
+    before = dict(state), dict(waiting)
     results: list[UpdateResult] = []
     if not slugs:
         _, entries = load_catalog(ws.root / "catalog.yml")
@@ -208,6 +219,7 @@ def update(
         results += [UpdateResult(slug, "gone", detail="not in the index any more; last text kept") for slug in gone]
         results += [UpdateResult(key, "untracked", detail="in the index, missing in catalog.yml") for key in untracked]
     pending: list[tuple[Law, Path, ParsedLaw, ReformHistory | None, date | None]] = []
+    lists: list[Path] = []  # reform lists that changed before the text did
     for law in laws:
         path = ws.law_path(law.slug)
         old_text = path.read_text(encoding="utf-8") if path.exists() else ""
@@ -216,20 +228,41 @@ def update(
         old_date = str(old.get("last_reform_dof") or old.get("published_dof"))
         seen_date = state.get(law.slug)
         state[law.slug] = index_date
-        # The index and the file can disagree for a while (the Cámara updates
-        # them separately), so a law is fetched when the index date moves, not
-        # every day the two differ.
-        if old and not full and index_date in (old_date, seen_date):
+        # The Cámara updates the index and the file separately, sometimes days apart. The law
+        # is fetched when the index date moves and, from then on, every day until the file has
+        # that date. Some never do (the index has the day a ruling was notified, the file the
+        # one it was published), so the wait has an end.
+        if index_date == old_date or _waited_enough(waiting.get(law.slug)):
+            waiting.pop(law.slug, None)
+        elif old and index_date != seen_date:
+            waiting[law.slug] = date.today().isoformat()
+        if old and not full and law.slug not in waiting and index_date in (old_date, seen_date):
             results.append(UpdateResult(law.slug, "unchanged", _to_date(index_date)))
             continue
         try:
             data, retrieved = fetch_doc(client, ws, law)
             digest = sha256(data)
-            if old and old.get("source_sha256") == digest:
+            same_file = bool(old) and old.get("source_sha256") == digest
+            if same_file and law.slug in waiting:
+                # The decree is already in the list of reforms: whoever reads the law can know
+                # that the text is behind.
+                if reforms:
+                    lists += write_reforms(ws, law, fetch_reforms(client, ws, law))
+                results.append(UpdateResult(law.slug, "waiting", _to_date(index_date), "the file is still the old one"))
+                continue
+            # The same file can have a later date for us, if we read its header better.
+            if same_file and str(convert(data)[0].last_reform or law.published) == old_date:
                 results.append(UpdateResult(law.slug, "unchanged", _to_date(index_date), "same file"))
                 continue
             source = SourceInfo(url=law.index.doc_url or "", sha256=digest, retrieved=retrieved)
-            text, parsed, validation = render(law, data, source, _history_since(old))
+            history = fetch_reforms(client, ws, law) if reforms else None
+            text, parsed, validation = render(
+                law,
+                data,
+                source,
+                version_days(ws.root, str(path.relative_to(ws.root))),
+                history.reform_days() if history else (),
+            )
         except Exception as exc:  # keep going with the other laws
             log.exception("%s failed", law.slug)
             results.append(UpdateResult(law.slug, "error", detail=str(exc)))
@@ -239,8 +272,9 @@ def update(
             continue
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(text, encoding="utf-8")
-        history = fetch_reforms(client, ws, law) if reforms else None
         if history is not None:
+            if law.kind:  # the titles of the decrees of a regulation are in its text
+                history = fetch_reforms(client, ws, law)
             write_reforms(ws, law, history)
         status = "updated" if old_text else "new"
         detail = (
@@ -250,6 +284,8 @@ def update(
         )
         results.append(UpdateResult(law.slug, status, parsed.last_reform or law.published, detail))
         pending.append((law, path, parsed, history, _to_date(old.get("last_reform_dof"))))
+        if str(parsed.last_reform or law.published) == index_date:
+            waiting.pop(law.slug, None)
 
     if commit:
         # Oldest reform first, so the log stays in legal order.
@@ -274,12 +310,13 @@ def update(
                     str(ws.reforms_json_path(law.slug).relative_to(ws.root)),
                 ]
             commit_as_bot(ws.root, paths, message, when)
-    if state != before:
+    if (state, waiting) != before or lists:
         save_index_dates(ws, state)
+        save_waiting(ws, waiting)
         if commit:
             commit_as_bot(
                 ws.root,
-                [str(index_dates_path(ws).relative_to(ws.root))],
+                [str(p.relative_to(ws.root)) for p in (index_dates_path(ws), waiting_path(ws), *lists)],
                 "chore(data): record LeyesBiblio index dates\n",
                 None,
             )
@@ -302,6 +339,28 @@ def save_index_dates(ws: Workspace, state: dict[str, str]) -> None:
     path.write_text(json.dumps(dict(sorted(state.items())), indent=1) + "\n", encoding="utf-8")
 
 
+# Days that a law is fetched again while its file has not caught up with the index.
+WAIT_DAYS = 45
+
+
+def waiting_path(ws: Workspace) -> Path:
+    return ws.data / "en-espera.json"
+
+
+def load_waiting(ws: Workspace) -> dict[str, str]:
+    """Laws whose file is behind the index, with the day it was first seen."""
+    path = waiting_path(ws)
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
+def save_waiting(ws: Workspace, waiting: dict[str, str]) -> None:
+    waiting_path(ws).write_text(json.dumps(dict(sorted(waiting.items())), indent=1) + "\n", encoding="utf-8")
+
+
+def _waited_enough(since: str | None) -> bool:
+    return since is not None and (date.today() - date.fromisoformat(since)).days > WAIT_DAYS
+
+
 def _tracked(ws: Workspace, path: Path) -> bool:
     """True if git already tracks the file (so this is an update, not a new law)."""
     try:
@@ -309,11 +368,6 @@ def _tracked(ws: Workspace, path: Path) -> bool:
     except RuntimeError:
         return False
     return True
-
-
-def _history_since(old: dict) -> date | None:
-    """Date of the oldest version: the recorded one or, for a law with one version, that one."""
-    return _to_date(old.get("history_since") or old.get("last_reform_dof") or old.get("published_dof"))
 
 
 def _to_date(value: object) -> date | None:

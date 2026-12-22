@@ -1,9 +1,8 @@
 import subprocess
 from datetime import date
 
-from leyes_mx.gitutil import commit_as_bot
+from leyes_mx.gitutil import commit_as_bot, version_days
 from leyes_mx.site import (
-    _first_version,
     _replace_block,
     _versions_in_git,
     changes_md,
@@ -23,6 +22,8 @@ DATA = {
             "abbreviation": "CPEUM",
             "published": "1917-02-05",
             "last_reform": "2026-10-07",
+            "last_decree": "2026-10-07",
+            "status": None,
             "articles": 136,
             "decrees": 285,
             "versions": 44,
@@ -35,6 +36,8 @@ DATA = {
             "abbreviation": "LSE",
             "published": "2025-03-18",
             "last_reform": "",
+            "last_decree": "",
+            "status": None,
             "articles": 188,
             "decrees": 0,
             "versions": 1,
@@ -73,6 +76,14 @@ def test_laws_table_in_both_languages():
     assert "sin reforma" in laws_table(DATA, "es")
 
 
+def test_new_amounts_are_not_a_reform():
+    # LGSM: its last reform is of 2023; every December the amounts are updated.
+    law = DATA["laws"][0] | {"last_decree": "2023-10-20", "last_reform": "2025-12-26"}
+    data = DATA | {"laws": [law, DATA["laws"][1] | {"status": "invalidada"}]}
+    es = laws_table(data, "es")
+    assert "| 20-10-2023 (act. 26-12-2025) |" in es and "(**invalidada por la SCJN**)" in es
+
+
 def test_stats_and_history_blocks_use_the_totals():
     assert stats_line(DATA).startswith("**2 laws** · **324 articles** · **285 reform decrees**")
     assert "1 laws with history · **0 regulations**" in stats_line(DATA)
@@ -104,4 +115,8 @@ def test_versions_count_reforms_and_not_parser_fixes(tmp_path):
     law.write_text("dos")
     git("commit", "-qam", "parse: corrección del lector")
     assert _versions_in_git(tmp_path, "ley.md") == 1
-    assert _first_version(tmp_path, "ley.md") == "2020-01-02"
+    assert version_days(tmp_path, "ley.md") == [date(2020, 1, 2)]
+    commit_as_bot(tmp_path, ["ley.md"], "LEY: texto", date(2020, 1, 2))
+    law.write_text("tres")
+    commit_as_bot(tmp_path, ["ley.md"], "LEY: publicación original DOF 06-01-1945", date(1945, 1, 6))
+    assert version_days(tmp_path, "ley.md") == [date(1945, 1, 6), date(2020, 1, 2)]

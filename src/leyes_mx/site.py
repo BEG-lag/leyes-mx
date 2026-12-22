@@ -11,8 +11,9 @@ from pathlib import Path
 
 from .build import Workspace
 from .catalog import load_catalog
-from .gitutil import BOT_EMAIL
+from .gitutil import BOT_EMAIL, version_days
 from .render import read_front_matter
+from .sources import AMOUNTS
 
 REPO_URL = "https://github.com/BEG-lag/leyes-mx"
 BLOB_URL = f"{REPO_URL}/blob/main"
@@ -41,20 +42,6 @@ def _versions_in_git(root: Path, path: str) -> int:
         return 0
 
 
-def _first_version(root: Path, path: str) -> str | None:
-    try:
-        out = subprocess.run(
-            ["git", "log", "--reverse", f"--author={BOT_EMAIL}", "--format=%ad", "--date=short", "--", path],
-            cwd=root,
-            capture_output=True,
-            text=True,
-            check=True,
-        ).stdout.split()
-        return out[0] if out else None
-    except (subprocess.CalledProcessError, FileNotFoundError):
-        return None
-
-
 def collect(ws: Workspace) -> dict:
     groups, entries = load_catalog(ws.root / "catalog.yml")
     laws = []
@@ -68,6 +55,7 @@ def collect(ws: Workspace) -> dict:
         reforms = json.loads(reforms_path.read_text(encoding="utf-8")) if reforms_path.exists() else {}
         decrees = reforms.get("decrees", [])
         rel = f"leyes/{entry.slug}.md"
+        days = version_days(ws.root, rel)
         laws.append(
             {
                 "slug": entry.slug,
@@ -78,11 +66,14 @@ def collect(ws: Workspace) -> dict:
                 "abbreviation": fm.get("abbreviation"),
                 "published": str(fm.get("published_dof") or ""),
                 "last_reform": str(fm.get("last_reform_dof") or ""),
+                # The last reform decree. ``last_reform`` can be later: new amounts, a ruling.
+                "last_decree": str(fm.get("last_decree_dof", fm.get("last_reform_dof")) or ""),
+                "status": fm.get("status"),
+                "in_force": str(fm.get("in_force") or "") or None,
                 "articles": fm.get("articles"),
-                "decrees": len(decrees),
+                "decrees": sum(d.get("kind") != AMOUNTS for d in decrees),
                 "versions": _versions_in_git(ws.root, rel),
-                # Git does not take dates before 1970; the front matter has the real one.
-                "history_since": str(fm.get("history_since") or "") or _first_version(ws.root, rel),
+                "history_since": str(days[0]) if days else None,
                 "url": f"{BLOB_URL}/{rel}",
                 "reforms_url": f"{BLOB_URL}/leyes/{entry.slug}.reformas.md",
                 "source": fm.get("source"),
@@ -130,6 +121,8 @@ def laws_table(data: dict, lang: str = "en") -> str:
         "es": "| Ley | Abrev. | Publicación (DOF) | Última reforma (DOF) | Artículos | Decretos de reforma | Versiones en git |",
     }[lang]
     none = {"en": "none", "es": "sin reforma"}[lang]
+    later = {"en": "updated", "es": "act."}[lang]
+    invalid = {"en": "invalidated by the SCJN", "es": "invalidada por la SCJN"}[lang]
     lines = []
     for group, group_name in data["groups"].items():
         rows = [law for law in data["laws"] if law["group"] == group]
@@ -137,9 +130,13 @@ def laws_table(data: dict, lang: str = "en") -> str:
             continue
         lines += ["", f"**{group_name}**", "", head, "|---|---|---|---|---:|---:|---:|"]
         for law in rows:
+            reform = _dmy(law["last_decree"]) or none
+            if law["last_reform"] != law["last_decree"]:
+                reform += f" ({later} {_dmy(law['last_reform'])})"
+            mark = f" (**{invalid}**)" if law["status"] == "invalidada" else ""
             lines.append(
-                f"| [{law['title']}](leyes/{law['slug']}.md) | {law['abbreviation']} | {_dmy(law['published'])} | "
-                f"{_dmy(law['last_reform']) or none} | {law['articles']:,} | "
+                f"| [{law['title']}](leyes/{law['slug']}.md){mark} | {law['abbreviation']} | {_dmy(law['published'])} | "
+                f"{reform} | {law['articles']:,} | "
                 f"[{law['decrees']}](leyes/{law['slug']}.reformas.md) | {law['versions']} |"
             )
     return "\n".join(lines).strip() + "\n"

@@ -186,6 +186,7 @@ laws:
   - {key: lfrcf, slug: lfrcf, group: publico}
   - {key: lfcc, slug: lfcc, group: publico}
   - {key: lif_2027, slug: lif_2027, group: publico}
+  - {key: lif_2026, slug: lif_2026, group: publico}
   - {key: lhheum, slug: lhheum, group: publico}
   - {key: ligie_2022, slug: ligie_2022, group: publico}
   - {key: lplan, slug: lplan, group: publico}
@@ -216,6 +217,7 @@ laws:
   - {key: ldvuma, slug: ldvuma, group: publico}
   - {key: lfiiedb, slug: lfiiedb, group: publico}
   - {key: pef_2027, slug: pef_2027, group: publico}
+  - {key: pef_2026, slug: pef_2026, group: publico}
 
   # financiero
   - {key: lacp, slug: lacp, group: financiero}

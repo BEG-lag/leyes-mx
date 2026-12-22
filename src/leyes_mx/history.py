@@ -363,6 +363,7 @@ def plan(laws: list[Law], versions: dict[str, list[Version]], reforms: dict[str,
         previous: Version | None = None
         last_text = None
         found = versions.get(law.slug, [])
+        history = reforms.get(law.slug)
         for version in found:
             parsed, _ = convert(version.data)
             text = render_law(
@@ -374,10 +375,11 @@ def plan(laws: list[Law], versions: dict[str, list[Version]], reforms: dict[str,
                 source=version.source,
                 reforms_url=law.ref_url,
                 history_since=found[0].day,
+                previous=previous.day if previous else None,
+                decrees=history.reform_days() if history else (),
             )
             if last_text is not None and _body(last_text) == _body(text):
                 continue  # same text, only metadata differs
-            history = reforms.get(law.slug)
             decrees = (
                 history.decrees_between(previous.day if previous else None, version.day) if history and previous else []
             )

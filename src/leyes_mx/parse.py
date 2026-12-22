@@ -25,6 +25,7 @@ from datetime import date
 
 from .doc import IMAGE, IMAGE_KEY_END, Block
 from .images import transcriptions
+from .vigencia import long_date
 
 # --------------------------------------------------------------------------
 # Regular expressions
@@ -247,7 +248,7 @@ def is_decree_transitorios(text: str) -> bool:
 REFORM_TRANSITORIOS_RE = re.compile(r"^art[ií]culos\s+transitorios\s+de\s+decretos\s+de\s+reforma", re.IGNORECASE)
 PUBLISHED_RE = re.compile(r"^publicad[oa]s?\s+en\s+el\s+diario\s+oficial", re.IGNORECASE)
 LAST_REFORM_RE = re.compile(
-    r"[uú]ltima\s+reforma\s+publicada(?:\s+en\s+el)?(?:\s+DOF)?[\s:]*(\d{1,2}-\d{1,2}-\d{4})",
+    r"[uú]ltimas?\s+reformas?\s+publicadas?(?:\s+en\s+el)?(?:\s+DOF)?[\s:]*(\d{1,2}-\d{1,2}-\d{4})",
     re.IGNORECASE,
 )
 _NOTE_DATE = re.compile(r"DOF\s+\d{2}-\d{2}-\d{4}")
@@ -521,8 +522,9 @@ class ArticleRef:
 class ParsedLaw:
     title: str
     header: list[str]
-    last_reform: date | None
+    last_reform: date | None  # the latest thing the text has: a reform, a ruling, new amounts
     markdown_body: str
+    last_decree: date | None = None  # "Última reforma publicada DOF ..."
     articles: list[ArticleRef] = field(default_factory=list)
     divisions: dict[str, int] = field(default_factory=dict)
     transitorio_blocks: int = 0
@@ -567,16 +569,33 @@ def _flatten(blocks: list[Block]) -> list[_Item]:
     return items
 
 
+def _plain_hyphens(text: str) -> str:
+    return re.sub(r"(?<=\d)[–‐‑](?=\d)", "-", text)  # "DOF 06–06-1947" (Reg_LSM)
+
+
+def _short_date(text: str) -> date | None:
+    d, mth, y = (int(x) for x in text.split("-"))
+    try:
+        return date(y, mth, d)
+    except ValueError:
+        return None
+
+
 def _header_dates(text: str) -> list[date]:
-    found = []
-    text = re.sub(r"(?<=\d)[–‐‑](?=\d)", "-", text)  # "DOF 06–06-1947" (Reg_LSM)
-    for m in [*LAST_REFORM_RE.finditer(text), *re.finditer(r"DOF\s+(\d{1,2}-\d{1,2}-\d{4})", text)]:
-        d, mth, y = (int(x) for x in m.group(1).split("-"))
-        try:
-            found.append(date(y, mth, d))
-        except ValueError:
-            continue
+    text = _plain_hyphens(text)
+    matches = [*LAST_REFORM_RE.finditer(text), *re.finditer(r"DOF\s+(\d{1,2}-\d{1,2}-\d{4})", text)]
+    found = [d for m in matches if (d := _short_date(m[1]))]
+    # A ruling with its date in words: "...Sentencia de la SCJN publicada en el Diario Oficial de
+    # la Federación el 24 de noviembre de 2023" (LGPP).
+    if re.search(r"invalidez|inconstitucionalidad", text, re.IGNORECASE):
+        found += [d for m in _RULING_DATE_RE.findall(text) if (d := long_date(*m))]
     return found
+
+
+_RULING_DATE_RE = re.compile(
+    r"publicada\s+en\s+el\s+Diario\s+Oficial\s+de\s+la\s+Federación\s+el\s+(\d{1,2})[oº°]?\.?\s+de\s+([a-z]+)\s+del?\s+(\d{4})",
+    re.IGNORECASE,
+)
 
 
 _SUFFIX_RANK = {
@@ -692,7 +711,10 @@ def _titles_after_labels(items: list[_Item], start: int, end: int) -> None:
 
 _HEADER_RE = re.compile(
     r"texto vigente|[uú]ltima reforma|publicad[oa]s? en el diario oficial|^los d[ií]as|^en cuatro partes|"
-    r"^\(antes\b",
+    r"^\(antes\b|"
+    # LGSMIME: "Ley Abrogada DOF ...", "Texto “Que Recupera Vigencia”" and only then the last
+    # reform. LSInt: "Declaración de invalidez total de esta Ley por Sentencia de la SCJN,".
+    r"^texto\s.?que\s+recupera\s+vigencia|^declara(?:toria|ci[oó]n)\s+de\s+invalidez",
     re.IGNORECASE,
 )
 _LOOKS_LIKE_ARTICLE = re.compile(r"^art[ií]culos?\s+\d", re.IGNORECASE)
@@ -723,6 +745,9 @@ def parse_law(blocks: list[Block]) -> ParsedLaw:
     # amounts, which the Cámara also reports as the last change of the law.
     header_dates = [d for line in header for d in _header_dates(line)]
     last_reform = max(header_dates) if header_dates else None
+    decree_dates = [
+        d for line in header for m in LAST_REFORM_RE.finditer(_plain_hyphens(line)) if (d := _short_date(m[1]))
+    ]
     pos = header_end + 1
 
     # Where the articulated body starts and the transitorios begin.
@@ -941,6 +966,7 @@ def parse_law(blocks: list[Block]) -> ParsedLaw:
         title=title,
         header=header,
         last_reform=last_reform,
+        last_decree=max(decree_dates, default=None),
         markdown_body=body,
         articles=articles,
         divisions=divisions,
