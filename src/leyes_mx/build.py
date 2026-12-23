@@ -134,6 +134,7 @@ def render(
         kind=law.kind,
         previous=max((d for d in days if day and d < day), default=None),
         decrees=decrees,
+        enacted_in_force=(law.entry.in_force, law.entry.in_force_note),
     )
     return text, parsed, validation
 

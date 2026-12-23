@@ -18,6 +18,7 @@ from datetime import date
 
 from bs4 import BeautifulSoup
 
+from .catalog import CatalogEntry
 from .doc import Block
 from .parse import ParsedLaw, parse_law
 from .render import SourceInfo, front_matter
@@ -44,8 +45,6 @@ class DofLaw:
     note: int
     title: str
     published: date
-    in_force: date | None = None  # only if it is later than the day after its publication
-    in_force_note: str | None = None
 
 
 def paragraphs(html: bytes | str) -> list[str]:
@@ -89,18 +88,18 @@ def parse_dof(html: bytes | str, law: DofLaw) -> ParsedLaw:
     return parse_law([Block(text=p) for p in [*header, *law_paragraphs(paragraphs(html), law.title)]])
 
 
-def render_dof(parsed: ParsedLaw, law: DofLaw, *, slug: str, abbreviation: str, source: SourceInfo) -> str:
+def render_dof(parsed: ParsedLaw, law: DofLaw, entry: CatalogEntry, source: SourceInfo) -> str:
     fm = front_matter(
         title=law.title,
-        abbreviation=abbreviation,
-        slug=slug,
+        abbreviation=entry.key.upper(),
+        slug=entry.slug,
         published=law.published,
         last_reform=None,
         articles=parsed.article_count,
         source=source,
         reforms_url=None,
-        force=InForce(since=law.in_force),
-        force_note=law.in_force_note,
+        force=InForce(since=entry.in_force),
+        force_note=entry.in_force_note,
         publisher="Diario Oficial de la Federación",
     )
     return fm + "\n" + parsed.markdown_body

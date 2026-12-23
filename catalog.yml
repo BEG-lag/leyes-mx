@@ -268,8 +268,8 @@ laws:
       note: 5808618
       title: Ley de Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar
       published: 2026-12-22
-      in_force: 2026-12-23
-      in_force_note: Las disposiciones sobre financiamiento entran en vigor el 01-01-2027 (transitorio primero).
+    in_force: 2026-12-23
+    in_force_note: Las disposiciones sobre financiamiento entran en vigor el 01-01-2027 (transitorio primero).
   - key: lgbcpa
     slug: lgbcpa
     group: recursos
@@ -277,10 +277,10 @@ laws:
       note: 5808619
       title: Ley General en materia de Bienestar, Cuidado y Protección de los Animales
       published: 2026-12-22
-      in_force: 2027-02-20
-      in_force_note: >-
-        Entra en vigor a los 60 días naturales de su publicación (transitorio primero); el
-        20-02-2027 es nuestro cómputo.
+    in_force: 2027-02-20
+    in_force_note: >-
+      Entra en vigor a los 60 días naturales de su publicación (transitorio primero); el
+      20-02-2027 es nuestro cómputo.
 
   # derechos
   - {key: lamn, slug: lamn, group: derechos}

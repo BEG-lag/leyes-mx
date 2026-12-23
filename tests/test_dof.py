@@ -7,8 +7,10 @@ import pytest
 import yaml
 
 from leyes_mx.catalog import CatalogEntry, compare_with_index, load_catalog, resolve
+from leyes_mx.doc import Block
 from leyes_mx.dof import DofLaw, amended_articles, paragraphs, parse_dof, render_dof
-from leyes_mx.render import SourceInfo, read_front_matter
+from leyes_mx.parse import parse_law
+from leyes_mx.render import SourceInfo, read_front_matter, render_law
 
 ROOT = Path(__file__).resolve().parents[1]
 PARAGRAPHS = [
@@ -31,17 +33,15 @@ PARAGRAPHS = [
     "Primero. El presente Decreto entrará en vigor a los 60 días.",
 ]
 HTML = "<html><body><div>" + "".join(f"<div><span>{p}</span></div>" for p in PARAGRAPHS) + "</div></body></html>"
-LAW = DofLaw(
-    note=1, title="Ley de Prueba", published=date(2026, 12, 22), in_force=date(2027, 2, 20), in_force_note="60 días."
-)
+LAW = DofLaw(note=1, title="Ley de Prueba", published=date(2026, 12, 22))
+ENTRY = CatalogEntry(key="lp", slug="lp", group="g", in_force=date(2027, 2, 20), in_force_note="60 días.")
+SOURCE = SourceInfo("https://x", "0", date(2026, 12, 23))
 
 
 def test_only_the_new_law_and_the_transitorios():
     parsed = parse_dof(HTML, LAW)
     assert parsed.article_count == 2
-    text = render_dof(
-        parsed, LAW, slug="lp", abbreviation="LP", source=SourceInfo("https://x", "0", date(2026, 12, 23))
-    )
+    text = render_dof(parsed, LAW, ENTRY, SOURCE)
     fm = read_front_matter(text)
     assert (fm["published_dof"], fm["last_reform_dof"]) == (date(2026, 12, 22), None)
     assert (fm["in_force"], fm["in_force_note"]) == (date(2027, 2, 20), "60 días.")
@@ -49,6 +49,19 @@ def test_only_the_new_law_and_the_transitorios():
     assert "Artículo Primero.- ……" in text
     assert "77 bis" not in text
     assert "El presente Decreto entrará en vigor" in text
+
+
+def test_the_text_of_the_camara_keeps_when_the_law_is_in_force():
+    def front(paragraphs: list[str]) -> dict:
+        parsed = parse_law([Block(text=p) for p in paragraphs])
+        when = (ENTRY.in_force, ENTRY.in_force_note)
+        text = render_law(parsed, title="Ley de Prueba", abbreviation="LP", slug="lp", published=LAW.published,
+                          source=SOURCE, reforms_url=None, enacted_in_force=when)  # fmt: skip
+        return read_front_matter(text)
+
+    law = ["LEY DE PRUEBA", "Artículo 1. Uno."]
+    assert front(law)["in_force"] == date(2027, 2, 20)
+    assert "in_force" not in front([law[0], "Última Reforma DOF 01-03-2027", law[1]])
 
 
 def test_articles_that_the_decree_changes():

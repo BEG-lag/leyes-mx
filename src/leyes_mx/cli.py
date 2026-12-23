@@ -160,7 +160,7 @@ def cmd_dof(args: argparse.Namespace) -> int:
         source = SourceInfo(url=url, sha256=sha256(data), retrieved=date.today())
         parsed = parse_dof(data, law)
         check = validate_articles(parsed.articles)
-        text = render_dof(parsed, law, slug=entry.slug, abbreviation=entry.key.upper(), source=source)
+        text = render_dof(parsed, law, entry, source)
         path = ws.law_path(entry.slug)
         path.write_text(text, encoding="utf-8")
         print(f"{entry.slug:10} {law.published} {parsed.article_count:8d}  {'ok' if check.ok else check}")

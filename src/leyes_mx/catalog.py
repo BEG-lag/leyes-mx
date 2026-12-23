@@ -27,6 +27,10 @@ class CatalogEntry:
     history: bool = True
     gaps: list[int] = field(default_factory=list)  # article numbers missing in the source itself
     dof: dict | None = None  # a new law that is not in LeyesBiblio yet: see dof.py
+    # When the law, as it was enacted, is in force, if its transitorios count days instead of
+    # giving a date. It is a computation: the note says from what.
+    in_force: date | None = None
+    in_force_note: str | None = None
 
 
 @dataclass
