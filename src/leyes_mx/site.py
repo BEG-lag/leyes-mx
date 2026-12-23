@@ -75,7 +75,8 @@ def collect(ws: Workspace) -> dict:
                 "versions": _versions_in_git(ws.root, rel),
                 "history_since": str(days[0]) if days else None,
                 "url": f"{BLOB_URL}/{rel}",
-                "reforms_url": f"{BLOB_URL}/leyes/{entry.slug}.reformas.md",
+                # A law read from the DOF has no list of reforms yet.
+                "reforms_url": f"{BLOB_URL}/leyes/{entry.slug}.reformas.md" if reforms else None,
                 "source": fm.get("source"),
             }
         )
@@ -134,10 +135,11 @@ def laws_table(data: dict, lang: str = "en") -> str:
             if law["last_reform"] != law["last_decree"]:
                 reform += f" ({later} {_dmy(law['last_reform'])})"
             mark = f" (**{invalid}**)" if law["status"] == "invalidada" else ""
+            decrees = f"[{law['decrees']}](leyes/{law['slug']}.reformas.md)" if law["reforms_url"] else law["decrees"]
             lines.append(
                 f"| [{law['title']}](leyes/{law['slug']}.md){mark} | {law['abbreviation']} | {_dmy(law['published'])} | "
                 f"{reform} | {law['articles']:,} | "
-                f"[{law['decrees']}](leyes/{law['slug']}.reformas.md) | {law['versions']} |"
+                f"{decrees} | {law['versions']} |"
             )
     return "\n".join(lines).strip() + "\n"
 

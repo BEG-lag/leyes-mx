@@ -34,7 +34,7 @@ la Federación* (DOF) es un commit fechado el día de su publicación. Así,
 qué hizo una reforma y `git blame` te dice qué reforma redactó cada párrafo.
 
 <!-- leyes:stats:start -->
-**320 leyes** · **43,599 artículos** · **3,162 decretos de reforma** catalogados · **1,793 versiones** en git, de 245 leyes con historia · **138 reglamentos** con 17,633 artículos · datos al DOF 18-12-2026
+**322 leyes** · **43,803 artículos** · **3,162 decretos de reforma** catalogados · **1,795 versiones** en git, de 245 leyes con historia · **138 reglamentos** con 17,633 artículos · datos al DOF 22-12-2026
 <!-- leyes:stats:end -->
 
 **¿Quieres usarla sin abrir git?** Con estos datos funcionan dos herramientas, también abiertas:
@@ -139,6 +139,7 @@ uv run leyes build lft lse          # descarga de LeyesBiblio y conversión (3 s
 uv run leyes validate --strict      # metadatos y numeración de artículos de cada ley
 uv run leyes update --full --commit # lo que corre el flujo programado
 uv run leyes history import cpeum   # reconstruye la historia de una ley con versiones archivadas
+uv run leyes dof                    # leyes nuevas que sólo están en el DOF, mientras la Cámara las publica
 uv run leyes site                   # regenera CHANGES.md, docs/ y las tablas de abajo
 uv run pytest
 ```
@@ -232,6 +233,7 @@ flowchart LR
 | [Ley General para la Prevención y Gestión Integral de los Residuos](leyes/lgpgir.md) | LGPGIR | 08-10-2003 | 19-01-2026 | 126 | [15](leyes/lgpgir.reformas.md) | 13 |
 | [Ley que Declara Reservas Mineras Nacionales los Yacimientos de Uranio, Torio y las demás Substancias de las cuales se Obtengan Isótopos Hendibles que puedan Producir Energía Nuclear](leyes/lrmnyut.md) | LRMNYUT | 26-01-1950 | 12-01-1972 | 16 | [1](leyes/lrmnyut.reformas.md) | 1 |
 | [Ley Reglamentaria del Artículo 27 Constitucional en Materia Nuclear](leyes/lrart27_mn.md) | LRART27 MN | 04-02-1985 | 09-04-2012 | 52 | [2](leyes/lrart27_mn.reformas.md) | 2 |
+| [Ley General en materia de Bienestar, Cuidado y Protección de los Animales](leyes/lgbcpa.md) | LGBCPA | 22-12-2026 | sin reforma | 125 | 0 | 1 |
 
 **Empresa, comercio y competencia**
 
@@ -413,6 +415,7 @@ flowchart LR
 | [Ley General para el Control del Tabaco](leyes/lgct.md) | LGCT | 30-05-2008 | 17-02-2022 | 57 | [4](leyes/lgct.reformas.md) | 5 |
 | [Ley General para la Detección Oportuna del Cáncer en la Infancia y la Adolescencia](leyes/lgdocia.md) | LGDOCIA | 07-01-2021 | sin reforma | 32 | [0](leyes/lgdocia.reformas.md) | 1 |
 | [Ley para el uso y protección de la denominación y del emblema de la Cruz Roja](leyes/lupdecr.md) | LUPDECR | 23-03-2007 | sin reforma | 20 | [0](leyes/lupdecr.reformas.md) | 1 |
+| [Ley de Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar](leyes/lssimssb.md) | LSSIMSSB | 22-12-2026 | sin reforma | 79 | 0 | 1 |
 
 **Campo, agua y alimentación**
 
@@ -774,7 +777,7 @@ ley: hay tres Leyes de Amnistía. `history_since`, en el encabezado de cada ley,
 fecha de su versión más antigua.
 
 <!-- history:start -->
-Resultado: **1,793 versiones** en git. 245 de 320 leyes tienen más de una versión. Estas son las 40 con más; el detalle de todas está en [`data/historia/`](data/historia/).
+Resultado: **1,795 versiones** en git. 245 de 322 leyes tienen más de una versión. Estas son las 40 con más; el detalle de todas está en [`data/historia/`](data/historia/).
 
 | Ley | Versiones | Desde |
 |---|---:|---|
@@ -854,6 +857,10 @@ artículo 2605 del Código Civil Federal, por ejemplo, desaparece un «no».
   commit las agrupa y su mensaje lo dice. De las leyes expedidas en 2025, dos no empiezan
   en su publicación: la de la Comisión Nacional de Energía (26-12-2025) y la general de
   datos personales (14-11-2025).
+- **Reformas recién publicadas.** La Cámara tarda días en consolidar una reforma. Las que ya
+  están en el DOF y no en estos textos se anotan, artículo por artículo, en
+  [`data/pendientes.yml`](data/pendientes.yml). Una ley nueva se toma del DOF mientras tanto,
+  y su encabezado lo dice (`publisher`).
 - **Sin leyes abrogadas.** Están las leyes que LeyesBiblio lista como vigentes. Las que ya
   se abrogaron (Ley de Hidrocarburos, Ley Federal de Telecomunicaciones y Radiodifusión...)
   no están, aunque todavía rijan casos anteriores.
@@ -915,6 +922,7 @@ artículo 2605 del Código Civil Federal, por ejemplo, desaparece un «no».
 ```text
 leyes/                  un archivo Markdown por ley + su línea de tiempo de reformas
 data/reformas/          decretos de reforma por ley (JSON, de LeyesBiblio)
+data/pendientes.yml     decretos ya publicados que los textos aún no incluyen
 data/historia/          qué archivo archivado se volvió qué versión (JSON)
 src/leyes_mx/           doc.py, parse.py, sources.py, wayback.py, history.py, cli.py ...
 tests/                  pruebas con pytest (parser, fuentes, historia en git)

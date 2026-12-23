@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-22",
  "groups": {
   "constitucion": "Constitución",
   "energia": "Energía (reforma de 2025)",
@@ -4038,6 +4038,46 @@
    "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lupdecr.md",
    "reforms_url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lupdecr.reformas.md",
    "source": "https://www.diputados.gob.mx/LeyesBiblio/doc/LUPDECR.doc"
+  },
+  {
+   "slug": "lssimssb",
+   "group": "social",
+   "kind": "ley",
+   "group_name": "Seguridad social, vivienda y salud",
+   "title": "Ley de Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar",
+   "abbreviation": "LSSIMSSB",
+   "published": "2026-12-22",
+   "last_reform": "",
+   "last_decree": "",
+   "status": null,
+   "in_force": "2026-12-23",
+   "articles": 79,
+   "decrees": 0,
+   "versions": 1,
+   "history_since": "2026-12-22",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lssimssb.md",
+   "reforms_url": null,
+   "source": "https://sidof.segob.gob.mx/notas/docFuente/5808618"
+  },
+  {
+   "slug": "lgbcpa",
+   "group": "recursos",
+   "kind": "ley",
+   "group_name": "Minería, agua, tierra y ambiente",
+   "title": "Ley General en materia de Bienestar, Cuidado y Protección de los Animales",
+   "abbreviation": "LGBCPA",
+   "published": "2026-12-22",
+   "last_reform": "",
+   "last_decree": "",
+   "status": null,
+   "in_force": "2027-02-20",
+   "articles": 125,
+   "decrees": 0,
+   "versions": 1,
+   "history_since": "2026-12-22",
+   "url": "https://github.com/BEG-lag/leyes-mx/blob/main/leyes/lgbcpa.md",
+   "reforms_url": null,
+   "source": "https://sidof.segob.gob.mx/notas/docFuente/5808619"
   },
   {
    "slug": "lamn",
@@ -9743,10 +9783,10 @@
   }
  ],
  "totals": {
-  "laws": 320,
-  "articles": 43599,
+  "laws": 322,
+  "articles": 43803,
   "decrees": 3162,
-  "versions": 1793,
+  "versions": 1795,
   "regulations": 138,
   "regulation_articles": 17633,
   "laws_with_history": 245,

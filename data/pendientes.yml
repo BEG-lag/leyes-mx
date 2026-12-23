@@ -1,0 +1,20 @@
+# Reform decrees that are in the DOF and that the texts of leyes/ do not have yet, because the
+# Cámara has not consolidated them. Each article listed is changed, added or repealed.
+# `leyes amended <note> "<law>"` gives the list. An entry has no effect once the text of the law
+# is of that date or later; delete it then.
+- note: 5808618
+  published: 2026-12-22
+  in_force: 2026-12-23
+  in_force_note: Las disposiciones sobre financiamiento rigen desde el 01-01-2027 (transitorio primero).
+  laws:
+    lgs: ["13", "77 bis 2", "77 bis 3", "77 bis 5", "77 bis 6", "77 bis 7", "77 bis 9", "77 bis 10", "77 bis 11", "77 bis 12", "77 bis 13", "77 bis 14", "77 bis 15", "77 bis 16 A", "77 bis 17", "77 bis 29", "77 bis 35", "77 bis 35 K", "77 bis 35 L", "77 bis 35 M", "77 bis 41", "81", "272 bis"]
+- note: 5808619
+  published: 2026-12-22
+  in_force: 2027-02-20
+  in_force_note: "El transitorio primero dice que entra en vigor «a los 60 días naturales posteriores al día de su publicación». Contando desde el día siguiente a la publicación, es el 20-02-2027; es cómputo nuestro, confírmalo antes de citar la fecha."
+  laws:
+    lfsa: ["1", "2", "3", "4", "6", "16", "19", "20", "21", "22", "23", "35", "71", "86", "89", "105", "106 bis", "107", "108", "154", "167"]
+    lgvs: ["3", "9", "10", "11", "27", "27 bis", "29", "31", "32", "34", "35", "36", "37", "44", "78 bis", "81 bis", "118", "119", "122"]
+    lgeepa: ["87 bis 2"]
+    lgpc: ["15"]
+    lfca: ["7"]

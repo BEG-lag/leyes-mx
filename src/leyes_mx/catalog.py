@@ -26,6 +26,11 @@ class CatalogEntry:
     former_names: list[str] = field(default_factory=list)
     history: bool = True
     gaps: list[int] = field(default_factory=list)  # article numbers missing in the source itself
+    dof: dict | None = None  # a new law that is not in LeyesBiblio yet: see dof.py
+    # When the law, as it was enacted, is in force, if its transitorios count days instead of
+    # giving a date. It is a computation: the note says from what.
+    in_force: date | None = None
+    in_force_note: str | None = None
 
 
 @dataclass
@@ -94,6 +99,8 @@ def resolve(entries: list[CatalogEntry], index: list[IndexEntry]) -> list[Law]:
     laws = []
     missing = []
     for entry in entries:
+        if entry.dof:
+            continue
         found = by_key.get(entry.key.lower())
         if found is None:
             missing.append(entry.key)
@@ -112,5 +119,5 @@ def compare_with_index(entries: list[CatalogEntry], index: list[IndexEntry]) -> 
     """Slugs that left the index, and keys of the index that the catalog does not have."""
     in_index = {e.abbr.lower(): e for e in index if e.abbr}
     in_catalog = {e.key.lower() for e in entries}
-    gone = [e.slug for e in entries if e.key.lower() not in in_index]
+    gone = [e.slug for e in entries if e.key.lower() not in in_index and not e.dof]
     return gone, [key for key in in_index if key not in in_catalog]
