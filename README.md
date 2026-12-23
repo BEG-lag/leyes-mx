@@ -34,7 +34,7 @@ changed, `git diff` shows exactly what a reform did, and `git blame` tells you
 which reform wrote each paragraph.
 
 <!-- leyes:stats:start -->
-**320 laws** · **43,599 articles** · **3,162 reform decrees** catalogued · **1,793 versions** in git across 245 laws with history · **138 regulations** with 17,633 articles · data as of DOF 18-12-2026
+**322 laws** · **43,803 articles** · **3,162 reform decrees** catalogued · **1,795 versions** in git across 245 laws with history · **138 regulations** with 17,633 articles · data as of DOF 22-12-2026
 <!-- leyes:stats:end -->
 
 **Want to use it without opening git?** Two tools run on this data, both open source:
@@ -229,6 +229,7 @@ flowchart LR
 | [Ley General para la Prevención y Gestión Integral de los Residuos](leyes/lgpgir.md) | LGPGIR | 08-10-2003 | 19-01-2026 | 126 | [15](leyes/lgpgir.reformas.md) | 13 |
 | [Ley que Declara Reservas Mineras Nacionales los Yacimientos de Uranio, Torio y las demás Substancias de las cuales se Obtengan Isótopos Hendibles que puedan Producir Energía Nuclear](leyes/lrmnyut.md) | LRMNYUT | 26-01-1950 | 12-01-1972 | 16 | [1](leyes/lrmnyut.reformas.md) | 1 |
 | [Ley Reglamentaria del Artículo 27 Constitucional en Materia Nuclear](leyes/lrart27_mn.md) | LRART27 MN | 04-02-1985 | 09-04-2012 | 52 | [2](leyes/lrart27_mn.reformas.md) | 2 |
+| [Ley General en materia de Bienestar, Cuidado y Protección de los Animales](leyes/lgbcpa.md) | LGBCPA | 22-12-2026 | none | 125 | 0 | 1 |
 
 **Empresa, comercio y competencia**
 
@@ -410,6 +411,7 @@ flowchart LR
 | [Ley General para el Control del Tabaco](leyes/lgct.md) | LGCT | 30-05-2008 | 17-02-2022 | 57 | [4](leyes/lgct.reformas.md) | 5 |
 | [Ley General para la Detección Oportuna del Cáncer en la Infancia y la Adolescencia](leyes/lgdocia.md) | LGDOCIA | 07-01-2021 | none | 32 | [0](leyes/lgdocia.reformas.md) | 1 |
 | [Ley para el uso y protección de la denominación y del emblema de la Cruz Roja](leyes/lupdecr.md) | LUPDECR | 23-03-2007 | none | 20 | [0](leyes/lupdecr.reformas.md) | 1 |
+| [Ley de Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar](leyes/lssimssb.md) | LSSIMSSB | 22-12-2026 | none | 79 | 0 | 1 |
 
 **Campo, agua y alimentación**
 
@@ -770,7 +772,7 @@ Leyes de Amnistía. `history_since`, in the front matter of each law, is the dat
 oldest version.
 
 <!-- history:start -->
-Result: **1,793 versions** in git. 245 of 320 laws have more than one version. These are the 40 with the most; the detail of every law is in [`data/historia/`](data/historia/).
+Result: **1,795 versions** in git. 245 of 322 laws have more than one version. These are the 40 with the most; the detail of every law is in [`data/historia/`](data/historia/).
 
 | Law | Versions | Since |
 |---|---:|---|
@@ -849,6 +851,10 @@ next to them: in article 2605 of the Código Civil Federal, for example, a "no" 
   commit carries all of them and its message says so. Of the laws enacted in 2025, two do
   not start at their publication: the Comisión Nacional de Energía's (26-12-2025) and the
   general one on personal data (14-11-2025).
+- **Reforms just published.** The Cámara takes days to consolidate a reform. Those that are in
+  the DOF and not in these texts are listed, article by article, in
+  [`data/pendientes.yml`](data/pendientes.yml). A new law is read from the DOF meanwhile, and
+  its front matter says so (`publisher`).
 - **No abrogated laws.** The repository has the laws LeyesBiblio lists as in force. Those
   already abrogated (Ley de Hidrocarburos, Ley Federal de Telecomunicaciones y
   Radiodifusión...) are not here, even if they still govern earlier cases.
@@ -906,6 +912,7 @@ next to them: in article 2605 of the Código Civil Federal, for example, a "no" 
 ```text
 leyes/                  one Markdown file per law + its reform timeline
 data/reformas/          reform decrees per law (JSON, from LeyesBiblio)
+data/pendientes.yml     decrees already published that the texts do not have yet
 data/historia/          which archived file became which version (JSON)
 src/leyes_mx/           doc.py, parse.py, sources.py, wayback.py, history.py, cli.py ...
 tests/                  pytest suite (parser, sources, git history)

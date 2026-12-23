@@ -28,6 +28,7 @@ DATA = {
             "decrees": 285,
             "versions": 44,
             "history_since": "2006-04-07",
+            "reforms_url": "https://x/leyes/cpeum.reformas.md",
         },
         {
             "slug": "lse",
@@ -42,6 +43,7 @@ DATA = {
             "decrees": 0,
             "versions": 1,
             "history_since": "2025-03-18",
+            "reforms_url": None,  # read from the DOF: it has no list of reforms yet
         },
     ],
     "recent": [

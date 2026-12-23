@@ -195,7 +195,7 @@ function render(q) {
         <div class="t"><a href="${esc(l.url)}">${esc(l.title)}</a></div>
         <div class="meta"><span class="${recent ? "hot" : ""}">${l.status === "invalidada" ? "invalidada por la SCJN" : l.last_decree ? "reforma " + fmt(l.last_decree) : "publicada " + fmt(l.published)}</span>
         <span>${num(l.articles)} arts.</span>
-        <a href="${esc(l.reforms_url)}">${num(l.decrees)} decretos</a>
+        ${l.reforms_url ? `<a href="${esc(l.reforms_url)}">${num(l.decrees)} decretos</a>` : ""}
         <a href="https://github.com/BEG-lag/leyes-mx/commits/main/leyes/${esc(l.slug)}.md">${num(l.versions)} versiones${l.history_since && l.versions > 1 ? " desde " + l.history_since.slice(0, 4) : ""}</a></div></div>`;
     }
     html += `</div>`;
