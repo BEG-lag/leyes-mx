@@ -5,7 +5,7 @@ slug: lgbcpa
 published_dof: 2026-12-22
 last_reform_dof: null
 in_force: 2027-02-20
-in_force_note: Entra en vigor a los 60 días naturales de su publicación (transitorio primero); el 20-02-2027 es nuestro cómputo.
+in_force_note: El transitorio primero dice que entra en vigor «a los 60 días naturales posteriores al día de su publicación». Contando desde el día siguiente a la publicación, es el 20-02-2027; es cómputo nuestro, confírmalo antes de citar la fecha.
 articles: 125
 publisher: Diario Oficial de la Federación
 source: https://sidof.segob.gob.mx/notas/docFuente/5808619

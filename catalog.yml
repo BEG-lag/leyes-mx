@@ -278,9 +278,7 @@ laws:
       title: Ley General en materia de Bienestar, Cuidado y Protección de los Animales
       published: 2026-12-22
     in_force: 2027-02-20
-    in_force_note: >-
-      Entra en vigor a los 60 días naturales de su publicación (transitorio primero); el
-      20-02-2027 es nuestro cómputo.
+    in_force_note: "El transitorio primero dice que entra en vigor «a los 60 días naturales posteriores al día de su publicación». Contando desde el día siguiente a la publicación, es el 20-02-2027; es cómputo nuestro, confírmalo antes de citar la fecha."
 
   # derechos
   - {key: lamn, slug: lamn, group: derechos}
