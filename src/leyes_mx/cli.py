@@ -25,7 +25,8 @@ from .build import (
     write_reforms,
 )
 from .catalog import load_catalog
-from .gitutil import version_days
+from .dof import DOC_URL, DofLaw, amended_articles, paragraphs, parse_dof, render_dof
+from .gitutil import commit_as_bot, version_days
 from .net import PoliteClient
 from .parse import (
     ARTICLE_RANGE_RE,
@@ -144,6 +145,35 @@ def _has_history(root: Path) -> bool:
     """False in a copy without its history: CI only brings the last commit."""
     r = subprocess.run(["git", "rev-parse", "--is-shallow-repository"], cwd=root, capture_output=True, text=True)
     return r.returncode == 0 and r.stdout.strip() == "false"
+
+
+def cmd_dof(args: argparse.Namespace) -> int:
+    ws = Workspace(Path(args.root))
+    client = _client(args)
+    entries = [
+        e for e in load_catalog(ws.root / "catalog.yml")[1] if e.dof and (not args.slugs or e.slug in args.slugs)
+    ]
+    for entry in entries:
+        law = DofLaw(**entry.dof)
+        url = DOC_URL.format(note=law.note)
+        data = client.get(url)
+        source = SourceInfo(url=url, sha256=sha256(data), retrieved=date.today())
+        parsed = parse_dof(data, law)
+        check = validate_articles(parsed.articles)
+        text = render_dof(parsed, law, slug=entry.slug, abbreviation=entry.key.upper(), source=source)
+        path = ws.law_path(entry.slug)
+        path.write_text(text, encoding="utf-8")
+        print(f"{entry.slug:10} {law.published} {parsed.article_count:8d}  {'ok' if check.ok else check}")
+        if args.commit:
+            day = law.published.strftime("%d-%m-%Y")
+            message = f"{entry.key.upper()}: publicación original DOF {day}\n\nTexto del DOF: {url}\n"
+            commit_as_bot(ws.root, [str(path.relative_to(ws.root))], message, law.published)
+    return 0
+
+
+def cmd_amended(args: argparse.Namespace) -> int:
+    print(", ".join(amended_articles(paragraphs(_client(args).get(DOC_URL.format(note=args.note))), args.statute)))
+    return 0
 
 
 def cmd_validate(args: argparse.Namespace) -> int:
@@ -295,6 +325,16 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--full", action="store_true", help="download every source and compare hashes")
     p.add_argument("--commit", action="store_true", help="commit each changed law as the bot")
     p.set_defaults(func=cmd_update)
+
+    p = sub.add_parser("dof", help="new laws read from the DOF while LeyesBiblio does not have them")
+    p.add_argument("slugs", nargs="*")
+    p.add_argument("--commit", action="store_true", help="commit each law as the bot")
+    p.set_defaults(func=cmd_dof)
+
+    p = sub.add_parser("amended", help="articles of a law that a decree of the DOF changes, for data/pendientes.yml")
+    p.add_argument("note", type=int, help="number of the note in SIDOF")
+    p.add_argument("statute", help="full name of the law")
+    p.set_defaults(func=cmd_amended)
 
     p = sub.add_parser("validate", help="check front matter and article numbering of leyes/*.md")
     p.add_argument("--strict", action="store_true", help="exit 1 if any law has issues")

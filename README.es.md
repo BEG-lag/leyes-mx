@@ -139,6 +139,7 @@ uv run leyes build lft lse          # descarga de LeyesBiblio y conversión (3 s
 uv run leyes validate --strict      # metadatos y numeración de artículos de cada ley
 uv run leyes update --full --commit # lo que corre el flujo programado
 uv run leyes history import cpeum   # reconstruye la historia de una ley con versiones archivadas
+uv run leyes dof                    # leyes nuevas que sólo están en el DOF, mientras la Cámara las publica
 uv run leyes site                   # regenera CHANGES.md, docs/ y las tablas de abajo
 uv run pytest
 ```

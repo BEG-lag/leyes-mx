@@ -137,6 +137,7 @@ uv run leyes build lft lse          # download from LeyesBiblio and convert (3 s
 uv run leyes validate --strict      # front matter and article numbering of every law
 uv run leyes update --full --commit # what the scheduled workflow runs
 uv run leyes history import cpeum   # rebuild a law's history from archived versions
+uv run leyes dof                    # new laws that are only in the DOF, until the Cámara has them
 uv run leyes site                   # regenerate CHANGES.md, docs/ and the tables below
 uv run pytest
 ```

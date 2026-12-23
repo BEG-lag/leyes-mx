@@ -259,6 +259,28 @@ laws:
   - {key: lgct, slug: lgct, group: social}
   - {key: lgdocia, slug: lgdocia, group: social}
   - {key: lupdecr, slug: lupdecr, group: social}
+  # New laws read from the DOF until LeyesBiblio has them (see src/leyes_mx/dof.py). The key is
+  # ours: when the Cámara lists the law, put its key here and remove ``dof``.
+  - key: lssimssb
+    slug: lssimssb
+    group: social
+    dof:
+      note: 5808618
+      title: Ley de Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar
+      published: 2026-12-22
+      in_force: 2026-12-23
+      in_force_note: Las disposiciones sobre financiamiento entran en vigor el 01-01-2027 (transitorio primero).
+  - key: lgbcpa
+    slug: lgbcpa
+    group: recursos
+    dof:
+      note: 5808619
+      title: Ley General en materia de Bienestar, Cuidado y Protección de los Animales
+      published: 2026-12-22
+      in_force: 2027-02-20
+      in_force_note: >-
+        Entra en vigor a los 60 días naturales de su publicación (transitorio primero); el
+        20-02-2027 es nuestro cómputo.
 
   # derechos
   - {key: lamn, slug: lamn, group: derechos}

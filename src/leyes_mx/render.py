@@ -47,6 +47,8 @@ def front_matter(
     last_decree: date | None = None,
     status: Status | None = None,
     force: InForce | None = None,
+    force_note: str | None = None,
+    publisher: str | None = None,
 ) -> str:
     """``last_reform_dof`` is the date of the text: the latest thing it has, which may be new
     amounts, a ruling or an erratum. ``last_decree_dof`` is there only when the last *reform* is
@@ -71,10 +73,12 @@ def front_matter(
         data["in_force_until"] = force.until
     if force and force.deferred:
         data["deferred"] = [{"dof": d, "in_force": e} for d, e in force.deferred.items()]
-    data |= {
-        "articles": articles,
-        "source": source.url,
-    }
+    if force_note:
+        data["in_force_note"] = force_note
+    data["articles"] = articles
+    if publisher:  # when it is not the Cámara de Diputados
+        data["publisher"] = publisher
+    data["source"] = source.url
     if source.archived_url:
         data["archived"] = source.archived_url
     data["source_sha256"] = source.sha256
